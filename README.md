@@ -12,6 +12,8 @@
 
 São precisos uns 3 GB livres no disco do jogo durante a instalação. Os vídeos com legenda são montados no seu PC a partir dos vídeos originais do jogo.
 
+Opcional: a caixa **Restaurar cenas da versão japonesa** do instalador troca 7 CGs (de Akane, Kotori e Lucia) pelas da versão japonesa. Ela vem desmarcada; para mudar de ideia, execute o instalador de novo.
+
 Se a Steam restaurar os arquivos do jogo, é só executar o instalador de novo. Para remover, desinstale pelo Windows (Configurações > Aplicativos): todos os arquivos voltam a ser os originais. Mais detalhes no [LEIAME](instalador/LEIAME.txt).
 
 Guia na Steam: https://steamcommunity.com/sharedfiles/filedetails/?id=3865698675
@@ -77,6 +79,7 @@ Requer Windows, Python 3.12.10 (`python -m venv venv` e `venv\Scripts\python -m 
    - `python ferramentas/monta_pasta_traduzida.py`: junta em `saida/jogo_pt` todos os arquivos traduzidos;
    - `python instalador/ferramentas/monta_instalador.py saida/jogo_pt`: pacote e manifesto. Se nada foi editado, o manifesto sai idêntico ao da v1.0;
    - compile o motor de dentro de `instalador/motor/` com `C:/Windows/Microsoft.NET/Framework64/v4.0.30319/csc.exe /nologo /codepage:65001 /platform:x64 /target:winexe /optimize+ /win32icon:..\imagens\icone.ico /out:AplicaPTBR.exe AplicaPTBR.cs`;
+   - copie da pasta `g00` da versão japonesa do jogo para `instalador/cenas_jp/g00/` os 7 arquivos listados em `instalador/manifesto_jp.txt` (caixa opcional das cenas japonesas; o SHA-1 de cada um está no manifesto);
    - compile `instalador/Rewrite_PTBR.iss` no Inno Setup 6 (`ISCC.exe`). O instalador sai em `instalador/saida/`.
 
 Para voltar ao original, desinstale ou use "Verificar integridade dos arquivos" na Steam.

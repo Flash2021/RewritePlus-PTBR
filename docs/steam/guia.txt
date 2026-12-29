@@ -27,6 +27,8 @@ Lá, siga o link da seção "Baixar" e baixe o arquivo [b]RewritePlus_Traducao_P
 [*]Execute o instalador. Ele procura o jogo sozinho; se não achar, selecione o [b]SiglusEngine_SteamEN.exe[/b] na pasta do jogo.
 [*]Abra o jogo pela Steam. O português ocupa o lugar do inglês.
 [/olist]
+[b]Opcional:[/b] o instalador tem a caixa [b]Restaurar cenas da versão japonesa[/b]. Marcada, ela troca 7 CGs (de Akane, Kotori e Lucia) pelas da versão japonesa. Ela vem desmarcada, e assim as cenas ficam como na Steam. Para mudar de ideia, execute o instalador de novo com a caixa marcada ou desmarcada. Desinstalar devolve as cenas da Steam.
+
 São necessários cerca de 3 GB livres no disco do jogo durante a instalação: os vídeos com legenda são montados no seu computador a partir dos vídeos originais. Continuam no original: os créditos da equipe, o logotipo e os títulos dos vídeos, o que já é inglês no próprio jogo japonês (como "Gallery") e o que a Steam mostra fora do jogo.
 
 ======== Atualizações e desinstalação ========

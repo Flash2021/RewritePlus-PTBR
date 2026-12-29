@@ -1,0 +1,8 @@
+# Opcional: cenas da versão japonesa (TIPO|caminho|sha1 Steam|sha1 JP|fonte no pacote)
+C|g00\FGAK04A.g00|9505437f9b8f9c9ca28e21a04d846e79dbb5e5d8|ce97c01840a89d39454ec6225ec0901451e1e39d|cenas_jp\g00\FGAK04A.g00
+C|g00\FGAK04B.g00|87023f7fbcd1131aaea975e5f7e33f590e43f4da|6cbd00fb37b9c1f6a2171aae75a424a49de6ea3a|cenas_jp\g00\FGAK04B.g00
+C|g00\FGKT05.g00|7c53a66500ba57129bcfb1ecff20340f7bda2974|c5ee5fa51627690b665f50b78917af644bcd098a|cenas_jp\g00\FGKT05.g00
+C|g00\FGLC02A.g00|ff0787e57caf265532e82c82842d004dee792eb6|ed15da2d52eaed1f5983a88d225b70cbdd706434|cenas_jp\g00\FGLC02A.g00
+C|g00\FGLC02B.g00|f2f5db29b76601fd8d042be476e361007ce1dec7|46bbe08b916a43c61638a29d9cb01118e277545d|cenas_jp\g00\FGLC02B.g00
+C|g00\FGLC02C.g00|f2f5db29b76601fd8d042be476e361007ce1dec7|d8513f0e0ebbb267741d1e84cada41a53ab52e6a|cenas_jp\g00\FGLC02C.g00
+C|g00\mn_ex_cm_tm_item_fglc02a.g00|02760218125a8d32ff8e6ee14c19d8164b0ee1b1|8ec7d72fac9f528f4c980475836edc0b0d211aff|cenas_jp\g00\mn_ex_cm_tm_item_fglc02a.g00

@@ -2,6 +2,7 @@
 ; Montar antes: ferramentas\faz_remendo.py (vídeos) e ferramentas\monta_instalador.py (pacote + manifesto).
 ; Compilar: ISCC.exe Rewrite_PTBR.iss   (/DTeste para o teste em cópia)
 ; Troca: SceneEN.pck (roteiro), GameexeEN.dat (nomes), 623 imagens g00 e 13 vídeos .omv (remendados no PC do jogador).
+; Opcional (caixa "Restaurar cenas da versão japonesa"): 7 CGs g00 da versão japonesa (cenas_jp\ + manifesto_jp.txt).
 ; Os originais vão para PTBR_Traducao\original (movidos); desinstalar devolve todos.
 
 #define AppVer "1.0"
@@ -61,10 +62,15 @@ FinishedLabel=É só abrir o jogo pela Steam: o português entra no lugar do ing
 FinishedLabelNoIcons=É só abrir o jogo pela Steam: o português entra no lugar do inglês.%n%nAs conquistas da Steam e o jogo salvo não são afetados.%n%nSe a Steam restaurar os arquivos, execute este instalador de novo.
 BeveledLabel=Tradução PT-BR: Flash21
 
+[Tasks]
+Name: "cenasjp"; Description: "Restaurar cenas da versão japonesa (7 CGs: Akane, Kotori e Lucia)"; GroupDescription: "Opcional:"; Flags: unchecked
+
 [Files]
 Source: "arquivos\*"; DestDir: "{app}\PTBR_Traducao\pacote\arquivos"; Flags: ignoreversion recursesubdirs createallsubdirs deleteafterinstall
 Source: "videos\*.omvp"; DestDir: "{app}\PTBR_Traducao\pacote\videos"; Flags: ignoreversion deleteafterinstall
 Source: "manifesto.txt"; DestDir: "{app}\PTBR_Traducao\pacote"; Flags: ignoreversion deleteafterinstall
+Source: "cenas_jp\*"; DestDir: "{app}\PTBR_Traducao\pacote\cenas_jp"; Tasks: cenasjp; Flags: ignoreversion recursesubdirs createallsubdirs deleteafterinstall
+Source: "manifesto_jp.txt"; DestDir: "{tmp}"; Flags: dontcopy
 Source: "motor\AplicaPTBR.exe"; DestDir: "{app}\PTBR_Traducao"; Flags: ignoreversion
 Source: "imagens\creditos.bmp"; DestDir: "{tmp}"; Flags: dontcopy
 Source: "motor\AplicaPTBR.exe"; DestDir: "{tmp}"; DestName: "confere.exe"; Flags: dontcopy
@@ -312,6 +318,36 @@ begin
   end;
 end;
 
+// caixa marcada: junta as linhas das cenas japonesas ao manifesto (M)
+procedure JuntaCenasJP(M: String);
+var
+  S: AnsiString;
+begin
+  if not WizardIsTaskSelected('cenasjp') then exit;
+  ExtractTemporaryFile('manifesto_jp.txt');
+  if LoadStringFromFile(ExpandConstant('{tmp}\manifesto_jp.txt'), S) then
+    SaveStringToFile(M, #13#10 + S, True);
+end;
+
+// caixa desmarcada: se uma instalação anterior trocou as cenas, devolve as da Steam
+procedure DevolveCenasSteam(G: String);
+var
+  N: TArrayOfString;
+  I: Integer;
+  A, O: String;
+begin
+  if WizardIsTaskSelected('cenasjp') then exit;
+  N := ['FGAK04A', 'FGAK04B', 'FGKT05', 'FGLC02A', 'FGLC02B', 'FGLC02C', 'mn_ex_cm_tm_item_fglc02a'];
+  for I := 0 to GetArrayLength(N) - 1 do begin
+    A := G + 'g00\' + N[I] + '.g00';
+    O := G + 'PTBR_Traducao\original\g00\' + N[I] + '.g00';
+    if FileExists(O) then begin
+      DeleteFile(A);
+      RenameFile(O, A);
+    end;
+  end;
+end;
+
 // confere tudo ANTES de extrair qualquer arquivo: versão de cada arquivo, jogo fechado e espaço em disco
 function PrepareToInstall(var NeedsRestart: Boolean): String;
 var
@@ -326,6 +362,7 @@ begin
   ExtractTemporaryFile('confere.exe');
   ExtractTemporaryFile('manifesto.txt');
   T := ExpandConstant('{tmp}');
+  JuntaCenasJP(T + '\manifesto.txt');
   if not Exec(T + '\confere.exe', 'confere ' + AddQuotes(RemoveBackslash(WizardDirValue)) + ' ' + AddQuotes(T),
               '', SW_SHOW, ewWaitUntilTerminated, R) then R := 9;
   if R <> 0 then Result := MsgCodigo(R, T);
@@ -340,6 +377,8 @@ begin
   G := ExpandConstant('{app}\');
   WizardForm.StatusLabel.Caption := 'Aplicando a tradução (roteiro, imagens e vídeos)...';
   WizardForm.FilenameLabel.Caption := '';
+  JuntaCenasJP(G + 'PTBR_Traducao\pacote\manifesto.txt');
+  DevolveCenasSteam(G);
   repeat
     if not Exec(G + 'PTBR_Traducao\AplicaPTBR.exe', 'instala ' + AddQuotes(RemoveBackslash(G)) + ' ' + AddQuotes(G + 'PTBR_Traducao\pacote'),
                 '', SW_SHOW, ewWaitUntilTerminated, R) then R := 9;

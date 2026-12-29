@@ -1,4 +1,5 @@
 // Aplica / remove a tradução PT-BR do Rewrite+ (chamado pelo instalador Inno Setup).
+// Compilar (na pasta instalador\): C:\Windows\Microsoft.NET\Framework64\v4.0.30319\csc.exe /nologo /optimize /win32icon:imagens\icone.ico /out:motor\AplicaPTBR.exe motor\AplicaPTBR.cs
 //   AplicaPTBR.exe instala   "<pasta do jogo>" "<pasta do pacote>"
 //   AplicaPTBR.exe desinstala "<pasta do jogo>"
 //   AplicaPTBR.exe confere   "<pasta do jogo>" "<pasta com o manifesto>"   (só confere versão, jogo fechado e espaço; não grava nada)

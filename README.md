@@ -14,6 +14,8 @@ São precisos uns 3 GB livres no disco do jogo durante a instalação. Os vídeo
 
 Se a Steam restaurar os arquivos do jogo, é só executar o instalador de novo. Para remover, desinstale pelo Windows (Configurações > Aplicativos): todos os arquivos voltam a ser os originais. Mais detalhes no [LEIAME](instalador/LEIAME.txt).
 
+Guia na Steam: https://steamcommunity.com/sharedfiles/filedetails/?id=3865698675
+
 ## Sobre a tradução
 
 Tradução completa para português do Brasil, feita a partir do **japonês original**, com o inglês de apoio, sem cortes nem censura. O que a versão em inglês cortou ou amenizou voltou como está no japonês. Os honoríficos (-san, -kun, -chan, -sama, sensei, senpai) foram mantidos.

@@ -69,7 +69,7 @@ Name: "cenasjp"; Description: "Restaurar cenas da versão japonesa (7 CGs: Akane
 Source: "arquivos\*"; DestDir: "{app}\PTBR_Traducao\pacote\arquivos"; Flags: ignoreversion recursesubdirs createallsubdirs deleteafterinstall
 Source: "videos\*.omvp"; DestDir: "{app}\PTBR_Traducao\pacote\videos"; Flags: ignoreversion deleteafterinstall
 Source: "manifesto.txt"; DestDir: "{app}\PTBR_Traducao\pacote"; Flags: ignoreversion deleteafterinstall
-Source: "cenas_jp\*"; DestDir: "{app}\PTBR_Traducao\pacote\cenas_jp"; Tasks: cenasjp; Flags: ignoreversion recursesubdirs createallsubdirs deleteafterinstall
+Source: "..\CGs\*.g00"; DestDir: "{app}\PTBR_Traducao\pacote\cenas_jp\g00"; Tasks: cenasjp; Flags: ignoreversion deleteafterinstall
 Source: "manifesto_jp.txt"; DestDir: "{tmp}"; Flags: dontcopy
 Source: "motor\AplicaPTBR.exe"; DestDir: "{app}\PTBR_Traducao"; Flags: ignoreversion
 Source: "imagens\creditos.bmp"; DestDir: "{tmp}"; Flags: dontcopy

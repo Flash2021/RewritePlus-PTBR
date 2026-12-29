@@ -1,5 +1,6 @@
-numpy
-pillow
-scipy
-opencv-python
-onnxruntime
+# versões exatas usadas na tradução v1.0 (Python 3.12.10, Windows 10): outras versões podem mudar pixels das imagens geradas
+numpy==2.5.5
+pillow==13.0.0
+scipy==1.18.1
+opencv-python-headless==5.1.0.95
+onnxruntime==1.32.0

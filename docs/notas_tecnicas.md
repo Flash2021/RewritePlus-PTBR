@@ -104,6 +104,7 @@ Tudo o que foi descoberto sobre os arquivos do jogo (versão Steam, appid 168000
   - `desenha.py` e `ys00_pt.py` desenham e gravam;
   - estilo: vermelho YUV (76,85,255) com borda preta opaca de 12 px, fonte Coelacanth Semibold (OFL); karaokê em Comic Sans MS 57,38 (do Windows, só desenhada);
   - quadros < 288 (cartão de título) ficam intactos.
+  - `ys00_pt.py` grava em pedaços de 64 quadros (do quadro-chave 288 em diante) e guarda cada pedaço pronto em `videos/saida/ys00_pedacos/`. `refaz_pedacos.py` reconstrói esse cache a partir do vídeo da v1.0 (testado: 58/58 iguais ao cache original).
 - ffmpeg com libtheora no PATH (ou variável `FFMPEG`).
 - `op01.omv`, `ed00.omv`, `ys00.omv` (JP) e os efeitos não têm texto e ficam como estão.
 

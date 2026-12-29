@@ -13,6 +13,7 @@ Cria:
   backup/g00_original/   só as imagens que a tradução troca (lidas pelo grava_todas e pelo monta_instalador)
   backup/g00/            a pasta g00 inteira do jogo, original (lida pelos scripts de imagens/scripts)
   backup/omv_original/   os 13 vídeos que a tradução troca
+  backup/omv_extra/      ys00.omv (vídeo do Yoshino sem legenda, referência para refazê-lo)
 """
 import hashlib, os, shutil, sys
 RAIZ = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
@@ -48,6 +49,10 @@ for rel in sorted(man):
     elif rel.startswith('mov/'): poe(src, os.path.join(B, 'omv_original', rel[4:]))
     else: poe(src, os.path.join(B, rel))
 poe(os.path.join(JOGO, 'SiglusEngine_SteamEN.exe'), os.path.join(B, 'SiglusEngine_SteamEN.exe'))
+# vídeo do Yoshino sem legenda (a tradução não o troca, mas o ys00_pt.py usa como fundo de referência)
+X = os.path.join(JOGO, 'mov', 'ys00.omv')
+if os.path.exists(X) and sha(X) == 'da71fcadd689ab5df0ed3d6ea77dd49c09e10bec': poe(X, os.path.join(B, 'omv_extra', 'ys00.omv'))
+else: print('  mov/ys00.omv: não é o original esperado (só faz falta para refazer o vídeo do Yoshino)')
 G = os.path.join(JOGO, 'g00')
 for f in sorted(os.listdir(G)):
     if 'g00/' + f in man: continue          # já copiado acima, conferido

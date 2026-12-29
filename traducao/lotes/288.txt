@@ -1,0 +1,300 @@
+seen07000:1173||殺されてしまうな、と覚悟した。|I'm ready to die.
+seen07000:1174||攻撃は行われなかった。|But no attack comes.
+seen07000:1176|Kotarou|「篝…？」|"Kagari...?"
+seen07000:1177||今の距離だって、あれほど苦労して認めてもらった。|After all that effort, I'm finally here.
+seen07000:1178||たった三杯のコーヒーが、最後の壁を壊してしまったというのか。|It only took three cups of coffee to bring down that final wall.
+seen07000:1180|Kotarou|「い…いいのか？」|"Y-You okay with this?"
+seen07000:1182|Kagari|「………」|"......"
+seen07000:1183||言葉は通じない。|She doesn't understand.
+seen07000:1184||動物が興味あるものを監視するように、篝は俺に視線を固定していた。|She keeps her gaze fixed on me, like an animal observing something of interest.
+seen07000:1185||それを非人間的な関心とでも呼ぶのか？|Is this some form of inhuman curiosity?
+seen07000:1186||関心であるなら、どんなものだって嬉しいと思った。|I'm just happy she's paying me any heed.
+seen07000:1187||未知なる理論が紡がれる、青く小さな四辺の王国に、ついに俺は招かれた。|I've been invited into her tiny, blue, four-sided kingdom where she spins her incomprehensible theories.
+seen07000:1188||あまりにも小さな国。|It's such a small kingdom.
+seen07000:1189||だけど見ろ。|But look.
+seen07000:1190||この小王国には、嘘も見栄もない。|There are no lies or pretensions here.
+seen07000:1191||自分を良く見せようとする、虚栄の心はない。|No vanity or desire to make oneself look better.
+seen07000:1192||透明の絆が、俺たちの間に渡されていた。|Invisible bonds are forming between us.
+seen07000:1193||それは蜘蛛の糸よりも細く、今にも切れてしまいそうだった。|Thinner than a spider's web, so delicate they could break at any moment.
+seen07000:1194||…切りたくない。|I don't want them to snap.
+seen07000:1195||この貴重なものを、二度とはない繋がりを、断ち切ってしまいたくはない。|I don't want this precious, irreplaceable connection to be severed.
+seen07000:1196||今なお、篝との間に特別の関係はない。|Even now, Kagari and I have a special connection to one another.
+seen07000:1197||友情でもなければ恋愛でもない。家族とも違うだろう。|We're not lovers; we're not even friends. I don't think we're family, either.
+seen07000:1198||ただそばに呼び寄せた相手という、それだけだ。|I'm simply someone who's here with her.
+seen07000:1199||世の中には、俺たちより深い関係を築いている連中はいくらでもいるはず。|There must be countless people in the world with deeper ties than the ones between us.
+seen07000:1200||なら俺と篝の関係は、それらに比して劣るものなのか？|So is our relationship inferior to theirs?
+seen07000:1202||…いいや。|No!
+seen07000:1203||いいや！ / これだけのものが、言葉なきふたりの間で、どれだけ尊いか。|However small, this wordless thing between us means the world.
+seen07000:1204||俺はそれを誰にも否定させないだろう。|I won't let anyone say otherwise.
+seen07000:1205||わずかな誇りのために、命だって賭けてしまうだろう。|I'd wager my life for the sake of that faint pride.
+seen07000:1207|Kotarou|（…答えを、見つけた）|(I've found my answer.)
+seen07000:1208||このことを確認できただけで、俺はいくらだって自分を救える。|This simple realization makes it all worthwhile.
+seen07000:1209||なぜ人である時にここに辿り着けなかったのか。|Why couldn't I have come here when I was still a person?
+seen07000:1210||もう少しくらい、うまくやれたはずだ。|I'm sure things would have gone better for me.
+seen07000:1211||ようやくどこで間違えていたか、わかった。|I finally know where I went wrong.
+seen07000:1212||人ではなくなってから…|After I stopped being human...
+seen07000:1213||いつしか俺の頬を、熱水が滑り落ちていた。|I become aware of hot water sliding down my cheeks.
+seen07000:1214||篝は指先でその水滴をすくうと、月光に透かし見た。|Kagari scoops up a drop on her finger and examines it in the moonlight.
+seen07000:1215||その顔を見て、俺は息をのむ。|When I see the look on her face, I gasp.
+seen07000:1216||少女は…笑っていた。|She's... laughing.
+seen07000:1217||声のない、表情だけの微笑。|An unvoiced laughter, communicated only via her expression.
+seen07000:1218||目をやわらかく細め、口の端がかすかに持ち上がる程度の、柔和な面差し。|It's in the softening of her features; the crinkle around her eyes, and the slight upturn of her lips.
+seen07000:1219||篝、あんたは、理解不能の存在なんかじゃない。|Oh, Kagari. You're not some incomprehensible existence.
+seen07000:1220||言葉には出さず、俺はそう思った。|I think this silently to myself.
+seen07000:1221||強く強く思った。|And I truly, deeply believe it.
+seen07001:0||【ミラクル大冒険】|Miraculous Adventure
+seen07001:2|Kagari|「………」|"......"
+seen07001:3||篝が研究を続け、横で見守る状態が続いていた。|Kagari continues with her research, and I continue watching her from the sidelines.
+seen07001:4||理論は高度すぎた。|The Theory is too advanced for me.
+seen07001:5||必然、俺の目は篝の横顔に吸いつけられた。|I find myself entranced by her profile.
+seen07001:6||ごくたまに目が合う。|Once in a blue moon, our eyes meet.
+seen07001:7||ほほえみかけると、少女はまた図面に戻る。|When I smile at her, she returns her attention to her diagrams.
+seen07001:8||素っ気ないが、これでいい。|She shows no familiarity with me, but that's fine.
+seen07001:9||時には熱いコーヒーを、ふたりですすった。|From time to time, we drink hot coffee together.
+seen07001:10||あたたかな体験だった。|Those moments are as warm as the liquid.
+seen07001:11||毛布に包まれているような気持ちになれた。|It feels like being enveloped in a soft, fluffy blanket.
+seen07001:12||心の豊かさが、俺を包んでいた。|I'm bundled up in emotion.
+seen07001:13||満ち足りた、おだやかな日々。|These days are calm and content.
+seen07001:14||俺の旅がここで終わっても良かった。それほどの充足だったから。|I'm so fulfilled that, if my journey were to end here, I'd be okay with that.
+seen07001:15||だけど篝の旅はまだ終わっていない。|But Kagari's journey is still ongoing.
+seen07001:16||一心不乱に動き続ける手が、そのことを語った。|It's clear from the way her hands move, constant and with single-minded intent.
+seen07001:17||…事象は推移する。|Matter transitions.
+seen07001:18||時間には依存することなく。|Irrespective of time.
+seen07001:19||研究が進むごとに、篝の外見には疲労が滲むようになった。|As her research progresses, Kagari's fatigue becomes visibly evident.
+seen07001:20||髪が傷み、指先が荒れ、リボンはまだらに薄まった。|Her hair becomes brittle; her fingers, chapped. The ribbons look lifeless. Even the hem of her dress is frayed.
+seen07001:21||裾までもがほつれるようになって、俺は焦燥に駆られる。|I'm filled with the overwhelming urge to do something.
+seen07001:22||研究を止めてしまいたいとさえ思う。|I want to put a stop to her research.
+seen07001:23||ふたりで、永遠に停滞していたって構わない。|The two of us could stop for eternity. That'd be fine by me.
+seen07001:24||でも篝は…そんなことを望むはずがない。|But I know Kagari doesn't want that.
+seen07001:25||ある頃から、俺は設計図を少しずつ視野に入れるようにしてみた。|At some point, I start trying to let the blueprints into my field of vision, little by little.
+seen07001:26||彼女の名を認識した時、直感していたことを実行した。|I put into practice what I intuited when I first perceived her name.
+seen07001:27||高度な情報は、ときに思考を引き裂く。|Sometimes, the high-level information rips my thoughts apart.
+seen07001:28||だが理解力を高めれば、耐性ができる。|But if I build up my comprehension faculties, I can tolerate it.
+seen07001:29||俺にはちょっとした超能力がある。|I have something of a superpower of my own.
+seen07001:30||自らの意識と理解を、引き上げることが可能だ。|I can raise my own consciousness and understanding to a higher level.
+seen07001:31||篝の世界を少しでも知ることができる。|So I'll be able to comprehend a small fragment of Kagari's world.
+seen07001:32||この力は、今の自分を全否定することでもある。|This power amounts to a complete negation of my current self.
+seen07001:33||かつては怯えていた。|Once, I was afraid.
+seen07001:34||でも今、ほころびる篝の姿が、新たな決意を与えてくれた。|Now, seeing Kagari falling apart has filled me with a fresh determination.
+seen07001:35||運動系には触れず、意識と思考が渦巻く部位だけを、刷新してみよう。|I decide to ignore the physical and attempt to reform only the parts of myself where consciousness and thought reside.
+seen07001:36||一気には無理だ。|I can't do it all at once.
+seen07001:37||段階的に実行するしかない。|It has to be incremental.
+seen07001:38||赤子から大人になるほどの尺で、理解力を飛躍させた。|I push my mind forward until I am to my former self as an adult is to a baby.
+seen07001:39||最初に感じたのは…寒気だった。|At first, I feel... cold.
+seen07001:40||理由は推測できる。|I can guess why.
+seen07001:41||利口になれば、今までの自分はバカに見える。|The more intelligent one becomes, the more idiotic one's former self appears.
+seen07001:42||あれほど心満たしていたあたたかさでさえも、薄まってしまう。|The warmth and fulfillment I previously felt fades.
+seen07001:43||戦慄するような事態に、俺は喘いだ。|I shudder, struggling with the change.
+seen07001:44||想像していなかった。|I didn't plan for this.
+seen07001:45||これを繰り返して、果たして今までの自分でいられるのか？|Will I maintain my self if I repeat the process over and over?
+seen07001:46||ずっと篝を大切に思っていられるのか？|Will I always care about Kagari?
+seen07001:47||篝の空いている手を握る。|I clutch Kagari's free hand in mine.
+seen07001:49|Kotarou|（今ので…たったの一単位だぞ…）|(I only took one tiny step just now.)
+seen07001:50||幸い、一度目はなんとか踏みとどまれた。|Thankfully, I've held my ground the first time around.
+seen07001:51||少し肌寒くなったが、まだ俺は俺でいられた。|While I feel a little colder, I'm still myself.
+seen07001:53|Kotarou|（よし…試そう）|(Okay, let's give this a go.)
+seen07001:54||篝の図面を読んでみることにした。|I decide to attempt to read Kagari's diagrams.
+seen07001:55||最初に見た時には、瞬時に吐き気を催した。|The first time I look, nausea instantly assails me.
+seen07001:56||数分ももたずに霧散させられた。|I disperse within moments.
+seen07001:57||どういうことが書いてあるのかさえ、まともには把握できなかったほどだ。|I'm barely even able to get an idea of what's written there.
+seen07001:58||巨大用紙を埋め尽くす数列が見えた。|I see the mathematical sequences covering every inch of the giant piece of paper.
+seen07001:59||図形が一呼吸ごとに瞬き、数値や形状を変えていく。|The figures are constantly winking out and reforming into different shapes and numerical values.
+seen07001:60||意味を理解しようと目を凝らした。|I squint down at them, trying to understand.
+seen07001:62|Kotarou|（全然足りない…これ）|(It's nowhere near enough.)
+seen07001:63||やっと数字らしきものを見て取れたが…|I'm finally able to perceive something resembling mathematical figures, but...
+seen07001:64||そこまでだ。まるで理解できない。|That's the extent of it. I can't comprehend them at all.
+seen07001:65||はじめて読んだ本が高校数学でした、みたいなレベルだ。|I'm like a baby who's been given a high school level math textbook for their first book.
+seen07001:66||もっと上書きが必要か。|Looks like I need another rewrite.
+seen07001:67||遠い…|So far to go...
+seen07001:68||あまりにも遠く、薄ら寒い距離感。|Across this cold, endless distance...
+seen07001:70|Kotarou|「…休憩」|"Break time."
+seen07001:71||上書きした後は、体と感覚のズレを調整しなければ。|After rewriting, I have to reconcile the discrepancies between body and sensation.
+seen07001:72||立ち上がろうとして、俺は思いっきりよろけた。|When I try to stand, I stagger.
+seen07001:74|Kotarou|「おわあっ」|"Whoa."
+seen07001:75||脳が一気に変質して、運動機能が影響を受けているのだ。|The sudden transformation in my brain has affected my physical functions.
+seen07001:76||篝に向かって倒れ込んでしまった。|I end up collapsing toward Kagari.
+seen07001:77||がつんっ|*thunk*
+seen07001:78||思いっきり、篝の脳天に頭突きを食らわせてしまった。|My head slams right into hers.
+seen07001:80|Kagari|「………っ………っ」|"......"
+seen07001:81||篝は頭を抱え、苦痛に耐えるように震えていた。|Clutching her head in her hands, Kagari trembles in pain.
+seen07001:83|Kotarou|「ご、ごめん…」|"S-Sorry..."
+seen07001:84||血の気が引く。|The blood drains from my face.
+seen07001:85||謝罪など無駄だ。|Apologizing won't do anything.
+seen07001:86||殺される…|She's gonna kill me.
+seen07001:87||篝が目の前に立った。|Kagari gets to her feet.
+seen07001:88||漂うリボンは、ギシギシにトガっていた。|The ribbons waver in the air before sharpening into points.
+seen07001:89||やはり敵対モード…|She's in attack mode.
+seen07001:90||正座をして頭を垂れ、死刑執行を待った。|On my knees, I bow my head to her, awaiting my execution.
+seen07001:92|Kagari|「………………」|"......"
+seen07001:93||ふいっ|*fwip*
+seen07001:95|Kotarou|（なんと…）|(What the...?)
+seen07001:96||見逃してもらえたらしい。|It seems she's willing to overlook this.
+seen07001:97||信頼を得た証…なのか？|Is this proof that I've gained her trust?
+seen07001:98||平衡感覚を取り戻すまで、かなりの手間がかかった。|It takes a lot to regain my sense of equilibrium.
+seen07001:99||やっと立てるようになっても、なかなか違和感がなくならなかった。|Even when I'm able to stand again, things don't feel quite right.
+seen07001:100||新たな五感にも慣れた頃、二度目の大跳躍を試みた。|Once I've grown accustomed to my new senses, I attempt the second leap forward.
+seen07001:101||篝に心配をかけまいとすれば、自室あたりでひとりで実行すべきことだ。|If I don't want to cause Kagari concern, I should do it somewhere alone.
+seen07001:102||…とてもそんな勇気はない。|But I'm not brave enough for that.
+seen07001:103||彼女がそばにいてくれなければ、あの喪失感には耐えられそうにない。|I don't think I'd be able to withstand the sense of loss without her by my side.
+seen07001:104||…上書き更新。|Rewrite 2.0.
+seen07001:105||脳天が引っこ抜かれ、高いところに引き上げられる感覚。|It feels like the top of my skull is being ripped off and dragged up to a great height.
+seen07001:106||エレベーターの不快感を思い出す。|I recall the dropping sensation you get in an elevator.
+seen07001:107||…終わった。|And then it's over.
+seen07001:108||途端に、ほとんど苦痛レベルの肌寒さに見舞われた。|Abruptly, I feel bitterly, painfully cold.
+seen07001:110|Kotarou|「…」|"......"
+seen07001:111||もしこの宇宙に神というものがいるなら、そいつはとてつもない苦痛の中に生きているはずだ。|If there is a God in this cosmos, He must exist in a state of inconceivable agony.
+seen07001:112||知性は自らの孤独を浮き彫りにする。|Intelligence only amplifies one's own isolation.
+seen07001:113||絶望と、物理の無情から目をそらせなくする。|One can no longer avert one's eyes from the indifferent callousness of the laws of nature and the accompanying despair.
+seen07001:114||人間とはなんと幸せなんだ。|Humans live in blissful ignorance.
+seen07001:115||万物が見えないということで、どれほど救われていることか。|How privileged they are in the narrowness of their vision.
+seen07001:116||人間は愛さえあれば救われる。|As long as they have love, they have salvation.
+seen07001:117||だが神は、愛だけでは救われない。|But God cannot find salvation in love alone.
+seen07001:118||その理由を説明するなら…|Allow me to explain why.
+seen07001:120|Kotarou|「愛とは遺伝的本能に基づく繁殖ないしは承認欲求に後天的に付与された、文化概念のひとつに過ぎない」|"Love is nothing more than a social construct assigned a posteriori to our innate genetic instincts to procreate and seek social approval."
+seen07001:122|Kotarou|「愛によってヒトはつがいとの間に局所社会性を構築・維持できる」|"Humans create and maintain local sociality between mating pairs based on this 'love'."
+seen07001:124|Kotarou|「愛はヒトが感情と呼ぶ内分泌代謝に依存しており、原始的文化と見なせる」|"Love is dependent on the chemicals produced by the endocrine system that humans term 'emotions' and can be considered a product of a primitive culture."
+seen07001:126|Kotarou|「カルダシェフ分類によるⅠ型文明において、愛は絶対的な価値判断基準として機能する」|"In a Type I civilization, as delineated by the Kardashev scale, love functions as an absolute value metric."
+seen07001:128|Kotarou|「このことから、愛の割合を調査することによって、対象文明の文化水準を高い精度で算出することが可能だ」|"Therefore, it is possible to calculate, to a high degree of accuracy, how advanced a civilization is by examining the prevalence of love in society."
+seen07001:130|Kotarou|「地球人類の文化水準では、愛という概念は神聖視されやすいが、その本質はしょせん…」|"In a planetary civilization such as on Earth, there is a tendency to sanctify the concept of love, but in the end, the true nature of it is..."
+seen07001:131||…言うな！|...Stop that!
+seen07001:132||両手で口を押さえる。|I clap both hands to my mouth.
+seen07001:133||今、俺は諦念に支配されそうになっていた。|I almost gave myself up to the resignation that comes with enlightenment.
+seen07001:135|Kotarou|（何を支えにして…冷たい宇宙で…生きていけばいいんだ…）|(How can I keep going in such a cold and unfeeling universe?)
+seen07001:136||知性の高まりは、見たくもない現実を否応もなく直視させる。|My heightened intelligence forces me to confront truths I'd rather not.
+seen07001:137||あらゆる錯覚は否定され、欺瞞は暴かれる。|All kinds of delusions are repudiated; the deceit is laid bare.
+seen07001:138||いかなる純真も愚鈍と見分けがつかなくなる。|I can no longer differentiate between innocence and folly.
+seen07001:139||まだ篝の足下にも及ばないというのに。|However, I still can't even hold a candle to Kagari.
+seen07001:140||俺は、人間感覚の主要ないくつかを喪失してしまった。|I've lost several major aspects of my human intuition.
+seen07001:142|Kagari|「………」|"......"
+seen07001:143||見守っている。|She's watching over me.
+seen07001:144||未だはるかに劣る俺を。|Over my still clearly inferior self.
+seen07001:146|Kotarou|「…どうすりゃいい」|"What should I do?"
+seen07001:147||篝は無垢に見えた。|Before, Kagari seemed pure and innocent.
+seen07001:148||悪い言い方だが、愛玩動物的な側面さえ感じていた。|She was almost like a pet, as condescending as that sounds.
+seen07001:149||今はまったく違って見える。|Now, I see something completely different.
+seen07001:150||篝は神々しい深みを宿している。|Sublime depths are held within her.
+seen07001:151||知能の低い人間にはとうてい見抜けない、知性の陰影。|Shades of intellect impossible for the lowly human mind to perceive.
+seen07001:152||俺は彼女の腹に抱きつく。|I wrap my arms around her waist and cling to her.
+seen07001:154|Kotarou|「俺はただ…あんたと同じ場所に行きたいだけなのに…」|"I just want to go to where you are..."
+seen07001:155||頭に手が置かれた。|She lays a hand upon my head.
+seen07001:156||優しく撫でてくれた。|And then she gently strokes it.
+seen07001:157||調整期間が終わっても、俺はまだ俺でいられた。|I am still myself, even after my period of adjustment.
+seen07001:158||細かいところではだいぶ異なっているはずだが、芯は残せた。|Although the extraneous details have changed, my core remains the same.
+seen07001:159||…そう信じたい。|At least, that's what I want to believe.
+seen07001:160||無理にでもそう思いこまねば、次に進めない。|I can't move forward unless I convince myself of that.
+seen07001:161||三度目の跳躍が待っていた。|The third leap forward awaits.
+seen07001:163|Kagari|「………」|"......"
+seen07001:164||篝もボロボロだった。|Kagari is falling apart.
+seen07001:165||理論が進展し、それにともない彼女も摩耗する。|As the Theory develops, she wears down.
+seen07001:166||なぜ篝は、研究を続けるのか。|Why does she continue with her research?
+seen07001:167||その仕組みを少しでも把握するため、あと一回の跳躍がどうしても必要だ。|I need at least one more leap to have even a hope of understanding.
+seen07001:168||けどそれは、俺が人としての自我を保っていられる限度線。|But it will stretch the limits of maintaining my current self as a human being.
+seen07001:169||完全変質の恐れがある。|I'm in danger of being irrevocably altered.
+seen07001:170||人の愛する心や優しさ、そういったものがすべて乾いた物理にしか見えなくなる。|I may come to see the kindness and love of the human heart as nothing more than simple physics.
+seen07001:171||考え方そのものが変化してしまえば、篝に対する気持ちだって無事ではないかも…|If my very thought processes transform, even my feelings for Kagari may desert me.
+seen07001:172||不安はある。不安だらけだ。|I'm scared.
+seen07001:173||今の俺を支えるものは、篝の存在だけだ。|The only thing keeping me going right now is Kagari.
+seen07001:174||夢も希望も、脳の作用として理解してしまえる。|I can rationalize away hope and despair as contrivances of the brain.
+seen07001:175||だけど篝だけは、まだ説明の術さえない。|But for Kagari alone, I still lack the very means to even begin to explain her.
+seen07001:176||未知の神秘だ。|She is a mystery.
+seen07001:177||それだけが救いとなっている。|And that is my saving grace.
+seen07001:179|Kotarou|「…行ってくる」|"I'll be right back."
+seen07001:181|Kagari|「…？」|"...?"
+seen07001:182||俺は篝が愛おしい。|I care so much for her.
+seen07001:183||耐えることができると決めた。|And so I decide that I can bear it.
+seen07001:184||そして三度目の上書き。|The third rewrite.
+seen07001:185||途端、意識と認知が縦方向に引き延ばされる。|All at once, my consciousness and cognition elongates.
+seen07001:186||事象は縦割り。|Matter splits vertically.
+seen07001:187||時間は交差する非論理の流れだと知る。|I realize that time is an intersecting, illogical flow.
+seen07001:188||俺はハシゴをよじのぼっていく。|I climb the ladder.
+seen07001:189||高く、どこまでも高く。|Up and up and up.
+seen07001:190||山よりも空よりも高く、宇宙よりも時間よりも上…|Higher than a mountain, higher than the sky, above space, above time...
+seen07001:191||そこからは、万物が見えた。|From there, I can see all things.
+seen07001:192||ああ、そうか…そうだったのか…|Right... Yes, of course...
+seen07001:193||未来方向に行けば行くほど、事象は時間から遠のいていくのか。|The further I move toward the future, the further things recede from time.
+seen07001:194||わかる…いろんなことがわかるぞ…|I understand. I understand it all.
+seen07001:195||こんなにも多くのことが未発見だったんだ。|All this was as yet undiscovered to me.
+seen07001:196||ノーベル賞が無数に落ちている。|The Nobel prizes are raining down.
+seen07001:197||いくらでも拾えそうだ。|I could pick up any number of them.
+seen07001:198||法則は極彩色にデタラメで。|Laws of nature fracture prismatically before me.
+seen07001:199||でも全て説明できた。|But it's all explicable.
+seen07001:200||あと七回…いや、六回の上書きで行ける。|I'll get there with seven... no, six more rewrites!
+seen07001:201||たったの六回！|Only six more to go!
+seen07001:202||それで俺は、全部を理解することができるだろう。|Then I'll be able to comprehend it all.
+seen07001:203||一度、低みに戻って調整する暇も惜しい。|I don't want to waste time going back down and readjusting.
+seen07001:204||このまま行ってしまおう。|I'll keep going.
+seen07001:205||^|I take flight again.
+seen07001:206||その場から、さらにもうひとっ飛びを行った。|After the fourth leap, the world around me is fit to burst with curiosities.
+seen07001:207||四度目の跳躍を終えると、そこには興味深いものがあふれていた。 / 様々な力の形態や、折り畳まれた法則や、数々の非物質的結晶に触れた。|The forms of various forces, fundamental laws folded in on themselves, countless crystallizations of immateriality.
+seen07001:208||どれもご機嫌な玩具だ。好奇心を誘う。|Each is a fascinating toy that catches my attention.
+seen07001:209||反面、今までの人生や記憶が、色あせて感じられた。|On the other hand, my prior lives and memories grow dull.
+seen07001:210||まだまだ上はある。|There is higher to go.
+seen07001:211||これほど高まってなお、空のてっぺんは見えない。|Even at this height, I can't yet see the apex of the sky.
+seen07001:212||篝にさえ、追いついていない。|I'm nowhere close to Kagari.
+seen07001:213||迷うことはない。人であることに未練などない。|There is no hesitation; I have no lingering attachment to myself as a person.
+seen07001:214||…あんなくだらないもの、どうでもいい。|I don't care about such trivialities.
+seen07001:215||五度目の跳躍を実行した。|I make my fifth leap.
+seen07001:216||意識が浮き上がる。|My consciousness floats.
+seen07001:217||ひなぎくの丘は遙か下方で、点のようになっていく。|The hill of daisies is a pinpoint far below.
+seen07001:218||見失ったら、もう戻れるかどうか。|Who knows if I'll be able to return, should I lose sight of it.
+seen07001:219||篝にはまだ未練がある。|I still have an attachment to Kagari.
+seen07001:221|Kotarou|（だって…上に行かないと、何もわからないんだ）|(But I can't understand unless I go higher.)
+seen07001:222||言い訳をした。|I make excuses to myself.
+seen07001:223||すでに、ひどく寒い。|I'm already so bitterly cold.
+seen07001:224||心を満たしていたあらゆる温度が失われていた。|I'm losing the warmth that once filled my heart.
+seen07001:225||人の心が機械仕掛けだとしたら、尊いと思えるだろうか。|Can the human heart still be considered sacred once revealed as nothing more complex than the mechanism in a watch?
+seen07001:226||解き明かされた秘密が、神秘でいられるだろうか。|Can an explicated secret remain a mystery?
+seen07001:227||人間がひどく価値のない存在に思えた。|Humans suddenly seem to me to be incredibly worthless creatures.
+seen07001:228||…寒い。|...I'm so cold.
+seen07001:229||好奇心を満たすことだけが、今は価値ある行為だ。|The only act of worth right now is satisfying my curiosity.
+seen07001:230||少なくともわからないものは、上方にしかない。|And everything still unknown to me resides above.
+seen07001:231||五度目をのぼる途中で、唐突に愛を見つけた。|As I rise for the fifth time, I suddenly encounter love.
+seen07001:232||小さなカケラ。|A tiny fragment.
+seen07001:233||愛の概念がこんな高い位置に置かれていたことが驚きだ。|I'm surprised to find the concept of love so high up.
+seen07001:234||低位の感情、脳の錯覚だとばかり…|I thought it was a lowly emotion, a delusion of the brain...
+seen07001:235||アイーン…アイーン…|Ayeeen... Ayeeeen...
+seen07001:236||震えて、鳴っている。|It's trembling, whining.
+seen07001:237||愛はかつて上にあり、そこから一部が落ちてきたようだ。|Apparently, love is still further above, and this little piece of it fell from there.
+seen07001:238||このことは、愛がとても重要であることを意味する。|This means that love is very important.
+seen07001:239||信じられない。|I can't believe it.
+seen07001:240||手にとって、吟味してみる。|I take it in my hand and scrutinize it.
+seen07001:241||理解が広がる。|My understanding expands.
+seen07001:242||…愛がない知性だけの命では、広がれない？|...But a loveless life of intellect alone cannot expand?
+seen07001:243||…ああ、自己犠牲の精神か…|Ah. The spirit of self-sacrifice, is it?
+seen07001:244||…だが…|But...
+seen07001:245||…そもそも、なぜ広がらねばならない？|Why must it expand in the first place?
+seen07001:247||………………|That's why?
+seen07001:248||…そんな理由で？ / …え、これって正しいのか？　嘘みたいだぞ？|Are you sure? That doesn't seem right.
+seen07001:249||…そんな優しいものなのか？|Is it really so soft and gentle?
+seen07001:250||…神なんてどこにもいないのに？|Even though God is nowhere to be found?
+seen07001:251||…その優しさの主体は…どこから来る？|Where does such kindness come from?
+seen07001:252||………構造…が…？|The... structure...?
+seen07001:253||…結果論じゃないか…|That's a posteriori reasoning, and you know it.
+seen07001:254||…でもそれが…真実？|But it's... the truth?
+seen07001:255||…愛って、そうなのか？|That's what... love is?
+seen07001:256||…それでいいのか？|And that's... enough?
+seen07001:257||…嘘だろ…|It can't be...
+seen07001:258||…根はどこにある？|Where is the root?
+seen07001:259||…はじまりは…|Where does it begin?
+seen07001:260||…あ、これ…第一章完って書いてあるけど…|Oh... It says this is the end of the first chapter, but...
+seen07001:261||…第二章はどこだよ？|Where's the second chapter?
+seen07001:262||それは、おそろしく高い場所に保管されていて、届きそうにない。|It's kept in such a terrifyingly high place, I have no hope of reaching it.
+seen07001:263||…そんな高みに…|So high above...
+seen07001:264||跳躍十回分…十五回は必要だ…いや、それでも足りない…|I'd need another ten or fifteen leaps... Maybe even more...
+seen07001:265||高度が示す事実は、それが世界のはじまりから存在していたことを意味する。|The fact that it's so high up means that it's existed since the beginning of the world itself.
+seen07001:266||いいだろう。行ってやろうじゃないか。|I might as well go.
+seen07001:267||上へ。確かめるために。|Go up and see for myself.
+seen07001:268||様々な真理の断片が耳元をよぎった。|Fragments of truth pass by my ears.
+seen07001:269||物質と精神がひとつだった時代について…|They whisper of a time when mind and matter were as one...
+seen07001:270||１秒未満で生まれ滅びた文化圏について…|Of civilizations that were birthed and eradicated in less than a second...
+seen07001:271||拡散の選択圧について…|Of the selective pressure of dispersion...
+seen07001:272||どれも興味深いものばかりだが、今は無視した。|It's all supremely interesting, but for now, I ignore it all.
+seen07001:273||のぼりゆく俺の額に、何かが当たった。|As I climb, something hits my forehead.
+seen07001:274||手に取ってみる。|I take it in my hand.
+seen07001:275||^|■■
+seen07001:276||なんだろう。わからない。|What is it? I don't know.
+seen07001:277||やたら固い。石みたいな概念だ。|It's a concept as hard as a rock.
+seen07001:278||今の俺に、ここまで理解できないことがあるなんて。 / だめだ。 / まるで噛み砕けない。 / ∞と同じくらい固いものだ…|Even now, after coming this far, there are still things I can't fathom.
+seen07001:279||本当の秘密ってやつか。|■■
+seen07001:280||^|It's no use.
+seen07001:281||これじゃあ…何十回上書きしても消化できない…|I can't crack this nut.

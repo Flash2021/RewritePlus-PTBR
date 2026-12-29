@@ -1,0 +1,300 @@
+seen01004:1649||記事が採用されれば多少の金がもらえる。|You only get your cut if your article was chosen to be published in the first place.
+seen01004:1650||そんなお気楽な感じが、かえって気に入った。|Still, I like that laid-back style of work.
+seen01004:1651||しかも今の若い編集者さん、うちの学校のＯＢ。|Besides, the young editor I was talking to during the interview is actually a graduate from our school.
+seen01004:1652||最初は緊張したが、最後はいい感じに盛り上がった。|I was nervous at first, but we quickly found that we had a lot of stuff in common.
+seen01004:1653||なかなかの手応えだったと思いたい。|Personally, I thought the interview went pretty well.
+seen01004:1655|Kotarou|「まだ夕方か…」|"And it's not even dark yet."
+seen01004:1656||暗くなるまでには、まだ多少の時間があった。|There's still some time before sunset.
+seen01004:1658|Kotarou|（といっても、することもない）|(Not like I've got anything to do, though.)
+seen01004:1659||そういえば、記事作りにはデジカメがあると便利だと面接で教えられた。|The editor told me they highly recommended keeping a digital camera with me at all times, especially when I was on an investigation.
+seen01004:1660||機材は貸し出しもあるが、いちいち返しに行くのが面倒そうだ。|They said I could borrow equipment from the office, but it feels like it'd be a pain to keep returning it every day.
+seen01004:1661||そんなに高くなければ、先行投資として買っておくのもいいかも知れない。|I can probably invest in a camera if they aren't too expensive.
+seen01004:1663|Kotarou|（へそくり下ろして、町でデジカメを見ていくか）|(I'll go withdraw some cash and check out a few stores.)
+seen01004:1664||適当に歩き回ったものの、いいデジカメは見つからなかった。|I look around for a bit, but I can't find anything good in the end.
+seen01004:1665||陳列された品を眺めているばかりでは、善し悪しもわからない。|Honestly, I can't really tell which ones are good to begin with.
+seen01004:1667|Kotarou|（…こういう買い物は下調べしないと難しいな）|(...I guess I should do some research before wasting my money.)
+seen01004:1668||今日は出直した方が良さそうだ。|It's probably about time to call it quits.
+seen01004:1669||しかも、見知らぬ通りに足を踏み入れてしまっていた。|Especially since I've found myself in an unfamiliar back alleyway.
+seen01004:1671|Kotarou|（…ちょっと雰囲気悪いな）|(...This is a bit creepy.)
+seen01004:1672||ガラの悪い若者が大勢。|A group of dangerous-looking youngsters seems to be having fun a bit further down the way.
+seen01004:1673||壁際に座り込んで談笑したり、ダンスの練習をしたりしている。|They're chatting while crouched by the wall, with some of them practicing dance maneuvers or something.
+seen01004:1674||俺とは住んでいる世界が違う人々ばかり。|They come from a different world than me.
+seen01004:1675||絡まれても面倒だ。|It'd probably be bad if I attracted their attention.
+seen01004:1676||さっさと通り過ぎてしまおう。|I better pass by them as quick as I can.
+seen01004:1678|Tattooed Man|「おい、兄ちゃん、待てや」|"Yo, kid. Hold up."
+seen01004:1680|Kotarou|（いきなり…）|(Oh crap...)
+seen01004:1681||見上げるほどの巨漢に絡まれてしまった。|A giant of a man stands before me.
+seen01004:1682||制服（お坊ちゃん学校）はマズかったか。|It was probably a bad idea to come here in my rich-kid uniform.
+seen01004:1684|Kotarou|「な、なんすか…」|"Wh-What is it?"
+seen01004:1686|Tattooed Man|「…見ろや」|"...Look at this."
+seen01004:1687||男の顔には炎の入れ墨が入っていた。|The man has a big tattoo of a flame stretching across his face.
+seen01004:1689|Kotarou|「…気合い入った入れ墨っすね」|"It looks... uh, stylish."
+seen01004:1691|Tattooed Man|「そっちじゃねぇ。こいつらを見てくれ」|"Not that. Look here."
+seen01004:1693|Tattooed Man|「掘り出し物ばかりだ」|"I've got nothing but good bargains."
+seen01004:1694||男は露店をやっていた。|He seems to be running a shop.
+seen01004:1695||陳列台には、いろいろな商品が並べられている。|All sorts of trinkets are lined up on the stand in front of him.
+seen01004:1697|Tattooed Man|「兄ちゃんはよ、デジカメが欲しいってツラしてるぜ」|"Your expression tells me you're looking for a digital camera."
+seen01004:1699|Kotarou|「当たってます…」|"That's... right."
+seen01004:1701|Tattooed Man|「しかも仕事かブログ…携帯カメラ以上のモノホン志向でフォトしたいと思ってるな」|"And you need it for work, or maybe your blog. You need a real camera, and not the crap that's on your phone."
+seen01004:1703|Kotarou|「はい…」|"I suppose so...?"
+seen01004:1705|Tattooed Man|「この機種はどうだい。安くするぜ」|"How about this? I'll make it cheap for you."
+seen01004:1707|Kotarou|「高そうなデジカメっすね」|"That looks pretty expensive."
+seen01004:1709|Kotarou|「値段は…？」|"How much...?"
+seen01004:1710||男はニヤリと笑う。|The man's lips curl upward in a hyena-like smile.
+seen01004:1711||日常的に人を殺している人間の貌（かお）だった。|It's the face of someone who has murdered before.
+seen01004:1713|Tattooed Man|「今ならお得なグッドプライス、５万円ポッキリだぜ」|"I'll give you a special discount. Just 50,000 yen and it's all yours."
+seen01004:1715|Kotarou|「え…」|"Eh...?"
+seen01004:1717|Tattooed Man|「どうだい。学生ローンも使えるぜ」|"What do you think? You can pay me in installments."
+seen01004:1719|Kotarou|「いや、ちょっと予算が…その…」|"Ah, uh... I'm not sure I have that kinda money..."
+seen01004:1721|Kotarou|「スミマセン！」|"Sorry!"
+seen01004:1722||俺は逃げるようにその場を離れた。|I dart away from the creepy man.
+seen01004:1724|Tattooed Man|「お、おい、待てコラ…！」|"H-Hey, wait a second!"
+seen01004:1725||あやうく悪質コピー商品をボッタプライスで売りつけられるところだった。|Phew, I almost got sold a low-quality copy of some popular brand at a premium price.
+seen01004:1726||裏路地は超おそろしい場所だと思った。|I probably made a mistake by coming to these back alleys.
+seen01004:1727||しばらく歩くと、また別の露店。|After walking for a while, I come upon another stand.
+seen01004:1728||こちらの店主はニコニコと穏和そうだ。|The shopkeeper gives me a friendly smile.
+seen01004:1729||陳列された商品にはデジカメが多い。|Lots of digital cameras are lined up on the stand, as well.
+seen01004:1730||ここだと思った。|Well, that certainly looks better.
+seen01004:1732|Kotarou|「デジカメいくらっすか」|"How much are your digital cameras?"
+seen01004:1734|Shopkeeper|「ひとつ１０００円から」|"They start at 1000 yen."
+seen01004:1736|Kotarou|「安！　神の店！？」|"That's cheap! Are you serious?!"
+seen01004:1738|Shopkeeper|「毎度ありがとうございます」|"Thank you very much."
+seen01004:1740|Shopkeeper|「三つで２０００円です」|"It'll be 2000 yen for three of them."
+seen01004:1742|Kotarou|「ちょ！　異様な値引率」|"Are you sure about that discount?!"
+seen01004:1743||心は八割方傾いていた。|I can't possibly say no.
+seen01004:1745|Fashionable Man|「ちょい待ち」|"Hey, hold on a sec!"
+seen01004:1747|Shopkeeper|「…何？」|"...What?"
+seen01004:1748||今時なファッションに身を包んだ男がやってきた。|A man in fashionable clothes draws near.
+seen01004:1750|Fashionable Man|「あんたそれさぁ、パチモンだよ？」|"Those are fake, aren't they?"
+seen01004:1751||カメラを指さす。|He points at the cameras.
+seen01004:1753|Kotarou|「え」|"Huh?"
+seen01004:1755|Fashionable Man|「外国製の品質の低いやつ。しかも違法コピー品」|"They're low-quality crap from overseas, not to mention illegal bootlegs."
+seen01004:1757|Fashionable Man|「パッケの裏見てみ」|"Look at the back of the box."
+seen01004:1758||パッケージ裏を見てみる。|I do as he says.
+seen01004:1759||ものすごく小さな文字でこう書いてある。|Extremely small, barely visible letters spell out...
+seen01004:1760||※本製品は高級デヅタル機をイメーヅしたヅョーク商品です（原文ママ）|"This is a joke product designed to resemble a high-quality camera."
+seen01004:1762|Kotarou|「注意書きのクオリティが低い！」|"Even the font quality on this thing is awful!"
+seen01004:1764|Fashionable Man|「ね」|"Right?"
+seen01004:1766|Kotarou|「げー…」|"Ugh..."
+seen01004:1767||手にしていたカメラを露店に戻した。|I place the three cameras back on the stand.
+seen01004:1768||それを今度は今時の男が持ち上げる。|The man in fashionable clothes picks one up instead.
+seen01004:1770|Fashionable Man|「見てくれだけは丁寧に作ってやんのな、これ」|"They're pretty convincing, visually."
+seen01004:1772|Shopkeeper|「…」|"......"
+seen01004:1774|Fashionable Man|「このあたりも怪しい連中が増えたもんだよな、オッチャンよ」|"Lots of suspicious folks have been hanging around here lately. Don't you agree, old man?"
+seen01004:1776|Shopkeeper|「な、何のことでしょう？」|"Wh-Whatever do you mean, kind sir?"
+seen01004:1778|Fashionable Man|「いいんだよ。こんなのだまされる方が悪いんだし」|"It's okay, dude. Don't get worked up. Any idiot who gets tricked by a fake like this probably deserves it."
+seen01004:1780|Fashionable Man|「ただそいつ、俺の知り合いだから、勘弁してやって」|"But this guy here's a pal of mine, so let him off the hook this time, okay?"
+seen01004:1782|Shopkeeper|「………いや、まあ…」|"Ah, but..."
+seen01004:1784|Kotarou|「あの、助かりました」|"Thank you very much."
+seen01004:1786|Fashionable Man|「いいよいいよ」|"It's okay. Don't sweat it."
+seen01004:1788|Fashionable Man|「なんか無邪気にだまされかかってたんで、見てられなかった」|"I just couldn't stand around and watch you being so gullible."
+seen01004:1790|Kotarou|「でも知り合いって？」|"But... do we really know each other?"
+seen01004:1792|Fashionable Man|「あー、テキトー」|"Ah, nah. I made that up."
+seen01004:1794|Kotarou|「やっぱり」|"Thought so."
+seen01004:1796|Fashionable Man|「その制服は風コー？」|"You're from Kazamatsuri Academy?"
+seen01004:1798|Kotarou|「はい。二年の天王寺って言います」|"Yes. I'm Tennouji Kotarou, second year."
+seen01004:1800|Fashionable Man|「ふーん」|"Hmm..."
+seen01004:1801||物珍しいような目で俺を上から下まで眺める。|He looks me up and down with a curious look in his eyes.
+seen01004:1803|Fashionable Man|「天王寺君、ね」|"Tennouji, huh."
+seen01004:1805|Kotarou|「…何か？」|"...Is there something wrong with my name?"
+seen01004:1807|Fashionable Man|「いや」|"Nah."
+seen01004:1809|Fashionable Man|「ここで何してたの？」|"What were you doing here, anyway?"
+seen01004:1811|Kotarou|「えっと、いいデジカメないかなって」|"Um, I was looking to buy a digital camera."
+seen01004:1813|Fashionable Man|「なんだ、一応カメラはマジで探してたのか」|"Ah? So you actually wanted a camera, huh?"
+seen01004:1815|Kotarou|「はい。バイトで使うんで」|"Yes. I need it for my part-time job."
+seen01004:1817|Fashionable Man|「ふーん、バイトね…」|"Hmm. Part-time job, huh..."
+seen01004:1819|Fashionable Man|「もしかして収穫祭のバイト？」|"Is it for the Harvest Festival?"
+seen01004:1821|Kotarou|「そうですね、狙ってます」|"Yes, I'm looking for a good scoop."
+seen01004:1823|Fashionable Man|「まあ、あの時期なら頑張りゃデジカメ分のモトくらいはとれるか」|"Well, I'm sure if you work hard enough, you'll be able to cover the cost of a digital camera, especially at this time of the year."
+seen01004:1825|Kotarou|「そうなんです」|"That's the plan."
+seen01004:1827|Fashionable Man|「…そっか。天王寺君は、そういう人か」|"...I see. So that's the kind of person you are."
+seen01004:1829|Kotarou|「そうですけど…何か？」|"Um... I suppose so. What about it?"
+seen01004:1831|Fashionable Man|「いやいや、いいんだけどさ。そっかそっか。うん」|"Ah, nah. It's nothing. Yeah."
+seen01004:1833|Fashionable Man|「まっとうなガクセーさん、やってんだな」|"You seem to be handling the whole school thing just fine."
+seen01004:1834||ひとりで納得している風だった。|It's like an unspoken question of his has already been answered.
+seen01004:1836|Kotarou|「？」|"...?"
+seen01004:1838|Fashionable Man|「デジカメ探してるんなら、最初のタトゥーしたやつの店がいいと思うよ？」|"If you're looking for a good camera, I'd recommend the one that tattoo guy was selling earlier."
+seen01004:1840|Kotarou|「え、マジですか？」|"Huh? Seriously?"
+seen01004:1842|Fashionable Man|「マジマジ。あいつは好きでやってるから、品質は保証」|"Yep. This is sort of his hobby, so you can trust his wares."
+seen01004:1844|Fashionable Man|「ここフリマだから型落ちが多いけど、高級機の名機しか並べてないから」|"This here is a flea market, so you can find scammers around every corner, but that guy trades in only the highest-quality goods."
+seen01004:1846|Kotarou|「…５万って本気でポッキリお買い得価格だったのか」|"So that 50,000 yen one was actually a good deal..."
+seen01004:1848|Kotarou|「ってかフリマなのここ！？」|"Wait, this place is a flea market?!"
+seen01004:1850|Fashionable Man|「一応ねぇ…」|"Officially, at least."
+seen01004:1852|Fashionable Man|「客層がこんなだから、スラムっぽいと思われてるみたいだけど」|"I guess it looks more like a slum given the clientele, huh?"
+seen01004:1854|Fashionable Man|「ま、最近は怪しいやつも多いから、だまされないようにした方がいいと思うよ」|"Lots of suspicious folks around here lately, so be careful not to get scammed."
+seen01004:1856|Fashionable Man|「じゃ」|"See ya."
+seen01004:1857||男はチャラチャラと歩み去った。|The man prances away.
+seen01004:1858||名前も聞けなかった。|I didn't even have the chance to ask his name.
+seen01004:1859||けどどこか懐かしい感じがした。|But, for whatever reason, I feel a tinge of nostalgia as I watch him go.
+seen01004:1860||初対面のはずなのに。|I'm pretty sure I was meeting him for the first time in my life, though.
+seen01004:1862|Kotarou|（今の人…どこかで…？）|(Have I seen him somewhere before?)
+seen01004:1863||いくら考えても、思い出すことはできなかった。|But no matter how hard I wrack my brains, I can't remember anything.
+seen01004:1865|Kotarou|（まあいいか…）|(Well, whatever...)
+seen01004:1866||そのまま家路に就くことにした…。|I decide to go back home.
+seen01004_m00:0||風祭市は緑化実験都市だ。|Kazamatsuri is an experimental eco-city.
+seen01004_m00:1||町には様々な研究機関や企業が置かれ、|All sorts of ecological businesses and labs line its every corner.
+seen01004_m00:2||いろんな環境問題に積極的に取り組んでいる。|Our town is number one in the country as far as environmental research is concerned.
+seen01004_m00:3||恵まれた町だ。|I'm truly lucky to live in such a beautiful place.
+seen01004_m00:4||穏やかで、豊かで、どこに行っても緑がある。|It's peaceful, lush, and green as far as the eye can see.
+seen01004_m00:6||■マッピー／既読■　ID:| (Z
+seen01004_m00:9||■マッピー／コンプリート■|(I'm running a bit late. I should hurry to school.)
+seen01004_m00:11||ちょっと遅れ気味だ。早足で学校へ向かおう。| (Z
+seen01004_m00:15|Kotarou|「平凡なアスファルトの道路だ」|"Just a boring asphalt road."
+seen01004_m00:17|Kotarou|「朝は学生や会社員の姿が多いな。風祭の平和なベッドタウンの象徴だ」|"You can see numerous students and businessmen here in the morning. It pretty accurately represents the peaceful atmosphere of this bedroom community."
+seen01004_m00:20||■マッピー／既読■　ID:| (Z
+seen01004_m00:24|Kotarou|「普段の風祭だ」|"It's a typical day in Kazamatsuri."
+seen01004_m00:27||■マッピー／既読■　ID:| (Z
+seen01004_m00:31|Kotarou|「俺んちだ。今出てきたばっかりだ」|"This is my house. I just left it."
+seen01004_m00:34|Kotarou|「ただいまーっす！」|"I'm home!"
+seen01004_m00:36|Kotarou|「ってお前今出てきたばっかじゃねえかー！！」|"Didn't you just leave, you idiot?!"
+seen01004_m00:38|Kotarou|「一人突っ込みも虚しい」|"It's... starting to get sad, talking to myself like this."
+seen01004_m00:41|Kotarou|「え、なんか忘れ物？　別にないよな？」|"Did I forget something? I don't think so..."
+seen01004_m00:44|Kotarou|「何で俺自宅うろうろしてるんすかね」|"Why do I keep circling around my own house?"
+seen01004_m00:47||■マッピー／既読■　ID:| (Z
+seen01004_m00:51|Kotarou|「どこに行く気だよ。こっちは森だぞ」|"Where are you taking me? This road leads to the forest."
+seen01004_m00:54|Kotarou|「遅刻上等っすか…登校拒否なんかしたことないんだけど」|"I don't mind being late, but I'd like to get to school today."
+seen01004_m00:57|Kotarou|「ひゅう！　どんぐり集めた！　後で爪楊枝でコマにしよう！」|"Yay! I found lots of acorns! I can use some toothpicks later to make toy soldiers out of them!"
+seen01004_m00:59|Kotarou|「童心に返った」|"Let's enjoy returning to my childhood self for a while."
+seen01004_m00:62|Kotarou|「童心はそれくらいにして、もう行こうぜ」|"I've had enough childhood for today. Let's move on."
+seen01004_m00:65||■マッピー／既読■　ID:| (Z
+seen01004_m00:69|Kotarou|「田村さんちだ。こんなところを通り抜けて良いのか…？」|"This is the Tamuras' house. Is it really fine to pass through their property?"
+seen01004_m00:71|Kotarou|「こっそり、見つからないよう庭の隅を通り抜けよう」|"Let's... just silently cross the corner of their yard before I get spotted."
+seen01004_m00:74|Kotarou|「なんだ…？　俺は田村さんちに何か用なのか…？」|"What...? I don't have any business here."
+seen01004_m00:76|Kotarou|「いい加減うろうろしてたら住居不法侵入だぞ」|"If I keep this up, I'm gonna get reported to the authorities."
+seen01004_m00:79|Kotarou|「いいだろう…もう田村さんに直接挨拶しに行ってしまえ」|"Well, fine. I might as well go in and say hi if you want to so much."
+seen01004_m00:81|Kotarou|「こんちゃーす！」|"Heya."
+seen01004_m00:83|Kotarou|「あ、ども。朝飯あんま食ってなかったんす」|"Oh, thank you. I didn't eat much for breakfast, to tell the truth."
+seen01004_m00:85|Kotarou|「ヌカ漬け美味しいっすね！」|"Your pickles really are great."
+seen01004_m00:87|Kotarou|「え？　娘さんを嫁に？　まだ早いっすよー」|"Huh? You want me to marry your daughter? I think it's a bit too early for that."
+seen01004_m00:89|Kotarou|「娘を嫁にやる、とまで気に入られてしまったぞ」|"They liked me enough to offer up their daughter."
+seen01004_m00:91|Kotarou|「ちなみに娘さんは小学六年生だそうだ。結構かわいい」|"She's still only in sixth grade. Cute kid."
+seen01004_m00:94|Kotarou|「嫁は後にして遅刻するぞ、娘さん」|"I don't have time for a marriage ceremony right now, though."
+seen01004_m00:96|Kotarou|「俺もそろそろ行こう」|"Let's keep moving."
+seen01004_m00:99|Kotarou|「俺は田村さんちに定住するのか？」|"Do you want me to move in with them or something?"
+seen01004_m00:102|Kotarou|「待て、田村さんが婚姻届け取りに向かったぞ！　娘さんの一生決めるの早すぎだろ！！」|"Hey, Mr. Tamura has gone out to pick up marriage forms! I think it's a bit too early to decide this little girl's future!!"
+seen01004_m00:105|Kotarou|「あ、どうも。田村瑚太朗です」|"Ah, hello. It's me, Tamura Kotarou."
+seen01004_m00:107|Kotarou|「やべ、ついその気になっちまった…このままでは婿入りしてしまうぞ」|"Damn, that doesn't sound half bad. Might as well..."
+seen01004_m00:109|Kotarou|「この年で婿入りするわけにはいかねえ…逃げよう」|"No, wait, I can't sentence myself to married life at this age. Time to bail."
+seen01004_m00:112|Kotarou|「ここで人生ドラマ展開する気かよ」|"Are you trying to turn this into a soap opera?"
+seen01004_m00:114|Kotarou|「もう逃げるぞ、俺は」|"I'm out, okay?"
+seen01004_m00:117||■マッピー／既読■　ID:| (Z
+seen01004_m00:121|Kotarou|「お、猫だ」|"Oh, it's a cat."
+seen01004_m00:123|Kotarou|「仲魔になりたそうな目でこちらを見ている」|"The glint in its eyes is telling me that it wants to join my party."
+seen01004_m00:125|Kotarou|「…なんてことはなく普通に逃げていった」|"...Or maybe not. It ran off."
+seen01004_m00:128||■マッピー／既読■　ID:| (Z
+seen01004_m00:132|Kotarou|「ここはよく吠える犬がいる。厄介だ」|"They've got a really loud dog at this house."
+seen01004_m00:134|Kotarou|「こっそり通り過ぎてしまおう」|"Let's sneak by so it doesn't notice me."
+seen01004_m00:137|Kotarou|「だから見つかると騒がれるって」|"Look, it's gonna suck if it sees me, okay?"
+seen01004_m00:139|Kotarou|「あ、やべえ…こっち向いてる」|"Ah, crap... It's looking at me."
+seen01004_m00:141|Kotarou|「吠え出した！　逃げよう！」|"It's starting to bark! Run!"
+seen01004_m00:144|Kotarou|「ここで挑むのかよ！！」|"You want me to fight it instead?!"
+seen01004_m00:146|Kotarou|「わんわんわん！！！」|"Woof, woof!!"
+seen01004_m00:148|Kotarou|「ぐるるるる…」|"Grrrrr..."
+seen01004_m00:150|Kotarou|「熾烈な吠え声合戦が続いている」|"Our snarling battle continued on."
+seen01004_m00:153|Kotarou|「ジャッキーとの間に友情が芽生えた」|"A bud of friendship has sprouted between Jacky and I."
+seen01004_m00:155|Kotarou|「尻尾を振って寄ってくる。秘蔵の骨までくれたぞ。いいやつだ」|"He's coming to me wagging his tail. Oh, he's trying to give me one of his treasured bones. I always knew he was a cool guy."
+seen01004_m00:158|Kotarou|「またな、ジャッキー」|"See you later, Jacky!"
+seen01004_m00:161||■マッピー／既読■　ID:| (Z
+seen01004_m00:165|Kotarou|「泳いでやるぜ。ヒュウ！」|"Let's go for a swim. Yahoo!"
+seen01004_m00:167|Kotarou|「さみい！！」|"Gyah, it's freezing cold!!"
+seen01004_m00:170|Kotarou|「まだまだ泳ぐぜ！　ヒュッヒュウ！」|"But I can keep going! Yahoo!"
+seen01004_m00:172|Kotarou|「この時期に外で池なんか入るもんじゃありません！！」|"...It's probably a bad idea to swim in a lake at this time of the year."
+seen01004_m00:175|Kotarou|「いつまで入ってんだよ！　死ぬぞ！」|"How long are you gonna keep me in there?! I'll die!"
+seen01004_m00:178|Kotarou|「人が集まってきた。そりゃそうだ」|"I'm starting to attract a crowd. Well, no surprise."
+seen01004_m00:181|Kotarou|「ぷかぷか浮いてると、何もかもがどうでも良くなってくる」|"You know, when I float like this in the freezing cold water... all of my worries about life suddenly start feeling so insignificant..."
+seen01004_m00:184||■マッピー／既読■　ID:| (Z
+seen01004_m00:188|Kotarou|「カミナリオヤジんちだ。昔はよくみんな怒られていた」|"Old man Kaminari lives here. I remember how he kept yelling at us kids all the time."
+seen01004_m00:190|Kotarou|「名前は『神成　新二』…」|"His full name is Kaminari Shinji."
+seen01004_m00:192|Kotarou|「新の字が惜しいな」|"His first name's not as cool as his last name, unfortunately."
+seen01004_m00:195|Kotarou|「この歳になって怒られたくないな…さっさと行こう」|"I don't want to get yelled at. Let's move on already."
+seen01004_m00:198|Kotarou|「あ、オヤジが出てきた…」|"Ah, the old man came out..."
+seen01004_m00:201|Old Man|「どうしたのかね？　近道ならかまわんから、早く学校へ行きなさい」|"What're you doing just standing around? I don't mind if you want to use my yard as a shortcut, but you should hurry to school instead of loitering here."
+seen01004_m00:203|Kotarou|「あ、ども」|"Ah. Thank you."
+seen01004_m00:205|Kotarou|「そうか…何も悪いことしてなきゃいい人なんだな。近道までさせてくれた」|"I see... He's a surprisingly good guy if you don't screw around. I can use this place as a shortcut from now on."
+seen01004_m00:208|Kotarou|「悪い事しなきゃ怒られないぞ」|"He's not gonna yell at me if I don't do anything bad."
+seen01004_m00:210|Kotarou|「やっぱりホームランを打たないといけないらしい」|"And I don't have a ball to hit a homerun into his windows with today."
+seen01004_m00:213|Kotarou|「怒られたい…カミナリオヤジさんなのに…」|"I want to get yelled at..."
+seen01004_m00:215|Kotarou|「何かいい方法はないだろうか…」|"I wonder if there's a good way to make it happen..."
+seen01004_m00:218|Kotarou|「すみません」|"I'm sorry."
+seen01004_m00:221|Old Man|「どうしたのかね」|"Why are you apologizing?"
+seen01004_m00:223|Kotarou|「オヤジさんの家にホームランを打った気になってしまいました」|"For imagining that I hit a homerun into your house."
+seen01004_m00:226|Old Man|「なんだかよくわからんが…」|"I'm... not sure I understand..."
+seen01004_m00:228|Kotarou|「実は、怒られたかったんです」|"To tell the truth, I want to get yelled at."
+seen01004_m00:231|Old Man|「何でまた…」|"...Why would you want such a thing?"
+seen01004_m00:233|Old Man|「…よし」|"Well, if you really want me to..."
+seen01004_m00:235|Old Man|「君はホームランを打った気になっていたんだな」|"So you imagined you hit a homerun, eh?"
+seen01004_m00:237|Kotarou|「はい」|"Yes."
+seen01004_m00:240|Old Man|「わかった」|"Understood."
+seen01004_m00:242|Old Man|「コラーッ！　このボールを打ったのはどこのどいつだーッ！！」|"Hey!! Who the hell hit this ball in here?!?!"
+seen01004_m00:244|Kotarou|「ああ…っ！　は、はい！！　俺っス！！」|"Ahh...!! I-It was me!!"
+seen01004_m00:247|Kotarou|「さーせんっしたーっ！！」|"I'm so sorry!"
+seen01004_m00:250|Old Man|「うむ…全く近頃のガキと来たら…」|"Hmph... Kids these days!"
+seen01004_m00:253|Kotarou|「長い事説教されたぞ」|"I ended up being lectured for a long time."
+seen01004_m00:255|Kotarou|「と思ったら一分くらいしか経ってない…」|"Actually, it only took about a minute."
+seen01004_m00:257|Kotarou|「一分が三十分にも感じるような、深みのあるいい説教だった」|"But it was a lecture that contained so much wisdom that it made that minute feel like thirty."
+seen01004_m00:260|Old Man|「また来なさい」|"Come again."
+seen01004_m00:262|Kotarou|「はい、さーせんっしたー！！」|"Sure thing. And again, I'm sorry!"
+seen01004_m00:264|Kotarou|「いいひとだ」|"He's a good guy."
+seen01004_m00:267|Kotarou|「ガキのころにホームランを打っておきたかったな…」|"I wish I'd hit a homerun into his window when I was a kid."
+seen01004_m00:270||■マッピー／既読■　ID:| (Z
+seen01004_m00:274|Kotarou|「空き地だ。近所の子供の遊び場になっているみたいだ」|"It's an empty lot. Looks like local children use it as a playground."
+seen01004_m00:277|Kotarou|「さすがに朝は誰もいないし、目立つものはない」|"No one's here this early in the morning."
+seen01004_m00:279|Kotarou|「早いとこ通り抜けていこう」|"I should hurry and be on my way."
+seen01004_m00:282|Kotarou|「ボールとバットがある。子供たちが忘れていったもののようだ」|"Oh, look. A ball and a bat. Some kids must've forgotten them here."
+seen01004_m00:284|Kotarou|「これでホームランが打てるぞ！！！」|"I can hit a homerun with this!"
+seen01004_m00:287|Kotarou|「よっしゃーー！！！　いっけええええぇぇえぇぇぇーーっ！！！」|"All right!!! SWIIIIIIIIING!!!!!"
+seen01004_m00:289|Kotarou|「………」|"......"
+seen01004_m00:291|Kotarou|「はっ…」|"Haah..."
+seen01004_m00:293|Kotarou|「本当に良いのか…俺は親父さんの丹精こめて育てた盆栽を割っちまっても…」|"I wonder if it's a good idea to aim for the bonsai tree on the old man's windowsill."
+seen01004_m00:295|Kotarou|「…いや、やっぱり止めよう」|"...Yeah, maybe I should stop."
+seen01004_m00:298|Kotarou|「とりあえず打った気にはなっておこう」|"But there's nothing stopping me from imagining that I hit something."
+seen01004_m00:300|Kotarou|「カキーン」|"Clang!"
+seen01004_m00:302|Kotarou|「アッチャー！　いっけねえ！」|"Oh crap! This is bad!"
+seen01004_m00:304|Kotarou|「よし！！」|"All right!!"
+seen01004_m00:307||■マッピー／既読■　ID:| (Z
+seen01004_m00:311|Kotarou|「ここの家はサボテンばかりが植えてある」|"Cacti grow all over this property."
+seen01004_m00:313|Kotarou|「人の趣味にとやかくは言わないが…」|"I don't really get it, but to each his own, I guess."
+seen01004_m00:316||■マッピー／既読■　ID:| (Z
+seen01004_m00:320|Kotarou|「ここは雑誌で紹介されてたちょっといけてるガーデンの家だ」|"This house has a really pretty garden. It ended up in a magazine once."
+seen01004_m00:322|Kotarou|「このあたりのマダムたちは少々近寄りがたい…」|"The refined ladies in this neighborhood are a bit hard to approach."
+seen01004_m00:325||■マッピー／既読■　ID:| (Z
+seen01004_m00:329|Kotarou|「お魚をくわえたドラ猫が駆けていった」|"An alley cat with a fish in its mouth just crossed the road."
+seen01004_m00:331|Kotarou|「ドラ猫のドラって何？」|"Why do they call them alley cats even when they're not in alleys?"
+seen01004_m00:334||■マッピー／既読■　ID:| (Z
+seen01004_m00:338|Kotarou|「ドラ猫を裸足で追いかけてく主婦の姿があった」|"A barefooted housewife chasing a cat just passed by me."
+seen01004_m00:340|Kotarou|「残したい日本の原風景だ」|"That's one bit of traditional Japanese scenery I'd like to preserve."
+seen01004_m00:343||■マッピー／既読■　ID:| (Z
+seen01004_m00:347|Kotarou|「交差点か…気をつけて渡ろう」|"This is an intersection. I should be careful as I cross it."
+seen01004_m00:349|Kotarou|「赤信号なんかみんなで渡ったところで、みんなで轢かれて全滅するだけだぞ」|"Trying to cross when the light is red means... certain death."
+seen01004_m00:352|Kotarou|「あ、おばあちゃんが渡り損ねてる…」|"Ah, that grandma's not gonna make it."
+seen01004_m00:354|Kotarou|「危ないですよ！　すみません、車ちょっと待って！」|"Hey, look out! Um, you in the car... Wait just a minute!"
+seen01004_m00:357|Grandma|「すんませんねえ」|"Thank you!"
+seen01004_m00:359|Kotarou|「いえいえ」|"You're welcome."
+seen01004_m00:361|Kotarou|「とてもいいことをした気分だ」|"I feel like I did a good deed today."
+seen01004_m00:364|Kotarou|「いいことをするのは気分がいい」|"Stuff like that feels pretty nice."
+seen01004_m00:366|Kotarou|「他に困ってる人はいないか…」|"I wonder if there's anyone else around in trouble."
+seen01004_m00:368|Kotarou|「くそう！　誰も困ってねえ！　みんなもっと困れ！！」|"Damn! I can't find anyone! Why can't you all be in trouble?!"
+seen01004_m00:370|Kotarou|「はっ…いつの間にか思考が本末転倒に…」|"Huh? Before I knew it, my reason for helping people did a 180."
+seen01004_m00:373|Kotarou|「他人の不幸を望んじゃいけない。自分で不幸になろう」|"It's not okay to wish for disaster to strike others. I might as well take the fall myself."
+seen01004_m00:375|Kotarou|「ちゃりーん。あっ、小銭落としちった！」|"Ah, I dropped my coins! They're everywhere!"
+seen01004_m00:377|Kotarou|「落としましたよ、俺」|"I think you dropped this, Kotarou."
+seen01004_m00:379|Kotarou|「ありがとう、俺！」|"Thank you, Kotarou!"
+seen01004_m00:381|Kotarou|「俺にいいことをした」|"I'm such a nice person."
+seen01004_m00:383|Kotarou|「バカちんか俺は」|"...My brain must have melted."
+seen01004_m00:386|Kotarou|「うへへ。僕バカです」|"Uhehe. I'm a dumbass."
+seen01004_m00:388|Kotarou|「自虐のギャグ…つまり自ギャグだ」|"How did you like my self-deprecating humor?"
+seen01004_m00:391||■マッピー／既読■　ID:| (Z
+seen01004_m00:395|Kotarou|「工場だ。中には働くおじさんたちが一生懸命機械を動かしている姿が見える」|"It's a factory. I can see middle-aged men doing their best to operate all sorts of machinery inside."
+seen01004_m00:397|Kotarou|「邪魔しちゃ悪い。すぐに通り抜けよう」|"I shouldn't bother them. Let's hurry to school."
+seen01004_m00:399|Kotarou|「てか、寄り道してて良いのかこんなとこ」|"Why did I even come here anyway?"
+seen01004_m00:402|Kotarou|「行くのかよ！　働くおじさんのことをもう少し考えろ！」|"You really want me to go in?! I think the poor guys spending half their lives in there as wage slaves have enough problems as it is!"
+seen01004_m00:404|Kotarou|「だがそれでも俺は行く」|"But still, I choose to go."
+seen01004_m00:406|Kotarou|「あまつさえ挨拶などしていくぞ」|"Might as well say hi to everyone."
+seen01004_m00:408|Kotarou|「おはようございます！　働くおじさん！」|"Good morning, hardworking gentlemen."
+seen01004_m00:410|Kotarou|「…ものすごい勢いでおじさんたちがこっちへ来た…」|"...They're all hurrying my way now."
+seen01004_m00:415|Kotarou|「当然のように俺はこっぴどく叱られた」|"I got scolded. I should've seen that coming."
+seen01004_m00:417|Kotarou|「働くおじさんたちの邪魔しちゃいけないよな…反省だ」|"It was a bad idea to bother people at work. I feel kinda bad."
+seen01004_m00:419|Kotarou|「だが、働くおじさんたちの姿はかっこよかった。昼間のパパはちょっと違うぜ。男だぜ」|"But those guys looked pretty cool. Hard work makes a man... or something like that."
+seen01004_m00:422|Kotarou|「俺も働く姿のカッコいい大人の男になりてえもんだな」|"I want to look as cool working as these guys do when I grow up."
+seen01004_m00:425||■マッピー／既読■　ID:| (Z
+seen01004_m00:429|Second-Year Student|「うーんうーん」|"Hmm... Hmm..."

@@ -1,0 +1,300 @@
+seen01007_m00:203||軍曹は人当たりの良い笑みを浮かべ、片手にビラを掲げていた。|He regards me with an amiable smile, a flyer clutched in one of his hands.
+seen01007_m00:204||^|"To TK."
+seen01007_m00:205||『Ｋ・Ｔに告ぐ』|"Head to the club room."
+seen01007_m00:206||『部室へ』|"Bring the sergeant with you."
+seen01007_m00:207||『軍曹を持参のこと』|I went all this way just for this?!
+seen01007_m00:208||戻るんかい。 / わけのわからないお使いを…|I no longer have an idea of what's going through her head...
+seen01007_m00:209||軍曹をかつぐ。|I heave the sergeant up onto my shoulder.
+seen01007_m00:210||等身大なので持ちにくいが、重さ自体はたいしたものでもない。|Being the size of an actual person, it isn't exactly comfortable to carry, but at least it doesn't weigh that much.
+seen01007_m00:212|Kotarou|「結局部室かよ…」|"I should've just gone straight to the club room from the start..."
+seen01007_m00:214||■マッピー／既読■　ID:| (Z
+seen01007_m00:218|Kotarou|（廊下に何か落ちてる…）|(There's something on the floor...)
+seen01007_m00:220|Kotarou|（えろほんじゃないか…いつだっておまえたちは唐突に現れるんだな…）|(It's an indecent magazine. They always appear when you least expect them.)
+seen01007_m00:222|Kotarou|（よし、読んでやるぞ）|(All right, let's dig in.)
+seen01007_m00:225|Kotarou|「…」|"......"
+seen01007_m00:227|Kotarou|「………」|"......"
+seen01007_m00:229|Kotarou|「４５点くらい…な」|"I'll give it a 4 out of 10."
+seen01007_m00:231||えろほん（ランクＣ）を手に入れた！|You've obtained "Porn Mag (Rank C)"!
+seen01007_m00:233||■マッピー／既読■　ID:| (Z
+seen01007_m00:237|Kotarou|（ふん…落書きか）|(Hm? There's something written on the wall here.)
+seen01007_m00:239||『わたし杏奈、えっちなこと大好き！　ここに電話ちょーだい！　せくしー体験、させてあげる♪』|"I'm Anna! I love being naughty! Call me and you won't regret it!"
+seen01007_m00:241|Kotarou|「せ、せくしー体験…一体どんなほどせくしーなんだ…」|"I-I wonder what would happen if I called her..."
+seen01007_m00:243|Kotarou|「もしもし？　あ、杏奈さんですか？　僕の名前は天王…」|"Hello? Ah, is this Anna? I'm Tenno―"
+seen01007_m00:246|Person On The Line|『はいこちら風祭警察署夜間窓口です』|"Good evening. This is the Kazamatsuri Police Department."
+seen01007_m00:248|Kotarou|「…ちっ」|"...Damn."
+seen01007_m00:253||■マッピー／既読■　ID:| (Z
+seen01007_m00:257|Kotarou|（…落書きだ）|(...There's something written on the wall here.)
+seen01007_m00:259||『最近、彼氏がかまってくれない（ビェェン）…誰かあそんでくんないかなぁ。お医者さんごっこしたーい。ケータイバンゴーはこっちね』|"My boyfriend isn't giving me enough attention lately (bleh!). Is there anyone who'd like to play with me? I especially love playing doctor! Here's my phone number."
+seen01007_m00:261|Kotarou|「お、お医者さんごっこ…俺もしてみたい…！」|"I-I'd like to play doctor with someone...!"
+seen01007_m00:263|Kotarou|「もしもし？　む、胸をさわって心音を確かめるのが得意な者ですが…」|"Hello? I-I'm really good at reading a person's heartbeat by touching their chest."
+seen01007_m00:266|Person On The Line|『ヘイこちら指定暴力団』|"Hey, this is your local street gang for hire."
+seen01007_m00:268|Kotarou|「…くっそ」|"...Damn."
+seen01007_m00:273||■マッピー／既読■　ID:| (Z
+seen01007_m00:277|Male Freshman|「ひ、ひぃっ」|"E-Eek!"
+seen01007_m00:278||夜中だというのに、ひどく慌てた様子の一年が走ってきた。|A panicked first year comes running at me.
+seen01007_m00:280|Kotarou|「どうした一年」|"What happened, first year?"
+seen01007_m00:283|Male Freshman|「ああ、あなたは二年生の人ですね！　助けてください！」|"Are you a second year? Thank god! Please save me!"
+seen01007_m00:285|Kotarou|「理由を話してみろ」|"Try explaining what's going on first."
+seen01007_m00:288|Male Freshman|「ぼ、僕は忘れ物を取りに来たんです！　そうしたら…」|"I-I came back to school to pick up something I forgot, when..."
+seen01007_m00:290|Kotarou|「そうしたら？」|"When...?"
+seen01007_m00:293|Male Freshman|「オッサンが…いたんです！」|"I ran into a bunch of old dudes!"
+seen01007_m00:295|Kotarou|「何ぃ…どういうことだ？」|"What?! What does that mean?"
+seen01007_m00:298|Male Freshman|「うちの制服を着た……オッサンの軍団です。ああ、マジで思い出すだけでも震えが来ます。あれはキてます」|"There was a whole army of old men wearing our uniform. Ugh, just remembering it makes me shiver. I feel like I've gazed straight into the face of madness itself."
+seen01007_m00:300|Kotarou|「おい、落ち着け」|"Calm down."
+seen01007_m00:303|First Year|「やっぱりあの噂は本当だったんだ！　あいつらは…実在した！　うわぁぁ！」|"That rumor was true! They really do exist! Uaaahh!!"
+seen01007_m00:304||一年生はパニックになって逃げ去った。|The first year flies into a panic and speeds off.
+seen01007_m00:306|Kotarou|「ああもう…場所くらい教えろって」|"Ah, damn. He could've at least told me where he saw them."
+seen01007_m00:308|Kotarou|「それに、あいつらって…？」|"I wonder what rumor he was talking about...?"
+seen01007_m00:310||ネタ『恐怖！　オッサン軍団』を入手した！|You've obtained Clue "Terrifying! An army of old men!"
+seen01007_m00:312||■マッピー／既読■　ID:| (Z
+seen01007_m00:315||■マッピー／コンプリート■ / 廊下でビラを拾った。|I pick up a flyer off the floor of the corridor.
+seen01007_m00:316||『無料で彼女をゲットできる！』|"Get yourself a girlfriend, no strings attached!"
+seen01007_m00:317||深夜の学校で、指定された場所に行くと、闇の合コンに参加できると書いてあった。|It speaks of an underground matchmaking party you can participate in if you go to a certain place at midnight.
+seen01007_m00:318||闇の合コン。|An underground matchmaking party...
+seen01007_m00:319||魅惑の響きだ。|It has a certain bewitching ring to it.
+seen01007_m00:320||無視できぬ響きだ。|I can't ignore it.
+seen01007_m00:321||そこは目の前の男子便所だった。|The meeting place specified on the flyer is the boys' bathroom right in front of me.
+seen01007_m00:323|Kotarou|「…クッソ」|"...Damn!"
+seen01007_m00:325||悪戯だ。|It's a prank.
+seen01007_m00:327|Hyena-like Guy|「…クッソ」|"...Damn!"
+seen01007_m00:328||俺以外にも、騙されたヤツがいたらしい。|It looks like I wasn't the only one who was fooled.
+seen01007_m00:329||そいつも手に、例のビラを持っていた。|That guy is holding the same flyer.
+seen01007_m00:331|Hyena-like Guy|「そっちも一杯食わされたみたいだな」|"Seems like you were tricked, too."
+seen01007_m00:333|Kotarou|「そのようだな…」|"Apparently."
+seen01007_m00:336|Hyena-like Guy|「深夜の学校に来るといろいろ楽しいって噂があったから、つい信じちまったぜ」|"I've heard all sorts of rumors about nighttime events at this school, which eventually led me to this."
+seen01007_m00:338|Kotarou|「そんな噂が出回っているのか…」|"There are rumors like that?"
+seen01007_m00:340||道理でやけに変なことばかりあるはずだ。|No wonder I'm finding so many weird things around here.
+seen01007_m00:342|Hyena-like Guy|「二枚目のビラが落ちてたぜ。読むか？」|"There was another flyer lying around over there. Want to check it out?"
+seen01007_m00:343||こんなことが書いてあった。|Written on that flyer is:
+seen01007_m00:344||『便所を掃除すると、合コンへの扉が開くであろう――』|"The doors to the matchmaking party will open once you clean the toilets."
+seen01007_m00:346|Kotarou|「…やられたな」|"...We've been had."
+seen01007_m00:349|Hyena-like Guy|「だな」|"Indeed."
+seen01007_m00:350||だけど俺は諦めない。|But I refuse to give up.
+seen01007_m00:351||この深夜の校舎で、不思議なことを追っていくんだ。|I'll uncover the mysteries of this dark school no matter what.
+seen01007_m00:352||ハイエナ系男子と知り合いになった！|You've become acquaintances with a Hyena-like Guy!
+seen01007_m00:356||■マッピー／既読■　ID:| (Z
+seen01007_m00:359||■マッピー／コンプリート■|I spot a child in the corridor.
+seen01007_m00:360||廊下に子供がいた。 / 小学生高学年くらい。|They're probably in the later years of elementary school.
+seen01007_m00:362|Kotarou|「何してんだよ、こんなところで。夜中だぞ」|"What are you doing here this late, kid?"
+seen01007_m00:365|Child|「おれ、スクモンハンターだから、いいんだ」|"I'm hunting Sukumon, so it's fine."
+seen01007_m00:367|Kotarou|「何が」|"Uh... What?"
+seen01007_m00:370|Child|「年がら年中、保護者抜きで自由行動しててもいいんだ」|"I'm allowed to act without the supervision of my guardians."
+seen01007_m00:372|Kotarou|「何言ってるかいまいちわからんのだが」|"I'm sorry, but I don't follow."
+seen01007_m00:375|Child|「兄ちゃん、どんなスクモンを持ってんだい？　話はそれからだな」|"What Sukumon do you have, bro? I'll talk after we make that clear."
+seen01007_m00:377|Kotarou|「…スク…何？」|"Suku... What?"
+seen01007_m00:379||子供は哀れむような目をした。|The child gives me a pitying look.
+seen01007_m00:381|Child|「遅れてるなオッサン」|"You're behind the times, old man."
+seen01007_m00:383|Kotarou|「………え？」|"...Huh?"
+seen01007_m00:385||一瞬、まったく理解できなかった。|For a moment, my brain goes completely blank.
+seen01007_m00:387|Kotarou|「オッサンって…俺の…こと？」|"Did you just call me an old man?"
+seen01007_m00:390|Child|「スクモンも知らないようじゃな。…しょぼ」|"I can't believe you don't know about Sukumon. Pathetic."
+seen01007_m00:392||せせら笑って、子供は去っていった。|The child snorts and leaves.
+seen01007_m00:394|Kotarou|「…おっ…さん…」|"Old... man..."
+seen01007_m00:396||ショックがなかなか抜けなかった。|Being called old is more shocking than I expected.
+seen01007_m00:398||■マッピー／既読■　ID:| (Z
+seen01007_m00:402|Kotarou|（…鍵が閉まってる）|(...It's locked.)
+seen01007_m00:405|Kotarou|（だから閉まってるって）|(I said, it's locked.)
+seen01007_m00:408|Kotarou|（でももしかしたら…なんてことはない。厳重に閉まってる）|(It's still locked...)
+seen01007_m00:411|Kotarou|（…と思ったら、あいてた）|(...Oh wait, it's actually open.)
+seen01007_m00:413|Kotarou|「何かめぼしいものは…」|"Is there anything interesting inside?"
+seen01007_m00:415||発見したメモから耳より情報を手に入れた！|You've obtained some useful information from the note you found!
+seen01007_m00:417|Kotarou|「どれどれ」|"Let's see."
+seen01007_m00:419||『ＬＡＮケーブルは細い導線をよっているため引っ張ると千切れず細まり、緊縛に最適♪』|"LAN cables are made up of many smaller conducting wires, which causes them to become thinner instead of tearing apart when pulled taut. That makes them the perfect tool for S&M."
+seen01007_m00:421|Kotarou|「…おーい」|"...Seriously?"
+seen01007_m00:424|Kotarou|（もうここを調べる気が出ない…）|(I don't feel like checking this room anymore.)
+seen01007_m00:427||■マッピー／既読■　ID:| (Z
+seen01007_m00:430||■マッピー／コンプリート■ / トイレに入った。|I enter the bathroom.
+seen01007_m00:432|Kotarou|（なんだこいつは……？）|(What the hell is this...?)
+seen01007_m00:434||けったいなものを発見。|I find something weird.
+seen01007_m00:435||『釣りのミニゲーム』|"Fishing Minigame"
+seen01007_m00:436||『営業時間：深夜１２：００～３：００』|"Open from Midnight to 3 a.m."
+seen01007_m00:437||開けっ放しの便所蓋の裏側に、マジックでそう書かれていた。|That text is written on one of the open stalls with a black marker.
+seen01007_m00:439|Kotarou|「釣りの……ミニゲームだと？」|"A fishing... minigame?"
+seen01007_m00:441||便器には水がなみなみと満ちている。|The toilet is filled to the brim with water.
+seen01007_m00:442||奥で詰まっているのだろうか。|Did it get clogged or something?
+seen01007_m00:443||暗くて水底がよく見えない。|It's too dark to see the bottom.
+seen01007_m00:444||扉には『故障中につき使用禁止』と貼り紙がしてある。|The flyer on the door says it's out of order.
+seen01007_m00:446|Kotarou|「ふむ」|"Hmm."
+seen01007_m00:448||脇に青バケツが置いてある。|A blue bucket sits nearby...
+seen01007_m00:449||そこには玩具みたいな釣り竿が何本か突っ込んであった。|...with a bunch of fishing rods poking out of it.
+seen01007_m00:451|Kotarou|「よくわかんねえ…」|"I don't get this at all..."
+seen01007_m00:454|Kotarou|「ふむ」|"Hmm."
+seen01007_m00:456||竿の一本を手に取る。|I pick up one of the fishing rods.
+seen01007_m00:457||トイレに糸を垂らしてみた。|I try lowering the hook into the toilet.
+seen01007_m00:458||やがて糸は何かに引っかかった。|After a while, I feel a light tug.
+seen01007_m00:460|Kotarou|「…ふむ」|"...Hmm."
+seen01007_m00:462||確かな手応えだ。俺はごくりと喉を鳴らす。|I'm not imagining it. I gulp.
+seen01007_m00:463||引き上げてみることにした…|...And try pulling it out.
+seen01007_m00:464||ザバァァッ！|*SPLASH*
+seen01007_m00:465||『呪われし長靴　を手に入れた！』|You've obtained "Cursed Leather Boot"!
+seen01007_m00:467|Kotarou|「そりゃ便所に落ちたら呪われてるも同然だっつうの！」|"How could it not be cursed coming from a toilet?!"
+seen01007_m00:469||装備したらいじめられるところも呪いだ。|It'd be bullying if you made someone wear it.
+seen01007_m00:471|Kotarou|「ちきしょう！　ハズレだぁ！」|"Dammit! That was completely pointless!"
+seen01007_m00:473||俺は釣りのミニゲームに失敗してしまった…|I failed at the fishing minigame.
+seen01007_m00:475|Kotarou|「一人一回までらしい。もうバケツも竿もないぞ」|"It seems like you can only do it once. Both the bucket and the rods are gone now."
+seen01007_m00:477|Kotarou|「あれ…どっから用意されてどこに消えたんだ！？」|"Wait a second, who even took them away?!"
+seen01007_m00:480||■マッピー／既読■　ID:| (Z
+seen01007_m00:484|Kotarou|（階段には何もないぞ）|(There's nothing on the stairs.)
+seen01007_m00:487|Kotarou|（よく探してみたが、やっぱり何もない）|(I looked all over, but there's nothing here.)
+seen01007_m00:490|Kotarou|（見つからない。何を探しているのかもわからないが）|(I can't find anything. I don't even know what I'm looking for.)
+seen01007_m00:493|Kotarou|（なんと…ネタが見つかった…）|(Oh... I found a clue.)
+seen01007_m00:495||ネタ『七不思議の５　階段が怪談！？』を入手した！|You've obtained Clue "Wonder #5, The Stairs of Terror!"
+seen01007_m00:497|Kotarou|（もう何も見つからない）|(I can't find anything else.)
+seen01007_m00:500||■マッピー／既読■　ID:| (Z
+seen01007_m00:503||■マッピー／コンプリート■ / とある部屋の扉に、こんな貼り紙を見つけた。|I spot a flyer on the door of a certain club room.
+seen01007_m00:504||『ギャグ練習場』|"Gag Training Grounds."
+seen01007_m00:506|Kotarou|「えっと…」|"Um..."
+seen01007_m00:508||スルーすべきか…。|(Maybe I should just ignore it...)
+seen01007_m00:510|Kotarou|「寄っていこう」|"Let's see what they've got."
+seen01007_m00:512||鍵はかかっていない。|The door isn't locked.
+seen01007_m00:513||中は音楽室みたいな作りになっていた。|The room inside looks a lot like a music room.
+seen01007_m00:514||完全防音らしい。|Its walls are soundproof, apparently.
+seen01007_m00:516|Kotarou|「つまりここで…自由に、ってこと？」|"So you can do... whatever you want here, right?"
+seen01007_m00:518||今時の学校には、生徒のためにこんな設備まであったというのか。|I can hardly believe the school has something set up like this for student use.
+seen01007_m00:519||自分だけの完全防音空間…|A space isolated from the sound outside, just for you alone.
+seen01007_m00:521|Kotarou|「よし…」|"All right..."
+seen01007_m00:523||扉を内側から施錠し、呼吸を整える。|I close the door and steady my breathing.
+seen01007_m00:524||スーパーギャグをものにすりゃあ、ギャルにモテモテだ。|Being funny is what gets you all the girls, so I can't let this chance slip away.
+seen01007_m00:525||必殺のギャグを繰り出す。|I prepare to deliver one of my ultimate jokes.
+seen01007_m00:526||このギャグはポーズも大事だ。|The pose is important for this one.
+seen01007_m00:527||がに股になり、口の前であわせた両拳を一気に広げた！|I spread my legs like a bow, ball my hands into fists, bring them in front of my face, and then swiftly open them.
+seen01007_m00:529|Kotarou|「牛乳ブッバーン！」|"Milk Boobang!"
+seen01007_m00:531||カラオケみたいに壁に数字が表示された。|My score displays on the wall like in a karaoke booth.
+seen01007_m00:532||『１４点』|"14 points"
+seen01007_m00:534|Kotarou|「げえぇぇぇ！？」|"What?!"
+seen01007_m00:536|Kotarou|「採点辛いんじゃねぇのかオイ！？」|"There's something wrong with your machine!!"
+seen01007_m00:538||このギャグは小学校で猛威をふるった、俺の決め技なのだぞ。|This was my ultimate technique, which knocked everyone out back in elementary school.
+seen01007_m00:540|Kotarou|「批評も聞けるみたいだ…」|"Oh, there's an option to listen to an evaluation."
+seen01007_m00:543|Woman's Voice|『ただいまのギャグは、１４点、です』|"The current gag is worthy of 14 points."
+seen01007_m00:544||言葉の繋ぎがぎこちないボイスメッセージが響いた。|An awkward, stuttering voice pours forth from the speakers.
+seen01007_m00:545||あらかじめ録音されたものだろう。|It must have been prerecorded.
+seen01007_m00:547|Woman's Voice|『下ネタ、勢いだけ、言い方などに頼ったギャグは、評価が低くなります』|"Dirty jokes, and jokes that are situational, or depend on the tone of voice, generally receive lower scores."
+seen01007_m00:549|Kotarou|「…あ、そうなの？　厳しいんだ…」|"Ah, so that's how it works. They're pretty strict..."
+seen01007_m00:552|Woman's Voice|『またただいまのギャグは、口に牛乳を含んだ児童を、対象にしたものと考えられます』|"The current gag, was most likely, based on imitating a child, with milk in its mouth."
+seen01007_m00:554|Kotarou|「そうだけど…」|"Well, yeah..."
+seen01007_m00:557|Woman's Voice|『口に牛乳を含んだ児童は、どんなギャグでもばかうけです。これでは、高得点など、夢のまた夢』|"A child with milk in its mouth, can make anyone laugh with its absurdity, regardless of the situation, or the quality of actual content. To expect to receive, a high score with something like that, is beyond ridiculous."
+seen01007_m00:559|Kotarou|「う…」|"Uh..."
+seen01007_m00:562|Woman's Voice|『こんなレベルのギャグを口にしていると、いじめられますよ？』|"You will get, bullied if you keep, using jokes like that, in high school."
+seen01007_m00:564|Kotarou|「ぐおぉぉぉ…」|"Guoohh..."
+seen01007_m00:566||ギャグを責められるのって、なんかすごくこたえる。|It's surprisingly painful to have your joke ripped apart like that.
+seen01007_m00:567||全部否定された気分になる。|It feels like my very existence has been denied.
+seen01007_m00:568||そして最期は精神を病んでいくのだろう…|There's no doubt that this is how complexes begin...
+seen01007_m00:569||ギャグ道のおそろしさに震えながら、廊下に戻った。|Trembling from the harshness of the comedian life, I return to the corridor.
+seen01007_m00:571|Kotarou|「修行してから出直そうぜ…」|"I need more training before attempting this again."
+seen01007_m00:574||■マッピー／既読■　ID:| (Z
+seen01007_m00:577||■マッピー／コンプリート■ / 廊下でまたビラを拾った。|I find another flyer lying in the corridor.
+seen01007_m00:578||『タダでお金がもらえちゃう？　そんなことってアリ！？』|"Money for doing nothing! It may sound unbelievable, but it's true!"
+seen01007_m00:579||深夜の学校で、そんな錬金術がくり広げられていたとはな。|Who would have expected to discover the secrets of alchemy in a place like this?
+seen01007_m00:580||その指定の場所は、目の前の男子便所だった。|The flyer points to the boys' bathroom right in front of me.
+seen01007_m00:582|Kotarou|「…クッソ」|"...Damn!"
+seen01007_m00:584||悪戯だ。|It's a prank.
+seen01007_m00:585||そして、二枚目のビラが扉に貼ってあった。|There's a second flyer attached to the door.
+seen01007_m00:586||『トイレ掃除すると、お宝が出てくるかも？』|"You might find treasure if you clean the toilets inside."
+seen01007_m00:588|Kotarou|「…だましなんだろ？」|"...This is an obvious trick."
+seen01007_m00:590||すると、トイレ一番奥の用具室から誰かが出てきた。|Just then, someone comes out of the furthest bathroom stall.
+seen01007_m00:592|King of Games|「よく見破ったな。俺はゲーム王」|"You have keen instincts, my friend. I am the King of Games."
+seen01007_m00:594|King of Games|「夜の学校で、遊戯を支配する者だ」|"I rule over this school of the night."
+seen01007_m00:596|King of Games|「釣りのミニゲームなんかも俺の仕業だ」|"I am the one who designed the fishing minigame, as well."
+seen01007_m00:598|King of Games|「その正体は…トイレを汚した罪で便所掃除委員を命じられた、風祭学院二年の一生徒さ」|"My true identity is a second year at Kazamatsuri Academy who became indefinitely bound to toilet cleaning duty due to the sins of my past."
+seen01007_m00:600|King of Games|「だがトイレ掃除なんてやりたくない。そこで手を尽くして、人にやらせようとした…」|"But I wished not to soil my hands with such trifles, and so I came up with a way to force hapless souls to do the dirty work in my stead."
+seen01007_m00:602|King of Games|「それが全てのからくりだ」|"Now you know everything."
+seen01007_m00:603||底の浅いからくりだった。|That... wasn't very well thought through on his part, was it?
+seen01007_m00:605|King of Games|「だが見破られたからにはここまでだ。俺はドロンさせてもらうぜ」|"But now that you've seen through me, it's the end of my game. I shall disappear back into the shadows ― my true domain."
+seen01007_m00:607|King of Games|「昼間の学校で会ったら、気軽に声をかけてくれ」|"But don't be scared to say hi if you spot me around during the daytime."
+seen01007_m00:608||ゲーム王は去った。|The King of Games leaves.
+seen01007_m00:610|Kotarou|「…しょーもな」|"...Well, that was stupid."
+seen01007_m00:612||ゲーム王と知り合いになった！|You've become acquainted with the "King of Games"!
+seen01007_m00:616||■マッピー／既読■　ID:| (Z
+seen01008:3||１０月８日(金)|Friday, October 8th
+seen01008:4||その晩、夢に変な女が出てきたよ。|That night, I have a dream about a strange woman.
+seen01008:6|Small Girl|「…天王寺さん」|"...Tennouji."
+seen01008:8|Kotarou|「なに君。誰？」|"Huh? Who are you?"
+seen01008:10|Small Girl|「あたし、ともこよ」|"You may call me Tomoko."
+seen01008:12|Kotarou|「聞いたような名前だな」|"I've heard that name somewhere before."
+seen01008:14|Tomoko|「式神のともこよ」|"Tomoko the shikigami."
+seen01008:16|Kotarou|「マジに？」|"Seriously?"
+seen01008:18|Tomoko|「生き霊として夢の中にやってきたの」|"I transposed my soul to visit you in your dream."
+seen01008:20|Tomoko|「あなたを守るために」|"So I could protect you."
+seen01008:22|Kotarou|「すげえ…リアル超常現象だ…」|"Wow... I'm actually witnessing a supernatural phenomenon in real time..."
+seen01008:24|Tomoko|「ぶっちゃけあなた、危機的状況なう」|"To be completely honest, you're in a very dangerous situation right now."
+seen01008:26|Kotarou|「今まさに！？」|"Right now?!"
+seen01008:28|Tomoko|「敵は強大で…あたしの力をもってしてもどこまで立ち向かえるか…」|"Our foe is unlike anything I've faced before. I'm afraid I do not know whether I possess enough power to fend them off."
+seen01008:30|Tomoko|「でも安心して。きっとあなたを守ってみせるわ」|"But worry not! I'll make sure to protect you with my very life!"
+seen01008:32|Kotarou|「ともこ…ありがとう」|"Thank you, Tomoko."
+seen01008:34|Tomoko|「平和になったら、デートしてくれる？」|"Will you promise to go out on a date with me after peace is restored to our land?"
+seen01008:36|Kotarou|「オッケ～」|"Sure."
+seen01008:38||ｂｄじｋｌ、おあｍｄ９０３ｂじ|＠Ａ；，ＰＬＦＪＩＮＭＶＲ；ＫＶＩＪＷＡＥＦ：；ＷＫＩＯＭＶ
+seen01008:41|???|「いまビビッたべ？　こんイチビリがァ！ｗ」|"Did that surprise you?! Bwahaha, you little scaredy-cat!!"
+seen01008:43|???|「イヤッハァーーーーー！　クリアしたのにまだプレイを続けてる坊ちゃん嬢ちゃんに朗報だコラァ！」|"Hyahoo! I've got a report for the boys and girls who're still playing even after beating the game!"
+seen01008:45|???|「今テメエらはかがりんを知覚できる目をもう持っちまってんだ！　莫大な報酬もらえんぞクラァ！」|"You've already got eyes that can perceive Kagari! And so, this is your reward!!"
+seen01008:47|???|「つーわけでこんな劇場が見られるってわけよォ！　ワンダフルモーメンツ！」|"You'll be able to witness the following scene! Ain't it wonderful?!"
+seen01008:49|???|「そこんとこ、ヨロシク！ｗ」|"That's all, folks!"
+seen01008:51|???|「あ、これ一回しか見られねーからオートセーブのおっさんに頼ってちゃ駄目だぜｗ」|"Oh, and you can only see this scene once, so you'd better not rely on the autosave dude for this one."
+seen01008:53|???|「また見たきゃ今すぐセーブしなァ！」|"If you want to see it again later, you need to manually save right now!"
+seen01008:55|???|「愛と涙の劇場の始まりだァ！　ヒャッハァーーーー！！」|"And now, the most epic and tearful story you'll ever see! Hyahoo!"
+seen01008:56||愛と涙の劇場・式神ともこの最終決戦|　　　
+seen01008:57||夜中、篝はやってくる。|"The Theater of Love and Tears: The Battle of Tomoko the Ultimate Shikigami"
+seen01008:58||^|Kagari enters the room late at night.
+seen01008:60|Tomoko|「来たわね、おんりょー」|"You've arrived, spirit!"
+seen01008:61||式神のともこが、篝の前に立ちふさがった。|Shikigami Tomoko stands in her way.
+seen01008:62||式神はぶっちゃけ魔物だ。|At this point, you've probably already figured out that the shikigami are just familiars.
+seen01008:63||昔の人が作った。|Made by someone a long time ago.
+seen01008:64||そいつがガイア関係者なのか、天然の魔物使いなのかは、特に設定してない。|Maybe by an older member of Gaia, or maybe just a self-taught summoner... Well, none of the writers really thought too much about their backstory, anyway.
+seen01008:65||とにかく紙を材料にしている。|In any case, shikigami are made of paper.
+seen01008:66||保存が楽だし、使役の負担も少ない。|This makes them easy to store and uses almost no life energy.
+seen01008:67||面倒な契約も不要だ。|You don't need to contract with them, either.
+seen01008:68||自動的に最寄りの人間と繋がり、護る。|They automatically connect to the nearest person and protect them.
+seen01008:69||まあ警報みたいな能力の魔物だと思って良い。|You can basically think of them like a security alarm.
+seen01008:70||微弱な威嚇効果まである。|However, they possess only minimal fighting ability.
+seen01008:71||その効果は、火属性武器にたとえるなら線香花火に匹敵する。|In terms of firearms, they're about on the same level as a stick of incense.
+seen01008:73|Tomoko|「あたしのらまん（仏語／愛人）、天王寺さんには、指一本触れさせないわ！」|"I won't let you lay a single finger on Tennouji, my dearest love!"
+seen01008:75|Tomoko|「とーーーーー！」|"RAAAAAH!!"
+seen01008:76||ともこはふわっと浮き上がり、篝に特攻した。|Tomoko floats into the air and darts at Kagari.
+seen01008:77||篝に捕まって、ぱくりと食べられた。|Kagari catches the shikigami and stuffs her into her mouth.
+seen01008:79|Tomoko|「いやーーーー！？」|"Nooooo!"
+seen01008:80||もぐもぐされた。|Tomoko gets chewed up.
+seen01008:82|Tomoko|「むーん、もはやこれまで…」|"Mhh... It seems this is as far as I can go...!"
+seen01008:83||ともこは最後の手段を使うことにした！|Tomoko decides to use her last resort.
+seen01008:85|Tomoko|「しょっぱくなれー！　あたしーーー！」|"Become salty, my body!!"
+seen01008:86||なんか一部の虫は、天敵に気軽に食べられないように、体に毒を持っていたりしてマズイんだって（よく知らないけど）。|There are some insects that carry poison in their bodies to protect themselves from being eaten by predators.
+seen01008:87||ちょっと地味すぎて演出はできないが、ともこの肉体はかなりしょっぱくなったみたいだ。|It's a bit dull to describe visually, but Tomoko's body has become excruciatingly salty.
+seen01008:88||篝はぺっぺと吐き出してしまった。|Kagari spits her out.
+seen01008:89||ともこの本体は、机にぺちょりと落ちた。|Tomoko's mangled remains land on the desk.
+seen01008:90||ダメージは大きい。|The damage she has suffered is irreparable.
+seen01008:92|Tomoko|「もはやこれまで。さよなら…らまん………がく」|"This is as far as I go... Goodbye, my love."
+seen01008:93||ともこは役目を終えた。|Tomoko fulfills her purpose.
+seen01008:94||一方、篝は口の中がもよっとした感じになったので、テンションが下がった。|Kagari, on the other hand, is unable to get the salty taste out of her mouth, suffering a blow to her motivation.
+seen01008:95||他行こうかな、とも思った。|She wonders if it wouldn't be more fun to go somewhere else.
+seen01008:96||が、ちょびっと考えて、やっぱり瑚太朗のベッドによっしゃこーいとばかりに潜った。|However, after some thought, she decides to slip into Kotarou's bed anyway.
+seen01008:97||…しっくり来た。|It feels right.
+seen01008:98||篝はそこがしっくり来る。|Kagari feels like this is what she has to do.
+seen01008:99||ちょっと汗っぽいニオイ（オトコノコ臭）も好き。|She likes the light smell of his sweat under the blanket.
+seen01008:100||でも口の中はちょっとしょっぱい。|But her mouth still feels salty.
+seen01008:101||それはそれで気になる。|That distracts her.
+seen01008:102||結局、篝はすぐにシーツを出た。|In the end, Kagari gets out of Kotarou's bed after only a few minutes.
+seen01008:103||そして窓をからからと開けて出て行った。|She then opens the window and leaves.
+seen01008:104||この時の篝は、ガイアに長期監禁されてたので学習機会を損なっていて、あまり考えたりとかしない。|This version of Kagari spent a long time imprisoned by Gaia, so she hasn't developed much in the way of cognitive functions yet.
+seen01008:105||けど窓の開け閉めだけはたまたま学習できていたのだ。|But she's learned enough to know how to open and close windows.
+seen01008:106||アウロラ（ミラクルリボンのこと）を隙間から差し込めば、外から鍵を閉めることもできた。|She locks the window from outside by slipping the Aurora (her miracle ribbon) through the gap between the glass and the windowsill.
+seen01008:107||なぜ鍵を閉めるのか？|Why did she do that?
+seen01008:108||サッシ窓の開閉を学習した時、考えることなくセットで記憶したとかだろう。|Most likely because she learned how to lock windows at the same time she learned how to open and close them.
+seen01008:109||猫でもたまにドア開けたりする。|There are times when cats open doors, too.
+seen01008:110||でも猫、ドアの全ては理解してない。|But that doesn't mean that they understand the mechanism behind it.
+seen01008:111||あれと一緒。|The same is true for Kagari.
+seen01008:112||怨霊タイムは短かったので、瑚太朗もうなされることはなかった。|The ghostly visit doesn't last long this time around, so Kotarou has a good night's sleep for once.
+seen01008:113||ともこの働きも無駄ではなかったのだ。|Tomoko didn't sacrifice her life in vain.
+seen01008:114||ありがとう、ともこ。さよなら、ともこ。|Thank you, Tomoko. Goodbye, Tomoko.
+seen01008:115||ところで篝が瑚太朗の周囲をうろつくのは、体内にインプラントされたアウロラの一部になんとなく引き寄せられているためです。|By the way, the reason Kagari hassles Kotarou so much is because she's unconsciously attracted to the piece of her Aurora implanted in his body.
+seen01008:116||愛 / と|　　　
+seen01008:117||涙 / の / 劇 / 場 / ・ / 式 / 神 / と / も / こ / の / 最 / 終|"The Theater of Love and Tears: The Battle of Tomoko the Ultimate Shikigami" - Fin
+seen01008:118||決 / 戦 / 完 / そこで夢は途切れた。|The dream ends there.
+seen01008:120|Kotarou|「…爽快な目覚めだ」|"...I haven't slept that peacefully in a long while."
+seen01008:121||スッキリした気分で目覚めた。|I feel like a new person.
+seen01008:123|Kotarou|「心地よい朝だ」|"What a beautiful morning."
+seen01008:124||霊に悩まされなかった。|Not a single ghost bothered me last night.
+seen01008:125||昨夜のことを思い出す。|I remember what happened yesterday.
+seen01008:126||我が校きっての魔女、千里朱音。|I met with Senri Akane, the resident witch of our school...
+seen01008:128|Kotarou|（もらった式神に、効果があったということかもな）|(Maybe her shikigami actually worked.)
+seen01008:129||そういえば夢に、何かが出てきたような気がする。|Come to think of it, I think I met someone in a dream last night.
+seen01008:131|Kotarou|（なんつったっけ…ともこ？）|(What was her name, again? Tomoko?)
+seen01008:132||式神を確かめてみる。|I look over at the shikigami.

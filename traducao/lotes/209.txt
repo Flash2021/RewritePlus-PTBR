@@ -1,0 +1,300 @@
+seen04000:5977||森は進むごとに鬱然と茂り、深海にも似た薄気味悪さを漂わせる。|The forest grows thicker the further I go, taking on an uncanny air like that of the deep sea.
+seen04000:5979|Kotarou|「…朱音さん、血のにおいがする」|"...Akane, I can smell blood."
+seen04000:5980||森では人間の存在は、あまりにも目立つ。|Humans are painfully out of place in the forest.
+seen04000:5981||町ではわからない人の体臭も、森では強い違和感となる。|A smell you wouldn't even notice in town stands out like a sore thumb here.
+seen04000:5983|Kotarou|「人の気配はしないけど…」|"I can't sense any living people, though..."
+seen04000:5984||小さな魔鳥が偵察に飛ぶ。|The small familiar lifts off to scout ahead.
+seen04000:5985||戻ってきて、首を左右に振る。|It returns and shakes its head.
+seen04000:5986||…何もいない。|...There's nothing there.
+seen04000:5987||俺の感覚も同じことを告げていた。|My senses are saying the same thing.
+seen04000:5988||それに他のコースを選択する余裕はなくなりつつある。|Besides, I'm not in any condition to change routes at this point.
+seen04000:5989||慎重に進んだ。|I continue carefully.
+seen04000:5990||しばらく歩むと、何者かに足首をつかまれた。|After a couple of steps, something catches my ankle.
+seen04000:5992|Kotarou|「あ、あんた…高砂…！」|"Y-You're... Takasago...!"
+seen04000:5993||巨漢が倒れていた。|The huge man is lying on the ground.
+seen04000:5994||高砂はボロボロだった。|He looks like a complete mess.
+seen04000:5995||傷だらけで、衣服もあちこちが裂けている。|His body is covered in wounds, clothes torn to shreds.
+seen04000:5996||顔といわず腕と言わず、各部から出血もしていた。|He's bleeding from pretty much every possible area of his body.
+seen04000:5997||気絶から目覚めたばかりなのか、もうろうとしている。|His eyes look dazed. He probably just regained consciousness.
+seen04000:5999|Takasago|「てめえ…どうして…こんなところにいる…？」|"You... Why are you... here...?"
+seen04000:6001|Kotarou|「俺は…」|"I..."
+seen04000:6002||うまい言葉を思いつけない。|I can't think of anything.
+seen04000:6003||決して見つかってはいけなかった。|I can't allow us to be discovered.
+seen04000:6004||見つかれば言い訳ができないからだ。|I don't have any excuses.
+seen04000:6005||高砂は見た目とは裏腹に、言葉は明瞭で、足を掴む手の力も強い。|Despite how he looks, Takasago's words are clear, and he's squeezing my ankle with considerable strength.
+seen04000:6006||誤魔化しは利きそうにない状況…|I don't think I'm in any position to trick him.
+seen04000:6008|Takasago|「…そうか、わかったぞ」|"...I see. I understand now."
+seen04000:6010|Takasago|「てめぇ…奴らに内通してやがったな…」|"You were... their spy all along..."
+seen04000:6011||…ガーディアンのことか。|He's talking about Guardian.
+seen04000:6012||魔物の追撃が途切れた理由が、なんとなく察せられた。|That explains why the familiars stopped following me partway through.
+seen04000:6014|Takasago|「おかしいと思ってたんだ…おめぇみてぇなガキが…守人なんてよ」|"I thought there was something off about it from the start... A kid like you for a bodyguard..."
+seen04000:6016|Takasago|「俺らをハメやがったな…」|"You tricked us..."
+seen04000:6018|Kotarou|「し、知らねぇよ…」|"I-I've got no idea what you're talking about."
+seen04000:6020|Takasago|「その荷物はなんだ…」|"What's that on your back?"
+seen04000:6022|Kotarou|「関係ないだろ」|"It's none of your business."
+seen04000:6023||高砂が身を起こす。|Takasago slowly raises himself to his feet.
+seen04000:6025|Takasago|「中身ぃ、見せろい」|"Show me what's inside!"
+seen04000:6027||…マズイ。 / 逃げるしかなかった。|I have no choice but to run.
+seen04000:6028||あとでどう追求されようと、疑われようと、しらばっくれるしかない。|I'll have to figure out a way to fool them when they confront me with their suspicions later on.
+seen04000:6029||高砂を無視して、足早にその場を離れる。|I ignore Takasago and continue down the path with hurried steps.
+seen04000:6030||太もものあたりを、強く叩かれた。|Something hits my thigh.
+seen04000:6031||歩いていられなくなり、無様に転げた。|I fall to the ground like a sack of potatoes.
+seen04000:6034|Takasago|「スパイ野郎が…全部てめぇのせいだ…」|"You goddamn spy... It's all your fault..."
+seen04000:6035||高砂の手に拳銃が握られていた。|Takasago is holding a pistol in his hand.
+seen04000:6037|Kotarou|「何考えてんだよ…バカじゃないのか…？」|"What the hell are you thinking?! Are you insane?!"
+seen04000:6039|Takasago|「その袋開けろや」|"Open that bag."
+seen04000:6041|Kotarou|「…っ」|"...!"
+seen04000:6042||もうどう言い逃れることも、逃げることもできないのだとわかった。|There's no way out of this situation. There's nothing I can say.
+seen04000:6043||すると混乱は消散し、かわりに腹の底に奇妙な熱が生じた。|In that moment, my confusion suddenly disappears, and a peculiar heat flares up within me.
+seen04000:6045|Kotarou|「…わかった。あける」|"...All right. I'll open it for you."
+seen04000:6046||俺の声は、不思議なほど落ち着いていた。|My voice is surprisingly calm.
+seen04000:6047||言葉に従ったふりをして、袋の入り口を開く。|I act as though I'm obeying his orders and unzip the bag.
+seen04000:6048||暗くて、よくは見えないはずだ。|It's too dark for him to see inside from that distance.
+seen04000:6050|Takasago|「中身を取り出せ！」|"Take out whatever is inside!"
+seen04000:6052|Kotarou|「この脚じゃ無理だ。重いんだよ」|"I can't do it with my leg in this state. It's too heavy."
+seen04000:6054|Takasago|「何が入ってる」|"What's inside?"
+seen04000:6056|Kotarou|「女の子だ。遭難したのを救助した」|"A girl. I found her lost in the forest."
+seen04000:6058|Takasago|「何だと…てめぇいい加減なことを…」|"Huh? You think I'd believe a story like that?"
+seen04000:6059||拳銃を両手で構えたまま、高砂が接近してくる。|Takasago closes in, aiming the pistol at me with both hands.
+seen04000:6061|Takasago|「下がれや」|"Step back."
+seen04000:6062||言われるままに、下半身を引きずって袋から離れる。|I drag myself away from the bag, like he requested.
+seen04000:6063||高砂が中身をのぞき見た。|Takasago takes a peek inside.
+seen04000:6064||重い、沈黙。|A moment of heavy silence extends between us.
+seen04000:6066|Takasago|「こいつぁ…人間じゃねぇ…」|"That... ain't human...!"
+seen04000:6068|Takasago|「こいつぁ、こりゃ…！」|"Wait... is this...?!"
+seen04000:6069||銃口がかすかにぶれる。|His pistol begins shaking.
+seen04000:6070||まだだ。まだ…|Not yet. I have to wait for a better chance.
+seen04000:6071||高砂が底なしに虚ろな目を、俺に向けた。|Takasago turns his astounded eyes towards me.
+seen04000:6073|Takasago|「てめぇこの野郎。ふざけやがって。すっとぼけやがって。ガキの分際で」|"You piece of shit! You were mocking me all along! What the hell were you acting like a fool for?! Goddamn pipsqueak!"
+seen04000:6074||身の危険を感じた。|This is dangerous.
+seen04000:6075||高砂は興奮している。|Takasago is getting hysterical.
+seen04000:6076||震える銃口は、いつ暴発してもおかしくはない。|The gun shaking in his hand could fire at any moment.
+seen04000:6077||その引き金は必ず引かれる、という確信さえあった。|And I'm confident he'll pull the trigger sooner or later anyway.
+seen04000:6078||こいつは俺を連行しようとは思うまい。|He isn't planning on taking me back alive.
+seen04000:6079||相打ち覚悟で、やるしかない！|I have no choice but to go after him, even if it ends up with both of us dying.
+seen04000:6080||右手を突き出す。|I thrust my arm toward him.
+seen04000:6081||リストスリットから溢れた液状の輝きが、凝固しながら張り出され、鋭利な切っ先を作る。|Glowing liquid gushes out of my slit wrist, swelling up and congealing into the shape of a sharp blade.
+seen04000:6082||以前より格段に早いが、それでも引き金を引くよりは遅い。|It's much faster than it used to be, but it still can't outperform a firearm.
+seen04000:6083||弾丸は一発が俺の頬をかすめ、あらぬ方向に二発目は撃ち出される。|One bullet grazes my cheek while the other hits the tree behind me.
+seen04000:6084||直後、伸張したブレードが鞭のようにしなって高砂の肩に食い込む。|My blade extends and falls on Takasago like a whip, digging into his shoulder.
+seen04000:6085||獣のような悲鳴を発した。|He howls in pain.
+seen04000:6086||当たり所が悪く、刃は肉に数センチ近く食い込んで止まってしまう。|My aim was bad. My blade only dug a few centimeters into his body before stopping against bone.
+seen04000:6087||浅い！|The cut is too shallow!
+seen04000:6088||高砂が刃を肩に食い込ませたまま、銃口を俺に向けた。|Takasago points the pistol despite the blade in his shoulder.
+seen04000:6089||立て続けの射撃を、転がりながらかわす。|I roll out of the way of the shots that follow.
+seen04000:6090||吊り橋のように両者を結んでいたオーロラが、張力の限度を超えて砕け散る。|The Aurora that's connecting us like a hanging bridge finally shatters after reaching its maximum length.
+seen04000:6091||距離があっては当たらぬと見て、高砂は駆け寄ってくる。|Realizing he can't hit me from that far, Takasago dashes towards me.
+seen04000:6092||数メートル先で銃を構える。|He points the gun at me from a few meters away.
+seen04000:6093||銃口がまっすぐ俺の額に据えられた。|Straight at my head.
+seen04000:6094||死ぬ、と直感した。|I'll be dead in a second.
+seen04000:6095||そのときだった。|But at that moment...
+seen04000:6096||隠れていたリーフバードが、高砂の顔に飛びついた。|The leafbird that's been hiding until now flies into Takasago's face.
+seen04000:6098|Takasago|「うおおっ！？」|"Uwah?!"
+seen04000:6100|Kotarou|「っ！」|"...!"
+seen04000:6101||両脚に力をこめ、高砂に向かって思い切り飛び込む。|I focus all my strength into my legs and leap at Takasago...
+seen04000:6102||形成したブレードで、袈裟に斬りつけた。|...swinging the blade I formed in the heat of the moment.
+seen04000:6103||さっきのような軽い攻撃ではない、体重の乗った一撃が、かたい肉を切り分けていった。|It's not a grazing attack with no leverage like before. My whole body weight is behind this slash, and it easily rends through his tough flesh.
+seen04000:6104||足下で高砂が獣のように呻いていた。|Takasago falls at my feet, howling like a beast.
+seen04000:6105||断末魔だった。|It's his dying scream.
+seen04000:6106||まだ生きてはいる。|He's just barely alive.
+seen04000:6107||が、もうどんな手当をしても助かることはない。|But there's no treatment that can save him now.
+seen04000:6108||致命傷だった。|I've delivered a lethal blow.
+seen04000:6109||もう会話もできない。|He can't even speak anymore.
+seen04000:6110||地面に顔を押しつけ、のたうちまわっている。|He's just squirming in pain with his face against the ground.
+seen04000:6112|Kotarou|「………」|"......"
+seen04000:6113||俺の心は冷えている。|My heart is as cold as ice.
+seen04000:6114||ここから先、俺はもう保護される存在じゃなくなる。|From now on, I'll no longer be someone who deserves protection.
+seen04000:6115||どんな目に遭ったとしても、嘆く資格はなくなる。|I'll lose the right to complain and lament, no matter what happens to me.
+seen04000:6116||一線を踏み越えるとは、そういうことだと思った。|That's what it means to cross the line.
+seen04000:6118|Kotarou|「悪いけど、トドメ刺さないといけないんだ」|"I'm sorry, but I've got to finish you."
+seen04000:6120|Kotarou|「あんたに生存されると、俺たちの立場が危うくなるから…」|"Your continued existence would pose a danger to our position..."
+seen04000:6122|Takasago|「クソガキ…クソガキ…」|"Piece of shit... Cursed kid..."
+seen04000:6124|Kotarou|「それでいいよ」|"Pretty much."
+seen04000:6125||ブレードを伸ばす。|I extend my blade.
+seen04000:6126||一枚でじゅうぶんだ。|One should be enough for this.
+seen04000:6128|Kotarou|（…こういう時、女の顔が浮かぶってどうなんだろうな）|(...What's up with seeing a woman's face at a time like this?)
+seen04000:6129||隣に並びたいと常々願う、朱音の顔がちらついた。|Akane's face, which I've always imagined next to mine in my dreams, flashes in my mind's eye.
+seen04000:6130||彼女の助けとなるとは、こういうことだ。|This seems to be the cost of helping her.
+seen04000:6131||だったら俺は、それをする。|And if so, I just have to pay it.
+seen04000:6132||狙い定めて、刃先を高く掲げ…|I aim the blade, raise it high above my head,
+seen04000:6133||振り下ろした。| and cut downwards.
+seen04000:6134||…時代劇のようにはいかなかった。|...It doesn't go as well as I've seen in historical movies.
+seen04000:6135||腕が未熟なせいで、殺傷力が乏しいせいで、長く苦しめてしまった。|Either my hands aren't trained enough, or my weapon lacks killing power, but I end up making him suffer for quite a while. He simply refuses to die.
+seen04000:6136||それだけは、申し訳ないと感じた。|I feel bad about that, if nothing else.
+seen04000:6137||撃たれた傷は、またしても塞がっていた。|The bullet wound closes up soon enough.
+seen04000:6138||弾丸は入ったままだから、治癒したわけではないのだろう。|But the actual bullet is still inside my leg, so I'll need treatment.
+seen04000:6139||歩くたびに、傷の奥が痛んだ。|I feel pain deep inside with every step I take.
+seen04000:6140||銃声は森中に響き渡った。|Gunshots are reverberating throughout the forest.
+seen04000:6141||虫たちが息を殺した不吉な静寂が、すべてを呑む闇となって追いすがってくる。|An ominous silence that seems to even affect the insects morphs into an all-consuming darkness that surrounds me from all angles.
+seen04000:6143|Kotarou|（また追手かよ…）|(Oh god... It's another one...)
+seen04000:6144||複数の気配が俺を追ってきている。|There's multiple presences following me.
+seen04000:6145||魔物ではない。|Not familiars.
+seen04000:6146||もっと厄介な連中だ。|Something much more dangerous.
+seen04000:6147||交戦は避けたい。今は勝ち目がない。|I'd rather avoid another fight. I stand no chance in this condition.
+seen04000:6148||体が重い。|My body feels heavy.
+seen04000:6149||自慢の逃げ足だって、半減している。|Even the legs I'm most confident in have been completely devastated.
+seen04000:6150||リーフバードが先導する。|The leafbird continues leading the way.
+seen04000:6151||物言わぬ魔物だが、いてくれるだけで心強かった。|It can't speak, but its presence alone is enough to make me feel better.
+seen04000:6152||袋から、鍵のリボンが海草のようにゆらゆらと漏れていた。|The Key's ribbons peeking from the holes in the bag sway like seaweed through the air.
+seen04000:6153||緩慢な動きで、特に攻撃してくる気配はない。|They're moving sluggishly, showing no sign of attacking me.
+seen04000:6154||まだ本体も眠ったままだ。|The brain is still asleep.
+seen04000:6155||だが打ち込んだ麻酔の効果は、刻一刻と薄れている。|However, the sedative is wearing off by the minute.
+seen04000:6156||追手が追撃速度をあげた。|My pursuers increase their speed.
+seen04000:6157||じきに追いつかれる。|It's only a matter of time before they catch up.
+seen04000:6159|Kotarou|（…ごめん、朱音さん）|(...I'm sorry, Akane.)
+seen04000:6160||朱音に内心で詫びる。|I apologize to my woman in my heart.
+seen04000:6161||もう走れない。|I can't run anymore.
+seen04000:6162||複数人の超人を相手にするには、足を止め鍵を降ろさねばならない。|I have to stop and lower the Key to the ground to fight off multiple superhumans.
+seen04000:6163||そして再び逃走を開始するには、その全員を追撃不能に追い込む必要がある。|And to resume my escape, I have to make them all unable to chase me.
+seen04000:6164||無理だ。|That's impossible.
+seen04000:6165||だがこのまま移動していても、背中からいいように攻撃されるだけだ。|But if I keep moving like this, I'll only end up with a blade in my back.
+seen04000:6166||鍵はおろす。その上で、こちらから行ってひとりずつ撃破していくしかない。|I have to place the Key on the ground, turn back, and intercept them while they're still separated, neutralizing them one by one.
+seen04000:6167||…相手はプロで、俺は素人。|...My opponents are professionals. I'm an amateur.
+seen04000:6168||成功の目はまずないだろう。|My odds of success look grim. More like nonexistent.
+seen04000:6169||でも、今選択できる唯一の可能性がこれなのだ。|But this is the only remaining possibility I can bet on.
+seen04000:6170||茂みに鍵を隠す。|I hide the Key in the bushes.
+seen04000:6171||もし麻酔が切れて鍵が動き出せば、姿は目に見えなくなる。|If the sedative wears off and it wakes up, it'll disappear from everyone's sight.
+seen04000:6172||敵に鍵を奪われるという、最悪の事態は免れる。|I'll at least avoid the worst possible scenario of the Key falling into the enemy's hands.
+seen04000:6174|Kotarou|（見つからないでくれよ…）|(Please don't find it...)
+seen04000:6175||身軽になった俺は、迫る追手の中から、もっとも近い相手に向かって移動を開始した。|Having lightened my load, I begin making my way towards the closest one of my pursuers.
+seen04000:6176||高砂から奪った銃…|I have the gun I stole from Takasago...
+seen04000:6177||使い方は精密なトイガンと変わりないようだ。|It looks like it works the same as the model guns I played with as a kid.
+seen04000:6178||でも予備の弾丸もないし、撃っても当たるかどうかわかったもんじゃない。|That said, I don't have any extra bullets, and there's no telling if I can hit anything without proper training.
+seen04000:6179||お守り程度にベルトの後ろにつっこんでおく。|I stuff it behind my back, thinking of it as no more than a protective charm.
+seen04000:6180||知覚の及ぶ範囲で、追手は三人いる。|I can sense at least three pursuers.
+seen04000:6181||最初のひとりが、接近していた。|The first one is almost here.
+seen04000:6182||木陰に隠れて、気配を殺して待つ。|I hide among the leaves and wait.
+seen04000:6183||男がぬっと姿を見せた。|A man appears from the shadows.
+seen04000:6184||どんな相手かと戦々恐々だったが、いたって普通の男だった。|I was terrified by the thought of what kind of opponent I'd face, but he looks just like a regular person.
+seen04000:6185||アウトドア風の格好。顔はマスクで覆っていた。|He's dressed in outdoor hiking clothes with a mask covering his face.
+seen04000:6186||腰に斧を下げている。|An axe is hanging from his belt.
+seen04000:6187||それ自体はホームセンターで売っているようなものだが…|It looks like something you'd buy at a hardware store, but...
+seen04000:6188||身にまとう異様な雰囲気は、ぬぐいようがない。|There's a grim, unsettling air about him.
+seen04000:6189||幸い男は、俺に気付かず通り過ぎていく。|Luckily, the man blindly passes by me.
+seen04000:6190||背後から、拳銃で狙いをつけた。|I point the pistol at his back.
+seen04000:6191||真横に滑るように男がステップを踏んだ。|The man instantly strafes to the side.
+seen04000:6192||…気付かれた！|...He noticed me!
+seen04000:6193||銃は諦め、ブレードを伸ばして突きかかる。|I give up on the gun and extend my blade to swing at him.
+seen04000:6194||男は大きめに回避し、俺の横に回り込む。|The man dodges, circling to my side.
+seen04000:6195||斧が振り下ろされた。|The axe falls on me from above.
+seen04000:6196||ブレードが腹を叩かれてへし折れる。|It connects with my blade, shattering it.
+seen04000:6197||引き戻すのが遅ければ、手首を落とされていた。|If I hadn't pulled my hand back in time, I would have lost my wrist.
+seen04000:6198||左拳が突き出された。|He continues with a swing of his left fist.
+seen04000:6199||受けると、軋むような重さが骨まで伝わる。|I block it, my bones creaking under the incredible impact.
+seen04000:6200||二度三度と打たれ、バランスを崩してしまう。|He continues with another two blows, ruining my balance.
+seen04000:6201||斧が唐竹割りに降ってくる。|His axe descends on me like he's trying to split bamboo.
+seen04000:6202||真横に転がって逃れる。厚い刃が地面を抉った。|I roll out of its way, its thick blade digging into the earth where I had just been.
+seen04000:6203||こちらの武器では、相手の攻撃を受けられない。|My weapon can't parry those blows.
+seen04000:6204||木の立ち並ぶ一帯に飛び込む。|Giving up, I jump into a thicket of small trees.
+seen04000:6205||男は構わず得物を水平に振るった。|The man swings his tool of death horizontally without a second thought.
+seen04000:6206||若木が氷柱でも砕くように折れた。|The young trees shatter as though they're made of ice.
+seen04000:6208|Kotarou|「…ッ！」|"...!"
+seen04000:6209||腕か、能力か、恐ろしいほどの切れ味だ。|He either possesses insane strength, or this is his special power; no normal axe can destroy trees like that.
+seen04000:6210||後退しながら、体勢を立て直す。|I steady myself while retreating.
+seen04000:6211||意識のすみで、他のふたりが急速に接近してくるのが感じられた。|In the back of my mind, I can sense the other two pursuers approaching me at a rapid pace.
+seen04000:6212||…奇襲は失敗だ。|...My ambush was a failure.
+seen04000:6213||心を絶望が覆っていく。|Despair engulfs my heart.
+seen04000:6214||防戦一方で、逃げることさえできない。|I'm completely on the defensive, and I can't even run away.
+seen04000:6215||男が手首をかえすたびに、斧の軌道は変幻自在に変化し、燕のように跳ね回る。|Every time the man moves his wrist, the axe swings at me from a different direction with the grace of a swallow.
+seen04000:6216||下がり続け、ついに木に背中をぶつけてしまう。|I keep backing away until my back bumps up against a tree trunk.
+seen04000:6217||咄嗟にしゃがむ。本能的な行動だった。|I instinctively duck at that moment.
+seen04000:6218||頭上を斧が通過し、後退を阻んだ木がざっくりと切り裂かれた。|The axe whooshes above my head, cleaving the tree that blocked my retreat in half.
+seen04000:6219||右手を突き出す。|I stick my right hand forward.
+seen04000:6220||男に小脇に抱えられた。|The man seizes me by my side.
+seen04000:6221||膝が打ち上げられ、顎をしたたかに叩く。|His knee bounces up and crashes into my jaw.
+seen04000:6222||意識が吹き飛びそうになった。|My consciousness almost blacks out in that moment.
+seen04000:6223||男が斧を大上段に掲げた。|The man raises the axe high above my head.
+seen04000:6224||今度こそ脳天唐竹割りか。|This time, he's planning to split my skull.
+seen04000:6225||諦めかけた俺の前で、男が木に羽交い締めにされた。|Right when I'm about to give up, a tree suddenly seizes the man from behind.
+seen04000:6227|Kotarou|（…木人！）|(...A wooden familiar!)
+seen04000:6228||即座に斧を持つ腕に飛びつく。|I instantly leap at the hand that's holding the axe.
+seen04000:6229||腕を捻り上げる。丸太のような上腕部。|I twist the thick, muscular limb behind his back...
+seen04000:6230||へし折るつもりで力を込めた。|...and apply enough strength to break the bone.
+seen04000:6231||男が筋力だけで抗う。鉄骨めいた強度だ。|The man resists with his muscular strength alone. His bone feels like it's made of steel.
+seen04000:6233|Kotarou|（…くそ、折れねぇ！）|(...Goddammit, it's not breaking!)
+seen04000:6234||反対側の方で破裂音がして、男が左手で俺の顔をつかんだ。|A cracking noise rings out from the other side, and the man seizes my face with his left hand.
+seen04000:6235||木人の片腕を引きちぎったようだ。|It looks like he tore off the wooden familiar's arm instead.
+seen04000:6236||鋼の腕は予想に違えることなく工作機械の剛力を発揮し、頭蓋を砕かんばかりに締め付けた。|His steel hand grips me with the strength of a hydraulic press, my skull creaking under the insane pressure.
+seen04000:6238|Kotarou|「～～～ッ！」|"...!"
+seen04000:6239||拳銃で太もものあたりを撃ち抜く。|I fire my gun at one of his thick thighs.
+seen04000:6240||男は悲鳴もあげず、力も抜かない。|The man remains silent as he continues.
+seen04000:6241||さらに撃ち込む。至近で当たったはずだが、状況に変化は訪れない。|I fire another shot. These bullets are hitting him at point-blank range, but it's changing nothing.
+seen04000:6242||腕取りが解ける！　組み打ちになったら殺される！|His dominant arm is about to slip from my grip! I'll be dead if this turns into a grappling match!
+seen04000:6243||混乱が俺に無意識の行動をとらせた。|In the midst of the confusion, I move almost instinctively.
+seen04000:6245|Man|「…がぁっ！？」|"...Gh?!"
+seen04000:6246||クローが外れ、横に転がり逃れる。|The iron claw releases my face, and I swiftly roll away.
+seen04000:6247||男が顔を片手で覆っていた。|The man holds his face with one of his hands.
+seen04000:6248||指の隙間からは大量の血液がこぼれおちている。|Blood is pouring through the gaps between his fingers.
+seen04000:6249||右手から生えた無数の刃が、まるで生あるもののようにカチャカチャと蠢いていた。|The countless blades growing out of my hand squirm like they're alive.
+seen04000:6250||それは刃物をかけあわせた獣のよう――|Like a familiar...
+seen04000:6251||いや…|Wait...
+seen04000:6253|Kotarou|（魔物…？）|(A familiar...?)
+seen04000:6254||切っ先の束が、ざっと一方を向いた。|The tips of my blades all point in one direction at the same time.
+seen04000:6255||男が落とした斧を拾おうとしていた。|They're trying to pick up the axe that the man dropped.
+seen04000:6256||刃が群生した右腕を、そのまま突き出す。|I stick out my blade-covered arm in response to their desire.
+seen04000:6257||無数の刃先が、擦れながら男に殺到した。|The countless blades assault the man.
+seen04000:6258||腕で防ぐことさえ危険と判断したのか、分厚い肩を盾として向けてきた。|Judging it's too dangerous to parry them with his hands, the man uses his thick shoulder as a shield.
+seen04000:6259||ブレードは、差しだされた肉に喜々として食いついた。|The blades dig into the treat with visible joy.
+seen04000:6260||トラバサミのようにがっちりと挟み込み、肉裂刃を深々と埋める。|They lock around the man's shoulder like a bear trap, inching deeper and deeper.
+seen04000:6261||咀嚼がはじまる。|They begin feasting.
+seen04000:6262||背筋を凍らせるような血肉の水音を響かせた。|Chilling wet squelches of rending flesh fill the thicket.
+seen04000:6264|Man|「…うああああッ！」|"...UAAAAAAAAGHH!"
+seen04000:6265||ばつん、という破断の音は、筋肉が骨ごと削ぎ斬られた証だろうか。|That fracturing sound probably means that the bones in his shoulder have been severed.
+seen04000:6266||肩だけではない。|And it's not just his shoulder.
+seen04000:6267||首といわず脇腹といわず、あらゆる箇所をズタズタに食い散らかされ、男は斧を落とす。|The blades dig in across his body, tearing at the man from inside. His axe finally slips out of his fingers.
+seen04000:6268||皮膚が爆ぜ、肉が削げた。|His skin ruptures, flesh scraping off piece by piece.
+seen04000:6269||骨が砕け、血が噴出した。|His bones shatter, blood pouring forth from all of his cavities.
+seen04000:6270||左腕が肘のあたりから弾け飛んだ。|His left hand detaches around the elbow.
+seen04000:6271||それを食いっぱぐれた別の刃がキャッチして、仲間と奪い合う。|But another bunch of blades catch it in mid-air, fighting each other for the delicious treat.
+seen04000:6272||その光景に、俺自身が耐えられなくなった。|I can't stand watching anymore.
+seen04000:6274|Kotarou|「やめろ！」|"Stop it!"
+seen04000:6275||獣たちが一斉に動きを止めた。|The beasts instantly cease moving.
+seen04000:6276||次の瞬間には形を失い、するすると体内に戻っていった。一瞬だった。|The next moment, they lose their shape and slither back into my body. It only took a second.
+seen04000:6277||解放された男は、首から脇腹にかけてごっそりと食い荒らされ、半身を朱に染めながらも、まだ生きていた。|The released man is still alive, despite being half devoured and drenched in blood.
+seen04000:6278||ゆっくりと膝を折る。膝頭が震えている。|He slowly lowers himself to one knee, shaking like a leaf.
+seen04000:6279||斧を拾い直す。|He picks up his axe.
+seen04000:6281|Kotarou|「よせよ…」|"Stop it. It's over."
+seen04000:6282||しかし男はやめない。|But the man won't stop.
+seen04000:6283||拾った斧を、水平に構えた。投げつけようというのだ。|He holds the axe horizontally, probably readying to throw it at me.
+seen04000:6285|Kotarou|「…よせって」|"...I said it's over."
+seen04000:6286||男が投げた。|The man throws it.
+seen04000:6287||斧が回転しながら迫る。瀕死とは思えない勢いだった。|It vigorously closes in on me, spinning through the air. I can hardly believe it was launched by someone half-dead.
+seen04000:6288||俺の頬をかすめて、背後の闇に消えた。|It scrapes my cheek and disappears into the darkness behind me.
+seen04000:6289||ブレードを作る。|I reform my blade.
+seen04000:6290||男に向かって平に構えた時、相手がすでに事切れていることに気付いた。|But by the time I point it at my foe, I realize he's already dead.
+seen04000:6291||力が抜けた。|Tension evaporates from my body.
+seen04000:6292||追っ手はまだいる。この場は一秒でも早く離れる事にした。|That said, he wasn't the only one after me. I can't waste another second here.
+seen04000:6295|Akane|『瑚太朗、無事ね！』|"Kotarou! You're okay!"
+seen04000:6296||数時間も経っていないのに、彼女の声音はひどく心に浸みた。|It hasn't even been a few hours, but it feels like I haven't heard her voice in an eternity.
+seen04000:6298|Kotarou|「朱音さん？」|"Akane?"
+seen04000:6299||小さな人影が歩み寄ってきた。|A small silhouette closes in on me.
+seen04000:6300||しまこだった。|It's Shimako.
+seen04000:6301||肩には、片翼を失った物見鳥が乗っている。|A scout bird, one of its wings missing, is perched on her shoulder.
+seen04000:6302||…破壊されていなかったらしい。|...So it wasn't completely destroyed back there.
+seen04000:6304|Akane|『瑚太朗…おまえ…』|"Kotarou... You..."
+seen04000:6305||俺の顔を見て、声に痛ましい響きがこもる。|I can hear pain in the voice she lets out when she sees my face.
+seen04000:6306||やけに頬が熱いと思ったら、俺は泣いていた。|I thought my cheeks felt warm, but I guess I'm actually crying.
+seen04000:6307||表情は変わらず涙だけが出ている状態だ。|My expression is blank while tears stream down my face.
+seen04000:6308||鼻も詰まらず、ただ目尻から漲る涙。|My nose isn't even clogged. Liquid is just running out of my eyes.
+seen04000:6309||胃の底から突き上げるような泣きの感覚がまるでない。|I don't even have the usual sensation of something twisting in my stomach.
+seen04000:6311|Kotarou|「ヘンだな…」 / ぬぐう。|"This is weird..."
+seen04000:6312||どれだけ手をこすりつけても、涙が止まらない。|I brush the tears off with my hand.
+seen04000:6313||^|But no matter how hard I try, the stream won't stop.
+seen04000:6315|Akane|『やめて…』|"Stop it..."
+seen04000:6316||なぜかたじろいだように声を出す。手を見てそうかと悟る。|Akane lets out a faltering voice. I glance at my hands and realize why.
+seen04000:6317||ひどく、血まみれになっていた。|They're covered in blood.
+seen04000:6318||顔に血を塗りたくっていたのだ、俺は。|I'm basically rubbing blood on my face.
+seen04000:6319||否応もなく自分の脆さを突きつけられたようで、恥ずかしい。|It's like my own fragility has been exposed, embarrassing me.
+seen04000:6320||心の後始末をするにはまだ早すぎる。|It seems like I need a bit more time to settle my emotions.
+seen04000:6322|Kotarou|「…朱音さん、敵が来てる。少なくともふたり」|"...Akane. There are enemies following me. Two more, at the least."
+seen04000:6324|Akane|『わかっているわ。この子に対処させる』|"I know that. I'll have Shimako engage them."
+seen04000:6326|Kotarou|「え…なんすかそれ？」|"Huh? What did you just say?"
+seen04000:6328|Akane|『しまこはこれで、聖女会でもっとも優れた魔物使いのひとりよ』|"She might not look it, but Shimako is one of our most powerful summoners."
+seen04000:6330|Kotarou|「え、じゃ…」|"But..."
+seen04000:6332|Akane|『新たな魔物を持たせたわ。しまこが追手を食い止めてくれる』|"I gave her a new familiar. She should be able to stop them."
+seen04000:6334|Kotarou|「そんな！　しまこに魔物で運ばせればいい。俺が食い止めます！」|"Are you crazy?! Shimako can use that familiar to carry the Key. I'll hold them off instead!"
+seen04000:6336|Akane|『…無理よ。見ればわかるわ』|"...You can't take much more. I can tell just from looking."
+seen04000:6338|Kotarou|「子どもにやらせるよりマシでしょ！」|"It's still better than forcing a child to fight in a war!"
+seen04000:6340|Akane|『…この子は…いいのよ。そういうものなの』|"It's okay... in her case. You shouldn't think of her like other people."
+seen04000:6342|Akane|『運搬用の魔物は用意してあるわ。急ぎましょう』|"I've prepared a familiar for quick transport. Hurry."
+seen04000:6344|Kotarou|「…っ」|"...!"

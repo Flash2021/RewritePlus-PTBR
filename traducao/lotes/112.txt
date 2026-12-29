@@ -1,0 +1,300 @@
+seen01110:52|Kotarou|「…ごめん、つまんなかったよな？　同感同感。今の最低だった。や、でも実は今のはさ、きつめにツッコんでもらう前提で言ったんだけどね、フフ」|"...I'm sorry, that was pretty cringy, wasn't it? I agree. It was terrible, but you should know I said that expecting you to make a feisty comeback for a combo joke, if you know what I mean."
+seen01110:53||俺の言葉を無視して、彼女は言う。|The girl ignores my words.
+seen01110:55|Female Sophomore|「帰ってきてないんだって…」|"She hasn't come back."
+seen01110:57|Kotarou|「なぬ？」|"Huh?"
+seen01110:59|Female Sophomore|「日曜日に出かけていって、戻ってきてないんだって！」|"They said she went missing on Sunday!"
+seen01110:60||涙を流しながら、声を荒げた。|Tears well up in her eyes as her voice grows raspy.
+seen01110:61||廊下を歩いている生徒たちがこっちを見る。|The other students walking in the corridor turn to look at us.
+seen01110:63|Kotarou|「戻ってない…？　自宅にってことだよね？」|"She hasn't come back? Like... back home?"
+seen01110:65|Female Sophomore|「そう。家に戻ってない。それで、親御さんから連絡があって、学校にも連絡行ってて…今新聞部のみんなでも捜してて」|"Yeah. She's not home. Her parents contacted the school, and that's how we found out... The Newspaper Club is looking for her everywhere, but..."
+seen01110:67|Female Sophomore|「天王寺君、知らない？」|"Do you know anything, Tennouji?!"
+seen01110:69|Kotarou|「いや、そんな深く付き合ってたわけじゃないから…」|"No, uh... It wasn't like we were close enough to hang out or anything..."
+seen01110:71|Kotarou|「日曜って言った？」|"Wait. Did you say Sunday?"
+seen01110:73|Female Sophomore|「そう、日曜」|"Yes! Sunday!"
+seen01110:75|Kotarou|「…電話した、俺」|"...I talked with her over the phone."
+seen01110:77|Female Sophomore|「えっ？」|"Huh?!"
+seen01110:78||着信履歴を見せる。|I show her my call log.
+seen01110:80|Kotarou|「電話は繋がらないわけだよね？」|"Have you tried calling her?"
+seen01110:81||新聞部頷く。|The girl nods.
+seen01110:82||念のため、コールしてみるが、繋がらなかった。|I try calling her just in case, but it goes straight to voicemail.
+seen01110:83||井上は電波の繋がらない場所にいる。|Inoue is somewhere outside the range of the signal.
+seen01110:85|Female Sophomore|「どんな話した？　な、何時くらい？」|"What did you talk about? Wh-When was it?"
+seen01110:87|Kotarou|「午前１０時くらいだな。井上は…森に行くって言ってた」|"About 10 a.m. Inoue said she was going to the forest."
+seen01110:89|Female Sophomore|「ほんと！？」|"Really?!"
+seen01110:90||驚きようからして、初出の情報らしい。|It looks like that's new information, judging from her surprise.
+seen01110:91||ちゃんと伝えねばならない。|I better give her all the details.
+seen01110:93|Kotarou|「場所は…このあたり」|"I think she was going to investigate this area."
+seen01110:94||携帯マップ上に表示してみせる。|I open a map on my phone.
+seen01110:96|Female Sophomore|「送って！」|"Send it to me!"
+seen01110:97||赤外線で位置情報を送信する。|I pass it on via infrared connection.
+seen01110:99|Kotarou|「その川の上流域ってだけで、詳しい場所は聞いてない」|"All I know is that it was supposed to be the upstream area of this river. I don't know the exact spot."
+seen01110:101|Kotarou|「携帯の電源さえ入ってりゃ、携帯会社に依頼すれば電波捜してくれるから、それも使ってみな」|"If her phone isn't out of battery, her provider can probably trace it, so try contacting them, too."
+seen01110:103|Kotarou|「バッテリー切れたり携帯壊れると不可だけどさ」|"Though I'm not sure if that's still an option, given how much time has passed."
+seen01110:105|Female Sophomore|「急がないと！」|"We've got to hurry!"
+seen01110:107|Female Sophomore|「天王寺君、ちょっと一緒に来て！　みんなに説明して！」|"Um, Tennouji! Come with me for a bit! I want you to explain everything to the others!"
+seen01110:109|Kotarou|「わかった」|"Okay."
+seen01110:110||女子に引っ張られていかれ、俺は親御さんや学校や警察にありったけの情報を提供することとなった。|I end up having to repeat the same story to Inoue's parents, the school, and even the police.
+seen01110:111||半日があっという間に過ぎ、解放された頃には放課後となっていた。|It's evening by the time they release me.
+seen01110:112||捜索隊が組まれることになった。|The police decided to form a search party to look for her.
+seen01110:113||井上、無事に見つかるだろうか。|I hope they find her safe and sound.
+seen01110:114||言いたいことが山ほどある女だけに、少し心配になる。|We've had our differences, but I'm genuinely starting to get a little bit worried.
+seen01110:115||…少し。|...Just a little.
+seen01112:3||１１月１２日(金)|Friday, November 12th
+seen01112:4||昼休み、会長から召集がかかった。|Akane has ordered us to assemble in the club room on our lunch break.
+seen01112:6|Kotarou|「活動休止要請？」|"A request to immediately stop all activities?"
+seen01112:8|Akane|「ええ」|"Yes."
+seen01112:10|Kotori|「オカ研に？」|"To the Occult Research Society?"
+seen01112:12|Akane|「そうよ」|"Yes."
+seen01112:13||小鳥と顔を見合わせる。|Kotori and I exchange glances.
+seen01112:15|Kotarou/Kotori|「どうして？」|"Why?"
+seen01112:17|Akane|「…学校側の意思よ」|"...That's what the school wants."
+seen01112:19|Kotarou|「？？？」|"...???"
+seen01112:21|Kotarou|「会長、無敵の権力があるじゃないですか」|"I thought you had absolute authority as far as these things were concerned, Prez."
+seen01112:23|Akane|「だから要請という形になっているのよ」|"That's why it's just a request."
+seen01112:25|Akane|「本来ならば廃部になっていてもおかしくはなかった」|"Under normal circumstances, our club would have been long gone."
+seen01112:27|Kotori|「だからって…」|"But..."
+seen01112:29|Akane|「今回のトラブルはとてもシリアスだわ。下手に抗わない方が利口ね」|"We've gotten into some serious trouble. I don't think it'd be wise to resist right now."
+seen01112:31|Kotarou|「もしかして、井上の行方不明と絡んでますか？」|"Could it be related to Inoue going missing?"
+seen01112:33|Akane|「もしかしなくてもそうだわ」|"Do you even need to ask? Yes."
+seen01112:35|Kotori|「井上さんって、瑚太朗君の友達の？」|"Inoue? One of your friends?"
+seen01112:37|Kotarou|「ああ…」|"Yeah..."
+seen01112:38||井上の捜索は依然、行われている。|The search for Inoue is still going on.
+seen01112:39||ほとんど山狩りのような様相らしい。|I hear they're looking all over the mountains for her.
+seen01112:40||報道やＨＲでも発表されないのは、家族の意向。|Her family refuses to give the media permission to report it.
+seen01112:41||それでも耳ざとい生徒たちの間に、噂は絶えなかった。|But it hasn't stopped the rumors from spreading around the school.
+seen01112:43|Kotarou|「察するところ」|"If I had to guess..."
+seen01112:45|Kotarou|「不謹慎だから活動しないでくれってところですか」|"They said it'd be heartless to keep the club going or whatever."
+seen01112:47|Akane|「そういう意味もあるわね」|"That's a part of it, yes."
+seen01112:49|Kotori|「ずれてる」|"That's missing the point."
+seen01112:51|Kotori|「そういう問題じゃないと思う」|"I don't think that's even the issue here."
+seen01112:53|Akane|「大人の世界では、軸がぶれていても理屈は通るものよ」|"In the world of adults, it's more important to show that you're dealing with a problem than to actually solve it."
+seen01112:55|Kotarou|「大人がずれてるのはいいよ」|"I don't care about the adults."
+seen01112:57|Kotarou|「でも井上は知り合いだから、こんな状況じゃはしゃげないよな…」|"But Inoue is someone I know, so I don't feel like playing around, either."
+seen01112:59|Kotori|「うん…」|"Yeah..."
+seen01112:61|Kotarou|「そうか、もう金曜日なのか」|"I didn't even realize it's Friday already."
+seen01112:62||井上が失踪して５日目を数えた。|It's been five days since Inoue's disappearance.
+seen01112:63||あの薄暗い森で、ただの女の子が５日も生存できるものだろうか。|Could a lone girl survive for five days in that dark forest?
+seen01112:64||携帯に登録された井上の番号が、やけに気にかかる。|I can't help glancing at Inoue's number in my phone's contact list.
+seen01112:65||心が青に差し込む。憂鬱の色。|My heart slowly turns blue, the color of melancholy.
+seen01112:67|Akane|「こうして部室で集まることもやめて欲しいそうよ」|"They want us to stop gathering in the club room, as well."
+seen01112:69|Kotarou|「は…？」|"Huh?"
+seen01112:71|Kotarou|「それ、全部活に対して？」|"I mean, are they suspending all club activities in the school or something?"
+seen01112:73|Akane|「いいえ、うちだけだわ」|"No. Just us."
+seen01112:74||それは事実上、狙い撃ちの活動禁止処分だ。|The school probably figured this was a good opportunity to get rid of us.
+seen01112:76|Kotori|「そんなの…なんかあたしたちが悪いみたいに…」|"It makes it look... like it was our fault or something..."
+seen01112:78|Kotarou|「警察に情報提供したの俺なんだけど…？」|"I guess I was the one who supplied the police with the information."
+seen01112:80|Akane|「井上という女生徒、おまえへの対抗意識を周囲に広く伝えていたみたいね」|"It seems like this Inoue was talking about you like you were rivals."
+seen01112:82|Kotarou|「だから俺のせいだっての！？」|"You're saying it was all my fault?!"
+seen01112:84|Akane|「そうではないけれど、見せしめとして咎められた、ということでしょうね」|"No, but I think they decided to make an example out of you."
+seen01112:86|Kotarou|「ふざけてる…どっちが不謹慎なんだか」|"You've gotta be kidding me. Who's the one being heartless here?"
+seen01112:88|Kotarou|「確かに俺、井上と電話したわ。当日ね。だけどどうして…」|"I did talk with Inoue on the phone before her disappearance, but how does that..."
+seen01112:90|Kotarou|「…俺が止めてりゃ良かったってこと？」|"...Was I supposed to stop her or something?"
+seen01112:92|Kotarou|「井上を止めなかった俺の責任だってこと？」|"Is it my responsibility because I didn't stop her?"
+seen01112:94|Akane|「新聞部では実際にそういう声が挙がっているみたいね」|"It seems that some people in the Newspaper Club voiced that opinion, yes."
+seen01112:96|Kotarou|「マジですか…」|"Are you serious?"
+seen01112:98|Kotori|「止められたの？」|"Could you have stopped her?"
+seen01112:100|Kotarou|「いや、無理だったろうな。そういう流れじゃなかった」|"No. That never would've worked. She's not that kind of person."
+seen01112:102|Kotarou|「そもそも、取材はあいつの方が長じた分野なんだぞ？　その先駆者が行くってのを制止するって判断自体、あの時点じゃ現実味がねぇよ」|"I mean, she's the one more experienced with all this investigating stuff. How is a newbie supposed to stop someone who knows what they're doing? The idea is ridiculous."
+seen01112:104|Kotarou|「そこを問われるなら、新聞部の存在だって問題ありなんじゃねぇの？」|"If they've got a problem with us, then maybe the bigger problem is the existence of the actual Newspaper Club."
+seen01112:106|Akane|「問いただすまでもなく、この出来事は本人のあやまちだわ」|"There's no point in even discussing this. It's clear it was her own miscalculation that brought this about."
+seen01112:108|Akane|「けれど責任問題とは、その時その場に居合わせた時点でもう降りかかってくるものよ」|"Unfortunately, you got yourself involved by just being there."
+seen01112:110|Kotarou|「う…わかる…けど…」|"Ugh... I get that... but..."
+seen01112:111||理解はできるけど…|I can understand that...
+seen01112:112||いつもみたいに、笑って受け流すことはできなかった。|...but I can't play this down as a joke like I do for most things.
+seen01112:113||腹が立つのは、一心不乱に井上の捜索にあたらなきゃいけない時に、処罰対象を論じるという姿勢だ。|What pisses me off the most is that instead of focusing their full attention on searching for her, these idiots are looking for scapegoats to force the blame on instead.
+seen01112:115|Sizuru|「きた子」|"I'm the one who came."
+seen01112:117|Lucia|「連れてこられた子…」|"I'm the one who was brought."
+seen01112:119|Chihaya|「今日も頑張りましょー」|"Let's have fun today!"
+seen01112:121|Lucia|「どうした？　揃って陰気な顔をして」|"What's with the gloomy faces?"
+seen01112:123|Kotarou|「…ヘビィな問題を持てあましてたとこ」|"...We've got some big problems here."
+seen01112:126|Chihaya|「…井上さんの件、かなり噂になってますもんね」|"...Everyone's been talking about Inoue for the past few days."
+seen01112:128|Lucia|「無理もない。委員会でも議題になっていたくらいだからな」|"I'm not surprised. We even discussed that in the committee meeting."
+seen01112:130|Kotori|「やっぱりみんな聞いてたんだね」|"So you're all already aware, then."
+seen01112:132|Sizuru|「クラスもその話でもちきりだ」|"Everyone in our class knows it."
+seen01112:134|Akane|「うちの学校としては、とても大きな事件だからよ」|"It's a pretty big incident for our school."
+seen01112:136|Lucia|「中途半端に隠すより、学校側から正式に発表してもらった方が、皆の気分も落ち着く…という意見も多い」|"Most believe that rather than doing a half-hearted job at hiding it, the school should announce the truth and at least try to reassure everyone a little."
+seen01112:138|Lucia|「とはいえ、そうそう大人に英断は求められないな」|"That said, I doubt we can expect something as decisive from the adult side."
+seen01112:140|Sizuru|「井上さん…いいやつだった…」|"Inoue was a good person..."
+seen01112:142|Sizuru|「心配でならない…」|"I'm so worried..."
+seen01112:144|Kotarou|「おまえ知り合いなのか？」|"You knew her?"
+seen01112:146|Sizuru|「………」|"......"
+seen01112:147||当然でしょう？　という顔をする。|"Of course I did." Sizuru gives me a baffled look.
+seen01112:148||意外だ…|I sure didn't expect that.
+seen01112:150|Sizuru|「なんか話しかけてきた」|"One time, she talked to me."
+seen01112:152|Sizuru|「お菓子をくれた…」|"Gave me a candy..."
+seen01112:154|Kotarou|「ほう…」|"Hmm..."
+seen01112:156|Kotarou|「それでぺらぺら話したというわけかい、静流さん」|"And then you told her all of our secrets, hm? Is that so, Ms. Sizuru?"
+seen01112:158|Sizuru|「うむ…ぺらぺら話した」|"Yeah... I told her everything."
+seen01112:160|Sizuru|「コタローのこといっぱい話した。とても喜んでくれた…」|"I told her a lot about you. It made her very happy."
+seen01112:162|Sizuru|「そんな井上さんが…」|"And now, she's..."
+seen01112:164|Kotarou|「………」|"......"
+seen01112:165||こいつがニュースソースかよ…|I've found the source of the information leak...
+seen01112:167|Kotarou|「俺の携帯に小さな機械を仕掛けたのおまえだろ」|"Are you the one who placed this little mechanism in my phone?"
+seen01112:168||井上から電話があった日、案の定取り付けられていたものだ。|I promptly found it after that last phone call.
+seen01112:170|Sizuru|「照れ屋だからこっそりつけてやれといわれた」|"She told me to do it with utmost secrecy as she was too shy about it."
+seen01112:172|Kotarou|「ああ、見つけ出してレンジでチンしといたよ」|"I heated it up in the microwave as soon as I found it."
+seen01112:174|Sizuru|「レンジ…？」|"Microwave?"
+seen01112:176|Kotarou|「あれはそうするのが一番ナウいんだよ」|"It's the trendiest approach to deal with things like that these days."
+seen01112:178|Sizuru|「なうなやんぐにばかうけ…？」|"Everyone does it?"
+seen01112:179||そんな静流の愛嬌も、室内の空気を賑わすには至らず。|Unfortunately, not even Sizuru is able to liven up the dark atmosphere hanging over our club room.
+seen01112:181|Kotarou|「捜索状況が知りたい」|"I want to know how the search is going."
+seen01112:183|Akane|「芳しくないわ」|"Not well."
+seen01112:184||井上の移動したルートもいまだ判然としないらしい。|Apparently, they've yet to even figure out the route Inoue took.
+seen01112:185||昔の薬品が埋められた場所、という有力情報は伝えてあるが、それがどこかはもう調べようがないという。|I told them she was looking for the buried pesticide, but not even the city seemed to possess intel on its exact location anymore.
+seen01112:186||関係者全員死亡。全記録散逸。|Everyone involved is already dead, and the records have been lost.
+seen01112:187||世の中って意外と雑だ。|The real world is sloppier than you'd expect.
+seen01112:188||なら井上はどこで情報を得たのか？|But then where did Inoue learn about it?
+seen01112:190|Kotarou|（あいつの情報収集能力の高さが、裏目に出たか）|(Her ability to gather information ended up backfiring on her, in this case.)
+seen01112:192|Akane|「捜索隊の方も行き詰まっていて、ご両親との話し合いの結果、明日の夕方で捜索を一度中断するそうよ」|"The search party is out of leads, and it seems that with her parents' permission, the search will be halted tomorrow evening."
+seen01112:194|Kotori|「こんなに早く？」|"Isn't that a little bit too soon?"
+seen01112:196|Akane|「金銭の問題が出たそうよ」|"There are budget problems, apparently."
+seen01112:198|Kotori|「金銭？」|"Budget?"
+seen01112:200|Akane|「警察と消防、民間の有志とが共同で捜索に当たっていて、これ自体に請求は発生しないのだけれど…」|"Police, fire brigade, and volunteers. That doesn't cost that much by itself, but..."
+seen01112:202|Sizuru|「どうして？」|"Then why?"
+seen01112:204|Akane|「血税」|"Tax money."
+seen01112:206|Chihaya|「なのにお金の問題が？」|"How does that become a budget problem?"
+seen01112:208|Akane|「…大勢の人間が家族のために行動してくれて、諸費用を受け持たないわけにはいかないでしょう？」|"All those people working out there need food and other amenities."
+seen01112:210|Kotori|「あ、そうですね…」|"Ah, I suppose so..."
+seen01112:212|Akane|「燃料代と炊き出し代だけでも馬鹿にならないはずよ」|"You can't underestimate the costs of fuel and food for large-scale operations."
+seen01112:214|Akane|「数十人分、それが５日」|"Five days worth for a couple dozen people."
+seen01112:216|Kotarou|「金銭的限度線に来ちゃったのか、井上の親…」|"Inoue's parents are running out of money..."
+seen01112:217||娘がいなくなって、その上、金の問題まで考えなくちゃいけないだなんて。|Their daughter has disappeared, and they have to worry about financial troubles on top of that.
+seen01112:218||親御さん、内心きついどころの騒ぎじゃないだろうな。|I wouldn't want to be in their place right now.
+seen01112:220|Kotori|「でもそれじゃ…井上さんは…？」|"Then what will become of Inoue?"
+seen01112:222|Lucia|「事実上の死亡認定ということかな」|"I imagine they'll effectively declare her dead."
+seen01112:224|Kotarou|「………」|"......"
+seen01112:225||井上はわりと無礼千万なヤツだった。|Inoue is among the rudest people I know...
+seen01112:226||勝手に人にライバル心燃やしちゃってさ…。|She made me into a publicly known rival of hers without even telling me...
+seen01112:227||だけど森で遭難しなければならないほど、イヤなヤツでもないんだよな…。|But she definitely doesn't deserve to get lost and die in a forest.
+seen01112:229|Kotori|「それで会長さん、今後どうするんですか？」|"So what are we going to do from now on, Prez?"
+seen01112:231|Akane|「要請に従うつもりよ」|"I'm planning to comply with the request."
+seen01112:233|Akane|「オカルト研究会は解散ということになるわね」|"The Occult Research Society will have to disband."
+seen01112:235|Sizuru|「………！」|"...!"
+seen01112:237|Kotarou|「鵜呑みっすか！？」|"You're seriously letting them do that to us?!"
+seen01112:239|Akane|「理由は、すでに話したとおりよ」|"I've already explained the reason."
+seen01112:241|Akane|「妥当な判断だと思うけれど…」|"I think that's the wisest course of action."
+seen01112:243|Kotarou|「そんなのって…！」|"But that's...!"
+seen01112:244||俺だって空気を読まずにはしゃぎたいわけじゃない。|I don't want to be partying like an idiot at a time like this either, but...
+seen01112:245||ただ責任を誰かに押しつけるみたいなやり口が、嫌なだけだ。|I can't stand this whole blame-shifting nonsense.
+seen01112:246||誰が納得できるっていうんだ？|Who'd be satisfied with that kind of decision?
+seen01112:247||オカ研のメンバーは、ひとりも納得しないだろう。|There's no way any of the ORS members would agree with it.
+seen01112:248||…そう思っていた。|...Or so I thought.
+seen01112:250|Chihaya|「仕方ないんでしょうか…」|"I suppose we've got no choice."
+seen01112:252|Lucia|「気にする必要はないと思うが…まあトップの判断には従おう」|"I don't think we should think of it as our fault, but we should obey the authorities for now."
+seen01112:253||誰も…|No one...
+seen01112:255|Sizuru|「ちょっとざんねんだ」|"It's too bad."
+seen01112:257|Kotori|「街の緑化運動も自粛なのかな…」|"I wonder if I'm going to be kicked out of the Spread the Green Committee, too."
+seen01112:258||執着したりは…|No one is even trying to fight it...
+seen01112:260|Akane|「お祭り騒ぎもおしまいのようね」|"It seems that's it for us playing around."
+seen01112:261||しなかった…|Not even a single voice...
+seen01112:263|Kotori|「部室使えないんなら、私物持ち帰らないと」|"I guess I should take my things if we can't use the club room anymore."
+seen01112:265|Chihaya|「そうですね、量が少し多いですけど…」|"Yeah. I ended up bringing quite a lot..."
+seen01112:267|Sizuru|「………」|"......"
+seen01112:269|Lucia|「さんざん引っ張り回されたが、ようやく慌ただしい日々も終わりか」|"I kept getting yanked around all over the place with you, but it seems I'll finally have some well-deserved peace."
+seen01112:271|Kotarou|「………」|"......"
+seen01112:272||奇妙な光景だった。|It's an odd sensation.
+seen01112:273||今まで一緒に築いてきたものが、あっさり崩れようとしている。|Everything we've built together is crumbling before our eyes.
+seen01112:274||なのに誰も抗おうとはしないのだ。|But nobody is trying to resist.
+seen01112:275||ドライに受け入れている。|They've just accepted it without a second thought.
+seen01112:276||理解できなかった。|I can't comprehend it.
+seen01112:277||…誰にとっても大事な空間だったはずだ。|...I thought everyone treasured this place we created.
+seen01112:279|Kotarou|「なあ、みんな」|"Everyone..."
+seen01112:280||でももしかすると俺以外には…|But maybe I'm the only one who thinks that.
+seen01112:282|Kotarou|「えらいあっさり引き下がるね…」|"It sure didn't take long for all of you to accept that."
+seen01112:284|Lucia|「どうしようもないことだからな」|"There's nothing that can be done about it."
+seen01112:285||と肩をすくめる。|Lucia shrugs.
+seen01112:287|Chihaya|「朱音さんの命令ですからねえ…」|"Akane ordered it, so..."
+seen01112:288||いつもの調子で。|They're all acting like usual.
+seen01112:290|Kotarou|「そうだけど…」|"That's true, but..."
+seen01112:292|Kotori|「自粛ムードだもんねぇ」|"Defeatism is in the air..."
+seen01112:293||仕方ないとため息をつく。|Kotori sighs.
+seen01112:294||日常の延長線みたいな仕草で。|Just like usual.
+seen01112:296|Kotarou|「自粛はいいさ」|"Okay, I understand about us having to cease activities and all."
+seen01112:298|Kotarou|「けど…これって単なる生贄なんじゃないかなって思うんだけど…みんなどう思うの？」|"But to me, it looks like we've been chosen as convenient sacrifices here. Don't you feel that way?"
+seen01112:300|Sizuru|「ストレイシープ…」|"Straysheep."
+seen01112:302|Lucia|「…うん、スケープゴートだな」|"...Yeah, I think you meant scapegoats."
+seen01112:304|Kotarou|「………」|"......"
+seen01112:306|Lucia|「オカ研を生贄にして、学校側としては本件に関する適切な処分を下した、と保護者に説明できるだろう」|"The school can show Inoue's parents that they took a stand by punishing us."
+seen01112:308|Kotarou|「…納得いかないんだけど」|"...That's bullshit."
+seen01112:310|Akane|「学校側の意思は固いわよ？」|"The school is pretty adamant about this decision."
+seen01112:312|Kotarou|「でも、ここは大事な…」|"But this is important..."
+seen01112:314|Kotori|「大事な？」|"Important?"
+seen01112:316|Kotarou|「俺たちの居場所じゃん？　まだはじまったばっかだけどさ…良い流れは作れてきたじゃん？」|"We made a place here for ourselves, didn't we? It's still a bit scattered, but things were starting to come together, no?"
+seen01112:318|Kotarou|「それなくなろうとしてんのよ？　全部ゼロになろうとしてる」|"We're going to lose it all. Back to zero."
+seen01112:320|Akane|「オカ研は途中で一度解散しているのよ」|"The Occult Research Society has been disbanded before."
+seen01112:322|Akane|「守るべき伝統や伝えるべき精神もない、からっぽのサークルだわ」|"It's just an empty club with no traditions or ideologies to protect."
+seen01112:324|Kotarou|「いや、オカ研って組織を守りたいわけじゃなくて…」|"I'm not talking about the ORS as the organization in general..."
+seen01112:326|Kotarou|「つまりさ…」|"What I mean is..."
+seen01112:327||ほどよい言葉はなかなか見つからない。|But I can't find the right words to express myself.
+seen01112:328||語彙がないから。|I don't have the talent for it.
+seen01112:329||パッと浮かぶのは、どれも恥ずかしいものばかりだ。|All the words that come to mind sound too embarrassing to say out loud.
+seen01112:330||だけどそいつを口にするしかないみたいだ。|But it seems like I have no other choice at this point.
+seen01112:332|Kotarou|「仲間じゃん！」|"We're comrades!"
+seen01112:334|Kotarou|「アミーゴじゃん、絆じゃん、友情じゃん」|"Amigos! Bonds! Friendship!"
+seen01112:335||勢いづいてしまい、思いついた全部の恥ずかしい単語を炸裂させてしまった。|I start listing all the embarrassing words that come to mind.
+seen01112:336||皆に笑われるようなことはなかった。|No one laughs at me.
+seen01112:337||けど全員が困ったような顔をした。|But everyone makes troubled faces.
+seen01112:338||…ショックだった。|...I'm shocked.
+seen01112:339||俺はまるで、現実味のないわがままを口にして母親を困らせている子供だった。|It's like I'm a spoiled child throwing a tantrum over something unrealistic.
+seen01112:341|Lucia|「…つまり天王寺瑚太朗はこう言いたい」|"Is this what you want to say, Tennouji Kotarou..."
+seen01112:343|Lucia|「オカ研というのは単なるＢ級サークルなどではない」|"The ORS is not just some B grade club."
+seen01112:345|Lucia|「ひとときをともにする若者らの特権的な空間であり、堅守せねばならぬ場所であり、集うメンバーたちの尊い絆そのものである、と」|"It's a special place for a select few youths to spend a fraction of their life together. It's something to be protected at any cost. It embodies the bond between its members."
+seen01112:347|Kotarou|「単語わざとクサくしてるだろ？　…けどまあ、そういうことだよ」|"You're making it sound cheesy on purpose, aren't you? But yeah, that's the gist of it."
+seen01112:349|Kotarou|「なあ、みんなもそうだろ？」|"You agree with me, don't you?"
+seen01112:351|Kotori|「もちろんそうだと思うよ」|"Of course I do."
+seen01112:353|Chihaya|「そうですねえ…私たち友達だと思いますけど」|"Yeah... I think we're friends."
+seen01112:355|Sizuru|「………」|"......"
+seen01112:356||静流も頷く。|Sizuru nods, too.
+seen01112:358|Kotarou|「でも部室に集まるなってことは、これからはバラバラになるってことで」|"But if we can't gather in the club room anymore, we'll all be separated again."
+seen01112:360|Kotarou|「今まで通りにつるむってわけには行かなくなるし…調査だってできない」|"We won't be able to party together or go on investigations."
+seen01112:362|Kotarou|「だから俺…」|"So, I..."
+seen01112:363||ずっと一緒にいたい。|I want to be with them until the end.
+seen01112:364||少なくとも学校を出るまでは、ここに集っていたい。|At least until I graduate high school.
+seen01112:365||スクープなんて取れなくてもいい。|I don't care about scoops or leads.
+seen01112:366||最後まで空振りだって構わない。|I wouldn't mind if it all ended as a complete dud, either.
+seen01112:367||仲間と馬鹿騒ぎをしていたい。|All I want is to make friends and have fun.
+seen01112:368||正直な気持ちだった。|Those are my honest feelings.
+seen01112:370|Lucia|「自由を勝ち取るために学校と闘争しようとでも？」|"You want us to fight the school to earn our freedom?"
+seen01112:372|Kotarou|「まさか」|"No way..."
+seen01112:374|Kotarou|「手はまた考えるとして…今は結束が大事だ」|"All I want is a promise to bind us while we think of a good way to counteract this situation."
+seen01112:376|Kotarou|「みんなの意向はひとつなんだからさ」|"It looks like we all agree on a basic level, at least."
+seen01112:378|Kotarou|「井上のことはもちろん心配だから、活動自粛は受け入れよう」|"I'm worried about Inoue just like anyone else, and I don't mind suspending our activities."
+seen01112:380|Kotarou|「でもそれはあくまで、自分たちの判断ですることだ」|"But I want that to be our decision."
+seen01112:382|Kotarou|「保身の道具になるために引き受けることじゃない」|"We're not accepting it to serve some political nonsense."
+seen01112:384|Kotarou|「解散しちゃったらさ…俺たちが罪を認めたみたいになる」|"If we disband now, it'll look like we're admitting guilt."
+seen01112:386|Kotarou|「それって、悔しいじゃないか…！」|"And that frustrates me!"
+seen01112:387||反応を見る。|I gauge their reactions.
+seen01112:388||みんな、どう反応すべきか迷っていた。|It seems like they're all hesitating.
+seen01112:389||無条件の賛同は、そこにはない。|There's no unconditional approval here.
+seen01112:390||^|Why?
+seen01112:391||なぜ、ない？|Is it something I said...?
+seen01112:392||俺だけがずれているのか…？|Anxiety begins creeping through my veins.
+seen01112:393||不安が膨脹する。 / 皆と俺とのズレを感じた。|It feels like there's a gap between me and everyone else.
+seen01112:394||ひとつの疑問。|I wonder...
+seen01112:395||それは…|When...
+seen01112:396||それは、いつからあった温度差なんだろうか？|When was it that our perception of this club split apart?
+seen01112:397||人間の根っこのところにある考え方の違い。歯車の違い。|The difference in awareness at the deepest level? These ill-matched cogs?
+seen01112:398||俺たちはそれこそ昨日まで、うまく噛み合っているはずだった。|I thought we were all on the same page yesterday.
+seen01112:399||良いサイクルを作れていた。|I thought I managed to create a good club.
+seen01112:400||だからみんな集まってきたんじゃないのか？|Isn't that why everyone gathered here?
+seen01112:401||俺たちというシステムは、間違いなく稼働していた。|We've definitely been functioning as one system.
+seen01112:402||そんなことを、いつしか言葉も選ばずにわめきちらしていた。|I ended up throwing all those thoughts at them without choosing my words, like a raving madman.
+seen01112:404|Akane|「…落ち着きなさい、天王寺」|"...Calm down, Tennouji."
+seen01112:406|Kotarou|「…すいません…」|"...I'm sorry."
+seen01112:408|Lucia|「また熱く語ったものだな」|"That was quite a passionate speech."
+seen01112:410|Sizuru|「けっこうホットだ、コタロー」|"You're hot, Kotarou!"
+seen01112:412|Kotarou|「う…」|"Uh..."
+seen01112:413||ちょっと恥ずかしい。|I'm embarrassed.
+seen01112:415|Chihaya|「あのですね…」|"Can I have a word?"
+seen01112:417|Chihaya|「もちろん、みんなの気持ちは一緒だと思うんです」|"I think everyone feels the same way, Kotarou."
+seen01112:419|Kotori|「…でもさ、睨まれちゃったわけだし」|"...But we've been marked by the big guys."
+seen01112:421|Akane|「私の力でも、どうにもならない状況になりつつあるのも事実ね」|"It's true that we're in a situation that even I can't do anything about."
+seen01112:423|Kotarou|「そんな…」|"No way..."
+seen01112:424||自分の頭を拳で叩く。|I bang a fist against my head.
+seen01112:425||いいアイデアでもこぼれてこないかと。|As though trying to beat a good idea out of it.
+seen01112:426||そりゃ、解散したって学校で会うことはできる。|We can still meet in school whether we disband or not... That's definitely true.
+seen01112:427||一緒に遊ぶことだって可能だろう。|And it shouldn't be impossible to hang out together, either.
+seen01112:428||だけど…人と人との繋がりは、はずみでばらけてしまうことがよくある。|But the bond between people tends to untangle if you don't have a shared space.
+seen01112:429||人には個別の人生がある。|Everyone has their own lives.
+seen01112:430||いずれは別々の道を歩んでいくのだ。|Everyone has to walk their own paths.
+seen01112:431||いつまでも一緒だなんて、どだい不自然なこと。|It's impossible for everyone to remain together.

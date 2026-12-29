@@ -1,0 +1,300 @@
+seen06000:4562|Kotarou|「協力？」|"Cooperation?"
+seen06000:4564|Nishikujou|「えぇ。取引と思ってくれてもいいわよ」|"Yes. You could say we'd like to make a deal with you."
+seen06000:4566|Nishikujou|「報酬は、これまで通りの平凡な生活」|"Your recompense... is the peaceful life you've lived up until now."
+seen06000:4567||それが報酬ということは、…彼女らに従うことを誓わなければ、俺には平凡な生活に戻ることが許されないということだ。|If that's what they're promising me, that means that I won't be living the same peaceful life if I don't agree to their deal.
+seen06000:4569|Kotarou|「…おいおい、物騒な話だな…」|"Hey, this sounds awfully dangerous..."
+seen06000:4571|Lucia|「……に、西九条さん、脅かし過ぎですっ」|"M-Ms. Nishikujou, you're threatening him!"
+seen06000:4573|Nishikujou|「うふふふ。ごめんなさいねぇ。でも、ここはしっかりしておかないと」|"Hehe, sorry! But I need to do this right."
+seen06000:4575|Nishikujou|「本当なら、問答無用で天王寺君を収容して、失踪させてしまうのがもっとも安全」|"Normally, we would take custody of Tennouji and make him disappear without any questions. That would be safest."
+seen06000:4577|Nishikujou|「でも、今回の件はうちにも落ち度があるの。だから最大限に譲歩してるわ。そこをまず理解してちょうだい」|"But I made some mistakes here this time, so I'm compromising as much as I can. I'd like you to understand that much."
+seen06000:4579|Nishikujou|「私たちは慈悲深いけれど、決して妥協も躊躇もしない」|"Though we try to be humane, we would never back down or hesitate."
+seen06000:4581|Kotarou|「……せ、先生たちは、何者なんだ」|"J-Just who are you people?"
+seen06000:4583|Nishikujou|「秘密結社とか、そういう類だと思ってくれて結構。男の子はそういうの、好きよね～？」|"You can think of us as a secret society of sorts. Don't you boys love that kind of stuff?"
+seen06000:4585|Lucia|「…協力を約束してくれれば説明する。決して怪しい組織ではない…。信じてくれ…」|"...If you pledge your cooperation, then we will explain. We are not a sinister organization. Please believe me..."
+seen06000:4587|Kotarou|「何だかさっぱりだが。……ま、委員長が手を貸す以上、胡散臭い連中のわけもねぇしな…」|"I'm totally lost here, but... Well, if Class Rep is helping you out, then you probably aren't fishy, at least..."
+seen06000:4589|Lucia|「ありがとう…」|"Thank you..."
+seen06000:4591|Kotarou|「んで？　俺がする協力ってのは？　……ま、想像はつくぜ」|"So? How exactly am I supposed to 'cooperate'? I think I've got a pretty good idea of how, though."
+seen06000:4593|Kotarou|「あの孤児院のことは秘密にしろってんだろ？」|"You want me to keep that orphanage a secret, right?"
+seen06000:4595|Nishikujou|「ご明察～。サンタブローシアのことは忘れて欲しいの」|"Bingo～ We want you to forget all about Santa Brosia."
+seen06000:4597|Nishikujou|「あなたは奇跡的にも無事だったけれど、好奇心で立ち入られては危ない場所なの」|"Though it's a miracle you survived, it's a dangerous place that nobody should be going to out of curiosity."
+seen06000:4599|Kotarou|「…それほど危険な場所だってのに、簡単によじ登れる金網フェンス２枚でしか隔ててなかったぞ。子どもが探検ごっこで入り込んだらどうするんだ」|"Despite how dangerous that place is, it's only separated by two chain-link fences that anyone could climb. Kids might wander in while on a pretend adventure."
+seen06000:4601|Lucia|「我々の落ち度はそこだ。本来なら、のこのことあそこへは行けない」|"And that's where we made a mistake. Normally, no one would just wander into a place like that."
+seen06000:4603|Nishikujou|「ある意味、これも奇跡ね。たまたま、天王寺君が侵入した時、セキュリティがダウンしていたの」|"It was also a miracle, in a sense, that when you happened to make your way in, our security network just went down."
+seen06000:4605|Nishikujou|「これはあってはいけないこと。普段なら、最初のフェンスを乗り越えた時点で、怖いオジサンたちが殺到して摘み出されてるわ」|"That shouldn't have happened. Normally, by the time you cross the first fence, a bunch of scary guys would have already rushed in and kicked you out."
+seen06000:4606||なるほど。俺があの孤児院に辿り着けてしまった時点で、彼らの落ち度というわけらしい。|So that's how it is. The mere fact that I even managed to set foot in the orphanage is their slip-up.
+seen06000:4608|Kotarou|「どうしてルチアは俺が孤児院に来るとわかった…？」|"But Lucia, how did you know I'd be at the orphanage?"
+seen06000:4610|Lucia|「……お前ほどの男が、本当に私が泣いたくらいで調査をやめるか怪しかったので、監視を続けていた」|"...Knowing the kind of man you are, I suspected you wouldn't give up the investigation just because I cried, so I kept an eye on you."
+seen06000:4612|Lucia|「あの日も尾行していたのだ。……セキュリティが働かず驚いたがな」|"I was tailing you then, too... I was surprised that the security system hadn't activated."
+seen06000:4614|Kotarou|「あの森の中、俺の自転車を追って…？　すげぇな…」|"Wait, you were following me in the forest while I was on my bike...? That's crazy..."
+seen06000:4616|Nishikujou|「そういう落ち度があるから、天王寺君にも譲歩してあげることになったわけ」|"We made that large of a mistake, which is why we're negotiating with you now."
+seen06000:4618|Nishikujou|「もちろん、ルチアちゃんのたっての頼みでもあるわけだけど」|"Of course, it's also because Lucia asked us."
+seen06000:4620|Lucia|「て、天王寺瑚太朗は私が厳重に監視します。西九条さん、…寛大なご配慮をっ」|"I-I will keep Tennouji Kotarou under strict surveillance. Ms. Nishikujou, I hope for your consideration!"
+seen06000:4621||ルチアの振る舞い方は、まるで上司と部下みたいだ…。先生と生徒という間柄には見えない。|Lucia is acting as if she and Ms. Nishikujou are subordinate and superior... Quite different from a teacher and her student.
+seen06000:4623|Nishikujou|「重ねて言うわ」|"So, once more..."
+seen06000:4625|Nishikujou|「私たちがお願いしたいのは、あの孤児院のことを忘れること。そして、私たちのことを他言しないこと。その２点よ」|"We need you to forget all about that orphanage. Plus, you are not to tell anyone about us. We want those two things from you."
+seen06000:4627|Nishikujou|「それを約束してくれないと～……」|"If you can't promise us that..."
+seen06000:4628||西九条先生は、にやぁ～と笑って、俺の頬を突っつく。|Ms. Nishikujou grins mischievously and pokes at my cheeks.
+seen06000:4629||それは一見、愛くるしい仕草に見えたかもしれないが、笑い事では済まない何かを秘める静かな凄みがあった。|At first glance, it seems to be a cute gesture, but hidden behind it is a silent, imposing aura that tells me this is no laughing matter.
+seen06000:4631|Lucia|「に、西九条さんッ。……天王寺、誤解するな。脅すつもりはまったくない…！」|"M-Ms. Nishikujou! Tennouji... Don't misunderstand. We have no intention of threatening you...!"
+seen06000:4633|Lucia|「どうかぜひ協力してほしい、この通り…！」|"As you can see, we're hoping you can cooperate with us, please!"
+seen06000:4634||西九条先生の言い方が少し脅迫的だったので、慌ててルチアがフォローに入る。|Seeing Ms. Nishikujou put on the pressure, Lucia follows up with a more earnest-sounding request.
+seen06000:4635||…まぁ、先生の性分からして、ちょっと脅かしてからかってるだけだろう。|Well, knowing Ms. Nishikujou's disposition, she was just threatening me as a joke.
+seen06000:4636||ではあるが、……多分、この約束を守らないと、本気で笑い事にならなくなるだろう。|But... if I don't agree to her proposition, this really won't be a laughing matter.
+seen06000:4637||……今の俺にとって大事なのは、あの孤児院で何があったかじゃない。|What's important to me isn't what happened in the orphanage.
+seen06000:4638||此花ルチアを、もうひとりぼっちにしない、ってことだ。|...It's making sure that Konohana Lucia isn't alone.
+seen06000:4640|Kotarou|「ＯＫＯＫ…。俺も口外するつもりなんてさらさらない。平凡な日常、万々歳さ」|"Okay, okay... I don't have any plans on blabbing anyway. Peaceful life for the win."
+seen06000:4642|Lucia|「あ、…ありがとう」|"Th-Thank you."
+seen06000:4644|Kotarou|「あー、でも、俺があんたらのことを口外すると、色々困るんだろ？」|"Ahh, but if I DO tell people about you guys, you'd be in trouble, wouldn't you?"
+seen06000:4646|Nishikujou|「えぇ、困るわね～」|"Why yes, we would be."
+seen06000:4648|Kotarou|「ってことは、俺たちの関係は互角。つまり、俺からも条件を出していいわけだ」|"Well then, that makes us equals in this deal. That means I should get to give my own conditions, too."
+seen06000:4650|Lucia|「じょ、条件…？」|"C-Conditions...?"
+seen06000:4652|Nishikujou|「あら何かしら。うかがうわよ？」|"Oh, what could they be? Do tell."
+seen06000:4654|Kotarou|「委員長、時々弁当作ってくるだろ？」|"Class Rep, you make lunch sometimes, right?"
+seen06000:4656|Kotarou|「あれ、旨そうなんだよな。料理とか得意なんだろ？　ぜひ今度俺にもご馳走してくれ。それが条件１」|"Those look pretty nice. You're good at cooking, aren't ya? Could you make me one sometime? That's my first condition."
+seen06000:4658|Lucia|「んなッ！？　なっ、なんだそれは…！」|"Wha―?! What kind of condition is that...?!"
+seen06000:4659||赤面して憤慨する委員長だが、西九条先生は大笑いする。|Blushing from ear to ear, Class Rep blows her top. Meanwhile, Ms. Nishikujou breaks into laughter.
+seen06000:4661|Nishikujou|「くすくすくすくす！　う～ん、仕方ないわねぇ。私たちは秘密の組織だし～」|"Pffft! Hmm! Well, I guess we have no choice. We're a secret society, after all～!"
+seen06000:4663|Nishikujou|「ルチアちゃん。秘密を守るために従いなさい？」|"Lucia, you'll have to follow his condition to protect our secret!"
+seen06000:4665|Lucia|「そ、そんな…！」|"B-But I...!"
+seen06000:4667|Nishikujou|「命令よ、いいわね～？」|"This is an order, understand～?"
+seen06000:4669|Lucia|「ぅ、あ、う。……りょ、了解しました…」|"Urk... Aughh... U-Understood..."
+seen06000:4671|Kotarou|「条件２。せっかくだから今度ぜひ、家に招待して晩飯をご馳走してくれ。あー、辛いのはなしでだぞ」|"Condition number two: While we're at it, could you invite me over to your place for dinner sometime? Oh, but no spicy food, got it?"
+seen06000:4673|Lucia|「どっ、どうして私が天王寺の食事の面倒を見なくてはならないのかッ！？」|"Wh-Why do I have to look after Tennouji's food situation?!"
+seen06000:4675|Nishikujou|「仕方ないわよね～。これも命令ね？」|"Okay, fine... That's an order too, got it?"
+seen06000:4677|Lucia|「んなっ！　なっなっ、…りょ、…了解しました…」|"Wha―?! Wh-What...?! I... I understand..."
+seen06000:4679|Kotarou|「条件３。その時はメイド服着用だからなっ。メイドカチューシャを忘れるな！　ガーターベルトも譲れないぞ！」|"Condition three. You're gonna have to wear a maid outfit while doing that. And don't forget the headband! The garter belt is a must, too!"
+seen06000:4681|Lucia|「だっ、誰が着るかー！　死んでしまえー！」|"L-Like I would ever! DIEEEE!"
+seen06000:4683|Nishikujou|「はい、それも命令ね～」|"Okay, that's an order, too～"
+seen06000:4685|Lucia|「う、が、ぐぐ、りょ、…了解しました…」|"Urgh, garghh... Ack... Acknowledged..."
+seen06000:4687|Kotarou|「条件４。もちろん俺のことはご主人様と呼べー！」|"Condition four. You better call me 'Master', too!"
+seen06000:4689|Lucia|「てッ、天王寺瑚太朗ぉおおおおお、女の敵ぃいいいいいい！！」|"T-Tennouji Kotaroouuuu!! The enemy of all womeeennnn!!"
+seen06000:4691|Nishikujou|「はい～、それも命令に追加ね～」|"Oookay, that's an order, too～"
+seen06000:4693|Lucia|「ふ、が、ぐぬ、…りょ、了解しました……」|"Oof, gahh... Urghh... V-Very well..."
+seen06000:4694||……うちの委員長って、こういうキャラだったのか…。|...Did Class Rep always fall under this trope...?
+seen06000:4695||とりあえず、条件１８くらいまで悪ふざけをたっぷり楽しんでおくことにする。|Let's keep going until we hit something like eighteen conditions just to mess with her as much as I can.
+seen06000:4697|Kotarou|「で。……あんたらは結局。一体、何者なんだ。本気で謎の組織だっていうのか？」|"Anyway... What ARE you guys in the first place? Are you really some kind of secret organization?"
+seen06000:4699|Lucia|「それについては…、…その……」|"About that, well..."
+seen06000:4701|Nishikujou|「ガーディアン」|"Guardian."
+seen06000:4703|Kotarou|「え？」|"Eh?"
+seen06000:4705|Lucia|「西九条さんっ…」|"Ms. Nishikujou?!"
+seen06000:4706||ルチアが狼狽した様子で西九条先生に問い掛ける。|Lucia turns to Ms. Nishikujou, taken aback by what she just said.
+seen06000:4707||…ガーディアンという名を語ることすら、本当はまずいという様子だった。|Looks like even mentioning the name "Guardian" is dangerous.
+seen06000:4708||ガーディアンって…？|And what's the definition of "guardian" again?
+seen06000:4709||何かを守る、守護するって意味か…？|Something that protects; something that defends.
+seen06000:4711|Nishikujou|「私たちはそう名乗ってる。まぁ、一種のボランティア団体ね」|"That's the name we operate under. Well, we're a volunteer organization, really."
+seen06000:4713|Kotarou|「ボランティア…。何の」|"Volunteers? For what?"
+seen06000:4715|Nishikujou|「地球を守ること」|"For protecting the earth."
+seen06000:4717|Kotarou|「はぁ…？　誰から…。怪獣からかよ」|"Excuse me? Protecting it from what, giant monsters?"
+seen06000:4719|Nishikujou|「そうね。もし、怪獣が現れるなら、剣にもなるし楯にもなる」|"Yes, well... I suppose if a giant monster did appear, we would serve as a sword and shield against it."
+seen06000:4721|Nishikujou|「雨が降るなら傘にもなるし、洪水が起これば舟にもなるわ。そういうボランティア団体よ」|"If it rains, we're the umbrella. If it floods, then we're the ark. That's the kind of volunteer group that we are."
+seen06000:4723|Kotarou|「……それが、…ガーディアン？」|"So that's... Guardian?"
+seen06000:4725|Lucia|「その名をみだりに口にするなっ。直ちに忘れろ！」|"Don't utter that name so casually! Forget it, right this moment!"
+seen06000:4727|Lucia|「西九条さんも気安く話し過ぎですっ。同志以外にその名を語るとは…！」|"Ms. Nishikujou, you've told him too much! We shouldn't use that name except among fellow collaborators!"
+seen06000:4729|Nishikujou|「大丈夫よ。天王寺君は秘密を守るわ。ね～？」|"Don't worry. Tennouji will protect the secret, won't you?"
+seen06000:4730||秘密を守る限り、洒落も冗談も通じるが、それを守れないなら、明日の朝日を拝ますつもりはないらしい…。|As long as I protect the secret, then we can speak in jest as much as we'd like. But if I go back on my word, it looks like they won't ever let me see the light of day.
+seen06000:4731||肩を竦めながらも、誰にもしゃべるつもりはないと返事してやる…。|I shrug and tell them that I have no intentions of leaking their secret.
+seen06000:4733|Kotarou|「その団体は、大勢いるのか…？」|"Is it... a big organization?"
+seen06000:4735|Nishikujou|「我が国だけでも同志は数百万。全世界の同志の数は億にも至るわ」|"In just our country, our members number in the millions. Worldwide, possibly hundreds of millions."
+seen06000:4737|Nishikujou|「私たちは、その大勢の中から選ばれて、ガーディアンという役目を仰せつかったに過ぎない」|"We were simply chosen out of the many and given roles within Guardian."
+seen06000:4739|Kotarou|「ぜ、…全世界で億…！？　そ、そんな秘密結社、…マジであるのかよ…」|"Hundreds of millions all over the world...?! D-Does a secret society like that even exist...?"
+seen06000:4741|Lucia|「風祭市にも同志は大勢いる。普段は普通に生活しているが、有事の時には剣にも楯にもなる」|"There are many of us within Kazamatsuri. We live normal lives for the most part, but in times of emergency, we can serve as its sword or its shield."
+seen06000:4743|Kotarou|「ほ、本当かよ…。冗談みてぇだ……」|"S-Seriously...? This sounds like a joke..."
+seen06000:4745|Nishikujou|「えぇ、冗談と思ってくれて大いに結構」|"Yes, well, feel free to think of it as a joke."
+seen06000:4747|Nishikujou|「でも忘れないでね？　大勢の同志が街に溶け込んでいる。そしてあなたの素行を監視している」|"Just don't forget. Many of our comrades have blended in with the city. And we're watching your every move."
+seen06000:4749|Nishikujou|「ゆめゆめ、それを忘れないことよ？」|"Absolutely keep that in mind."
+seen06000:4751|Lucia|「たとえ、私がいないところであろうとも」|"Even if I'm not around..."
+seen06000:4753|Lucia|「ガーディアンについて口にしようとすれば、それはすぐに私の耳にも入るぞ」|"The moment you ever try to speak of Guardian, I will hear of it."
+seen06000:4755|Kotarou|「脅すな。約束は守る」|"Relax already! I'll keep my end of the deal."
+seen06000:4757|Nishikujou|「それが賢明ね。あなたにとっても」|"Wise decision. Especially for your sake."
+seen06000:4759|Lucia|「……我々は怪しい者ではないのだ。多分、それを正直に話しても、天王寺は理解できないだろう」|"...We are not a dubious bunch, though you might not understand as much as we try to explain right now."
+seen06000:4761|Lucia|「必ず理解できるように説明するから、そのためにもしばらく時間が欲しい。……必ず、説明するから」|"In time, I will explain everything so that you can understand. Please just give me some time... I swear, I will explain."
+seen06000:4763|Kotarou|「あぁ、期待してるぜ」|"Yeah. Looking forward to that."
+seen06000:4765|Kotarou|「だが、少なくとも怪しいとは思ってない。安心しな」|"For the record, though, I don't think you guys are fishy. Don't worry."
+seen06000:4767|Kotarou|「言ったろ？　何しろ天下の堅物委員長、此花ルチアが加わってる。まともでないわけがない」|"Didn't I tell you? The straightest-laced Class Rep in the world, Konohana Lucia, is here. This place HAS to be legit."
+seen06000:4769|Nishikujou|「くす。信用されてるのね」|"Heh. Looks like he trusts you."
+seen06000:4771|Lucia|「ど、…どうも…」|"I-I'm honored..."
+seen06000:4772||ガーディアンという謎の団体。組織。|Guardian, some mysterious group... or organization.
+seen06000:4773||それがどのようなものかは、まだ説明がもらえない。|They still haven't explained to me what kind of group it is.
+seen06000:4774||しかし彼女らは、いつか必ずわかるように説明するという。|However, they did tell me that they would explain in due time.
+seen06000:4775||委員長の真剣な眼差しに免じて、今はそれだけの説明で納得することにする。|After seeing Class Rep's serious eyes, I've decided to accept that for now.
+seen06000:4776||とりあえずは彼女が言うように、今はその名を忘れてもいいだろう。|In any case, I should do as they say and forget about the name entirely.
+seen06000:4777||しばらくの間、定期的に検査に通うようにと約束させられると、深夜にようやく解放されるのだった……。|After they get me to agree to come in for periodic checkups for a while, they finally release me around midnight...
+seen06001:0||あの日から、数日を経た。|It's been a few days since those events.
+seen06001:1||しかし俺は、信じられないくらいに当たり前な、平穏な日々を過ごせている。|Despite that, it's almost shocking how normal and peaceful life has been since then.
+seen06001:2||恐らくそれこそが、……彼らの秘密を口外しないことに対する、俺への“見返り”なのだろう。|This is... probably the "recompense" they spoke of in exchange for protecting their secret.
+seen06001:3||……ガーディアン、と言ったか。|"Guardian", was it...?
+seen06001:4||世界規模の秘密結社の暗躍。|It's a secret society operating behind the scenes on a worldwide scale.
+seen06001:5||そして潔癖のクラス委員長がそのエージェントで。|Our clean freak class representative is also one of its agents.
+seen06001:6||それを口外してはならないと脅されていて。|They've put a gag order on me, so I'm to keep that secret.
+seen06001:8|Kotarou|「……口外しても、誰も信じねぇだろうな」|"...Not like anyone's gonna believe me if I snitch on 'em anyway."
+seen06001:9||西九条先生までも、その組織の人間だった。|Ms. Nishikujou is a member of that organization, too.
+seen06001:10||普段の、あのおっとりとした様子から、秘密結社のエージェントだなんて、想像もつかない。|Given her gentle personality, I never imagined she would be an agent of a secret society.
+seen06001:11||西九条先生と学校ですれ違うことはあった。|She and I have bumped into each other a few times at school.
+seen06001:12||しかし、意味深に微笑むわけでもなく、これまで同様に、他のクラスの先生という感じで、よそよそしく接してくれた。|However, she hasn't even given me a knowing smirk or anything. Being another class's teacher, she's been very formal and polite, just like she always has been.
+seen06001:13||真実は小説より何とやらか。|Truth, fiction, stranger, et cetera.
+seen06001:14||あるいは、小説のようなことが本当に堂々と起こっているのが、現実というものなのかもしれない。|Or perhaps, reality is merely a reflection of the events that happen in fiction.
+seen06001:15||ガーディアンとは、地球を守るボランティアだと、彼女らは言ったな。|They told me that Guardian is a group of volunteers that protect the earth.
+seen06001:16||西九条先生の口からそれを聞くと、少々胡散臭いが。|Well, it's a bit fishy hearing it from someone like Ms. Nishikujou.
+seen06001:17||……同じ言葉がルチアの口からも聞けるなら、…信じられないわけじゃない。|...If I heard the same thing from Lucia, I wouldn't immediately discount the possibility.
+seen06001:18||此花ルチアは、鉄拳制裁委員長として、今日も職務に勤しんでいる…。|Konohana Lucia rules the class with her iron fist as the class representative... Business as usual.
+seen06001:19||……一度は仲直りしたはずのちはやとの関係も、先日の一件でまた疎遠になってしまっている。|Even though she and Chihaya had already made up, the events of the other day have soured their relationship once more.
+seen06001:20||前のような、教室の空気を窒息させるようなギスギス感はないが、あまり気持ちのいいものではない。|The atmosphere in the classroom isn't as suffocating as it had been, but there's definitely tension in the air.
+seen06001:21||また折を見て、仲直りの機会を設けるべきだろう。|I'll need to keep an eye out for any opportunities I can create to help them mend their relationship.
+seen06001:22||サンタブローシアのことは、忘れろと釘を刺されてる。|They warned me to forget all about Santa Brosia.
+seen06001:23||しかし、ルチアの辛い過去について、掻い摘んででも説明することが出来れば、きっとちはやだって理解してくれるだろう。|However, if I give a simple explanation about Lucia's painful past to Chihaya, I'm sure she'll understand.
+seen06001:24||もうじき、収穫祭を迎える。|The Harvest Festival is coming soon.
+seen06001:25||町全体が賑やかなお祭り騒ぎになる。|The whole city will be filled with merrymaking and revelry.
+seen06001:26||その雰囲気と勢いに乗じて、何とか仲直りをさせてやりたいところだ。|I want to ride on the positive mood from that and help them make up.
+seen06001:27||俺は勝手に、収穫祭当日に必ず、二人を仲直りさせようと目標を設置するのだった…。|I've decided on my own to have the two on good terms by the first day of the Harvest Festival.
+seen06001:29|Kotarou|「確かこの角だったよな…」|"It should be around this corner..."
+seen06001:30||ビンゴ。角を曲がると、ルチアのアパートが見えた。|Bingo. Right as I turn the corner, I see Lucia's apartment building.
+seen06001:31||確か、２階の一番奥の部屋だ。|She should be on the second floor, farthest room in.
+seen06001:32||時間もぴったり。午後８時。|Eight o'clock in the evening. Just on time.
+seen06001:33||俺の脳内ナビも、まだまだ携帯ごときには負けないらしい。|Guess my internal GPS isn't going to lose to the likes of some fancy phone yet.
+seen06001:34||本当は７時に来いと呼ばれたんだ。|We were initially set for seven in the evening.
+seen06001:35||しかし先ほど、もう１時間遅く来いとメールが来たのだ。|Just shortly before, though, she told me to come an hour later instead.
+seen06001:36||……どうして、こんな時間に俺がルチアの家に呼ばれるのか？|...Of course, I've been wondering why Lucia told me to come to her house at this time of day.
+seen06001:37||彼女は一方的に来いと言うだけで、理由を教えてくれなかったが、心当たりはあった。|She only told me to come without giving me any reason... but I have an inkling as to why.
+seen06001:39|Kotarou|「あれだな。……先日の、病院での悪ふざけの件だな」|"It must be that... The stuff I joked about with her in the hospital the other day."
+seen06001:41|Kotarou|「まさか、本気にしてくれていたとは…」|"Dang, I didn't think she'd take me seriously..."
+seen06001:42||先日の病院で調子に乗って、ガーディアンのことを秘密にする代わりにと、色々な条件を出した。|I got a little full of myself and came up with all sorts of silly conditions in exchange for keeping Guardian a secret.
+seen06001:43||その中の一つに確か、食事をご馳走してくれというのが含まれていた。|One of them was that Class Rep has to treat me to a meal.
+seen06001:44||軽い冗談のつもりだったんだが、まさか、本気にしてくれるとは。|I meant it as a silly joke, but I can't believe she took it seriously.
+seen06001:45||……いやいや、その辺を大マジで受け取るのが、委員長らしいといえば実に委員長らしい。|...Actually, it would be just like her to take everything I said there to heart.
+seen06001:46||彼女は、……触れたものに毒を残してしまう。|Class Rep... leaves poison on anything she touches.
+seen06001:47||手料理を誰かに振舞うなど、彼女には禁忌だったのだ。|Preparing food for someone would be absolutely taboo for her.
+seen06001:48||彼女を孤立させる、毒という垣根。|That poison of hers has built a fence around her, isolating her from everyone else.
+seen06001:49||それを越えることが出来る俺の存在が、彼女にわずかの勇気や元気を与えることが出来ればいいのだが…。|Being the only person able to climb that fence, it'd be nice if I could give her just a bit of courage; a bit of pep.
+seen06001:51|Kotarou|「……なんて、偉そうなことを考えても。やっぱり緊張するよな」|"Heh, I talk big, but here I am nervous as heck."
+seen06001:52||こんな時間に、女の子の家にお呼ばれして、手料理を振舞われるなんて。|Imagine being invited to a girl's house at this time of night to eat her home cooking.
+seen06001:53||そんな出来過ぎな経験、ゲームの中でしかお目にかかったことがねぇぜ。|This kind of thing only happens in dating sims!
+seen06001:54||うーん、ガラにもなく緊張するな。|Mmm... Man, I am seriously nervous right now.
+seen06001:55||２０４号室、此花。……ここだ、ここだ。|Room 204... Konohana... Here we go.
+seen06001:56||ピンポン、|Ding dong... 
+seen06001:57||ピンポン。|Ding dong...
+seen06001:58||しばらくして、インターホンから彼女の声が聞こえてきた。|After a few moments, I hear her voice from the intercom.
+seen06001:59||しかしその声は、緊迫感を伴うものだった。|However, her voice is filled with tension and panic.
+seen06001:61|Lucia|『天王寺瑚太朗だな！？』|"This is Tennouji Kotarou, is it not?!"
+seen06001:63|Kotarou|「他の誰に見える。お前のインターホン、カメラ壊れてんのか」|"Who else does it look like? Is your intercom's camera broken or something?"
+seen06001:65|Lucia|『み、見ればわかるっ。ほ、他には誰もいないだろうな…！？　誰にもつけられてないだろうな！？』|"O-Of course I can see you! Th-There isn't anyone else with you, is there?! No one tailed you?!"
+seen06001:67|Kotarou|「な、何だよ物騒だな。わかったわかった、確認する…」|"Chill, you've got some imagination... All right, fine, lemme make sure."
+seen06001:68||彼女の言葉には、明らかな緊張感があった。|She's definitely serious, judging from her tone.
+seen06001:69||俺は食事にお呼ばれしたなんて、ウキウキしてたんだが、それが吹き飛ぶ。|I was so giddy for our dinner together, but that's been blown away.
+seen06001:70||どうやら、浮かれていていい状況ではないらしい…。|Looks like this isn't an occasion for me to get excited over...
+seen06001:71||……そうだよな、ルチアは秘密結社の一員だ。|...Right. Lucia is a member of a secret society.
+seen06001:72||何か、ヤバイ事態でも起きたのだろうか。|Maybe something dangerous is going on?
+seen06001:73||いや、……そもそも、今日、こうして呼ばれたのは、食事ではなく、もっと重要な何かなのではないか…？|Actually, maybe she called me over not for dinner, but for something much more important...?
+seen06001:74||浮かれ気分をもう一度振り払い、慎重に辺りの様子をうかがう…。|I shake off my enthusiasm and pay careful attention to my surroundings.
+seen06001:76|Kotarou|「……安心しろ。誰の尾行もない」|"...Don't worry. No one's tailing me."
+seen06001:78|Lucia|『ま、間違いないな…？　ここへ来ることは誰にも知られていないな！？』|"A-Are you sure...? No one knows that you're coming here?!"
+seen06001:80|Kotarou|「あぁ。俺はちゃんと約束したぜ。余計なことは喋らないってな。信用しろって」|"Yeah. I gave you my word, right? My lips are sealed. Trust me!"
+seen06001:82|Lucia|『……う、…うむ』|"V-Very well."
+seen06001:83||やはり、手料理を振舞うために呼ばれた、なんてのは、俺の希望的憶測に過ぎないようだ。|I guess getting to eat her home cooking for dinner was just wishful thinking on my part.
+seen06001:84||……彼女を一人にしないと誓った。|...I promised her that I wouldn't leave her alone.
+seen06001:85||それはつまり、彼女の一番最初の味方になるとの約束だ。|In other words, I promised to be her very first ally.
+seen06001:87|Kotarou|「何があったんだ。ここでこれ以上は聞けない。中に入れてくれ」|"What happened? Well, we shouldn't talk about this in public. Let me inside."
+seen06001:89|Lucia|『いいか、瑚太朗、よく聞け。守らねば、命に関わる』|"This is important, Kotarou, so listen."
+seen06001:91|Kotarou|「お、おうっ」|"O-Okay!"
+seen06001:92||ルチアが低い声で、…脅す。|Lucia's low tone of voice is threatening.
+seen06001:93||やはり、相当ヤバい話のようだ。|Looks like this is really serious.
+seen06001:94||俺は本当に、誰にも尾行も監視も受けてないだろうか…！？|I REALLY wasn't tailed or watched by anyone, was I...?!
+seen06001:95||身を屈め、本気で視力と聴力の限りを尽くし、不審な何かを気取れないか探る…。|I bend over and strain my eyes and ears to their absolute limits, searching for anyone suspicious.
+seen06001:96||ヤバい話なら、先にそう言ってくれれば、ここに来るまでだって、わざと迂回したりして、尾行を防ぐような歩き方も出来たのだが。|If she had told me this was something really serious, I would have taken a more roundabout path and made sure no one could tail me.
+seen06001:97||いや、素人にそんな真似、出来るわけもないか…。かえって不審に思われて目立ったかもしれない。|Nah, I suppose an amateur couldn't manage that... That might actually end up looking suspicious instead.
+seen06001:98||この扉を開けてルチアが顔を覗かせた途端、対立する悪の結社の人間がぞろっと現れるとか、映画じゃよくあるシチュエーションじゃないか…。|The bad guys might just show up the moment Lucia sticks her head out the door. It's a pretty common trope in movies and all.
+seen06001:100|Kotarou|「……俺も命は惜しいぜ。どうすればいい、指示してくれ」|"I wanna stay alive. What should I do? Your orders?"
+seen06001:102|Lucia|『今からドアの鍵を開ける。しかしドアを開けてはならない』|"I am going to unlock the door. But do not open it."
+seen06001:104|Kotarou|「なるほど、フェイクか」|"Got it. Faking 'em out, huh?"
+seen06001:106|Lucia|『その場で静かに百を数えろ。騒がず、何もせず、静かに』|"Silently count to a hundred. Don't make any noise. Don't do anything."
+seen06001:108|Kotarou|「わかった、任せろ。俺も命が惜しい」|"Got it. I don't wanna risk my life here."
+seen06001:110|Lucia|『よし…。今から鍵を開ける。ドアから少し離れていろ』|"All right... I'm going to unlock the door now... Step back."
+seen06001:111||ドアから三歩、後退る。急に開いて、ぶつかることがないように。|I take three steps back just to make sure the door doesn't slam into me.
+seen06001:112||すると、カチャリと鍵の開く音が聞こえる。|Right as I do that, the door's lock clicks open.
+seen06001:113||ぱたぱたっと、鍵を開けたルチアが奥へ駆けて行く足音が聞こえた。|I hear a tip tap against the floor; Lucia's footsteps as she heads back inside after unlocking the door.
+seen06001:114||周囲をもう一度探る。……大丈夫、不審な気配も物音もない。|I search my surroundings once more... Okay. Nothing looks or sounds out of place.
+seen06001:115||よし。指示された通り、静かに心の中で百を数える。|All right. Now to do as she instructed and count to one hundred in my head.
+seen06001:117|Kotarou|「……２……３……４……」|"2... 3... 4..."
+seen06001:118||周囲は、夜の住宅街ならば当然の静かな環境音。|Being that this is a residential district, I can only hear the typical sounds of houses at night.
+seen06001:119||常人以上に研ぎ澄ませた五感でも、異常は感じられない。|My five senses, sharper than a normal human's, don't sense anything out of the ordinary.
+seen06001:121|Kotarou|「４５……４６……４７……」|"45... 46... 47..."
+seen06001:122||さっき鍵を開けた後、奥へ駆け戻ったルチアの気配も、それ以降は何もない。|Since unlocking the door and running inside, I haven't sensed Lucia's presence.
+seen06001:123||少なくとも、家の中で何者かと格闘しているという気配はない。|At the very least, I don't sense her fighting with anyone inside.
+seen06001:125|Kotarou|「８８……８９……９０……」|"88... 89... 90..."
+seen06001:126||いや、むしろ静か過ぎるくらい？　ルチアは本当に、無事なんだろうな…？|Actually, isn't it TOO quiet? Is Lucia really okay?
+seen06001:127||百を数えろとは言われたが、少し悠長に数え過ぎただろうか…。|She told me to count to one hundred, but maybe I've been counting too slowly...?
+seen06001:128||彼女の身が、急に不安になる。俺は急ぎ、残りの十を数え、ドアを開けた。|Now I'm suddenly worried about her safety. I speed through the last ten numbers and open the door.
+seen06001:130|Kotarou|「ルチア、……いるか！？　上がるぞ…！」|"Lucia, are you there?! I'm coming in...!"
+seen06001:131||返事はない。|No response.
+seen06001:132||俺を呼びつけておきながら、玄関での不審なやり取り。|It's a strange spectacle, me calling out to her from her entryway.
+seen06001:133||一体、何が俺を待ち受けているんだ…？|What could be waiting for me inside...?
+seen06001:134||……まさか、……。|Perhaps...
+seen06001:135||敵対する組織に襲われ、返り討ちにした敵の骸が、ごろごろと転がっているとか。|Someone from an opposing organization attacked, but had the tables turned on them, and now they're lying dead on the floor?
+seen06001:136||居場所がバレた以上、この街にはもういられないので、どこかへ姿を消すとか。|And now that they know she's here, she can't stay in the city anymore and has to disappear to somewhere else?
+seen06001:137||くそ、……それでも俺を呼んでくれたんだっ。俺に出来る協力をしてやるっ！|Damn... And she still reached out to me! I'll have to do what I can for her!
+seen06001:139|Kotarou|「ルチア…！！」|"Lucia...!!"
+seen06001:140||廊下を足早に通り抜け、奥の居間に飛び込む。|I dash through the hallway and jump into the living room.
+seen06001:141||廊下や玄関同様、彼女らしい、整頓された美しさを持つ居間だった。|Her living room is tidy, like the entryway and hallway. Just what I'd expect of her.
+seen06001:142||俺が想像したような、……敵と死闘を繰り広げて荒れ果てて死体がごろごろ、ということはなかった。|Unlike what I imagined, there are no signs of a life or death struggle; no corpse to speak of.
+seen06001:143||しかし、……そこに待ち受けていた光景は、……俺の想像をはるかに凌駕していた…。|Instead, what meets my eyes is... something that wildly exceeds my imagination.
+seen06001:144||俺は呆然と、……立ち尽くす。|I stand still, frozen and dumbfounded.
+seen06001:145||――そして、その呆然という行為そのものが、命取りとなった。|―My bewilderment would soon become my undoing.
+seen06001:146||下顎への真下からの打撃が、俺の体を確かに浮かせる。|A blow from directly under my jaw sends me flying―literally―through the air.
+seen06001:147||ぐ、お、……こりゃ、……歯の２、３本は、…イッたか……。|Guh... Damn. I must've lost two or three teeth to that...
+seen06001:149|Kotarou|「ぅ、……ごぁ…。ル、……ルチアだよな…？」|"Urgh... Th-That IS you, right, Lucia...?"
+seen06001:151|Lucia|「ほ、他の誰に見えるというのかっ！　しげしげと見るなぁあああ！」|"Wh-Who else do you take me for?! Quit stariiing!"
+seen06001:153|Kotarou|「あの……、俺はあんたに呼ばれてここへ来たわけですが。…どうしてこんな一撃を食らわないといけませんか…」|"Umm... You're the one who called me over here? So why do I have to take an uppercut...?"
+seen06001:155|Kotarou|「いいえ、結構です、大体理由は想像つきます。えぇ、ハイすみません。調子乗ってました、マジすんません。マジパねぇっす」|"Okay, you know what, forget that. I can sort of see why anyway. Uhh, yeah... Sorry. I got carried away. Like for real, my bad."
+seen06001:157|Lucia|「命令だから従ったっ！　西九条さんの命令だから従ったっ！」|"This was an order, so I followed it! I had to follow an order from Nishikujou!"
+seen06001:159|Lucia|「二度としないっ。二度と、二度とぉおおおおお、天王寺瑚太朗ぉおおおおおおおおおおおおお！！」|"I will NEVER do this again. Not ever agaaaaain, Tennouji Kotarooouuuuuuu!!"
+seen06001:160||此花ルチアは、確かにそこにいた。|Konohana Lucia is certainly there.
+seen06001:161||しかし、俺の敵味方識別機能は、彼女を此花ルチアだと認識するのに、短からぬ時間を必要としてしまった…。|However, even though my friend-or-foe detection system had recognized her as Konohana Lucia, it certainly needed some time to process it.
+seen06001:162||人を識別する上で、もっとも重要な要素は？　顔？　髪型？　いやいや、服装だって大きな要素だ。|Now, what is the most important aspect in identifying someone? Is it their face? Hair? No, no. Clothing, too, is a valuable factor.
+seen06001:163||顔は確かにルチアだった。……しかしその、着ている服が、……鉄拳制裁のクラス委員長、此花ルチアでは、断じてなかった…。|Indeed, her face is Lucia's... However, the clothes she wears are absolutely not those of the steel-fisted class representative, Konohana Lucia.
+seen06001:165|Kotarou|「なぁ、ルチア……。そのカッコだが……」|"Hey, Lucia... Is that getup...?"
+seen06001:168|Lucia|「お、お前の要望通りに着てやったぞっ！！　メイド服だぞ、文句はあるかっ！！」|"I wore this just as you demanded!! It is a maid uniform! Do you have any objections?!"
+seen06001:170|Kotarou|「……こ、広義の意味でのメイド服には、入ると思う。…しかし多分その、ちょっと何かを間違えてしまってると思うぞ」|"I... suppose it fits the definition of a maid uniform, in the broadest sense. But, uhh... I think, maybe, you've got the wrong idea here."
+seen06001:172|Lucia|「どうしてだっ！？　ちゃんと衣装の専門店で買ったぞ！？」|"How?! I purchased these clothes from a store that specializes in them!!"
+seen06001:174|Lucia|「メイド服とタグにも書いてあったっ！　やたらとたくさんあったからよくわからず、適当に選んでしまったことは認めねばならんがっ」|"The tag read 'maid uniform'! Though I must admit, there were so many of these that I had only chosen this haphazardly!"
+seen06001:175||確かにそれは、メイド服ではある。|Okay, yeah sure, it's a maid uniform.
+seen06001:176||しかしそれ、「どきどき♪メイドパーティー」に出てきた、ヒロインの衣装、……だよな？|But... that's the outfit from the main heroine of "Doki Doki ♪ Maid Party", isn't it?
+seen06001:177||つまり、それは確かにメイド服だが、厳密にはメイド服ではない。むしろ、コスプレ衣装に分類されるべきものなのだ。|So, basically... Yes, it LOOKS like a maid uniform, but TECHNICALLY it isn't. Rather, it falls more under the classification of a cosplay outfit.
+seen06001:178||さらに言うと、「どきどき♪メイドパーティー」はギャルゲーなのだが、……ちょっぴり大人じゃないと買えない類のギャルゲーだ。|Expanding on that a bit further, "Doki Doki ♪ Maid Party" is a visual novel, but... it's the sort of visual novel that only adults can buy.
+seen06001:179||それに登場するヒロインがその、……今、ルチアが着ているメイド服を着てその、……まぁその、色々とウヒヒでムッフッフなご奉仕をしてくれちゃうわけだ。|The heroine wearing that uniform... The one Lucia's wearing right now... She, uhh... does certain deeds and gets it on with the player.
+seen06001:180||ストーリーは確か、ひょんなことから、片思いのヒロインの弱みを握ってしまった主人公が。|If I remember the story right, the protagonist who has a crush on the main heroine somehow gets a hold of her secret.
+seen06001:181||それを秘密にすることを条件に、ヒロインを自分だけのメイドさんにしてしまおうと、色々と頑張っちゃう…、というのだった。|To protect the secret, he makes a deal with her that she becomes his exclusive maid and does... various things for him.
+seen06001:182||んで、確か、弱みを握って最初にさせるのが、メイド服を着せて食事を作らせることじゃなかったっけ……。 / ぎぃああああああああああああああああああああ！！|If I recall correctly, the first thing he does after finding out her secret is to make her wear a maid uniform and cook for him...?
+seen06001:183||お、俺は、む、無意識のうちに、とんでもないことをしてしまったのではぁあああああああ！？|Gyaaaaarrghhhhh!!
+seen06001:184||^|D-Did I just... make her do something crazy without realizing it...?!
+seen06001:185||んで、確か、その次に主人公が命令するのが確か……。|I think the next thing the protagonist orders her to do is...
+seen06001:188|Lucia|「こ、これで如何ですか。…ご、……ご主人様……」|"H-How do you like it... M... Master..."
+seen06001:190|Kotarou|「ふむばぁああああああああひぎゃぁああああああ！！」|"Pfwaaaaghhyaaahhh!!"
+seen06001:191||^|Oh my GOD, that's RIGHT! He makes her call him "Master"!!
+seen06001:192||そうだったぁああああ、ご主人様って呼ばせるんだったぁあああああ！！ / 何てこった、俺はぁああ！？　俺はあの病院で無意識のうちに、ゲームの中と同じことを強要してしまっていたのかぁあああああああああ！！|What have I DONE?! Without even being conscious of it in the hospital, I demanded the exact same scenario that happened in the game!!
+seen06001:194|Lucia|「…そ、それから食事の介助をするんだったな」|"N-Next was assistance with eating, was it not?"
+seen06001:196|Lucia|「…こんな恥ずかしい格好をさせて、そんなことを望むなんて、……お前はまったく理解できないっ」|"First you make me dress in this embarrassing uniform, and then you ask that of me... I absolutely cannot understand you."
+seen06001:198|Kotarou|「ハイすんません…。俺も自分で自分が理解できません…」|"I'm so sorry, I don't even understand myself..."
+seen06001:199||ルチアは、今にもお尻が溢れそうなミニスカートのメイド衣装、……もとい、１８禁なゲームのコスプレ姿で、台所を往復し、食事を配膳してくれた。|Clad in a miniskirt that's barely covering her butt, Lucia strolls to the kitchen in her maid outfit... rather, her cosplay outfit from an adult game... and comes back, setting food down on the table.
+seen06001:200||それからその、……お箸で、あ～んをしてもらう約束だ。|After that would be... feeding me with chopsticks, going "say ahh".
+seen06001:202|Kotarou|「マジすんません、調子乗ってました。もう結構ですんで、普通に食事をしましょう…」|"Seriously, I'm so sorry. I got ahead of myself. This is already enough, so let's just eat normally..."
+seen06001:205|Lucia|「そうはいかんっ」|"That will not do!"
+seen06001:207|Lucia|「与えられた命令を完遂するのが私の仕事だっ。如何に破廉恥な要求なれど、上司を経たならそれは命令だ。私は最後まで完遂するぞ！」|"Carrying out an order given to me to its completion is my duty. No matter how disgraceful it may be, it is an order from a superior. I must accomplish it!"
+seen06001:209|Lucia|「さぁそこに座れ、天王寺瑚太朗っ。……じゃなかったッ、ご主人様！　さぁ、そこに御掛けになって、あ～んとお口をお開けになって下さいませっ」|"Now you sit right there, Tennouji Kotarou! I mean... Master! Please sit right there, open your mouth, and say ahhh!"
+seen06001:211|Kotarou|「いやもうホントにいいって、いいってっ！！」|"No, seriously, you don't have to! You REALLY don't have to!!"
+seen06001:213|Lucia|「そういうわけにはいかんっ。さぁご主人様、あーん！　ほらっ、あ～んをせんかっ」|"We cannot have that! Now Master, ahh! Come on, just say ahh, will you?!"
+seen06001:215|Lucia|「命令全１８件の全てを遂行するっ！！　覚悟しろ、天王寺瑚太朗ご主人様ぁあああああああああああ！！」|"I WILL complete all eighteen orders!! You'd better prepare yourself, Master Tennouji Kotarooouuu!!"
+seen06001:217|Kotarou|「ふごっ、むがががが、ぶぎゃああああああああーー！！」|"Mfghh, mgghhhhh... Fgyaaahhhhh!!"
+seen06001:218||コスプレ姿のルチアに、次々、強制的におかずを口に詰め込まれていく拷問に、俺は絶叫で応えるしかなかった……。|As Lucia shoves spoonful after spoonful of food into my mouth, all I can do to resist her torture is to scream in between bites...
+seen06001:219||調子に乗って出した１８の条件を、彼女は何とかクリアし、俺はようやく解放されるのだった…。|I got carried away and came up with 18 conditions... but after fulfilling all of them, she finally releases me...
+seen06001:220||それにしても、１８でストップしておいて良かった……。|Well, it's a good thing I stopped at number 18.
+seen06001:221||１９からは確か、……コンシューマ移植時にカットされてしまうようなご奉仕を要求しちゃったはずだ……。|For number 19 and onward... she provides the kind of service that gets cut for the all-ages release.
+seen06001:222||例のエロゲ、「どきどき♪メイドパーティー」。……間違っても、ルチアに知られてはならないだろう。|I doubt she knows of the eroge "Doki Doki ♪ Maid Party"... and I'd better keep it that way.
+seen06001:223||知られたら、……今度こそ俺は、殺される……。|Because if she finds out... I should consider myself well and truly dead.
+seen06001:226|Lucia|「ところで、この服のタグに書いてあった、どきどき♪メイドパーティーとは、何のことかわかるか？」|"By the way, what is this 'Doki Doki ♪ Maid Party' written on the uniform's tag? Any idea?"
+seen06001:228|Kotarou|「い、いいえいいえワカリマセンっ」|"N-No, nope, no idea, not a clue!"
+seen06001:230|Kotarou|「初回版にモザイク加工し忘れのＣＧが混じってて、回収騒ぎがあって、ヤプオクで超高値で取引されてるなんて、口が裂けても言えませんっ」|"I wouldn't ever tell you about how the trial version had CGs that weren't censored properly, so there was a huge commotion when they tried to get the copies back so now they fetch a ridiculously high price on gBay."
+seen06001:232|Lucia|「そうか、オークションで出品されている何かなのか。後で、ネットで調べてみよう」|"I see. It's something that was put up for auction, then? I should research this on the internet later."
+seen06001:234|Kotarou|「うぉおおおおおおおおおおお、ネットらめぇえええええええええええ！！」|"Whaaaaa!! Not the internet, pleeaaaaase!!"
+seen06001:237|Lucia|「んん！？　何か隠しているな！？　吐け、白状しろっ。この破廉恥な格好の正体を言えぇえええ！！」|"Hmm? You must be hiding something then!! Out with it! Confess! I demand to know the source of this outrageous getup!!"
+seen06001:238||どったんばったん！　絶対言わん！　言ったら絶対、殺されるっ！|What a mess! But my lips are shut tight! If I tell her, I am dying 100% for sure!
+seen06001:239||何とか誤魔化し、鉄拳制裁は免れたものの、メイドにフロントフェイスロックで失神させられそうになるという、貴重な経験をすることになるのだった……。|I manage to dodge both the question and getting beaten to death... and also undergo the valuable experience of nearly losing consciousness after getting grappled in a front face lock by a girl in a maid uniform.
+seen06001:240||……窒息によるものではない。…その、……スカートがちょいと、短過ぎるんだよ…。|It wasn't the lack of oxygen, by the way, but... well. Her skirt is awfully short...

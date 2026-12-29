@@ -1,0 +1,81 @@
+seen01008:183
+  DE "Ôôô, dona Sizuru."
+  PARA "Ôôô, Sizuru-san."
+seen01009:198
+  DE E, de mansinho, se aproxima dela Kanbe Kotori, minha assassina.
+  PARA E, de mansinho, se aproxima dela Kanbe-san Kotori, minha assassina.
+seen01009:293
+  DE "Então esse empanado é do Tennouji Kotarou...?!"
+  PARA "Então esse empanado é do Tennouji Kotarou-kun...?!"
+seen01009:311
+  DE "Isso é verdade, Tennouji Kotarou...?"
+  PARA "Isso é verdade, Tennouji Kotarou-kun...?"
+seen01009:331
+  DE "Fugaaaah!!! Tennouji Kotarou, vou te matarrrrrrrrrrr!!"
+  PARA "Fugaaaah!!! Tennouji Kotarou-kun, vou te matarrrrrrrrrrr!!"
+seen01009:554
+  DE "Obrigada, Tennouji Kotarou."
+  PARA "Obrigada, Tennouji Kotarou-kun."
+seen01016:822
+  DE "Viva a jardineira genial, Kanbe Kotori!"
+  PARA "Viva a jardineira genial, Kanbe-san Kotori!"
+seen01017:977
+  DE "Mas lámen e o menlá do vô Gen são totalmente diferentes."
+  PARA "Mas lámen e o menlá do vô Gen-san são totalmente diferentes."
+seen01017:980
+  DE "Bom, o do vovô Gen é lámen, sem dúvida nenhuma."
+  PARA "Bom, o do vovô Gen-san é lámen, sem dúvida nenhuma."
+seen01018:43
+  DE E a dona Sizuru...
+  PARA E a Sizuru-san...
+seen01018:751
+  DE "Kotori... senpai."
+  PARA "Kotori-san... senpai."
+seen01101:1562
+  DE "Mas aí eu viro 'Ohtori Kotori'! O que eu faço, Kotarou-kun?!"
+  PARA "Mas aí eu viro 'Ohtori Kotori-san'! O que eu faço, Kotarou-kun?!"
+seen01106:382
+  DE "Não sei o que tem de 'esse é o Tennouji', mas obrigado."
+  PARA "Não sei o que tem de 'esse é o Tennouji-kun', mas obrigado."
+seen02000:3890
+  DE Se quem estiver lendo isto for o Tennouji... pode considerar que a disputa é sua.
+  PARA Se quem estiver lendo isto for o Tennouji-kun... pode considerar que a disputa é sua.
+seen02000:4801
+  DE "Professora, fala pra Kanbe Kotori-san que a gente torce pra ela se dar bem no ambiente novo."
+  PARA "Professora, fala pra Kanbe-san Kotori-san que a gente torce pra ela se dar bem no ambiente novo."
+seen02000:4820
+  DE A relação deles com a Kanbe Kotori devia ser mais próxima do que eu pensava.
+  PARA A relação deles com a Kanbe-san Kotori devia ser mais próxima do que eu pensava.
+seen02000:4988
+  DE "Esse soco foi o meu ponto final. Tennouji Kotarou, some feito ar."
+  PARA "Esse soco foi o meu ponto final. Tennouji-kun Kotarou, some feito ar."
+seen03001:5954
+  DE ...e agarrou a mão de Senri Akane...
+  PARA ...e agarrou a mão de Senri Akane-san...
+seen05000:2436
+  DE "São familiares do Kotarou...!? O Kotarou é mestre de familiares!?"
+  PARA "São familiares do Kotarou-san...!? O Kotarou-san é mestre de familiares!?"
+seen06000:430
+  DE "......Essa lista não tem o nome do Kishida Ryuugo."
+  PARA "......Essa lista não tem o nome do Kishida-kun Ryuugo."
+seen06000:4620
+  DE "E-eu vou vigiar Tennouji Kotarou rigorosamente. Nishikujou-san... conto com a sua generosidade!"
+  PARA "E-eu vou vigiar Tennouji-kun Kotarou rigorosamente. Nishikujou-san... conto com a sua generosidade!"
+seen06002:182
+  DE "Tennouji Kotarou. ......Só um cara comum que jurou não deixar Konohana Lucia sozinha pela vida inteira, algum problema?"
+  PARA "Tennouji-kun Kotarou. ......Só um cara comum que jurou não deixar Konohana Lucia sozinha pela vida inteira, algum problema?"
+seen06003:2524
+  DE "Desde que Konohana Lucia nunca crie confusão, o novo decano prometeu a máxima proteção."
+  PARA "Desde que Konohana Lucia-chan nunca crie confusão, o novo decano prometeu a máxima proteção."
+seen08000:2396
+  DE O senhor Esaka prometeu que cuidaria do resto.
+  PARA O Esaka-san prometeu que cuidaria do resto.
+seen08000:2399
+  DE Pra mim, que me preocupava com isso mesmo dependendo dele, o senhor Esaka disse o seguinte.
+  PARA Pra mim, que me preocupava com isso mesmo dependendo dele, o Esaka-san disse o seguinte.
+seen08000:6539
+  DE O senhor Esaka e o Luis são amigos raros.
+  PARA O Esaka-san e o Luis são amigos raros.
+seen08001:1702
+  DE "Acertar o Mestre Esaka com um leque de papel... não é qualquer um."
+  PARA "Acertar o Mestre Esaka-san com um leque de papel... não é qualquer um."

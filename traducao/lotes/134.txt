@@ -1,0 +1,300 @@
+seen02000:2164|Kotarou|「…殺されてたまるか！」|"...I won't let you kill me!"
+seen02000:2165||斬りかかる。|I slash at her.
+seen02000:2166||女の手首を拘束するリボンが、ふわりと浮き上がった。|The ribbon binding the girl's hands suddenly flies upwards.
+seen02000:2167||びびびびびびびっ|*thwack* *thwack* *thwack*
+seen02000:2168||俺はリボンに往復ビンタみたいなことをされた。|They slap me one after another.
+seen02000:2169||フィニッシュの一発で、壁に叩きつけられる。|Then, the final one flings me into the wall.
+seen02000:2171|Kotarou|（物理攻撃かよ…）|(Physical attacks, of all things...)
+seen02000:2172||意識を分断するには十分な威力だった。|In any case, that's more than enough to sever my consciousness.
+seen02000:2173||目覚めたのは、夜中の自室だ。|I wake up in my room in the middle of the night.
+seen02000:2175|Kotarou|「…いってぇ」|"...Ouch."
+seen02000:2176||頭にこぶができてた。|I have a bump on my head.
+seen02000:2177||かなり強く叩きつけられたようだ。|Those ribbons packed quite a punch.
+seen02000:2178||霊はもういないようだった。|The spirit seems to be gone.
+seen02000:2179||今の俺なら、近くにいたら気配でわかるはずだ。|The way I am now, I should be able to sense her if she's nearby.
+seen02000:2181|Kotarou|「祟り殺されずに済んだか…」|"I somehow managed to avoid being cursed to death..."
+seen02000:2182||段階的に呪殺されるというホラー法則でも働いているのだろうか。|Or maybe it's just a slow-burn curse that kills me one step at a time.
+seen02000:2183||何度もの襲撃を生き延びているのは、幸運だけじゃ説明ができない。|Luck can no longer explain the number of encounters with her I've managed to survive.
+seen02000:2184||祟り霊ではないのか？|Maybe she isn't a dangerous spirit after all?
+seen02000:2185||右腕がむずむずしたので見てみる。|A tingling sensation draws my gaze to my right arm.
+seen02000:2186||うっすらとだが夜目が効くので見える。|I can faintly make it out in the dim moonlight.
+seen02000:2187||強化の影響だ。感覚も強まる。|My enhanced abilities let me see better at night.
+seen02000:2188||右腕には…無数の歯形がついていた。|There are countless bite marks on my right arm.
+seen02000:2190|Kotarou|「…Ｏｈ」|"...Oh."
+seen02000:2191||くらっと来る。|My consciousness grows dim.
+seen02000:2192||この波に乗って再び夢の世界に旅立つのもオツだが、踏みとどまった。|This is my opportunity to escape to the land of dreams, but I hold myself back.
+seen02000:2194|Kotarou|「おかしいぞ…式神があったはずだ…」|"This is weird... I had shikigami and everything."
+seen02000:2195||前に俺を付け狙ったのがあの女だとするなら、式神がある限り侵入はできないはず。|If she was the one after me since the start, the shikigami should have stopped her.
+seen02000:2196||なぜいきなり再発した？|Why is this suddenly happening again?
+seen02000:2197||引き出しにしまっていた式神を調べて驚いた。|I check the shikigami in my drawer and let out a gasp.
+seen02000:2198||大半が破けていた。|...Most of them seem to be destroyed.
+seen02000:2199||ひと束もあった式神は、丸ごとボロボロになっている。|A whole stack of them have been turned into scraps of paper.
+seen02000:2200||一日一枚というペースで消費されると思っていたが、完全に思い違いらしい。|I thought I was losing one per day, but it appears I severely underestimated the spirit.
+seen02000:2201||攻撃の強さに応じて、破ける枚数も増えるのだ。|The amount of shikigami I lost was proportional to the strength of the attack.
+seen02000:2203|Kotarou|「やばいな…」|"This is bad..."
+seen02000:2204||見たところ、無事なものは数枚しかない。|I can only find a couple of intact shikigami.
+seen02000:2205||朱音がいない今、新たな式神は補充できない。|And I can't refill my stock with Akane gone.
+seen02000:2206||あいつが本気で俺をどうこうするつもりなら、危険な状況だ。|I'm in serious danger if that spirit really wants to do something to me.
+seen02000:2208|Kotarou|（もう関わらないって決めたのに…）|(And just when I decided not to get involved anymore...)
+seen02000:2209||収穫祭前日。|The Harvest Festival starts tomorrow.
+seen02000:2210||この日は、朝会だけが行われた。|We only have a morning meeting in school today.
+seen02000:2211||教師たちの様々な軋轢も解決（あるいは凍結）し、校長抜きで淡々と連絡だけが行われた。|The teachers put an end (or a tentative freeze) to their quarrels, and we're merely informed on various school policies with the principal absent.
+seen02000:2212||教室に戻ってショートホームルーム。|After that, we have a short homeroom period when we get back to class.
+seen02000:2214|Homeroom Teacher|「…ひとつ連絡があります」|"...There's one thing I have to inform you of."
+seen02000:2216|Homeroom Teacher|「国有林…森のほぼ全域ということになりますけど。害獣出没警報が出ているみたいですね」|"Pretty much the entire forest has been marked as dangerous for entry due to animal sightings."
+seen02000:2218|Homeroom Teacher|「皆さん、良い子ですから、森には立ち入らないようにしましょう。特にお祭り期間中は見張りも立つそうですので」|"As such, please act as model students and stay away from it. They're actually going to have guards stationed during the festival."
+seen02000:2220|Homeroom Teacher|「これに関係する、少しだけ難しい話もしましょうか。先々週に害獣被害予防条例が公布されました」|"I suppose I can inform you that a new Harmful Animal Damage Prevention Act was introduced by our senate a week ago."
+seen02000:2221||教室内が少しざわつく。|The classroom grows a bit noisy.
+seen02000:2223|Homeroom Teacher|「非常に長期間に渡って検討されてきた条例ですから、知っている人も多いことでしょう」|"The senate has been debating on it for a long time, so some of you might already be familiar with it."
+seen02000:2225|Homeroom Teacher|「この条例は害獣類被害の予防を目的としますが、その手段のひとつに侵入禁止重点地域を指定できるという項目があります」|"One of the proposed prevention measures is making parts of the untouched animal habitats forbidden for entry."
+seen02000:2227|Homeroom Teacher|「…市は周辺の森林全域を、ほぼ立ち入り禁止地域に指定しました」|"...And it appears almost all forest areas around our town fall under that definition."
+seen02000:2229|Homeroom Teacher|「これでもう、私たちは森に入ることはできなくなってしまったわけですね」|"In other words, it seems we're no longer able to enter our forest."
+seen02000:2231|Homeroom Teacher|「この街で生まれた者なら、誰もが一度は抱かれてきた森に」|"The forest that everyone who was born in this town must have been to at least once or twice in their lives."
+seen02000:2232||先生は少し遠い目をして、窓の外を眺めやった。|The teacher looks out the window as if searching for something far away.
+seen02000:2234|Homeroom Teacher|「まったくねぇ…」|"I can barely believe it..."
+seen02000:2235||眼鏡を外して、ハンカチでレンズを拭いた。|She takes off her glasses and wipes her lenses with a handkerchief.
+seen02000:2236||若いと思われた先生は、十も老けたような顔をしていた。|It looks like she aged ten years overnight.
+seen02000:2237||でもそれが年相応であることを、俺たちは知っている。|But if anything, that only makes her look more like her age.
+seen02000:2238||そうか…もう森に入れなくなる。|So... we can't enter the forest anymore.
+seen02000:2239||あそこにある様々な秘密もろとも、蓋は閉じられてしまうわけだ。|The guys behind the scenes must be trying to put a lid on all the secrets inside it.
+seen02000:2240||蛍光色に腐った森の理想郷…|That so-called utopia, a rotting forest coated in fluorescent colors...
+seen02000:2241||様々な魔物たち…|Monsters...
+seen02000:2242||そして謎の組織の影…|And traces of a secret organization...
+seen02000:2243||結局、何も突きとめられなかったが。|I couldn't figure anything out, in the end.
+seen02000:2244||まあ、いいさ。仕方ない。|But whatever. It's beyond me.
+seen02000:2245||惜しいだなんて思わない。|I don't regret it.
+seen02000:2246||全てを境界線の向こうに置き去りにできるのだから。|I can draw a line and leave all that stuff on the other side.
+seen02000:2248|Homeroom Teacher|「はい、じゃあ終わりにしましょうか～」|"Well then, I think we can call it a day."
+seen02000:2249||いつもの先生に戻る。|The teacher returns to her usual self.
+seen02000:2251|Homeroom Teacher|「いいですか～、課外授業に参加する人以外は、学校で通常通り出欠を取りますからね～」|"Don't forget that those not participating in extracurricular activities still have to go to school. We'll be taking attendance!"
+seen02000:2253|Homeroom Teacher|「来ないと欠席扱いになりますから、皆さん気をつけましょー」|"You'll be marked as absent if you don't come, so be careful, everyone."
+seen02000:2255|Classmates|「はーい」|"Yes."
+seen02000:2257|Homeroom Teacher|「ではさようなら」|"Goodbye."
+seen02000:2258||祭り直前の午前解散。|We're released before noon.
+seen02000:2259||心躍る時間帯だ。|It's an exciting time for any student.
+seen02000:2260||皆はしゃいでいた。|Everyone seems to be in high spirits.
+seen02000:2261||収穫祭は明日…日曜開始。|The Harvest Festival will start tomorrow... Sunday.
+seen02000:2262||そこから一週間、何をするのも楽しい日々が待っている。|And after that, we'll have nothing but fun for a whole week.
+seen02000:2263||遊びに行く相談をする連中で、教室は賑わっていた。|The classroom is filled with cheerful discussions about where to go and what to do.
+seen02000:2264||一週間続くお祭りは、恋の季節でもある。|It's also known as a season for love.
+seen02000:2265||収穫祭でロマンチック体験するため、数日で成立した急造カップルが増えていた。|A lot of new couples hastily form to experience the festival together.
+seen02000:2266||毎年の光景だ。|I see it every year.
+seen02000:2267||もしかしたら、俺と小鳥も同類項かも知れない。|Perhaps Kotori and I were kind of like that, too.
+seen02000:2269|Homeroom Teacher|「ふふ、みんな楽しそうですね」|"Haha, everyone seems to be having so much fun."
+seen02000:2270||子供たちを見守る聖職者の顔をしている。|The teacher has a face like a nun watching over small children.
+seen02000:2272|Kotarou|「先生は彼氏とかと遊ばないんですか」|"Are you going to enjoy the festival with a boyfriend?"
+seen02000:2274|Homeroom Teacher|「どうしてそんなことあなたに話す必要があるの？」|"And why should I tell such private things to you?"
+seen02000:2275||他人の顔で言われた。|Now, she suddenly looks like a stranger.
+seen02000:2277|Kotarou|「…超こえぇ」|"...That's scary."
+seen02000:2278||逃げ戻る。|I run away.
+seen02000:2280|Kotori|「質問が悪すぎるよ」|"Your question was in bad taste."
+seen02000:2282|Kotarou|「俺、ＫＹだから…」|"I can't read the room at all."
+seen02000:2284|Kotori|「帰る？」|"Wanna go?"
+seen02000:2286|Kotarou|「俺ちょっと用事があるんだよね」|"Ah, I've got some business to take care of."
+seen02000:2288|Kotori|「待つよ？」|"Want me to wait?"
+seen02000:2290|Kotarou|「あー…」|"Ah..."
+seen02000:2291||言いにくいのは、オカ研絡みだから。|It's hard to tell her, since it's related to the ORS.
+seen02000:2292||オカルトからは手を引く。|And I promised Kotori...
+seen02000:2293||小鳥からも言われたことだ。|...to stay away from anything occult just the other day.
+seen02000:2295|Kotori|「街でもぶらっとしてみる？」|"Wanna go hang around town?"
+seen02000:2297|Kotarou|「あー、いいなぁそれ、街なぁ」|"Ah, that sounds nice..."
+seen02000:2298||毎年恒例、前夜祭が行われるはず。|As an established custom, there's always a pre-event celebration the day before the Harvest Festival.
+seen02000:2299||市外からの一般客を入れない、市民だけのお祭りだ。|A kind of closed-off festival just for the locals.
+seen02000:2300||だから続く一週間とはおもむきを異にする、内輪の宴会みたいなイベントになる。|Like a private banquet that's different from the fun that ensues a week later.
+seen02000:2301||小鳥と一緒に歩けたら…|If I could participate in it with Kotori...
+seen02000:2302||心おきなく遊ぶためにも、霊対策は必須か。|But I won't be able to truly enjoy anything until I've secured a way to protect myself from evil spirits.
+seen02000:2304|Kotarou|「…悪い」|"...I'm sorry."
+seen02000:2306|Kotori|「いいともよ」|"It's all right."
+seen02000:2308|Kotarou|「あ、でも夜は遊ばない？　出られるか？」|"Ah, but what about later in the evening? Think you could go out?"
+seen02000:2310|Kotori|「お祭りだし、出られるよ」|"It's a festival. I'm sure I can."
+seen02000:2312|Kotori|「うち放任主義」|"My parents aren't strict."
+seen02000:2314|Kotarou|「うち放置主義。全日放置の大盤振る舞い」|"Same for mine. In fact, they're almost never around."
+seen02000:2316|Kotori|「さみしがりの瑚太朗君にはつらいね」|"That must be hard for a clingy kid like you."
+seen02000:2318|Kotarou|「さ、さみしがりじゃねー！」|"I-I'm not clingy!"
+seen02000:2320|Kotarou|「強き男ですよ？」|"I'm a strong man, okay?"
+seen02000:2322|Kotori|「うちのお母やんに甘えてみる？」|"Would you like my mother to pamper you instead?"
+seen02000:2324|Kotarou|「無理だろ！」|"That won't happen!"
+seen02000:2326|Kotarou|「下がれ下郎、とか言われそうだし」|"I can totally see her saying 'Stay back, lowlife!' or something along those lines."
+seen02000:2328|Kotori|「言わないよ。優しいよ」|"She'd never say that. She's nice."
+seen02000:2330|Kotarou|「とにかく夕方から夜あたりな。連絡すっから」|"Anyway, I'll contact you later in the evening."
+seen02000:2332|Kotori|「瑚太朗君どんな用事なの？」|"What have you got to do, anyway?"
+seen02000:2334|Kotarou|「式神の作り方を探してみようと思って…」|"I want to look up a way to make shikigami..."
+seen02000:2336|Kotori|「は？」|"Huh?"
+seen02000:2338|Kotarou|「やべ、口に出た…」|"Oh crap, I didn't mean to say that out loud."
+seen02000:2340|Kotarou|「そうだ、小鳥ってオカ研の資料、整理してなかったっけ？」|"Speaking of which, haven't you been arranging ORS materials?"
+seen02000:2342|Kotori|「だいたい終わったよ」|"I'm almost finished."
+seen02000:2344|Kotori|「でもあの目録も、使われることはなさそうだねぇ」|"Though I guess no one will be using my catalog, regardless."
+seen02000:2346|Kotarou|「俺が使う！」|"I will!"
+seen02000:2348|Kotori|「瑚太朗君が？　その式神ってのを調べるの？」|"You? Looking for how to make shikigami, like you said earlier?"
+seen02000:2350|Kotori|「式神って何だっけ？　ちらっと聞いたことはあるんだけど」|"What are they, exactly? I think I've heard of them in passing, but..."
+seen02000:2352|Kotori|「ゲームの敵？　ゲームの中とはいえ暴力は良くないよ」|"They show up as enemies in video games, don't they? I'm against violence, even if it's a game."
+seen02000:2354|Kotarou|「何言ってるんだあなた…」|"What the heck are you even talking about...?"
+seen02000:2356|Kotarou|「和風のゲームなら出てくるかもしれんけど、ちゃんとした…何だ…ちゃんとしたオカルトだ」|"They may occasionally appear in eastern games, but they're proper... proper... occult..."
+seen02000:2358|Kotori|「オカルト…」|"Occult..."
+seen02000:2360|Kotori|「関わらないって約束だったのに」|"I thought you promised not to get involved with that stuff anymore."
+seen02000:2362|Kotarou|「忘れてないよ。ただ少々事情が変わって」|"I haven't forgotten, but... my circumstances kind of changed."
+seen02000:2364|Kotori|「…どんな？」|"...What do you mean?"
+seen02000:2365||妙に真剣だった。|Kotori looks oddly serious.
+seen02000:2366||慎重に受け答えしないと、機嫌を損ねそうだ。|I'll probably upset her if I'm not truthful.
+seen02000:2368|Kotarou|「…あの日」|"That day..."
+seen02000:2369||それだけで小鳥は理解するはずだ。|That should be enough for Kotori to understand.
+seen02000:2371|Kotarou|「女を見た。一瞬だけ」|"I saw a woman... just for a very short moment."
+seen02000:2373|Kotarou|「みんなが見たかどうかはわからないけど…その女は、確かにいた」|"I don't know if the others did, but she really was there."
+seen02000:2376|Kotori|「女？」|"A woman?"
+seen02000:2378|Kotarou|「まともな女じゃない」|"It wasn't a normal woman."
+seen02000:2380|Kotarou|「霊的…っていうのかな」|"There was something... spirit-like about her."
+seen02000:2382|Kotarou|「妙な感じの女だったよ…女の形だけ真似てるみたいな」|"Anyway, she was weird... Like she was something else and just mimicking the form of a woman."
+seen02000:2384|Kotarou|「で、どうもその女、ずっと俺に取り憑こうとしていたみたいで…」|"And I think she's been trying to possess me for a long time now."
+seen02000:2385||幽霊騒動から式神の件まで、あまさず話した。|I quickly summarize my initial encounters with the spirit and how the shikigami came into it.
+seen02000:2386||話すうち、どんどん小鳥の顔色が変わっていった。|Kotori's expression slowly changes as I talk.
+seen02000:2388|Kotori|「………」|"......"
+seen02000:2390|Kotarou|「どうした？　青ざめた顔して」|"What's wrong? You look pale."
+seen02000:2392|Kotori|「…式神があれば、それを遠ざけられるの？」|"...You can keep it away with shikigami?"
+seen02000:2394|Kotarou|「今まではな」|"It worked up till now, at least."
+seen02000:2396|Kotarou|「けどもうなくなっちまいそうだ。会長もいないから新しく入手もできんし」|"But I'm almost out, and I can't get new ones without Prez."
+seen02000:2398|Kotarou|「昔のオカ研で作られたものって聞いたから、その線で調べてみようかと」|"It sounds like they were made by the old ORS, so I thought I'd try looking it up."
+seen02000:2400|Kotori|「…そうなんだ」|"...I see."
+seen02000:2402|Kotarou|「あの膨大な文書を調べるのは大変だって絶望してたけど、そういや目録があるんだなと思って」|"Trying to find anything in that pile of records sounds a bit hopeless, but since you cataloged them..."
+seen02000:2404|Kotarou|「どうだ小鳥、式神の作り方とか記憶にないかな？」|"What do you think, Kotori? Do you remember if you saw anything about shikigami while you organized the stuff?"
+seen02000:2406|Kotori|「どうだったかなぁ」|"I'm not sure..."
+seen02000:2408|Kotarou|「いいさ。自分で調べるよ」|"It's all right. I'll check it myself."
+seen02000:2410|Kotarou|「そんなわけで、夜まで時間もらうってことで」|"Anyway, I'll be doing that until the evening."
+seen02000:2412|Kotori|「だめ」|"No."
+seen02000:2414|Kotarou|「え…」|"Huh...?"
+seen02000:2416|Kotori|「約束したよ。オカルトはだめって」|"You promised not to get involved with the occult again."
+seen02000:2418|Kotarou|「いや、それだと俺、襲撃されちゃうんだけど…」|"No, uh... I'm totally down for that, but I don't want to die..."
+seen02000:2420|Kotori|「あたしがかわりに調べたげる」|"I'll look it up for you instead."
+seen02000:2422|Kotori|「それなら約束破りにならないよ」|"Then you won't have to break your promise."
+seen02000:2424|Kotarou|「小鳥が…？　有り難いけどさあ」|"You will...? I'd appreciate that, but..."
+seen02000:2426|Kotori|「たぶんあたしがやった方が効率いいと思うんさ」|"I think it'll be more efficient if I do it anyway."
+seen02000:2428|Kotarou|「おまえがまとめた資料だからな。でも悪いよ、俺の事情で…」|"You did organize those documents, but... I'm not sure how I feel about inconveniencing you with my problems."
+seen02000:2430|Kotori|「約束破る方がもっとずっと悪いです」|"Breaking your promise would be a lot worse."
+seen02000:2432|Kotarou|「そうですね」|"I guess so."
+seen02000:2434|Kotori|「こんな簡単な方法で約束を守れるんだから、相談してくれないとだめだよ」|"And there's an easy way to avoid that. You have to confide in me more often."
+seen02000:2436|Kotarou|「うーん、そうかぁ？　じゃ頼むかな」|"Mm, really? Well, I'll leave it to you then."
+seen02000:2438|Kotori|「任せときなよ」|"I'll handle it like a pro!"
+seen02000:2440|Kotarou|「わかった。小鳥に頼む」|"Roger. I trust you."
+seen02000:2442|Kotarou|「式神の作り方を見つけて、俺をあいつから解放してくれ…」|"Find out how to make shikigami, and save me from that monster."
+seen02000:2443||そうして小鳥は部室に行き、俺が時間を潰すことになった。|And so, Kotori heads to the club room, and I'm left with nothing to do.
+seen02000:2445|Kotarou|（いきなりオフったな…どうするか）|(My schedule suddenly opened up... I wonder what I can fill it with.)
+seen02000:2446||夜に小鳥と祭りを見に行く予定は変わりない。|I'll still go to the festival with Kotori in the evening.
+seen02000:2447||予行演習というか、ざっと回るところに目星でもつけておくか。|I could do a rehearsal of sorts. Check out places we could go, maybe?
+seen02000:2448||街は祭りの準備に大わらわだった。|The town is buzzing with preparations for the festival.
+seen02000:2449||駅前には露店やテントが軒を連ね、大人たちが叫びながら駆けずりまわっていた。|Adults are running back and forth shouting to each other as countless street stalls and tents are erected all around the station.
+seen02000:2450||明日、収穫祭がはじまると、大勢の人が押し寄せてくる。|An insane number of people will gather in this area when the festival officially starts tomorrow.
+seen02000:2451||電車、自動車、バイク…。|Trains, bicycles, motorcycles...
+seen02000:2452||その期間は交通が麻痺してしまう。|All transportation will be frozen during that period.
+seen02000:2453||運行が確保された専用バス以外には、自転車でさえ乗り入れができなくなるほどだ。|The only thing running will be special festival buses.
+seen02000:2454||全ての宿泊施設が埋まり、あらゆる飲食店が満席となり、露店や出し物はどんなくだらないものでも客足が途絶えなくなる。|All the hotels will end up fully booked, every restaurant will be out of seating, and no matter how silly or ridiculous the merchandise of a stall, they'll have a never-ending influx of customers.
+seen02000:2455||それが一週間続く。|And that will continue for a week.
+seen02000:2456||年に一度、風祭市はそんな異世界へと変身する。|Kazamatsuri transforms into this alternate world every year.
+seen02000:2457||前夜祭では身内向けということで、本格的な施設などは開放されないかわりに、屋台やフレンドリーなイベントが目白押しとなる。|While most establishments aren't open the day before, individual stall owners usually entertain locals and organize friendly events before the real crowds arrive.
+seen02000:2458||出し物は雑なものが多いが、それだけに気楽に騒げる場だ。|Most of the things offered aren't exactly the highest quality, but the area is still easy to enjoy.
+seen02000:2459||つるんで繰り出すにはうってつけ。|It makes all of the locals flock together.
+seen02000:2460||市内全域を使う本番とは異なり、前夜祭会場は駅前に限定されている。|Unlike the bigger festival tomorrow that takes over the entire city, this early festival focuses around the station area.
+seen02000:2461||とはいえ、広いことに変わりはない。|That said, it's still plenty large.
+seen02000:2462||デートコースはしっかり目星をつけておくべきだろう。|And so, it only makes sense to prepare a plan for a date.
+seen02000:2464|Vendor|「らっしぇー」|"Welcome!"
+seen02000:2465||設営スタッフ向けに、もうフランクフルトが売られていた。|This guy is already selling frankfurters for the construction staff.
+seen02000:2467|Kotarou|（あっち行って、こっちも見て…）|(We should stop there, and then we can check this out...)
+seen02000:2468||連れだって通りがかる、派手な一団が目を引く。|A flashy group catches my attention.
+seen02000:2470|Kotarou|（もう『のうむす』がいる）|(Ah, the gnomes are already here.)
+seen02000:2471||収穫祭名物、世界の民族衣装を着た農家娘、公式略称のうむす。|One of the more famous attractions of the Harvest Festival: farm girls wearing national costumes from all over the world. I call them gnomes.
+seen02000:2472||あちらこちらでコンパニオンを務める。|They're already working as companions in various establishments.
+seen02000:2473||この収穫祭は国際色が豊かなのも特徴だ。|Internationalism is one of the main themes of the Harvest Festival.
+seen02000:2474||そのかわり、日本特有の祭事はあまり多くない。|Traditional Japanese rites don't play a big role compared to other festivals.
+seen02000:2475||だから世界中の酒や食べ物もふんだんに供される。|That ends up making it a good place to look for famous international food and drinks.
+seen02000:2476||その一部は、前夜祭でも簡易版ながら楽しめる。|And you can enjoy a bit of that even before the festival officially begins.
+seen02000:2478|Kotarou|（昼飯、まだだったな…）|(I haven't had lunch yet...)
+seen02000:2480|Kotarou|「ドイツセットひとつ」|"One German set, please."
+seen02000:2482|Old Vendor|「ドイツセットいっちょうよしきたホイ！」|"One German set, coming right up!"
+seen02000:2483||身内だからってオッサン、テンションたけーな…。|That old man sure is in high spirits.
+seen02000:2485|Old Vendor|「あいよ、お待ち！」|"Here you go, kid!"
+seen02000:2486||紙皿に溢れんばかりの料理が盛られて出てきた。|He hands me a plate with all sorts of food piled up on it.
+seen02000:2487||ド迫力。これで一皿５００円。|That is quite... overwhelming. It's hard to believe you can buy this for only 500 yen.
+seen02000:2488||さすが現場を相手にしているだけのことはあってリーズナブルだ。|I suppose that's what happens when you deal directly with the producers.
+seen02000:2490|Kotarou|「うま…」|"Delicious..."
+seen02000:2491||格別の白ソーセージに、グリルした鶏肉の切り身、ドイツ風オムレツ、ザワークラウト。|An out-of-this-world weisswurst, grilled chicken slices, a German omelette, and sauerkraut.
+seen02000:2492||繊細な味付けとは言わないが、ガツンとうまい。|The seasoning isn't very subtle, but the whole combination is definitely a joy to one's taste buds.
+seen02000:2493||実に満足。|I'm satisfied.
+seen02000:2495|Kotarou|（ついでに取材もしとくか…）|(Might as well use this opportunity to interview a person or two...)
+seen02000:2496||さっきののうむすたちを見かけた。|I find one of the gnomes from earlier.
+seen02000:2498|Kotarou|「すいません、月刊テラの特派員です。写真一枚いいですか？」|"Excuse me. I'm a special correspondent from Terra. Would it be okay to take your picture?"
+seen02000:2500|Gnome|「えー、きれいに撮ってくれるんですかー？」|"Huh? Are you going to make me look pretty?"
+seen02000:2502|Kotarou|「撮るよ。紹介記事も書きたいんだけど」|"Of course. I'd like to introduce you in my article, as well."
+seen02000:2504|Gnome|「えー、いいかもー」|"Ohh? I think I'm good."
+seen02000:2506|Kotarou|「どっちのいい？」|"Uh, in which sense?"
+seen02000:2508|Gnome|「いい方のいいー」|"In the sense that I'm good for it."
+seen02000:2510|Kotarou|（どっちだ…）|(Is that a yes or a no...?)
+seen02000:2512|Kotarou|「おじさん、月刊テラって知ってる？」|"Mister! Are you familiar with Terra?"
+seen02000:2514|Old Vendor|「愛読してるぜ！　市民として！」|"I love it! As a citizen of this town!"
+seen02000:2516|Kotarou|「そのウェブ版なんだけど、ここのうまい料理、紹介したいんだけど」|"I'm writing for its online edition, and I'd like to introduce delicious food in this area."
+seen02000:2518|Old Vendor|「おお、いいぞ！　撮れ！　この口髭を見てくれ！　毬男っぽいだろ？」|"Ohh, that's great! You can take a picture! Just look at this beard! I look like quite the man, don't I?"
+seen02000:2520|Kotarou|「…撮るならおじさんより料理かなぁ」|"...I'd rather have a picture of your food."
+seen02000:2522|Old Vendor|「今夜も収穫祭の期間中も、ぶっ続けで営業してるぞ！　テレビの前のみんなも来てくれよな！」|"We'll be open for the entire duration of the festival! Everyone in front of the TV, please visit us!"
+seen02000:2524|Kotarou|「ウェブだっつぅの…」|"It's an online publication..."
+seen02000:2526|Kotarou|「失礼します。月刊テラの学生特派員です。これは何を建てているんですか？」|"Excuse me. I'm a special correspondent from Terra. What are you building here?"
+seen02000:2528|Handyman|「なんだ坊主、こいつが収穫祭でもっとも大事な役目を果たすパビリオンだって嗅ぎつけやがったな？」|"Kid... You actually realized that this is the most important structure in the whole festival?"
+seen02000:2530|Kotarou|「店じゃないですよね？」|"It doesn't look like an eating establishment, at least."
+seen02000:2532|Handyman|「おう、こいつはな…実は仮設トイレだ。仮設っていってもちゃんと下水だから、パンクの心配はねぇ」|"Yep. These are... portable toilets. That said, they're connected to the sewer, so you don't need to worry about them overfilling."
+seen02000:2534|Kotarou|「え…多すぎるんじゃ…？」|"Huh...? Aren't there a bit too many of them...?"
+seen02000:2536|Handyman|「バッキャロー！　こいつがないと大変なんだぜ？」|"You fool! Do you have any idea what'd happen if we ran short?"
+seen02000:2538|Kotarou|「そうでしょうけど…」|"I... suppose so..."
+seen02000:2540|Handyman|「今年は世界各地のトイレも再現してみたからよ、是非試してくんな」|"I tried to replicate toilets from all over the world this year, so make sure to try these out."
+seen02000:2542|Handyman|「オススメは大陸式トイレだ！」|"I'd personally recommend the continental toilet!"
+seen02000:2544|Handyman|「紙ナシで用が足せて、とってもエコだぜ」|"You don't need paper for it. It's very ecological."
+seen02000:2546|Kotarou|「何で拭くんですか」|"What do you use to wipe yourself off?"
+seen02000:2548|Handyman|「手で」|"Your hands."
+seen02000:2550|Kotarou|「それは…」|"That's..."
+seen02000:2551||今日はみんなおおらかだ。|Everyone is in a generous mood today.
+seen02000:2552||嫌な顔ひとつせず取材に応じてくれる。|They answer all of my questions without batting an eye.
+seen02000:2553||そうだ、江坂さんの店も取材してみよう。|Right. This is a good opportunity to interview Mr. Esaka's store.
+seen02000:2554||ちょうどいい時間つぶしにもなる。|And it'll be a great way to kill time, too.
+seen02000:2556|Kotarou|「あら？」|"Oh?"
+seen02000:2557||フォレストは閉店していた。|The Forest is closed.
+seen02000:2558||貼り紙を見てみる。|I check the notice on the door.
+seen02000:2559||『都合によりしばらく休業いたします。店主』|"The store will be closed for the time being due to personal circumstances. Owner."
+seen02000:2560||日付も書いていない。|It doesn't even have a date.
+seen02000:2561||よほどの急用でもあったのかね。|Something sudden must have happened.
+seen02000:2562||せっかくの収穫祭だってのに、江坂さんもついてないな。|And just before the Harvest Festival, too... That's tough luck for Mr. Esaka.
+seen02000:2563||視線を感じて振り返る。|I feel like I'm being watched, so I turn around.
+seen02000:2565|Festival Staffer|「このエリアでいいの？」|"Are you talking about this area?"
+seen02000:2567|Festival Staffer|「ええ、予想される一般客の流れが…」|"Yes, the flow of general visitors will..."
+seen02000:2568||収穫祭準備会のスタッフが、何事か打ち合わせをしていた。|The Harvest Festival preparation staff are discussing something amongst each other.
+seen02000:2569||気のせいか…。|Is it just my imagination?
+seen02000:2570||街のどこでも彼らを見ることができる。|I feel like I've seen them somewhere before.
+seen02000:2571||個人で仮装している者も出始めており、少々のことでは誰も驚かなくなっている。|It's not unusual to wear a costume, so no one's surprised by eccentric outfits.
+seen02000:2572||奇妙な姿をした者たちが街を練り歩く。|I've been seeing people dressed up in robes all over town.
+seen02000:2574|Kotarou|「………」|"......"
+seen02000:2575||息が詰まった。|It's hard to breathe.
+seen02000:2576||理由はわからない。|I don't know why.
+seen02000:2577||強化された感覚が、表に出ていない異変を察知しているかのようだ。|It's as though my heightened senses have seen through some veiled aberration, but my mind can't keep up.
+seen02000:2578||祭りがはじまる前には似つかわしくない、一抹の不安。|It's a strange anxiety that doesn't fit the mood of the festival at all.
+seen02000:2579||楽しいことばかりが起こるはずなのに。|Nothing but fun is supposed to be waiting for me.
+seen02000:2580||とてもそうは思えないのだ。|But I just can't feel that way.
+seen02000:2581||街全体が妖気を帯びていて、その上から無理やり華やかさで覆ったみたいな…。|It's like the entire town is draped in something sinister, and this decorative flair is only here to hide it...
+seen02000:2582||風祭には闇がある。|Kazamatsuri has a dark side.
+seen02000:2583||それは俺自身の目で見て、確信したことだ。|That's something I've seen and confirmed with my own eyes.
+seen02000:2584||ではどうする？|But what can I do?
+seen02000:2585||だからどう出る？|What is there to do?
+seen02000:2586||出した答えは…関わらないこと。|The only answer I can arrive at is... to not get involved.
+seen02000:2587||１３日の夜。|The night of the 13th.
+seen02000:2588||一晩で全てがバラバラになってしまった夜。|When everything fell to pieces.
+seen02000:2589||小鳥でさえ失うかも知れないという予感に怯えた。|I was terrified by a premonition of losing everyone and everything, including Kotori.
+seen02000:2590||だから、見て見ぬふりをしようと思った。|As such, I decided to avert my eyes instead.
+seen02000:2591||闇に潜むものがあるというなら、俺はそいつに対して願う。|If there actually was something lurking deep in the darkness, I had only one wish for it.
+seen02000:2592||どうか、俺の目に映ってくれるな。|Please don't appear anywhere I can actually perceive you.
+seen02000:2593||盲目でいさせてくれ――|Allow me to remain blind...
+seen02000:2596|Kotori|「おまた」|"Thanks for waitin'."
+seen02000:2598|Kotori|「遅れてごめんなさい」|"I'm sorry for being late."
+seen02000:2600|Kotarou|「いや、問題なし」|"Not a problem at all."
+seen02000:2601||待ち合わせ場所に、小鳥は自分で指定した時間を５分ほどオーバーして来た。|Kotori showed up to our meeting spot five minutes late.
+seen02000:2603|Kotarou|「制服なんだ」|"You're in your uniform."
+seen02000:2605|Kotori|「うん…」|"Yeah..."
+seen02000:2607|Kotarou|「もしかして、ずっと学校で調べてたのか」|"Don't tell me you spent the entire day looking things up at school."
+seen02000:2609|Kotori|「調べはすぐについたんだよ」|"I found what we needed right away."
+seen02000:2611|Kotori|「作るのに手間取っちゃって」|"But the actual process took a while."
+seen02000:2613|Kotarou|「作る？」|"Process?"
+seen02000:2615|Kotori|「はい、これ」|"Here you go."
+seen02000:2616||鞄から取り出した巾着を受け取る。|She takes a purse from her bag and hands it to me.
+seen02000:2618|Kotarou|「これは？」|"What is this?"

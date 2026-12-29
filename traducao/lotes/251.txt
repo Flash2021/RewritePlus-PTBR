@@ -1,0 +1,300 @@
+seen05001:2347||もっと話を聞きたかった。|I wanted to hear more.
+seen05001:2348||でも、それは…。|But it's, well...
+seen05001:2349||別に、そのことだけじゃなくて。|Not necessarily about any of that.
+seen05001:2350||仲、よかったもんな。|We're still on good terms.
+seen05001:2351||ちはやとも、あいつとも。|With both him and Chihaya.
+seen05001:2352||…くだらない話、もっとしたかった。|I wanted to talk more... about whatever.
+seen05001:2353||あいつらとは、本当に短い間の付き合いだったけど。|None of us knew each other for a very long time.
+seen05001:2355|Kotarou|「…じゃあな」|"Yeah, see you."
+seen05001:2356||なんだか、これが今生の別れのような気がした。|But I get the feeling that this is our final farewell. 
+seen05001:2358|Sizuru|「………」|"......"
+seen05001:2360|Kotarou|「良かったな、あいつら、やっぱりいいやつでさ」|"That's great. Both of them were good guys after all."
+seen05001:2362|Esaka|「若者たちの考え方というやつか。私には理解できんやり取りだった」|"I suppose that's just how youthful thinking works. None of that made sense to me."
+seen05001:2364|Kotarou|「…いいんすよ、本当はこんなんで」|"It's honestly better this way."
+seen05001:2365||静流は江坂さんに触れ、その傷を癒す。|Sizuru touches Mr. Esaka and heals his wound.
+seen05001:2367|Esaka|「人型と思い油断したな。恐ろしい戦闘力だった」|"I let down my guard because of his human form. His combat prowess was unreal."
+seen05001:2369|Sizuru|「………」|"......"
+seen05001:2371|Esaka|「しかし、こうあっさりと引いてくれるとは…」|"But to think that he would so easily fall back..."
+seen05001:2373|Kotarou|「いいやつだっているし、話せばわかってくれるやつもいるんじゃないですか」|"There are good people along with the bad―people who will understand if you talk to them."
+seen05001:2375|Kotarou|「…敵ってのにも関わらず、です」|"Regardless of whether they're an 'enemy'."
+seen05001:2377|Esaka|「………」|"......"
+seen05001:2379|Esaka|「ガイア主義者の教義というのは、破滅にこそ幸福があるというものだ。理解したくもないが、わからぬでもない」|"The doctrine of Gaians is that 'happiness lies at the heart of destruction'. I don't wish to wrap my head around that, but I can't say that I don't understand it."
+seen05001:2381|Esaka|「君たちは、それを覆すようなものを、あの魔物使いの娘に与えていたのだろうな」|"You two must have given that summoner girl something to disprove that doctrine."
+seen05001:2383|Kotarou|「わかんないですけどね…」|"I don't know about all that..."
+seen05001:2385|Kotarou|「普通に学校生活してただけだし」|"All we did was go to school with each other like normal."
+seen05001:2387|Esaka|「普通か…」|"Like normal, eh?"
+seen05001:2389|Esaka|「普通であることが幸福であることを知るのだろうな、普通でないものは」|"Those who aren't normal learn that being normal equates to happiness."
+seen05001:2391|Esaka|「君たちを見ていても思う」|"I think the same looking at the both of you, as well."
+seen05001:2393|Kotarou|「………」|"......"
+seen05001:2395|Esaka|「だが…」|"But..."
+seen05001:2397|Esaka|「…幸福とはなんだ…？」|"What is 'happiness'...?"
+seen05001:2399|Kotarou|「………」|"......"
+seen05001:2401|Esaka|「我々は、誰かがそれを見つけるためにも生き延びねばならんのだ」|"We must keep ourselves alive so that people can discover that."
+seen05001:2403|Esaka|「…たとえ世界がどうなろうともな…」|"No matter how the world might end up..."
+seen05001:2404||幸福は、万人にとって同一項ではない。|Happiness isn't the same for all people.
+seen05001:2405||わかりあうって、なんて難しいことだろう…。|Gaining a mutual understanding is so hard...
+seen05001:2406||ちはやとのことは、その中でも奇跡的なことだったのかもしれない。|What just happened with Chihaya might've been a miraculous exception.
+seen05001:2407||３人で元来た道を引き返す。|The three of us head back the way we came.
+seen05001:2408||…来たときよりも魔物の残骸の数が多い。|There's a lot more familiar corpses than when I passed through here earlier.
+seen05001:2410|Kotarou|（超人のチームが動いたのか…）|(The superhuman team must be on the move...)
+seen05001:2411||…銃声だ。|I hear gunshots.
+seen05001:2413|Kotarou|「！？」|"...?!"
+seen05001:2415|Imamiya|「ご苦労さん」|"Good work."
+seen05001:2416||ひょい、と角から今宮さんが顔を出す。|Mr. Imamiya pops up from around the corner.
+seen05001:2418|Imamiya|「あらかた片付きました。施設の移転始めますんで、みんな撤収を」|"We've mostly cleaned things up. We're starting to relocate the facility, so everyone is evacuating."
+seen05001:2420|Esaka|「そうか」|"I see."
+seen05001:2422|Kotarou|「移転って…？」|"'Relocate'...?"
+seen05001:2424|Imamiya|「言葉のまんま。ここ、圧縮空間の中だから」|"Just as I said. This place is in a compressed space, after all."
+seen05001:2426|Imamiya|「ああ、圧縮空間ってのは…」|"Aah, a compressed space being..."
+seen05001:2428|Kotarou|「その辺は大体知ってますけど」|"I pretty much know the specifics."
+seen05001:2430|Imamiya|「じゃ、難しい話抜きで、ポップ地下室って知ってるかい」|"Okay, then I can keep it simple. You old enough to know what a 'Pop Basement' is?"
+seen05001:2432|Kotarou|「…いや」|"Uh, no..."
+seen05001:2434|Imamiya|「知らねえのかよ…まあ、お前学校とかでなんかに巻き込まれたりしてたろ」|"What, ya don't? Well, you remember getting caught in something at school, right?"
+seen05001:2436|Kotarou|「はぁ」|"Yes..."
+seen05001:2437||無限に続く廊下や、ありえない広大な空間。|The endless hallways, and that unbelievably huge empty space.
+seen05001:2439|Imamiya|「元々あんなとこにああいうのがあったわけじゃねえの。ありゃあ後付なんだ。そんな感じ」|"Well, that wasn't always there from the start. It was tacked on, so to speak."
+seen05001:2441|Kotarou|「わかったよーな、わからんような…」|"I feel like I'm getting it, but not at the same time..."
+seen05001:2443|Imamiya|「そんなんでいいよ。テレビが何で映るかとか、真面目に考えたことあっかい」|"Then that's fine. I mean, have you ever put serious thought into how a TV produces images?"
+seen05001:2445|Imamiya|「つかえりゃいーんだ」|"If it works, it works."
+seen05001:2447|Kotarou|「まあ、そうですけど」|"Well, true."
+seen05001:2449|Imamiya|「とりあえず、司令室戻るよ」|"Anywho, I'm heading back to the control room."
+seen05001:2450||歩き出す。|He starts walking away.
+seen05001:2451||…なんか、この人と話をしてると、釈然としないことが多い…。|I feel like I have more questions than answers whenever I talk to that guy.
+seen05001:2453|Imamiya|「しかし天王寺クン。お手柄２だね」|"Still, Tennouji. Y'did well, twofold."
+seen05001:2455|Kotarou|「はい？」|"I did?"
+seen05001:2457|Imamiya|「あの咲夜って魔物、片付けてくれたのはマジで助かる」|"You taking care of that 'Sakuya' familiar was a really big help."
+seen05001:2459|Imamiya|「…たまに出てきて邪魔して来るんだ。しかも手に負えねー」|"He sometimes comes to get in our way, and he's too much to handle."
+seen05001:2461|Kotarou|「………」|"......"
+seen05001:2463|Imamiya|「あんたらの学校生活も無駄じゃなかったってことだな」|"It means all of your days as a student weren't for nothing after all."
+seen05001:2465|Kotarou|「…なんすかそれ」|"...What's that supposed to mean?"
+seen05001:2466||なんか、カチンと来る言い方だった。|The way he phrased that ticks me off for whatever reason.
+seen05001:2468|Imamiya|「俺に判断できるのは、目標達成までの道筋とその評価。誰も情けや義理で兵士を雇ったりしねえよ」|"I can only judge people based on the steps they take to complete an objective and how efficiently they achieve their result. No one hires a soldier based on sympathy and honor."
+seen05001:2470|Imamiya|「戦場に出るってこたあそういうことだ」|"That's what it means to go out on the battlefield."
+seen05001:2472|Kotarou|「だからって…」|"Like I said, I don't..."
+seen05001:2473||言い掛けて、視界の隅に入るもの。|As I start my sentence, I catch something out of the corner of my eye.
+seen05001:2474||ローブを着た男。ガイアの魔物使いだ。|It's a robed man, a summoner of Gaia.
+seen05001:2475||…壁に背をつけて、座り込んでいる。|He's slumped on the floor with his back against the wall.
+seen05001:2477|Kotarou|「…？」|"...?"
+seen05001:2479|Imamiya|「さっき撃ったやつだ」|"One of them I just shot."
+seen05001:2481|Sizuru|「………」|"......"
+seen05001:2482||静流はその男に駆け寄る。|Sizuru runs over to the man.
+seen05001:2484|Sizuru|「………」|"......"
+seen05001:2486|Kotarou|「大丈夫なのか？」|"Will he be all right?"
+seen05001:2487||よく見れば、腹のあたりに大きな赤いシミが出来ていた。|Upon closer inspection, there's a huge red stain around his stomach.
+seen05001:2488||…静流は、首を横に振る。|Sizuru shakes her head.
+seen05001:2490|Kotarou|「………」|"......"
+seen05001:2492|Imamiya|「これが普通なんだよ」|"This is normal."
+seen05001:2494|Imamiya|「殺さないで争いをするなんてクリーンな戦場、どこにもありゃしねえ」|"You think you can fight a war without killing? You won't find a squeaky clean battlefield anywhere on Earth."
+seen05001:2496|Imamiya|「…お互い銃を持ってて、トリガーを引かずに争いを終わらせるなんてな、さっきの化け物とか、異常な戦闘力を持ってるやつくらいだ」|"If you're looking to end a war where both sides have guns without ever pulling a trigger, then you need to look for that monster from earlier―guys with combat skills out of this world."
+seen05001:2498|Imamiya|「普通はトリガーを引く。相手を撃ち殺す。先にやらなきゃやられるだけだ」|"Normally, you pull the trigger, you kill your opposition, and if you don't get them first, they'll get you."
+seen05001:2500|Imamiya|「そういうもんさ」|"That's it."
+seen05001:2502|Imamiya|「それによ、魔物ってやつは、召喚したやつの命を吸って動く」|"Also, familiars drain the summoner's life force to move."
+seen05001:2504|Imamiya|「こんな大規模に動かしてりゃ、どっちみちすぐに死んじまうだろうよ」|"And with them controlling a huge army of them like this, they're destined to die anyway."
+seen05001:2506|Imamiya|「…ま、最後のは俺なりのいいわけだな」|"Actually, that last part is just a pet theory of mine."
+seen05001:2508|Imamiya|「忘れてくれや」|"Just forget you heard it."
+seen05001:2509||今宮さんはそのまま歩いていく。|Mr. Imamiya proceeds to walk off.
+seen05001:2511|Kotarou|「………」|"......"
+seen05001:2512||争いの中で撃ち殺されて幸せだってのか？|Does he mean that guy was happy to get shot in the midst of combat?
+seen05001:2513||…殺すためのものに命を吸われて、そのまま死ぬことが幸せだって言うのか？|Or that he would have been happy dying from having his life force sucked dry by things designed to kill?
+seen05001:2514||違うだろう…。|That's not right...
+seen05001:2516|Kotarou|「そんなんじゃねえだろう…」|"That can't be it..."
+seen05001:2517||…元は俺と戦うことになったかもしれない敵だけど。|I might've had to fight this guy as an enemy...
+seen05001:2518||せめて、弔うくらいはいいんじゃないか。|But I think giving him a burial is the least we can do.
+seen05001:2519||俺はその男の肩を抱えた。|I take him by the shoulder.
+seen05001:2521|Kotarou|「……！」|"...!"
+seen05001:2522||なんだ？|What?
+seen05001:2523||死んでいるはずの男から、何か…線のようなものが…。|This man should be dead, but I see some sort of... line?
+seen05001:2524||その先に、魔物の残骸。|On the other end is a familiar's corpse.
+seen05001:2525||魔物を操る…コードに見える。|I can see the cord... controlling the familiar.
+seen05001:2526||何故俺に、そんなものが見える？|How am I able to see something like that?
+seen05001:2527||でも、わかった。|But I know.
+seen05001:2528||命を吸うという、繋がり…。|It's a link that feeds off his life force.
+seen05001:2529||左腕の、かさぶたを探る。|I feel for the scab on my left arm.
+seen05001:2530||リライター…。|A Rewriter...
+seen05001:2531||永劫に生きることになった、男…。|A man who ended up living forever...
+seen05001:2532||咲夜の言葉が脳裏を過ぎった。|Sakuya's words cross my mind.
+seen05001:2533||俺は、人間じゃ…なくなっている？|I'll... stop being human?
+seen05001:2535|Kotarou|（んな、バカな…）|(No way. Can't be...)
+seen05001:2536||声を思い出す。|I remember a voice.
+seen05001:2537||俺のこれまでをつないでくれた、あの声…。|The voice of someone that had been keeping me together my entire life up until that point...
+seen05001:2538||俺は、あれにずっと助けられて生きてきたんだ。|I've been living my life under their constant help.
+seen05001:2539||きっと、それは、その誰かにつながっていて…。|I'm sure that means I'm connected to whoever it is...
+seen05001:2540||この構図。|This dynamic.
+seen05001:2541||魔物使いと、その先にある魔物の残骸…。|The summoner and the corpse of the familiar over there.
+seen05001:2542||二人の間の、繋がり。|A connection between the two.
+seen05001:2543||こんなに温かい言葉なのに…ただひたすら、寒々しい。|That word makes it sound warm and inviting, but it's really cold and bleak.
+seen05001:2544||結論は一つだからだ。|There's only one conclusion, after all.
+seen05001:2545||俺は、人じゃなくて…。|I'm not a human...
+seen05001:2546||ふと、線が消えた。|Suddenly, the line vanishes.
+seen05001:2548|Kotarou|「………」|"......"
+seen05001:2549||違う。|No, it can't be.
+seen05001:2550||確かじゃない。|It's not certain.
+seen05001:2551||今は…忘れよう…。|I'll just put that out of my mind for now...
+seen05001:2552||だって、|After all,
+seen05001:2553||もしそうだとしても、| even if it is true,
+seen05001:2554||どうにもならないじゃないか。| there's nothing that I can do about it.
+seen05001:2555||司令室に戻ると、西九条さんが慌しく指示を出していた。|Once I make it back to the control room, I find Ms. Nishikujou frantically giving out orders.
+seen05001:2557|Nishikujou|「…今宮、生きてたわね」|"Imamiya, you're alive."
+seen05001:2559|Imamiya|「俺は生き残るんだってば」|"Geez, I told ya I'd survive."
+seen05001:2561|Nishikujou|「話は後回し。鍵が見つかったわ」|"We'll talk later. We've found the Key."
+seen05001:2563|Imamiya|「…マジか。『目』は？」|"Seriously? And the Eyes?"
+seen05001:2565|Nishikujou|「表で動いてる部隊は魔物と交戦中。鍵まで到達できるかどうか…」|"Our squads on the surface are currently fighting familiars. It's unclear whether or not they can reach the Key..."
+seen05001:2567|Imamiya|「見つかったってことは、共鳴は始まってるってことか」|"If we found it, that means it must be starting its resonance, then?"
+seen05001:2569|Nishikujou|「まだ影響は出ていないけど、もう確保なんて言ってられない。即時破壊ね」|"No effects are currently visible, but securing it is no longer an option. We must destroy it immediately."
+seen05001:2571|Nishikujou|「…ですよね、江坂団長」|"You agree, right, Captain Esaka?"
+seen05001:2572||江坂さんは黙って頷く。|Mr. Esaka silently nods.
+seen05001:2573||西九条先生はそれに頷き返した。|Ms. Nishikujou nods back in reply.
+seen05001:2575|Nishikujou|「出せる戦力は全て集中させる。ここが正念場よ」|"We'll concentrate all of our available forces. This is a make-or-break situation."
+seen05001:2577|Imamiya|「ちっ、まさか地元が主戦場になるとはねえ」|"Tch, can't believe the principal battlefield is our hometown."
+seen05001:2579|Imamiya|「隊を集めてすぐに出る。状況は各小隊へ直接無線を飛ばせ」|"We're assembling and deploying the teams immediately. Radio the situation to each platoon."
+seen05001:2581|Operator|「外部から通信です。回線、開きます」|"Outside transmission, sir. Opening up the line."
+seen05001:2583|Imamiya|「おい？　んなこといってねえで早く状況だけ…」|"Hey. Forget that, and focus on updating the..."
+seen05001:2585|Operator|「ゲンナジー副団長からなのですが」|"It's from Vice-Captain Gennady, sir."
+seen05001:2587|Imamiya|「あのおっさんがぁ？　なんだよ」|"From the old-timer? The hell?"
+seen05001:2589|Operator|「…開きます」|"Patching through now."
+seen05001:2591|Mr. Gen|『よぉ…わりいな、忙しいときによ』|"Heya. Sorry t'catch ya when yer busy."
+seen05001:2593|Kotarou|「…ゲンさん？」|"Mr. Gen...?"
+seen05001:2594||いつものキップのいい声じゃない。弱々しい吐息が漏れている。|He doesn't sound like his usual chipper self. He's feebly panting, as well.
+seen05001:2596|Mr. Gen|『わりいな…やっちまったみてえだ』|"Sorry. Looks like I messed up."
+seen05001:2598|Imamiya|「なんすか…なにが？」|"Wait, what? What happened?"
+seen05001:2600|Mr. Gen|『やつら、公園にまで魔物持ち出してきやがってな…』|"The bastards brought familiars to the park, too..."
+seen05001:2602|Mr. Gen|『今、うちのが処理してるとこさ…』|"My guys are dealin' with them now..."
+seen05001:2604|Nishikujou|「待ってください、ゲンナジーさんの状況を…」|"Wait a second. Mr. Gennady, your status..."
+seen05001:2606|Mr. Gen|『元より引退同然の身じゃねえか、俺一人の戦力なんざミジンコみてえなもんよ』|"Y'know that I was practically retired to begin with. I'm 'bout as strong as a flea all by myself."
+seen05001:2608|Mr. Gen|『しかしまあ、歳ってなあ怖いねぇ』|"Still, y'know, age is a scary thing."
+seen05001:2610|Nishikujou|「冗談はいいからあなたの状態を教えてください！」|"Enough joking and tell us your status, please!"
+seen05001:2612|Mr. Gen|『あぁ、こりゃあ…死ぬなぁ…』|"Ah, yeah, I'm fixin'... to die..."
+seen05001:2614|Mr. Gen|『ちょいと張り切りすぎてよ…ガキ一人助けて…腹ぁ食いやぶられっちまった…』|"I got a little too eager... Tried to save a kid... and they tore a hole in m'gut..."
+seen05001:2616|Sizuru|「……！」|"...!"
+seen05001:2618|Imamiya|「救護班は！？　近くから回せるか！？」|"Where's the medics?! Can we deploy them near his location?!"
+seen05001:2620|Mr. Gen|『いけねえなあ、この切羽詰った状況でテメエ、使えねえおっさん一人に兵を割く気かよ』|"Don't do that! Y'gonna cut into your forces when things are this bad just to save one useless old man?"
+seen05001:2622|Imamiya|「………」|"......"
+seen05001:2624|Imamiya|「…そっすね…そうですね…」|"Yeah... Yes, you're right..."
+seen05001:2626|Mr. Gen|『なあ、そこにゃ若いもんはいるか』|"Say, are the youngsters there with ya?"
+seen05001:2628|Kotarou|「ゲンさんっ！」|"Mr. Gen!"
+seen05001:2630|Mr. Gen|『おお、小僧…静流嬢とはうまくやってっか』|"Ooh, it's you, laddie. Things goin' good with your lassie, Sizuru?"
+seen05001:2632|Kotarou|「………」|"......"
+seen05001:2634|Kotarou|「死にそうだってのに…んなこと言われたら、俺…何言っていいかわかんねえよ…」|"You said you're going to die... Now that I've heard that, I... don't know what I should say."
+seen05001:2636|Mr. Gen|『がっ…ぐ、ぐははははっ…』|"Gah... G-Ghh-hahahaha..."
+seen05001:2638|Mr. Gen|『湿っぽいのは、苦手でよ…』|"I'm not good at this sappy stuff..."
+seen05001:2640|Mr. Gen|『わりいな、ほんとはよ…おめえらみたいなのが、こんな思いしなくていいようにしなきゃいけなかったんだがよぉ…』|"Sorry. Truth is... I should have tried to make sure you kids wouldn't have to go through any of this, but..."
+seen05001:2642|Mr. Gen|『いやだよなぁ、身内死ぬってのはよ』|"Sure does suck to see someone ya know die."
+seen05001:2644|Kotarou|「ゲンさん…」|"Mr. Gen..."
+seen05001:2646|Mr. Gen|『団長、いるか』|"Captain, ya there?"
+seen05001:2648|Esaka|「ここにいるぞ、ゲンナジー」|"I'm right here, Gennady."
+seen05001:2650|Mr. Gen|『…もう４０年前になるか…』|"It's been forty years already, eh?"
+seen05001:2652|Mr. Gen|『中東でよ、ガイアの拠点攻めたことがあったよなあ…』|"Remember back in the Middle East, when we attacked Gaia's base?"
+seen05001:2654|Esaka|「あの時のことか…」|"Back then? I remember."
+seen05001:2656|Mr. Gen|『ガキ、殺さなきゃなんなかった…』|"I had to kill a kid."
+seen05001:2658|Mr. Gen|『今でもよ、時々夢に見んだ…』|"I sometimes see it in my dreams."
+seen05001:2660|Esaka|「あれは私がやったことだ。お前が気に病むことではないと…」|"That was because of my actions. It isn't something that should weigh on your conscience."
+seen05001:2662|Mr. Gen|『そうはいかねえよ。銃口むけたのは俺だ』|"Yeah, right. I'm the one who pointed the barrel at 'im."
+seen05001:2664|Mr. Gen|『わかんだよな…』|"I know..."
+seen05001:2666|Mr. Gen|『あんときの魔物使いたちよ…必死だったな』|"The summoners back then... They were desperate."
+seen05001:2668|Mr. Gen|『わかんだよ…』|"I know for sure..."
+seen05001:2670|Mr. Gen|『あいつらも、こうだったんじゃねえかって…』|"This is how they must've felt back then..."
+seen05001:2672|Mr. Gen|『今度は、俺がガキ守って死んでんだ…』|"And this time, I'm dyin' after savin' a kid..."
+seen05001:2674|Mr. Gen|『なぁ…』|"Say..."
+seen05001:2676|Mr. Gen|『止めにしてえなぁ、本当にこんなのはよ…』|"End this crap, will ya? Once 'n for all..."
+seen05001:2678|Operator|「ノエより報告が…公園の林の中で子供を一人保護したとのことです…」|"Noe is reporting in. He says that he has secured a child in a patch of woods in the park..."
+seen05001:2680|Mr. Gen|『生きてたか』|"He's alive, eh?"
+seen05001:2682|Mr. Gen|『よかった…』|"That's great..."
+seen05001:2684|Mr. Gen|『…罪滅ぼしになんのかな…』|"Wonder if that'll act as atonement..."
+seen05001:2686|Esaka|「…なるさ」|"It will..."
+seen05001:2688|Mr. Gen|『でもよぉ、俺ぁ地獄行きだろうな…』|"But still, I'm probably headed straight t' hell..."
+seen05001:2690|Mr. Gen|『俺達はよぉ…』|"All of us, in fact..."
+seen05001:2692|Esaka|「案ずるな…例えそうだとしても、じきに私も同じ地獄へいくだろう」|"Don't worry. Even if that were the case, I'll be heading to hell with you soon enough."
+seen05001:2694|Esaka|「地獄の獄卒相手に酒でも酌み交わすか」|"Let's share a spot of sake with the demon guards in hell, shall we?"
+seen05001:2696|Mr. Gen|『いいねぇ…鬼殺しなんて持ってったら、あちらさん…どんな顔すんだろうねぇ…』|"Sounds good... Think if I brought Onigoroshi sake, it'd rub 'em the wrong way? Demon killer, ya know..."
+seen05001:2698|Mr. Gen|『…やべえな、そろそろ…』|"Shit, I'm 'bout done..."
+seen05001:2700|Esaka|「………」|"......"
+seen05001:2702|Mr. Gen|『なあ、わけえの…』|"Hey, young'uns..."
+seen05001:2704|Mr. Gen|『おめえらにゃあ、こんな思いさせたくねえなぁ…』|"I don't wanna put'cha both through somethin' like this..."
+seen05001:2706|Mr. Gen|『いいもんだよ…人生ってやつは…』|"Life's good, y'know..."
+seen05001:2708|Mr. Gen|『いいもんだけ、残して…やりてぇ…なぁ…』|"I wanna... leave you... only good things..."
+seen05001:2710|Esaka|「…ゲンナジー…！」|"Gennady...!"
+seen05001:2712|Operator|「通信、途絶えました…」|"The transmission has cut off, sir..."
+seen05001:2714|Nishikujou|「…あんなに死にそうにない人だったのに」|"He was the type of man I'd never imagine dying..."
+seen05001:2716|Sizuru|「………」|"......"
+seen05001:2718|Imamiya|「………」|"......"
+seen05001:2720|Esaka|「人とは例外なく死ぬものだ。命とはそういうものだ。あっさりと失われる」|"No one is an exception from death. That is life. Something quickly and easily lost."
+seen05001:2722|Esaka|「私も団員達と合流するとしよう…」|"I should reconvene with my squadron members..."
+seen05001:2723||江坂さんはそれだけ言い残し、足早に出ていった。|Mr. Esaka quickly leaves the room.
+seen05001:2725|Kotarou|「………」|"......"
+seen05001:2726||江坂さんとゲンさんの関係は、俺には想像でしかわからない。|I can only imagine what Mr. Esaka and Mr. Gen's relationship must've been like.
+seen05001:2727||ただ、きっと…。|But I'm sure...
+seen05001:2729|Kotarou|（…俺達なんかよりよっぽど辛いはずだ…）|(It was probably way rougher than me and Sizuru's...)
+seen05001:2731|Nishikujou|「天王寺君、静流ちゃん」|"Tennouji, Sizuru."
+seen05001:2733|Kotarou|「はい…」|"Yes."
+seen05001:2735|Nishikujou|「状況は聞いての通りよ。人手は多いほうがいい」|"The situation is as you heard. The more hands on deck, the better."
+seen05001:2737|Nishikujou|「単独で突入できる戦力は静流ちゃん、あなたくらいなの」|"The only fighter we have who can go in there on their own is you, Sizuru."
+seen05001:2739|Nishikujou|「それと、すぐに動ける『目』も、天王寺君だけ…」|"And the only available Eye we have is you, Tennouji..."
+seen05001:2741|Nishikujou|「…任せられないかしら」|"Can I entrust these tasks to you?"
+seen05001:2743|Kotarou|「………」|"......"
+seen05001:2744||さっきのガイアの男の死体を思い出した。|I recall the corpse of the Gaia follower from earlier.
+seen05001:2745||…怖い。|I'm scared...
+seen05001:2746||殺し合いなんて漫画やテレビの中だけのことだ。|Bloodshed only exists in manga and on TV.
+seen05001:2747||ずっとそう思っている。今でも思ってる。|That's what I always thought. I still do.
+seen05001:2748||現実に在っちゃいけないんだ。|It's not something that should exist in real life.
+seen05001:2749||でも…。|But...
+seen05001:2751|Kotarou|「やんないと、先もなくなっちゃうんですよね」|"If I don't, then the future is doomed, right?"
+seen05001:2753|Kotarou|「やるしかないじゃないですか…」|"This is what I have to do, right?"
+seen05001:2755|Nishikujou|「やらなくていい選択肢だってあるのよ」|"You could choose not to do it, as well."
+seen05001:2757|Nishikujou|「命の危険を感じて、私たちに全て任せるほうが賢いと思う」|"It might be wiser to leave everything to us if you're feeling mortal peril."
+seen05001:2759|Kotarou|「………」|"......"
+seen05001:2760||考えた。|I think.
+seen05001:2761||これまで、俺の人生なんて短いもんだと思うけど、その中でも一番考えた。|I think the most I've ever thought in my admittedly short life.
+seen05001:2762||自分のこと。|About myself.
+seen05001:2763||森でのこと。|About what happened in the forest.
+seen05001:2764||街のこと。|About the town.
+seen05001:2765||人たちの暮らしてる『今』のこと。|About the moment we live in now.
+seen05001:2766||小鳥のこと。|About Kotori.
+seen05001:2767||吉野のこと。|About Yoshino.
+seen05001:2768||今目の前で起こったゲンさんのこと。|About what happened to Mr. Gen just now.
+seen05001:2769||江坂さん、西九条さん、今宮さん、それに傷つき倒れていった人たち…。|About Mr. Esaka, Ms. Nishikujou, Mr. Imamiya, and the people hurt and laid out...
+seen05001:2770||そして、静流のこと。|And about Sizuru.
+seen05001:2771||もし、そのことで少しでも平穏が、手に入るなら。|If it'll help us attain even the smallest bit of peace in the future...
+seen05001:2772||こんな意味の分からない争いを止める要素になるんだったら。|If I can help stop this senseless war from continuing...
+seen05001:2774|Kotarou|「行きます」|"I'll go."
+seen05001:2775||答えは一つだった。|My answer is short and simple.
+seen05001:2777|Nishikujou|「………」|"......"
+seen05001:2778||西九条さんはうなずく。|Nishikujou nods.
+seen05001:2780|Nishikujou|「…静流ちゃんはライフルを受け取ってきてちょうだい。その後はガレージへ」|"Sizuru, grab yourself a rifle. Then, head to the garage."
+seen05001:2782|Nishikujou|「天王寺君は、少し残ってくれるかしら」|"Tennouji, could you stay here for a moment?"
+seen05001:2784|Sizuru|「………」|"......"
+seen05001:2786|Nishikujou|「大丈夫、準備して来てちょうだい」|"Don't worry. Just go get ready."
+seen05001:2788|Sizuru|「………」|"......"
+seen05001:2789||静流は幾度か振り返りながら、部屋を出て行った。|Sizuru looks back a few times before finally exiting the room.
+seen05001:2791|Kotarou|「あの、話って？」|"Um, you wanted to talk?"
+seen05001:2793|Nishikujou|「…先に話しておいたほうがいいと思ったの」|"I thought I should tell you beforehand."
+seen05001:2795|Nishikujou|「天王寺君、あなた…」|"Tennouji, you're..."
+seen05001:2798||……。 / ………。 / …電気の壊れた通路を抜けていく。|I head down a passageway with broken lights.
+seen05001:2799||不思議と穏やかな気分だった。|I feel strangely calm.
+seen05001:2800||今聞いたばかりの言葉を頭の中で反芻する。|The words I just heard are still ringing in my head.
+seen05001:2802|Kotarou|（…こういう時って、もっと焦るもんだと思ってた）|(I thought I'd be freaking out more in this kind of situation.)
+seen05001:2803||いずれ…。|Eventually...
+seen05001:2804||いずれ、訪れることだ。|It had to happen eventually.
+seen05001:2805||俺は一歩一歩、黄泉路のような通路を進んでいく。|Step by step, I proceed down this bleak and hellish path.
+seen05001:2806||そこは、一人で歩かなければならない道だ。|It's a path that I need to walk alone.
+seen05001:2807||たとえこの先に静流が待っていて、また同じような道を歩むとしても。|Even if Sizuru is waiting up ahead, and even if she's walking a similar path.
+seen05001:2808||いずれは……。|Eventually...
+seen05001:2809||広い空間に出る。|I exit into a wide-open space.
+seen05001:2810||所狭しと車両が並べられていた。|It's jam-packed with lined-up vehicles.
+seen05001:2812|Kotarou|（…これ、軍用の装甲車か）|(These are... military vehicles?)
+seen05001:2813||写真で見たことがある。|I've seen them in photos before.
+seen05001:2814||何でもありだな…。|They've got everything...
+seen05001:2815||ガレージの隅に、静流の姿を見つける。|I spot Sizuru in the corner of the garage.
+seen05001:2816||大型スクータータイプのバイクに向かい、ベルトを巻きつけていた。|She heads towards a large scooter-type motorcycle and wraps a belt around it.
+seen05001:2817||軍用のものではないが、市販の中ではかなりの荷物を積載できるタイプだ。|It's not a military-grade vehicle. Instead, it's something commercially available, capable of carrying a decent amount of cargo.
+seen05001:2819|Kotarou|「静流」|"Sizuru."
+seen05001:2822|Kotarou|「静流？」|"Sizuru?"
+seen05001:2823||返事がない。|She doesn't answer.
+seen05001:2824||何か、バイクに物を積み込んでるみたいだけど…。|She seems to be loading the bike with stuff...
+seen05001:2826|Kotarou|「…またサイレンか」|"Sirens again?"
+seen05001:2827||襲撃か？|A raid?
+seen05001:2829|Kotarou|「…おい」|"Hey."
+seen05001:2830||静流、まだ気付いてない？|Sizuru still hasn't noticed?
+seen05001:2831||まさか、この状況で音楽なんて聴いてるわけでもないだろうし…。|There's no way that she would be listening to music in this situation, either...
+seen05001:2832||歩み寄り、肩を掴む。|I walk toward her and grab her shoulder.
+seen05001:2834|Sizuru|「………！？」|"...?!"
+seen05001:2836|Kotarou|「さっきから声をかけてたんだけど…」|"I've been calling you for a while now..."

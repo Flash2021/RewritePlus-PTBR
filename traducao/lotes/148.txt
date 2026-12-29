@@ -1,0 +1,300 @@
+seen02000:8232||そういうものだ。|That's just how it works.
+seen02000:8233||同様に、ちびもすに対してもまったく動けなかった。|And Chibimoth is just like that truck.
+seen02000:8234||焦って早いタイミングで横に逃げようとしても、相手に軌道修正をする余裕を許した。|If I try to dodge too early, he has enough time to correct his course.
+seen02000:8235||ホーミング突進。チートだと思った。|A homing charge. That's absolutely cheating.
+seen02000:8236||回避はギリギリでなければならなかった。|The only way to avoid it is to jump at the very last second.
+seen02000:8237||理屈はわかっても、実行は難しい。|But even though I understood it in my head, it was hard to pull off in a real-life situation.
+seen02000:8238||何度も失敗し、何度もどつかれた。|I messed up countless times, getting thrown all over the place.
+seen02000:8239||ようやくまともに回避できるようになったのは１２戦目くらいからだ。|After around the twelfth battle, I finally started to get the hang of it.
+seen02000:8240||２０戦目くらいには、３回に２回は回避できるようになった。|And by the twentieth, I got used to it to an extent that I could dodge two out of three charges.
+seen02000:8241||でもこのあたりが限界。|But that was my limit.
+seen02000:8242||いつでも１００％回避するなんて無理。|It's impossible to raise my dodge ratio to 100%.
+seen02000:8243||いずれ必ず敵の攻撃を受ける。|I always get hit sooner or later. It's unavoidable.
+seen02000:8244||闘争とは、危機一髪な黒ひげにも似たリスキーな行為なのだ。|Fighting a battle is a risky act that always requires some luck to survive.
+seen02000:8245||攻撃には、また別の難しさがある。|And on top of that, attacking has a whole different set of challenges, as well.
+seen02000:8246||ブレードの刃を潰して実際にヒットさせにいってるのだが、当てたと思っても外すことが多い。|I managed to hit him a few times, but I mostly ended up missing no matter how sure of my strike I was.
+seen02000:8247||動き回っている相手との距離感を掴むのは難しい。|It's hard to judge the distance of something that's constantly moving.
+seen02000:8248||そして闘争では、位置や距離というものは目まぐるしく変化する。|And no one ever stays still in real battle situations, either.
+seen02000:8249||ラグビーボールをキャッチするのが難しいのと一緒だ。|It's kind of similar to how catching a rugby ball is difficult.
+seen02000:8250||３０回くらい模擬戦をして、一回もかすらなかったというのが我ながら笑える。|I can't help but smile at my own incompetence after realizing I haven't delivered a single decisive attack in thirty battles.
+seen02000:8251||俺超弱。|I suck.
+seen02000:8252||というかちびもすが素早くて強い。|Or rather, Chibimoth is fast and strong.
+seen02000:8254|Kotarou|「…おまえ、グレート」|"...You're amazing."
+seen02000:8256|Chibimoth|「もっす」|"Moth."
+seen02000:8257||素人に、まっとうな丁々発止は無理だとわかった。|I understand that parrying and advanced blade techniques are impossible for an amateur.
+seen02000:8258||ということで、絡め手を解禁することにした。|As such, I decide to unseal my wrestling techniques instead.
+seen02000:8259||ブレードを一度崩壊させ、手首のあたりをリストカットする。|I let my blade dissipate for now and slice my wrist.
+seen02000:8261|Kotarou|「…さあ来い！」|"...Come at me!"
+seen02000:8263|Chibimoth|「もっ！」|"Moph!"
+seen02000:8264||ブレードを再展開せずに模擬戦開始。|I begin another round without forming my weapon.
+seen02000:8265||ちびもすが突進してくる。俺は待つ。|Chibimoth charges at me. I wait.
+seen02000:8267|Kotarou|（まず回避だ…）|(First, I've got to dodge...)
+seen02000:8268||接近するちびもすの進路から、闘牛士のように直前で飛び退く。|I jump out of Chibimoth's trajectory at the last moment like some kind of matador.
+seen02000:8269||ヒヤッとしたが、まずは成功。|Cold sweat is soaking my back, but it worked.
+seen02000:8271|Kotarou|（ここで…）|"And now..."
+seen02000:8272||〈鍵〉のリボンの閃きを印象する。|I visualize how the Key's ribbons dance in the air.
+seen02000:8273||俺の中距離戦術は、あれと似ている。|My mid-range fighting style looks kind of like that, too.
+seen02000:8274||手首の傷口から、エネルギーの帯がたぐり出される。|I let a string of pure energy splatter out of my wrist.
+seen02000:8275||ブレードを固める際に気付いた。ある程度なら、固まる前に操れる。|I've noticed when forming my blade that I can control it to an extent even before shaping it.
+seen02000:8276||操作可能な時間は数秒に満たない。|Though only for a few seconds, at best.
+seen02000:8277||だが、接近戦ではどのみちそれ以上の猶予はない。|But you hardly ever need more than that in close-quarters combat.
+seen02000:8278||意思を持つ鞭のように帯はしなり、ちびもすの後ろ脚に絡みついた。|As though it has a will of its own, the string of energy bends, wrapping around Chibimoth's hind feet.
+seen02000:8279||すぐに帯は固まって砕け散るが、ちびもすはつんのめって体勢を崩した。|It quickly solidifies and shatters, but it also succeeds in upsetting Chibimoth's balance in the process.
+seen02000:8280||横腹にキック。|I kick him in the side.
+seen02000:8282|Chibimoth|「…んもっ」|"...Nmoth!"
+seen02000:8283||丸い体格が災いしてか、ごろごろと転げた。|The round shape of his body turns out to be his undoing, sending Chibimoth rolling through the grass.
+seen02000:8285|Kotarou|「うおー、やったー！」|"Yeah! I did it!"
+seen02000:8286||ガッツポーズ。|I make a victory pose.
+seen02000:8287||後ろで拍手が起こる。|Suddenly, I hear applause from behind me.
+seen02000:8290|Kotori|「やったねー」|"You did it!"
+seen02000:8292|Kotarou|「おー、小鳥。初の技ありだよ」|"Ohh, Kotori. You've just witnessed the birth of my first special technique."
+seen02000:8294|Kotori|「見てたけど、なかなか面白い使い方だね」|"Yeah, that was quite an interesting way to use it."
+seen02000:8296|Kotarou|「本当はすぐブレード作って斬りつけられればベストなんだけど、タイムラグあるからこーいう連携だ」|"It'd be better if I could form the blade and swing it instantly, but it takes time to mold it into a shape."
+seen02000:8298|Kotarou|「もうちょっと強い技があるといいんだけど」|"I wish I could come up with something a bit stronger, though."
+seen02000:8300|Kotori|「〈鍵〉の一部だから、弱いってことはないんだろうけど」|"It's part of the Key, so I can't imagine it being weak."
+seen02000:8302|Kotori|「生命維持の方がメインだしね」|"But its main function is probably maintaining your life, so..."
+seen02000:8304|Kotarou|「いいさ、あるものをうまく使うよ」|"That's all right. I'll just use what I have."
+seen02000:8306|Kotori|「使わないに越したことはないんだけど」|"I'd rather it didn't come to that."
+seen02000:8308|Kotarou|「そのあたりはうまいこと考えておくよ」|"We'll... have to see."
+seen02000:8310|Kotori|「ううん、瑚太朗君が戦うようなことにはさせないから…」|"No, I'll make sure you won't need to fight."
+seen02000:8312|Kotarou|「…ん」|"...Okay."
+seen02000:8314|Kotori|「ところで、瑚太朗君が持ってきたカメラって、まだ使える？」|"By the way, is the camera you brought still usable?"
+seen02000:8316|Kotarou|「ああ、予備バッテリーもあるから、まだ使えるはず」|"Yeah. I have a spare battery, so it should work."
+seen02000:8317||その辺の装備も、オカ研時代の癖で荷物に入れてきてしまっていた。|I ended up packing it out of habit from my ORS days.
+seen02000:8319|Kotori|「ちょっと貸してもらっていい」|"I'd like to borrow it for a little."
+seen02000:8321|Kotarou|「元々小鳥からの借り物じゃん。もちろんいいけど、何に使うんだ？」|"It was yours to begin with, so of course you can have it. What for, though?"
+seen02000:8323|Kotori|「魔物にしょわせて、偵察に使えるかなって」|"I was thinking about combining it with a familiar and using it for scouting."
+seen02000:8325|Kotarou|「また？」|"Again?"
+seen02000:8327|Kotori|「できる限り、ずっと偵察は続けたいの」|"I'd like to scout as much as possible while we still can."
+seen02000:8329|Kotarou|「そうか…俺の荷物にあるから、勝手に持ってっちゃっていいぞ」|"I see... It's in my bag, so you can just take it."
+seen02000:8331|Kotori|「あんがと。まだ続ける？」|"Thanks. Are you going to continue?"
+seen02000:8333|Kotarou|「そうね。もうちょっと」|"Yeah. Just for a little bit more."
+seen02000:8335|Kotori|「…怪我しないように」|"...Just don't get hurt."
+seen02000:8336||ぴんと背筋を伸ばして歩いていく背中は、普段のあいつよりずっと大人びて見えた。|The sight of Kotori's straight back as she strides away with confident steps makes her look much more mature than I remember.
+seen02000:8337||疲労を決意で支えて、凛然と。|Her hard work and determination have given her a different air.
+seen02000:8338||１０年間以上、小鳥はここでドルイドとしての契約を果たしてきた。|Kotori dutifully fulfilled her contract for over ten years in this place.
+seen02000:8339||いまだに全容は不明だが、立派なことだと思う。|I still don't know the exact details of her duties, but it's still incredible nonetheless.
+seen02000:8340||そしてその力で、俺も救われた。|And her powers... even saved my life.
+seen02000:8342|Kotarou|（恩を返したい…が）|(I've got to pay her back.)
+seen02000:8343||偵察…よほど予断を許さない状況らしい。|The situation requires proper scouting... We don't have the leeway to rely on predictions anymore.
+seen02000:8344||…強くなりたい。|...I want to become strong.
+seen02000:8345||コミックヒーローのように強く。|Like a superhero from a comic book.
+seen02000:8346||無理な話ではある。|Though I know that's impossible.
+seen02000:8347||せめて年単位の時間があれば。|If I just had a year...
+seen02000:8348||もっと経験を積める環境にいたなら。|If I could have spent more time in this kind of environment and built up experience.
+seen02000:8349||後悔だけが山とある。|All I have at the moment is a mountain of regrets.
+seen02000:8350||今できることをしよう。決意を改めた。|Instead of thinking about what could've been, I have to focus on doing what I can.
+seen02000:8351||ちびもすが足下に立って、俺を見上げていた。|Chibimoth stands by my feet, looking up at me.
+seen02000:8353|Kotarou|「ちび、もういっちょ頼む」|"Chibi, help me out for a bit more."
+seen02000:8355|Chibimoth|「もすっ」|"Moth!"
+seen02000:8357|Kotarou|「…ただいま」|"...I'm back."
+seen02000:8359|Kotori|「おつかれ」|"Welcome back."
+seen02000:8361|Kotori|「特訓はどうだった？」|"How did training go?"
+seen02000:8363|Kotarou|「…気休めだった」|"...It was more to make myself feel better than anything."
+seen02000:8365|Kotori|「一朝一夕には、どうしてもね」|"There's little you can do to improve within a single day."
+seen02000:8367|Kotarou|「まったくだ…」|"Tell me about it..."
+seen02000:8368||小鳥は穏やかな顔をしている。|Kotori has a peaceful expression on her face.
+seen02000:8369||やんちゃな子供を見守る母親のような。|Like that of a mother looking over her rowdy child.
+seen02000:8370||俺という戦力は、あてにされていないことがわかる。|I can tell that she doesn't consider me an asset.
+seen02000:8371||…当然か。|...Not that I can blame her.
+seen02000:8372||ちょうどリーフバードが舞い降りてきた。小鳥はそれを迎える。|At that moment, the leaf bird lands on Kotori's hand.
+seen02000:8374|Kotarou|「また飛ばしたのか」|"You sent it out again?"
+seen02000:8376|Kotori|「三度目にてそうろう」|"'Tis the third time."
+seen02000:8378|Kotarou|「カメラないけど？」|"I'm not seeing the camera, though."
+seen02000:8380|Kotori|「飛ぶタイプの魔物じゃバランス崩しちゃって無理だった」|"It messed up the aerodynamics, so I couldn't use it."
+seen02000:8382|Kotori|「別の使い方を考えるよ」|"I'll try to figure something else out."
+seen02000:8383||言いながら、リーフバードを両手で包む小鳥。|Kotori embraces the leaf bird with her hands.
+seen02000:8384||情報の読み出しをしている、らしい。|That's probably how she scans it for information.
+seen02000:8386|Kotori|「…凶報」|"...Bad news."
+seen02000:8387||まとう態度は、おだやかではなくなる。|Her peaceful expression is gone in an instant.
+seen02000:8389|Kotori|「このあたり一帯の森に、魔物が大量に放たれてる。すごい数。空を飛ぶのもいるね…」|"There's been a lot of beasts deployed in this area. Like, a LOT a lot, and there's aerial ones, too."
+seen02000:8391|Kotarou|「どうしていきなり？」|"Why so suddenly?"
+seen02000:8393|Kotori|「敵対勢力の排除。大物がやられちゃったから、大事になったんだと思う」|"I don't think it's related to us. One of their big beasts was killed by the opposing faction here, so they're probably increasing their forces to fend them off."
+seen02000:8395|Kotarou|「敵対勢力ってのも謎だよな。俺が見たのは生身の人間だったけど」|"This opposing faction is strange. From what I could see, they were just normal people."
+seen02000:8397|Kotarou|「本気で政府のスタッフだったりして…」|"What if they're actually with the government or something..."
+seen02000:8398||和製ＭＩＢ（メン・イン・ブラック）。|The Japanese MIB (Men in Black).
+seen02000:8399||対する魔物使い組織ＭＩＲ（メンインローブス）。|And they're fighting the MIR (Men in Robes).
+seen02000:8402|Kotori|「それと…やっぱり〈鍵〉を狙ってるんだろうね」|"And... I'm pretty sure all of them are after the Key."
+seen02000:8404|Kotarou|「魔物ってどんくらいいるの？」|"How many beasts did your bird spot?"
+seen02000:8406|Kotori|「数え切れないくらいの反応だった…」|"There were too many to count."
+seen02000:8408|Kotori|「１０分歩けばエンカウントしちゃうくらいの密度だ」|"It's so dense that you'd run into a monster encounter every ten steps."
+seen02000:8410|Kotarou|「リアルＲＰＧ来たな」|"Sounds like a real-life RPG."
+seen02000:8412|Kotarou|「経験値稼ぎするか」|"Maybe I should go out to farm some experience."
+seen02000:8414|Kotori|「死ぬ。死ぬされる」|"You'll die. You'll be deaded."
+seen02000:8416|Kotarou|「死ぬされるんだ…」|"I'll be deaded, huh..."
+seen02000:8418|Kotori|「あと森のはずれの方に、引きあげていく強い反応があった…」|"Also, I sensed a strong presence leaving the forest."
+seen02000:8420|Kotori|「あれは敵対勢力なんだと思う」|"It was probably the opposing faction."
+seen02000:8422|Kotarou|「少数精鋭みたいな感じだったし、撤退したのかもな」|"They looked like a small infiltration force, so they may have retreated."
+seen02000:8424|Kotori|「困ったことになったよ…」|"This is bad..."
+seen02000:8426|Kotori|「制空権も取られちゃったし、魔物を広範囲に分布されると、まずいことが判明しちゃう」|"They've achieved air superiority, and with so many beasts scouring the area, they might find us even if they can't see us."
+seen02000:8428|Kotarou|「とは？」|"What do you mean?"
+seen02000:8430|Kotori|「魔物をいっぱい放すと、地図上ではこの工房のところだけぽっかりと空白になるの」|"If they send hundreds of beasts to map every meter of the forest, they'll end up with a map that has an obvious empty space where the workshop is."
+seen02000:8432|Kotori|「結界は外からの侵入も拒むから」|"They'll see where the barrier is turning all the beasts away."
+seen02000:8434|Kotarou|「認識は誤魔化せても、地理上の実態は隠しようがないな」|"I guess you can mess with their senses, but you can't do anything about the actual geography."
+seen02000:8436|Kotori|「隠蔽する神通力が働いている。そのことに気付かれたらアウトだろうね」|"We're finished the moment they realize there's some force working to hide something here."
+seen02000:8438|Kotori|「…ん。考えなきゃ」|"...Hm. I have to think."
+seen02000:8440|Kotarou|「手伝おうか？」|"Need help?"
+seen02000:8442|Kotori|「………」|"......"
+seen02000:8443||ぶつぶつ呟きながら、小鳥はまた作業場に戻る。|Kotori returns to her working space while mumbling something under her breath.
+seen02000:8445|Kotarou|「晩飯はー？」|"What about dinner?"
+seen02000:8447|Kotori|「………」|"......"
+seen02000:8448||聞こえてないなありゃ。|Doesn't look like she can hear me.
+seen02000:8449||俺は畑に実っている白い実をもいで、小鳥に持っていった。|I gather some white fruit from the field and bring them to Kotori.
+seen02000:8451|Kotori|「むーんむーん」|"Hmmmmmm."
+seen02000:8452||地図とにらめっこをして唸っていた。|I find her staring and moaning at the map.
+seen02000:8453||地図上には、動物の形をした画鋲が円状の並びでぷすぷす刺してある。|A bunch of pins shaped like animals encircle a round area on it.
+seen02000:8454||囲む範囲は、工房エリアなのだろう。|That's probably the workshop.
+seen02000:8455||学校の敷地くらいありそうな広い円形だ。|It's a wide circle, large enough to cover an area the size of our school.
+seen02000:8456||パワースポットから移動もできない。|We can't move away from the power spot.
+seen02000:8457||魔物を使った直感的な偵察しかできないから、情報の更新も難しい。|And since familiars only relay vague information, it's difficult to get a grasp on our actual status.
+seen02000:8458||厳しい状況だ。|That... doesn't sound like a good situation to be in.
+seen02000:8459||今の俺にできることはない。|But there's nothing I can do.
+seen02000:8460||精神的に支えてやるくらいが関の山か。|I have to give my all as her emotional support.
+seen02000:8462|Kotarou|「…」|"......"
+seen02000:8463||かける言葉もない。|I can't find the words to say to her.
+seen02000:8464||黙ったままその場を離れた。|I end up leaving without saying anything.
+seen02000:8465||広場に戻ると〈鍵〉がちびもすと遊んでいた。|I find the Key playing with Chibimoth.
+seen02000:8467|Kotarou|（遊んでいるというか…）|(They're playing, or rather...)
+seen02000:8469|?|「………」|"......"
+seen02000:8471|Chibimoth|「………」|"......"
+seen02000:8472||〈鍵〉が拾った棒きれを、ちびもすも拾っている。|The Key and Chibimoth seem to have picked up the same twig at the same time.
+seen02000:8473||同時に同じものに手を出してしまい、互いに硬直している場面だった。|They're stuck in a staring contest.
+seen02000:8474||硬直の理由は、もちろん照れなんかではない。|The two of them are frozen in place, but it's clearly not from embarrassment.
+seen02000:8475||よく観察すると、それぞれ手と鼻にかなり力を込めている。|From the look of it, one's hand and the other's trunk is trembling.
+seen02000:8476||…拮抗しているのだ。|They're actually fighting.
+seen02000:8477||普通、人間だったらどっちかが手を放すか、言葉で解決しようとする。|If they were human, either one of them would let go of it, or they'd try to solve the problem with words.
+seen02000:8478||魔物たちは、そうではない。|But not familiars.
+seen02000:8479||一直線に行動を持続する。|They can focus only on one action at a time.
+seen02000:8480||たぶんこれは、動作プロトコルのバグみたいなものなのだ。|This is probably something like a bug in a computer.
+seen02000:8481||本当の命ではない証か。|It proves that they aren't really alive.
+seen02000:8482||引っ張り合ってるとはいえ、どちらも敵意はない。|They're both pulling the twig towards them, but there's no animosity between them.
+seen02000:8483||さりとて好意もない。|Or goodwill, for that matter.
+seen02000:8484||魔物に魂が宿らないなら、両者はロボットに近い存在だ。|Since familiars have no soul, they're kind of like robots.
+seen02000:8485||ロボット同士の交流に、意義はあるか？|Is there any meaning in interaction between robots?
+seen02000:8486||この姿から鑑みるに、心の深遠みたいなものはまったくなさそうだ。|Seeing them like this definitely makes you realize they don't possess anything like human consciousness.
+seen02000:8487||〈鍵〉の振る舞いは往々にして無軌道だ。その視線もよく彷徨っている。|The Key always acts randomly and without clear direction. Its eyes wander from one thing to another.
+seen02000:8488||人間なら挙動不審…はっきり言ってアホの子にも見える。|From a human perspective, it looks kind of strange, or rather... like there's something wrong with its head.
+seen02000:8489||というかおおむね、アホ子である。|Well, that's probably not that far from the truth.
+seen02000:8490||ただ、たまに何かを注視する時、瞳に深い聡明さを感じることがある。|But then, at rare times when it actually focuses on something, I can glimpse deep intelligence in its eyes.
+seen02000:8491||〈鍵〉は人の姿をしている。|The Key looks like a human.
+seen02000:8492||大地から生まれてきた時、すでにそうなのだ。|Apparently, it looked like that from the moment it was born from the depths of the earth.
+seen02000:8493||仮に〈鍵〉が地球の代理人だとして、使者だとして。|If it really is the planet's representative or messenger...
+seen02000:8494||ヒトの姿をしているということは、地球は人の存在を知っているということだ。|...the fact it looks like a human means the planet is aware of us.
+seen02000:8495||誰に対しての使者か？|If it's a messenger, who is the message for?
+seen02000:8497|Kotarou|（そりゃ…人だろうよ）|(That... could only be humanity.)
+seen02000:8498||〈鍵〉は人を調べるために送られてきている、はず。|The Key was sent here to watch us.
+seen02000:8499||では人の、何を？|But what exactly does the planet want to know?
+seen02000:8500||それを知る者は誰もいない。|No one knows that.
+seen02000:8502|Kotarou|「おーい、ちび助。不毛なことやってんなよ」|"Hey, McChibi, stop the meaningless fighting already."
+seen02000:8504|Chibimoth|「も」|"Moph."
+seen02000:8505||呼ぶと、ちびもすはだいたい足下にやってくる。|Chibimoth trots over to me after I call his name.
+seen02000:8506||気楽な動物のようでいて、機械の忠実さだ。|He looks like a laid-back creature, but his dutifulness is like that of a machine.
+seen02000:8507||俺がしたことは、ゼンマイ玩具がぶつかって進めなくなっているのを、解消しただけなのかね。|Was what I just did equivalent to removing a foreign object from the mechanism of a wind-up toy?
+seen02000:8509|Kotarou|「〈鍵〉もこっちこい」|"Come over here too, Key."
+seen02000:8511|Key|「………」|"......"
+seen02000:8512||…本当に来た。|...And it really does.
+seen02000:8513||なんとなくだが、呼べば来るくらいの反応はするようになった。|It seems like it figured out what hearing its own name meant.
+seen02000:8515|Kotarou|「俺たちにすることはない。ということで、小鳥の迷惑にならないようにじっとしていようぜ」|"There's nothing we can do, so let's just mind our own business so we don't cause trouble for Kotori."
+seen02000:8517|Key|「………」|"......"
+seen02000:8518||ふいっ|*turn*
+seen02000:8519||興味を失ったように、どこかに行こうとする。|It lost interest, so it's already wandering off.
+seen02000:8521|Kotarou|「待て」|"Wait."
+seen02000:8522||伸ばした腕が体に触れる前に、|But before my extended hand can come in contact with it...
+seen02000:8523||ぺしっ|*thwack*
+seen02000:8525|Kotarou|「………」|"......"
+seen02000:8526||さわんなぼけ、という勢いで、リボンで弾かれた。|The ribbon knocks me away in a very "Keep your hands off, fool!" fashion.
+seen02000:8527||今のは、ちっとも暴力的な行動じゃない。敵対行動じゃない。|It wasn't a hostile action. It contained no animosity at all.
+seen02000:8528||なのに〈鍵〉のリボンは、俺の手を汚らわしいもの扱いにするみたいに弾いた。|Yet, the Key's ribbon slapped my hand away as though it was something filthy.
+seen02000:8530|Kotarou|「…どういう意味？」|"...What does that mean?"
+seen02000:8531||また手を伸ばす。|I try sticking my hand out to it again.
+seen02000:8532||ぺしっ|*thwack*
+seen02000:8533||また弾かれる。|It's knocked away again.
+seen02000:8535|Kotarou|「………っ」|"...!"
+seen02000:8537|Kotarou|「ちょっと体にさわるくらいいいだろ！」|"C'mon, you can let me touch you at least a little!"
+seen02000:8538||三度、手をやる。|I try for the third time.
+seen02000:8539||〈鍵〉のリボンがふわりと巻きつく。|The Key's ribbon suddenly wraps around me.
+seen02000:8540||俺の体が引きあげられ、くるり宙を舞う。|Then, it pulls me up, suspending me in the air.
+seen02000:8541||一本背負いだ。|This looks like a one-armed shoulder throw.
+seen02000:8543|Kotarou|「どわあぁぁぁっ！？」|"DOAAAAAAAAH?!"
+seen02000:8544||びたっと叩きつけられた。|I'm slammed into the ground.
+seen02000:8546|Kotarou|「いってぇぇぇっ」|"Awww..."
+seen02000:8548|Kotarou|「痴漢扱いかよっ！」|"Are you treating me like a molester or something?!"
+seen02000:8550|Key|「…？」|"...?"
+seen02000:8551||自動防衛機能ってわけかい…。|Oh, so it really is an automatic defense system...
+seen02000:8552||ＯＫ落ち着け俺。|Okay, calm down... Calm down...
+seen02000:8554|Kotarou|「…そんなんじゃないんだ。そっち行くと小鳥の邪魔になるだろ。だからこのあたりで蹴鞠でもしてお公家様みたいにおじゃるおじゃる言っていようぜ？」|"...I'm not trying to harm you. It's just that you're gonna get in Kotori's way if you go over there, so why don't we stay here and play some cricket like the upstanding citizens we are?"
+seen02000:8555||また手を伸ばして、|I extend my hand towards it again.
+seen02000:8557|Kotarou|「ひえぇぇぇぇっ」|"HYAAAAAAAH!"
+seen02000:8558||また投げ飛ばされる。|I end up flying through the air again.
+seen02000:8560|Kotarou|「いてぇな………にゃろめ…」|"Ouch... You little..."
+seen02000:8561||頭に来た。|Now I'm pissed.
+seen02000:8562||手で触らなきゃいいんだな？|Touching it with my hands is a problem?
+seen02000:8563||なら方法はある。|Then what about this?
+seen02000:8564||仰向けに倒れたまま、オーロラ発動。|I activate my Aurora with my back still against the ground.
+seen02000:8565||手首から噴出した膜は、蛇のように蛇行しながら〈鍵〉の足首に巻きつく。|The membrane that erupts from my wrist wriggles across the ground like a snake, reaching the Key's foot and wrapping around its ankle.
+seen02000:8566||転べ！|Fall!
+seen02000:8567||ざくっ|*slash*
+seen02000:8569|Kotarou|「…げ」|"...Ugh."
+seen02000:8570||俺のオーロラは、確かに〈鍵〉の足首を掴んだ。|My Aurora definitely managed to reach the Key.
+seen02000:8571||だが瞬時に〈鍵〉のリボンが切断力を帯び、地面ごとざっくりと切り裂いた。|But the moment it tried to wrap around it, the Key's ribbon suddenly became sharp and severed it.
+seen02000:8572||俺の能力の根元にあたるであろう〈鍵〉の力は、皮膜状態でも自在に殴打・切断の属性を切り替えることができるのだ。|The Key's power is probably the origin of my power, as well. Apparently, it can change its damage type from blunt to sharp at will.
+seen02000:8574|Kotarou|「…強いじゃん」|"...You're damn strong."
+seen02000:8575||人の姿をしていたり、認識を攪乱して見えにくくしたり、リボンでオートガードしたり。|It looks like a person, has some sort of camouflage power, and even has an auto-defense mechanism.
+seen02000:8576||全て護身目的だ。 / 〈鍵〉は対話のための存在じゃない。|All of those are obviously designed for self-preservation.
+seen02000:8577||人類と意思疎通を図るために顕現したものではないのだ。|The Key isn't the kind of being you can have a conversation with.
+seen02000:8578||いつの間にか〈鍵〉は、再び俺に向き直っていた。|It's not designed to communicate with mankind.
+seen02000:8579||^|Suddenly, it turns to me again.
+seen02000:8581|Kotarou|「…何だよ」|"...What?"
+seen02000:8582||毒気を抜かれてしまい、遊ぶ気はなくなっている。|But having been so utterly defeated, I've lost my motivation to play with it anymore.
+seen02000:8583||〈鍵〉は話が通じる相手ではない。|It's not someone you can communicate with.
+seen02000:8584||間違えてあんな切断攻撃を受けてしまったら、俺には防げない。|And I have no way of defending myself if I find myself on the wrong end of one of those cutting attacks.
+seen02000:8586|Kotarou|「…やめだやめだ」|"...I'm done."
+seen02000:8587||ホコリを払いながら立ちあがる。|I brush the dust off my clothes and stand up.
+seen02000:8589|Kotarou|「なんだよ、遊び足りないのか？　お望み通り、もう解散だぞ」|"What is it? You want to play now? I'm sorry, but you missed your chance."
+seen02000:8591|Kotarou|「けど俺は勝てない戦いはなるべくしない主義だしな」|"I don't pick fights that I can't win."
+seen02000:8593|Kotarou|「それが人として賢い生き方ってもんだ」|"That's how smart people live."
+seen02000:8595|Key|「…ヒト」|"...People."
+seen02000:8597|Kotarou|「お、また喋ったな。その単語、覚えとけよ。基本だ」|"Oh, you spoke again. You should probably remember that word."
+seen02000:8599|Kotarou|「ヒト。俺たちのことだ」|"People. That's us."
+seen02000:8600||自分を指さす。|I point at myself.
+seen02000:8602|Key|「ヒト」|"People..."
+seen02000:8603||〈鍵〉はそこらの木を指さした。|The Key points at a tree.
+seen02000:8605|Kotarou|「違う違う。それは木だ」|"No, no. That's a tree."
+seen02000:8607|Kotarou|「ヒトってのは俺みたいなやつのことだ。方向が違う」|"People means beings like me. You're pointing in the wrong direction."
+seen02000:8608||と〈鍵〉の指先を変更しようとしたら、|I try directing its fingers at myself.
+seen02000:8610|Kotarou|「ひーーーーーーーっ！」|"HYAAAAAAAAAAHH!"
+seen02000:8611||３メートルくらいの空中に投げ飛ばされていた。|I fly about three meters into the air.
+seen02000:8613|Kotarou|「頑丈な俺じゃなかったら怪我してるぞ！」|"Geez, I could've been hurt if I hadn't rewritten myself."
+seen02000:8614||〈鍵〉は俺を指さす。|The Key points at me.
+seen02000:8616|Key|「チカン」|"Molester."
+seen02000:8618|Kotarou|「その単語だけインプットしてんじゃねーよ！」|"You don't need to remember that word!"
+seen02000:8620|Kotarou|「女の子にはおさわり禁止だとでも言うのかぁっ！」|"Are you trying to say that it's not okay to touch girls?!"
+seen02000:8622|Kotori|「当たり前ーっ！」|"Of course!"
+seen02000:8624|Kotarou|「がっ」|"Gah!"
+seen02000:8625||後頭部をぷにっと殴られて、俺はつんのめる。|I trip on my own feet as someone hits my head from behind.
+seen02000:8627|Kotarou|「…小鳥。そのセリフだけで判断されても困るぞ」|"...Kotori. You shouldn't judge the situation just from that one line."
+seen02000:8629|Kotori|「どう聞いてもセクハラだった」|"It sounds like sexual harassment no matter how you look at it."
+seen02000:8631|Kotarou|「聞いてくれ。こいつちょっと触れようとしただけで人のこと投げ飛ばすんだ」|"Come on, listen to me... The Key keeps throwing me around just for trying to touch it."
+seen02000:8633|Kotori|「何を告発したいのかさっぱりわからない…」|"I have no idea what you're trying to confess to..."
+seen02000:8635|Kotori|「〈鍵〉なりに学習したんじゃない？」|"I suppose the Key is learning about the world in its own way."
+seen02000:8637|Kotori|「この人えろいからいやーって」|"Like... Oh no, this person is a pervert, so I shouldn't allow him anywhere near me."
+seen02000:8639|Kotarou|「…冤罪だ」|"...I'm innocent."
+seen02000:8641|Kotori|「〈鍵〉の学習能力は高い」|"The Key learns very quickly."
+seen02000:8643|Kotarou|「人間界を監視するためにやってきたんだから当然だな」|"I suppose it should, having been sent to watch our civilization and all."
+seen02000:8645|Kotori|「そうなの？　どうしてそう思うの？」|"What? Is that what you think?"
+seen02000:8647|Kotarou|「人の姿をしているのは、人に擬態するためだろ？」|"I mean, it looks like a person so it can blend in with us, no?"
+seen02000:8649|Kotarou|「隠れたり守ったり誤魔化したり…そうやって何ができるかっていうと、人に混じって目立たなくなる」|"And its skills... One to conceal it, and another to defend it from threats... They all sound designed to hide in our society."
+seen02000:8651|Kotarou|「たぶん、俺たち人間をチェックしてんだ」|"I think it's observing us."
+seen02000:8653|Kotarou|「シカの赤ちゃんって生まれてすぐ歩くじゃん？」|"You know how newborn calves can stand and walk right away, right?"
+seen02000:8655|Kotarou|「〈鍵〉の学習能力が高いってのも、同じなんじゃねーかな。早く溶け込まないといかんという」|"I think the Key's learning capabilities follow the same general idea, so that way, it can blend in as soon as possible."
+seen02000:8657|Kotori|「…ふーん」|"...Hmm."
+seen02000:8659|Kotori|「そうだとして…学習して、どうするんだろうかね」|"If that's so, then... what's its ultimate goal once it learns whatever it wants to know?"
+seen02000:8661|Kotarou|「さあね。〈鍵〉の役目って救済ってことだから、救ってくれるんじゃないの？」|"I have no idea, but if its objective is salvation as you say, it's probably saving us or something, right?"
+seen02000:8663|Kotarou|「強いし、この人」|"I mean, just look at how tough it is."
+seen02000:8665|Kotori|「…救済かぁ」|"...Salvation."
+seen02000:8666||小鳥はほぅっと息を落とす。|Kotori lets out a breath.
+seen02000:8668|Kotori|「救済されたい」|"I'd like to be saved."
+seen02000:8670|Kotarou|「…揉んでやろうか？」|"...Would you like a nice rub from these hands of mine?"
+seen02000:8672|Kotori|「っ！？」|"...?!"
+seen02000:8673||胸を覆い隠す小鳥。|Kotori hurriedly hides her breasts.
+seen02000:8675|Kotarou|「肩だ肩！」|"I was talking about your shoulders! A massage!"

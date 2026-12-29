@@ -1,0 +1,300 @@
+seen08001:6859|Kotarou|「ヘリは見ていない」|"I haven't seen a helicopter."
+seen08001:6860||蹴られた。|I get kicked.
+seen08001:6861||荒い尋問に、相手の焦りを垣間見た。|His rough interrogation style reveals his impatience.
+seen08001:6863|Shimizu|「ガイアの手の者か」|"You're a Gaian subordinate?"
+seen08001:6865|Kotarou|「いや、どっちの味方でもない」|"No, I'm not allied with either side."
+seen08001:6867|Shimizu|「ならどこの組織の者だ？」|"Then whose organization do you belong to?"
+seen08001:6869|Kotarou|「天王寺瑚太朗、個人だ」|"One called Tennouji Kotarou. I work alone."
+seen08001:6870||また殴られた。|I get punched again.
+seen08001:6872|Kotarou|「事実だ」|"It's the truth."
+seen08001:6874|Shimizu|「どのみち死ぬなら、楽に死にたいとは思わないのか？」|"Since you're going to die anyway, wouldn't you rather have an easy death?"
+seen08001:6876|Kotarou|「まだ死ねない」|"I can't die yet."
+seen08001:6878|Shimizu|「なんだと？」|"What did you say?"
+seen08001:6880|Kotarou|「あいつに、見せてやらないと…」|"I have to show her..."
+seen08001:6882|Shimizu|「何を言っている」|"What are you talking about?"
+seen08001:6884|Kotarou|「この星の可能性、良い記憶を」|"I have to show her a good memory. The potential of our planet."
+seen08001:6885||清水は部下と顔を見合わせた。|Shimizu exchanges glances with his subordinates.
+seen08001:6886||わからない、という風に首を振る。|They shake their heads, as if to say they have no idea.
+seen08001:6888|Shimizu|「…尋問にかけている時間はない。ここで刈り取っておくか」|"...I don't have time to interrogate you. Should I just cut you down here?"
+seen08001:6889||とナイフを抜く。|He takes out a knife.
+seen08001:6891|Imamiya|「その前に、ちょっといいすか？」|"Before that, could I talk to him?"
+seen08001:6893|Shimizu|「助命の嘆願ならきけんぞ」|"I won't grant a request to spare his life."
+seen08001:6895|Imamiya|「いや、確認っす」|"No, I just want to make sure of something."
+seen08001:6897|Imamiya|「天王寺、よくも長いこと騙してくれちゃったりしやがりましたね？」|"Tennouji, you really had us all fooled this whole time, huh?"
+seen08001:6899|Kotarou|「…それは悪かったと思ってる」|"...I'm sorry about that."
+seen08001:6901|Kotarou|「本当に悪かった」|"I really am."
+seen08001:6903|Imamiya|「聞きたいことしかねぇくらいだけど…時間ねぇしな」|"I've got nothing but questions for ya... but we're in a hurry."
+seen08001:6905|Imamiya|「おっ死ぬ前にひとつだけ教えてくださいよ」|"Before you die, just tell me one thing."
+seen08001:6907|Imamiya|「…おめーいったい何だったの？」|"...Who even are you?"
+seen08001:6908||そんな質問を、ずっと昔、自分自身にしたことがある。|I've been asking myself that same question for a long, long time.
+seen08001:6909||笑ってしまった。|I start to laugh.
+seen08001:6911|Imamiya|「なぁに笑ってんだテメェ、取り急ぎ殺すぞ」|"What's so funny, asshole? Want a faster death?"
+seen08001:6912||相手の顔を見上げて答えた。|I look up at him and laugh.
+seen08001:6914|Kotarou|「俺は…地球救済ハンターだよ」|"I am... the Earth Rescue Hunter."
+seen08001:6915||今宮の顔が歪む。怒りか嘲笑か。|Imamiya's face darkens, either with rage or scorn.
+seen08001:6916||後ろ手の拘束を、リストカッターで切断。|I use my wristcutter to snip through the cords tying my hands behind my back.
+seen08001:6917||眼前の油断しきった今宮に、足払いをかます。|Imamiya's attention isn't on what's right in front of him, and I sweep his legs out from under him.
+seen08001:6918||転倒した今宮には目もくれず、車を飛び越える。|Without sparing a glance at Imamiya as he tumbles over, I leap over the cars.
+seen08001:6919||遠巻きに見守っていた西九条がナイフを投げつけた。|Nishikujou, who was keeping watch from a distance, throws a knife at me.
+seen08001:6920||どうせ延髄だろと思って右手で庇っていたら、本当に手甲に命中した。|Figuring she's aiming for the base of my skull, I defend myself with my right hand, and the knife lodges straight into it.
+seen08001:6921||投擲命中精度が高すぎたことに、かえって助けられた。|It actually really helped me out that her throwing aim is too good.
+seen08001:6922||着地して、そのまま全速で離れる。|I land on the ground and sprint away at top speed.
+seen08001:6924|Nishikujou|「…く」|"...Ugh."
+seen08001:6925||西九条の奴、いいナイフを使っている。|That Nishikujou used a pretty good knife.
+seen08001:6926||おいしく頂戴した。|I will gratefully accept this.
+seen08001:6928|Imamiya|「なんだあのスピードっ」|"How's he so fast?!"
+seen08001:6930|Nishikujou|「力を隠してたってことみたいね」|"Apparently, he was hiding his powers."
+seen08001:6932|Imamiya|「………あの野郎」|"...That bastard..."
+seen08001:6933||市民の避難ラッシュは続いている。|Evacuation rush hour continues for Kazamatsuri residents.
+seen08001:6934||逃げ道が断たれた上、逃げまどう気力さえもなくなれば、人はうずくまるしかない。|With every escape route blocked, all they can do after running out of energy is run around, hole up, and cower somewhere.
+seen08001:6935||事実、校庭・体育館・公民館といった公共施設は言うに及ばず、|Indeed, evacuees have flooded public-use facilities like schools, gyms, and community centers...
+seen08001:6936||塀に覆われた私有地や企業ビル内に至るまで、押し寄せた避難民で満席の状態だ。|But they've also branched out into trespassing on fenced-in private properties and office buildings. All packed to the gills.
+seen08001:6937||群衆をすり抜けたとしても、今度は魔物使いたちが待っている。|Even if you slip past the stampeding hordes, the familiars lie in wait next.
+seen08001:6938||こうなると神殿に入るルートは、地下以外には考えつかない。|With things like this, I can't think of any other way into the temple but the underground route.
+seen08001:6939||空を見上げる。|I look up at the sky.
+seen08001:6940||呆れたもので、巨大な飛行型魔物が堂々と浮遊している。|Appallingly, gigantic flying familiars are drifting brazenly through the sky.
+seen08001:6942|Kotarou|（空路はないな）|(So no escape by air, either.)
+seen08001:6943||連中も本気だ。|Gaia means business.
+seen08001:6944||意外にも、地下へのルート周辺は無防備だった。|Unexpectedly, the area around the underground route entrance is left defenseless.
+seen08001:6945||歩哨のひとりもいない。|Not a single guard is posted.
+seen08001:6946||地下道についてガーディアン側も知っているはず。|Guardian must know about the underground route, too.
+seen08001:6947||そしてガーディアンに知られていることを、加島桜もまた予測しているはずだ。|And Kashima Sakura must already have anticipated that they would know about it.
+seen08001:6949|Kotarou|（地下にヤバいのが配置されてんだな）|(She'll have set up something nasty down there.)
+seen08001:6950||勢いに任せて飛び込みたいところだが…それでは無駄死だ。|I'm about to just go with it and dive in anyway... but that would be throwing my life away.
+seen08001:6951||魔物に先行させる手もあるが…|I could send my familiars out ahead of me, but...
+seen08001:6952||露払いなら、適任がいると思い直し、一度姿を隠した。|I realize that I've actually got the perfect team for the job of clearing the way, so I conceal myself temporarily.
+seen08001:6953||５分もしないうちに、今宮らを含む組織の実働班が車で乗りつけた。|Not less than five minutes later, an active unit from the organization rolls up in a car. Imamiya and Nishikujou are part of it.
+seen08001:6954||完全装備だった。|They're fully equipped.
+seen08001:6955||銃器まで持ち出している。|Even carrying guns.
+seen08001:6956||彼らは４人班にわかれ、地下に突入していく。|They split off into teams of four and head underground.
+seen08001:6957||見つからないよう、俺も後に続いた。|I follow after them, taking care not to get spotted.
+seen08001:6958||建設途中の地下鉄――|A half-built subway system...
+seen08001:6959||現在は計画自体が凍結され、マーテルが私的に占有している。|At the moment, the construction plans are suspended and the project is under the Martel Group's private control.
+seen08001:6960||照明もない暗闇を、超人たちは無音で行軍する。|The superhumans march onward silently through the total darkness.
+seen08001:6961||やがて、前方から緊迫が伝わってきた。|Before long, a frisson of tension ripples through them, starting with the vanguard and propagating back.
+seen08001:6962||待ちかまえていた魔物との戦闘がはじまっていた。|Familiars were lying in wait there, and the fight has begun.
+seen08001:6963||今なら気取られまいと、距離を詰めた。|I creep closer to them, figuring I won't arouse their suspicions now.
+seen08001:6964||…苦戦しているようだ。|...Looks like a pretty close fight.
+seen08001:6965||目を凝らせば、小型恐竜のような魔物が多数蠢いている。|I squint and pick out multiple small dinosaur-like familiars wriggling about.
+seen08001:6966||命の輝きをぼんやりと発していた。|They're emitting hazy glimmers of life energy.
+seen08001:6967||眼力持ちか、ライトを当てるか、でなければ気配をたぐって戦うしかない。|The only way to fight them is with enhanced eyesight, a light, or failing that, sensing them and following that trail.
+seen08001:6968||しかし相手は素早く、数も多い。|But they're speedy, and there's so many of them.
+seen08001:6969||銃声が断続的に響く。|Gunshots ring out intermittently.
+seen08001:6970||懐中電灯の光が不安定にさまよった。|Flashlight beams flicker unsteadily.
+seen08001:6971||最初のひとりがやられた。|The first person goes down.
+seen08001:6972||できた防御の綻びからさらに魔物が押し寄せ、チームは総崩れになる。|The familiars will surge forward into the gap left in the group's defenses, and the entire team will be ripped apart.
+seen08001:6974|Kotarou|（…仕方ない）|(...Guess I have to.)
+seen08001:6975||吹き矢にシリンジをセットする。|I load a syringe in my blowpipe.
+seen08001:6976||後方から判断し、危険度の高い個体から狙っていく。|From my rear position, I take aim starting from what I judge to be the most dangerous ones.
+seen08001:6977||かなり強力な魔物で、命中してから数十秒も活動を続けていた。|The familiars are pretty strong and will keep fighting for about 30 seconds after a direct hit.
+seen08001:6978||手持ちの矢を撃ち尽くす頃には、チームは半壊してしまっていた。|By the time I've shot all my darts, the team is half-destroyed.
+seen08001:6979||尻餅をついた今宮の隣を抜け、一頭目に飛びかかる。|I slip past Imamiya, who's fallen on his butt, and spring at one large familiar.
+seen08001:6980||体重をかけて馬乗りに押し倒し、頭部にナイフを撃ち込む。|Leaping astride it and using my body weight to pin it down, I plunge a knife into its head.
+seen08001:6981||塵化の兆候を見て取るや、即座に二頭目に向かう。|As soon as I see it disintegrating, I head immediately to the second one.
+seen08001:6982||掃討終了後、生存者は４名しかいなかった。|After mopping up the familiars, there are only four survivors left.
+seen08001:6983||無傷の者は３名。|Three are uninjured.
+seen08001:6984||１名が、重傷者の応急処置をはじめていた。|One is severely wounded and receiving emergency first aid.
+seen08001:6985||懐中電灯の光が俺を照らす。|A flashlight beam lands on me.
+seen08001:6986||こちらはつけずとも相手がわかった。|I don't have to follow it to see who's shining it.
+seen08001:6988|Kotarou|「…数奇だな」|"...Bad luck, huh?"
+seen08001:6990|Kotarou|「狙って助けたわけじゃない」|"I wasn't trying to save you."
+seen08001:6991||今宮と西九条が、困惑した顔で立っている。|Imamiya and Nishikujou are standing there, looking confused.
+seen08001:6993|Kotarou|「悪いが説明してる暇がない」|"Sorry, but I don't have time to explain."
+seen08001:6995|Kotarou|「怪我人の手当が終わったら、地上に脱出した方がいい」|"When you're done giving first aid, you should escape aboveground."
+seen08001:6996||去ろうとする俺に、今宮がショットガンを俺に向けた。|When I make to leave, Imamiya trains his shotgun on me.
+seen08001:6998|Imamiya|「行かせるかよ…」|"You think I'm going to let you go?"
+seen08001:7000|Kotarou|「今宮、わかるだろ」|"Imamiya, I know you know this."
+seen08001:7002|Kotarou|「市内のガーディアンに、もう作戦遂行能力はない」|"In this city, Guardian is no longer operational."
+seen08001:7003||今宮が言葉に詰まる。|Imamiya is at a loss for words.
+seen08001:7005|Imamiya|「マジで…何をしてるんだよ…おまえは」|"Seriously... What are you even doing...?"
+seen08001:7007|Kotarou|「言っただろ、星を救うって」|"I told you. I'm rescuing the Earth."
+seen08001:7009|Kotarou|「そうでないと、気を引けない女がいるからな」|"Because there's this girl, and that's the only way to her heart."
+seen08001:7011|Nishikujou|「あなたのしてることが、どうして世界平和に繋がると？」|"How does what you're doing have anything to do with world peace?"
+seen08001:7013|Kotarou|「世界平和のためじゃない」|"It's not about world peace."
+seen08001:7015|Kotarou|「ただ崖っぷちで踏みとどまるためだ」|"I'm just holding my ground at the edge of a cliff."
+seen08001:7017|Kotarou|「世界が平和になるかどうかは、おまえたち次第」|"Whether we achieve world peace or not is up to you guys."
+seen08001:7019|Imamiya|「意味ねぇだろそれ。単なる先延ばしだ」|"That doesn't make any sense. You're just delaying the inevitable."
+seen08001:7021|Kotarou|「…かもな」|"...Maybe."
+seen08001:7023|Kotarou|「けど可能性のバトンは受け継ぐべきだ」|"But the baton of potential must be passed on."
+seen08001:7025|Imamiya|「…」|"......"
+seen08001:7027|Nishikujou|「星を救うってどういうこと？」|"What does it mean to rescue the Earth?"
+seen08001:7029|Kotarou|「…そうだな、知りたいはずだな」|"...True, you'd want to know."
+seen08001:7031|Kotarou|「あの女の子の作戦参加を拒否して、かわりに志願したおまえは、知りたいはずだよな」|"You'd want to know after you refused to let that little girl take part in the mission and volunteered in her place, wouldn't you?"
+seen08001:7033|Nishikujou|「どうしてそれを…」|"How do you know about that..."
+seen08001:7035|Kotarou|「裏切り者だからだよ」|"Because I'm a traitor."
+seen08001:7037|Kotarou|「西九条、女の子をひとり保護してくれないか」|"Nishikujou, I need you to take a little girl into your care."
+seen08001:7039|Kotarou|「そいつならだいたいのことは知っている。ただ…組織には引き渡さないでくれ」|"She already knows almost everything. Just... don't hand her over to the organization."
+seen08001:7041|Nishikujou|「え…」|"Wha..."
+seen08001:7043|Kotarou|「頼めるか」|"Can I ask you to do this?"
+seen08001:7045|Kotarou|「そいつ、両親がいないんだ」|"She doesn't have any parents."
+seen08001:7046||西九条は首肯し、俺は小鳥の住所を伝えた。|Nishikujou agrees, and I tell her Kotori's address.
+seen08001:7048|Kotarou|「マジで助かるよ。そいつ、いろいろと複雑で――全周防御！」|"That helps me out a ton. She's got a lot of complicated stuff―everyone, stay on guard!"
+seen08001:7050|Imamiya|「あ？」|"Huh?"
+seen08001:7051||棒立ちのふたりの腕を引いて、背後にかばう。|I grab their arms and drag them behind me.
+seen08001:7052||応急処置中の生き残りが宙に引っこ抜かれた。|The survivor who was getting first aid is pulled up into the air.
+seen08001:7053||脊髄のあたりを噛まれ、ひと投げで天井に叩きつけられたのだ。|Teeth clamp around their spine and hurl them against the ceiling.
+seen08001:7054||頸椎粉砕、即死。|They die instantly, vertebrae shattered.
+seen08001:7056|Kotarou|「…チッ！！」|"...Dammit!"
+seen08001:7057||踏み込みながらリストカッターで斬りつける。|As I step forward, I slash out with my wristcutter.
+seen08001:7058||極限に高められた五感から誘導的に繰り出される、正確無比な一撃。|My five senses that are enhanced to the max lead me to deliver an attack with unparalleled accuracy.
+seen08001:7059||真似たわけでもないのに江坂さんの技と、ひどく似ていた。|While I'm not imitating him, it looks extremely similar to Mr. Esaka's moves.
+seen08001:7060||魔物の首が転がり落ちる。|The familiar's head rolls.
+seen08001:7062|Nishikujou|「な、なに！？」|"Wh-What's happening?!"
+seen08001:7064|Kotarou|「まだいる。後方から数十体…」|"There's still dozens behind us..."
+seen08001:7065||外向きに陣を組んだが、暗闇でこのクラスの魔物と戦えるのは俺だけだ。|We form a ring facing outward, but I'm the only one capable of fighting off familiars of this class in the dark.
+seen08001:7067|Kotarou|「…出口まで案内する。いいな？」|"...I'll guide you to the exit. Got it?"
+seen08001:7069|Imamiya|「わ、わかった…」|"O-Okay..."
+seen08001:7071|Nishikujou|「負傷者は？」|"What about the casualties?"
+seen08001:7073|Kotarou|「…悪いがもうやられたよ」|"...Sorry, but they're already dead."
+seen08001:7074||懐中電灯を向けられていたせいで、敵の発見が遅れた。|Because their flashlights were turned on me, they were late in discovering the enemy.
+seen08001:7076|Kotarou|「走るぞ。死ぬ気でついてこい」|"Follow me. We're going to run like hell."
+seen08001:7077||俺たちが抜け出たのは、聖者の壁を超えた向こう側だった。|We escape out onto the other side, beyond the wall of Disciples.
+seen08001:7078||周囲に人影がないことを確認し、地上に出る。|After checking to make sure the coast is clear, we climb up to ground level.
+seen08001:7080|Imamiya|「…はぁ、はぁ」|"Haah... Haah..."
+seen08001:7082|Nishikujou|「ガイア勢力がいない、どうして？」|"There's no Gaian forces here. Why?"
+seen08001:7083||電柱のてっぺんによじのぼり、周囲を見渡す。|I scale a telephone pole and survey the surroundings.
+seen08001:7084||状況確認後、飛び降りる。|After getting a read on things, I drop back down.
+seen08001:7086|Imamiya|「…す、すげぇな…数秒で」|"...H-Holy crap... You did that in seconds."
+seen08001:7088|Kotarou|「森が市街を侵食しつつあるのもヤバいが、孤立したガーディアンの連中が手当たり次第に魔物使いと交戦している」|"The forest is eroding away at the city, which is pretty bad, but the Guardian members left alone there are battling summoners haphazardly."
+seen08001:7090|Kotarou|「逃げるならあっちだ。だが市の境には近づくな」|"Escape would be that way, but don't get close to where it borders the city."
+seen08001:7092|Kotarou|「超人がうまく切り込めたエリアは殺戮の様相だが、全体としては魔物使いが圧倒的に有利だ」|"The area where the superhumans have made a good rush on the summoners looks like a massacre, but overall, it's the summoners who have an overwhelming advantage."
+seen08001:7094|Nishikujou|「そんな…」|"That's awful..."
+seen08001:7096|Imamiya|「おめーはどうすんだ！」|"What are YOU going to do?!"
+seen08001:7098|Kotarou|「この歌を止める」|"Stop this song."
+seen08001:7100|Nishikujou|「歌？」|"Song?"
+seen08001:7102|Kotarou|「ガーディアン的に言うなら共鳴現象か？」|"To put it in Guardian terms, I guess it's the phenomenon behind resonance?"
+seen08001:7104|Kotarou|「ちょっとだけど、トリオやれたな。義理は果たしたぞ、今宮」|"It was only for a short time, but we made a good trio. I've done my duty, Imamiya."
+seen08001:7106|Imamiya|「待て！」|"WAIT!"
+seen08001:7107||再び銃口が俺を向く。|He turns the muzzle of his gun on me again.
+seen08001:7109|Nishikujou|「今宮、アンタ！」|"Imamiya, what are you doing?"
+seen08001:7111|Imamiya|「危険人物を野放しにできるか」|"How can I just let a security risk go free?"
+seen08001:7113|Imamiya|「…だから俺も行くぜ。その歌とやらを止めるのだけ手伝ってやる」|"...That's why I'm gonna go, too. If it's just stopping the song or whatever, I'll help you."
+seen08001:7115|Imamiya|「トリオ続行だよ」|"The trio continues."
+seen08001:7117|Kotarou|「はは、いいなその短絡的な判断」|"Haha. I envy how fast you can make decisions."
+seen08001:7119|Kotarou|「俺らヤングは、そうでなくっちゃな」|"I guess that's what means to be young like us."
+seen08001:7121|Imamiya|「マジだっつうの！」|"You got that right!"
+seen08001:7123|Kotarou|「構えてみろ」|"Get your weapon ready."
+seen08001:7125|Imamiya|「へ？」|"Huh?"
+seen08001:7127|Kotarou|「ナイフ戦だよ。構えてみろ」|"We're gonna have a knife fight. Get it ready."
+seen08001:7128||今宮がためらいながらも、銃を西九条に預け、二本のナイフを諸手に握った。|Reluctantly, Imamiya hands his gun to Nishikujou and grabs a knife in each hand.
+seen08001:7130|Kotarou|「…訓練生の時、俺はこいつで一度もおまえに勝てなかったんだよな」|"...When we were trainees, I never once won against you in this."
+seen08001:7132|Kotarou|「攻撃を受け止められたら手伝ってくれ。行くぞ？　３、２、１…」|"You can help me out if you manage to stop my attacks. Here we go. 3, 2, 1..."
+seen08001:7133||０、の号令で同時に動く。|At 0, I move.
+seen08001:7134||時間差で迫る二刀流を、肩と肘でうまくこじあけ、自分の得物だけを前方に滑り込ませた。|Using my shoulders and elbows to wrench apart the two knives closing in on me at the same time, I slip my own weapon in.
+seen08001:7135||決着は一瞬。|It's over in an instant.
+seen08001:7136||俺のナイフだけが、相手の首筋に触れていた。|My knife is the only one pressed against my opponent's neck.
+seen08001:7138|Imamiya|「…ま、まいった」|"...Y-You got me."
+seen08001:7140|Imamiya|「わけわかんねぇよ…おまえ…なんでこんな強くなってんだよ…」|"I don't get it... What in the... How are you so freakin' strong..."
+seen08001:7141||ズルしてるとはいえ勝ちは勝ちだ。|Even though I cheated, a win is a win.
+seen08001:7143|Imamiya|「なんで…こんなことになってんだよぉっ」|"Why... Why did it have to come to this?"
+seen08001:7145|Kotarou|「悪いな、あとでわかる」|"Sorry, but you'll know later."
+seen08001:7147|Kotarou|「新世界でな」|"In the new world."
+seen08001:7149|Kotarou|「ふたりには明日のことを任せるから」|"I'm leaving that future to you two."
+seen08001:7151|Nishikujou|「どうして、そんな言い方するの…？」|"Why are you talking that way...?"
+seen08001:7153|Kotarou|「…じゃあな」|"...See ya."
+seen08001:7154||手を振り上げて、一目散にその場を離れる。|With a wave of my hand, I dash away as far as my legs can carry me.
+seen08001:7155||一呼吸でトップスピード。ふたりの視界から消滅同然に立ち去る。|A short burst of top speed, and I vanish from their sight completely.
+seen08001:7156||神殿の敷地に入った。|I enter the temple grounds.
+seen08001:7157||警戒していたが、魔物は出てこない。|I'm on my guard, but no familiars pop out.
+seen08001:7158||塀に囲まれ視線も通らず、絶好の迎撃ゾーンのはずだ。|Surrounded by walls and completely out of sight, it should be the perfect interception zone.
+seen08001:7159||神殿に侵入。|I sneak into the temple.
+seen08001:7160||…無人だ。|...There's no one there.
+seen08001:7161||不気味なほどに静かだった。|It's eerily silent.
+seen08001:7162||聖歌隊は屋上にいるはずだ。|The Choir must be up on the roof.
+seen08001:7163||あらゆる狙撃ポイントから死角となっている、屋上に。|The roof, where every possible sniper point would be a blind spot.
+seen08001:7164||上空には、強力な飛行型魔物が何匹もいる。|With numerous powerful flying familiars overhead.
+seen08001:7165||外壁をのぼれば、餌食になるだけだ。|If I climb up the wall, I'll just become a snack for them.
+seen08001:7166||通路はシャッターがおりて封鎖されていたので、吹き抜けのホールに足を踏み入れた。|The corridors are shuttered and locked, so I step into the atrium hall.
+seen08001:7167||^|From here, I can leap up to the top floor.
+seen08001:7168||俺なら最上階までここから飛んでいける。 / 神不在の|Solemn voices fill this godless temple-like space.
+seen08001:7170|Earth Dragon|「ただひとりの狩猟者か」|"Just one hunter?"
+seen08001:7172|Kotarou|「…」|"......"
+seen08001:7173||ホールに浮かぶ巨大な魔法円。|A huge magic circle is floating in the hall.
+seen08001:7174||その紋様から這い出てくる、巨大な影。|Something enormous crawls out from the circular pattern.
+seen08001:7176|Earth Dragon|「さぞや運命に選び抜かれた個体なのであろうな」|"You must be the one singled out by fate."
+seen08001:7177||これは地竜。|It's the Earth Dragon.
+seen08001:7178||自らの知恵を持つに至り、数百の命を吸い上げて敵を滅ぼす、ガイア主義の象徴。|The symbol of Gaia, and the destroyer of enemies that has absorbed hundreds of lives and gained its own intelligence.
+seen08001:7180|Kotarou|「…」|"......"
+seen08001:7181||全身に闘気を巡らせる。|My body thrums with the desire to fight.
+seen08001:7182||心地よい緊張に、全身がうっすらと汗ばむ。|The tension feels good, causing me to break out in a light sweat all over.
+seen08001:7183||勝利に繋がるための道筋が、百手先でもまだ途切れない。|The path that leads to victory is a hundred moves ahead, but it's not cut off yet.
+seen08001:7184||そんな幻視を、自然と受け入れた。|Entirely naturally, I accept that possible vision of the future.
+seen08001:7186|Kotarou|（…そのくらい人類の業は深い、ってことだもんな）|(...This is just how deep humanity's karma goes.)
+seen08001:7187||書き換えができるのも、もう限度だろうか。|This is probably going to be my last possible rewrite.
+seen08001:7188||だがこの魔物だけは今ここで、完全破壊しなければならない。|But right here and right now, I must completely destroy this one familiar.
+seen08001:7189||上書きする|Rewrite
+seen08001:7190||上書きしない|Don't rewrite
+seen08001:7191||どうやら、この魔物はおしゃべりらしい。|It seems this familiar is pretty chatty.
+seen08001:7192||なら…|In that case...
+seen08001:7194|Earth Dragon|「ガイアの子らは、余にとって赤子に等しい」|"The children of Gaia are mere babies compared to me."
+seen08001:7196|Kotarou|「…その赤子の命を吸って、動くものの言うことか」|"...Is that coming from the one that sucks up those babies' lives in order to exist?"
+seen08001:7197||精神が渦を巻く。|My mind is a swirling vortex.
+seen08001:7198||まだ命は残っている。わずかに、残っている。|I still have some life energy left. Only a little, but it's there.
+seen08001:7199||それを汲み、飲み干す。|I draw it up and drink it down.
+seen08001:7200||もうひとすくいほどしか残らない。|Only a ladleful remains.
+seen08001:7201||もう構わなかった。|I don't care anymore.
+seen08001:7202||ポイントオブノーリターン。|It's the point of no return.
+seen08001:7203||引き返せない一線など、とうに超えていた。|I've long gone way past it.
+seen08001:7205|Earth Dragon|「敵との対話に応じるとは」|"Is that how you speak to your enemy?"
+seen08001:7207|Earth Dragon|「其の方、どうやら異端であるな」|"How disrespectful you are."
+seen08001:7209|Kotarou|「…」|"......"
+seen08001:7211|Earth Dragon|「時代の境には、物珍しいものが出てくるものだ」|"Unusual things do appear at the turning points of history."
+seen08001:7212||上書きはまだ終わらない。|My rewrite isn't finished yet.
+seen08001:7213||もう少し、会話を引き延ばす。|I keep the conversation going a little longer.
+seen08001:7215|Kotarou|「ガイア主義者が我が子も同然というなら、今すぐその命を畳めよ、トカゲ野郎」|"If you think of the Gaians as your own children, then stop stealing their lives right now, you big lizard."
+seen08001:7216||空間を揺るがす哄笑。|Loud laughter booms throughout the hall.
+seen08001:7218|Earth Dragon|「しょせんは偽りの命に過ぎぬ余が、尊ばれ、特別の権利を与えられたように、あらゆる生命もまた望むように生を閉じる権利を有する」|"As I have been honored and given special privileges despite the fact that I am only a false life, so too does every creation in existence have the right to end its life as it wishes."
+seen08001:7220|Earth Dragon|「子らが命を捧げるというのなら、あえて受けるが庇護者の度量というものではないか」|"If my children are willing to give me their lives, is it not the duty of a protector to accept?"
+seen08001:7222|Kotarou|「自殺したいならすればいい。世界を巻き込むのはいただけないな」|"If you want to commit suicide, just do it. It's not acceptable to drag the world into it."
+seen08001:7224|Earth Dragon|「略奪もまたすべての生命に等しく与えられた権利ではないか！」|"Is conquest also not a right given to all living creatures alike?!"
+seen08001:7226|Earth Dragon|「狩猟者と呼ばれる者が、なんという言いぐさだ！　なんという歪んだ個体だ！」|"How dare someone who calls himself a hunter speak to me that way! What a twisted individual you are!"
+seen08001:7228|Earth Dragon|「いや其の方、とうてい狩猟者とは呼べぬな」|"No, I cannot call you a hunter at all."
+seen08001:7230|Earth Dragon|「狩人の力を持ちながら、その根本原理を覆す、そなたこそ利己的異分子と呼ぶにふさわしかろう」|"You have a hunter's strength, but you subvert its fundamental principles. It would be more apt to call you a selfish outsider."
+seen08001:7232|Earth Dragon|「そちらの肉体も、どうやら戦の支度を終えたようだ。そろそろ腕比べと参ろうではないか」|"It seems that your body has finished preparing for battle. Shall we begin our contest of skill?"
+seen08001:7233||…バレてたか。|...It knew the whole time?
+seen08001:7234||右腕からあふれ出るものは、もはや赤い血ではない。|What streams out of my right arm is no longer red blood.
+seen08001:7235||鈍く灯る、赤緑の発光体…命そのものだった。|A reddish-green mass with a dull glow... My life force itself.
+seen08001:7236||刃物であり蔓であるものが、関節をいくつも挟みながら何本も生え出てくる。|Numerous sharp-tipped vines sprout from the sides of many of my joints.
+seen08001:7237||それはサソリの尾のように自在に動いた。|Like a scorpion's tail, they move freely.
+seen08001:7238||ほとんど用をなさない右腕のかわりに、戦ってくれる。|They will fight for me instead of my almost useless right arm.
+seen08001:7239||まずは挨拶がわりの一撃と、竜が悠然と尾を振るう。|By way of a hello, I lash out with an attack. Calmly, the dragon swings its tail at me.
+seen08001:7240||俺は高く跳躍して回避し、側転しながら勢いをつけて刃を伸張させる。|Leaping high to avoid it, I cartwheel and use the momentum to shoot my vine blades out.
+seen08001:7241||ガイア主義の象徴のような魔物に向けて、大上段の一撃を見舞う。|With a downward strike, I attack this symbol of Gaian ideology.
+seen08001:7243|Kotarou|（――砕けろ、ガイア！）|(Get crushed, Gaia!)
+seen08001:7244||渾身の力で蹴ると、分厚い壁は向こう側に砕けた。|I kick out with all of my strength, and the thick wall on the other side collapses.
+seen08001:7245||食いちぎられた右足のかわりに、無数のブレードを蜘蛛の脚のように操り、屋上に歩み出る。|Instead of my bitten-off right foot, I control my sea of blades like spider's legs to scramble up and onto the roof.
+seen08001:7247|Kotarou|（歌…止まってる？）|(The song... has stopped?)
+seen08001:7248||平坦な空間だった。|All is calm.
+seen08001:7249||透き通ったガラスのような石材を隙間なく敷き詰め、段差を設けただけの、白の世界。|It's a world of white, made up only of tiers of tightly packed slabs of clear glass.
+seen08001:7250||観客席さえそこにはない。|There aren't even any seats for an audience.
+seen08001:7251||最上段には、白い布だけで体を包んだ女達が、倒れ伏していた。|On the highest floor, women clad only in white fabric lie face down on the ground.
+seen08001:7253|Kotarou|「………」|"......"
+seen08001:7254||女たちは皆、死んでいる。|They're all dead.
+seen08001:7255||百人以上いる。|More than a hundred of them.
+seen08001:7256||交替しながら歌い続け、命尽きたのか。|Did they take turns singing until they ran out of energy and died?
+seen08001:7257||王座というには質素すぎる籐の椅子が、ひとつだけ置かれていた。|There is only a single too-plain rattan chair, evidently the throne.
+seen08001:7258||目深にフードを被った、柳のように細い姿が座している。|A figure as thin as a willow sits atop it, a hood pulled low over her eyes.
+seen08001:7260|Kotarou|「…加島か？」|"...Kashima?"
+seen08001:7261||反応がないので寄ってみる。|There's no reply, so I move closer.
+seen08001:7262||老いた女は、間違いなく加島桜だ。|The old woman is none other than Kashima Sakura.
+seen08001:7264||…死んでいた。 / 心を虚無の風が吹き抜けた。|A breeze of futility whistles through my mind.
+seen08001:7266|Kotarou|「結局…」|"So in the end..."
+seen08001:7267||俺がなしとげたことなど、まるで無意味なのかも知れない。|What I've accomplished may have been all for naught.
+seen08001:7268||聖歌は滅びを誘発する。|The Song of Destruction triggers ruin.
+seen08001:7269||まだ現世が無事なのは、篝の意志のたまものだ。|The world is still safe, thanks to Kagari's will.
+seen08001:7270||だが…|However...
+seen08001:7271||果たして間に合ったのか、どうか。|Have I ultimately made it in time?
+seen08001:7272||亡骸を見ていくとひとつだけ息があった。|I inspect the bodies and find only one still breathing.
+seen08001:7273||それは井子さんだった。|Miss Iko.
+seen08001:7275|Kotarou|「…話せますか、井子さん」|"...Can you speak, Miss Iko?"
+seen08001:7277|Iko|「…あなた…瑚太朗…くん？」|"You're... Kotarou?"
+seen08001:7279|Kotarou|「あなたたちを止めに来ました」|"I came to stop all of you."
+seen08001:7281|Iko|「あら、そうなの？」|"Oh, did you?"
+seen08001:7283|Kotarou|「井子さんは頑張っていた。なのに、どうして？」|"You worked so hard, and yet why?"
+seen08001:7285|Iko|「でももう…みんな…」|"But everyone is... already..."
+seen08001:7287|Iko|「…私…殺してしまった…」|"I... killed them all..."
+seen08001:7289|Kotarou|「え？」|"What?"
+seen08001:7291|Iko|「最初は事故だった…ドアに挟まって…」|"The first was an accident... Caught in a door..."
+seen08001:7293|Iko|「でも静かになったそのご遺体を見ていたら…まるで…救われた気がして…」|"But looking at that corpse gone silent... it felt exactly... like I'd been saved..."
+seen08001:7294||井子さんは唇と鼻から血を流す。|Blood leaks from her nose and lips.
+seen08001:7295||やけに薄い、さらさらの血。|An extremely thin, flowing stream of blood.

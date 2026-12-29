@@ -1,0 +1,300 @@
+seen08001:2721|Kotarou|「本当だ。危ない橋渡ってるんだ。そのくらいのことは考えてる」|"Yes, really. I'm in a dangerous position now, which means I need to think that big."
+seen08001:2723|Kotarou|「むざむざ追い回される前に蒸発するさ。英語圏の国ならなんとかやれるしな」|"Before I get driven into a trap, I'll disappear. I can do anything in the English-speaking world."
+seen08001:2725|Kotarou|「でもおまえは、そんなことはできないだろ。渡航経験もなしに」|"But you can't do that. You've never even traveled anywhere."
+seen08001:2727|Kotori|「…」|"......"
+seen08001:2729|Kotarou|「だけど今降りれば、元の生活に戻れる」|"But if you give up now, you can go back to your old life."
+seen08001:2731|Kotarou|「な、そうしろって」|"So why don't you do that? Okay?"
+seen08001:2733|Kotori|「…ヤダ」|"...No."
+seen08001:2735|Kotarou|「んー…」|"Hmm..."
+seen08001:2736||こんな時だけ子供っぽい。|These are the only times she acts so childish.
+seen08001:2737||押しても引いても動かないような相手を、どうすりゃいいんだろう。|What am I gonna do with someone who won't budge no matter my approach?
+seen08001:2739|Kotarou|「結界は有り難かった。それは助かったよ」|"Thank you for the barrier. That really helped."
+seen08001:2741|Kotarou|「でもそろそろ、自分の人生に戻ってくんないか」|"But won't you go ahead and get back to your life?"
+seen08001:2742||急に険しい顔になる。|Suddenly, her face turns grim.
+seen08001:2743||よく見れば涙目だ。|I realize her eyes have welled up with tears.
+seen08001:2744||そこまで追いつめたつもりもないのに。|I didn't mean to push her that hard.
+seen08001:2746|Kotori|「…お断りします」|"...I'm afraid I refuse."
+seen08001:2747||敬語というのは、小鳥の心のバリヤーなのだろう。|She's speaking politely and formally to me, which means a barrier is up around her heart.
+seen08001:2748||背を向けて、奥の大木の向こうに逃げ去る。|She turns tail and disappears beyond a big tree deep in the woods.
+seen08001:2750|Kotarou|「…タフなやつ」|"That is one tough cookie."
+seen08001:2751||嘆息しか出ない。|All I can do is sigh in disappointment.
+seen08001:2752||篝はずいぶんと離れた丘から、町を見ていた。|Kagari was watching the city from a hilltop quite a distance away.
+seen08001:2753||誰かに発見された様子はないようだった。|It doesn't look like anyone detected her.
+seen08001:2755|Kotarou|「…触発されるものでもあるのか」|"...Found something to inspire you?"
+seen08001:2757|Kagari|「人々の声が聞こえてくるのです」|"I can hear people speaking."
+seen08001:2758||振り返ることもなく言う。|She says it without turning around to look at me.
+seen08001:2760|Kagari|「いろいろな言語が、さまざまな色をともなって」|"In all different languages, with all sorts of colors."
+seen08001:2762|Kotarou|「そうやって言葉を学ぶのか」|"Is that how you learned to speak?"
+seen08001:2764|Kagari|「最初は理解することはできません」|"At first, I couldn't understand."
+seen08001:2766|Kagari|「でも次第に、言葉は意味をもって立ち上がってきます」|"Gradually, the words began to take on meaning."
+seen08001:2768|Kagari|「けれどどれほど言語に通じても、未だにわからないものがあります」|"But no matter how much language I can comprehend, there are still things I do not understand."
+seen08001:2770|Kagari|「人の心です」|"The human heart."
+seen08001:2772|Kagari|「あなたがたは、思ったことと行動との間に、深い溝を持っています」|"There is a deep gulf between your thoughts and your actions."
+seen08001:2774|Kagari|「良いと思ったことを成し遂げれば良いのに、それをしようとしません」|"Even though you are free to accomplish what you believe to be good, you do not try to."
+seen08001:2776|Kotarou|「…いろいろあんだよ、人間には」|"Humans... have a lot to consider."
+seen08001:2778|Kotarou|「悪者がいたからって、世界中の悪者を一方的に殺すようなことはできないんだ」|"There may be bad people in the world, but we can't just decide to go and kill them all."
+seen08001:2780|Kagari|「最近、協同体を維持するための見えない力について篝は学びました」|"Recently, I've learned about an invisible power that exists to maintain the community."
+seen08001:2781||きっと政治とか倫理とかいうもののことだ。|I know she must mean politics or ethics.
+seen08001:2783|Kagari|「すると、あることに気付きました」|"And it made me realize something."
+seen08001:2785|Kagari|「あなたがたは、現状をとても大切にしています」|"All of you really value the way things already are."
+seen08001:2787|Kagari|「明日の希望を得るために、今の幸せを賭けるようなことをしません」|"You don't gamble how happy you are now on making your hopes for the future a reality."
+seen08001:2789|Kagari|「今さえ良ければ明日などどうでも良いのです」|"As long as things are good now, the future doesn't matter."
+seen08001:2791|Kotarou|「良くないことはわかってても…なかなか冒険はできないさ」|"Even though we know that it's not good, it's hard to go out and take risks."
+seen08001:2793|Kotarou|「危機意識は」 / 確か洲崎の言葉だ。|"And our sense of impending doom..."
+seen08001:2794||あいつの影響を受けているのか、俺は。|From the mouth of Suzaki.
+seen08001:2795||^|He must be influencing me.
+seen08001:2797|Kotarou|「実際に問題が起こってからでないと生まれない」|"We don't have one until the problem is already here."
+seen08001:2799|Kagari|「…篝は、その思考を浅ましく感じます」|"...I despise that way of thinking."
+seen08001:2801|Kotarou|「まあ実際、良い記憶、ではないだろうな」|"Well, I'll admit that it's not a source of good memories."
+seen08001:2803|Kotarou|「結局、底の浅い保身なんだから」|"But in the end, it's a shallow form of self-protection."
+seen08001:2805|Kagari|「明日を得るため、今を犠牲にせねばならないこともあります」|"You must sometimes sacrifice your present in order to reach the future."
+seen08001:2807|Kagari|「頭ではわかっていても、行動では示せないのです」|"You may understand that with your head, but your actions do not show it."
+seen08001:2809|Kotarou|「それができるのは、ごくわずかな人間だけだ」|"Very few people can do that."
+seen08001:2811|Kotarou|「家庭を持ってしまったら、守りに入るしかない。それは仕方ないことなんだ」|"Once you have a family, you have to play it safe. That's non-negotiable."
+seen08001:2813|Kotarou|「みんな、守るべき小さな幸せがあるんだ」|"Everyone has their own little pockets of happiness they want to keep safe."
+seen08001:2815|Kotarou|「小さな幸せのため、明日から目をそらすのは、浅ましいことかもな」|"It may be despicable to avoid looking at the future for the sake of that happiness."
+seen08001:2817|Kotarou|「でも人間だって動物だ。恐がりもする」|"But humans are animals, too. We're cowardly sometimes."
+seen08001:2819|Kotarou|「戦えるのは、ごく一部だけだよ」|"Very, very few people can fight."
+seen08001:2821|Kagari|「ホモ・ソシオロジクス（社会で役割を担うヒト）」|"Homo sociologicus... Members of a society."
+seen08001:2823|Kagari|「そうです、良いことを思いつきました。階級闘争をやめればいいのです！」|"Oh, I have a good idea. All you have to do is end class warfare!"
+seen08001:2825|Kagari|「より合理的な役割分担を実現し、明日に突撃です」|"Just divide everyone's roles in society more logically and rush towards the future."
+seen08001:2827|Kotarou|「…頭を撫でたくなるようなことを言うなよ」|"...Don't say things that make me want to pat you on the head."
+seen08001:2829|Kagari|「篝は頭を撫でられることを好みません」|"I do not like to have my head patted."
+seen08001:2831|Kotarou|「だからやるんだ」|"That's why I do it."
+seen08001:2833|Kagari|「敵…対…？」|"Hostility...?"
+seen08001:2835|Kotarou|「あのな、人それぞれの意見を統一することは不可能だと理解しろよ」|"Listen, you have to understand that everyone has their own opinions and that it's impossible to unify them."
+seen08001:2837|Kotarou|「長い歴史の中、いろんな人間がそれを試して、全員失敗してきた」|"Many people have tried this throughout history, and they've all failed."
+seen08001:2839|Kotarou|「人は必ず敵対する。必ずだ。どんな状況からでも相手のすることにケチをつける」|"People will always be hostile towards one another. Always. No matter what the situation is, they'll nitpick what the other side did."
+seen08001:2841|Kotarou|「なぜだか、それはどんなに文明が発展しても、起こる。受け入れがたい相手が必ず出てきてしまうんだ」|"It always happens no matter how far civilization has progressed. Some other person or group that you just can't accept will always appear."
+seen08001:2843|Kagari|「不合理すぎます」|"That's too illogical."
+seen08001:2845|Kotarou|「そういう反発する力が、進化には必要だったんじゃねーかな…よくわからんけど」|"I guess you need that kind of opposition in order to evolve... I'm not sure, though."
+seen08001:2847|Kotarou|「けどもう、地球には広がれる土地なんて残ってないからな」|"But there's no longer anywhere on Earth we can expand into."
+seen08001:2849|Kotarou|「なんとか、受け入れてやっていくしかないんだ」|"We have no choice but to accept things and get on with life."
+seen08001:2850||それこそ、人工来世みたいな場所を無限に作っていくしか解決方法はない。|That's exactly why the only solution left to us is to create infinite man-made afterlives.
+seen08001:2851||たくさんの命を生け贄に捧げて。|At the cost of millions of lives.
+seen08001:2853|Kagari|「篝に良い考えがあります」|"I have a good idea."
+seen08001:2855|Kagari|「海底に都市をつくり、そこに人類の半分を移住させるというのは…」|"Build a city at the bottom of the ocean, move half of humanity there, and..."
+seen08001:2856||終わりまで聞かないうちに吹いた。|I burst out laughing before she can finish.
+seen08001:2857||思わずいろんなことを許してしまえるくらい、それは愉快な提案だった。|It's such an amusing suggestion that I find myself forgiving her for all kinds of things.
+seen08001:2859|Kagari|「…あなたがなぜ笑っているのかさえ、篝には理解できません」|"I do not understand why you're laughing."
+seen08001:2861|Kotarou|「勉強不足だからか」|"Because you haven't studied enough."
+seen08001:2863|Kagari|「そう判断するのが妥当です」|"That is a reasonable judgment."
+seen08001:2865|Kotarou|「もし人のことを学び続けたら、あんたはいつか俺たちの感情さえ理解できるのかな？」|"If you keep studying humankind, maybe you'll be able to understand our emotions one day."
+seen08001:2867|Kagari|「そうなるでしょう」|"That should happen."
+seen08001:2868||際限なく、人に触れ続けたら。|If she keeps interacting with humans ad infinitum.
+seen08001:2869||同じ形をとり、果てしなく人を観察し続けたら。|In the same form, eternally observing people.
+seen08001:2870||きっと俺ならこう思う。|If it were me, I know what I'd think.
+seen08001:2871||なぜ自分だけ、違うのだろうと。|"Why am I the only one who's different?"
+seen08001:2872||そういう無意識の劣等感が、人を集団に帰属させていく。|That sort of unconscious inferiority complex drives people to form groups.
+seen08001:2873||どこかの誰かにならせようとする。|We try to make ourselves like someone else.
+seen08001:2874||篝がそう思う日は、おそらく来ない。|Kagari will probably never feel that way.
+seen08001:2875||でもそんな可能性があるなら、是非見てみたいと俺は思った。|But if it could happen, I'd love to see it.
+seen08001:2877|Kotarou|「ＯＫ篝」|"Okay, Kagari."
+seen08001:2879|Kotarou|「今後は、この丘までの出歩きをしてくれていい」|"From now on, you can go on walks to this hilltop."
+seen08001:2881|Kagari|「…なぜあなたの許可がいるのです」|"Why do I need your permission?"
+seen08001:2883|Kotarou|「許可っていうか…まあいいけど」|"Not permission, exactly... Well, whatever."
+seen08001:2885|Kotarou|「ついては、こいつを携帯してくれ。常に」|"Anyway, in line with that, carry this on you. All the time."
+seen08001:2886||俺はポケットから、いくつかの端末を取り出す。|I take out several devices from my pocket.
+seen08001:2887||どれも非正規ルートで手に入れたもの。|I've acquired them all through irregular means.
+seen08001:2888||飛ばしの子供用ケータイ。|They're burner phones for children.
+seen08001:2889||親が我が子の位置を把握できるように作られたものだ。|These were designed so that parents could see their child's location.
+seen08001:2891|Kagari|「おお、ホモ・ファベル（工作するヒト）。からくりを作り、利便をはかるのは、ヒトの誇るべき美点のひとつと言えます」|"Ah, Homo faber. It is a pride-worthy virtue of humans that you build devices for your convenience."
+seen08001:2893|Kotarou|「珍しくお褒めいただきどーも」|"Thank you for the rare words of praise."
+seen08001:2895|Kotarou|「いくつか持ってきた、好きなガラ選んでくれよ」|"I've got several, so choose the design you like."
+seen08001:2896||子供用だから、どれもアニメとかキャラ絵がプリントされている。|They're for kids, so they're all decorated with characters from anime and children's shows.
+seen08001:2898|Kagari|「…よくわかりませんが、侮辱されているような気がします」|"...I don't quite understand, but I feel like you're insulting me."
+seen08001:2900|Kotarou|「そんな事実はない」|"Not at all."
+seen08001:2901||笑えることは確かだが。|It is definitely funny, though.
+seen08001:2903|Kotarou|「こんなのいいんじゃないか？　男の子向けだけど…パチモンのイラスト入り。パチモンってのはコンパチブルモンスターって人気のゲームの略な」|"Maybe this one could work? It's for boys, but it has a Patimon on it. Patimon's short for a popular game called Compatible Monsters."
+seen08001:2904||登場する多数のモンスターは、風祭市のＵＭＡが元ネタらしいが、よくは知らない。|I've heard that the many monsters in the game are based on Kazamatsuri's cryptids, but I don't know too much about it.
+seen08001:2905||青いケータイには、昆虫型モンスターのイラストがあしらわれていた。|An image of an insect-type monster decorates a blue cell phone.
+seen08001:2907|Kagari|「色と模様によって機能が違うのですか？」|"Do they all have different features based on color and design?"
+seen08001:2909|Kotarou|「いや、一緒。好きなの選べ」|"No, they're all the same. Pick the one you like."
+seen08001:2911|Kagari|「どれでも構いません」|"I don't care which."
+seen08001:2913|Kotarou|「人間は好きなものを選ぶもんだ」|"Humans like to choose their favorite."
+seen08001:2915|Kotarou|「学習の一環で、試してみたらどうだ？」|"Why don't you try it out as part of your education?"
+seen08001:2917|Kagari|「…」|"......"
+seen08001:2918||篝は俺がぶら下げた複数のケータイに、顔を近づけた。|Kagari moves closer to inspect the phones dangling from my hands.
+seen08001:2920|Kagari|「…では、これにいたしましょう」|"I'll go with this one, then."
+seen08001:2921||それはひな菊のイラストが描かれた、一番シンプルな図案のものだった。|She's selected the simplest design, which has an illustrated chrysanthemum on it.
+seen08001:2922||色はオレンジ。|It's orange.
+seen08001:2923||たぶん、一番不人気の絵柄だ。|It'd probably be the least popular one.
+seen08001:2925|Kotarou|「そいつでいいのか？」|"You want that one?"
+seen08001:2927|Kagari|「ええ。ランダムに選択しました」|"Yes. I chose randomly."
+seen08001:2929|Kotarou|「そうか」|"Got it."
+seen08001:2931|Kotarou|「そいつを持ってる限り、俺の端末であんたの位置がわかる」|"As long as you have that on you, I can use my device to see where you are."
+seen08001:2933|Kotarou|「身につけて、離さないようにしてくれ」|"Carry it, and don't get separated from it."
+seen08001:2935|Kagari|「いいでしょう」|"Fine."
+seen08001:2937|Kotarou|「でも遠出は勘弁してくれよ」|"But don't go too far away."
+seen08001:2939|Kagari|「わかっています。これも大願成就のため」|"I know. This is all to make my ambitions a reality."
+seen08001:2940||ケータイを興味深げに眺める篝の態度は、偉ぶった口調とは正反対に、妙に微笑ましいものだった。|Kagari's curious gaze at the cell phone is at odds with her self-important proclamation. I feel oddly charmed.
+seen08001:2942|Newscaster|『…年度予算案を発表し、その中で、商業宇宙輸送機の開発を含む国際月基地計画への予算配分を大幅に削減することを明らかにしました』|"...announced its proposed budget for the fiscal year, which includes a significant reduction in the allocation for the international lunar base program, including the development of commercial space transport aircraft."
+seen08001:2944|Newscaster|『これにより計画は打ち切りを余儀なくされると見られており、事実上、米国はすべての国際的宇宙資源開発事業から撤退することになり…』|"This is expected to force the program to be canceled, effectively withdrawing the United States from all international space resource development projects..."
+seen08001:2946|Imamiya|「………」|"......"
+seen08001:2947||今宮がすっかりだらけた様子で、机に置いたケータイ画面でテレビ放送を眺めていた。|Sprawled out lazily, Imamiya watches a TV broadcast on his phone, which is set up on a desk.
+seen08001:2949|Kotarou|「今宮、いいか？」|"Imamiya, do you have some time?"
+seen08001:2951|Imamiya|「おーう…」|"Sure..."
+seen08001:2952||担当エリア、異状なしと報告。|I report that there's nothing out of the ordinary in my sector.
+seen08001:2954|Imamiya|「あっそう」|"Yeah?"
+seen08001:2955||興味なさげ。|He doesn't seem interested.
+seen08001:2956||俺の担当は無駄に広大で、今宮の悪意が垣間見えるが、かえって好都合に作用していた。|My sector is needlessly huge, which has to be Imamiya making things hard for me, but it actually works in my favor.
+seen08001:2957||そんなことより、気になることがある。|I have more important things on my mind.
+seen08001:2959|Kotarou|「なあ。なんで機材がなくなってるんだ？」|"Hey, why's the equipment disappearing?"
+seen08001:2961|Imamiya|「ああ、聞いてねーの？　今年は作戦中止だってよ」|"Oh, didn't you hear? This year, we're suspending operations."
+seen08001:2963|Kotarou|「…へえ」|"Oh...?"
+seen08001:2965|Imamiya|「牽制だけはするらしいけど。指揮所は構えねーとさ」|"We'll still be keeping up the show, though. Gotta have the command posts manned."
+seen08001:2967|Imamiya|「この時期になっても向こうさんにゃ大きな動きはないみてーだし、ま、当然だな」|"Guess it's to be expected, since it looks like their side's not making any big moves, despite the time of year."
+seen08001:2968||必ず収穫祭に合わせて作戦を行わなければいけないということもない。|There's no absolute need to time operations to coincide with the Harvest Festival.
+seen08001:2970|Imamiya|「一応、牽制くらいはするらしいけどさ。周辺で、魔物狩りとか？」|"But yeah, we'll keep up appearances. Hunting familiars in the area and stuff."
+seen08001:2972|Kotarou|「じゃ俺、配置換えか？」|"So then am I getting a change of position?"
+seen08001:2974|Imamiya|「…いや、そういう話も聞いてねーよ。おまえはどうせ、江坂さんとこで店員とかじゃね？」|"...Nope, haven't heard anything about that. Aren't you just gonna end up working at Mr. Esaka's shop?"
+seen08001:2976|Kotarou|「まさか、そんな甘くないだろ」|"There's no way he'd go that easy on me."
+seen08001:2978|Esaka|「私は半年ほど、海外に出向くことになった」|"I'm going to be abroad for about six months."
+seen08001:2980|Esaka|「そこで貴様の処遇だが、アンティークを任せたい」|"I'm leaving the antique shop to you while I'm gone."
+seen08001:2982|Kotarou|「へ？」|"Wha...?"
+seen08001:2984|Esaka|「店長をやってもらう」|"I'd like you to be shop manager."
+seen08001:2986|Kotarou|「て、店長？　俺が？」|"M-Manager? Me?"
+seen08001:2988|Esaka|「簡単な仕事だ。問題はないはず」|"It's easy work. Should be no problem."
+seen08001:2990|Kotarou|「そ、そういうもんですか？　問題しかないような…」|"A-Are you sure? I think it'll be full of problems..."
+seen08001:2992|Esaka|「雇われ店長など、誰にでもできる」|"Anyone can fill in as a hired manager."
+seen08001:2994|Kotarou|「骨董の買い付けなんて俺できませんよ」|"I don't have any eye for purchasing antiques."
+seen08001:2996|Esaka|「それは私が手配する」|"I'll take care of that."
+seen08001:2998|Esaka|「適当に売ってくれればいい。売らなくてもいい。利益を出す必要はない」|"You just have to sell them. Hell, you don't even have to sell them. No need to turn a profit."
+seen08001:3000|Esaka|「この地域に長く店を構える、という事実を維持できれば良い」|"All you have to do is keep propping this shop up as a long-standing institution in this area."
+seen08001:3002|Kotarou|「ああ…草ですもんね」|"Oh... Because you're a plant."
+seen08001:3003||草というのはスパイを意味する言葉だ。|A plant, as in a type of spy.
+seen08001:3004||敵地にとけこんで、何年も暮らしながらスパイ活動を行う。|Blending into a region and living there for many years while spying on it.
+seen08001:3005||江坂さんは風祭で指揮をとることも多い。|Mr. Esaka often takes command in Kazamatsuri.
+seen08001:3006||今回のように海外へ行くことも多く、足跡を追えば怪しいところも出てくる。|He goes overseas frequently, as he's about to do now, and some things about him would be suspicious if anyone was tracking him.
+seen08001:3007||そうした行動が不自然にならないよう、輸入販売業を維持する必要があるわけだ。|So none of that appears unnatural, he has to keep up the front of his import business.
+seen08001:3009|Kotarou|「赤字でよければ…」|"If you're okay with going into the red..."
+seen08001:3011|Esaka|「構わんよ。詳しいことは秘書から教わってくれたまえ」|"I don't care. You'll have to get all the details from my secretary."
+seen08001:3013|Esaka|「ではな」|"Goodbye."
+seen08001:3014||あっさりと、江坂さんは機上の人となった。|And then he boards a plane and leaves just like that.
+seen08001:3015||ほとんど店を放り渡された形だ。|He's pretty much left the whole shop to me.
+seen08001:3016||俺なりになんとか頑張ってみたが客足は少なく、経営（？）は楽な反面、商品はほとんど売れなかった。|I do my best in my own way, but customers are few, which makes the shop easy to manage (?), though there are almost no sales.
+seen08001:3017||おかげで、時間は以前より自由になった。|Thanks to this, my time is freer than before.
+seen08001:3018||時が過ぎる。|Time passes.
+seen08001:3019||変化に乏しい日々だった。|Not many changes occur.
+seen08001:3020||小鳥は護衛の魔物を作ったり結界を張り直したりしていた。|Kotori makes guard familiars and renews the barrier.
+seen08001:3021||篝は比較的安全な丘まで通うようになった。|Kagari makes frequent trips to the comparatively safer hilltop.
+seen08001:3022||人里から離れているが、あの場所なら多少は人間について学べるそうだ。|It's separate from areas of human habitation, but she can learn a little about humans from there.
+seen08001:3023||ガーディアンのスタッフとは、顔を合わせる機会も減った。|I almost never see Guardian staff face-to-face anymore.
+seen08001:3024||しかし街中では、相変わらず今宮たちの姿を見ることができた。|But in the city, I can catch glimpses of Imamiya and the others, just like I always could.
+seen08001:3025||西九条はまた別の任務で他の土地に。|Nishikujou is elsewhere on another mission.
+seen08001:3026||新しい計画に関わっているとも聞いたが、俺たちは互いに任務を詮索しない決まりだ。|I heard she was involved in a new project, but we've all agreed not to pry into each other's missions.
+seen08001:3027||マーテルでの仕事が、一番忙しかったと言える。|My Martel Group work keeps me the busiest.
+seen08001:3028||俺は魔物を作り、修復し、実験するという開発部の仕事に回された。|I'm assigned to the development department, which creates, repairs, and experiments on familiars.
+seen08001:3029||同時に、あのカエル男のような気難しい先輩方との橋渡しもこなした。|At the same time, I'm able to act as a sort of go-between with those crusty old-timers, like the frog-faced man.
+seen08001:3030||彼らはとにかく秘密主義で、人と対話することを嫌がる。|They're secretive by nature and dislike speaking with others.
+seen08001:3031||ただ俺は中途半端な魔物使いで、彼らも例外なく見下してくれて、油断してくれた。|But because they all look down on me for being such a poor excuse for a summoner, they let down their guard.
+seen08001:3032||「君には理解できないだろうけどね」と前置きして、たいそうな機密事項をペラペラと喋ってくれた。|Prefacing everything with "You probably won't understand this", they chatter on about confidential matters.
+seen08001:3033||洲崎の人工来世計画は、多くの富と人材を集めた。|Suzaki has amassed vast resources and personnel for his man-made afterlife project.
+seen08001:3034||富裕層の高齢者は、洲崎にとって良い顧客だ。|Rich old people make excellent clients for him.
+seen08001:3035||来世の居住権を高額で売りつけられ、しかもさっさと死ぬ。|They'll pay his exorbitant prices for a place in the afterlife, plus they die quickly.
+seen08001:3036||中には、権利を買ってすぐに死ぬ老人までいた。|Some of the old folks die immediately after buying their rights.
+seen08001:3037||人工来世は、小規模な第二の地球だ。|The man-made afterlife is a second Earth on a smaller scale.
+seen08001:3038||現世が滅びても、超巨大魔物の胎内めいたあの小世界だけは、生態系を維持できる。|Even if our current world falls to ruin, that tiny world that feels like the womb of some gigantic familiar is the one place where life can continue on.
+seen08001:3039||そこを管理する者は、神にも等しい栄誉を得るだろう。|The person who controls that gains as much honor and prestige as a god.
+seen08001:3040||閉じた原始的世界では富も物質的豊かさも失われるが、名誉だけは変わらぬ重みを保つ。|In a closed-off, primitive world, wealth and material affluence don't matter. Honor alone carries as much weight as ever.
+seen08001:3041||たまに、どこからか来たお偉いさんが、神殿の地下に案内されている光景を目にした。|Every so often, I catch sight of some random big shot getting shown around the facility.
+seen08001:3042||得た資金によって物資をかき集め、来世に運搬。|The capital they pour in allows for procuring of supplies and transporting them to the afterlife.
+seen08001:3043||生態系が循環するということは、運び込んだ物質量が、そのまま向こうでの豊かさに繋がることを意味した。|The cyclical nature of the ecosystem means that the amount of materials brought in will lead directly to abundance on the other side.
+seen08001:3044||だからこそ洲崎は鍵が欲しい。|Which is exactly why Suzaki wants the Key.
+seen08001:3045||自由に破滅を引き起こすことができる鍵を。|The Key capable of freely wreaking destruction.
+seen08001:3046||それは抑止力であり、切り札であり、外交カードだからだ。|Because it is a deterrent, a trump card, and a diplomatic pass all in one.
+seen08001:3047||組織に食い込んで知ったこと。|After infiltrating the organization, I learned...
+seen08001:3048||それはマーテルはかなりの人員を割いて、日本中で鍵を捜索していることだ。|That the Martel Group is sparing a considerable amount of personnel to search for the Key all over Japan.
+seen08001:3049||風祭周辺の森林にも、多数の魔物が巡回している。|They even have a large number of familiars patrolling the woods on the outskirts of Kazamatsuri.
+seen08001:3050||小鳥の結界がそうした目を欺いてくれなければ、今頃とうに発見されていた可能性もある。|If Kotori's barrier hadn't been around to deceive their eyes, it's quite possible Kagari would have been discovered by now.
+seen08001:3051||俺は組織の仕事をこなしながら、巧妙な情報操作を試みた。|While I do my work for the Martel Group, I attempt to cleverly manipulate their info.
+seen08001:3052||ガーディアンの警備状況をリークしたこともある。|I even leak Guardian's security patrols.
+seen08001:3053||逆に魔物の動きをガーディアン側に流したりもした。|And on the Guardian side, I circulate info on where the familiars are going and what they're doing.
+seen08001:3054||森は両組織にとって少しばかり不正確な領域となった。|For both sides, the forest is slightly uncertain terrain.
+seen08001:3055||その狭間で、俺は自らを透明化し、策動していたのだった。|That gap is where I make myself invisible and plot my schemes.
+seen08001:3056||ただ、ひとつだけ掴めなかったことがある。|But there's one thing I can't get a read on.
+seen08001:3057||加島桜の動きだ。|Kashima Sakura's actions.
+seen08001:3058||加島派の魔物使いは、動きを掴むことがまったくできなかった。|I can't figure out what she's having her familiars do at all.
+seen08001:3059||動いているのか、動いていないのかさえ…|I don't even know if she has any active or not.
+seen08001:3060||もし加島がガイア主義の本懐そのまま、世界を滅ぼそうとしているのなら…|If she really is trying to destroy the world in accordance with the Gaians' long-cherished desire...
+seen08001:3061||間違いなく鍵を捜す。１００％そうする。|Then without question, she's searching for the Key. 100%.
+seen08001:3062||なのに、動きが掴めない。|But I can't get any sense of what steps she's taking.
+seen08001:3063||この戦場に、不可視のものがふたつある。|There are two invisible players on the battleground.
+seen08001:3064||俺たちと、加島派だ。|My side, and Kashima Sakura.
+seen08001:3065||水面下では、確実にせめぎあいは起きている。|We're absolutely fighting one another just below the surface.
+seen08001:3066||いずれ来る、闘争の予兆として。|It's an omen of the battle to come.
+seen08001:3068|Suzaki|「…この津久野という人物を、君は知っているか？」|"Do you know someone called Tsukuno?"
+seen08001:3069||その名前に、思わず身が固まる。|Unconsciously, I freeze upon hearing the name.
+seen08001:3070||卓上を滑ってきた書類には、見知った顔と名前が掲載されていた。|He slides some documents over to me on the desk. A familiar face and name are printed there.
+seen08001:3072|Kotarou|「…さあ、誰でしょう？」|"I'm not sure. Who is she?"
+seen08001:3074|Suzaki|「ある養護施設にかなり大きな資金が流れている。そこに職員として勤めている、魔物使いのひとりなんだがね」|"There is a certain orphanage that receives a huge influx of funding. She's a summoner who works there as staff."
+seen08001:3076|Suzaki|「加島の子飼いだという話だ」|"Rumors say she was raised and trained by Kashima herself."
+seen08001:3078|Kotarou|「あの人は、よく慈善団体に寄付をしていませんか？　その流れでは？」|"Doesn't Kashima often donate to charity organizations? Isn't this just part of that?"
+seen08001:3080|Suzaki|「いや、魔物使いを送り込んでいるケースは少ないはずだ」|"No, it's pretty rare for a summoner to be sent in."
+seen08001:3082|Suzaki|「この津久野という人物を今調べさせているんだが、どうも経歴が見えにくい」|"We're looking into this Tsukuno person now, but she seems to have no record at all."
+seen08001:3083||背筋を冷や汗が流れる。|Cold sweat trickles down my spine.
+seen08001:3085|Suzaki|「数年前、失踪を遂げてその後、唯一の親類縁者も病死していてね」|"She disappeared several years ago, and her only living family got sick and died."
+seen08001:3087|Suzaki|「ひょっこりと姿を現して、マーテルに入会したということなんだが」|"I believe she popped back up out of nowhere and joined the Martel Group."
+seen08001:3089|Suzaki|「経歴を消した人間に特有のにおいがするんだ」|"I can sense that she's someone who's wiped her own past clean."
+seen08001:3091|Kotarou|「忘れたい過去でもあったんでしょうか」|"Maybe it's something she'd rather forget."
+seen08001:3093|Suzaki|「いや、はっきり言ってしまうが、元狩猟者のようだ」|"No. To put it plainly, she feels like a former hunter."
+seen08001:3094||…洲崎の調査能力も、舐めたものじゃない。|Never underestimate Suzaki's powers of investigation.
+seen08001:3096|Kotarou|「そんなことが？」|"Does that happen?"
+seen08001:3098|Suzaki|「まれにあることでね」|"Rarely, but yes."
+seen08001:3100|Suzaki|「資質が反転してしまうと、そういうことも起こる」|"It can happen if your talents flip completely."
+seen08001:3102|Suzaki|「そこまで行かずとも、魔物使いが魔物を使えなくなったりすることはよくある」|"When it happens to summoners, they often simply end up unable to wield familiars."
+seen08001:3104|Suzaki|「逆に狩猟者が心折れ、力を失うこともあるようだ」|"And hunters, on the other hand, can break down and lose their powers."
+seen08001:3106|Suzaki|「魔物を使う以上、組織に属したままということはなかろうが…ちょっとした不祥事だよ」|"The organization likely wouldn't let her stay a member as long as she could use familiars... It's quite the scandal."
+seen08001:3108|Kotarou|「…その津久野という者を、スパイ容疑に？」|"So you suspect this... Tsukuno of being a spy?"
+seen08001:3109||洲崎は親しみのこもった笑みを浮かべる。|Suzaki gives me a kindly smile.
+seen08001:3111|Suzaki|「由々しき事態だろう」|"The situation is serious."
+seen08001:3112||その事態を歓迎していることは明らかだ。|It's obvious that he welcomes this turn of events.
+seen08001:3113||洲崎側の人間を装い、言葉を選ぶ。|In my guise as a member of Suzaki's faction, I choose my words carefully.
+seen08001:3115|Kotarou|「…しかしそれで、うまく刺せますかね」|"That should be a good way to stick it to Kashima, right?"
+seen08001:3117|Suzaki|「致命傷は期待していないさ」|"I'm not expecting it to be a lethal hit."
+seen08001:3119|Suzaki|「代々、聖女は次の代の聖女を指名するならわしだ」|"For generations, it has been custom for the Holy Woman to name her own successor."
+seen08001:3121|Suzaki|「加島は次の聖女を、その施設に見つけたのかもしれん」|"Perhaps she's found the next Holy Woman in that orphanage."
+seen08001:3123|Kotarou|「………」|"......"
+seen08001:3124||朱音の顔が浮かぶ。|Akane's face comes to mind.
+seen08001:3125||まさか…|It can't be...
+seen08001:3127|Suzaki|「どちらかと言うと、その流れを止めることに私は興味がある」|"Whatever it is, I am interested in stopping this in its tracks."
+seen08001:3129|Suzaki|「もし後継者が突然、いなくなってしまったら、彼女はどの程度打撃を受けるのか」|"Should this successor suddenly cease to exist, how much of a blow would it be to Kashima?"
+seen08001:3131|Kotarou|「…それは」|"Surely you don't mean..."
+seen08001:3133|Suzaki|「今の加島に何ができるとも思えんが、有力な魔物使いが何人もあちらにいることは事実でね」|"I don't think Kashima herself can do anything now, but it's a fact that she has a number of powerful summoners with her."
+seen08001:3135|Suzaki|「邪魔されたくはないと思っているんだ」|"I don't want any of them to get in my way."
+seen08001:3137|Suzaki|「…この仕事、頼んでもいいかな？」|"...Could I ask you to carry this out?"
+seen08001:3139|Kotarou|「ずいぶんな大役を、高砂さんを差し置いて自分がですか」|"Me? Not Mr. Takasago? But this is such an important role."
+seen08001:3141|Suzaki|「必要なのは筋肉ではなく悪知恵だよ」|"What this calls for is not brute muscle, but cunning wisdom."
+seen08001:3143|Suzaki|「今の仕事では、役不足もいいところだろう」|"You are dissatisfied with your current work, are you not?"
+seen08001:3145|Suzaki|「手柄を立ててくれれば、引き上げやすくなる。どうだ？」|"Doing such a meritorious deed will make it that much easier to promote you higher. How about it?"
+seen08001:3146||長居…津久野をスパイ容疑にかける。|Suspecting Nagai... No, Tsukuno, of being a spy.
+seen08001:3147||まだ幼い後継者を殺す。|Killing the successor who's still just a little girl.
+seen08001:3148||加島の政治的意図を指弾し、その動きを牽制する。|Criticizing Kashima's political designs and taking steps to keep them in check.
+seen08001:3149||せめて他の者に依頼されたことなら、俺が裏で潰すことができた。|If he'd only just asked someone else, I could have secretly thwarted it.
+seen08001:3150||よりにもよって俺にオーダーが来るとは…|But of all things, the order has come directly to me...
+seen08001:3151||引き受ける|Accept it
+seen08001:3152||断る|Refuse it
+seen08001:3153||断れば中枢から遠のけられる予感がした。|If I refuse, I have a feeling I'll be exiled from the inner circle.
+seen08001:3154||…それでは洲崎に取り入った意味がない。|Which would mean there was no point in cozying up to Suzaki.
+seen08001:3156|Kotarou|「…お引き受けします」|"...I'll do it."
+seen08001:3157||今は、これしかない。|It's my only option at this point.
+seen08001:3159|Suzaki|「そう言ってくれると思ってたよ」|"I thought you'd say that."
+seen08001:3161|Suzaki|「慣れない仕事だ。段取りは手配しておこう」|"You're not used to this work. I'll draw up a plan for you."
+seen08001:3163|Suzaki|「君はレールの上をうまく走ることに注力すればいい。いいね」|"All you need to do is focus on sticking to the plan. Don't go off the rails. Got it?"
+seen08001:3165|Kotarou|「…はい」|"...Yes, sir."
+seen08001:3166||過酷な計画が立てられた。|The plan is harsh and cruel.
+seen08001:3167||手順１）津久野の履歴を明らかにし、これをスパイとして告発する|Step 1: Make Tsukuno's history public and indict her as a spy.
+seen08001:3168||手順２）後継者と津久野を排斥（殺害）|Step 2: Eliminate the successor and Tsukuno (via murder).
+seen08001:3169||手順３）加島桜の牽制|Step 3: Keep Kashima Sakura in check.
+seen08001:3170||この計画、利益がないわけじゃない。|As a plan, it's not without its benefits.
+seen08001:3171||むしろ加島を効果的に叩く、実に俺に利する提案なのだ。|It actually hits Kashima where it hurts, and I profit from it.
+seen08001:3172||コストは格安だ。|The cost is low.
+seen08001:3173||たいして親しくもない知人、ふたりの命。|Two lives, both acquaintances I'm not very close to.
+seen08001:3174||罪のない人々の命よりずっと安い。|Much cheaper than the lives of innocent people.
+seen08001:3175||すでに人を殺している俺にとって、重い使命を背負った俺にとって、ためらう理由などない取引…|For someone like me who's killed people before and has a weighty mission on his shoulders, there should be no reason to balk at the deal...
+seen08001:3177|Kotarou|「………」|"......"
+seen08001:3178||与えられた津久野に関する資料を熟読する。|I pore over the materials I've been given about Tsukuno.
+seen08001:3179||作戦は短時間に一気に実行される。|The strategy is to carry it out all at once in a short period of time.
+seen08001:3180||相手に対策を許してしまわないようにだ。|So as to prevent them from making any countermoves.
+seen08001:3181||作戦はすぐにでも実行されるはずだ。|The operation should be carried out immediately.
+seen08001:3182||今夜にでも緊急幹部会議が開かれ、洲崎の息がかかった誰かによって問題提起がされる。|An emergency executive meeting is to be held tonight, and someone under Suzaki's patronage will raise the question.

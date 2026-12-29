@@ -1,0 +1,300 @@
+seen03000:1334||お前はどうなんだ。|What are you going to do?
+seen03000:1335||そう続けようと思った。|I was about to say that, at least.
+seen03000:1337|Chihaya|「もう、わかりました」|"Oh, all right."
+seen03000:1338||遮られる。|But Chihaya cuts me off.
+seen03000:1340|Chihaya|「私が一緒に行ってあげます」|"I'll come with you."
+seen03000:1342|Kotarou|「は？」|"What?"
+seen03000:1344|Chihaya|「瑚太朗が安全なら問題ないんです。私なら咲夜も呼べますし」|"Your safety is what matters most. I can always call Sakuya if things go wrong."
+seen03000:1346|Kotarou|「いや…」|"Uhh..."
+seen03000:1348|Chihaya|「名案ですね！　じゃあ行きましょう！」|"It's a great idea! Let's go!"
+seen03000:1350|Kotarou|「いや、止めとけって」|"No, let's call it off."
+seen03000:1352|Chihaya|「な、何でですかっ」|"Wh-Why?"
+seen03000:1354|Kotarou|「勝手に動いたらお前まで怒られるぞ」|"You're gonna get an earful if you just do stuff on your own."
+seen03000:1356|Chihaya|「…でもー」|"But..."
+seen03000:1357||それに、こんな騒がしいやつが一緒に来たら、危険じゃないところまで危険がいっぱいになる気もした。|And considering how loud Chihaya is, even the spots that aren't supposed to be dangerous might end up being dangerous.
+seen03000:1358||…でもまあ。|But... Well.
+seen03000:1360|Chihaya|「………」|"......"
+seen03000:1361||寂しそう。|She looks so sad.
+seen03000:1362||しょうがねえなぁ。|Oh, fine.
+seen03000:1364|Kotarou|「じゃ、一緒に行くか」|"Let's hop to it."
+seen03000:1366|Chihaya|「はいっ」|"Okay!"
+seen03000:1367||一緒に行ってくれるやつがいるってのは、心強いもんだった。|It's nice going out with someone watching my back.
+seen03000:1368||まずは静流の家に向かった。|We first head to Sizuru's house.
+seen03000:1370|Kotarou|「てか、なんで俺ら着替えてないんだろう」|"You know, we haven't changed yet."
+seen03000:1372|Chihaya|「着替える時間がなかったからじゃないです？」|"I didn't think we had time to get changed."
+seen03000:1374|Chihaya|「いいじゃないですか、動きやすいし」|"It's not really a problem. I can still move about just fine."
+seen03000:1376|Kotarou|「なるほど、それもそうね」|"Yeah, I guess."
+seen03000:1377||確かにちはやの制服は動きやすそうなデザインではある。|The design of Chihaya's uniform allows for good mobility.
+seen03000:1378||風祭の制服じゃ、ひらひらして動きづらそうだが。|In contrast, the Kazamatsuri girls' uniforms look too frilly to move around in.
+seen03000:1379||しかしこれ、このままだと補導の対象になりかねんなぁ。|But we might get arrested doing this kind of stuff.
+seen03000:1380||…とりあえずポリスメンには気をつけよう…。|I should keep a look out for any officers...
+seen03000:1381||ドアには当然鍵がかかっていたので、ベランダから中の様子を伺うことにする。|The door is obviously locked, so I swing by the balcony to get a better look.
+seen03000:1383|Kotarou|「…もぬけの殻だな、こりゃ」|"...It's like an empty shell."
+seen03000:1384||ただでさえ、物がなかった部屋ではあるが…。|The room was sparsely furnished to begin with...
+seen03000:1385||窓から見る限り、完全に引き払った後のようだった。|But now it looks completely deserted from the window.
+seen03000:1387|Kotarou|「よっと…」|"Hup..."
+seen03000:1388||そのまま道路へ飛び降りた。|I jump back down to the street.
+seen03000:1389||二階程度なら簡単に登れるし、降りるのも楽勝だ。|Climbing up and down the second story is pretty easy.
+seen03000:1391|Chihaya|「やっぱりいないです？」|"Nothing?"
+seen03000:1393|Kotarou|「いないな」|"Nope."
+seen03000:1395|Kotarou|「…ところで俺の身体能力について何か疑問は？」|"...You're not gonna point out my physical prowess or anything?"
+seen03000:1397|Chihaya|「はい？」|"Why should I?"
+seen03000:1399|Chihaya|「………」|"......"
+seen03000:1401|Kotarou|「いや、愚問だった」|"Never mind. Silly question."
+seen03000:1402||よく考えたらちはや自体がまんがパワーの持ち主だった…。|Chihaya's about as strong as a comic book character, so...
+seen03000:1404|Chihaya|「あー」|"Oooh."
+seen03000:1405||ぽん、と手を叩く。|She claps her hands together.
+seen03000:1407|Kotarou|「どしたよ」|"What?"
+seen03000:1409|Chihaya|「そういえば普通の人は二階のベランダに飛び移ったり出来ませんね！」|"Regular people shouldn't be able to climb up and down buildings like that!"
+seen03000:1411|Kotarou|「…お前さぁ…」|"Chihaya..."
+seen03000:1412||よくこれまで生きてこれたもんだ…。|How has she survived this long...?
+seen03000:1414|Chihaya|「はい？」|"Yes?"
+seen03000:1416|Kotarou|「いや、なんでも」|"Nothing, don't worry about it."
+seen03000:1418|Chihaya|「ってことはー、瑚太朗も結局こっちの人ってことじゃないですかー」|"Wait, wouldn't that make you one of us, Kotarou?"
+seen03000:1420|Kotarou|「どっちのひと？」|"One of you?"
+seen03000:1422|Chihaya|「化け物とか、そういうのを当たり前に知ってるほう」|"You know, someone who should know about monsters."
+seen03000:1424|Kotarou|「………」|"......"
+seen03000:1426|Chihaya|「一緒です」|"We're in the same boat."
+seen03000:1427||何を嬉しそうに。|She looks so happy.
+seen03000:1429|Kotarou|「そうね…」|"Uh-huh..."
+seen03000:1430||一緒だと嬉しいのか。|I guess she's glad to have company.
+seen03000:1432|Kotarou|「………」|"......"
+seen03000:1434|Kotarou|「ちはやって俺のこと好き？」|"Do you like me, Chihaya?"
+seen03000:1436|Chihaya|「…なっ」|"Wha..."
+seen03000:1438|Chihaya|「とととっ、突然なんですっ！？」|"Wh-Wh-What are you saying?!"
+seen03000:1439||この反応が見られただけで十分だった。|Her reaction tells me everything I need to know.
+seen03000:1441|Kotarou|「さて、行くか」|"Okay, let's get going."
+seen03000:1443|Chihaya|「な、何なんですか一体っ！！」|"Wh-What is with you?!"
+seen03000:1445|Kotarou|「いや、なんとなく」|"You know, I was just wondering."
+seen03000:1447|Chihaya|「なんとなくでそんなこと言い出さないでくださいっ！　そーいうところが嫌いなんですっ！！」|"These aren't questions you ask when you're 'just wondering'! I can't stand that part of you!"
+seen03000:1449|Kotarou|「ははは」|"Hahaha."
+seen03000:1451|Chihaya|「な、なんですかっ」|"Wh-What?!"
+seen03000:1453|Kotarou|「特には」|"Nothing."
+seen03000:1454||お子ちゃまめ。|She's so childish.
+seen03000:1455||いや、そういうこと平気で言っちゃう俺も十分お子ちゃまか。|Although I guess I'm about as childish for being able to say things like that with a straight face.
+seen03000:1456||まあ、それは置いておいて。|But that aside.
+seen03000:1457||ルチアの家も同様に、引き払った後だった。|Lucia's house also looks like it has been recently vacated.
+seen03000:1458||正直、この時点で静流とルチアを追いかける手段はなくなってしまったわけだが。|Honestly, we may have lost our only lead on Sizuru and Lucia.
+seen03000:1460|Kotarou|「…あと行くとしたら、森かな」|"...The forest would be the next place to check out."
+seen03000:1462|Kotarou|「ちはやさ、二人が敵だってなら、どこに行ったとかわかんないよな」|"You wouldn't happen to know where those two would be if they were your enemies, would you?"
+seen03000:1464|Chihaya|「…わかりませんけどー」|"...No."
+seen03000:1466|Kotarou|「何むくれてんのさ」|"Why are you pouting?"
+seen03000:1468|Chihaya|「瑚太朗が怒らせてるんじゃないですかっ！」|"Because you upset me!"
+seen03000:1470|Kotarou|「わりい俺こういう性格だから」|"Sorry. You know how it is with me."
+seen03000:1472|Chihaya|「他のみんなには別にそういう感じじゃなくないですかっ！？」|"But you're not like this with the others!"
+seen03000:1474|Chihaya|「なんで私だけ…」|"You always pick on me..."
+seen03000:1476|Kotarou|「ふむ」|"Uh-huh."
+seen03000:1477||やべえ、やっぱり俺もガキかもしれん。|Crap, I might be as big a child as she is.
+seen03000:1478||まあ、黙っとこう…。|Well, time to keep my peace...
+seen03000:1479||なんとなく、もうちょっとこう、わーきゃー言い合うような微笑ましい関係でいたいとか何とか。|I just want to enjoy this relationship of pleasant bickering for a little longer.
+seen03000:1482|Kotarou|「話逸らすなってば」|"Don't change the subject."
+seen03000:1484|Chihaya|「はい？」|"What?"
+seen03000:1486|Kotarou|「森行ってみようって」|"I want to check out the forest."
+seen03000:1488|Chihaya|「なんでまた」|"Again? For what?"
+seen03000:1490|Kotarou|「…魔物狩りだよ」|"...I'm going familiar hunting."
+seen03000:1492|Kotarou|「こっちから追いかけても無駄なら、こっちに来てもらうしかない」|"If we can't go after it, we might as well have it come after us."
+seen03000:1494|Kotarou|「まず、存在をアピール」|"What better way than to announce that we're there?"
+seen03000:1496|Chihaya|「えー…」|"Uhhh..."
+seen03000:1498|Chihaya|「立場上私、ちょっと無理かもしれないんですけど…」|"Personally, I'm not sure if I can do it..."
+seen03000:1500|Kotarou|「やっぱりあれ、お前らの仲間なんか」|"Huh, I guess you people really are friends with that thing."
+seen03000:1502|Chihaya|「仲間って言うか…」|"I wouldn't say that..."
+seen03000:1504|Chihaya|「………」|"......"
+seen03000:1506|Kotarou|「ん」|"Mm."
+seen03000:1507||ちはやがあらぬ方向に目をやる。|Chihaya throws her gaze in a random direction.
+seen03000:1509|Kotarou|「なに？」|"What's up?"
+seen03000:1511|Chihaya|「なんか、来ました…」|"We have company..."
+seen03000:1513|Kotarou|「なんだそりゃ…」|"What are you..."
+seen03000:1515|Kotarou|「！！」|"...!!"
+seen03000:1516||見覚えがある眼光。|I recognize the glint in those eyes.
+seen03000:1517||…あの黒犬だ。|...It's the black dog.
+seen03000:1519|Chihaya|「おかしいです。こんな街中に…」|"This is odd. Why is it in town...?"
+seen03000:1521|Kotarou|「やばくねえか…」|"We're in trouble now..."
+seen03000:1522||と、背後から唸り声が聞こえた。|I hear growling from behind me.
+seen03000:1524|Kotarou|「挟まれてる」|"We've been cornered."
+seen03000:1526|Chihaya|「はさまれ？」|"Cornered?"
+seen03000:1528|Kotarou|「後ろにもいんだよ！」|"They're behind us, too!"
+seen03000:1530|Chihaya|「いや、それを言ったら囲まれちゃってますが」|"You mean we're surrounded."
+seen03000:1532|Kotarou|「は…」|"Ugh..."
+seen03000:1533||…数匹。|...There are several of them.
+seen03000:1534||俺たち二人を中心に、黒犬達が円を描いて包囲していた。|The black dogs make a circle around us.
+seen03000:1536|Kotarou|「………」|"......"
+seen03000:1537||いやな汗が噴出してきた。|I break out into an unpleasant sweat.
+seen03000:1538||…夜、窓を開けて寝てると、近所の犬が一匹吠え出してさ。|...I remember leaving my window open and hearing a dog howl in the neighborhood.
+seen03000:1539||そしたらそれがどんどん他の家の犬に連鎖してって、なんか輪唱みたいになることがあるんだ。|The other dogs soon joined in, forming a sort of canine chorus.
+seen03000:1540||それがなんかマヌケだなーとか思うわけだが…。|Annoying as it was, I always thought it quaint...
+seen03000:1541||そんな感じには全くならない、微笑ましさの欠片もない、猛獣の唸り声だ。|But there's nothing quaint about a pack of wild dogs howling in unison.
+seen03000:1542||噴出してくる汗は、冷や汗。|My sweat runs cold.
+seen03000:1543||有体に言って、俺は恐怖していた。|A cold sweat of fear.
+seen03000:1544||…デカイのだ。|...These things are huge.
+seen03000:1545||それも、取り囲む全個体、大型犬の範疇は優に超えていた。|Each dog is far larger than your common dog.
+seen03000:1547|Kotarou|「やべえだろ…」|"This is bad..."
+seen03000:1548||一匹くらいなら何とかなる自信はあった。|I have enough confidence to deal with a single dog.
+seen03000:1549||けど、今は何匹になってるだろう。|But with a pack of them, I'm not so sure.
+seen03000:1552|Chihaya|「増えてますねえ…」|"Looks like it brought friends..."
+seen03000:1554|Kotarou|「………」|"......"
+seen03000:1555||こいつらが順番に一匹ずつ戦闘、なんて律儀なことをしてくれるとは思えない。|I don't think these animals would be so chivalrous as to fight us one at a time.
+seen03000:1556||どうする…。|What now...?
+seen03000:1558|Kotarou|「逃げるか…」|"Should we run...?"
+seen03000:1560|Chihaya|「はい？　逃げるんです？」|"Oh? Are we running away?"
+seen03000:1562|Kotarou|「そういやお前がいたんだった」|"Oh yeah, you're here."
+seen03000:1563||俺一人なら、今のうちに脚力をさらに強化して逃走する事も出来るだろう。|If I were alone, I would strengthen my legs and make like an Olympic sprinter.
+seen03000:1564||一人なら、だ。|But I'm not alone.
+seen03000:1566|Kotarou|「………」|"......"
+seen03000:1567||俺シミュレートによると、逃亡はＮＧ。|I simulate the escape in my head. It won't work.
+seen03000:1568||このドジっ子を連れて行くのはほぼ絶望的である。|Not when I have this klutz around.
+seen03000:1570|Kotarou|「…逃げらんねえか」|"...Guess we can't."
+seen03000:1572|Chihaya|「足速そうですしねえ…」|"They do look quite fast..."
+seen03000:1573||仕方ない。|I'm out of options.
+seen03000:1574||今この状況で俺が選択することは、ちはやの身の安全だ。|I have Chihaya's safety to worry about now.
+seen03000:1576|Kotarou|「言っちゃったもんな…トラック突っ込んできたら助けてやるってさ…」|"Like I said... I'll help you if you get hit by a truck..."
+seen03000:1578|Chihaya|「こ、瑚太朗がですか？」|"Y-You're going to fight them?"
+seen03000:1580|Kotarou|「…こっちの道、俺がひきつけて出来るだけ戦ってみる」|"I'll try... I'll focus their attention, at least."
+seen03000:1582|Kotarou|「その隙にお前、出来るだけ逃げてくれ」|"But you have to run as far away as you can in the meantime."
+seen03000:1584|Chihaya|「あの、多分そうすると瑚太朗が死んじゃうと思うんですけど…」|"Not to be rude, but you might die with this plan of yours..."
+seen03000:1586|Kotarou|「わかってる」|"I know."
+seen03000:1588|Chihaya|「いやわかってないと思います」|"I don't think you do."
+seen03000:1590|Kotarou|「だってそうするしかねえだろ…」|"It's not like there's anything else we can do..."
+seen03000:1592|Chihaya|「そうなんです？」|"Is that really the case?"
+seen03000:1593||今気付いた。|And that's when I notice.
+seen03000:1594||こいつ全然緊張感がねえ。|This girl doesn't seem nervous in the slightest.
+seen03000:1596|Kotarou|「お前マジで状況わかってんのかよ」|"Do you know the situation that we're in?"
+seen03000:1598|Chihaya|「でもそうしたって逃げ切れないと思いますし」|"Yes, but I don't think we can outrun them, either."
+seen03000:1600|Kotarou|「…じゃあどうすんだよ。なんか画期的な策でもあんのか」|"Well... What are we supposed to do then? Don't suppose you have any groundbreaking ideas."
+seen03000:1601||ちはやが傍らにあった電灯の鉄柱に手を掛ける。|Chihaya puts her hand on the streetlight next to her.
+seen03000:1603|Kotarou|「げっ…」|"Ergh..."
+seen03000:1605|Chihaya|「んー…」|"Mmm..."
+seen03000:1607|Chihaya|「二人でここから離れればいいと思います」|"I think we just need to get away from here somehow."
+seen03000:1608||めり、めり…。|*creak* *creak*
+seen03000:1609||ずぼっ。ばちばちっ。|*pop* *crack*
+seen03000:1610||冗談みたいな光景だった。|The sight is almost comical.
+seen03000:1611||コンクリートごと引き抜いた鉄柱を、軽業師がナイフをいじるように、宙へ翻し。|Chihaya flings the streetlight into the air like a knife-juggling acrobat.
+seen03000:1613|Chihaya|「私が周りの全部張り倒して」|"I just need to get rid of these things."
+seen03000:1614||…肩で受け止める。|...She rests it on her shoulder.
+seen03000:1616|Kotarou|「…あら…画期的な策だこと…」|"That's... literally groundbreaking."
+seen03000:1618|Chihaya|「です！」|"Yeah!"
+seen03000:1620|Kotarou|「お前に訊いた俺が馬鹿だった」|"I'm a fool for ever having doubted you."
+seen03000:1622|Black Hound|「グルルル…」|"Grrr..."
+seen03000:1623||一匹が前に出る。|One of the dogs steps forward.
+seen03000:1625|Black Hound|「ガアァァーーッ！！」|"Gaaaargh!"
+seen03000:1626||吼え声一つ、飛び掛ってきた！|It barks and lunges at us!
+seen03000:1628|Kotarou|「この…！！」|"You little...!"
+seen03000:1629||剣を…！！！|My blade...!!!
+seen03000:1631|Kotarou|（集団戦闘だ…）|(They attack in packs...)
+seen03000:1632||咲夜の言葉を思い出す。|Sakuya's voice repeats in my head.
+seen03000:1633||一本じゃ対応しきれないかもしれない。|I think I can hold my own against one.
+seen03000:1634||リストブレード、二刀流…っ！！|Wrist Blade, dual wield...!
+seen03000:1636|Chihaya|「正当防衛ーっ！！」|"I have the right to defend myself!"
+seen03000:1637||ぶおん、というか、ばひゅん、というか。|I keep hearing swishes and swooshes.
+seen03000:1638||目の前をＦ１カーが通り過ぎてったらこんな感じかもしれない。|Maybe this is what watching an F1 race up close feels like.
+seen03000:1639||ちはやの鉄柱が巻き起こしたのは、まさしく旋風だった。|Chihaya makes miniature whirlwinds just swinging that iron pole around.
+seen03000:1641|Black Hound|「ギャンッ！！」|"Gyan!"
+seen03000:1642||黒犬は薙ぎ払われ、壁へ叩きつけられる。|She flings the dogs away and into the walls.
+seen03000:1643||…そのまま砂のように崩れ、地面へ消えていった。|...They scatter into dust and disappear as they hit the ground.
+seen03000:1645|Kotarou|「…お前…」|"You..."
+seen03000:1646||次々に薙ぎ倒されていく黒犬。|She slams the black dogs one after another.
+seen03000:1648|Chihaya|「これくらいなら何てことないです」|"This is no problem, really."
+seen03000:1650|Chihaya|「…私、ガイアの魔物使いですから」|"...I'm a summoner for Gaia, you see."
+seen03000:1652|Kotarou|「………」|"......"
+seen03000:1653||耳慣れない言葉。|Unfamiliar words.
+seen03000:1654||理解には時間を要する類の。|It takes a while for them to register.
+seen03000:1656|Chihaya|「瑚太朗、伏せてくださいっ」|"Leave this to me, Kotarou."
+seen03000:1658|Kotarou|「は、はぁ！？」|"H-Huh?!"
+seen03000:1659||ちはやは鉄柱を振りかぶり。|Chihaya continues to swing the metal pole.
+seen03000:1661|Chihaya|「たあぁぁーーーっ！！！」|"Taaaaa!"
+seen03000:1662||^|*CRINK*
+seen03000:1663||ぎゃりぃっ！！ / 鉄柱の根元に残ったコンクリートが壁と擦れ、火花を散らし。|Sparks fly as the pole is dragged across the concrete and up a wall.
+seen03000:1665|Kotarou|「ほ、ホームランっすか…」|"Now that's a home run..."
+seen03000:1666||周囲の黒犬を、まとめて文字通りに粉砕していた。|The black dogs surrounding us instantly scatter into dust.
+seen03000:1668|Chihaya|「じゃ、行きますよ！　ここにいたらもっと集まってくるかもしれないです！」|"Come on! They might come after us again if we stay here!"
+seen03000:1670|Kotarou|「あ、ああ…」|"Y-Yeah..."
+seen03000:1671||刹那。|But then.
+seen03000:1673|Black Hound|「ガアァッ！！」|"Gaaargh!"
+seen03000:1674||塀の上から黒犬が、俺目掛け踊りかかってきた。|A black dog lunges at me from the top of a wall.
+seen03000:1676|Kotarou|「くそっ」|"Dammit."
+seen03000:1677||左のリストブレードで牙を防ぐ。|I block its fangs with my left wrist blade.
+seen03000:1679|Kotarou|「い…」|"Ah..."
+seen03000:1681|Kotarou|「いててててっ！！！」|"Ow, ow, ow!"
+seen03000:1682||そのまま噛み付かれた。|Its teeth go right through it.
+seen03000:1684|Kotarou|「このやろうっ…！！」|"You little bitch...!"
+seen03000:1685||右のブレードを、黒犬のわき腹へ突き立てる。|I jab my right blade into the dog's side.
+seen03000:1686||手ごたえがあった。肉を貫く、あまり心地いいとは言えない感触。|I feel resistance as the blade pierces the flesh. Not exactly pleasant.
+seen03000:1687||化け物でもその辺は一緒なのかもしれない。|This thing might be a monster, but I can still stab it like a regular dog.
+seen03000:1689|Kotarou|「どうだよ、コンチクショー」|"You like that?!"
+seen03000:1691|Black Hound|「グルルルル…」|"Grrr..."
+seen03000:1693|Kotarou|「…元気そう…」|"You don't seem too hurt, though..."
+seen03000:1695|Chihaya|「瑚太朗！　どいてくださいッ！！」|"Out of the way, Kotarou!"
+seen03000:1697|Kotarou|「げっ」|"Geh."
+seen03000:1698||鉄柱を振りかぶり、黒犬目掛けて縦に打ち下ろす。|Chihaya slams the metal pole down on the black dog.
+seen03000:1700|Kotarou|「いてえっ」|"Ow..."
+seen03000:1701||俺をアスファルトの飛礫が襲った。|Bits of asphalt shower my face.
+seen03000:1703|Chihaya|「大丈夫ですかー」|"Are you okay?"
+seen03000:1704||事も無げに。|She doesn't look worried.
+seen03000:1706|Kotarou|「破片眼に入ったらどうすんだっ！　もっとスマートにやってくれよ！！」|"Can you be a little more careful?! What if a bit of rock stabbed me in the eye?!"
+seen03000:1708|Chihaya|「いやー、ちょっとそういうのは難しくてー」|"But that's so difficult..."
+seen03000:1710|Chihaya|「じゃ、行きますよ」|"Anyway, let's get going."
+seen03000:1711||衝撃で９０度にひしゃげた鉄柱を抱え、走り出す。|She begins running while shouldering the metal pole, which has now been bent at a 90-degree angle.
+seen03000:1712||…その鉄柱のシルエットが死神の鎌のようで。|...The silhouette of the pole looks like the Grim Reaper's scythe.
+seen03000:1714|Kotarou|「………」|"......"
+seen03000:1715||振り返ると、崩れ去った魔物の姿。|I look back at the remains of the familiars.
+seen03000:1717|Kotarou|（とんでもないヤツと一緒にいるのかもしれん…）|(Chihaya might be a lot stronger than I thought...)
+seen03000:1720|Chihaya|「あ！」|"Ah!"
+seen03000:1722|Kotarou|「どうしたっ」|"What?"
+seen03000:1724|Chihaya|「振り切ったらぽてこ買って帰りましょうー」|"Let's cut through here so we can get some snacks before going home."
+seen03000:1726|Kotarou|「だからお前さぁあぁぁーーっ！！」|"I swear to god, Chihaya!"
+seen03000:1727||と、背後に気配。|I sense something behind us.
+seen03000:1729|Kotarou|「このっ…」|"Urgh..."
+seen03000:1730||襲い掛かってくる黒犬に、カウンター気味に右手の剣を突き出す。|I counter the black dog by stabbing it with my right blade.
+seen03000:1732|Black Hound|「グアワァッ」|"Gwaaah!"
+seen03000:1733||眉間に突き刺さった。|Right between the eyes.
+seen03000:1734||…これじゃ倒しきれないのは、さっきので学習済みだ。|...From what happened earlier, I know this won't be enough to kill it.
+seen03000:1735||前の森の時みたいに…！！|Just like in the forest...!
+seen03000:1737|Kotarou|「喰らえぇーーッ！！」|"Eat this!"
+seen03000:1738||渾身の力を込めて、剣を巨大化させる…ッ！！|I focus all my energy and expand my blade...!
+seen03000:1739||パキン。|*crack*
+seen03000:1740||乾いた音を立てて、リストブレードが根元から折れた。|My wrist blade shatters with a dry sound.
+seen03000:1742|Kotarou|「やった…！！」|"I did it...!"
+seen03000:1743||体液を飛び散らせながら黒犬が地面へ倒れこむ。|The black dog crumples to the ground as fluids leak out of it.
+seen03000:1744||こうなるともう黒犬というよりグロ犬だ。|These things are a lot more grotesque than I thought.
+seen03000:1746|Chihaya|「なにしてんですかー、急いでくださーい！！」|"What are you doing? Hurry up!"
+seen03000:1748|Kotarou|「おめえと違って俺は一匹やるごとに戦闘終了しなきゃなんないんだよぉー！！」|"Look, I can only deal with them one at a time, unlike you!"
+seen03000:1749||う…。|Ugh...
+seen03000:1750||やばい…。|This is bad...
+seen03000:1752|Chihaya|「もうっ、置いてきますよー！？」|"Come on, let's go!"
+seen03000:1754|Kotarou|「た、タンマ…」|"W-Wait, hang on..."
+seen03000:1755||…貧血の症状だ。|...I feel anemic.
+seen03000:1757|Kotarou|（この剣…俺の血…？）|(Is this sword... made of my blood...?)
+seen03000:1758||黒犬に突き刺さったままだった剣が、赤い液体へと変わっていく。|The sword buried in the body of the black dog slowly turns into a red liquid.
+seen03000:1759||黒犬の体液と合わさって、地面に流れていく…。|Soon, it fades into the ground together with the dog.
+seen03000:1760||くらくらする。|My head is spinning.
+seen03000:1761||膝が…。|My legs...
+seen03000:1762||折れて…。|They're buckling...
+seen03000:1764|Kotarou|「う」|"Urk."
+seen03000:1765||ひょい、とちはやに背負われた。|Chihaya slings me over her shoulder.
+seen03000:1767|Chihaya|「とりあえず先に家行きましょうっ」|"I'm taking you back to the house."
+seen03000:1769|Kotarou|「…うわぁ…」|"Uwa..."
+seen03000:1770||とってもカッコわりいですよ、俺…。|God, I am so lame...
+seen03000:1775|Akane|「…今度は大暴れね」|"...You certainly went wild there."
+seen03000:1776||眼が覚めると、魔女様が俺を見下していた。|The witch is looking down on me when I come to.
+seen03000:1777||見事に気絶していたらしい。|I must have completely passed out.
+seen03000:1778||一日に二度も気絶するとかあるかなぁ…。|I don't think I've ever fainted twice in a single day before...
+seen03000:1780|Kotarou|「…ご機嫌如何でございますか」|"...And how do you do?"
+seen03000:1782|Akane|「ええ、よろしくてよ」|"Quite well, thank you."
+seen03000:1784|Kotarou|「う…」|"Urk..."
+seen03000:1786|Sakuya|「出血過多による貧血ですよ。もうしばらくは安静にしていてください」|"You suffered tremendous blood loss. Do get some rest."
+seen03000:1788|Sakuya|「はい。鉄分たっぷりの青汁です」|"And have some iron-rich green juice to help you recover."
+seen03000:1790|Kotarou|「…まずそう…」|"It looks like crap..."
+seen03000:1792|Sakuya|「ハハハまずいですとも」|"Hahaha. That's because it IS crap."
+seen03000:1794|Kotarou|「嬉しそうなお前がムカつく」|"Hearing you laugh does nothing for my recovery."
+seen03000:1795||…でもちゃんと飲んでおこう…。|I'll try to drink it, at least...
+seen03000:1797|Kotarou|「うわあ苦い」|"Hurk, it's so bitter."
+seen03000:1798||効きそうだ。|But I get the feeling it's going to work.
+seen03000:1800|Kotarou|「で、なんでまた会長がここに」|"So, what are you doing here, Prez?"
+seen03000:1802|Akane|「心当たりは？」|"Any guesses?"
+seen03000:1804|Kotarou|「いやーさっぱり」|"None."
+seen03000:1806|Akane|「…会長殿がおとなしくしてろって言ってなかったかしら」|"I believe I gave you express orders to lay low."
+seen03000:1808|Kotarou|「そういえばそんな気も」|"I think you said something like that, yeah."
+seen03000:1810|Akane|「馬鹿なの？」|"Are you an idiot?"
+seen03000:1812|Kotarou|「いや、だって…」|"No, I mean..."
+seen03000:1814|Akane|「よく聞くけど、一度死ななきゃ治らないのかしら。私がどれだけ言っても、何もかもが無駄の一言じゃ、ねえ」|"I do wonder if you have to die first to be cured of it. It seems you absolutely refuse to listen to what I say. Is that how it is?"
+seen03000:1816|Kotarou|「………」|"......"
+seen03000:1818|Akane|「ねえ？　天王寺瑚太朗」|"Well, Tennouji Kotarou?"

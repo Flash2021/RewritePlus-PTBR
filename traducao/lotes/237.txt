@@ -1,0 +1,300 @@
+seen05000:3156|Mr. Gen|「今の、能力か」|"That was an ability ya used. Right?"
+seen05000:3158|Kotarou|「…え？」|"...Huh?"
+seen05000:3160|Mr. Gen|「いいじゃねえか！　派手にぶちかまそうぜ！」|"That's great! Let's give 'em the business in a grand fashion!"
+seen05000:3162|Kotarou|「いや、何言って…」|"Wait, what are you talking―"
+seen05000:3163||ゲンさんは屋台の棚を開けると、二本の無骨な刃物…ハチェット（手斧）を取り出す。|Mr. Gen opens up a rack in his cart and takes out two crude bladed weapons... Hatchets?
+seen05000:3165|Mr. Gen|「どしたァ！　まだまだくんぞ！」|"Wassa'matter?! Plenty more still a-comin'!"
+seen05000:3167|Kotarou|「………！」|"...!"
+seen05000:3168||気がつけば、俺たちは黒犬に囲まれていた。|Before I realize it, we're both surrounded by black hounds.
+seen05000:3169||５匹…いや、１０匹…！？|Five? No... Ten?!
+seen05000:3170||何でこんなところに、こんな数が…！！|Why are there so many here, of all places...?!
+seen05000:3172|Mr. Gen|「行くぜぇぇぇえーーーッ！！」|"Let's gooooo!!"
+seen05000:3173||空気を引き裂く唸りを上げ、ハチェットが犬目掛け飛んでいく。|With a whoosh through the air, the hatchets fly toward the dogs.
+seen05000:3174||そしてその刃が胴体を引き裂くと…。|Their blades slice through the hounds' torsos...
+seen05000:3175||轟音を立て、黒犬の体が四散する。|And with a booming sound, their bodies scatter into a million pieces.
+seen05000:3177|Kotarou|「…あ？」|"...Huh?"
+seen05000:3178||爆発した…？|They exploded...?
+seen05000:3179||爆風に乗り、ハチェットは再びゲンさんの元へ…。|The hatchets ride the winds of the blast back to Mr. Gen...
+seen05000:3181|Kotarou|「…すげえ」|"...Holy crap."
+seen05000:3183|Mr. Gen|「つーわけよ」|"And there ya have it."
+seen05000:3185|Kotarou|「あんた、能力者…！」|"You're... an ability user!"
+seen05000:3187|Mr. Gen|「そういうことよ！」|"Ya' got it!"
+seen05000:3189|Black Hound|「………」|"......"
+seen05000:3190||その様子を見て、旗色悪しと判断したのか、黒犬は逃げていく。|Reassessing the situation and deciding that it's not in their favor, the hounds run away.
+seen05000:3192|Mr. Gen|「…行っちまうか」|"...They're leavin', eh?"
+seen05000:3194|Kotarou|「てか、ゲンさん！？　ええ？」|"Wait, Mr. Gen?! What the?"
+seen05000:3196|Mr. Gen|「がはははは！　驚いたか少年！」|"Gahaha! I shock ya, laddie?!"
+seen05000:3198|Mr. Gen|「メンラー職人は世を忍ぶ仮の姿！　その実態は…」|"Bein' a menra guy is just my cover identity! I'm really..."
+seen05000:3200|???|「ゲンナジー・エドゥアルトヴィッチ・カワチエーワ。ガーディアンの元バイアーン帯剣緑地騎士団副団長」|"Gennady Eduardovich Kwachieev. Former Vice-Captain of the Bayern Knights of the Green Sword."
+seen05000:3201||後ろから女性の声。|I hear a woman's voice from behind me.
+seen05000:3203|Mr. Gen|「…そういうことよ」|"...Yeah, that's who I am."
+seen05000:3205|Mr. Gen|「名乗りは最後までやらせてくれねえかなぁ、灯花の嬢ちゃん」|"Couldn't even let me finish my introduction, could ya, Touka?"
+seen05000:3207|Nishikujou|「それは申し訳ありません」|"My apologies for that."
+seen05000:3209|Kotarou|「…え？」|"...Huh?"
+seen05000:3210||西九条先生だ。|It's Ms. Nishikujou.
+seen05000:3212|Kotarou|「………」|"......"
+seen05000:3214|Nishikujou|「こんばんは、天王寺君。今夜は月が綺麗ね」|"Good evening, Tennouji. The moon is beautiful tonight, isn't it?"
+seen05000:3216|Kotarou|「………」|"......"
+seen05000:3218|Kotarou|「え？　えええぇ？」|"Huh? Whaaa?"
+seen05000:3220|Nishikujou|「混乱してるかしら」|"You must be confused."
+seen05000:3222|Kotarou|「そりゃ…？　なに？　みんなガーディアン？」|"Well, yeah...? What, is everyone a member of Guardian?"
+seen05000:3224|Mr. Gen|「そういうこった」|"Not far from the truth."
+seen05000:3226|Nishikujou|「そういうこったじゃないです、ゲンナジーさん」|"'Not far from the truth' nothing, Mr. Gennady."
+seen05000:3228|Nishikujou|「この辺りは危険だと言ったのに」|"I told you it was dangerous around here."
+seen05000:3230|Mr. Gen|「いや、わりいわりい…」|"Yeah, my bad, my bad..."
+seen05000:3232|Mr. Gen|「逆に危険だからよ、見回りをと」|"But going on patrol is just as dangerous, y'know."
+seen05000:3234|Nishikujou|「………」|"......"
+seen05000:3236|Nishikujou|「まあ、今回はいいですけども」|"Well, I'll excuse it this once."
+seen05000:3238|Mr. Gen|「おうおう、灯花の嬢ちゃんもすっかり丸くなったねえ」|"Oh, would ya lookit that. You've learned t' not be so dang strict all the time, have ya, Touka m'dear?"
+seen05000:3240|Nishikujou|「次は怒りますよ」|"But you're getting it next time."
+seen05000:3242|Mr. Gen|「へーい…ＯＢをもっと敬えっての…厄介もん扱いしおって…」|"Yes ma'am. Geez, can't ya show some respect for yer forebears? Treatin' me like a nuisance..."
+seen05000:3244|Nishikujou|「…で、天王寺君」|"...Now then, Tennouji."
+seen05000:3246|Kotarou|「あ、はい…」|"Oh. Yes?"
+seen05000:3248|Nishikujou|「何か聞きたいことはあるかしら」|"Do you have any questions?"
+seen05000:3250|Kotarou|「…いえ」|"...No."
+seen05000:3251||山ほど…。|I have a MOUNTAIN of questions...
+seen05000:3253|Kotarou|「てか、西九条さんはまだわかるんですけど、ゲンさんがってのが…」|"Wait, I can understand you, Ms. Nishikujou, but Mr. Gen...?"
+seen05000:3255|Nishikujou|「世間は狭いのよ～」|"It's a small world, after all～"
+seen05000:3257|Kotarou|「あ、そうか！　江坂さんとかといつも集まってたのって…！」|"Oh, right! So, the guys who always hang out with Mr. Esaka, they're...!"
+seen05000:3259|Mr. Gen|「ありゃ全部元ガーディアンの部隊の連中だなあ」|"Yep, those are all former officers of Guardian."
+seen05000:3260||狭い。本当に世間狭い。|Man, it really IS a small world.
+seen05000:3262|Nishikujou|「…で、納得してもらったところで」|"So, now that you're up to speed..."
+seen05000:3264|Nishikujou|「いえ、先に場所変えましょうか」|"Actually, let's go someplace else, shall we?"
+seen05000:3266|Kotarou|「はい？」|"Pardon?"
+seen05000:3267||瞬間、光が茂みへ飛んで行った。|Just then, a light flies into a bush.
+seen05000:3269|Black Hound|「グォォォォォッ！！！」|"Gwooooooh!!"
+seen05000:3270||断末魔の声が響く。|A dying cry sounds out.
+seen05000:3272|Nishikujou|「物騒ですものね」|"Because it's dangerous here."
+seen05000:3274|Kotarou|「………」|"......"
+seen05000:3275||何したんだ、今。|What did she just do?
+seen05000:3276||何も見えなかった…。|I couldn't make it out...
+seen05000:3278|Nishikujou|「じゃあ、ゲンナジーさんも早く引き上げてくださいね」|"All right, Mr. Gennady, I suggest you hurry out of here as well."
+seen05000:3280|Mr. Gen|「しゃーねえなぁ…馬鹿連中にも連絡いれとっかぁ…」|"Guess I got no choice, eh? Suppose I oughta get in touch with that pack o' fools, too..."
+seen05000:3282|Nishikujou|「もう、携帯いじるより先に屋台移動させてください」|"Really, now. I would suggest moving your cart before you go playing on your phone, sir."
+seen05000:3284|Mr. Gen|「あいよう、こまけーなあ」|"Yes, ma'am. Yeesh, what a stickler."
+seen05000:3286|Mr. Gen|「んじゃ、少年、またな」|"All right, laddie, see ya round."
+seen05000:3288|Kotarou|「あ、はい…どうも」|"Ah, right. Of course."
+seen05000:3290|Nishikujou|「行きましょう」|"Let's go, shall we?"
+seen05000:3292|Kotarou|「はぁ…」|"Right..."
+seen05000:3293||屋台をたたみ始めたゲンさんを残して、俺たちは公園を後にした。|We leave Mr. Gen behind to pack up at his cart, and we exit the park.
+seen05000:3299|Kotarou|「てか、なんなんすかみんな…」|"So, what's the deal with everyone?"
+seen05000:3301|Nishikujou|「なんなんすか、って？」|"What do you mean by that?"
+seen05000:3303|Kotarou|「だって、なにあれ！　どかーんとかびかーんとか！　魔物超余裕で倒してるじゃないですか！」|"I mean, what was any of that?! All that stuff going BOOM and SHWING! You guys are defeating familiars like it's no sweat at all!"
+seen05000:3305|Nishikujou|「ああ、あれはねぇ…」|"Aah, that?"
+seen05000:3307|Nishikujou|「だって、猟犬くらいならあんなものだもの」|"I mean, hounds don't require much effort, really."
+seen05000:3309|Kotarou|「………」|"......"
+seen05000:3310||あんなものに結構苦労しているんですが、俺。|Well, they required a hell of a lot of effort from ME, I'll have you know.
+seen05000:3312|Nishikujou|「天王寺君」|"Tennouji."
+seen05000:3314|Kotarou|「はい…」|"Yes..."
+seen05000:3316|Nishikujou|「静流ちゃんが一緒だったから大体聞いてると思うけど…」|"I assume that you're just about filled in on everything since you were with Sizuru, but..."
+seen05000:3318|Nishikujou|「今の状況、わかった？　夜の一人歩きなんかは、すごく危険だって」|"Are you aware of the current situation? That walking alone at night is extremely dangerous?"
+seen05000:3320|Kotarou|「…はい」|"...Yes."
+seen05000:3322|Kotarou|「………」|"......"
+seen05000:3324|Nishikujou|「ん？」|"Hm?"
+seen05000:3326|Kotarou|「西九条さんも静流もルチアも、なんであの学校にいたんですか」|"What were you, Sizuru, and Lucia doing at that school?"
+seen05000:3328|Nishikujou|「ちょっとね、潜入捜査を」|"A little undercover investigation."
+seen05000:3330|Nishikujou|「あの学校、大きな圧縮空間があったでしょう？」|"That school is home to a huge compressed space, right?"
+seen05000:3332|Nishikujou|「あ、圧縮空間って」|"Oh, by compressed space, I mean..."
+seen05000:3334|Kotarou|「大体知ってます」|"I more or less know what you mean."
+seen05000:3336|Nishikujou|「それに、ガイアの重鎮が通ってるって話もあったの」|"Plus, there were also reports of there being prominent members of Gaia."
+seen05000:3338|Nishikujou|「怪しいとは思ってたけど、まさかあの千里さんがねえ…」|"I thought it was fishy at first, but I never would have suspected Senri..."
+seen05000:3340|Kotarou|「そうすか…」|"Oh, I see..."
+seen05000:3341||水面下で、あの場でもガイアとガーディアンのやり取りがあったってことか…。|Gaia and Guardian were going at it behind the scenes even there, huh?
+seen05000:3343|Nishikujou|「今度はこっちから聞いてもいいかしら？」|"Would you mind if I asked a question?"
+seen05000:3345|Kotarou|「あ、はい」|"Oh, go ahead."
+seen05000:3347|Nishikujou|「天王寺君の力って、いつくらいから使えたのかしら」|"About when did you discover you could use that power of yours?"
+seen05000:3349|Kotarou|「あ、これは…小学校のころからっす」|"Oh, mine? Ever since grade school."
+seen05000:3351|Nishikujou|「…あの光のも？」|"...That light, as well?"
+seen05000:3353|Kotarou|「これは、ついこないだ…初めて出来ました」|"Oh, this? I learned it just the other day."
+seen05000:3355|Nishikujou|「そう…ずっと隠してきたのね」|"I see. So you've been hiding your powers this whole time?"
+seen05000:3357|Kotarou|「はい」|"Yes."
+seen05000:3359|Nishikujou|「じゃあ、天王寺君は高校生？」|"And you're a high school student?"
+seen05000:3361|Kotarou|「はい？」|"Uh, yes?"
+seen05000:3362||質問の意図が一瞬読めない。|Her question throws me off for a second.
+seen05000:3364|Kotarou|「そりゃそうじゃないですか…学校で何度もあってますよ」|"Well, yes, of course I am. We've seen each other at school plenty of times."
+seen05000:3366|Nishikujou|「………」|"......"
+seen05000:3368|Nishikujou|「それならいいわ」|"That's good, then."
+seen05000:3370|Kotarou|「はぁ」|"Okay..."
+seen05000:3372|Nishikujou|「学校へはもう行かないほうがいいわね」|"You shouldn't go to school anymore."
+seen05000:3374|Kotarou|「…それは、まあ」|"...Well, I'd like to."
+seen05000:3376|Nishikujou|「大丈夫よ。ほとぼりが冷めたらちゃんと、どこか別の学校に通えるようにしてあげる」|"Don't worry. Once the heat dies down, I'll make sure to set you up in a different school."
+seen05000:3378|Nishikujou|「勉強はちゃんとしておきなさいね。静流ちゃん、多分あなたよりよっぽど勉強進んでるし」|"Just be sure to study. Sizuru is probably well ahead of you academically right now."
+seen05000:3380|Nishikujou|「二人っきりでお勉強タイムなんて、とっても素敵ね」|"Some private study time between you two would be simply lovely, wouldn't it?"
+seen05000:3381||こう話してると西九条さんはやっぱり先生っぽいんだけど。|As I converse with Ms. Nishikujou, she certainly gives me the impression of a school teacher, but...
+seen05000:3383|Kotarou|「…先生」|"...Teach?"
+seen05000:3385|Nishikujou|「ん？」|"Hm?"
+seen05000:3387|Kotarou|「先生、目開けると怖いんですね」|"You sure are scary when you open your eyes."
+seen05000:3389|Nishikujou|「あら～？」|"Huh～?"
+seen05000:3391|Nishikujou|「………」|"......"
+seen05000:3392||手鏡を取り出す。|She takes out her compact.
+seen05000:3394|Nishikujou|「…怖いかしら？」|"...I look scary?"
+seen05000:3396|Kotarou|「いや、目開いてないっす」|"Uh, your eyes aren't open, Ma'am."
+seen05000:3398|Nishikujou|「あら～？」|"Huh～?"
+seen05000:3399||黒犬を攻撃する、あの一瞬。|That moment when the hounds attacked.
+seen05000:3400||狩人みたいな、鋭くて冷たい目だった。|Her eyes were cold and sharp, like a hunter.
+seen05000:3402|Kotarou|「………」|"......"
+seen05000:3404|Kotarou|「…先生、俺、弱いんすかね」|"...Am I weak, Teach?"
+seen05000:3406|Nishikujou|「………」|"......"
+seen05000:3408|Kotarou|「いや、わかってますから大丈夫です…」|"No, it's fine; I know..."
+seen05000:3410|Kotarou|「ゲンさんとか、能力も使わないで倒せるような相手に、俺は命がけで挑んでるんですから…」|"The creatures that you and Mr. Gen could take down without your abilities are the same ones that I have to risk life and limb to even challenge..."
+seen05000:3412|Nishikujou|「そうね、天王寺君は訓練も受けてないから…」|"True. You haven't had any training, after all..."
+seen05000:3413||そうなのだ。|That's right.
+seen05000:3414||体捌きを見ても、能力を見ても、俺は弱い。|My physical abilities, my powers... I'm weak overall.
+seen05000:3415||素人丸出しだ。|I'm a total amateur.
+seen05000:3417|Nishikujou|「天王寺君」|"Tennouji."
+seen05000:3419|Nishikujou|「…どうしたい？」|"...What do you want to do?"
+seen05000:3421|Kotarou|「どうしたいって？」|"What do you mean by that?"
+seen05000:3423|Nishikujou|「訓練を受けて強くなりたい？」|"Do you want to be trained and get stronger?"
+seen05000:3425|Nishikujou|「それとも…」|"Or..."
+seen05000:3427|Nishikujou|「そのまま、元の生活を取り戻したい？」|"Do you want to go back to life the way it was?"
+seen05000:3429|Kotarou|「………」|"......"
+seen05000:3431|Nishikujou|「訓練を受けるってことは、ガーディアンに戦士として所属するってことだわ」|"Receiving training would mean that you would join Guardian as a soldier."
+seen05000:3433|Nishikujou|「もう、後には戻れない」|"There would be no turning back."
+seen05000:3435|Kotarou|「………」|"......"
+seen05000:3436||ガーディアンになって、あの魔物みたいなのを狩る人生。|Joining Guardian and spending my life hunting those monstrous familiars.
+seen05000:3437||男の子としては憧れるだろう。|It's every boy's dream come true.
+seen05000:3438||だが、現実はそうは行かない。|But reality makes that dream harsh.
+seen05000:3439||ヒーローのように雑魚には絶対に負けないなんて保証はどこにもないし、死んだら生き返れない。|There's no guarantee that you won't die to some random small fry like some kind of side character, and if you die, there's no coming back.
+seen05000:3440||…むしろ俺は雑魚だ。|...In fact, I'm the small fry here.
+seen05000:3441||でも…。|But...
+seen05000:3443|Nishikujou|「…すぐには決められないわね」|"...You don't have to decide right away."
+seen05000:3445|Kotarou|「西九条さん」|"Ms. Nishikujou?"
+seen05000:3447|Nishikujou|「はい？」|"Yes?"
+seen05000:3449|Kotarou|「静流と一緒にいたい場合はどういう選択をすべきですか」|"What should I choose if I want to stay with Sizuru?"
+seen05000:3451|Nishikujou|「………」|"......"
+seen05000:3453|Nishikujou|「本気？」|"Are you serious?"
+seen05000:3455|Kotarou|「静流の支えになれたらなって思います」|"Well, I want to support Sizuru."
+seen05000:3457|Kotarou|「いろいろ考えてます」|"I've been thinking a lot of things over."
+seen05000:3459|Kotarou|「…邪魔にならないで、一緒にいる方法ってなんかないですかね」|"...So, I'm wondering if there's any way I can be with her without getting in her way."
+seen05000:3461|Nishikujou|「すごいわね、天王寺君…」|"You sure are something, Tennouji..."
+seen05000:3463|Kotarou|「本気なんです」|"I'm being serious."
+seen05000:3465|Kotarou|「どこかの誰かになれるとしたら、誰かにとっての俺になることだって思ったんです」|"If I can be anyone, I want to be a person she can rely on."
+seen05000:3467|Kotarou|「逃げらんないっすよ、もう」|"I can't run away any longer."
+seen05000:3469|Kotarou|「全部聞いちゃったんですし」|"I've heard it all."
+seen05000:3471|Kotarou|「静流は話してくれたんですし」|"Sizuru explained it to me."
+seen05000:3473|Kotarou|「俺だって、本気で考えてるんです」|"And I've been giving it serious thought."
+seen05000:3475|Nishikujou|「………」|"......"
+seen05000:3477|Nishikujou|「じゃあ、戦士になるのは止めたほうがいいわね」|"You shouldn't be one of our soldiers, then."
+seen05000:3479|Nishikujou|「ガーディアンでも前線に出ない部門はいっぱいあるわ。そういうところを狙うのがいいかしらね」|"Guardian has plenty of divisions away from the front lines. I believe you should try for one of those positions."
+seen05000:3481|Kotarou|「そうすか…」|"Oh, I see..."
+seen05000:3483|Nishikujou|「勉強、いっぱい必要よ？」|"But you'll have to do a lot of studying."
+seen05000:3485|Kotarou|「ぜ、善処します」|"I-I'll do whatever I have to."
+seen05000:3487|Nishikujou|「…うん、おっけー」|"...Okay, then."
+seen05000:3489|Nishikujou|「コネってわけじゃないけれど、そうなれるようにサポートはするわ」|"I'm not necessarily your ticket in, but I will help support you to get there."
+seen05000:3491|Nishikujou|「とにかく、今はこの町の騒動が収まってからね」|"But that'll have to wait until this mess in town is under control."
+seen05000:3493|Kotarou|「はい」|"Right."
+seen05000:3495|Nishikujou|「…収まればいいんだけれど」|"...IF we can get it under control, that is."
+seen05000:3497|Kotarou|「………」|"......"
+seen05000:3498||西九条先生はミニクーパーで俺の家まで送ってくれた。|Ms. Nishikujou drives me back to my house in her Mini Cooper.
+seen05000:3500|Nishikujou|「そうそう、神戸さんの事も、出来るだけのことはしてみるわ」|"Oh, right. As for Kanbe, I'll try all I can to find her."
+seen05000:3502|Nishikujou|「天王寺君、無茶しなくていいから」|"That way, you don't have to do anything reckless."
+seen05000:3504|Kotarou|「…あ、はい」|"...Oh, right."
+seen05000:3506|Kotarou|「それでしたら、小鳥がいつも通ってた森があって…」|"In that case, there's the forest that Kotori always went to..."
+seen05000:3508|Nishikujou|「情報があるのね。静流ちゃんに渡しておいてもらえるかしら。今地図もないでしょ？」|"You have information, then? Would you mind giving it to Sizuru? You don't have a map of the place at the moment, right?"
+seen05000:3510|Kotarou|「マッピーならあります」|"I have Mappie."
+seen05000:3512|Nishikujou|「あら」|"Oh, perfect."
+seen05000:3513||マッピーを起動して、場所を見せる。|I open Mappie and show her the location.
+seen05000:3515|Nishikujou|「…わかったわ。ありがとう、天王寺君」|"...Got it. Thank you, Tennouji."
+seen05000:3517|Kotarou|「よろしくお願いします」|"I appreciate it."
+seen05000:3519|Nishikujou|「じゃ、しばらくは静流ちゃんの言うとおりに大人しくしててね」|"Okay, now make sure you stay put like Sizuru told you to."
+seen05000:3521|Kotarou|「いや、それでいいならそうしますけど…」|"Well, I will if that's what you want, but..."
+seen05000:3523|Nishikujou|「だって、静流ちゃんをあそこまで育て上げたのは、私たちだもの」|"Well, yes. We are the ones who raised Sizuru to be as capable as she is."
+seen05000:3525|Nishikujou|「特に、私は…」|"As for me..."
+seen05000:3527|Nishikujou|「学校にもつれていって、普通の生活をさせてあげたかった」|"I especially wanted to bring her to school and allow her to live a normal life."
+seen05000:3529|Nishikujou|「…思春期らしい恋だってさせてあげたかった」|"...I wanted her to experience young love as well."
+seen05000:3531|Kotarou|「………」|"......"
+seen05000:3533|Nishikujou|「ね、そういう場を作るって大人の義務だと思うの」|"Get it? I think creating opportunities like that is an adult's duty."
+seen05000:3535|Nishikujou|「私は多分、本当はそういう世界を作るためにガーディアンにいるのよ」|"Maybe I'm really in Guardian in order to create a world where that's possible."
+seen05000:3537|Nishikujou|「…出来ない子、いっぱいいるから…」|"...There are so many kids missing out on the chance, after all."
+seen05000:3539|Kotarou|「…そうですか」|"...I see."
+seen05000:3541|Nishikujou|「天王寺君もね」|"That goes for you, too, Tennouji."
+seen05000:3543|Nishikujou|「早く、学校生活に戻れるようにするから…」|"I'll make it so you can return to your life as a student soon."
+seen05000:3545|Nishikujou|「元のまんまってわけにはいかないけれど、静流ちゃんと一緒に、ね」|"It won't be exactly the same as before, but it will be with Sizuru. Okay?"
+seen05000:3547|Kotarou|「西九条先生」|"Ms. Nishikujou."
+seen05000:3549|Nishikujou|「はい」|"Yes?"
+seen05000:3551|Kotarou|「先生、本当に先生やりませんか？」|"Teach, have you ever thought of actually being a teacher?"
+seen05000:3553|Nishikujou|「あら」|"Oh my."
+seen05000:3555|Nishikujou|「…いい教師？」|"...Am I just that good?"
+seen05000:3557|Kotarou|「そういう理念ある教師は、多分とてもいい教師かと」|"I think anyone with that kind of ideology would make a great teacher."
+seen05000:3559|Nishikujou|「そうしたいわねぇ」|"Well, I hope I get the chance."
+seen05000:3561|Nishikujou|「あ、そうそう」|"Oh, that reminds me."
+seen05000:3563|Nishikujou|「静流ちゃん、まだまだ子供だから…」|"Sizuru is still just a child."
+seen05000:3565|Nishikujou|「あなたには、そういうところをサポートしてあげてほしいの」|"I want you to give her the support she needs in that regard."
+seen05000:3567|Kotarou|「は、はぁ…」|"R-Right..."
+seen05000:3568||まだ子供って…。|She's still a child?
+seen05000:3569||なんか、俺が大人なことしないかってことでしょうか。|Is she trying to ask me if I plan on doing anything "adult"?
+seen05000:3571|Kotarou|（釘刺されたのか…！？）|(Is she warning me...?!)
+seen05000:3572||いや、別にいきなりってわけには…。|No, I wouldn't just up and do something like that...
+seen05000:3574|Nishikujou|「？」|"...?"
+seen05000:3576|Kotarou|「あっ、いや、大丈夫っす！　むしろ俺のほうがまだまだ子供でして！」|"Oh, no, it's fine! In fact, I'm still a child myself!"
+seen05000:3578|Nishikujou|「…そうかもしれないけど…」|"...Yes, that may be true, but..."
+seen05000:3580|Nishikujou|「きっと、これから色々と辛いこともあると思うの」|"I'm sure things will be difficult going forward."
+seen05000:3582|Nishikujou|「静流ちゃんは、不安定だから…」|"Sizuru is fragile..."
+seen05000:3584|Nishikujou|「支えてあげてね、宣言どおり」|"Make sure to support her like I told you."
+seen05000:3586|Kotarou|「…はい」|"...Right."
+seen05000:3587||シリアスな話だ。|She's being serious.
+seen05000:3588||くだらない勘違いをした自分が恥ずかしくなる。|I feel embarrassed for having such a stupid misunderstanding.
+seen05000:3590|Nishikujou|「じゃ、よろしくお願いします」|"Okay, I appreciate the help."
+seen05000:3592|Kotarou|「こちらこそ…」|"Yes, same here..."
+seen05000:3594|Nishikujou|「ふふ、じゃあね」|"Heh heh, see you around."
+seen05000:3596|Kotarou|「…はい」|"...Yes."
+seen05000:3597||走り去って行くミニクーパーを見送る。|I watch as her Mini Cooper speeds away.
+seen05000:3599|Kotarou|「支える、か…」|"Support her, huh?"
+seen05000:3600||そうだ。|Right.
+seen05000:3601||俺は主役じゃなくていい。|It's fine if I'm not the leading role.
+seen05000:3602||大切なものを守るのは、ヒーローだけの仕事じゃない。|Protecting what you hold dear isn't a job only for heroes.
+seen05000:3604|Kotarou|「………」|"......"
+seen05000:3605||町の明かりに目をやる。|I look toward the lights of the town.
+seen05000:3606||一つ一つ、ここに住んでいる人たちの暮らしの明かり。|Each and every one of them belongs to someone who lives here.
+seen05000:3607||みんなみんな、何かを守って生きている。|Everyone is living to protect something.
+seen05000:3609|Kotarou|「がんばってる働くお父さん…」|"Dad is out working hard..."
+seen05000:3611|Kotarou|「お母さんだって、家族を守ってる…」|"And Mom is holding down the family..."
+seen05000:3612||家庭や生活。|Family and livelihood.
+seen05000:3613||みんなが支えて、この明かりは灯ってる。|These lights are on because everyone is supporting those two things.
+seen05000:3614||有り触れたことだけど…。|Even though it's pretty cliched...
+seen05000:3615||その、有り触れたものを、なぜだか俺は、とても尊いと感じる。|But as cliched as it is, I still find it really valuable, for whatever reason.
+seen05000:3616||…ガイアの話を思い出した。|...Gaia comes to mind.
+seen05000:3617||世界を滅ぼす？|Destroy the world?
+seen05000:3619|Kotarou|（馬鹿げた妄想…）|(As if. What a stupid idea...)
+seen05000:3620||そうとしか思えない。|That's all I can think of.
+seen05000:3621||けど、実際にそれに対して動いている人がいる。|But there are people working towards that.
+seen05000:3622||それを象徴するように動く化け物もいる。|There are also monsters running around representing that goal.
+seen05000:3623||狂言や冗談でここまでの事をするやつらなんていない。|There isn't anyone who'd go this far for a sham or a joke.
+seen05000:3624||だとしたら、この有り触れたものは、もしかすれば無くなってしまうものなのかもしれない。|In which case, these cliched ideas might end up being no more.
+seen05000:3625||…そんな風には、なって欲しくなかった。|...I don't want things going down that path.
+seen05000:3627|Kotarou|（…がんばるか）|(...Gotta do this.)
+seen05000:3628||今俺が目にしている光景。|The sight I'm seeing before me.
+seen05000:3629||今はそこから外れてしまっている。|Right now, I'm so far removed from it.
+seen05000:3630||俺は非日常の存在。|I'm leading an extraordinary life.
+seen05000:3631||でもいつか、その明かりの一つになれたらいい。|But I hope I can be one of those lights one day.
+seen05000:3632||そう思った。|That's my wish.
+seen05000:3633||町中で続いている、人たちの明かりの一つに。|To one day be one of those lights in town.
+seen05000:3634||家に入ると、真っ先に。|I return and enter my house immediately.
+seen05000:3635||ぷぴー。|Fweee.
+seen05000:3636||…笛を吹かれた。|...Until I hear a whistle.
+seen05000:3639|Sizuru|「………」|"......"
+seen05000:3641|Kotarou|「いや、ホント、ごめんなさい」|"Um, really, I'm sorry."
+seen05000:3643|Gil|「いや、俺だって町がもうこんなやばいって知らなかったんだよ…」|"Yeah, I mean, not even I knew that the town was in this bad of a shape..."
+seen05000:3645|Pani|「反省してますわ～」|"We're sorry for what we've done～"
+seen05000:3646||全員静流の前で正座した。|All of us end up sitting on the floor in front of Sizuru.
+seen05000:3648|Sizuru|「もうこんなことしない？」|"And you won't pull a stunt like this again?"
+seen05000:3650|Kotarou|「しないしない」|"I won't, I won't."
+seen05000:3652|Sizuru|「うむ」|"Mm-hmm."
+seen05000:3653||面を上げい、と肩を叩かれる。|She pats me on the shoulder, telling me to lift my hand.
+seen05000:3655|Sizuru|「…でも、コタローならそうするって思った」|"...But I had a feeling you'd do this."
+seen05000:3657|Sizuru|「…だからとーかに頼んでおいた」|"...That's why I asked Touka for that favor."
+seen05000:3659|Kotarou|「マジすか…」|"What the... Are you serious?"
+seen05000:3661|Sizuru|「ことりが心配？」|"You're worried about Kotori, right?"
+seen05000:3663|Kotarou|「まあ…」|"Well, yeah..."
+seen05000:3665|Sizuru|「…オカ研のときもそうだった」|"...It's the same as that time with the Occult Research Society."
+seen05000:3667|Sizuru|「危険だって言っても、多分聞かないって」|"I figured you'd go even if I told you it was dangerous."
+seen05000:3669|Kotarou|「………」|"......"
+seen05000:3670||お見通しだった。|She read me like a book.
+seen05000:3672|Kotarou|「そういや、最初会った時もそうだったな」|"That reminds me, it was the same back when we first met, too."
+seen05000:3673||俺が休んだやつの代理で委員会に向かっていた時のことだ。|Back when I was heading toward the committee in place of an absent member.
+seen05000:3674||困ってる一年がいた。|There was a first year in trouble. 
+seen05000:3675||聞けば、同じ委員会へ向かっているらしい。|When I asked, they said they were heading to the same committee.
+seen05000:3676||だが、風祭学院は広い。入ったばかりの一年じゃ迷うのも無理はない。|But given how huge Kazamatsuri Academy was, I was sure that a first year would get lost.
+seen05000:3677||で、案内した。|So, I showed them there.
+seen05000:3678||これだけの善行を働いたのだから、別に代理なんかで出なくともいいだろう、と俺はその場を離れることにした。|I ended up trying to walk away since I had already done so many good deeds, so I figured I could be excused from filling in.
+seen05000:3680|Kotarou|「…で、見事に全思考を言い当てられて、そのまま参加になったんだったな」|"...And you called my bluff, and I ended up going anyhow."

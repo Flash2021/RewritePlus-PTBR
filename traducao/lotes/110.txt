@@ -1,0 +1,300 @@
+seen01108:322||早速矛盾だらけの発言だった。|It took the little critter less than a second to contradict himself.
+seen01108:324|Gil|「さて、落ち着いたところで一仕事するかー」|"Well, now that I'm well rested, I should get back to work!"
+seen01108:326|Kotarou|「仕事って何だよ」|"What work?"
+seen01108:328|Gil|「ふっふふ、教えない」|"Heh... Heh heh. I'm not telling."
+seen01108:329||…といいつつ手には『これで話せる！　英会話』が握られていた。|...He's holding a "You can do it! English conversation for beginners" book in his hands.
+seen01108:330||どうやら英語の勉強に励んでいるようだった。|Looks like he's studying.
+seen01108:332|Pani|「おかえりなさいませ～」|"Welcome home."
+seen01108:334|Kotarou|「おう、ただいま」|"Thanks. I'm back."
+seen01108:336|Pani|「あら」|"Oh?"
+seen01108:338|Kotarou|「ん」|"Hm?"
+seen01108:340|Pani|「なんだか瑚太朗さんがちょっとたくましく見えますわ」|"I am not sure why, but you are suddenly looking more mature."
+seen01108:342|Kotarou|「あら、そう？」|"Oh? You really think so?"
+seen01108:344|Pani|「ええ、なんとなーくオーラが」|"Yes. I do not know how to put it, but I feel like your aura has changed slightly."
+seen01108:346|Kotarou|「そんなことございませんわ」|"You flatter me, but I think it's just your imagination."
+seen01108:348|Pani|「いーえー、ちょっと違いますわよ～」|"That cannot be! I can see the change!"
+seen01108:350|Kotarou|「いえいえ～」|"You're giving me too much credit, dear."
+seen01108:352|Pani|「おほほほご謙遜を！」|"Ohohoho! You are so modest, sweetie."
+seen01108:354|Kotarou|「おほほほ」|"Ohohoho."
+seen01108:355||セレブマダムごっこをしながら、制服を着替えた。|I change while doing an impression of a middle-aged housewife.
+seen01108:357|Kotarou|「…ふむ」|"...Hmm."
+seen01108:358||ノートＰＣを開く。|I boot up my laptop.
+seen01108:360|Kotarou|「えーと」|"Umm..."
+seen01108:361||オカ研秘密ファイルを開き、しばし考える。|I open the ORS secret files and pause to think.
+seen01108:363|Kotarou|「うーむ」|"Hmm."
+seen01108:365|Pani|「あら、どうしましたの」|"Oh? What is the matter?"
+seen01108:367|Kotarou|「いや、ね…」|"No, uh..."
+seen01108:368||多分、静流の言うところの『施設』について、オカ研の敏腕記者としては書いておくべきなんだろう。|As a reporter of all things mysterious and occult, I probably have a duty to write something about Sizuru's facility.
+seen01108:369||でも…。|But...
+seen01108:371|Kotarou|「調べるわけにはいかんよなぁ…」|"It's probably not a good idea to make it public, though."
+seen01108:373|Pani|「なんについてかしら」|"Make what public?"
+seen01108:375|Kotarou|「まあ、お前らになら話しても問題ないか…」|"Hmm, I guess there's no harm telling you guys."
+seen01108:377|Kotarou|「どうもこの国にはな、超能力者を育成、研究する施設が存在しているようなのだ」|"Apparently, there's a facility that raises people with superpowers somewhere in this country."
+seen01108:379|Pani|「………」|"......"
+seen01108:381|Gil|「………」|"......"
+seen01108:382||…二匹の動きが止まった。|The two instantly freeze.
+seen01108:384|Kotarou|「なんだよ、何か心当たりでも…」|"Huh? Do you know anything about that?"
+seen01108:386|Pani|「それは…多分、危険ですわよ」|"I... think it sounds very dangerous."
+seen01108:388|Kotarou|「知ってるのか」|"You know something?"
+seen01108:390|Pani|「多少は…」|"Just a little."
+seen01108:392|Gil|「オレらの敵みたいなもんだからなあ…」|"They're kinda like our enemies."
+seen01108:394|Kotarou|「ほう？」|"Oh?"
+seen01108:396|Pani|「そういう能力者たちの集団には私達も幾度か遭遇してますのよ」|"We have encountered people from such an organization multiple times."
+seen01108:398|Kotarou|「………」|"......"
+seen01108:399||さすがに、不思議生物は不思議集団にも関わりがあるってことか。|It sounds like these mysterious lifeforms and this mysterious organization are somehow connected. Not much of a surprise there, I guess.
+seen01108:401|Kotarou|「ヤバイ組織っすか」|"Is it a dangerous organization?"
+seen01108:403|Pani|「私達にはやばいですわねえ」|"It is for us, at least."
+seen01108:405|Kotarou|「なるほど…」|"I see..."
+seen01108:406||ちょっとそっち方面で調べてみよう。|Maybe I should investigate a little.
+seen01108:408|Kotarou|「…ふむ」|"...Hmm."
+seen01108:409||超能力研究。|A superpower research facility.
+seen01108:410||歴史は意外と古い。|It actually has quite a bit of history.
+seen01108:412|Kotarou|「超心理学ねえ…」|"Parapsychology..."
+seen01108:413||真面目に学問の一つとして研究され、現在でもロンドンにＳＰＲなる組織が存在しているようだ。|There seem to be people seriously investigating this stuff, though their main headquarters is in London.
+seen01108:415|Kotarou|「でもこれってどっちかって言うと、なんか幽霊とかスピリチュアルとかオーラとかそっち方面じゃないかな？」|"It sounds more like ghosts, auras, and other spiritual things instead of the kind of powers I've heard about."
+seen01108:416||ＰＫやらＥＳＰやらの研究もあるみたいだけど。|But there are mentions of esper research and other similar topics, too.
+seen01108:418|Pani|「そりゃあ、表立っては活動してないんじゃありませんこと？」|"I doubt they'd make that kind of information public."
+seen01108:420|Kotarou|「ふーむ」|"Hmm."
+seen01108:421||なんか嗅ぎ回れば闇に葬られそうな雰囲気すらある。|(I'm starting to get the impression that I might "disappear" if I stick my nose too deep into this.)
+seen01108:423|Kotarou|「危険ね」|"This is dangerous."
+seen01108:425|Pani|「危険ですわ」|"It is."
+seen01108:427|Gil|「英語で言うとデンジャラス」|"Or DANGEROUS, if you say it in Spanish!"
+seen01108:429|Kotarou|「でもさ」|"But..."
+seen01108:431|Kotarou|「友達にそういうとこ出入りしてるっぽいやつがいるんだよね…」|"I think one of my friends might be somehow connected to it."
+seen01108:433|Pani|「ま、まあ…」|"O-Oh my..."
+seen01108:435|Gil|「英語で言うとオーマイガー…」|"Oh my God!"
+seen01108:436||…残念ながら、現在のところ『超能力は存在する』なんていう風に証明し、世界に認知させ得る物はこの世に存在していない。|...Unfortunately, there doesn't seem to be anything that conveniently proves the existence of superpowers to the world.
+seen01108:437||いや、実際には俺自身がそうだし存在してるんだけど。|Not that I need proof when I can use them myself.
+seen01108:438||それが表に出ないって事は、静流の『施設』のように秘匿されているか。|That probably means that the organization Sizuru belonged to somehow concealed that information.
+seen01108:439||俺みたいに、持っていることを隠したまま生きているか。|Everyone lives hiding their powers... just like me.
+seen01108:440||どちらにしても表沙汰になるような真似はさせていないということだ。|As a result, they never become known to the public.
+seen01108:442|Kotarou|「極秘の超能力集団が軍事的に利用されているとか…」|"What if the country is actually putting these powers to military use..."
+seen01108:443||例えば、第二次世界大戦下における核兵器の開発なんかは、民衆へは一切知らされていなかった。|It's like how no one knew about the development of nuclear weapons during World War II.
+seen01108:444||当時の人々が、一発で何キロと言う範囲を全て吹き飛ばすような爆弾の存在、信じていただろうか。|People from that time period probably wouldn't have believed in the existence of a bomb as powerful as that, regardless of any rumors.
+seen01108:445||程度は違うが、馬鹿げているほど信じられないことで、何も知らされていない、と言う事柄についてでも、俺たちは完全否定することは出来ないのだ。|Similarly, the whole superpowers thing might sound a bit ridiculous, but it might actually be a real threat behind the scenes.
+seen01108:446||多分、俺たちの住んでいる世界はそう出来ている。|That's probably the true face of the world we live in.
+seen01108:448|Kotarou|「…そんなのの存在、小市民の俺が知ったってなったらどうなるだろ」|"...I wonder what would happen if an average person like me started telling people about it."
+seen01108:450|Pani|「多分妄想癖の人として扱われるんじゃないかしら」|"They would probably think you're delusional."
+seen01108:452|Kotarou|「なるほど」|"I see."
+seen01108:453||誰に話しても信じてもらえない。そういう世の中の流れになっている。|Society is structured in such a way that no one would believe any truths that the powers that be wanted to conceal.
+seen01108:454||存在を守るには実に強力なバリアだ。|That's a pretty clever barrier. Definitely hard to get past.
+seen01108:456|Kotarou|「さて」|"Well then."
+seen01108:457||以上を踏まえた上で、好奇心旺盛な瑚太朗君はどう動くべきか。|How should I, the ball of curiosity that I am, act in this situation?
+seen01108:459|Kotarou|「とにかく、オカ研で扱うのはＮＧだな」|"Well, it's definitely not something the ORS should publish... That's for sure."
+seen01108:460||静流に迷惑がかかりかねない。|I don't want to cause trouble for Sizuru.
+seen01108:461||となると、俺の単独活動。|As such, this isn't part of the club anymore. It's my own individual investigation.
+seen01108:463|Kotarou|「よし」|"Okay."
+seen01108:464||ノートＰＣを閉じる。|I turn the laptop off.
+seen01108:466|Kotarou|「やっぱ、少しは調べに行く」|"I think I'll go check a few things after all."
+seen01108:467||…いや、それ自体が迷惑かもしれないんだが。|Maybe this is already causing trouble, but...
+seen01108:469|Kotarou|「ちょうど気になってたこともあったし」|"Something's not sitting well with me."
+seen01108:470||会長のデータライブラリだ。|Akane's data library.
+seen01108:471||あれで西九条先生について調べてみたら、なんか掴めるかもしれない。|(I might discover something about Ms. Nishikujou if I take a look.)
+seen01108:473|Pani|「行くんですの？」|"Are you really going?"
+seen01108:475|Kotarou|「行くともさ」|"I am."
+seen01108:477|Gil|「英語で言うとレッツゴー…」|"Let's go!"
+seen01108:479|Kotarou|「さっきからお前なにやってんだ？」|"What the hell are you doing over there?"
+seen01108:481|Gil|「教えねえって言ったろ」|"I said I wasn't tellin'!"
+seen01108:483|Pani|「何でもこないだから瑚太朗さんの役に立ってないのが悔しいって、色々勉強してるみたいですわよ」|"It looks like it was very frustrating for him to not be able to help you out last time, so now he is studying."
+seen01108:485|Kotarou|「ほー」|"Oh."
+seen01108:486||意外に殊勝なヤツだ。|That's surprisingly admirable of the little critter.
+seen01108:488|Gil|「わー！　ばかー！！　言ったらかっこ悪いだろ！！」|"Wha! Idiot!! You're making me look lame!!"
+seen01108:490|Kotarou|「いや言わなくても努力してる姿はバッチリ目撃させてもらっているからな」|"No, uh... I can literally see what you're doing from here."
+seen01108:492|Gil|「任せとけ…今度の課題はこのオレサマがバッチリ解いてやるぜ…」|"Leave everything to me... I'll solve all of your homework problems next time."
+seen01108:494|Kotarou|「どれくらいかかる？」|"How long do you think it'll take?"
+seen01108:496|Gil|「え、えーとぉ…今やってるのがこれ」|"U-Um... This is what I'm currently on."
+seen01108:498|Question||"Do you have a pen?"
+seen01108:500|Answer|小学校レベルです。|"Yes, I do."
+seen01108:501||^|Elementary school level.
+seen01108:503|Kotarou|「いや、その英語力だとお前が高校レベルの英語マスターする頃には、俺もう卒業して英語の必要もなくなってる気がするんだが…」|"I think I'll have graduated by the time you reach high school level."
+seen01108:505|Gil|「な、なにぃー！！」|"Wh-What?!"
+seen01108:507|Kotarou|「…そうだ」|"...Right."
+seen01108:508||もしかしたら、諜報活動ならこいつら役に立つかも。|I can probably use the little critter for information gathering and scouting.
+seen01108:510|Kotarou|「お前、俺の役に立ちたくねえか」|"You want to be useful?"
+seen01108:512|Gil|「え！？　なにそれ！　今の俺でも出来る！？　出来れば簡単で見返りの大きい仕事がいい！　クリエイティブで定時に帰れるとなお良い！！」|"Eh?! What's that?! Is it something I can do right now?! I'd like something easy that pays well! Preferably creative and with lax schedule!"
+seen01108:513||何も知らないコーコーセーが求める労働形態のようだった。|He sounds like a clueless high school student before having his hopes crushed by reality.
+seen01108:515|Kotarou|「クリエイティブではないが、お前にしか出来ないことだ」|"It might not be too creative, but you're the only one that can do it."
+seen01108:517|Gil|「そ、そこまで頼られちゃあしょーがねぇな…てへへ」|"I-If you want my help that much, I guess I've got no choice... Heh heh."
+seen01108:519|Pani|「じゃあ私も行きますわよー」|"I'll come too, then!"
+seen01108:521|Kotarou|「え、マジで」|"Eh? Seriously?"
+seen01108:523|Pani|「瑚太朗さんが危険な目に遭いそうなのに、家でのほほんとはしてられませんわー」|"I cannot just sit and wait at home when I know you might be in danger, Mr. Kotarou!"
+seen01108:525|Kotarou|「…助かるわ。こいつよりはよっぽど」|"...Thanks. You're definitely more trustworthy than the other one."
+seen01108:527|Gil|「信用ねえ！？」|"What?!"
+seen01108:528||実際問題、やばい橋を渡ろうとしているのは間違いない。|It's true that I'm probably crossing into dangerous territory here.
+seen01108:529||冗談抜きに国家レベルの秘匿事項を暴こうとしてる、という風に捉えられたら…。|If someone finds out I'm looking into a government secret...
+seen01108:530||いや、逆に考えよう。|On the other hand, though...
+seen01108:531||そんなやばいレベルのもんが、一介の学校如きに保管されているわけが無いのだ。|There's no way information as dangerous as that could be stored in a simple high school.
+seen01108:532||実際そこの組織の人間が潜伏していたとしても、そんなわかりやすい形で危険なものを置いておく方がおかしい。|Even if we were infiltrated by those people, they wouldn't have left tracks that a singular high school student could follow.
+seen01108:533||多分、なんかデータを見ても『以下極秘、別紙参照』とかになってて、別紙は無い、みたいな感じ。|All I'd probably find in Akane's papers would be countless entries marked as "Information classified".
+seen01108:534||全容さえ知らなければ、その書類について口止めされて終わりだろう。（超楽観思考）|(It might get me in trouble, but I doubt they'll kill me just for suspecting something.)
+seen01108:535||閻魔帳の存在は朱音がすでに漏らしてる訳だし…。|Akane already leaked the existence of the database to me herself anyway.
+seen01108:537|Kotarou|「よし、じゃあ見つからんように頼むぞ」|"Okay, the plan is to stay unnoticed."
+seen01108:539|Pani|「もちろんですわ！」|"Roger!"
+seen01108:540||というわけで、オプションふたつをつけて魔女様ライブラリへ突撃することになった。|And so, we depart on a quest to infiltrate the witch's library.
+seen01108:541||…まあ、バレても『やっぱり自分の内申書とか気になっちゃった！　許してメンゴ！』とか言えば納得してもらえそうだし。（超楽観思考）|All I have to do if she catches me is convince her that I was just curious about my middle school behavior report!
+seen01108:542||侵入については正攻法で行くことにした。|I decide to enter using a straightforward frontal assault.
+seen01108:544|Kotarou|「部室に忘れもんしちゃったんすよ！　あれがないと俺、予習復習できない！！」|"I forgot something in the club room! I can't do my homework without it!!"
+seen01108:545||警備員さん相手に真面目な生徒を装い、無事校内に侵入。|I tricked the security guard with my serious student act and made it inside without breaking a sweat.
+seen01108:547|Kotarou|「…さて」|"...Well then."
+seen01108:548||この場合、一番の難関は朱音だ。|Akane most likely poses the biggest threat here.
+seen01108:549||ガチで部室で暮らしてる可能性がある。（というか実際暮らしている）|There's a high possibility that she literally lives in the club room... (Well, that's pretty much confirmed at this point.)
+seen01108:550||時間は特に問題ない。|I don't need to worry about being quick.
+seen01108:551||部室に会長がいるのは警備員ならある程度知ってそうなもんだし、会長と話し込んじゃいましたー！　メンゴ☆　と謝れば済む気もする。（超楽観思考）|The security personnel are probably at least vaguely aware of Akane's existence, so all I have to say is that we ended up talking for a while in the club room.
+seen01108:553|Kotarou|「………」|"......"
+seen01108:554||危機感の無い思考に我ながら感心する。|I'm impressed by how calm I'm feeling.
+seen01108:555||まあそれはともかく。|Well, whatever.
+seen01108:557|Kotarou|「しまったな…」|"Darn..."
+seen01108:558||朱音の生活リズムくらいは把握しておくべきだったかもしれない。|I probably should've investigated Akane's usual behavior at night before doing this.
+seen01108:559||あの部室に調理器具は無かった。ということは、夜にどこかエサの調達に出かけなければならないはずだ。|There's no cooking utensils in the club room, which means she must leave to secure her nightly meals.
+seen01108:560||ベストは、その時間に捜索すること。|That would've been the best time to invade.
+seen01108:561||そうじゃなきゃ、トイレに行ってる間とか、かなり短い時間しか侵入するチャンスは無い。|Outside of that, the only other opening I can think of is when she goes on bathroom breaks.
+seen01108:563|Kotarou|「ぱに…お前に頼みがある」|"Pani, I've got something to ask of you."
+seen01108:565|Pani|「なんですの？」|"What is it?"
+seen01108:567|Kotarou|「えーと」|"Umm..."
+seen01108:568||携帯を起動し、こないだ撮っておいたメンバー内でのスナップショット画像を表示。|I turn on my phone and enlarge the picture that the ORS members all took together.
+seen01108:570|Kotarou|「この先の部屋に、こいつがいないかどうか外の窓から確認をしてきてくれ」|"Can you check if this person is inside the room over there from the outside window?"
+seen01108:572|Pani|「わかりましたわー」|"I got it!"
+seen01108:573||ぴゅん、と廊下の窓から出て行く。|Pani whisks outside through the corridor's window.
+seen01108:575|Kotarou|「よし、俺たちは待機」|"We'll wait here."
+seen01108:577|Gil|「えー、オレはオレはー？」|"Ehh? What about me? Don't you have anything for me?"
+seen01108:579|Kotarou|「お前はもうちょっと待ってろ。後で重大な任務がある。今は潜伏することが最大の任務だ…」|"Remain on standby for now. I've got a huge job for you later, so your main mission for now is to hide here and conserve energy."
+seen01108:581|Gil|「ひゅう…スニーキングミッション…」|"Whew... A sneaking mission..."
+seen01108:582||しばし階段の角で身を潜める。|We both hide by the stairs.
+seen01108:583||程なくしてぱにが戻ってきた。|Pani returns after a minute or two.
+seen01108:585|Pani|「いましたわよー」|"She is inside."
+seen01108:587|Kotarou|「むう、やっぱりか」|"Mm... I knew it."
+seen01108:589|Pani|「でももうすぐこっちに来そうですわ」|"But I think she's on the way here right now."
+seen01108:591|Kotarou|「げ！　なんで！？」|"Huh?! Why?!"
+seen01108:593|Pani|「会話まではちょっとわかりませんでしたわ～」|"I was unable to hear the conversation from outside."
+seen01108:594||ひとまず上の階に逃げることにした。|I flee to the upper floor.
+seen01108:596|Kotarou|「………」|"......"
+seen01108:597||下の階の廊下から足音が響いてくる。|Footsteps reverberate across the walls of the corridor below.
+seen01108:598||普段なら、そんな足音など喧騒に紛れて聞こえてきやしないだろう。|That's not really something you could normally hear during the day, but...
+seen01108:599||…夜の学校はこんなにも静かだ。|The school at night is as silent as the grave.
+seen01108:601|Gil|「や、やべえ…緊張して腹が…」|"C-Crap... I'm so tense that I'm feeling sick..."
+seen01108:603|Kotarou|「しー、しゃべんなっ」|"Shh. Don't talk."
+seen01108:604||こいつはとことんまで役に立たない…。|This little critter simply refuses to be useful no matter the circumstances.
+seen01108:605||足音は階段に差し掛かる。|The footsteps pass by the stairs.
+seen01108:606||…だんだんと遠のいていく。|...And continue beyond them, growing more distant with every step.
+seen01108:608|Kotarou|「出て行った…？」|"Did she leave?"
+seen01108:610|Pani|「そうみたいですわね」|"It looks like it."
+seen01108:612|Kotarou|「よし、じゃあぱには朱音の追跡を頼む。帰ってくる前に俺たちに知らせてくれ…」|"Okay, Pani, follow her for now. Make sure to warn us if she starts heading back."
+seen01108:614|Kotarou|「ってやべえ、通信手段がない」|"Oh crap, we don't have a way to contact each other."
+seen01108:616|Pani|「ぎるちゃんになら連絡できますわ～」|"I can contact Gil."
+seen01108:618|Kotarou|「マジか」|"Really?"
+seen01108:620|Pani|「半身ですもの」|"He's my other half, after all."
+seen01108:622|Kotarou|「じゃあぎるは俺と同時に行動」|"Okay, then Gil stays with me."
+seen01108:624|Gil|「おう」|"Okay!"
+seen01108:626|Kotarou|「よし、じゃあ行くぜ」|"Let's move out!"
+seen01108:627||ぴゅーん、とぱにが飛んでいく。|Pani whisks away.
+seen01108:629|Kotarou|「で、俺らは部室に侵入だ…」|"We've got to find a way to get into the room..."
+seen01108:631|Gil|「俺外から開いてるとこないか見てくる！」|"I'll check if the windows are locked from outside."
+seen01108:633|Kotarou|「おう」|"Thanks."
+seen01108:635|Kotarou|「…ところで前から気になってたんだけど、お前らどうやって飛んでるんだ？」|"...I've been curious for a while now, but how exactly do you guys fly?"
+seen01108:637|Gil|「あぁ？　根性という名のロケットに決まってんだろ」|"Huh? We run on guts and spirit, obviously!"
+seen01108:639|Kotarou|「そうか…」|"I see..."
+seen01108:640||要するに不思議パワーだ。|In other words, it's a mysterious inexplicable power.
+seen01108:642|Kotarou|「こうも上手く行くとはな…」|"Well, I didn't expect that to go that well..."
+seen01108:643||ぎるが通気ダクトから侵入、中から鍵を開けて俺が入った。|Gil made it into the room through a ventilation duct and unlocked the doors from inside.
+seen01108:645|Gil|「オレ、役に立った？　たった！？」|"Was I useful?! Was I?!"
+seen01108:647|Kotarou|「まあバッチリ」|"Yeah, you definitely were this time."
+seen01108:649|Gil|「ひゅう！」|"Whew!"
+seen01108:651|Gil|「でもあれぶち壊しちゃったけど別にいいよな！」|"I broke that thing, but it's not like it's a big deal, right?!"
+seen01108:653|Kotarou|「………」|"......"
+seen01108:654||指差した先には通気口から外れた金網が…。|He's pointing at the destroyed remains of the wire netting that used to cover the ventilation duct.
+seen01108:655||とりあえず証拠隠滅に棚の後ろに隠しておこう…。|I hide it behind a shelf to conceal the evidence.
+seen01108:656||さて、肝心の資料だ。|Now I have to find the records.
+seen01108:658|Kotarou|「こっちかな…」|"I bet she's keeping them there."
+seen01108:659||誰も触れる事が無かったが、この部室には奥にもう一つドアがあるのだ。|No one ever brings it up, but there's actually another door at the end of this room.
+seen01108:660||おそらくこの部室は元々、何らかの特別教室的な存在で、その準備室なんだろうと思う。|This club room probably used to be some sort of special classroom with its own prep room.
+seen01108:661||さて、このドアをどう開けたものか。|(Now how do I get around this door...?)
+seen01108:663|Kotarou|「ブチ壊して入る…」|"I could just break the lock..."
+seen01108:665|Kotarou|「と言いたいところだが、ここまでドアをブチ壊した回数を考えると、捜査対象が真っ先に俺になる」|"But given how many times I've already done something like that, I bet I'd be the first person Akane would suspect."
+seen01108:666||きちんとした手順を踏まなければならない。|I have to find a less traceable way to get in.
+seen01108:668|Kotarou|「カギ、鍵…」|"A key... A key..."
+seen01108:669||部屋の物色を始める。|I start searching all over the club room.
+seen01108:671|Kotarou|「机の上になんか置いてねえよなあ」|"There's nothing on the desk."
+seen01108:672||ＰＣが眼に入る。|Akane's PC catches my attention.
+seen01108:674|Kotarou|「起動しっぱなしだ」|"She never turns it off."
+seen01108:675||エクスプローラを立ち上げ、軽くＨＤＤの中身を探ってみる。|I open the explorer window and take a look at her hard drives.
+seen01108:677|Kotarou|「ゲームばっかやん…」|"It's all video games..."
+seen01108:678||データ化された資料が無いかと期待したが、その類は見つけられなかった。|I was kind of hoping I'd find some digital documents, but there doesn't seem to be anything of the sort on this machine.
+seen01108:679||今度は机の上を探ってみる。|Next, I try checking everything on her desk.
+seen01108:681|Kotarou|「………」|"......"
+seen01108:682||ゲームの攻略本と、携帯ゲームが並んで置いてあった。|I find a game guide and a handheld console.
+seen01108:684|Kotarou|「あかん…この子完全に引きこもりや…」|"Crap... She's a stereotypical shut-in..."
+seen01108:685||ちなみにささってるゲームは、ちょっと前の名作と謳われた作品だった。|Incidentally, the game in the console is one of the highest-rated releases from earlier this year.
+seen01108:687|Gil|「んだ、なに探してんだ」|"What are you looking for?"
+seen01108:689|Kotarou|「そこのドア開けらんねえかと思ってな」|"I want to get through that door."
+seen01108:691|Gil|「あー？　開くぜ」|"Huh? Why don't you use the handle?"
+seen01108:693|Kotarou|「え？」|"Eh?"
+seen01108:695|Gil|「ほら」|"Here."
+seen01108:696||がちゃ。|*creak*
+seen01108:698|Kotarou|「………」|"......"
+seen01108:699||いいのか機密保持。|That's not very secure.
+seen01108:701|Kotarou|「まあ、都合がいい」|"Well, all the better for me."
+seen01108:702||中を覗いてみる。|I peek inside.
+seen01108:704|Kotarou|「うっ！！　こ、これはぁ…！！」|"Uah!! Th-This is...!!"
+seen01108:706|Gil|「なんだ！？　すげえもんがあったんか！？」|"What?! What did you find?!"
+seen01108:708|Kotarou|「ゲームと攻略本だらけだ！！！」|"It's all video games and strategy guides!!"
+seen01108:709||これ、さっきのゲームの攻略本でも取りに入ってそのまんまだったんじゃねえか…？|(I bet she simply forgot to lock it after grabbing that guide on the desk.)
+seen01108:711|Kotarou|「とりあえず、凄まじいガッカリ感なんだが…」|"I've never been this disappointed in my life."
+seen01108:713|Gil|「そうか？」|"Really?"
+seen01108:715|Gil|「げえ！　これ面白そう！！」|"Whoa! This looks awesome!!"
+seen01108:716||なんか洋げーの濃いパッケージを手にとってはしゃいでいた。|He picks up the box for some gritty western game off one of the shelves.
+seen01108:718|Kotarou|「いや、これはただのカモフラージュかもしれん」|"Wait, all of this might just be camouflage."
+seen01108:719||ひとまず奥の棚まで調べてみることにした。|I decide to investigate the shelves at the back.
+seen01108:721|Kotarou|「………」|"......"
+seen01108:723|Kotarou|「ん」|"Hm."
+seen01108:724||明らかに異質な、青いファイル群にぶち当たった。|I find a bundle of blue files that looks obviously out of place.
+seen01108:726|Kotarou|「…これは」|"This is..."
+seen01108:727||中を見てみる。|I check inside.
+seen01108:729|Kotarou|「『２０××年度入学者…』」|"The list of 20XX enrollees..."
+seen01108:731|Kotarou|「あった…！」|"I found it!"
+seen01108:732||これは全生徒の情報のファイルだ。|This is definitely the student file Akane mentioned.
+seen01108:733||いわゆる履歴書のような体裁で、経歴や家族構成等が克明に記されている。|It contains a bunch of résumés containing things like work history and familial ties.
+seen01108:735|Kotarou|「でも、普通の個人情報だな…」|"This is just normal personal information, though..."
+seen01108:736||特におかしな項目は見当たらなかった。|I can't find anything unusual.
+seen01108:738|Kotarou|「あ、俺のだ」|"Ah, that's mine."
+seen01108:740|Kotarou|「これコピーしといたらバイトの面接とかの時に楽だな…」|"It'd save me a lot of trouble in future job interviews if I just copied this whole thing."
+seen01108:742|Kotarou|「ん」|"Hm?"
+seen01108:743||備考欄に目が行く。|My eyes wander to the remarks column.
+seen01108:744||…他の生徒のところには記されていなかったことだ。|...There's something written that other students don't have.
+seen01108:745||××年５～１０月に掛けＡ項に属する疑いのある身体能力異常の経歴あり。|There is a suspicion of the person in question possessing physical abilities under classification A during
+seen01108:746|||May―October of the year xxxx.
+seen01108:748|Kotarou|「………」|"......"
+seen01108:749||…思い出す。|...I remember that.
+seen01108:750||スポーツテストでクラスメイトに馬鹿にされたことがある。|There was a time when one of my classmates made fun of me during a sports test.
+seen01108:751||そいつは運動能力が抜群に高く、将来は有望なスポーツ選手になるだろうと噂されていた。|He possessed incredible physical aptitude, and many thought he'd become a famous sportsman in the future.
+seen01108:752||自覚もあったのか、とにかく人を小馬鹿にするようなヤツだった。|Knowing that himself, he eventually started poking fun at others.
+seen01108:753||運動のできない者を見つけると、徹底的に馬鹿にして、見下した。|He looked down on those that couldn't do sports in particular.
+seen01108:754||そいつを見返してやろうと身体能力を一気に高めた。|And so, I boosted my physical abilities to get back at him.
+seen01108:755||その時点で、俺の能力は高校生男子程度にまで上昇した。|At that moment, my speed became equivalent to that of a high school student.
+seen01108:756||小学校低学年の子供が、高校生並の運動能力を発揮する。|An elementary school kid with a high schooler's aptitude for sports.
+seen01108:757||それがどれほど大事になるか、考えることもできなかった。|I can't imagine what kind of uproar that would've caused.
+seen01108:758||自慢はできた。|I had my chance to stand out.
+seen01108:759||見返すことも。|And to get back at the guy.
+seen01108:760||誰もが俺を羨望の目で見た。ヒーローだった。|Everyone gazed at me with admiration and envy, like a hero.
+seen01108:761||当然、事はそれだけでは終わらなかった。|Of course, it didn't end there.
+seen01108:762||教師が騒ぎ出し、噂を聞きつけたスポーツ関係者が何人かやってくる事態となった。|The teachers got all excited, and a whole bunch of sports-affiliated people visited me at school.
+seen01108:763||さすがにヤバいと感じた俺は、小学生並みに力をセーブすることを試みた。|Realizing I was walking a thin line, I tried keeping my speed at an elementary schooler's level.
+seen01108:764||難しかった。|It was difficult.
+seen01108:765||日によって、超俊足になったり不自然な鈍足になったりした。|At times, I ended up outperforming everyone. Other times, I became unnaturally slow.
+seen01108:766||高跳びで新記録を出してしまったり、逆に幅跳びで２メートルも飛べなかったりして、単に不真面目にやっているだけだと疑われた。|I set a new record at the high jump, but couldn't even make two meters at the long jump; everyone suspected I wasn't taking it seriously.
+seen01108:767||テストは形を変えてしばらく続いた。|They continued testing me for a while.
+seen01108:768||やっとでただの小学生扱いに戻れた時、心底ほっとしたものだ。|I was beyond relieved once they finally started treating me like a normal elementary school kid again.
+seen01108:769||それから俺は、能力の濫用を戒めた。|Since then, I decided to never abuse my powers again.
+seen01108:770||これはちょうどその時期だ。|That remark pinpoints that entire time period.
+seen01108:772|Kotarou|「…なるほどね…」|"...I see."
+seen01108:773||これ…相当やばい資料なのかもしれない。|These papers may actually be pretty dangerous.
+seen01108:774||でも、Ａ項ってなんだろう。|But what does "classification A" mean?
+seen01108:775||Ａ…Ａクラス、アンサー…。|A... Answer...?
+seen01108:777|Kotarou|「わっかんねえな」|"I've got no clue."
+seen01108:778||他に同じようなのかかれてるやついねえかな。|Perhaps there's someone else under similar suspicions.
+seen01108:779||備考欄だけ見ながらぱらぱらめくってみる。|I flip through pages, checking only the remarks column.
+seen01108:780||大半が『無し』で済まされていた。|Most of them are completely empty.
+seen01108:782|Kotarou|「お…」|"Oh..."
+seen01108:784|Kotarou|「Ｅ項に属する傷害事件の経歴あり」|"History of an injury classified as E."
+seen01108:785||Ｅと来たよ。|Now it's E?
+seen01108:787|Kotarou|「誰だ」|"Who's this?"
+seen01108:788||名前を見てみる。|I check their name.

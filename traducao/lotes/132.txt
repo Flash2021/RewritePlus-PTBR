@@ -1,0 +1,300 @@
+seen02000:1238|Kotori|「それだけは絶対ないから」|"That'll never happen. I can promise that."
+seen02000:1240|Kotarou|「んなことないだろ。人生どう転ぶかわからんじゃん」|"What are you saying? You never know what might happen."
+seen02000:1242|Kotori|「あたしは…ないよ」|"Not for me..."
+seen02000:1244|Kotori|「男友達とかもいないし」|"I don't even have guy friends."
+seen02000:1246|Kotarou|「そういうのが覆るのが恋愛なんだ」|"Those kinds of girls are always the first to get picked up."
+seen02000:1248|Kotarou|「よく声はかけられてたじゃん」|"You get lots of guys asking you out, don't you?"
+seen02000:1250|Kotori|「誰とも親しくならなかったよ？」|"But I haven't grown close to anyone."
+seen02000:1252|Kotori|「あたし、そういうの興味ないから」|"I'm not interested in that kind of stuff."
+seen02000:1254|Kotori|「だから大事な瑚太朗君が幸せになってから、自分のこと考えようと思ってた」|"So I figured I could think about myself after you found your happiness."
+seen02000:1256|Kotarou|「俺の幸せ？」|"And what's that supposed to be?"
+seen02000:1258|Kotori|「カノジョ作るとか、やりたいことを見つけるとか」|"Like, finding a girlfriend, or something you want to do."
+seen02000:1260|Kotori|「それを見届けてから…」|"And after seeing that..."
+seen02000:1262|Kotarou|「なんだそれ…」|"What the hell is that supposed to mean...?"
+seen02000:1264|Kotarou|「どうして俺がおまえの基準になってんだよ」|"How is my happiness relevant to you doing your own thing?"
+seen02000:1266|Kotori|「どうしてかな。わかんないや」|"I wonder. I dunno myself."
+seen02000:1268|Kotori|「小鳥さん、変な人」|"Kotori might be a bit weird in the head."
+seen02000:1270|Kotarou|「わけわかんねぇよ…もう…」|"You're not making any sense..."
+seen02000:1272|Kotarou|「いっそ俺なんかに興味ないってんなら、諦めもついたんだ」|"I think I could've given up if you made it obvious you weren't interested in me."
+seen02000:1274|Kotori|「瑚太朗君には幸せになってもらいたいよ」|"I want you to be happy."
+seen02000:1276|Kotori|「なんだろ、お母さんみたいな気持ちかも」|"I don't know how to explain it. Maybe it's like how a mother feels about their child."
+seen02000:1278|Kotarou|「そんなの納得できるわけないだろぉ…」|"No way I'm gonna accept that..."
+seen02000:1280|Kotori|「瑚太朗君、安心して」|"You have nothing to worry about, Kotarou."
+seen02000:1282|Kotori|「あたし、彼氏とか作らないから」|"I won't find a boyfriend or anything like that."
+seen02000:1283||また遠回しに断られたか…|I got rejected again, in an extremely roundabout way.
+seen02000:1284||まず心を満たしたのは、落胆ではなく純粋な疑問だ。|But rather than disappointment, all I feel is confusion.
+seen02000:1285||俺だってアンポンタンじゃない。|I'm not a complete dunce.
+seen02000:1286||小鳥が俺に好意を持っていることくらい、感じ取れてる。|I can tell she has some sort of feelings for me.
+seen02000:1287||パーフェクトな恋愛感情ではないにしろ…そうとうな親近感だ。|It might not necessarily be the kind of love I wish for, but there's an obvious closeness and warmth between us.
+seen02000:1288||そうだ、他の誰よりも、小鳥の心に近づけてるのが俺じゃないか。|I'm sure I'm closer to Kotori's heart than anyone else.
+seen02000:1289||^|So why?
+seen02000:1290||どうしてなんだ？ / なぜそこまで一線を引く？|Why does she refuse to cross that line?
+seen02000:1292|Kotarou|「理由は」|"Any reason you'd like to give me...?"
+seen02000:1294|Kotori|「今の関係が壊れるのがイヤ…ってんじゃだめ？」|"Would 'I don't want our current relationship to fall apart' be okay for now?"
+seen02000:1296|Kotarou|「そんな月並みなのはイヤだな。誤魔化されたみたいな気がするし」|"Not really. It feels like you're trying to hide something."
+seen02000:1298|Kotarou|「第一、真実とは思えない」|"I don't think it's true, anyhow."
+seen02000:1300|Kotori|「…うまく、説明できないんだ」|"...I can't explain it well."
+seen02000:1301||寂しげに目を伏せる。|She sadly averts her gaze from me.
+seen02000:1303|Kotori|「あたしの気持ち、言葉にできないのばかりで…」|"I can't put my feelings into words."
+seen02000:1305|Kotarou|「つらいよ」|"It's painful."
+seen02000:1307|Kotori|「ごめんね」|"I'm sorry."
+seen02000:1309|Kotarou|「しんどいよ」|"It's exhausting."
+seen02000:1311|Kotori|「ごめんなさい」|"I'm sorry."
+seen02000:1313|Kotarou|「いっそ嫌ってくれたら」|"It'd be easier if you just said you hated me."
+seen02000:1315|Kotori|「無理」|"I can't do that."
+seen02000:1316||なぜ、どうして、なんで。|Why? How? For what reason?
+seen02000:1317||思考が濁ってくる。|My thoughts are clogging up my brain like mud.
+seen02000:1318||小鳥は本心を明かすつもりがないのはわかる。|I can tell Kotori isn't planning on telling me the truth.
+seen02000:1319||今は…話は進まない。|I'm not going to get anywhere if I keep this up.
+seen02000:1320||一時撤退が有効だ…|Retreat is probably my best option for now.
+seen02000:1322|Kotarou|（ここまで気持ちを明かしておいて…撤退なんて…）|(I can't believe I've got to back down after telling her everything.)
+seen02000:1323||今までになく焦れる気持ちを、飲み込むのは大変だった。|It's not easy to swallow all the frenzied emotion I built up during this conversation.
+seen02000:1324||次がある。|There's still next time.
+seen02000:1325||そう信じて、信じて、信じ抜いて…やっとで自分を律した。|Believing... No, forcing myself to believe in that, I finally manage to contain myself.
+seen02000:1327|Kotarou|「………わかった」|"...I got it."
+seen02000:1329|Kotarou|「はは、格好悪いな俺…情けねぇ…」|"Haha... I'm so pathetic."
+seen02000:1331|Kotori|「ううん、かっこいいよ」|"No way. You're cool."
+seen02000:1333|Kotori|「ぶたれてもおかしくないと思ってた…瑚太朗君、やっぱり大人だ」|"I thought I deserved to be slapped, at the very least. You're mature beyond your years, Kotarou."
+seen02000:1335|Kotarou|「そうかい」|"Really?"
+seen02000:1337|Kotarou|「こんなタイミングでいなくなられただけで、すごく不安定になっちゃう程度の男だけどな」|"I'm the same guy that totally lost his head the moment you disappeared for a few days."
+seen02000:1339|Kotarou|「次からは連絡くらいくれな？」|"Will you at least drop me a message next time?"
+seen02000:1341|Kotori|「タイミングは偶然だったんだ…」|"The timing really was just a coincidence."
+seen02000:1343|Kotori|「本当に急で…メールもできなくて…」|"It happened so suddenly... I didn't have time to let you know..."
+seen02000:1345|Kotori|「ごめんねぇ」|"I'm sorry."
+seen02000:1346||じっと見つめられる。至近距離。|She looks into my eyes from only a few centimeters away.
+seen02000:1348||…困ったことだ。 / なんでも許してしまいたくなる。|That look makes me want to forgive her for anything.
+seen02000:1349||膜がかかったみたいに、疑念や苛立ちが鎮圧されてしまう。|It soothes my confusion and irritation like a weird drug.
+seen02000:1350||ごめんねぇの言い方は可愛かった。|And the way she apologized was really adorable, too.
+seen02000:1352|Kotarou|「………」|"......"
+seen02000:1353||体を離す。|I let her go.
+seen02000:1354||小鳥はドアに舞い戻る。|Kotori returns to her house.
+seen02000:1355||顔だけ出して、こっちを見た。|She peeks her head back out from the doorway to look at me.
+seen02000:1357|Kotarou|「ひとつだけ言っておくぞ、小鳥」|"Just let me tell you one thing, Kotori."
+seen02000:1359|Kotori|「うん？」|"Hm?"
+seen02000:1361|Kotarou|「…俺以外のおまえに言い寄る男は…全員カラダ目当てだ」|"All the other guys that approach you are only interested in your body!"
+seen02000:1363|Kotori|「………」|"......"
+seen02000:1365|Kotarou|「性欲の権化だ。それか金目当て」|"They can't contain their libido. It's either that, or they're after your money."
+seen02000:1367|Kotarou|「絶対にほだされるなよ？　あと俺よりいい男は全員整形手術してる。注意しろよ」|"Don't let them fool you, okay? Also, all guys that look better than me have undergone plastic surgery, just so you know."
+seen02000:1369|Kotori|「…最後だけちょっと格好悪くなっちゃったね」|"...That last part was a bit lame."
+seen02000:1370||明日、学校に行く約束だけして俺は小鳥の家を後にした。|After making her promise that she'll show up at school tomorrow, I finally leave her house.
+seen02000:1371||同伴通学を持ちかけた際、小鳥の表情をよぎった逡巡は、|My impression of Kotori's facial expression when I suggested we go to school together is something akin to...
+seen02000:1372||『告白は煙に巻いたから、ここは断らないでおこう』|"I managed to smooth over this whole confession business, so I better just go along with him on this."
+seen02000:1373||と主張していた。|So I guess now she's stuck with me.
+seen02000:1374||今まで、小鳥は俺と一緒に通学することを嫌がった。|Kotori was strongly against us going to school together until now.
+seen02000:1375||恥ずかしいからという理由だったが…どうも違うらしい。|She said it was embarrassing, but I don't think that's the real reason.
+seen02000:1376||俺との距離を縮めすぎないように、拒んでいたのだ。|Rather, she's probably been careful not to let the distance between us shrink too much.
+seen02000:1377||理由は不明だけど…|Though the actual reason for that remains unclear.
+seen02000:1378||だというのに、あいつは俺のことを嫌っているわけではないという。|She also said she didn't hate or dislike me in any shape or form.
+seen02000:1380|Kotarou|（長期戦覚悟だな…）|(I smell a long battle ahead of me...)
+seen02000:1381||活力が俺の内に戻ってきた。|I feel energy returning to my body.
+seen02000:1382||そのエネルギーを使って、オカ研への未練を断ち切る。|I use it to cleave away my lingering regrets in regards to the Occult Research Society.
+seen02000:1383||二兎は追わない。|I shouldn't chase two hares at the same time.
+seen02000:1384||数少ない大切なものから、二度と目を逸らさぬよう。|I'll never let one of the few precious things remaining to me out of my sight again.
+seen02000:1387|Kotarou|「おっす」|"Hey."
+seen02000:1389|Kotori|「おはようタイム」|"It's good morning time."
+seen02000:1390||その朝、ペア登校を果たした。|I succeeded at making her come to school together with me today.
+seen02000:1391||ぎょっとしたような視線が集まる。|Everyone's gazes focus on us.
+seen02000:1392||しばらくして、パラパラと挨拶が返ってくる。|But after a few moments, we receive our usual morning greetings.
+seen02000:1393||俺は誰とでも話すし、小鳥は誰ともあまり話さない。|I'm the guy who can talk to anyone, and Kotori is the girl who talks to almost no one.
+seen02000:1394||足して割った結果、この反応というわけだ。|I suppose that's what you get when adding us together and dividing the result by two.
+seen02000:1395||席につき、鞄から教科書を移し換えている小鳥に、話しかける女子はいない。|Kotori moves to her seat and begins preparing her textbooks. No other girls approach her in the meantime.
+seen02000:1396||…まあ、そのうちの課題ということで。|...That's something I have to fix at some point.
+seen02000:1398|Kotarou|「おはようさんです諸君」|"Good morning, my kindred spirits!"
+seen02000:1400|Classmate|「おはよう。元気出てるね」|"Good morning. I see you've finally cheered up."
+seen02000:1401||昨日誘ってくれた男子グループに話しかける。|I approach the group that invited me to lunch yesterday.
+seen02000:1403|Kotarou|「おわかりになりますか」|"Does my visage appear different on this grand day?"
+seen02000:1405|Classmate|「うん、なんとなく」|"Yeah, I believe I can tell the difference."
+seen02000:1407|Kotarou|「元気出てきたよ、おかげさんで」|"I'm all cheered up, in no small part thanks to you."
+seen02000:1409|Kotarou|「昨日悪かったね。誘ってくれたのに断って」|"Sorry for not hanging out with you guys yesterday."
+seen02000:1411|Classmate|「いいって、気にしないよ」|"It's okay. We don't mind."
+seen02000:1413|Kotarou|「今度なんか奢るよ」|"I'll treat you to something next time."
+seen02000:1414||もう小鳥のために外交にいそしむ必要はない。|I no longer have a reason to bring people together for Kotori's sake.
+seen02000:1415||だから、技術で人付き合いするのはもうよそう。|As such, I decide to cast all the false diplomacy away and simply act like myself in front of everyone.
+seen02000:1416||今の流行りじゃないかも知れないが…。|It might not be the trendiest thing these days, but...
+seen02000:1417||俺は、人間のつきあいがしたい。|I want to establish proper human connections.
+seen02000:1418||しばらくすると吉野が来た。|After a while, Yoshino drags his feet into class.
+seen02000:1419||昨日のやりとりがあって絡みづらいが…|It's a bit difficult given what happened yesterday, but...
+seen02000:1421|Kotarou|「おは」|"Mornin'."
+seen02000:1423|Yoshino|「………」|"......"
+seen02000:1424||訝しげな顔で睨まれた。|He gives me a murderous glare.
+seen02000:1425||…けど、これでいい。|...But that's what I wanted.
+seen02000:1426||打算でこいつとつるむ必要もなくなった。|I no longer have a reason to go out of my way and interact with him.
+seen02000:1427||俺たち三人は確かにクラスで浮いている者同士だけど、だからって必ずトリオにならないといけないわけじゃない。|It's true that the three of us are outcasts in this class, but it doesn't necessarily mean that we have to form a trio.
+seen02000:1428||人間のつきあいをすればいい。|I can treat him like any other person.
+seen02000:1430|Kotori|「職員室に行ってくる」|"I need to go to the staff room."
+seen02000:1432|Kotarou|「呼ばれたの？」|"Did they ask for you?"
+seen02000:1434|Kotori|「しばらく休んでたから、挨拶してくる」|"I've been absent for a while, so I need to show them I'm good and well."
+seen02000:1436|Kotarou|「律儀ねアナタ…」|"You're a diligent one, ain'cha..."
+seen02000:1438|Kotarou|「いってらっしゃい」|"Good luck."
+seen02000:1440|Kotori|「うん」|"Thanks."
+seen02000:1441||一限目がはじまる頃になっても、小鳥以外のメンバーは空席のままだった。|First period is about to start, but none of the other members outside of Kotori are in class.
+seen02000:1442||つらくないと言えば嘘だが、今はさておく。|I'd be lying if I said it didn't hurt, but I decide to try and forget them for now.
+seen02000:1443||昼休みはふたりで学食に行った。|We go to the cafeteria for lunch.
+seen02000:1444||新鮮な体験だった。|It feels... new.
+seen02000:1445||部室でそうすることはあっても、人前でカップルとして行動することはついぞなかった。|Though we did stuff like this back in the club room, we never acted like a couple in public.
+seen02000:1446||小鳥がそれを避けていたためだ。|Because Kotori was avoiding that.
+seen02000:1447||進展と見るか、歪みと見るべきか…。|Should I treat this as progress or a distortion in our relationship?
+seen02000:1448||今は考える余裕がない。|Regardless, I have no leeway to occupy myself with such questions at the moment.
+seen02000:1449||食後、腹ごなしも兼ねてふたりで部室に顔を出してみた。|After eating, we try going to the club room for the first time in a while.
+seen02000:1450||無人の部室。|It's empty.
+seen02000:1451||かつての賑わいが嘘のように霧散していた。|The clamor of before has dissipated as if it was never there at all.
+seen02000:1452||小鳥にショックを受けた様子はなかった。|Kotori doesn't appear to be shocked.
+seen02000:1453||やっぱりなと思う反面、少しばかり悲しい気持ちもあった。|I'm saddened by that, though I expected it.
+seen02000:1454||でもそれは小鳥の考えで、どうこう言うつもりもなかった。|But that's up to Kotori, and I have no intention of complaining about it.
+seen02000:1456|Kotori|「これからはふたりで何かやる？」|"You want to do something together?"
+seen02000:1457||そんな提案がなされた。|Kotori suggests something unexpected.
+seen02000:1459|Kotarou|「…それいいかもな」|"...Yeah."
+seen02000:1460||前ほどのモチベーションはない。|I'm not as motivated as before.
+seen02000:1461||もう俺たちのための特別な場所はいらなくなっている。|We no longer need a special place to be together.
+seen02000:1462||ふたりという単位は、集まるための居場所を必要としない。|Since it's just the two of us, we can meet up anywhere.
+seen02000:1463||閉じた関係だからだ。|Our relationship is now self-sufficient.
+seen02000:1464||小鳥が一人通っていた緑を増やそう委員会でも、みんながいたオカルト研究会でもない…。|The Spread the Green Committee that Kotori attends or the Occult Research Society that hosted everyone are no longer a necessity to bring us close.
+seen02000:1466|Kotarou|「あ、忘れてた」|"Ah, I forgot."
+seen02000:1468|Kotarou|「収穫祭のバイト、どうしよう？」|"What should I do about the Harvest Festival part-time job?"
+seen02000:1469||編集部の誘いには、ずっと断りを入れていた。|I've been refusing offers from the editorial department.
+seen02000:1470||採用レベルのネタを一つ出してはいたが、もう頭数としては数えられていないはずだ。|I managed to produce an article that warranted being hired, but I doubt they're expecting anything from me at this point.
+seen02000:1471||それでも収穫祭の規模を考えると、余っている仕事はありそうだった。|But given the scale of the Harvest Festival, I'm sure there's more than enough open jobs.
+seen02000:1473|Kotori|「いいんじゃないかな」|"That... sounds good."
+seen02000:1475|Kotori|「すごく、いい」|"...Very good."
+seen02000:1477|Kotarou|「そう？　やりたい？」|"Really? You want to do something, too?"
+seen02000:1479|Kotori|「うん」|"Yeah."
+seen02000:1481|Kotarou|「じゃあとで連絡取ってみるかな」|"I'll try contacting a few places I know."
+seen02000:1483|Kotarou|「あるとしても、市内を駆け回ってレポートするような、きつい仕事しかないだろうけど」|"That said, at this point, the only available jobs probably consist of running all over the festival and making reports."
+seen02000:1485|Kotori|「お父さんの古いやつでよかったら、デジカメ貸してあげる」|"I can lend you a camera, if my dad's old one is good enough for you."
+seen02000:1487|Kotarou|「助かる」|"That'd be a big help."
+seen02000:1488||小鳥の親父さんのだったら、俺が買ったのよりいいものだろう。|Kotori's dad probably has a much better camera than I could afford.
+seen02000:1490|Kotori|「他にいるものはある？」|"Do you need anything else?"
+seen02000:1491||やけにサービスがいいな。|Kotori is surprisingly helpful today.
+seen02000:1493|Kotarou|「…あとはまあ、アシスタントとかいたらいいかな」|"...Well, I think I could really use an assistant."
+seen02000:1495|Kotori|「わかった」|"Got it."
+seen02000:1497|Kotori|「さっそくシルバー人材派遣センターに連絡して、いい人を…」|"I'll contact the Silver Personnel Dispatch Center right away, and..."
+seen02000:1499|Kotarou|「あんたを誘ったのよ！」|"I was asking you!"
+seen02000:1501|Kotori|「おっと」|"Oops."
+seen02000:1503|Kotarou|「それとなく、上品に遠回しな言い方でな！」|"And I even went out of my way to be graceful and roundabout about it!"
+seen02000:1505|Kotori|「ごめんごめん、冗談」|"Sorry, sorry. I was just kidding."
+seen02000:1507|Kotori|「学校への届け出は？」|"Have you submitted the necessary papers to school?"
+seen02000:1509|Kotarou|「出してある」|"Yeah."
+seen02000:1510||取り消さないまま放置してあった届け出だ。|I notified them, and I can't exactly take it back at this point.
+seen02000:1512|Kotori|「じゃ小鳥さん手伝える」|"Then... your friend Kotori shall help you just this once."
+seen02000:1514|Kotarou|「うん、バイト代は折半で…」|"Yeah, we can divide the pay into equal shares."
+seen02000:1516|Kotori|「いらない」|"Nah, I'm good."
+seen02000:1518|Kotarou|「そういうわけにはいかない」|"I can't allow that."
+seen02000:1520|Kotori|「お金、いらないし」|"I don't need money anyway."
+seen02000:1522|Kotarou|「じゃ別のもので支払うか？」|"Then would you like me to pay you back in a different way?"
+seen02000:1524|Kotori|「体で払うとか言いそうだからいらない」|"This sounds like it's leading to something perverted, so no thanks."
+seen02000:1526|Kotarou|「………」（←そう言おうとしていた）|"......" (<-had exactly that in mind)
+seen02000:1528|Kotori|「本当にお金とかいいから」|"I really don't need money."
+seen02000:1530|Kotori|「記事作り、楽しそうだし、課外活動はしないとだし」|"Making an article sounds fun, and we're obligated to do something anyway."
+seen02000:1532|Kotarou|「…借りイチってことでいいからな」|"...Well, then we'll make it a debt I owe."
+seen02000:1534|Kotori|「うん、心の帳簿につけとく」|"Okay. I'll mark it down in the account book of my heart."
+seen02000:1536|Kotori|「地味でいい記事を作ろうよ」|"Let's make a simple, good article."
+seen02000:1538|Kotarou|「はは、小鳥らしいけど、俺の流儀じゃもっと派手な…」|"Haha, that sounds just like you, but... I'd prefer something a bit more flashy, I think."
+seen02000:1540|Kotarou|「…いや、そうしよう」|"...Nah, let's do it your way."
+seen02000:1542|Kotori|「やっぱり派手なのがいい？」|"You'd prefer something flashy?"
+seen02000:1544|Kotarou|「いや、もう気にしないよ」|"No, I don't really care anymore."
+seen02000:1546|Kotarou|「ふたりでやれることをやればいいっしょ」|"We should just do whatever we find fun together."
+seen02000:1548|Kotori|「うん、素敵な考え」|"I can certainly get behind that line of thinking."
+seen02000:1550|Kotori|「ハッピーだね～」|"O happy day!"
+seen02000:1551||笑う。|Kotori smiles.
+seen02000:1552||もっと笑ってほしかった。|I want her to do it more.
+seen02000:1553||…心の底から。|...And from the bottom of her heart, for a change.
+seen02000:1555|Kotori|「あ、でも、ひとついい？」|"Ah, but... Can I ask just for one thing?"
+seen02000:1557|Kotarou|「何だね」|"What is it?"
+seen02000:1559|Kotori|「オカルト関係は…もうやめにしない？」|"Can we leave the occult stuff alone for now and focus on something else?"
+seen02000:1561|Kotarou|「え…？」|"Huh...?"
+seen02000:1563|Kotarou|「…もともとそのつもりもなかったけど…どうして？」|"...I wasn't planning to hunt for the occult again either way, but why did you bring it up?"
+seen02000:1565|Kotori|「あまり触れない方がいいと思う」|"I don't think we should get involved."
+seen02000:1566||あの夜に見たもの、|The things we saw that night.
+seen02000:1567||どれも信じがたいものばかり。|All of them were far beyond the average person's imagination.
+seen02000:1568||俺たちはその話題には触れないようにしていた。|We've done our best to avoid bringing them up in conversation so far.
+seen02000:1569||シャレにならないレベルの秘密だ。|It's a secret on a whole other level.
+seen02000:1570||ネタとしては極上だけど…探りを入れるにはかなりの覚悟を要する。|You'd probably have to search forever to find a better lead for an article, but just revealing that knowledge requires quite a bit of courage and resolve.
+seen02000:1571||大勢の人々が隠したいと思っている事を暴くのは、危険だ。|It's dangerous to uncover things that adults are collectively sweeping under the rug.
+seen02000:1572||そして俺は一介の超能力高校生に過ぎない。|I'm merely a single student with unusual powers.
+seen02000:1573||小鳥は俺の能力についても聞こうとしない。|Kotori hasn't asked anything about them, either.
+seen02000:1574||何もかも、一夜の夢であったかのように思えてくる。|Everything that happened that day has started feeling like a dream.
+seen02000:1577|Kotori|「お願いしたいな」|"I'd really appreciate it."
+seen02000:1578||ひときわ強い眼力が射抜く。|Kotori's intense gaze pierces me.
+seen02000:1580|Kotarou|「…わかった。オカルト系からは手を引くよ」|"...All right. I'll stay away from anything occult."
+seen02000:1581||両手を軽く挙げて宣言した。|I raise my hands, admitting defeat.
+seen02000:1583|Kotarou|「もうオカ研じゃないしね、俺たち」|"We're no longer the ORS anyway."
+seen02000:1585|Kotori|「うん」|"Yep."
+seen02000:1586||微笑には、本心からの安堵が見て取れた。|I can see genuine relief in her smile.
+seen02000:1587||その日、前に話を聞いた新聞部の女子から連絡が来た。|That same day, the girl from the Newspaper Club I talked to before contacts me.
+seen02000:1588||井上が見つかった、という報告だった。|Inoue has been found.
+seen02000:1590|Kotarou|「転校した？」|"She changed schools?"
+seen02000:1592|Female Sophomore|「…うん」|"...Yeah."
+seen02000:1593||新聞部所属、井上の友人というその女子は、見るからに憔悴していた。|The girl that belonged to the same club as Inoue clearly looks exhausted.
+seen02000:1595|Kotarou|「本人がそう言ってたの？」|"Is that what she told you?"
+seen02000:1597|Female Sophomore|「連絡だけ来た…」|"We were only informed by the school..."
+seen02000:1598||詳しい状況は聞かされていないらしい。|Apparently, they haven't been told any of the details.
+seen02000:1599||ただ、見つかり、保護され…そして井上は転校していった。それだけを聞いたようだ。|All they know is that she was found, taken into protection... and then changed schools.
+seen02000:1600||外傷はほとんどなく、獣に襲われたとか、暴漢にとか、そういったものではないとのこと。|No wounds were discovered on her body, so it's not like wild beasts or thugs assaulted her.
+seen02000:1602|Kotarou|「そういう場合ってまず入院だと思うけど、本当に転校なの？　回復も待たずに？」|"Don't they normally put you in a hospital when something like this happens? Did she really change schools? Without even waiting to recover?"
+seen02000:1604|Female Sophomore|「顧問から聞いた話だけど」|"That's what the teachers told us..."
+seen02000:1606|Female Sophomore|「転院するんだって。で、そのまま他の学校に移るみたい」|"Apparently, she'd been sent off to a hospital in a different area, and she'll change to a school there."
+seen02000:1608|Kotarou|「…急ぎすぎだな」|"...That's way too sudden."
+seen02000:1609||友人にも会わせずに転校？|She changed schools without even meeting any of her friends?
+seen02000:1611|Female Sophomore|「体より精神的な…ことなんじゃないの？」|"It was probably more of a mental trauma instead of physical, in her case..."
+seen02000:1613|Kotarou|「普通に考えるとそうだけど」|"That's what I'd guess, too."
+seen02000:1614||あの井上が、会うことすら出来ないほどに衰弱してたのか？|Has her health declined to an extent where she can't even meet people?
+seen02000:1615||精神的にやられてしまうほどに…？|That she became completely helpless mentally?
+seen02000:1617|Kotarou|「本人からの連絡がないってのが、どうにもな」|"It's hard to say anything without her own input."
+seen02000:1618||携帯を取り出す。|I take out my phone.
+seen02000:1619||電話をかけてもいいものだろうか。|But is it all right to call her?
+seen02000:1621|Female Sophomore|「あ、携帯もう解約しちゃってるから、あの子」|"Ah, she already changed phone providers."
+seen02000:1623|Kotarou|「…手回しが良すぎるんだ」|"...These guys are too damn neat."
+seen02000:1625|Female Sophomore|「え？」|"Huh?"
+seen02000:1627|Kotarou|「や、こっちの話」|"Nah, I'm just talking to myself."
+seen02000:1629|Female Sophomore|「一つね、これは不確かな情報で、真に受けないでほしいんだけど…」|"Ah, this is just something I heard, so don't take it too seriously, but..."
+seen02000:1631|Female Sophomore|「理事会のほうから何か手が回った、みたいな話があるんだ」|"People are saying that the governing board might have been involved..."
+seen02000:1633|Kotarou|「…学校の？」|"...You mean, of our school?"
+seen02000:1634||理事会。|The governing board...
+seen02000:1635||…一人の女子の失踪にそこまで動くのだろうか…。|Would they make this drastic of a move over the disappearance of a single girl?
+seen02000:1637|Kotarou|「………」|"......"
+seen02000:1638||会長か…？|Could it have been Akane...?
+seen02000:1639||井上は街を去った。|Inoue left town.
+seen02000:1640||けれどそれが本人の意思なのかどうか…。|But whether that's a decision made of her own will...
+seen02000:1641||俺には判断がつかなかった。|I don't have enough information to say one way or the other.
+seen02000:1643|Homeroom Teacher|「はい、さようなら」|"And that's it for today. Goodbye, everyone."
+seen02000:1644||学校が引けた。|School is over.
+seen02000:1645||久しぶりに授業も真面目に受けたので、頭がぼんやりと疲れていた。|I took class seriously for the first time in a while, so I feel mentally drained.
+seen02000:1646||さっそく編集部に連絡を取ってみることにした。|I decide to contact the editorial department right away.
+seen02000:1648|Kotori|「放課後はどうしたらいいですか？」|"What should I do after school?"
+seen02000:1649||小鳥が指示を仰ぎに来た。|Kotori comes to me for orders.
+seen02000:1651|Kotarou|「どうして許可を求めるのだ」|"Why are you asking me?"
+seen02000:1653|Kotori|「…勝手に行動したら瑚太朗君怒りそうだから」|"...I felt like you'd be angry if I acted on my own."
+seen02000:1655|Kotarou|「いや、俺はソクバクする男ではないですよ」|"No, uh... I'm not the kind of guy who likes to tie up my significant other."
+seen02000:1657|Kotarou|「…キンバクには興味あるけど、ははっ」|"...Well, not figuratively, anyway. Haha."
+seen02000:1659|Kotori|「そち、今なんと申した？」|"What did you just say?"
+seen02000:1660||ドスのきいた声＋笑顔|Low tone + a smile.
+seen02000:1661||イコール恐怖だ。|Equals terror.
+seen02000:1663|Kotarou|「な、なんでもありません」|"N-Nothing."
+seen02000:1665|Kotori|「結構」|"Okay, then."
+seen02000:1667|Kotori|「ふしだらは…許さない」|"I won't tolerate... perversion."
+seen02000:1669|Kotarou|「そ、そうですよね」|"Y-Yeah."
+seen02000:1670||神様、難しい女の子です。|I have one difficult gal on my hands.
+seen02000:1672|Kotarou|「編集部にちょっと顔出ししてみようかなと思ってるんだけど」|"I was thinking of visiting my editorial department real quick."
+seen02000:1674|Kotarou|「いろいろ迷惑かけちゃってるんで、直接」|"I inconvenienced them in various ways... Pretty directly."
+seen02000:1676|Kotori|「バイトの件だね。じゃ、あたしは帰っていい？」|"Ah, you're talking about your job. Is it okay if I go home, then?"
+seen02000:1678|Kotarou|「そうだね。今日のところは」|"Yeah. For today."
+seen02000:1680|Kotarou|「明日は学校来れるよな？　収穫祭の連絡あるから来ないと…」|"You'll come to school tomorrow, right? They'll have info on the Harvest Festival, so we can't miss it..."
+seen02000:1682|Kotori|「行くよ。門のところで待ってればいいんでしょ？」|"I will. You want me to wait by the gate, right?"
+seen02000:1684|Kotarou|「うん、そう。一緒に行くから」|"Y-Yeah, that's right. We'll go together."
+seen02000:1686|Kotori|「わかった。じゃあ、ばいばい」|"Okay. In that case, bye bye for today."
+seen02000:1688|Kotarou|「ああ、ばいばい」|"Yeah, see you tomorrow."
+seen02000:1689||敷地を出たところで編集部に電話をかける。|I call the editorial department as soon as I step out of school.
+seen02000:1690||訪問のアポを取るためだ。|To make an appointment.
+seen02000:1692|Anzai|『Ｙｏｕと遊をつなぐ新時代のライフマガジン、月刊テラ編集部の安西です』|"Hello. This is Anzai from the editorial department of Terra, the new-age life magazine that connects you to yourself."
+seen02000:1694|Kotarou|「コピー変わった！」|"Your line has changed!"
+seen02000:1696|Anzai|『…前の方が好きだったんだけど、決まりでねぇ』|"...I liked the previous one better, but it's the company's policy."
+seen02000:1698|Anzai|『天王寺君？』|"Is this Tennouji?"
+seen02000:1700|Kotarou|「はい、そうです」|"Yes, that's right."
+seen02000:1701||謝罪がてら事情を説明して、仕事が余っていないか尋ねた。|I explain my situation while apologizing before asking for any work they may have.
+seen02000:1703|Anzai|『いや、いくらでも余っているよ。収穫祭は記者が何人いても紹介しきれない規模だからね』|"Oh, we have plenty of work. The Harvest Festival is so large that we can never have enough reporters."
+seen02000:1705|Anzai|『レポート系はあればあるだけ検討させてもらいたいから、もし原稿が書けたら提出してくれるかな？』|"We take as many reports as we can handle, but if you could write the article yourself..."
+seen02000:1707|Kotarou|「はい、是非」|"Ah, I would love to."
+seen02000:1708||たいした実績もなくふらついていたのに、ありがたい。|I've been hanging around this magazine with little to show for a while now, so I really have to appreciate this person's trust.
+seen02000:1709||井上じゃないけど、出版関係に就職ってのもいいかもな。|I'm not as passionate as Inoue, but I probably wouldn't mind working in this field.
+seen02000:1711|Kotarou|「それで、これからお詫びに伺おうと思うんですけど」|"In any case, I was thinking of visiting your office to apologize."
+seen02000:1713|Anzai|『え、律儀だね。いいよいいよ、そんなの』|"Oh? You're quite a diligent one, but you don't need to go that far."

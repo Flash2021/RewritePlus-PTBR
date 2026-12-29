@@ -1,0 +1,300 @@
+seen08000:1319|Esaka|「もしかすると危険な生物がいるかも知れない。だからそうしたトラブルに対処できる人材が集められたのだ」|"They might be dangerous creatures. That's why I've been looking around for capable individuals who can deal with the sort of trouble they can cause."
+seen08000:1321|Kotarou|「…その人材ってのはたとえば、剣士とかですか？」|"Capable individuals... like swordsmen, perhaps?"
+seen08000:1323|Esaka|「はは、まさか」|"Haha, don't be silly!"
+seen08000:1325|Kotarou|「じゃニンジャとか」|"Ninjas, then?"
+seen08000:1327|Esaka|「ははは」|"Hahaha..."
+seen08000:1329|Kotarou|「じゃどんな？」|"So what kind of people are they?"
+seen08000:1330||恐竜を風のように切り刻める、どんな人材がいると言うのか。|What sort of "capable individual" can slice a dinosaur up like a gust of wind?
+seen08000:1332|Esaka|「たとえば…動物園の職員とかだな」|"Maybe... someone like a zoo employee."
+seen08000:1334|Kotarou|「…」|"......"
+seen08000:1336|Esaka|「あとは獣医さんだ」|"Or a vet, I suppose."
+seen08000:1338|Kotarou|「確かに動物にメスを入れることもあるでしょうけど…」|"I guess they could stick a scalpel into an animal..."
+seen08000:1340|Esaka|「かくいう私もバードウォッチャーでね。鳥には詳しい」|"In the same vein, I'm actually a bird watcher. I'm pretty well-versed with birds."
+seen08000:1342|Esaka|「こうしたスタッフが揃えば、どんな動物とて意のままだよ、君」|"With staff like this, any animal's at our mercy."
+seen08000:1343||恐竜を風のように切り刻むのは無理だろうと思う。|Slicing up a dinosaur into mincemeat is clearly out of the question, though.
+seen08000:1344||どう考えても嘘だ。|He's obviously lying.
+seen08000:1345||試してみることにした。|Might as well test him then.
+seen08000:1347|Kotarou|「バードウォッチャー」|"A bird watcher..."
+seen08000:1349|Kotarou|「ならドードーって鳥、見たことあります？」|"Have you ever seen the dodo?"
+seen08000:1351|Esaka|「無論だ。素晴らしい鳥だ。精悍な顔立ちをしていて、とてもりりしい」|"Of course. It's a lovely bird. It has such an intense expression, but it's still so regal."
+seen08000:1353|Esaka|「先日も、野生のドードーとたわむれてきたところだよ」|"Why, just the other day, I was frolicking about with one in the wild."
+seen08000:1355|Kotarou|「………」|"......"
+seen08000:1356||絶滅した鳥です。|The dodo's extinct, FYI.
+seen08000:1357||心でツッコんだ。|I keep that little retort to myself, though.
+seen08000:1359|Kotarou|「モアって知ってます？　文鳥より小さい鳥なんですけど」|"What about the moa? It's an even smaller bird than the Java sparrow."
+seen08000:1361|Esaka|「ああ、もちろんだ。とても愛くるしい生き物だ」|"Yes, indeed. Isn't it just the cutest little thing?"
+seen08000:1363|Esaka|「昔、飼っていたこともある。小さいがな、あれでなかなか凶暴なところもあるのだよ。狩猟本能というやつだろう」|"I once kept one as a pet. It may be small, but it certainly is quite the ferocious critter. I suppose that's its instincts as a hunter kicking in."
+seen08000:1365|Kotarou|「………」|"......"
+seen08000:1366||絶滅した鳥です。|The moa's extinct, FYI.
+seen08000:1367||ちなみに人間より巨大です。|It's bigger than a person too, if I may add.
+seen08000:1369|Esaka|「それにしても、天王寺君と言ったか。森で何をしていたのかね？」|"Anyway... Tennouji, was it...? What were you doing in the forest?"
+seen08000:1371|Kotarou|「…散歩みたいなもんです」|"I was going on a walk."
+seen08000:1373|Esaka|「しかし場所が場所だ。下手をすれば遭難してしまうのではないか？」|"But that was the forest. One wrong move and you could have gotten lost, you know?"
+seen08000:1375|Kotarou|「地元で慣れてるし…それに人里の方角はなんとなくわかります」|"I live in the area, so I'm already used to it. I can more or less tell what direction the city's in anyway."
+seen08000:1377|Esaka|「なるほど。だが今後はつつしんだ方がいいな」|"Is that so? Still, you should take care from here on."
+seen08000:1379|Kotarou|「そうですね。そうします」|"You're right. I'll do that, then."
+seen08000:1381|Esaka|「それでひとつ頼みたいことがあるのだよ」|"Now, I've got a little favor to ask of you."
+seen08000:1382||江坂さんは身を乗り出してきた。|Esaka leans in toward me.
+seen08000:1384|Esaka|「…森で奇妙な生物を見つけても、あまり吹聴しないで欲しいのだ」|"If you ever come across a strange creature in the forest, try to keep it to yourself."
+seen08000:1386|Kotarou|「人に言うなってことですか？」|"You mean you want me to keep it a secret?"
+seen08000:1388|Esaka|「あの森には未発見の種が多く生息している。貴重な新種の宝庫だ」|"There is a myriad of undiscovered species thriving in that forest. It's a valuable treasure trove of biology."
+seen08000:1390|Esaka|「だが正式な調査が終わる前に、そのことが世間に公表されると大変なことになる」|"But if word gets out to the public before the official investigation finishes, it'll be big trouble."
+seen08000:1392|Esaka|「心ない者たちが押し寄せ、新種を乱獲してしまいかねない」|"Some heartless opportunists could swoop right in and poach them all."
+seen08000:1394|Kotarou|「ああ…」|"Yeah..."
+seen08000:1396|Esaka|「約束してもらえるだろうか」|"Could you give me your word on this?"
+seen08000:1397||どうやら口止めされているようだ。|Guess they're trying to silence me.
+seen08000:1398||…どんな新種だって、死んだら塵に還るなんてことはない。|New species or not, anything dead will turn into the same dirt as everything else.
+seen08000:1399||たくさんの不思議なことが、この世界にはある。|There are countless mysteries in this world.
+seen08000:1400||そして江坂さんのように、そのことに関わっている人たちがいて、秘密にしたがっている。|And there are people out there like Esaka who want to keep them secret.
+seen08000:1401||俺はその秘密に触れてしまったんだ。|I managed to come across one of those secrets.
+seen08000:1403|Kotarou|「…人には言いません」|"...I won't tell a soul."
+seen08000:1405|Esaka|「それは助かる」|"Much appreciated."
+seen08000:1407|Kotarou|「言うような友達も、いないですし…」|"Not like I have any friends to tell it to anyway."
+seen08000:1409|Esaka|「ふむ」|"Hmm."
+seen08000:1411|Kotarou|「だから、大丈夫です」|"So it should be just fine."
+seen08000:1413|Esaka|「そうか」|"I see."
+seen08000:1415|Kotarou|「親とも、仲が良くないですし」|"I don't get along with my parents, either."
+seen08000:1416||どうして俺は、こんな泣き言みたいなことを口にしているのかなと思った。|Wait, why am I venting, spewing out all these complaints?
+seen08000:1417||これじゃあまるで…|It's as if I'm...
+seen08000:1419|Kotarou|「このケータイだって、誰の番号も登録されてないんです」|"My phone doesn't even have any contacts in it."
+seen08000:1421|Kotarou|「鳴ったことなんてほとんどない」|"It's almost never rung before."
+seen08000:1423|Kotarou|「みんなに嫌われてるんです」|"It's because everyone hates me."
+seen08000:1425|Esaka|「私の目には、普通の若者に見えるがな」|"To my eyes, you look just like a regular youngster, though.
+seen08000:1427|Kotarou|「ちょっと違うだけでも、もうダメなんです」|"Be just a little different, and things won't work out anymore."
+seen08000:1429|Kotarou|「群れから排除されて」|"You get ostracized from the rest of the pack."
+seen08000:1431|Esaka|「思い詰めているだけでは？」|"Perhaps you're just overthinking it?"
+seen08000:1433|Kotarou|「ずっとひとりぼっちで生きてきたら、思い詰めないではいられないです」|"After living my whole life all by myself, I can't not overthink things."
+seen08000:1434||初対面の人間に、なぜこんな話を…|Why am I talking about this with someone I've met for the first time?
+seen08000:1436|Esaka|「これは根が深そうだ」|"Looks like this issue runs deep."
+seen08000:1438|Kotarou|「だと思います」|"I think so, too."
+seen08000:1440|Esaka|「心の雑草だな」|"Those are weeds in your heart."
+seen08000:1441||そうつぶやく江坂さんの眼光は、ひときわ鋭くなる。|After that remark, the glint in Esaka's eyes grows sharper.
+seen08000:1443|Kotarou|「雑草？」|"Weeds?"
+seen08000:1445|Esaka|「根から引っこ抜かねば、いつまでも変わるまい」|"Until you pull them out, root and all, nothing will change."
+seen08000:1447|Kotarou|「………」|"......"
+seen08000:1448||江坂さんは相好を崩す。|He grins.
+seen08000:1450|Esaka|「私はもうおじさんだ。若い頃には人並みに悩んだこともあるが、あまりにも昔のことになってしまった」|"I'm already an old man. I had my own troubles when I was younger, but that was too long ago."
+seen08000:1452|Esaka|「そんなロートルでもよければ、相談に乗ろう」|"If you don't mind an old fogey like me, I'll be here to listen."
+seen08000:1454|Kotarou|「え？」|"Huh?"
+seen08000:1456|Esaka|「その携帯に、私の番号を登録したまえ」|"Register my number in that phone of yours."
+seen08000:1458|Esaka|「私とメル友になろうではないか」|"Why don't we become pen pals?"
+seen08000:1459||帰宅すると、レアな客が来ていた。|After making it home, I find a rather rare pair of visitors.
+seen08000:1461|Rikako|「こんにちは」|"Hi there."
+seen08000:1463|Keisuke|「お邪魔してます」|"Excuse us."
+seen08000:1465|Kotarou|「…ども」|"...Hi."
+seen08000:1466||例の近所に越してきた神戸夫妻。|It's Mr. and Mrs. Kanbe, the family that just moved in recently.
+seen08000:1467||くるりと引き返す。|I do a quick about face.
+seen08000:1469|Tennouji Father|「どこに行くんだ」|"Where are you going?"
+seen08000:1471|Kotarou|「…散歩」|"...Going on a walk."
+seen08000:1473|Tennouji Father|「今戻ってきたばかりだろう。ちゃんと挨拶しろ」|"You just got back home. At least say hi."
+seen08000:1475|Tennouji Mother|「本当に無愛想な息子で」|"Sorry, our son can be so rude..."
+seen08000:1477|Keisuke|「いや、男の子はそういうものですよ」|"No, that's just how boys are, really."
+seen08000:1479|Rikako|「ほら小鳥。お兄ちゃんにご挨拶なさい」|"Come on, Kotori. Say hi to the nice boy here."
+seen08000:1480||全部で４人かと思っていたら、小型のが混じっていた。|I thought there were just four people here, but it seems like there's another smaller one mixed in.
+seen08000:1482|Kotori|「…」|"......"
+seen08000:1484|Kotarou|「…」|"......"
+seen08000:1485||なんて空気だ。|Well, this is awkward.
+seen08000:1486||俺はこういうのが苦手だった。|Dealing with her isn't my strong suit.
+seen08000:1487||教育番組のお兄さんみたいには振る舞えない。|I can't act like those fun guys in kids' educational shows.
+seen08000:1488||迷っていると、少女が先に動く。|As I'm still mentally fumbling about, she makes the first move.
+seen08000:1489||深々とお辞儀をする。|She bows deep and low.
+seen08000:1490||両手を前に重ね、きれいな姿勢で。|Her hands are neatly lined up in front of her. It's a textbook bow.
+seen08000:1492|Kotori|「神戸小鳥です。はじめまして」|"My name is Kanbe Kotori. Nice to meet you."
+seen08000:1493||はじめましてではない。|Except this isn't the first time we're meeting.
+seen08000:1494||何回かはすれ違っていたが、互いにスルーしてきた。|We've crossed paths several times already, though we've always ignored one another.
+seen08000:1495||そういったことをなかったことにして、初対面を装うというのか。|So what, we're just gonna pretend none of that ever happened and treat this as our first meeting, then?
+seen08000:1497|Kotarou|「…ああ」|"...Yeah."
+seen08000:1499|Tennouji Mother|「私たちこれから出かけるところなの。小鳥ちゃんの面倒をみておいて」|"We're about to head out, actually. Could you look after Kotori?"
+seen08000:1501|Kotarou|「連れていってやらないの？」|"You're not bringing her with you?"
+seen08000:1503|Tennouji Mother|「お酒をいただく予定だから。ほら、小鳥ちゃんもお願いして」|"We're going out for drinks, you see. Come on, Kotori, ask him nicely."
+seen08000:1505|Kotori|「よろしくお願いします、瑚太朗君」|"Please look after me, Kotarou."
+seen08000:1506||憶することなく、しっかと目を見つめて話してくる。|She stares me straight in the eyes as she speaks.
+seen08000:1508|Kotarou|「…ああ」|"...Sure."
+seen08000:1510|Kotarou|「…なんか飲むのかな」|"You want a drink or something?"
+seen08000:1512|Kotori|「いいえ、お構いなく」|"No, don't mind me."
+seen08000:1514|Kotarou|「冷蔵庫の中身、勝手に飲んでいいから…」|"Just help yourself to whatever's in the fridge."
+seen08000:1516|Kotori|「ありがとうございます」|"Thank you."
+seen08000:1517||自分用のペットボトルを取り、その場であけて一口飲む。|I grab a bottle, twist the cap off, and take a gulp.
+seen08000:1518||小鳥はソファに行儀良く座っている。|Kotori sits docilely on the sofa.
+seen08000:1519||何か話すべきなのだろうか…|What do I even say to her...?
+seen08000:1521|Kotarou|「話すの、はじめてね」|"This is the first time we're talking, huh?"
+seen08000:1523|Kotori|「そうですね」|"I guess it is."
+seen08000:1525|Kotarou|「…小学生だよね？」|"You're in grade school, right?"
+seen08000:1527|Kotori|「はい。地元の小学校です」|"Yes. I go to the grade school here."
+seen08000:1529|Kotarou|「ふぅん」|"Uh-huh."
+seen08000:1530||俺がこの歳だった頃、こんなにキッチリしていたろうか？|When I was her age, was I this well behaved?
+seen08000:1531||憶えていない。もっと原始的だった気がする。|I can't remember. I think I used to be a lot wilder.
+seen08000:1533|Kotarou|「じゃ俺、部屋にいるから…適当にしてくれていいし」|"Okay, well, I'll be in my room. Just do whatever you want."
+seen08000:1535|Kotori|「…無責任なやつ」|"...So irresponsible."
+seen08000:1536||呟きはあからさまだった。|I can hear her grumbling as clear as day.
+seen08000:1537||しっかりと聞こえたのだが、耳を疑う。|I definitely heard it, but I doubt my ears.
+seen08000:1539|Kotarou|「え？　今なんて言った？」|"Eh? Did you say something?"
+seen08000:1541|Kotori|「いいえ、なんにも」|"No, nothing at all."
+seen08000:1543|Kotori|「耳いいんですね」|"You have very good hearing."
+seen08000:1545|Kotarou|「…何？」|"What?"
+seen08000:1546||思い切りバカにされた感じがした。|It feels like she's playing me for a fool.
+seen08000:1548|Kotarou|「…だからちゃんと聞こえたんだけど」|"...I said I heard everything you said."
+seen08000:1550|Kotori|「へえ、そうなんですか」|"Huh, is that so?"
+seen08000:1552|Kotori|「暴力がお得意だから、感覚も鋭いんでしょうかね」|"I suppose someone as violent as you would have senses as sharp as they are."
+seen08000:1553||完全に挑発だ。|She's clearly provoking me.
+seen08000:1554||遠慮スイッチをオフにしてやる。|Fine, time to flip off the shyness switch.
+seen08000:1556|Kotarou|「嫌な目してんなと思ったけど、やっぱりそんなようなこと考えてたか」|"I thought you were giving me the look. Guess you really were thinking that, huh?"
+seen08000:1558|Kotori|「考えてますよ。暴力嫌いですから」|"Yes, I was. I abhor violent people, you know?"
+seen08000:1560|Kotori|「最低かと」|"Utter scum."
+seen08000:1562|Kotarou|「おまえは知らないだろうけど、絡んできたから抵抗したんだ」|"You probably don't know, but they started it. I just fought back."
+seen08000:1564|Kotori|「違います。絡まれていたのは他の子でした。瑚太朗君は自分の意思で介入したんです」|"That's where you're wrong. They were fighting with someone else. You intervened of your own will."
+seen08000:1566|Kotori|「最低かと」|"Truly scum."
+seen08000:1568|Kotarou|「………」|"......"
+seen08000:1569||自分でも怖くなるくらいに、体温が冷えていった。|My body freezes, to the point where even I'm scared.
+seen08000:1571|Kotarou|「…おまえ…」|"You..."
+seen08000:1572||相手が子供であることで、かろうじて我慢できていた。|I'm barely managing to hold myself back because she's just a little kid.
+seen08000:1574|Kotori|「なんです」|"What."
+seen08000:1576|Kotarou|「そっちが本性か…」|"So that's your real self, huh?"
+seen08000:1578|Kotori|「だから？」|"And what if it is?"
+seen08000:1580|Kotarou|「別に。やけに人を見下したような目をしてると思って」|"Nothing. Your eyes just seemed so damn condescending is all."
+seen08000:1582|Kotori|「ようなじゃなくて、ちゃんと見下してますから」|"They don't just seem condescending. I really am looking down on you, after all."
+seen08000:1584|Kotori|「瑚太朗君ってもっと大人だと思ってました。すぐ暴力にうったえるなんて最悪」|"I thought you were more mature than that. It disgusts me to think you're so quick to resort to violence."
+seen08000:1586|Kotori|「これじゃ大人を尊敬しようだなんて思えないです」|"I don't see myself respecting adults now."
+seen08000:1588|Kotarou|「てんめぇ…」|"Why you little..."
+seen08000:1589||こぶしを固める。|I ball my hand into a fist.
+seen08000:1591|Kotori|「暴力ですか。いいですよ。どうぞどうぞ」|"Violence again? Go ahead, be my guest."
+seen08000:1593|Kotori|「そうやって力に頼って生きていけばいいです」|"Just live your whole life relying on violence."
+seen08000:1595|Kotarou|「あのな…いい加減ほんと…」|"I swear, you'd better stop it with―"
+seen08000:1596||いまだかつて、ガキにここまでコケにされたことはない。|Never in my entire life have I been talked down to this much by a kid.
+seen08000:1597||信じがたい体験だ。|It's honestly unfathomable.
+seen08000:1599|Kotarou|「…そうかよ」|"So that's how you wanna play."
+seen08000:1600||さすがに子供に暴力をふるうほどオロカじゃないつもりだ。|I'm not stupid enough that I'd actually get violent with a kid.
+seen08000:1602|Kotarou|「そっちも、そうやって人を小馬鹿にしながら生きていけばいい」|"Well, you can live the rest of YOUR life treating people like idiots who are beneath you."
+seen08000:1604|Kotarou|「俺は部屋にいる。どうしても用事がある時以外は呼ぶな」|"I'll be in my room. Don't you dare call me unless it's something important."
+seen08000:1606|Kotori|「…呼ばないですよ」|"...I won't."
+seen08000:1608|Kotarou|「食い物とか勝手にしろ。親が預かったんだ。俺とは関係ない」|"Go deal with food yourself. You being here's just between our parents. I have nothing to do with it."
+seen08000:1610|Kotori|「そんなこと言われなくてもわかってます」|"You don't have to tell me something so patently obvious."
+seen08000:1611||利発だが、口の減らない子供だ。|She's smart, but she can be a real smart-ass.
+seen08000:1612||ここまで可愛げがないってことは…|Given how she's the polar opposite of adorable...
+seen08000:1613||思いつきで、一矢報いることにした。|A comeback pops into my head... I decide to give it a shot.
+seen08000:1615|Kotarou|「おまえ、学校で友達いないだろ」|"Heh. I bet you don't have any friends at school."
+seen08000:1617|Kotori|「…！」|"...!"
+seen08000:1618||神戸小鳥ははじめて表情を凍り付かせた。|For once, I see Kanbe Kotori's expression freeze up.
+seen08000:1619||暗い満足。そして罪悪感。|I feel grimly satisfied. And wracked by guilt.
+seen08000:1620||予想していたことだが、子供ともうまくやれない。|As I expected, I can't deal with kids.
+seen08000:1621||神戸小鳥は賢いガキだった。|And Kanbe Kotori is a smart little brat.
+seen08000:1622||生まれつきのことらしい。|She was apparently like that since birth.
+seen08000:1623||ギフトと呼ばれていた。|They called her a gifted child.
+seen08000:1624||学習し理解を深めるプロセスを、常人よりはるかに短い期間でこなす子供たちのことだ。|For children like her, the process of learning and understanding takes far less time than the average person.
+seen08000:1625||聡明さの代償に、人を見下す傾向が小鳥には見られた。|Kotori developed a tendency to look down on people in exchange for her intellect.
+seen08000:1626||そういう人間は、どこでも煙たがられる。|That's the sort of person that wouldn't be welcomed anywhere.
+seen08000:1627||学校帰り、帰宅途中の小鳥を目撃したことがある。|On my way home from school, I once spotted Kotori heading home.
+seen08000:1628||ひとりで歩いている小鳥の背中に、同世代の男子が後ろから跳び蹴りをかましていた。|As she was walking alone, a boy around her age landed a flying kick on her from behind.
+seen08000:1630|Brat|「ざまー！」|"That's what you get!"
+seen08000:1631||男子は仲間と合流して、大はしゃぎしながら去っていった。|The boy ran back to his friends. After making a bit of a fuss, they ran away.
+seen08000:1632||蹴り倒された小鳥は無言で立ちあがる。|Kotori, having been kicked to the ground, got back up without a word.
+seen08000:1633||泣きもしない。|She didn't even shed a tear.
+seen08000:1634||蹴られた拍子にランドセルの中身が、周囲に散らばっていた。|When she was kicked, her backpack's contents spilled all over the ground, too.
+seen08000:1635||黙々と拾う。|She picked all that up as well, in total silence.
+seen08000:1636||周囲の人間が、同情して手伝おうとすると、それも丁寧に断っていた。|The bystanders around her felt bad, but whenever they tried to help, she politely turned them all down.
+seen08000:1637||集め終わると身だしなみを整えて、歩きはじめた。|After she got all her belongings together, she tidied herself up and resumed walking.
+seen08000:1638||胸を張って。|With her head held high.
+seen08000:1639||その姿を見た俺は、神戸小鳥に少しだけ劣等感を覚えた。|After seeing her, I felt a sense of inferiority to her.
+seen08000:1640||神戸一家がＭＴＧに招かれることは、時間の問題だった。|It was only a matter of time before the Kanbe family was invited to one of the Group's meetings.
+seen08000:1641||お誘い合わせの上、ご来場した。|They accepted the invitation and headed to the venue.
+seen08000:1642||会場でヤツの姿を見かけた時の感想は「あれま」の一言に尽きた。|The moment I saw her, the only thing I thought to myself was "oh crap".
+seen08000:1643||一時間後。|An hour passes.
+seen08000:1644||消極的であることに積極的な俺は、いつものように人口密度の低いロビーで、冷たい空気に身を浸していた。|I'm in the sparsely populated lobby, soaking in the cool air as usual. The only thing I'm positive about is how negative I am.
+seen08000:1645||学会が終わったあとのホールでは交流が活発だ。|The hall bustles with activity right after the seminar.
+seen08000:1646||その空気に馴染まない。|I just can't get used to the atmosphere.
+seen08000:1647||ごく何人かの、限られた人間とだけしか俺は話すことはなかった。|I only talk to a very few, select people.
+seen08000:1648||ホールとロビーを繋ぐドアが開き、小鳥が出てきた。|The hall's door opens; from it, walks Kotori.
+seen08000:1649||顔が少し紅潮しているのは、強すぎる暖房のためだろう。|Her face is a little flushed, probably because the heating is turned up too high.
+seen08000:1651|Kotori|「…」|"......"
+seen08000:1652||チラッと冷たい目線を俺にくれて、トイレに向かった。|She throws a cold glance my way before heading towards the restroom.
+seen08000:1653||出てきて…しかしホールには戻らない。|Kotori then comes back out... but doesn't return to the hall.
+seen08000:1654||所在なげに立ちつくしている。|Instead, she just stands there idly.
+seen08000:1655||戻りたくないようにも見えた。|It doesn't look like she wants to go back in.
+seen08000:1657|Kotarou|「…よう、天才児」|"Hey, girl genius."
+seen08000:1658||瞬時にむっとして、つかつかと歩み寄ってくる。|She scowls at me for a split second and stomps over.
+seen08000:1660|Kotori|「その呼びかた、やめてください」|"Please don't call me that."
+seen08000:1662|Kotarou|「天才呼ばわりか？　それとも児童扱いの方？」|"What, the genius part, or the girl part?"
+seen08000:1664|Kotori|「どっちも」|"Both."
+seen08000:1666|Kotarou|「はっ、おまえ超ワガママ」|"Hah. Just gotta have everything your way, eh?"
+seen08000:1668|Kotarou|「…で、どうよ、マーテルは」|"So how is it? Martel, I mean."
+seen08000:1670|Kotori|「あんなの科学じゃない」|"That isn't science."
+seen08000:1672|Kotori|「あんなの、災害で文明が滅びるなら受け入れましょうって言ってるのと変わりない」|"All of that... It's like they're saying that if civilization is going to be destroyed by a disaster, then we might as well accept it."
+seen08000:1674|Kotarou|「…ふーん」|"Hmm..."
+seen08000:1675||並はずれた理解力があるとは聞いていたが…|I heard that she had excellent comprehension skills, but...
+seen08000:1676||俺が低学年の時、マーテルの理屈をここまで正確に見抜いてはいなかった。|When I was younger, I never saw through Martel's rhetoric this accurately.
+seen08000:1677||^|It's only just recently that I was able to come to the same conclusion.
+seen08000:1678||^|The Martel Group calls itself a scientific association.
+seen08000:1679||同じ理解に達したのが最近だ。|Her parents brought her here expecting something out of it, I'm sure.
+seen08000:1680||マーテルは科学団体を / ひょうぼう / 標榜|Except, said daughter has seen the reality of the situation in just one day.
+seen08000:1682|Kotarou|「…おまえも馴染めなかったか」|"So you couldn't stomach that stuff either, huh?"
+seen08000:1684|Kotori|「も？」|"Either?"
+seen08000:1686|Kotarou|「ただな、実際に人類を滅ぼすような災害なんてないだろうし、そこに目をつぶればそこそこ科学的ではあるぞ？」|"I mean, there's no such disaster that will wipe out the entire human race. If you ignore that one bit, they do kind of sound all scientific-like."
+seen08000:1688|Kotori|「隕石」|"Meteors."
+seen08000:1690|Kotarou|「…そういうのは滅多に起こらないだろう」|"The chances of one hitting us are astronomically low."
+seen08000:1692|Kotori|「実際に何度も起こってきたって本に書いてありました」|"It's already happened several times. Books have been published saying exactly that."
+seen08000:1694|Kotarou|「極論だよ」|"That's just taking it to the extremes."
+seen08000:1696|Kotori|「自然の選択って、まるで世界の破滅みたいな言い方じゃないですか」|"The way they discuss natural selection, it sounds as if they're already talking about the end of the world."
+seen08000:1698|Kotori|「不安をあおって、生きることの正当性を潰してるみたいに感じました」|"It's like they play on your insecurities to try and quash your very justifications for living."
+seen08000:1700|Kotori|「ここ、変です」|"That's what I find strange."
+seen08000:1702|Kotarou|「おまえと同意見とはな…」|"I can't believe we're seeing eye to eye..."
+seen08000:1704|Kotori|「え？」|"Eh?"
+seen08000:1706|Kotarou|「…そろそろ戻れよ。ここは俺の特等席」|"You should head back in already. This is my spot."
+seen08000:1708|Kotori|「瑚太朗君は、どうしてみんなと話さないんですか？」|"Kotarou, why don't you talk with people?"
+seen08000:1710|Kotarou|「かったるいから」|"'Cause it's a pain in the ass."
+seen08000:1712|Kotori|「違います。逃げてるんでしょ」|"Wrong. You're just running away."
+seen08000:1714|Kotarou|「…」|"......"
+seen08000:1715||頭がいいから、人をムカつかせるのもうまいのだった。|Since she's smart, she's good at getting on people's nerves.
+seen08000:1717|Kotori|「いやならやめればいいのに」|"If you don't want to, you could just stop."
+seen08000:1719|Kotarou|「…そうもいかねぇんだよ。親との関係もあんだろ」|"I can't just do that. I still have to deal with my parents."
+seen08000:1721|Kotori|「そういうのが逃げ」|"That's exactly what running away is."
+seen08000:1723|Kotarou|「…そうかよ。どうぞ言ってろ」|"You don't say? Thanks for the tip."
+seen08000:1724||こいつと議論する気はない。|I don't plan on debating with the likes of her.
+seen08000:1725||そんな態度に小鳥は鼻を鳴らした。|Kotori scoffs at my dismissive reply.
+seen08000:1727|Kotori|「…そうやって不完全燃焼してる間も、時間はなくなっていくんですよ」|"And you just plan to stay as half-baked as you are while you waste your whole life away?"
+seen08000:1729|Kotori|「逃げてる分、大事な人生の時間をロスするだけです」|"The more you run away, the more time you lose of your precious life."
+seen08000:1731|Kotori|「あたしは逃げたりなんてしませんから」|"I refuse to run."
+seen08000:1732||この会話の意味を、俺は数日後に知ることになる。|The meaning of our conversation only dawns on me a few days after.
+seen08000:1733||神戸小鳥は、マーテル会への参加を完全拒否したのだという。|Kanbe Kotori had absolutely refused to join the Martel Group.
+seen08000:1734||どう親を説得したのか…|How did she manage to convince her parents...?
+seen08000:1735||以降、神戸家はＭＴＧに関わることはなかった。|Since then, the Kanbe family had stopped participating in the meetings.
+seen08000:1736||見事な即断即決。|Swift and decisive, as they say.
+seen08000:1737||言うだけのことを、小鳥は実行したのだった。|Kotori said she would do it, and she certainly did.
+seen08000:1741|Esaka|「では次は、駅前にできた新しい店のフルーツケーキを食しに行こう。絶品と評判なのだよ」|"Let's try the new fruitcake store that just opened up by the station. Word has it that their confections are excellent."
+seen08000:1743|Kotarou|「はい、是非」|"Yes, let's."
+seen08000:1745|Esaka|「また連絡する」|"I'll be in touch then."
+seen08000:1746||江坂さんとは、あれから何度か会っていた。|Esaka and I have met several times since then.
+seen08000:1747||そのたびにいろいろと奢ってもらった。|Whenever we do, he treats me to something nice.
+seen08000:1748||俺はいろいろなことを江坂さんに相談するようになった。|I've started asking him for advice on all sorts of things, as well.
+seen08000:1749||学校のこと、家のこと、悩みのこと。|Advice on school, home, stuff that's been on my mind.
+seen08000:1750||…超能力とＵＭＡ狩りの件をのぞいて。|Anything apart from things relating to superpowers or cryptid hunting.
+seen08000:1751||江坂さんは嫌な顔ひとつせずに俺の話に耳を傾けてくれた。|He listened to every single one of my worries with nary a scowl.
+seen08000:1752||年の差から、少しズレたところもあったが、まったく気にならない。|There are times when the generational gap between us shows, but it doesn't bother me at all.
+seen08000:1753||ケータイに登録された江坂さんのアドレスが、嬉しくも頼もしい。|Esaka's contact registered in my phone has become a source of joy and something I can rely on.
+seen08000:1754||森でのこと…|What happened in the forest...
+seen08000:1755||忘れたこともない。|It still hasn't left my mind.
+seen08000:1756||よほどの秘密があるに違いない。|There's definitely some kind of secret in there. A big one.
+seen08000:1757||興味はあった。|It's got my interest.
+seen08000:1758||が、触れないようにした。|But I've decided not to touch on it.
+seen08000:1759||そこに触れると、人生のバランスが崩れてしまう気がした。|It feels like if I do, my life's balance will crumble.
+seen08000:1760||人に相談することは、ストレス発散になるらしい。|Apparently, confiding in someone serves as another way to release stress.
+seen08000:1761||俺の精神はかなり安定した。|My mental state has stabilized fairly well.
+seen08000:1762||　ちょうどこの頃、|　
+seen08000:1763||^|Around this time,
+seen08000:1764||神戸家にペロがやってきた。| Pero came to the Kanbe family.
+seen08000:1766|Kotarou|「何、そのきたねー犬」|"What's with that mutt?"
+seen08000:1768|Kotori|「…ペロ」|"...Pero."
+seen08000:1769||その犬は、俺の家のすぐ前に居座っていた。|The dog is sitting right in front of my house.
+seen08000:1770||門を塞ぐ位置だ。これでは家に入れない。|It's positioned to block the gate. I can't get in.
+seen08000:1771||犬のかたわらに、リードのはしを握った小鳥が困ったような顔で立っている。|Just beside it stands Kotori, holding its leash. She looks troubled.
+seen08000:1773|Kotarou|「うちの前で何してんだよ」|"The heck are you doing in front of my place?"
+seen08000:1775|Kotori|「…ごめんなさい」|"...Sorry."
+seen08000:1777|Kotarou|「どかせよ。入れないだろ」|"Move it. I can't get in."
+seen08000:1779|Kotori|「それが…」|"Well..."
+seen08000:1780||いつもは強気な小鳥が、弱々しく目を伏せる。|The Kotori I know is always so headstrong. Now, she's meekly casting her gaze down.
+seen08000:1782|Kotarou|「いいよ、自分でどかす」|"Fine, I'll move it myself."
+seen08000:1783||ペロとやらをつま先で押しやる。|I try to nudge this Pero thing with my foot.
+seen08000:1784||すると犬は、けたたましく吠えた。|Suddenly, the dog starts barking in my direction.
+seen08000:1785||靴の上からつま先に噛みつく。|It bites down on my toes through my shoe.
+seen08000:1786||牙が靴を貫いて、皮膚まで刺さった。|Its fangs pierce through, even straight into my skin.
+seen08000:1788|Kotarou|「いって！　ざけんなっ！」|"Ow!! What the hell!"
+seen08000:1789||足を引いても、犬は離さない。|Pulling my leg back is useless. The dog won't let go.

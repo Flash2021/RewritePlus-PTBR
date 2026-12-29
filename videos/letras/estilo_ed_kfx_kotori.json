@@ -1,0 +1,18 @@
+{
+ "fonte": "videos/fontes/LibreCaslonText-Bold.ttf",
+ "tamanho": 25.5,
+ "espaco": 0,
+ "borda": 1.5,
+ "brilho": [
+  1.0,
+  1.5
+ ],
+ "base": 85,
+ "bases2": [
+  66,
+  104
+ ],
+ "centro": 640.5,
+ "modelo": "reto",
+ "fps": "30"
+}

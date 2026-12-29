@@ -1,0 +1,300 @@
+seen03000:304||…会長殿は開口一番手厳しい。|...Prez doesn't mince her words.
+seen03000:306|Kotarou|「てか…結局いんのね、何人か」|"Well... At least this is more people than before."
+seen03000:307||今ここにいるオカ研メンバーは３人。|Three members of the ORS are here now.
+seen03000:308||いつもの半分だ。|Half the usual number.
+seen03000:310|Akane|「普通はそんな軽率なことはしない」|"Normally, I wouldn't have done something so rash."
+seen03000:312|Chihaya|「だってー、学校来るのは普通じゃないですかー」|"But coming to school is the normal thing to do."
+seen03000:314|Akane|「普通じゃないときに普通の行動を取るのは、馬鹿だって言っているの」|"I'm saying it's foolish to do something normal when things clearly aren't."
+seen03000:316|Kotarou|「だったら会長だって馬鹿じゃん！」|"Then you're as big of an idiot as I am, Prez!"
+seen03000:318|Akane|「安全確保できてるし」|"I needed to make sure."
+seen03000:320|Chihaya|「はい？」|"What?"
+seen03000:322|Akane|「最近ちはやの使い方がわかってきたわ。体の良い、繰り返し使えるスケープゴート」|"I know how to use Chihaya now. Her body makes for an excellent scapegoat that I can use again and again."
+seen03000:324|Kotarou|「実験台っすか」|"So you were experimenting with her."
+seen03000:326|Akane|「だって、本当によっぽどじゃないと心配要らないもの、この子」|"Well, at least I won't have to worry about her unless something truly bizarre happens."
+seen03000:328|Akane|「…付き人だっているし」|"...Not to mention she has her own butler."
+seen03000:330|Chihaya|「なんか褒められてるのか、ばかにされてるのか困るんですけど～」|"I can't tell whether you're complimenting or mocking me and I'm getting annoyed."
+seen03000:332|Akane|「両方ね」|"It's both."
+seen03000:333||会長殿は、ぎ、と音をさせて、背もたれに身体を預ける。|Prez leans back in her chair until it creaks.
+seen03000:335|Akane|「…ま、ちょうど良かったかしら」|"Anyway... It's a good thing that you're here."
+seen03000:337|Kotarou|「何が」|"Why?"
+seen03000:339|Akane|「天王寺瑚太朗」|"Tennouji Kotarou."
+seen03000:341|Akane|「命が惜しい？」|"Do you value your life?"
+seen03000:343|Kotarou|「突然何を物騒な…」|"What kind of question..."
+seen03000:345|Akane|「わかってるでしょ。あんなのまた来たら、死ぬわよおまえ」|"You know exactly what I mean. You're dead if something like that comes after us again."
+seen03000:347|Kotarou|「………」|"......"
+seen03000:348||確かに。|Can't argue with her there.
+seen03000:350|Kotarou|「その件なんだが…」|"About that..."
+seen03000:352|Kotarou|「委員長も静流も言ってたよな。あれは何だ？　あんたらのどっちかがあの化け物飼ってるのか？」|"You and Sizuru mentioned it before. What was that thing? Is one of you keeping a monster as a pet?"
+seen03000:354|Kotarou|「どっちかって言うと…」|"Maybe not a monster..."
+seen03000:355||魔女様の下僕がふさわしい。|A witch's familiar is more like it.
+seen03000:357|Akane|「念のため言っておくわ。私じゃない」|"Just to be clear, it's not mine."
+seen03000:359|Kotarou|「じゃあ、お前？」|"Yours, then?"
+seen03000:361|Chihaya|「ち、違います違いますっ」|"N-No! Absolutely not."
+seen03000:363|Kotarou|「でも、お前ら関係のことなんじゃね？　それが俺に襲い掛かってくんのか？」|"But it has something to do with you two, doesn't it? Isn't that why it came after me?"
+seen03000:365|Kotarou|「大体、何でお前ら二人には襲い掛からなかったんだよ」|"It sure didn't attack either of you. Why's that?"
+seen03000:367|Akane|「そのあたりは私も調査中」|"I'm looking into it as we speak."
+seen03000:369|Kotarou|「目星は？」|"Any leads?"
+seen03000:371|Akane|「言えるわけがない」|"None that I can tell you."
+seen03000:373|Akane|「…首を突っ込むと怪我だけじゃすまないのは、あの場にいたおまえなら承知済みのはずよ」|"You were there yourself... You know getting hurt is the least of your concerns if you stick your nose into this."
+seen03000:375|Kotarou|「そりゃ、そうだけど」|"Well, I guess."
+seen03000:377|Akane|「で、今日の朝がどうなるかと思ったんだけど」|"Anyway, I was wondering what would happen this morning."
+seen03000:379|Akane|「相手方が思ったより慎重」|"The enemy is more cautious than I thought."
+seen03000:381|Akane|「…でも、奇襲が来るかもしれない。そういう時もっとも安全なのはどこ？」|"Still, we might get ambushed... and where would be a safe place if that were the case?"
+seen03000:383|Kotarou|「はぁ…」|"Uh..."
+seen03000:384||よくわかんねえ。|I don't know.
+seen03000:386|Akane|「簡単。奇襲が通用しない環境」|"Easy. A place where we can't get ambushed."
+seen03000:388|Kotarou|「当たり前じゃん！　問題はそこが何処かってことだろ！」|"No duh! But where is that supposed to be?"
+seen03000:390|Akane|「そりゃ、ボディガードとかそういうのがいるところかしら」|"Preferably some place with a bodyguard."
+seen03000:392|Chihaya|「じゃあうちにいればいいんですよ！　咲夜もいますし！」|"What about my place, then? That's what Sakuya's for!"
+seen03000:393||名案、と手を叩く。|Chihaya claps her hands at her own proposal.
+seen03000:395|Akane|「………」|"......"
+seen03000:397|Akane|「あ、いえ、そう言おうとは思ってたけど…いいのそれで？」|"I was about to make the suggestion myself... but are you sure about that?"
+seen03000:399|Chihaya|「はい？」|"Yeah?"
+seen03000:401|Akane|「じゃあ、そうしましょ」|"Very well, then."
+seen03000:403|Akane|「はい決定」|"That's settled."
+seen03000:405|Chihaya|「…って、どういうことです？」|"So... What now?"
+seen03000:407|Akane|「天王寺瑚太朗が鳳ちはや宅で鳳咲夜に守られつつ、四六時中鳳ちはやと一緒に過ごすってこと」|"Tennouji Kotarou will stay at the Ohtori household under the protection of Ohtori Sakuya, and under constant surveillance by Ohtori Chihaya."
+seen03000:409|Chihaya|「ええっ」|"What?"
+seen03000:411|Kotarou|「お前自分で言ってることもわからんのか」|"How did you not know where that was going?"
+seen03000:413|Chihaya|「あ、いえ、やっぱりそれはダメなんじゃないですかっ」|"No, but we can't do that!"
+seen03000:415|Kotarou|「いや、それが安全だってならそうするが…」|"I do think that's the safest place to be..."
+seen03000:417|Chihaya|「………」|"......"
+seen03000:419|Kotarou|「まあ、あの男はいけ好かないが」|"Though I still think your butler's a creep."
+seen03000:420||なんとかなるとかそういうレベルかは怪しいが、あの執事なら何とかしてくれそうではある。|I kind of doubt it'll all work out, but that butler might honestly just pull it off.
+seen03000:422|Chihaya|「こ、瑚太朗がそういうなら…」|"I-If you say so, Kotarou..."
+seen03000:424|Chihaya|「ま、まあいいんじゃないです？」|"I think it's a decent plan."
+seen03000:426|Akane|「よかったわねー大好きな瑚太朗君が一緒の家で暮らすことになって」|"Good for you. Now you can live under the same roof as your beloved Kotarou."
+seen03000:427||超棒読み。|That's the flattest line reading I've ever heard.
+seen03000:429|Chihaya|「だっ！！　だれがあぁっ！！」|"B-Beloved?! I'm not...!"
+seen03000:431|Kotarou|「…俺、狙われてるんすか」|"...Am I being targeted?"
+seen03000:433|Akane|「狙われないわけがない」|"Of course you are."
+seen03000:435|Kotarou|「マジか…」|"Seriously...?"
+seen03000:437|Akane|「いい？　絶対に大人しくしてる事よ」|"You must stay absolutely quiet. Do you understand?"
+seen03000:439|Akane|「向こうにしてみたら、おまえは重要参考人。他で尻尾つかめなきゃ、おまえの尻尾を掴みに来るわね」|"You're a material witness in their eyes. They'll use whatever they can to find you."
+seen03000:441|Akane|「その点に関して、私達はおまえの側。保護という名目で束縛はしても、危害を加えるつもりはないわ」|"We're on your side as far as keeping you away from them is concerned. We might have to restrict you, but it's only to keep you safe."
+seen03000:443|Kotarou|「…向こうって、静流と委員長かよ…」|"...So Sizuru and Class Rep are on their side...?"
+seen03000:445|Akane|「どうかしらね…」|"Your guess is as good as mine..."
+seen03000:447|Kotarou|「でも静流、さっき挨拶に来たぞ」|"But Sizuru came to see me earlier."
+seen03000:449|Akane|「は？」|"What?"
+seen03000:451|Kotarou|「…そんなヤツが俺の命狙ってくるかなぁ…」|"I can't imagine her wanting to kill me..."
+seen03000:453|Akane|「………」|"......"
+seen03000:455|Akane|「ややこしくなってきたわ」|"The situation is getting complicated."
+seen03000:456||会長殿が考え込んでしまった。|Prez is lost in thought.
+seen03000:458|Kotarou|「あの、結局今ってどうなってるんだよ」|"So, uh... what are we supposed to do now?"
+seen03000:460|Akane|「…後で」|"...Later."
+seen03000:461||脳細胞フル活用中のようだ。|All of her neurons are working in overdrive.
+seen03000:462||てか、聞きたい事山盛りなのに、聞きそびれた…。|I have a million questions, but I doubt she'll hear them now...
+seen03000:463||まず、お前らなんなんだ？　あいつらなんなんだ？　あの化け物も何なんだ？|Like: Who are you people? Who are "they"? What was that monster?
+seen03000:464||…ついでに、今現在…。|On top of all that...
+seen03000:466|Kotarou|「ちはや、今ってどうなってんの？」|"Chihaya, what is going on right now?"
+seen03000:467||現状の把握が先決な気がする。|Understanding the current circumstances is probably the best I can do.
+seen03000:469|Chihaya|「え？　さ、さぁ…よくわかりません」|"Huh? I-I don't know... I'm not so sure myself."
+seen03000:471|Kotarou|「俺もよくわからん」|"Guess we're in the same boat."
+seen03000:472||でもまあ、ちょっとわかったこと。|But I've figured something out, at least.
+seen03000:473||いつものやつらがいたら、ちょっとは重い空気って晴れるんだなってこと。|Things wouldn't be as tense if the usual crew were around.
+seen03000:474||もし、誰もこのことについて教えてくれないなら…。|But if no one's willing to tell me what's going on...
+seen03000:475||最悪、俺一人でまた探索を続けなければならないかもしれない。|I might end up having to look into this myself.
+seen03000:476||…あの化け物どもが自然発生したものなら、それでいい。|...I just want to know if that monster was a natural occurrence.
+seen03000:477||ルチアの口ぶりだと、あれは誰かが操っているものだということは確かだ。|Lucia said that it was being controlled by someone.
+seen03000:478||それは朱音か？　ちはやか？　小鳥か？|Was it Akane? Chihaya? Kotori?
+seen03000:479||…そもそも、静流もルチアも何者だ？|...Who are Sizuru and Lucia anyway?
+seen03000:480||俺がそれを知るには、あの化け物を追っかけるしかない。|I might track down that monster just to figure it out.
+seen03000:481||結局、部室を会長に追い出された。|In the end, Prez shoos me out of the room.
+seen03000:483|Kotarou|「どうしたらいいのだ俺は」|"So what do I do now..."
+seen03000:485|Chihaya|「いつもどおりでいいんじゃないです？」|"The same thing as usual, I guess."
+seen03000:487|Kotarou|「…いつも通り？」|"...Just the same old stuff?"
+seen03000:489|Chihaya|「いつもどおり、です」|"The same old stuff. Yes."
+seen03000:491|Chihaya|「…いつもどおりがいいと思うんです」|"...It would be better if you did that, I think."
+seen03000:493|Kotarou|「ん…」|"Hmm..."
+seen03000:494||森でのことを思い出した。|I recall what happened in the forest.
+seen03000:495||…ちはやだって堪えてるだろうにな…。|...I'm sure Chihaya's having a hard time with it, just like I am.
+seen03000:496||仕方ねえ。|Oh well.
+seen03000:498|Kotarou|「ちはや」|"Chihaya."
+seen03000:500|Chihaya|「な、なんです」|"Y-Yes?"
+seen03000:502|Kotarou|「梅雨時は…」|"During the rainy season..."
+seen03000:504|Kotarou|「物がカビる」|"...things get moss on them."
+seen03000:506|Chihaya|「…知ってます」|"...I know."
+seen03000:508|Kotarou|「うむ」|"Uh-huh."
+seen03000:510|Chihaya|「今秋ですし、何も関係ないと思うんですけど…」|"I don't see what that has to do with anything, since it's autumn right now..."
+seen03000:512|Kotarou|「俺もそう思う」|"That's very true."
+seen03000:513||いつも通りにくだらないことを言う事にした。|I say the same old pointless things.
+seen03000:514||校門を出たところで気付く。|I suddenly realize that we've just left the school.
+seen03000:516|Kotarou|「あー、おまえんち行くにしても準備とかしてこないと」|"Right, I have to pack my things before going to your place."
+seen03000:518|Chihaya|「じゅんび？」|"Pack your things?"
+seen03000:520|Kotarou|「泊まるなら着替えとか」|"I'll need some clothes since I'll be staying over."
+seen03000:522|Chihaya|「服ならありますよ？　咲夜の使えばいいじゃないですか」|"We have clothes at my house. You can use Sakuya's."
+seen03000:524|Kotarou|「あんな男と同じぱんつ穿き替えっこしたくないわい」|"I refuse to wear that guy's underwear."
+seen03000:526|Chihaya|「買ってくればいいんじゃないです？」|"Can't you just buy new clothes?"
+seen03000:528|Kotarou|「代金は」|"Will I be reimbursed?"
+seen03000:530|Chihaya|「もちろん瑚太朗持ちです」|"Of course not."
+seen03000:532|Kotarou|「…ですよね」|"...Figures."
+seen03000:533||やっぱり取りに行くことにした。|I'll have to go and get my things.
+seen03000:534||物入れから旅行用のドラムバッグを引っ張り出し、その辺にあるものを手当たりしだい詰め込んでいく。|I pull out my holiday duffel bag and start throwing whatever I can inside of it.
+seen03000:536|Kotarou|「おっと、ノートＰＣは保護バッグに入れとくか」|"I'll put my laptop inside an actual laptop bag, I guess."
+seen03000:538|Chihaya|「結構荷物ありますねぇ」|"That's quite a lot of stuff."
+seen03000:540|Kotarou|「そりゃ何日泊まるかわからんしな」|"I don't know how long I'll be staying."
+seen03000:542|Kotarou|「関係者の目から見てどうよ、俺が危険な期間は」|"You're involved in all of this. How long do you think I'll be in the danger zone?"
+seen03000:544|Chihaya|「………」|"......"
+seen03000:546|Chihaya|「い、一週間くらいじゃないです？」|"A-About a week, probably?"
+seen03000:548|Kotarou|「お前何の根拠もなく適当な数字出しただろ」|"You have no idea either, do you?"
+seen03000:550|Chihaya|「だ、だってわからないじゃないですかっ！　下手したらずっと危ないです！！」|"H-How am I supposed to know?! You might be in danger for the rest of your life!"
+seen03000:552|Kotarou|「ずっとってお前」|"The rest of my life...?"
+seen03000:554|Kotarou|「結婚じゃねえんだから」|"We're not getting married, okay?"
+seen03000:555||婿入り状態になる。|This girl just arranged a marriage for me.
+seen03000:557|Chihaya|「咲夜とです？」|"You and Sakuya?"
+seen03000:559|Kotarou|「…恐ろしく殺伐とした家庭になるぜ」|"...That would make for a murderous household."
+seen03000:561|Chihaya|「………」|"......"
+seen03000:563|Chihaya|「はっ」|"Oh!"
+seen03000:564||この子本当に鈍いよ。|She really is dense.
+seen03000:565||大体準備が出来た。|I have most of what I need.
+seen03000:566||別に遠くに行くわけでもないし、後必要なものが出来たら取りに来ればいいだろう。|I can always come back for supplies since we don't live too far apart.
+seen03000:567||それでもドラムバッグだけじゃ足りず、手提げカバンにも雑多なものをいくつか詰め込んだ。|My duffel bag ended up not being big enough, so I had to grab a tote bag, too.
+seen03000:569|Chihaya|「じゃ、行きます？」|"Shall we?"
+seen03000:571|Kotarou|「そうだな」|"Let's."
+seen03000:572||荷物を抱え、扉へ向かう。|We head to the door with my things in hand.
+seen03000:574|Kotarou|「あ、戸締り」|"Wait, I forgot to lock up."
+seen03000:576|Chihaya|「先に行っちゃいますよー」|"I'm going ahead, then."
+seen03000:578|Kotarou|「ああ」|"Sure."
+seen03000:579||部屋の鍵を全部確認。|I make sure everything is locked down.
+seen03000:581|Kotarou|「おっと」|"Oops."
+seen03000:582||電化製品も使わないだろう。プラグ全部引っこ抜いておこう。|I should unplug all my electronics so my utilities don't rack up.
+seen03000:583||冷蔵庫のとこ以外はブレーカー落としちゃっても大丈夫かな。|I flip the breaker; the fridge is the only thing that needs power at this point.
+seen03000:585|Kotarou|「………」|"......"
+seen03000:586||なんとなく中学の修学旅行を思い出した。|All of this reminds me of a field trip back in junior high.
+seen03000:587||あの時とは違うけど。|Although the circumstances are a lot different.
+seen03000:588||…しばらく帰ってこれないだろうな。|...I'm probably not coming home for a while.
+seen03000:590|Kotarou|「あばよ…俺の部屋」|"Goodbye, room..."
+seen03000:591||そう言い残して、部屋を後にした。|And with that, I leave my room behind.
+seen03000:592||リビングに置手紙を残すことにする。|I leave a letter in the living room.
+seen03000:593||『クラスメイトの家にしばらく泊まる。連絡はこちら→』俺の携帯番号＆ちはやんちの電話番号。|"Staying at a classmate's house for a while. Contact details here ->" followed by my cell number and Chihaya's landline.
+seen03000:595|Kotarou|「………」|"......"
+seen03000:596||書いて考え直す。|Then again, maybe I shouldn't.
+seen03000:597||…何もなければ、俺が家に居ないことすら気付かないんじゃないだろうか。|...They might not notice I'm not home if I don't say anything.
+seen03000:598||置手紙をくしゃくしゃに丸めて、ゴミ箱に捨てた。|I ball up the letter and toss it in the garbage.
+seen03000:599||玄関は上下の鍵を両方掛けた。|I double-lock the front door.
+seen03000:600||忘れもんは…。|Anything I'm forgetting...?
+seen03000:602|Kotarou|「………」|"......"
+seen03000:603||なんか忘れてる気もする。|It feels like there is.
+seen03000:604||まあ、でも忘れてることも忘れるようじゃ、大したもんじゃないだろう。|Well, it can't be that important if I don't remember.
+seen03000:606|Chihaya|「遅いですー」|"You're taking too long."
+seen03000:608|Kotarou|「先行っていいって言ったじゃん」|"I thought you were going ahead of me."
+seen03000:610|Chihaya|「む」|"Hmph."
+seen03000:612|Chihaya|「重そうだから持ってってあげようかと思いましたけど、止めます」|"I considered carrying your things for you since they look heavy, but I changed my mind."
+seen03000:614|Kotarou|「そりゃ適任だが、世間体がな」|"I appreciate it, but I'm not sure I could let you do it, either way."
+seen03000:615||女に大荷物もたせて男が悠々と歩いてるのは、あまりよろしくない。|A man can't let a woman go carrying his baggage.
+seen03000:617|Kotarou|「…ちなみにこっちでも持ってくれるとありがたいんだが」|"Well, I'd appreciate if you could hold on to this for me."
+seen03000:618||手提げカバンを差し出す。|I pass her the tote bag.
+seen03000:620|Chihaya|「いやです。瑚太朗の荷物です」|"No, I'm not carrying your stuff."
+seen03000:622|Kotarou|「中に入ってるぽてこ食っていいから」|"You can have the snacks inside it."
+seen03000:624|Chihaya|「ん」|"Ungh."
+seen03000:626|Chihaya|「…仕方ないですね」|"...I suppose I'll just have to do it."
+seen03000:627||食い物で機嫌の直るこいつも実に単純だ。|She's so simple. Food immediately puts her in a good mood.
+seen03000:628||ぽてこを食いながら歩くちはやとともに、鳳邸へ。|I walk to the Ohtori house with Chihaya, who's eating my snacks every step of the way.
+seen03000:629||どうでもいいが非常に行儀が悪い。|I'm not one to care for manners, but this is a bit extreme.
+seen03000:631|Chihaya|「？」|"...?"
+seen03000:633|Kotarou|「ぽてこくれ」|"Give me some."
+seen03000:635|Chihaya|「瑚太朗は食いしん坊ですねぇー」|"You are such a glutton."
+seen03000:637|Kotarou|「お前に言われたかないやい」|"I don't wanna hear that from you."
+seen03000:639|Chihaya|「な、なんでですかっ。私は人に食べ物せびったりしませんっ」|"Wh-What? I don't ask people for food."
+seen03000:641|Kotarou|「そうですねえ」|"I'll give you that one."
+seen03000:642||こいつの『食いしん坊』基準だと本人は該当していないらしい。|Apparently, she doesn't think of herself as a glutton.
+seen03000:644|Chihaya|「なんですかその言い方はー！」|"And what is that supposed to mean!"
+seen03000:646|Kotarou|「そんなことより、ぽてこうめえ」|"These are some good snacks."
+seen03000:648|Chihaya|「おいしいですけどー」|"I suppose."
+seen03000:650|Kotarou|「ふー」|"Huff."
+seen03000:651||荷物を玄関先において、リビングのソファーでくつろぐことにした。|I lounge on the living room sofa, having left my luggage at the front door.
+seen03000:653|Kotarou|「ちはやー、喉かわいたからなんかくれー」|"Chihaya, I'm thirsty. Get me something to drink."
+seen03000:655|Chihaya|「なんなんですかその態度は…」|"And why are you giving me orders now..."
+seen03000:657|Chihaya|「まあ、私もぽてこ食べて喉渇いたし、出しますけど」|"Well, I suppose I can go get some. These snacks have me parched, after all."
+seen03000:658||言ってると、がちゃ、とドアが開いた。|A door opens.
+seen03000:660|Sakuya|「おや、ちはやさん、お帰りでしたか」|"Oh, Lady Chihaya. You've returned."
+seen03000:662|Chihaya|「ただいまですー」|"Hello, Sakuya."
+seen03000:664|Sakuya|「ええ。ところで玄関に汚い荷物が捨ててあったので、早速ゴミ収集業者を手配しておきました」|"Yes, hello. I was just taking out the trash. Can you believe someone had the nerve to leave their things at the front door?"
+seen03000:666|Kotarou|「うおおおいっ！　それ俺の荷物！！」|"Hey, excuse me! That's my stuff!"
+seen03000:668|Sakuya|「はい？　そうでしたか。それは失礼致しました。どう見てもちはやさんに関係あるものとは思えませんでしたので」|"Is that so? I apologize. I simply did not see how they could be connected with Lady Chihaya in any way."
+seen03000:670|Kotarou|「あんたわざとやってるよな」|"I get the feeling you did that on purpose."
+seen03000:672|Sakuya|「…ところで、何故与太郎君はあのようなものをお持ちですか」|"...And why are you here today, Yotarou?"
+seen03000:674|Kotarou|「あー、しばらくご厄介になります」|"Oh, I'll be imposing on you for a bit."
+seen03000:676|Sakuya|「は？」|"What?"
+seen03000:678|Chihaya|「瑚太朗をうちで匿うことになりました」|"We will be housing Kotarou for a while."
+seen03000:680|Sakuya|「………」|"......"
+seen03000:682|Sakuya|「何故そのようなことに」|"And why is that, if I may ask?"
+seen03000:684|Chihaya|「朱音さんの命令なんですよ」|"Akane's orders."
+seen03000:686|Sakuya|「なるほど、そうですか…では早速庭の犬小屋の作成に当たりましょう」|"Ah. I see... Then I shall see to it that a doghouse gets built out front as soon as possible."
+seen03000:688|Kotarou|「おいちはや。てめえんとこの執事は客人を庭の犬小屋に押し込めるんか」|"Chihaya, your damn butler is seriously considering sticking me in a doghouse."
+seen03000:690|Chihaya|「作るのめんどくさいですし、空き部屋でいいですよ」|"Too much effort. You can stay in one of our vacant rooms."
+seen03000:692|Kotarou|「お前もその理由でフォローとかさりげなくひどいよな」|"You're not much better if that's all you have to say after that."
+seen03000:694|Kotarou|「まあ、物置程度でもいいよ。とりあえず手足伸ばして寝泊りできるところがいい」|"Anyway, you can stick me in one of your storage rooms, really. I just wanna stretch my legs and get some rest."
+seen03000:696|Sakuya|「…ふむ」|"...Hm."
+seen03000:698|Sakuya|「ちはやさん、ひょっとしてしばらくこの与太郎君を室内で飼うのですか？」|"Are we going to keep Yotarou inside with us, Lady Chihaya?"
+seen03000:700|Kotarou|「やべえ、その程度じゃあんまり腹立たなくなってきた…」|"Oh, now you're pissing me off..."
+seen03000:702|Chihaya|「そうなりますねえ」|"It would appear so."
+seen03000:704|Sakuya|「そうですか…」|"I see..."
+seen03000:706|Sakuya|「………」|"......"
+seen03000:707||めっちゃ睨まれてる。|He's glaring daggers at me.
+seen03000:709|Kotarou|「…ご厄介になりますがなにか」|"...I don't suppose we're going to have a problem."
+seen03000:711|Sakuya|「いえいえ…」|"Not at all..."
+seen03000:713|Sakuya|「ではご案内しましょう」|"Come then. I will show you to your room."
+seen03000:714||咲夜の後ろについて、鳳家の廊下を歩く。|I follow Sakuya down the hallways of the Ohtori household.
+seen03000:716|Kotarou|「ひろいわー」|"This place is huge."
+seen03000:717||まさに洋館。|Quite the mansion.
+seen03000:719|Sakuya|「あなたの部屋は突き当たりの右の部屋です」|"Your room is at the end of this hall. To the right."
+seen03000:721|Kotarou|「おう」|"All right."
+seen03000:723|Sakuya|「まあ、客人用の部屋ですから、それほど不自由もないとは思いますが」|"It should suffice for your needs. It is a proper guest room, after all."
+seen03000:725|Kotarou|「いや、この調子なら別にどんな部屋でも快適そうだ」|"Honestly, I can deal with any kind of room under these circumstances."
+seen03000:726||その辺のホテルより余程いい。|This house has better amenities than a hotel.
+seen03000:728|Sakuya|「ちなみにこの角を左に一歩でも踏み込めば命は無いものとお考えください」|"By the way, if you turn left down this corner, consider your life forfeit."
+seen03000:730|Kotarou|「…つまりその先がちはやん部屋ね」|"...I'm guessing Chihaya's room is that way."
+seen03000:732|Sakuya|「この正面の部屋が私が使用させていただいている部屋です。こっそり行こうとしても、私は３０ｍ先に糸くずが落ちた気配でも察知できますので、ご安心を」|"My room is the one opposite yours. I can hear a piece of lint fall from thirty meters away, so don't waste your time trying to sneak around."
+seen03000:734|Kotarou|「お前、漫画の中にでも行った方がいいんじゃねえか」|"You sound like you belong in a comic book."
+seen03000:735||…ガチで命はなさそうだ。|...Although it does sound like I'd be dead if I tried anything funny.
+seen03000:737|Sakuya|「また、ご入浴の際は必ず一番風呂をちはやさんに。あなたは必ず最後に」|"Lady Chihaya will take the first bath. You will be last."
+seen03000:739|Kotarou|「へいへい」|"Okay, okay."
+seen03000:741|Sakuya|「食事は一緒に摂る事を許可しましょう。夜は速やかにご就寝願います」|"You will be allowed to eat with us. Turn in early at night, as well."
+seen03000:743|Kotarou|「わーったよ」|"I get it."
+seen03000:745|Sakuya|「間違っても自室で着替え中・風呂場でドッキリや夜に屋根の上でお話や朝起こしに行ってハプニングなどのイベントがあるかもなどと期待しないようにお願いします」|"Do not expect me to walk in on you while you are changing or in the bath, nor will there be any private stories on the rooftop at night or any such happenings."
+seen03000:747|Kotarou|「期待してません」|"Wouldn't hold my breath for a second."
+seen03000:749|Sakuya|「では、こちらです」|"Right this way."
+seen03000:750||なんか刑務所にでも入れられた気分になってきた…。|It feels like he's leading me to a jail cell.
+seen03000:752|Kotarou|「いい部屋だー」|"Nice room."
+seen03000:753||荷物を片隅において、とりあえずベッドに寝転がってみた。|I put my luggage in a corner and plop onto the bed.
+seen03000:755|Kotarou|「いいベッドだー」|"Nice bed."
+seen03000:756||金をかけると、寝床というのはここまで変わるものなのか…。|Who knew you could increase the quality of your sleep with a couple of extra bucks...
+seen03000:758|Kotarou|「あとなんだ、ハイクオリティ品は…」|"Anything else that's high quality...?"
+seen03000:759||思わず探してしまう。|I can't help looking around.
+seen03000:761|Chihaya|「なんかはしゃいでますねえ…」|"You seem quite excited."
+seen03000:762||ちはやも見に来た。|Chihaya comes in to check on me.
+seen03000:764|Kotarou|「そりゃあはしゃぎもする。探索探索～」|"Of course. So much exploration to be done."
+seen03000:765||電気スタンド：光量調節がつまみで可能。後なんか光がやさしい。|Electric lamp: Brightness can be adjusted with knob. Offers soft ambient lighting.
+seen03000:766||椅子と机：なんだかよくわからんが座り心地がとてもいい。|Desk and chair: Looks comfortable to sit in, I guess.
+seen03000:767||カーペット：ふかふか。|Carpet: Soft and fluffy.
+seen03000:768||ソファー：ふかふか。|Sofa: Soft and fluffy.
+seen03000:770|Kotarou|「俺ここに住む！」|"I'm going to live here from now on!"
+seen03000:772|Chihaya|「いや、だからそうしに来たんじゃないんです？」|"Isn't that the whole point of you coming here?"
+seen03000:774|Sakuya|「どうでもいいですが汚したときの賠償金の用意はあるんでしょうか」|"You are free to do as you please, but you're paying for anything you get dirty."
+seen03000:776|Kotarou|「是非見逃して欲しい」|"Please go easy on me."
+seen03000:778|Sakuya|「ひとまず、暴れて物を壊すなどということがないように…」|"Just try not to break anything..."
+seen03000:779||ばき。|Crack.
+seen03000:781|Kotarou|「あ」|"Ah."
+seen03000:782||電気スタンドのつまみが折れて取れた。|The electric light's dimmer switch comes off in my hand.
+seen03000:784|Sakuya|「………」|"......"
+seen03000:786|Kotarou|「いや…正直心底申し訳ないと思ってるんで、笑顔でこっちを見ないでくれ…」|"Uhh... I really am sorry. It would mean a lot to me if you could smile and pretend this whole thing never happened..."
+seen03000:788|Chihaya|「私の部屋と同じのがいいんじゃないです？」|"Perhaps we could supply him with the same furniture as my room."
+seen03000:790|Sakuya|「そのようですね。家具も全て耐久に優れたものに代えておく必要があるやも知れません」|"That would be for the best. We will need to refurnish with something far more durable."
+seen03000:792|Kotarou|「いやいや、大丈夫だってばさ…」|"No, really, you don't have to..."
+seen03000:793||ちょっとまだ自分の力を把握し切れてない。|I just don't know my own strength.
+seen03000:794||今までさんざ馬鹿にしてきたが、これじゃちはやと同じクラッシャー状態なんじゃねえか、俺…。|After all the times I made fun of Chihaya for her brute strength, we're finally in the same boat...
+seen03000:796|Sakuya|「しかし…」|"But..."
+seen03000:798|Sakuya|「………」|"......"
+seen03000:800|Kotarou|「………」|"......"
+seen03000:801||顎に手を当てて考える仕草が、ここまで似合うやつもそうはいないだろう…。|No one can pull off resting his chin on his hand as well as this guy...
+seen03000:802||思わずそんなことを考えてしまった。|I can't help thinking that to myself.
+seen03000:804|Kotarou|「………」|"......"
+seen03000:806|Chihaya|「何二人して同じポーズで考えてるんです？」|"Why are you two striking the same pose while thinking?"
+seen03000:808|Kotarou|「あ、いや」|"Uh, no reason."
+seen03000:809||つい俺もクールガイにチャレンジしてみたくなった。|I just wanted to see if I could look cool, too.
+seen03000:811|Sakuya|「与太郎君」|"Yotarou."
+seen03000:813|Kotarou|「与太郎って辞書にも載ってるけどすごく良くない言葉ですよね」|"I know that word's in the dictionary, but it's not a nice thing to say."
+seen03000:815|Sakuya|「ちょっと来てください」|"Come with me."
+seen03000:817|Kotarou|「あ、ああ？」|"Wh-What?"
+seen03000:818||腕を掴まれて、部屋から連れ出された。|He grabs my arm and drags me out of the room.

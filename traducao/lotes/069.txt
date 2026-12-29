@@ -1,0 +1,300 @@
+seen01024:633|Hawker|「釣りのミニゲームでは、何がヒットするかは運で決まりやす」|"What you get all depends on your luck."
+seen01024:635|Kotarou|「だからそういうところがイヤなんだけど」|"I'm not a big fan of that."
+seen01024:637|Hawker|「やってみますか？　釣れた魚に応じて、重要アイテムがもらえるかもですぜ」|"Why not try it once? It's possible you might even find something important in there."
+seen01024:639|Kotarou|「…ちっ、仕方ない」|"...Tch. Guess I've got no choice."
+seen01024:640||金を支払って、ミニ釣り竿を２本借りる。|I pay the money and nab two fishing rods.
+seen01024:642|Kotarou|「小鳥の分」|"This is yours."
+seen01024:644|Kotori|「あんがと」|"Thankies."
+seen01024:646|Hawker|「へへ、頑張ってくださいよ…」|"Hehe, good luck."
+seen01024:647||ふたりで穴に糸を投じた。|We lower our fishing lines into the small holes.
+seen01024:648||すぐに釣れた。|I catch something right away.
+seen01024:650|Kotarou|「ヒットした」|"I got one."
+seen01024:652|Kotori|「こっちも」|"Me, too."
+seen01024:653||ふたりで竿をあげてみると、どちらも長靴だった。|We both pull our fishing lines and find... rubber boots.
+seen01024:654||人形用の小さな長靴。|Extremely small ones, at that. They're probably for dolls.
+seen01024:656|Hawker|「あっらー、釣っちゃいましたか」|"Oh... You got it."
+seen01024:657||テキ屋の態度が変わった。|The store clerk's attitude changes.
+seen01024:659|Hawker|「その長靴はねぇ…金運の長靴なんですよ。へへ」|"Those rubber boots are golden rubber boots, actually. Heh heh."
+seen01024:661|Kotarou|「金がもらえるんで？」|"Do we get a cash prize or something?"
+seen01024:663|Hawker|「ええ、一匹につき３００００円もらえますよ…」|"Yeah, they're worth thirty thousand yen each."
+seen01024:665|Kotarou|「すごい。嘘でしょさすがに？」|"Wow. Are you serious?"
+seen01024:667|Hawker|「本当ですよ。ただしもらえるのは………俺たちですがねぇ！」|"That said, we're not the ones who pay out... It's you!"
+seen01024:668||テキ屋の背後に、ワルそうな男がふたり立つ。手下か。|A bunch of scary-looking guys step out from behind the stand.
+seen01024:670|Hawker|「おふたりであわせまして金６万円頂戴しまぁす」|"It'll be sixty thousand yen in total from you two."
+seen01024:672|Kotarou|「騙したのか！」|"You tricked us!"
+seen01024:674|Hawker|「別に騙してなんていませんぜぇ、ぼっちゃん」|"I never tricked you, kid."
+seen01024:676|Hawker|「おめぇが騙されただけってことなんだよぉぉ！」|"You were fooled because of your own selves!"
+seen01024:678|Kotori|「ちびもす、けっこうがんばる」|"Chibimoth, go pretty serious."
+seen01024:680|Chibimoth|「もっ！」|"Moph!"
+seen01024:681||だむだむだむだむっ！|*BANG* *BANG* *BANG* *BANG* *BANG* *BANG*
+seen01024:683|Hawker|「おうおうおうおうっ！？」|"Oghghghghghgh?!"
+seen01024:685|Kotarou|「すげえ…三人のワルの間を高速でバウンドしてやがるっ」|"Incredible... That thing's bouncing between those three guys at a speed I can barely perceive."
+seen01024:686||『けっこうがんばる』だと、結構頑張るんだな！|So that's what happens when it gets pretty serious, huh?
+seen01024:688|Kotori|「そこまで」|"That's enough."
+seen01024:690|Chibimoth|「もっ」|"Moph."
+seen01024:691||空中で変形を解き、すたっと地面に降り立つ。|Chibimoth promptly returns to normal and lands on the ground.
+seen01024:692||カ、カッコイイ…|Th-That was awesome!
+seen01024:694|Kotarou|「ちびもす…なんか俺、おまえのこと見直したよ…」|"Chibimoth... I feel like I'm seeing you in a new light."
+seen01024:696|Chibimoth|「もす」|"Moth."
+seen01024:698|Kotarou|「おまえが犬かどうかなんてどうだっていい。おまえはおまえなんだ」|"It doesn't matter if you're a dog or not. You're still you."
+seen01024:700|Chibimoth|「も…」|"Mphh."
+seen01024:702|Kotarou|「ちびもす！」|"Chibimoth!"
+seen01024:704|Chibimoth|「ももすっ！」|"Momoth!"
+seen01024:705||ひしっ|*CLASP*
+seen01024:706||ちびもすと仲を深めた。|You've grown closer to Chibimoth.
+seen01024:707||何かが通じ合った気がした。|It feels like we understand each other a little better.
+seen01024:708||ちびもすと友達になった！|You've become friends with Chibimoth!
+seen01024:710|Kotarou|（アドレス…？）|(An email address...?)
+seen01024:711||よく考えてみると、それはココロのアドレスだった。|Oh, it's an address directly to his heart instead.
+seen01024:712||通じ合った証拠だ。|It proves we've grown closer together.
+seen01024:716|Kotori|「見て瑚太朗君、このプール、長靴しか入ってない」|"Look, Kotarou. There's nothing but rubber boots in this pool."
+seen01024:718|Kotarou|「あ、ひっでー。完全詐欺だなこりゃ」|"Ah, darn. This is a scam if I ever saw one."
+seen01024:720|Hawker|「くそ、バレちまったか…」|"Damn... You figured us out..."
+seen01024:722|Hawker|「これで許してくれ…」|"Please forgive us. This is all we've got."
+seen01024:723||２４７０円を手に入れた！|You've received 2450 yen!
+seen01024:725|Kotarou|「よし。今後はチンピラじゃなくて珍ピラだから、あんたら」|"All right. From now on, you're calling yourselves bugs, not thugs. Remember that."
+seen01024:727|Bug|「…はい」|"...Okay."
+seen01024:729|Kotarou|「名刺とかにも珍ピラって書くんだぞ」|"Write it down on your business card."
+seen01024:731|Bug|「…わかりました」|"...I understand."
+seen01024:732||とんだ息抜きになっちまった。|A relaxing minigame, my ass.
+seen01024:734|Punk A|「いたぞ、あいつらだ！」|"Look! It's them!"
+seen01024:736|Punk B|「よくも仲間を潰しやがって！」|"How dare ya beat up our mates?!"
+seen01024:738|Punk C|「ぶっちめてやんよ！」|"Don't think we'll let ya off easy."
+seen01024:739||以前に倒したチンキーの仲間だろうか。|They're probably comrades of the punks we defeated earlier.
+seen01024:741|Kotarou|「小鳥さん」|"Ms. Kotori."
+seen01024:743|Kotori|「ちびもす、なかなかがんばる」|"Chibimoth, go pretty serious."
+seen01024:745|Chibimoth|「もぶっ」|"Mophff!"
+seen01024:747|Punks|「ぐわあぁぁぁぁぁっ」|"Guaaaaaaahh!!"
+seen01024:748||ちびもすは回転体当たりに加えて衝撃波みたいなものをまとった。|I swear I can see some kind of shockwave in the wake of Chibimoth's body slam.
+seen01024:749||巨大な当たり判定で、３人まとめてボウリングみたいに吹き飛ばす。|All three punks are swept away like bowling pins.
+seen01024:751|Kotarou|「無敵だなコイツ…」|"He's invincible."
+seen01024:753|Kotarou|「というかコイツの周囲だけ、物理法則が変化してないか？」|"Or rather... it feels like he's bending the laws of physics around himself."
+seen01024:755|Chibimoth|「もす」|"Moph."
+seen01024:757|Punks|「すいません…これでどうか」|"We're sorry! This is all we've got!"
+seen01024:758||１８４０円を手に入れた！|You've received 1840 yen!
+seen01024:760|Kotarou|「俺たち、下手したらこれで暮らせるぞ…？」|"We could make a business out of doing this."
+seen01024:762|Kotori|「それ、ならず者」|"I don't want to turn into an extortionist."
+seen01024:764|Gangster A|「俺らをなめてる新参ってのはテメェか！」|"Hey, are you the new guys screwing around with our crew?"
+seen01024:766|Gangster B|「スラムの平和を乱すヤツめ！」|"You monsters! You're upsetting the peace of our slum!"
+seen01024:768|Gangster C|「慎ましやかに暮らすヤンキーたちのささやかな悪を踏みにじる正義、ぜってー許せねぇ！」|"You'll pay for ruining our modest lives of wickedness with your justice!"
+seen01024:770|Gangster D|「詐欺や窃盗や恐喝…そんな人々のありふれた営みを守るんだ！」|"It's our duty to protect the bright future of scams, mugging, and blackmail!"
+seen01024:772|Gangster E|「たとえ正義がどれほど強大であろうが、悪は必ず勝つ！」|"No matter the strength of your justice, evil will always prevail in the end!"
+seen01024:774|Kotarou|「お願いします、先生」|"I leave them to you, Master."
+seen01024:776|Kotori|「ちびもす、そこそこがんばる」|"Chibimoth, get kinda serious."
+seen01024:778|Gangsters|「ぎゃぁぁぁぁぁぁっ」|"Gyaaaaaaaaaa...!!"
+seen01024:780|Kotarou|「…愚かな」|"...Fools."
+seen01024:781||冬牙が駆けよってきた。|Winter Fang hurriedly approaches us.
+seen01024:783|Winter Fang|「兄弟…苦情が来た」|"Brother... We've got complaints."
+seen01024:785|Kotarou|「苦情？」|"You got what?"
+seen01024:787|Winter Fang|「あんたら、ちょっと暴れすぎなんだ」|"You're causing a bit too much trouble over here."
+seen01024:789|Winter Fang|「ちょっと控えめにしてくれねぇか」|"I'd appreciate if you could restrain yourself a little."
+seen01024:791|Kotori|「年貢の納め時だ」|"So the time of reckoning has arrived at last."
+seen01024:793|Kotarou|「えー、これから面白いところだったのに」|"Huh? But it was just starting to get fun!"
+seen01024:795|Winter Fang|「ここらの連中は、態度は大きくてもそんなワルじゃねぇんだよ」|"The guys around this area have big mouths, but they ain't the real deal."
+seen01024:797|Winter Fang|「あまりイジメないでやってくれよ」|"Try not to bully them too hard, if you can."
+seen01024:799|Kotarou|「仕方ないな…」|"Tch. I guess I've got no choice."
+seen01024:801|Kotarou|「こいつの運用試験もここまでか」|"This marks the end of your pet's performance test."
+seen01024:803|Kotori|「じゅうぶんだよ」|"It was more than enough."
+seen01024:805|Kotori|「ボディーガードとしてちゃんと機能すると思う」|"I think he can function as a bodyguard just fine."
+seen01024:807|Kotarou|「そうだな、こんだけ強ければ文句はない」|"Yeah, I can't really complain when he's that strong."
+seen01024:809|Kotori|「小型で高性能」|"He's small in size, but excellent in terms of functionality."
+seen01024:811|Chibimoth|「もすっ」|"Moth!"
+seen01024:813|Kotarou|「実は犬じゃないんだろ？」|"He's not really a dog, is he?"
+seen01024:815|Kotori|「犬だよ」|"He is."
+seen01024:817|Kotarou|「冬牙、おまえどう思うこれ？」|"What do you think, Winter Fang?"
+seen01024:819|Winter Fang|「…犬じゃないのか？」|"...Looks like a dog to me."
+seen01024:821|Kotarou|「あれ？　そうなの？」|"Huh? Really?"
+seen01024:822||…犬に見えるか、これ？|It looks like a dog? No way.
+seen01024:824|Winter Fang|「犬ってもいろいろいるしな」|"I mean, there're all sorts of dogs."
+seen01024:826|Winter Fang|「そんな犬がいてもおかしかないさ」|"I wouldn't be surprised to see a variety like this."
+seen01024:828|Kotarou|「そうか…」|"I see..."
+seen01024:830|Kotarou|「今日は引きあげることにするよ」|"All right. I think we're leaving for today."
+seen01024:832|Winter Fang|「そうしてくれると助かる」|"Thanks."
+seen01024:834|Kotarou|「じゃ、これみんなに返しといて」|"Return this to everyone."
+seen01024:835||さっきの獲得ゴールドを手渡した。|I hand him the gold we collected.
+seen01024:837|Winter Fang|「兄弟、いいのか？　こいつはあんたのゲットリワードだろう」|"Are you sure, Brother? I thought these were your spoils."
+seen01024:839|Kotarou|「いや、さすがに犯罪だし…」|"Nah, I'm not a criminal."
+seen01024:840||遊びに夢中になって気付かなかったが、ちょうど夕方になろうとしていた。|I was so wrapped up in the game that I didn't notice the sky growing dark already.
+seen01024:842|Kotarou|「冷えてきたし、帰るか」|"It's starting to get cold. Let's go home."
+seen01024:844|Kotori|「うん」|"'Kay."
+seen01024:845||冬牙に別れを告げ、この場を離れることにした。|We part ways with Winter Fang and leave the area.
+seen01024:846||革ジャンのおっさんが駆け寄ってきた。|An old man in a leather jacket hurriedly approaches us.
+seen01024:848|Kotarou|「あ、こないだ俺に絡んできた人」|"Ah, you're the guy that accosted me the other day."
+seen01024:850|Leather Guy|「ソーリー、ここまでだ」|"Sorry, but this is as far as you go."
+seen01024:852|Leather Guy|「ずいぶんと暴れまわってくれたようだが、この辺にしといちゃくれねえか」|"It sounds like you've been raising hell in this area, but I'd appreciate if you stopped."
+seen01024:854|Kotori|「年貢の納め時だ」|"So the time of reckoning has arrived at last."
+seen01024:856|Kotarou|「えー、これから面白いところだったのに」|"Huh? But it was just starting to get fun!"
+seen01024:858|Leather Guy|「けじめはきっちりつけさせてもらうからよ…」|"I won't let you go empty-handed."
+seen01024:859||すらり、とナイフを取り出す。|The guy pulls out a knife from his pocket.
+seen01024:861|Kotori|「わ」|"Wah!"
+seen01024:862||革ジャンは髪を引っつかみ、それにナイフを当てる。|He seizes his own hair and presses the edge of the knife against it.
+seen01024:864|Leather Guy|「ここは俺の魂、リーゼントにかけて引いちゃくれねえか」|"This is my soul. You can have my ducktail."
+seen01024:866|Kotarou|「いや、そんな…そこまでしなくても帰りますけど…」|"No, uh... You don't need to do that. We'll leave by ourselves."
+seen01024:868|Kotarou|「そんな大事なんですか？」|"Is it really that important to you?"
+seen01024:870|Leather Guy|「毎朝３０分かけてセットしてる。床屋行きは週１ペースよ」|"I spend thirty minutes styling it every day, and I visit the hairdresser at least once a week."
+seen01024:872|Kotori|「じゃあ、ここまでにしておこうよ。なんかかわいそう」|"I think we've done enough for today. I'm starting to feel sorry for him."
+seen01024:874|Kotarou|「そうだな」|"Yeah..."
+seen01024:876|Kotori|「…髪なんてもらってもしょうがないし」|"...It's not like we've got any use for hair anyway."
+seen01024:878|Kotarou|「あんた、この辺のリーダーか何か？」|"Are you a leader in this area or something?"
+seen01024:880|Leather Guy|「ちっちぇえチームだがヘッド張らしてもらってる」|"I am, though I only lead a small team."
+seen01024:882|Kotarou|「じゃ、これみんなに返しといて」|"In that case, return this to everyone."
+seen01024:883||さっきの獲得ゴールドを手渡した。|I hand him the gold we collected.
+seen01024:885|Kotarou|「あんま悪さすんじゃねえぞ」|"Just make sure to stay out of trouble."
+seen01024:887|Leather Guy|「…オー、あんた…保安官か何かかい」|"Sure. Um... Are you a policeman or something?"
+seen01024:889|Kotarou|「覚えておけ。無法が蔓延れば俺はまたやってくる…」|"I'll be back if chaos returns to this land. Keep that in mind."
+seen01024:891|Leather Guy|「覚えとくぜ…その言葉と…」|"I'll remember those words, as well as..."
+seen01024:893|Leather Guy|「犬っぽい動物」|"...the dog-like creature that accompanies you."
+seen01024:895|Chibimoth|「もす」|"Moth."
+seen01024:896||犬に見えるのか…。|So it does look like a dog.
+seen01024:898|Kotori|「瑚太朗君、ちょっといいことしたね」|"Kotarou, you did a good thing, didn't you?"
+seen01024:900|Kotarou|「問題はあの後あいつがあの金をどうするかだけどな」|"I guess that depends on what that guy will do with the money I handed him."
+seen01024:901||ひとまずこの場は離れることにした。|In any case, it's time to make our way back.
+seen01024:903|Kotarou|「小鳥、おしっこしないでいいのか？」|"You don't need to take a leak or anything, Kotori?"
+seen01024:905|Kotori|「パンチ」|"Punch!"
+seen01024:907|Kotarou|「心あたたか…！」|"My heart feels so warm!"
+seen01024:909|Kotarou|「おまえの拳には、人を励ます力があるから、暴力として機能していないんだ」|"Your punches have the power to heal people, but they don't function as a weapon."
+seen01024:911|Kotori|「いくらなんでもそんなことはないよ」|"You're exaggerating."
+seen01024:913|Kotori|「たおっ」|"Taoh!"
+seen01024:915|Kotarou|「…いや、ＨＰ満タンなんでそれはもういいよ。それより尿は？　いいの？　そこにトイレあるけど」|"My HP's already full, so I'm good. How about that leak, though? You sure you don't want to use the chance? There's a toilet over there."
+seen01024:917|Kotori|「お心遣いは嬉しいけど…」|"I appreciate your concern, but..."
+seen01024:919|Kotori|「もっとやんわり確認してほしいなぁ、この乙女に対しては」|"It'd be nice if you could ask questions like that in a more gentlemanly way."
+seen01024:921|Kotarou|「ああ、そうか…悪い」|"Ah, I see. Sorry."
+seen01024:922||幼なじみ以前に、ひとりの乙女である小鳥だ。|I almost forgot she was a maiden at heart.
+seen01024:924|Kotarou|「でも自分は普段から尿尿しーしー言ってるのに…」|"But wait... Don't you always talk like that, too?"
+seen01024:926|Kotori|「言ってないよ」|"I don't."
+seen01024:928|Kotarou|「言ってた」|"I'm pretty sure I've heard you say stuff like that."
+seen01024:930|Kotori|「言っておらぬ」|"That's slander."
+seen01024:932|Kotarou|「信長！？　いや、だって前に…」|"Huh? But..."
+seen01024:934|Kotori|「言ってぬ」|"I hath said it noth."
+seen01024:936|Kotarou|「それ文法として変…」|"I'm pretty sure that's not correct Japanese."
+seen01024:938|Kotori|「言ってないってことで」|"Anyway, I've never used a word like that."
+seen01024:940|Kotarou|「えー、いっつもトイレ行くって宣言してるやんけ」|"But you announce when you're going to the bathroom all the time."
+seen01024:942|Kotori|「トイレ行くとは言ってるかもだけど、尿意デモンストレイションはしてないよ」|"I might, but I don't use words like 'leak'."
+seen01024:944|Kotarou|「そうだっけぇ？」|"Really?"
+seen01024:946|Kotori|「うん。小鳥さん、ギャルだから」|"Yep. I'm a modest girl."
+seen01024:948|Kotarou|「あんまギャルって感じでもないけどなぁ…」|"I'm not so sure about that..."
+seen01024:950|Kotarou|「…わかった。じゃあ改めて確認し直す」|"Well, okay. Let me rephrase it, then."
+seen01024:952|Kotarou|「小鳥、俺ここで５分立ち止まるから、その間自由行動してていいぞ」|"Kotori, I'll hang around this area for five minutes. You're welcome to do whatever you want during that time."
+seen01024:954|Kotori|「不自然、ぎこちない、あからサマンサ」|"Unnatural. Awkward. Obvious."
+seen01024:956|Kotarou|「乙女心は難しいねぇ…」|"Maidens' hearts sure are complicated."
+seen01024:958|Kotarou|「要は休憩いらんわけね」|"So you don't need a break?"
+seen01024:960|Kotori|「あ、いる」|"Ah, I do."
+seen01024:962|Kotori|「行ってきますとかけて、休憩なしと解きます」|"I'll whiz off then."
+seen01024:964|Kotarou|「その心は？」|"Huh?"
+seen01024:966|Kotori|「このタイミングで行ってきますと言えない乙女は、一滴漏らす…一滴漏らす…イッテキもらす…いってきます…」|"A maiden who can't whiz off in this situation will end up with whiz in her pants, which is why one should never forget to take a whiz."
+seen01024:968|Kotori|「会議の時間なので失礼させていただく」|"It's time for my meeting, so I shall excuse myself."
+seen01024:969||突然野太い声を装ったかと思うと、さっさかトイレに向かった。|And with that, she heads off to the toilet.
+seen01024:970||ツッコミ拒否の振るまい。|I didn't even have time to comment on that.
+seen01024:972|Kotarou|「がぁ…人にダメだしといて…自分は下品ギャグ…」|"Geez, she complained about taking a leak, but then went for an equally distasteful joke."
+seen01024:973||くそ、ヤツは芸人じゃない。|Damn, and here I am with no audience.
+seen01024:976|Kotori|「ただいま」|"I'm back."
+seen01024:977||スッキリした顔をしていた。|She returns looking refreshed.
+seen01024:979|Kotori|「瑚太朗君はおトイレいいの？」|"How about you, Kotarou? Don't you need to use the bathroom?"
+seen01024:981|Kotarou|「俺はコントロール効くから」|"I can hold it."
+seen01024:983|Kotori|「…男の子って便利」|"...Being a boy sure is convenient."
+seen01024:985|Kotori|「あの日もないしさ」|"You don't have to worry about that day, either."
+seen01024:987|Kotarou|「すんませんね」|"What can I say..."
+seen01024:989|Kotarou|「だから気を遣ってんじゃん？」|"That's why I'm looking out for ya."
+seen01024:991|Kotori|「もうちょっとエレガントさが欲しいね」|"I'd like you to look out for me in a more elegant way, though."
+seen01024:993|Kotori|「そんでさ、可愛い彼女ゲットしたんさい」|"If you figured that out, I'm sure you'd be able to find yourself a cute girlfriend right away."
+seen01024:995|Kotarou|「…へーへー」|"Okay, okay."
+seen01024:996||なんでこういうこと、わざわざ口にするのかね。|Why does she always have to go out of her way to bring that up?
+seen01024:997||話を変えることにする。|I change the subject.
+seen01024:999|Kotarou|「ファミレスでメシ食ってくか？」|"Wanna have dinner at a family restaurant?"
+seen01024:1001|Kotori|「もすっ」|"Moth!"
+seen01024:1002||小鳥が引き綱をくいくいと持ちあげた。|Kotori raises Chibimoth's leash.
+seen01024:1004|Kotarou|「あ、そうか」|"Ah, I see."
+seen01024:1005||ペット同伴では無理だ。|Right. You probably can't bring a pet inside.
+seen01024:1007|Kotarou|「…はやくおうちに帰るだけか」|"...Guess our only option is to hurry home."
+seen01024:1009|Kotori|「うん、また今度だね」|"Yep. Let's go to the restaurant some other time."
+seen01024:1010||慣れない裏道を、俺たちは適当に歩いた。|We continue back along the unfamiliar alleyways.
+seen01024:1011||そのうち見慣れた大通りに出るだろうという目算だった。|We should hit a road we recognize sooner or later.
+seen01024:1012||ところが…|However...
+seen01024:1014|Kotarou|「…迷った」|"...I'm lost."
+seen01024:1016|Kotori|「うーん」|"Hmm."
+seen01024:1018|Kotarou|「こんなことならマッピー使っとけばよかった」|"Darn, I should've used Mappie."
+seen01024:1020|Kotarou|「あっちって、どっちかな？」|"Where are we?"
+seen01024:1021||意味不明な質問。|A useless question.
+seen01024:1023|Kotori|「たぶんそっち」|"I think we should go this way."
+seen01024:1024||小鳥が正解と思われる方角を指さす。|Kotori points in one direction.
+seen01024:1026|Kotarou|「ん、こっちじゃないか？」|"You sure? I thought it was that way."
+seen01024:1027||俺はその反対を示す。|I point in the opposite direction.
+seen01024:1029|Kotori|「正反対だと間違えたら大惨事になっちゃうね」|"It'd be pretty terrible if we picked the wrong one since they're opposites."
+seen01024:1031|Kotori|「手分けして確かめようか」|"Want to split up and check the paths by ourselves?"
+seen01024:1033|Kotarou|「じゃちょっと行って、またここに戻ってくるってことで」|"Okay, let's check where they lead real quick and then come back."
+seen01024:1034||二手に別れる。|We split up.
+seen01024:1036|Kotarou|「くそ、追いつかれた…！」|"Damn, we were too slow!"
+seen01024:1037||やっぱ犬の方が速いね。|A person can't outrun a dog, after all.
+seen01024:1039|Kotarou|「ちびもす、ここ登るぞ！」|"Chibimoth! We're climbing up!"
+seen01024:1040||犬は三次元的移動にあまり対応できない。|Dogs aren't well suited to moving in three-dimensional space.
+seen01024:1041||だがちびもすに、この塀をよじ登ることはできるだろうか？|But would Chibimoth be able to climb over a fence regardless?
+seen01024:1043|Chibimoth|「もすっ」|"Moth!"
+seen01024:1044||ひとっ飛びだった。|He gets over it in a single leap.
+seen01024:1045||…なんなんだ、こいつの異様なまでのスペックは。|(...I'd like to see the charts for his metabolic system.)
+seen01024:1046||しかも、|On top of that...
+seen01024:1048|Chibimoth|「も」|"Moph."
+seen01024:1049||毛並みの合間から、長い鼻が伸びてきた。|A long nose emerges from the fur on its face, dangling down.
+seen01024:1051|Kotarou|「あ、やっぱり象…」|"Ah, so you were an elephant after all."
+seen01024:1053|Kotarou|「これ…ロープがわりに掴めってか」|"You're telling me to use it like a rope?"
+seen01024:1055|Chibimoth|「もっ」|"Moph."
+seen01024:1057|Kotarou|「おまえ…いいやつだなー」|"You're a cool guy, you know that?"
+seen01024:1059|Kotarou|「でもいらないんだ、俺」|"But I don't need it."
+seen01024:1060||両脚に力を集める。|I focus strength into my legs.
+seen01024:1061||筋力の上限が通常よりずっと上だという感覚が重要だ。|It's important to be consciously aware of the limits of my muscles, since they considerably exceed those of an average person.
+seen01024:1062||たんっ|*CREAK*
+seen01024:1063||跳躍して、身長ほどもある塀のてっぺんに爪先をひっかける。|I jump, landing on the fence with the tips of my toes.
+seen01024:1064||けれど重心までは乗り切らず、太ももの力で強引に身を引きあげた。|Keeping my balance, I push myself forward using my thigh muscles.
+seen01024:1066|Kotarou|「だぁっ…危ねっ…」|"Phew, that was dangerous."
+seen01024:1067||正面跳びでは、助走が十分でもだいたい１８５センチくらいまでが限度のようだ。|It looks like I'm limited to 185 centimeters even with a running start.
+seen01024:1068||…今は。|...For now.
+seen01024:1069||これでも一般高校生としてはかなりの数値のはず…|It's still a pretty impressive record for a high schooler.
+seen01024:1070||Ｍｒアクションゲームの異名を取りたいところだが、人様には見せられない。|I'd love to call myself Mr. Platformer, but unfortunately, I can't let people know about this.
+seen01024:1071||なんせズルだからな。|Since I'm cheating and all.
+seen01024:1072||三頭の犬が迫ってきた。|Three dogs catch up to us.
+seen01024:1074|Black Hound|「………」|"......"
+seen01024:1076|Kotarou|「ふん、ここまでは追ってはこられま…」|"Hmph. You can't reach me here, doggie."
+seen01024:1077||２メートル近く跳躍した黒犬に、ダイレクトに飛びつかれた。|The dog launches itself over two meters off the ground, crashing straight into me.
+seen01024:1079|Kotarou|「…あれ？」|"...Huh?"
+seen01024:1080||前のやつより運動能力が高いぞ、こいつ！？|The one I encountered earlier couldn't jump that high!
+seen01024:1081||そう悟った時には遅く、俺は押し倒される形で塀の向こうに落下してしまった。|But it's too late for those thoughts, as I'm already mid-flight off the fence.
+seen01024:1083|Kotarou|「げほっ…！」|"Ghagh!"
+seen01024:1084||咄嗟に身をひねったから、数十キロもの巨体の下敷きになるのだけは免れた。|I roll as soon as I hit the ground, managing to avoid getting crushed under who knows how many kilograms of dog flesh.
+seen01024:1085||が、強く体を打ってしまい体が自由にならなかった。|That said, I landed pretty badly, so I can barely move.
+seen01024:1087|Black Hound|「…」|"......"
+seen01024:1088||犬も身を起こし、しきりに頭を振る。|The dog stands and shakes its head.
+seen01024:1089||ダメージはたいしたことはないみたいだ。|It doesn't look like it's hurt nearly as badly as me.
+seen01024:1090||やけに冷静な目で俺を見つけると、怒りという感情が剥落したような顔で牙を剥いた。|It bares its fangs the moment its cold eyes find me, its face transforming into a mask of rage.
+seen01024:1091||鋭く、黒々とした身体。|The dog boasts a well-shaped, muscular body with fur dark as night.
+seen01024:1092||夜に狩りをするから黒いのだろうか。|Is it that color because it hunts in the dark?
+seen01024:1093||冷酷な、夜の狩猟者。|A cold-blooded hunter of the night.
+seen01024:1095|Kotarou|（動…く…）|(I've got... to move...)
+seen01024:1096||全身が痺れから回復しかけている。|The numbness throughout my body is slowly abating.
+seen01024:1098|Kotarou|（動く………が）|(I can move... but...)
+seen01024:1099||身を起こして逃げだそうとすれば、かえって刺激を与えてしまうだろう。|It feels like any sudden movement will only trigger a second attack.
+seen01024:1100||途端に攻撃されても逃げ切ることはできない。|I wouldn't be able to run with my throat torn open.
+seen01024:1101||選択肢はふたつ。|Only two options are available to me here.
+seen01024:1102||ちびもすが助けてくれるタイミングを待つ。|Wait for Chibimoth to save me...
+seen01024:1103||もうひとつは、少しでも時間的余裕があるうちに力の上限を引きあげることだ。|...or quickly heighten the limits of my strength while I still have time.
+seen01024:1104||つまり、アクセルを踏む。|Step on the accelerator, in short.
+seen01024:1105||肉体の内部にある、限度線を拡張するスイッチを押す。|Push the switch inside my body that raises my inner boundaries.
+seen01024:1106||ざっくり一言で説明すると…本気を出す、という表現が近い。|Or in the shortest way possible... get serious.
+seen01024:1107||本気を出す|Get serious
+seen01024:1108||助けを待つ|Wait for help
+seen01024:1109||本気を出すまでに、タイムラグがある。|It'll take some time for me to get into that state.
+seen01024:1110||間に合うかどうか…|I'm not sure if I can make it.
+seen01024:1111||いつも思うが、スロースターター的な俺の資質は、本当に実戦向きじゃない。|I've thought it over before, but a slow starter like myself isn't well suited for real combat situations.
+seen01024:1112||パワーをもったいぶることに、何の意味もない。|That said, there's no point in holding back when my life is on the line.
+seen01024:1113||危機的状況で新たな力に目覚めるなんてのは、実にナンセンスだと思う。|The idea that new powers awaken in do-or-die situations sounds like crap to me.
+seen01024:1114||だから俺は、その手の漫画はあまり真剣には読まない。|As such, I've never been able to take that kind of manga seriously.
+seen01024:1115||闘争者は、あらかじめ強くあるべきだ。|Those that choose to fight have to be strong from the start.
+seen01024:1116||けどどれだけの力が必要か、予知能力者でもなければ事前にわかることなどない。|But unless you have clairvoyance, you'll never know exactly how strong you need to be to deal with future situations.
+seen01024:1118|Kotarou|（間に合え…）|(Please make it in time...)
+seen01024:1119||内面に意識を沈めていく。|I let my consciousness slowly sink within myself.
+seen01024:1120||ゆっくりと…|Slowly...
+seen01024:1121||深く…|Deeply...
+seen01024:1122||そこにあるのは、力の源泉である無限の熱水だ。|Therein seethes a limitless spring; the origin of power.
+seen01024:1123||いくらすくっても失われない。|It won't run out no matter how much of its water I take.
+seen01024:1124||だけどその効力の強さ、代価のなさが、臆病な俺には恐い。|But the lack of an obvious price I have to pay for that power terrifies a coward like myself.
+seen01024:1125||いつか取り返しがつかなくなりそうで…。|It feels like I'll go beyond the point of no return sooner or later.
+seen01024:1126||犬が警戒を崩さず、一歩前に出た。|The dog takes a cautious step forward.
+seen01024:1127||すぐに襲いかからないのは、仲間が合流するのを待っているのかも知れない。|Perhaps it's waiting for its comrades to come before continuing the attack.

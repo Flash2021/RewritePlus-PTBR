@@ -1,0 +1,300 @@
+seen06000:3666||自転車を木陰に停めると、フェンスに飛びつき、よじ登る。|I park my bike under the shade of a tree and climb over the fence.
+seen06000:3668|Kotarou|「フェンスをよじ登るなんて、ガキの頃以来だな…」|"Man, the last time I climbed over a fence was when I was a kid or something..."
+seen06000:3669||フェンスを越えると、そこからはまったく管理のされていない薄暗い林道だった。|Past the fence lies a gloomy, neglected forest path.
+seen06000:3670||自然公園の森は、自然とは言いながらも人間の手で管理されてる。|Even though natural parks are... well, natural.... people do still keep them clean and tidy.
+seen06000:3671||しかし、ここからの森は、本当に何の管理もされていない、荒れ果てたものだ。|But this place... There really hasn't been any sign of maintenance. It's as abandoned as you can get.
+seen06000:3672||フェンス一枚を隔てただけで、森の空気が重たくなったのを感じた。|Just by hopping over a single fence, the forest's atmosphere immediately takes a dive for the gloomy.
+seen06000:3673||携帯のＧＰＳが表示するマップには、何のランドマークもない。|There aren't any landmarks on the GPS map, either.
+seen06000:3674||あとは俺が自らの足で、そして自らの目で、見つけ、確かめるしかない。|I have nothing else to rely on but my own two feet and my own eyesight to find what I'm looking for.
+seen06000:3675||意を決し、荒れ果てた森の中の道を進む…。|Steeling myself, I trudge along the forsaken trail.
+seen06000:3676||しばらくの間、荒れ果てた道を進むと、また、フェンスが立ち塞がった。|After some time following the path, I come across another fence.
+seen06000:3677||それは、さっきのフェンスとはまったく雰囲気の違うものだった…。|However, this one exudes a completely different aura from the earlier fence.
+seen06000:3679|Kotarou|「…こりゃまた、……仰々しいじゃねぇか」|"Well dang. This looks pretty ominous."
+seen06000:3681|Kotarou|「…ここ、本当に孤児院か……？」|"Was this place really an orphanage...?"
+seen06000:3682||フェンスの高さはさっきよりも高く、見上げるほどだった。|This second fence is a lot taller, to the point where I have to look up to see the top.
+seen06000:3683||しかも威嚇するように折り返して、有刺鉄線まで張られている。|An intimidating coil of barbed wire is wrapped around the top to keep people out.
+seen06000:3684||また、明らかに孤児院とは思えない看板がいくつも括り付けられていた…。|There's even a bunch of signs on the fence that'd make you think twice about whether this place really was an orphanage.
+seen06000:3685||「危険。無断の立ち入りはあなたの健康に重大な支障を及ぼす可能性があります」|"DANGER. TRESPASSING MAY SERIOUSLY HARM YOUR HEALTH."
+seen06000:3686||「第四種特定有害産業廃棄物処分場。立入禁止」|"CLASS 4 SPECIAL HAZARDOUS INDUSTRIAL WASTE DISPOSAL SITE. NO ENTRY."
+seen06000:3687||ドクロマークのついた看板なんて、生まれて初めて見た…。|This is the first time in my life that I've seen the skull and crossbones on a sign...
+seen06000:3688||ここ、……本当に孤児院か……？|Is this place REALLY an orphanage...?
+seen06000:3689||もう一度、ＧＰＳの座標を確認する。|I double-check the coordinates on my GPS.
+seen06000:3690||ネットを検索し、間違いなくこの座標であることをもう一度確認する。|I look it up on the internet again to make sure this really is the place.
+seen06000:3691||…風祭市のデータベースには、土地使用目的が児童福祉施設であると記載されている。|According to Kazamatsuri's database, this plot of land really was used for an orphanage.
+seen06000:3692||どういうことだ…？|What is going on here...?
+seen06000:3693||一時、ニュースで騒いでた、産廃処分場の不正取得とかいうやつか…？|Is this one of those places I saw covered in the news about illegal industrial waste dumping....?
+seen06000:3694||それはそれでニュース沙汰になりそうな問題ではあるが、……アサヒハルカの話とは結びつかない。|Sure, that's pretty newsworthy... but I don't see how that ties in with Asahi Haruka.
+seen06000:3695||…やはり、サンタ何たら孤児院の話はデマか…？|So is the whole story about Santa something-or-other just fake?
+seen06000:3696||結局は無駄足で、このまま煙に巻かれるように調査を終えるしかないのか…。|Was this all just a waste of time? Will I have to end the investigation completely in the dark?
+seen06000:3697||しかし、ここまで一時間以上も掛けて自転車をこいで来た。真相を確かめずには帰れない。|Dang, I spent over an hour biking here. I can't just leave without seeing the truth for myself.
+seen06000:3698||「あなたの健康に支障を及ぼす」という物騒な看板は確かに俺を脅すが、……なぜかそれは、真相に近付くなというアサヒハルカの警告のように思える。|The sign that says it "may seriously harm my health" is pretty threatening... But at the same time, it reminds me of Asahi Haruka's warning not to get any closer to the truth.
+seen06000:3699||何の根拠もなく、…俺はこの向こうにあるのは産廃処分場だなどと信じていない。|I don't believe that there's a waste disposal site beyond this fence... Not that I have anything to back that up.
+seen06000:3700||この向こうには本当に、…滅びた孤児院があるのだ。|Beyond this... lies the ruins of an orphanage.
+seen06000:3701||そして何か明かせぬ秘密があって、脅迫染みた警告文で威圧しているのだ。|There's some kind of secret within that hasn't seen the light of day, with these signs threatening anyone to stay away.
+seen06000:3702||２～３歩下がり、一気に走って加速してからフェンスに飛びつき、よじ登る。|I back away two or three steps, then dash and jump toward the fence, climbing over it.
+seen06000:3703||これだけ高いとちょっと怖いが、もう後戻りは出来ない。|It's honestly kind of scary with how high it is, but there's no backing down after coming this far.
+seen06000:3704||…これで本当に産廃処分場で、…本当に何かの病気になったら大馬鹿だな…。|Man, if this really was a waste disposal site and I got sick, I'd look like such a freakin' idiot.
+seen06000:3705||しかし、その疑いはフェンスを越えて、大して林道を進まないうちに晴れた。|Those doubts quickly clear up a few moments after I scale the fence and continue down the path for a while.
+seen06000:3706||…なぜなら、……朽ちた大木の太い枝に、蔦に絡まり風雨に汚れた粗末なブランコを見つけたからだ。|As for why... I see an old rotting tree, with a simple swing covered in vines hanging off one of its branches.
+seen06000:3707||それは公園なんかにあるような立派なものではない。日曜大工で作ったような、お手製のものに違いなかった。|The swing isn't the fancy kind that you'd see in a park. This one looks like a crude, makeshift swing.
+seen06000:3708||……こんなものは、産廃処分場には必要ない。|And it's definitely something you don't see in a waste disposal site.
+seen06000:3709||これを必要とするのは、……子どもたちなのだ。|This is the sort of thing you see in a place with children.
+seen06000:3710||だから、……荒れ果てた不気味な森が開け、その向こうに教会を思わせるような西洋風の建物が見えてきても、俺はまったく驚かなかった…。|So when the gloomy, desolate forest clears up and I come across a Western-style building that looks like a church, I'm in no way surprised.
+seen06000:3711||その荒れ果てた建物は、…在りし日には、美しい木漏れ日に照らされ、さぞや見事なたたずまいを見せてくれただろう。|It's in terrible shape, but in days long past, it must have looked splendorous, surrounded by forest and filled with light filtering through the trees.
+seen06000:3712||しかし、枯れ木の森の中にある廃屋のようなその建物は、今やお化け屋敷のようにさえ見えた。|But now, surrounded by the dead and rotting trees, the dilapidated building is more reminiscent of a haunted house.
+seen06000:3713||……しかし、温かな太陽に照らされたその風景は、不気味さよりも、在りし日の温かな生活を想起させた。|With the warm sun shining upon it, though, it looks less creepy, and more like the signs of life gone by.
+seen06000:3714||蔦が絡まり、打ち捨てられた滑り台や一輪車などの遊具。|There's an abandoned slide and some toy wheelbarrows, overgrown with vines.
+seen06000:3715||敷地の塀には、子どもたちが楽しそうに遊ぶ光景を描いたタイル画。|On the wall of the playground, there's a mosaic depicting kids happily playing.
+seen06000:3716||そして子どもたちが、確かに楽しく遊んでいただろう痕跡を伝える、落書きの跡や、悪ふざけが過ぎて壊してしまったような跡を、いくつも見つけられた。|Certainly, there are traces of kids having played here... From the doodles on the walls, to some fixtures that have been broken from too much roughhousing.
+seen06000:3717||間違いない。……ここが、サンタブローシア平安園だ。|There's no mistaking it. This is Santa Brosia Peace Garden.
+seen06000:3718||すると、それを施設自らが認めるように、そう記された朽ちた看板の存在を気付かせてくれた。|Suddenly, I notice the worn-down signboard with that exact name written on it, as if to confirm my realization.
+seen06000:3719||…ここが、岸田隆吾と、…アサヒハルカが生活していた孤児院なのだ…。|So this is the place that Kishida Ryuugo and Asahi Haruka lived in...
+seen06000:3720||俺にとってここは初めての場所だ。|This is the first time I've come here.
+seen06000:3721||だから当時、ここにいた子どもたちがどんな風にして生活していたかは想像も出来ない。|Of course, I can't imagine exactly how the kids here lived.
+seen06000:3722||…しかし、彼らがきっと楽しく日々を過ごしていたことは容易に想像できる。|Still, I can easily imagine that they lived a pretty happy life.
+seen06000:3723||こう言っては大袈裟だが、……笑い合いながらはしゃいでいる子どもたちが、突然現れて俺の脇を駆け抜けて行っても何の不思議も感じない。|I might be overstating things, but I wouldn't be surprised if the kids that were here ran right past me, chasing each other and laughing all the while.
+seen06000:3724||耳を澄ませば、先生のオルガンの伴奏に合わせて合唱する声が聞こえたり、ボールが弾む音が聞こえたりしても、まったくおかしくない。|If I listen carefully, I can hear the choir of children singing as the caretaker plays the organ. Perhaps even the sound of kids playing ball in the background.
+seen06000:3725||……そんな温かさを感じさせる、廃墟だった。|These ruins exude that sort of warmth of life.
+seen06000:3726||だからこそ、さっきのフェンスの看板の脅迫的文言が、より一層おかしく感じる。|But that only serves to highlight the disparity between these ruins compared to the fence and signs from earlier.
+seen06000:3727||……これのどこが、産廃処分場だと言うのか。|...Just how is this place a waste disposal site?
+seen06000:3728||確信する。それこそが虚偽だ。|Now I'm convinced that it's all just some kind of ruse.
+seen06000:3729||この廃墟に人を近付けたくなくて脅している、…虚偽の警告文なのだ。|It's a warning―a fake one―to keep anyone from getting any closer to these ruins.
+seen06000:3730||ならなぜ、……ここに誰も近付けたくないのか。|So then... why would they want to keep people at a distance?
+seen06000:3731||そしてそれはやはり、…アサヒハルカの怪談と関係があるのか。|And... does that have anything to do with the story of Asahi Haruka?
+seen06000:3732||建物の中に入ろうとするが、当然のように施錠されていた。|I try to head into the building, but it's locked, as expected.
+seen06000:3733||ガラスを破るなんて無粋な真似は、…ここではとてもする気になれない。|Breaking the glass in a place like this seems so... crass. I can't do it.
+seen06000:3734||それくらいに、朽ち果てたとはいえ、当時の明るさを伝える廃墟だった。|Dilapidated as this place is, the ruins still tell me of the cheer of those times.
+seen06000:3735||入れる場所がないかどうかを探しながら、俺はもう一度、アサヒハルカの怪談を思い返す…。|While looking for a way to enter, I go through the story of Asahi Haruka once more.
+seen06000:3736||アサヒハルカが来てから、孤児院の子どもたちは体調を崩し始めた。|Ever since Asahi Haruka came, the kids of the orphanage got sick one by one.
+seen06000:3737||そして、ほとんどの者は死んでしまい、孤児院は閉鎖された。|Eventually, almost everyone in the orphanage died from sickness, and the orphanage itself was closed.
+seen06000:3738||……疫病？　それとも、…本当に何か物騒な産廃があって、それのせいで健康被害を？|...Was it some kind of small-scale epidemic? Or maybe there actually was some kind of hazardous waste here that caused everyone to get sick?
+seen06000:3739||しかし子どもたちはそんなことはわからないから、やって来たばかりのアサヒハルカのせいだと決め付けて…？|The kids wouldn't know about it, so then they blamed it on Asahi Haruka, who'd just arrived recently?
+seen06000:3740||次々に子どもが病死した孤児院。不法な産廃処分場。|Kids dying off one by one from sickness; illegal hazardous waste disposal...
+seen06000:3741||その２つのキーワードから導き出される妥当な推理だった。|With those two key phrases, there's a pretty logical deduction we can make here.
+seen06000:3742||それが真実なら、……アサヒハルカの汚名は晴らせる。|If that really is the truth, then we can clear Asahi Haruka's name.
+seen06000:3743||本館の扉は全て厳重に施錠されていて、どうしようもなかった。|All the entrances to the main building are locked down tight. I can't get inside.
+seen06000:3744||あとは、…離れにある礼拝堂だ。|That leaves me with the church, off to the side.
+seen06000:3745||その扉を試すが、やはり施錠されている。……ここまで来て、お手上げか。|I try opening the door, but it's no use. It's locked tight, too. I've come all the way here, only to leave empty-handed?
+seen06000:3746||そう思ったとき、……唯一の侵入口に気がつく。|And just as I think that, I spot the one and only place for me to break in.
+seen06000:3747||朽木が倒れ、礼拝堂のステンドグラスを破っていたのに気付いたのだ。|One of the dead trees has fallen, smashing through one of the church's stained glass windows.
+seen06000:3748||朽木の折れた断面はそう古くない。最近、倒れたものかもしれない。|The part of the tree that fell doesn't look too old. It might have just fallen recently.
+seen06000:3749||その破れたステンドグラスから、中の礼拝堂が見える…。|I can see the inside of the church through the broken window.
+seen06000:3750||どれだけの期間、放置されていたかはわからないが、その厳かな雰囲気は損なわれていないようだった。|I don't know how long it's been since it was abandoned, but it hasn't lost an ounce of the solemnity within.
+seen06000:3751||俺は何かの導きを感じ、そこから中にお邪魔する…。|Feeling some kind of force guiding me inside, I head into the church.
+seen06000:3753|Kotarou|「ここが、……サンタブローシア平安園。アサヒハルカのいた、孤児院か……」|"So this is... Santa Brosia Peace Garden. The orphanage where Asahi Haruka was."
+seen06000:3754||そして全ての始まりの場所…。|And this is where everything began.
+seen06000:3755||ステンドグラスを通した美しい日の光に照らされた礼拝堂は、厳かで、荘厳で。|The sunlight passing through the stained glass windows illuminates the church and creates an atmosphere of dignity; of reverence.
+seen06000:3756||明るい中にも規律ある生活があったことを無言で教えてくれた。|Though things here were lively, they were also kept in order... or at least, that's how it feels from being in here.
+seen06000:3758|Kotarou|「来たぜ、アサヒハルカ。ようやく突き止めた」|"I'm here, Asahi Haruka. I've finally found this place.
+seen06000:3760|Kotarou|「悪いな、降参したって言ったのに、往生際悪くこんなとこまで来ちまって」|"My bad for coming here. I know I said I gave up, but I just don't know when to give up, huh?"
+seen06000:3761||パン。|*pop*
+seen06000:3762||軽い破裂音はきっと、たくさんあるステンドグラスのどこかにひびが入った音だろう。|The noise is probably the sound of one of the stained glass windows cracking.
+seen06000:3763||…律儀に返事をするアサヒハルカに苦笑する。|I can't help but grimace at how Asahi Haruka takes the effort to reply.
+seen06000:3764||どこからか、涼しすぎる風が通り抜け、……姿を見せぬアサヒハルカが、今まさにここにいて俺と対峙しているのを感じた。|A cool breeze blows from somewhere. Though she isn't showing herself, I can feel her very presence here, confronting me.
+seen06000:3765||不気味には思わない。|I don't think it's unsettling at all, though.
+seen06000:3766||もう俺は、……アサヒハルカについて、ある一つの答えを持っているからだ。|That's because I've already arrived at an answer to the question that is Asahi Haruka.
+seen06000:3767||それぞれの柱に写真を収めた額が掛けられているのに気付く。|I notice a number of picture frames hanging off the pillars.
+seen06000:3768||それは、……毎年撮影していたに違いない、子どもたちの集合写真だった。|No doubt, these are group photos of all the children, taken yearly.
+seen06000:3769||柱の順に、毎年一枚ずつ。|There's one on each pillar, arranged by year.
+seen06000:3770||新しい子がやって来ては、…歳を経るごとに成長し、笑顔を取り戻し。|With each year's passing, the kids who newly arrived slowly gain their smiles back.
+seen06000:3771||そして巣立ち、写真には新しい子が加わる。そんな歴史を物語る写真が、何枚も掛けられていた。|Eventually, some left, with new kids taking their place. Oh, the stories these photos tell.
+seen06000:3772||そして、その写真は、……この柱で終わる。|Finally... the pictures end with this pillar.
+seen06000:3773||この柱より先の柱には何もない。|There are no other pictures after this one.
+seen06000:3774||……この柱の写真こそが、最後の年のものなのだ。|Which means... the picture on this pillar is from the last year of this place.
+seen06000:3775||写真を手に取ろうとすると、いくつもの破裂音が聞こえて、ガラス片が床を叩いて散らばる音が響き渡った。|I try to take the photo, but I hear multiple cracking sounds, with shards of glass falling to the floor.
+seen06000:3776||…誰だって、自分の昔の写真を見られるのは恥ずかしいもんだ。|...Well, I suppose anyone would be embarrassed to have their childhood photos seen by someone else.
+seen06000:3777||写真に記されている西暦は、８年前のもの。|The final picture is dated to eight years ago.
+seen06000:3778||……つまり、岸田隆吾が病死する１年前だ。|In other words, a year before Kishida Ryuugo died.
+seen06000:3779||岸田隆吾がここでの何かの災禍を逃れ、１年の病院生活を送った後、復学したと容易に想像させる。|It's pretty easy to surmise that after surviving whatever tragedy happened here, Kishida Ryuugo went to hospital for about a year, and then back to school shortly afterwards.
+seen06000:3780||写真には、十数人の子どもたちが写されている。|In the photo, there are somewhere from ten to twenty kids.
+seen06000:3781||笑顔の子。無表情な子。様々な子の様々な表情が写されていた。|There are kids with smiles, and ones that are less expressive... All sorts of faces.
+seen06000:3782||そして額縁の下には、どれが誰なのか名前をしっかりと記載している。|At the bottom of the frame, the names of each kid are listed in order.
+seen06000:3784|Kotarou|「……岸田隆吾。……この太ったヤツがそうなのか」|"Kishida Ryuugo... So this chubby-looking guy is him?"
+seen06000:3785||岸田隆吾と記された少年は、きっと女子が残した給食ももらって食べてしまうに違いない、ちょっと肥満気味な男だった。|The kid named Kishida Ryuugo in this photo looks like the kinda guy who'd eat all the girls' leftovers. He's pretty pudgy-looking.
+seen06000:3786||そして、はちきれんばかりの笑顔は、ここでの生活に何の不満もなかったことを教えてくれる。|His grin from ear to ear tells me that he lived a pretty good life here, without any worries.
+seen06000:3787||………そして…。|And then...
+seen06000:3789|Kotarou|「旭春花。……アサヒ、ハルカ」|"Asahi Haruka. 'Spring flowers in the morning sun'."
+seen06000:3790||パン。|*pop*
+seen06000:3791||再びステンドグラスにひびが入る音を聞く。|Once again, another crack forms in the stained glass.
+seen06000:3792||間違いない。……この元気のなさそうな、…古風なおかっぱ頭の少女が、……アサヒハルカ本人なのだ。|There's no mistaking it. This glum-looking girl with the old-fashioned bowl cut is Asahi Haruka herself.
+seen06000:3794|Kotarou|「見つけたぜ、アサヒハルカ。これがお前だ」|"There you are. Found you, Asahi Haruka."
+seen06000:3795||その時、高い天井に吊るされた電球が一斉に爆ぜて、その破片を雨のように降らせた。|That very moment, the light bulbs suspended from the high ceiling all burst at once; the shards fall to the floor like a passing shower.
+seen06000:3796||破片を少し被る。…それを払う腕には、…痣がくっきりと残っている。|Some of the shards fall on me. The mark on the arm I use to shield myself is still visibly there.
+seen06000:3798|Kotarou|「呪いが本当に実在するのか。それとも何かの誤解なのか。……それはもう俺にはわからない」|"So does the curse really exist? Or was it all just some misunderstanding...? I wouldn't know at this point."
+seen06000:3800|Kotarou|「その調査はやめたからな。先日、誓った通りだ」|"I stopped my investigation yesterday, just like I promised."
+seen06000:3801||だから。…ここに来たのはアサヒハルカの怪談の真相を暴くため、…ではない。|I came here, not to ascertain the truth behind the ghost story of Asahi Haruka...
+seen06000:3803|Kotarou|「ここへ来たのは、呪いの真偽を確かめることでも、お前に降参するためでもない」|"I didn't come here to find out whether or not the curse is real, or to surrender to you."
+seen06000:3805|Kotarou|「……ただ一つ、どうしても伝えたいことがあって来たんだ」|"I came here... because there's something I need to tell you."
+seen06000:3806||それは、ここでなくても伝えられたかもしれない。|Perhaps... I didn't have to come here just to tell her.
+seen06000:3807||しかし、ここでなくてはならなかった。|But... it just has to be here.
+seen06000:3808||ここでなくては、…届かないから。|Because... this is the only place where my message will reach her.
+seen06000:3810|Kotarou|「とりあえず、姿を見せてくれないか。……アサヒハルカ」|"To start, why don't you show yourself... Asahi Haruka?"
+seen06000:3811||その問い掛けは高い天井に残響して、虚しく響き渡る。|My proposal reverberates around the high ceiling, but to no avail.
+seen06000:3812||…聞こえていて、無視していることはわかっていた…。|Well, I already know that she can hear me, but she's just ignoring me.
+seen06000:3814|Kotarou|「そうだな。今はアサヒハルカじゃない。……今の名前は、別だな」|"Oh, right. You don't go by Asahi Haruka anymore now, do you...?"
+seen06000:3816|Kotarou|「此花ルチア」|"Konohana Lucia."
+seen06000:3818|Kotarou|「…委員長。あんたがアサヒハルカ本人なんだ」|"Class Rep. You're Asahi Haruka herself."
+seen06000:3819||砂利を踏むような音が聞こえた。|I hear the crunch of gravel.
+seen06000:3820||……礼拝堂の中を、対角線で向かい合うように。その柱の影に、…彼女はいた。|Someone approaches me from a diagonal. From behind the shadow of one of the church's pillars... she appears.
+seen06000:3822|Lucia|「…………」|"......"
+seen06000:3823||彼女は俺を今日一日尾行していたのか。それともここに来ることがわかっていて待ち伏せしていたのか。|Did she tail me the whole day? Or has she been lying in wait here, knowing that I would come?
+seen06000:3824||でも、……ここにくれば必ず会えると確信していた。|In any case, I was convinced that if I came here, we would meet.
+seen06000:3826|Kotarou|「……委員長と、ここで話したかったんだ」|"...I wanted to talk with you here, Class Rep."
+seen06000:3828|Kotarou|「ここでなら、俺の言葉を本当に聞いてくれると思ったから」|"I thought that you would sincerely listen to me, if we did."
+seen06000:3830|Lucia|「………私がアサヒハルカ本人だと…？　どうして？」|"...I'm Asahi Haruka? What makes you say that?"
+seen06000:3832|Kotarou|「あの電話調査でわかった」|"I figured it out from all the phone calls."
+seen06000:3834|Lucia|「…岸田隆吾を除いて、４年１組ＯＢにアサヒハルカと面識のある人間はいないはず」|"Outside of Kishida Ryuugo, there shouldn't be anyone from class 4-1 who recognizes her."
+seen06000:3836|Kotarou|「あぁ。いない。だがそれでも、あの調査で特定できた」|"You're right. There isn't. But I still managed to figure it out from those calls."
+seen06000:3838|Lucia|「……どうして？」|"...How?"
+seen06000:3840|Kotarou|「男子で１人。引っ越して連絡がつかないヤツがいたのさ」|"There was one guy. One guy who I couldn't call because he moved out."
+seen06000:3842|Lucia|「その男子に連絡がつかないと、どうして私がアサヒハルカだということになるのか？」|"And just how does him being unreachable correlate to me being Asahi Haruka?"
+seen06000:3843||そうさ。この時点では、まだ特定できない。|She's right. That alone isn't enough to pinpoint her.
+seen06000:3844||むしろ、重要なのは電話番号じゃない。|Actually, the number isn't what's important here.
+seen06000:3845||一緒に書かれていた、住所の方に意味があったのだ。|The key here is the address written alongside the number.
+seen06000:3847|Lucia|「意味がわからない。住所が何だと…？」|"What could you be talking about? What about the address...?"
+seen06000:3849|Kotarou|「つまり、連絡網に載っているその男の住所は、古いってことさ」|"What I mean to say is, his address written here is the old one."
+seen06000:3851|Lucia|「言われるまでもない」|"That much is a given."
+seen06000:3853|Kotarou|「関係者全員に呪いとは恐れ入ったさ。何て律儀な呪いの少女だと感服したもんだぜ」|"Everyone involved ended up scared of the curse. Man, hats off to our cursed girl for putting in so much effort."
+seen06000:3855|Kotarou|「……しかし、そこでボロが出るわけさ」|"But... There was a fatal flaw in your plan."
+seen06000:3857|Lucia|「…………ボロとは？」|"...A flaw?"
+seen06000:3859|Kotarou|「かつてその男が住んでいたマンションには、今は全然無関係の老夫婦が住んでいる」|"An old couple who have nothing to do with all this lives in the condo where the guy used to be."
+seen06000:3861|Kotarou|「にもかかわらず、その家でもガラス割れが起こったんだ」|"Despite that, all the glass in their home shattered."
+seen06000:3862||その後、吉野に調べてもらい、引越し先にも電話を掛けた。|After that, I asked Yoshino about the guy's number and called him up at his new place.
+seen06000:3863||そして、ガラス割れは一切起こっていないことを確認した。|It was then that I found out that he didn't experience any glass shattering.
+seen06000:3864||それが意味するところは、たった一つ。|This leads to just one conclusion.
+seen06000:3865||口封じのガラス割り怪現象は、４年１組連絡網に記載された、古い住所に従って行なわれているということだ。|The glass shattering incidents to scare the alumni of class 4-1 into silence all occurred based on the old names and addresses listed in the class directory.
+seen06000:3866||これが本当にオカルトやら幽霊やらの仕業なら、こんなことは起こらない。|Had this been truly the work of some ghost or the supernatural, this wouldn't have happened.
+seen06000:3867||引越し後の住所に更新されていない、古い連絡網に頼った、人間の仕業なのだ。|Therefore, it must have been the work of a person... Someone who relied on the out-of-date class directory with the old addresses.
+seen06000:3869|Kotarou|「どういうトリックでガラスを割ったのかはわからない」|"I don't know what kind of tricks you used to make the glass break."
+seen06000:3871|Kotarou|「仕掛けがあったのかもしれねぇし、そうだと自称するように、本当に呪いの力かもしれねぇ」|"Maybe you had some sort of device to do it, or maybe it really is some so-called curse like you say it is."
+seen06000:3873|Kotarou|「しかし、実行したのは間違いなく人間で、……そしてそれは委員長。…此花ルチア。あんたなんだ」|"But whoever's behind it is human. And that human is you, Class Rep... Konohana Lucia."
+seen06000:3875|Lucia|「…………」|"......"
+seen06000:3876||彼女がアサヒハルカ本人であると確信できたなら、全ては始めから筋が通る…。|Now that I'm convinced Class Rep is Asahi Haruka herself, then absolutely everything makes sense.
+seen06000:3878|Kotarou|「アサヒハルカであるあんたは、７年前までこの孤児院で生活していた」|"Up until seven years ago, you lived in this orphanage as Asahi Haruka."
+seen06000:3880|Kotarou|「しかし、何らかの理由でここは閉鎖になり、…あんたは名前を変え、風祭市で生活を始めた」|"But for some reason, this place was closed down... After that, you changed your name and began living in Kazamatsuri."
+seen06000:3881||そして多分、吉野たちと同じ第七小学校に通い、そして同じ学区の中学校に進学したのだろう。|After that, you went to 7th Elementary like Yoshino and the others, and you also ended up in the same school district as them for middle school.
+seen06000:3883|Kotarou|「名前を変えるくらいだ。委員長にとって、アサヒハルカという名前と、ここであった何かは思い出したくないものらしい」|"The name 'Asahi Haruka' must have been tied to memories from here that were so painful that you felt like you had to change your name."
+seen06000:3885|Kotarou|「……だから、４年前。岸田隆吾が数日を過ごしたクラスの同窓会で、アサヒハルカの怪談を取材しようとする新聞部員がいることを偶然知り…」|"Four years ago, there was a reunion of the class that Kishida Ryuugo spent a couple of weeks with. You discovered that there was a Newspaper Club member who was looking to interview people about the story of Asahi Haruka."
+seen06000:3887|Kotarou|「その妨害を画策したんだ」|"So you went to make a mess of things."
+seen06000:3889|Lucia|「……………」|"......"
+seen06000:3891|Lucia|「……それで？」|"...And then?"
+seen06000:3893|Kotarou|「呪われた少女、アサヒハルカ。その話は岸田隆吾の病死のイメージのせいで、怪談になりつつあった」|"'The cursed girl, Asahi Haruka'... because of Kishida Ryuugo's death by a mysterious illness, it would soon become an urban legend."
+seen06000:3895|Kotarou|「もしも、語り継がれてしまっては、万が一の時、自分の何かを暴かれてしまうかもしれない」|"If the story started gaining traction, there was a chance that it would end up exposing something about you."
+seen06000:3897|Kotarou|「そこであんたは、怪談であることを逆手に取り、怪現象を起こして見せ、彼らに恐怖を植え付けて口封じをした」|"Instead, you decided to turn the story against them, causing these paranormal incidents. That way, it'd plant the fear of the story in them and keep them quiet."
+seen06000:3898||それは吉野やＯＢたち、そして原木先輩の怯えようを見れば、どれほどうまく行ったか想像できる。|Just seeing how scared Yoshino, the other graduates, and Baraki were, I can imagine how effective her strategy was.
+seen06000:3900|Kotarou|「そして、そのまま怪談が忘れ去られることに期待した」|"With the way things were going, you expected the story to eventually be forgotten."
+seen06000:3902|Kotarou|「ところがそれからまた４年を経て。…また、怪談を嗅ぎ回るバカな男が現れた」|"Except... Four years later, another guy shows up sniffing around, looking into the story."
+seen06000:3904|Kotarou|「…それが俺。天王寺瑚太朗だ」|"Namely, me. Tennouji Kotarou."
+seen06000:3906|Lucia|「…………」|"......"
+seen06000:3908|Kotarou|「委員長は本当に運が悪いのか、…あるいは強運なのか」|"Maybe you just have the worst luck... or the best."
+seen06000:3910|Kotarou|「俺が４年１組の連絡網をコピーする時に、偶然にも委員長はその場に居合わせた」|"When I went to make a photocopy of 4-1's directory, you just happened to be there with me."
+seen06000:3912|Kotarou|「そして、俺がコピーしているものの正体に気付き、再び、怪現象を起こさなければならないことを知ったんだ」|"Once you saw what I wanted to make a copy of, you realized that you had to recreate those supernatural phenomena again."
+seen06000:3914|Lucia|「反論する。印刷室でお前は、私が背を向けている間にとっととコピーを済まして退室したはずだ」|"Objection. When the two of us were in the printing room, I know I turned around and told you to hurry up and make the copy before leaving the room."
+seen06000:3916|Lucia|「私はお前が何をコピーしたのか、知りもしない」|"I would not have known what you made a photocopy of."
+seen06000:3918|Kotarou|「そうなんだ。本当ならそうなんだ。だから俺は、委員長を疑うのに時間を掛けてしまった」|"You're right. Or rather, you would be right. That's why it took so long before I started to suspect you."
+seen06000:3920|Kotarou|「……先日、もう一度、印刷室に行って、西九条先生にコピー機のことを詳しく聞かせてもらった」|"The other day, I went to the printing room again and asked Ms. Nishikujou to tell me about the photocopier's features."
+seen06000:3922|Kotarou|「トリックでも何でもない。それはあのコピー機の仕様だった」|"There wasn't any trick to it, really. It's just a feature of the machine."
+seen06000:3924|Lucia|「……仕様」|"...Feature?"
+seen06000:3925||印刷室にあったのは業務用デジタルコピー機だ。|The photocopier in the printing room is a business-use digital copier.
+seen06000:3926||コンビニのコピー機とは違い、次の印刷物を読み取るまで、そのデジタルデータは残っている。|Unlike the machines in the convenience stores, it keeps the digital data of the last thing it copied until the next thing gets photocopied.
+seen06000:3927||つまり、一度、原稿を読み込んでしまえば、その後、原稿を回収してしまっても、いくらでも再印刷が行なえるのだ。|That means that once it's scanned the original, you could print as many copies of that as you wanted, even if the original was taken somewhere.
+seen06000:3929|Kotarou|「委員長も案外お茶目だな」|"You can be quite the little rascal sometimes."
+seen06000:3931|Kotarou|「俺が何をコピーしたのか気になって。委員長は自分のコピーを取る前に、再印刷ボタンを押して、俺のコピーの複製を手に入れたんだ」|"You must have been curious about what I photocopied. Before you made a copy of whatever you needed, you pressed the reprint button and had it make another copy of my scan."
+seen06000:3932||再印刷ボタンを押した時は、ちょっとした悪戯や盗み見くらいの気持ちだったろう。|She must have felt a tinge of mischief, like doing a little eavesdropping, when she pressed the reprint button.
+seen06000:3933||きっと下らない、天王寺瑚太朗らしい低俗なラクガキでも現れると思っていたに違いない。|I bet she thought it would be a copy of a silly, tasteless drawing. Something she'd expect from the likes of me.
+seen06000:3934||しかし、受け皿に現れたのは、……あの４年１組の連絡網。|Except what she saw instead... was the 4-1 class directory.
+seen06000:3935||４年前に全ての関係者の口を封じ、闇に葬ったはずの怪談が、再び暴かれようとしていることを示していた…。|That meant that even after silencing everyone four years ago, the story that she managed to bury in the darkness would once again come to light.
+seen06000:3937|Kotarou|「それを見て、委員長は俺が何をしようとしているのかを理解した」|"Once you saw it, you figured out what I was up to."
+seen06000:3939|Kotarou|「だから直ちに口封じのための怪現象を開始した。その一番最初の怪現象があの、不気味なメッセージ」|"That's why you immediately started causing those strange occurrences to happen. The first was that creepy message."
+seen06000:3940||――私を、起こさないで。|―Do not wake me up.
+seen06000:3941||そう書かれたコピーが、操作していないコピー機から印刷された。|That photocopy came from a machine that wasn't even being operated.
+seen06000:3944|Lucia|「…西九条先生が見事な推理をしたはずだ」|"...I believe Ms. Nishikujou already explained that."
+seen06000:3946|Lucia|「あのコピーは、機械の不調とリサイクル紙のずさんな扱いが重なって起こった偶然に過ぎないと」|"That photocopy was just a reused sheet of paper that just happened to come out of the machine because of a problem with the copier and its improper use."
+seen06000:3948|Kotarou|「いいや、そんな凝った話じゃない。本当にシンプルな話さ」|"No, it's not as complicated as that. It's really pretty simple."
+seen06000:3950|Kotarou|「委員長はその場で脅迫文を書いてコピーし、何食わぬ顔で俺に手渡したんだ」|"You wrote that threatening letter, photocopied it, and handed it to me while pretending not to know anything."
+seen06000:3951||委員長が脅迫者本人であるならば、トリックも呪いも何も必要ない。|If Class Rep herself is the one trying to intimidate me, then she wouldn't need any fancy tricks or curses or whatnot.
+seen06000:3952||むしろ西九条先生の推理のせいで、煙に巻かれたくらいだ。|Heck, Ms. Nishikujou's deduction just ended up being a red herring instead.
+seen06000:3953||そうさ。呪いなど存在するものかという強い気持ちがわずかほども揺らいでいなかったなら、あの時点でも彼女を充分に疑えたのだ。|Indeed... Had I not been swayed by even the slightest bit of doubt about whether the curse really existed, I would have already had enough reason to doubt her at that point.
+seen06000:3955|Kotarou|「そして、……俺の携帯。あの晩、さっそく電話調査を始めようと思ったが、壊れてた」|"And then... there's my phone. That night, I tried to make the calls right away, but it was broken."
+seen06000:3957|Lucia|「災難だな」|"That was terrible."
+seen06000:3959|Kotarou|「破壊したのは委員長だ」|"Except you were the one who broke it."
+seen06000:3961|Lucia|「言い掛かりだな。証拠は」|"Well, that's quite the accusation. Do you have any proof?"
+seen06000:3963|Kotarou|「ない。しかし、指一本触れずにガラスを割ることの出来る何らかの手段を持つ委員長になら、俺の携帯の破壊も不可能ではなかったはずだ」|"None. But if you could make glass crack without even touching it, I'm pretty sure breaking my phone is totally within the realm of possibility."
+seen06000:3965|Kotarou|「そして何よりも、動機がある」|"Not to mention, you've got plenty of motive."
+seen06000:3967|Lucia|「聞こう」|"Let's hear it then."
+seen06000:3969|Kotarou|「４年１組ＯＢ２０余名。この全員に怪現象を見舞い、再び口封じをするためには、どうしても一晩、時間を稼ぐ必要があったからだ」|"There are about twenty graduates from class 4-1. You'd have to go to each and every one of their houses to scare them into silence again. You needed to buy time because one night wouldn't be enough."
+seen06000:3970||委員長は連絡網に書かれた住所に従い、ＯＢたちの各戸を回り、全員に怪現象を食らわせた。|Class Rep went through the directory, going to each house listed, and caused those paranormal occurrences.
+seen06000:3971||一晩のうちに２０人からの住所を回り、これだけ手の込んだ悪戯をするのだ。その手間と努力は尊敬に値する。|She went to twenty different houses and caused an elaborate commotion. It's almost admirable how much effort she put into this.
+seen06000:3973|Kotarou|「この時、委員長はミスを犯した」|"But then, you made a mistake."
+seen06000:3975|Kotarou|「……すでに引っ越してしまい、新しくそこに転入してきた、無関係の老夫婦にも怪現象を食らわせてしまったんだ」|"Someone on that list had already moved someplace else. You caused the same paranormal occurrence to happen to a completely unrelated old couple."
+seen06000:3977|Lucia|「……なるほど。確かに」|"...Very well, that's logical."
+seen06000:3979|Lucia|「本当にオカルトや呪いだったら、人違いはありえんな」|"If this was truly supernatural, there wouldn't have been a case of mistaken addresses."
+seen06000:3981|Kotarou|「委員長がアサヒハルカ本人であると確信できれば、…委員長や、委員長に憑依したかのように振舞うアサヒハルカの発言の真意が見えてくる」|"If you really are Asahi Haruka herself, then I can begin to see your motives behind everything that you've said and done; both as yourself, and when you pretended to be possessed by Asahi Haruka."
+seen06000:3983|Kotarou|「……それは明確な、調査中断の揺さぶりと、……本音だ」|"It was to stop the investigation, sure. But also, I saw your true feelings."
+seen06000:3985|Lucia|「……本音…？」|"...My true feelings?"
+seen06000:3987|Kotarou|「あぁ。……その本音に、俺も本気で答えたかったから、ここで話をしたかったんだ」|"Yeah... I wanted to respond to those feelings properly. That's why I wanted to talk here."
+seen06000:3989|Kotarou|「ここでなきゃ、あんたは自らがアサヒハルカであることを認めない」|"Unless we're here, you wouldn't admit to being Asahi Haruka."
+seen06000:3991|Lucia|「…………」|"......"
+seen06000:3993|Kotarou|「ここは学校じゃない。だからもう委員長とは呼ばない」|"We're not in school anymore, so I won't call you Class Rep."
+seen06000:3995|Kotarou|「あんたのことは、ハルカと呼べばいいか…？」|"Should I call you Haruka, then...?"
+seen06000:3997|Lucia|「いや、……ルチアで」|"No. Use Lucia."
+seen06000:3999|Lucia|「ハルカは忘れたい名だ」|"Haruka is a name I want to forget."
+seen06000:4000||委員長は、……認める。|So Class Rep... admits it.
+seen06000:4001||自らをアサヒハルカ本人であると、…認める。|She admits that she's Asahi Haruka herself.
+seen06000:4003|Kotarou|「ここで一体何があったんだ」|"Just what happened here?"
+seen06000:4005|Lucia|「……岸田隆吾が伝えたままだ」|"...It was exactly as Kishida Ryuugo said."
+seen06000:4007|Lucia|「草木が枯れ果て、生き物は死に、人も同じ運命を辿った。……その原因は私だった」|"The plants here withered, the other animals died, and so did the people... I am the cause of that."
+seen06000:4009|Kotarou|「怪談が言うように、ルチアは吸血鬼なのか」|"So you're a vampire, like the story says?"
+seen06000:4011|Lucia|「……吸血鬼などではない。しかし、人間でもない」|"...I am not a vampire... nor am I human."
+seen06000:4013|Kotarou|「何だって…？」|"What...?"
+seen06000:4015|Lucia|「生まれた時は、普通の人間だった。しかし、……そうでないものに、生まれ変わったのだ」|"I was born a normal human, but... I was reborn into something else."
+seen06000:4017|Lucia|「それはひどく醜く、汚れた存在だった」|"I was reborn into something terrible, ugly, and unclean."
+seen06000:4019|Kotarou|「それは何だ」|"And what would that be?"
+seen06000:4021|Lucia|「未来の、人類」|"A human... of the future."
+seen06000:4023|Kotarou|「………何だって？」|"...What?"
+seen06000:4024||未来の、人類…？　…何だって…？|Human... of the future...? What?
+seen06000:4025||彼女が口にした言葉の意味がよくわからなくて、小首を傾げる仕草をしてしまう。|What she just said makes absolutely no sense to me. I tilt my head in doubt.
+seen06000:4026||そのわずかの仕草に、彼女は小さな落胆と嘲りを浮かべる。|In response to my reaction, she looks slightly dejected, as if she's been mocked.
+seen06000:4027||俺の無知が何かを傷つけたようだが、それが何か、わかるわけもない。|My ignorance has hurt her, it seems, but how can I possibly know what she's talking about?
+seen06000:4029|Lucia|「話したところでお前にはわからん」|"You wouldn't understand even if I told you."
+seen06000:4031|Lucia|「だが、理解はしているはずだ。私には人間にはない力があることを」|"But I'm sure you know this much: that I have abilities that no human possesses."
+seen06000:4032||……指一本触れずにガラスを割る力。…普通の人間には、絶対に持ち得ないものだ。|The power to crack glass without so much as touching it... A normal person definitely wouldn't be able to do that.
+seen06000:4033||そして、草木を枯れさせ、触れた人間に痣を残す力も、…あるいは殺してしまうような力も。…また持ち得ないはず。|And causing plants to wither... Leaving marks on people she touches, and possibly even killing them... No one can do that, either.
+seen06000:4034||此花ルチアとは一体、……何者なんだ…。|Just... what is Konohana Lucia...?
+seen06000:4036|Lucia|「質問に答えた。今度は天王寺が答える番だ。……私の本音と言ったな。それは何か」|"Well, I've answered your questions. Now, answer mine. You mentioned my 'true feelings'... What did you mean by that?"
+seen06000:4038|Kotarou|「あぁ。此花ルチアの本音。……それは、あんたはその力を疎み、嫌っているということ」|"Yeah, your true feelings as Konohana Lucia. That you despise your powers... You shun them."
+seen06000:4040|Kotarou|「そして、その力を持つ自分を呪われた少女と呼び、……誰にも受け容れてもらえないと、嘆いていることだ」|"You call yourself a cursed girl with those powers and wallow in self-pity over how no one will ever accept you."
+seen06000:4042|Lucia|「…………」|"......"
+seen06000:4044|Kotarou|「ルチアはいつも手袋をしている。痣を残す力のせいで」|"You always have those gloves on because you leave those marks."
+seen06000:4046|Kotarou|「そして、この孤児院であったことを二度と繰り返さないように、潔癖症を装って、人との交流を避けている」|"To make sure what happened in the orphanage doesn't repeat itself, you put on the act of a clean freak and spurn contact with others."
+seen06000:4048|Kotarou|「そしてそれは、…悲しいことなんだ」|"And all of that... makes you sad."
+seen06000:4049||生涯、…誰にも触れあうことなく、一人で孤独に生きていかなければならない…。|For the rest of her life, she can't touch anyone. She has to live all alone, in solitude.
+seen06000:4050||……触れれば枯らし、殺すこんな私タチを、世界の誰が受け容れてくれるというんだ…？|...Anything we touch withers and dies. Just who in this entire world is going to accept us...?!
+seen06000:4051||誰も受け容れられない！　誰も！　誰にも！！|No one! No one will accept us! Not a single person!!
+seen06000:4053|Kotarou|「あんたはあの日。俺の家で泣きながらそう言ったな」|"That day, at my place... You were crying when you told me that."
+seen06000:4055|Kotarou|「……それが、此花ルチアの本当の気持ちなんだ」|"...Konohana Lucia, those are your true feelings."
+seen06000:4057|Lucia|「…………」|"......"
+seen06000:4058||ルチアは下唇を噛みながら俯く。|Lucia bites her lip and casts her head down.
+seen06000:4059||…激情に駆られ、つい口にしたそれを、俺が記憶に留め、受け止めていたとは思わなかったらしい。|She said those things when she was overcome with emotion. She didn't expect me to take what she said to heart.
+seen06000:4061|Kotarou|「あんたには、人との接触に注意を払わなければならない、特別な事情があるらしい」|"You might have some special circumstances that force you to be conscious of touching others."
+seen06000:4063|Kotarou|「それを認める時。アサヒハルカの怪談は、呪われた少女は実在するという点において真実と言えるだろう」|"The moment you admit that, I suppose you could say that the whole story of Asahi Haruka―of the cursed girl―exists."
+seen06000:4065|Lucia|「そうだ。私は、呪われている」|"Indeed. I am... cursed."
+seen06000:4067|Kotarou|「……人に触れられないという呪いなのか」|"Cursed... to never be touched?"
+seen06000:4069|Lucia|「そうだ。普段は抑えることも出来る。普通の人間に紛れて生活も出来る」|"Yes. Normally, I can hold myself back. I can live together with other normal people."
+seen06000:4071|Lucia|「……だが、何かの間違いや切っ掛け、あるいは体調で、それは全て破綻する。あの日もそうだった」|"...However, one small mistake, one small slip-up... or perhaps, because of my health... it can all come crumbling down. Just like what happened that day."
+seen06000:4073||それまで何事もなく生活していた。|She'd lived a perfectly normal life until then.
+seen06000:4074||自分が呪われた存在であることさえ、知らなかった。|She didn't even realize that she was a "cursed" existence.
+seen06000:4075||確かに、花に触れたら萎れ、金魚も死んだ。|Sure, the flowers she touched withered, and the goldfish died.
+seen06000:4076||それを男子に囃し立てられたが、それでも不幸な偶然がたまたま重なっただけだと信じていた。|The boys had mocked her for it, but she believed that she was just a victim of unlucky circumstances.
+seen06000:4077||本当に自分が呪われているなんて、想像もしなかった。|She never imagined that she was truly cursed.
+seen06000:4078||そしてある日、高熱を出した。|But one day, she broke out into a high fever.
+seen06000:4079||大好きだった先生が、懸命に看病してくれた。|Her beloved caretaker had looked after her so earnestly.
+seen06000:4081|Lucia|「そして私の手に触れ、……死んだ」|"And then she touched my hand... and died."
+seen06000:4083|Lucia|「私の手が、…殺したんだ」|"My hand... killed her."
+seen06000:4085|Kotarou|「…それは違う。殺したとは言わない」|"You're wrong. Don't say that you killed her."
+seen06000:4087|Lucia|「全てが滅び、元凶は私であることが知らされた」|"Everything fell apart. I learned that I was the cause of it all."
+seen06000:4089|Lucia|「……そして理解した。私は居てはならぬ呪われた存在なのだと」|"And that's when I realized... I am a cursed being that shouldn't even exist."
+seen06000:4090||人は何かの使命と役割を持って生まれてくると、そう聞かされてきた。|I was told that people are born to fulfill some kind of duty, some kind of role in their lives.
+seen06000:4091||どんなに無力な自分でも、いつか必ず世のために役立てる時が来ると。そう信じてきた。|No matter how powerless I am, the time would come that I would be of use to the world some day. That's what I believed.
+seen06000:4093|Lucia|「しかし私は、世のために何の役にも立てない存在と成り果てていた…」|"But I... I've been reduced to an existence that serves no purpose in this world..."
+seen06000:4095|Lucia|「……私の存在は、ただそれだけで人に害をなす」|"...My existence is one that brings nothing but harm to others."

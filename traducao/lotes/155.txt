@@ -1,0 +1,300 @@
+seen02000:11326|Winter Fang|「あんたがそう言うのなら…」|"If you say so..."
+seen02000:11328|Winter Fang|「こっちだ」|"This way."
+seen02000:11329||俺が連れて行かれたのは、どこかのラーメン屋の裏口だ。|I'm guided to the back exit of some noodle shop.
+seen02000:11330||店主はいかにもヤンキー上がりといった若者だった。|The guy running it is obviously a former punk.
+seen02000:11331||冬牙の会釈ひとつで店内をフリーパスして、表通りに抜ける。|He lets us through after a single nod from Winter Fang, and we emerge onto the main street.
+seen02000:11332||これなら追手は尾行できない。|I've probably shaken off whoever's following me for the time being.
+seen02000:11334|Kotarou|「サンキュ」|"Thanks."
+seen02000:11336|Winter Fang|「ああ、また遊びに来てくれ。バスケやろうぜ」|"Yeah, uh... Come over to hang sometime. We usually play basketball here."
+seen02000:11338|Kotarou|「来られたらな」|"I'll do that... if I ever get the opportunity again."
+seen02000:11339||冬牙が右腕を掲げた。|Winter Fang raises his right hand.
+seen02000:11340||いかにもな動作で拳を打ちつけ、店を出た。|Picking up on his intentions, I hit it with my fist, and step out of the shop.
+seen02000:11341||追手が接近する前に移動だ。|I have to move before I'm discovered again.
+seen02000:11343|Kotarou|（…ここでいいか）|(...This looks like a good place.)
+seen02000:11344||オリジナルソーセージの店『ちゅう♪リンゲン』。|The original sausage shop, "Smooch♪Lingen".
+seen02000:11345||いかにもカップル向けの軽薄な店構え（テントだが）に、いささか不愉快な店名だが我慢する。|It looks like a place designed for couples, and despite calling itself a shop, it's only a single tent... but I have to bear the embarrassing name for now and step in.
+seen02000:11346||２４時間営業でテイクアウト可は他に見当たらない。|I couldn't find any other stands that offered takeout and were open all night.
+seen02000:11347||圭介さんたちは食わない…〈鍵〉も食わない。|Kotori's parents and the Key don't need food.
+seen02000:11348||俺と小鳥の分だけか。|So I only get enough for us two.
+seen02000:11350|Kotarou|「ミートドッグ、チリドッグを２つずつ。ジャーマンドッグ４つ。あとサラダパック２つ。ドリンクはホットコーヒー、この魔法瓶に入るだけ」|"Two meaty dogs, two chili dogs, four German dogs, and two salad packs. For drinks, hot coffee... Can you fill up this vacuum flask?"
+seen02000:11351||さっきコンビニで買った魔法瓶の包装を、カウンター上で破る。|I bought the latter at a convenience store earlier. I end up unwrapping it right on the counter.
+seen02000:11352||祭りだからコンビニでもこんなものが売っている。|They're probably selling stuff like this because it's a festival.
+seen02000:11353||早朝バイトらしい女の店員のひとりは、どっかで見た顔。|The girl standing in front of the counter looks kind of familiar.
+seen02000:11354||…うちの一年かも。|...She might be a first year at our school.
+seen02000:11355||超満腹系オーダーに、女の子たちがくすくす笑う。恥ずかしい。|The girls snicker at the size of my order. Well, that's embarrassing.
+seen02000:11357|Kotarou|（けっ、もう気にならんもんね…）|(Ugh, not like I have any reason to care anymore!)
+seen02000:11358||こっちは緊急事態じゃボケ。|My whole life is in a state of emergency, you fiends.
+seen02000:11360|Employee|「２リットルだと１２～３杯になっちゃうんですけど」|"Um, two liters would mean twelve or thirteen cups, I think."
+seen02000:11362|Kotarou|「じゃそれで」|"Yeah, let's go with that."
+seen02000:11364|Kotarou|「あと保存のきく食い物ない？」|"Also, do you have any food that can stay good for a while?"
+seen02000:11365||カウンターの向こうにいる３人娘が吹く。|The three girls on the other side of the counter chuckle.
+seen02000:11366||大食いキャラになってんだろうな俺…。|I must be quite the gluttonous character in their universe.
+seen02000:11368|Manager|「保存ですか？　ドッグは今日中に召し上がっていただかないと…」|"For a while? It's recommended to eat the dogs by the end of the day..."
+seen02000:11370|Kotarou|「火通ってなくてもいいんですけど」|"It doesn't have to be cooked."
+seen02000:11372|Manager|「パンとかですか？」|"Like bread, you mean?"
+seen02000:11374|Kotarou|「売ってくれます？」|"Would you sell some to me?"
+seen02000:11376|Manager|「メニューにはないんですが、ではドッグ用のものを少しお分けしましょうか」|"It's not on the menu, but I suppose we can sell you hot dog buns."
+seen02000:11378|Kotarou|「それでお願いします」|"Please."
+seen02000:11379||ふう、食い物はこれで当面なんとかなったな。|Phew, that solves our food trouble for the time being.
+seen02000:11380||携帯を使う。|I fiddle with my phone.
+seen02000:11381||人が多すぎるせいか、繋がらなかった。|The amount of people in the area must be interfering with the signal. I can't get through.
+seen02000:11383|Tourist|「携帯ダメね…」|"This is ridiculous..."
+seen02000:11385|Tourist|「なんだこりゃ、着信拒否？」|"Huh? The call is blocked?"
+seen02000:11387|Tourist|「さっきから何度もかけてんのに…」|"Come on, I've been trying to call for hours..."
+seen02000:11388||通信障害か。|The signal is unstable.
+seen02000:11389||中継局がカバーできない人数が携帯を使っているらしい。|The cell towers can't handle the strain of so many people using their phones in the same place.
+seen02000:11390||この混雑じゃな…。|I suppose I shouldn't be surprised with this kind of crowd...
+seen02000:11391||早く合流しよう。|I have to find Kotori right away.
+seen02000:11393|Kotarou|「！？」|"...?!"
+seen02000:11394||進行方向に今宮の同類っぽいのがいた。|I spot someone who reminds me of the MIBs in the direction I'm headed in.
+seen02000:11395||些細なことだが、歩き方に妙な違和感がある。|It's only a small detail, but the way they're walking is kind of strange.
+seen02000:11396||超人的な運動能力の片鱗が見えるのだ。|Their superhuman physical aptitude emanates from their every motion.
+seen02000:11397||今宮も含めて、あいつらは全員、魔物を狩る者なのかもしれない。|It's probably one of the same people that was hunting monsters in the forest.
+seen02000:11398||人間より優れた力と、特殊な能力を持つ連中。|The bastards that possess superior strength and other special powers.
+seen02000:11399||時には銃器も使用し、組織力を持つ。殺人も厭わない。|They act in an organized manner, sometimes carry firearms, and, from what I've already experienced firsthand, don't hesitate to kill.
+seen02000:11400||…〈鍵〉を捜しているんだな。|...They're probably looking for the Key.
+seen02000:11401||俺や小鳥も重要参考人ってわけだ。|And Kotori and I are witnesses, as far as they're concerned.
+seen02000:11402||小道を折れて、迂回を試みる。そこも観光客が大勢いた。|I give up on the alleyway and circle around, running into a crowd of tourists.
+seen02000:11403||渋滞に巻きこまれてしまう。|Damn, I'll get stuck in human traffic here.
+seen02000:11404||周囲に人がいなければ、ビルにだってよじ登れるんだが。|I could climb a building if there weren't so many witnesses around, but...
+seen02000:11406|Man|「…あいつじゃないのか？」|"...Isn't that him?"
+seen02000:11407||…見つかった。|...They've found me.
+seen02000:11408||ざわめきの中でも、自分に向いた言葉というはキャッチできるものだ。|People have an uncanny ability to catch words concerning themselves even in the noisiest of places.
+seen02000:11409||距離は離れているが、さっきのヤツだ。|He's standing at a distance, but he looks like the same guy from earlier.
+seen02000:11410||俺を指さして、もうひとりの仲間らしきやつと話している。|He points at me while evidently speaking to another of his kind.
+seen02000:11411||一瞬焦ったが、この人混みではすぐには追いつけない。|I briefly panic, but I quickly realize there's no way for them to get me in this crowd.
+seen02000:11412||なんとか奴らより早くおしくら饅頭から抜け出ればいいのだ。|I have to escape from this congestion before they do.
+seen02000:11413||男たちは携帯を使用したが、繋がらないで困惑している様子が見て取れた。|Looks like they're trying to use their phones, but since nothing is working, they're just confused.
+seen02000:11414||仲間を呼ばれる心配もない。|Guess I don't need to worry about backup.
+seen02000:11415||よし…。|All right...
+seen02000:11417|Kotarou|「きゃーっ、同性愛者の痴漢ーっ」|"Kyah! There's a homosexual molester here!"
+seen02000:11418||ざざざっ、と人混みが割れた（主に男たちが）。|The crowd instantly parts, with men in a particular hurry to get away from me.
+seen02000:11419||満員電車状態でも、やればできるもんだ。|This trick works even in a train packed like sardines... if you have the guts to use it.
+seen02000:11420||割れた隙間を突き進む。|I slip through the path that opens before me.
+seen02000:11423|Kotori|「よかった、携帯繋がらなくて…」|"Thank goodness... My phone wasn't working, so..."
+seen02000:11424||小鳥たちは無事だった。|Kotori and the others are safe.
+seen02000:11425||合流して、渋滞していない場所を家族連れを装って移動した。|I join them, and acting as a tourist family, we move to a less-congested area.
+seen02000:11426||結局、俺たちには徒歩しかなかった。|In the end, our only option is walking.
+seen02000:11427||歩いて、歩いて。|And so, we walk... and walk.
+seen02000:11428||駅からも街からも遠のいて。|Away from both the city and any train tracks.
+seen02000:11429||黄金に輝く穂波が、一帯を埋め尽くしていた。|A golden sea of autumn crops extends into the horizon.
+seen02000:11430||外国映画のワンシーンを思わせる、雄大な光景だった。|A truly magnificent sight that reminds me of foreign movies.
+seen02000:11432|Kotarou|「すごいな、ここ」|"This place is amazing..."
+seen02000:11434|Kotori|「うん…」|"Yeah..."
+seen02000:11435||でも何もない。|But there's nothing left for us here.
+seen02000:11436||街から離れて、誰の目にもつかない場所に行こうとしている。|We're trying to escape somewhere away from human eyes.
+seen02000:11437||俺たちの向かう先には、どれほど幸運が重なっても隠遁生活だ。|Even in the luckiest of circumstances, what awaits us is a life of seclusion.
+seen02000:11439|Kotarou|「行こう」|"Let's go."
+seen02000:11440||俺たちは歩き始める。|We walk.
+seen02000:11441||^|Across the golden fields.
+seen02000:11442||黄金の草原を。|How far have we gone?
+seen02000:11443||どれほど進んだだろう。 / 時間を確認するために見た携帯が、止まっていた。|I check my phone to confirm the time, but it's only displaying a black screen.
+seen02000:11445|Kotarou|「バッテリー切れか…そっちは？」|"It's out of battery... How about yours?"
+seen02000:11446||小鳥は首を振る。|Kotori shakes her head.
+seen02000:11447||文明の利器はもう使えないということか。|It seems we've lost our last remnants of modern civilization.
+seen02000:11448||どのみちこんな場所に中継局があるとは思えない。|Not like the signal would reach a place like this anyway.
+seen02000:11450|Kotarou|「時間ってわかるか？」|"Do you know what time it is?"
+seen02000:11452|Kotori|「…時計、ない」|"...I don't have a watch."
+seen02000:11454|Kotarou|「そうか…」|"I see..."
+seen02000:11455||かなり歩いた気がするが、風景や太陽の位置に変化がないのが気になる。|I feel like we've been walking for a while, but I'm a little bothered by the fact that the scenery and the sun in the sky don't seem to be changing.
+seen02000:11456||…いやな感じだ。|...This doesn't feel right.
+seen02000:11458|Key|「………」|"......"
+seen02000:11459||〈鍵〉が大人しいのだけが救いか。|At least the Key is calm and obedient.
+seen02000:11460||また歩く。|We continue walking.
+seen02000:11461||言葉はあまりない。|No one speaks.
+seen02000:11462||小鳥も俺も〈鍵〉も。|Neither Kotori, nor I, nor the Key.
+seen02000:11463||話すことがない。|There's nothing to talk about.
+seen02000:11464||悪ふざけをする必要がないと、こんなにも会話は減るらしい。|This is just how it is when we don't feel like joking around.
+seen02000:11465||遠い昔に思いを馳せた。|It makes me think of ages long past.
+seen02000:11466||大昔の人は、家族は、こんな気持ちで大陸を横断したのだろうか。|Entire families walked across continents just like this in ancient times.
+seen02000:11467||夢の中を旅しているような錯覚にとらわれる。|It's almost like we're wandering through a fever dream.
+seen02000:11468||陽光は熱くも寒くもなく。|The sunlight is neither hot nor cold.
+seen02000:11469||敷き詰められた金の穂が光を弾き、世界は不可思議な光輝に満ち足りる。|The endless golden crops glitter, filling the world with a mysterious glow.
+seen02000:11470||なんだか神の国に向かっているような気分になる。|I feel like we're heading straight to the world of gods or something.
+seen02000:11471||指先までの感覚が鈍く、今までのすべてが瑣末なことに思えてくる。|The sensation in my fingertips seems dulled, making it feel like everything that's happened up to this point is barely consequential.
+seen02000:11472||…腹が鳴った。|...My stomach rumbles.
+seen02000:11473||空腹は俺の意識をクリアにした。|The hunger snaps my consciousness back to reality.
+seen02000:11474||そういえばメシを食ってない。|That's right. We still haven't eaten.
+seen02000:11476|Kotarou|「少し休むか。たぶん昼くらいだ、今」|"Let's take a break. I think it's around noon."
+seen02000:11477||小鳥が前方を指さす。|Kotori points ahead of us.
+seen02000:11478||小屋がある。|There's a hut there.
+seen02000:11480|Kotarou|「農作業用の…倉庫かな？」|"It looks like a... storeroom for farming tools."
+seen02000:11481||木造…と呼ぶのもおこがましい安普請だ。|It's built from wood, but it's barely holding together at this point.
+seen02000:11482||薄い板をたてかけた程度の作りは、突風に耐えることも難しそうに見える。|The thin walls look like they'd give out instantly under a strong gust of wind.
+seen02000:11483||それでも一時、身を隠すには十分だった。|That said, it's more than enough for a temporary camp.
+seen02000:11485|Kotarou|「まだ少し温かいな。ほら」|"It's still a bit warm."
+seen02000:11487|Kotori|「…食欲ない」|"...I'm not hungry."
+seen02000:11489|Kotarou|「ひとつでもいいから食べてくれ」|"You should have something, at least."
+seen02000:11490||ホットドッグとサラダの箱を渡す。|I hand her a hot dog and a boxed salad.
+seen02000:11491||魔法瓶の付属カップとフタに、珈琲とシロップを注いだ。|I then fill the vacuum flask lid and cup with coffee and syrup.
+seen02000:11493|Kotarou|「シロップはたくさんもらってきた。歩くなら養分いるだろ？」|"I got a lot of syrup. It should keep our energy levels up while we walk."
+seen02000:11494||ぺたんと床に座った小鳥の手に、カップを滑りこませた。|I stick a cup in Kotori's hands as she slides down to the floor.
+seen02000:11497|Kotori|「………」|"......"
+seen02000:11498||泣き濡れたあとみたいな渇いた疲労感が、小鳥を覆っていた。|A dry exhaustion similar to how you feel after a long night of crying seems to be encompassing her.
+seen02000:11500|Kotarou|「ほら」|"C'mon."
+seen02000:11502|Kotori|「…ん」|"...Mm."
+seen02000:11503||せかすと、珈琲を少しだけ口に含む。|Urged on by my words, Kotori takes a little sip.
+seen02000:11504||糖蜜はいくらかでも元気を呼び戻してくれるはずだ。|Hopefully she'll cheer up once she gets some sugar into her system.
+seen02000:11505||俺もチリドッグにかぶりつく。|I take a bite out of a chili dog.
+seen02000:11506||食欲があるのだけが幸いだ。|I'm glad my appetite has remained intact, at least.
+seen02000:11507||…うまい。|...It's good.
+seen02000:11508||辛いのがいい。|I like them spicy.
+seen02000:11509||たちまちふたつをたいらげて、サラダに取りかかった。|Once I finish gobbling them both down, I turn to the salad.
+seen02000:11510||青虫の気分で完食し、珈琲を二杯飲んで、ようやく人心地つく。|After devouring it like a ravenous caterpillar and drinking two cups of coffee, I finally feel alive again.
+seen02000:11512|Kotori|「………」|"......"
+seen02000:11513||小鳥は食べ物には手をつけず、珈琲も冷めるに任せていた。|Kotori hasn't taken single bite, and her coffee has cooled down.
+seen02000:11514||森を出てから、いやそれ以前から、小鳥は溌剌（はつらつ）さを失っていた。|Ever since we left the forest, or maybe even slightly before that, Kotori's been lacking any semblance of her former spirit.
+seen02000:11515||育て疲れた母親のような。|She looks like a mother drained after giving birth.
+seen02000:11516||あるいは死を前にした老婆のような。|Or maybe like an old woman just before death.
+seen02000:11517||〈鍵〉はというと、壁の一点をじっと凝視し、何分もそのまま止まっている。|Meanwhile, the Key is staring at a single point on the wall, motionless like a mannequin.
+seen02000:11518||気になれば、いつまでも何時間でもそうしている。|It can probably remain like that for hours.
+seen02000:11519||ご両親も身動きひとつせずに座っている。|Kotori's parents are sitting without making any unnecessary movements, as well.
+seen02000:11520||…生者ではないという。|...Like she said, they aren't alive.
+seen02000:11521||いまだに納得しにくい。|Though it's still hard for me to process that fact.
+seen02000:11522||頭でだけ理解している状態だ。|I understand it on a logical level, but not emotionally.
+seen02000:11524|Kotarou|「なあ…おふたりって」|"Hey, those two..."
+seen02000:11526|Kotori|「…人扱いしないでいいよ」|"...You don't need to treat them like humans."
+seen02000:11528|Kotori|「魔物だから」|"They're familiars."
+seen02000:11529||ぴしゃり、という具合だ。|Kotori seems to have long accepted that fact.
+seen02000:11530||もやもやとしたものが心に残る。|But I'm uncertain.
+seen02000:11532|Kotarou|「なあ、ふたりはいつ亡くなったんだ？」|"So, um... When did they pass away?"
+seen02000:11534|Kotori|「…子供の頃」|"...When I was still a child."
+seen02000:11536|Kotarou|「ドルイドになった前、あと？」|"Was it before you became a druid, or after?"
+seen02000:11538|Kotori|「直前」|"Right before."
+seen02000:11540|Kotarou|「ふたりいっぺんに？」|"Did they die together?"
+seen02000:11542|Kotori|「うん、交通事故だったから」|"Yes, it was a car accident."
+seen02000:11543||ひとつひとつ質問していくうち、自らぽつぽつと語りはじめた。|Encouraged after multiple questions, Kotori finally starts talking unprompted.
+seen02000:11545|Kotori|「雨がふってた」|"It was raining."
+seen02000:11547|Kotori|「山道で…あたしはうつらうつらしてた」|"I was feeling drowsy in the back seat while we were traveling down a mountain road."
+seen02000:11549|Kotori|「後部座席で寝そべって…でも車の中から見える景色が好きだったから、なんとか起きようとしてた」|"I almost fell asleep, but I forced myself to stay up since I liked the scenery outside the window."
+seen02000:11551|Kotori|「お父さんが運転してて、お母さんは助手席」|"Dad was driving, while Mom was sitting in the passenger seat."
+seen02000:11553|Kotori|「車は…スリップしたんだと思う。猛スピードでカーブに突っ込んだ…」|"I think the car slipped or something. It ran straight into the guardrail around a curve."
+seen02000:11555|Kotori|「気がついたら、空中だった」|"Before I realized it, I was flying through the air."
+seen02000:11557|Kotarou|「空中？」|"Through the air?"
+seen02000:11558||黙って聞いていようと思ったが、つい質問してしまった。|I wanted to listen in silence, but I couldn't hold myself back.
+seen02000:11560|Kotori|「突然車体がストップして、フロントガラスから三人とも放り出されたから」|"The car stopped suddenly, so all three of us ended up propelled through the front window."
+seen02000:11562|Kotori|「ちょうどカーブの先が崖で。だからあたしたち、すごく高い位置に飛び出した」|"There was a cliff beyond the curve, so we were suddenly falling from very high up."
+seen02000:11563||戦慄するような出来事だ。|That's absolutely horrifying.
+seen02000:11564||言葉を失う。|I don't know what to say.
+seen02000:11566|Kotori|「後部座席に寝てたあたしだけ、途中でシートに引っ掛かったりして遅れて飛び出した…んだと思う」|"I was lying in the back, so with the seats in the way, I ended up flying out a bit later, I think."
+seen02000:11568|Kotori|「覚えてるのは、遠くの空を飛んでいくお父さんとお母さんの姿」|"The first thing I remember is the silhouettes of my mom and dad flying far away from me."
+seen02000:11570|Kotori|「笑っちゃった。童話みたいな光景だったから」|"I chuckled. It felt like a scene from a fantasy movie."
+seen02000:11572|Kotori|「メアリーポピンズとか、あんなの」|"Like Mary Poppins or something."
+seen02000:11574|Kotori|「でも下を見ると森が見えて…」|"But when I looked down, there was a forest, and..."
+seen02000:11576|Kotori|「何も考えられなかった。怖いとさえ思わなかった。冗談めいてたから」|"I couldn't think anything. There wasn't even time to be afraid. The whole situation was just too unbelievable."
+seen02000:11578|Kotori|「お父さんたちが遠くの空に行っちゃう。そんな不安だけだった」|"I just remember being worried that my parents would fly into the sky without me."
+seen02000:11580|Kotori|「で、気がついたら…あたしは、森に転がってた」|"Then, when I came to... I realized I was lying in the forest."
+seen02000:11582|Kotori|「今思うと、あれは奇跡だったんだろうなって思う」|"Now that I think about it, it was nothing short of a miracle."
+seen02000:11584|Kotori|「大きな怪我もしてなかった」|"I wasn't even seriously hurt."
+seen02000:11586|Kotori|「たぶん、枝とかに引っかかって、それでうまく落ちたんじゃないかな」|"I probably got tangled in some branches, which cushioned my fall."
+seen02000:11588|Kotori|「あたしは森で、ふたりをさがした…」|"I looked through the forest for them."
+seen02000:11590|Kotori|「長いこと歩いて、やっと見つけたけど…ふたりは…もう形もわかんなくなっちゃってた」|"I walked for a long time, and when I finally found them... they didn't even look like humans anymore."
+seen02000:11592|Kotori|「こわかった…」|"I was scared..."
+seen02000:11594|Kotori|「あたし、お母さんにすがりつくこともできなかった。お母さんの顔がどこかもわからなかった」|"I couldn't even touch my mom. I didn't even know where her face was."
+seen02000:11596|Kotori|「だから…逃げちゃった」|"So... I ran."
+seen02000:11598|Kotori|「めちゃくちゃ歩いて、疲れ果てて…」|"I walked to the brink of exhaustion..."
+seen02000:11600|Kotori|「気がついたら、宿り木が手に絡みついてた」|"And then, I suddenly found an epiphyte coiling around my hand."
+seen02000:11602|Kotori|「その宿り木がね…魔物だったの」|"It was... a familiar."
+seen02000:11604|Kotarou|「え？　そうなのか？」|"Huh? Is that how it works?"
+seen02000:11608|Kotori|「ちびもすみたいな魔物じゃなくて、素質のある人間に知識と力を与える…そういうの」|"It wasn't a moving familiar like Chibimoth. Instead, it was designed solely to grant knowledge to those with aptitude."
+seen02000:11610|Kotori|「あたしにはその素質があったみたい」|"And it seemed like I had it."
+seen02000:11612|Kotori|「宿り木は、死者でも生き返らせる力をくれるって言ってた」|"The Mistletoe promised me the power to resurrect the dead."
+seen02000:11614|Kotori|「ただし〈鍵〉に一生仕えるって条件だったけど」|"But in exchange, I had to serve the Key for the rest of my life."
+seen02000:11616|Kotori|「…あとはわかるよね？」|"...And I think you know the rest."
+seen02000:11618|Kotarou|「それは蘇生の術じゃなかったんだな」|"It wasn't true resurrection, was it?"
+seen02000:11619||小鳥は頷いた。|Kotori nods.
+seen02000:11621|Kotori|「…昔の人は、あれが蘇生だって受け入れていたみたい」|"It seems that people in the past accepted it as a kind of resurrection."
+seen02000:11623|Kotori|「光栄なことでもあるって、思ってたんじゃないかな」|"They might have even thought it was glorious."
+seen02000:11625|Kotori|「強くなるし、おしゃべりしなくなるし、忠実になるし…」|"As those who were resurrected became stronger, stopped talking, and became loyal to the end."
+seen02000:11627|Kotori|「なーにが福音の奇跡だい…」|"So much for a divine miracle, huh..."
+seen02000:11629|Kotori|「こんなの、呪いだよねっ？」|"It's more like a curse."
+seen02000:11630||最後だけ声が乱れた。|Her tone wavers with her last sentence.
+seen02000:11631||ぐす、と鼻をすする。|She sniffles.
+seen02000:11632||なんて出来事なんだろう。|That sounds like... quite the story.
+seen02000:11633||子供の頃から、ふたりをうまく操るばかりか、ドルイドの仕事までしないといけない…|She's had to control the bodies of her parents and perform a druid's duties since she was a child.
+seen02000:11634||誰に慰められることもなく、自分で自分を育てた。|With no one to console her, she grew up completely by herself.
+seen02000:11636|Kotarou|「…ペロも…同じだったんだな」|"And Pero... was like that, too."
+seen02000:11638|Kotori|「ペロの時は…もう割り切ってたし、そんなにはつらくなかったよ？」|"I was already prepared for it in Pero's case, so it wasn't that bad."
+seen02000:11640|Kotori|「魔物は生きてない。心なんてないって、宿り木の記憶にもあったし」|"The Mistletoe told me that familiars weren't alive; that they weren't sentient."
+seen02000:11642|Kotori|「だから、道具だって。これは道具だって」|"They were tools. I just had to think of them as tools."
+seen02000:11643||そうしなければ、とても自分を支えられなかったのだろう。|She probably wouldn't be able to sustain herself if she didn't think that way.
+seen02000:11645|Kotori|「死んだ直後なら、臓器の一部だけを魔物化することで、擬似的な蘇生を成立させることができるかもって考えたの」|"I was wondering if you could actually achieve something like resurrection by turning a dying person's vital organs into familiars to sustain their body."
+seen02000:11647|Kotori|「…あたしはその方法を、ずっと研究してきた」|"...I've been researching ways to do it."
+seen02000:11649|Kotarou|「蘇生できたのか、あいつ？」|"Did you succeed?"
+seen02000:11651|Kotori|「…ううん。失敗」|"...No."
+seen02000:11653|Kotori|「ただの魔物になっちゃった」|"All of my samples turned into mindless beasts, just like the other familiars."
+seen02000:11655|Kotarou|「そうか…」|"I see..."
+seen02000:11657|Kotarou|「魔物になったら絶対に心は残らないのか？」|"Is there no way to preserve the mind in the process?"
+seen02000:11659|Kotori|「あたしの知る限り、ないみたい」|"Not that I've found."
+seen02000:11661|Kotori|「長く生きた魔物の中には、まれに魂のようなものが宿ることがあるみたい…」|"I've heard that there are times when familiars that live for a very long time develop something like a mind."
+seen02000:11663|Kotori|「でもとても珍しいことで、滅多に起こらないって」|"But that's extremely rare. It almost never happens."
+seen02000:11665|Kotarou|「そうだったのか」|"I see."
+seen02000:11666||いろいろな疑問が氷解していった。|That answers a lot of questions.
+seen02000:11667||小鳥がたまに感じさせた遠さ。|The weird distance I sometimes felt from Kotori...
+seen02000:11668||それは心が孤独だったからだ。|That was because her heart was always alone.
+seen02000:11670|Kotarou|「うぬぼれていいのかな、俺」|"Can I let it get to my head a little?"
+seen02000:11672|Kotori|「え？」|"What?"
+seen02000:11674|Kotarou|「小鳥が進学したのは俺がいたためだって、思ってるんだけど。これ間違ってるかな？」|"I'm thinking that you kept going to high school just because I was there. Am I wrong?"
+seen02000:11676|Kotori|「…あってるよ」|"...You're correct."
+seen02000:11678|Kotori|「楽しかった」|"It was fun."
+seen02000:11680|Kotori|「瑚太朗君と遊んでる時だけ、いろんなことを忘れられた」|"I managed to forget everything when I was hanging around with you."
+seen02000:11682|Kotori|「だって…大好きなんだもんっ」|"Because... I truly loved you from the bottom of my heart."
+seen02000:11683||ああ、良かった…。|Ahh, thank goodness.
+seen02000:11684||やっと本音を引っぱりだせた。|I finally managed to pull out her real feelings.
+seen02000:11685||嬉しい以上に、安堵があった。|I'm more relieved than happy.
+seen02000:11686||もう満足だ。いつ終わってもいい。そんな達成感で。|I'm satisfied. It doesn't matter if the end comes tomorrow. That's just how fulfilled I feel.
+seen02000:11687||でもあとひとつだけ。|But... there's only one thing left.
+seen02000:11688||解いておきたい疑問がある。|A question I still don't have an answer to.
+seen02000:11689||抱きしめてやりたいのをぐっと我慢して、最後の質問をした。|I suppress my instinct to embrace her and formulate my last question.
+seen02000:11691|Kotarou|「…ひとつだけ確認しなきゃ」|"...I've got to confirm something."
+seen02000:11692||微笑みを向ける。|I smile at her.
+seen02000:11693||内心、祈るような気持ちで。|Praying deep in my heart.
+seen02000:11695|Kotarou|（どうか神様――）|(God...)
+seen02000:11697|Kotarou|（これ以上の残酷を、小鳥が受けることがありませんように――）|(Please don't make Kotori's fate any more cruel.)
+seen02000:11699|Kotarou|「なあ小鳥」|"Um, Kotori..."
+seen02000:11701|Kotarou|「俺は…|"I'm not a... 
+seen02000:11702||魔物か？」|familiar, am I?"
+seen02000:11703||最初、質問は空気に溶けて消えたようだった。|It feels like the question melts into the air and disappears.
+seen02000:11704||辛抱強く待つ。|But I wait.
+seen02000:11706|Kotori|「…わからない」|"...I don't know."
+seen02000:11707||それが、最後の残酷となった。|So that's the final piece of Kotori's cruel life.
+seen02000:11709|Kotori|「〈鍵〉がはじめてあらわれた時、あたしは出迎えに行った」|"When the Key first appeared, I went out to meet it."
+seen02000:11711|Kotori|「同じ時、瑚太朗君も偶然、森に来ていた」|"And, by some coincidence, you were in the forest at the same time."
+seen02000:11713|Kotori|「覚えてない？　女の子が登った木からおりられなくなったことがあって…」|"Do you remember a girl that couldn't climb down a tree...?"
+seen02000:11715|Kotarou|「あ…」|"Ah..."
+seen02000:11717|Kotarou|「あった、それ」|"Yeah, that happened."
+seen02000:11719|Kotori|「どういう経緯かはわからない。当時、瑚太朗君は探偵ごっこみたいなことをよくしてた…」|"I don't know the details, but you were pretending to be a detective and investigating something at the time..."
+seen02000:11720||探偵ごっこ？|A detective?
+seen02000:11721||してたような気もするが…。|I feel like that happened, too.
+seen02000:11723|Kotori|「その子を助けようとした瑚太朗君は…〈鍵〉と出くわした…」|"You ended up running straight into the Key when you tried saving that girl."
+seen02000:11725|Kotori|「現場はひどい有様だったよ」|"It was awful."
+seen02000:11727|Kotori|「女の子は意識がなかっただけだったけど、瑚太朗君は…瀕死だった」|"The girl simply lost consciousness, but you were... in critical condition."
+seen02000:11729|Kotarou|「小鳥がそれを治療してくれたんだったな…」|"And you treated me, right?"
+seen02000:11731|Kotori|「うん…」|"Yes..."
+seen02000:11733|Kotori|「その後は、頭の怪我もあったし入院してもらって…知っての通りだよ」|"You hit your head, so you ended up hospitalized for a while... and the rest is as you know."
+seen02000:11735|Kotarou|「俺はここにいる。心もある…」|"I'm here. I have a mind of my own."
+seen02000:11737|Kotori|「お父さんたちとは違って、瑚太朗君は話すし判断もできる」|"Unlike my parents, you talk and make your own decisions."
+seen02000:11739|Kotori|「でも…それもあたしの願望じゃないって…言い切ることはできない」|"But... I can't be sure that isn't merely something I'm wishing for, too."
+seen02000:11741|Kotarou|「…ふむ」|"...Hm."
+seen02000:11743|Kotori|「無意識に操っているのかもしれない」|"I might be making you act this way subconsciously."
+seen02000:11745|Kotori|「元の瑚太朗君はもういないのかも…」|"The original Kotarou might be gone."
+seen02000:11747|Kotarou|「いや、それはない。おぼろだけど、記憶はあるからな。子供時代とか」|"No, that couldn't be. They're vague, but I have memories of my childhood and so on."
+seen02000:11749|Kotori|「同じ脳を参照してるから、記憶の有無はあてにならないよ…」|"You're using the same brain, so memories don't really prove anything."
+seen02000:11751|Kotori|「でも考えたくない」|"But I don't want to think about it."
+seen02000:11752||小鳥が俺にすがりつく。平常心を失った瞳。|Kotori clings to me, her eyes frantic.
+seen02000:11754|Kotori|「もし瑚太朗君があたしの願望の発露でしかなかったら」|"If you were just a reflection of my subconscious desire..."
+seen02000:11756|Kotori|「たぶん…もう、頑張れない」|"I probably... wouldn't be able to keep going."
+seen02000:11758|Kotori|「でもそのことを…証明なんてしたくない…このまま…」|"I don't want to test it. I'm happy like this."
+seen02000:11760|Kotori|「このまま…終わりたい…」|"I'm happy to have things end this way."
+seen02000:11762|Kotarou|「よせよ、諦めるな」|"Stop it. Don't give up."
+seen02000:11764|Kotori|「でもさ…」|"But..."
+seen02000:11766|Kotarou|「頼む」|"Please."
+seen02000:11767||肩を強く抱いて、黙らせる。|I tightly embrace her shoulders, causing her to fall silent.
+seen02000:11768||頭を胸に預けてくる小鳥。|Kotori leans her head against my chest.
+seen02000:11770|Kotarou|「少しでも生きよう。な？」|"Let's at least try to live for a while, all right?"
+seen02000:11771||頭が小さく上下する。|Her head slightly moves up and down.
+seen02000:11773|Key|「―――」|"―――"
+seen02000:11774||〈鍵〉がかすかに歌う。|The Key begins to sing in a barely audible voice.
+seen02000:11775||それは現代の音楽で言えば、一小節かそこら。|In modern music terms, it's just a note.
+seen02000:11776||ほんの一瞬でしかない。|It only lasts for a moment.
+seen02000:11777||俺たちは同時に言葉を失った。|But it renders us both speechless.

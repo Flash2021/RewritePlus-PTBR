@@ -1,0 +1,300 @@
+seen03000:8354|Gil|「なんだよ！　人が気持ちよく寝てりゃあ！」|"What the hell, man! I was enjoying some beauty sleep!"
+seen03000:8356|Kotarou|「…まあいいさ」|"...Aah, forget it."
+seen03000:8358|Gil|「投げといてまあいいさってひどくね！？」|"You decide to forget it right after you throw me?!"
+seen03000:8359||と、ドアが開く。|The door opens.
+seen03000:8361|Sakuya|「生きていましたか。良かったですね」|"You're alive? Excellent."
+seen03000:8363|Kotarou|「生きてるさ…」|"Of course I am..."
+seen03000:8365|Chihaya|「どうして逃げなかったんですかっ！！」|"Why didn't you run?!"
+seen03000:8366||いきなり胸倉を掴まれる。|Chihaya suddenly grabs my collar.
+seen03000:8368|Kotarou|「ぐ、ぐえ…」|"Ergh..."
+seen03000:8370|Chihaya|「瑚太朗が一人であんな事したら危ないに決まってますっ！！」|"Do you know how dangerous it was for you to go up against that thing alone?!"
+seen03000:8372|Kotarou|「い、今…俺の命が危機…」|"M-My life... is in danger right now..."
+seen03000:8374|Chihaya|「はい？」|"Excuse me?"
+seen03000:8376|Sakuya|「ちはやさん…窒息死させるのは結構ですが、その後はどうしようとお考えで？」|"Lady Chihaya... You may throttle him all you want, but we have to work out the logistics of resuscitating him afterwards."
+seen03000:8378|Chihaya|「あ、あー」|"O-Oh."
+seen03000:8379||解放される。|She lets go.
+seen03000:8381|Kotarou|「死ぬかと思ったわ…」|"I thought I was gonna die..."
+seen03000:8383|Chihaya|「当然です！　瑚太朗が一人であんな魔物使いと戦うなんて…」|"Of course you did! You can't just fight a summoner on your own..."
+seen03000:8384||いや、今の話。|I meant just now.
+seen03000:8385||あの時のことなんて、『死ぬかと思った』じゃすまない。|The fight the other night went far beyond "I thought I was gonna die".
+seen03000:8387|Kotarou|「いてて…」|"Ow..."
+seen03000:8388||体中が打撲だった。|My whole body is covered in bruises.
+seen03000:8390|Kotarou|「すげえな、俺…」|"I did pretty good, all things considered..."
+seen03000:8391||あんなの相手にして、殴られたり吹っ飛ばされたり…。|I got beat up, thrown around, squeezed, but I'm still in one piece...
+seen03000:8393|Chihaya|「…すごくないです。こんなに怪我して…」|"No. No, you didn't do pretty good. Look at how hurt you are..."
+seen03000:8395|Sakuya|「いえ、与太郎君にしては良くやったほうかと思いますが」|"I disagree. I think Yotarou did very well by his standards."
+seen03000:8397|Kotarou|「………」|"......"
+seen03000:8398||いつも通りの咲夜。|Sakuya is the same as ever.
+seen03000:8400|Kotarou|「お前…魔物だったのか」|"So... You're a familiar."
+seen03000:8402|Sakuya|「はい、そうです」|"Correct."
+seen03000:8404|Kotarou|「あのクリボイログって魔物、お前が倒したのか」|"And you beat that other familiar, Krivoy Rog."
+seen03000:8406|Sakuya|「はい」|"Yes."
+seen03000:8408|Kotarou|「…ちはやとか、助けたのも」|"And the one who saved Chihaya..."
+seen03000:8410|Sakuya|「私です」|"Was me."
+seen03000:8412|Kotarou|「………」|"......"
+seen03000:8413||なんなんだよ、こいつ…。|What the hell is he...?
+seen03000:8415|Sakuya|「あそこまで楽に勝てたのは、与太郎君が苦労して弱らせてくれたお陰ですよ」|"I only managed to defeat it so easily because you softened it up for me."
+seen03000:8417|Kotarou|「いいよ、もう…」|"Just... stop..."
+seen03000:8418||ってことは、最強の魔物ってのはこいつのことで。|Which means he's the strongest familiar.
+seen03000:8420|Gil|「なんだよ、超活躍してたじゃん」|"Come on, you put on one hell of a show last night."
+seen03000:8422|Kotarou|「俺、勝てなかったし…」|"But I didn't win..."
+seen03000:8424|Gil|「なんだよ！　いいじゃん！！　オレ、お前超見直したよ！！」|"So?! You made it, didn't you? And I have a better opinion of you now!"
+seen03000:8426|Pani|「そうですわよ。まさかクリボイログとまともに戦い合えるなんて」|"He's right. We didn't think you would fight Krivoy Rog for that long."
+seen03000:8428|Kotarou|「そういってくれると嬉しいっすけどね」|"Thanks, you guys."
+seen03000:8429||でも、俺だけじゃ死んでた。|Still, I would've died if I had been by myself.
+seen03000:8431|Sakuya|「とりあえず、今はゆっくりと静養することですね」|"In any case, just take your time and rest."
+seen03000:8433|Kotarou|「そうする」|"I will."
+seen03000:8434||体痛いし。|My whole body hurts.
+seen03000:8436|Sakuya|「では、何か食べたくなったら下へどうぞ」|"Feel free to come downstairs if you want anything to eat."
+seen03000:8438|Gil|「んじゃ、オレも戻って寝るかー」|"I'll get back to sleep."
+seen03000:8440|Pani|「瑚太朗さん、ゆっくりなさってくださいませー」|"Get plenty of rest, Kotarou."
+seen03000:8442|Kotarou|「うん」|"Thanks."
+seen03000:8443||三人（一人と二匹？）は出て行った。|And so, the three leave the room.
+seen03000:8445|Chihaya|「………」|"......"
+seen03000:8447|Kotarou|「お前、行かないの」|"You're not going with them?"
+seen03000:8449|Chihaya|「包帯、結び直してあげます」|"I'll redo your bandages."
+seen03000:8451|Kotarou|「ん…」|"Huh...?"
+seen03000:8453|Kotarou|「あー」|"Ooooh."
+seen03000:8454||なんかバリア代わりになってくれたやつだ。|She's talking about the barrier bandages she put on me.
+seen03000:8456|Kotarou|「あれ、結構役に立ったわ。ありがと」|"Thanks. Those came in handy."
+seen03000:8457||最後の正面衝突の時、あれが有ったから俺の腕は無事だったのかもしれない。|My arm's still in one piece because the bandage took the brunt of the last impact.
+seen03000:8459|Chihaya|「………」|"......"
+seen03000:8460||またどこからともなく取り出すと、俺の腕に巻いていく。|Chihaya takes one out of nowhere and begins wrapping my arm with it.
+seen03000:8461||ドキドキイベント２だった。|This is heart-throb event no. 2.
+seen03000:8462||今回はなんかシャンプーっぽい香りもする。|This time, I can smell the sweet scent of what I think is shampoo.
+seen03000:8463||例によって言うと理不尽被害な展開なので、黙っておく。|This is quite the unexpected development, so I keep quiet.
+seen03000:8464||ちはやの手つきは不器用なほうだが、一生懸命感があってなんだか微笑ましい。|Chihaya's a bit clumsy with her hands, but the fact that she's trying so hard makes me smile.
+seen03000:8466|Chihaya|「これ、そう簡単には壊れないんですよ」|"These won't break easily."
+seen03000:8468|Kotarou|「お前の能力？」|"Part of your powers?"
+seen03000:8470|Chihaya|「ちょっと違うんですけど」|"Not exactly."
+seen03000:8472|Chihaya|「咲夜と契約したおまけ、みたいなものです」|"It's something like a bonus for forming a contract with Sakuya."
+seen03000:8474|Chihaya|「魔物と契約をした場合、使い手と魔物の間にはエネルギーのやり取りとか、つながりが出来るんですけど」|"When a summoner forms a contract with a familiar, they can exchange energy with each other."
+seen03000:8476|Chihaya|「咲夜はそういう魔物なのかもしれません」|"Sakuya's the kind of familiar who can do this."
+seen03000:8478|Kotarou|「そういうって、どういう？」|"What do you mean?"
+seen03000:8480|Chihaya|「契約者を守ってくれる」|"He's a familiar that protects his summoner."
+seen03000:8482|Kotarou|「………」|"......"
+seen03000:8484|Chihaya|「そんな能力ですから、相当強力なはずです」|"He's very strong because of his abilities."
+seen03000:8486|Kotarou|「そうだな…」|"Yeah..."
+seen03000:8487||これあったら、ダンプカー突っ込んでくるくらい平気かも。|I should be able to take a dump truck head-on with this.
+seen03000:8489|Chihaya|「瑚太朗、これが壊れるくらいの敵相手にして…」|"You fought something that could break this barrier..."
+seen03000:8491|Chihaya|「怖くなかったんですか」|"Weren't you scared?"
+seen03000:8493|Kotarou|「めっちゃ怖かったよ…」|"I was crazy scared..."
+seen03000:8495|Chihaya|「死んじゃいますよ」|"You could've died."
+seen03000:8497|Kotarou|「本当に死ぬ目に遭った」|"I probably would've, too."
+seen03000:8499|Chihaya|「なのに、なんで…」|"So why..."
+seen03000:8501|Kotarou|「なんでって言われても」|"Why?"
+seen03000:8503|Kotarou|「もう言わなかったっけ」|"I thought I already told you."
+seen03000:8505|Chihaya|「はい？」|"What?"
+seen03000:8507|Kotarou|「ちはやと俺のため」|"For you and me."
+seen03000:8509|Chihaya|「…そ、それは聞きましたけど」|"Y-Yes, you told me that..."
+seen03000:8511|Chihaya|「なんで、そうなのかってことです」|"But you still haven't told me why."
+seen03000:8513|Kotarou|「ん…」|"Hm..."
+seen03000:8515|Kotarou|「そりゃ、その…」|"Well, you know..."
+seen03000:8516||…言葉に詰まる。|...My words get caught in my throat.
+seen03000:8517||ごまかしたっていいんだけど。|I know I could just play it off again.
+seen03000:8518||なんか、あの戦いの後だからか、度胸がついたのか。|But I feel gutsier now, probably because I just faced death the other night.
+seen03000:8520|Kotarou|「そりゃあ、ちはやが好きだから」|"Because I love you, that's why."
+seen03000:8521||言えた。|There, I said it.
+seen03000:8523|Chihaya|「………」|"......"
+seen03000:8525|Chihaya|「そ、それは、どういう」|"Wh-What do you mean by that?"
+seen03000:8527|Kotarou|「言ったまんまの意味」|"I mean exactly what I said."
+seen03000:8529|Chihaya|「………」|"......"
+seen03000:8530||真っ赤になってうつむいてしまう。|She turns her blushing face away.
+seen03000:8531||…タイミング、外したか？|...Did I mess up the timing?
+seen03000:8535|Kotarou|「えーと」|"Uhhh..."
+seen03000:8537|Kotarou|「なんか言って欲しいんだが…」|"Could you at least say something...?"
+seen03000:8539|Chihaya|「は、はいっ！？」|"H-Huh?!"
+seen03000:8541|Chihaya|「え、えーと、それは」|"Uhhh, I..."
+seen03000:8543|Kotarou|「ループしてる」|"You're stuck in a loop."
+seen03000:8545|Kotarou|「返事が欲しいんだが」|"I'd like an answer, if you please."
+seen03000:8547|Chihaya|「そ、それは…」|"I-I..."
+seen03000:8549|Kotarou|「いつも言ってるよーに、本当に俺が嫌いか」|"Do you really hate me, like you're so used to saying?"
+seen03000:8551|Chihaya|「あっ、いえっ、今はもう、そんなことはっ」|"What, no. That's not..."
+seen03000:8553|Kotarou|「じゃあ好き？」|"Do you love me, then?"
+seen03000:8555|Chihaya|「………」|"......"
+seen03000:8558|Kotarou|「…普通？」|"...Neutral?"
+seen03000:8560|Chihaya|「ふ、普通って、なんか上手く言えないですけど…」|"I-I don't know. I don't think neutral's the right word..."
+seen03000:8562|Kotarou|「そうか…」|"I see..."
+seen03000:8564|Kotarou|「女の子には好きと嫌いだけで普通が無いと聞いたことがあるのだが、そういう認識でいいか」|"I hear girls don't really have a neutral. They either like you or they don't. Is it like that for you?"
+seen03000:8566|Chihaya|「あ、あぁ。あの…」|"Uhh... Um..."
+seen03000:8568|Chihaya|「それは、そうです、けど…」|"Well... Yes."
+seen03000:8570|Kotarou|「うん」|"Okay."
+seen03000:8571||ようやく答えてもらえた気がした。|I think I finally got an answer.
+seen03000:8573|Chihaya|「で、でも、瑚太朗は小鳥とかいるじゃないですか…」|"B-But... I thought you had Kotori..."
+seen03000:8575|Kotarou|「…小鳥は前に振られちゃった」|"...Kotori rejected me a long time ago."
+seen03000:8577|Chihaya|「で、でも、今でも好きなんじゃないです？」|"B-But don't you still like her?"
+seen03000:8579|Kotarou|「お前のほうが好き」|"I like you more."
+seen03000:8581|Chihaya|「そ、そんな子供みたいなこと言われても～」|"Th-That's such a childish way of putting it."
+seen03000:8583|Kotarou|「オトナっぽい告白とか、愛情表現とか俺知らん」|"Well, I don't have what it takes to express my feelings like an adult."
+seen03000:8585|Kotarou|「だからストレートに」|"So a straight declaration is all you get."
+seen03000:8587|Chihaya|「………」|"......"
+seen03000:8589|Chihaya|「…こ、瑚太朗の、そういうところは…好きですけど…」|"I... actually like that part of you."
+seen03000:8591|Kotarou|「いやっほう！　好きって言われたー！！」|"Woohoo! I finally got you to say it!"
+seen03000:8593|Chihaya|「ああああ恥ずかしいからあんまり言わないでくださいー！！」|"Sh-Shut up! I'm going to die of embarrassment!"
+seen03000:8594||でも心底嬉しかった。|I feel so happy.
+seen03000:8595||ついでに。|Finally.
+seen03000:8597|Kotarou|（かーわいい反応ねー…）|(And that was such a cute response...)
+seen03000:8598||そういうこと言うと殴られそうだから止めておく。|But I stop myself before Chihaya takes a swing at my injured body.
+seen03000:8600|Chihaya|「そ、そー言うところは嫌いなんですっ！！」|"Th-That's what I hate about you!"
+seen03000:8602|Kotarou|「…マジで」|"...Really?"
+seen03000:8603||今まで以上に重い言葉になった、それ…。|Those words sting a lot more now...
+seen03000:8605|Chihaya|「あ、いや…別に瑚太朗は嫌いじゃないですけど…」|"Wait, no... It's not like I hate you or anything..."
+seen03000:8607|Kotarou|「いやっほう！！」|"Woohoo!"
+seen03000:8609|Chihaya|「いちいちはしゃがないでくださいっ！」|"Do you have to celebrate every time?!"
+seen03000:8611|Kotarou|「だって、嬉しい」|"I'm just so happy."
+seen03000:8613|Chihaya|「………」|"......"
+seen03000:8615|Kotarou|「うれしー」|"Really happy."
+seen03000:8617|Chihaya|「二回言わなくていいです…」|"I heard you the first time..."
+seen03000:8619|Chihaya|「で、でもでもっ、そんなことであんな戦い出来るんですか」|"B-But can you really fight with that kind of reason?"
+seen03000:8621|Kotarou|「出来る」|"Yes."
+seen03000:8623|Chihaya|「………」|"......"
+seen03000:8625|Kotarou|「実際出来たし…」|"I mean, I just did..."
+seen03000:8627|Chihaya|「そっか…」|"I see..."
+seen03000:8629|Chihaya|「そうですね」|"Yes, I suppose you're right."
+seen03000:8630||そう言って、ちはやは笑った。|Chihaya replies, smiling.
+seen03000:8632|Kotarou|「それに、ちはやだってああいうの相手にするんだろ」|"Besides, you've gone up against those things too, right?"
+seen03000:8634|Chihaya|「魔物は相手にしたことありませんけど…」|"Not against familiars..."
+seen03000:8636|Chihaya|「能力者たちとは…」|"But I have fought ability users in the past..."
+seen03000:8638|Chihaya|「でも、それも咲夜に頼ってただけです」|"But even then, I was only relying on Sakuya."
+seen03000:8639||そりゃそうだ。|True.
+seen03000:8641|Kotarou|「なあ」|"Hey."
+seen03000:8643|Chihaya|「はい？」|"Yes?"
+seen03000:8645|Kotarou|「ずっとさ、魔物使いとしてやってきたんだろ」|"You've been a summoner all your life."
+seen03000:8647|Chihaya|「はい」|"Uh-huh."
+seen03000:8649|Kotarou|「辞めたいとか思ったことないの？」|"Have you ever felt like quitting at any point?"
+seen03000:8651|Chihaya|「…ないです」|"...No."
+seen03000:8652||そうだった。|Of course.
+seen03000:8653||ちはやが魔物を手放す気がないって言ってたのは、咲夜のことだ。|Chihaya doesn't want to let go of her familiar. Sakuya.
+seen03000:8655|Kotarou|「そっか…」|"I see..."
+seen03000:8656||ちはやにとっては、家族みたいなもんだろうし。|He's practically family to her.
+seen03000:8658|Kotarou|「…咲夜って、どういうやつなんだ」|"So... what kind of person is Sakuya?"
+seen03000:8660|Chihaya|「話したことありませんでしたっけ」|"Have I never told you?"
+seen03000:8662|Kotarou|「話も何も、今日はじめて魔物だと知ったわけだが」|"Today's the first time I figured out he was a familiar."
+seen03000:8664|Chihaya|「そ、そうですっけ」|"R-Really?"
+seen03000:8666|Kotarou|「聞いていい？」|"Do you mind me asking?"
+seen03000:8668|Chihaya|「それは、いいですけど…」|"Not at all..."
+seen03000:8670|Kotarou|「うん」|"Great."
+seen03000:8672|Chihaya|「その…」|"Umm..."
+seen03000:8674|Chihaya|「瑚太朗、あんまり変わらないですね」|"You haven't changed at all, Kotarou."
+seen03000:8676|Kotarou|「何が」|"What do you mean?"
+seen03000:8678|Chihaya|「こ、告白してきた後なのに」|"W-Well, you just said you loved me."
+seen03000:8680|Kotarou|「変わって欲しいのか？」|"Do you want me to change?"
+seen03000:8682|Chihaya|「…いえ…」|"No..."
+seen03000:8684|Chihaya|「すみません、やっぱり今のままがいいです…」|"No, I'd like you to stay the way you are..."
+seen03000:8686|Kotarou|「うん」|"Then I will."
+seen03000:8687||実際は俺のらぶらぶ度が三割増しになっているわけだが。|We're already thirty percent more lovey-dovey anyway.
+seen03000:8689|Chihaya|「じゃあ、ちょっとお話しましょう」|"Do you want to talk for a while?"
+seen03000:8691|Kotarou|「そうね」|"Sure."
+seen03000:8693|Chihaya|「えーと…」|"Where do I start..."
+seen03000:8694||…ちはやはゆっくりと語り出した。|...And so, Chihaya starts talking about herself.
+seen03000:8695||幼いころ。|About when she was little.
+seen03000:8696||初めての記憶は、父親の小さな魔物に触れたとき。|Her first memory is of touching a small familiar her father summoned.
+seen03000:8697||なんでも、ちはやの父親は魔物作成の個人業的なことを行っていたらしい。|Chihaya's father was in the business of creating familiars.
+seen03000:8698||魔物使いと言われる人々は、全員が全員魔物を自作できるわけじゃない。|Not all summoners make their own familiars.
+seen03000:8699||つまり、作る専門の人もいたと言うことだ。|There are specialists whose job is to create them.
+seen03000:8700||なんとなくその辺にいるのを捕まえたりとか、そういうのを想像していたんだが。|I thought you could just capture these familiars wherever.
+seen03000:8701||住んでいたのは、あの学校の地下のような、裏の空間。|But apparently, they live in the other dimension, in places like the school's basement.
+seen03000:8702||魔物使いたちがそこで、集落のようなものを作っていたらしい。|Summoners are known to make little settlements in such places.
+seen03000:8703||そこはいわゆるパワースポットというべきところで、魔物へのエネルギー供給が容易に出来る場所、との事。|These places are power spots, and are therefore able to supply energy to power-hungry familiars.
+seen03000:8704||魔物の作成には持って来いだったんだろう。|Therefore, they make perfect sites for manufacturing familiars.
+seen03000:8705||どんな魔物を作っていたかは今では定かじゃないが、例えばあのクリボイログのような巨大なものは見たことがなかった、とは、ちはやの談。|While Chihaya doesn't know what her father made, she never saw anything as big as Krivoy Rog.
+seen03000:8706||とはいえ、役に立たないような魔物であったなら、個人での作業なんて請け負えないだろう。|Still, they couldn't have been useless. He would've been out of a job otherwise.
+seen03000:8708|Kotarou|「…テンマがミドウに最後に渡してた魔物がいたんだけどさ」|"...Hey, there was this familiar that Tenma gave Midow in his final moments."
+seen03000:8710|Chihaya|「どんなです？」|"What did it look like?"
+seen03000:8712|Kotarou|「ちっこくて…記憶の受け渡しがどうとか」|"Small... and he said something about passing over memories."
+seen03000:8714|Chihaya|「多分、お父さんはそういうのを作ってたんだと思います」|"I think my father made familiars like that."
+seen03000:8716|Chihaya|「そういうのなら、見たことありますから」|"I might have seen them in the past."
+seen03000:8717||作られた魔物は、テンマやミドウみたいなやつらの手に渡っていたのかもしれない。|People like Tenma and Midow might have gotten their hands on those artificial familiars.
+seen03000:8718||そう思うと複雑だった。|I feel conflicted about that.
+seen03000:8719||ちはやは、そんな父親を見ながら育っていった。|Chihaya grew up watching her father make these things.
+seen03000:8720||魔物に触れるのが当たり前の生活。疑問に抱くことすらない。|Familiars were an ordinary fact of life for her. No questions there.
+seen03000:8721||ある日、父親の魔物を見に行ったときの話。|One day, she was visiting her father's familiars.
+seen03000:8722||幼いちはやは、誰にも教わることなく、一匹の小さい魔物との契約に成功した。|And little Chihaya managed to form a contract with a small familiar without anyone telling her how.
+seen03000:8723||それは、ちはやの魔物使いとしての適性の高さを意味する。|That event shows how talented she was as a summoner.
+seen03000:8724||それから魔物と契約することは禁止されたが、その一匹は長くちはやのものとなったようだった。|She was forbidden from forming contracts with other familiars, but that one familiar became hers for a long time.
+seen03000:8725||両親は最初、戸惑っていた。|Her parents were initially troubled.
+seen03000:8726||やがて、父親は。|But in the end, her father said...
+seen03000:8727||「えらいね、ちはや」|"Very good, Chihaya."
+seen03000:8728||ただそう言って、ちはやの頭を撫でた。|And he said it while patting her head.
+seen03000:8729||そして、その場で魔物の扱い方を教わる。|After that, she was taught how to handle familiars.
+seen03000:8730||特に、厳命されたのが、みだりに呼び出したりしないこと。|She was specifically ordered not to call her familiar unless absolutely necessary.
+seen03000:8731||寿命を使う魔物の使役。両親は当然、そのことを知っていたはずだ。|Her parents knew better than anyone else that using familiars ate into your lifespan.
+seen03000:8732||どう思っていただろう。|I wonder how they felt about that.
+seen03000:8733||俺にはわからなかった。|I don't know.
+seen03000:8734||少なくとも、それから数年、ちはやにその魔物以外が与えられなかったことを考えると。|They didn't let Chihaya handle any other familiars for a couple of years.
+seen03000:8735||娘が命を削ることを、快くは思っていなかったのだろう…。|So I guess they weren't eager to see their daughter waste her lifespan away...
+seen03000:8737|Chihaya|「どういう両親だったのか、実を言うとよくわかりません」|"Honestly, I don't know what kind of parents they were."
+seen03000:8739|Chihaya|「いい両親だったのか、悪かったのか…実を言うと、よく覚えてませんから」|"I don't know if they were good or bad... I don't remember."
+seen03000:8741|Kotarou|「そっか…」|"I see..."
+seen03000:8743|Chihaya|「でも、なんとなくですけど…」|"But I do remember one thing..."
+seen03000:8745|Chihaya|「一緒にごはん食べるのが楽しかったような、覚えはあるんですよね」|"I always enjoyed the meals we had together."
+seen03000:8747|Kotarou|「そりゃ、きっといい両親だ」|"They must've been great parents, then."
+seen03000:8749|Chihaya|「そうですか…」|"Really...?"
+seen03000:8750||それからさらに数年。|A few years after that.
+seen03000:8751||ガイアの集落がガーディアンに発見されてしまう。|The Gaia settlement was discovered by Guardian.
+seen03000:8752||そこはガーディアンにとって、魔物という『兵器』の製造工場。重要な拠点だった。|Guardian saw the settlement as a facility which manufactured weapons―familiars. A key location.
+seen03000:8753||襲撃が行われた。|And so, they attacked.
+seen03000:8754||ちはやの両親は、そのときに亡くなった。|Chihaya's parents lost their lives in the assault.
+seen03000:8755||炎上する建物。|The building was consumed by fire.
+seen03000:8756||争う魔物と人。|Familiars and humans fought each other.
+seen03000:8757||ちはやはそれを、魔物を通して見ていた。|Chihaya saw all of it through her familiar.
+seen03000:8758||母親がちはやだけを先に逃がしたのだった。|Her mother only had enough time to let Chihaya escape.
+seen03000:8760|Chihaya|「…敵対する組織は、ガーディアンと呼んでいるらしいです」|"The enemy faction... is called Guardian."
+seen03000:8762|Chihaya|「私達の村…パワースポットは、空間のなかにあったから…」|"Our village... The power spot was located in the other dimension..."
+seen03000:8764|Chihaya|「表沙汰には一切なりません」|"So we never went public with the information."
+seen03000:8766|Chihaya|「お父さんがどんな魔物を作ってたのか知りませんが、それが原因だったのかもしれないし」|"I don't know what kind of familiars my father made, but that might be the reason why they attacked."
+seen03000:8768|Chihaya|「パワースポットを潰すことが、ガーディアンの目的だったのかもしれません」|"Guardian might have been trying to eliminate the power spot altogether."
+seen03000:8770|Kotarou|「真相…知らないのか？」|"You don't know the real reason?"
+seen03000:8772|Chihaya|「さあ。あれから家には帰れなくなっちゃいましたし」|"No. I never returned home after that."
+seen03000:8774|Chihaya|「知って、お父さんが恐ろしいもの作ろうとしてたとか…そうなったほうが怖いですし」|"I was afraid to know... What if my father really was creating terrible things?"
+seen03000:8776|Kotarou|「………」|"......"
+seen03000:8777||結局、村は全滅。|In the end, the village was destroyed.
+seen03000:8778||ちはやは一人だけ逃げのびた。|Chihaya was the sole survivor.
+seen03000:8779||けれど、そこは狭い空間の中。|But she was still stuck in the constrained dimension.
+seen03000:8780||敵の追っ手はさらに伸びてくる。|Her pursuers would soon find her.
+seen03000:8781||魔物使いは見た目じゃ判断できない。貧弱そうな少年が恐ろしい怪物を操ることだってある。|Summoners can't be identified from the way they look. Even a sickly looking boy can control a fearsome monster.
+seen03000:8782||魔物使いだと断定されれば、それは追っ手にとっては強大『かもしれない』敵でしかないのだ。|Her pursuers knew that she might, potentially, become a formidable enemy for them in the future.
+seen03000:8783||逃げた。|And so she ran.
+seen03000:8784||一人の敵と出会った。|She encountered one of the attackers.
+seen03000:8785||とっさに、自分のただ一匹の魔物を放った。|She immediately let her solitary familiar loose at them.
+seen03000:8786||それは足止めにしかならない。|It would only buy her a little bit of time.
+seen03000:8787||けれど、逃げることが出来た。|But it was enough to escape.
+seen03000:8788||敵はちはやを魔物使いと断定。|The attackers marked her as a summoner then.
+seen03000:8789||さらに追ってくる。|And they gave chase.
+seen03000:8790||隠れながら逃げる。|She hid and ran.
+seen03000:8791||そして、一本の木の元に辿り着く。|Until she finally found herself under a tree.
+seen03000:8792||それは、桜の木。|A cherry blossom tree.
+seen03000:8793||その空間に一本だけ立つ、枯れ果てた桜の木だった。|It was the only cherry blossom tree in the other dimension.
+seen03000:8794||ちはやは知る。|Chihaya knew then.
+seen03000:8795||もう、誰も守ってくれる人はいない。|There was no one left to protect her.
+seen03000:8796||助けて。|Help me.
+seen03000:8797||守って。|Protect me.
+seen03000:8798||そう願った。|So she pleaded.
+seen03000:8799||そして…。|And then...
+seen03000:8800||その願いに応えるように、男が現れた。|A man appeared as if answering her pleas.
+seen03000:8801||桜の花びらが舞い踊る中、男は告げる。|Cherry blossom petals fell all around him.
+seen03000:8803|Sakuya|「はじめまして。私の主」|"I am pleased to meet you, my master."
+seen03000:8805|Sakuya|「これからは、私があなたを守ります」|"I shall protect you from now on."
+seen03000:8807|Chihaya|「それで、私は気を失ってしまったみたいで」|"I passed out after that."
+seen03000:8809|Chihaya|「気がついた時は、ガイアの保護施設の中でした」|"I was in a Gaia infirmary by the time I woke up."
+seen03000:8811|Chihaya|「それから、私は…そこでガイアの魔物使いとして生きることになりました」|"I've lived my life as a summoner of Gaia ever since then..."
+seen03000:8813|Chihaya|「もう、住んでたところも帰れなくなって、行く場所もなくて…」|"My home was gone, and I had nowhere else to go..."
+seen03000:8815|Chihaya|「…それしかなかったから」|"...It was the only thing I had at that point."
+seen03000:8817|Kotarou|「………」|"......"
+seen03000:8819|Chihaya|「瑚太朗？」|"Kotarou?"
+seen03000:8821|Kotarou|「いや…」|"It's nothing, I..."
+seen03000:8823|Kotarou|「こういう時、どんな顔してりゃいいのかなって」|"I just don't know what I should say at a time like this."
+seen03000:8824||…重い話だった。|...That was a heavy subject.
+seen03000:8825||両親が小さいころに死んだことは知ってたけど、それでも…。|I already knew her parents died when she was little, but...
+seen03000:8827|Chihaya|「もう平気ですから、そんなに悲しい顔しなくても」|"Oh, you don't have to look so sad. It's all right now."
+seen03000:8829|Kotarou|「…うん」|"...Yeah."
+seen03000:8831|Chihaya|「あ、えーと」|"Umm..."
+seen03000:8833|Chihaya|「じゃあ、この話聞いて、瑚太朗どう思いました？」|"Well, what do you think about it, Kotarou?"
+seen03000:8835|Kotarou|「どうって…」|"What do I think...?"
+seen03000:8837|Kotarou|「お前、辛かったんじゃねえかって…」|"It must have been really hard for you..."
+seen03000:8838||幼いころに、俺がそんな立場に立ったらどうするだろう。|I wonder how I would've turned out in similar circumstances.
+seen03000:8839||…ちはやみたいには育たなかった気がする。|...I definitely wouldn't have grown up to be like Chihaya.
+seen03000:8841|Chihaya|「瑚太朗」|"Kotarou."
+seen03000:8843|Kotarou|「ん」|"Yeah?"
+seen03000:8845|Chihaya|「…ガイアに、入らないんですよね」|"...You're not joining Gaia, are you?"
+seen03000:8847|Kotarou|「そうだな…俺、考え方とか理想とか、そんなのに納得できない」|"No... I just can't agree with their thoughts and ideals."

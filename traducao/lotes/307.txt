@@ -1,0 +1,300 @@
+seen08000:3537|Esaka|「限界まで力を出し切って、はじめて技が向上する瞬間が訪れる」|"It is only when you push yourself to your very limits that you will discover the moment when your skills can improve."
+seen08000:3539|Esaka|「最後の一回、やるか？」|"Shall we have one last go at it?"
+seen08000:3541|Kotarou|「…」|"......"
+seen08000:3543|Kotarou|「やり…ます…」|"Let's..."
+seen08000:3544||体にムチ打って立ち上がる。|I whip my body back up.
+seen08000:3546|Esaka|「いい目だ。普段の貴様は、思考がネガティブ寄りだな」|"I like that look in your eyes. Your thoughts normally veer toward the pessimistic side."
+seen08000:3548|Esaka|「そういうマイナス感情は我々のような者には危険だぞ」|"Such negative emotions are dangerous for beings like us."
+seen08000:3550|Kotarou|「…今は、マイナス気分じゃないです」|"Right now... I don't feel that negativity."
+seen08000:3551||このオッサンからスキルを盗んでやろう、くらいの気持ちはある。|I feel like trying to nab a skill or two from this old man.
+seen08000:3553|Esaka|「…結構」|"...Excellent."
+seen08000:3554||勝つことではなく、学ぶことを意識すべきだと思った。|I think to myself; I ought to prioritize learning, rather than winning.
+seen08000:3555||貴重な機会だ。|This is a valuable experience.
+seen08000:3556||ある意味、実戦経験より重要な体験。|Perhaps even more valuable than live combat experience.
+seen08000:3557||心してやろう。|Let's give this all I've got.
+seen08000:3558||真正面から|From the front
+seen08000:3559||左から|From the left
+seen08000:3560||右から|From the right
+seen08000:3561||飛び込んで|Jump in
+seen08000:3562||ナイフで|Use the knife
+seen08000:3563||拳で|Use fists
+seen08000:3564||蹴りで|Use kicks
+seen08000:3565||頭突きで|Go with a headbutt
+seen08000:3566||急所を狙い|Aim for a vital spot
+seen08000:3567||隙を探して|Look for an opening
+seen08000:3568||気配を消して|Erase my presence
+seen08000:3569||フェイントをおりまぜ|Mix in some feints
+seen08000:3570||連続で攻める|Use a barrage of attacks
+seen08000:3571||一撃に賭ける|Try to land one decisive blow
+seen08000:3572||…タイミング、踏み込み、速度、角度、呼吸。|Timing, footwork, speed, angles, breathing...
+seen08000:3573||動作を構成する諸要素が、一連の動作へと統合されていく。|The various elements that comprise a single movement combine into a series of movements.
+seen08000:3574||江坂さんから見て左手に、俺は身を投じた。|I leap towards Esaka's left hand.
+seen08000:3575||相手は動かない。守りに徹している。|He isn't moving. He plans on defending.
+seen08000:3576||ある一点に、なんだか攻めやすそうな雰囲気を感じ取る。|I focus on the one point that looks to be the most vulnerable.
+seen08000:3578|Kotarou|（…罠か？）|(Is it a trap?)
+seen08000:3579||いや、違う。違うぞこれは…|No, it's not. This is...
+seen08000:3580||罠じゃない。それだけは確かだ。|It's not a trap. I'm sure of it.
+seen08000:3582|Esaka|「…」|"......"
+seen08000:3583||なら、攻める――！|Then I'll attack there!
+seen08000:3584||一気に距離を詰めた。|I quickly close the distance.
+seen08000:3586|Esaka|「ふむ」|"Hmm."
+seen08000:3587||江坂さんの上体が傾いで、攻撃を回避した。|Esaka turns his upper body, dodging my attack.
+seen08000:3588||同時に、刀の柄頭が俺の腹部にめりこむ。|At the same time, the pommel of his sword rams into my gut.
+seen08000:3589||たまらず体をくの字に折り、地面に転がる。|It forces me to bend over, and I fall to the ground.
+seen08000:3590||…またもや一撃決着。どうしようもない。|Yet again, he finishes the match in a single strike. I'm helpless.
+seen08000:3591||よほど手加減されたのか、腹痛はさほど尾を引かなかった。|He probably held back quite a bit. The pain in my stomach recedes quickly enough.
+seen08000:3593|Esaka|「天王寺」|"Tennouji."
+seen08000:3595|Kotarou|「はい」|"Yes?"
+seen08000:3597|Esaka|「横に回られた時、貴様の脅威度が変わったように感じた。偶然か？」|"When you maneuvered to my side, it feels as if your threat level changed. Is it just a coincidence?"
+seen08000:3599|Kotarou|「…自分なりに考えた作戦でしたけど」|"...Well, I put a lot of thought into that plan."
+seen08000:3601|Esaka|「能力を使っていたか？」|"Did you use your ability?"
+seen08000:3603|Kotarou|「いえ、まったく」|"No, not at all."
+seen08000:3605|Esaka|「ふむ」|"Hmm."
+seen08000:3607|Esaka|「なぜ左側に回った？」|"Why did you attack me from the left?"
+seen08000:3608||聞かれて悩む。|Now that he asks, I'm not sure.
+seen08000:3609||閃きです、なんてのが答えになるだろうか？|It was a flash of revelation. Would that be a valid answer?
+seen08000:3610||予言めいた閃きではあったけど、そんなの人からしたらただの山勘と変わりない。|Though it was almost prophetic to me, to someone else it could just be nothing more than intuition.
+seen08000:3612|Kotarou|「…なんとなくです」|"...I just felt like attacking there."
+seen08000:3613||結局、そんな風に言う他なかった。|There's really no other way for me to answer.
+seen08000:3615|Esaka|「…」|"......"
+seen08000:3616||なんだ、こわい目をして…|His eyes look scary...
+seen08000:3618|Kotarou|「まずい判断でしたか？」|"Did I make the wrong decision?"
+seen08000:3620|Esaka|「いや…むしろ、できすぎなくらいだがね」|"No... Rather, it was too perfect an angle."
+seen08000:3622|Esaka|「理由がないとなれば、偶然か。ずいぶんといやな感じだったが」|"If you really don't have any other reason, then I suppose it was just coincidence. A rather disturbing one."
+seen08000:3624|Kotarou|「そ、そんなに良かったんですか？　俺の攻撃」|"Was it really that good? My attack, I mean."
+seen08000:3626|Esaka|「いや、クズだった」|"No, it was garbage."
+seen08000:3628|Kotarou|「………」|"......"
+seen08000:3630|Esaka|「小手先の技に頼りすぎだ。意表を突きたいのはわかるが、危ういな」|"You rely too much on cheap tricks. I know you want to use the element of surprise, but it's too risky."
+seen08000:3632|Esaka|「攻撃はシンプルに力強く行え。駆け引きや心理戦を前提にするな」|"Attacks should be simple, yet powerful. Don't count on gambles or psychological warfare."
+seen08000:3634|Kotarou|「それは、真正面から突撃するのが一番いいってことですか？」|"Do you mean to say that it's best to attack head on?"
+seen08000:3636|Esaka|「猪突猛進をしろというのではない」|"I'm not telling you to charge in recklessly."
+seen08000:3638|Esaka|「効果的な打撃を、短時間に集中して加えること」|"Concentrate on delivering powerful, effective blows in a short period of time."
+seen08000:3640|Esaka|「シンプルで効果的な火力運用こそが、実戦の基本であり奥義だ」|"Simple and effective management of your power is fundamental―and the secret―to real warfare."
+seen08000:3642|Kotarou|「なるほど…」|"I see..."
+seen08000:3644|Esaka|「道場試合とは違う。効果的な力押しがものをいうのが実戦だ」|"It's different from sparring in the dojo. Effective application of brute force is the key to real fights."
+seen08000:3646|Esaka|「このこと、忘れるな」|"Don't forget this."
+seen08000:3647||江坂さんの教え|The Teachings of Esaka: Part 1.
+seen08000:3648||俺の脅威度が変わった…|So my threat level changed...
+seen08000:3649||江坂さんとの力量差が、わずかでも埋まった瞬間があったということだ。|That means the difference in power between Esaka and I had lessened, if only for a fleeting moment.
+seen08000:3650||なぜそんなことが起きたのか、憶測もできない。|I can't even wager a guess as to why that happened, though.
+seen08000:3651||ただ立ち会いの最中、どう行動すれば良いのかわかった瞬間があった。|Just that as we were facing off, there was a brief instant where I knew exactly what to do.
+seen08000:3652||火花のような閃き。発想。|An idea; a flash of inspiration, as short-lived as a firework.
+seen08000:3653||偶然と言ってしまえばそれまでだ。|I suppose it could be written off as nothing more than coincidence.
+seen08000:3654||…だけどあの閃きになら、命だって賭けられる。|But that flash of inspiration could mean the difference between life and death.
+seen08000:3655||迷った時にともしびを目にしたら、誰だってそう思うはず。|Anyone would think the same, if they see a light when they're lost.
+seen08000:3657|Kotarou|（自分でコントロールできたらな…）|(Now if only I could control it...)
+seen08000:3659|Kotarou|「あの！」|"Umm!"
+seen08000:3661|Esaka|「何だ」|"What?"
+seen08000:3663|Kotarou|「…どうすれば、もっと役に立てる人間になれますかね」|"What should I do so that I can be a more useful person?"
+seen08000:3665|Esaka|「ふ…」|"Heh..."
+seen08000:3667|Esaka|「私もかつて、役立たずと呼ばれていた」|"I, too, was once called useless in the past."
+seen08000:3669|Kotarou|「江坂さんが？」|"You were, Mr. Esaka?"
+seen08000:3671|Esaka|「今でも、運動能力では三国にさえ劣るはずだ」|"Even my mobility pales in comparison to Mikuni."
+seen08000:3673|Kotarou|「嘘でしょ…」|"No way..."
+seen08000:3675|Esaka|「だが、それはあくまで英雄としての話だ」|"But that is only if we're talking about being a hero."
+seen08000:3677|Esaka|「兵隊に求められる資質は、英雄のそれとはまったく異なる」|"The qualities required of a soldier are quite different than those required of a hero."
+seen08000:3679|Esaka|「超人は傲慢なものだ。英雄になりたがる。だが私は、兵隊として自分を鍛えた」|"Superhumans are arrogant beings. They want to be heroes, but I trained myself to be a soldier."
+seen08000:3681|Esaka|「天王寺…英雄になるな。兵士であれ」|"Tennouji, don't be a hero. Be a soldier."
+seen08000:3683|Esaka|「それが貴様の生きる道となる」|"That will be your path in life."
+seen08000:3686||ガーディアン勢力で最強の戦闘集団と噂される、バイアーン帯剣緑地騎士団。|The Bayern Knights of the Green Sword. Rumors say that they're the strongest fighting force within Guardian.
+seen08000:3687||以前、森で俺を助けてくれたあの人たちがそうだ。|They're the ones who saved me in the forest.
+seen08000:3688||アグレッサー / 戦技教導 / 部隊だという。|Apparently, they're a tactical training unit.
+seen08000:3689||超人による戦闘技術の考案、実証、指導を行うチームだ。|It's a team that formulates, demonstrates, and teaches combat techniques to superhumans.
+seen08000:3690||江坂さんは、そこの団長でもあるような人なのだ。|Esaka serves as its leader, too.
+seen08000:3691||若い頃は傭兵として紛争地帯で活躍し、|In his younger days, he served as a mercenary in warzones.
+seen08000:3692||ガーディアンに民間警備部門設立の流れを作った功労者でもある。|He was also instrumental in the process of establishing a private security division at Guardian.
+seen08000:3693||だから俺が個人指導を受けることを、公然とひいき呼ばわりする者もいた。|Since I've been getting personal training from him, people have started openly saying that I'm his favorite.
+seen08000:3694||ひいきで結構。|And I honestly don't care.
+seen08000:3695||実際、俺には指導が必要だった。皆の足を引っぱらないためにも。|The truth is, I need this training. Partly because I can't drag everyone else down with me.
+seen08000:3696||昼は訓練に打ち込み、夜は自主的に教本を読みあさった。|I dive into training during the day, and I read through manuals in the evening.
+seen08000:3697||試験前夜でさえ、ここまで熱心にやったことはない。|I've never studied this hard, even when cramming for a test the night before.
+seen08000:3698||足りないものを埋めるのだという決意が、俺を突き動かした。|I'm driven by my determination to fill in what I lack.
+seen08000:3699||俺はもう疑う余地もなく汚染系の超人だ。|Without a doubt, I am a polluter-type superhuman.
+seen08000:3700||この系統の強みは、応用範囲の広さにあるという。|My type's strength is its wide range of adaptability.
+seen08000:3701||直接的な火力には結びつかなくても、幅の広い能力であることが多いそうだ。|Even if it doesn't directly lead to greater combat strength, it often has a breadth of abilities.
+seen08000:3703|Esaka|『派手さには欠けるが、工夫次第ではどんな相手とでも渡り合える』|"Though it isn't as flashy, with a little resourcefulness, you can go toe to toe with just about anyone."
+seen08000:3704||熱意が溝を埋めたのか、俺の成績は長居と並ぶ程度にまでは向上してくれた。|My enthusiasm helps to bridge the gap, and I manage to progress to the point where my evaluation is now on par with Nagai's.
+seen08000:3705||たいした進歩じゃないが、数週間の成果としてはまずまずのはずだ。|It's not much, but it's a good effort in only a few weeks.
+seen08000:3706||訓練、四週間目に突入。|I head into my fourth week of training.
+seen08000:3707||対魔物の本格的なメニューが導入されていた。|They introduce a full curriculum of fighting against familiars.
+seen08000:3708||教官ふたりが獅子舞をやる。|Two of the instructors are dressed up in lion dance costumes.
+seen08000:3709||ビルにたてこもった獅子舞型の魔物を、チームで駆除するという筋書きだ。|The premise is that we're supposed to team up and get rid of the lion-like familiars that are holed up in the building.
+seen08000:3710||冗談めいたノリに、皆気分をゆるめた。|Since it seemed like a joke, everyone takes it lightly.
+seen08000:3711||一番調子こいていたのは今宮だ。|Imamiya takes it the least seriously.
+seen08000:3713|Imamiya|「楽勝じゃね？」|"This is gonna be a cinch."
+seen08000:3715|Imamiya|「獅子舞って、ハンデもらってるようなもんだべ？」|"Those lion dance costumes are like a handicap in our favor."
+seen08000:3717|Nishikujou|「そうなのかな。教官ふたり相手にするって、かなり無理だと思うけど」|"Are they really? Going up against the instructors seems like a pretty impossible task to me."
+seen08000:3719|Nagai|「でも実力は発揮できないはずだよね」|"They should prevent them from using their full abilities, though."
+seen08000:3721|Imamiya|「そうそう」|"Yeah, exactly."
+seen08000:3723|Kotarou|「…そうとは思えないんだけど」|"I'm not so sure..."
+seen08000:3725|Imamiya|「あ、何？　天王寺先生自ら貴重なご意見でも？」|"What's that, O great professor Tennouji? You got a brilliant opinion you wanna share?"
+seen08000:3727|Kotarou|「…ねぇよ」|"You know what? No."
+seen08000:3729|Imamiya|「あっそ、お疲れ」|"Oh, piss off then."
+seen08000:3731|Nishikujou|「待って。言ってみなよ」|"Wait. Why don't we hear it?"
+seen08000:3733|Kotarou|「いいよもう」|"Just forget it."
+seen08000:3735|Nishikujou|「あんたのそういうところ、ちょっとイラつく」|"That side of you pisses me off sometimes."
+seen08000:3736||久しぶりにキツいなと思った一言。|It's been a while since she lashed out at me like that.
+seen08000:3738|Nagai|「言いたいことあるなら、言ってみたら？」|"If you want to tell us something, why not say it?"
+seen08000:3740|Imamiya|「…言えよ。聞いてやるし」|"Just spit it out. We're already listening."
+seen08000:3742|Kotarou|「…」|"......"
+seen08000:3744|Kotarou|「あの獅子舞、ハンデっていうか、同サイズの魔物を再現してるわけだろ」|"The lion dance isn't a handicap. It's more being used to represent a familiar of that size."
+seen08000:3746|Imamiya|「いや、そうだろ。そんなの見りゃわかるし。アホかおめーは」|"I mean, duh? Anyone who isn't blind can see that. Are you stupid?"
+seen08000:3748|Kotarou|「そういう意味じゃない」|"That's not what I'm getting at."
+seen08000:3750|Imamiya|「どんなだよ」|"What is it, then?"
+seen08000:3752|Kotarou|「教官たちの動きは制限されるだろうけど、その分、本気は出してくると思う」|"Because the instructors are limited in their movements, that means they'll be unleashing more of their abilities to make up for it."
+seen08000:3754|Nishikujou|「どうしてそう思うの？」|"What makes you think that?"
+seen08000:3756|Kotarou|「あのサイズの魔物って、半端じゃない」|"Familiars that big... They're no joke."
+seen08000:3758|Kotarou|「虎の魔物がいたとしたら、そいつは実際の虎より強いよ」|"If a tiger familiar exists, then it'll be way stronger than the animal itself."
+seen08000:3760|Kotarou|「俺たちにそのことを指導しようとしてるんなら、ヤバいと思うよ。この訓練」|"If that's what they're trying to teach us, then I think this training exercise is gonna be a real doozy."
+seen08000:3762|Kotarou|「怪我人ひとりふたりくらいで済めばいいけどな」|"Hopefully the worst we'll get is one or two people hurt."
+seen08000:3764|Nagai|「活を入れるためにってこと？」|"Do you mean they also want to give us a wake-up call?"
+seen08000:3766|Kotarou|「ああ、そういうこともあるかもな」|"Yeah. That might be part of it, too."
+seen08000:3768|Nishikujou|「経験者は語るってこと？」|"Is this speaking from experience?"
+seen08000:3770|Kotarou|「…ああ」|"...Yeah."
+seen08000:3771||全員が考え込む顔をした。|Everyone sinks into silent thought.
+seen08000:3773|Nishikujou|「確かに一理あるね…」|"He does have a point..."
+seen08000:3775|Nagai|「訓練中に死んでも…大丈夫なようになってるもんね、私たち…」|"We've already gotten to the point where it's okay for us to die during training, haven't we...?"
+seen08000:3777|Imamiya|「勇者様のご慧眼はさすがっすよねー。ザコじゃなければ」|"The great hero divulges his wisdom! Too bad you're still just a weak little shit."
+seen08000:3779|Kotarou|「………」|"......"
+seen08000:3780||その時、ビルの窓ガラスが割れて誰かが落ちてきた。|Suddenly, I hear a window shatter. Someone falls to the ground.
+seen08000:3781||今訓練を受けている班のひとりだ。|It's someone from one of the squads participating in today's training exercise.
+seen08000:3782||入って三分も経っていない。|It hasn't even been three minutes since they went in.
+seen08000:3783||かろうじて受け身を取ったものの、全身を強く打って悶絶していた。|He barely manages to fall safely, but his entire body is thoroughly beaten. He's writhing in agony.
+seen08000:3785|Imamiya|「…おーい、マジっすか」|"Yo man, seriously?"
+seen08000:3786||いくら俺たちでも頸椎を折れば死ぬ。|Even we'd die if our spines snapped in two.
+seen08000:3787||内臓が破裂すれば助からない。|If our internal organs are ruptured, we won't make it.
+seen08000:3788||この訓練には、そうした危険さえ感じられた。|I can already feel the danger from this training exercise.
+seen08000:3789||三階の窓から獅子舞が顔を出す。|The lion pops its head out from the third-floor window.
+seen08000:3791|Shimizu|「気ぃ抜くと死ぬぞー。気をつけろよー」|"Better watch out. Get careless, and you'll die."
+seen08000:3792||レジャー気分で雑談していた訓練生たちがシンとする。|The other trainees had been chatting like they were out on a little excursion, but that silences them.
+seen08000:3794|Trainee|「おい、ウォームアップしといた方がいんじゃね？」|"Hey, maybe we oughta warm up a bit first?"
+seen08000:3796|Trainee|「そ、そうだな…」|"Yeah, good idea..."
+seen08000:3798|Imamiya|「…くそ、マジでそういうことなのかよっ」|"Damn, so this really is serious!"
+seen08000:3800|Shimizu|「次、今宮班、来い！」|"Next, Imamiya Squad! Get in here!"
+seen08000:3802|Imamiya|「ちょっと待っといてくださいよ…」|"Wait, gimme a minute here..."
+seen08000:3804|Shimizu|「早く来い！」|"On the double!"
+seen08000:3806|Imamiya|「くそ、行くしかねぇ…君らマジで頼む！」|"Shit, we gotta go... I'm counting on you guys!"
+seen08000:3807||そして俺たちは突入するための配置についた。|We arrive at the entry point for the training exercise.
+seen08000:3808||………|………
+seen08000:3810|Imamiya|「…あーくっそムカつく」|"Argh... Dammit."
+seen08000:3812|Nagai|「…無理だって、あんなの…」|"There's no way..."
+seen08000:3814|Nishikujou|「………」|"......"
+seen08000:3815||俺たちは、ボロボロの状態でビルを出た。|We leave the building, bruised and battered.
+seen08000:3816||まるで相手にならなかった。|We didn't even put up a fight.
+seen08000:3817||奇襲を受けて全員死亡判定。|We were ambushed, and everyone was considered dead.
+seen08000:3818||手加減もしてくれていたのだろうが、実感できるものはなかった。|He was holding back from the start, but there was still nothing we could do.
+seen08000:3820|Imamiya|「予想できてても対応できなきゃ意味ねーよな」|"Even if we can predict his attacks, there's no point if we can't counter them."
+seen08000:3822|Nishikujou|「天王寺、次からは気付いたことはもっと早く言いなよ」|"Tennouji, if something catches your attention, tell us sooner, all right?"
+seen08000:3824|Kotarou|「え？」|"Huh?"
+seen08000:3826|Nishikujou|「そういうの言わない方がみんな迷惑すると思うし」|"I think keeping things to yourself will cause more problems instead."
+seen08000:3828|Kotarou|「わ、わかった…」|"O-Okay..."
+seen08000:3829||ふたりが言うように、もっと早く俺が自分の経験則を語っていれば…|Like they said, I should have spoken about my concerns based on my earlier experience.
+seen08000:3830||チームに危機意識が芽生えたかも知れない。|That way, the rest of the team might have had a stronger sense of danger.
+seen08000:3832|Trainee|「よーイマミー、生き残ってんじゃん」|"Yo, Imamy. You're alive, huh?"
+seen08000:3834|Trainee|「おまえにしちゃよくやったよ」|"Not bad, for a team like yours."
+seen08000:3836|Imamiya|「何その上から目線。君ら全員同じ憂き目よ？」|"What, you think you're better than us? You're gonna go through the same shit we did."
+seen08000:3838|Trainee|「いや、おまえでそれなら俺らはもっと健闘できる」|"As if. If that's what you guys came out with, then we'll run rings around you."
+seen08000:3840|Trainee|「おかげで安心したわ」|"Thanks for the confidence booster."
+seen08000:3842|Imamiya|「おーおー言う言う」|"Yeah, you keep talking big."
+seen08000:3844|Imamiya|「一応ね、最下位グループなりに連携っつうもんをさ…」|"We might be the lowest ranked team, but at least we got this thing called teamwork."
+seen08000:3845||今宮は最下層集団にいながら、うまく顔を繋いで友人を作っていた。|Despite being in the lowest ranked group, he still managed to keep his connections and make friends.
+seen08000:3846||以前のような中心人物ではないものの、それだってたいしたものだ。|He isn't the central figure that he used to be, but it's still a pretty big deal.
+seen08000:3848|Kotarou|（俺…本当に超人なのかな…）|(Am I... really a superhuman...?)
+seen08000:3849||ネガティブな思考を頭から振り払う。|I wave away the negative thoughts in my head.
+seen08000:3850||江坂さんにも言われた。|Esaka warned me about that, too.
+seen08000:3851||もっと傲慢なくらいでいいのだ。|I ought to be more arrogant.
+seen08000:3853|Kotarou|（…向上してる。少しずつでも）|(I'm getting better, bit by bit.)
+seen08000:3854||そう考えて自分を励ます。|Gotta think positive thoughts to encourage myself.
+seen08000:3856|Trainee|「マ、マジかよ…！」|"Was that for real?!"
+seen08000:3857||訓練生たちが一斉にざわつく。|The trainees are all abuzz.
+seen08000:3858||皆の注意が訓練ビルに集まった。|Everyone's attention is focused on the training building.
+seen08000:3859||さっき入ったばかりの三国班が、もう出てきていた。|Mikuni's group has already returned despite just going in.
+seen08000:3860||叩き割ったらしきふたつの獅子頭を意気揚々と掲げて、笑っていた。|He's triumphantly holding up a couple of lion heads that look totally smashed up, laughing all the while.
+seen08000:3862|Imamiya|「…おー、三国っちやるやる」|"Ohhh, Mikuni, that sonuvagun... They did it."
+seen08000:3864|Imamiya|「さすがエリート地球人は違うわ」|"Those elite earthlings sure are something else."
+seen08000:3865||教官四人組を倒したのか。|I guess they beat the four instructors.
+seen08000:3866||その当人らは、ばつの悪そうな顔で後から出てきた。|The instructors in question file out of the building, looking embarrassed.
+seen08000:3867||…伸びるのは俺だけじゃない。|I'm not the only one improving.
+seen08000:3868||誰だって伸びるのだ。|Everyone else is, too.
+seen08000:3869||兎と亀の逸話を思い出す。|I recall the fable of the tortoise and the hare.
+seen08000:3870||物語では兎が油断してくれた。|Story goes, the hare got careless.
+seen08000:3871||だがもし兎が努力を怠らないなら、亀は決して追いつけない。|But what if the hare didn't slacken up on the race? The tortoise would never have caught up.
+seen08000:3872||そして世の中、努力を怠らない兎はごまんといるのだ。|And in this world, there are countless hares who don't slack off.
+seen08000:3874|Nagai|「…」|"......"
+seen08000:3875||基礎訓練課程、終了。|Our basic training course is complete.
+seen08000:3876||最終日の夜、組織は俺たちにささやかな宴を用意してくれた。|On the night of the last day, the organization prepared a small party for us.
+seen08000:3877||卒業証書などはない。|No diplomas, though.
+seen08000:3878||訓練を終えたという事実と、多少は向上したスキルだけがそのかわりだ。|All we get is the knowledge that our training has finished, and that our skills have more or less improved along with it.
+seen08000:3879||予算がなかったのか、安っぽい食事と、チープなデザート。|We didn't have the budget for it, so all we get are cheap eats and an equally cheap dessert.
+seen08000:3880||だけど訓練中の禁欲の反動で、どれもやけに美味く感じられた。|But after the privations we went through in training, everything tastes amazing.
+seen08000:3881||誰とも打ち解けて話すことはなかったが、それなりに楽しんだ。|Though I never opened up to anyone about it, I did kind of enjoy the experience.
+seen08000:3882||この後、俺たちは求められる地域に行き、現地の作戦に参加する。|From here on, we'll be deployed to places that need us and join in on local operations.
+seen08000:3883||またそうした職務をこなしながらでも、さらに高度な訓練を受講することもできる。|We can participate in even more advanced training while still on duty wherever we go.
+seen08000:3884||能力を伸ばし、結果を出して生きていく。|You go through life honing your skills and delivering results.
+seen08000:3885||それが超人…狩猟者の生き方だという。|That's the life of a superhuman... Of a hunter.
+seen08000:3887|Shimizu|「いいかおまえら。ルーキーの仕事は、現場で右往左往して迷惑をかけることだ」|"Listen up, everyone. A rookie's job is to run around like a headless chicken on the field and get everyone in trouble."
+seen08000:3889|Shimizu|「だから、迷惑をかけていけよ」|"So go out there and screw things up."
+seen08000:3890||めちゃくちゃなことを語る教官もいた。|Even the instructor's talking crazy.
+seen08000:3892|Imamiya|「いやいや、俺は実戦で輝くタイプですから！」|"No way, man. I'm the kinda guy who shines in a real fight!"
+seen08000:3893||今宮が友人たちとわいのわいの騒いでいた。|Imamiya's chattering with his other friends.
+seen08000:3895|Nishikujou|「ちょっと、やめてよこういう時にナンパとか」|"Really now, hitting on girls at a time like this?"
+seen08000:3896||わかりやすい可愛さの西九条は声をかけられまくっていた。|Nishikujou, being as cute as she is, is getting catcalls from all over.
+seen08000:3897||なんだか卒業式で先輩に告白する下級生みたいなノリだ。|It's like a bunch of underclassmen confessing their feelings to their seniors who are graduating.
+seen08000:3898||ふたりの能力はずいぶんと向上した。|Both their skills have improved drastically.
+seen08000:3899||実戦を積めば、まっとうな狩猟者としてやっていくだろう。|Thrown into a real fight, I have no doubt that they'll perform swimmingly.
+seen08000:3901|Kotarou|（…そういや、長居はどこだ？）|(Oh right, where is Nagai...?)
+seen08000:3902||なんだかんだで、ワーストチームでともにやってきた仲間だ。|All things said and done, we've still been through a lot together as the "worst team".
+seen08000:3903||似たような性格だったため、多少意識する部分もあった。|She's been on my mind a bit since our personalities are kind of similar.
+seen08000:3904||姿をさがしたが、見つからない。|I look around, but there's no sign of her.
+seen08000:3906|Esaka|「天王寺、やっているか」|"Tennouji, how goes things?"
+seen08000:3908|Kotarou|「江坂さん…」|"Mr. Esaka..."
+seen08000:3910|Esaka|「どうした、晴れの日に浮かない顔をして」|"What's all this now? You look awfully glum when it's your day to celebrate."
+seen08000:3912|Kotarou|「江坂さんにはいろいろよくしてもらって感謝してます」|"You've done so much for me. I can't thank you enough."
+seen08000:3914|Kotarou|「けど、あまり向上できなかったような気もしてます」|"But, well... it feels like I still haven't improved enough."
+seen08000:3916|Esaka|「本当にネガティブな奴だな、天王寺」|"You really can be negative, Tennouji."
+seen08000:3918|Esaka|「だが慢心するよりは、良いかも知れん」|"But that may be better than a heart full of complacency."
+seen08000:3920|Kotarou|「慢心する材料が見つからなかったです」|"That's because I can't find anything to be complacent about."
+seen08000:3922|Kotarou|「まったく能力が上がらなかったわけじゃないんです」|"It's not as if my skills haven't improved at all."
+seen08000:3924|Kotarou|「けど、他の連中もちゃんと腕を上げてるから…」|"Just that all my other peers have gotten better, too."
+seen08000:3926|Esaka|「いいか天王寺」|"Look, Tennouji."
+seen08000:3927||江坂さんは俺の肩に手を置いた。|Esaka rests his hand on my shoulder.
+seen08000:3929|Esaka|「いろいろな生き方、役立ち方がある」|"There are many ways of living, many ways to be of help."
+seen08000:3931|Esaka|「確かに三国など、突出した才を持つ者はいる」|"Certainly, there are those whose talents stand out. Those such as Mikuni."
+seen08000:3933|Esaka|「そうした者を組織は重用しもする」|"People like that will end up being appointed to positions of great responsibility by the organization."
+seen08000:3935|Esaka|「そして同時に、三国自身も己が選ばれた者だと自覚する」|"At the same time, Mikuni himself should have realized that he's one of the chosen."
+seen08000:3937|Esaka|「こうした者は、自分ですべてを判断してしまいがちだ」|"Those people tend to make all the decisions by themselves."
+seen08000:3939|Kotarou|「…そうでしょうね」|"...I suppose so."
+seen08000:3940||同じ傾向は、今宮と西九条にだってある。|Imamiya and Nishikujou are probably the same way.
+seen08000:3941||ないのは、俺や長居くらいか…|The only ones who aren't are me and Nagai, I guess...
+seen08000:3943|Esaka|「それでは良い兵士とはなれん」|"People like that won't make good soldiers."
+seen08000:3945|Esaka|「どれほど英雄を擁していようと、独断専行を良しとしては組織としては成り立たん」|"No matter how many heroes we have, an organization cannot stand if all we have are people who act only on their own authority."
+seen08000:3947|Esaka|「烏合の衆となりかねん」|"It becomes nothing more than a bunch of ruffians."
+seen08000:3949|Kotarou|「なら俺は…そういうことはないはずですよ」|"Then I... I won't turn out that way."
+seen08000:3951|Esaka|「うむ。それでいい」|"Mm, excellent."
+seen08000:3953|Esaka|「能力は、人より数倍程度あれば良い。兵隊はそれでいい。今の貴様でも資格はじゅうぶんだ」|"Your abilities only need to be a few times greater than an average person. That's all you need to be a soldier. Right now, you are more than qualified."
+seen08000:3955|Kotarou|「俺でも…」|"But I..."
+seen08000:3957|Kotarou|「でも俺、戦闘用の魔物なんて倒せませんよ？」|"I can't even beat a combat familiar, you know?"
+seen08000:3958||勇者ごっこで討伐してきた偵察・諜報用の個体なら倒してきた。|I've taken down scouting and spying familiars when I used to play hero before.
+seen08000:3959||だがそれらはそもそも、ほとんど戦闘力を持たないのだ。|But those don't even have any real fighting ability in the first place.
+seen08000:3961|Esaka|「連携で倒せば良い」|"You just have to work together to beat one."
+seen08000:3963|Esaka|「そういうことが得意な者がアタッカーをつとめる、などな」|"People who are good at that sort of thing serve as the attackers."
+seen08000:3965|Kotarou|「…はは、なるほど」|"Haha... I see."
+seen08000:3967|Esaka|「そう気落ちするな。これでも褒めている」|"Don't be so down. I am complimenting you, if you couldn't tell."
+seen08000:3968||江坂さんは極端に声をひそめた。|Esaka lowers his voice.
+seen08000:3969||聴覚が極端に優れたヤツでも聞き取れないほどに。|It's so faint that even those with extremely sharpened hearing won't overhear.
+seen08000:3971|Esaka|「…近々、風祭で大きな作戦がある」|"There will be an operation in Kazamatsuri soon."
+seen08000:3973|Esaka|「このキャンプから相当数の者が参加することになるだろう」|"I'm sure there will be quite a few from this camp who will be deployed."
+seen08000:3975|Kotarou|「風祭でですか？」|"In Kazamatsuri?"
+seen08000:3977|Esaka|「あの土地は、古来より重要なガイアの聖地だ」|"That place is important to Gaia. It's been their sacred ground since time immemorial."
+seen08000:3979|Esaka|「成績表のことなど気にするな。貴様の居場所はきっとある」|"Don't fret over your scores. There is a place where you belong."
+seen08000:3981|Kotarou|「でも俺…」|"But I..."
+seen08000:3982||仲間ともうまくやれなかった。|I didn't get along with my team.
+seen08000:3983||チームワークのない人間が、超人的兵士としてやれるものだろうか。|Can someone without any teamwork really work well as a superhuman soldier?
+seen08000:3985|Mikuni|「江坂さん、こっちにも来てくださいよ。みんな話したがってるんですから」|"Mr. Esaka, could you come over here, too? Everyone really wants to talk with you!"
+seen08000:3987|Esaka|「ああ、すまんな。今行こう」|"Ahh, my apologies. I'll be right there."
+seen08000:3989|Mikuni|「外国の話、聞かせてください」|"Could you tell us more about your time abroad?"
+seen08000:3991|Esaka|「ああ、構わんぞ」|"Why, of course."
+seen08000:3993|Kotarou|「…あの、そういや江坂さん」|"Oh right, Mr. Esaka..."
+seen08000:3995|Esaka|「どうした？」|"What is it?"
+seen08000:3997|Kotarou|「長居がいないみたいなんですけど？」|"I can't find Nagai anywhere."
+seen08000:3999|Mikuni|「へえ、君、知らなかったんだ。チームメイトなのに」|"Huh, you didn't know? Even though you're teammates?"

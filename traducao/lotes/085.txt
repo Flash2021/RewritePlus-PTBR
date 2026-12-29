@@ -1,0 +1,300 @@
+seen01030:264|Kotarou|「そりゃ助かります」|"That'd be a great help."
+seen01030:266|Former President|『じゃ、それはやっとくわ』|"Okay, I'll try then."
+seen01030:268|Kotarou|「よろしくお願いします」|"Thank you very much."
+seen01030:270|Former President|『代わりに、当時の会報は全部確実に処分しておくように』|"In exchange, make sure that all of my journals are properly disposed of."
+seen01030:272|Kotarou|「は…仰せつかりました」|"Your word is my command!"
+seen01030:274|Former President|『しかし君、いろいろよくわからないことやってるねえ』|"That said, you sure are into all sorts of weird things."
+seen01030:276|Former President|『魔女探しだの、人集めだの』|"Looking for witches, trying to gather people from other generations..."
+seen01030:278|Kotarou|「自分でも最近かなりアクティブかなーと」|"I was thinking that I've been living pretty actively lately, too."
+seen01030:280|Kotarou|「人生にはそういう時期も必要なんじゃないでしょうかね」|"Everyone should probably go through a period like that, though."
+seen01030:282|Former President|『そ、ちょっと君に会ってみたいな。どーいう人間なのかさ』|"Hm. I'm kind of curious just what kind of person you really are, honestly. I almost want to meet you."
+seen01030:284|Kotarou|「いやいや…ネット越しの出会いは絶対リアルにあったらがっかりしますってば」|"Haha, naw. All Internet meetups just end up in disappointment."
+seen01030:286|Former President|『そういうもんかね…うん、でも君、面白いよ』|"You think so? You sound pretty interesting, though."
+seen01030:288|Kotarou|「そりゃどうも」|"Thanks."
+seen01030:290|Former President|『１０年早く出会ってればなあ…大体ね、こっち方面に冗談でも理解のある人間ってさ、当時にも…』|"If only I had met you ten years ago... To be honest, there weren't many people who could relate to what I was doing back then, even as a joke."
+seen01030:292|Kotarou|「いやいや…」|"You flatter me."
+seen01030:293||…その後、ちょっとの間元会長の愚痴に付き合うことになった。|...I end up listening to her complaints about life for a while.
+seen01030:294||社会人ってのも大変だ。|It's not easy being a member of modern society.
+seen01030:295||つっても知り合いなんかいねえや…。|That said, I don't really know anyone else who can help me with this.
+seen01030:297|Kotarou|（現在の先輩からあたってみるか…）|(Maybe I should start by approaching my seniors at school?)
+seen01030:298||とはいえ、上級生の連絡先なんてのもない。|Though... I don't have contact information for any of them, either.
+seen01030:299||クラスメイトから当たってみることにした。|In the end, I decide to start with my classmates.
+seen01030:300||地道な作業だった。|It's turned into a pretty tedious operation.
+seen01030:301||何軒かは無下に断られた。|Most of the houses are turning me down without hearing me out.
+seen01030:302||話は聞いてくれても、連絡先を教えてくれない、なんてことも間々あった。|Others listen, but still refuse to share their contact information.
+seen01030:304|Kotarou|「ふう…」|"Phew..."
+seen01030:305||すっかり熱くなった携帯を充電器に掛ける。|I stick the charging cord into my overheating phone.
+seen01030:306||…人事は尽くした。後は天命を待つだけだ。|...I did all I could. The rest depends on fate.
+seen01030:308|Kotarou|「よっし、寝るかあ」|"All right. Time to sleep."
+seen01030:309||明日も頑張ろう。|I'll do my best tomorrow.
+seen01030:310||飯の後、やけっぱち気味に井上にも昼のレポート（役人さんの解説文付き）を送っておくと、電話の着信があった。|After dinner, I send my report to Inoue, along with the comments from the lady at city hall. Suddenly, I receive a call.
+seen01030:312|Inoue|『天王寺君、レポート読んだよ』|"Tennouji? I've read your report."
+seen01030:314|Kotarou|「はっ…笑ってくれよ…おもしれえ見せもんだったろ…ははっ…」|"Haah... You can laugh at me. It turned into quite a comedy, huh?"
+seen01030:316|Inoue|『まあ、悪戯って線で間違いはないだろうね』|"Well, I do agree with the prank theory."
+seen01030:318|Inoue|『でも、なーんか引っかかるんだよね…』|"But there's something that doesn't sit right with me."
+seen01030:320|Kotarou|「え？」|"Huh?"
+seen01030:322|Inoue|『なんだか理路整然とし過ぎてない？』|"Doesn't it sound a bit too neat?"
+seen01030:324|Inoue|『ずいぶん色んな骨があったって話だけど、確かに不法投棄されたイベントの展示物って線はありうる』|"You said you found lots of bones, and it's possible that someone disposed of them there after an event or something, but..."
+seen01030:326|Inoue|『…なんだか、完璧過ぎるっていうか…』|"...It just sounds too perfect."
+seen01030:328|Inoue|『あらかじめ用意されてた完璧な言い訳っぽいんだよね』|"Like an excuse that was prepared ahead of time."
+seen01030:330|Kotarou|「つまり…どういうことだってばよ？」|"So, uh... What are you trying to say?"
+seen01030:332|Inoue|『いや、どうもないよ。ただなんとなくそう思っただけ』|"Nothing in particular. I'm just thinking out loud."
+seen01030:334|Inoue|『ま、今回はギリ及第点ってとこかな』|"Well, I'd say you got a passing mark from me today."
+seen01030:336|Kotarou|「評価してもらえることにびっくりだよ」|"I'm surprised to get anything for something as dumb as this."
+seen01030:338|Inoue|『埴輪、あれってひょっとしたら本物かもしれないよ』|"That haniwa might have been real."
+seen01030:340|Kotarou|「うそん。小道具かなんかじゃねえの？」|"Yeah, right. I bet it was just another prop."
+seen01030:342|Inoue|『さあ。実物見ないとだけど、あんなのをそれっぽく土器で作るって難しいと思うよ』|"Well, I can't say for sure until I see it, but it sounds like it'd be very complicated to make a genuine-looking haniwa out of clay."
+seen01030:344|Inoue|『経年感とかまで含めてさ』|"I mean, you've got to make it look old and everything like that."
+seen01030:346|Kotarou|「…ふーむ」|"...Hmm."
+seen01030:347||そういえば、あれだけは中じゃなくて地面から見つかったな。|Thinking back, we found that one above ground, not underneath.
+seen01030:349|Inoue|『恐竜型の埴輪は、空想でもイタズラでもなくて、古代人の信仰から来るものかも知れない』|"That dinosaur-shaped haniwa might be neither a fantasy nor a prank. Maybe some ancient religious artifact?"
+seen01030:351|Inoue|『古代日本にレックスはいたって説はあるんだよね』|"There's a theory that the T. rex existed in ancient Japan."
+seen01030:353|Inoue|『つまり風祭市は、二世紀前後にこの地に隠れ住んでいた宗教人たちの末裔かも知れない…』|"So Kazamatsuri might have originated from the sect that operated in this area around the beginning of our modern calendar."
+seen01030:355|Kotarou|「………」|"......"
+seen01030:356||そんな、まさかな…。|That couldn't possibly be true... right?
+seen01030_m00:1|Kotarou|「この部屋は…」|"This room..."
+seen01030_m00:3|Kotarou|「階段が窓から見えるが、ドアが開かないぞ。資材なんかで塞がれているらしい」|"I can see the stairs through the window, but I can't open the door. A pile of building materials is blocking it."
+seen01030_m00:6|Kotarou|「大体見て回ったと思うが、あんまりネタになりそうなものはなかった」|"We didn't find anything of significance so far."
+seen01030_m00:8|Kotarou|「あとはここに期待するしかない」|"I guess this is our last hope."
+seen01030_m00:11|Kotori|「この裏に階段があるんよね」|"There's stairs behind that door, right?"
+seen01030_m00:13|Kotarou|「ふむ…この資材やらなんやらをどかせば行けそうだが…」|"Yeah... If we could move those concrete blocks, we could open it, but..."
+seen01030_m00:15|Chihaya|「どかせばいいんです？」|"You want to move them?"
+seen01030_m00:16||ひょい、と持ち上げ、そのまま隣に移す。|Chihaya lifts the concrete blocks and lowers them away from the door.
+seen01030_m00:18|Kotori|「さすがの怪力」|"What monstrous power..."
+seen01030_m00:20|Kotarou|「よし、行ってみよう」|"Okay, let's see what's beyond this door."
+seen01030_m00:22||………。 / 二階に上がってきた。|We ascend to the second floor.
+seen01030_m00:24|Kotarou|「む…床がなんかぶよぶよになってるな」|"The floor doesn't look very steady here."
+seen01030_m00:26|Lucia|「気をつけよう。床が抜け落ちるかも…」|"Let's be careful. It might collapse under us."
+seen01030_m00:28|Kotarou|「ああ、特にちはや…」|"Yeah. Especially you, Chihaya."
+seen01030_m00:29||振り返ると。|I glance back.
+seen01030_m00:31|Chihaya|「…もう遅いです～」|"...You're too late."
+seen01030_m00:33|Kotarou|「………」|"......"
+seen01030_m00:34||床が抜けて出来たと思われる穴に落ちて、首だけ出していた。|Her head is peeking from a hole in the floor.
+seen01030_m00:36|Lucia|「ここまで見事にハマると、もはや才能じゃないか？」|"Your ability to end up in trouble is like a special talent at this point."
+seen01030_m00:38|Chihaya|「そんな才能いりませんし、ないですからっ」|"I don't want a talent like that! And I don't already have it, either!"
+seen01030_m00:40|Kotori|「出来る！　ちーちゃん出来る出来る！！」|"You can do it, Chii! Yes, you can!"
+seen01030_m00:42|Kotarou|「シューゾーはもういい」|"Enough of that."
+seen01030_m00:44||■マッピー／既読■　ID:| (Z
+seen01030_m00:48|Kotarou|「瓦礫だ…特に目ぼしい物はない」|"It's just a bunch of rubble. Nothing in particular stands out."
+seen01030_m00:51|Kotarou|「しかし、自然にこんな崩れ方をすることはまずない。どっかの力を持て余した馬鹿がやったんだろうな」|"That said, there's no way all of this could've naturally fallen apart. It must've been the work of some fool with too much energy to spare."
+seen01030_m00:54|Kotarou|「臭う…」|"It smells."
+seen01030_m00:56|Kotarou|「これは、サイズからして猫のフンだろうか。ここに住み着いているのかもしれない」|"From the size, I'd guess that it's cat excrement. I wonder if there's one living here."
+seen01030_m00:58|Kotarou|「猫がいるということは、その餌となるものもいるわけで…」|"And if there's a cat, there must be a source of food, too."
+seen01030_m00:60|Kotarou|「…女性陣には黙っておこう」|"...I better keep this a secret from the girls."
+seen01030_m00:63||■マッピー／既読■　ID:| (Z
+seen01030_m00:67|Kotarou|「朽ち果てた机や椅子が散乱している」|"Rotten desks and chairs are scattered around the room."
+seen01030_m00:69|Kotarou|「フレームが錆びてボロボロになっている…座ったりしたら折れてしまいそうだ」|"I feel like they'd fall apart the moment I touched them."
+seen01030_m00:72|Kotarou|「ちはや、座ってみてくれ」|"Chihaya, try sitting on that chair over there."
+seen01030_m00:74|Chihaya|「壊れそうじゃないですかー」|"It looks like it's about to fall apart!"
+seen01030_m00:77|Kotarou|「じゃあ俺が座る」|"Then I shall sit in it."
+seen01030_m00:79|Kotori|「あ」|"Ah."
+seen01030_m00:82|Kotarou|「ズコー！」|"Gyah!"
+seen01030_m00:84|Kotarou|「うっひゃあ！　やっちまったぁー！」|"Uhyah! I did it again!"
+seen01030_m00:88|Kotarou|「…インパクトが足りなかったのか、全く受けなかった」|"...No one got it. I guess it lacked impact."
+seen01030_m00:91|Kotarou|「今度はインパクトのある崩れ方をしよう」|"I'll make it collapse in a more impactful way this time."
+seen01030_m00:93|Kotarou|「椅子の上に乗って踊ることにする」|"I'll jump on the chair and start dancing on it."
+seen01030_m00:95|Kotarou|「Ｓ！　Ｎ！　Ａ！　Ｐ！　アイアムスナアァァーーップ！」|"S! N! A! P! I AM SNAAAAAAAAAAAAAP!!!!"
+seen01030_m00:98|Kotarou|「ズコー！」|"Gyah!"
+seen01030_m00:100|Sizuru|「………」|"......"
+seen01030_m00:102|Kotarou|「まだ足りない……」|It still isn't enough.
+seen01030_m00:105|Kotarou|「よし、椅子の上でムーンウォークだ」|"All right, I'm gonna moonwalk on this stupid chair."
+seen01030_m00:107|Kotarou|「トゥッチートゥッチーアーォウ！　パラッパパラーズクデンッデンデデン！」|"Who's the smooth criminal?! Are you okay, Annie? Annie! Yay!"
+seen01030_m00:109|Kotarou|「パウ！」|"Pow!"
+seen01030_m00:112|Kotarou|「ズコー！」|"Gyah!"
+seen01030_m00:114|Lucia|「何をしてるんだお前は…」|"What's wrong with you...?"
+seen01030_m00:116|Kotarou|「評価は得られなかったが俺は楽しかった」|"My efforts are unappreciated, but at least I had a good time."
+seen01030_m00:119|Kotarou|「椅子がもうなくなってしまった」|"I broke all of the chairs already."
+seen01030_m00:122||■マッピー／既読■　ID:| (Z
+seen01030_m00:126|Kotarou|「トイレだ…便器は洋式だ。当然水なんかは流れていないが、これといって異臭はしない」|"It's a western bathroom. There doesn't seem to be any running water here, but it doesn't stink, either."
+seen01030_m00:129|Kotarou|「ん、天井が抜けている。どうやら板が外れて天井裏が覗けるらしい」|"Hm? There's a hole in the ceiling. It looks like one of the planks fell off."
+seen01030_m00:131|Kotarou|「…見なきゃいけないでしょうか」|"...Do I have to check it out?"
+seen01030_m00:134|Kotarou|「見るのか…」|"I guess I do..."
+seen01030_m00:136|Kotarou|「足場は便器しかないな…」|"I've got nothing but the toilet to step on."
+seen01030_m00:138|Kotarou|「よっ」|"Huff."
+seen01030_m00:140|Kotarou|「………」|"......"
+seen01030_m00:142||ばき。|*CRACK*
+seen01030_m00:144|Kotarou|「ぐわあっ！　べ、便座が割れる！！」|"Gwah! Th-The toilet's cracked!"
+seen01030_m00:146|Sizuru|「どうしたコタロー！」|"What happened, Kotarou?!"
+seen01030_m00:148|Kotarou|「た、助けてくれ！　便座が！」|"H-Help! The toilet has...!"
+seen01030_m00:150|Sizuru|「これで何とかするんだ！」|"Use this!"
+seen01030_m00:152|Kotarou|「よし、ベンザをブロックだ！　これで便座を防御できる！」|"Roger! I'll block it with this! I can protect the toilet now!"
+seen01030_m00:154|Kotarou|「何一つ現状に関係ねええぇーーっ！！」|"THAT WON'T HELP ME IN MY PRESENT SITUATION!!!!"
+seen01030_m00:156||がっしゃーん！|*CRASH*
+seen01030_m00:159|Kotarou|「錠剤では物理的に崩れる便座をブロックすることは出来ない」|"Cleaning tablets won't stop a toilet from crumbling apart."
+seen01030_m00:162||■マッピー／既読■　ID:| (Z
+seen01030_m00:166|Kotarou|「…これは」|"This is..."
+seen01030_m00:168|Kotarou|「なぜあらゆるところに出現するのか謎だが…えろほんだ」|"I've got no idea why they keep appearing everywhere, but it's a porn mag."
+seen01030_m00:170||――――求めよ。さすれば我は現れん――――|――Seek me, and I shall manifest――
+seen01030_m00:172|Kotarou|「思春期の少年が、心の中で誰もが崇め奉る、太陽神エロホム様のお導きだ」|"It must be the guidance of Erohim, the deity that all pubescent boys worship deep within their hearts."
+seen01030_m00:175|Kotarou|「危険だがこっそり中身をチェックする」|"Being too obvious would be dangerous in this group, so I'll just take a little peek."
+seen01030_m00:177|Kotarou|「………」|"......"
+seen01030_m00:179|Kotarou|「これは…８７点だ！」|"This is... a 9/10!"
+seen01030_m00:181|Kotarou|「この巡り合わせを神霊エロホム様へ感謝いたします！」|"I thank you, Erohim, for leading me to this boon."
+seen01030_m00:184|Kotarou|「馬鹿な…持ち帰るというのか？」|"Are you saying... I should take it with me?"
+seen01030_m00:186|Kotarou|「女性陣に見つかれば部活崩壊の危機ですらあるぞ…」|"If the girls find out, it might result in the collapse of our club."
+seen01030_m00:188|Kotarou|「今は諦めよう」|"I'll give up for now."
+seen01030_m00:191|Lucia|「静流、何か見つけたのか？」|"Sizuru? Did you find something over there?"
+seen01030_m00:193|Kotarou|「あっ！」|"Ah!"
+seen01030_m00:195|Sizuru|「えろほんだ」|"It's a porn magazine."
+seen01030_m00:197|Lucia|「なっ…そ、そんなもの、処分しろ！」|"Wha...! Th-Throw it away!!"
+seen01030_m00:199||ぽーい。|*crunch*
+seen01030_m00:201|Kotarou|「え、エロホム様ぁあぁぁぁああぁーっ！！」|"E-EROOOOHIIIIIIM!!"
+seen01030_m00:204|Kotarou|「神霊エロホム様はもう現れない。神は死んだのだ」|"Erohim is no longer here. God is dead."
+seen01030_m00:209||■マッピー／既読■　ID:| (Z
+seen01030_m00:213|Kotarou|「げふっ…ほこりっぽい…」|"Khehh... This room's full of dust."
+seen01030_m00:216|Kotarou|「ん…これは…」|"Hm? This is..."
+seen01030_m00:218|Kotarou|「け、拳銃…！」|"A-A pistol!"
+seen01030_m00:220|Kotarou|「…と思ったらモデルガンだ」|"...Oh wait, it's just a model gun."
+seen01030_m00:223|Kotarou|「撃ってみよう」|"Let's try shooting it."
+seen01030_m00:225|Kotarou|「…何も起こらない」|"...Nothing happened."
+seen01030_m00:227|Kotarou|「ん？　銃口から…」|"Hm? There's something coming out of the muzzle."
+seen01030_m00:229||にょろり。|*squirm*
+seen01030_m00:231|Kotarou|「………！」|"...!"
+seen01030_m00:233|Kotarou|「げじ……いや、むか……？」|"Is this a... centipede...?!"
+seen01030_m00:235|Kotarou|「何も見てない何も見てない何も見てない」|"I saw nothing. I saw nothing. I saw nothing."
+seen01030_m00:238||■マッピー／既読■　ID:| (Z
+seen01030_m00:242|Kotarou|「ここは…」|"This is..."
+seen01030_m00:244|Chihaya|「あのー」|"Umm..."
+seen01030_m00:246|Kotarou|「ん？」|"Hm?"
+seen01030_m00:248|Chihaya|「お札見つけました。額縁の裏に」|"I found a paper talisman on the other side of the frame."
+seen01030_m00:250|Kotarou|「………」|"......"
+seen01030_m00:252|Kotarou|「だ、誰かっ！　除霊スキルを持ってる人！」|"W-We need someone with exorcist powers immediately!"
+seen01030_m00:254|Kotori|「落ち着きなよ」|"Calm down."
+seen01030_m00:256|Kotarou|「ん」|"Hm?"
+seen01030_m00:258|Kotori|「商売繁盛って書いてあるよこれ」|"It says 'good luck with business'."
+seen01030_m00:260|Kotarou|「………」|"......"
+seen01030_m00:263||■マッピー／既読■　ID:| (Z
+seen01030_m00:267|Kotarou|「今上ってきた階段だ。引き上げるときにはここから出よう」|"We came up these stairs. Let's use them on our way back."
+seen01030_m00:270|Kotarou|「まだ何も見つけてないぞ」|"We haven't found anything yet."
+seen01030_m00:272|Kotarou|「もうちょっと探そうぜ」|"Let's look for a little longer."
+seen01030_m00:275|Kotarou|「じゃあ、出るか…」|"Guess it's time to go..."
+seen01030_m00:278|Kotarou|「擬人化された動物の人形が落ちている…」|"There's a doll of an anthropomorphic animal lying on the floor."
+seen01030_m00:280|Kotarou|「………」|"......"
+seen01030_m00:282|Kotarou|「中になんかの機械が入っているが、もう壊れてしまって動かないようだ」|"It has some sort of mechanism inside, but it's broken."
+seen01030_m00:285|Kotarou|「小鳥、これ何の機械かわかる？」|"Kotori, do you know what mechanism this is?"
+seen01030_m00:287|Kotori|「ごめん、見たことないよ」|"Sorry. I haven't seen anything like it before."
+seen01030_m00:289|Kotarou|「ここじゃなんだかよくわからんな…」|"Yeah, I can't make it out too well in the dark, either."
+seen01030_m00:292|Kotarou|「ちはや、少しちはやフラッシャーで辺りを照らしてくれないか」|"Chihaya, could you use Chihaya Flash to light up our surroundings real quick?"
+seen01030_m00:294|Chihaya|「いやそんなのも出ないですけど…」|"I can't do stuff like that..."
+seen01030_m00:296|Chihaya|「懐中電灯なら」|"But if you need a flashlight..."
+seen01030_m00:298||ピカッ。|*click*
+seen01030_m00:300|Kotarou|「掛け声がない！　『ちはやフラッシャァアァーーッ！』くらいのことは言ってみせてくれよ！」|"What are you doing?! You've got to bellow 'CHIHAYA FLAAAAAAAAAAAAAAAASH!' from the bottom of your lungs at a time like this!"
+seen01030_m00:302|Chihaya|「何でそんなんでダメ出しされなきゃいけないんですかっ」|"Why do I have to listen to you complaining about something like that?!"
+seen01030_m00:305|Kotarou|「ちはやフラッシャーにより構造を確認してみたが、残念ながらなんだかわからなかった」|"I had a good look at the mechanism thanks to the Chihaya Flash, but unfortunately, I couldn't really figure it out."
+seen01030_m00:308||■マッピー／既読■　ID:| (Z
+seen01030_m00:312|Kotarou|「一階よりさらに朽ちている。ガラクタで塞がれていたせいで、誰も入ってくる人がいなかったんだろう…」|"This looks even worse than the first floor. I guess nobody could access the second floor because of the rubble in front of the door, though."
+seen01030_m00:315||■マッピー／既読■　ID:| (Z
+seen01030_m00:319|Kotarou|「埃で足跡がつく。マスクでも持ってきたほうがよかったか…」|"I can see my footprints in the dust. I wish I brought a mask."
+seen01030_m00:322||■マッピー／既読■　ID:| (Z
+seen01030_m00:326|Kotarou|「一階も薄暗かったが、二階はさらにひどい。窓に板が打ち付けてあって光が遮断されているようだ」|"It was dark on the first floor, but this is on a whole other level. All the windows are boarded up, so no light reaches here."
+seen01030_m00:329||■マッピー／既読■　ID:| (Z
+seen01030_m00:333|Kotarou|「これは…また落書きだと！？」|"This is... more graffiti?!"
+seen01030_m00:335||『死ろす』|"I'll die you."
+seen01030_m00:337|Kotarou|「なんかこう、一瞬でへなーんって気持ちになった」|"My fear vanished in a single moment."
+seen01030_m00:340||■マッピー／既読■　ID:| (Z
+seen01030_m00:343||■マッピー／コンプリート■ / ばさばさばさっ。|*FLAP* *FLAP* *FLAP*
+seen01030_m00:345|Kotarou|「なんだ！？」|"What is that sound?!"
+seen01030_m00:347|Sizuru|「こうもりさんのようだ」|"It's Mr. Bat."
+seen01030_m00:349|Kotarou|「ああ…夕方とか飛び回ってるけど、こういうとこに住んでたんだな…」|"Ah... They're more active in the evening. I guess it makes sense for some to live here."
+seen01030_m00:352|Lucia|「ん、人形が落ちてるな」|"Hm? There's a doll on the floor."
+seen01030_m00:354|Lucia|「薄汚れているが…可愛い人形じゃないか」|"It looks pretty cute despite all the dirt."
+seen01030_m00:356|Sizuru|「あ」|"Ah."
+seen01030_m00:358|Lucia|「どうした」|"What's wrong?"
+seen01030_m00:360|Sizuru|「…その人形の黒い粒…」|"The black stains on that doll..."
+seen01030_m00:362|Lucia|「ああ、何かついているがなんだ？　土か何かじゃ」|"Ah, I see. It almost looks like mud."
+seen01030_m00:364|Sizuru|「こうもりのふ」|"It's bat excrement."
+seen01030_m00:366|Lucia|「ひっ…ふ、不潔不潔不潔ッ！！」|"Eek! G-GROSS! GROSS! GROSS!!"
+seen01030_m00:368||ぽーい。|*WHAP*
+seen01030_m00:370|Kotarou|「ばふっ」|"Gyah!"
+seen01030_m00:371||人形が俺の頭を襲った。|A doll just punched me in the face.
+seen01030_m00:374|Kotarou|「………」|"......"
+seen01030_m00:376|Lucia|「よ、寄るなぁっ！」|"S-Stay away!"
+seen01030_m00:378|Kotarou|「あんたのせいでこうなってよく言うわ…」|"You're the one who made me like this..."
+seen01030_m00:380|Kotarou|「むかついたので追いかける」|"Your attitude pisses me off, so I'm going to chase you to relieve my indignation."
+seen01030_m00:382|Lucia|「ああぁっ、わ、悪かったのは私だからこっち来るなぁっ！」|"Ahh, it was all my fault, I admit it! Please just stay away!"
+seen01030_m00:384|Sizuru|「仲良くケンカしている二人であった」|"And so, the two fought like friends."
+seen01030_m00:387||■マッピー／既読■　ID:| (Z
+seen01030_m00:391|Kotarou|「窓に打ち付けてある弱そうな板を引っぺがして、屋根の上に出てみた」|"I ripped the weaker planks off the windows and made it to the roof."
+seen01030_m00:393|Kotarou|「下の広間の真上だ。なんか無いだろうか…」|"I'm right above the wide area on the first floor. I wonder if there's anything interesting around here."
+seen01030_m00:396|Kotarou|「何か、プラスチックのコンテナケースが落ちている」|"There's a plastic container lying on the floor."
+seen01030_m00:398|Kotarou|「開けてみるか…」|"Let's see what's inside..."
+seen01030_m00:400|Kotarou|「…なにか書類とかの雑多なものが入っている…ん？」|"There's some papers and other junk inside... Hm?"
+seen01030_m00:402|Kotarou|「これは…ものすごく古いオカルト雑誌だ」|"This... looks like an ancient occult magazine."
+seen01030_m00:404|Kotarou|「ここにいた人の趣味だろうか？」|"I guess whoever lived here was into that kind of stuff."
+seen01030_m00:406|Kotarou|「なんと…読者ページに女子高だった頃の風祭学院の投稿があるぞ」|"Oh, it has a contribution corner from Kazamatsuri Academy while it was still an all-girls school."
+seen01030_m00:408||ネタ『七不思議の６　理科室で歩くアレ…？』を入手した！|You've received Clue "Wonder #6, Something Moving in the Lab!"
+seen01030_m00:410|Kotarou|「風祭学院の前身時代のネタだ。使えるかはわからないけど、これはきっとものすごくレアだぞ」|"This is from ages ago, so I don't know if I can still use it, but it must be a super rare clue nonetheless."
+seen01030_m00:413||■マッピー／既読■　ID:| (Z
+seen01031:3||１０月３１日(日)|Sunday, October 31st
+seen01031:4||見知らぬ森には、得体の知れない深みがある。|All larger forests possess unknown depths that are barely traversed by human feet.
+seen01031:5||存在感のある太い木々、樹冠を透けてくるまばらな陽光、苔むした岩、湿った地面。|Tall, thick trees, faint sun filtering through the foliage, moss-covered rocks, moist ground...
+seen01031:6||大自然という言葉には、豊かでおおらかで優しいイメージがある。|The word "nature" has a rich and gentle ring to it.
+seen01031:7||実際に踏み入ってみると、印象の違いに誰もが驚く。|However, that impression doesn't last long once you set foot into it.
+seen01031:8||豊かではあっても優しさなどは微塵もないためだ。|It might be rich, but gentleness disappears with your first mosquito bite.
+seen01031:9||おどろおどろしく、薄暗く、冷たく、よそよそしく、そして残酷さを秘めた無関心さを強く感じた。|In reality, nature is muddy, dark, chilly, and packed with cold-blooded cruelty.
+seen01031:10||残酷さを秘めた無関心、とは、要するに虎視眈々と狙っているということ。|It uses every opportunity to attack you.
+seen01031:11||^|Forests always hunger for nutrition.
+seen01031:12||森はいつでも養分が欲しい。 / だから死体が欲しい。|And few things fulfill that purpose better than cadavers.
+seen01031:13||森に迷い込んだ者を、すぐにでも死体にしたい。|That's the fate it wishes upon all who wander inside.
+seen01031:14||だけどそんな素振りは少しも見せない。|Still, they're usually not quick to betray their intent.
+seen01031:15||奥深くまで迷い人を誘い込むために。|That way, poor lost souls can be drawn even deeper inside.
+seen01031:16||大自然の両腕に包まれた時の感想は、だいたい以上のようなものだ。|That's more or less the feeling one gets while stranded in the midst of true nature.
+seen01031:17||歩き慣れた森なら、ここまで怯えることはないのだが…|A familiar forest gives fewer reasons to be afraid, but...
+seen01031:18||大蛇がいるとして、それはあるいは、森の敵意の化身なのかも知れないと感じた。|You never know when you'll step on a large venomous snake.
+seen01031:19||だからひとりで来た。|As such, I came alone.
+seen01031:20||少しだけ歩いて、マッピーを立ち上げる。|I check the Mappie app after walking for a bit.
+seen01031:21||ヘルプコマンドから接続走査を実行し、正常に機能していることを入念に確かめる。|I've been running connection checks from the help menu repeatedly to make sure it's working properly.
+seen01031:22||三度確認して、やっと安心できる。|After the third successful test, I let out a sigh of relief.
+seen01031:23||一応コンパスや地図は持参してきた。|I brought a map and a compass in case of the worst, too.
+seen01031:24||食糧、水も忘れていない。|I didn't forget food rations and water either.
+seen01031:25||緊急食として板チョコ三枚をデイバッグに忍ばせてある。|I've even got three packages of chocolate for emergency use.
+seen01031:26||けどやっぱり命綱は携帯だ。|That said, the phone is still my main lifeline.
+seen01031:27||いざという時でも、携帯があればなんとかなるものだ。|I can handle myself in most situations as long as I have it by my side.
+seen01031:28||充電池もちゃんと持ってきている。|I even packed an extra battery.
+seen01031:30|Kotarou|「ポイントＡだな」|"Okay, seems like I reached Point A."
+seen01031:31||マップ上で、そこを基点に定める。|Yep, I reconfirmed it on the map, too.
+seen01031:32||ケミカルライトのスティックを折って、見晴らしの良い地面に突き刺す。|I crack a glow stick and press it into the ground.
+seen01031:33||化学反応が起こるまでの短い時間で、ペットボトルから水分補給をした。|While waiting for the chemical reaction to do its job, I take a sip of water.
+seen01031:34||目線を横にずらすと、３０センチほどの何かを引きずったような跡が、奥に向かって伸びている。|I turn my gaze about thirty centimeters to the side and notice the traces of something being pulled further into the woods.
+seen01031:35||用水路を出たそいつは、地面の上を這って森に去ったのだ。|It's most likely something that slithered out of the stream and into the forest.
+seen01031:36||そいつを一体どう呼ぼうか？|What should I even call it?
+seen01031:37||単なる大蛇？|A big snake?
+seen01031:38||あるいは中生代から生き残った恐竜の子孫？|Or the offspring of a dinosaur?
+seen01031:39||正体がわからないのだ。|I have no idea what it was.
+seen01031:40||だったらそれは、森の魔物だった。|It's just a beast of the forest.
+seen01031:42|Kotarou|「…魔物調査団」|"...The Monster Investigation Unit."
+seen01031:43||口にすると、途端に嘘くさい。|It sounds pretty fake when I try vocalizing it.
+seen01031:44||だがまあ、怪しさも含めてオカ研だろう。|But, well... It's a part of the Occult Research Society, I suppose...
+seen01031:45||ケミカルスティックが鈍く輝きはじめた。|The glow stick begins emanating dull light.
+seen01031:46||移動を再開することにする。|I resume moving.
+seen01031:47||這いずる跡が途切れた。|The slithering trail ends...
+seen01031:48||途中に小川があったせいだ。|...And a stream is blocking my path.
+seen01031:49||幅２メートルほどのささやかな流れだが、向こう岸には跡がない。|It's no more than two meters wide, but there's no trail on the other side.
+seen01031:50||水の流れに乗るか逆らうかして、方向を変えたのだ。 / 焦る。|Whatever creature it is, it changed directions here, either going downstream or against the flow.
+seen01031:51||ひとまずケミカルライトを設置した。|I'm not sure what to do.
+seen01031:52||上流方向か、下流方向かに沿って移動する必要があった。|For starters, I place a glow stick at the end of the trail.
+seen01031:53||^|I have to choose a direction.
+seen01031:54||進むごとに川幅は増していく。|The further I walk downstream, the more it'll widen.
+seen01031:55||いずれどこかの川にぶち当たるのだろう。|It'll eventually turn into a proper river.
+seen01031:56||魔物は、そうした激しい水流に戻っていったのだろうか？|Would the beast really go upstream if the flow is this strong, though?
+seen01031:57||水中に行かれると調査も続けようがない。|I have no way of following its trail underwater.
+seen01031:58||陸地に出た痕跡があったからこそ、日曜を潰してまで調査に来たのだ。|I only decided to sacrifice my Sunday chasing this thing because I found its trail to begin with.
+seen01031:59||この手の調査は無駄骨ばかりだ。|My investigations are always running into walls.
+seen01031:60||仲間と一緒に調査する時は、それでも良かった。|If my friends were here, I'd probably give up.
+seen01031:61||でも今日は、ひとりで来ている今日だけは、執着が捨てきれない。|But alone, I have a much harder time letting things like this go.
+seen01031:63|Kotarou|「…よし」|"...Okay."
+seen01031:64||杞憂だった。|Guess I worried myself over nothing.
+seen01031:65||巨体の移動痕跡を発見した。|I've picked up the trail again.
+seen01031:66||小川の途中から、陸地に向かって折れている。|It winds its way out of the stream over there.
+seen01031:67||清流を上流に向かって移動し、ここで陸に上がったようだ。|Looks like the beast went upstream a bit before returning to solid ground.
+seen01031:68||森の奥に向かっている。|The trail continues deeper into the forest.
+seen01031:69||暗がりに。|Into the darkness.
+seen01031:70||より険しい土地に。|Into even tougher terrain.
+seen01031:72|Kotarou|「…気合いだ」|"...I can't turn back now."
+seen01031:73||さすがに勇気がいる。|Moving forward is gonna take some courage.
+seen01031:74||身一つで自然に挑むというのは、こんなにも不安だ。|I didn't realize how scary it is to challenge unfettered nature by yourself.
+seen01031:75||ペットボトルの中身を飲み干す。|I drink the remainder of my plastic bottle's contents.
+seen01031:76||そして清流にひたして中身を満たした。|Then, I refill it with water from the stream.
+seen01031:77||マッピーをチェック。食糧をチェック。|I check Mappie again, as well as my food rations.
+seen01031:78||懐中電灯がちゃんとつくか調べる。|My flashlight is working fine, too.
+seen01031:79||まだ行軍は可能。|Guess I can still continue.

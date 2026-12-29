@@ -1,0 +1,300 @@
+seen01031:487|Kotarou|「会長はここに住んでる疑惑があってですね…」|"So, um... I'm starting to suspect that you're living here..."
+seen01031:489|Akane|「住んでいるのよ」|"I am."
+seen01031:491|Kotarou|「そこまで女子校生は自堕落になれるもんなんですかね」|"But can a high school girl really fall that far?"
+seen01031:493|Akane|「通学が難儀ね」|"Going to school is too much trouble."
+seen01031:495|Kotarou|「俺だって面倒ですけどね…ていうか誰でも面倒ですけどね」|"I don't like it, either. I doubt anyone does."
+seen01031:496||朱音は珍しく、悪戯っぽく笑う。|Akane shows me a rare mischievous smile.
+seen01031:498|Akane|「…羨ましい？」|"...Are you jealous?"
+seen01031:500|Kotarou|「いや、全然そういう流れじゃなかった…」|"I don't think that's where the conversation is going."
+seen01031:501||現実的なようでいて、やっぱり不思議な人だよ。|She's painfully realistic, yet still mysterious at the same time.
+seen01031:503|Akane|「ところで、やけにみすぼらしいのね」|"Speaking of which, you look even more miserable than usual."
+seen01031:505|Kotarou|「森行ってたんです」|"I went to the forest."
+seen01031:506||調査について話した。|I tell her about what happened earlier.
+seen01031:508|Akane|「ひとりで…おまえ、本気すぎるわね」|"You went all alone? You know... You're taking this a bit too seriously."
+seen01031:510|Kotarou|「なんとなくそんな気分で」|"I just felt like it today."
+seen01031:512|Kotarou|「でもすげえ収穫あったんで…結果オーライかも」|"That said, I found something interesting, so it wasn't all bad."
+seen01031:514|Akane|「収穫ですって？」|"What do you mean?"
+seen01031:516|Kotarou|「みんなで行ってたら、部活のネタってことになっちゃうから」|"It would be something that'd belong to the club if we all found it together..."
+seen01031:518|Kotarou|「このネタ、ちょっと真面目に記事にして、バイト用に回してみようかなって」|"...but since I found it myself, I can use it for an article for my part-time job."
+seen01031:520|Akane|「………」|"......"
+seen01031:522|Kotarou|「写真は…よし、写ってるな」|"Let's see... Yeah, the pictures are looking pretty good, too."
+seen01031:524|Akane|「見せて頂戴」|"Let me see."
+seen01031:526|Kotarou|「これです」|"Here."
+seen01031:527||保存した画像を見せる。|I open one of the pictures on my phone.
+seen01031:529|Akane|「………」|"......"
+seen01031:531|Akane|「…ハッキリとはわからないけど、大きな生き物の死骸に見えなくもない、といったところね」|"...I can't tell from this alone, but I suppose it does somewhat look like a carcass of a large creature."
+seen01031:533|Kotarou|「頭部の形なんかから、大蛇説はちょっと疑わしいんですけどね」|"I thought it was a snake, but I gave up on that after seeing its head."
+seen01031:535|Kotarou|「ちょっとしたスクープでしょ？」|"It's quite the scoop, don't you think?"
+seen01031:537|Akane|「おまえのバイト、確か市内の…」|"You said you were working for the town's..."
+seen01031:539|Kotarou|「あなたと地域を繋ぐ旬のライフマガジン、月刊テラですよ」|"The life magazine that connects you to your surroundings, Terra."
+seen01031:540||ノートパソコン側に携帯からデータを移す。|I upload the data from my phone to my laptop.
+seen01031:541||レイアウトを考えながら、文章を入れていく。|Then, I start work on my article.
+seen01031:543|Kotarou|「煽って煽って、もひとつ煽って…と」|"Gotta make it sound amazing."
+seen01031:544||いいテキストが書けそうだった。|Inspiration is washing over me.
+seen01031:546|Kotarou|「できー！」|"I did it!"
+seen01031:547||記事が仕上がった。|The article is done.
+seen01031:548||我ながらなかなかのデキだと思う。|I'm feeling confident that I did a good job.
+seen01031:549||オチは「果たして巨大生物の正体は何なのか？　編集部では鋭意調査中である」だが。|I concluded that the origin of the creature is still unknown, but the magazine is still hard at work investigating.
+seen01031:551|Kotarou|「送信、と」|"And... send."
+seen01031:552||編集部にメールを送信しておく。|I send it to the editor.
+seen01031:553||採用されれば御の字。|I'll definitely get a kickback if they decide to use it.
+seen01031:554||ダメでもブログに使えばいいのだ。|If not, I'll just post it on the blog.
+seen01031:556|Kotarou|「…あれ、会長？」|"...Prez?"
+seen01031:557||いなくなっていた。|She's gone.
+seen01031:558||マシンはつけっぱだ。|Her computer is still on, though.
+seen01031:559||でもヘビーユーザーはマシン常時つけっぱだったりするなぁ…。|That said, heavy users like her probably keep it on 24/7 anyway.
+seen01031:561|Kotarou|「…トイレかね」|"...Maybe she went to the bathroom."
+seen01031:563|Kotarou|「げ、１１時じゃん！」|"Huh?! It's 11 p.m. already!"
+seen01031:564||どんだけ作業に没頭してたんだ俺。|I totally lost track of time.
+seen01031:566|Kotarou|「やば、帰ろ」|"Darn. I better hurry home."
+seen01031:567||勝手に帰るのは気が引けるが、仕方ない。|It feels a bit awkward leaving without saying anything, but I can't afford to wait for her.
+seen01031:569|Kotarou|「おつかれーしたー」|"Goodbye."
+seen01101:3||１１月１日(月)|Monday, November 1st
+seen01101:4||今日は小鳥を誘って登校することにした。|I invited Kotori to walk to school with me today.
+seen01101:5||一昨日は色々活動していただけに、疲れてるだろうから…。|I know she's most likely exhausted from all of her activities yesterday...
+seen01101:6||せっかく最近は毎日学校に来るようになってるんだ。|She's been coming to school every day lately, though.
+seen01101:7||継続して欲しかった。|I don't want her to lose momentum.
+seen01101:8||神戸家の塀には、布団が並べて干してある。|Futons are lined up along the top of the Kanbe household's fence, drying in the sun.
+seen01101:9||その右端には小鳥の抱き枕がぐでっと干してある。|There's a dakimakura of Kotori on the far right.
+seen01101:10||と思ったら、生々しく動き出した。|No, wait... It's moving.
+seen01101:12|Kotarou|「うおっ、本人っ？」|"Whoa! Is that you?!"
+seen01101:14|Kotori|「…リラックス中なの」|"...I'm resting."
+seen01101:16|Kotarou|「気持ちよさそうだな、それ」|"That seems pleasant."
+seen01101:18|Kotori|「瑚太朗君も干されてみる？」|"You wanna try drying in the sun, too?"
+seen01101:20|Kotarou|「干されるのはイヤかな…違う意味で」|"I'd rather not be hung out to dry... in a different sense of the term."
+seen01101:22|Kotori|「この服、着心地が良くてつい毎日着ちゃうんだよね」|"These clothes are so comfortable that I can't resist wearing them every day."
+seen01101:23||パジャマ代わりになっているらしい。|Looks like she's practically using them as pajamas at this point.
+seen01101:25|Kotori|「しっかり干さなきゃ」|"I've got to dry them well."
+seen01101:27|Kotarou|「いっそ洗濯しちゃいなよ…」|"Ever thought of actually washing them?"
+seen01101:29|Kotori|「着たきり雀だから。小鳥だけに」|"A sparrow cannot change their feathers."
+seen01101:31|Kotarou|「小鳥のそういう（寒いこと平気で口にできる）勇敢なとこ、好きだわ」|"Your ability to boldly say such cringy stuff with a straight face is what I love about you, Kotori."
+seen01101:33|Kotori|「よせやい、照れるぜ…」|"Stop, you're making me blush."
+seen01101:35|Kotori|「まあ、隙めっけてちゃんと洗ってるけどね」|"Well, I'm washing it whenever I get the chance, just so you know."
+seen01101:37|Kotarou|「そんな苦労しないでも、俺たちみたいに気に入った同じ服を何着も買えばいいのに」|"You should just buy a whole bunch of identical clothes if you like them that much, like we all do."
+seen01101:38||小鳥が目をぱちくりとする。|Kotori's eyes nearly pop out of her skull.
+seen01101:40|Kotori|「そんなことしてるの？」|"You're all doing that?"
+seen01101:42|Kotarou|「今はみんなやってる」|"Everyone's doing that."
+seen01101:44|Kotarou|「単に俺たちの界隈だけじゃなくて、全体的にみんなやってる。全業界的に…」|"For your information, it's not just us, either. It's the entire world."
+seen01101:46|Kotarou|「一種のトレンドだな」|"It's popular right now."
+seen01101:48|Kotori|「そ、そうだったのか！　小鳥さん流行に乗り遅れてたよ」|"R-Really?! I completely missed that!"
+seen01101:50|Kotori|「ヅャスコ行かなきゃ！」|"Gotta hurry to JASCO right away!"
+seen01101:52|Kotarou|「またヅャスコか…」|"That place again...?"
+seen01101:54|Kotarou|「それより種まきの件で報告したいことがあるんだけど」|"Well, I'd like to report my seed planting accomplishments."
+seen01101:56|Kotori|「うん、何回まいてくれたの？」|"Sure. How many areas have you taken care of?"
+seen01101:58|Kotarou|「…０回、なんだ」|"...Zero."
+seen01101:60|Kotori|「今なんと申した」|"What did you just say?"
+seen01101:62|Kotarou|「あれから一度も種まきしてないんだ」|"I haven't planted a single seed since I took on this job."
+seen01101:64|Kotarou|「や、本当に悪い。まこうとするたびに、敵に邪魔されて」|"Er, I'm sorry. The enemy gets in the way whenever I try."
+seen01101:66|Kotori|「これは異なことを言いよる。敵とな？」|"That's quite a revelation. What is this enemy of yours?"
+seen01101:68|Kotarou|「ああ…そうなんだ」|"Oh, uh..."
+seen01101:70|Kotarou|「俺の中に巣くう、怠け者という羅刹だ」|"It's an evil demon slumbering within my flesh... also known as laziness."
+seen01101:72|Kotori|「瑚太朗君のろくでなしっ」|"You're awful, Kotarou."
+seen01101:74|Kotarou|「言い訳する気はない…」|"I have no excuses."
+seen01101:76|Kotarou|「どんな体罰だって受けるつもりだ」|"I'll accept any physical punishment you come up with."
+seen01101:78|Kotori|「なら罰として…あたしのメルマガ《誰じゃを言うのは駄洒落》を毎週配信する！」|"Then, as punishment... you'll have to subscribe to my magazine, 'Puns for Punsters'!"
+seen01101:80|Kotarou|「むしろ読んでみたいわ」|"That sounds curious enough to read of my own volition, to be honest."
+seen01101:82|Kotori|「一度読むごとに、ダジャレが大好きになっていくんだよ」|"It makes you irreversibly fall in love with puns simply by reading it once!"
+seen01101:84|Kotarou|「そんなことあるはずないし、いいぞ、配信してみろ！」|"I don't think that's possible in the real world, but okay... I'll subscribe."
+seen01101:85||言い終わるや否や、小鳥のメルマガは本当に配信されてきた。|I almost immediately receive an email.
+seen01101:86||『今日の占いコーナー…凶！（今日だけに）』|"Today's Fortune: To die! (But don't worry, tomorrow never dies)"
+seen01101:87||…いやきっつい、これ。|...Ugh. I'm not sure if I can take this for too long.
+seen01101:89|Kotarou|「こんな感じなんだ…」|"Here, take a look."
+seen01101:90||まいた箇所を記録したマップデータを、小鳥に送信した。|I send Kotori a map with the areas I've planted seeds at marked.
+seen01101:91||確認して、小鳥が難しい顔をする。|Kotori makes a sour face.
+seen01101:93|Kotori|「少ない…」|"That's not much..."
+seen01101:95|Kotarou|「悪い。ここ最近、ちょっと海外出張が重なっててさ」|"I'm sorry. I've been really busy with overseas business trips lately."
+seen01101:97|Kotori|「嘘つく気ないでしょ」|"You're not even trying to lie."
+seen01101:99|Kotarou|「ああ、いさぎよくサボりを認める」|"Yeah, I admit I might not have been treating it as seriously as I would've liked."
+seen01101:101|Kotarou|「いいぜ…俺に、体罰を与えてくれても…」|"I'm ready... You can inflict as much pain as you'd like."
+seen01101:103|Kotarou|「プロレス技とかどんと来いだ」|"I'll become your pro wrestling training dummy."
+seen01101:105|Kotori|「そこまでの覚悟でサボったんだ」|"You actually skimped on work with that much resolve?"
+seen01101:107|Kotarou|「ああ、俺も男だ。逃げも隠れもしない。死ぬほど苦しむだろうが、受けきってみせるぜ」|"Yeah. I'm a man, so I'm not gonna run or hide. I know it'll hurt more than death, but I'll take it."
+seen01101:109|Kotarou|「さあ遠慮なくベアハッグをかけてみろ！　ギュッとね！」|"Go ahead and give me your usual bear hug! My bones are ready!"
+seen01101:111|Kotori|「ハグじゃん！」|"You just want a hug!"
+seen01101:112||ほっぺパンチされる。|Kotori punches me in the cheek.
+seen01101:114|Kotori|「瑚太朗君のエロスが満たされるだけじゃーん！」|"It'll only serve to stimulate your libido!"
+seen01101:115||ぽむぽむっと連打を食らう。|She unleashes an entire combo of punches.
+seen01101:117|Kotarou|「これはこれでイイ…」|"This isn't too bad either, actually..."
+seen01101:119|Kotori|「ダメな人には効かない！？」|"He's so beyond help that my power isn't effective?!"
+seen01101:121|Kotarou|「おまえのパンチは安全性が高すぎるんだ！」|"Your punches are too weak."
+seen01101:123|Kotori|「んもー！」|"Geez!!"
+seen01101:124||ただの仲良しさんでしかない。|It feels more like being stroked than punched, to be honest.
+seen01101:126|Kotarou|「こんな感じだ」|"I've done about this much."
+seen01101:127||まいた箇所を記録したマップデータを、小鳥に送信した。|I send Kotori a map with the areas I've planted seeds at marked.
+seen01101:128||確認して、小鳥は大いに驚く。|Kotori's face contorts in surprise when she checks it over.
+seen01101:130|Kotori|「おお、がんばってる！　かなーりがんばった！」|"Ohh, you actually were doing it! You're taking it pretty seriously, too!"
+seen01101:132|Kotarou|「そうだろ、俺頑張ったろ？」|"Right? I did my best."
+seen01101:134|Kotori|「これなら住人が死滅して５００年も経てば、街は緑に覆われて野生動物も帰ってくるに違いなしだよ！」|"With this, I bet I'll probably have the entire area covered in greenery within 500 years if humans go extinct! Wild animals would come back, too!"
+seen01101:136|Kotarou|「その条件ならどこの街だってそうなるが…」|"Though... I think most places in the world meet those criteria..."
+seen01101:138|Kotori|「でかしたよ、瑚太朗君！」|"You did great, Kotarou!"
+seen01101:140|Kotarou|「お、おう…おまえのために、頑張ってみたよ」|"Y-Yeah. I did my best... for you."
+seen01101:142|Kotori|「あたしもそろそろ男を利用すること覚えなきゃ、って悩んでたから、助かったよ」|"I was just thinking about how I should learn to use men. You were a great help!"
+seen01101:144|Kotarou|「おおい！？」|"Excuse me?!"
+seen01101:146|Kotori|「これで人並みの悪女になれたかな」|"I wonder if I qualify as a femme fatale now."
+seen01101:148|Kotarou|「そんなものになってはいけませんよ！」|"Hey, that's not something you want to aim for!"
+seen01101:149||小鳥は『したたかな性悪女ＬＥＶＥＬ１』の称号を手に入れた！|Kotori has attained the title "Femme Fatale Level 1"!
+seen01101:151|Kotarou|「こうだよ！」|"Behold!"
+seen01101:152||まいた箇所を記録したマップデータを、小鳥に送信した。|I send Kotori a map with the areas I've planted seeds at marked.
+seen01101:153||確認して、小鳥が目を点にする。|Kotori widens her eyes as she confirms my results.
+seen01101:155|Kotori|「ふおおおおっ」|"Uooohh!"
+seen01101:157|Kotarou|「どうだ！　市内の種まけそうな土地は、すべて制覇してやった！」|"How'd you like that?! I've taken down every single area possible with my own two hands!"
+seen01101:159|Kotori|「こんなショボいイベントに、こんな熱意を！　無駄な熱意を！」|"So much passion for such a lowly job! I feel like it's almost wasted on this!"
+seen01101:161|Kotarou|「ショボいとか無駄とか言うなよ依頼人」|"Hey, don't call it lowly when you're the one who signed me up."
+seen01101:163|Kotori|「ハンパなしだよ瑚太朗君。グレートだよ」|"You're incredible, Kotarou! It's amazing!"
+seen01101:165|Kotarou|「そ、そうかな…」|"Y-You really think so?"
+seen01101:167|Kotori|「これはごほうびあげないとだね」|"I've got to give you a reward now."
+seen01101:169|Kotori|「今、お菓子の詰め合わせ持ってくる！　オキニのえびせんもつけちゃう！」|"I'll bring you my snack stash! You can even have your favorite Ebisen!"
+seen01101:171|Kotarou|「おばあちゃんおばあちゃん、俺ガキじゃないんで…」|"Hey there, old lady. How old do you think I am?"
+seen01101:173|Kotarou|「菓子包みじゃ満たされないぜ」|"You can't satisfy me with snacks."
+seen01101:175|Kotori|「わかってる。秘蔵のネタを放出したげる」|"I know. I'll remove the seal from my super secret lead."
+seen01101:177|Kotori|「くらえっ」|"Take this!"
+seen01101:178||ネタ『特☆売☆情☆報』を入手した！|You've received Clue "Bargain Sale"!
+seen01101:180|Kotarou|「…こ、これは」|"Th-This is..."
+seen01101:182|Kotarou|「悪い、これ、今ちょっと見てもいいかな？」|"I'm sorry, but can I take a look at this really quick?"
+seen01101:183||その場でネタを改める。|I carefully read the entire thing.
+seen01101:185|Kotarou|「小鳥、これヅャスコのバーゲン情報だよ…」|"Kotori, this is information on a JASCO bargain sale."
+seen01101:187|Kotarou|「これはオカルトじゃない」|"It's not occult."
+seen01101:189|Kotori|「よく見てごらんよ、ハロゲンヒーターがなななーんと３９０円也。チョーふしぎ」|"Just look at this. You can buy a halogen heater for 390 yen! How is that not occult?"
+seen01101:191|Kotarou|「安すぎだって！　これ３９００円の間違いだろ！」|"That doesn't even make sense! I'm sure they just misprinted 3900 yen!"
+seen01101:193|Kotarou|「悪いけど、これ、没にしちゃっていいかなあ？」|"I'm sorry, but I'll have to throw this way."
+seen01101:194||小鳥はむうと唸った。|Kotori groans.
+seen01101:196|Kotori|「じゃあ何がのぞみ？　どんなでもいいよっ」|"Then what do you want? You can ask for anything."
+seen01101:198|Kotarou|「そりゃあ…」|"In that case..."
+seen01101:199||えろいのがいいに決まってる…|I'd love something lewd, of course...
+seen01101:200||そんなこと言ったら、この笑顔が氷河期に覆われる。|But I'm smart enough to know that if I were to say that out loud, I'd be calling down an ice age upon her current smile.
+seen01101:201||なんとか小鳥の許容範囲ギリで最大快楽を引き出す必要がある。|I have to decide on the best possible favor within a permissible range...
+seen01101:202||ＷＩＮ－ＷＩＮの関係を築く必要がある。|A win-win kind of deal, if you will.
+seen01101:203||考えて、俺は告げる。|I think for a bit before opening my mouth.
+seen01101:205|Kotarou|「指を吸って欲しい」|"I'd like you to suck my finger."
+seen01101:207|Kotori|「………」|"......"
+seen01101:208||小鳥の笑顔が氷河期に包まれた。|An ice age descends upon Kotori's smile.
+seen01101:210|Kotarou|「一分でいい」|"Just for one minute."
+seen01101:212|Kotori|「…どういう趣旨？」|"...Just what kind of nutty request is that?"
+seen01101:214|Kotarou|「ははっ、種まきだけに種子で趣旨とは、考えたな」|"Haha, 'nutty'. Related to a seed, right? You gave that some thought."
+seen01101:216|Kotarou|「鬼ウケる！」|"It's funny!"
+seen01101:218|Kotori|「指吸うって、つばきつくよ？　ばっちぃよ？」|"Your finger's gonna be all sticky if I do that. You won't like it."
+seen01101:220|Kotarou|「それは洗えばいいだろ」|"I can wash it later."
+seen01101:222|Kotarou|「もちろん事前にも洗うぞ。汚くないぞ？」|"I'll wash it beforehand too, of course. It won't be dirty."
+seen01101:223||小鳥の顔には、まだ疑惑が張り付いていた。|Signs of disbelief are written all over Kotori's face.
+seen01101:225|Kotarou|「要するに疑似チューだ。本当にキスしろって言ったら小鳥はイヤだろ？」|"It's like a step below a kiss, right? I mean, you wouldn't have been thrilled if I asked for a kiss."
+seen01101:227|Kotarou|「でも俺だってほっぺにチューくらいでお茶濁されるのはいやだ。もうちょっと踏み込んだ体験として、これを提案した」|"I didn't work this hard for a peck on the cheek, either. I wanted something more memorable, and as such, arrived at this conclusion."
+seen01101:229|Kotori|「な、なんかおかしいな。どっか引っかかるんだけど…あたし何見落としてるんだろう？」|"Th-This sounds weird to me. I'm not sure I follow your reasoning. Am I missing something?"
+seen01101:231|Kotarou|「見落としてないって。折衷案を探したら、結果的にちょっとズレただけだよ」|"You're not missing anything. I was looking for a good substitute, but there's nothing I could find without a bit of a leap in logic."
+seen01101:233|Kotarou|「正直、俺もそんな楽しいかって言われたら、疑問なとこあるんだけど」|"Honestly, if someone asked whether I thought it would feel great or not, I wouldn't really be able to answer them with conviction."
+seen01101:235|Kotarou|「だって指だもんな。ちょっとした自己満足だけだよ」|"I mean, it's just a finger, right? Well, I'm just doing this for self-satisfaction, in a sense."
+seen01101:237|Kotori|「むむむむむ」|"Mghghgh..."
+seen01101:239|Kotarou|「な、いいだろ。他に思いつかないし」|"It's not that bad, is it? I can't think of anything else."
+seen01101:241|Kotori|「…わ、わかった。じゃ、洗ってきてよ」|"...I-I guess. Go wash it or something..."
+seen01101:242||内心ほくそ笑みながら、俺は庭の水道を借りて手を洗ってきた。|With a twisted grin hidden inside my heart, I use the garden hose to wash my hands.
+seen01101:244|Kotarou|「じゃ頼む」|"All right. It's all yours."
+seen01101:246|Kotori|「…ゼッタイ…おかしい気がする」|"...There is DEFINITELY something wrong with this."
+seen01101:248|Kotarou|「誤解だって。本当はマウストゥマウスしたいけど、これで我慢するんだ」|"You're just overthinking it. I'd prefer mouth to mouth, but I'm compromising for your sake."
+seen01101:250|Kotarou|「俺を信じてくれ、小鳥」|"Trust in me, Kotori."
+seen01101:252|Kotori|「………」|"......"
+seen01101:253||明らかに要求の背後に隠れた、どす黒い欲望を感じとっている。|It's like she can instinctively sense the darkness I'm masking with my own pretty words.
+seen01101:254||だが女狐にはほど遠い小鳥には、その全容まではわからないのだ。|But she's just barely a femme fatale, so she can't consciously figure out its true form.
+seen01101:256|Kotori|「…やったろうじゃん」|"...Okay. Bring it on."
+seen01101:257||顔を引きつらせながら、小鳥は俺の人差し指を口に含んだ。|Kotori leans forward and wraps her lips around my index finger.
+seen01101:258||感動が全身に広がっていく。|The sensation disperses along my entire body.
+seen01101:260|Kotarou|「おお…」|"Ooh..."
+seen01101:261||そして――|And...
+seen01101:262||魅惑の一分が、俺を愉悦の彼方に連れ去った。|For the next sixty seconds, I'm guided to the pinnacle of pleasure.
+seen01101:265|Kotori|「…お、おしまいっ」|"...Th-The end!"
+seen01101:266||きっかり一分後、小鳥は口を離す。|Kotori jerks away as soon a minute passes.
+seen01101:267||その唾液で濡れた指に変態的な行為をする暇もなく、水道の前に連れて行かれ、洗われまくる。|Before I can even enjoy the saliva on my finger in other perverse ways, she drags me to the hose and washes my hands off.
+seen01101:269|Kotarou|「…ちっ」|"...Tsk."
+seen01101:271|Kotori|「間チューは契約内容には入ってません」|"An indirect kiss isn't within the scope of this contract."
+seen01101:273|Kotarou|「ちぇ、読まれてたか」|"Tch, you saw through me."
+seen01101:275|Kotori|「そんなことだと思った。お残念様！　もうキレイになっちゃいました」|"I knew it. Well, too bad. Your finger is as good as new now."
+seen01101:277|Kotarou|「あーあ、残念だなぁ…」|"Darn..."
+seen01101:278||残念がるフリをしながらも、俺は深い満足を覚えていた。|Acting disappointed, I wallow in satisfaction within my heart.
+seen01101:280|Kotori|「…んー？」|"...Hmm."
+seen01101:281||小鳥は疑念を捨てきれない様子で、俺の顔を眺めていた。|Kotori regards my face, unable to shake the feeling of something being off.
+seen01101:283|Kotarou|「ま、着替えて学校行こう」|"Anyway, get dressed and let's head to school."
+seen01101:285|Kotori|「はーい」|"Right-o."
+seen01101:286||今から準備だと、ギリギリだな…。|We'll barely make it in time for first period since she still needs to change, anyway...
+seen01101:289|Sizuru|「コタロー」|"Kotarou."
+seen01101:290||今度は朝から静流がやってきた。|Sizuru shows up in our class again. She's pretty early this time.
+seen01101:292|Kotarou|「おう、どうした」|"Hey. What's up?"
+seen01101:294|Kotori|「しずちゃんおはよー」|"Good morning, Sizu."
+seen01101:296|Chihaya|「おはようございますー」|"Good morning!"
+seen01101:298|Sizuru|「うん、おはよう」|"Mm. Good morning."
+seen01101:299||それで、と向き直る。|Sizuru faces me again.
+seen01101:301|Sizuru|「コタロー…これ、聞けない…」|"I couldn't listen to this... Kotarou..."
+seen01101:303|Kotarou|「うん？」|"Huh?"
+seen01101:304||ビニール袋に入ったなにかを差し出される。|She hands me something in a plastic bag.
+seen01101:305||開けてみると、こないだのＣＤだった。|It's the CD we bought the other day.
+seen01101:307|Kotarou|「聞けないって？　不良品？」|"You can't listen to it? You mean it's not working?"
+seen01101:308||開けて中を見てみるが、傷とかは見当たらない。|I open the case and check the back of the disc, but I can't find any obvious scratches on it.
+seen01101:310|Sizuru|「…機械がない」|"...I don't have the machine."
+seen01101:312|Kotarou|「機械って再生する？」|"You mean... the CD player?"
+seen01101:313||頷く。|Sizuru nods.
+seen01101:315|Kotarou|「あー…」|"Oh..."
+seen01101:316||静流の何もない部屋を思い出した。|I suddenly recall how empty Sizuru's room looked.
+seen01101:317||冗談抜きでこういう趣味の家電製品なんかは、あの場には存在しないんだろう…。|Yeah... There's no way she'd own something recreational like that.
+seen01101:319|Sizuru|「どうしたものか…」|"What should I do...?"
+seen01101:320||うーん、と二人で考え込む。|We both fall deep into thought.
+seen01101:322|Chihaya|「コンポとか買えばいいんじゃないです？」|"Why not buy a home theater system?"
+seen01101:324|Kotarou|「ばかっ、気軽にそういうこと言うなっ」|"You idiot! Don't say thoughtless things like that!"
+seen01101:326|Chihaya|「は、はい！？　ばかってなんです！！」|"Wh-What?! Why are you calling me an idiot?!"
+seen01101:328|Kotarou|「ちょっと来い」|"Come over here real quick."
+seen01101:329||ちはやを引っ張って教室の隅へ。|I pull Chihaya to the corner of the classroom.
+seen01101:331|Kotarou|「あいつの部屋、本当に何もないんだよ」|"She literally doesn't have anything in her room."
+seen01101:333|Chihaya|「はあ」|"Huh?"
+seen01101:335|Kotarou|「絶対家の事情かなんかで、すげえ貧乏なんだよ…」|"I'm pretty sure she's extremely poor."
+seen01101:337|Chihaya|「…！！」|"...!!"
+seen01101:339|Chihaya|「そ、そうだったんですか…！！」|"I-I see..."
+seen01101:341|Chihaya|「そういえばお弁当とかいつも百円のさんま缶詰ですね…」|"Come to think of it, she's always eating 100 yen saury cans for lunch."
+seen01101:342||それはあいつの趣味嗜好も反映されているが。|I'm sure the price isn't the only reason for that, but still...
+seen01101:344|Kotarou|「まあとにかく、そういうこと言ったら傷つくだろ」|"Anyway, you're gonna hurt her if you keep talking about expensive things so casually."
+seen01101:346|Chihaya|「それは確かに…」|"I understand..."
+seen01101:348|Chihaya|「あぁ…なんか悪いことを言ってしまった気がします…」|"Ah... Now I feel really bad about what I said..."
+seen01101:350|Kotarou|「全くだ。お前にはデリカシーと言うものがない。悪気がないのはわかるが、もう少し他人を思いやる心を持てよ」|"No kidding. You're not delicate at all. I understand it's not what you intended, but you should pause and think about how others would take it before opening your mouth."
+seen01101:352|Chihaya|「いやーなんかそう言いますけど、瑚太朗って私に対しては、よく傷つくこと言ってきてるような…」|"Um... You say that, but I feel like you say hurtful things to ME all the time."
+seen01101:354|Kotarou|「お前は別に三歩歩いたら忘れるからいいじゃん」|"It's fine when it's you. You forget about it in three steps anyway."
+seen01101:356|Chihaya|「もっと覚えてますっ！！」|"I have a better memory than that!!"
+seen01101:358|Kotarou|「そーいうわけだからもうちょっと発言には気をつけてやってくれよ」|"Anyway, be careful about what you say."
+seen01101:360|Chihaya|「瑚太朗は静流にはやさしいんですねえ…」|"You're really nice to Sizuru, aren't you..."
+seen01101:362|Kotarou|「悪いか」|"Is there a problem with that?"
+seen01101:364|Chihaya|「…別にそんなことないです。私に突然優しくなっても気持ち悪いですし」|"...Not really. It'd just be weird if you were suddenly nice to me, too."
+seen01101:366|Kotarou|「まあ、そういうこと」|"Okay. That's all I wanted to say."
+seen01101:367||戻る。|I return.
+seen01101:369|Kotarou|「わりい。こいつが突然男子トイレの形ってどんなのです？　とか訊いてきたからつい熱く語ってしまった」|"Sorry. Chihaya was real curious about how the toilets in the boys' bathroom looked, so I ended up talking quite a bit."
+seen01101:371|Chihaya|「ち、ちがいますっ！！　なんで私がそんなこと聞かなきゃいけないんですかぁっ！！」|"Wh-What?! That's not true!! Why would I want to know that?!"
+seen01101:373|Kotarou|「でもどういう形か気になるだろ」|"But you're curious about how they're different from yours, right?"
+seen01101:375|Chihaya|「それは、その…」|"That's... Um..."
+seen01101:377|Chihaya|「…どういう形なんですか」|"...Are they really different?"
+seen01101:379|Kotarou|「というわけさ」|"Anyway, that's what I meant."
+seen01101:381|Chihaya|「あ、いや、別にトイレに興味があるわけじゃないですっ！！　でも質問には一応答えてください…」|"Ah, it's not like I'm interested in bathrooms, okay?! I'd appreciate if you could still answer me, though..."
+seen01101:383|Sizuru|「………」|"......"
+seen01101:385|Kotarou|「どうした静流」|"What's wrong, Sizuru?"
+seen01101:387|Sizuru|「…別になんでもない」|"...Nothing."
+seen01101:389|Kotori|「ヤキモチ？」|"Jealous?"
+seen01101:391|Sizuru|「………！！」|"...!!"
+seen01101:392||ぽかぽか。（痛くなさそう）|Wow, she actually thumped Kotori on the head... Didn't look too painful, though.
+seen01101:394|Kotori|「あたたたごめんごめん」|"Ouch! Sorry! I'm sorry!"
+seen01101:396|Sizuru|「………」|"......"
+seen01101:397||まったくぷんぷんです～！！　と小鳥に背を向ける。|"I'm fuming in anger!"... says Sizuru's eye as she turns her back to Kotori.
+seen01101:398||そんな萌えキャラではないが。|Okay, maybe I'm overstating it a bit.
+seen01101:400|Kotori|「まあここは瑚太朗君が何とかしてあげなきゃいけないねぇ」|"I think Kotarou has no choice but to take responsibility for this."
+seen01101:402|Kotarou|「ＣＤなぁ…」|"The CD, you mean?"
+seen01101:404|Kotarou|「おい金持ち」|"Hey, rich girl."
+seen01101:406|Chihaya|「…なんか偉い言い草ですね…」|"...I'm not sure I like your tone."
+seen01101:408|Kotarou|「いいじゃん金持ちなんだから。こいつにコンポでも買ってやってくれ」|"But you're rich, aren't you? Buy her a home theater system."
+seen01101:410|Chihaya|「な、なんで私がっ」|"Wh-Why should I?!"
+seen01101:412|Chihaya|「これでも毎月お小遣いでやってる身なんですから、そこまで余裕ないですっ！！」|"I live on a monthly allowance like everyone else! I don't have as much money to spare as you think!"
+seen01101:414|Kotarou|「まあそりゃそうね…」|"Well, I guess that's only natural."
+seen01101:416|Sizuru|「…あんまりお金は使わないで欲しい」|"...I'd rather not have anyone spend money on me."
+seen01101:418|Kotarou|「ん」|"Mm."
+seen01101:420|Sizuru|「すまない気持ちはサルにもあるとか」|"They do say even monkeys know when to be ashamed."
+seen01101:422|Kotarou|「あー」|"Ah."
+seen01101:423||要するに申し訳がねえってことだ。|In short, she's saying she'd feel bad.
+seen01101:424||加えて静流の金銭感覚を思い出す。|She was counting her money pretty seriously when we were buying that CD, too.
+seen01101:425||万単位のものをプレゼントなんて、考えもつかないんだろう…。|She probably can't even imagine a present that large...
+seen01101:427|Kotarou|（でも、何とかしてやりたいなぁ…）|(But I really want to do something about this...)
+seen01101:428||金を使わずに、か。|Is there a way to figure something out without using money, though?
+seen01101:430|Kotarou|「あ」|"Ah."
+seen01101:432|Kotori|「うん？」|"Hm?"
+seen01101:434|Kotarou|「俺アイポット持ってるじゃん」|"I have an iPot."
+seen01101:435||ＭＰ３にして大量の曲を持ち歩けるアレだ。|A little portable device that can store a bunch of MP3s.
+seen01101:437|Chihaya|「それでＣＤ聞けるんです？」|"Can you play CDs on that?"

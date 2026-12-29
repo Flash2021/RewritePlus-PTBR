@@ -1,0 +1,300 @@
+seen05000:2681|Pani|「れっつごーですわ～！」|"Yes, let's go～!"
+seen05000:2682||両肩に二匹がくっつく。|I quickly notice two guests on each of my shoulders.
+seen05000:2684|Kotarou|「え、付いてくんの？」|"Huh? You two are coming along?"
+seen05000:2686|Pani|「だって、瑚太朗さんにくっついてたほうが安全そうですもの…」|"Well, yes. After all, it seems safer to keep close to you, Mr. Kotarou..."
+seen05000:2688|Kotarou|「静流は大丈夫だってば」|"Oh, Sizuru is fine. I told you."
+seen05000:2690|Gil|「他のガーディアンがたずねてきたらどうすんだよ」|"But what if some other member of Guardian drops by the house?"
+seen05000:2692|Kotarou|「ああ、それはそうだ」|"Aah, that's true."
+seen05000:2694|Kotarou|「…ふむ」|"...Hmm."
+seen05000:2695||考えてみれば、森の中とかなら人に見つかることもなさそうだし、空を飛べるこいつらはきっと役に立ってくれるだろう。|Now that I think about it, I doubt anyone will spot them in the middle of the forest, and seeing how these two can fly, they might just come in handy.
+seen05000:2697|Kotarou|「じゃ、頼むわ」|"Okay, you're both in."
+seen05000:2699|Gil|「おっしゃー！　久々のシャバだー！」|"Awright! Finally! The outside world!!"
+seen05000:2701|Kotarou|「森まではかばん中入ってろよ」|"Stay in the bag until we get to the forest."
+seen05000:2702||ぎゅむ、と押し込める。|I shove him into a bag.
+seen05000:2704|Gil|「せめえええーーー！！」|"It's so craaamped!!"
+seen05000:2706|Pani|「暴れないでくださいまし！　袋が破けてしまいますわ！」|"Please stop thrashing about! You'll rip the bag!"
+seen05000:2707||首だけ出してギャーギャーと騒ぐ。|He sticks just his head out, squawking.
+seen05000:2709|Kotarou|「…騒ぐなよー」|"...Keep it down, will ya?"
+seen05000:2710||人通りも少ないし大丈夫だとは思うが…。|There's no one walking around here, so I think we should be safe, but...
+seen05000:2712|Kotarou|「ん…」|"Hmm..."
+seen05000:2713||道路に車の列が出来ている。|There's a line of cars in the street.
+seen05000:2715|Kotarou|「検問か…？」|"A police checkpoint...?"
+seen05000:2716||先には赤い回転灯と、白黒のパトカー。|Up ahead, I see flashing red lights with the telltale colors of police cars.
+seen05000:2717||なんだかわからんが…。|I'm not sure what's going on, but...
+seen05000:2719|Kotarou|「深夜徘徊でつかまったらめんどくせえよなあ…」|"It'd sure suck if I get caught for late-night loitering..."
+seen05000:2720||路地をまわって避けることにした。|I opt to traverse the alleys to avoid the cops.
+seen05000:2722|Gil|「おい…なんか真っ暗になっちまったぞ…」|"Hey, it's gotten really dark..."
+seen05000:2724|Kotarou|「そうだな…」|"Yeah..."
+seen05000:2725||早足で抜けることにする。|I decide to pick up the pace.
+seen05000:2726||かこん。|Kaclunk.
+seen05000:2728|Kotarou|「ん」|"Hm?"
+seen05000:2729||物音に振り返る。|I hear a sound and turn around.
+seen05000:2731|Kotarou|「……？」|"...?"
+seen05000:2732||ガン|Clank. 
+seen05000:2733||ガン|Clank. 
+seen05000:2734||ガン。|Clank.
+seen05000:2735||荒々しい金属音が響いた。|A loud metal sound reverberates.
+seen05000:2737|Kotarou|「なんだ？」|"What's that?"
+seen05000:2738||ライトで照らしてみる。|I shine the flashlight.
+seen05000:2739||マンホールの蓋が動いていた。|I see a manhole cover moving in place.
+seen05000:2741|Kotarou|「………」|"......"
+seen05000:2743|Gil|「おい」|"Hey."
+seen05000:2744||にゅ、とぎるがかばんから顔を出した。|Gil pops his head out of the bag.
+seen05000:2746|Kotarou|「いや、マンホールが…」|"Uh, that manhole, it..."
+seen05000:2748|Gil|「やばいにおいがするぜ。調べるなら気をつけろ」|"There's a bad smell in the air. If you're investigating, notice these sorts of things."
+seen05000:2750|Kotarou|「やばい匂いって何さ」|"Well, what's a 'bad smell' supposed to mean?"
+seen05000:2752|Gil|「魔物の匂いだ…」|"The smell of a familiar..."
+seen05000:2754|Kotarou|「………」|"......"
+seen05000:2755||ホラー映画を思い出す。|This reminds me of horror films.
+seen05000:2756||ほとんど同じ状況。|It's nearly the same kind of scenario.
+seen05000:2757||マンホールの蓋を覗いてみると、突然蓋が吹き飛び、中から化け物が飛び出てきて…。|You take a look at the manhole cover, only to have it fly off, and the monster from inside comes lunging out...
+seen05000:2758||ギャー。|Oh God!
+seen05000:2759||脇役死亡。|Boom. The side character is dead.
+seen05000:2761|Kotarou|「………」|"......"
+seen05000:2762||ぞくりとした。|I shiver.
+seen05000:2764|Kotarou|（いや…）|(No...)
+seen05000:2765||今の俺にはスーパー能力武器があるんだった。|I have a superpowered weapon at my disposal now.
+seen05000:2767|Kotarou|「出るかな…」|"Question is: Can I make it come out?"
+seen05000:2768||ビームワカメ…いやさ、オーロラブレード。|The Beam Seaweed... Err, I mean, Aurora Blade.
+seen05000:2769||脳内で、以前に成功したときのイメージを喚起させる。|I recall the image of when I successfully summoned it last time.
+seen05000:2770||腕が疼き始める。|My arm starts to twinge.
+seen05000:2771||皮膚と骨の間の肉が、毛細血管が、蠕動を始めた。|My skin, the flesh between my bones, my capillaries―they all start to tingle.
+seen05000:2772||熱量と共に右腕を駆け巡る何か。|Something courses through my right arm, coupled with a hot sensation.
+seen05000:2774|Kotarou|「………」|"......"
+seen05000:2775||これはあれだ。|Yeah, that's what it feels like.
+seen05000:2776||小難しい表現抜きにすると、腕を枕にして寝てしまった後、痺れがだんだん取れていくときみたいな。|To put it very simply, it's like when the numbness in your arm starts to go away after using it as a pillow all night.
+seen05000:2777||あれを何倍もドラスティックに、高速にした感じが一番近いと思われる。|Only you speed that up by a million times over. That's the closest comparison that I can draw.
+seen05000:2779|Kotarou|「…きた」|"...Here we go."
+seen05000:2780||オーロラが刃を形作る。|My Aurora forms a blade.
+seen05000:2782|Kotarou|「…ちっちゃい」|"...It's so puny."
+seen05000:2783||前ほどの大きさじゃない。果物ナイフ程度だ。|It's not the size it was last time. It's barely the size of a paring knife.
+seen05000:2785|Gil|「げっ！　お前、何これ！？」|"Gah! Hey, you, what is that?!"
+seen05000:2787|Kotarou|「うん…俺の能力？」|"Right... My ability, I guess?"
+seen05000:2789|Pani|「瑚太朗さんは能力者だったんですのね…」|"So, you were an ability user this entire time..."
+seen05000:2791|Kotarou|「出来たの、ついこないだだけどな…」|"Yeah, I got one. Just the other day, though."
+seen05000:2792||ともあれ、それを構えてマンホールへ近づく。|I refocus myself. I prime my weapon and approach the manhole.
+seen05000:2793||ばこんっ。|Klunk!
+seen05000:2795|Kotarou|「うおっ」|"Woah!"
+seen05000:2796||びっくりして仰け反る。|I flinch in surprise.
+seen05000:2798|Gil|「何ビビってんだよ！　んなすげえのあんだから堂々と行けよ！」|"What're you freakin' out for?! You've got somethin' that awesome, so get out there like a man!"
+seen05000:2800|Kotarou|「いや、だってさぁ…」|"Okay, but, y'know..."
+seen05000:2801||中身は以前と変わらないのだ。|I'm still the same as before on the inside.
+seen05000:2802||再度接近。|I resume my approach.
+seen05000:2804|Kotarou|（人…ってことはないよなあ…）|(Maybe it's a person? Yeah, like hell it is...)
+seen05000:2805||即座に攻撃を加える準備をする。|I quickly get into an offensive stance.
+seen05000:2806||がこん…。|Kaclunk...
+seen05000:2807||蓋がずれた。|The cover slides off.
+seen05000:2809|Pani|「出てきますわ！」|"There it is!"
+seen05000:2811|Kotarou|「………！」|"...!"
+seen05000:2812||ずりっ。|Shuffle.
+seen05000:2813||うにょろー……。|Wriggle...
+seen05000:2815|Kotarou|「………」|"......"
+seen05000:2816||巨大ミミズが這い出してきた。|A gigantic earthworm crawls out.
+seen05000:2818|Kotarou|「うわーっ！　これこないだの森のやつだ！！」|"Holy crap! It's one of those things from the forest!!"
+seen05000:2819||頭を出したミミズはうにうにょと身体を震わせながら、辺りを確かめるように身をくねらせる。|The worm that emerges wriggles wildly, bending its body as if trying to check around it.
+seen05000:2820||有体に言いまして、超絶気持ち悪い絵でございます。|Quite frankly, it's about the creepiest damn thing I've ever seen.
+seen05000:2822|Gil|「ばか！　何してんだよ！　早くやっつけろ！」|"Idiot! What are you doing?! Hurry and kill it!"
+seen05000:2824|Kotarou|「い、いや、だってこれ…」|"U-Uh, but this thing..."
+seen05000:2825||ためらってる一瞬で、一気に這い出してくるミミズ。|In my moment's hesitation, the worm comes crawling at me.
+seen05000:2826||…長い。|...It's so long.
+seen05000:2827||こないだ見たときよりも明らかに。|Obviously longer than when I saw one the other day.
+seen05000:2829|Gil|「飛んでくるぞ！」|"It's jumping at you!"
+seen05000:2831|Kotarou|「え？」|"Huh?"
+seen05000:2832||言われたときにはもう遅い。|By the time I hear that, it's too late.
+seen05000:2833||ミミズはばねの様に身体をくねらせ、俺めがけて飛び掛ってきた。|The worm curls its body up like a spring and leaps straight at me.
+seen05000:2835|Kotarou|「ひ…！」|"Whoa...!"
+seen05000:2836||反射的に右手を突き出す。|I stick out my right hand out of reflex.
+seen05000:2838||…ずぶり。 / 気色の悪い感触と、粘性のある半液体のような音を立て、オーロラにミミズが突き刺さる。|With a nasty sensation and the sound of something viscous and wet, the worm runs into the pointed tip of my Aurora.
+seen05000:2840|Kotarou|「うわーっ！」|"Gaaah!"
+seen05000:2841||右手を振り回すと。|I swing my right hand, and...
+seen05000:2842||ぐちゃり…。|Gwelch...
+seen05000:2843||…ミミズは頭（といってもただの尖った先端だが）から真っ二つに裂けた。|...The worm splits in two from the head (if you can even call a pointed tip its "head".)
+seen05000:2845|Kotarou|「うおーっ、気味悪かったぁー…！」|"Oh God, that was gross...!"
+seen05000:2847|Gil|「やったな！」|"Hey, you did it!"
+seen05000:2849|Kotarou|「あぁ…」|"Uh, yeah..."
+seen05000:2851|Kotarou|「…うっ」|"...Urk."
+seen05000:2852||血生臭い。|It reeks of fresh blood.
+seen05000:2853||ミミズから赤い液体…血が流れ出していた。|A red liquid like blood pours from the worm.
+seen05000:2855|Kotarou|「これ…」|"Is this...."
+seen05000:2857|Gil|「こいつ血ぃ吸うんだよ」|"This thing drinks blood."
+seen05000:2859|Kotarou|「…こんな量を？」|"...This much, though?"
+seen05000:2861|Pani|「強力な出血毒を持っているんですのよ。傷口にこいつの毒が入れば、血液の凝固が全く起こらなくなりますの」|"It possesses a powerful hemorrhagic poison. If this thing's poison enters an open wound, your blood will lose all ability to clot."
+seen05000:2863|Kotarou|「やべえ能力だな…」|"That's a nasty ability..."
+seen05000:2865|Gil|「ふつーの蛇でも似た様なの持ってるやついるぞ」|"There are regular snakes that have the same kind of stuff."
+seen05000:2867|Pani|「クサリヘビなんかが持つ、止血にならない微細な凝固を起こさせ、凝固因子を消費させることで出血を止まらなくする生物毒ですわ」|"The kind that vipers have. Biological poison that causes micro-clots too small to seal the wound, expending any coagulation factors to ensure incessant bleeding."
+seen05000:2869|Pani|「ディスインテグリンって言いましたっけ…」|"I believe they're called disintegrins."
+seen05000:2871|Kotarou|「へー…」|"Wow..."
+seen05000:2872||知らんかった。|I had no idea.
+seen05000:2874|Gil|「吸い付かれたら一滴も残らないで血い抜かれっぞ」|"If it latched onto ya, it woulda sucked you bone dry."
+seen05000:2876|Kotarou|「そんなやばいやつだったのかよ！」|"This thing was THAT bad?!"
+seen05000:2877||俺、森でこいつさわっちった！|I touched this thing in the forest!
+seen05000:2879|Kotarou|「………」|"......"
+seen05000:2880||気づいた。|A realization.
+seen05000:2881||あのときの傷、延々と血が止まらなかったのはそういうことか。|So that's the reason why my wound back then wouldn't stop bleeding...
+seen05000:2883|Kotarou|「…街中に出てきてるのかよ…こんなやつが…」|"...And these things are showing up around town?"
+seen05000:2885|Pani|「これだけ血を蓄えていたってことは、すでに被害者がいるみたいですわ…」|"If it's already sucked up this much blood, I would assume it's already claimed multiple victims..."
+seen05000:2887|Gil|「ミイラだぜ、こりゃ」|"Yeah, more like mummies at this point."
+seen05000:2889|Kotarou|「あっ」|"Oh."
+seen05000:2891|Gil|「どうした？」|"What's up?"
+seen05000:2893|Kotarou|「近所にミイラ化した死体があったって…」|"There were mummified corpses in the neighborhood..."
+seen05000:2894||近所の怪死事件。こいつにやられたのか？|The mysterious deaths around town. These things did them in?
+seen05000:2895||だとしたら…。|If that's the case...
+seen05000:2897|Kotarou|「森で見かけたときに潰しておけば、死人なんて出なかったのに…」|"If I had only got rid of it when I saw it in the forest, no one would have died..."
+seen05000:2899|Pani|「それは仕方ありませんわよ…下手に手を出して瑚太朗さんがやられても」|"I wouldn't beat yourself up over it. You might've ended up killed had you acted recklessly."
+seen05000:2901|Kotarou|「うん…」|"Yeah..."
+seen05000:2902||あぁ。|Aah, man.
+seen05000:2904|Kotarou|（何で俺はあのときに…）|(Why didn't I handle it then...)
+seen05000:2905||後悔の念が収まりそうになかった。|I feel like my regrets are going to linger for a while.
+seen05000:2907|Gil|「おい」|"Hey."
+seen05000:2909|Kotarou|「ん…」|"Hm?"
+seen05000:2911|Gil|「千客万来だぜ」|"We've got more company."
+seen05000:2913|Pani|「猟犬ですわ…」|"A hound..."
+seen05000:2915|Kotarou|「………」|"......"
+seen05000:2916||路地の先に動く影。|I can see the rustling of a shadowy figure further down the alley.
+seen05000:2918|Kotarou|「あいつは…」|"Hey, that's..."
+seen05000:2919||何度も見掛けた黒犬だ。|A black dog, like I've seen multiple times now.
+seen05000:2921|Gil|「あいつは逃げたほうがいいぜ…」|"Hey, we should get away from that thing."
+seen05000:2923|Kotarou|「でも、ほっといたら」|"But if we leave it be..."
+seen05000:2924||また死者が出る。|More people will wind up dead.
+seen05000:2926|Pani|「街中に出るなんて…」|"I can't believe they're in the city..."
+seen05000:2928|Kotarou|「いや、前も町で追っかけられたけど」|"Actually, they chased me in the city before, too."
+seen05000:2930|Pani|「まあ…」|"Oh my..."
+seen05000:2932|Gil|「そこ、なんか変な景色とかになってなかったか？」|"Did you notice anything weird about the scenery then?"
+seen05000:2934|Kotarou|「そういや、なんか…町の偽物みたいな感じだった」|"Come to think of it... It sort of felt like I was in a fake version of the town."
+seen05000:2936|Gil|「そりゃあ圧縮空間の内部だな」|"Yeah, that's the inside of a pocket of compressed space."
+seen05000:2938|Kotarou|「あっしゅくくうかん？」|"Compressed space?"
+seen05000:2940|Pani|「この町にいくつも口を開けている、異次元の事ですわ」|"A different dimension. There are several pockets opened up all over town."
+seen05000:2942|Pani|「通常、魔物はそこで運用されているんですの」|"Familiars normally operate in there."
+seen05000:2944|Kotarou|「へえ…色々知ってんな…」|"Huh, you guys know a lot..."
+seen05000:2946|Gil|「あいつ逃げるぞ！　ふう、助かった！」|"It's running away! Phew, we're saved!"
+seen05000:2948|Kotarou|「！！」|"...!!"
+seen05000:2949||俺は走り出す。|I start to run.
+seen05000:2951|Gil|「っておい！　何でわざわざ行くんだよ！」|"Hey, wait! Why are you going after it?!"
+seen05000:2953|Kotarou|「だって、あいつ倒さなきゃ…」|"Because if I don't get rid of it..."
+seen05000:2955|Gil|「だからお前死ぬって！」|"I'm telling you that it'll kill you!"
+seen05000:2957|Kotarou|「やってやるさ…！」|"I've got this...!"
+seen05000:2958||右手に力を込める。|I focus my power into my right hand.
+seen05000:2959||オーロラは膨れ上がり、リストブレードの形を取った。|My Aurora swells and takes the form of a wrist blade.
+seen05000:2961|Kotarou|（これならやれる…）|(I can do it with this...)
+seen05000:2962||全速力で追いかける…！|Time to chase them at top speed...!
+seen05000:2964|Gil|「…見失っちまったな」|"...Lost sight of it."
+seen05000:2965||公園に来た辺りで立ち止まる。|I come to a stop once I make it to the park.
+seen05000:2967|Kotarou|「くそ…」|"Dammit..."
+seen05000:2969|Gil|「だーかーらー言ったんだよ！　大体小鳥探しはどうなったんだよ！」|"I freakin' told you so! Also, what happened to looking for Kotori?!"
+seen05000:2971|Kotarou|「だって、ほっとけないだろ！　しょうがないじゃん！」|"I can't just leave this thing be! I need to do this!"
+seen05000:2973|Gil|「目の前の事ばっかに囚われてちゃ、結局何も出来なくなっちまうぞ、覚えときな」|"If you get caught up with what's in front of you, you won't be able to do a damn thing in the end. Get that through your skull."
+seen05000:2975|Kotarou|「ぐ…」|"Grk..."
+seen05000:2976||こいつに正論言われるとムカつく…。|I hate that he has a point...
+seen05000:2978|Kotarou|「でも、この辺にいるんだろ…」|"But it's gotta be somewhere around here."
+seen05000:2980|Gil|「まあそうだろうよ」|"Well, yeah, maybe."
+seen05000:2982|Kotarou|「ゲンさんとか、大丈夫かな…」|"I wonder if Mr. Gen is all right."
+seen05000:2983||おっさんたちが酒盛りやってるところに、あんなのが行ったら…。|If that thing pops into the middle of the old men's drinking party...
+seen05000:2985|Kotarou|「ちょっとだけ寄ってみよう」|"Let's try paying him a little visit."
+seen05000:2986||ここで店を開いてなければ、それでいい。|It'd be great if he wasn't here.
+seen05000:2988|Kotarou|「おまえらちょっと隠れてろ、人に見つかったら厄介だ」|"Keep hidden, you two. I don't want to deal with anyone spotting you."
+seen05000:2990|Gil|「だったらちょいとこの辺偵察してくるぜ」|"In that case, we'll scout around here."
+seen05000:2992|Pani|「夜道でこれだけ木が多ければ、見つかることもないですわー」|"With this many trees under the shroud of night, no one will find us."
+seen05000:2994|Kotarou|「うん、じゃあ頼む」|"Okay. Thanks, then."
+seen05000:2995||二匹は木の葉に埋もれるように消えて行った。|The two of them disappear into the leaves of the trees.
+seen05000:2996||…俺も行こう。|...I'd better get going, too.
+seen05000:2998|Kotarou|「…やってる」|"...He's open."
+seen05000:2999||赤いちょうちんが目に入る。|I catch sight of a lit red paper lantern.
+seen05000:3000||駆け寄って見ると、何やらいそいそとゲンさんが作業をしていた。|I walk closer, finding Mr. Gen working at a jolly pace.
+seen05000:3002|Mr. Gen|「ん？　おお、少年じゃねえか」|"Hm? Ooh, if it isn't you, laddie."
+seen05000:3004|Kotarou|「こんばんは」|"Good evening."
+seen05000:3006|Mr. Gen|「どうしたよ、今度くるときゃお嬢と一緒っつったろ！　ああ？　それとも何か？　恋の悩みか」|"What's wrong? I thought ya said you'd be with the young lassie next time ya came! Well? Or did somethin' happen? Trouble in paradise?"
+seen05000:3008|Mr. Gen|「がはははは！　いいだろう！　相談に乗ってやるぜ！」|"Gahahaha! No problem! I'll help ya through yer rough patch!"
+seen05000:3010|Kotarou|「いやいや…」|"Uh, thanks, but..."
+seen05000:3012|Mr. Gen|「静流のお嬢はああいうタチだからよ、おめえからガンガン押して引いていかねえと駄目だぜ、やっぱよ」|"That lassie Sizuru is a special type. You're gonna have to be proactive and keep a-pushin' and a-pullin' to make things work."
+seen05000:3014|Kotarou|「それはすごく参考になるんですけど…」|"Yes, valuable advice, I'm sure..."
+seen05000:3016|Kotarou|「それより、この辺で犬みたいなの見かけませんでしたか？」|"But that aside, have you seen anything resembling a dog around here?"
+seen05000:3018|Mr. Gen|「なんだ？　今度は探偵の真似事か？　忙しいねえ、おめえさんもよ」|"What? Now you're playing detective? You sure are a busy fella."
+seen05000:3020|Kotarou|「いや、こんな馬鹿でっかい黒犬なんですが…」|"No, I'm talking about a black dog that's insanely huge..."
+seen05000:3022|Mr. Gen|「黒犬だぁ？」|"Black dog, y'say?"
+seen05000:3024|Kotarou|「え、ええ…」|"Y-Yes..."
+seen05000:3026|Mr. Gen|「それってなぁよう」|"That's what yer lookin' for?"
+seen05000:3028|Kotarou|「はい」|"Yes, sir."
+seen05000:3030|Mr. Gen|「おめえさんの後ろにいるやつかい」|"Y'mean the thing that's standin' right behind ya?"
+seen05000:3032|Kotarou|「…は？」|"...Pardon?"
+seen05000:3033||振り返る。|I turn around.
+seen05000:3034||木々の合間に光る赤い目。|A pair of red eyes glints between the trees.
+seen05000:3036|Black Hound|「………」|"......"
+seen05000:3037||こちらから目を離さず、道へ出てくる。|It moves onto the street, keeping its gaze focused our way.
+seen05000:3039|Kotarou|「………」|"......"
+seen05000:3040||やばい…。|Shit...
+seen05000:3041||完全に俺らを標的にしている。|It's totally targeting us.
+seen05000:3043|Mr. Gen|「見つかったか、良かったじゃねえか」|"So, y'found it, eh? Must be your lucky day!"
+seen05000:3045|Kotarou|「見つからないほうがよかったんすけどね…」|"Actually, I'd be luckier if I didn't find it..."
+seen05000:3047|Mr. Gen|「狂犬の類か」|"Some kinda rabid dog?"
+seen05000:3049|Mr. Gen|「…うおっ！？」|"...Whoa?!"
+seen05000:3050||屋台が激しく揺れる。|The cart violently shakes.
+seen05000:3051||見れば、もう一匹の犬が現れ、屋台に体当たりをしていた。|I look and see another dog ramming the cart.
+seen05000:3053|Mr. Gen|「こっちにもいやがる！　くそっ！」|"There's one here, too! Dammit!"
+seen05000:3055|Kotarou|「ゲンさん、逃げろ！」|"Mr. Gen, run!"
+seen05000:3057|Mr. Gen|「あぁ？」|"Say what?"
+seen05000:3059|Mr. Gen|「冗談じゃねえ、こんな犬っころなんざ、軽く簀巻きにしてスープのダシにしてやらあ！」|"Quit jokin'. I'll wrap these puppies up and make 'em into soup broth!"
+seen05000:3061|Kotarou|「やばいんだってばこいつら！」|"These things are dangerous, I'm telling you!"
+seen05000:3062||言ってる間に。|As I warn him...
+seen05000:3064|Black Hound|「………」|"......"
+seen05000:3065||こっちのも近づいてきた。|The one near me starts approaching.
+seen05000:3066||目を離せば、即座に食いかかってくる距離だ。|It's close enough to take a bite out of me the second I take my eyes off of it.
+seen05000:3067||なら…。|In that case...
+seen05000:3069|Kotarou|「このっ」|"Why, you!"
+seen05000:3070||黒犬に向かい、地を蹴る。|I dart toward the black hound.
+seen05000:3071||同時にこちらへ飛び掛ってくる黒犬…！|And the black hound darts toward me at the same time...!
+seen05000:3073|Kotarou|（出ろ…！）|(Come out...!)
+seen05000:3074||オーロラの力を呼び出す。|I call forth my Aurora.
+seen05000:3075||よし。|Great.
+seen05000:3076||慣れてきたのか、自在に出せるようになったようだ。|Maybe I'm used to it now, since it seems like I can bring it out at will.
+seen05000:3077||でも、ブレード状に形作るにはまだ時間がかかる。|But it still takes time to shape it into a bladed form.
+seen05000:3078||ひとまずオーロラを拳にまとわせる形に…。|For the time being, I'll just form my Aurora around my fist...
+seen05000:3080|Kotarou|「引っ込めよ、こらッ！！」|"Back off, dammit!!"
+seen05000:3081||向かってくる犬の側頭部に一撃を加える。|I land a strike on the side of the rushing dog's head.
+seen05000:3082||…カウンター！|...Counter hit!
+seen05000:3083||黒犬は２～３メートルほど吹き飛び、身を悶えさせる。|The black hound goes flying two or three meters and writhes in pain.
+seen05000:3085|Kotarou|「…ゲンさんっ！」|"...Mr. Gen!"
+seen05000:3086||すぐさま屋台のゲンさんを助けに…！|I need to help Mr. Gen at the cart...!
+seen05000:3088|Mr. Gen|「見さらせ男気ィ！　必殺・気合ナックルゥァァァーーッ！！」|"Here's some manliness for ya! Sure kill, Valor Knuckleeee!!"
+seen05000:3089||ばきぃっ！|Whack!!
+seen05000:3091|Mr. Gen|「そしてそこからァ！　ド根性アッパァーーーッ！！！」|"Followed by... Guts Upperrrr!!"
+seen05000:3093|Kotarou|「………」|"......"
+seen05000:3094||ゲンさんは黒犬に拳を叩き込んでいた。|Mr. Gen drives his fists into the black hound.
+seen05000:3096|Mr. Gen|「おう！　こっちは任せな！」|"Yeah! Leave this lug t'me!"
+seen05000:3098|Kotarou|「任せてらんねえって！　逃げてよ！」|"I can't very well do that! Run!"
+seen05000:3100|Mr. Gen|「…おぉ？」|"...Ooh?"
+seen05000:3101||すぐさま立ち上がる黒犬。|The black hound stands right back up.
+seen05000:3103|Kotarou|「素手でいくら殴ったって駄目なんだよ！　こいつら普通じゃない！」|"No amount of barehanded punches will do! These things aren't normal!"
+seen05000:3105|Kotarou|「！？」|"...?!"
+seen05000:3106||さっき俺が吹き飛ばした黒犬が立ち上がり、こちらに向かってくる。|The hound that I sent flying a second ago stands up and makes its way toward me.
+seen05000:3108|Kotarou|「くそっ…」|"Dammit..."
+seen05000:3110|Kotarou|「ゲンさん！　いいから早く逃げてくれ！！！」|"Mr. Gen! Just get out of here, and fast!!"
+seen05000:3111||ゲンさんのほうも見ずに叫ぶ。|I scream, not looking Mr. Gen's way.
+seen05000:3112||…それしかできない。まずは目の前のを何とかしないと…！|...That's all I can do. I have to deal with the threat right in front of me...!
+seen05000:3114|Kotarou|（どうする…）|(What do I do?)
+seen05000:3115||殴りつけただけじゃ駄目だ。|Just punching it isn't going to work.
+seen05000:3116||俺の腕に食らいつくまでの間に…！|Before it comes snapping at my arm, I have to...!
+seen05000:3118|Kotarou|「ブレードにっ！！」|"Turn it into a blade!!"
+seen05000:3119||ビームワカメがうねる。|My Beam Wakame swells.
+seen05000:3120||…三本のオーロラの刃は形成すると同時に、眼前に迫った黒犬の顔面へ突き刺さった。|...As soon as I turn it into a three-bladed Aurora weapon, I stab it into the face of the hound before me.
+seen05000:3122|Kotarou|「……！！」|"...!!"
+seen05000:3123||腕を横に凪ぐ。|Then, I swipe my arm to the side.
+seen05000:3124||オーロラの刃は鋭く黒犬の顔面を切裂き、ぱっくりと三枚に割れる。|My Aurora blades shred through the dog's face, splitting it into thirds.
+seen05000:3126|Kotarou|（…やった！）|(...I did it!)
+seen05000:3127||ゲンさんは…！？|But what about Mr. Gen...?!
+seen05000:3129|Mr. Gen|「うぉりゃりゃりゃりゃりゃ頑固一徹連続拳！！！」|"Uorya rya rya rya rya! Unyielding Punch Barrage!!" 
+seen05000:3131|Kotarou|「だから逃げろよあんたぁーーーッ！！！」|"I told you to run away!!"
+seen05000:3133|Mr. Gen|「なに！　この俺にかかりゃあ、こんなやつら屁でも…」|"Hah! Compared t'me, these things ain't worth shi―"
+seen05000:3135|Mr. Gen|「！？」|"...?!"
+seen05000:3136||黒犬は拳の連撃にもひるむことなく、そのままゲンさんに向かい…。|The black hound doesn't even flinch at Mr. Gen's rush of punches and continues toward him...
+seen05000:3138|Kotarou|（まずい…！！）|(Shit...!!)
+seen05000:3139||瞬間、手が伸びる。|Just then, I reach out.
+seen05000:3140||オーロラが迸り、その閃光は…。|The Aurora surges out, and its edge...
+seen05000:3142|Black Hound|「グ…ギャアァァーーー…」|"Ghh... Gyaaaaaah..."
+seen05000:3143||…黒犬の首を切り落としていた。|...lops off the black hound's head.
+seen05000:3145|Mr. Gen|「…アブねえ…」|"...Close call."
+seen05000:3147|Kotarou|「だから、逃げろって…」|"That's why I told you to run."
+seen05000:3148||息が荒くなる。|I'm panting.
+seen05000:3149||立ちくらみのときのように、視界が暗転し、目眩を呼ぶ。|My vision is starting to go blurry, and I feel dizzy, almost like I have vertigo.
+seen05000:3150||…今のは無茶な使い方だったらしい。|...Apparently, that was a reckless way to use my powers.
+seen05000:3152|Mr. Gen|「そうかい、おめえさんそうだったんかい」|"I see. So, you're one of 'em, are ya?"
+seen05000:3154|Kotarou|「あ…？」|"Huh...?"

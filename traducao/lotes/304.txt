@@ -1,0 +1,300 @@
+seen08000:2225|Sakura|「世界は、おまえが認識しているより深く、信じがたいもの」|"The world is far deeper, and far more inconceivable than you think."
+seen08000:2227|Sakura|「そのことを感じたことさえない？」|"Have you ever felt that way before?"
+seen08000:2229|Kotarou|「…」|"......"
+seen08000:2231|Sakura|「…そう。どうやらノラなのね、おまえは」|"I see. Looks like you're still a stray."
+seen08000:2233|Kotarou|「ノラ？」|"Stray?"
+seen08000:2235|Sakura|「ここまでにしましょう」|"Let's leave it at that for today."
+seen08000:2236||行ってもいい、と目線でドアを示す。|She shifts her gaze to the door, gesturing that I may take my leave.
+seen08000:2237||解放されたのか…|I'm finally free...
+seen08000:2238||半信半疑のまま、部屋を退出した。|I leave the room, half in disbelief.
+seen08000:2240|Kotarou|（ヤバい…かもな）|(This... might be some serious stuff.)
+seen08000:2241||たぶん風祭には大きな秘密がある。|There's definitely a big secret within Kazamatsuri.
+seen08000:2242||そして全てを知っている連中がいる。|And there are people who know everything.
+seen08000:2243||もしかすると俺は、街にいられなくなるんじゃないか。|I might not be able to stay in the city anymore.
+seen08000:2244||そんな不安にも駆られていた。|Such anxious thoughts cross my mind.
+seen08000:2245||オサレなオープンカフェ。|I'm here at a fancy café, dining in the open air.
+seen08000:2246||ふたりの男が向き合っている。|Two men are sitting across from each other.
+seen08000:2247||どちらも張りつめた、厳粛な面持ち。|Both of them have grave, tense expressions.
+seen08000:2248||武術家同士の対決にも似た緊張感が漂う。|A tension wafts in the air, like two martial artists about to fight.
+seen08000:2250|Esaka|「では」|"Well then."
+seen08000:2252|Kotarou|「はい」|"Let's."
+seen08000:2253||ふたりは同時に、フォークを口に運ぶ。|They bring their forks to their mouths at the same time.
+seen08000:2254||本日のタルト…|It's a tart today.
+seen08000:2255||タルトレット・オ・ショコラ。|Specifically, a tartelette au chocolat.
+seen08000:2256||江坂さんが目をくわっと開く。|Esaka's eyes spring to life.
+seen08000:2258|Kotarou|「こ、これは！　江坂さん？」|"Th-This is... Mr. Esaka?"
+seen08000:2260|Esaka|「なんということだ」|"My goodness."
+seen08000:2261||低く震える声で通りかかった店員に告げる。|In a low, trembling voice, he calls out to a waiter.
+seen08000:2263|Esaka|「…責任者を呼べ」|"Let me speak with the manager."
+seen08000:2265|Waiter|「は、はいただ今っ」|"R-Right away, sir!"
+seen08000:2267|Manager|「店長の小塚でごさいます。お客様、何か問題でも？」|"I'm Kozuka, the manager here. Is there a problem?"
+seen08000:2269|Esaka|「問題があったかだと？　貴様…」|"A problem, you say? Why I never..."
+seen08000:2270||ぎろりとにらむ。|He glares at the manager with terrifying intensity.
+seen08000:2272|Manager|「ひ、ひぇぇ…」|"Eep...!"
+seen08000:2274|Esaka|「あるものかっ。素晴らしい…味だっ」|"There is nary a problem here! This tastes... sublime!"
+seen08000:2276|Manager|「………ありがとうございます」|"...Thank you, sir."
+seen08000:2278|Esaka|「クレーム・シャンティで出されるものと似ているようだ」|"This is rather similar to what Creme Chantilly offered before."
+seen08000:2279||責任者の顔が、怯えから別種の驚きに変わる。|The manager's expression changes from one of abject terror to a different sort of surprise.
+seen08000:2281|Manager|「…よくお気づきで。当店の菓子職人は以前シャンティに在籍しておりまして」|"You have a good eye, sir. Our patissier actually used to work at Chantilly."
+seen08000:2283|Esaka|「食感も焼き加減も申し分ない。道理でシャンティの味が落ちるはずだな」|"The texture and baking are perfect. No wonder Chantilly's doesn't compare."
+seen08000:2285|Manager|「…も、申し訳ございません」|"S-Sorry, sir."
+seen08000:2287|Esaka|「この味なら、帳消しだ。ひいきにさせてもらうぞ」|"But with this, all is forgiven. You've won yourself a new regular."
+seen08000:2289|Manager|「ありがとうございますっ」|"Thank you, sir!"
+seen08000:2290||…そんなはた迷惑なやりとりにも、すっかり慣れた。|I've already gotten used to these vexing back-and-forths.
+seen08000:2292|Kotarou|「マジうまっすねこれー」|"Damn, that was good stuff."
+seen08000:2293||いつもはここで別れるところだが、今日は様子が違っていた。|This is where we'd normally part ways, but Esaka seems different today.
+seen08000:2295|Esaka|「今日は、もう少し良いかね？」|"Could you spare a little more time today?"
+seen08000:2297|Kotarou|「はい、構わないっすよ」|"Sure, I'm good."
+seen08000:2298||どうせ晩飯はレンジでチンなのだ。|I'm just gonna nuke something in the microwave for dinner anyway.
+seen08000:2299||駅前を適当に歩きながら話す。|We chat as we walk around the station's vicinity.
+seen08000:2301|Esaka|「いつも中年の道楽に付き合わせてすまない」|"Sorry you always have to keep this old man company with his pastimes."
+seen08000:2303|Kotarou|「いや、いつもおごってもらって、ありがたいっす」|"Nah, you're always treating me to some good stuff. I'm grateful."
+seen08000:2305|Kotarou|「それに俺、いつでも暇なんで」|"Besides, I'm always free anyway."
+seen08000:2307|Esaka|「市内の有名店はこれで制覇したことになる」|"We've now conquered all of the famous stores within the city."
+seen08000:2309|Kotarou|「もう一巡してくれてもいいくらいです。付き合います」|"We could do another round if you like. I'll come with."
+seen08000:2311|Esaka|「…悪くはない提案だが、今はやめておこう」|"Not a bad idea there, but I'll have to pass for today."
+seen08000:2313|Esaka|「ちょうど良い頃合いかもしれんからな」|"The timing may be just right."
+seen08000:2315|Kotarou|「？」|"...?"
+seen08000:2317|Esaka|「何の利害関係もない友人というのは、貴重なものだからな」|"Having a friend with no vested interests is truly invaluable."
+seen08000:2319|Kotarou|「そうですね。打算の友達って、虚しいです」|"That is true. It feels so empty to have a friend with ulterior motives."
+seen08000:2321|Esaka|「同感だ」|"Indeed."
+seen08000:2323|Esaka|「…だから一巡するまでは、せめて友でいようと思っていた」|"That's why I wanted us to stay friends, at least until we finished our little culinary tour."
+seen08000:2325|Kotarou|「え？」|"Huh?"
+seen08000:2327|Esaka|「だがそれも、今日で終わりかも知れん」|"But that may be coming to an end today, too."
+seen08000:2328||その意味がしばらくわからなかった。|For a while, the meaning of those words evades me.
+seen08000:2330|Kotarou|「…えっと、俺たち、ここまでってことですか？」|"Do you mean this is it for us?"
+seen08000:2332|Esaka|「どうかな。それはわからん」|"Who knows? I can't say myself."
+seen08000:2334|Kotarou|「俺、なんかミスしました？」|"Did I do anything wrong?"
+seen08000:2336|Kotarou|「江坂さんを失望させましたか？」|"Did I disappoint you somehow?"
+seen08000:2338|Esaka|「いいや、そうではない」|"No, not at all."
+seen08000:2340|Kotarou|「じゃあどうして？」|"Then why?"
+seen08000:2341||わけがわからなかった。|I'm so lost.
+seen08000:2342||どうやら俺は、絶交されかかっているらしいのだ。|It seems he's about to cut ties with me.
+seen08000:2344|Esaka|「天王寺君」|"Tennouji."
+seen08000:2345||江坂さんは居住まいを正し、強い目線で俺に語りかける。|Esaka straightens up and speaks to me with a strong gaze.
+seen08000:2347|Esaka|「私は君を――」|"I want you..."
+seen08000:2348||浮ついた気分で帰宅。|I return home feeling restless.
+seen08000:2349||別世界を歩いているみたいな気分だ。|I feel like I'm walking in a different world.
+seen08000:2350||江坂さんが、俺を宙に浮かせてしまった。|It's Esaka who made me feel like this.
+seen08000:2352|Kotarou|（…でも俺…まだ親の保護の下にあんのに…あんな話…）|(But I'm still under my parents' care... I can't...)
+seen08000:2354|Esaka|『その件は何とかしよう』|"We'll do something about that."
+seen08000:2355||脳の芯がまだ熱い。|The core of my head is still hot.
+seen08000:2356||今まで生きてきて、一番熱い。|It's never been this hot in my entire life.
+seen08000:2357||よく考えろ。江坂さんはそう言った。|Think hard about it... That's what Esaka told me.
+seen08000:2359|Kotarou|（もし俺があの話を受けたら…江坂さんとは友達ではなくなる）|(If I take him up on his offer, then Esaka will cease to be my friend.)
+seen08000:2360||そのかわり…もっと別の関係になる。そう言われた。|Instead... we'll have a different relationship... or so he said.
+seen08000:2362|Esaka|『天王寺君』|"Tennouji."
+seen08000:2364|Esaka|『私は君を…引き抜くつもりだ』|"I want you... to come with me."
+seen08000:2366|Esaka|『君は我々の組織に来るべきだ。超人である君は』|"You ought to join our organization. Being the superhuman that you are."
+seen08000:2367||夜。|Night.
+seen08000:2368||両親と口論になった。|I had an argument with my parents.
+seen08000:2369||発端はマーテルのこと。|Martel was the reason.
+seen08000:2370||会を抜けたいという気持ちを改めて話した。|I told them again about how I wanted to leave the Group.
+seen08000:2371||江坂さんの提案も後押ししたが、もともとの意志でもあった。|Esaka's proposal did encourage me, but I wanted to leave either way.
+seen08000:2372||言い争いは夜中まで続いた。|Our argument continued late into the night.
+seen08000:2373||いずれ起こるべきことだった。|This was bound to happen sooner or later.
+seen08000:2374||火種はずっとくすぶっていたのだから。|The sparks had been smoldering for quite a while now.
+seen08000:2375||眠気などない。|I don't feel like sleeping at all.
+seen08000:2376||ベッドに仰向けになって、時間だけが過ぎていく。|With my back lying down on the bed, the time just passes by.
+seen08000:2377||やがて考えもまとまる。|Eventually, I manage to gather my thoughts.
+seen08000:2378||収束する、と言うべきかも。|Or perhaps I should say, I've strengthened my resolve.
+seen08000:2379||どう考えても、他に選択肢などありはしない。|No matter how hard I think, I can't see any other possible options ahead of me.
+seen08000:2380||親に相談というのは断たれた道だ。|The possibility of consulting with my parents has already been cut off.
+seen08000:2381||相談できるような友達もいない。|I don't have any friends who I can speak with about it, either.
+seen08000:2382||だからこうするしかない。|That leaves me with no other option.
+seen08000:2383||夜中だったが、きっと受けてくれるという確信があった。|It's the middle of the night, but I have no doubt that he'll accept.
+seen08000:2384||今、言ってしまいたかった。決めてしまいたかった。|I want to say it now. I want to make a decision this very moment.
+seen08000:2385||携帯に登録された番号にかける。|I dial the number registered on my phone.
+seen08000:2386||コール一回目で繋がった。|He picks up after just one ring.
+seen08000:2388|Esaka|『私だ』|"It's me."
+seen08000:2390|Kotarou|「…あの…家を出たいと思ってるんです」|"Umm... I'm thinking of running away from home."
+seen08000:2391||^|　
+seen08000:2392||　ここから、激動の時代。 / 早朝、家を出た。|This is when the turbulent times of my life began.
+seen08000:2393||挨拶も手続きもなしだ。 / 俺は失踪する。|At the break of dawn, I leave home.
+seen08000:2394||あとのことは、江坂さんが手配してくれると約束してくれた。|I don't say any goodbyes, nor do I leave anything behind for them.
+seen08000:2395||^|I simply disappear.
+seen08000:2396||学校も、マーテルも、家のことも、全部。|Esaka promised that he would deal with the aftermath.
+seen08000:2397||年齢を考えれば、俺のしていることは常識外れのことだろう。|School, Martel, my family... Everything.
+seen08000:2398||頼っておきながらそんなことを気にする俺に、江坂さんはこう言ってくれた。|Given my age, everything I'm doing is absolutely insane.
+seen08000:2399|||While I troubled myself over those worries, Esaka told me this...
+seen08000:2401|Esaka|『君の言うとおり、単なる子供の家出であれば私は手伝わない』|"If this were merely a child running away from home like you said, I would never have lent a hand."
+seen08000:2403|Esaka|『だが今回の提案を受け入れるのならば、私は君を大人の男と見なす』|"But if you've decided to take on my proposition, then I will have to consider you an adult."
+seen08000:2405|Esaka|『覚悟しておけ。つらいのはこれからだ』|"You'd better be ready. Things are going to get real tough."
+seen08000:2406||つらいことなど構わない。|I don't care if things get tough.
+seen08000:2407||今度こそ、どこかの誰かになるのだと確信していた。|This time, I believed, I would become a real somebody somewhere.
+seen08000:2408||希望が足取りを軽くする。|That hope brings a spring to my step.
+seen08000:2409||神戸家の前に車が停まっていた。|There's a car parked in front of the Kanbes' house.
+seen08000:2410||エンジンはかかっている。これから出かけるところらしい。|Its engine is running. Seems like they're going somewhere.
+seen08000:2411||こんな朝早くに…|So early in the morning...
+seen08000:2413|Keisuke|「やあ、おはよう」|"Hey, 'morning."
+seen08000:2415|Kotarou|「…おはようございます」|"...Good morning."
+seen08000:2417|Rikako|「ずいぶん早くに、どうなさったの？」|"You're out early. What's the rush?"
+seen08000:2419|Kotarou|「いえ、ちょっと部活の朝練で」|"Nothing, just morning practice for club."
+seen08000:2421|Keisuke|「部活をしていたんだ。何部？」|"Oh, you're in a club? What kind?"
+seen08000:2423|Kotarou|「えっと…サッキュウ部…」|"The, err... Soccer-Base Club..."
+seen08000:2424||咄嗟に嘘をつこうとするとよくこんな失敗をする。|I often make this kind of careless mistake when I have to fabricate a lie on the spot.
+seen08000:2426|Keisuke|「え？　サッカー？　野球？」|"Eh? Soccer? Or do you mean baseball?"
+seen08000:2428|Kotarou|「サッカー部です」|"I mean the Soccer Club."
+seen08000:2430|Rikako|「頑張ってくださいね」|"Well, good luck with that."
+seen08000:2432|Kotarou|「はい…ええと、家族旅行？」|"Thanks... Umm, are you going on a family trip?"
+seen08000:2434|Keisuke|「そうなんだ。娘も一緒に」|"That's right. With our little girl, too."
+seen08000:2435||神戸小鳥は後部座席に座って、悄然とうつむいている。|Kanbe Kotori is in the back seat with her head down; she seems dejected.
+seen08000:2436||ペロが死んだ傷は、まだ癒えていないはずだ。|She probably still hasn't gotten over Pero's death.
+seen08000:2437||それを気遣っての家族旅行か。|So they're going on a trip to cheer her up, eh?
+seen08000:2439|Kotarou|（…ん？）|(...Hm?)
+seen08000:2440||止める|Stop them
+seen08000:2441||止めない|Don't stop them
+seen08000:2442||…止めなければならない。|I have to stop them.
+seen08000:2443||理由もなく、そう感じた。|Though I don't have any reason, that's what I'm feeling.
+seen08000:2445|Kotarou|「…あの、旅行ってどうしても行かないといけないんですか？」|"Umm... Do you absolutely have to go on this trip?"
+seen08000:2447|Keisuke|「え？　どうして」|"Huh? Why do you ask?"
+seen08000:2449|Kotarou|「理由はうまく説明できないんですけど…というか、止める理由なんてないですよね…」|"I can't really explain why, but... I guess I really don't have any reason to, do I...?"
+seen08000:2451|Keisuke|「たぶんね…」|"Maybe..."
+seen08000:2453|Kotarou|「ですよね…」|"Of course..."
+seen08000:2454||そう、止めることなどできない。|Of course I can't stop them.
+seen08000:2455||どうして俺は、止めようなんて思ったのか。|Why did the thought even occur to me in the first place?
+seen08000:2456||小鳥に声をかける。|I greet Kotori.
+seen08000:2458|Kotarou|「なあ」|"Yo."
+seen08000:2459||ノックすると、窓がするすると下がった。|After knocking on the car window, the glass slowly lowers down.
+seen08000:2461|Kotori|「…なに」|"...What."
+seen08000:2463|Kotarou|「おまえの生き方、参考になった。そのことだけ礼を言っとく」|"I decided to take my cues from the way you live. I figured I should thank you for that."
+seen08000:2465|Kotori|「…突然、なに」|"What's this all of a sudden?"
+seen08000:2467|Kotarou|「そんだけだよ。じゃあな」|"That's all I wanted to say. See ya."
+seen08000:2469|Kotori|「待って」|"Wait."
+seen08000:2470||袖を掴まれた。|She tugs on my sleeve.
+seen08000:2472|Kotori|「どこ行くの？」|"Where are you going?"
+seen08000:2474|Kotarou|「サッキュウ部の朝練」|"Soccer-Base Club practice."
+seen08000:2476|Kotarou|「サッカーを足じゃなくてバットでやる新スポーツだ」|"It's a new sport. Instead of kicking the ball around, we use baseball bats."
+seen08000:2478|Kotori|「嘘だね…」|"If you say so."
+seen08000:2480|Kotori|「…戻ってくるの？」|"...Are you coming back?"
+seen08000:2481||…鋭い。|Sharp girl, this one.
+seen08000:2482||やっぱりこいつはガキながら大したヤツだった。|She might just be a brat, but she can be a real nuisance.
+seen08000:2483||なおのこと、真実を口にすることはできない。|All the more reason why I can't tell her the truth.
+seen08000:2485|Kotarou|「…俺もマーテルをやめることにしたんだ。でも親は許してくれなかったんで、親戚のところに家出することにした」|"I also quit Martel, but my parents refused to accept that, so I decided to run away and live with my relatives."
+seen08000:2486||今度の嘘はうまくつけた。|This time, I manage to come up with a good lie.
+seen08000:2488|Kotori|「そうなんだ…」|"I see..."
+seen08000:2490|Kotori|「収穫祭…」|"The Harvest Festival..."
+seen08000:2492|Kotarou|「ん？」|"Hm?"
+seen08000:2494|Kotori|「収穫祭っていうの、やるんでしょ」|"You have this event called the Harvest Festival, right?"
+seen08000:2496|Kotarou|「ああ、デカいお祭りだ。デカすぎて、どこ行っていいかわかんない」|"Yeah, it's a huge celebration... So huge, I don't even know where to go during it."
+seen08000:2498|Kotori|「…案内してよ」|"Show me around."
+seen08000:2500|Kotarou|「どうして俺」|"Why me?"
+seen08000:2502|Kotori|「友達なんていないんだから、瑚太朗君が案内してよ」|"As you know, I don't have any friends, so you show me around instead."
+seen08000:2504|Kotarou|「いや、その理屈がよくわからないんだが…」|"Uhh, that doesn't even make any sense..."
+seen08000:2506|Kotori|「いいから」|"Just do it."
+seen08000:2508|Kotarou|「強引なやつだな、わかったよ」|"You just gotta have it your way, huh? Fine, fine."
+seen08000:2510|Kotarou|「戻ってきたら案内してやるよ」|"I'll show you around when I get back."
+seen08000:2511||ひとつ学んだ。|I've learned one thing.
+seen08000:2512||一度嘘をつくと、あとは簡単に連鎖する。|Tell one lie, and it'll quickly cascade into the next.
+seen08000:2514|Kotori|「…約束だから」|"It's a promise, okay?"
+seen08000:2516|Kotori|「やぶったらハリセンボン」|"Break it and you're swallowing a thousand needles, as the saying goes."
+seen08000:2518|Kotarou|「ははは…」|"Hahaha..."
+seen08000:2520|Keisuke|「じゃあそろそろ行くよ、お父さんとお母さんによろしく」|"All right, we'd better get going. Say hi to your parents for us."
+seen08000:2522|Kotarou|「はい。気をつけてください」|"I will. Take care."
+seen08000:2524|Keisuke|「はは、もちろんだよ。ありがとう」|"Haha, of course! Thanks for the concern."
+seen08000:2525||車は走り去る。|The Kanbes' car starts up and drives away.
+seen08000:2526||小鳥は最後まで俺の方を振り返ったままだった。|Kotori was looking my way the entire time.
+seen08000:2527||…最後、少しだけ仲が良かった気がする。|In the end, it feels like the two of us are getting along just a little better.
+seen08000:2528||逃げる決意をしてから、友人ができる。|The moment I decide to escape, I finally make a friend.
+seen08000:2529||皮肉な話。実に。|How very ironic.
+seen08000:2530||その組織は、ひとくくりの名を持たない。|The organization as a whole doesn't have an official name.
+seen08000:2531||だが象徴的にこう呼ばれることはあるという。|However, they are sometimes symbolically referred to by a title.
+seen08000:2532||ガーディアン――|"Guardian".
+seen08000:2533||風祭を出て山をいくつか越えた、とある町。|After leaving Kazamatsuri and crossing over several mountains, we arrive at a certain city.
+seen08000:2534||ありふれた街並み。|The streets are brimming with people.
+seen08000:2535||けれど風祭に慣れた俺には、やけにみすぼらしく映る。|But for someone like me who grew up in Kazamatsuri, everything looks worn down.
+seen08000:2536||まるで町全体が疲労しているかのようだ。|It's as if the city as a whole is weary.
+seen08000:2538|Kotarou|「これ、ドブの臭いですか？」|"Is that raw sewage in the air?"
+seen08000:2539||風祭では、街を歩いていて異臭がするなんてことはなかった。|If you walked around Kazamatsuri, you'd never experience smelling the stench of sewage wafting about.
+seen08000:2540||正直かなり、引く。|Honestly, I'm pretty freaked out.
+seen08000:2542|Esaka|「…一つ言っておくが」|"Let me take this opportunity to say this..."
+seen08000:2544|Esaka|「今まで貴様が住んでいた町、家庭、学校…どれも雛壇の最上段にあったものだ」|"The city you lived in before, your family, school... Everything was the absolute best of the best."
+seen08000:2546|Esaka|「現実とはにおうものだ。あの町に住んでいると、人はそのことを忘れてしまう」|"This is what reality truly smells like. When you live in that city, you tend to forget that."
+seen08000:2548|Esaka|「天王寺、貴様はもう風祭を出た。このこと、決して忘れるな」|"Tennouji, you're no longer in Kazamatsuri. Remember that."
+seen08000:2550|Kotarou|「…はい」|"...Yes, sir."
+seen08000:2551||ぬるま湯から引き出されて、寒々しい現実に引き出された。|I've been pulled out of my comfort zone and into the cold harshness of reality.
+seen08000:2552||俺の新たな人生は、このくすんだ色の街ではじまるのだ。|My new life is going to begin in this dull, sullen city.
+seen08000:2553||潰れた大規模スポーツジムが、ガーディアンの訓練施設だった。|A large, defunct sports stadium serves as Guardian's training facility.
+seen08000:2555|Esaka|「案内はここまでだ。行け。話は通してある」|"This is as far as I'm taking you. Go on, I've already informed them."
+seen08000:2557|Kotarou|「江坂さんは来ないんですか？」|"You're not coming along, Mr. Esaka?"
+seen08000:2559|Esaka|「誰かに手を引かれながら兵隊をやるつもりかね」|"Do you plan on becoming a soldier with someone holding your hand?"
+seen08000:2561|Kotarou|「いえ…」|"No..."
+seen08000:2563|Esaka|「まずは基礎訓練を受けて半人前になれ。今の貴様は、それ以下だ」|"First, you'll need some basic training to become a rookie. Right now, you aren't even at that level."
+seen08000:2564||江坂さんは挨拶もなく去っていった。|Esaka leaves without even giving a proper goodbye.
+seen08000:2565||唖然とした。|I'm stunned.
+seen08000:2566||…厳しいとは聞いていたが、こういう種類の厳しさとは思わなかった。|He said it would be rough, but I didn't expect it to be this kind of rough.
+seen08000:2567||頬を叩く。 / いきなりくじけてはいられない。|I give myself a couple of slaps on the cheeks.
+seen08000:2568||営業もしていないためか、カウンターは無人だった。|I can't lose heart now.
+seen08000:2569||^|There isn't anyone at the reception desk... I suppose that's expected, since it's not in business.
+seen08000:2570||事務室をノックして、出てきた女性に事情を話した。|I knock on the admin office's door and explain everything to the lady.
+seen08000:2571||最初に案内されたトレーニングルームでは、すでに何十人もの若者が自主トレに励んでいた。|The first training room I'm led to already has a few dozen other boys and girls working out on their own.
+seen08000:2572||若者…というより同世代ばかりだ。|And by boys and girls... I'd say they're pretty much my age.
+seen08000:2573||中には２０代や３０代もいるが、数は少ない。|There are a few others in their 20s and 30s, but those are rare.
+seen08000:2575|Kotarou|（全員、俺と同類だってのか…？）|(Are they all the same as me...?)
+seen08000:2576||怪物的な能力を持っているがゆえに、まともな生き方ができない者たち。|Those who have monstrous powers and can't live a proper life.
+seen08000:2577||俺もそのひとりだと江坂さんは言う。|Esaka said that I'm one of those.
+seen08000:2578||俺はひとりじゃない。仲間がいる。|That I am one of many others.
+seen08000:2579||なら生きられると思った。|With these companions, maybe I can lead a proper life.
+seen08000:2580||与えられた宿舎の部屋は、四畳半の相部屋。|The room I'm given in the dorm is a shared room of about nine square meters.
+seen08000:2581||二段ベッドと小さな棚以外の家具がない、ただ寝るだけの部屋。|It's a sparsely furnished room, with only a bunk bed and a small shelf. It's good for resting and nothing else.
+seen08000:2582||…強くならねばならない。|...I need to be strong.
+seen08000:2583||こんなことに、いちいちショックを受けないくらいに。|I can't keep getting shocked at every little thing.
+seen08000:2584||外出している責任者が戻るのは夜だと聞いた。|Apparently, whoever's in charge is currently out and will be back by evening.
+seen08000:2585||それまでは寝そべって過ごせばいい…以前の俺なら、そう考えてたはずだ。|I might as well just lie around in bed and wait... or so the old me would have thought.
+seen08000:2586||Ｔシャツとジャージに着替え、すぐトレーニングルームに向かった。|I change into a T-shirt and tracksuit and head to the training room.
+seen08000:2587||誰もが黙々と自主トレをしている。|Everyone's just working out in silence.
+seen08000:2588||談笑しながらマシンを使っているのは、２０代以上の連中だけだ。|The only ones having a pleasant chat while using the machines are those older than 20.
+seen08000:2589||彼らは互いに顔見知りのようだった。|It looks like they know each other.
+seen08000:2590||もっと若い連中は、黙々と個別に腕立てをしたり室内コースを走ったりしていた。|Those in their teens are quietly doing push-ups on their own or running the indoor course.
+seen08000:2591||嫌いな空気じゃない。|Not a bad atmosphere at all.
+seen08000:2592||準備運動を済ませ、俺も走り込みをはじめた。|After warming up, I start running.
+seen08000:2593||そして夜。|Evening comes.
+seen08000:2594||トレーニングを終えても、ほとんどの者が広間で待機したままだ。|After finishing their training, most everyone is just standing by in the hall.
+seen08000:2596|Kotarou|（こいつら、全員ハンパじゃない体力だ）|(Every one of these guys sure has some stamina.)
+seen08000:2597||俺に劣る者をほとんど見つけられなかった。|Almost no one here has any less stamina than I do.
+seen08000:2598||そして劣っているのは体力だけとは限らない。|And it's not just endurance, either.
+seen08000:2600|Kotarou|（アレをやるか？）|(Should I do it...?)
+seen08000:2601||今のうちに力をつけておいた方がいいような気がする。|It feels like I should start bulking up as soon as I can.
+seen08000:2602||俺にもともと修行は必要ない。|I technically don't even need to train.
+seen08000:2603||念じれば、それが叶う。|As long as I wish for it, it will come true.
+seen08000:2604||アクセルを踏めば、どこまでも加速できる。|As long as I press down on the accelerator, I can go as fast as I want.
+seen08000:2605||今までは、社会に適応するためブレーキをかけてきた。|Up until now, I'd just kept my foot on the brakes so I could keep in line with society.
+seen08000:2606||けどもう、そんな必要はない。|But now, I don't need to anymore.
+seen08000:2607||足手まといになるくらいなら…|If this is just going to slow me down, then I might as well...
+seen08000:2609|Kotarou|（…いや、まだ様子見だ）|(Wait... I should get my bearings first.)
+seen08000:2610||実際のところ、俺の超能力がどういうものなのかさえわかっていない。|In the first place, I don't even know what kind of superpowers I have.
+seen08000:2611||江坂さんの話だと、ガーディアンに入るような超人の多くは、特別な能力を持っているそうだが…|From what Esaka told me, most of the superhumans who join Guardian have some sort of special ability.
+seen08000:2612||周囲を見渡してみる。仲間たちを。|I glance around at my surroundings, at my companions.
+seen08000:2614|Imamiya|「…」|"......"
+seen08000:2616|Kotarou|（あいつ…中学ん時の…！）|(That guy... From middle school!)
+seen08000:2617||話したことはないが、知った顔だ。|We never spoke before, but I recognize him.
+seen08000:2618||隣のクラスにいて、よくうちのクラスにも遊びに来てた。|He was from the classroom beside mine and often came over to my class to hang out.
+seen08000:2619||昔の知り合いは、面倒だ。|Old acquaintances... are a pain.
+seen08000:2620||向こうがこっちを覚えていないといいが…|Hopefully he isn't looking this way...
+seen08000:2621||ホールの空気が一変した。|The atmosphere of the hall completely changes.
+seen08000:2623|Instructor|「集合」|"Assemble."
+seen08000:2624||若者たちは駆け足で教官の周囲に集まる。|The crowd runs over to the instructor.
+seen08000:2626|Shimizu|「清水だ。ここの責任者をしている」|"My name is Shimizu. I'm the one in charge here."
+seen08000:2628|Shimizu|「我々の組織について、知っている者もいればよく知らぬ者もいるだろう」|"Some of you may know about our organization; some of you may not."
+seen08000:2630|Shimizu|「そのあたりはおいおいと理解を深めていってもらうことになるが、組織の性質上、情報は厳しく制限されている」|"You'll come to gain a better understanding sooner or later, but given the nature of our organization, information is strictly regulated."
+seen08000:2632|Shimizu|「よって内情の提示は、訓練の進捗状況ならびに帰順の深度に応じて個別に行なう」|"Therefore, information on our internal affairs will be provided on a need-to-know basis, according to the progress of your training and depth of your allegiance."
+seen08000:2634|Shimizu|「当施設で諸君は、基礎訓練と平行して、狩猟技能と呼ばれる固有技術の習得を目指す」|"The objective of this facility is to provide you with basic training, as well as allowing you to learn unique techniques, called hunting skills."
+seen08000:2636|Shimizu|「すでに聞いているとは思うが、過酷な仕事だ。死者も出る」|"I'm sure you've already heard, but this will be tough. You may die."
+seen08000:2638|Shimizu|「我々の仕事は、あらゆる国家・法・倫理から逸脱したものであることを心に留めるように」|"We work outside of all nations, laws, and ethics. You'd best keep that in mind."
+seen08000:2640|Shimizu|「一般社会では決して全力を発揮することは許されなかった諸君だが、ここでは力の限りを尽くせる。真の充足を得ることもできるはずだ。見返りも小さくはない」|"You were never able to use your abilities to their fullest in your civilian life. Here, you can. You can find fulfillment here. The rewards are not small, either."
+seen08000:2642|Shimizu|「この仕事は、世界平和の維持に寄与するものでもある。優れた力を持つ者はより大きな義務を持つ。多くを与えられた者は、多くを求められるのだ」|"This work will help contribute to maintaining world peace. Those with great power carry great responsibility. From those to whom much is given, much will be expected."
+seen08000:2644|Shimizu|「超人たるものにふさわしい力の使い方を学んでくれ」|"Learn to use your powers as befitting a superhuman."
+seen08000:2646|Kotarou|（超人…）|(Superhuman...)
+seen08000:2647||俺たちのようなものを、そうも呼ぶ。|That's what people like us are called.
+seen08000:2648||超人、狩猟者…|Superhumans... and hunters...
+seen08000:2649||加島桜の尋問を思い出す。|I recall Kashima Sakura questioning me.
+seen08000:2650||魔物、狩り、夜、森、人にはない能力…|Monsters, hunting, night, forest, powers no human could possess...
+seen08000:2651||超人的な、並はずれた力、秘密、人に言えない、超越的な、狩猟本能…|Superhumans, unfathomable powers, secrets, transcendence, hunting instincts...
+seen08000:2653|Kotarou|（このことを探られていたんだ）|(So this is what she was trying to probe out of me.)
+seen08000:2654||俺がガーディアンと接触しているか否かを。|She was seeing if I had any involvement with Guardian.
+seen08000:2655||あの時、俺はまだ江坂さんと知り合ったばかり。|At the time, I really had only just gotten to know Esaka.
+seen08000:2656||だから余計な反応をしないですんだ。|Given that, I was able to evade any unwanted reactions.
+seen08000:2657||ノラという言葉の意味がよくわかる。|Now I understand what she meant by being a "stray".
+seen08000:2658||俺はガーディアン組織に属していない、単なる凡人と見なされたに違いなかった。|She must have considered me as someone outside the loop; someone unaffiliated with Guardian.
+seen08000:2660|Shimizu|「基礎訓練課程の説明に入る前に、何か質問はあるか？」|"Before I get into the specifics of your basic training course, does anyone have any questions?"
+seen08000:2661||誰も手を挙げない。|Not a single hand is raised.

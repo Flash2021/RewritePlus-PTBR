@@ -1,0 +1,300 @@
+seen05000:5219||それに関してはまだまだ話にならないレベルだったが。|Though, it was barely anything you'd consider worth writing home about.
+seen05000:5220||眼力は強化済みだ。人の見えないものだって見える自信はあった。|My vision is already strengthened, making me confident in my ability to see things normal people can't.
+seen05000:5221||が、結局は惨敗。経験不足だ。|But it ended up being an utter failure. I lack the experience.
+seen05000:5222||いくら能力（ハード）が高くても、それを生かす知恵（ソフト）が無ければ何も上手くは行かない。|No matter how great my ability (hardware) is, I'm bound to fail unless I have the wisdom (software) to properly utilize it.
+seen05000:5223||社会に出てもっとも必要なのは後者だ。|Once you're a member of society, the thing you need the most is the latter.
+seen05000:5224||…世間知らずな自分を痛感した。|...It made me painfully aware of how ignorant I was in the ways of the world.
+seen05000:5225||他にも色んな雑用、それに店の経理なんかを色々と教わった。|I do other odd jobs, as well. They even taught me the basics of bookkeeping.
+seen05000:5226||元々数字には強いほうだし、ＰＣにも多少の心得はある。|I was always good at math, and I can work my way around a computer to some extent.
+seen05000:5227||当然、いきなり何でも…というわけには行かなかったが、こっちのほうはなんとなく手応えを自分でも感じていた。|Of course, there's no way I can handle everything all at once, but this is an area I feel confident in.
+seen05000:5228||戯れで始めたような商売だが、いずれ君に継いでもらうのもいいかもしれない、と江坂さんが漏らす。|Although it's a business he started for fun, Mr. Esaka has humored the idea of passing the shop over to me at some point a few times.
+seen05000:5229||その言葉で、無性にやる気が出た。（実際は継ぐ気はさらさら無いんだが）|Those words really lifted my motivation. (Even though I have absolutely no desire to actually take over.)
+seen05000:5230||…同時に、ガーディアンの一員になる手はずも整えていった。|...At the same time, I've been getting set up as a member of Guardian.
+seen05000:5231||どうやら、ガーディアンの組織内でも裏方的職業は不足しているらしい。|Apparently, there's a shortage of behind-the-scenes jobs within Guardian.
+seen05000:5232||そもそも、能力者は前線に出る職が多いし、一般人が加入することも稀な話、とのこと。|That's due to a lot of ability users working on the front lines, as well as it being rare for civilians to join the organization in the first place. Or so I've been told.
+seen05000:5233||当然、最初から事務職を希望する戦闘系能力者なんてのは、まずいない。|Naturally, there's hardly any combat-type ability users applying to start off with desk work.
+seen05000:5235|Kotarou|（…意外と穴場なのかもしれん）|(...It might be a hidden gem of a position.)
+seen05000:5236||いずれはこの町も出て行かなければならないし、これまでの生活とは完全に決別しなければならない。|I'll eventually have to leave this city, and I'll have to completely part ways with the life I've been leading up until now.
+seen05000:5237||齢１７にして、色々な決断を迫られていた…。|I'm only seventeen, but I have a lot of decisions to make...
+seen05000:5239|Kotarou|「江坂さんは」|"Mr. Esaka?"
+seen05000:5240||休憩のお茶を飲む時間、英字新聞に目を通していた江坂さんに話かける。|As we break for tea, I address Mr. Esaka as he scans over a newspaper written in English.
+seen05000:5242|Kotarou|「江坂さんは、なぜガーディアンになったんですか？」|"Mr. Esaka, why did you become a member of Guardian?"
+seen05000:5244|Esaka|「何故、か。鉄が剣や歯車になることに理由があったと思うかね」|"Why, you ask? Do you think iron has a reason for being forged into blades or cogs?"
+seen05000:5246|Kotarou|「………」|"......"
+seen05000:5248|Esaka|「なるべくしてなった。それだけだ。君は自分が何になるのか、何故なるのかを案じているのかね」|"It was meant to be. That's all. Are you worried about what you will become and why?"
+seen05000:5250|Kotarou|「いえ…」|"No..."
+seen05000:5251||少し参考にさせてもらいたかっただけだ。|I just wanted a little frame of reference.
+seen05000:5252||俺はまだ、保護されてる立場だ。結局はモラトリアムの延長上に過ぎない。|I'm still technically in their custody. In the end, it's no more than an extension to my post-graduation break.
+seen05000:5253||大体、どうなるか、どうするか…決めるにしても、今の俺には覚悟が足りない。|Even if I had to decide what I'd do or become, I just don't have what it takes to do that right now.
+seen05000:5254||経験者の言葉が聞きたかった。|So, I just wanted to get advice from someone with experience.
+seen05000:5256|Esaka|「なるべくしてなるものだ。頑強な鋼の剣となるか、錆付き折れ、打ち捨てられる小さな釘となるかは誰にも決められん」|"What will be will be. No one can decide whether they will be a sword of sturdy steel or a small nail that rusts and is cast aside."
+seen05000:5258|Esaka|「収まることを拒み、多くを望めばそれだけ錆付いていくだろう。…君はどうなりたい？」|"Refusing to fit in and wanting more will only cause you to rust that much more. So, what is it you wish to become?"
+seen05000:5260|Kotarou|「………」|"......"
+seen05000:5262|Esaka|「…君はまず、誰かと比較して自分を蔑む事をするべきではない」|"First of all, you shouldn't be belittling yourself by comparing yourself to others."
+seen05000:5264|Esaka|「静流君は天才だ。さらに明確な意思という名のレールを持つ重機関車だ」|"Sizuru is a prodigy―a locomotive on the track of clear intentions."
+seen05000:5266|Kotarou|「それは分かってるつもりです」|"Yes, I'm aware."
+seen05000:5267||天才を前に自分を省みることは、するべきじゃない。それには、ついていくことさえ危うい。|I shouldn't be trying to compare myself to a prodigy. It'd be dangerous to even try to keep up with someone like that.
+seen05000:5269|Kotarou|「…ただ、どうなっていくかって、俺にはまだ何も見えなくて」|"...I'm just still in the dark about what's going to happen."
+seen05000:5271|Esaka|「ならば、今は炉でたぎっているべき時期だということだ」|"That simply means that you need to keep yourself in the furnace for now."
+seen05000:5273|Esaka|「冷めていては何にも変われんぞ」|"Nothing will change at all if you remain cold."
+seen05000:5275|Kotarou|「…はい」|"...Right."
+seen05000:5276||人は常にベストの道だけを選んでいけるわけじゃない。|People can't always choose the best path.
+seen05000:5277||軽い挫折が心を折る。|Mild setbacks often become discouraging.
+seen05000:5278||…俺の力は、俺に何ももたらさないのだろうか。|I have to wonder what my power can even provide to me.
+seen05000:5279||…俺は、戦士向きではない。|I'm not cut out to be a soldier.
+seen05000:5280||俺の力は、オーロラの剣と、自己強化能力。|My powers are an Aurora blade and self-strengthening.
+seen05000:5281||どこまでも強化して行けば、俺はどこまでも強くなれると思っていた。|I wonder if I can keep powering myself up indefinitely.
+seen05000:5282||実際にやってみた。|I give it a shot.
+seen05000:5283||…今宮さんの言葉に、少しばかりの反発心を抱いて。|...With a hint of resentment towards Mr. Imamiya's words.
+seen05000:5284||利き腕じゃない、左腕の強化を試みる。|I try powering up my left arm instead of my dominant right one.
+seen05000:5285||変調はすぐに現れた。|A variation quickly emerges.
+seen05000:5287|Kotarou|「………」|"......"
+seen05000:5288||二の腕に、かさぶたのような小さい物が出来た。|Something small and scab-like forms on my upper arm.
+seen05000:5289||硬質化した皮膚のようだった。|It seems to be hardened skin.
+seen05000:5291|Kotarou|「…なんだよ、これ…」|"...What is this?"
+seen05000:5294|Nishikujou|「能力を使って出来たのね？」|"It formed after you used your ability, you say?"
+seen05000:5296|Kotarou|「はい、こんなの前はなかったし…」|"Yes, and this has never happened before..."
+seen05000:5298|Nishikujou|「…自己の強化。どうしてそんなことを？」|"How does self-strengthening manage to cause something like that?"
+seen05000:5300|Kotarou|「………」|"......"
+seen05000:5301||反骨心だった。|Because I wanted to rebel.
+seen05000:5302||みんなに庇護されてるだけじゃないってところが、何か一つ欲しかった。|I wanted something so that I didn't have to keep having everyone protect me.
+seen05000:5304|Kotarou|「…自分で自分の身を守れるくらいにはって」|"...I wanted to be able to protect myself on my own."
+seen05000:5306|Nishikujou|「守るっていうのは、魔物に遭遇したときなんかの状況？」|"By protect, do you mean when you encounter familiars?"
+seen05000:5308|Nishikujou|「だとしたら、『身を守る程度の力』なんてものはないわよ」|"In that case, using a power to 'protect yourself' isn't going to cut it."
+seen05000:5310|Sizuru|「森でコタローも見ただろう」|"You saw those things in the forest, didn't you?"
+seen05000:5312|Sizuru|「ああいうでかいのがきて、コタローは何か戦い方を知っているのか」|"Do you know how to fight something that big if it comes your way?"
+seen05000:5314|Kotarou|「…そうだけど」|"Well, no, but..."
+seen05000:5316|Nishikujou|「でも、そうね」|"Still, I get your point."
+seen05000:5318|Nishikujou|「静流ちゃんに迷惑かけたくなかったのよね」|"You didn't want to inconvenience Sizuru by relying on her, right?"
+seen05000:5320|Kotarou|「………」|"......"
+seen05000:5321||何も言えなかった。|I have no argument.
+seen05000:5323|Nishikujou|「天王寺君は男の子ね」|"Makes sense. You're a man, after all."
+seen05000:5325|Nishikujou|「でも、私たちは酔狂や妄言で組織をやっているわけではないの」|"But we're not running an organization based on some vague idea or notion."
+seen05000:5327|Nishikujou|「戦闘はそれなりの規模で起こっているし、この国以外では紛争くらいの規模で武力衝突をしているところだってある」|"There's fighting happening on a significant scale. There are even armed conflicts happening outside of this country."
+seen05000:5329|Nishikujou|「戦闘をするつもりならそれなりの訓練と経験が必要だわ」|"If you're going to fight, you'll need an appropriate amount of training and experience."
+seen05000:5330||能力を使ったこと以上に、心構えのほうを責められてる。|She's condemning my frame of mind more than my use of my ability.
+seen05000:5331||当然だ。俺はどっかで、まだヒーロー思考を残してる。|It only makes sense. I still have thoughts of being a hero somewhere in my mind.
+seen05000:5332||俺はその他大勢だ。|I'm just an extra.
+seen05000:5333||戦争が起きれば爆弾で死ぬ類だ。生き残って惨状を見る主人公の視点じゃない。|The kind that gets caught in an explosion when a battle breaks out. I'm no protagonist that survives and views the vicious aftermath.
+seen05000:5335|Sizuru|「…コタローのこれ」|"This thing, Kotarou..."
+seen05000:5337|Sizuru|「この状態で固まってしまっている。私では治せそうにない」|"It's stuck to you at this point. I don't think I can fix it."
+seen05000:5339|Nishikujou|「そう…聞いたことがないわ、こんなの」|"Yes, I've never heard of anything like this."
+seen05000:5341|Nishikujou|「汚染系能力にはそういう力があるっていうのは分かるけど、でもこれは…」|"I know that contamination-type abilities have that sort of power, but this is something else..."
+seen05000:5343|Sizuru|「………」|"......"
+seen05000:5345|Nishikujou|「そうね、静流ちゃんの目もそうだったわね」|"Right. This is pretty much what happened to your eye, isn't it?"
+seen05000:5347|Kotarou|「やっぱ、やばいんすかね」|"So it's not useful at all, huh?"
+seen05000:5349|Nishikujou|「止めておいたほうがいいわね」|"I would advise not doing that anymore."
+seen05000:5351|Nishikujou|「明らかに、体の細胞が変質しているわ。調査しないと分からないけれど…」|"It's clear that your body's cells have been altered. We won't know until we examine you, but..."
+seen05000:5353|Nishikujou|「まるで、人ではないみたい…」|"It seems almost inhuman..."
+seen05000:5355|Kotarou|「………」|"......"
+seen05000:5357|Nishikujou|「悪性のものだったら、それこそ」|"It'd be especially bad if it's malignant."
+seen05000:5359|Kotarou|「………」|"......"
+seen05000:5360||細胞が変質する病気は色々ある。|There are a host of illnesses that can alter cells.
+seen05000:5361||どれも死に至るような重い病だ。|All of them are potentially fatal.
+seen05000:5363|Kotarou|（これ…続けてたら、命に関わる…？）|(If I keep doing this... I could die...?)
+seen05000:5364||冗談じゃない…。|Quit pulling my leg...
+seen05000:5366|Sizuru|「コタロー…」|"Kotarou..."
+seen05000:5368|Kotarou|「ん」|"Hm?"
+seen05000:5370|Sizuru|「コタローは無理をしないで欲しい」|"I don't want you overdoing things."
+seen05000:5372|Sizuru|「…コタローが強くなる必要も無い」|"You don't need to become stronger."
+seen05000:5374|Sizuru|「それより…」|"And besides..."
+seen05000:5376|Kotarou|「…うん」|"Yeah."
+seen05000:5377||みんなに言われ続けてきている。|Everyone keeps telling me that.
+seen05000:5378||…なんとなく、分かる。|...I get the picture, more or less.
+seen05000:5380|Kotarou|（下手なことして、死んじまったほうが…）|(Acting carelessly and dying would...)
+seen05000:5381||…余程、周りに迷惑をかけるのだ。|...inconvenience everyone else even more.
+seen05000:5383|Kotarou|「なんか、大きな戦いがあるんすかね」|"So, is there some sort of big battle going on right now?"
+seen05000:5385|Nishikujou|「鋭いわね。部活の賜物かしら」|"Very astute. A product of all that club work, I assume."
+seen05000:5387|Kotarou|「…街で魔物が暴れてて、色々と人が動いてるんす」|"There are familiars running amok in the city and people making moves."
+seen05000:5389|Kotarou|「なんかあるって思うのが普通でしょ」|"It's normal to assume something's happening, right?"
+seen05000:5390||ガイアとガーディアン、二つの組織。|Gaia and Guardian―the two factions.
+seen05000:5391||魔物使いと、能力者。|Summoners and ability users.
+seen05000:5392||雑魚でヒーヒーいってる俺が、どう訓練やパワーアップしたところで、戦力にはならない。|A small fish like me wouldn't add much to the fight even if I did train and power myself up.
+seen05000:5393||戦士として動くには、自分を仕上げる時間が短すぎるんだ。|I have far too little time to train myself in order to operate as a soldier.
+seen05000:5394||…その溝を埋める俺の能力も、今こうして使用不能。|...I can't even use my ability to bridge that gap.
+seen05000:5395||何より、みんなが望んでるのは…。|And what everyone wants above all else is...
+seen05000:5396||戦いが終わったあと。|...what happens after the battle is over.
+seen05000:5398|Kotarou|「…終わるんですか、そういう戦いって」|"...Will it end? This fighting, I mean."
+seen05000:5400|Nishikujou|「終わるはずよ。いつかは」|"It should end. Someday, at least."
+seen05000:5402|Nishikujou|「もしかすると、それはもうすぐかもしれない」|"In fact, it might be sooner than we think."
+seen05000:5404|Sizuru|「………」|"......"
+seen05000:5406|Nishikujou|「さて、静流ちゃんはそろそろ戻ってもらえるかしら」|"Now then, Sizuru, why don't you start heading back now?"
+seen05000:5408|Sizuru|「………」|"......"
+seen05000:5409||静流の不安そうな目が俺に向けられる。|Sizuru's worried gaze falls on me.
+seen05000:5411|Nishikujou|「心配しなくてもいいわ。天王寺君は大丈夫」|"You don't have to worry. Tennouji will be fine."
+seen05000:5413|Kotarou|「わりいな、心配かけてさ…」|"Sorry for worrying you..."
+seen05000:5415|Sizuru|「私は、コタローが平気なのが一番いい」|"The most important thing for me is your safety."
+seen05000:5417|Kotarou|「…ごめん、マジで。今度からそうする」|"...Sorry. Really, I am. I'll be careful from now on."
+seen05000:5419|Sizuru|「…約束」|"...Promise me."
+seen05000:5421|Kotarou|「ん、約束する」|"Yeah, I promise."
+seen05000:5423|Sizuru|「うん」|"Okay."
+seen05000:5424||一つ頷き、出ていった。|She nods and leaves.
+seen05000:5426|Kotarou|「…俺も戻ったほうがいいっすね」|"...Maybe I should start heading back, too."
+seen05000:5428|Nishikujou|「最後に一つだけ、話、いいかしら」|"Mind if I talk to you about one last thing?"
+seen05000:5430|Kotarou|「え、なんすか」|"Huh? What is it?"
+seen05000:5432|Nishikujou|「天王寺君の能力、本当はとても貴重で有用なものだと思うの」|"Tennouji, I believe your power is actually a very useful and valuable resource."
+seen05000:5434|Kotarou|「へ」|"Huh?"
+seen05000:5436|Nishikujou|「多分、ガーディアンでも指で数えるくらいしかいないと思う」|"I think I can probably count on my fingers how many people have such an ability, even within Guardian."
+seen05000:5438|Kotarou|「…俺、戦士向きじゃない雑魚じゃなかったんすか」|"...But I thought I was a small fry not fit to be a soldier."
+seen05000:5440|Nishikujou|「そうね。戦士向きじゃないわ」|"You're right. You're not fit to be a soldier."
+seen05000:5442|Nishikujou|「あなた、その強化の力、小さい頃からは乱用してこなかったって言ってたわよね」|"You said that you've never misused that strengthening power of yours since you were a child, did you not?"
+seen05000:5444|Kotarou|「…はい、なんとなく怖い気がして」|"...That's right. I've been too afraid."
+seen05000:5446|Nishikujou|「それが本能ね。正解だわ」|"That's your instincts talking. It was the right call."
+seen05000:5448|Nishikujou|「その力、あなたの寿命を縮める結果になるかもしれない」|"That power might have the side effect of shortening your lifespan."
+seen05000:5450|Kotarou|「え…」|"Huh...?"
+seen05000:5451||寿命…？|My lifespan...?
+seen05000:5453|Nishikujou|「元来、私たちの力は、人の成すことを拡大解釈して発動しているものなの」|"Essentially, our powers activate by stretching the limits of what a human can do."
+seen05000:5455|Nishikujou|「…その際にかかる負担は、命を縮めるわ」|"...And the burden you're left with shortens your life."
+seen05000:5457|Nishikujou|「あなたと同じように、自己を強化することの出来る能力者は今までにもいた」|"Just like you, there have been ability users capable of strengthening themselves."
+seen05000:5459|Nishikujou|「…けど、そういう人たちって大抵若くして亡くなっているのね。戦闘以外の要因で」|"However, those same people generally die young... and not because they fell in battle."
+seen05000:5461|Nishikujou|「特に…あなたの場合、体そのものに負担をかけてる」|"Most notably because of the strain put on the body itself, like in your case."
+seen05000:5463|Nishikujou|「オーロラの剣もそうだわ」|"Your Aurora blade is the same way."
+seen05000:5465|Kotarou|「…使い続けてると死ぬってことですか」|"Do you mean if I keep using it, I'll die?"
+seen05000:5467|Nishikujou|「多分、オーロラのほうは大した事はないと思うけれど…」|"I don't think the Aurora power is quite that much of a big deal, but..."
+seen05000:5469|Nishikujou|「体の強化は、本当に控えないとダメ」|"You should really abstain from physically enhancing yourself."
+seen05000:5471|Nishikujou|「その皮膚のことだって、間違いなく予兆よ」|"What happened with your skin is undoubtedly a sign."
+seen05000:5473|Nishikujou|「使い続ければ、あなたは違う何かに変わってしまうかもしれない」|"If you continue to use it, you might change into something different."
+seen05000:5475|Kotarou|「違う何かって…」|"What do you mean 'something different'...?"
+seen05000:5477|Nishikujou|「それはなんとも言えないけれど」|"I can't really tell for certain."
+seen05000:5479|Nishikujou|「あなたが望まない形なのは間違いないんじゃないかしら…」|"But I am certain that it's a form you wouldn't want..."
+seen05000:5481|Nishikujou|「いえ、もしかしたら…あなたが望むような、力や命をえられるかもしれないわ」|"No, perhaps it is something you'd want... You might gain power and life force."
+seen05000:5483|Nishikujou|「でも、それはきっと後悔する」|"But you would surely regret it."
+seen05000:5485|Kotarou|「………」|"......"
+seen05000:5487|Nishikujou|「だから、もしその力を使うとしても、本当に最小限、ぎりぎりまで考えてから使ってちょうだい」|"If you are going to use your powers, make sure you only use the bare minimum, and only after careful thought."
+seen05000:5489|Kotarou|「…分かりました」|"...I will."
+seen05000:5491|Kotarou|「戦士向きじゃないってのは、そういうことなんすね…」|"I guess that's what not being cut out for being a soldier meant..."
+seen05000:5493|Nishikujou|「どれだけ強くなれても、命を散らす戦いは組織の兵として不向きだから」|"No matter how strong you get, shaving time off your life every time you fight makes you ill-suited for being a soldier in the organization."
+seen05000:5495|Nishikujou|「本当は、私たちがあなたみたいな子が戦いになんて出ないようにしなければならないのね」|"In fact, we need to make sure that kids like you never see battle."
+seen05000:5497|Kotarou|「………」|"......"
+seen05000:5499|Kotarou|「やっぱり、責任なんてのは、ついて回るんですね」|"Responsibility comes with the territory after all, huh?"
+seen05000:5500||俺は顔も上げずに呟いた。|I mutter under my breath without looking up.
+seen05000:5501||それは呪いだ。|It's a curse.
+seen05000:5502||望むべくして得たもの。望まず掴まされたもの。|Getting what you wished for. Having things forced on you that you didn't.
+seen05000:5503||あらゆる事柄を所有することは、それ自体が呪いだ。|Having all these things is a curse in itself.
+seen05000:5505|Nishikujou|「…そうね」|"...I see."
+seen05000:5507|Nishikujou|「持ってる力、与えられた立場は、それを正しく使って、全うしなければならない」|"You have to use the power you have and fulfill the position given to you the right way."
+seen05000:5509|Nishikujou|「私たち、頑張らなきゃならないことがいっぱいね」|"We have a lot of work to do."
+seen05000:5511|Nishikujou|「けど、その頑張れる場所は守らなきゃ」|"But we also have to protect the place where we can do it."
+seen05000:5513|Kotarou|「…そうですね」|"...That's true."
+seen05000:5515|Kotarou|「ほんと…そう思います」|"Yes, I really do agree."
+seen05000:5517|Nishikujou|「じゃ、天王寺君はやれることを頑張ってくれるかしら」|"So, Tennouji, will you work hard for us?"
+seen05000:5519|Kotarou|「はい」|"Yes."
+seen05000:5520||俺達は、多分。|I'm betting all of us...
+seen05000:5521||生まれながらにしてその呪いを受けている。|...have had this curse ever since we were born.
+seen05000:5522||…だからって。|But even so...
+seen05000:5524|Kotarou|（…等身大の、小さな夢まで蝕まれる必要は無いはずだ）|(There's no need to let that spoil our smaller, realistic dreams, too.)
+seen05000:5525||やれることを探す。|I'll find something I can do.
+seen05000:5526||まずはそれが俺の『頑張ること』だった。|That's what I'll start "working" towards.
+seen05000:5527||家に帰ってきた。|I return home.
+seen05000:5529|Kotarou|「おっとそうだった…」|"Oops, almost forgot..."
+seen05000:5530||洗濯物を取り込まなきゃ。|I have to bring in the laundry.
+seen05000:5532|Kotarou|「………」|"......"
+seen05000:5533||その前に深呼吸をした。|I take a deep breath.
+seen05000:5534||座禅を組んだ。|I sit, cross my legs, and meditate.
+seen05000:5535||手で明鏡止水の印を組んだ。|I make a hand seal to clear my mind.
+seen05000:5536||穏やかなる心…。|My mind must be at peace...
+seen05000:5537||さすれば開かれん…。|Once it is, all shall be revealed...
+seen05000:5539|Kotarou|「無我の境地…」|"Embrace the state of selflessness..."
+seen05000:5540||いざ。|Now, go forth.
+seen05000:5541||…でもやっぱりぱんつはドキドキした。|...Yeah, no dice. Panties still make my heart race.
+seen05000:5542||もうなんだ、そういうものだ。|I mean, that's just how it is, dammit.
+seen05000:5544|Kotarou|（しゃーねーんだよ…）|(I don't make the freakin' rules...)
+seen05000:5545||全国一千万のえろ学生たちにアンケートをとってみろ。|Go ahead, survey a thousand horny students from all over the country if you don't believe me.
+seen05000:5546||絶対９９％『ぱんつはドキドキする！』って回答が来る。|I guarantee you 99% of them will answer: "Panties spike my heart rate!"
+seen05000:5547||開き直った。|Well, let's double down, then.
+seen05000:5548||うんちを棒に刺してうっほほーいと喜ぶメガネ少女のような無邪気さを持つことにした。|I embrace my childlike sense of wonderment. Like a certain purple-haired girl with glasses poking at a piece of poop with a stick, giggling "Uhhohoi" all the while.
+seen05000:5549||わぁい！　ぱんつだぁ！|Yippie! Panties!
+seen05000:5550||俺の脳内で牧場でぱんつと戯れる自分の姿が浮かんだ。|I mentally picture myself on a farm frolicking around with the panties.
+seen05000:5551||ラッシーと少年くらいの朗らかさだった。|It's a cheerful little scene straight out of Lassie.
+seen05000:5552||これならなんら問題はない。|If I picture it that way, there should be no problem.
+seen05000:5553||俺とラッシー…ぱんつは麗らかな午後の牧場を笑いながら並んで走った。|It's just me and Lassie... I mean, panties. They're running across the sunny farm by my side, smiling.
+seen05000:5554||あははははっ。|Ahahahah.
+seen05000:5555||おーい待てよ！　ラッシー（ぱんつ）！|Hey, wait up, Lassie (Panties)!
+seen05000:5556||あっ。|Oh.
+seen05000:5557||転んだ。|I trip.
+seen05000:5558||そしてぱんつが俺の顔にちょうどかぶさり…|And the panties land right on my face...
+seen05000:5559||気分はエクスタシィィィーーーッ！！| I'm in utter ecstasyyyyy!!
+seen05000:5561|Kotarou|「だめだこれ！」|"I can't do this!!"
+seen05000:5562||妄想が暴走していた。|My fantasies are out of control.
+seen05000:5564|Kotarou|「いや…」|"No, wait..."
+seen05000:5565||まさか…あれが俺の願望だというのか…？|Don't tell me... that it's my desire?
+seen05000:5567|Kotarou|「………」|"......"
+seen05000:5568||今はぎるぱにもいない。|Neither Gil nor Pani are around.
+seen05000:5569||洗濯物は太陽とダウニーの香りだ。|The laundry is rich with the scent of the sun and detergent.
+seen05000:5570||あくまで太陽とダウニーの香りだ。|Yep, nothing but the scent of the sun and detergent.
+seen05000:5571||その二つの匂いなら香ってしまうのもしょうがないじゃないか。|It makes perfect sense why those two smells would be so fragrant.
+seen05000:5573|Kotarou|「………」|"......"
+seen05000:5574||いや…！|No...!
+seen05000:5575||ダメだダメだダメだっ！|Stop, stop, stop!
+seen05000:5576||そんな不健全な男子を静流が好いてくれるものか！|Sizuru would never love a boy with such an indecent mind!
+seen05000:5577||やはり明鏡止水の心だ。|Yes, I need a mind that's calm like water, after all.
+seen05000:5579|Kotarou|「ふっ……」|"Phew..."
+seen05000:5580||ひとしきり暴れ倒すと落ち着いてきた。|After letting off some steam, I start to calm down.
+seen05000:5582|Kotarou|「やっぱり…」|"Yeah, on second thought..."
+seen05000:5584|Kotarou|「ダメだよな…ぱんつなんかいじってちゃ…」|"It's not right to go playing with panties like this..."
+seen05000:5585||よし。|All right.
+seen05000:5586||これはただの洗濯物だ。|This is just a piece of laundry.
+seen05000:5587||びっ、と横に伸ばし正面に見据える。|I stretch them out and stare straight at them.
+seen05000:5588||煩悩は打ち払われた。|My worldly desires are brushed away.
+seen05000:5589||これはただの洗濯物だ。|These are just a regular piece of laundry.
+seen05000:5590||いい香りを嗅ぎたければ、同じ匂いのするバスタオルを嗅げば良いのだ。|If I want to sniff a delightful scent, I can just sniff a bath towel. It all smells the same.
+seen05000:5591||自分に言い聞かせ…。|That's what I'm telling myself, at least...
+seen05000:5593|Sizuru|「………」|"......"
+seen05000:5595|Kotarou|「………」|"......"
+seen05000:5597|Sizuru|「………」|"......"
+seen05000:5599|Kotarou|「えと、どのへんからいらっしゃいましたか」|"Erm, how long have you been there?"
+seen05000:5601|Sizuru|「ぱんつ抱えてごろごろしてるあたり」|"Long enough to see you rolling around with my panties."
+seen05000:5602||変な汗が出てきた。|I bust out into a cold sweat.
+seen05000:5603||客観的に自分を見ることが出来た。|I manage to look at myself objectively.
+seen05000:5604||変態様現るだ。|A master-class pervert is on the scene.
+seen05000:5605||通報物だ。|Call the cops.
+seen05000:5606||気分はエクスタシーだ。|I'm in utter ecstasy.
+seen05000:5608|Kotarou|「こ、これはっ！」|"N-No, wait, this is...!"
+seen05000:5609||はっ。|Gasp!
+seen05000:5610||手に全力でぱんつを握り締めていた。|I grasp at the panties in my hand with all my might.
+seen05000:5612|Sizuru|「………」|"......"
+seen05000:5613||まあ！　変態様が私のぱんつなどお握りになられていますわ！　と混乱と羞恥の入り混じった顔をされた。|"Oh my! I can't believe a master pervert is clutching at my panties!"... says her expression, with an equal mix of confusion and shame.
+seen05000:5615|Kotarou|「ごめんなさい」|"I'm sorry."
+seen05000:5616||土下座した。|I grovel on all fours.
+seen05000:5618|Sizuru|「許す」|"I forgive you."
+seen05000:5620|Kotarou|「許されます」|"Thank you."
+seen05000:5621||寛大な処置に感謝するより他なかった。|I have nothing but gratitude for her lenient response.
+seen05000:5623|Sizuru|「…というより」|"Although..."
+seen05000:5625|Sizuru|「せっかくやってもらったのに恥ずかしいなんていったら悪いと思った…」|"I didn't want to seem ungrateful for doing the chores, so I didn't speak up about how embarrassed I was."
+seen05000:5627|Sizuru|「ごめんなさい」|"I'm sorry."
+seen05000:5628||静流も土下座した。|Sizuru grovels for forgiveness, too.
+seen05000:5630|Kotarou|「……許す」|"...I forgive you."
+seen05000:5632|Sizuru|「許されます」|"Thank you."
+seen05000:5633||土下座カップルが誕生した。|A groveling couple has been born.
+seen05000:5634||二人で手分けして洗濯物を畳んだ。|We split folding the laundry.
+seen05000:5635||下着類は静流が担当だった。|Sizuru is on underwear duty.
+seen05000:5637|Sizuru|「………」|"......"
+seen05000:5638||俺のトランクスを抱える。|She holds my boxers.
+seen05000:5640|Sizuru|「………」|"......"
+seen05000:5641||鼻先に…。|And puts them to her nose...
+seen05000:5643|Kotarou|「きゃああああああーっ！」|"Heeeeey!!"
+seen05000:5645|Kotarou|「静流さん何してはりますのん！？」|"Ms. Sizuru, whatever are you doing?!"
+seen05000:5647|Sizuru|「香りが…」|"The scent..."
+seen05000:5649|Kotarou|「太陽とダウニーの香りですよね！？」|"The scent of the sun and detergent, right?!"
+seen05000:5651|Sizuru|「しかし…しんこんさんは、ぱんつをくんかくんかするものだと」|"Well, I've heard newlyweds sniff their spouse's underpants."
+seen05000:5653|Kotarou|「恥ずかしいから是非止めていただきたい…」|"I'd appreciate if you'd stop; it's embarrassing..."
+seen05000:5654||どこで仕入れた情報だ。|Where did she even get that info?
+seen05000:5656|Sizuru|「じゃあおあいこ」|"We're even, then."
+seen05000:5658|Kotarou|「…そうすね」|"...Right."
+seen05000:5659||両成敗です。|We both have our comeuppance.
+seen05000:5661|Sizuru|「…こんなこともあろうかと、勝負ぱんつとやらを用意しておいてよかった…」|"I'm glad I had my special pair ready for such an occasion..."
+seen05000:5663|Kotarou|「静流さん今なんと？」|"What did you just say, Sizuru?"
+seen05000:5665|Sizuru|「とーかにぱんつはいいものを用意しておけと」|"Touka told me to get a nice pair of panties ready."
+seen05000:5667|Kotarou|「………」|"......"
+seen05000:5668||西九条先生的にその発言は良いのかという気持ちと、それ以上に…。|I'm not too sure that Ms. Nishikujou should be telling her that, but more importantly...
+seen05000:5669||ひまむら３枚９８０円が勝負ぱんつだと…！？|The discount three-for-980 yen pack are her "special pair"...?!
+seen05000:5670||この子の金銭感覚に戦慄を覚えざるを得なかった。|I can't help but shudder in fear at this girl's sense of frugality.
+seen05000:5671||それ以下…。|It's even lower...
+seen05000:5672||…百均に選ばれし勇者…。|She's the hero chosen by the 100-yen shops...
+seen05000:5674|Kotarou|「………」|"......"
+seen05000:5675||涙が出てきた。|I'm in tears.
+seen05000:5676||いつか…もっと照れがなくなったら、真の勝負ぱんつというものを一緒に買いに行こう…。|One day... when I'm less embarrassed about all this, I'll go with her to buy a REAL pair of special panties...
+seen05000:5677||心の中でそう誓った。|I swear that in my heart.
+seen05000:5678||夕食の準備も俺がやった。|I end up prepping dinner.
+seen05000:5680|Sizuru|「コロッケか」|"Croquettes?"
+seen05000:5682|Kotarou|「帰りがけに肉屋さんの見かけてさ」|"I spotted them at the butcher's shop on the way home."

@@ -1,0 +1,300 @@
+seen03000:9394|Kotarou|「わかったんだけどさ…魔物使いの才能って、動物に好かれるかと比例してるよな」|"You know... maybe being a summoner makes animals like you."
+seen03000:9396|Chihaya|「そうかもしれませんねえ」|"Maybe."
+seen03000:9398|Hissy Cat|「シャーーッ！！」|"Hiss!"
+seen03000:9399||俺が近づくと逃げた…。|He runs away as soon as I get close...
+seen03000:9401|Kotarou|「まあこれは常人の反応と見るが…」|"He's like that with everyone else, though..."
+seen03000:9402||そうなると俺の適正は凡人並みってことになる。|Which means I'm being treated like an ordinary person.
+seen03000:9404|Chihaya|「でも作るほうの才能はあるかもしれませんし」|"But some people have the talent for making familiars."
+seen03000:9406|Kotarou|「それは違う才能なのか？」|"And that's different from being a summoner?"
+seen03000:9408|Chihaya|「違いますよ。私は作るの苦手ですもん」|"Yes. I'm not good at making familiars."
+seen03000:9410|Chihaya|「魔物って、なんかとなんかを組み合わせて作ったりするんですけど…」|"You see, you have to mix something with something else when you want to make familiars..."
+seen03000:9412|Kotarou|「なんかって言うと」|"Something... Like what?"
+seen03000:9414|Chihaya|「動物の肉とか骨とか…あと自然物です」|"Flesh and bones of an animal... Natural products."
+seen03000:9416|Kotarou|「………」|"......"
+seen03000:9417||死体を使うって事だ。ちょっとスプラッタ。|So you use corpses. That's a bit grotesque.
+seen03000:9418||ふと思う。あの黒犬達は…。|The black hounds come to mind...
+seen03000:9420|Kotarou|（………）|(......)
+seen03000:9421||いや、考えるのよそう…。|They certainly do look the part...
+seen03000:9423|Kotarou|「ちなみにそっちのほうの俺の才能はどう見るね」|"By the way, what do you think I'm talented at?"
+seen03000:9425|Chihaya|「瑚太朗、料理は？」|"Can you cook?"
+seen03000:9427|Kotarou|「カレーくらいは作れる」|"I can make curry."
+seen03000:9429|Chihaya|「へー、すごいですね…」|"Wow, that's great..."
+seen03000:9431|Chihaya|「じゃあ才能あるかもしれません」|"Maybe that's your talent."
+seen03000:9433|Kotarou|「カレーですごいと申すか…」|"I'm not sure if you could call making curry an amazing feat..."
+seen03000:9434||どうやらそっちも凡人程度のようだった。|I'm pretty average in that regard, too.
+seen03000:9436|Chihaya|「でも、瑚太朗はどっちの才能も必要無さそうですけどね」|"I don't think you need any special talents, though."
+seen03000:9438|Kotarou|「ペットショップと料理人は諦めるがな」|"Provided I give up on owning a pet shop or becoming a chef."
+seen03000:9439||こんな話公園でしてていいものか、と一瞬思うけど。|I'm not sure whether I should be talking about these things in a public park.
+seen03000:9441|Kotarou|（まあ、どうせＲＰＧの話とかに思われるよなぁ…）|(Well, it probably just sounds like I'm talking about an RPG...)
+seen03000:9442||日本は平和だった。|Japan really is a peaceful country.
+seen03000:9444|Kotarou|「そういや、咲夜は何の魔物なんだ」|"So, what kind of familiar is Sakuya?"
+seen03000:9446|Chihaya|「なんの？」|"What do you mean?"
+seen03000:9448|Kotarou|「魔物ってさ、なんかが元になってできてるんだろ」|"Well, you said familiars are originally made of stuff."
+seen03000:9450|Chihaya|「はい」|"Uh-huh."
+seen03000:9452|Kotarou|「じゃあ、咲夜は？」|"So what's Sakuya made of?"
+seen03000:9454|Chihaya|「……さあ」|"...I don't know."
+seen03000:9456|Kotarou|「さあって…」|"...You don't?"
+seen03000:9458|Chihaya|「元々出来てた魔物はどうやって作ったかわからないですし…」|"I don't know how familiars who have always existed are created..."
+seen03000:9460|Kotarou|「………」|"......"
+seen03000:9462|Chihaya|「それに、あまり考えないことにしてます」|"And I've long since decided not to give it much thought."
+seen03000:9464|Kotarou|「なんで」|"Why?"
+seen03000:9466|Chihaya|「家族がなんだかよくわからないものだったりしたら、やじゃないですか」|"I don't want to think of my family as something strange."
+seen03000:9468|Kotarou|「………」|"......"
+seen03000:9469||家族。|Family.
+seen03000:9470||なんだか、その言葉にひどく違和感を覚えた。|The word has a painfully strange ring to it now.
+seen03000:9472|Chihaya|「瑚太朗、あっちになんか変なお店がありますよー」|"Look, Kotarou. There's a weird shop over there."
+seen03000:9474|Kotarou|「へいへい」|"Okay, okay."
+seen03000:9475||多分咲夜は…。|Sakuya is probably...
+seen03000:9477|Kotarou|「人とかから魔物って作れるの？」|"Can you make familiars out of people?"
+seen03000:9479|Chihaya|「作れますけど…」|"You can..."
+seen03000:9481|Chihaya|「あまりまともな成功例は無いです」|"But it never turns out very well."
+seen03000:9483|Kotarou|「ふーん」|"Uh-huh."
+seen03000:9484||多分、そのまともな成功例なんだろう…。|Maybe he's a rare exception to the rule.
+seen03000:9486|Kotarou|（なんか、皮肉だな…）|(How ironic...)
+seen03000:9487||魔物って、なんなんだろう。|What are familiars anyway?
+seen03000:9488||俺にとっても、ガイアにとっても有効利用されるだけの怪物という認識でしかないだろう。|Both Gaia and I treat them as powerful monsters which can be used for their own ends.
+seen03000:9489||それを家族と呼ぶちはや。|And here's Chihaya, who calls one her family.
+seen03000:9491|Kotarou|（多分…）|(I wonder...)
+seen03000:9493|Kotarou|（人が生き返ったりは、しないんだろうな…）|(I don't think you could bring back someone from the dead like that...)
+seen03000:9494||もし出来たら、魔物を家族なんて呼びはしないだろうから。|Even if you could, you wouldn't call that familiar your family.
+seen03000:9496|Chihaya|「なんか、いっぱいありますねぇ…」|"There's so much stuff..."
+seen03000:9497||怪しげなアクセサリ屋を前に、目を輝かせるちはや。|Chihaya's eyes gleam as she scans the strange accessory shop.
+seen03000:9499|Kotarou|「………」|"......"
+seen03000:9500||シルバーアクセサリの類は、多分これ自作のものだ。よく見ると作りが荒い。|The silver accessories look a little rough around the edges. They're probably handmade.
+seen03000:9502|Kotarou|「…ふむ」|"...Hm."
+seen03000:9503||皮ひものペンダントに目が行く。|My eyes linger on a silver pendant with a leather strap.
+seen03000:9504||これはちょっといいデザインだ。|It has a nice design to it.
+seen03000:9506|Kotarou|「………」|"......"
+seen03000:9507||手に取る。|I grab it.
+seen03000:9509|Chihaya|「それ、気に入ったんです？」|"Do you like it?"
+seen03000:9511|Kotarou|「………」|"......"
+seen03000:9512||ちはやの首元に当ててみる。|And hover it over Chihaya's neck.
+seen03000:9514|Kotarou|「どうよ」|"What do you think?"
+seen03000:9516|Chihaya|「って言ってもよく見えないんですけど…」|"I can't quite see it from here..."
+seen03000:9518|Kotarou|「まあ、そうね」|"True."
+seen03000:9520|Chihaya|「でもちょっとかわいいですね」|"But it does look kind of cute."
+seen03000:9522|Kotarou|「よし、買おう」|"Then I'll take it."
+seen03000:9523||１０００円ならまあ、安いもんだ。|What's a thousand yen on a first date?
+seen03000:9525|Chihaya|「え、なんでまた…」|"What? But..."
+seen03000:9527|Kotarou|「いらない？」|"You don't want it?"
+seen03000:9529|Chihaya|「い、え、いえ～…そのー」|"N-No, it's just... Uhhh."
+seen03000:9531|Kotarou|「じゃあ、はい」|"Great, here you go."
+seen03000:9533|Chihaya|「あ、はい…」|"Thank... you..."
+seen03000:9535|Chihaya|「…かわいいと思います」|"...It really does look cute."
+seen03000:9537|Kotarou|「そりゃよかった」|"I'm glad to hear it."
+seen03000:9538||歩きながらペンダントをじろじろ眺めるちはや。|Chihaya keeps glancing at the pendant while we're walking.
+seen03000:9540|Kotarou|「気に入ってくれたか」|"Growing on you, huh?"
+seen03000:9542|Chihaya|「………」|"......"
+seen03000:9543||頷く。|She nods.
+seen03000:9545|Kotarou|「そっかー」|"Great."
+seen03000:9546||嬉しい。|I'm really happy.
+seen03000:9548|Kotarou|「ところで着けて欲しいんだが」|"But really, I want you to wear it."
+seen03000:9550|Chihaya|「えー…」|"Umm..."
+seen03000:9552|Chihaya|「じゃあ…」|"Okay..."
+seen03000:9553||着ける。|She puts it on.
+seen03000:9555|Kotarou|「おう」|"Awesome."
+seen03000:9556||はずす。|And takes it off.
+seen03000:9558|Kotarou|「もう外すんかい」|"What, that's it?"
+seen03000:9560|Chihaya|「つけたら自分で見えないんですよねぇ…」|"I can't look at it if I'm wearing it..."
+seen03000:9562|Kotarou|「そういうもんだし…」|"Well yeah, that's how a necklace works..."
+seen03000:9564|Chihaya|「…それに、なんか恥ずかしいです…」|"And it's a bit... embarrassing..."
+seen03000:9566|Chihaya|「………」|"......"
+seen03000:9567||かけ直すが、服の中にペンダントを入れる。|She puts it on again, but hides it under her clothes.
+seen03000:9569|Kotarou|「えー、俺も見えない」|"Aww, now I can't see it, either."
+seen03000:9571|Chihaya|「いいじゃないですかー、ちゃんとしてますから」|"Come on, you know I'm wearing it."
+seen03000:9573|Kotarou|「じゃあ、ちょっとでいいから出してくれ」|"Let me see it for a little longer."
+seen03000:9575|Chihaya|「えー…」|"Whaaat..."
+seen03000:9577|Chihaya|「じゃあ…」|"All right..."
+seen03000:9578||思わず胸元を覗き込む。|I'm now paying close attention to her chest.
+seen03000:9579||これは…。|Actually...
+seen03000:9581|Kotarou|「ちょっと見えた…」|"I can see a little bit of..."
+seen03000:9583|Chihaya|「………」|"......"
+seen03000:9584||張り倒された。|She flings me away.
+seen03000:9585||ちはやと並んで街を歩く。|I walk around town with Chihaya at my side.
+seen03000:9586||買い物と言っても、結局特に欲しいものがあったわけでもなし。|We're not actually shopping, since we never buy anything.
+seen03000:9587||本屋やＣＤ屋、駄菓子屋なんかを適当に散策するだけだった。|We're just wandering around bookstores, record shops, and candy stores.
+seen03000:9589|Kotarou|「なんか後行きたいとこある？」|"Do you have anywhere you want to go to later?"
+seen03000:9591|Chihaya|「えーと…」|"Uhh..."
+seen03000:9593|Chihaya|「瑚太朗の行きたいとこでいいです」|"I'd like to go where you want to go."
+seen03000:9595|Kotarou|「特にないわけだが…」|"I don't really have anywhere I want to go..."
+seen03000:9597|Chihaya|「私は別にどこでも」|"Anywhere's fine by me."
+seen03000:9599|Kotarou|「それが一番困るんだが…」|"That only makes it harder to decide..."
+seen03000:9601|Chihaya|「じゃあ、えーと…」|"Well, in that case..."
+seen03000:9602||二人でそんなこと（実にデートらしいと思う）を話しながら歩いていると。|The two of us keep walking around while discussing where to go (which I think is a very date-like thing to do, honestly).
+seen03000:9604|Kotarou|「……？」|"...?"
+seen03000:9605||何か、人だかりが。|Suddenly, we come upon a crowd.
+seen03000:9607|Kotarou|「なんだろ…？」|"What's going on...?"
+seen03000:9608||見れば、ビルから煙が上がっている。|There's smoke coming out of a building.
+seen03000:9609||火事か？|A fire?
+seen03000:9611|Kotarou|「………！！」|"...!"
+seen03000:9612||見上げるや否や。|As soon as I look up...
+seen03000:9613||ビルの窓から炎が噴出した。|Flames burst out of the windows.
+seen03000:9614||割れたガラスが周囲に散らばっていく。|Glass explodes from the building's facade.
+seen03000:9615||もう、大騒ぎだった。|Panic breaks out.
+seen03000:9617|Chihaya|「あれ…！！」|"That's...!"
+seen03000:9619|Kotarou|「！？」|"...?!"
+seen03000:9620||炎の中に、ゆらり、と動くもの。|Something is flickering, dancing in the flames.
+seen03000:9621||…熔けた何か。|...Something molten.
+seen03000:9623|Kotarou|「ミドウ…！？」|"Midow...?!"
+seen03000:9624||あれはミドウの魔物だ。|It's Midow's familiar.
+seen03000:9626|Kotarou|「………！！」|"...!"
+seen03000:9627||人ごみの中、こちらを見る男が一人…。|A man looks at me from within the crowd...
+seen03000:9629|Midow|「………」|"......"
+seen03000:9630||こちらを一瞥すると、路地のほうへ消えていく。|And he disappears into an alley after a momentary glance.
+seen03000:9632|Kotarou|「あの野郎…！！」|"That bastard...!"
+seen03000:9633||人ごみを掻き分け、ミドウを追う。|I push through the crowd to chase him.
+seen03000:9635|Kotarou|「ミドウッ！！！」|"Midow!"
+seen03000:9637|Midow|「よう…野良猫」|"Hey there, stray..."
+seen03000:9639|Midow|「どうした。祭りの前の花火にしちゃ、地味すぎたか」|"What's the matter? You don't like my cityscape fireworks?"
+seen03000:9641|Kotarou|「てめえ、なに考えてやがんだっ」|"What the hell do you think you're doing?"
+seen03000:9643|Midow|「いつになく強気だなぁ？　テンマをやったせいか」|"And when did you get so ballsy? Was it after you killed Tenma?"
+seen03000:9645|Kotarou|「…何なんだよ、お前…」|"What is your problem...?"
+seen03000:9647|Kotarou|「もうテメエらのボスは潰れちまったんだろ！？　何が目的でこんなことすんだよ！！」|"Your bosses are done for! What stake do you have left in this?!"
+seen03000:9649|Midow|「目的？　俺は俺の思う様に生きる。それだけだ」|"Stakes? I'm just living my best life."
+seen03000:9651|Midow|「テメエもそうだろう？　俺が望むのは破壊。お前が望むのは維持」|"Aren't we the same in the end? I want to destroy. You want to protect."
+seen03000:9653|Midow|「それだけだろうが」|"That's all there is to it."
+seen03000:9655|Midow|「テメエも『鍵』を探してるんだってなあ…」|"You're looking for the Key too, after all..."
+seen03000:9657|Midow|「テメエみたいな甘っちょろいヤツの手に渡るのだけは我慢ならねえ…」|"And I can't stand the idea of letting it fall into the hands of a goody two shoes like you...!"
+seen03000:9659|Midow|「ガイアもガーディアンも関係ねえ。俺の手で滅びとやらを引き起こしてやる」|"Gaia and Guardian can go to hell for all I care. All I want is to burn everything down with my own two hands."
+seen03000:9661|Midow|「…テメエもこのふざけた町も、全てを巻き込んでなぁ」|"You, this stupid town... All of it!"
+seen03000:9663|Kotarou|「ふざけてんのはテメエじゃねえか…死にたければ勝手に死ねよ！！」|"You're the only idiot around here... If you wanna die so bad, go die on your own!"
+seen03000:9665|Midow|「ヒャハハハハ！　そう思うなら俺を殺せ！」|"Hyahaha! Go ahead and kill me if you feel so strongly about it!"
+seen03000:9667|Midow|「俺はお前を殺す。でなければ俺を殺せ…！！」|"Because I'm going to kill you if you don't kill me first...!"
+seen03000:9669|Kotarou|「………」|"......"
+seen03000:9670||解った。|I get it now.
+seen03000:9672|Kotarou|「お前…壊れてる…」|"You're... broken..."
+seen03000:9673||話も何も通じない。|Nothing I say will get to him.
+seen03000:9675|Midow|「壊れている？　俺はいたって理路整然としている。壊れているのはこの世界だ。テメエの甘っちょろい幻想だ」|"Broken? I'm just being consistent with myself. This world of sweet illusions is what's broken."
+seen03000:9677|Midow|「フン…一国平和主義だと？　ふざけるな。そんなものは幻想だ」|"A perfectly pacifist country... Hah! Stop kidding yourself. That's nothing but a farce."
+seen03000:9679|Midow|「俺は俺の目の前にある変わらない世界を、全て叩き壊してやる…」|"I'm going to destroy this stagnant world..."
+seen03000:9681|Midow|「それにすがりつくテメエもろともな」|"That includes you, of course."
+seen03000:9683|Midow|「テメエを殺して世界を壊す。それのどこが壊れている？　何がおかしい」|"I'll kill you and then destroy the world. What's wrong with that? How am I the one who's broken?"
+seen03000:9685|Kotarou|「おかしい事だらけだろうが…！！」|"Because you're out of your damn mind...!"
+seen03000:9687|Midow|「どうした？　俺を殺す気になったか？」|"Whoa there. Do you finally feel like killing me now?"
+seen03000:9689|Midow|「今日は挨拶程度だ」|"I just came out to say hello today."
+seen03000:9691|Midow|「言ったろう？　さっきのは祭りの前の花火だ。お前の大嫌いな人死がないように上げてやった」|"Those fireworks are only the opening to a festival. I even made sure not to kill anyone, since you hate it so much."
+seen03000:9693|Midow|「次は人の命がはじけるかもなあ？」|"But the next time? I'm thinking of having a barbecue."
+seen03000:9695|Kotarou|「………」|"......"
+seen03000:9697|Midow|「覚えておけ…俺はテメエを殺しに来る」|"Don't forget... I'm coming for you."
+seen03000:9699|Midow|「逃げれば大惨事だ。テメエが大事な町の人を殺したことになる」|"Don't try to run away. You'll only make it worse for the city you leave behind."
+seen03000:9701|Midow|「殺すか、殺されるか…どちらかの覚悟をしておくことだな」|"Kill or be killed... I hope you have an answer next time we meet."
+seen03000:9703|Midow|「ヒャハハハハハ！！」|"Hyahahaha!"
+seen03000:9704||言い終わると、ミドウは踵を返す。|Midow turns away to leave.
+seen03000:9706|Kotarou|「待ちやがれ！！」|"Get back here!"
+seen03000:9708|Kotarou|「！？」|"...?!"
+seen03000:9709||ミドウの火柱に、行く手を遮られる。|He calls forth a pillar of fire to block the way.
+seen03000:9711|Kotarou|「…くそおっ！！」|"...Dammit!"
+seen03000:9712||…殺すか、殺されるか…？|Kill or be killed...?
+seen03000:9713||ざけんな…。|No way, man...
+seen03000:9714||俺はどっちも選ばねえ…！！|I can't make that choice...!
+seen03000:9716|Chihaya|「…そうですか」|"...I see."
+seen03000:9718|Kotarou|「あいつの狙いは１００％俺だ…」|"He's 100% after me."
+seen03000:9720|Sakuya|「その手の自分さえ巻き込む大量破壊願望を持つ人間に、理屈は通じません。瑚太朗君は狙われ続けるでしょうね」|"Logic won't get through to a person who desires mass destruction to the point of risking his own life. He will continue to come after you."
+seen03000:9722|Kotarou|「そんな気がする。あいつ、やばい」|"I know. He's dangerous."
+seen03000:9724|Kotarou|「…目が、やばい…」|"Those eyes... They looked crazy."
+seen03000:9725||…底冷えするような目だった。|Such stinging cold eyes...
+seen03000:9727|Kotarou|「あんなの、ほっといちゃいけないんだよ…」|"We can't let him do whatever he wants..."
+seen03000:9729|Kotarou|「なあ、会長に連絡つかないのか？」|"Any luck with the Prez?"
+seen03000:9731|Sakuya|「無理でしょうね。電話も通じませんし」|"No. She's not picking up her phone."
+seen03000:9733|Chihaya|「今の朱音さん、忙しいでしょうから…」|"She's very busy right now..."
+seen03000:9735|Kotarou|「忙しいってなんだよ！　町でテロみたいなことが行われんだぞ！！」|"Busy?! There's a terrorist walking the streets of the city!"
+seen03000:9737|Kotarou|「最優先事項だろう…くそっ」|"This should be her top priority right now, dammit...!"
+seen03000:9739|Chihaya|「朱音さん、鍵を探してるんだと思います」|"I think she's looking for the Key."
+seen03000:9741|Chihaya|「…それが何よりの優先事項ですから」|"...That is still the highest priority of all."
+seen03000:9743|Kotarou|「くそ…」|"Come on..."
+seen03000:9744||体よく利用されてるだけだ、これじゃ…。|I'm nothing more than a warm body at this rate...
+seen03000:9746|Kotarou|「なんなんだよ…」|"How do we do this...?"
+seen03000:9748|Kotarou|「わかんなくなってきた…」|"I don't understand..."
+seen03000:9750|Chihaya|「なにがです？」|"Understand what?"
+seen03000:9752|Kotarou|「どうなったら俺の勝ちなんだ」|"How are we supposed to win?"
+seen03000:9754|Kotarou|「…ミドウのことも、俺、どうなったら勝ちなんだよ」|"How am I supposed to defeat Midow...?"
+seen03000:9756|Chihaya|「多分、ひとつだけです」|"There is probably only one way."
+seen03000:9758|Kotarou|「…なにが」|"...What's that?"
+seen03000:9760|Chihaya|「張り倒して止めるしかありません」|"You have no choice but to beat him into submission."
+seen03000:9762|Kotarou|「…まあ、なんてシンプルで的確な回答ですこと…」|"Wow, I never thought of that. It's so simple."
+seen03000:9764|Chihaya|「です」|"It is."
+seen03000:9765||皮肉だ。|I was being sarcastic.
+seen03000:9767|Sakuya|「ともあれ、私が捜索に出ましょう。確かに放って置く訳にもいきません」|"I shall look into this. I can't let him go free, either."
+seen03000:9769|Kotarou|「狙われてんの、俺だろ…俺だって探す」|"I'll go look for him... I'm the one he wants."
+seen03000:9771|Sakuya|「そうですね。では、ちはやさんと」|"You're right. Take Lady Chihaya with you."
+seen03000:9773|Chihaya|「そうですね」|"All right."
+seen03000:9775|Kotarou|「でも、見つかるか…？　この町だって広い上に、あいつら、裏の空間とかも使うんだろ。隠れられたらどうしようもないじゃん」|"But can we actually find him...? This city's huge, and he can easily hide within the other dimension."
+seen03000:9777|Kotarou|「………」|"......"
+seen03000:9778||言ってから、思い直す。|I correct myself as soon as I finish.
+seen03000:9780|Kotarou|「いや、ごめん。出来るだけのことしなきゃな」|"Sorry, we'll start by doing what we can."
+seen03000:9782|Chihaya|「…そうですよ」|"...That's right."
+seen03000:9784|Kotarou|「でもさ…」|"But still..."
+seen03000:9785||ミドウの言葉を思い出す。|I remember Midow's words.
+seen03000:9786||…祭りの前。|...The prelude to a festival.
+seen03000:9788|Kotarou|「あいつ…祭りの日には必ず来る…」|"He's definitely going to show up on the day of the festival..."
+seen03000:9790|Kotarou|「人ごみであいつが魔物暴れさせたりなんかしたら…」|"If he lets his familiars loose in a crowd of people..."
+seen03000:9792|Chihaya|「じゃあ、当日は人のいないところに瑚太朗がいるしかないですね」|"You'll have to hang around quiet places when you're going to confront him."
+seen03000:9794|Chihaya|「それまでは私と一緒に、普通に過ごすしかありません」|"But we can spend our time until then together."
+seen03000:9796|Kotarou|「こんな状態じゃ楽しくとか無理…」|"I don't think I can enjoy myself very much given the circumstances..."
+seen03000:9798|Chihaya|「…そりゃ、そうですけど」|"...I know."
+seen03000:9800||……。 / …でも、そうだ。|...But she's right.
+seen03000:9801||俺の勝利条件。|My win condition...
+seen03000:9803|Kotarou|（…ちはやと、楽しく普通に過ごせること、か）|(...Is to enjoy an ordinary life with Chihaya.)
+seen03000:9804||そんな日はいつかやってくるんだろうか…。|Will that day ever come...?
+seen03000:9805||その夜、今日の火事のニュースがあった。|The news tonight covers the fire from earlier.
+seen03000:9806||テナントのいない無人の雑居ビルでの火災。死者は出ていない。|The fire broke out in a vacant apartment building. There were no casualties.
+seen03000:9807||…挑発だ。|...It's obviously a challenge.
+seen03000:9808||同時に、あいつらはいつでも人が死ぬ火災を起こす、と言う警告。|They're announcing that they can cause disasters with no shortage of casualties if they want to.
+seen03000:9809||何も出来ない自分に腹が立った。|I feel irritated at being so helpless.
+seen03000:9810||翌朝から、いつくるかわからない敵に、神経をすり減らす一日。|I have to be on my toes starting tomorrow morning, waiting for an invisible enemy to make their move.
+seen03000:9811||一日が長い。|The day feels long.
+seen03000:9812||来るなら、早く来い。|I wish they'd show up and get it over with.
+seen03000:9813||気でも狂いそうだった。|I feel like I'm going crazy.
+seen03000:9814||ミドウの言葉を思い出す。|I recall Midow's words.
+seen03000:9815||…平和でない、国。|...A war-torn country.
+seen03000:9817|Kotarou|「………」|"......"
+seen03000:9818||なんだか、わかってしまった気がする。|I can't help but understand him on some level.
+seen03000:9819||つまり、ミドウという人間が言う国は、そうなのだ。|This is an average day for the people of this country.
+seen03000:9820||…収穫祭前日の朝。|...It's the morning before the Harvest Festival.
+seen03000:9821||登校する生徒達は、どこか浮かれ気味で…。|The students are all excited heading to school...
+seen03000:9823|Kotarou|「………」|"......"
+seen03000:9824||俺一人だけ、世界中の不幸を背負ったような気分だった。|I'm the only one who feels like the weight of the whole world is on his back.
+seen03000:9826|Chihaya|「…瑚太朗」|"...Kotarou."
+seen03000:9828|Kotarou|「ん、だいじょぶ…」|"Yeah, I'm fine..."
+seen03000:9830|Kotarou|「それよりさ…」|"But really..."
+seen03000:9832|Kotarou|「ごめんな。折角告白して付き合うことになったのにさ」|"I'm so sorry about this. And after we started going out, too."
+seen03000:9834|Kotarou|「なんか、なんも出来ない」|"We can't even do anything now."
+seen03000:9836|Chihaya|「しょうがないですよ」|"Well, that's just how it is."
+seen03000:9838|Chihaya|「でも、これくれました」|"But at least I have this."
+seen03000:9839||ちはやは制服の下のペンダントを触る。|Chihaya touches the pendant under her uniform.
+seen03000:9840||…ずっと着けてくれてんだ。|...She still hasn't taken it off.
+seen03000:9841||もっといいのにすればよかったような気もする…。|I should've gotten her something better.
+seen03000:9842||クラスメイトとの挨拶もそこそこに、机に突っ伏す。|I say hello to my classmates and immediately slide into my seat.
+seen03000:9843||吉野は相変わらずだ。あれから一言も口を利いてない。|Yoshino is Yoshino. He hasn't said a word since we last spoke.
+seen03000:9844||…有体に言って、今の学校生活は最悪だ。|...Honestly, this is the worst my school life has ever been.
+seen03000:9845||なのに、なぜ俺はここでこうしてるんだろう。|What am I even doing here?
+seen03000:9847|Kotarou|「………」|"......"
+seen03000:9848||どうして、こんなになってしまってるんだろう…。|How did things end up like this...?
+seen03000:9850|Homeroom Teacher|「では、ホームルームは終わりです。今日は午後から収穫祭について集会がありますので、お昼休みが終わったら体育館へ移動してくださいね」|"That's it for homeroom today. There will be a Harvest Festival rally this afternoon, so head to the auditorium after lunch."
+seen03000:9852|Student|「はーい」|"All right."
+seen03000:9854|Homeroom Teacher|「では～」|"See you all there."
+seen03000:9855||…彼らにとっては、少し浮かれた一日の始まり。|...For them, this is the start of a cheerful day.
+seen03000:9856||俺にとっては、トゲだらけの茨に包まれたような一日の始まりだった。|But for me, I'm still walking on pins and needles.
+seen03000:9857||四限の終わり。|Fourth period ends.
+seen03000:9859|Homeroom Teacher|「じゃあ、今日はここまででーす」|"And that's all for today."
+seen03000:9861|Homeroom Teacher|「お昼休みの後は体育館ですから、皆さん早めに準備してくださいね」|"We'll be going to the auditorium after lunch, so get ready."
+seen03000:9862||と、教室のドアが開く。|Suddenly, the door to the classroom opens.
+seen03000:9863||…目を疑った。|...I can't believe my eyes.
+seen03000:9864||見知った姿。|It's someone I recognize.
+seen03000:9866|Voice|「すみません、遅れました」|"Sorry I'm late."
+seen03000:9869|Kotarou|「は、はぁっ！？」|"H-Huh?!"
+seen03000:9871|Lucia|「こちら、病院からの通知です。すみません、連絡が遅れて」|"Here is a sick letter from the hospital. Sorry I couldn't inform you sooner."
+seen03000:9873|Homeroom Teacher|「あ、あらー。そういえば此花さんは一人暮らしだったものね…」|"O-Oh my. Yes, I suppose these things happen when you live by yourself..."
+seen03000:9874||…何事も無かったかのように、書類を担任に渡して、席に着くルチア。|...Lucia takes a seat after giving the teacher her letter like nothing happened.
+seen03000:9876|Chihaya|「………」|"......"
+seen03000:9877||ちはやも隣で、俺と同じような顔をしてたと思う。|Chihaya has the same look on her face that I do.
+seen03000:9879|Lucia|「………」|"......"
+seen03000:9880||カバンを置くと、ルチアはその足で廊下に出て行く。|Lucia leaves her bag in her seat and steps into the hallway.
+seen03000:9882|Kotarou|「おい」|"Hey."
+seen03000:9884|Lucia|「なんだ」|"What?"
+seen03000:9886|Chihaya|「な、なんだじゃないですよ！　どうしてあなたがここに…」|"D-Don't 'what' us! What are you doing here?"
+seen03000:9888|Lucia|「私はこの学校でこのクラスで委員長を務めていたと思ったが、違ったか」|"I go to this school, and I am your class representative. Am I mistaken?"
+seen03000:9890|Kotarou|「待てよ…」|"Wait..."
+seen03000:9892|Kotarou|「どういうことだよ」|"What's going on here?"
+seen03000:9894|Lucia|「どうもこうもない、必要だから来た」|"Nothing. I came to school because it was necessary."
+seen03000:9896|Lucia|「それより、どこまでついてくる気だ」|"And how long do you plan on following me?"

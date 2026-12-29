@@ -1,0 +1,300 @@
+seen01103:1346|Sakuya|「ちはやさんを守るためですから」|"Protecting Lady Chihaya is my duty."
+seen01103:1347||…表情も変えずに言う。|...His expression doesn't even flinch.
+seen01103:1349|Sakuya|「たとえば世界に水が存在していますよね」|"Let's say... it's natural for water to exist in the world, correct?"
+seen01103:1351|Sakuya|「水というものは、沸き、凍り、溶かし、流れる。あらゆる要素を内包して他を形成させていく物質です」|"It's a component that can turn into steam, freeze into ice, melt, or flow freely. It changes depending on the environment."
+seen01103:1353|Sakuya|「もし水という存在が、誰かの手によって作られたものだったとしたら、これほど計算されたものはない。それは芸術と呼ぶ以上のものです」|"It would be impossible to create something more perfect by hand. It transcends the very concept we call art."
+seen01103:1355|Sakuya|「けれど水は意図的にそうなったものではないと思います。元よりそういうモノとして存在し、そう在り続けている」|"But water didn't develop with that purpose in mind. It existed that way from the start, and it will continue to do so."
+seen01103:1357|Sakuya|「私も同じです。そう存在し、そう在り続けているだけです」|"I am just the same. I exist the way I am, and I shall continue to do so until the end of my days."
+seen01103:1359|Kotarou|「説明になってない」|"I don't get it."
+seen01103:1361|Sakuya|「比喩ですよ」|"It's this concept called a metaphor."
+seen01103:1363|Sakuya|「私はちはやさんを守るために存在する。そこに疑う余地など介在しません」|"I exist solely to protect Lady Chihaya. There's no space for a sliver of doubt in that."
+seen01103:1365|Sakuya|「なぜかと問われれば、私は元よりそういうモノだからと応えるだけです」|"As for why, all I can say is that I have been that way since the very beginning."
+seen01103:1367|Kotarou|「………」|"......"
+seen01103:1369|Sakuya|「瑚太朗君。瑚太朗君もそれに近いのではないでしょうか」|"And Kotarou... I think we are not that different, you and I."
+seen01103:1370||近い。|Is that so?
+seen01103:1371||俺にあんなことができるのか？|Could I ever do something like that?
+seen01103:1372||誰かのために命を投げ出す…。|Sacrificing my life for someone else...
+seen01103:1373||まだわからない|I don't know
+seen01103:1374||そんなことはできない|No way
+seen01103:1375||^|I can't say.
+seen01103:1376||そんなのはわからない。|If a time like that came...
+seen01103:1377||もしその時が来たとき。 / 自分の身を犠牲にしなければ誰かを守れない時が来たら。|A situation where I had no choice but to lay my life down to save another.
+seen01103:1379|Kotarou|「………」|"......"
+seen01103:1380||俺はそんなこと、今まで考えないで生きてきたんだ。|I've never once considered the idea.
+seen01103:1382|Kotarou|（誰かの命を…？）|(To trade your life for someone else's?)
+seen01103:1383||そんなこと、普通じゃ…。|That's not something that happens in the real―
+seen01103:1385|Kotarou|（いや、あるか）|(No, it does.)
+seen01103:1386||交通事故とか、凶悪強盗犯とか、クチサケ女とか…。|Traffic accidents, violent robberies, stray evil spirits...
+seen01103:1387||最後のは別として、俺の日常にだって少なくとも命にかかわることは存在し得る。|Okay, maybe not the last one, but our lives are in danger every day.
+seen01103:1388||要するに。|In other words...
+seen01103:1390|Kotarou|「トラックが突っ込んできたときに、轢かれそうなやつを助けるかどうか」|"You're asking whether I'd push someone out of the way of a bus?"
+seen01103:1392|Sakuya|「そういう出来事もあるかもしれませんね」|"That may happen sooner or later."
+seen01103:1394|Sakuya|「そんなときに君はどうしますか？」|"What will you do then?"
+seen01103:1396|Kotarou|「トラックが突っ込んで来ないとわからない」|"I can't say until I see the bus."
+seen01103:1398|Sakuya|「なるほど」|"I see."
+seen01103:1399||苦笑される。|He smiles wryly.
+seen01103:1401|Sakuya|「さて、そろそろ戻りましょうか」|"Well then, I believe it's time for us to head back, as well."
+seen01103:1403|Kotarou|「あ、おう」|"Ah, yeah."
+seen01103:1404||廊下に出ると。|We exit into the corridor.
+seen01103:1406|Kotarou|（命張って誰かを助けるか…）|(To save one's life at the cost of your own...)
+seen01103:1407||できるだろうか、そんなこと。|Could I really ever do something like that?
+seen01103:1409|Sakuya|「ああ、ところで君はちはやさんが好きですか？」|"Ah, by the way... Are you in love with Lady Chihaya?"
+seen01103:1411|Kotarou|「ぶっ…」|"Bwh!!"
+seen01103:1412||不意打ちもいいところだった。|That came out of nowhere.
+seen01103:1414|Kotarou|「んだよ、なんか真面目に話してた直後に」|"The hell?! I thought we were having a serious conversation."
+seen01103:1416|Sakuya|「関連事項でしょう」|"We still are."
+seen01103:1417||…命張ってちはやを助けるかどうか？|...Is he asking if I'd risk my life to save Chihaya's?
+seen01103:1419|Kotarou|「ちはやにトラックが突っ込んで来ないとわからない」|"I can't say until I see the bus coming Chihaya's way."
+seen01103:1420||あいつなら轢かれたところで無事に済みそうだが。|Though the bus might end up with more damage than she would...
+seen01103:1422|Sakuya|「なるほど。否定はしないんですね」|"I see you do not deny it."
+seen01103:1424|Kotarou|「んなこと意地になって否定するほど子供じゃありません」|"I'm not a child that'd get worked up over something like that."
+seen01103:1426|Sakuya|「瑚太朗君はちはやさんのいい友達であって欲しいものです」|"I would like you to be a good friend to her, Kotarou."
+seen01103:1428|Kotarou|「微妙に予防線ね…」|"I'm not sure how to take that."
+seen01103:1429||友達でいましょうってか。|I guess he means that he prefers me to go no further than that.
+seen01103:1431|Kotarou|「あ」|"Ah."
+seen01103:1433|Sakuya|「はい？」|"Yes?"
+seen01103:1435|Kotarou|「お前俺の名前言ったじゃん」|"You said my name!"
+seen01103:1436||確かにさっき瑚太朗って言った。その前も一回だけ言った。|He definitely said it. Only once, but he most certainly did.
+seen01103:1438|Sakuya|「忘れてたとでも思いましたか？」|"You thought I couldn't remember it?"
+seen01103:1440|Kotarou|「まあ覚えてなきゃ、人の名前でおちょくることもできないしな」|"I guess you couldn't mess with it like you do if you didn't know it."
+seen01103:1442|Sakuya|「君は面白いですね」|"You are quite a funny fellow."
+seen01103:1444|Kotarou|「そりゃ、どーも」|"Huh? Thanks."
+seen01103:1446|Sakuya|「色々な意味を含めて」|"In more ways than one."
+seen01103:1448|Kotarou|「そういう裏を取れる発言止めてください」|"Can we just do away with all these hidden meanings for now?"
+seen01103:1449||でもまあ、名前を呼ばれたのは悪い気がしない。|That said, it doesn't feel bad to finally be called by my actual name.
+seen01103:1451|Sakuya|「さて、続けましょうか与太郎君」|"Well then, let us return to work, Yotarou."
+seen01103:1453|Kotarou|「こたろうです」|"It's Kotarou."
+seen01103:1454||一瞬だけだった。|That didn't last long.
+seen01103:1456|Kotarou|「やっぱ俺には出来ないわ…」|"No, I don't think I could do it."
+seen01103:1458|Sakuya|「そうですか」|"I see."
+seen01103:1459||素直にこいつを尊敬するだけだった。|All I can do is admire him.
+seen01103:1460||いや、果たしてその狂信的ともいえる所業自体が、尊敬すべきものなのかは別として。|Although... I'm not sure if such zeal and eagerness for self-sacrifice are truly admirable.
+seen01103:1461||それと…。|And...
+seen01103:1463|Kotarou|（俺とこいつら、何か…住んでる世界が違いすぎる…）|(Somehow... I feel like the worlds we live in are different...)
+seen01103:1464||ちはやの普通も咲夜の普通も、俺には特別過ぎることだった。|What constitutes normal for either of them is already too much for me.
+seen01103:1465||なんだろう、この断絶感。|I don't know how to clearly describe this feeling of alienation.
+seen01103:1467|Sakuya|「さて、そろそろ戻りましょうか」|"Well, I believe it's about time for us to head back."
+seen01103:1469|Kotarou|「あ、おう」|"Ah, yeah."
+seen01103:1470||結局その日は夕暮れまでかかり、ちはやんちの庭をいじり倒したのだった。|In the end, we labored over Chihaya's garden until sunset.
+seen01103:1472|Chihaya|「今日はありがとうございましたー」|"Thank you very much for today!"
+seen01103:1474|Kotori|「やー、楽しかった楽しかった」|"Phew! It was great fun!"
+seen01103:1476|Sizuru|「………」|"......"
+seen01103:1477||こくこくと頷く。|Sizuru nods.
+seen01103:1479|Akane|「じゃ、私は帰るわね」|"I'll be heading home."
+seen01103:1481|Sakuya|「そうですか？　朱音さんなら夕食でもご一緒してよろしいかと」|"Is that so? You could stay for dinner, if you wish."
+seen01103:1483|Kotarou|「マジで？　俺は？」|"Really? Can I?"
+seen01103:1485|Sakuya|「与太郎君もお疲れ様でした。お気をつけてお帰りください」|"Thank you for today's hard work, Yotarou. Please take care on your way home."
+seen01103:1487|Kotarou|「帰れってことっすね」|"Okay, I get it..."
+seen01103:1489|Akane|「ま、そういうことね。遠慮しとくわ」|"Well, that's how it is. I won't impose today."
+seen01103:1490||ひらひらと手を振りながら朱音は歩いていった。|Akane waves everyone goodbye and walks off.
+seen01103:1492|Lucia|「私たちも帰ろう。さすがにそこまで世話になるのも気が引けるしな」|"We will be on our way, as well. It wouldn't sit right with me to inconvenience you any further."
+seen01103:1494|Sizuru|「うん」|"Yup."
+seen01103:1496|Chihaya|「じゃあ、また明日」|"See you tomorrow!"
+seen01103:1498|Sizuru|「また明日だ」|"See you tomorrow!"
+seen01103:1500|Sizuru|「コタローもことりもまた明日」|"You too, Kotarou and Kotori."
+seen01103:1502|Kotori|「うん、ばいばいしずちゃん」|"Yep. Bye bye, Sizu."
+seen01103:1504|Lucia|「じゃあ、私たちは失礼する」|"It was good fun today. So long."
+seen01103:1506|Kotori|「じゃねー」|"Goodbye."
+seen01103:1507||二人も朱音とは逆の道を歩いていった。|The two head in a different direction than Akane.
+seen01103:1509|Kotarou|「…さて」|"...Well then."
+seen01103:1511|Kotori|「あ、水はあげ過ぎちゃダメだよ。根ぐされ起こすからね」|"Ah, be careful not to overwater the plants, or their roots could rot."
+seen01103:1513|Chihaya|「大丈夫です。咲夜がきっとやってくれますし」|"It's going to be fine. I'll have Sakuya handle everything."
+seen01103:1515|Sakuya|「承知いたしました」|"Your wish is my command."
+seen01103:1517|Kotori|「…うん」|"...Good."
+seen01103:1518||名残惜しそうだ。|It looks like she doesn't want to leave.
+seen01103:1520|Kotarou|「んじゃ、帰んべさ」|"Let's bounce, Kotori."
+seen01103:1522|Kotori|「そうしますか」|"Okay."
+seen01103:1524|Chihaya|「じゃ」|"Bye."
+seen01103:1526|Kotori|「じゃね、ちーちゃん」|"See you later, Chii."
+seen01103:1528|Kotarou|「じゃーな」|"See ya."
+seen01103:1530|Chihaya|「また来てくださいね」|"Come again."
+seen01103:1532|Kotarou|「………」|"......"
+seen01103:1534|Chihaya|「はっ」|"Ack!"
+seen01103:1536|Chihaya|「い、いや、瑚太朗じゃなくて小鳥に言っただけですっ！！」|"I-I was talking to Kotori, not you!!"
+seen01103:1538|Kotarou|「…いやまあ」|"...Hrm."
+seen01103:1539||んなムキになって否定されるとねえ。|It doesn't sound too convincing when she's this flustered.
+seen01103:1541|Kotarou|「んじゃ、またくらあ」|"I'll be back, and nothing can stop me."
+seen01103:1543|Chihaya|「………」|"......"
+seen01103:1545|Kotarou|「さよならの挨拶」|"You can tell me goodbye now."
+seen01103:1547|Chihaya|「…さ、さよなら…」|"G-Goodbye..."
+seen01103:1549|Kotarou|「おう」|"Aye!"
+seen01103:1550||素直じゃないのは、裏を返せば感情を隠すのがヘタだってことだ。|Not being honest like that just means you aren't good at hiding your true feelings.
+seen01103:1551||その下手くそな感情に手を振り、俺たちも歩き出した。|We wave goodbye to that lousily hidden bundle of emotions and walk off.
+seen01103:1553|Chihaya|「じゃ、また明日です」|"See you tomorrow."
+seen01103:1554||主に小鳥に向かってちはやは手を振り、俺たちはそれに見送られて家路に着くのだった。|Chihaya waves her hand mainly at Kotori as we follow the path home.
+seen01103:1557|Kotori|「ちーちゃんは可愛いねえ」|"Chii's a cute one, isn't she?"
+seen01103:1559|Kotarou|「まあそういう見方があるってのも理解できなくもない」|"I could see someone thinking so."
+seen01103:1561|Kotori|「コタさんはあんまり好きくない？」|"You don't like her much, Mr. Kota?"
+seen01103:1563|Kotarou|「男の子はバカですから、ストレートな表現のほうがお好みです」|"Guys are dumb, so we like more straightforward expressions of affection."
+seen01103:1565|Kotori|「なるほどねえ。男子侮り難し」|"I see. Men are not to be underestimated."
+seen01103:1567|Kotarou|「韻踏みたかっただけだろ」|"You just wanted to say that."
+seen01103:1569|Kotori|「んなことないよ。侮り難し」|"Not at all. Men are not to be underestimated."
+seen01103:1571|Kotarou|「言いたかっただけか」|"You really wanted to say it, then."
+seen01103:1573|Kotori|「そっちは当たりかもしれない」|"That might be true."
+seen01103:1575|Kotori|「んー…」|"Hmm..."
+seen01103:1577|Kotarou|「どうしたよ」|"What is it now?"
+seen01103:1579|Kotori|「咲夜さんさ」|"About Sakuya..."
+seen01103:1581|Kotarou|「うん」|"Yeah?"
+seen01103:1583|Kotori|「ベランダに鉢置いたの自分だって言ってたよね」|"He said he left the pot on the edge himself, right?"
+seen01103:1585|Kotarou|「言ってたな」|"That he did."
+seen01103:1587|Kotori|「あれね、多分私なんだ」|"Actually, I... think that was me."
+seen01103:1589|Kotarou|「………」|"......"
+seen01103:1590||一瞬考えてしまう。|It's all suddenly clear to me.
+seen01103:1592|Kotarou|「そりゃ小鳥がちはやの命を狙っていたってことか…？」|"You mean that insolent scalawag ruined your carefully planned attempt to assassinate Chihaya?"
+seen01103:1594|Kotori|「ちがうちがう！　あそこまで偶然操作できるとかトンデモパワー使わないと無理でしょ！！」|"What?! NO!! It'd take some kind of superpower to make all those coincidences happen at once!"
+seen01103:1596|Kotarou|「まあそうね」|"Hmm. I guess it would."
+seen01103:1598|Kotarou|「ってこたあ何か、そこまであの野郎が気を回してたとかそういう話？」|"So you're saying that asshat in a butler's clothes did that out of consideration for you?"
+seen01103:1600|Kotori|「実際さ、私が置いてたって言うよりさ…怪我した人が自分で置いたって言うほうが波風立たないと思わない？」|"I mean, don't you feel that putting part of the blame on the very person who was hurt smoothed the whole situation out, in a sense?"
+seen01103:1602|Kotarou|「考え過ぎだと思うけどなぁ」|"You're overthinking it."
+seen01103:1604|Kotori|「でも私が置いたってなったら、少なくとも少しくらいはみんな私に責任あるって思うんじゃない？」|"But if he said it was me, everyone would've thought it was partly my responsibility too, right?"
+seen01103:1606|Kotarou|「…一理有るような無いような」|"...I'm not sure. I guess it makes sense when you put it like that."
+seen01103:1608|Kotori|「そうじゃなかった場合なんて私にはわからないけどさ、少なくともそれでうまくいったよね」|"I don't know what would've happened otherwise, but even you've got to admit he handled the situation pretty well."
+seen01103:1610|Kotarou|「ま、ね…」|"I... guess."
+seen01103:1611||なんなんだ。|Haah...
+seen01103:1612||あいつはどこまで自分を犠牲にできるんだ。|Just how far will that guy go with his whole self-sacrifice shtick?
+seen01103:1613||身を削って、それで一体どれだけの物を得られるってんだ。|What does he get out of risking his body like that?
+seen01103:1614||俺には少なくとも、それが等価交換であるとは思えない。|I can't imagine it equaling out, from where I stand.
+seen01103:1616|Kotarou|「身を削って…」|"Putting his life at risk..."
+seen01103:1618|Kotarou|「顔まで削って与えるヒーローか」|"He's like a hero who sacrifices his own face."
+seen01103:1620|Kotori|「うん？」|"What?"
+seen01103:1622|Kotarou|「知ってるか？　そんなヤツは最終的に愛と勇気だけしか友達がいなくなるんだぜ」|"Didn't you know? Those kinds of guys end up losing all their friends because of that courage and love of theirs."
+seen01103:1624|Kotori|「さみしー話だねぇ」|"That's sad."
+seen01103:1625||けれども彼は今日も身を削って与え続けるのだろう。|But he'd remain on that path, constantly sacrificing and giving himself to others.
+seen01103:1626||それは一体、何の為なんだろうか。|What for?
+seen01103:1627||^|For the smiles of the people?
+seen01103:1628||人の笑顔の為？ / みんなの為。そういやそう言ってた。|I'm pretty sure he said something along the lines of him doing it for others.
+seen01103:1629||…いや、真面目に考えてもしゃーない気もするけど。|...Nah, it's a waste of time trying to make sense of it.
+seen01103:1631|Kotarou|「でも別にカバとかうさぎとか、あれ友達っちゃ友達だよな」|"But you could say the hippopotamus and the rabbit are friends too, in a sense."
+seen01103:1633|Kotori|「あー…まあそう書いちゃったんだからしょうがないんじゃない？」|"Ah... If that's how it's written."
+seen01103:1634||そうだ。|Right.
+seen01103:1635||そう書いちゃったんだからしょうがないのだ、結局は。|You can't do anything about what's already written.
+seen01103:1637|Kotori|「意外と本人はそれでいいと思ってるかもしれないしねぇ」|"You might not agree, but he might be satisfied with that outcome itself."
+seen01103:1638||それはまた別として。|That's one way to look at it.
+seen01103:1639||とことんまであいつは真似できないやつだった。|In any case, I learned that I could never be like him.
+seen01105:3||１１月５日(金)|Friday, November 5th
+seen01105:4||登校中。|After school.
+seen01105:6|Kotarou|「お…」|"Oh..."
+seen01105:7||珍しく静流の姿を見かけた。|I catch a rare glimpse of Sizuru trotting down the road.
+seen01105:9|Sizuru|「………」|"......"
+seen01105:10||近寄ると、耳元からつくしゃかつくしゃかと音がする。|As I draw closer, I hear a barely perceptible beat coming from her ears.
+seen01105:11||…音楽聞きながら歩いているみたいだ。|Looks like she's walking around listening to music.
+seen01105:13|Kotarou|「………」|"......"
+seen01105:14||なんとなく後ろについて歩いてみる。|I can't help but follow her.
+seen01105:15||いつもだったらすぐ気付かれそうなものだが、耳が聞こえないせいか、感覚がだいぶ鈍っているようだった。|She'd normally notice me immediately, but with her hearing blocked by music, her spatial awareness seems greatly impaired.
+seen01105:17|Kotarou|（いつ気付くかなー）|(I wonder how long it'll take for her to notice me.)
+seen01105:18||ちょっと実験。|Let's experiment a little.
+seen01105:20|Kotarou|「ヘイ」|"Hey."
+seen01105:21||後ろに接近。|I draw closer to her from behind.
+seen01105:23|Kotarou|「ヘイヘーイ」|"Hey, hey."
+seen01105:24||後ろで腕を上下に動かす。|I move my hand up and down behind her.
+seen01105:25||アシュラマンのポーズである。|Like Ashura Man.
+seen01105:27|Kotarou|「ヘヘヘーイ」|"H-H-Hey!"
+seen01105:28||静流の身長に頭を合わせ、そのまま円運動。|I lower myself to Sizuru's height and begin moving in a circular motion.
+seen01105:29||ひとりチューチュー列車のポーズである。|I'm like a one-man train.
+seen01105:31|Kotarou|「ハッ！！」|"Hah!!"
+seen01105:32||怪盗３姉妹のＥＤのように左右にポージングを取り、締める。|I finish with a flashy pose similar to something from an idol anime.
+seen01105:34|Kotarou|「センキュー」|"Thank you."
+seen01105:36|Student|「オウイエー」|"Oh, yeah!"
+seen01105:37||ノリで参加してくれた見ず知らずの生徒とハイタッチを交わす。|I give the random guy who joined me a high five.
+seen01105:39|Kotarou|「………」|"......"
+seen01105:40||静流は気付かない…。|But Sizuru still hasn't noticed me.
+seen01105:41||いつか気づいてくれると思ってやってきたが…これが気付かれなければ俺はただの不審者である。|I thought it'd be fun to tease her a little, but I'm starting to feel like a criminal here.
+seen01105:43|Kotarou|「………」|"......"
+seen01105:44||静流の肩を叩く。|I pat her shoulder.
+seen01105:46|Sizuru|「？」|"...?"
+seen01105:47||振り返りざま、ほほに人差し指を当ててやる。|I extend my finger to her nose as she turns.
+seen01105:48||ぷに、と柔らかい触感。|A soft, squishy sensation.
+seen01105:50|Sizuru|「！？」|"...?!"
+seen01105:52|Kotarou|「逆襲成功…」|"You'd be dead if I was serious."
+seen01105:53||だが周囲の視線は俺に釘付けだった。|Everyone's eyes are still on me, though.
+seen01105:55|Kotarou|「なに見てやがんだっ！　散れッ！！　解散しろッ！！！」|"What are you gawking at?! This ain't a show! Off with you!!"
+seen01105:56||えー、注目されるようなことしてたの自分じゃん…とヒンシュクじみた物を買いながらも、注目はされなくなる。|The other students go their own ways, whispering that I'm the one responsible for attracting their attention in the first place.
+seen01105:58|Sizuru|「…コタロー、おはよう」|"...Kotarou! Good morning!"
+seen01105:60|Kotarou|「ああ…おはよう」|"Ah... Good morning."
+seen01105:62|Sizuru|「おはよう？」|"Good morning!!"
+seen01105:64|Kotarou|「おはようってば」|"Yes, good morning."
+seen01105:66|Sizuru|「………？」|"...?"
+seen01105:68|Kotarou|「…外そうぜ、イヤホン」|"...Take your headphones off when you're speaking to people, at least."
+seen01105:69||取ってやる。|I pull them out of her ears.
+seen01105:71|Sizuru|「おおう…」|"Ooh..."
+seen01105:72||挨拶すら聞こえていなかったようだ。|Seems like she didn't hear my greeting.
+seen01105:74|Kotarou|「さっきからずっと後ろいたんですけどね」|"I was behind you for a while there."
+seen01105:76|Sizuru|「……！！！」|"...!!!"
+seen01105:77||マジで！？　という顔を…。|"Seriously?!"... says her face.
+seen01105:79|Sizuru|「マジで」|"Seriously?"
+seen01105:80||合ってた。|I got it right.
+seen01105:82|Sizuru|「むう…」|"Mh..."
+seen01105:83||そいつはすまなんだ…という顔で。|"My bad, pal"... says her face.
+seen01105:85|Sizuru|「そいつはすまなんだ…」|"My bad, pal."
+seen01105:86||ことごとく合っていた。|I can't believe this.
+seen01105:88|Sizuru|「………」|"......"
+seen01105:89||今回は難しい。|Okay, this one is more difficult.
+seen01105:90||神妙な顔だ。|Her face looks kind of solemn.
+seen01105:91||これは…。|This is...
+seen01105:92||エロ本を買うときにやたら店員のお姉さんを気にしてしまうときがあるが、実際お姉さんはそんなの気にしてもいない。だが女性店員２人の場合…買い終わった後に二人の話の種にされている場合がある。気をつけろ！！　という顔か…。|"There are times you might feel uncomfortable buying a porn magazine from a female clerk, but more often than not, it's all just in your head. However, if there are two clerks present, you might become the target of their discussion once you actually leave the shop. Beware!!"... says her face.
+seen01105:94|Sizuru|「エロ本を買うときにやたら店員のお姉さんを気にしてしまうときがあるが、実際お姉さんはそんなの気にしてもいない。だが女性店員２人の場合…買い終わった後に二人の話の種にされている場合がある。気をつけろ！！」|"There are times you might feel uncomfortable buying a porn magazine from a female clerk, but more often than not, it's all just in your head. However, if there are two clerks present, you might become the target of their discussion once you actually leave the shop. Beware!!"
+seen01105:96|Kotarou|「わあーい大正解だーい！！」|"I'm pretty confident about this one!!"
+seen01105:97||…などということはなく。|...Yeah, right.
+seen01105:99|Sizuru|「イヤホンつけたままは危ない…今度からは歩きながら聴くのは止める…」|"It's dangerous to walk with headphones in your ears. I won't do it again."
+seen01105:100||自分に対する戒めでした。|Instead, she admonishes herself.
+seen01105:102|Kotarou|「ん」|"Mm."
+seen01105:103||そういえば。|Speaking of which...
+seen01105:105|Sizuru|「………？」|"...?"
+seen01105:107|Kotarou|「ん、別に…」|"No, it's nothing..."
+seen01105:109|Sizuru|「そう？」|"Really?"
+seen01105:111|Kotarou|「うん」|"Mm."
+seen01105:113|Kotarou|「まあ、音量下げて、周りの音が聞こえるようにしといたらいいんじゃない」|"Well, you could just lower the sound so you can hear what's happening around you."
+seen01105:115|Sizuru|「むう」|"Mh..."
+seen01105:117|Kotarou|「でも校内で聞くなよ」|"But don't listen to it in school."
+seen01105:119|Sizuru|「！？」|"...?!"
+seen01105:121|Kotarou|「そういうのの持込は一応校則違反になってるからな。フーキーン的にはまずいだろ」|"It's against school regulations to carry that kind of stuff into school. I don't think that'd be good for your Disciplinary Committee image."
+seen01105:123|Sizuru|「そうなのか…」|"I see..."
+seen01105:124||知らんほうにビックリだ。|I'm genuinely shocked she didn't know that.
+seen01105:126|Sizuru|「じゃあこっそり」|"Then I just need to not be caught."
+seen01105:128|Kotarou|「それでいいのか風紀の番人」|"You sure about that, Ms. Guard Dog of Discipline?"
+seen01105:130|Sizuru|「他のみんな、そんなに真面目に活動してない」|"No one else is that serious about it, anyway."
+seen01105:132|Kotarou|「まあ、そうね」|"I guess you're right."
+seen01105:133||今更ながら気付いた。|I just realized it, but...
+seen01105:135|Kotarou|（静流、よく喋るようになったなぁ…）|(Sizuru has been speaking a lot more lately...)
+seen01105:138|Chihaya|「あー、話すようになってますねぇ」|"Ah, that's true. She talks more than before."
+seen01105:140|Akane|「そんなことも気付かなかったの？」|"You only noticed now?"
+seen01105:142|Kotarou|「いや、だってさー」|"No, I mean..."
+seen01105:143||放課後、静流がまだ来てなかったので、再びこんな形に。|Sizuru didn't show up after school again, so we've been discussing her.
+seen01105:145|Lucia|「…ふん」|"...Hmph."
+seen01105:147|Kotarou|「ん」|"Hm?"
+seen01105:149|Lucia|「あれだけ一緒にいて気付かないとはな。相当鈍いか気にもしていなかったか、どちらかだろう」|"You're always with her, and you haven't noticed. Either you're incredibly thick, or you haven't been paying attention to her."
+seen01105:151|Kotarou|「とは最近小姑キャラが定着しつつあるルチアさんの弁です」|"Such is the opinion of Ms. Lucia, who's been aiming to become a mother-in-law character lately."
+seen01105:153|Lucia|「こ、こじゅうとっ！？」|"Wh-What?!"
+seen01105:155|Chihaya|「………」|"......"
+seen01105:157|Lucia|「頷くなそこっ！！」|"How dare you nod at that?!"
+seen01105:159|Chihaya|「だってそんな感じじゃないですかー」|"But that's really how it feels."
+seen01105:161|Lucia|「くっ…もういい！　進めろ！！」|"Kh... That's enough! Just continue your conversation!!"
+seen01105:163|Kotarou|「ロリータって名前で期待して見ると、なんかイメージ崩れてブルーになるよな」|"It's kind of a total downer when you watch with certain expectations since her name is Lolita and all, but then she goes and destroys that image completely."
+seen01105:165|Akane|「あぁ、あのロリータは女性視点で見てもムカつくわ」|"Ah, she's incredibly irritating from a woman's point of view, too."
+seen01105:167|Lucia|「な・ん・の・話だぁーっ！」|"WHAT THE HELL ARE YOU TALKING ABOUT?!"
+seen01105:169|Kotarou|「なんだよ話題にしたら文句言うし、逸らしてみたらまた文句だしー」|"Geez. You keep complaining about our topic, so I go out of my way to switch subjects, but yet you still complain, Ms. Complainy."
+seen01105:171|Lucia|「お前ら私をコケにしてるだろ…」|"You're all mocking me, aren't you...?"
+seen01105:173|Kotarou|「いやいやいや」|"Not at all."
+seen01105:175|Akane|「いいえ」|"Not me."
+seen01105:177|Chihaya|「まあいいじゃないですか」|"Don't take it so seriously."
+seen01105:179|Lucia|「…ふん」|"...Hmph."
+seen01105:181|Kotori|「瑚太朗君の力かねぇ」|"I wonder if it's Kotarou's power..."
+seen01105:183|Kotarou|「ロリータでブルーになるのがか」|"To be let down by Lolita?"
+seen01105:185|Kotori|「まあそっちもそうかも」|"That, too."
+seen01105:187|Kotarou|「そんな力いらねえ…」|"I don't need such power..."
+seen01105:189|Kotori|「まあブルーはこの際置いといて」|"Let's put Ms. Lolita aside for now..."
+seen01105:191|Kotori|「しずちゃんのこと」|"I'm talking about Sizu."
+seen01105:193|Kotarou|「…うーん」|"...Hmm."
+seen01105:195|Kotarou|「てか、なんでこういう場合ってやたら恋バナになるのかね…」|"Why does it always have to turn into a discussion of love and stuff?"
+seen01105:197|Akane|「別にあなたも嫌がってるわけじゃないでしょ」|"You don't seem to particularly dislike it, either."
+seen01105:199|Kotarou|「ん、まあ」|"Hm, I guess."
+seen01105:200||多少嫌な部分はあるけれども。|There's a few things that make me uncomfortable, but overall...
+seen01105:201||静流と、ってなると別に悪い気はしない。|Discussing my potential relationship with Sizuru doesn't feel too bad, I guess.
+seen01105:202||…悪い気はしない？|...I don't feel bad?
+seen01105:204|Kotarou|「………」|"......"
+seen01105:206|Chihaya|「どうしたんです深刻な顔して」|"Why are you making such a serious face all of a sudden?"
+seen01105:208|Kotarou|「これでいいのか俺」|"Is this really okay?"
+seen01105:210|Akane|「良くはないんじゃない」|"I wouldn't think so."
+seen01105:212|Kotarou|「だよなぁ…」|"Yeah..."
+seen01105:213||まず大切なのは俺がどう考えているかじゃないのか？|The most important part is what I think, right?
+seen01105:215|Kotarou|「うーむ」|"Hmm..."

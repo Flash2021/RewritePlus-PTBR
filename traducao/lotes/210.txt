@@ -1,0 +1,300 @@
+seen04000:6346|Kotarou|「こいつ残していったら殺される…」|"She's going to get killed!"
+seen04000:6348|Akane|『…構わないわ。どうせ生きていても…その子には先はないのだから』|"...It doesn't matter. It's not like there's anything waiting for her even if she survives."
+seen04000:6350|Kotarou|「何言って…」|"What are you..."
+seen04000:6351||今まで押しこめてきたものが溢れそうになった。|Everything I've been suppressing until now is about to erupt.
+seen04000:6353|Akane|『事情があるのよ。でも説明する時間が今はない』|"There are special circumstances, but I don't have time to explain them now."
+seen04000:6355|Akane|『聖女とはこういうものなの…』|"This is what it means to be a Holy Woman..."
+seen04000:6357|Kotarou|「…最低限、守るべき、人としての領分ってもんがあるでしょ…ないんすかね？」|"But shouldn't we at least try to retain the bare minimum of decency as human beings?! You're acting like a maniac!"
+seen04000:6359|Akane|『…』|"......"
+seen04000:6360||言葉に詰まる。|Akane is out of words.
+seen04000:6361||同意なら首肯すればいいだけのことだ。|All she has to do is say yes if she agrees with me.
+seen04000:6362||無言は、ガイア主義の病理めいた闇を認めることと同義だ。|But her silence is instead acknowledging the darkness within the philosophy of Gaia.
+seen04000:6364|Akane|『仮にそうだとしたら…ここまでにしておくの？』|"Even if what you say is true, what do you propose we do? Give up here?"
+seen04000:6366|Kotarou|「…」|"......"
+seen04000:6367||こんなやりとりを以前にした。|We've had this conversation before.
+seen04000:6368||覚悟はできているはずだった。|I thought I steeled my resolve.
+seen04000:6369||でも…|But...
+seen04000:6371|Kotarou|「しまこは、連れていきます。鍵も」|"I'm taking Shimako with me. And the Key, too."
+seen04000:6373|Akane|『瑚太朗…』|"Kotarou..."
+seen04000:6375|Kotarou|「襲われたら、俺がなんとかしますから！　いいでしょ？」|"I'll do something if we're intercepted! Okay?!"
+seen04000:6377|Akane|『鍵の確保は私たちにとって何よりも…』|"There's nothing more important than securing the Key..."
+seen04000:6378||言いさして、朱音は言葉を軟化させる。|But Akane's words soften mid-sentence.
+seen04000:6380|Akane|『…好きになさい』|"...Do as you wish."
+seen04000:6382|Kotarou|「すいません…勝手で」|"Sorry for being selfish."
+seen04000:6384|Akane|『いいわ、急ぎましょう。状況が大きく変わったのよ』|"It's fine. In any case, please hurry. The situation has changed dramatically."
+seen04000:6385||しまこの背後、木々の合間から新たな魔物たちが姿を見せる。|A bunch of familiars show themselves among the trees behind Shimako's back.
+seen04000:6386||猟犬よりさらに一回り大きい。|They look somewhat like the hounds, but bigger...
+seen04000:6387||…狼。実物よりはるかに強化された…|Wolves. And probably strengthened far beyond the real thing, too.
+seen04000:6388||それが一頭だけではない。|And it's not just one or two.
+seen04000:6389||二頭、三頭…次々と現れる|They leap out of the darkness one after another.
+seen04000:6390||都合十頭もの狼型が、爛々と紅眼を輝かせていた。|Ten wolf familiars stare at me with their crimson eyes, as though having emerged straight from hell itself.
+seen04000:6392|Kotarou|「な、な、な…」|"Wha... Wha... Wha..."
+seen04000:6394|Akane|『群狼は森林での連携を得意とする、とても強力な魔物よ』|"Wolves can act in well-coordinated teams in the forest. They're among the best we have for this terrain."
+seen04000:6396|Kotarou|「よく持ち出せましたね…」|"I didn't know you had something like that."
+seen04000:6398|Akane|『私にだって隠し札くらいはあるわ』|"Even I have some secret cards up my sleeve."
+seen04000:6400|Kotarou|「こんなものを…平気なんですか？　しまこの負担は…」|"But there are so many... Are you sure Shimako can handle it?"
+seen04000:6402|Akane|『幼い子供の方が、使える命が多いということね』|"Young children have more life to give up."
+seen04000:6403||確かにしまこは汗ひとつかいていない。|Indeed, Shimako doesn't have a single bead of sweat on her forehead.
+seen04000:6404||こいつが優れた魔物使いというのは、事実らしい。|It seems like Akane was serious about her being a powerful summoner.
+seen04000:6405||魔物たちが、一斉に鼻先をあげた。|The familiars raise their noses in unison.
+seen04000:6406||遅れて俺も感知した。|A moment later, I sense it as well.
+seen04000:6408|Kotarou|「…来た」|"...They're here."
+seen04000:6410|Shimako|「…」|"......"
+seen04000:6411||狼がパッと四方に散る。|The wolves scatter in all directions.
+seen04000:6412||巨躯の不利を感じさせない、おそろしく軽々とした動き。|They move as swiftly as the wind despite their huge frames.
+seen04000:6413||九頭がたちまち森のかげりに消えた。|Nine of them disappear into the forest.
+seen04000:6414||一頭は鍵の運搬用として残る。|One remains to carry the Key.
+seen04000:6415||これだけ魔物を扱えるなら、戦闘はしまこに任せるべきなのかも知れない。|Maybe I really should let Shimako handle the fight if she can control this many of these things.
+seen04000:6416||…朱音さんは言い方が悪い。|...Akane didn't explain it to me properly.
+seen04000:6417||そう考えることにして、俺も気持ちを切り替える。|Deciding on that, I thwack my cheeks to clear my head.
+seen04000:6419|Kotarou|「…行きましょう」|"...Let's go."
+seen04000:6422|Akane|『ガーディアンがこちらの動きを掴んでいたの。おかげで私たちはおろか、洲崎たちも浮き足立っているところよ』|"Guardian had caught on to our intentions. Thanks to that, both Suzaki's squad and ours have been completely decimated."
+seen04000:6423||変わった事情とやらを、朱音さんはそう説明した。|Akane explains what has changed.
+seen04000:6425|Kotarou|「どうしてガーディアンに」|"How did that happen?"
+seen04000:6427|Akane|『さあ。彼らはこういうことが根っから得意なのよ。対して私たちは、素人同然だわ』|"I don't know. They excel at espionage, while we are no better than amateurs."
+seen04000:6429|Kotarou|「スパイとか」|"You think there were spies in our ranks?"
+seen04000:6431|Akane|『全てが最初から露見していたなら、私たちはもっと致命的な打撃を受けていたと思うわ。でも今まだ、鍵はこちらの手にある』|"We would have suffered a far more lethal attack if they knew exactly what we were doing, but as you can see, the Key is still in our hands."
+seen04000:6433|Akane|『彼らも緊急展開したということよ』|"It seems like it was an emergency mobilization, as well."
+seen04000:6434||俺たちが鍵を発見したことが洲崎にバレ、派手に動いた。|Suzaki found out we'd discovered the Key and overreacted by sending an entire army for us.
+seen04000:6435||その動きはガーディアンに伝わり、結果として連鎖的に情報が広まってしまった。|Guardian caught on to the big movements in the forest and grew suspicious.
+seen04000:6437|Kotarou|「…ガイアは分裂してる場合じゃないっすよ」|"...I don't think it's the best time for Gaia to be infighting right now."
+seen04000:6439|Akane|『そうね。でも、人間とは難しいものだわ』|"That's true, but humans are more complicated than that."
+seen04000:6441|Akane|『洲崎はかなりの人員をこの件で割いているわ。この局面は、三者のいずれにとっても関ヶ原となってしまったの』|"Suzaki ended up allotting most of his people to this, as well. This struggle has turned into something like a fight for Jerusalem for all three factions."
+seen04000:6443|Akane|『けれど戦力の乏しい私たちは、事態の見通しが良くなってしまう前に、現場から消え去らねばならないわ。可能ならば誰にも目撃されずに』|"As such, we, who have the least manpower, should disappear from this area as quickly as possible, preferably without getting noticed."
+seen04000:6445|Akane|『状勢の推移次第では、このまま全面抗争に突入するおそれもある』|"Depending on how it plays out, this might escalate into an all-out war."
+seen04000:6447|Kotarou|「…急ぎます」|"...I'll hurry."
+seen04000:6448||しまこと鍵を魔物にのせ、森を行く。|With Shimako and the Key riding on the back of a familiar, I continue into the forest.
+seen04000:6449||森のここそこから、冷たい殺気が押し寄せてきた。|I can feel cold killing intent surrounding me from every direction.
+seen04000:6450||迫る敵に対しては、しまこがすかさず魔物を差し向けた。|Shimako sent her familiars after the enemies that were targeting us.
+seen04000:6451||おかげで戦闘を回避することができている。|Thanks to that, we managed to avoid fighting up until now.
+seen04000:6452||もし魔群の助けがなければ、包囲されて潰されていたに違いなかった。|If not for the wolf squad, we probably would've been surrounded and crushed.
+seen04000:6454|Akane|『…瑚太朗、ひとり来るわ』|"...Kotarou. One is closing in on your location."
+seen04000:6455||迎撃網を抜けたひとりが、まっすぐに接近してくる。|One of the superhumans that managed to slip past the wolf guard is heading straight for us.
+seen04000:6456||だが陰鬱に密生する木々は、直線的なもくろみを狂わせた。|The thick forest and uneven terrain make it nearly impossible to travel in straight lines here, but...
+seen04000:6457||俺たちとそいつは偶然にも、視界を妨げるもののないゾーンに同時に身を置いてしまったのだった。|...by sheer coincidence, we happen to run into each other in an area with no obstacles.
+seen04000:6458||目が合う。|Our eyes meet.
+seen04000:6459||山狩り風の格好をしているが、一般人でないことは明らかだ。|The man is wearing hiking clothes, but I can tell he isn't an average person immediately.
+seen04000:6460||魔物使いが誰かを瞬時に見抜いてか、まっすぐにしまこを目指すそいつに、俺は相対する。|Judging who's controlling the familiars with only a glance, the man goes after Shimako, but I block his path.
+seen04000:6461||手首から刃の束が生える。|The bundle of blades grows out of my wrist.
+seen04000:6462||これのあやし方を、少しずつ理解している。|I'm slowly starting to understand how this thing works.
+seen04000:6463||飼い犬を解き放つイメージで突きだした。|I imagine ordering a trained dog to attack.
+seen04000:6464||生成されたかぎ爪が、生あるもののようにどう猛に男に伸びた。|The elongating nails dart after the man as though they're alive.
+seen04000:6465||俺は一切コントロールをしていない。|I'm not controlling them at all.
+seen04000:6466||攻撃はこのかりそめの魔物に一任してみた。|I leave the means of attack to the familiars inside me.
+seen04000:6467||俺の腕は、いわばペットをつなぎとめておくリードでしかない。|My hand functions as no more than a leash connecting me to my pet.
+seen04000:6468||俺自身の仕事は、相手との間合いを調整することくらいだ。|All my job consists of is managing the distance between me and my opponent.
+seen04000:6469||ときには、左手で支援をすることもできそうだ。|At best, I can use my left hand to provide some quick assistance.
+seen04000:6470||刃の群れは闘争本能そのままに男にからみつき、首筋に牙を突き立てる。|The herd of blades obeys their fighting instinct and lurches after the man's neck.
+seen04000:6471||刃先が皮膚を貫き、血肉をかきまわす。|They penetrate the skin and begin tearing into the flesh.
+seen04000:6472||男はそれだけの致命傷を負いながら、なお武器を手放さない。|The man refuses to release his weapon despite already receiving a fatal wound.
+seen04000:6473||反撃のチャンスを狙っていることは、決死の目を見ればわかる。|I can tell from his desperate, resolved eyes that he's looking for a window to counterattack.
+seen04000:6474||隠し球のひとつふたつがあるのかも知れない。|He might still have a thing or two up his sleeve.
+seen04000:6476|Kotarou|（そんなものを、出させないようにしないと！）|(I can't let him use them!)
+seen04000:6477||食い込んだ刃ごと腕をひねると、たやすく膝を折った。|I twist his arm with the blades, and he easily crumples to his knees.
+seen04000:6478||力任せにひき回し、幹に叩きつける。|I then swing my arm with all of my strength, crushing him into a nearby tree.
+seen04000:6479||引き寄せ、また打ちつける。|I pull him away and repeat the action.
+seen04000:6480||夢中だった。|I lose myself.
+seen04000:6481||手加減をするということは考えない。|The idea of restraint doesn't even cross my mind.
+seen04000:6482||やがて右手に感じる抵抗が弱まる。|Finally, I feel the resistance in my right arm wane.
+seen04000:6483||だが相手が武器を手放さないでいるのを見ると、恐怖はいささかも減じなかった。|But seeing how my opponent is still holding his weapon, my fear won't abate.
+seen04000:6484||幹に押しつけたまま、右手に体重をかけた。|I add more weight into my arm as I crush him against a tree trunk.
+seen04000:6485||すべての刃先が男に深々と突き立つ。|All of the blades pierce deep into his body.
+seen04000:6486||男の両脚が痙攣しはじめる。|The man's legs begin convulsing.
+seen04000:6487||完全に動かなくなるまで、力をこめ続けた。|I continue pressing the blades into him until he stops moving completely.
+seen04000:6489|Kotarou|「行こう」|"Let's go."
+seen04000:6491|Shimako|「…」|"......"
+seen04000:6492||少し青ざめている。|Shimako's face has grown pale.
+seen04000:6493||俺がやったのは暴力のお手本のような行為だ。|What I just did is the perfect example of excessive violence.
+seen04000:6494||教育に良いわけない。|That definitely wasn't good for her education.
+seen04000:6496|Kotarou|「ごめんな。こんなことは、忘れていい」|"I'm sorry. You should forget what you saw."
+seen04000:6499|Akane|『また数人…後方から接近しているわ。手練れよ』|"There are more... They're approaching from behind you. They know what they're doing."
+seen04000:6500||言うとおり、かなりヤバい密度の敵意が急接近している。|Just like she said, I feel an alarming density of animosity approaching.
+seen04000:6501||この感触だと三人か、四人だ。|It's probably a team of three or four.
+seen04000:6503|Kotarou|「…俺が！」|"I'll...!"
+seen04000:6505|Akane|『待って、もう少し進んで』|"Wait. Just walk a little bit further."
+seen04000:6507|Kotarou|「でも！」|"But...!"
+seen04000:6509|Akane|『もう少し行けば助かるわ！　いいから急いで！』|"You'll be safe if you get there! Just hurry!"
+seen04000:6511|Kotarou|「…了解」|"...Roger."
+seen04000:6512||ひとまず前進する。|I press onwards.
+seen04000:6513||だが向こうのが足が速い。|But they're moving extremely fast.
+seen04000:6514||俺は気が気じゃない。|Terror seeps into my very bones.
+seen04000:6515||ガーディアンの超人は誰も、下手な魔物よりよほどおそろしい。|These Guardian superhumans are far more terrifying than any familiars I've fought.
+seen04000:6517|Kotarou|「朱音さん無理だ。戦おう！」|"It's too late, Akane! We've got no choice but to fight!"
+seen04000:6518||左手に拳銃、右手にブレードを作る。|I grab the pistol with my left hand and extend my blades with my right.
+seen04000:6519||向こうの殺気が、こちらを射程にとらえたという直感があった。|Judging from the killing intent on the other side, they probably already have me in their sights.
+seen04000:6520||飛び道具の可能性が高い。|It's possible that they're using ranged weapons.
+seen04000:6521||後方の闇から一時も意識をはずさない。|I can't let my consciousness drift away from the darkness behind me for even a split second.
+seen04000:6522||何かが薄闇を切り裂いて飛翔してきた。|Suddenly, something pierces the air.
+seen04000:6523||強化された俺の五感は、それをとらえた。|My enhanced senses pick up on it.
+seen04000:6524||飛来する矢に、ブレードを絡ませる。|I swipe the arrow out of the air with my weapon.
+seen04000:6525||過負荷にブレードが砕け散る。|Unable to withstand the impact, my blade shatters.
+seen04000:6526||だが矢は本来の狙いをそれ、あさっての方角に飛んでいった。|But thanks to that, the arrow flies in a completely different direction than its intended target.
+seen04000:6527||あの威力なら、どんな魔物でも必殺ものだろう。|With that kind of raw power, it easily holds the potential to kill any familiar in one hit.
+seen04000:6528||拳銃を両手が構える。|I ready the pistol with both hands.
+seen04000:6529||相手の気配を正確にさぐりあて、引き金を絞った。|Sensing the precise location of my opponent, I pull the trigger.
+seen04000:6530||弾丸が闇に吸われる。|The bullet pierces the darkness.
+seen04000:6531||狙ったつもりだが外れたようだ。|I thought my aim was solid, but I seem to have missed.
+seen04000:6532||銃は意外だったのか、相手の足が止まる。|My opponents probably didn't expect a gun, so they've momentarily stopped.
+seen04000:6534|Kotarou|（こんなの、一時凌ぎだぞ…）|(I bought a second or two...)
+seen04000:6535||しまこたちに追いすがる。|I hurry after Shimako and the Key.
+seen04000:6536||入れ違いに、四頭の猟犬が後方に駆け抜けていく。|Four hounds pass by me heading in the opposite direction, disappearing into the darkness behind me.
+seen04000:6538|Kotarou|「援軍か！」|"Reinforcements?!"
+seen04000:6540|Kotarou|「あれはしまこが操ってんのか？」|"Are you controlling those, too?"
+seen04000:6542|Shimako|「…（こくり）」|"(nod)"
+seen04000:6544|Kotarou|「同時に操るのはさすがだけどな…あまり無茶すんな。老けるぞ」|"It's incredible how you can control so many at the same time, but don't overdo it. I wouldn't want you to grow older than me."
+seen04000:6545||少女はＶサインで応じた。|Shimako gives me a peace sign.
+seen04000:6547|Kotarou|「おお、余裕だなオイ」|"Heh, you look like you've still got energy to spare."
+seen04000:6548||少し笑ってしまった。|I chuckle despite myself.
+seen04000:6549||後方、追撃の足並みが乱れるのを感じた。|I sense the pursuers behind us slowing down.
+seen04000:6550||魔物がかきまわしてくれている。|The familiars have disrupted their formation.
+seen04000:6552|Akane|『可能な限り、援軍をそちらに合流させるわ。だからとにかく移動に専念して』|"I'll send you as many reinforcements as I am able, so just focus on moving right now."
+seen04000:6554|Akane|『おまえたちの前方に、本隊を移動させたわ』|"I've moved my main squad right in front of you."
+seen04000:6556|Kotarou|「そういうことなら！」|"If that's the case, then...!"
+seen04000:6557||聖女会からの援軍をしまこが受け取り、追手に対して差し向ける。|Shimako can take over the beasts coming from the main squad and send them to hinder the enemies behind us.
+seen04000:6558||頭上を片翼でよたよたと飛ぶ物見鳥が、俺たちの目となり耳となってくれる。|A scout bird awkwardly glides above us with one wing, functioning as our eyes and ears.
+seen04000:6559||おかげで厄介な超人たちの追撃も、退け続けることができていた。|Thanks to both, we've managed to fend off the superhumans for now.
+seen04000:6560||…とても長い一日だ。|...This has been the longest day of my life.
+seen04000:6561||でも、このまま勝ち逃げで終わらせる。|But I'll make it into a victory for us yet.
+seen04000:6563|Kotarou|「しまこ、今どんくらいの魔物をコントロールしてる？」|"Shimako. How many familiars are you controlling now?"
+seen04000:6564||しまこは両手で『×』の字を作る。|She makes a cross sign with her hands.
+seen04000:6565||ここにいるやつ以外は全て失ったか…|It seems like she's lost everything except for the one still carrying her.
+seen04000:6567|Akane|『仕方ないわ。敵の数も多かったもの』|"There's nothing that could have been done about that with the amount of enemies surrounding us."
+seen04000:6569|Akane|『よくあの数の魔物でしのいだものだわ』|"I'm impressed she managed to hinder them as she did with that number of familiars."
+seen04000:6571|Kotarou|「洲崎たちは？」|"Where is Suzaki?"
+seen04000:6573|Akane|『ちょうどガーディアンに分断された形ね』|"His army seems to have been scattered all over the place now, engaging the Guardian squads."
+seen04000:6575|Kotarou|「向こうはこちらを孤立させたつもりで、結果的には助けられたわけですか」|"They probably think they're being smart by keeping us apart, but it's actually helping us, if anything."
+seen04000:6577|Akane|『まだ結果とは言えないわね。そのセリフを言いたいなら、すべて終わってからになさい』|"It's too early to know that. You can say it again when everything's over."
+seen04000:6579|Kotarou|「わかってます。今のところ、付近に敵は…」|"I understand. But there are no enemies in our vicinity at the―"
+seen04000:6580||物見鳥が今度こそ確実に、爆ぜるように飛散した。|The scout bird really explodes into pieces this time.
+seen04000:6581||狙撃されたのだとすぐに理解した。|I can instantly tell it's been sniped.
+seen04000:6583|Kotarou|「…しま！　伏せ！」|"Oh shit! Down!"
+seen04000:6584||しまこが群狼の上で上半身を倒す。|Shimako flattens herself against the wolf's back.
+seen04000:6586|Kotarou|（今のは、矢だった…）|(That was an arrow...)
+seen04000:6587||さっきの射手かも知れない。|Perhaps it was the sniper from before...
+seen04000:6589|Kotarou|「走れ！」|"Run!"
+seen04000:6590||狼が走り始める。|The wolf increases its pace.
+seen04000:6591||俺は自分の足で併走する。|I follow on my own feet.
+seen04000:6592||第二射を警戒し、後方を鋭く見回す。|I keep my eyes on the darkness behind me, readying for a follow-up attack.
+seen04000:6593||敵は警戒範囲の外にいるらしく、居場所がつかめない。|The enemy seems to be outside my range. I have no idea where they are.
+seen04000:6594||だが確実に存在している。|But they're definitely hiding somewhere.
+seen04000:6595||今も狙いをつけているはずだ。|And probably aiming at us right at this very moment.
+seen04000:6596||…いた！|...There!
+seen04000:6597||競技用の弓を構えた男が、遠景を飾る端役のように小さく立っている。|A man holding a drawn sports bow is standing in the distance like a decoration in the background.
+seen04000:6598||矢が放たれた。|An arrow flies our way.
+seen04000:6599||今度は闘牛士さながらにさばくこともできなかった。|This time, I can't swipe it out of the air.
+seen04000:6600||速すぎる…！|It's moving too fast...!
+seen04000:6601||雷光めいた一矢が、先行する群狼に突き立つ。|The arrow pierces the wolf carrying the Key like a lightning bolt.
+seen04000:6602||魔物は走りながら倒れ伏す。|The familiar crashes to the ground without even realizing what's happened.
+seen04000:6603||そして起きることなく、霧のように粒子に還った。|And, turning into dust, it disperses into the air.
+seen04000:6604||胃袋が捻り切れそうに痛んだ。|I feel a deep pain in my stomach.
+seen04000:6606|Kotarou|「しまこ！」|"Shimako!"
+seen04000:6607||しまこは…無事だった。|Shimako is... okay.
+seen04000:6608||だが投げ出され、意識を失っている。|But she's lost consciousness from the impact.
+seen04000:6609||抱き上げてみると、体がひどく熱い。|I pick her up in my arms, realizing she's burning hot.
+seen04000:6611|Kotarou|（魔物を使った負担で…！）|(It's probably from using that many familiars at the same time...!)
+seen04000:6612||よく考えれば当然だ。|This isn't something that should surprise me.
+seen04000:6613||代価は必ず求められる。|One has to pay the price for any power.
+seen04000:6614||魔物を動かす力は、命そのものだ。|And you control familiars with your own life.
+seen04000:6615||しまこを抱え、鍵を手探りで引き寄せた。|I embrace Shimako and pull the Key towards myself.
+seen04000:6616||言うまでもなく俺は素人で、独力でこの状況を脱する術はない。|I probably don't even need to mention I'm an amateur, so I have no idea how to get out of this situation.
+seen04000:6617||唯一、ウリと言えるものはオーロラだけだ。|The single trick up my sleeve is Aurora.
+seen04000:6618||念じれば何かと引き替えに力を与えてくれる。|It gives me power if I wish for it.
+seen04000:6619||俺はその力を行使することを、心のどこかで恐れていたし、卑怯だとも感じていた。|Somewhere in my heart, I'm still afraid to use it. It feels unfair.
+seen04000:6620||でももう、そんなことは言っていられない。|But it's way past the time for such sentiments.
+seen04000:6621||人間、誰だって自分の得手を最前面に押し出して、生きていくしかない。|All people have no choice but to utilize their best assets to survive.
+seen04000:6622||自分に抗った者は、結果は伴えない。|Those that resist themselves will leave behind no results in the end.
+seen04000:6623||俺は、この力を受け入れるべきなんだ。|I have to accept this power.
+seen04000:6624||それは俺の実力でもないし、努力の結果でもない。|It doesn't belong to me, and it's not the result of any semblance of my effort.
+seen04000:6625||ただ持って生まれただけのものでしかない。|It's just something I was born with.
+seen04000:6626||努力して英雄になれれば、それは良い。立派なことだ。|Putting in an insane amount of effort and becoming a hero is respectable; worthy of admiration.
+seen04000:6627||でも…俺は立派になるために生きているわけじゃない。|But I don't live to make others admire me.
+seen04000:6628||俺は安易な卑怯者になる。|I'm fine with just being a cheating coward that survives.
+seen04000:6629||今、真実、そういうものになる。|At this moment, I'll embody that to my very core.
+seen04000:6630||その覚悟が心の底からできた。|Resolve wells up from the bottom of my heart.
+seen04000:6631||何者かになるとは、そういうことだと信じた。|This is probably what it means to decide your own path.
+seen04000:6632||体の中で、凶暴なものが身じろぎした。|I feel something beastly squirm within me.
+seen04000:6633||それは血液とともに血管にひそみ、俺の生命維持を強化していた何かだ。|It's something that's been hiding in my blood vessels alongside my blood, sustaining my life and enhancing my body.
+seen04000:6634||リストスリットが開く。|A slit opens on my wrist.
+seen04000:6635||細い傷口から、刃が這い出てくる。|Blades wriggle out from the thin wound.
+seen04000:6636||凶悪な三枚刃だ。|They form into a fiendish three-bladed claw.
+seen04000:6637||見た目に大きな変化があるわけではない。|You can't tell anything has changed just from its appearance alone.
+seen04000:6638||細かな変化を言えば、少し生物的なつくりに変わっている。|But it's become more alive.
+seen04000:6639||^|I've provided it something more... bestial.
+seen04000:6640||与えられたのは、凶暴さだ。|The one thing you can trust the most.
+seen04000:6641||そしてそれがもっとも頼りになる。|The Aurora beast is attached to my arm.
+seen04000:6642||オーロラ獣。 / 自らの衝動だけで敵に食いつく、生ける刃物だ。|A living blade that's resigned itself to its instincts, devouring my foes alive.
+seen04000:6643||第三射。|The third arrow.
+seen04000:6644||俺でも見えない高速の矢に、ブレードだけが反応した。|It's moving too fast for me to see, but my blades react to it.
+seen04000:6645||ある種の生物が狩りにおいて見せる並はずれた瞬発力で、三枚の肢刃は伸び上がる。|Displaying the instantaneous ferocity only present in the strongest of predator beasts, the blades elongate towards their target.
+seen04000:6646||矢は目の前で捕獲され、へし折られる。|They seize the arrow right in front of my eyes and break it in half.
+seen04000:6647||第四射。|A fourth arrow.
+seen04000:6648||結果は同じだ。|The result is the same.
+seen04000:6649||オーロラ獣が本能で迎撃してくれる。|The Aurora beast attacks everything on instinct alone.
+seen04000:6650||防御はすべて能力に任せ、俺は左腕でしまこと鍵を抱きかかえる。|I leave all of my defenses to the power as I grab Shimako and the Key with my left arm.
+seen04000:6651||合流地点に移動する。 / さすがにふたりを抱えると、鈍る。|I continue to the destination Akane's familiar indicated before getting shot down.
+seen04000:6652||矢が何本も射られたが、一本たりとも命中することはなかった。|But I'm moving slowly due to carrying two people with a single arm.
+seen04000:6653||気がつけば、すっかり取り囲まれていた。|More arrows fly my way, but the Aurora beast takes care of all of them.
+seen04000:6654||…今の俺なら、少しは持ちこたえることができるだろう。|I'm surrounded before I realize it.
+seen04000:6655||^|...But the way I am now, I can probably hold out for at least a bit.
+seen04000:6656||その後のことを考える余裕は、もう俺にはない…|I don't have the leeway to think beyond that.
+seen04000:6657||超人たちがおのおのの得物を構え、間合いを詰めてきた。|The superhumans slowly close the distance to me, their weapons at the ready.
+seen04000:6658||俺はしまこと鍵に覆い被さる。|I place Shimako and the Key on the ground and guard them with my back.
+seen04000:6659||森が爆発した。|The forest explodes.
+seen04000:6660||超人たちが気を取られる。|The superhumans focus their attention on something else.
+seen04000:6662|Akane|「………」|"......"
+seen04000:6663||舞い散る木片の向こうから現れたのは、朱音だった。|Akane appears from behind the squall of shattered pieces of wood.
+seen04000:6664||その無防備さに、俺は言葉を失う。|I'm instantly rendered speechless by how defenseless she is.
+seen04000:6666|Akane|「生きてる？　瑚太朗」|"Are you alive, Kotarou?"
+seen04000:6667||俺のそばに膝をつき、覗き込む。|She kneels beside me, looking into my face.
+seen04000:6668||朱音の顔がほっとやわらぐ。|Her expression slowly relaxes.
+seen04000:6670|Akane|「ああ、良かった」|"Thank goodness..."
+seen04000:6671||こんな時だというのに、その顔は優しくてあたたかくて、俺をほっとさせた。|Despite the circumstances, her gentle, warm face fills me with relief.
+seen04000:6672||超人のひとりが、素早く寄ってくる。|One of the superhumans quickly closes in on us.
+seen04000:6674|Kotarou|「朱音さん危ないっ」|"Akane, look out!"
+seen04000:6676|Akane|「…愚かしい」|"...Fool!"
+seen04000:6677||途端、空間がおぞましく凍り付いた。|The air around us freezes instantly.
+seen04000:6678||朱音を狙うひとりをのぞき、超人たちが一斉に飛び退く。|All the superhumans except for the one going after Akane jump away.
+seen04000:6679||森の向こうから、大蛇のようなものが現れ、その鋭い先端で襲撃者の胸板を突き抜いた。|A giant snake suddenly appears from the trees and pierces the attacker's chest with something sharp.
+seen04000:6680||空中に吊り上げられたまま、四肢を引きつらせて絶命する。|He struggles for a few seconds while impaled in the air, but he soon stops moving.
+seen04000:6681||蛇ではない。|Wait, it's not a snake.
+seen04000:6682||より巨大な生物の一部なのだ。|It's just a piece of a far larger animal.
+seen04000:6683||樹木が砕け散った粉塵の向こうから、それはかすかな地響きを立てて歩いてきた。|It emerges from the remnants of the earlier shattered trees with earth-quaking tremors.
+seen04000:6684||小山のような影が、俺たちを覆った。|A shadow the size of a small mountain falls over us.
+seen04000:6686|Kotarou|「…っ！！」|"...!!"
+seen04000:6687||冷徹な超人たちの間にも、動揺が走った。|Even the ice-cold superhumans hesitate at the sight.
+seen04000:6688||…怪物。|...A monster.
+seen04000:6689||正真正銘の巨獣。|A literal giant monster.
+seen04000:6690||大きすぎて遠近感が取れない。|It's so big that I can't quite grasp the distance between it and myself.
+seen04000:6691||全体像が歪んでいる。|My image of it is warped.
+seen04000:6692||巨大すぎる生物は、見ているだけで人を不安にする。|Giant things hold the power to unsettle humans with their presence alone.
+seen04000:6693||まるで現実感がない。|It feels unreal.
+seen04000:6694||真下で見上げていながら、なお信じられない。|I'm gazing directly at it from below, but I still can't believe my eyes.
+seen04000:6695||…魔物である。|...It's a familiar.
+seen04000:6696||途轍もなく巨大な、|The largest one I've ever seen.
+seen04000:6698|Kotarou|「…竜…」|"A dragon..."
+seen04000:6699||巨竜だけではない。|It's not just the one.
+seen04000:6700||俺たちを守るように、新手の魔物たちが馳せ参じた。|A bunch of other familiars have appeared to protect us.
+seen04000:6701||群狼、猟犬、魔鳥…|Wolves, hounds, bird familiars...
+seen04000:6702||そしておのおのを操る、装束をまとった女たちだ。|And an army of women controlling them all.
+seen04000:6703||鍵が袋ごと担架に乗せられ、安全な後方に運び出される。|They place the Key on a stretcher and carry her away to safety.
+seen04000:6704||朱音は俺を抱き起こす。|Akane raises me up.
+seen04000:6705||しまこが運ばれていくのを見て、ようやく肩の力が抜ける。|The moment I see Shimako being safely carried away by someone, the tension in my shoulders finally relaxes.
+seen04000:6707|Kotarou|「アレ…は…？」|"What's... that...?"
+seen04000:6709|Akane|「ディナモサウルス」|"Dynamosaurus."
+seen04000:6711|Akane|「地竜（チリュウ）よ」|"It's the Earth Dragon."
+seen04000:6713|Akane|「最大級の魔物ね。古い…何百年も前から存在する。彼は私たちにとって特別の存在だわ」|"One of the highest-ranking familiars. He's ancient, having been around for hundreds of years. He's got a special meaning to us all."
+seen04000:6714||朱音は、遠い目をして竜の前進を見送った。|Akane observes the dragon's advance with distant eyes.
+seen04000:6715||足音は存外、静かだ。|Its footsteps are surprisingly silent.
+seen04000:6716||踏み出すごとに微震のように揺れるが、体格からすると驚くほど足取りが軽い。|The ground shakes slightly with each of its steps, but it's surprisingly light for its build.
+seen04000:6717||巨体にありがちな、動きの無駄がない。|The awkward, sluggish movements you'd expect from a giant are nowhere to be seen.
+seen04000:6719|Kotarou|「…レックスだ」|"It's a T-Rex."
+seen04000:6721|Akane|「攻撃を開始する」|"We begin our counterattack."
+seen04000:6723|Akane|「月組、草組は左翼、雪、風は右翼に。組番を持たぬ者は津久野の指示に従って」|"Teams Moon and Verdure, take the left flank. Teams Snow and Wind, take the right flank. The ones not assigned to a team, follow Tsukuno's orders."
+seen04000:6724||毅然と指示を重ねていく。|Akane orders the army with a calm voice.
+seen04000:6725||超人たちは距離をとり、身を潜める。|The superhumans back away, melting into the surroundings.
+seen04000:6726||撤退する気はないようだ。|It doesn't seem like they're planning to retreat.
+seen04000:6727||成り行きに驚きながらも、戦意を失っている様子はない。|Although surprised by the sudden turn of events, they have yet to lose their will to fight.
+seen04000:6728||そして、戦いがはじまる。|And so, the fighting begins.
+seen04000:6729||地竜が大股で切り込む。|The Earth Dragon advances forward.
+seen04000:6730||武器は、槍にも鈍器にもなる長い尾と、巨大な顎だ。|Its weapons are a long tail that functions both as a spear and a blunt weapon, and its giant jaws.
+seen04000:6731||ガーディアンが竜の周囲を動き回っている。|Guardian scatters around the beast.

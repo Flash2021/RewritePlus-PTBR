@@ -1,0 +1,300 @@
+seen01009:1186|Kotori|「ちょっとだけね」|"A little."
+seen01009:1188|Kotori|「けど意外とおもろい」|"But it was more fun than I thought."
+seen01009:1190|Kotarou|「まじで」|"Really?"
+seen01009:1192|Kotori|「すごいよ、オカ研」|"The Occult Research Society was pretty amazing."
+seen01009:1194|Kotori|「昭和から続いてる」|"It's been around since the Showa era."
+seen01009:1196|Kotarou|「そういやあったな、昭和時代の会報」|"Right. I saw some records dating back that far."
+seen01009:1198|Kotarou|「なんかもう紙が劣化しちゃってんのな」|"I could feel the age just from the texture of the paper."
+seen01009:1200|Akane|「その紙、下手したらおまえたちより年上の可能性があるわよ」|"It's very possible that it's older than you two."
+seen01009:1202|Kotori|「おおお…すごい」|"Oooh. That's so cool!"
+seen01009:1204|Kotarou|「この黄ばみ具合からすると、あり得る…」|"I wouldn't be surprised, given how yellow it looks."
+seen01009:1205||箱の中には、会報やら臨時ペーパーやらだけではなく、オカ研と関係ない紙くずも大量に詰め込まれていた。|We found not only old reports and contemporary newspapers in those boxes, but also lots of papers that didn't seem to have anything to do with the occult.
+seen01009:1206||化石を掘り出すように、オカ研絡みの資料を選別する必要があった。|I feel like an archaeologist, having to separate trivial stuff from actual historical finds by going through one big pile of junk.
+seen01009:1207||あれだけ時間かけて整理できた箱は、たったの一箱。|It takes me an entire day to go through a single box.
+seen01009:1209|Kotarou|「小鳥の分をあわせて二箱か…」|"I guess that'd make two boxes in total."
+seen01009:1210||と小鳥の方を見ると、|I glance at Kotori.
+seen01009:1212|Kotori|「ごめん、まだひとつ目の半分にも行ってない」|"Sorry, I'm still only halfway through the first one."
+seen01009:1214|Kotarou|「…あー」|"Ah..."
+seen01009:1216|Kotori|「昔の会報とかペーパーとかが面白くて、つい読みふけってしまって」|"Those old reports were actually pretty interesting, so I wasted a lot of time reading them."
+seen01009:1218|Kotarou|「面白いか？」|"They were... interesting?"
+seen01009:1219||一枚を取ってみる。|I pick one up.
+seen01009:1220||出版物は時期によって、製本形式が異なる。|Their format seems to have changed quite a bit over the years.
+seen01009:1221||簡単に閉じただけのものや、ペラ一枚のペーパー形式なども多い。|Some have proper covers and bindings, while others just consist of single pieces of paper.
+seen01009:1222||本格的なオカルト研究を掲載している時期もあれば、部員の日記を寄せ集めただけという軽いものもある。|Their contents also vary from actual investigations of the occult to simple diaries of the club members.
+seen01009:1223||時代によってオカ研のノリが違うようだ。|It seems like the Occult Research Society's stance changes depending on the era.
+seen01009:1224||数としては、ペーパー形式での部員日記系がもっとも多い。|Single-page member diaries make up the bulk of the records.
+seen01009:1225||そしてそれが一番きつい。|Those are also the most boring.
+seen01009:1226||『やっぴー、オカ研会長、ルミぴょんでーす！』|"Heyho, it's me, Occult Research Society President Rumi-bun!"
+seen01009:1227||『皆さぁん、おげんこしてましたかー？』|"Has your day been as rad as mine?!"
+seen01009:1228||『あなたのハートに魔破拳！　オカ研フリーペーパー“おかけん大魔界”のお時間デス！』|"My fist of demonic destruction will grasp your heart! It's time for the Occult Research Society's weekly paper, The Netherworld!"
+seen01009:1229||『お時間といってもラジオじゃないんだから、読む時間はあなたの自由なんだけどねー！　ねー！　ねー！（エコー）』|"I said it's time, but it's not like we're on the radio, hah hah hah! You can read this whenever you want! Whenever you want! You want! (echo)"
+seen01009:1230||『しかし最近の芸能界って波乱続きですよねぇ？』|"Idols are all over the place lately, don't you think?"
+seen01009:1231||『え？　紫ＳＩＫＩＢＵの室伏様（１６才）とアイドル深谷唯が交際疑惑？　うそーっ、信じない信じられない信じたくなーい！』|"Huh? It's rumored that Murofushi of The Desmonds (16) is in a relationship with the idol Fukutani Yui? No way! I won't believe it! I can't believe it! I don't want to believe it!"
+seen01009:1232||『…と、毎夜枕を涙に濡らす傷心のルミっぴなのでした。以上、近況終わり！』|"And so I write this heartwrenching report after days of moistening my pillow with my tears! Anyway, that's it for recent news!"
+seen01009:1233||『さーて我がオカ研ではぁ（唐突に話かわりすぎダヨ！）、きたる５月８日の放課後、定例のサイコロお茶会を開催したいと思いま～す！』|"But I'd also like to use this opportunity to announce that our Occult Research Society (yeah, I know, sudden topic change) is organizing a special dice and tea night on the 8th of May after school!"
+seen01009:1234||『参加資格は女子のみ！　参加費用は１００円！』|"Only girls are invited! And the entry fee is 100 yen!"
+seen01009:1235||『先月はいろいろあって中止となってしまったので、今回は気合いを入れて…いつも通りやります！（いつも通りかーい！）』|"A few things happened last month and we had to cancel, but this time we'll be going back to our usual schedule (I swear!)"
+seen01009:1236||『次回のお題は…あ、サイコロに書く話題のことデス…恋愛の話・勉強の話・芸能界の話・趣味の話・マンガアニメの話・食べ物の話の六項でーす！』|"The dice subjects we have planned for now are... love stories, school stories, idol stories, hobby stories, manga & anime stories, and food stories!"
+seen01009:1237||『みんなァ、どの目が出てもトークできるよう、ネタを用意しておけよォ？』|"Make sure to come prepared to talk about any of these, okay?!"
+seen01009:1238||『お茶やお菓子の持ち込みは大歓迎！　ふるってご参加くださいませー！』|"You're welcome to bring your own tea and snacks! Actually, please do! It'd help us tremendously!"
+seen01009:1240|Kotarou|「…これが、昭和の波動か」|"So this is how people acted back then."
+seen01009:1241||ハイテンションな文章もさながら、描き込まれている自画像イラストがどうしようもなく時代を感じさせる。|Besides the overly energetic tone, the countless hastily scribbled pictures adorning the paper really make me feel the age of this ancient document.
+seen01009:1242||すごく昔の少女漫画の絵柄なのだ。|They remind me of the kind of thing you'd see in old shoujo manga.
+seen01009:1243||まさにその時代に発行されているんだが…|It was probably contemporary at the time.
+seen01009:1245|Kotarou|「これ楽しいのかぁ…」|"Is this... fun?"
+seen01009:1247|Kotori|「なごむ」|"Reading these makes me feel at peace."
+seen01009:1249|Kotarou|「なごむかぁ…」|"I see..."
+seen01009:1251|Kotori|「でも全然オカルトの話してなかったよね」|"But there wasn't a single mention of the occult in this, was there?"
+seen01009:1253|Kotarou|「そうだな。たまに占いコーナーがあるくらいだ」|"Yeah. Some have a fortune telling section, but that's about it."
+seen01009:1255|Kotarou|「基本的には女の子の日記ペーパーだな、これは」|"It reads more like an ordinary girl's diary."
+seen01009:1257|Kotarou|「読んでると精神どんどん削られるんですけど」|"I feel like my sanity's being slowly drained away the more I read."
+seen01009:1259|Kotori|「そーかなぁ。楽しそうなのが伝わってきていいのに」|"Really? I like that you can tell how much fun they were having."
+seen01009:1261|Kotarou|「あのな、それ書いたのおまえの母親か、下手したらおばあちゃんと同世代なんだぞ？」|"Remember that the people who wrote those are now around the same age as your mother, if not your grandmother."
+seen01009:1262||少なくとも国民的アイドルグループ紫ＳＩＫＩＢＵとやらは、今は解散している。|That idol group, The Desmonds, has long been disbanded by now.
+seen01009:1263||全盛期は日本をモノにしていたらしいが、俺たちが生まれる前の話だ。|They used to be huge, apparently, but that was before we were even born.
+seen01009:1265|Kotori|「そう考えるとすごいねー」|"It's pretty incredible when you think about it."
+seen01009:1267|Kotori|「これ、年代ごとにちゃんと整理しといてあげようか？」|"Do you want me to organize those by date?"
+seen01009:1269|Kotarou|「なんで？」|"Why?"
+seen01009:1271|Kotori|「思い出だから？」|"Because they're memories?"
+seen01009:1273|Akane|「苦労して作って、読む者がいればいいけれどね」|"You can, sure, but I doubt anyone will read those again."
+seen01009:1275|Kotori|「それでもいいんです」|"That's fine."
+seen01009:1277|Kotori|「あたしが気になるので」|"I want to do it."
+seen01009:1279|Akane|「…そう」|"...If you say so."
+seen01009:1281|Kotarou|「小鳥が楽しめるなら何だっていいよ」|"As long as it's fun for you."
+seen01009:1283|Kotori|「うん、楽しい」|"Yeah, it's fun."
+seen01009:1284||箱は部室の角に容赦なく縦積みされている。|The boxes are just randomly piled on top of each other in the corner.
+seen01009:1285||地震で倒れたら人が死ぬレベル。|In the case of an earthquake, it would be a safety hazard.
+seen01009:1286||２０…いや３０箱はあるだろうか。|There's twenty... no, thirty boxes there.
+seen01009:1287||雑多に読んでも何もわからない混沌だ。|And all of them contain a chaos of words and sentences that makes little sense unless you dig deep into their content.
+seen01009:1288||ひとつだけわかったこと。|There's only one thing I learned from this experience.
+seen01009:1289||昔のオカ研は、実に活発に活動していた。それだけだ。|The Occult Research Society has a long history, and once upon a time, it was thriving.
+seen01009:1291|Kotarou|「資料調査、小鳥がまとめ終わるのを待って見た方が早いかもなこりゃ…」|"I feel like it'd be more efficient if I checked through those after you arranged them in order."
+seen01009:1293|Kotarou|「したら俺が読者になってやれるしさ」|"It should feel less all over the place that way, at least."
+seen01009:1295|Kotori|「それはとても気の長い話だぁね」|"That... might take a long time."
+seen01009:1297|Kotori|「なにげにコピーミスのゴミとかもすごく多いんだよね」|"There are lots of failed printouts and other garbage in here, too."
+seen01009:1299|Kotori|「混乱しちゃうさ」|"Easy to get lost in it all."
+seen01009:1301|Kotarou|「本当に適当に突っ込んであるんだよな」|"They really just stuffed everything in those boxes at random, huh?"
+seen01009:1303|Kotarou|「何年も前のテスト用紙とか平気でまじってるし」|"I even found some ancient-looking exam papers."
+seen01009:1305|Kotori|「でもどうして昭和からオカ研があるんだろうね？」|"How come the club's been around since the Showa era, though?"
+seen01009:1307|Kotori|「この頃って風祭学院ってあったの？」|"Was Kazamatsuri Academy even a thing back then?"
+seen01009:1309|Akane|「なかったわね」|"It wasn't."
+seen01009:1311|Akane|「風祭学院の前身はとある女子校よ」|"This academy used to be an all-girls school many years ago."
+seen01009:1313|Kotarou|「へー、知らなかった」|"Oh? I didn't know that."
+seen01009:1315|Akane|「歴史はあってもパッとしない学校だったそうよ」|"There's little of significance they left behind."
+seen01009:1317|Akane|「共学になって、カリキュラムや組織体制も再編され、校舎も新しくなって、今の風祭学院になったのね」|"Eventually, the school was opened to both genders, the curriculum was modified, the building was renovated... and we ended up with this academy."
+seen01009:1319|Akane|「その際、オカルト研究会も一緒に受け継がれてきたと思われるわ」|"I'd imagine our school inherited the Occult Research Society along with everything else."
+seen01009:1321|Kotori|「…それで徹底して女の子ノリなんですね、当時の会報やらは」|"So that's why most of these reports are written by girls."
+seen01009:1323|Kotarou|「ふーん」|"Hmm."
+seen01009:1324||そっとソファに身を横たえる。|I collapse on the sofa next to Kotori.
+seen01009:1325||どさくさにまぎれて、横に座っていた小鳥のふとももに頭を乗せようとした。|I try to use the opportunity to place my head on her knees.
+seen01009:1327|Kotori|「おっと。またねルパぁン」|"Oh, you're at it again, Lupin."
+seen01009:1328||伝説の回避術で避けられてしまった。|She evades me with a legendary maneuver.
+seen01009:1330|Kotarou|「…ちっ」|"...Tch."
+seen01009:1332|Kotarou|「それグラマラス美女じゃないとやっちゃいけないんだぞ」|"Only glamorous beauties are allowed to say things like that."
+seen01009:1334|Kotarou|「必要資格はバスト９０ウエスト５５ヒップ８０以上だ」|"The minimal requirements are 90-55-80."
+seen01009:1336|Kotori|「なぬ！」|"What?!"
+seen01009:1337||自分の胸をまさぐる。|Kotori touches her breasts.
+seen01009:1339|Kotori|「…あと三年待ってもらおうか」|"I think I need about three more years for that."
+seen01009:1341|Kotarou|「三年で足りるんかアア？」|"You sure that'll be enough?"
+seen01009:1343|Kotori|「ボンキュボーン」|"I'm gonna be a bombshell!"
+seen01009:1344||足りると思っているらしい。|She looks like she truly believes it.
+seen01009:1346|Kotori|「おうっ」|"Ogh."
+seen01009:1347||ぶるっと身を震わせる。|She suddenly shivers.
+seen01009:1349|Kotori|「あたしそろそろレコーディングに行ってこなきゃ」|"I've got to hurry to my party already."
+seen01009:1351|Kotarou|「また架空のファンサービスですか」|"Is this a part of your fan service again?"
+seen01009:1353|Kotori|「んにゃ、音録り…音入れ…」|"Party... Poooorty..."
+seen01009:1355|Kotori|「おトイレ！」|"Potty!"
+seen01009:1356||ああ、小鳥ギャグは実につまらないな…|Her jokes are truly awful at times.
+seen01009:1358|Kotori|「あはっ」|"Ahah."
+seen01009:1360|Kotori|「どうこれ。音入れと、おトイレ！　これ傑作かも！」|"That one's my masterpiece!"
+seen01009:1362|Kotarou|「…うん」（無関心度ＭＡＸのリアクション）|"...Yeah." (100% not interested)
+seen01009:1364|Kotori|「ご不浄～♪」|"So, I'm off to relieve myself!"
+seen01009:1365||うきうきと小鳥は出て行った。|She leaves the room in high spirits.
+seen01009:1366||俺は弛緩する。|I slump down on the sofa.
+seen01009:1368|Kotarou|（今後どうするかだな…）|(What should I do from now on?)
+seen01009:1369||建設的な生き方をしたかった。|I want to have a constructive, fulfilling life.
+seen01009:1370||なら、こいつはうってつけだ。|So in this situation, I only have one option.
+seen01009:1371||バイトよりこっちを主体にしてもいいくらいの手応えがある。|This club feels more meaningful than my part-time job, for the time being.
+seen01009:1372||俺の利害とも一致する。|And it serves my current interests better, in any case.
+seen01009:1373||小鳥も引き込めた。|I've even managed to drag Kotori into it.
+seen01009:1374||朱音も…いろいろと裏があって面白そうな人だ。|Akane's fishy as hell, but that only makes her more interesting.
+seen01009:1376|Kotarou|（…悪くないぞ）|(...This might work out okay.)
+seen01009:1377||居場所を、自力で構築する。|Rather than looking for a place to belong, I can make one for myself.
+seen01009:1378||その発想はなかった。|I've never even thought of doing it that way before.
+seen01009:1379||もっと人を増やせるだろうか？|What if I get even more members?
+seen01009:1380||どんな平和なクラスでも、孤立した人間がひとりかふたりはいる。|Every class has at least one or two outcasts unable to fit in with everyone else.
+seen01009:1381||性格が悪いわけでも、根が暗いわけでなくとも、孤立してしまうことがある。|Sometimes it just happens, regardless of their actions or their personality.
+seen01009:1382||俺や小鳥。あるいは吉野。|Like in the case of Kotori and myself... or even Yoshino.
+seen01009:1383||そういうのを集めて…|If I can find more people like that and assemble them here...
+seen01009:1384||余っているなら、余り物同志でつるめばいい。|Instead of living in isolation, those of us that could never fit in could flock together.
+seen01009:1386|Kotarou|（だってせっかくの、青春なんだからな…）|(Everyone has the right to enjoy their youth.)
+seen01009:1387||横目で朱音の方に目をやる。|I steal a glance at Akane.
+seen01009:1388||この人も、ひとりだ、きっと。|This girl most likely doesn't have any friends, either.
+seen01009:1389||俺は二年生。|I'm already in my second year here.
+seen01009:1390||受験やその後のことを考えると、自由時間は残り少ない。|Considering I'll be having exams all next year, I don't really have much time left to fool around.
+seen01009:1391||今この時期にしかできないことをしたかった。|I don't want this time to go to waste.
+seen01009:1393|Kotarou|（せっかく三人もいるんだし…）|(We already found three people, so...)
+seen01009:1394||ふと閃きが訪れた。|Suddenly, I have a revelation.
+seen01009:1395||ソファから身を引き剥がす。|I jump to my feet.
+seen01009:1397|Kotarou|「会長、ここネットは？」|"Prez, do you happen to have Internet here?"
+seen01009:1399|Akane|「部活用のブログスペースのこと？」|"Are you talking about the school's blogging network?"
+seen01009:1401|Kotarou|「はい、そう」|"Yeah, exactly that."
+seen01009:1403|Akane|「あれは同好会までにしか与えられないものよ」|"They only provide that for official clubs."
+seen01009:1405|Kotarou|「ええ、それはわかっているんですが」|"Yeah, I know."
+seen01009:1407|Kotarou|「無理ですかね」|"You think it'd be impossible for us to have a blog of our own?"
+seen01009:1409|Akane|「………」|"......"
+seen01009:1411|Akane|「少しお待ちなさい」|"Give me a few moments."
+seen01009:1412||どこかに電話をかけた。|Akane makes a phone call.
+seen01009:1413||十分後。|And after ten minutes...
+seen01009:1414||学校サイトに専用スペースが用意されたという知らせが入った。|...we're informed that we now have an official blog on the school's website.
+seen01009:1416|Kotarou|「…すごいっすね、闇属性魔法（＝政治）って」|"...That's incredible. Black magic, I take it?"
+seen01009:1418|Akane|「提供者としては、きちんとしたプランをうかがいたいものだけど」|"I would like to hear what you intend to do with this first."
+seen01009:1420|Kotarou|「いや、なんとなくブログでネタ集めたらどうかなと思って…」|"No, uh... I just had an idea that we could list the stuff we discover on a blog..."
+seen01009:1422|Akane|「なんとなく…はぁ」|"You 'just had an idea'? Haah..."
+seen01009:1424|Akane|「まあいいわ。そこに予備のノートパソコンがあるから、自由にお使いなさい」|"Well, fine. We have an extra laptop over there. You are free to use it."
+seen01009:1426|Akane|「ネットにはワイヤレスで繋がるから。ＩＤとパスはメールで送られているはずよ」|"You can connect to the Internet through a wireless connection. The ID and password should be in your email already."
+seen01009:1428|Kotarou|「お借りします」|"Thanks."
+seen01009:1429||さっそく起動して、学校のサイトにアクセスしてみる。|I immediately turn the thing on.
+seen01009:1430||^|..And access the school's website.
+seen01009:1431||入れた。 / 我らがオカ研のブログだ。万歳。まだ白紙だけど。|There's our blog! Yay! Not like it has anything on it yet, though.
+seen01009:1433|Kotarou|「やった、面白そう」|"Hey, this is fun."
+seen01009:1435|Kotarou|「これで活動に身が入りそう。ボス、ありやとやんした」|"Now I feel way more motivated. Thanks, boss."
+seen01009:1437|Akane|「…」|"......"
+seen01009:1438||興味なさげに読書に戻った。|Akane returns to her book, showing no interest whatsoever.
+seen01009:1440|Kotarou|（まあいいか…ネット準備してくれただけで）|(Well, that's fine. I'm just glad to have Internet.)
+seen01009:1442|Akane|「どんな有望な情報を得られるか、お手並み拝見といったところね」|"We'll soon see what kind of valuable information you'll be able to uncover."
+seen01009:1444|Kotarou|「む…」|"Mh..."
+seen01009:1446|Kotarou|「…ブログ…」|"A blog..."
+seen01009:1447||個人サイトを持った経験はない。|I've never run a personal site before.
+seen01009:1448||でも一から組むわけじゃないんだし、文章さえ用意すればどうにかなる。|But it can't be too complicated. All I have to do is come up with interesting things to write about.
+seen01009:1449||俺の野望はこうだ。|The path to my ultimate ambition is as follows:
+seen01009:1450||部活で青春を満喫|Have a fulfilling youth in the occult society
+seen01009:1451||→ネタが集まる| > Look for clues
+seen01009:1452||→使えるものをバイトに転用| > Use the best stuff for my part-time job
+seen01009:1453||→超常現象の証明| > Prove the existence of the supernatural
+seen01009:1454||→朱音のおっぱい|> Touch Akane's boobs
+seen01009:1456|Kotarou|「…完璧じゃないか」|"...Perfect."
+seen01009:1457||何このシナジー。|What incredible synergy.
+seen01009:1458||一切の隙がないんですけど。|I can achieve all of my goals in one fell swoop!
+seen01009:1460|Kotarou|（もしかして俺…もう勝ち終わってんじゃないか？）|(Could it be that I've already won at life?)
+seen01009:1461||そう、俺は気づいた。|Yes, I've realized one important truth.
+seen01009:1462||オカルトとネットは相性が良いと思う。|The occult and the Internet have fantastic chemistry.
+seen01009:1463||ブログは気軽に読める媒体で、ネタも募集しやすい。|I can use the blog both to express myself and to gather information.
+seen01009:1464||たとえばネタ集め用に妖怪ポスト（てきとう）を設置したとしても、本気で困ってる人からしか手紙は来ないだろう。|If I make a post about collecting information on the paranormal, no one but those seriously in trouble would waste their time writing back.
+seen01009:1465||また来たとしても、解決できないだろう。|And even if I get some spam, I don't have to do anything about it.
+seen01009:1466||俺もあの有名な墓地の無学歴の人とは、名前が似てるだけだし…|I mean, my name only resembles that of a certain famous grave keeper with no formal education.
+seen01009:1467||明るく楽しい、カジュアルなオカルト！|A jolly, casual occult society.
+seen01009:1469|Kotarou|「…これだ」|"...This is it."
+seen01009:1470||時代の風を感じた。|The winds of the current generation are guiding me to success like a sailboat.
+seen01009:1471||夢中になってブログをいじる。|I begin fiddling with the blog, forgetting about everything else.
+seen01009:1473|Kotori|「ただいまっ」|"I'm back."
+seen01009:1475|Kotori|「いやー、今日の録りはボイストレーニングの成果がばっちり出たよ」|"My voice training really paid off during today's recording session."
+seen01009:1477|Kotori|「ディレクターなんか、興奮しちゃってカーディガン首にかける本気モードになってたし」|"At the party afterward, the director got so excited that he tied a cardigan around his neck."
+seen01009:1479|Kotori|「…って、何してんの？」|"...What are you doing?"
+seen01009:1481|Kotarou|「…」|"......"
+seen01009:1483|Kotori|「おーい」|"Hey, Kotarou."
+seen01009:1485|Kotarou|「…」|"......"
+seen01009:1487|Kotori|「パンチ拳」|"Punch!"
+seen01009:1489|Kotarou|「…柔らかいっ」|"...Mm. So soft."
+seen01009:1490||後頭部を殴打されたが、柔らかかった。|I'm punched in the back of my head by what feels like a pillow.
+seen01009:1492|Kotarou|「小鳥じゃないか…今俺を殴ったのはキサマか？」|"Kotori? Was that you just now?"
+seen01009:1494|Kotori|「今のパンチで、だいたい実力の２０％程度だ」|"That was only 20% of my true power."
+seen01009:1496|Kotarou|「うっそ」|"No way."
+seen01009:1498|Kotori|「次は５０％で行くかもだ」|"I might go up to 50% next time."
+seen01009:1500|Kotarou|「おまえのパンチには癒し効果しかないから、そんなラスボスみたいなこと言われてもちっとも恐くない」|"I hate to break it to you, but those kind of final boss lines don't really work when your punches only have healing properties."
+seen01009:1502|Kotori|「そんなことないでしょう」|"That cannot be true!"
+seen01009:1504|Kotarou|「ソフトっ」|"So soft!"
+seen01009:1505||つい叫んでしまう。|I can't help letting out a moan.
+seen01009:1506||このパンチは気持ちよすぎる…|Her punches really do feel surprisingly good.
+seen01009:1508|Kotori|「ばかな５０％でこれほどの破壊力が！？　…って思った？」|"What power at just 50%! That's what you're thinking, right?"
+seen01009:1510|Kotarou|「胃潰瘍が軽く治せそうだった」|"It might be strong enough to cure a peptic ulcer."
+seen01009:1512|Kotori|「おーう」|"Oh..."
+seen01009:1514|Kotori|「それ、ウェブサイト？」|"Is that the website?"
+seen01009:1516|Kotarou|「おうさ、部活ブログよ」|"Yep. Our club's very own blog."
+seen01009:1518|Kotarou|「絶賛構築中」|"I'm building it right now."
+seen01009:1520|Kotori|「へー、雰囲気出てるだね」|"Hmm. It does look pretty professional."
+seen01009:1521||渾身のデザイン（パーツ選んだだけ）を見て、小鳥が感心した。|She glances at the layout I assembled from a couple of pre-made designs.
+seen01009:1523|Kotarou|「大枠はこんな感じかなって思うんだけど、どう？」|"I was thinking it should look kinda like this. What do you think?"
+seen01009:1525|Kotori|「うーん、ちょっぴり読みにくいかも」|"Hmm... I think the text is a bit hard to read."
+seen01009:1527|Kotori|「黒バックに赤字だからかな」|"I'm not totally sure about red font on a black background."
+seen01009:1529|Kotarou|「え、そうか？」|"Huh? Really?"
+seen01009:1531|Kotori|「目がチカチカすると思う」|"It's making my eyes hurt."
+seen01009:1533|Kotori|「背景は白がいくない？」|"Don't you think a white background would be better?"
+seen01009:1535|Kotarou|「…ホラーっぽい感じは欲しいんだよな」|"...But I wanted it to give off a sense of horror."
+seen01009:1537|Kotori|「じゃ文章を少なくするか、文字サイズを大きくする」|"Then I think you should either reduce the number of words or increase the size of the font."
+seen01009:1539|Kotarou|「ブログで文章減らすのはちょっと…」|"It's a blog. Words are all we've got."
+seen01009:1541|Kotarou|「でも文字サイズは大きめにした方がいいのかな」|"I guess I can increase the font's size for now."
+seen01009:1543|Kotori|「あと全体的にゴチャっとしてる。もちーと見やすくした方がいいかも」|"And the text feels kind of cramped, now that I look at it. Maybe you should try making it a bit more pleasant to read."
+seen01009:1545|Kotarou|「え、具体的には？」|"What do you want me to do, exactly?"
+seen01009:1547|Kotori|「だからね、こことか…」|"Well, for example, if you do this..."
+seen01009:1548||わいのわいの。|And so...
+seen01009:1549||１５分もやってると、なかなか見栄えが整ってきた。|After about fifteen minutes, my blog looks completely different.
+seen01009:1551|Kotarou|「…形は整ったんじゃないか？」|"...I think it looks tidy enough?"
+seen01009:1553|Kotori|「うん、立派なブログだ。どこんちにやっても恥ずかしくないブログだ」|"Yeah. It looks like a respectable blog now. You could view it in any house with no fear of being embarrassed."
+seen01009:1555|Kotori|「アップロードしちゃいな」|"Upload it."
+seen01009:1557|Kotarou|「いや、記事がまだだ」|"Wait, I haven't written any articles yet."
+seen01009:1558||現状ではダミー文字列『おむつおむつおむつおむつ…』が全面を埋めている。|For the moment, we only have rows of random filler text flooding the text box.
+seen01009:1560|Kotori|「どんな内容にするのかは決まってないの？」|"Have you decided on what to write yet?"
+seen01009:1562|Kotarou|「まずは挨拶と…ネタ募集。このふたつだね」|"First, I think we should introduce ourselves... and then ask for potential clues."
+seen01009:1564|Kotori|「ブログなんだし気楽に書いたら？」|"It's just a blog, so why don't you relax and write whatever's on your mind?"
+seen01009:1566|Kotarou|「でも」|"But..."
+seen01009:1567||俺はもじもじした。|I begin fidgeting.
+seen01009:1569|Kotori|「どしたのさ」|"What's up with you?"
+seen01009:1571|Kotarou|「…照れくさい」|"...I'm kinda embarrassed."
+seen01009:1573|Kotori|「男は度胸」|"Men need to be courageous."
+seen01009:1575|Kotori|「とりあえず書いちゃえばいいさ」|"Just write anything you like without thinking too much about it."
+seen01009:1577|Kotarou|「心の準備が」|"Wait, my heart isn't ready yet."
+seen01009:1578||さらにもじもじした。|I fidget even harder.
+seen01009:1580|Kotori|「それじゃいつまで経ってもブログ始まらないと思う」|"This is going nowhere."
+seen01009:1582|Kotori|「細かく更新しないといけないし、最初からためらってちゃいけないよ」|"Look, you'll have to edit it later anyway, so don't worry about the first take."
+seen01009:1584|Kotarou|「でも、だって」|"Seriously, though..."
+seen01009:1586|Kotarou|「人に見られたら恥ずかしいし」|"It's kinda embarrassing to have other people read your writing, don't you think?"
+seen01009:1587||もじもじするあまり、名前は知らないけどあのひねった形のパンみたいになった。|I fidget so hard that I start looking kinda like that twisty bread... whatever it's called.
+seen01009:1589|Kotarou|「それに下手なこと書いてブログ炎上しちゃったら困るしさ…ははっ」|"Besides, it'd be bad if I wrote something stupid and ended up having people bash us in the comment section... Haha..."
+seen01009:1591|Kotarou|「だから記事アップは来週…いや来月くらいを目処に検討に検討を重ねて…」|"I think we should plan to upload the actual article around next week... or maybe next month if that's too difficult."
+seen01009:1593|Kotori|「………」|"......"
+seen01009:1594||小鳥が満面の笑みを浮かべた。|Kotori turns to face me while wearing a broad smile.
+seen01009:1595||慈しみが溢れる、愛の笑顔だった。|A smile filled with empathy and love.
+seen01009:1597|Kotori|「おせーよタコ♪」|"Push the button already, dumbass♪"
+seen01009:1599|Kotarou|「ひぃっ」|"Eek!"
+seen01009:1600||笑っていたのにこわかった。|That smile has always terrified me more than anything else in the world.
+seen01009:1602|Kotori|「うじうじしない、もじもじしない」|"Stop with the dilly-dallying and shilly-shallying."
+seen01009:1604|Kotori|「うじもじしないっ」|"We don't need no dilly-shallying here."
+seen01009:1606|Kotarou|「うっ…」|"Ooh..."
+seen01009:1608|Kotori|「お書き！」|"Write it!"
+seen01009:1610|Kotarou|「お書くますっ」|"I'm writing!"
+seen01009:1611||書いた。|I write it.
+seen01009:1613|Kotarou|「書き終わりましたっ」|"Well, I'm done."
+seen01009:1615|Kotori|「お上げ！」|"Upload it!"
+seen01009:1617|Kotarou|「お上げますっ」|"I'm uploading it!"
+seen01009:1618||推敲せずにアップロードした。|I upload it without even proofreading it.
+seen01009:1620|Kotarou|「どわーっ、何も考えずに勢いだけで書いてアップしちまった！」|"Ahh, I ended up writing and uploading it on the spur of the moment!"
+seen01009:1622|Kotori|「それでいいんだよブログなんだから」|"That's how it's supposed to work. It's just a blog."
+seen01009:1624|Kotori|「どれ、読んでみようっと」|"Well, let's see what you've written."
+seen01009:1625||アップされたばかりのブログに目をやった。|We shift our gazes to the computer screen.
+seen01009:1626||『はじめまっぴー、オカ研特命隊長の天王寺でっす♪』|"Heyho, this is the acting special forces commander of the Occult Research Society, Tennouji Kotarou!"
+seen01009:1627||『このたび、我がオカルト研究会（通称ＯＫＡ☆ＫＥＮ）は活動を再開することになりましたーっ』|"Wouldn't you know it, our club has just recently resumed its activities (you can call us the O☆R☆S if you like)!"
+seen01009:1628||『わーどんどんどんぱふぱふぱふっ！』|"Yay! Clap, clap, clap!"
+seen01009:1629||『めでてー！　マジめでてー！　マジと書いて本気と読む！』|"Oh, it's such a wonderful day! Congratulations, us! Go, us!"
+seen01009:1630||『心身気鋭のブービーたちを中心として再結成されたＯＫＡ☆ＫＥＮ！』|"It was boobies that ultimately brought the O☆R☆S back together."
+seen01009:1631||『風祭市にある様々な都市伝説を海綿…解明じゃボケェ！　アホがぁ！』|"In any case, we have returned to expectorate, I mean, explicate upon the secrets and urban legends of Kazamatsuri. Haha, I had to use a dictionary for this."
+seen01009:1632||『こなん頼りない特命隊長から、読者諸君にひとつお願いだ』|"Anyway, I'd like to ask something of you, my dear readers."
+seen01009:1633||『身近で見聞きした様々な疑問や事件を俺たちに教えて欲しい！』|"Inform us of any supernatural phenomena you may have heard of or encountered in our town. Thank you!"
+seen01009:1634||『これはというネタは、オカ研の精鋭調査団がきっちり調査する！』|"We'll promptly dispatch our team of certified experts to investigate any good leads."
+seen01009:1635||『気合いの入ったネタを期待するでおじゃる！』|"I'm expecting good stuff from all of ya!! Got it?!"
+seen01009:1636||『以下の投稿フォームから、すぐにアクセスするオカよ！』|"You can contact us through the form below!"
+seen01009:1638|Kotori|「…」|"......"
+seen01009:1640|Kotarou|「ど、どうかな？　俺、どんな文章書いたっけ？」|"Wh-What do you think? I forgot half of what I wrote already."
+seen01009:1642|Kotarou|「勢いに任せすぎてちょっと細かく記憶してはいないんだよ、例によって」|"I kinda blanked out in the middle of it."
+seen01009:1644|Kotori|「瑚太朗君、このブログ…」|"Kotarou... This blog..."
+seen01009:1646|Kotori|「これはちょっと…なんてったらいいのか…」|"I... don't know what to say..."
+seen01009:1648|Kotarou|「うん？」|"Huh?"
+seen01009:1650|Kotori|「すっっっごく楽しいねっ」|"It looks totally awesome!"
+seen01009:1652|Kotarou|「まじで？　やった！　勝てそう？」|"Really! Yay! You think I'll win?"
+seen01009:1654|Kotori|「勝てる勝てる。もうこの時点で勝ち終わってるようなものだよ」|"Of course you will. Actually, I'd go as far as to say you've already won!"
+seen01009:1656|Kotarou|「おいおい、勝利終了済とはほめすぎだぜ。自信つきすぎちゃうだろー」|"Haha, you flatter me too much! I'm gonna let it get to my head!"
+seen01009:1658|Kotarou|「登らせるなよ、誰の心にもそびえるピノキオ天狗山脈を」|"Don't trigger the Pinocchio sleeping inside me, pretty please."
+seen01009:1660|Kotori|「自信を持つのはいいことさ」|"No, no, it's good to have self-confidence."
+seen01009:1662|Kotarou|「まいったな…勢いに乗れたとは思ったけど、そんな会心の出来だったとは」|"Geez... And I just wrote it on the spur of the moment, too."
+seen01009:1664|Kotarou|「隠れた才能が噴火しちまったのかな」|"Who knew I had a talent for this sorta thing, huh?"
+seen01009:1666|Kotori|「瑚太朗君の文才に小鳥さんびっくりだよ」|"I'm awed by your literary genius, Kotarou!"

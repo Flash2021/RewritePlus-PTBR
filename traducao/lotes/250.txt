@@ -1,0 +1,300 @@
+seen05001:1845|Guard|「この先には、江坂団長が向かいました…」|"Captain Esaka went on ahead..."
+seen05001:1847|Sizuru|「………」|"......"
+seen05001:1848||一つ頷き、先へ向かう。|Sizuru nods and proceeds forward.
+seen05001:1849||十字路に差し掛かる。|We reach an intersection.
+seen05001:1851|Esaka|「……ぐああぁっ」|"Gaaah!"
+seen05001:1853|Kotarou|「！！」|"...!!"
+seen05001:1854||江坂さんの声だ。|It's Mr. Esaka's voice.
+seen05001:1856|Sizuru|「………！」|"...!"
+seen05001:1857||なんだ…？　何が起こってるんだ？|What...? What's going on here?
+seen05001:1859|Kotarou|「！？」|"...?!"
+seen05001:1860||角に、黒犬が…！|A black hound around the corner...!
+seen05001:1862|Kotarou|「静流、あぶねえっ！」|"Sizuru, watch out!"
+seen05001:1863||腕を伸ばす。|I extend my arm.
+seen05001:1865|Kotarou|「………！」|"...!"
+seen05001:1866||魔物の口に腕を横から突っ込む形になった。|I end up plunging my arm into the familiar's mouth from the side.
+seen05001:1867||…牙に、右の腕が裂かれる。|Its fangs rip into my arm.
+seen05001:1869|Kotarou|「い、いってぇ…」|"O-Ouch..."
+seen05001:1871|Kotarou|「くそっ！！」|"Dammit!!"
+seen05001:1872||右腕からオーロラの刃を捻りだし、黒犬の口の中で展開する。|I manifest my Aurora blade from my right arm, expanding it in the hound's mouth.
+seen05001:1874|Kotarou|「っらぁっ！！」|"Rarghh!!"
+seen05001:1875||それを押し込み、串刺しにした。|I push further and skewer the beast.
+seen05001:1877|Black Hound|「…！！」|"...!!"
+seen05001:1878||力が抜け、崩れ落ちる。|I relax my body and crumple to the floor.
+seen05001:1880|Kotarou|「はぁっ、やった…」|"Whew. I did it..."
+seen05001:1881||大きく息を吐いた。|I let out a huge sigh.
+seen05001:1882||…これくらいなら、やれる。|I can handle this much...
+seen05001:1883||何も、役に立たないわけじゃないんだぜ、俺だって。|Not even I'm completely useless.
+seen05001:1885|Kotarou|「わり、静流…」|"Sorry, Sizuru..."
+seen05001:1887|Sizuru|「………！」|"...!"
+seen05001:1888||静流が腕を抱えて膝を着く。|Sizuru clutches her arm and drops to her knees.
+seen05001:1890|Kotarou|「静流？」|"Sizuru?"
+seen05001:1892|Kotarou|「おい、どうしたんだよ！」|"Hey, what's the matter?!"
+seen05001:1894|Sizuru|「……！！」|"...!!"
+seen05001:1895||なんだ？　腕か？|What? Her arm?
+seen05001:1896||血の流れ出している俺の腕が、静流に触れる。|Sizuru touches my bleeding arm.
+seen05001:1898|Sizuru|「………」|"......"
+seen05001:1900|Kotarou|「……大丈夫、か」|"Are you... okay?"
+seen05001:1902|Sizuru|「………」|"......"
+seen05001:1903||静流は立ち上がる。|Sizuru stands up.
+seen05001:1905|Kotarou|「やっぱりまだ、調子が…」|"I knew it. You're still not well..."
+seen05001:1906||俺は右手を頭にやる。|I put my right hand on her head.
+seen05001:1907||…右？|...Right?
+seen05001:1909|Kotarou|「あ、あれ」|"H-Huh?"
+seen05001:1910||俺の腕、痛くない？|My arm doesn't hurt?
+seen05001:1911||…あれだけの裂傷があったのに？|Even though it had so many lacerations?
+seen05001:1913|Sizuru|「………」|"......"
+seen05001:1914||それに…。|Also...
+seen05001:1915||なんで、静流が俺の傷と同じところに痛みを覚えてるんだ。|Why does Sizuru feel pain in the same spots I was wounded?
+seen05001:1917|Sizuru|「………」|"......"
+seen05001:1918||考えている間もなく、静流は走り出す。|Without any time to mull things over, Sizuru starts to run.
+seen05001:1920|Kotarou|「…江坂さん」|"Mr. Esaka..."
+seen05001:1921||今は、目の前にあることが先だ…。|Right now, what lies ahead of us comes first.
+seen05001:1922||ただ、これは…。|It's just that...
+seen05001:1923||目の前にあることなんかよりも、とんでもなく、悪い予感がした。|I have an extraordinarily bad feeling that's occupying my mind. 
+seen05001:1925|Esaka|「く…不覚だ…」|"Grk... I've failed."
+seen05001:1927|??|「申し訳ありません。卑怯な真似をしてしまったようですね」|"My apologies. That was rather underhanded of me."
+seen05001:1929|Esaka|「…化け物め」|"Damned monster..."
+seen05001:1931|Sizuru|「…！」|"...!"
+seen05001:1932||江坂さんが、一人の男に首を締め上げられていた。|A man is putting Mr. Esaka in a choke hold.
+seen05001:1934|Sakuya|「………」|"......"
+seen05001:1936|Kotarou|「さ、咲夜…！？」|"S-Sakuya...?!"
+seen05001:1938|Esaka|「来るな…！　この男は、魔物だ…！」|"Stay back...! This man is a familiar...!"
+seen05001:1940|Sakuya|「…あなたたちでしたか…」|"So, it's you two..."
+seen05001:1942|Kotarou|「な、何やってんだよてめえ！　江坂さんを放せ！」|"Wh-What the hell are you doing?! Let go of Mr. Esaka!"
+seen05001:1944|Sakuya|「命を奪うつもりはありません」|"I have no intention of taking his life."
+seen05001:1946|Sakuya|「…こんな体の方へ、私は…」|"For someone in his shape, I will only..."
+seen05001:1948|Esaka|「…！！」|"...!!"
+seen05001:1949||江坂さんが刀を握り直す。|Mr. Esaka regrips his sword.
+seen05001:1951|Sakuya|「……！」|"...!"
+seen05001:1952||江坂さんを振り払い、距離をとる。|He shakes Mr. Esaka off, making distance.
+seen05001:1954|Sakuya|「まだ動けるとは…」|"You can still move, then?"
+seen05001:1956|Esaka|「老いたりとはいえ、貴様のような甘い男にやすやすとやられはせん…！」|"I may have grown old, but I will never let myself be done in by someone as naive as you...!"
+seen05001:1957||絞り出すように声を上げる。|Esaka raises his voice in a strained manner.
+seen05001:1959|Kotarou|「どういうことだよ…」|"What's going on here...?"
+seen05001:1961|Sakuya|「…私はちはやさんの使いです。ちはやさんはガイアのものですから…」|"I serve Ms. Chihaya, and Ms. Chihaya belongs to Gaia."
+seen05001:1963|Sakuya|「こうして、ガーディアンに敵対しています。別におかしなことではないでしょう」|"As such, I stand in opposition against Guardian. Nothing particularly odd about that, is there?"
+seen05001:1965|Esaka|「知り合いなのか、この男と…」|"This man an acquaintance of yours?"
+seen05001:1967|Kotarou|「知り合いって言うか…」|"'Acquaintance'? Well, I mean..."
+seen05001:1969|Sizuru|「………」|"......"
+seen05001:1971|Sakuya|「かつては親しい間柄でしたね。残念です、こういう形で対峙しなければならないのは」|"We shared quite an amicable relationship in the past. How unfortunate that we must confront one another in this manner."
+seen05001:1973|Kotarou|「なあ…手を引いてくれよ…」|"Hey, come on. Retreat, if you can...."
+seen05001:1975|Kotarou|「俺、あんたなんかと戦いたくねえんだよ…」|"I don't wanna fight with you..."
+seen05001:1977|Kotarou|「ちはやもいるのか？　だったら、もう止めてくれよ」|"Chihaya is here too, right? In that case, please. Just stop."
+seen05001:1979|Kotarou|「…ガイアって、人を滅ぼそうとしてる悪いやつらなんだろ？　何でそんなのに手を貸すんだよ！」|"Gaia are the bad guys trying to destroy humanity, right? Why are you helping them do that?!"
+seen05001:1981|Sakuya|「………」|"......"
+seen05001:1983|Esaka|「無駄だ…その男は『全滅』指定の最も危険な魔物…」|"It's no use. That man is a highly dangerous familiar ordered to exterminate..."
+seen05001:1985|Esaka|「そのようなものがそんな甘い言葉など…」|"Saying such naive words towards something like that..."
+seen05001:1987|Sakuya|「…聞くはずもない、と？」|"'Would never work'... correct?"
+seen05001:1989|Kotarou|「………」|"......"
+seen05001:1991|Kotarou|「…そうなのかよ」|"Is that right?"
+seen05001:1992||魔物…。|A familiar...
+seen05001:1993||だとしたら、こいつは、ガーディアンの敵。|Which means this guy is Guardian's enemy.
+seen05001:1995|Sakuya|「………」|"......"
+seen05001:1997|Kotarou|「お前、魔物だったのか」|"So, you're a familiar?"
+seen05001:1999|Sakuya|「ええ」|"Yes."
+seen05001:2001|Kotarou|「…あの、黒犬とかと同じ…？」|"Same as those black hounds, and the others...?"
+seen05001:2003|Sakuya|「…獣と同じにしていただきたくはないですが、私は確かに魔物です」|"I would appreciate you not lumping me in with the dogs, but, yes, I am a familiar."
+seen05001:2005|Kotarou|「…なんだよ」|"...What the hell?"
+seen05001:2007|Kotarou|「…俺、お前のことすげえムカつくやつだって思ってたけど…」|"I mean, I always thought you were a really annoying person, but..."
+seen05001:2009|Kotarou|「別に、こんなんで戦いあって、敵同士になってもいいなんて思ったこと、一度もねえよ…」|"But wanting to fight one another as enemies never crossed my mind―not even once..."
+seen05001:2011|Sakuya|「…奇遇ですね、私もあなたが嫌いですが、同じような気持ちです」|"What a coincidence, then. I've always hated you as well, but I've felt mostly the same."
+seen05001:2013|Kotarou|「………」|"......"
+seen05001:2014||俺達は、こいつと戦わなきゃいけないのか…？|We have to fight this guy...?
+seen05001:2015||俺たちがガーディアンについて、こいつはガイアだから？|Because we're with Guardian, and he's with Gaia?
+seen05001:2016||…ちはやも、朱音も、これから出会えば、戦わなきゃいけないのか…？|And if we run into Chihaya and Akane, we're going to have to fight them, too...?
+seen05001:2018|Sizuru|「………」|"......"
+seen05001:2020|Sakuya|「ですが、私はガイアですから…敵対するしかないんです」|"However, I am part of Gaia, so I must confront you."
+seen05001:2022|Sakuya|「引いていただきたいとお願いしても、あなた方はそうはいかないでしょう」|"Even if I were to ask you all to withdraw, none of you would do so, correct?"
+seen05001:2024|Kotarou|「なんだよ…」|"What the hell...?"
+seen05001:2025||…こういうことが起こるって、わかってたじゃないか。|I already knew that this would happen, didn't I?
+seen05001:2026||でも、改めて目の前にして見ると、簡単には割り切れない。|But now that I'm staring it right in the face, it's hard for me to accept.
+seen05001:2027||…何か止める手段は無いだろうか？|Isn't there something I can do to stop this?
+seen05001:2029|Kotarou|「………」|"......"
+seen05001:2030||…そもそもが、立場の違い。|We were on opposite sides from the start.
+seen05001:2031||説得する材料を見つけることが出来なかった。|I can't think of anything to convince him otherwise.
+seen05001:2032||だって…。|I mean...
+seen05001:2034|Kotarou|「嫌なのに…こんなことしてんじゃねえよ…」|"If you don't want to... then you shouldn't be doing this."
+seen05001:2036|Sakuya|「そうですね。ですが、あなた方が引いても、私はこのままこの施設の中枢へ向かうことになります」|"True. However, even if all of you back down, I will proceed to the center of this facility."
+seen05001:2038|Sakuya|「…私は行くしかありませんし、あなた方は止めるしかないんですよ」|"I have no choice but to proceed, and all of you have no choice but to stop me."
+seen05001:2040|Sakuya|「ガイアとガーディアンとはそう言うものです」|"That is Gaia and Guardian in a nutshell."
+seen05001:2042|Sizuru|「……！」|"...!"
+seen05001:2043||刹那、静流が咲夜に踊りかかる。|Suddenly, Sizuru springs at Sakuya.
+seen05001:2045|Sakuya|「……！」|"...!"
+seen05001:2046||咲夜は即座に反応し、振り下ろされたナイフを右手で受け止める。|Sakuya quickly responds by catching the knife she swings at him with his right hand.
+seen05001:2048|Sizuru|「！！」|"...!!"
+seen05001:2049||そして…。|And then...
+seen05001:2051|Sakuya|「はぁっ！」|"Hah!!"
+seen05001:2052||開いた左拳を、静流の腹へ打ち込む。|He balls his free left hand into a fist and launches it toward Sizuru's gut.
+seen05001:2054|Sizuru|「……！」|"...!"
+seen05001:2055||咲夜の腕を支点に身体を宙へ捻らせ、それを回避する。|She uses Sakuya's arm as leverage to flip into the air, avoiding the strike.
+seen05001:2057|Sizuru|「………！」|"...!"
+seen05001:2058||と同時に、ナイフが閃いた。|And simultaneously, she slashes with her knives.
+seen05001:2060|Sakuya|「く…」|"Grk..."
+seen05001:2061||咲夜の左腕から血が滴る。|Blood drips from Sakuya's left arm.
+seen05001:2063|Sakuya|「……二人を傷付けるなら許さない、といった事でしょうか？」|"Are you trying to say that you will make me pay if I hurt either one of them?"
+seen05001:2065|Sakuya|「残念ながら、私には瑚太朗君ほどあなたの心は読めません」|"Unfortunately, I cannot read your mind to the extent Kotarou can."
+seen05001:2067|Sizuru|「………」|"......"
+seen05001:2069|Sakuya|「ともあれ…全力で戦わなければならない相手のようですね…」|"In any case, it seems that I will need to fight with my all against you."
+seen05001:2071|Sakuya|「私も恥ずかしながら、ガイア最強と言われる男です。手合わせ願いましょうか…！」|"I hesitate to say this of myself, but I am referred to as the strongest in Gaia. So, let us do battle, shall we?!"
+seen05001:2072||二つの影が交差する。|The two silhouettes cross.
+seen05001:2073||次元の違う戦いだった。|It's a battle that's out of this world.
+seen05001:2074||静流はナイフ。|Sizuru with her knives.
+seen05001:2075||咲夜はその拳と脚。|Sakuya with punches and kicks.
+seen05001:2076||まさしく、超人と魔物。|A superhuman versus a familiar.
+seen05001:2077||どんな映画でも見られないような現実が、目の前に展開される。|A reality that no movie could aptly portray is unfolding right before my eyes.
+seen05001:2078||静流の両のナイフが空を裂き、|Sizuru's knives slice the air.
+seen05001:2079||咲夜の手刀が壁を裂く。|Sakuya's chop slices the wall.
+seen05001:2080||周囲に形成される、斬撃と殴打の嵐。|A storm of slashes and strikes forms around them.
+seen05001:2081||…とても割って入る隙間はない。|There's absolutely no room to cut in.
+seen05001:2083|Esaka|「………」|"......"
+seen05001:2084||江坂さんでさえ、手にした刀を杖に、その戦いに見入っていた。|Even Mr. Esaka, using his sword for support, is left gazing at the battle unfolding.
+seen05001:2086|Sizuru|「……！！」|"...!!"
+seen05001:2087||静流の肩を、咲夜の手刀が捉えた。|Sakuya's chop lands on Sizuru's shoulder.
+seen05001:2089|Kotarou|「静流っ！」|"Sizuru!"
+seen05001:2091|Sizuru|「………」|"......"
+seen05001:2092||肩口が僅かに発光し、傷は跡形もなく消える。|Her collar faintly shines, and her wound disappears without a trace.
+seen05001:2094|Sakuya|「…治癒能力…」|"A healing ability..."
+seen05001:2095||再び静流が咲夜へ向かう。|Sizuru once again heads for Sakuya.
+seen05001:2097|Sakuya|「く…」|"Grk..."
+seen05001:2098||ナイフの切っ先が、僅かに咲夜の頬を捉えた。|The tip of her knife grazes Sakuya's cheek.
+seen05001:2100|Sizuru|「…！」|"...!"
+seen05001:2102|Sakuya|「くっ」|"Grk!"
+seen05001:2103||咲夜の蹴りが静流を吹き飛ばす。|Sakuya's kick blows Sizuru back.
+seen05001:2105|Sizuru|「………」|"......"
+seen05001:2107|Sakuya|「…やりますね」|"Quite good."
+seen05001:2108||咲夜は頬に流れる血を拭う。|Sakuya wipes the blood from his cheek.
+seen05001:2110|Sakuya|「あなたばかりは殺さずと言うわけには行かないようですね」|"It seems that I cannot afford to keep you alive."
+seen05001:2112|Sizuru|「……！」|"...!"
+seen05001:2113||静流の身体から、蒸気のようなものが漂い始める。|A steam-like substance starts to rise from Sizuru's body.
+seen05001:2114||治癒のときの光る霧とは違う。だんだんと静流を中心に広がっていく。|Unlike the shining mist from her healing, the mystery steam starts to steadily spread around Sizuru.
+seen05001:2116|Sakuya|「…！？」|"...?!"
+seen05001:2117||咲夜が反射的に距離を取る。|Sakuya reflexively makes distance.
+seen05001:2119|Sakuya|「これがなんなのかは存じませんが…、あなたの切り札のようですね」|"I do not know what this might be, but I assume it is your trump card."
+seen05001:2121|Sizuru|「………」|"......"
+seen05001:2123|Sakuya|「………」|"......"
+seen05001:2124||蒸気に触れた咲夜が顔を歪める。|Sakuya grimaces upon touching the steam.
+seen05001:2126|Sakuya|「なるほど…薬品…」|"I see... It's a chemical."
+seen05001:2128|Sakuya|「あなたの能力ですね」|"This is your ability, yes?"
+seen05001:2130|Sizuru|「……！」|"...!"
+seen05001:2131||静流は俺と咲夜の間に立つ。|Sizuru stands between me and Sakuya.
+seen05001:2133|Sakuya|「なるほど」|"So I see."
+seen05001:2135|Sakuya|「元よりあなたと対峙しておきながら、瑚太朗君を狙う事などありませんよ」|"I'm fighting against you, but I will not be targeting Kotarou."
+seen05001:2137|Sizuru|「………」|"......"
+seen05001:2139|Sakuya|「私はすでに人ではありませんが、戦闘を楽しむ類の心は持ち合わせておりません」|"I may not be a person, but I still do not revel in combat."
+seen05001:2140||…会話の間も、蒸気が廊下を埋め尽くしていく。|As he speaks, the steam continues to fill the hallway.
+seen05001:2141||なんなのかはわからない。|I don't know what's going on.
+seen05001:2142||わからないが…。|I don't know, but...
+seen05001:2144|Kotarou|「………」|"......"
+seen05001:2145||その蒸気を吸うたび、頭に鈍痛が走った。|Every time I inhale that steam, a dull pain assails my head.
+seen05001:2146||一瞬視界が途切れる。|My vision cuts out for a second.
+seen05001:2148|Kotarou|（これ…やばい…）|(This... isn't good...)
+seen05001:2149||数歩下がる。|I start walking backwards.
+seen05001:2150||意識が飛びそうになる…。|I feel like I'm going to pass out...
+seen05001:2151||…焚き火の煙をもろに吸うと、こんな感じになった。|This is how it feels when you breathe in the smoke from a bonfire.
+seen05001:2153|Kotarou|（毒…？）|(Poison...?)
+seen05001:2154||けど、俺より多く吸っているであろう、江坂さんはなんともないようだった。|But Mr. Esaka doesn't seem to be affected, and he's breathing in more than I am.
+seen05001:2156|Sakuya|「いつまでも睨みあいをしていても仕方ありませんね…」|"Standing around glaring at one another will do neither of us any good."
+seen05001:2158|Sakuya|「…ならば、私から伺いましょう…！」|"In which case, I shall make the first move!"
+seen05001:2160|Sizuru|「……！」|"...!"
+seen05001:2161||再び二人が動く…。|The two move once more.
+seen05001:2163|??|「…待ってくださいっ！」|"Please, wait!"
+seen05001:2164||声が響いた。|A voice echoes.
+seen05001:2166|Chihaya|「…ストップです、咲夜」|"Stop, Sakuya."
+seen05001:2168|Kotarou|「ちはや…」|"Chihaya..."
+seen05001:2170|Sakuya|「………」|"......"
+seen05001:2171||咲夜がちはやのところまで下がる。|Sakuya retreats to Chihaya's side.
+seen05001:2173|Chihaya|「いつかなるんじゃないかと思ってましたけど…」|"I knew that this would happen eventually, but..."
+seen05001:2175|Chihaya|「こんなに早いとは思いませんでした」|"I never expected it would happen so soon."
+seen05001:2177|Kotarou|「お前まで来てたのかよ…」|"Even you're here, huh?"
+seen05001:2179|Chihaya|「私は咲夜のマスターですし、ガイアです」|"I'm Sakuya's master, and part of Gaia."
+seen05001:2181|Chihaya|「…ガーディアンの邪魔はしなきゃいけません」|"I have a duty to foil Guardian."
+seen05001:2183|Kotarou|「………」|"......"
+seen05001:2185|Chihaya|「でも…」|"But..."
+seen05001:2187|Chihaya|「これって、何か違いますよね…」|"Something about this isn't right, is it?"
+seen05001:2189|Chihaya|「ずっと考えてましたけど…」|"I've been thinking about it for a while..."
+seen05001:2191|Chihaya|「こういうことになったら、そうしようって、決めてました」|"I made up my mind that I'd do this if things turned out this way."
+seen05001:2193|Chihaya|「…私、なんかもう嫌になりました」|"But I've become fed up with it."
+seen05001:2195|Sakuya|「…ちはやさん」|"Ms. Chihaya..."
+seen05001:2197|Chihaya|「だって、この町に来て、色々あって…」|"I mean, after all the things that have happened since I've come to this town...."
+seen05001:2199|Chihaya|「…ガイアって、なんなんでしょう？　ずっと私はこうすることで生きてきたんですけど…」|"What is Gaia to me, anyway? I've lived my entire life doing this, but..."
+seen05001:2201|Chihaya|「違う気がしてきました」|"I'm starting to feel that it's wrong."
+seen05001:2203|Chihaya|「なんだか上手く言えないですけど、あなたたちや此花さんを敵にして戦うなんて、考えられないんです」|"I can't quite put it into words, but I cannot fathom fighting all of you and Ms. Konohana as enemies."
+seen05001:2205|Chihaya|「…うん、そうなんですよ」|"Yes, that's right..."
+seen05001:2207|Sakuya|「…いいのですか？」|"Are you sure about this?"
+seen05001:2209|Chihaya|「わかりません」|"I'm not sure."
+seen05001:2211|Chihaya|「…わからないけど、嫌だったら、自分の気持ちに素直に動くべきだって」|"Be that as it may, if there is something I don't like, I should follow how I feel."
+seen05001:2213|Chihaya|「本当はもっと早く気付くべきだったのかもしれません」|"That is something that I honestly should have realized much earlier."
+seen05001:2215|Kotarou|「ちはや…」|"Chihaya..."
+seen05001:2216||こいつは…。|This girl...
+seen05001:2218|Kotarou|「お前、馬鹿だな」|"You're a real dummy."
+seen05001:2220|Chihaya|「なっ…」|"Wha...?"
+seen05001:2222|Chihaya|「ば、ばかってなんですかぁっ！」|"Wh-Who are you calling a dummy?!"
+seen05001:2224|Kotarou|「うん、いい馬鹿なんだよ」|"Yeah, you're a good dummy."
+seen05001:2225||世の中は馬鹿ばっかりだ。|The world is filled with dummies.
+seen05001:2226||…いい馬鹿ばっかりだ。|...Good dummies.
+seen05001:2227||みんなそうであればいいのに。|I wish everyone was like that.
+seen05001:2229|Chihaya|「………」|"......"
+seen05001:2231|Chihaya|「咲夜、やっぱり瑚太朗だけやっちゃってください」|"Sakuya, on second thought, just kill Kotarou."
+seen05001:2233|Sakuya|「はい」|"Yes, ma'am."
+seen05001:2235|Kotarou|「な、待て！　この状況で洒落にならん冗談は止めろ！　咲夜もいやだっつってたじゃねえか！」|"W-Wait! This is NOT the situation to be making jokes like that, so quit it! Sakuya said that he hated me, too!"
+seen05001:2237|Chihaya|「冗談ですよ」|"I'm just kidding."
+seen05001:2239|Chihaya|「………」|"......"
+seen05001:2241|Chihaya|「こういうのなんですよ」|"This is what I'm talking about."
+seen05001:2243|Kotarou|「ん」|"Hm?"
+seen05001:2245|Sizuru|「………」|"......"
+seen05001:2247|Chihaya|「…二人の顔見たらわかりました」|"I could tell by looking at your faces."
+seen05001:2249|Chihaya|「少なくとも自分で壊したいようなものじゃない」|"I knew, at the very least, that I didn't want to destroy either of you."
+seen05001:2251|Chihaya|「…やめましょう、こんなの…」|"So, let's quit all of this."
+seen05001:2253|Sakuya|「………」|"......"
+seen05001:2255|Kotarou|「やめるって、ガイアをか？」|"'Quit'? As in Gaia?"
+seen05001:2257|Chihaya|「はい」|"Yes."
+seen05001:2259|Kotarou|「んな簡単に辞められるもんなのか？」|"Is quitting Gaia really that easy?"
+seen05001:2261|Chihaya|「…こんだけずっと考えてたのに、簡単にって言われると困るんですけどー」|"I've been thinking about it for such a long time that I don't know how 'easy' it is."
+seen05001:2263|Chihaya|「咲夜いますし」|"But I have Sakuya!"
+seen05001:2265|Sakuya|「…ちはやさんがそう望むなら」|"If that is what you desire, Ms. Chihaya."
+seen05001:2267|Kotarou|「だったら…」|"In that case..."
+seen05001:2269|Chihaya|「ガーディアンには手を貸しません」|"I'm not going to help out Guardian."
+seen05001:2271|Chihaya|「私が嫌なのは、瑚太朗と静流だけです」|"I hate the idea of fighting you or Sizuru, and that's it."
+seen05001:2273|Chihaya|「…此花さんも、ですけど」|"Well, Ms. Konohana as well."
+seen05001:2275|Sakuya|「そういうことでしたら、いつまでもここに留まっているべきではないでしょうね」|"If that is the case, then we shouldn't be staying here for much longer."
+seen05001:2277|Chihaya|「そうですね…」|"Right..."
+seen05001:2279|Chihaya|「じゃあ、私たちはもういきます」|"Okay, we'll be leaving now."
+seen05001:2281|Chihaya|「…また会えたらいいんですけど」|"I hope that we can meet again someday."
+seen05001:2283|Kotarou|「ああ…」|"Yeah."
+seen05001:2285|Kotarou|「………」|"......"
+seen05001:2287|Chihaya|「な、なんです？」|"Wh-What?"
+seen05001:2289|Kotarou|「みんなお前みたいなのだったら、良かったのにな」|"I just wish that everyone could act like you."
+seen05001:2291|Chihaya|「…みんな瑚太朗みたいなのでも良かったと思います」|"And I wish everyone could be like you, too."
+seen05001:2293|Kotarou|「俺はダメだろ」|"What? I'm no good."
+seen05001:2295|Sakuya|「そうでもないかと思いますよ」|"I don't believe that to be true."
+seen05001:2297|Kotarou|「皮肉か？」|"Is that sarcasm?"
+seen05001:2299|Sakuya|「さあ？　どうでしょうね」|"I don't know. You tell me."
+seen05001:2301|Sakuya|「…瑚太朗君」|"Kotarou."
+seen05001:2303|Kotarou|「なんだよ」|"Yeah?"
+seen05001:2305|Sakuya|「あなたは、書換能力者（リライター）ですね」|"You're a Rewriter, aren't you?"
+seen05001:2307|Kotarou|「………」|"......"
+seen05001:2309|Kotarou|「俺の、能力？」|"My ability?"
+seen05001:2311|Sakuya|「ええ。初めて会ったときから、なんとなくそれを感じていました」|"Yes. Ever since we first met, I've had an inkling of that being your power."
+seen05001:2313|Sakuya|「…さほど使用していないようですね」|"It seems that you're not utilizing it very much."
+seen05001:2315|Kotarou|「止めろって言われてるし、それに…」|"I was told not to, so..."
+seen05001:2317|Sakuya|「そうですね、正解です」|"Yes. That is the right call."
+seen05001:2319|Sakuya|「昔、そんな馬鹿なことをして、永劫に生き続けることになった男を知っていますので」|"I know of a man long ago who ended up living forever due to misusing his ability."
+seen05001:2321|Kotarou|「………」|"......"
+seen05001:2322||永劫に。|Forever?
+seen05001:2324|Kotarou|「…そんな風に変われるのか…？」|"It can change me like that...?"
+seen05001:2326|Sakuya|「さあ、それは瑚太朗君次第です」|"Who knows? That is entirely up to you, Kotarou."
+seen05001:2328|Sakuya|「…話が過ぎましたね、行きましょう」|"We've done too much chatting. Let us go."
+seen05001:2330|Chihaya|「はい…」|"Right..."
+seen05001:2332|Chihaya|「じゃあ、さよならです…」|"Well, see you. Farewell..."
+seen05001:2333||ちはやの足元から、円形の光が広がっていく。|A circle of light spreads beneath Chihaya's feet.
+seen05001:2334||…魔法陣のような、不可思議な文様。|One with mysterious patterns, almost like a magic circle.
+seen05001:2336|Sakuya|「では…」|"We'll be off."
+seen05001:2337||その魔法陣が二人を包む。|The magic circle envelops both of them.
+seen05001:2338||…光に飲まれ、二人は消えた。|The light swallows them, and they disappear.
+seen05001:2340|Kotarou|「………」|"......"
+seen05001:2341||俺は、変わることができるのか？|I'm capable of changing?
+seen05001:2342||どうやって…？|But how...?
+seen05001:2344|Kotarou|「…やっぱ、あの野郎ムカつくやつじゃねえか」|"Man, he really is annoying."
+seen05001:2345||話し過ぎた？|Too much chatting, he said?
+seen05001:2346||全然だ。何もわからないってのに…。|Not at all. I don't understand a single thing...

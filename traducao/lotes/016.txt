@@ -1,0 +1,300 @@
+seen01007:403|Kotarou|「そこまで言って、もし何も入ってなかったらこのオトシマエ、どうつけてくれるつもりだぁ？」|"What will you do with yourself if I prove there's nothing bad in it?"
+seen01007:405|Yoshino|「知るか。お前の施しなぞ、死んでも受けんわ」|"Nothing. I'd rather die than eat anything of yours again!"
+seen01007:407|Kotarou|「そこまで言われちゃ俺も引けねぇ」|"Well now, I can't simply back down after hearing that."
+seen01007:409|Kotarou|「いいだろう、俺と勝負しろ」|"All right. Let's make a bet out of it, Yoshino."
+seen01007:411|Yoshino|「……勝負だと？」|"...A bet?"
+seen01007:413|Kotarou|「俺がこのパフェを毒見する」|"I'll taste some of this parfait."
+seen01007:415|Kotarou|「もし毒が入っていたら俺は自爆！」|"If it's poisoned, I'll end up falling into my own trap."
+seen01007:417|Kotarou|「しかし、もしも俺が平気だったなら！」|"But if nothing happens..."
+seen01007:419|Kotarou|「瑚太朗サマの好意を疑って申し訳ございませんでしたと土下座した上、こいつを完食してもらう！」|"You'll prostrate yourself in apology and down the rest in one go!"
+seen01007:421|Kotarou|「どうだ！？」|"How about it?!"
+seen01007:423|Yoshino|「その手には乗るか」|"You can't trick me."
+seen01007:425|Yoshino|「どうせ、毒の混じってない部分があって、そこを食べて誤魔化すつもりだろう」|"You'll just eat the part that's not poisoned."
+seen01007:427|Yoshino|「テメェの手口なんざお見通しだ！」|"I can see through every one of your schemes!"
+seen01007:429|Kotarou|「ほほぅ。なら、毒見は一口と言わず、三分の一まで食ってやる」|"Oh yeah? In that case, I'll eat one-third of the entire thing!"
+seen01007:431|Kotarou|「それでどうだ？」|"How about that?"
+seen01007:433|Kotarou|「俺が三分の一を食って何事もなかったなら、残りを完食してもらう。どうだ！？」|"If that one third doesn't do anything to me, you'll have to eat the rest!"
+seen01007:435|Yoshino|「………」|"......"
+seen01007:436||この激辛パフェを何とか、吉野に食わせたい！|I want to make him eat it, no matter what!
+seen01007:437||吉野が飛び上がって、水水と叫んでのた打ち回るところを見てみたい！|I want to see him jump out of his seat screaming for water!
+seen01007:438||しかし、敵も用心深い。やはり、肉を斬られる覚悟なくして、骨は絶てんということか。|However, my opponent is wary of deceit. I can't achieve this goal without sacrifice.
+seen01007:439||三分の一を食うことになっても、吉野には三分の二を食わせることが出来る。|If I manage to eat one-third of it, he'll have to finish the remaining two-thirds.
+seen01007:440||ダメージは俺の方が少ない。それに、俺には予め覚悟があるが、吉野にはないはず。|I'd suffer less damage, and besides... I'll have been prepared for the experience, while it'll come out of nowhere for Yoshino.
+seen01007:441||大丈夫、俺は耐えられる。しかし吉野には奇襲になるんだ。|It's all right. I can handle it.
+seen01007:442||何とか三分の一をケロリと食べて見せ、吉野に残り全てを食わせてやりたい！|I just have to maintain my poker face while eating it!
+seen01007:443||……しかしこの、突っ込んだスプーンもどろりと溶けかねないほどの激辛パフェを、三分の一も。|While I eat one-third of this... parfait, which looks so spicy red that it feels like it'll reduce the spoon to a molten puddle.
+seen01007:444||俺、……ひょっとして墓穴を掘っちゃっただろうか……？|I didn't dig myself into a hole here, did I?
+seen01007:445||いいや、これぞ虎穴に入らずんば、虎子を得ず！|(No, remember... Nothing ventured, nothing gained!)
+seen01007:446||恐れるな、たった三分の一だ。食ってやる食ってやる、信じろ信じろ、これは甘いパフェこれは甘いパフェ！|(Don't be afraid. It's only a third. I can do it. Believe in yourself! Believe! This is a sweet parfait! A sweet parfait, I tell you!)
+seen01007:448|Yoshino|「何でオマエ、パフェひとつ食うのにそんなに顔を真っ赤にして汗を垂らしてるんだ」|"Why're you sweating so much? I thought it was just a parfait."
+seen01007:450|Kotarou|「気にするな、持病だ。パフェノマエデ脂汗タラ～リ病という」|"Don't mind me. It's a rare genetic disease that causes me to sweat profusely when I'm within one meter's range of a parfait."
+seen01007:452|Yoshino|「なら死ね」|"I hope it kills you."
+seen01007:453||このパフェを受け取った時、小指の先でちょっぴり味見をしたが、それだけでもすごい辛さだった。|I'd already tried tasting a bit of the parfait with my pinky before bringing it to him, and that alone nearly knocked me out.
+seen01007:454||それを三分の一か……。|And I have to consume one-third of that monstrosity.
+seen01007:455||いや、恐れるな、戦え…！　甘いと信じるんだ…！|(No, don't be afraid. Fight...! Believe it to be sweet...! Believe...!)
+seen01007:456||人間の感覚は暗示にかなり左右されると聞いたことがある。|I've heard you can manipulate the human senses with hypnosis.
+seen01007:457||つまり、究極的に言えば、あらゆる感覚は主観によって自在にコントロールできると言えるわけだ。|As such, it should be possible to block out or change your sensations if you try hard enough.
+seen01007:458||甘い、甘い、甘い甘い甘い。このパフェは甘い…！|It'll be sweet. Extremely sweet. Sweet, sweet, sweet.
+seen01007:459||俺がそう決めたんだから、このパフェは甘いんだ…！！|I decide it to be sweet, and sweet it shall be...!!
+seen01007:460||　うぉおおおおおおおおおおおおおおおお！| Uoooooooooooohh!
+seen01007:462|Kotarou|「な、何…。これは……？」|"Wh-What... is this...?"
+seen01007:463||そんなはずは…。超絶濃厚激辛パフェのはずなのに…？|It can't be... This was supposed to be a super spicy parfait.
+seen01007:465|Yoshino|「さぁ、白状しやがれ。テメェの仕込んだ毒物は何だ？」|"Well, confess! What did you put into this thing?"
+seen01007:467|Yoshino|「下剤か、砒素か、青酸カリか」|"Laxatives? Arsenic? Cyanide?"
+seen01007:469|Kotarou|「……最初のはともかく、後の２つはマズイだろ」|"The first aside, the other two would put me behind bars for life."
+seen01007:471|Kotarou|「しかしこれは、……どういうことだ」|"That said... I don't understand..."
+seen01007:472||なんと、……甘いのだ。|It actually is... sweet.
+seen01007:473||舌の上でクリームとイチゴソースはやさしく溶け合い、極上の甘い桃源郷を…。|The strawberry jam melts on my tongue, bringing me to paradise...
+seen01007:474||って、そんなはずはない！　味見した時は確かに激辛だったじゃないか！？|No way!! I tasted it before, and it was spicy as hell!!
+seen01007:475||たっぷりねっとり！　辛さの限りを詰め込んだ地獄パフェ！|I made the cafeteria staff add the spiciest things I could think of! It was supposed to be a parfait from hell itself!!
+seen01007:476||軽く見積もって救急車、ちょいと過ぎれば霊柩車ってくらいの、激辛の限界に挑んだパフェだってのに！？|Its spiciness is at least on the level of "ambulance"... if not "hearse"!
+seen01007:477||なのに、本当に甘い…。|But... it suddenly tastes so sweet...
+seen01007:479|Kotarou|「まさか…サッカリンも過ぎれば苦くなるように…」|"Could I have caused some unheard-of chemical reaction?"
+seen01007:481|Kotarou|「辛さも限界を超えると甘くなるというのか！？」|"Is sweetness what lies beyond the ultimate spice?"
+seen01007:483|Kotarou|「俺はひょっとして、料理界に新法則を発見してしまったのかもしれん…」|"I may have made the discovery of a lifetime..."
+seen01007:484||いやいや、馬鹿な馬鹿な。冷静に考えろ、そんなことがあるものか！|(No, wait, that doesn't make sense! Calm down... This can't be real!)
+seen01007:485||思い返してみよう。激辛パフェを、吉野の前へツィーっと滑らせて。|(Think about how it went down. You slid it over to Yoshino.)
+seen01007:486||吉野のヤツが、それをさらに向こうへツィーっと滑らせて。|(And then he shoved it even further away.)
+seen01007:487||……まさか。|...No way.
+seen01007:488||その時、灰色の脳細胞が事件の真相を教える。|My little gray cells inform me of but one possibility.
+seen01007:489||そうだ、これは犯人すら予期せぬ入れ替え殺人！|Yes, this was actually the setup of an ultimate substitution murder trick, one that fooled even the culprit himself!
+seen01007:490||あの時、吉野が放ったパフェは、確かあの席の女子の前へ。そしてその女子もパフェを頼んでいて…。|The parfait Yoshino shoved away had stopped in front of that girl... and she had probably been about to enjoy a parfait herself...
+seen01007:492|Kotarou|「入れ替わっちまった…！？」|"Did she mix them up...?!"
+seen01007:494|Kotarou|「駄目だ、そこの女子ッ！！　そのパフェは食うな危険だああああ！！」|"Oh, crap! Hey, you! Don't eat that parfaaaaait!!"
+seen01007:495||知らぬ間に激辛パフェと入れ替わってしまった、不幸な少女。|That unlucky girl ended up with my monster of a dish, and she's about to put it in her mouth without realizing the danger!
+seen01007:496||俺は偶然にも、彼女の名前を知っていた。|Due to sheer coincidence, I actually know her name.
+seen01007:497||まぁ、ぶっちゃけると、つまりは向こうも俺を知っている。|Well, if you really want to know, you could kind of say we already know each other, for better or worse.
+seen01007:498||目が合った。|Our eyes meet.
+seen01007:499||至福のデザートタイム中に、突然、素っ頓狂な声をあげた俺に睨みつけられて、彼女は面食らう。|The girl is taken aback for a moment, probably because I started shouting like a madman in the middle of her blissful meal.
+seen01007:500||そして、顔に何か付いてるのかとでも言わんばかりの不満顔を浮かべる。|But her expression soon turns into a mask of discontent, as though she's looking at a particularly disgusting bug.
+seen01007:502|Lucia|「……な、何か用か、天王寺瑚太朗」|"...D-Do you want something from me, Tennouji Kotarou?"
+seen01007:504|Kotarou|「い、いいえ、別に」|"N-No, not really."
+seen01007:506|Lucia|「食事中に、まじまじと顔を見られるのは不愉快だ」|"It's making me uncomfortable to have you stare at me when I eat."
+seen01007:508|Lucia|「あ、あっちを向け」|"L-Look somewhere else!"
+seen01007:509||大口を開けてパフェを頬張ろうとした瞬間に目が合ったのが、かなり恥ずかしかったらしい。|She seems embarrassed that our eyes met right when she had her mouth wide open to consume a spoonful of parfait.
+seen01007:510||怒りの表情を浮かべながらも、顔を真っ赤にして凄む。|She gives me an angry glare while blushing a deep crimson.
+seen01007:512|Kotarou|「……そんな、馬鹿な」|"...No way."
+seen01007:513||俺が閉口したのは、別に委員長に凄まれたからではない。|It isn't the look on Class Rep's face―I forgot to mention, but she's our class representative―that makes me clam up, though.
+seen01007:514||……彼女のパフェが、すでに半分は平らげられていたからだ。|...It's the fact that her parfait is already half eaten.
+seen01007:516|Kotarou|「ど、どうして平然とそれが食えるんだ？」|"H-How can you eat that thing and still be standing?"
+seen01007:518|Kotarou|「耳掻き一杯の摂取量で１００人は殺せる激辛致死量なのに！？」|"It's got enough spice in it to kill a hundred men!"
+seen01007:520|Lucia|「わ、私がパフェを食べていると、……そ、そんなにもおかしいか」|"A-Are you saying that eating a parfait... d-doesn't suit me?!"
+seen01007:522|Kotarou|「いいえ、おかしくないですおかしくないです」|"No, that's not what I'm saying at all."
+seen01007:524|Kotarou|「どうか引き続きデザートタイムをお楽しみ下さい…」|"Please continue to enjoy your dessert."
+seen01007:525||彼女が握り拳を振るわせるのは、銃で言えば撃鉄を起こすのとまったく同じ意味だ。|The trembling of her clenched fist is equivalent to a sheriff cocking his gun.
+seen01007:526||掃除をサボり、彼女の指導に従わなかった男子が何人もマットに沈められたのを、俺は目撃している…。|I've seen countless men that tried to avoid cleaning duty or were generally defiant of her authority knocked out by that very weapon.
+seen01007:527||彼女の名は、此花（このはな）ルチア。|The girl's name is Konohana Lucia.
+seen01007:528||正義感に燃える模範的なクラス委員長で、うるさくて指導的で暴力的。|An exemplary class representative with a mighty strong moral compass who won't hesitate to resort to violence to achieve her goals.
+seen01007:529||どこの学校にも最低１体は配備されている標準型８８式暴力女委員長である。|A militant lady officer that every school has at least one of.
+seen01007:530||特に親交があるわけではないのだが、吉野の身代わりになって憤死するのを見過ごすわけにはいかない！|We're not exactly friends, but that doesn't mean I could watch her die in Yoshino's place.
+seen01007:532|Lucia|「……はむはむ。……はむはむ」|"Munch, munch... Munch, munch..."
+seen01007:534|Kotarou|「…………」|"......"
+seen01007:535||しかし、憤死するなら、もうしているはず。|Then again, under normal circumstances, she should have been long dead anyway.
+seen01007:536||彼女はあの激辛殺人地獄パフェを、もう半分以上も平らげているんだぞ！？|I mean, she's already eaten over half of that lethal parfait.
+seen01007:537||何でけろっとして、あんなにも幸せそうにぱくぱくと食べられるんだ！？|How can she put that stuff in her mouth with such a blissful expression?!
+seen01007:539|Kotarou|（オ、オバチャン…。これはどういうわけだ！？）|(Wh-What's going on here, Miss?!)
+seen01007:541|Old Lady|（私ゃ知らないよ…！　ホラ、一瓶、丸ごと入れたんだよ！？）|(I don't know, either! Look, I put the whole bottle of stuff in it!)
+seen01007:542||俺のアイコンタクトに、オバチャンは厨房の奥で、激辛調味料の空瓶を逆さにして見せる。|The old lady behind the counter holds up an empty bottle of extra-spicy sauce as we communicate through eye contact.
+seen01007:543||そうさ、俺だって味見して、その凄まじさを確かめているはず！|I tasted that hellish thing myself.
+seen01007:544||なのに彼女は、あぁも幸せそうに、ぱくぱくはむはむ|Yet Lucia is happily wolfing it down, and―
+seen01007:545||^|*clank*!
+seen01007:546||ぺろぺろぺちゃぺちゃむにゃむにゃじゅるるるる、 / ガボン！|Her parfait glass flies through the air and hits me straight in the face.
+seen01007:548|Lucia|「……わ、私がパフェを食べてるのが、そ、そんなにも滑稽か…」|"...I-Is me eating a parfait so funny to you?!"
+seen01007:550|Kotarou|「いやその、滑稽というより、そんな馬鹿なと思いまして…」|"No, I wouldn't call it funny... I just couldn't believe my eyes..."
+seen01007:552|Lucia|「私がパフェを食べてると、そんな馬鹿なと思われるほど、似合わないと…？」|"So you're saying it doesn't suit me after all?!"
+seen01007:554|Kotarou|「いやいや、そんな顔を真っ赤に攻撃色にしなくても」|"No, that's not what I'm saying. Chill out."
+seen01007:556|Kotarou|「姫姉さまなら絶対言う、森へお帰り！」|"You need to return to your jungle, as the princess would say."
+seen01007:558|Lucia|「て、天王寺瑚太朗ぉおおおおおおおおおおおおおおおおおおおおおお…！！」|"T-TENNOUJI KOTAROUUUUUUU!!"
+seen01007:559||怒りと恥ずかしさで顔を真っ赤にして、ぷるぷると震えている。|Her whole body trembles in fury, her face flushed red with embarrassment.
+seen01007:560||どうやら、パフェを食べると、普段の厳格な委員長キャラが崩れると思っているらしい。|Apparently, she thinks eating a parfait doesn't match her image of a dignified and stern school official.
+seen01007:561||それはそうと。これは一体、どういうことなんだ…。|That said, what in the world is going on?
+seen01007:562||まず、厨房のオバチャンたちは、激辛パフェを作り、俺に手渡した。その場で味見もしてる。確かに激辛だった。|The lunch ladies had made a super-spicy parfait and handed it to me. I tasted it, and it was definitely deadly at that point.
+seen01007:563||次にそれが、彼女のパフェと入れ替わってしまった。|Then, it was accidentally switched with Lucia's parfait.
+seen01007:564||だから、俺が食べたパフェは甘かった。それは当然だ。|Which explained why the one I ate tasted so sweet.
+seen01007:565||なのに、激辛パフェを食べたはずの彼女は全然平気で。けろりのぺろり。|So her wolfing down that parfait with no apparent side effects doesn't make sense.
+seen01007:567|Kotarou|「その謎を解明するには、……これしか方法はない！」|"There's but one way to resolve this mystery!"
+seen01007:568||目の前に転がる彼女のパフェの器をむんずと掴み、その縁についているクリームをべろりと舐める。|I retrieve her parfait glass before it rolls under the table, licking off a bit of the leftover cream stuck on its side.
+seen01007:572|Kotarou|「うぐおおぉおおおおお、げーほげほげほげほ！！　ごほッ、ごほごほごほ！！」|"Uoooooooooghh! Khehh khahh khohh khahh!! Khehh khohhh khehh khehh!! Khahh khohh khehh!!"
+seen01007:574|Kotarou|「だ、だのむぅううぅだれが水を、ぎゅうぎゅうじゃをおおぉぉおおおおおおおお！！」|"W-Water! Please give me some water! Uooooooghhh!!"
+seen01007:576|Lucia|「ひ、…………ひぃっ…」|"E...Eeek!!"
+seen01007:577||悶絶して転げ回る俺を見て、彼女は短く悲鳴をあげる。|She lets out a scream as I roll around in agony.
+seen01007:578||大変大変、誰か救急車を！　……そういうのとはちょっと違うリアクション。|That reaction sounds like "somebody please call an ambulance"! ...Well, maybe not exactly.
+seen01007:579||彼女はまたしても真っ赤になって、信じられないものを見た、という顔で、怒りと驚きと恥ずかしさに震え出す。|Lucia flushes red again and regards me with a disbelieving glare, trembling in a mix of surprise, anger, and embarrassment.
+seen01007:581|Lucia|「ふ、…不潔不潔不潔…。信じらんない信じらんない！」|"G...Gross! Gross! Gross! I can't believe this!"
+seen01007:583|Lucia|「わ、わわ、私の食べ掛け、……舐めるなんて、……不潔不潔不潔、変態変態変態！　ひぃいいいいいいい！！」|"H-How could you start licking up my leftovers! Disgusting! Ugh! What a pervert! Deviant! Freak!! Eeeeeeeeek!!"
+seen01007:585|Kotarou|「よせ委員長。話せばわかる。別に俺に女の残飯を漁る趣味はない」|"Calm down, Class Rep. I can explain. I'm not the kind of guy that goes around salivating over other people's scraps, you see."
+seen01007:587|Kotarou|「お前と間接キッスがしたくて食べ掛けパフェに手を出す男に、俺が見えるというのか？」|"Do I really look like someone who'd eat up your unfinished parfait just so that I could share an indirect kiss with you?"
+seen01007:589|Kotarou|「えぇ、はい、見えますよね。ごめんなさいごめんなさい」|"Wait, come to think of it, I actually do look like that! I'm sorry! I'm really sorry!"
+seen01007:591|Kotarou|「あなたの瞳に俺が映ってて、有罪という文字とロックオンって文字が浮かんでるのもよくわかります」|"I can see myself reflected in your eyes with the word 'guilty' appearing in the background."
+seen01007:593|Kotarou|「もう謝罪は手遅れですよね？　わかります。っていうか、死ぬの、俺？　ま、待て、話せばわかる話せば……」|"I... guess it's too late to apologize now. I understand... Is this where I'm going to die? W-Wait, listen. I think we can still talk this out!"
+seen01007:595|Lucia|「死ね、変態変態変態…！！　ケダモノケダモノ！　女の敵！！　天王寺瑚太朗ぉおおおおおおおおお…！！」|"Die! You pervert! You deviant! You debauchee! Monster! Beast!! Enemy of all women!! TENNOUJI KOTAROUUUUUUUUUUUU!!"
+seen01007:596||恐怖政治と公開処刑って、犯罪抑止に効果はあるだろうか…。|For a moment, I seriously consider if public executions were truly effective at preventing the spread of crime.
+seen01007:597||それが事実なら、我がクラスの治安は彼女の目が黒い限り、守られ続けるだろう。|If they were, then the peace and order in our classroom would remain undisturbed for as long as she remained in her position.
+seen01007:598||そういえば委員長は潔癖症って噂があったっけ。|Ah. Come to think of it, I once heard a rumor about Lucia being a clean freak.
+seen01007:599||自分の食器を男に舐められるなんて、バケツいっぱいの毛虫をぶっかけられたくらいに、気持ち悪いことなのだろう。|For her, seeing her glass licked by a man probably felt as disgusting as having a bucket of caterpillars shoved on her head. 
+seen01007:600||どうやら、物に直接、手で触れるのさえ嫌いらしい。|She's always avoided touching anything with her bare hands, after all.
+seen01007:601||食事中も、そして今、俺を華麗な空中コンボでぶちのめすのにも、ずっと白い絹の手袋を着用し続けている。|They're safely enveloped in white silk gloves both while she eats and while she performs her air combo of violent punishment upon me.
+seen01007:602||あぁなるほど、俺の返り血で拳を汚さないためなんだな。白い手袋が血で真っ赤に染まって…。|She probably doesn't want to dirty her hands with my blood, although her white gloves have quickly taken on the hue of the evening sun.
+seen01007:603||……うーん、詩的だ。俺には致死的だが。|How poetic... I must be nearing death.
+seen01007:604||９９９９というカンストダメージを示す４桁の数字が何度も飛び出す。|I feel like I can see damage numbers reading 9999 floating all around me.
+seen01007:605||一昔前のＲＰＧのラスボスなら間違いなく即死というダメージを叩き出した後、俺はようやく解放されるのだった…。|After receiving a blow that would have one-shot a final boss in most JRPGs, I'm finally released from my torment.
+seen01007:607|Yoshino|「男の面汚しめ。テメェはそのまま這いつくばって死ね」|"You disgrace to all men everywhere! Die as you crawl around in the mud!"
+seen01007:609|Kotarou|「……吉野、あいつって激辛党とか、そういう噂でもあるのか？」|"...Yoshino. Have you heard any rumors about the class representative being fond of spicy food?"
+seen01007:611|Yoshino|「普通の女子では絶対無理な大辛カレーを、あっさり完食してみせた、という噂は聞いたことがある」|"I heard once that she went to a restaurant and ate the spiciest curry in the place, one that everyone said would be too hot for a girl's tongue to bear."
+seen01007:613|Kotarou|「い、いや、一般の辛口カレーとかそういうチンケなものじゃねぇ」|"N-No, I'm not talking about anything as mild as curry."
+seen01007:615|Kotarou|「もっと恐ろしいものの片鱗を、じゃなくて。とんでもない激辛神話とかを持ってたりしないのか？」|"There's got to be a rumor more awe-inspiring than that. Something legendary."
+seen01007:617|Yoshino|「オレが知るか。女の秘密に立ち入らないのが、男の美学ってもんだろうが」|"How would I know? I'm not the kind of man who pries into women's secrets."
+seen01007:619|Yoshino|「あばよ、変態。そこでくたばってな」|"So long, pervert. May you wither away alone."
+seen01007:620||吉野はキザったらしい捨て台詞を残し、席を立つ。|Yoshino stands up to leave after dropping that one-liner.
+seen01007:621||なるほど、どうやら委員長には、とんでもない辛さ耐性はあるらしいな…。|On this day, I've learned that our class representative can handle extremely spicy food.
+seen01007:622||しかし、一滴垂らせば床を貫通して溶かしてしまいそうな、某宇宙生物の体液並の激辛パフェだったんだぞ…！？|That said, the parfait was so spicy that it would have eaten straight through the floor had someone spilled it.
+seen01007:623||そんなパフェを、涼しげに食い切るなんて！　まともな舌では説明できん……。|Yet she ate it up with no problems. Just what on earth is her stomach made of?
+seen01007:625|Kotarou|「く、くそ、委員長め、此花ルチアめ……。この天王寺瑚太朗に第二形態さえも許さず瞬殺とは」|"D-Damn you, Konohana Lucia... How dare you vanquish me before I had the chance to go into my second form..."
+seen01007:627|Kotarou|「この生き恥、必ず、お返ししてやるぜ。お前の舌、俺が挑戦してやるからな」|"One day, I shall repay this shame with interest. I'll find something that not even your tongue can bear."
+seen01007:628||という胸中を、口に出して言ってしまったものだから。周りの女子の視線がさらに冷ややかになる。|I end up saying that out loud, which only results in cold glares from the girls surrounding me.
+seen01007:629||俺はしばらくの間、「女の食器を舐めた男」というレッテルに甘んじることになるのだった…。|After that, I ended up being known as "the boy who licked up a girl's leftovers" for a while.
+seen01007:634||学食で騒動が一段落すると、俺は件の部室へと向かった。|After the chaos in the cafeteria subsides, I head to the Occult Research Society club room.
+seen01007:636|Kotarou|「失礼します！」|"Excuse me!"
+seen01007:637||カギは壊れたままだった。|The lock is still broken.
+seen01007:638||そして、やはり誰もいなかった。|And... the room is still empty.
+seen01007:639||メモは見てもらえただろうか。|Did she even see my note?
+seen01007:640||机に近づく。|I walk over to the desk.
+seen01007:642|Kotarou|「あ」|"Ah."
+seen01007:643||俺が残したメモはなくなっていた。|The note I left is gone.
+seen01007:644||かわりにこんなコメントが残されていた。|In its place is another one.
+seen01007:645||『おまえはあと二日で死ぬ』|"You will die in two days."
+seen01007:646||血文字だった。|Written in blood.
+seen01007:647||文字の右下に、萌え絵のカットも描き添えられていた。血で。|There's a cute smiley face after that, too. Also drawn in blood.
+seen01007:649|Kotarou|「ひえぇぇぇぇっ」|"Eeeeek!!"
+seen01007:650||冗談ではない。|This isn't funny at all.
+seen01007:651||慌ててメモを書き足す。|I hurriedly scribble another note...
+seen01007:652||最近、身辺に妙な出来事ばかりが起きていて、本気で力を借りたいこと。|...explaining that strange things have been happening around me lately, and that I seriously need her help as soon as possible.
+seen01007:653||特に幽霊。|Especially in regards to ghosts.
+seen01007:655|Kotarou|（まずいぞ…魔女の逆鱗に触れた…）|(Damn... I hope I didn't piss her off.)
+seen01007:656||なんとかして接触しなければならない。|I have to contact her no matter what.
+seen01007:657||すべてはそれからだ。|I can think about what to say after that.
+seen01007:659|Kotarou|（放課後に探してみるか…？）|(Should I try looking for her again after school?)
+seen01007:661|Kotarou|「いや、悠長なこと言ってられん。休み時間にも探してみるか…」|"No, I can't afford to lose any more time. I'll check this room every break instead."
+seen01007:662||休み時間のオカ研部室は、相変わらずの無人だった。|I find the occult society room still empty when I return during the next break.
+seen01007:663||だが卓上に、今度はＡ４サイズの用紙が置いてある。|However, I find an A4-sized piece of paper on the desk this time.
+seen01007:664||昼はなかったものだ。|It wasn't there during lunch break.
+seen01007:665||確実に魔女はここに顔を出している。|The witch, without a doubt, is frequenting this room.
+seen01007:667|Kotarou|「…俺宛てだ」|"...It's addressed to me."
+seen01007:668||一見して試験用紙。|It seems like an examination form.
+seen01007:669||しかしよく見るとアンケート用紙だった。|But on closer inspection, I realize it's more of a questionnaire.
+seen01007:670||文字は全て血文字。|All of it is written in blood.
+seen01007:671||字体もホラー書体だ。|And in a horror-type font.
+seen01007:672||印刷しているのか手書きなのか、心霊的な方法で炙り出しているのかは知らないが、凝ったことだった。|I can't tell whether it's meticulously handwritten or if it's just printed out―or maybe summoned through some paranormal means―but it definitely looks like it required a lot of work.
+seen01007:673||名前記入欄には、すでに俺の名が記されている。|It already has my name entered in the name column.
+seen01007:675|Kotarou|「…答えろってことな」|"...I guess she wants me to answer this."
+seen01007:676||ペンを取り、アンケート用紙と向かい合う。|I pick up the pen and browse through the questionnaire.
+seen01007:677||問１）あなたの生活は去年の今に比べて楽になりましたか？|1) Is your life easier now compared to last year?
+seen01007:678||（１）はい　（２）いいえ|(A) Yes   (B) No
+seen01007:680|Kotarou|（楽になってない。２のいいえだ）|(Not even close. This one's a B for sure.)
+seen01007:681||問２）問１で２いいえと回答された方に質問します。来年は、今年に比べて楽になると思いますか？|2) If you answered B to the first question, then do you believe that your life will become easier next year?
+seen01007:683|Kotarou|（来年…えっと、俺三年で受験で…バイトもそんなできねーだろうし…つか余裕なくなるだろうし…）|(Next year...? Hmm... I'm gonna be doing exams, so I won't have as much time for my job... It'll probably suck...)
+seen01007:685|Kotarou|（２のいいえだろ）|(Let's choose "(B) No" for this one too.)
+seen01007:686||問３）今年の１～６月、あなたは清涼飲料水を購入しましたか？　以下の表から選んでいくつでも○をつけてください。|3) Have you bought any soft drinks over the past six months? Circle the brands you purchased in the table below.
+seen01007:688|Kotarou|「何を知りたいんだこいつ…」|"Just what the hell does she want to learn about me?!"
+seen01007:689||おかしいぞ、このアンケート。|This questionnaire is weird.
+seen01007:690||だが一応進めてみよう。|But it's not like I have any other options.
+seen01007:692|Kotarou|（…これも飲んだし…こっちも飲んだ）|(...Well, I had this. And also this.)
+seen01007:693||手間の掛かる質問が続く。|The annoying questions continue.
+seen01007:694||淡々と埋めていく。|I fill them out, one by one.
+seen01007:695||問１５）今まで、体に異変を覚えたことはありますか？　ただし疾患や怪我など、不調の原因が明白な場合はのぞく。|15) Have you noticed anything unusual about your body lately? Excluding diseases, wounds, and anything else related to your health.
+seen01007:697|Kotarou|（これは…）|(This is...)
+seen01007:698||もしや、俺が怪異を引き寄せる体質なのかどうかを探る質問か。|Finally, a relevant question.
+seen01007:699||だったら霊関係の異変について伝えればいいだろうか。|(I should probably try to answer this in a way that conveys my recent encounters with the paranormal.)
+seen01007:700||手首の件も、幽霊の夜這いも、足形びっしり事件まである。|The incident with my wrist, the time when ghosts attacked me in my bed, and the footprint nightmare.
+seen01007:701||１のはいにした。|I choose "(A) Yes".
+seen01007:702||問１６）今年の１～６月、衣類に使った金額を教えてください。また普段よく利用する服飾店を以下から選んでいくつでも○をつけてください。|16) Please enter the amount of money you have spent on clothes over the last six months. Please circle the shops you frequent in the table below.
+seen01007:704|Kotarou|「…くっそ、意図が謎すぎるっ」|"...Goddammit, I don't get the point of all this."
+seen01007:705||それでもなんとか埋めていく。|I continue filling out the questionnaire.
+seen01007:706||衣類・食品・健康・娯楽。|Clothes, food, health, recreational activities...
+seen01007:707||支離滅裂なアンケートのデパート。|The questions are all over the place.
+seen01007:709|Kotarou|（何ページあるんだ…これ）|(Just how many pages are there in this thing?)
+seen01007:710||ちょっとしたパンフレットほどにもページ数があるのだ。|It looks as thick as an average pamphlet.
+seen01007:711||問２５。最後の質問。|25) Last question.
+seen01007:712||それだけが少し、奇妙な問いかけだった。|This one... is kind of weird.
+seen01007:713||問２５）あなたには力があり、世界に不服があります。さあ、あなたは世界を変えたいですか？　それとも自分を変えたいですか？|25) You have power and are dissatisfied with the current state of the world. Will you change it? Or would you rather change yourself?
+seen01007:715|Kotarou|「今度は禅問答かよ」|"Is this a Zen dialogue or something?"
+seen01007:717|Kotarou|（変えるなら…世界か自分の…）|(If I can change one thing... would it be the world, or myself...)
+seen01007:718||なにか、重要な選択に思える…。|This choice feels pretty important...
+seen01007:719||さて、どっちだろう？|(Which one should I choose?)
+seen01007:720||世界|The world
+seen01007:721||自分|Myself
+seen01007:722||答えられない|I don't know
+seen01007:723||力があるんなら、それを利用して世界を変えるだろう、と思った。|I figure I might as well change the world, if I can.
+seen01007:724||政治家とか、富豪とか、革命家とか、力にもいろいろあるはずだ。|Politicians, wealthy people, revolutionaries ― power can take many shapes and forms.
+seen01007:725||それらは全て、外に向けて放射されるエネルギーだ。|But ultimately, all their energy is aimed outwards.
+seen01007:726||ひとりではたいしたことはできない。|A person can't achieve much on their own.
+seen01007:727||けど変革に向けて、まずは行動する。|But to cause a revolution, you have to act.
+seen01007:728||変化への一石を投じる。|To throw a single pebble toward the path of change.
+seen01007:729||それが正しいように思えた。|I feel like that's the right choice.
+seen01007:730||力があるんなら自分を変えるだろう、と思った。|I might as well change myself, if I have the option.
+seen01007:731||自分を変えれば、新たな自分で世界を受け入れることができるかも知れない。|Who can say I wouldn't find the world amazing after I changed?
+seen01007:732||強くなった自分は、結果として世界に影響を及ぼす存在になることもあり得る。|Besides, by becoming stronger and more important, I might also start influencing things more in the long run.
+seen01007:733||幸福とは自分で掴み取るものだ、なんてよく言うじゃないか。|You can't wait for happiness to be served to you on a silver platter. You have to grasp it yourself.
+seen01007:734||俺はそっちの考えが好きだった。|I like that kind of philosophy, at least.
+seen01007:735||俺には重過ぎる問題のようで、答えることが出来なかった。|I can't answer a question that complex.
+seen01007:736||けど、率直な意見だ。|That's how I honestly feel.
+seen01007:737||力を持って世界を変えることも、力によって自分を変えてしまうことも、何か恐ろしいことに思える。|Both of those notions―changing the world or changing myself―feel like they could eventually result in something terrifying.
+seen01007:738||考えがそこに至らない、というのが正しい感想だった。|I suppose my real answer would be that I simply can't think things through that far.
+seen01007:740|Kotarou|「よし」|"All right."
+seen01007:741||すべてのアンケートに回答した。|I finally finish answering all of the questions.
+seen01007:742||多数の用紙を順番に並べ、角を揃えた。|I stack the pages as neatly as I can, aligning their corners together.
+seen01007:744|Kotarou|「これでいいだろう…」|"I think this should be good enough..."
+seen01007:745||良くない流れが、これで改善に向かうといいが…|Hopefully this will end up being the first step toward overcoming my current perils.
+seen01007:749||さて、放課後だ。|And thus, the school day ends.
+seen01007:751|Ohtori|「瑚太朗」|"Kotarou."
+seen01007:753|Kotarou|「………」|"......"
+seen01007:755|Ohtori|「よ、呼んでるんですけど！？」|"H-Hey, I'm talking to you!"
+seen01007:757|Kotarou|「あ、いやー」|"Ah, sorry..."
+seen01007:758||瑚太朗って呼ばれた。いきなりファーストネームか。|It's the first time she's ever addressed me, and she's calling me by my first name right off the bat, too.
+seen01007:760|Kotarou|「で、なんですか…」|"What is it?"
+seen01007:761||えーと、鳳のフルネームってなんだっけ。|Uh... What was Ohtori's first name again?
+seen01007:762||くそ、ファーストネームで呼び返してやろうと思ったのに忘れてしまった。|Darn, I want to call her that in return, but I forgot.
+seen01007:764|Kotarou|「…鳳さん」|"...Ohtori."
+seen01007:766|Ohtori|「なんなんですかさっきからその間は」|"What's with you and all those long pauses today?"
+seen01007:768|Kotarou|「様々な葛藤がね…」|"I had some inner turmoil to overcome."
+seen01007:770|Ohtori|「？　まあいいです」|"...? Well, whatever you say."
+seen01007:772|Ohtori|「………」|"......"
+seen01007:774|Kotarou|「なんだね」|"So, what is it?"
+seen01007:776|Ohtori|「…やっぱりいいです」|"Actually, never mind."
+seen01007:777||言い残してドアへ…。|She heads for the door.
+seen01007:779|Kotori|「じゃねー、コタさん」|"See ya, Kota."
+seen01007:781|Kotarou|「あれ、小鳥もう帰るの？」|"Huh? You're going home already?"
+seen01007:783|Kotori|「うん…ちょっとね」|"Yeah... I've got something to take care of."
+seen01007:785|Ohtori|「…あ」|"...Ah."
+seen01007:787|Ohtori|「えーと」|"Um."
+seen01007:789|Kotori|「？」|"...?"
+seen01007:791|Ohtori|「………」|"......"
+seen01007:793|Kotarou|「小鳥に挨拶がしたいみたいだよ」|"It looks like she wants to say goodbye to you, too."
+seen01007:795|Ohtori|「いちいち解説なんていりませんっ！　すぐ挨拶するんですからっ」|"You don't have to explain it for me! I was about to say it!"
+seen01007:797|Kotori|「ん、鳳さん…じゃあね」|"Okay, Ohtori... See ya."
+seen01007:799|Ohtori|「さ、さよなら…小鳥さん」|"G-Goodbye, Kotori!"
+seen01007:801|Kotori|「え」|"Huh?"
+seen01007:802||再度のファーストネーム攻撃は小鳥に向けられた。|Kotori falls under her first name attack.
+seen01007:803||当然あんまりそういう経験のない小鳥は戸惑い始めている。|Kotori hesitates, unused to such a frank approach.
+seen01007:805|Kotarou|「ほら、小鳥さんは『さよなら小鳥さん』と挨拶をされました。じゃ、やり直しでもう一回」|"Hey, it looks like you've just been farewelled with words of 'Goodbye, Kotori', which I believe begs for a change in your own farewell, eh?"
+seen01007:807|Kotori|「えーと…ちはやさん？」|"Um... Chihaya?"
+seen01007:809|Ohtori|「はい」|"Yes?"
+seen01007:810||ああ、そういう名前だっけ。|Right, that's her name.
+seen01007:812|Kotori|「じゃあ、ちーちゃん」|"Then, how about... Chii?"
+seen01007:814|Ohtori|「………」|"......"
+seen01007:815||なんかギクシャクしているが、呼び名の交換は終わったようだ。|The two look a bit awkward from my perspective, but it seems like they've managed to agree on what to call each other.
+seen01007:816||なんとなくこの二人、仲良しになれそうな気もする…。|I don't know why, but I feel like those two would make good friends in the future.
+seen01007:817||ともあれ、今日はここまでのようだ。|In any case, that seems to be it for today.
+seen01007:819|Kotarou|「…じゃな」|"...Bye."
+seen01007:820||ちょっとした期待を抱きつつ、俺は一人家路についた。|I decide to head home, a slight hint of expectation in my heart.
+seen01007:822|Kotarou|「んで、小鳥はもう帰宅？」|"So you're going home already, Kotori?"
+seen01007:824|Kotori|「うん、ごめんね」|"Yeah, sorry about that."
+seen01007:826|Kotarou|「俺この後どうすりゃいいのさ」|"But what am I supposed to do now, then?"
+seen01007:828|Kotori|「あ、じゃあちーちゃんに街の案内でもしてあげたら？」|"How about you show Chii around town?"
+seen01007:830|Ohtori|「あ、そう、そうです。昨日も瑚太朗がそう言ってましたし、折角ですから付き合ってあげても」|"Ah, right, right. Kotarou mentioned that to me yesterday! Maybe I'll grant him the honors!"
+seen01007:832|Kotarou|「そういう態度なら行かない」|"I'm not going if you're gonna act like that."
+seen01007:834|Ohtori|「え、えぇーっ」|"Huh?!"
+seen01007:835||上から目線で物を言われるのは大嫌いだ。|I don't like being talked down to.
+seen01007:837|Kotori|「…ところで、瑚太朗さん？」|"...By the way, Kotarou."
+seen01007:839|Kotarou|「はい？」|"Yes?"
+seen01007:841|Kotori|「瑚太朗って呼ばれてる？」|"Are my ears getting old, or is she calling you by your first name?"

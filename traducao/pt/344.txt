@@ -1,0 +1,300 @@
+sys40_mp50_01021_m00:150|Passante
+sys40_mp50_01021_m00:152|Passante
+sys40_mp50_01021_m00:154|Passante
+sys40_mp50_01021_m00:156|Passante
+sys40_mp50_01021_m00:158|Passante
+sys40_mp50_01021_m00:160|Passante
+sys40_mp50_01021_m00:162|Passante
+sys40_mp50_01021_m00:164|Passante
+sys40_mp50_01021_m00:166|Passante
+sys40_mp50_01021_m00:168|Passante
+sys40_mp50_01021_m00:170|Prédio
+sys40_mp50_01021_m00:172|Prédio
+sys40_mp50_01021_m00:174|Prédio
+sys40_mp50_01021_m00:176|Prédio
+sys40_mp50_01021_m00:178|Entre os prédios
+sys40_mp50_01021_m00:180|Entre os prédios
+sys40_mp50_01021_m00:182|Entre os prédios
+sys40_mp50_01021_m00:184|Entre os prédios
+sys40_mp50_01024_m00:25|Seguir em frente
+sys40_mp50_01024_m00:27|Seguir em frente
+sys40_mp50_01024_m00:29|Seguir em frente
+sys40_mp50_01024_m00:31|Seguir em frente
+sys40_mp50_01024_m00:58|Seguir em frente
+sys40_mp50_01024_m00:60|Seguir em frente
+sys40_mp50_01024_m00:62|Seguir em frente
+sys40_mp50_01024_m00:64|Seguir em frente
+sys40_mp50_01024_m00:79|???
+sys40_mp50_01024_m00:81|???
+sys40_mp50_01024_m00:83|???
+sys40_mp50_01024_m00:85|???
+sys40_mp50_01024_m00:137|Prédio
+sys40_mp50_01024_m00:139|Prédio
+sys40_mp50_01024_m00:141|Prédio
+sys40_mp50_01024_m00:143|Prédio
+sys40_mp50_01024_m00:145|Prédio
+sys40_mp50_01024_m00:147|Prédio
+sys40_mp50_01024_m00:149|Prédio
+sys40_mp50_01024_m00:151|Prédio
+sys40_mp50_01024_m00:153|Viela
+sys40_mp50_01024_m00:155|Viela
+sys40_mp50_01024_m00:157|Viela
+sys40_mp50_01024_m00:159|Viela
+sys40_mp50_01024_m00:161|Seguir em frente
+sys40_mp50_01024_m00:163|Seguir em frente
+sys40_mp50_01024_m00:165|Seguir em frente
+sys40_mp50_01024_m00:167|Seguir em frente
+sys40_mp50_01024_m00:177|Viela
+sys40_mp50_01024_m00:179|Viela
+sys40_mp50_01024_m00:181|Viela
+sys40_mp50_01024_m00:183|Viela
+sys40_mp50_01024_m00:185|???
+sys40_mp50_01024_m00:187|???
+sys40_mp50_01024_m00:189|???
+sys40_mp50_01024_m00:191|???
+sys40_mp50_01024_m00:193|Seguir em frente
+sys40_mp50_01024_m00:195|Seguir em frente
+sys40_mp50_01024_m00:197|Seguir em frente
+sys40_mp50_01024_m00:199|Seguir em frente
+sys40_mp50_01024_m00:201|Viela
+sys40_mp50_01024_m00:203|Viela
+sys40_mp50_01024_m00:205|Viela
+sys40_mp50_01024_m00:207|Viela
+sys40_mp50_01025_m00:16|A árvore da Kotori
+sys40_mp50_01025_m00:18|A árvore da Kotori
+sys40_mp50_01025_m00:20|A árvore da Kotori
+sys40_mp50_01025_m00:22|A árvore da Kotori
+sys40_mp50_01025_m00:24|Rua
+sys40_mp50_01025_m00:26|Rua
+sys40_mp50_01025_m00:28|Rua
+sys40_mp50_01025_m00:30|Rua
+sys40_mp50_01025_m00:32|Rua
+sys40_mp50_01025_m00:34|Rua
+sys40_mp50_01025_m00:36|Rua
+sys40_mp50_01025_m00:38|Rua
+sys40_mp50_01025_m00:40|Rua
+sys40_mp50_01025_m00:42|Rua
+sys40_mp50_01025_m00:44|Rua
+sys40_mp50_01025_m00:46|Rua
+sys40_mp50_01025_m00:48|Rua
+sys40_mp50_01025_m00:50|Rua
+sys40_mp50_01025_m00:52|Rua
+sys40_mp50_01025_m00:54|Rua
+sys40_mp50_01025_m00:56|Beco
+sys40_mp50_01025_m00:58|Beco
+sys40_mp50_01025_m00:60|Beco
+sys40_mp50_01025_m00:62|Beco
+sys40_mp50_01025_m00:64|Rua
+sys40_mp50_01025_m00:66|Rua
+sys40_mp50_01025_m00:68|Rua
+sys40_mp50_01025_m00:70|Rua
+sys40_mp50_01025_m00:72|Terreno baldio
+sys40_mp50_01025_m00:74|Terreno baldio
+sys40_mp50_01025_m00:76|Terreno baldio
+sys40_mp50_01025_m00:78|Terreno baldio
+sys40_mp50_01025_m00:80|Avenida
+sys40_mp50_01025_m00:82|Avenida
+sys40_mp50_01025_m00:84|Avenida
+sys40_mp50_01025_m00:86|Avenida
+sys40_mp50_01025_m00:88|Avenida
+sys40_mp50_01025_m00:90|Avenida
+sys40_mp50_01025_m00:92|Avenida
+sys40_mp50_01025_m00:94|Avenida
+sys40_mp50_01025_m00:96|Beco
+sys40_mp50_01025_m00:98|Beco
+sys40_mp50_01025_m00:100|Beco
+sys40_mp50_01025_m00:102|Beco
+sys40_mp50_01025_m00:104|Terreno baldio
+sys40_mp50_01025_m00:106|Terreno baldio
+sys40_mp50_01025_m00:108|Terreno baldio
+sys40_mp50_01025_m00:110|Terreno baldio
+sys40_mp50_01025_m00:112|Rua
+sys40_mp50_01025_m00:114|Rua
+sys40_mp50_01025_m00:116|Rua
+sys40_mp50_01025_m00:118|Rua
+sys40_mp50_01025_m00:120|Rua
+sys40_mp50_01025_m00:122|Rua
+sys40_mp50_01025_m00:124|Rua
+sys40_mp50_01025_m00:126|Rua
+sys40_mp50_01025_m00:128|Rua
+sys40_mp50_01025_m00:130|Rua
+sys40_mp50_01025_m00:132|Rua
+sys40_mp50_01025_m00:134|Rua
+sys40_mp50_01025_m00:136|Rua
+sys40_mp50_01025_m00:138|Rua
+sys40_mp50_01025_m00:140|Rua
+sys40_mp50_01025_m00:142|Rua
+sys40_mp50_01025_m00:144|Lixeira
+sys40_mp50_01025_m00:146|Lixeira
+sys40_mp50_01025_m00:148|Lixeira
+sys40_mp50_01025_m00:150|Lixeira
+sys40_mp50_01030_m00:13|Quarto
+sys40_mp50_01030_m00:15|Quarto
+sys40_mp50_01030_m00:17|Quarto
+sys40_mp50_01030_m00:19|Quarto
+sys40_mp50_01030_m00:34|Quarto
+sys40_mp50_01030_m00:36|Quarto
+sys40_mp50_01030_m00:38|Quarto
+sys40_mp50_01030_m00:40|Quarto
+sys40_mp50_01030_m00:42|Quarto
+sys40_mp50_01030_m00:44|Quarto
+sys40_mp50_01030_m00:46|Quarto
+sys40_mp50_01030_m00:48|Quarto
+sys40_mp50_01030_m00:50|Banheiro
+sys40_mp50_01030_m00:52|Banheiro
+sys40_mp50_01030_m00:54|Banheiro
+sys40_mp50_01030_m00:56|Banheiro
+sys40_mp50_01030_m00:58|???
+sys40_mp50_01030_m00:60|???
+sys40_mp50_01030_m00:62|???
+sys40_mp50_01030_m00:64|???
+sys40_mp50_01030_m00:66|???
+sys40_mp50_01030_m00:68|???
+sys40_mp50_01030_m00:70|???
+sys40_mp50_01030_m00:72|???
+sys40_mp50_01030_m00:74|???
+sys40_mp50_01030_m00:76|???
+sys40_mp50_01030_m00:78|???
+sys40_mp50_01030_m00:80|???
+sys40_mp50_01030_m00:82|Escada
+sys40_mp50_01030_m00:84|Escada
+sys40_mp50_01030_m00:86|Escada
+sys40_mp50_01030_m00:88|Escada
+sys40_mp50_01030_m00:90|Quarto
+sys40_mp50_01030_m00:92|Quarto
+sys40_mp50_01030_m00:94|Quarto
+sys40_mp50_01030_m00:96|Quarto
+sys40_mp50_01030_m00:98|Quarto
+sys40_mp50_01030_m00:100|Quarto
+sys40_mp50_01030_m00:102|Quarto
+sys40_mp50_01030_m00:104|Quarto
+sys40_mp50_01030_m00:106|Corredor
+sys40_mp50_01030_m00:108|Corredor
+sys40_mp50_01030_m00:110|Corredor
+sys40_mp50_01030_m00:112|Corredor
+sys40_mp50_01030_m00:114|Corredor
+sys40_mp50_01030_m00:116|Corredor
+sys40_mp50_01030_m00:118|Corredor
+sys40_mp50_01030_m00:120|Corredor
+sys40_mp50_01030_m00:122|???
+sys40_mp50_01030_m00:124|???
+sys40_mp50_01030_m00:126|???
+sys40_mp50_01030_m00:128|???
+sys40_mp50_01030_m00:130|???
+sys40_mp50_01030_m00:132|???
+sys40_mp50_01030_m00:134|???
+sys40_mp50_01030_m00:136|???
+sys40_mp50_01030_m00:138|???
+sys40_mp50_01030_m00:140|???
+sys40_mp50_01030_m00:142|???
+sys40_mp50_01030_m00:144|???
+sys40_mp50_01106_m00:25|Floresta
+sys40_mp50_01106_m00:27|Floresta
+sys40_mp50_01106_m00:29|Floresta
+sys40_mp50_01106_m00:31|Floresta
+sys40_mp50_01106_m00:33|Floresta
+sys40_mp50_01106_m00:35|Floresta
+sys40_mp50_01106_m00:37|Floresta
+sys40_mp50_01106_m00:39|Floresta
+sys40_mp50_01106_m00:41|Floresta
+sys40_mp50_01106_m00:43|Floresta
+sys40_mp50_01106_m00:45|Floresta
+sys40_mp50_01106_m00:47|Floresta
+sys40_mp50_01106_m00:49|Floresta
+sys40_mp50_01106_m00:51|Floresta
+sys40_mp50_01106_m00:53|Floresta
+sys40_mp50_01106_m00:55|Floresta
+sys40_mp50_01106_m00:57|Floresta
+sys40_mp50_01106_m00:59|Floresta
+sys40_mp50_01106_m00:61|Floresta
+sys40_mp50_01106_m00:63|Floresta
+sys40_mp50_01106_m00:65|Arbustos
+sys40_mp50_01106_m00:67|Arbustos
+sys40_mp50_01106_m00:69|Arbustos
+sys40_mp50_01106_m00:71|Arbustos
+sys40_mp50_01106_m00:73|Árvores da floresta
+sys40_mp50_01106_m00:75|Árvores da floresta
+sys40_mp50_01106_m00:77|Árvores da floresta
+sys40_mp50_01106_m00:79|Árvores da floresta
+sys40_mp50_01106_m00:81|Árvores da floresta
+sys40_mp50_01106_m00:83|Árvores da floresta
+sys40_mp50_01106_m00:85|Árvores da floresta
+sys40_mp50_01106_m00:87|Árvores da floresta
+sys40_mp50_01106_m00:89|Arbustos
+sys40_mp50_01106_m00:91|Arbustos
+sys40_mp50_01106_m00:93|Arbustos
+sys40_mp50_01106_m00:95|Arbustos
+sys40_mp50_01106_m00:97|Arbustos
+sys40_mp50_01106_m00:99|Arbustos
+sys40_mp50_01106_m00:101|Arbustos
+sys40_mp50_01106_m00:103|Arbustos
+sys40_mp50_01106_m00:105|Árvores da floresta
+sys40_mp50_01106_m00:107|Árvores da floresta
+sys40_mp50_01106_m00:109|Árvores da floresta
+sys40_mp50_01106_m00:111|Árvores da floresta
+sys40_mp50_01106_m00:113|Arbustos
+sys40_mp50_01106_m00:115|Arbustos
+sys40_mp50_01106_m00:117|Arbustos
+sys40_mp50_01106_m00:119|Arbustos
+sys40_mp50_01106_m00:121|Árvores da floresta
+sys40_mp50_01106_m00:123|Árvores da floresta
+sys40_mp50_01106_m00:125|Árvores da floresta
+sys40_mp50_01106_m00:127|Árvores da floresta
+sys40_mp50_01106_m00:129|Arbustos
+sys40_mp50_01106_m00:131|Arbustos
+sys40_mp50_01106_m00:133|Arbustos
+sys40_mp50_01106_m00:135|Arbustos
+sys40_mp50_01106_m00:137|Arbustos
+sys40_mp50_01106_m00:139|Arbustos
+sys40_mp50_01106_m00:141|Arbustos
+sys40_mp50_01106_m00:143|Arbustos
+sys40_mp50_01106_m00:145|Floresta
+sys40_mp50_01106_m00:147|Floresta
+sys40_mp50_01106_m00:149|Floresta
+sys40_mp50_01106_m00:151|Floresta
+sys40_mp50_01106_m00:153|Floresta
+sys40_mp50_01106_m00:155|Floresta
+sys40_mp50_01106_m00:157|Floresta
+sys40_mp50_01106_m00:159|Floresta
+sys40_mp50_01106_m00:161|Floresta
+sys40_mp50_01106_m00:163|Floresta
+sys40_mp50_01106_m00:165|Floresta
+sys40_mp50_01106_m00:167|Floresta
+sys40_mp50_01106_m00:169|Floresta
+sys40_mp50_01106_m00:171|Floresta
+sys40_mp50_01106_m00:173|Floresta
+sys40_mp50_01106_m00:175|Floresta
+sys40_mp50_01106_m00:177|Floresta
+sys40_mp50_01106_m00:179|Floresta
+sys40_mp50_01106_m00:181|Floresta
+sys40_mp50_01106_m00:183|Floresta
+sys50_ef00_ak10:1|"Que... sensação boa..."
+sys50_ef00_ak10:3|"Isto parece um sonho."
+sys50_ef00_ak10:4|O ponteiro se mexeu.
+sys50_ef00_ak10:6|"...Hm?"
+sys50_ef00_ak11:7|"Destruiçãããããão!"
+sys50_ef00_ak11:9|"Guaah! Desse jeito, o mundo vai ser destruído?!"
+sys50_ef00_ak11:10|Em altíssima velocidade!
+sys50_ef00_ak11:12|"Mas não vou perder..."
+sys50_ef00_ak11:14|"Uoooooooooooooooooooooooos peitos vão salvar o mundooooo!!"
+sys50_ef00_ak11:16|"O quê... de onde vem um poder tão assustador?!"
+sys50_ef00_ak11:18|"Eu recito no meu coração..."
+sys50_ef00_ak11:20|"Peitos! Peitos! Peitos!"
+sys50_ef00_ak11:22|"Ficar repetindo um feitiço que seria cortado na versão de console...!"
+sys50_ef00_ak11:24|"Eu não vou perder... não!"
+sys50_ef00_ak11:26|"Os peitos não vão perder!"
+sys50_ef00_ak11:28|"Os peitos são a justiça!"
+sys50_ef00_ak11:30|"Os peitos vão salvar a Terra!"
+sys50_ef00_ak11:32|"Os peitos são o máximooooooooooooooooooooooooo!!"
+sys50_ef00_ak11:34|Nesse instante...
+sys50_ef00_ak11:35|A energia de quem ama peitos me envolveu.
+sys50_ef00_ak11:44|Homem
+sys50_ef00_ak11:45|"O coração que ama os peitos... não podemos perdê-lo!"
+sys50_ef00_ak11:47|"Quem é você?!"
+sys50_ef00_ak11:48|Era um homem que eu não conhecia.
+sys50_ef00_ak11:49|Homem
+sys50_ef00_ak11:50|"Vou te emprestar o meu poder!"
+sys50_ef00_ak11:52|"Obrigado... amante de peitos desconhecido!"
+sys50_ef00_ak11:55|Jovem
+sys50_ef00_ak11:56|"Parece que cheguei a tempo! Use o meu poder também...!"
+sys50_ef00_ak11:58|"E este... é um jovem desconhecido!"

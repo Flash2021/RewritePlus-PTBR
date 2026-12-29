@@ -1,0 +1,300 @@
+seen03001:3234||何もかもを忘れてしまっても、ただその事だけが残り続けた。|That is the only question which remains after everything else fades into gray nonexistence.
+seen03001:3235||不意に、指先に熱が宿る。|Suddenly, he feels warmth from his fingertips.
+seen03001:3236||身体は大きな幹を持った樹木だ。|His body has become a large trunk by now.
+seen03001:3237||その枝の一つが、変わる。|But a change is happening to one of his branches.
+seen03001:3238||…魔物だ。|...A familiar.
+seen03001:3239||そしてそれが、一人の少女の手に渡った。|And it falls into the hands of a little girl.
+seen03001:3240||桜の枝を元に、魔物を作った男。その娘との契約。|There was a man who made a familiar from a branch of the cherry blossom tree, and it formed a contract with his daughter.
+seen03001:3241||ちはやだった。|Chihaya.
+seen03001:3242||…世界は再生していた。|...The world had regenerated.
+seen03001:3243||解った気がする。|That much he knew.
+seen03001:3244||ガイアとか、ガーディアンとか…なんで滅びのことを知ってるかって言ったら、根本的に『前に在ったから』なんだ。|As to why Gaia and Guardian knew about the apocalypse... That was simple. It had all happened before.
+seen03001:3245||咲夜はその『前』の時の能力者で…。|Sakuya was an ability user from this "before"...
+seen03001:3246||そして今ここで、魔物として変わり果てた姿を晒しているんだ。|Now, he has been turned into a familiar.
+seen03001:3247||枝を通して、咲夜にはちはやの姿が映っていた。|Sakuya's branches reflect the time he spent with Chihaya.
+seen03001:3248||穏やかな日々だ。|They were happy days.
+seen03001:3249||ちはやは日々成長していく。|Chihaya grew up in those days.
+seen03001:3250||咲夜だった揺らぎは、それを眺めることで、少しずつ意識を取り戻していった。|His wavering existence grew more solid as he watched over her.
+seen03001:3251||ただ、自分がかつて何であったのか。|Still, he didn't know what he was.
+seen03001:3252||自分が守れなかったものはなんなのか。|And he didn't know what he failed to protect.
+seen03001:3253||心に深く刻み付けられた、『守れなかった』という記憶は、なんだったのか。|The only thing carved into his heart was the fact that he couldn't protect something.
+seen03001:3254||それすらも思い出せない。|That was the only memory he had left.
+seen03001:3255||ただ、見守りながら日々は過ぎていった。|But the days where he only stood watch came to an end.
+seen03001:3256||そして、悲劇は起こった。|And it ended with a tragedy.
+seen03001:3258|Chihaya|「何…？」|"What...?"
+seen03001:3260|Mother|「ちはや、危ないから…森の方まで、一人で行ける？」|"Chihaya, things are very dangerous right now... Can you go to the forest by yourself?"
+seen03001:3262|Chihaya|「なんで…？　私、お母さんといる…」|"But why...? I want to stay with you..."
+seen03001:3264|Mother|「ダメなの。言う事聞いて、お願い」|"You can't. Please, you have to listen to me."
+seen03001:3266|Chihaya|「やだ…なんか怖い…」|"I don't want to... I'm scared..."
+seen03001:3268|Mother|「ちはや…お願いだから…」|"Chihaya, please... I'm begging you..."
+seen03001:3270|Chihaya|「………」|"......"
+seen03001:3272|Chihaya|「…わかった」|"...Okay."
+seen03001:3274|Mother|「いい子ね…」|"That's a good girl."
+seen03001:3275||そう言って、母親はちはやを抱きしめる。|Chihaya's mother hugs her tight.
+seen03001:3277|Mother|「ちはや…」|"Chihaya..."
+seen03001:3279|Mother|「ごめんなさい。きっと、私とお父さんはあなたに謝らなきゃいけない」|"I'm sorry, honey. Your father and I have so much to apologize to you for."
+seen03001:3281|Mother|「もっと普通の子供として生まれてたなら…」|"If only you had been an ordinary child..."
+seen03001:3283|Chihaya|「お母さん？」|"Mom?"
+seen03001:3285|Chihaya|「……別に、私、普通……」|"But... I am normal..."
+seen03001:3287|Mother|「ちはや…」|"Chihaya..."
+seen03001:3289|Mother|「何かあったら、お父さんのくれた魔物を使ってね」|"If anything happens, use the familiar your father gave you."
+seen03001:3291|Chihaya|「………」|"......"
+seen03001:3293|Mother|「お父さんはあなたのこと心配してたけど、私はわかるわ。あなたにはそういう才能がある」|"I understand why your father is worried about you. You have the affinity."
+seen03001:3295|Chihaya|「ごめんなさい、もう…呼んでる…」|"I'm sorry... I already called it..."
+seen03001:3297|Mother|「…そう」|"...I see."
+seen03001:3299|Mother|「あなたは強いのね。少しくらいの魔物なら、何も影響がないくらいの力」|"You really are strong. I'm sure you can handle a powerful familiar with little to no effect."
+seen03001:3301|Mother|「…でも、それは貴方の身を守るために使うべきなの」|"...But you must only use that power to protect yourself."
+seen03001:3303|Mother|「……さあ、行って」|"...Now, go."
+seen03001:3305|Chihaya|「………」|"......"
+seen03001:3307|Mother|「行きなさい」|"Go, Chihaya."
+seen03001:3308||黙って頷き、駆け出す。|She quietly nods and leaves.
+seen03001:3309||ちはやは森を駆ける。|Chihaya makes for the forest.
+seen03001:3310||森の木々越しに、上がる煙を見る。|She turns back and sees smoke rising beyond the trees.
+seen03001:3312|Chihaya|「………」|"......"
+seen03001:3313||ちはやは眼を閉じた。|She closes her eyes.
+seen03001:3314||魔物越しに、村の状況を見たんだろう。|She sees what is happening in the village through her familiar.
+seen03001:3315||引き返す。|She turns back.
+seen03001:3317|Chihaya|「………」|"......"
+seen03001:3318||立ち止まる。|Stops.
+seen03001:3320|Chihaya|「逃げ、逃げ…なきゃ……」|"Run... I have to run..."
+seen03001:3321||手をかざす。|She holds up her hand.
+seen03001:3322||…俺の視点が浮き上がる。|...And my perspective comes back with it.
+seen03001:3323||呼び出された。|I'm being called back.
+seen03001:3324||そして、目の前には一人の男。|A man now stands in front of her.
+seen03001:3326|Man|「…魔物使い…」|"Summoner..."
+seen03001:3328|Chihaya|「……！！」|"...!"
+seen03001:3330|Man|「動くな」|"Don't move."
+seen03001:3332|Chihaya|「だ、誰…」|"Wh-Who..."
+seen03001:3334|Man|「………」|"......"
+seen03001:3335||男は手にした銃を構える。|The man aims his gun.
+seen03001:3337|Chihaya|「ひっ…」|"Eek..."
+seen03001:3339|Chihaya|「きゃあああぁぁーーっ！！！」|"Kyaaaa!"
+seen03001:3340||^|"...!"
+seen03001:3341||……！！|I move forward.
+seen03001:3342||俺は前に出る。 / ……いや、俺は記憶を見ているだけだ。|...Although I can only watch these memories.
+seen03001:3343||だけど、魔物も全く同じように行動をした。|But Chihaya's familiar moves like I would.
+seen03001:3344||銃弾を弾く。|The man fires.
+seen03001:3345||男が手に何かを構える。|He's holding something in his hand.
+seen03001:3346||…光球。|...A sphere of light.
+seen03001:3347||おそらく、何かしらのエネルギーの塊。|Probably some kind of energy attack.
+seen03001:3348||能力者だ。|An ability user.
+seen03001:3349||ちはやはそのまま走り去る。|Chihaya keeps running.
+seen03001:3350||そうだ、それでいい。|Good, that's it.
+seen03001:3351||視点の主は貧弱な魔物でしかない。|I'm seeing these memories through the eyes of a weak familiar.
+seen03001:3352||結局、ほんの数秒で光球を受け、体が崩れた。|It takes a few of those light spheres before dropping dead.
+seen03001:3353||…視点はまた、樹木へ戻る。|...My perspective shifts back to the tree.
+seen03001:3354||駆け寄る少女。|A little girl on the run.
+seen03001:3355||助けを求める。|Looking for help.
+seen03001:3356||誰にともなく。|While help is nowhere to be found.
+seen03001:3357||…目の前にして、木は考える。|...With her in front of him, the tree starts thinking.
+seen03001:3358||守れなかったもの…。|About the thing he couldn't protect...
+seen03001:3359||すでに忘れてしまった何か。|It was something he had forgotten.
+seen03001:3360||けれど。|And yet.
+seen03001:3361||今ここで思考している存在は、これを守らなければならない。|He feels that he should protect this thing that is in front of him.
+seen03001:3362||なぜなら、それだけを考え続けてきたから。|Because that is the only thought which has persisted.
+seen03001:3363||自分の枝で魔物を作った男の意識を、少しだけ感じた。|He can feel a trace of the man who made a familiar out of one of his branches.
+seen03001:3364||彼は、この少女を守りたいと願った。|That man wanted to protect this girl, too.
+seen03001:3365||不意に、身体を駆け巡る力。|Power courses through his body.
+seen03001:3366||意識が形になる。|His will takes shape.
+seen03001:3367||それは罪滅ぼしなのか。|It is as if he has been absolved of his sins.
+seen03001:3368||贖罪の為に、男は形を成したのか。|And though absolved, he once more takes the shape of a man to atone.
+seen03001:3369||それとも…少女の父の遺志に応えたのか。|Or perhaps... he was only responding to her father's wishes.
+seen03001:3370||ただ、枯れ果てた木は、急速に息吹を取り戻していく。|In any case, the withered tree is soon revitalized.
+seen03001:3371||そして…。|And then...
+seen03001:3373|Sakuya|「はじめまして。私の主」|"I am pleased to meet you, my master."
+seen03001:3375|Sakuya|「これからは、私があなたを守ります」|"I shall protect you from now on."
+seen03001:3376||記憶を失った男は、身を魔獣に変え…。|The man who had lost his memories turns into a familiar...
+seen03001:3377||再び守るためにその身を現世に取り戻した。|And returns to the world with something to protect.
+seen03001:3378||男は駆ける。|A man emerged.
+seen03001:3379||少女を脅かす存在を排除するために。|To dispose of the threat to the girl.
+seen03001:3380||男の力は圧倒的だった。|The man's power was overwhelming.
+seen03001:3381||光球を操る男は、いとも容易く血達磨になった。|The man with the light spheres immediately became a blood spatter.
+seen03001:3382||ちはやはそれを目撃する。|Chihaya saw it all.
+seen03001:3383||そのまま、気を失い、倒れる。|And then she fell, losing consciousness.
+seen03001:3384||目覚めたときには、記憶の一部を封じ込めてしまったようだった。|She had blocked off a part of her memories by the time she woke up.
+seen03001:3385||少女の前で、命を散らすことがないように。|The familiar then vowed never to display that sort of power in front of the girl again.
+seen03001:3386||膨大な力を持った魔獣は、その倫理を持って、少女に付き従う。|The powerful familiar continued serving the girl with that one tenet in mind.
+seen03001:3387||そして…。|And then...
+seen03001:3389|Kotarou|「あぁ…」|"Oh..."
+seen03001:3391|Kotarou|「なるほどね…」|"I see..."
+seen03001:3393|Kotarou|「お前、俺と一緒なんだな…」|"You really are like me..."
+seen03001:3395|Sakuya|「違いますよ。あなたが私と一緒なんです」|"Not quite. You are like ME."
+seen03001:3397|Sakuya|「…感じたんですよ。あなたは私の運命だと」|"...I felt it. That you are my fate."
+seen03001:3399|Kotarou|「…そりゃ」|"Well then..."
+seen03001:3401|Kotarou|「勝てねえや…」|"I can't beat that, can I...?"
+seen03001:3403||…ミドウ。 / やっぱりお前と同じ道じゃ、この先にはいけそうにないよ。|I don't think I can keep going down your path.
+seen03001:3405|Midow|『………フン』|"...Hmph."
+seen03001:3407|Midow|『くだらねえ死に方は俺がゆるさねえ…』|"Just don't die in a stupid way..."
+seen03001:3409|Midow|『どこまでも、どこまででもだ…てめえは苦しみ続けて歩めよ…』|"You'll suffer with every step you take on this path... but you better keep moving..."
+seen03001:3411||………。 / …あいつの声は、もう響かなかった。|...I can't hear his voice anymore.
+seen03001:3412||それが、俺の幻想なのか、あいつ自身の幻影なのかわからないけど…。|I don't know if he was haunting me or a figment of my imagination...
+seen03001:3413||生き抜いて見せろ、と。|...but he was telling me to survive.
+seen03001:3415|Kotarou|（…生かしてくれたのか、あいつが…）|(...I guess he's letting me go...)
+seen03001:3417|Chihaya|「瑚太朗っ！！」|"Kotarou!"
+seen03001:3419|Kotarou|「わり…俺…」|"Sorry, I..."
+seen03001:3421|Chihaya|「よかった…本当によかった…！！」|"Oh, thank god...!"
+seen03001:3422||ちはやが泣いている。|Chihaya is crying.
+seen03001:3423||俺が泣かせたんだ。|And I'm the one who made her cry.
+seen03001:3424||ごめんな…。|I'm sorry...
+seen03001:3425||…そこで、意識が途絶えた。|...Then, my consciousness cuts out.
+seen03001:3429||…私に支えられて、瑚太朗は眠り始める。|...Kotarou falls asleep in my arms.
+seen03001:3431|Chihaya|「瑚太朗…」|"Kotarou..."
+seen03001:3433|Sakuya|「心配要りません…おそらく、全身の強化と力の放出で一時的に弱っているだけかと…」|"Don't worry... He's probably temporarily weakened after having enhanced himself to the brink..."
+seen03001:3435|Chihaya|「そうですか…」|"I see..."
+seen03001:3437|Sakuya|「先に、ちはやさんにお返しします…」|"In any case, I need to return something to you..."
+seen03001:3439|Chihaya|「あ、そうですね…」|"Oh, right..."
+seen03001:3440||咲夜の手に触れる。|Sakuya touches my hand.
+seen03001:3441||…再契約。|...Contract renewal.
+seen03001:3442||さっきの力を、また私に。|The power from before returns to my body.
+seen03001:3444|Chihaya|「瑚太朗って、重かったんですね」|"Kotarou is quite heavy."
+seen03001:3446|Chihaya|「私一人じゃ…」|"I can't carry him by myself..."
+seen03001:3448|Sakuya|「………」|"......"
+seen03001:3450|Chihaya|「まあ、もう軽いですけど」|"Well, he feels much lighter now."
+seen03001:3451||ふと気付く。|Then, I notice something.
+seen03001:3453|Chihaya|「そういえば、篝さんはどこに？」|"By the way, where's Kagari?"
+seen03001:3455|Kagari|「………」|"......"
+seen03001:3456||隅っこにじっとしていた。|She's watching us from a corner.
+seen03001:3458|Chihaya|「あ、あんなところに…」|"Wh-What are you doing there...?"
+seen03001:3459||じっとこの戦いを見ていたんだろうか。|She must've seen the entire thing.
+seen03001:3461|Kagari|「………」|"......"
+seen03001:3462||なんだか不満げな顔だった。|She doesn't look impressed, somehow.
+seen03001:3464|Chihaya|「…どうするんです、そっちのお二人は」|"...What will the two of you do?"
+seen03001:3466|Sizuru|「………」|"......"
+seen03001:3467||静流が西九条さんを見る。|Sizuru looks at Nishikujou.
+seen03001:3469|Nishikujou|「…私は…」|"I..."
+seen03001:3471|Nishikujou|「何をやっていたんだろう…」|"What have I been doing...?"
+seen03001:3473|Sizuru|「とーか…」|"Touka..."
+seen03001:3475|Chihaya|「よくわかりませんけど…」|"I don't quite understand, but..."
+seen03001:3477|Chihaya|「多分、二人とも…あなたたちのやっていたことって、間違いじゃないと思うんです」|"I don't think... what you are doing is wrong."
+seen03001:3479|Chihaya|「ただ、多分…」|"However..."
+seen03001:3481|Chihaya|「物事って、ひとつじゃないんですよね」|"There's so much to life, isn't there?"
+seen03001:3483|Chihaya|「瑚太朗だってそうです」|"Kotarou is the same."
+seen03001:3485|Chihaya|「正しいことが間違ってるってことだってあるんじゃないんでしょうか…」|"Maybe what you think is right is actually wrong..."
+seen03001:3487|Nishikujou|「………」|"......"
+seen03001:3489|Sizuru|「変な説教だ」|"That's a weird lecture."
+seen03001:3491|Chihaya|「私、馬鹿ですから…そういうことしか言えないんですよ」|"I'm not very bright... so that's the best I can come up with."
+seen03001:3493|Nishikujou|「………」|"......"
+seen03001:3495|Sizuru|「コタロー、手当てする」|"I'm going to help Kotarou."
+seen03001:3497|Sizuru|「いいか」|"Is that okay?"
+seen03001:3499|Nishikujou|「…私に返事を求めるべきじゃない」|"...Don't look to me for an answer."
+seen03001:3501|Nishikujou|「今正しいのは、きっとあなた自身のしたいこと」|"Following your conscience would be the right thing to do now."
+seen03001:3503|Sizuru|「うん」|"Okay."
+seen03001:3505|Nishikujou|「…教師としては失格ね、私」|"...I'm a failure of a teacher."
+seen03001:3506||静流が歩み寄り、瑚太朗に手をかざす。|Sizuru comes closer and lays her hands on Kotarou.
+seen03001:3508|Kotarou|「ん…」|"Ungh..."
+seen03001:3510|Sizuru|「平気だ。すぐ治る」|"He'll be fine. He'll heal soon."
+seen03001:3512|Sakuya|「………」|"......"
+seen03001:3514|Sizuru|「痛そうだな。そっちも…」|"You look like you're in pain, too..."
+seen03001:3516|Sakuya|「いえ…」|"No..."
+seen03001:3518|Sakuya|「へいき……です…」|"I'm... all right..."
+seen03001:3520|Sizuru|「！？」|"...?!"
+seen03001:3522|Chihaya|「咲夜！？」|"Sakuya?!"
+seen03001:3524|Sizuru|「変だ…傷が治ってない…！！」|"How... His wounds aren't closing...!"
+seen03001:3526|Chihaya|「咲夜ーっ！！」|"Sakuya!"
+seen03001:3528||…目が覚める。|...I wake up.
+seen03001:3529||ベッドだ。|I'm in bed.
+seen03001:3531|Kotarou|「何度目だ…」|"How many times has it been now..."
+seen03001:3532||けど、今度は周りに誰もいない。|Only this time, no one is around to greet me.
+seen03001:3534|Kotarou|「……？」|"...?"
+seen03001:3535||身体は動く。|I can move my body.
+seen03001:3536||廊下に出てみることにした。|So I walk into the hallway.
+seen03001:3537||…静かだ。|...It's quiet.
+seen03001:3538||正面の薄く開いたドアの隙間から、光が漏れている。|I see light coming from a slightly open door.
+seen03001:3539||ここに誰かいるみたいだ。|Someone is inside.
+seen03001:3541|Kotarou|「………」|"......"
+seen03001:3543|Pani|「あ、瑚太朗さん…」|"Oh, Kotarou..."
+seen03001:3545|Chihaya|「起きたんですか」|"You're up."
+seen03001:3547|Kotarou|「うん」|"Yeah."
+seen03001:3549|Chihaya|「平気です？」|"Are you feeling all right?"
+seen03001:3551|Kotarou|「もう平気」|"I am now."
+seen03001:3553|Kotarou|「…どうしたんだよ」|"...What happened?"
+seen03001:3554||ベッドを見る。|I glance at the bed.
+seen03001:3555||…咲夜が寝ていた。|...Sakuya is asleep.
+seen03001:3557|Gil|「死んじゃいねえ。今は寝てるだけだよ」|"He's not dead. Just asleep."
+seen03001:3559|Kotarou|「なんでまた」|"What happened to him?"
+seen03001:3561|Gil|「なんかなぁ…」|"It's like..."
+seen03001:3563|Pani|「このあたりの大地の力が急速に弱まってるような…」|"There was a sudden drop in the energy of the land..."
+seen03001:3565|Gil|「俺たちも、力吸い取られてくみたいでさぁ…」|"It's hard for us to absorb energy from the environment..."
+seen03001:3567|Kotarou|「………！！」|"...!"
+seen03001:3568||窓の外を見る。|I look outside the window.
+seen03001:3569||…落ち葉が舞っていた。|...Leaves are falling.
+seen03001:3570||秋だから？|Because it's autumn?
+seen03001:3571||いや…風祭じゃ、もっと葉の散る季節は遅いはず…。|No... The leaves dry up later in Kazamatsuri...
+seen03001:3573|Kotarou|「会長だ…！！」|"It's Prez...!"
+seen03001:3574||会長がエネルギーを集めてるって話だった。|They said that Prez was gathering energy.
+seen03001:3576|Kotarou|「なんでこんなこと…！」|"Why is this happening...?!"
+seen03001:3578|Chihaya|「瑚太朗…」|"Kotarou..."
+seen03001:3580|Kotarou|「心配すんな…会長とっ捕まえて止めさせる」|"Don't worry... We'll get Prez and put a stop to this."
+seen03001:3582|Kotarou|「そうすりゃ元にもどんだろ？」|"Things will go back to normal then, right?"
+seen03001:3584|Gil|「………」|"......"
+seen03001:3586|Kotarou|「ぎる？」|"Gil? You okay?"
+seen03001:3588|Gil|「ああ。平気。だいじょぶ」|"Huh? Yeah, sure. I'm fine."
+seen03001:3590|Pani|「多分、この異常の原因がどこかにあるなら、それを止めれば…」|"If we can find the source of the anomaly, we can put a stop to it..."
+seen03001:3592|Kotarou|「そうか」|"Right."
+seen03001:3594|Kotarou|「行こう」|"Let's get going."
+seen03001:3596|Chihaya|「…はい」|"...All right."
+seen03001:3598|Gil|「待てって、オレも連れてけよ」|"Hold on, aren't you taking me with you?"
+seen03001:3600|Gil|「…相棒じゃん、オレ」|"...We're partners, right?"
+seen03001:3602|Kotarou|「相棒ねぇ」|"Partners..."
+seen03001:3604|Gil|「クリボイログのときとか、オレ役に立ったろ」|"I was very useful in the Krivoy Rog fight."
+seen03001:3606|Gil|「平気。オレだって役に立つよ」|"I promise you won't regret bringing me."
+seen03001:3608|Kotarou|「…わかったよ」|"...Fine."
+seen03001:3610|Kagari|「………」|"......"
+seen03001:3611||篝も立ち上がる。|Kagari stands up.
+seen03001:3613|Kotarou|「何だ、おまえも来るのか？」|"You wanna come with, too?"
+seen03001:3615|Kagari|「…駄目だ」|"...No."
+seen03001:3617|Kotarou|「ん？」|"Huh?"
+seen03001:3619|Kagari|「お前達では、駄目だ」|"You people can't do it."
+seen03001:3621|Kagari|「…私の役目は終わり」|"...My role has been served."
+seen03001:3623|Kagari|「せめて、最後は決断者の下へ…」|"Now, I must return to the one who decides..."
+seen03001:3625|Kotarou|「なんだ、何言ってんだ…」|"What are you talking about...?"
+seen03001:3626||がら、と篝は窓を開ける。|She opens a window.
+seen03001:3627||そしてそこから飛び降りた。|And jumps out.
+seen03001:3629|Kotarou|「あっ」|"Ah."
+seen03001:3631|Chihaya|「篝さんっ！？」|"Kagari?!"
+seen03001:3632||窓に駆け寄るが、辺りに姿は見当たらない。|We rush towards the window, but she is nowhere to be found.
+seen03001:3634|Kotarou|「どういうことだよ…」|"What was that about...?"
+seen03001:3636|Chihaya|「さ、さぁ…」|"I don't know..."
+seen03001:3638|Gil|「帰ったんじゃねえかな」|"I guess she went home."
+seen03001:3640|Kotarou|「帰ったって？」|"Went home where?"
+seen03001:3642|Pani|「決断者って言ってましたわよね」|"She said something about the one who decides."
+seen03001:3644|Pani|「彼女が滅びを起こさない、って決めた記憶の元へ向かったんじゃないかしら」|"If she's not going to bring the apocalypse, then maybe she returned to the one whose memories made that happen."
+seen03001:3646|Kotarou|「会長か」|"Prez?"
+seen03001:3648|Pani|「よくわかりませんけど、心当たりがあるなら」|"I don't know, but that would be my guess."
+seen03001:3650|Kotarou|「好都合だ。どうせ行かなきゃいけない場所だもんな」|"Great. We have to go see her anyway."
+seen03001:3652|Gil|「うし…行くか」|"Well, let's get going."
+seen03001:3654|Kotarou|「おう」|"Yeah."
+seen03001:3655||…にわかに重大な局面になってきた気がする。|...Things have become dreadfully serious all of a sudden.
+seen03001:3656||けど、不思議とプレッシャーや不安はなかった。|And yet, I feel no pressure or anxiety.
+seen03001:3657||やれるだけやる。思う様暴れてやる。|I'm just going to do what I can. Even if it's just making a mess of things.
+seen03001:3658||それだけだった。|That's all.
+seen03001:3659||家を出ると。|We leave the house.
+seen03001:3661|Kotarou|「ん」|"Hm."
+seen03001:3662||見知った顔が歩いてくる。|A familiar face crosses our path.
+seen03001:3664|Kotarou|「吉野」|"Yoshino."
+seen03001:3666|Yoshino|「丁度いい。呼ぶ手間が省けた」|"Perfect. Saved me the trouble of calling you out."
+seen03001:3668|Kotarou|「なんだ、こんな夜に…なんか用か？」|"What do you want? Why are you here so late...?"
+seen03001:3670|Yoshino|「こっちの台詞だ。なんかこれから用か」|"I could ask the same. Running some errands?"
+seen03001:3672|Kotarou|「いや…」|"Not exactly..."
+seen03001:3674|Yoshino|「…ちッ」|"...Tsk."
+seen03001:3676|Yoshino|「オレにゃどうしようもねえことかよ…」|"Nothing I can do to help, is there?"
+seen03001:3678|Kotarou|「そうだな…」|"Yeah..."
+seen03001:3680|Kotarou|「正直、どうしようもない」|"Unfortunately, that's the case."
+seen03001:3682|Chihaya|「吉野君、手伝いに来てくれたんです？」|"You came to help us?"
+seen03001:3684|Yoshino|「ざけんな。何が悲しくて、オレがテメエらなんかと…」|"As if. Who would be pathetic enough to want to help you...?"
+seen03001:3686|Kotarou|「心配すんな。きっと帰ってくるさ」|"Don't worry, we'll make it back alive."
+seen03001:3688|Yoshino|「あぁ！？　誰がてめえを心配して帰りなんざ待つか！！」|"Hah! Like anyone would worry or wait for your return!"
+seen03001:3690|Kotarou|「まあ、この前言ってたじゃん。俺らを待ってくれる人ってやつもいるだろ」|"Come on, you're the one who said that there are people waiting for us."
+seen03001:3692|Yoshino|「ちッ…」|"Tch..."
+seen03001:3694|Yoshino|「てめえはやっぱりムカつく。一発ブン殴ってやらなけりゃ、気がすまねえ」|"Being around you just pisses me off. I feel like I have to punch you every time we talk."
+seen03001:3696|Kotarou|「…殴られとくか？」|"...You want a shot?"
+seen03001:3697||自分の頬を指す。|I point to my cheek.
+seen03001:3699|Yoshino|「ざけんな。今度でいい」|"Screw you. I'll do it later."
+seen03001:3701|Kotarou|「今度は殴るんか…」|"Guess I'll have to make it back..."
+seen03001:3703|Yoshino|「殴られにきやがれ、クソヤロー」|"You owe me a punch, asshole."
+seen03001:3705|Kotarou|「ああ」|"Sure."
+seen03001:3707|Yoshino|「…じゃあ、どこへなりとも行っちまいな」|"Go on, then. You got somewhere you need to be, don't you?"
+seen03001:3709|Kotarou|「うん、行ってくる」|"Sure do."
+seen03001:3711|Yoshino|「ちッ…くだらねえ…」|"Tch... So stupid..."
+seen03001:3713|Yoshino|「心底くだらねえ…」|"So damn stupid..."
+seen03001:3714||…歩いていく吉野の背中を眺める。|...I watch Yoshino as he walks away.

@@ -1,0 +1,300 @@
+seen01112:432||未熟な思考…|I'm being a child.
+seen01112:433||わかっている。|I know that.
+seen01112:434||わかっちゃいるが…|I know that, but...
+seen01112:435||たった数年。|Just for a few years...
+seen01112:436||せめて卒業までは一緒にいたいというささやかな欲求さえも、否定されてしまうのか？|Can't I be allowed this one thing for a few short years, just until I graduate?
+seen01112:438|Kotarou|「…捜しに行こう」|"...Let's go look for her."
+seen01112:440|Kotori|「え？」|"Eh?"
+seen01112:442|Kotarou|「井上。俺たちが捜索する」|"Inoue. We can search for her."
+seen01112:444|Akane|「捜索隊はまだ活動しているから、見つかったら問題の重ね掛けになってしまうわよ？」|"The search party is still operating, so we'll only end up getting in more trouble if they find us."
+seen01112:446|Kotarou|「打ち切られるんでしょ？　あの森の広さなら、引き返してくる捜索隊に出くわしさえしなきゃ、奥はその心配はないはずだ」|"But just until tomorrow, right? Besides, given the size of that forest, we'd probably only run into them when they're heading back, so there'd be nothing to worry about if we went deeper."
+seen01112:448|Lucia|「理屈では可能だろうが…」|"The logistics are not entirely impossible, but..."
+seen01112:450|Kotori|「大人たちが見つけられなかったものを、あたしたちが見つけられる？」|"Will we be able to find something that even the adults couldn't?"
+seen01112:452|Kotarou|「わからない…けどチャンスがあるなら、挑みたい」|"I don't know, but there's a possibility. I want to bet on it."
+seen01112:454|Kotarou|「もし俺たちが井上を発見できたら…どうです？」|"What would happen if we discovered Inoue ourselves?"
+seen01112:456|Akane|「…手柄、ということにはなるでしょうね」|"...I suppose we would receive the credit."
+seen01112:458|Akane|「というか、そうするしかないんじゃなくて？　学校側も」|"I mean, the school wouldn't really have a choice."
+seen01112:460|Kotarou|「オカ研は？　手柄を掲げて、存続を認めさせることは…」|"What about the ORS, then? Would that mean we could continue as we were?"
+seen01112:461||朱音はため息をつく。|Akane sighs.
+seen01112:463|Akane|「…可能」|"...It's possible."
+seen01112:465|Kotarou|「皆の衆、いかがか？」|"What do you think, everyone?"
+seen01112:467|Kotarou|「明日の夕方に捜索打ち切りだとして…俺たちが帰るのは、最低でも夜になるけど」|"They're giving up the search tomorrow evening, so it probably means we'd only be coming home at night even in the best case."
+seen01112:468||皆に向き直る。|I face everyone.
+seen01112:470|Sizuru|「私はコタローを手伝う」|"I will help."
+seen01112:472|Lucia|「夜に森に入って、二重遭難になったらどうする？」|"What if we end up getting lost wandering the forest at night?"
+seen01112:474|Kotarou|「そうならないよう計画を立てる」|"I'll make a plan so that doesn't happen."
+seen01112:476|Kotarou|「できるような気がするんだ…」|"I feel like I can do it."
+seen01112:478|Kotarou|「宿泊の準備をしていく。一泊前提だな」|"Make sure to bring stuff to spend the night camping outside."
+seen01112:480|Kotori|「瑚太朗君、ここは女の子ばっかりなんだよ？」|"Kotarou, you might not have noticed, but we're all girls here."
+seen01112:482|Kotarou|「う…いざとなったら、探索自体は俺ひとりでもいいんだけどさ…」|"Uh... If worst comes to worst, I'll do the actual searching on my own."
+seen01112:484|Kotarou|「それ以外の協力はしてくれるだろ？」|"But will you cooperate with me on other fronts?"
+seen01112:486|Chihaya|「ううん…」|"Hmm..."
+seen01112:488|Akane|「…止めても無駄なのでしょうね」|"It doesn't look like there's any use trying to stop you."
+seen01112:490|Kotarou|「あいすみません」|"Sorry about that."
+seen01112:492|Sizuru|「コタローが行くというなら、私も行く」|"If Kotarou is going, I'm going, too."
+seen01112:494|Lucia|「私も構わない。親もうるさくないしな」|"I don't mind. My parents won't complain anyway."
+seen01112:496|Chihaya|「私も大丈夫だと思います」|"I think I should be able to go."
+seen01112:498|Kotori|「あたしも手伝えるけど」|"I can try to help, but..."
+seen01112:500|Kotarou|「…感謝」|"...Thanks."
+seen01112:501||そうと決めれば、することは多い。 / 装備の検討。|Now that it's decided, there's a whole load of stuff to take care of.
+seen01112:502||計画の立案。|Equipment.
+seen01112:503||^|Plans.
+seen01112:504||情報の収集。|Information.
+seen01112:505||皆で分担してあたることになるだろう。|I'll have to distribute those tasks amongst the members.
+seen01112:506||もし計画が成功すれば、オカ研を存続させることもできる。|Success means the preservation of the ORS itself.
+seen01112:507||希望が出てきた。|I can finally see some hope.
+seen01112:508||それに気がかりな井上の件にも、これで手がとどく。|I'll be able to rest easy again if we can just find Inoue.
+seen01112:510|Akane|「…天王寺、ひとつだけ理解しておかねばならないことがあるわ」|"...Tennouji, there is one thing you have to understand before everything else."
+seen01112:512|Kotarou|「はい」|"Yes?"
+seen01112:513||どんな言葉だって飲み込んでみせるさ、と意気込む。|I ready myself for anything.
+seen01112:515|Akane|「井上という女生徒の…遺体を見つけるという可能性」|"There is a high possibility we will only find the dead body of your friend."
+seen01112:517|Kotarou|「………………」|"......"
+seen01112:519|Akane|「わかって？」|"You understand?"
+seen01112:521|Kotarou|「…覚悟は、しておきます」|"...I'll prepare myself for that."
+seen01112:522||すでに覚悟したつもりが、想像以上に胸に来た。|I thought I already had, but the thought still slams my heart like a speeding truck.
+seen01112:523||認識が甘かったせいか。 / 忘れてはならない、現実の残酷さ。|I'm still underestimating the gravity of the situation at a fundamental level.
+seen01112:524||希望があれば、つらい現実も対になって存在する。|I can't let myself forget the cruelty of the world.
+seen01112:525||このくじは、どちらかしかない。|Hope exists in tandem with brutal reality.
+seen01112:526||乏しい希望に向かって邁進した時、人は必ずどっちかの結末を引くことになるのだ。|It's one or the other.
+seen01112:527||^|Following a faint hope inevitably leads you to one of two outcomes.
+seen01112:528||俺たちがつかむのが希望か、それとも過酷な現実か…|Will it be hope or cruel reality that we face at the end of our path?
+seen01112:529||明日、そいつと向き合うことになる。|It should all become clear tomorrow.
+seen01112:530||放課後、部室に顔を出す。|I drop by the club room after school.
+seen01112:532|Kotarou|「ちーす」|"Hey."
+seen01112:535|Kotarou|「誰もいねぇ…？」|"No one's here...?"
+seen01112:536||^|Duh.
+seen01112:537||そりゃそうだ。 / 昼に活動自粛を言い渡されたばっかりだ。|Our activities were suspended earlier this afternoon.
+seen01112:539|Kotarou|（無意識ってやつは…）|(It's hard to break out of an old habit.)
+seen01112:541|Sakuya|「いますよ」|"I am here."
+seen01112:542||後ろから声を掛けられる。|I hear a voice from behind me.
+seen01112:544|Sakuya|「こんにちは、与太郎君。ご機嫌はいかがですか」|"Hello, Yotarou. How does the day find you?"
+seen01112:546|Kotarou|「びびるわ…普通に登場しろよ」|"I'm startled right now. Can't you appear like a normal person?"
+seen01112:548|Sakuya|「これは失礼」|"My apologies."
+seen01112:550|Kotarou|「で、なんであんたがまた来てんの」|"Well, what the hell are you doing here?"
+seen01112:551||ちはやもいないのに。|Chihaya is nowhere in sight.
+seen01112:553|Sakuya|「都合のいい場所がここでしたので」|"This looked like a convenient place."
+seen01112:555|Kotarou|「都合って何の？」|"Convenient for what?"
+seen01112:557|Sakuya|「実は調査のネタを持ってきたのです」|"I brought you a lead to investigate."
+seen01112:559|Kotarou|「…はあ」|"...Okay?"
+seen01112:561|Sakuya|「最近ここいらに時速１００キロで住宅街を駆け抜けていくという１００キロババアという妖怪が出没するとか」|"I have heard that a youkai named 100 km Grandma has been seen racing along the streets of one of our residential districts at a speed of 100 km/h."
+seen01112:563|Kotarou|「都市伝説だから。ガセもいいとこだから」|"That's an urban legend. A dud in the making if I've ever heard one."
+seen01112:565|Sakuya|「ではこちらのハイウェイに出没すると噂のジェットババアはいかがです？」|"Then how about the Jet Grandma that was spotted on the highways instead?"
+seen01112:567|Kotarou|「いや今まで色々やってきて、そんなババア影も形も見あたらねえよ」|"No, uh... I've been looking for these kinds of rumors all over town, but I haven't had any luck."
+seen01112:569|Sakuya|「…そうですか」|"...I see."
+seen01112:571|Kotarou|「なんなんだ突然」|"What's up with you today?"
+seen01112:573|Sakuya|「ぜひこちらの調査に回って欲しかったのですが」|"I would have really liked you to focus on my suggestions."
+seen01112:575|Sakuya|「アホの与太郎君ならきっと食いついてくると思ったのですが、残念です」|"It sounded like good bait for an empty-headed fool like yourself. It's truly unfortunate."
+seen01112:577|Kotarou|「お前俺をどんだけ見くびってんだ」|"Just how much of an idiot do you take me for?"
+seen01112:579|Sakuya|「まあ、それは瑣末なことですね」|"Well, that is a trifling matter hardly worthy of discussion."
+seen01112:580||ふう、と息を吐く。|He exhales.
+seen01112:582|Sakuya|「…では、真面目な話をしましょう」|"...All right. Let's be serious for a little while, then."
+seen01112:584|Kotarou|「ふざけてたのはお前だろ」|"You're the one who was fooling around here."
+seen01112:586|Sakuya|「穏便に話を進めたかった」|"I merely wanted to settle this matter peacefully."
+seen01112:588|Sakuya|「…不本意です。こういった話をするのは」|"It's... not something I wanted to discuss."
+seen01112:590|Kotarou|「何それ…」|"Huh? What are you..."
+seen01112:592|Sakuya|「真面目な話です」|"I'm being serious for a change."
+seen01112:594|Kotarou|「………」|"......"
+seen01112:595||…なんとなく、こいつと初めて会ったときのことを思い出した。|...This reminds me of the first time I met him.
+seen01112:596||厳かな氷の雰囲気だ。|The cold air of intimidating solemnity.
+seen01112:597||いつものふざけた雰囲気は、一瞬にしてどこかへ消えてしまった。|His laid-back attitude vanishes instantly, as though never having been there to begin with.
+seen01112:599|Sakuya|「単刀直入に言いましょうか」|"I will be as straightforward as I can."
+seen01112:601|Sakuya|「今すぐこの部活での活動を止めてください」|"Cease all activities of this club at once."
+seen01112:603|Kotarou|「…は？」|"...Huh?"
+seen01112:605|Sakuya|「いや…活動自体を中止する必要はない。調査の指針を別に向けてください」|"No... You are free to continue your games as long as you change the target of your investigation to something else."
+seen01112:607|Sakuya|「これ以上首を突っ込んだところでロクな結果は待っていません」|"Nothing good will come from sticking your nose in this matter any further."
+seen01112:609|Kotarou|「…なんだよそれ」|"...What's that supposed to mean?"
+seen01112:610||要するに。|In short...
+seen01112:611||無駄だから止めろって忠告か？|He's telling me to give up because it's all useless anyway?
+seen01112:613|Kotarou|「やだよ。人一人失踪してるんだ。探さなきゃいけないし」|"No way. A friend of mine has gone missing. I've got to find her."
+seen01112:615|Kotarou|「お前が言うような結果にはならない」|"I won't let this end in failure."
+seen01112:617|Sakuya|「…その方がなお悪い。あなたが本当に無能だったら良かったのですが」|"...That's even worse. I wouldn't even have to do this if you were truly incompetent, but..."
+seen01112:619|Kotarou|「…なにその『本当に無能』って」|"Hey, that sounded almost like I seem incompetent."
+seen01112:621|Sakuya|「最後の警告です」|"This is my last warning."
+seen01112:623|Sakuya|「もしあなたが今の生活を気に入っているとしたら」|"If you are truly fond of the life you've built for yourself over the past few months..."
+seen01112:625|Sakuya|「これ以上進めるべきではない」|"You should not press this issue any further."
+seen01112:627|Kotarou|「…なんだよ、それ」|"...What the hell are you going on about?"
+seen01112:629|Sakuya|「ちはやさんの手前、私には強制的にこの活動を止める権限はありません」|"I lack the authority to put a stop to your investigation with Lady Chihaya on your team."
+seen01112:631|Sakuya|「ですから、警告です」|"As such, this is just a warning."
+seen01112:633|Kotarou|「ざけんな」|"Piss off!"
+seen01112:635|Kotarou|「ちはやが止める気ないんだったら、俺だってお前にどうこう言われたって止める気はねえ」|"If you can't talk Chihaya out of it, you'll have even less success with me, okay?!"
+seen01112:636||こいつに対して、いつもと違う憤りを感じた。|I feel a different kind of anger well up in me.
+seen01112:637||なにか、大事なものをバカにされた気がしたからだ。|He's ridiculing something deeply important to me.
+seen01112:638||今が大事なら進めるべきじゃない？|Isn't it precisely because I cherish this life I've built that I have to press onward right now?
+seen01112:639||俺は大事だからこそ、進めなきゃいけないのに。|I have to do this to preserve it, not the other way around.
+seen01112:641|Sakuya|「…そうですね。ちはやさんにしても、おそらく同じ返答をなさるでしょう」|"...Indeed. I imagine I would receive the same kind of answer from Lady Chihaya, as well."
+seen01112:643|Kotarou|「そうだろうよ」|"'Course you would."
+seen01112:644||失われるのなんて、一瞬なんだ。|It only takes a single moment to lose something, no matter how important.
+seen01112:645||ちはやは、それを目にしたことがないんじゃないだろうか。|Chihaya probably has yet to witness such an event in her life.
+seen01112:646||…だからこそ、ちはやのためにも…。|As such, for her sake as well, I have to...
+seen01112:648|Kotarou|「………」|"......"
+seen01112:649||あいつのために？|For her sake...?
+seen01112:650||…いやいや。|...What on earth am I even saying?
+seen01112:652|Kotarou|「とにかく、行くのをやめる気はない」|"Anyway, I'm not turning back, and that's final."
+seen01112:654|Sakuya|「やはり君は私の運命だったのですよ」|"It seems we were connected by fate after all."
+seen01112:656|Kotarou|「気持ちわりいこと言うんじゃねえよ…」|"What the hell kind of nasty thing are you saying now?"
+seen01112:658|Kotarou|「今の俺は笑えねえぞ」|"I'm not in the mood for jokes."
+seen01112:660|Sakuya|「笑ってもらっては困ります」|"I am not trying to make you laugh."
+seen01112:662|Sakuya|「…そうですか。仕方ありませんね」|"...I suppose I have no choice."
+seen01112:664|Kotarou|「わかったらとっととけえれ」|"If that's so, then you can get out of my way."
+seen01112:666|Sakuya|「そうさせていただきましょうか」|"I shall do that if it pleases you."
+seen01112:667||ドアへ向かって歩いていく。|I begin walking to the door.
+seen01112:669|Sakuya|「ああ、瑚太朗君」|"Ah, Kotarou."
+seen01112:671|Kotarou|「こたろ…ああ？」|"It's Kota... Wait, what?"
+seen01112:672||あってる。|He actually said it right.
+seen01112:674|Sakuya|「お気分を害したようで、申し訳ありません」|"I am deeply sorry for offending you."
+seen01112:676|Sakuya|「…ただ、私はちはやさんのお付きです。そこはご理解いただきたい」|"However, I am dutybound to protect Lady Chihaya. I would like you to understand that."
+seen01112:678|Kotarou|「ちはや？」|"Chihaya?"
+seen01112:681|Kotarou|「待った」|"Wait."
+seen01112:683|Sakuya|「なんでしょう」|"What is it?"
+seen01112:685|Kotarou|「…進めたら、ちはやが危ないとか？」|"...Are you saying I'll be putting Chihaya in danger if I go through with my plan?"
+seen01112:687|Sakuya|「ちはやさんに危険なことは何ひとつありません」|"There is no danger for Lady Chihaya whatsoever."
+seen01112:689|Sakuya|「この私が守りますから」|"Because I will be there to protect her."
+seen01112:691|Kotarou|「…はあ」|"Haah..."
+seen01112:693|Sakuya|「もし、ですね」|"However..."
+seen01112:695|Sakuya|「…今のあなたの力に不安があるなら、それなりの準備を」|"If you are not confident in your strength, I would advise you to make necessary preparations ahead of time."
+seen01112:697|Kotarou|「準備って何よ」|"What preparations?"
+seen01112:699|Sakuya|「さあ？　これから危険なことをするわけですから、危険に対し必要なことでしょう」|"I wouldn't know. You are about to embark on a dangerous quest, and as such, I believe there may be certain things you can prepare."
+seen01112:701|Sakuya|「念のために言っておきます。私はちはやさん以外のために動くことは…」|"Just in case, you should know that it is unlikely I would put myself at risk for someone other than Lady Chihaya."
+seen01112:703|Sakuya|「………」|"......"
+seen01112:705|Sakuya|「まあ少々例外はありますが、基本的にありません」|"There are exceptions, but I would advise you not to rely on them."
+seen01112:707|Kotarou|「なんすかそれ」|"What's that supposed to mean...?"
+seen01112:709|Sakuya|「では」 / ドアの開閉の音。|"I shall excuse myself."
+seen01112:710||…次の瞬間、古びた時計の針の音が聞こえ始めた。|The door closes.
+seen01112:711||^|...I listen to the ticking of the clock for a while.
+seen01112:712||静寂だ。|Complete silence overtakes the room.
+seen01112:714|Kotarou|「………」|"......"
+seen01112:715||なんなんだ…。|What the hell was that all about?
+seen01112:717|Kotarou|「止めるべきなのか？」|"Should I quit now?"
+seen01112:718||呟く。 / 応えはない。|I mutter to myself.
+seen01112:719||…止めるわけにはいかない。|But I receive no answer.
+seen01112:720||^|...I can't do that.
+seen01112:721||俺にだって、守りたいものはあるんだから。|He's not the only one with things to protect.
+seen01112:723|Voice|「ぎゃああぁーーーっ！！！」|"Gyaaaaaaaaaa...!!!"
+seen01112:725|Kotarou|「………」|"......"
+seen01112:726||重苦しい空気を引き裂く悲鳴が。|A high-pitched scream pierces the heavy silence.
+seen01112:727||ベランダを見ると、ちはやが木にぶら下がっていた。|I look outside the balcony window and see Chihaya hanging from a tree.
+seen01112:729|Kotarou|「おたく高い木好きね」|"You really like high places, don't you?"
+seen01112:731|Chihaya|「だだだって猫がっ！！」|"I-I-It was a cat!"
+seen01112:733|Cat|「にゃーん」|"Meow."
+seen01112:734||ちはやの背中に猫が乗っていた。|A cat is riding on Chihaya's back.
+seen01112:736|Chihaya|「危ないから下ろしてあげようとっ」|"It looked like it was in danger, so I wanted to help it down."
+seen01112:738|Kotarou|「む…」|"Mh..."
+seen01112:740|Cat|「にゃん？」|"Meow?"
+seen01112:742|Kotarou|「カウっ」|"Woof!"
+seen01112:743||威嚇する。|I intimidate it.
+seen01112:745|Cat|「むにゃっ」|"Mrrow!"
+seen01112:746||一声吼えると、とととっ、と華麗に幹を伝って降りていった。|After letting out a growl, it gracefully traverses the tree branches and makes it back to the ground.
+seen01112:748|Kotarou|「…というわけだが、いかがだろう」|"...I think I solved the problem for you."
+seen01112:750|Chihaya|「………」|"......"
+seen01112:752|Kotarou|「大人猫だったらこれくらいは別に大丈夫なんよね…子猫だと危険だけど」|"A mature cat wouldn't have trouble climbing up or down a tree. It'd be a different story if it was a little kitten, but..."
+seen01112:754|Chihaya|「う、うぅ…」|"A-Ahh..."
+seen01112:755||みし。|*creak*
+seen01112:757|Chihaya|「あ」|"Ah."
+seen01112:758||がくん、とちはやの頭が下がった。|Chihaya's head suddenly drops a few dozen centimeters lower.
+seen01112:760|Chihaya|「お、折れ、折れっるっ」|"I-It's going to b-break!"
+seen01112:762|Kotarou|「やべ…」|"Oh shit..."
+seen01112:763||ちょっと常人には厳しい高さだ。|A person could die from a fall that high.
+seen01112:764||いや…この高さから落ちる程度なら、過去の実績からちはやなら無傷ではあるだろうけど。|That said, I've already seen Chihaya survive worse falls before.
+seen01112:766|Kotarou|「待ってなっ」|"Gimme a moment."
+seen01112:767||…えーと。|Um...
+seen01112:768||なんかに使っていたと思われる、短い物干し竿がベランダに転がっていた。|I find a short drying pole lying on the balcony floor.
+seen01112:769||これを差し伸べて、ちはやの体重を支えて、それを引き上げる。|It should be strong enough to support her weight, and I could probably use it to pull her inside.
+seen01112:771|Kotarou|「…パワーファイター…」|"...Lend me your strength, Arnold."
+seen01112:772||それなりに強化をしないといけない。|I probably have to power up for this a little.
+seen01112:773||…ざっと見積もっても、部活も入ってない通常の男子高校生の域は簡単に凌駕する。|...That definitely exceeds the strength levels of a high schooler that's not involved in any sports.
+seen01112:774||ちはやを助ける|Rescue Chihaya
+seen01112:775||いや…|No...
+seen01112:777|Kotarou|「仕方ねえ…ッ」|"Guess I've got no choice..."
+seen01112:778||急がないといけない。|I have to hurry.
+seen01112:779||手に物干し竿を取り。|I pick up the drying pole.
+seen01112:780||集中…。|And focus...
+seen01112:782|Chihaya|「わ、わー！　何してんですか早くそれーっ！！」|"Wah! Wah!! What are you doing over there?! Hurry up and hand it to me!!"
+seen01112:784|Kotarou|「だーってろっ！！」|"Shut the hell up!!"
+seen01112:785||もっかい…！！|One more time...!!
+seen01112:787|Kotarou|「………」|"......"
+seen01112:789||…よし。 / いける。|I can do it now.
+seen01112:791|Kotarou|「つかまれっ」|"Take it!"
+seen01112:793|Chihaya|「は、はい？　あ、ああっ」|"Wh-What? A-Ahh!"
+seen01112:794||みしみし、ばささと実に植物らしい音を立てて、さらにちはやの頭が下がる。|With a very plant-like rustling sound, Chihaya's head lowers another couple of centimeters.
+seen01112:796|Kotarou|「！！」|"...!!"
+seen01112:797||手ごたえ。|I feel her grab hold.
+seen01112:799|Kotarou|「一本釣りじゃあああぁぁあぁーーーッ！！！」|"I've got ya, little fish!!!!!"
+seen01112:801|Chihaya|「わ、わぁーっ！」|"W-Waaaaahh!!"
+seen01112:802||一気に引っ張り上げ…！|I pull her up in one wide motion...
+seen01112:804|Kotarou|「あ、やっぱりそこまでは無理」|"Ah, I knew I wouldn't be able to go that far."
+seen01112:805||がくん。|*clunk*
+seen01112:807|Chihaya|「ぎゃああぁーっ！！！」|"Gyaaaaaaa...!!"
+seen01112:808||でもちはやを下の階のベランダに放り込むのには成功した。|But I manage to swing Chihaya into the balcony one floor below.
+seen01112:810|Kotarou|「ふう…」|"Phew..."
+seen01112:811||やってやったな…。|Success.
+seen01112:812||タバコは吸えねえが、今この状態だったら最上の一服を味わえたところだろう…。|I don't smoke, but I bet this sensation is akin to having the best smoke in your life.
+seen01112:813||なんか下の階が大騒ぎみたいだが、そんなことはどうでもいいぜ…。|Sounds of clamor reach me from the floor below, but I ignore them.
+seen01112:815|Kotarou|「うむ…」|"Hmm..."
+seen01112:816||空気を吸う。|I take a whiff of the air.
+seen01112:817||うめえ…。|Delicious...
+seen01112:818||空気ってなんてうめえんだ…。|I never knew air could be so nice.
+seen01112:819||どたどたどたどた。|*tap* *tap* *tap* *tap*
+seen01112:820||まあなんか足音聞こえるけど、それもどうでもいい…。|I can hear footsteps approaching me from the corridor, but I ignore them.
+seen01112:822|Chihaya|「な・ん・てことすんですかぁーーッ！！！」|"WHAT THE HELL ARE YOU DOING?!"
+seen01112:823||ぶおんっ！！　ばぎいぃっ！！|*THWOMP!!* *BWRACKK!!*
+seen01112:825|Kotarou|「うおおおっ！！！」|"Uoooohh!!"
+seen01112:826||机が飛んできて隣で炸裂した！|A desk flies by me and shatters against the wall.
+seen01112:828|Kotarou|「あ、あぶねえっ！　これ死ぬぞお前！」|"A-Are you out of your mind?! You could've killed me!"
+seen01112:830|Chihaya|「私だって死ぬところでしたっ！！」|"I almost died myself, thanks to you!!"
+seen01112:832|Kotarou|「何だよ、助けたじゃん！！」|"The hell you talking about?! I rescued you!"
+seen01112:834|Chihaya|「フツーに落ちたほうがまだマシでしたっ！！」|"It would've been better if you had just let me fall to the ground!!"
+seen01112:835||下の階で大騒ぎの渦中になっていたのが恥ずかしかったんだろう。|Barging through the window downstairs probably turned out to be a pretty embarrassing experience for her.
+seen01112:837|Kotarou|「ちっ…人に感謝も出来んのか最近の若いもんは」|"Tch... Kids don't even know how to be grateful these days."
+seen01112:839|Chihaya|「手助けするなら、ちゃんとやって初めてありがとうって言ってもらえるもんです！！」|"You only get thanks when you do your job properly!!"
+seen01112:841|Kotarou|「なるほど。蓋し名言だ」|"I see. Those are wise words."
+seen01112:843|Sakuya|「その通りです」|"Indeed."
+seen01112:845|Kotarou|「…どっから現れるんだてめえ」|"...Where the hell did you pop out from?"
+seen01112:847|Sakuya|「ちはやさんも無事で何よりです。瑚太朗君も、まあ全く役に立たないどころか事態悪化に貢献してくれたようですが」|"I am relieved to find you well, Lady Chihaya. It appears that, rather than being useless, Kotarou has somehow managed to endanger you even further."
+seen01112:849|Kotarou|「…何も言えませんが」|"...I've got no words."
+seen01112:851|Sakuya|「ひとまず、感謝を」|"Well, you have my gratitude for trying."
+seen01112:852||てきぱきと破壊された机を紐で梱包しながら言う。|He continues talking while assembling the shattered remains of the desk with a string.
+seen01112:854|Sakuya|「さて、これでＯＫですね。では、私は夕食の準備でも」|"I think that should be enough. Well then, I have to take off to prepare dinner."
+seen01112:855||ついでに衝撃の度合いを物語る、机がぶち当たって砕けた壁にポスターを一枚貼り、そのまま出て行った。|Putting up a poster on the wall to hide the damage from the impact, he takes his leave.
+seen01112:857|Chihaya|「…咲夜、機嫌がいいですねぇ」|"...Sakuya seems to be in a good mood."
+seen01112:859|Kotarou|「うん？」|"Huh?"
+seen01112:861|Chihaya|「今、瑚太朗を瑚太朗って呼びました」|"He called you by your name just now."
+seen01112:863|Kotarou|「あー」|"Ah."
+seen01112:864||与太郎だか瑚太朗だか、ぱっと聞くと判断つかねえんだよな。|It's hard to tell whether it was Yotarou or Kotarou since he spoke so fast.
+seen01112:866|Chihaya|「私ひどい目に遭ったのに」|"Even though I just lived through hell because of you."
+seen01112:868|Kotarou|「ヤキモチか？」|"Jealous?"
+seen01112:870|Chihaya|「違います」|"No!"
+seen01112:872|Chihaya|「もういいです。私も帰ります」|"Whatever. I'm tired of this. I'm going home."
+seen01112:874|Kotarou|「ああ…」|"Take care."
+seen01112:876|Chihaya|「ああ、瑚太朗」|"Ah, Kotarou."
+seen01112:878|Kotarou|「ん」|"Yeah?"
+seen01112:880|Chihaya|「一応、助けようとしてくれたのはありがとうです」|"I'm grateful that you at least tried to save me."
+seen01112:882|Kotarou|「…おう」|"...No problem."
+seen01112:883||素直ね。|I didn't expect her to be so honest.
+seen01112:884||しかし…。|However...
+seen01112:886|Kotarou|「………」|"......"
+seen01112:887||咲夜…俺の能力に気付いている？|Could it be that Sakuya caught on to my powers?
+seen01112:889|Kotarou|（…いや）|(...That can't be.)
+seen01112:890||あいつの目の前で能力なんて使ったことないし、いつもの含みのある言動なだけだろう…。|I never used them in front of him, so it's probably just his usual random nonsense.
+seen01112:891||…ダメだって。|...I can't use my powers in vain.
+seen01112:893|Kotarou|「いいか、落ちるときは膝のクッションを上手く使って出来る限り衝撃を吸収するんだ。そのまま転がり込んで落下力を逃がすのもいい」|"Listen, try to land on your feet and roll as soon as you reach the ground to soften the blow."
+seen01112:895|Kotarou|「大きい石のあるところだけは絶対に避けろ。お前なら出来る」|"And be sure to avoid hitting any large rocks. I trust in your skills."
+seen01112:897|Chihaya|「落ちたときの対策より今をーーっ！！！」|"I'd rather you help me now...!!"
+seen01112:899|Chihaya|「あ」|"Ah."
+seen01112:900||ばき。|*crack*
+seen01112:902|Kotarou|「…さらば…」|"...So long."
+seen01112:904||………。 / どさ。|*FLOP*
+seen01112:906|Sakuya|「…大丈夫ですか、ちはやさん」|"...Are you all right, Lady Chihaya?"
+seen01112:908|Chihaya|「あ、ああ…咲夜」|"A-Ah... Sakuya..."
+seen01112:910|Kotarou|「………」|"......"
+seen01112:911||咲夜が下で受け止めたようだった。|It sounds like Sakuya caught her down below.
+seen01112:912||ちはやは無傷らしく、咲夜に下ろされると、ぱんぱんとホコリを払って見せた。|I look down and see Chihaya back on her feet, brushing debris off her clothes.
+seen01112:914|Sakuya|「そうですか。つまりあなたはそういう人だったというわけですね」|"I see what kind of person you are now."
+seen01112:915||こっちを睨む。|He's glaring at me.
+seen01112:917|Kotarou|「過保護は良くないと思うんですよね…」|"I don't think it's good to be overprotective."
+seen01112:919|Sakuya|「…フン」|"...Hmph."
+seen01112:920||鼻で笑われた。|He snorts.
+seen01112:922|Sakuya|「まあ、あなたの言う事は一理ありますが…」|"Well, I do understand where you are coming from."
+seen01112:924|Sakuya|「二度目はないですよ」|"But you won't get a second chance."
+seen01112:926|Kotarou|「な、何がよ」|"F-For what?"
+seen01112:928|Sakuya|「準備は怠らないでください」|"Please don't forget to prepare yourself, as I advised."
+seen01112:930|Sakuya|「では、後ほど」|"Well then, I shall be off."

@@ -1,0 +1,300 @@
+seen01005:1262|Yoshino|「………」|"......"
+seen01005:1264|Kotori|「…にらんでるよ？」|"...He's glaring at you."
+seen01005:1266|Kotarou|「こら、目を合わせるとヤバいぞ。パーティーアタックされる」|"Ah, don't make eye contact or we'll receive friendly fire!"
+seen01005:1268|Kotori|「…それ味方じゃないじゃん」|"...It doesn't sound like he's on our side to me."
+seen01005:1269||夢冒険はふたりですることになった。|In the end, we decide to set out on our fantastic adventure with just the two of us.
+seen01005:1270||この面白そうなイベントに、誰かを誘って親交を深めてみよう。|I might as well use this grand opportunity to invite someone along and make new friends.
+seen01005:1271||誰を誘うか。|But whom to ask?
+seen01005:1272||携帯電話のアドレスを開いてみる。|I open the contacts page on my phone.
+seen01005:1273||数えるほどしか登録されていない。|The number of names listed is so short I can count them on one hand.
+seen01005:1275|Kotarou|「…」|"......"
+seen01005:1276||これは俺の人生の縮図だ。|That's the harsh truth of my life.
+seen01005:1277||気軽にアドレス交換するのはどうも軽い気がしたし、節目節目ですぐにつきあいが途切れる友人関係にどんな意味があるのかと思ってた。|I'm not a fan of exchanging phone numbers right off the bat. I can't really find meaning in superficial relationships that fizzle out in a couple of weeks.
+seen01005:1278||でもそんな中から本当の友人が得られる可能性さえ、一緒に切り捨てていた。|But that attitude has most likely ended up eliminating the possibility of me finding real friendships, too.
+seen01005:1279||ぼんやりと流されるのではなく、強い意志をもって生きる。|I can't really just drift along with the flow. Instead, I need to make my own decisions.
+seen01005:1280||そして、人生でたくさんのものを得る。|That's the sole path to a rich, fulfilled life.
+seen01005:1281||そう決意したんじゃなかったのか？|I decided to live like that from now on, didn't I?
+seen01005:1282||なら人間関係は大事だ。|And so, relationships are the first thing I have to fix.
+seen01005:1283||いろんな人と会って話して学んで笑って、もっと…|If I met more people, talked to them, learned from them, and shared my joy with them...
+seen01005:1285|Kotarou|「メンバー連れてくるから、ちょっと待ってて」|"I'll bring us some party members, so just give me a moment."
+seen01005:1287|Kotori|「うん」|"Okay."
+seen01005:1288||クラスメイトに声をかけた。|I approach one of my classmates.
+seen01005:1289||昼休みに暇をもてあましていたそいつは、提案にのってくれた。|Having nothing to do during lunch break, he agrees to join us.
+seen01005:1290||そいつは自分の友達も誘ってきてくれた。|He invites some of his friends, as well.
+seen01005:1292|Suzuki|「天王寺君！　今後ともよろしくね！」|"Hey, Tennouji! I hope we'll get along from now on, too!"
+seen01005:1294|Suzuki|「今日は暇な後輩連れてきたんだ。おい、天王寺君に挨拶しろ」|"I brought along some of my underclassmen friends to introduce to you today. Hey everyone, introduce yourselves to Tennouji."
+seen01005:1296|First Year Suzuki A|「一年の鈴木っす。よろっす」|"I'm Suzuki, a first year. Hello."
+seen01005:1298|First Year Suzuki B|「一年の鈴木っす。こいつとは双子じゃありません。名字が一緒なだけっす。個別によろっす」|"I'm Suzuki, also a first year. Ah, we're not related or anything. We just have the same last name."
+seen01005:1300|Suzuki|「一年女子の須々木です。はじめまして、天王寺先輩」|"I'm Suzuki, a first year. Nice to meet you, Tennouji."
+seen01005:1301||ＳＵＺＵＫＩ軍団今ここに集結。|Practically an army of Suzukis.
+seen01005:1303|Kotarou|「ど、どういうことだ…説明が欲しくて欲しくてたまらぬ…」|"H-How did this happen? I'd really like someone to explain."
+seen01005:1305|Suzuki|「なぁに、ほんのたまたまさ」|"Oh, it was just a coincidence."
+seen01005:1307|Kotarou|「こんなたまたまあるんだ…」|"But what are the odds...?"
+seen01005:1309|Suzuki|「天王寺君との久しぶりの遊び。楽しい冒険になりそうだね！」|"I'm looking forward to the type of adventure we're going to have this time, Tennouji!"
+seen01005:1310||鈴木と友情を深めた！|You've become closer friends with Suzuki!
+seen01005:1311||一年鈴木Ａと友達になった！|You've become friends with Suzuki A!
+seen01005:1312||一年鈴木Ｂと友達になった！|You've become friends with Suzuki B!
+seen01005:1313||須々木と友達になった！|You've become friends with Ms. Suzuki!
+seen01005:1322||アドレスに４人登録された！|You've recorded four addresses into your phone!
+seen01005:1324|Kotarou|「アッミーゴ！」|"My amigos!"
+seen01005:1325||みんなの夢冒険が始まろうとしていた。|That signals the start of our grand adventure.
+seen01005:1327|Kotarou|「じゃ、今日の作戦について説明するわ」|"Okay, everyone... Here's today's plan."
+seen01005:1329|Kotarou|「この学校に魔女がいる…らしい」|"There is, allegedly... a witch in our school."
+seen01005:1331|Kotarou|「そいつを捜すのが目的なんだ」|"Our objective is to find her."
+seen01005:1333|Kotori|「捜したあとはどーしよう？　お話しするの？」|"What will we do once we find her? Have a chat?"
+seen01005:1335|Kotarou|「…何か、アイテムをもらえると思うんだ」|"...I was hoping we'd receive an item of some sort."
+seen01005:1337|Kotori|「アイテムって何さ」|"What do you mean?"
+seen01005:1339|Kotarou|「…」|"......"
+seen01005:1341|Kotarou|「肥後さ」|"Higo."
+seen01005:1343|Kotori|「肥後どこさ」|"Where's that again?"
+seen01005:1345|Kotarou|「熊本さ」|"Kumamoto."
+seen01005:1347|Kotori|「熊本どこさ」|"Where's that?"
+seen01005:1349|Kotarou|「せんばさ」|"In Senba."
+seen01005:1351|Kotori|「せんば山にはたぬきが…」|"In the mountains of Senba, a tanuki..."
+seen01005:1353|Kotori|「あんたがたどこさ、じゃなくてアイテムって何さと申した」|"Wait, I wasn't trying to play a geography game. I wanted to know what this item you mentioned was supposed to be."
+seen01005:1355|Kotarou|「冷静なノリツだったな」|"You played along for a while, though."
+seen01005:1357|Kotori|「たぬきどうでもよし」|"I don't even like tanukis."
+seen01005:1359|Suzuki|「一瞬何が起こったのかわからなかったよ」|"I was totally lost for a moment."
+seen01005:1361|Kotarou|「身内ノリなんだ、ごめんな」|"Sorry, it's an inside joke."
+seen01005:1363|Kotarou|「で、まあアイテムってのは除霊グッズとかだよ」|"As for the item, I was thinking something along the lines of an artifact bearing the power of exorcism."
+seen01005:1365|Kotori|「魔女がいたら、そういうものもありそうだけどさ」|"If we have witches, I suppose we can have those, too."
+seen01005:1367|Kotori|「でもどうして除霊？」|"But why exorcism?"
+seen01005:1369|Kotarou|「………」|"......"
+seen01005:1370||何気なく口にして、思い出す。|I said it without thinking, but it made me recall...
+seen01005:1371||あの夜の忌まわしい記憶を。|...the awful memory of two nights ago.
+seen01005:1372||…手首のひんやりとした感覚がよみがえる。|The freezing sensation on my wrist.
+seen01005:1373||もしあれが夢だったとしても…なにか、よからぬことが俺の周りに起きている。|That definitely couldn't mean anything good, even if it was just a dream.
+seen01005:1374||そんな予感があった。|That's how I feel, anyway.
+seen01005:1376|Kotarou|「…なんか、あるといいかなって」|"...I just thought it'd be nice if we found something like that."
+seen01005:1378|Kotori|「？」|"...?"
+seen01005:1380|Kotarou|「他に質問は？」|"Any other questions?"
+seen01005:1382|Kotori|「はい、はい」|"Yes, me."
+seen01005:1384|Kotarou|「神戸さんどうぞ」|"Go ahead, Ms. Kanbe."
+seen01005:1386|Kotori|「居場所がわからないと思うんだけど、どうするの？」|"We don't know where she is. What are we going to do?"
+seen01005:1388|Kotarou|「三年生ということはわかってるから、まず三年階を当たってみようかなと」|"We know she's a third year, so we'll be heading to their floor, for starters."
+seen01005:1390|Kotori|「足の捜査だねぇ…」|"Investigating on foot, I see..."
+seen01005:1392|First Year Suzuki A|「はい！」|"I have a question!"
+seen01005:1394|Kotarou|「はい鈴木」|"What is it, Suzuki?"
+seen01005:1396|First Year Suzuki A|「手分けはするんですか？」|"Are we going to split up to cover more ground?"
+seen01005:1398|Kotarou|「その場合、みんなそれぞれ知らない三年に声かけるんだけど、できるか？」|"You'll all have to approach random third years by yourselves, if we do. Think you can handle that?"
+seen01005:1399||鈴木は難しそうな顔をした。|Suzuki furrows his brows.
+seen01005:1401|First Year Suzuki B|「あの、いっすか？」|"Um, can I say something?"
+seen01005:1403|Kotarou|「言ってみ鈴木」|"Tell us what's on your mind, Suzuki."
+seen01005:1405|First Year Suzuki B|「三年の先輩だったらうちら何人か知り合いがいるんで、そのツテが使えるかも知れません！」|"Well, we've got some acquaintances among the third years, so we might be able to get them to help."
+seen01005:1407|Kotarou|「ナイス鈴木。じゃそれで行こう」|"Good! Let's go with that."
+seen01005:1409|Kotarou|「各自、知り合いの三年生のところに行って聞き込みだ」|"All of you, approach the third years that you know and squeeze all the information you can out of them."
+seen01005:1411|Suzuki|「あのー天王寺君、いいかな？」|"Um, Tennouji."
+seen01005:1413|Kotarou|「いいとも鈴木」|"Go ahead, Suzuki."
+seen01005:1415|Suzuki|「そういうことなら、二年のおれの方が三年との結びつきは強いはずだよ」|"Being a second year, I'm closer to the third years than the other Suzukis."
+seen01005:1417|Suzuki|「中でも、特に交友関係の広い鱸（すずき）先輩に話を聞いてみるよ」|"I'll ask Suzuki, one of the seniors I'm particularly good friends with."
+seen01005:1419|Kotarou|「…おまえらの部活ってＳＵＺＵＫＩ部とかなのか？」|"...You don't all belong to the Suzuki Club, do you?"
+seen01005:1421|Suzuki|「まっさかー！　天王寺君そのギャグ、ウィットがききすぎ！　最高！」|"Haha, not at all! You've got a good sense of humor, Tennouji!"
+seen01005:1423|Kotarou|「鈴木」|"Suzuki."
+seen01005:1425|Suzuki|「天王寺君」|"Tennouji."
+seen01005:1426||がっし！|*GRIP*
+seen01005:1427||俺たちはかたい握手をした。|We exchange a passionate handshake.
+seen01005:1429|Kotori|「…おお、仲良くなってる」|"...Ohh, your friendship has already leveled up."
+seen01005:1431|Kotarou|「本気を出せば、ざっとこんなもんだ」|"That's what happens when I get serious."
+seen01005:1433|Kotarou|「でも俺、みんなみたいに親友グループとかいないんだよな」|"Though I don't really belong to any group of friends like normal people do."
+seen01005:1435|Kotarou|「…俺人望ないからなぁ」|"...I lack in animal magnetism, you could say."
+seen01005:1437|Suzuki|「いえ、天王寺先輩はわたしたち一年女子の間ではちょっと有名ですよ」|"That's not true. You're quite famous among the first-year girls."
+seen01005:1439|Kotarou|「マジで？　ど、どんなふうに？」|"Really?! I-In what way?"
+seen01005:1440||主に恋バナ的方面への期待でドキドキしながら訊ねる。|I ask, expecting to hear about secret crushes and other wonderful things like that.
+seen01005:1442|Kotarou|「どんなふうにだ！？」|"IN WHAT WAY?!"
+seen01005:1444|Suzuki|「…裏口入学してきたんじゃないかって」|"...There's a rumor that you got into this school through illicit means."
+seen01005:1446|Kotarou|「今日の任務は悪質な陰口の出所を確かめることだ」|"Our mission today will be looking for the source of such malicious rumors."
+seen01005:1448|Kotori|「目的変更」|"The objective suddenly changed."
+seen01005:1450|Kotarou|「たぶんボス戦になるだろうから各自ポーション準備しとけよっ」|"It'll probably culminate in a boss battle, so make sure to stock up on potions."
+seen01005:1452|Kotori|「ぐでぐでだぁ」|"I think we lost him."
+seen01005:1454|Kotarou|「さ、時間が惜しい。さっそく行こうぜ」|"There's no time to waste! Onwards!"
+seen01005:1455||三年生教室のある階に来た。|We travel to the third-year floor.
+seen01005:1457|Kotori|「ちょっと緊張するよ」|"I feel a bit nervous."
+seen01005:1459|Kotarou|「先輩がたに聞き込みせにゃならんからな」|"We have to talk to our upperclassmen, after all."
+seen01005:1461|Kotarou|「ゲームで町の人に話しかけるのとはわけが違う」|"It's nothing like talking to villagers in a game."
+seen01005:1463|Kotori|「部活でもやってれば知り合いもいたろうにね」|"We might've known a few of them if we were in any clubs, at least."
+seen01005:1465|Kotarou|「無茶言うなよ…」|"Too late for that now..."
+seen01005:1467|Suzuki|「天王寺君、俺たちはいったんパーティーから外れるよ」|"Tennouji, we'll be leaving the party temporarily."
+seen01005:1469|Kotarou|「ああ、じゃ昼休み終了５分前にここで合流しよう」|"All right. Let's meet back here five minutes before the end of lunch break."
+seen01005:1471|Kotarou|「頼む、鈴木たち」|"I'm putting my trust in you, Suzukis!"
+seen01005:1472||鈴木たちがパーティーから外れた。|The Suzukis left the party.
+seen01005:1474|Kotarou|「さ、行くか」|"Let's go."
+seen01005:1476|Kotarou|「お、暇そうな三年生がいた。ちょっと話しかけてみよう」|"Oh, an unoccupied-looking third year. I'll go talk to them."
+seen01005:1478|Kotori|「う、うん」|"O-Okay."
+seen01005:1480|Kotarou|「失礼します。ちょっといいですか？」|"Excuse me. Could you spare a moment?"
+seen01005:1482|Male Senior|「ここは三年生の階だ」|"This is the third-year floor."
+seen01005:1484|Kotori|「ゲームで町の人に話しかけたみたいなリアクションだ」|"That's the exact kind of reaction I would've expected from an NPC."
+seen01005:1486|Kotarou|「やっぱ三年の人たちはすごいな…」|"Third years are so cool..."
+seen01005:1488|Kotarou|「あの、俺たち人を捜しているんですけど」|"Um, we're looking for someone, actually."
+seen01005:1489||魔女について訊ねてみた。|I ask him about the witch.
+seen01005:1491|Male Senior|「…さあ、聞いたことないなぁ。他あたってくれる？」|"It's the first time I've even heard about that. You should try asking someone else."
+seen01005:1493|Kotarou|「そうですか。どうも」|"I see. Thank you."
+seen01005:1495|Kotarou|「…最初からヒットなんてないか」|"...I guess it was foolish to think it'd work on the first try."
+seen01005:1497|Kotori|「どうする？」|"What do we do now?"
+seen01005:1499|Kotarou|「なぁに、もっとガンガン行くだけさ」|"Just keep this up until we learn something."
+seen01005:1501|Male Senior|「知らないな」|"Never heard of her."
+seen01005:1503|Male Senior|「聞いたことねー」|"Who?"
+seen01005:1505|Male Senior|「わからん」|"No idea."
+seen01005:1506||三タテを食らった。|This isn't going too well.
+seen01005:1508|Kotarou|「予想以上に知名度低いな、魔女」|"Looks like this witch may not be as famous as we thought."
+seen01005:1510|Kotori|「女子中心に聞き込みした方がいくない？」|"Maybe you should ask girls instead."
+seen01005:1512|Kotarou|「三年女子か…ちょっと緊張するな」|"Third-year girls...? Uh... That'll require some guts..."
+seen01005:1514|Kotori|「でもおまじないとかは女子の領分でしょ」|"But it's usually the girls that are interested in magic charms and such."
+seen01005:1516|Kotarou|「ああ、そういうことか…確かに」|"Ah, yeah... That makes sense."
+seen01005:1517||女子に絞って聞き取りしてみることにした。|I try focusing on girls instead.
+seen01005:1519|Female Senior|「あー、知ってる。聞いたことある」|"Ah, yeah. I've heard about her."
+seen01005:1520||いきなりのヒット。|That didn't take long at all.
+seen01005:1522|Kotarou|「まじすか」|"Seriously?"
+seen01005:1524|Female Senior|「なんか、いるらしいね。どこかに」|"Yeah, she exists... somewhere. Apparently."
+seen01005:1525||ほとんど何も知らないに等しかった。|It doesn't look like she knows much of anything, though.
+seen01005:1527|Kotarou|「三年生にいるって噂なんですけど」|"She's supposed to be a third year."
+seen01005:1529|Female Senior|「そうなの？　うちのクラスにはいないと思うよ」|"Is that so? Well, she's not in our class, at least."
+seen01005:1531|Kotarou|「そっすか…どうも」|"I see. Thank you."
+seen01005:1532||引き続き、調査を続行する。|We continue our investigation.
+seen01005:1534|Female Senior|「なんか、知ってる」|"I heard something about that."
+seen01005:1536|Female Senior|「なんか、聞いたことある」|"Someone was talking about a witch or whatever."
+seen01005:1538|Female Senior|「なんか、噂になってる」|"Ah, yeah. I think there's rumors about her."
+seen01005:1540|Kotarou|「…全員小耳に挟んだ程度の情報量だぞ」|"...It feels like everyone's only vaguely heard of her."
+seen01005:1542|Kotori|「本当に謎の人なんだね」|"A true enigma, isn't she?"
+seen01005:1544|Kotarou|「魔女なんてくらいだから納得はできるが…」|"I guess that's one reason why they call her a witch..."
+seen01005:1546|Kotarou|「くそ、次だ」|"Next."
+seen01005:1548|Female Senior|「まじない師…？　うん、知ってる」|"Someone who can do charms? Yeah, I know her."
+seen01005:1550|Kotarou|「どこにいるとか、知りません？」|"Do you know where I could find her?"
+seen01005:1552|Female Senior|「オカ研の人らしいよ」|"She's in the Occult Research Society, I think."
+seen01005:1554|Kotarou|「お、少し深い情報」|"Oh, finally someone who knows something."
+seen01005:1556|Kotarou|「そこって活動してるんですか？」|"Is that club actually still active?"
+seen01005:1558|Female Senior|「研究会とか愛好会はパンフにも載らないからね。けどあったはずだよ」|"Societies and other smaller student gatherings that aren't officially clubs don't get listed on the school brochures, but I'm pretty sure it used to exist, at least."
+seen01005:1560|Female Senior|「あ、でも一度潰れたって噂も聞いたな」|"Ah, but now that I think about it, I heard that it got disbanded."
+seen01005:1562|Kotori|「瑚太朗君」|"Kotarou!"
+seen01005:1564|Kotarou|「ああ、有力情報が得られそうだな」|"Yeah, it sounds like we'll finally receive some valuable information."
+seen01005:1566|Kotarou|「先輩、その話、もっと詳しく教えてもらえませんか？」|"Could you tell me what happened?"
+seen01005:1568|Female Senior|「詳しくは知らないんだけどね。部室は…なんかあいてる教室使ってたとか…」|"I don't know the exact details, but apparently they were meeting up in random empty classrooms."
+seen01005:1569||三年生から引き出せるだけの情報を得た。|I got all the information I could from her.
+seen01005:1571|Kotarou|「…空いてる教室ねぇ」|"...Empty classrooms, huh."
+seen01005:1573|Kotori|「いっぱいあるねぇ」|"There's no shortage of those."
+seen01005:1574||少子時代です。|We live in the age of low birthrates.
+seen01005:1575||マンモス規模の校舎でも、生徒数は普通。|Despite hosting only an average number of students, this school is gargantuan.
+seen01005:1576||無理して定員を埋めなくとも、経営に困らないだけの資金があるためだ。|That's because it has enough funding to function without needing to go out of its way to utilize all of its facilities.
+seen01005:1577||空き教室なんて売るほどある。|You can find empty classrooms around every corner.
+seen01005:1579|Kotori|「今、サイト見てみたんだけどね」|"I checked the school's website just now."
+seen01005:1580||小鳥が携帯を閉じて言う。|Kotori stuffs her phone back into her pocket.
+seen01005:1582|Kotori|「オカルト研究会って部活コーナーにも登録されてないみたい」|"The Occult Research Society isn't even registered in the club section."
+seen01005:1584|Kotarou|「さっきの話でもあったな。研究会だから？」|"Well, that's because it's just a society and not a real club, right?"
+seen01005:1586|Kotori|「たぶんね」|"Probably."
+seen01005:1587||部員が少ないか、活動していないか。|It either had too few members or wasn't that active.
+seen01005:1588||何らかの理由によって、オカ研は公認の部活動ではないのだ。|In any case, it doesn't seem like it's an officially recognized club.
+seen01005:1590|Kotarou|「そんな弱小グループが、よく教室なんて借りられたもんだ」|"I wonder how they managed to get permission to use the classrooms."
+seen01005:1592|Kotori|「借りてなかったりして」|"Maybe they never had permission."
+seen01005:1594|Kotarou|「…無断使用か」|"...Those delinquents."
+seen01005:1596|Kotori|「だぁね」|"Yep."
+seen01005:1598|Kotori|「でもうちの学校、使われてない教室って鍵かけられちゃうんだよね」|"But wait, any unused classrooms are kept locked, right?"
+seen01005:1600|Kotarou|「ああ、そうか」|"Yeah, that's right."
+seen01005:1602|Kotori|「だから研究会って、何かヤラカシテルんだと思うねあたしゃー」|"I bet this society goes deeper than we think."
+seen01005:1604|Kotarou|「…結構なスクープ臭漂うネタだな…あの井上ってやつ、眼力だけはあるのか？」|"It definitely has the scent of a scoop about it. I guess that Inoue gal has good instincts, if nothing else."
+seen01005:1606|Kotori|「ん？　こころあたりアリ？」|"Hm? You've got an idea about what's going on?"
+seen01005:1608|Kotarou|「ない」|"No."
+seen01005:1610|Kotarou|「そして見えた。オカ研が活動中だとしたら、放課後に鍵のかかってない教室を探せばいい」|"For now, we should check any unlocked classrooms after school. We might find the Occult Research Society doing... whatever they do."
+seen01005:1612|Kotori|「現在も活動してればだけど、そうだね」|"If they haven't disbanded, you mean."
+seen01005:1614|Kotarou|「オッケ。やること見えた」|"Right. But at least we've got a concrete plan now."
+seen01005:1616|Kotori|「ちょうど昼休みも終わりだね」|"And lunch break is just about to end."
+seen01005:1618|Kotarou|「ちょうどいいや。いったん戻ろう」|"Yeah. Let's go back for now."
+seen01005:1619||合流場所で、鈴木軍団と合流する。|I meet with the Suzuki army in the place we decided on beforehand.
+seen01005:1621|Kotarou|「おつ。どうだった？」|"Hey. How'd it go?"
+seen01005:1623|First Year Suzuki A|「魔女というのは、オカ研に属しているらしいっす」|"This witch apparently belongs to the Occult Research Society."
+seen01005:1625|First Year Suzuki B|「オカ研は、どうも一昨年を最後に活動を休止しているらしいっす」|"But they stopped meeting sometime last year."
+seen01005:1627|Suzuki|「そのオカ研、部員が集まらず、自然消滅したそうです」|"No one wanted to join this year, so it naturally had no choice but to disband."
+seen01005:1628||寄せられる報告を耳にして、俺と小鳥は顔を合わせた。|Kotori and I exchange a look.
+seen01005:1630|Kotarou|「…やっぱりオカ研はもうないってことかね」|"...So this Occult Research Society doesn't exist anymore?"
+seen01005:1632|Kotori|「そうなっちゃうのかね」|"That's how it sounds."
+seen01005:1633||戸惑っていると、二年の鈴木が戻ってきた。|As we puzzle over that information, the second-year Suzuki returns.
+seen01005:1635|Kotarou|「おつかれ。どうだった？」|"Hey. How'd it go?"
+seen01005:1637|Suzuki|「おれは有力情報をゲットしたよ」|"I got my hands on some valuable information."
+seen01005:1639|Suzuki|「天王寺君、こいつを君の青春に役立ててくれ！」|"May it prove useful to the journey of your youth, Tennouji!"
+seen01005:1640||ネタ『街に漂う謎の飛来物！？』を入手した！|You've received Clue: "Unidentified Flying Objects hovering over town?!"
+seen01005:1642|Kotarou|「まあ、これはこれでいいんだけど…」|"Well, I'll make sure to put that to use, but..."
+seen01005:1643||今回の件とはまったく関係ないネタだ。|It has nothing to do with what I asked him for.
+seen01005:1645|Kotarou|「オカ研絡み、ないか？」|"Have you learned anything about the Occult Research Society?"
+seen01005:1647|Suzuki|「うーん、オカ研についてはいまいちわからなかった」|"Hmm... I can't say I have."
+seen01005:1649|Kotarou|「そうか…」|"I see..."
+seen01005:1650||落胆する俺たちに、鈴木は希望の光を投げかけた。|As we slump our shoulders, Suzuki casually provides me with renewed hope.
+seen01005:1652|Suzuki|「ただオカ研活動時の会報を一部入手したよ」|"But! I've found one of their old journals."
+seen01005:1654|Kotarou|「鈴木！」|"Suzuki!"
+seen01005:1655||鈴木を荒々しく抱いた。|I embrace him with all my might.
+seen01005:1657|Suzuki|「天王寺君！　ああ、天王寺君、そんな…！」|"Tennouji! Ah, Tennouji, we can't...!"
+seen01005:1658||熱い抱擁を交わした。|We exchange a passionate manly hug.
+seen01005:1660|Kotori|「…やめて。見てる人が引くから」|"...Please stop. It's creepy."
+seen01005:1662|Suzuki|「これがその会報さ」|"Here. This is the journal I was talking about."
+seen01005:1664|Kotarou|「じゃさっそく拝見」|"Let's see..."
+seen01005:1665||ほう、これはいかにも手作りといった感じの…|Hmm, looks handmade...
+seen01005:1666||と思いきや立派な印刷物だ。|No, wait. It's printed, but it's very high-quality.
+seen01005:1668|Suzuki|「印刷所に依頼して製本してますね、これ」|"It looks like they had a real print shop make this journal for them."
+seen01005:1670|Suzuki|「同人誌とかと同じです」|"Similar to doujinshi, I suppose."
+seen01005:1672|Kotarou|「そういうのあまり詳しくないけど、ハンパないね…金払って印刷してんだろ？」|"Well, I don't know much about that, but it sounds like they weren't messing around. This must've cost a lot of money."
+seen01005:1674|Suzuki|「そうです」|"It would've, yeah."
+seen01005:1675||内容は専門用語ばかりでよく理解できなかった。|The text inside is full of technical jargon that I can't quite follow.
+seen01005:1677|Kotarou|「細かいチェックは放課後だな」|"Guess I'll give it a closer look after school."
+seen01005:1679|Suzuki|「解散かい？」|"Time to disband?"
+seen01005:1681|Kotarou|「ああ、手伝ってくれてありがとな。あとはこっちで捜査を続けてみる」|"Yeah. Thanks for the help. We'll take care of the rest ourselves."
+seen01005:1683|Suzuki|「こちらこそ。天王寺君と遊べて楽しかったよ」|"Don't mention it. It was fun hanging out with you again."
+seen01005:1685|First Year Suzuki A|「先輩、ありがとうございました！」|"Thank you very much!"
+seen01005:1687|First Year Suzuki B|「また誘ってください！」|"Please invite us along again!"
+seen01005:1689|Suzuki|「勉強になりました！」|"It's been quite the learning experience!"
+seen01005:1691|Kotarou|「スズキたち…ありがとう…」|"Suzukis... Thank you..."
+seen01005:1693|Kotarou|「俺たちもう親友…マブダチだぜ…」|"We're all buddies now! Comrades in heart and soul!"
+seen01005:1695|Suzuki|「天王寺君っ！」|"Tennouji!"
+seen01005:1697|Kotarou|「スズキたちっ！」|"Suzuki!"
+seen01005:1699|Kotori|「…チャイム鳴るよ？」|"...The bell's about to ring!"
+seen01005:1700||で、待ちに待った放課後。|After a few more torturous hours, school finally ends for the day.
+seen01005:1702|Kotarou|「行こうぜ！」|"Let's go!"
+seen01005:1704|Kotori|「がってん、あんさん！」|"Right-o!"
+seen01005:1706|Kotori|「…って、やけにやる気あるんね」|"...You're really into this, aren't you?"
+seen01005:1708|Kotarou|「楽しくなってきた」|"It's starting to get fun."
+seen01005:1710|Kotori|「ほむ」|"Mhm."
+seen01005:1712|Kotarou|「こういうの…すごくいい」|"It's just... really good."
+seen01005:1714|Kotarou|「仲間がいっぱい増えると言うことなしなんだが」|"I just wish we'd picked up more comrades along the way."
+seen01005:1716|Kotori|「そーだねぇ」|"Yeah."
+seen01005:1717||三年フロアに来た。|We once again travel to the third-year floor.
+seen01005:1718||放課後は、人の出入りが激しい。|The corridor is filled with people since school is over.
+seen01005:1719||部活に行く者、ダッシュで帰る者、教室でだべっている者…それぞれだ。|Those going to their clubs, those hurrying to return home, those lagging behind in the classrooms... All of them are living their lives in their own way.
+seen01005:1721|Kotori|「どこから探索する？」|"Where do we start?"
+seen01005:1723|Kotarou|「そーだなぁ…」|"Hmm..."
+seen01005:1725|Kotarou|「やっぱ、使用されてない教室ってことになるか」|"Let's look for any unused classrooms, for starters."
+seen01005:1727|Kotori|「たくさんあるけど…カタッパシ？」|"There sure are a lot... Are we just going to try them all?"
+seen01005:1729|Kotarou|「うん、そう」|"Yep."
+seen01005:1731|Kotori|「ねえ、そういえば瑚太朗君。鈴木君が見つけてくれたアレを調べてみたら？」|"Well, why don't we take a look at that thing Suzuki found for us first?"
+seen01005:1733|Kotarou|「ああ、オカ研の会報があったな」|"Ah, the journal."
+seen01005:1734||直帰に備えて持参してきた鞄から、会報を取り出した。|I retrieve it from my bag.
+seen01005:1736|Kotarou|「うーむ…」|"Hmm..."
+seen01005:1737||その筋の人間にしかわからないようなカオスな専門用語が渦巻いている。|The journal is nothing but a maelstrom of technical jargon that means nothing to me.
+seen01005:1738||熟読しようとしても、まるで理解が及ばない。|I could try reading through it for a while, but I doubt it'd do me any good.
+seen01005:1740|Kotarou|「読んでいると、頭がフラフラくらくらしてくるよ」|"Reading this stuff is making my head spin."
+seen01005:1742|Kotarou|「こいつはなかなかマニアックな世界だな」|"Yeah, this is way too hardcore. These guys live in a world of their own."
+seen01005:1744|Kotori|「みしてみそ」|"Lemme see."
+seen01005:1746|Kotori|「うおっ、マニアック…！」|"Uoh, it is hardcore...!"
+seen01005:1747||そのマニア度は、なにげクールな小鳥をものけぞらせた。|Not even Kotori can maintain her cool at the sight of the bizarre text.
+seen01005:1749|Kotori|「えいやっ」|"Eii!"
+seen01005:1750||内容にはほとんど目を通さず、いきなり奥付を開いた。|She flips to the publishing page, barely even glancing at any of the rest.
+seen01005:1752|Kotori|「あ、見れあんさん」|"Ah, take a look!"
+seen01005:1754|Kotarou|「おおっ、こいつは…？」|"Uoh? What could this be?"
+seen01005:1755||奥付にはこう書かれていた。|The publishing page lists the following info...
+seen01005:1756||RITUAL MAGIC 第47号|"Ritual Magic Nr. 47"
+seen01005:1757||『発行 / 風祭学院オカルト研究会』 / 『奥付|"Publisher: Kazamatsuri Academy's Occult Research Society"
+seen01005:1758||アストラル界二丁目三番地十五号　神殿の首領様方　ソロール・ソーラン』|"Author: Astral World 2-chome 3-banchi 15, Commander of the Sanctuary, Soroll Soran"
+seen01005:1759||『電話番号|"Phone: XXX-XXXX-XXXX"
+seen01005:1761|Kotarou|「…電話番号書いてあるじゃん。個人情報保護が叫ばれる昨今、こいつは少々無防備すぎだな」|"...They've got their phone number listed here. That's not very smart in this day and age."
+seen01005:1763|Kotarou|「これ、電話しても大丈夫かな？」|"I wonder if I can just try to call..."
+seen01005:1765|Kotori|「悪戯じゃないんだし、かけてみたらいいと思うね」|"It's not like we're pranking them, right? It should be fine."
+seen01005:1767|Kotori|「いちおう、ＯＢ交流だよ？」|"We're just looking up some graduates to ask them about their old club."
+seen01005:1769|Kotarou|「こんな昔の連絡先、まだ生きてるか…？」|"You think a number this old would still work, though?"
+seen01005:1771|Kotori|「生きてたらめっけもんだ」|"It'd be a real find if it did."
+seen01005:1773|Kotarou|「そうだな」|"Sure would."
+seen01005:1774||かけてみることにした。|I decide to try calling the number.
+seen01005:1775||５コール目で繋がった。|Someone answers on the fifth ring.
+seen01005:1777|Kotarou|「天王寺といいます…はじめまして」|"Hello. This is Tennouji... Nice to meet you."
+seen01005:1779|?|『え…誰？』|"Huh? Who?"
+seen01005:1781|Kotarou|「天王寺です」|"Tennouji."
+seen01005:1783|?|『天王寺？　何者？』|"Tennouji? Do I know you?"
+seen01005:1785|Kotarou|「私は一言で言うなら、常にあなたの後ろを歩む…そんな感じの者です」|"If you had to sum it up in a single phrase... I'd say that I'm treading the path you once walked."
+seen01005:1787|?|『…え？　ストーカー？』|"...Huh? A stalker?!"
+seen01005:1789|?|『では君のことを訴えることにします』|"You can talk to my lawyer."
+seen01005:1791|Kotarou|「洒落た自己紹介しようとして無理しました。ごめんなさい。後輩の者です」|"I'm sorry. I was trying to be poetic, but it didn't work. I'm an underclassman of yours."
+seen01005:1793|?|『後輩って…高校の？』|"An underclassman? You mean from high school?"

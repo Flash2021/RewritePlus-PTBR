@@ -1,0 +1,300 @@
+seen04000:4279||小指の先ほどのサイズだ。相当遠い。|She's so far away already that she's the size of a pinky!
+seen04000:4280||風景の、小さな違和感。|Just a small, barely perceptible oddity in the scenery.
+seen04000:4281||人でごったがえす地上では、追いつけない。|There's no way I can catch up to her moving through the crowd.
+seen04000:4282||だがこれはチャンスだ。見逃すという選択肢がない。|But this is my chance. I can't let her get away.
+seen04000:4284|Kotarou|「見つかるなよぉ…」|"I just hope nobody sees me..."
+seen04000:4285||窓枠に足をかける。|I step on the windowsill.
+seen04000:4286||丈夫な配管、窓枠、突起…|Those pipes look sturdy enough...
+seen04000:4287||そうしたものを利用して、屋外をよじのぼっていく。|I use them to climb up to the roof.
+seen04000:4288||屋上に出て、隣のビルに飛び移る。|Once I'm there, I jump to the roof of the neighboring building.
+seen04000:4290|Kotarou|「おっとと…」|"Whoa..."
+seen04000:4291||少し危なかったが、ビル密集地なら屋上移動でなんとか行けそうだ。|This is a bit dangerous, but I can do it with so many tall structures around.
+seen04000:4292||空中を渡り歩き、鍵との距離を確実に詰めていく。|I continue jumping from building to building, closing in on the Key.
+seen04000:4293||鍵は動かない。|It isn't moving.
+seen04000:4294||ただ地面を眺めている。|It's just staring at the ground, motionless.
+seen04000:4296|Kotarou|（もうちょっと…）|"Almost there..."
+seen04000:4297||最後の難所が来た。|I come across the final obstacle.
+seen04000:4298||より高い所への幅跳び。|I have to leap to a building taller than the one I'm on.
+seen04000:4299||ビル間距離は数メートルほどだが、高低差があり、３メートルは上に飛びつかないと向こうに渡れない。|They're only a couple of meters apart, but I have to jump at least three meters up to make up for the difference in height.
+seen04000:4300||見た目にはかなり無理感がある。|It looks pretty impossible.
+seen04000:4301||やれるだろうか…|I'm not sure if I can do it.
+seen04000:4303|Kotarou|（超人とかいう俺なら…行ける！） / 満を持して飛んだ。|(Well, a superhuman like me shouldn't be afraid of things like this.)
+seen04000:4304||ジャンプに失敗して、十階近い高さから落下した。|I jump.
+seen04000:4305||^|My jump ends up being too short, and I plummet ten stories.
+seen04000:4307|Kotarou|「ほおぉっ！？」|"Oogh?!"
+seen04000:4308||ビルの壁面にあった大時計の長針を偶然つかめた。|I manage to latch onto the arrow of a giant clock that's luckily attached to the wall of the building.
+seen04000:4310|Kotarou|「…た、助かったあ！」|"...Th-Thank god!"
+seen04000:4311||だが手が滑った。|My hand slips.
+seen04000:4313|Kotarou|「ノォォォォォッ！？」|"Nooooooo!!"
+seen04000:4314||途中階の窓に、ひさしとして張られていた飾りの幌を次々とぶちぬいていく。|I plummet downwards, tearing through decorations attached to the windows of every floor.
+seen04000:4315||二段…|Two floors... 
+seen04000:4316||三段…|Three floors... 
+seen04000:4317||最後は、ちょうど下で営業していた絞りたてフルーツジュースの屋台に突っ込んだ。|Finally, I crash into a fruit juice stand that's operating directly below.
+seen04000:4319|Kotarou|「…生きてる…」|"...I'm alive."
+seen04000:4320||積み上げられていたフルーツが、俺を受け止めてくれた。|The stacks of soft fruit saved my life.
+seen04000:4322|Employee|「な、な、なんですかあんた…」|"Wh-Wh-Where did you come from?!"
+seen04000:4324|Kotarou|「マーテル会が弁償します」|"The Martel Group will compensate you."
+seen04000:4325||印籠を見せると、店員はこびへつらう感じになった。|The clerk instantly turns all smiles when I show him the dragon seal.
+seen04000:4327|Employee|「ヘヘヘ、お買いあげ、毎度…」|"Hehehe, thanks for your business."
+seen04000:4328||通行人が唖然としていた。|The civilians are staring at me with astounded eyes.
+seen04000:4329||まずい、不必要な注目を浴びてしまった。|This is bad. I've attracted too much unwanted attention.
+seen04000:4330||半壊した屋台に雄々しく立ち、割れたメロンを頭にかぶったまま、群衆に語りかける。|I stagger up from the pieces of broken crates and crushed fruit before addressing the crowd with a piece of melon still on my head.
+seen04000:4332|Kotarou|「引き続き、どうぞ収穫祭をお楽しみください！」|"Please enjoy the rest of the Harvest Festival!"
+seen04000:4334|Passerby|「なんだ、ただのイリュージョンか…」|"Oh, so this was just a show?"
+seen04000:4336|Passerby|「本当に落下したのかと思ったぜ」|"I thought he really fell from somewhere up there."
+seen04000:4338|Passerby|「この祭りはどこでもイベントやるんだなぁ」|"They've got surprise events everywhere at this festival."
+seen04000:4339||大衆の目が節穴で助かった…|Luckily, I have an impressionable crowd on my hands.
+seen04000:4340||しかし鍵の姿は、もうどこにも見えなかった。|However, now I've lost sight of the Key.
+seen04000:4343|Akane|「…うつけもの」|"...You buffoon."
+seen04000:4345|Kotarou|「おっしゃる通りです…」|"I've got no excuse..."
+seen04000:4346||戻るなり、待っていた朱音に叱られた。|Akane scolds me when I return.
+seen04000:4348|Akane|「千載一遇のチャンスを…」|"We may never get a chance like this again..."
+seen04000:4349||目を覆うようにこめかみをつかむ。|Akane massages her temples while simultaneously covering her eyes.
+seen04000:4351|Akane|「苦情の電話も来るし」|"Not to mention all the complaint calls I got..."
+seen04000:4353|Kotarou|「え、苦情？」|"Huh?"
+seen04000:4355|Akane|「印籠を乱用したでしょう」|"You were shoving that seal in everyone's face, weren't you?"
+seen04000:4357|Akane|「いくらＶＩＰ待遇とはいえ、限度というものを考えなさいよ、あんぽんたん」|"It may provide you with VIP treatment, but there are limits to everything, you halfwit."
+seen04000:4359|Kotarou|「…すみません」|"...I'm sorry."
+seen04000:4361|Akane|「でもよかった。ここまで間抜けなら、おまえが二重スパイなんてことは１００％ないものね」|"But in a sense, I'm also relieved. An incompetent idiot like you would never be able to be a double agent."
+seen04000:4363|Kotarou|「ははっ、怪我の功名ってやつですかね？」|"Haha. Every cloud has a silver lining, right?"
+seen04000:4365|Akane|「皮肉で言ったのよ。わかりなさいよ。あほなの？　スカタンなの？」|"I was being sarcastic! Can't you understand that much? Are you simple? Were you dropped on your head as a child?"
+seen04000:4367|Akane|「印籠没収！」|"I'm taking the seal away, in any case."
+seen04000:4368||朱音は貴重な休憩時間をすべて説教に費やして、食事もせずに仕事に戻った。|Akane uses up all of her precious break time lecturing me before returning to work without even eating anything.
+seen04000:4370|Akane|「ああそう…わかったことがあるの。夕食はつきあいなさい」|"Ah, that's right. There's something I discovered. We will have dinner together tonight."
+seen04000:4372|Akane|「そのときに話すわ」|"I'll tell you everything then."
+seen04000:4373||とだけ言い残して。|That's all she says.
+seen04000:4374||甚大な精神ダメージを受け、ベッドにうつ伏せになっていた俺は、生返事しかできなかった。|All I can muster is a grunt while lying in bed and wallowing in my own misery.
+seen04000:4375||数時間後、ドアからノックの音がした。|After a few hours, I hear a knock on the door.
+seen04000:4376||本部から誰か来たのだ。|It must be someone from headquarters.
+seen04000:4378|Kotarou|「どうぞ」|"Come in."
+seen04000:4380|Tsukuno|「謹慎を言い渡されたと伺いまして」|"I heard that you have been disciplined with house arrest for today."
+seen04000:4382|Kotarou|「…仕事でミスって外出禁止くらいました」|"...I messed up at work today."
+seen04000:4384|Kotarou|「何か用件でも？」|"Did you want something from me?"
+seen04000:4386|Tsukuno|「志麻子が来ませんでしたか？」|"Has Shimako been here today?"
+seen04000:4388|Kotarou|「来てないですよ」|"Not that I noticed."
+seen04000:4390|Tsukuno|「うーん、おかしいですねぇ…他に行きそうなところに心当たりがないのですが」|"Hmm, that is odd. I cannot think of any other place she could go to."
+seen04000:4392|Kotarou|「迷子に？」|"Is she missing?"
+seen04000:4394|Tsukuno|「なりました」|"Yes."
+seen04000:4396|Kotarou|「建物内のどこかにはいるんですかね」|"But she's got to be somewhere in the building, right?"
+seen04000:4398|Tsukuno|「ええ、そうだと思います」|"Yes, I believe so."
+seen04000:4399||室内を見回してみる。|I look around the room.
+seen04000:4400||潜んでいる気配はしない。|I can't feel the presence of anyone hiding here.
+seen04000:4402|Kotarou|「ベッドの下とか…あ」|"It'd be funny if she was under the bed again... Huh."
+seen04000:4404|Tsukuno|「どうしました？」|"Is something the matter?"
+seen04000:4406|Kotarou|「なんか玩具が落ちてますよ」|"There's some sort of toy lying here."
+seen04000:4407||ベッドの下に、安っぽい木彫り人形が転がっていた。|There's a cheap-looking wooden doll lying under the bed.
+seen04000:4408||こんなものを持っていそうなのは、しまこだけだ。|I can't imagine anyone else but Shimako bringing something like that here.
+seen04000:4409||取り出してみる。|I pull it out.
+seen04000:4410||人形というより、土偶とか埴輪の方が近い。|It's more of a figurine than a doll.
+seen04000:4411||デザインはシンプルで、どことなくゆるキャラめいた愛嬌がある。|Simply designed, but endearing in its own way.
+seen04000:4413|Tsukuno|「間違いなく志麻子のですね」|"This belongs to Shimako, no doubt."
+seen04000:4415|Tsukuno|「部屋に忍び込ませて、天王寺さんを監視してたんでしょう」|"I imagine she snuck this into your room to observe you."
+seen04000:4417|Kotarou|「………」|"......"
+seen04000:4418||気付くまで、熟考３秒（あほでスカタンなので）。|It takes about three seconds for me to catch on (because I'm an idiot, as Akane said).
+seen04000:4420|Kotarou|「…これ魔物？」|"...Is this a familiar?"
+seen04000:4422|Tsukuno|「はい。練習用の木人です」|"Yes. A wooden man for training."
+seen04000:4424|Kotarou|「しまこも魔物使いだったのか…」|"So Shimako is a summoner, too..."
+seen04000:4426|Tsukuno|「とても才能があるんですよ」|"She is very talented."
+seen04000:4428|Kotarou|「でも魔物って寿命を食うんでしょ？　子どもに使わせて問題あるんじゃ？」|"But these familiars eat up your lifespan, right? Is it okay to let a child use them?"
+seen04000:4430|Tsukuno|「あの子は、幼い頃から自力で魔物が使えた、珍しいタイプです」|"She is one of the rare people who have figured out how to use familiars by themselves from a very young age."
+seen04000:4432|Tsukuno|「親御さんはマーテルとは無関係でしたので、とても不安がりまして」|"Her parents were not associated with the Martel Group, so it came as a huge shock to them."
+seen04000:4434|Tsukuno|「たらい回しの末に、我々のもとに」|"And so, after changing homes multiple times, she ended up with us."
+seen04000:4436|Kotarou|「…そんなことが」|"...I see."
+seen04000:4438|Tsukuno|「でもここに来た時に比べ、だいぶマシになりました」|"But she looks a lot better now compared to when she first joined us."
+seen04000:4440|Tsukuno|「以前は歩き回ることもなかったんです」|"Back then, she wouldn't even walk by herself."
+seen04000:4442|Kotarou|「は？」|"Huh?"
+seen04000:4444|Tsukuno|「ほとんど自分の意志では動かず、かわりに手近なものを操る…」|"She would hardly ever move of her own will, instead choosing to control the things around her."
+seen04000:4446|Tsukuno|「そういう赤子だったそうです」|"That was the kind of baby she was, from what I have heard."
+seen04000:4448|Kotarou|「そりゃオカルトですね」|"That's pretty occult."
+seen04000:4449||親御さんがビビるわけだ。|I can't blame her parents for being afraid.
+seen04000:4451|Kotarou|「学校に興味あるみたいだったから、冒険に出てるのかも…捜してみますよ」|"She looked interested in the school, so she might've gone out on an adventure. I'll go look for her."
+seen04000:4453|Kotarou|「学校までなら自宅の範疇って解釈で」|"I guess the school is technically the same building, so I wouldn't be breaking my house arrest."
+seen04000:4455|Tsukuno|「お願いいたします」|"Thank you very much."
+seen04000:4456||しまこはここにはいない。|Shimako is nowhere in sight.
+seen04000:4457||収穫祭中なので生徒の姿はほとんどない。|And since it's the Harvest Festival, there's almost no students in the corridors, either.
+seen04000:4458||教師はいるだろうから、見つからないようにしなければ。|The same probably can't be said about the teachers, though, so I still have to be careful.
+seen04000:4460|Kotarou|「…む」|"Hm?"
+seen04000:4461||廊下の曲がり角から、ちいさな踵がはみ出していた。|There's a small heel peeking from around the corner of the corridor.
+seen04000:4463|Kotarou|「捕まえやすい生き物だな」|"You're easy to catch."
+seen04000:4465|Shimako|「…っ」|"...!"
+seen04000:4466||首根っこを猫のように捕まえられ、しまこは暴れた。|Having her heel suddenly seized, Shimako begins struggling.
+seen04000:4468|Kotarou|「ほら、おまえの人形」|"Here, have your doll."
+seen04000:4470|Shimako|「…」|"......"
+seen04000:4471||人形を手にして、おとなしくなった。|Shimako calms down as soon as she gets her hands on the doll.
+seen04000:4473|Kotarou|「キモかわいいよな、そいつ」|"It's pretty cute in a creepy kind of way, huh."
+seen04000:4474||ぱしーん、|*THUD* 
+seen04000:4475||ぱしーん！|*THUD*
+seen04000:4476||ふくらはぎを猛烈に蹴られる。|I receive two ferocious kicks to the calves.
+seen04000:4478|Kotarou|「いてて、やめろよっ」|"Ack! Stop it!"
+seen04000:4480|Shimako|「…！」|"...!"
+seen04000:4481||だーっ|*whoosh*
+seen04000:4483|Kotarou|「あーこら！」|"Hey!"
+seen04000:4484||一瞬の隙を突いて逃げ出してしまった。|Exploiting the momentary gap in my defenses, Shimako scampers away.
+seen04000:4486|Kotarou|「…くそ、逃げ足だけは超はええ」|"...Dang, running is one thing she's definitely good at."
+seen04000:4487||ガイアに入らずとも、普通に一般社会でたくましく生きて行けそうだった。|I can easily imagine her surviving in normal society even without Gaia's help.
+seen04000:4489|Kotarou|「そりゃ！」|"Here you are!"
+seen04000:4490||ずるずるずるーーーーー！|*draaaaaaag*
+seen04000:4491||足首を掴んで、暗闇から引っこ抜く。|I seize her by the ankle and pull her out of the darkness.
+seen04000:4492||大根を収穫するよりたやすい。|It's easier than pulling a carrot from the ground.
+seen04000:4493||しまこは逃げ足は速いが、隠れるのはへただった。|Shimako may be good at running away, but she's terrible at hiding.
+seen04000:4495|Shimako|「…！　…！」|"...! ...!"
+seen04000:4496||いつになく暴れる。|She's struggling like her life depends on it.
+seen04000:4497||３０分も逃げまくっておいて、まだまだ元気だ。|We've already spent thirty minutes playing tag, but it doesn't look like she's exhausted at all.
+seen04000:4499|Kotarou|「教師に見つかったら叱られちゃうでしょ！」|"We're gonna get in trouble if the teachers find us here."
+seen04000:4501|Shimako|「～～～っ！」|"...!"
+seen04000:4503|Kotarou|「本部ビルで遊べよ！」|"You should keep your games inside headquarters!"
+seen04000:4504||激しく抵抗された。|Shimako resists me with all her might.
+seen04000:4505||キックがあごに当たる。|One of her kicks connects with my chin.
+seen04000:4507|Kotarou|「こらっ、蹴る…蹴るなっ！」|"Hey! Stop it! Stop flailing your legs already!"
+seen04000:4509|Kotarou|「それ以上やったら、マジでキレるかも！」|"I'm gonna get angry for real if you keep this up!"
+seen04000:4510||どうせここには津久野さんもいねぇ。|Ms. Tsukuno isn't here.
+seen04000:4511||泣かす…か？|No one would know if I made her cry.
+seen04000:4512||しまこは俺の腕を鉄棒がわりに、曲芸めいた大車輪をしてみせた。|Shimako acrobatically swings around my arm like a gymnastics bar.
+seen04000:4513||逆立ち体勢からのかかと落としが脳天を叩く。|And lands a heel drop kick right on the top of my head.
+seen04000:4515|Kotarou|「あだぁっ！」|"Abwgh!"
+seen04000:4516||目がチカチカする程度には痛かった。|My vision momentarily blurs for a second.
+seen04000:4517||地面に舞い降りたしまこが、回転しながらジャンプした。|As soon as she lands on the floor, she rolls and jumps.
+seen04000:4518||旋風脚が顔に連続ヒットする。|This time, landing a whirlwind kick to my face.
+seen04000:4520|Kotarou|「|"
+seen04000:4521||おう|Ack!
+seen04000:4522||おう| Ack!
+seen04000:4523||おう| Ack!
+seen04000:4524||おうっ！」| Guah!"
+seen04000:4526|Kotarou|「って、そんなんガキにできる技かーーーーーっ！」|"THOSE ARE NOT TECHNIQUES THAT A KID SHOULD BE ABLE TO DO!!!"
+seen04000:4527||力任せに、床に押さえつける。|I press her against the floor.
+seen04000:4528||しまこはなおも俺の下で暴れていたが、もはやその動きは制限され、自由にはならない。|Shimako continues struggling underneath me, but with her movements limited, she can't launch any counterattacks.
+seen04000:4530|Kotarou|「どうだ、降参しろ！」|"How do you like this, huh? You can give up now!"
+seen04000:4532|Kotarou|「さもないと、ひどいぞ！」|"I might hurt you if you don't!"
+seen04000:4534|Teacher|「どうひどいんだね？」|"And how exactly would you hurt her?"
+seen04000:4536|Kotarou|「そりゃ、おしおきだからひどいもんですよ」|"Well, she needs to be punished for her behavior."
+seen04000:4538|Teacher|「女の子に体罰というのは、問題になるのでは？」|"Do you not think that corporal punishment might be going a bit too far for a little girl?"
+seen04000:4540|Kotarou|「いやぁ、どうせ誰も見てないし…」|"No one's watching anyway, so..."
+seen04000:4541||面をあげる。|I raise my face.
+seen04000:4542||教師たちに囲まれていた。|A group of teachers is surrounding me.
+seen04000:4544|Kotarou|「…警察来る前で良かった…本当に良かったです」|"...I'm really glad you made it before the police came."
+seen04000:4545||ギリギリのところで津久野さんが手を回してくれた。|Ms. Tsukuno saved me at the last moment.
+seen04000:4546||もう尋問はイヤだ…|I've had enough interrogations for two lifetimes now.
+seen04000:4548|Tsukuno|「ごめんなさい。なんだか最近、元気が有り余っているようで」|"I am sorry. It appears that she has become slightly hyperactive lately."
+seen04000:4550|Kotarou|「いいことじゃないですか…」|"That's how kids should be."
+seen04000:4551||その分、俺が吸い取られる。|Though she's sucking an equal amount of energy from me.
+seen04000:4552||子どもの相手ってそういうこと。|But that's what it means to look after a child.
+seen04000:4553||後頭部に、リュックサックが叩きつけられた。|A bag crashes into the back of my head.
+seen04000:4555|Kotarou|「しまこ…あんまりオイタすると、お兄さん、反社会的にはっちゃけるよ？」|"Shimako... If you keep misbehaving, big bro might lose his patience and do something not condoned by modern society."
+seen04000:4556||つい大人げないことを言ってしまうが、しまこはそっぽを向いて無視していた。|Shimako turns away, ignoring me.
+seen04000:4558|Kotarou|「自分でふっかけてきてその態度…」|"Is this how you act after assaulting someone?"
+seen04000:4559||朱音のミニチュア版みたいだ。|She looks like a miniature version of Akane.
+seen04000:4561|Kotarou|「どうせ玩具持ってきたんだろ」|"I bet this is full of toys."
+seen04000:4562||リュックの中身を勝手にあける。|I unzip the bag.
+seen04000:4563||入っていたのは、ゆるキャラの人形たちだった。|It's full of similar half-creepy, half-cute doll figurines designed after popular mascot characters.
+seen04000:4565|Kotarou|「集めに集めたもんだな」|"You've got a whole collection of these, I see."
+seen04000:4567|Tsukuno|「この子たちの好む遊びなんです、それ」|"This is one of her favorite games."
+seen04000:4569|Kotarou|「遊び？　リュックを叩きつけるのが？」|"What is? Hitting people in the head with a bag?"
+seen04000:4571|Tsukuno|「いえ、それ魔物ですから」|"No. All of those are familiars."
+seen04000:4573|Tsukuno|「幼くして魔物使いの資質が見られた子どもは、聖女会で面倒みることが多いんですが」|"We in the Disciples usually look after children that exhibit high affinity for controlling familiars at a young age, but..."
+seen04000:4575|Tsukuno|「強い魔物の長時間使役は健康を害することもあるので、これで誤魔化しているわけです」|"Their health might be negatively affected by summoning something too powerful, so we sublimate their predisposition with these substitutes."
+seen04000:4577|Kotarou|「実態としては玩具で合ってたわけだ」|"So they're kind of like toys."
+seen04000:4578||でもこれでどうやって遊ぶんだろう？|How does she play with them, anyway?
+seen04000:4580|Kotarou|「ゆるキャラでバトルロイヤルとか？」|"Does she make them fight or something?"
+seen04000:4581||あのイラつく連中に、殺しあいをしてもらいます。|I could make these freaky characters murder each other.
+seen04000:4583|Kotarou|「ハハッ、おもしろ」|"Haha, that'd be fun."
+seen04000:4585|Tsukuno|「…天王寺さん？」|"...Mr. Tennouji?"
+seen04000:4587|Kotarou|「あ、いや。で、どうやって遊ぶんだ。チェスみたいな感じか」|"Ah, no... I was just wondering how she plays with them. Is it like chess?"
+seen04000:4589|Shimako|「…」|"......"
+seen04000:4590||しまこはゆるキャラたちを、２つのグループにわけた。|Shimako separates the figurines into two groups.
+seen04000:4591||半分を俺に押し出してきた。|She pushes one group to me.
+seen04000:4593|Kotarou|「俺の駒だな」|"Okay, so these are mine."
+seen04000:4594||とりあえず適当に陣形っぽく並べてみた。|I line them up in a random formation.
+seen04000:4596|Kotarou|「で？」|"And?"
+seen04000:4598|Shimako|「…！」|"...!"
+seen04000:4599||気合いとともに、しまこの前に山となっていた１２体が、一斉に跳ね上がった。|The twelve figurines in front of Shimako all stand up in unison.
+seen04000:4600||そして俺のゆるキャラ軍に襲いかかってきた。|And then attack my army.
+seen04000:4601||刀で、シカ角で、俺の軍勢をあっという間に蹴散らしてしまう。|They use blades, horns, and whatever other weapons they have to positively massacre my guys.
+seen04000:4603|Kotarou|「魔物を使った戦争ごっこか！」|"Okay, so we're playing war with familiars! Got it!"
+seen04000:4605|Shimako|「…」|"......"
+seen04000:4606||勝利の美酒に酔いしれた顔をしている。|Shimako gives me a victorious smile.
+seen04000:4608|Kotarou|「ちょっと待て、今のはノーカンだ。俺は兵隊動かせないじゃないか」|"Hold on. This one didn't count. I can't even move them yet."
+seen04000:4610|Tsukuno|「それを狙っていたんでしょう」|"I believe that was precisely her intention."
+seen04000:4612|Kotarou|「手荒い新人歓迎会っすね！」|"Is this how you welcome all newcomers?!"
+seen04000:4614|Kotarou|「ちょっと待て、俺も動かせるか試させろって」|"Wait, lemme see if I can control them."
+seen04000:4615||契約のプロセスを思い返す。|I recall the contract procedure Akane taught me.
+seen04000:4616||繋がる感じを探す。脈をはかるより簡単だった。|I look for an area that makes me feel like I can connect with them. It's easier than finding a vein.
+seen04000:4618|Kotarou|「あれ？」|"Huh?"
+seen04000:4619||２体しかマッチしなかった。|I can only find it on two of them.
+seen04000:4620||とりあえず契約してみると、かすかな感覚の共有を覚える。|I contract them to start, feeling our senses binding together.
+seen04000:4621||繋がりは鈍い…|But the connection feels oddly sluggish.
+seen04000:4622||厚手の手袋をして、ラジコンでも操縦している感覚。|It reminds me of trying to use a remote control with your gloves on.
+seen04000:4623||しかしまあ、とにかく貴重な戦力。|That said, this is all I have.
+seen04000:4624||もしかしたら操作を２体に絞ったことで、有利に戦えるかも知れない。|Perhaps I can find an advantage by focusing my senses on fewer pieces than her.
+seen04000:4626|Kotarou|「行け、第二ラウンド！」|"Let's go! Round two!"
+seen04000:4627||球団の色物マスコットがバットで、官公庁の黄色謎生物が警棒で、それぞれ襲いかかる。|The baseball mascot readies its bat, while the yellow thing in a police uniform raises its baton. Both of them attack Shimako's army.
+seen04000:4628||対してしまこ軍、刀と兜を身につけた武将風のゆるキャラが前に出た。|A cat doll in samurai armor with a long katana steps out.
+seen04000:4629||そいつは武器を捨て、あえて素手になる。|It throws its weapon down and meets my guys barehanded.
+seen04000:4631|Kotarou|「戦力を小出しにし、しかも敵を侮るとは愚かだな！」|"Hah. How foolish of you to underestimate your enemy."
+seen04000:4633|Kotarou|「なぶり殺しにしてくれるぜ！」|"I'm going to massacre your guys!"
+seen04000:4634||猫は拳法の老師がそうするように片腕を後ろに回し、一本の腕だけで易々と攻撃をさばく。|The cat hides one of its arms behind its back like an old martial artist from the movies and parries the attacks of both of my guys with a single hand.
+seen04000:4636|Kotarou|「何ぃぃぃっ！？」|"WHAT?!"
+seen04000:4637||回転蹴りを放つ。|It proceeds to hurl a roundhouse kick their way.
+seen04000:4638||俺の魔物は、同時に吹っ飛ばされた。|Both of my familiars are sent flying.
+seen04000:4639||契約線が切れ、コントロールできなくなる。|The contract was undone too, so I can't even control them anymore.
+seen04000:4640||魔物数でも操縦精度でも負けだ。勝てるはずがない。|I was absolutely overwhelmed by her precision, even though I was controlling fewer than her. There's no way I can beat her at this.
+seen04000:4641||しまこの鼻息は荒い。|Shimako exhales heavily.
+seen04000:4642||してやったりという顔をしていた。|...And gives me a gloating smile.
+seen04000:4644|Kotarou|「ムッカつく…」|"This is so humiliating..."
+seen04000:4645||だが強すぎる。|I stand no chance.
+seen04000:4646||津久野さんが苦笑した。|Ms. Tsukuno smiles.
+seen04000:4648|Tsukuno|「天王寺さんは超人である分、魔物使いとしての能力は不完全なようですね」|"I see your affinity with familiars is unstable, probably because you are a superhuman."
+seen04000:4650|Tsukuno|「志麻子はそれだけは得意なんです」|"This is one thing that Shimako is truly good at."
+seen04000:4652|Kotarou|「…これは勝てる気がしないなあ」|"...I don't feel like I'd stand a chance no matter how many times I tried."
+seen04000:4654|Tsukuno|「こういう時はハンデ戦をするんです」|"This is when you should play with handicaps."
+seen04000:4656|Kotarou|「今し方、俺がコテンパンにされたのがハンデ戦のような気がするんですが」|"I feel like I got crushed in a severely handicapped match just now anyway."
+seen04000:4658|Tsukuno|「ではこれを使ってみてください」|"In that case, try using this."
+seen04000:4659||床に魔法円がふっと浮かぶ。|A magic circle appears on the floor.
+seen04000:4660||次の瞬間、そこには体長３０センチほどの木彫りの熊がうずくまっていた。|Instantly, a thirty-centimeter-long wooden bear appears from it.
+seen04000:4662|Kotarou|「…よく温泉宿なんかにいるアイツと似てる」|"...This reminds me of those things you always see at hot springs."
+seen04000:4664|Tsukuno|「ソイツです」|"That's exactly it."
+seen04000:4666|Tsukuno|「さあ天王寺さん、このギフトベアーと契約してみてください」|"Well then, Mr. Tennouji. Try forming a contract with this souvenir bear."
+seen04000:4668|Kotarou|「こいつは強そうですね」|"It looks pretty strong."
+seen04000:4669||３０センチ大、ゆるキャラたちに比べればまさに巨獣。|At thirty centimeters tall, it looks like a giant beast compared to Shimako's dolls.
+seen04000:4670||こいつを操れば、しまこを泣かすことができるかも知れない。|I might finally be able to force Shimako to cry tears of frustration with this thing.
+seen04000:4671||契約を試みる。|I attempt a contract.
+seen04000:4672||すぐにずっしりとしたリンク感が見つかった。|I find the link easily this time.
+seen04000:4673||お土産熊が動き出す。|The souvenir bear moves.
+seen04000:4674||首を振り、前脚で宙を引っ掻く。|It shakes its head and claws the air in front of it with its front paws.
+seen04000:4676|Shimako|「…」|"......"
+seen04000:4677||１２体のしまこ軍は武器を構え陣形を整える。|All twelve of Shimako's soldiers return to their formation and ready their weapons.
+seen04000:4678||だがその体格は熊と比べるといかにも貧弱で、頼りなかった。|They look like dwarves in front of the giant bear, losing all of the intimidating air they emanated during the last fight.
+seen04000:4680|Kotarou|「粉砕してやんよっ」|"I'll crush you to dust!"
+seen04000:4681||ギフトベアーを突っ込ませる。|I make the souvenir bear lunge forward.
+seen04000:4682||なにせ体格が違う。|Their sizes are on completely different levels.
+seen04000:4683||勝負は一方的なものになるだろうと思われた。|I expected the fight to end in a few seconds.
+seen04000:4684||実際、勝負は一方的なものとなった。|And it did, but...
+seen04000:4686|Kotarou|「…ま、負けた…」|"...I-I lost."
+seen04000:4687||四方からロープが投げかけられ、袋叩きにされてしまった。|They entangled my bear with ropes from all sides and then stabbed it to death.
+seen04000:4688||完全に死亡してしまったのか、クマは木っ端微塵になって消え去った。|Literally. It turned to ash and disappeared.
+seen04000:4690|Kotarou|「しまこ軍超強ぇ！　ダメだこりゃ！」|"Just how strong is your army?! Are you kidding me?!"
+seen04000:4691||しまこの顔に、してやったりと書いてあった。|"Serves you right", says her victorious smile.
+seen04000:4693|Tsukuno|「志麻子は操る魔物全てと完全共感していますから、強いんですよ」|"Shimako can assimilate her senses with all of the familiars she controls perfectly. She is quite a tough opponent."
+seen04000:4695|Kotarou|「わかったよ、おまえはすげーよ…負けだ負けだ」|"Okay, I got it. You're awesome. I don't stand a chance."
+seen04000:4696||ぽん、と頭を叩くと、しまこが絶叫をあげた。|I pat her head, and Shimako starts screaming.
+seen04000:4698|Kotarou|「えっ、どうした？」|"Huh? What's wrong?"
+seen04000:4699||どうしていいかわからず、肩に手を置く。|Not knowing what to do, I place my hand on her shoulder.
+seen04000:4700||悲鳴が強まる。手を離した。|It only causes her to scream louder, so I jerk my hand back.
+seen04000:4702|Kotarou|「そんな痛かった？」|"Did it hurt?"
+seen04000:4703||殴ったつもりはない。手を置いただけだ。|I didn't hit her. I just placed my hand on top of her head.
+seen04000:4704||金切り声が途切れない。喉が破れてしまうんじゃないかと本気で心配する。|Her screeching won't stop. I'm seriously worried she's going to hurt her throat.
+seen04000:4705||助けを求めて津久野さんを見た。|I turn to Ms. Tsukuno for help.
+seen04000:4706||彼女は冷静に懐から錠剤を取り出し、興奮して頭を振りたくるしまこの口に含ませた。|She calmly takes some pills from her handbag, and, seizing the shaking Shimako, stuffs them into her mouth.
+seen04000:4708|Kotarou|「それは？」|"What's that?"
+seen04000:4710|Tsukuno|「子供用の鎮静薬です。興奮が続くと引きつけを起こしてしまうので」|"Sedatives for children. This kind of fit tends to lead to convulsions if left unattended."
+seen04000:4711||津久野さんは暴れるしまこをやんわりと抱きしめ、落ち着くのを待つ。|Ms. Tsukuno embraces the rampaging Shimako and waits for her to calm down.
+seen04000:4712||冷や汗をかきながら、俺は子供の面倒みるってそりゃもう大変なことなんだなぁこんな時にこそ人間の度量とか経験値が試されるなぁなどとのべつ考えていた。|Cold sweat is running down my back. The thought of how hard looking after a child is crosses my mind. It tests both the capacity and the experience of a person.
+seen04000:4714|Kotarou|「…俺のせいでしょうか」|"...Did I do this?"
+seen04000:4715||しまこが寝息を立ててから、問いかけてみた。|I question Ms. Tsukuno once Shimako finally drifts off to sleep.
+seen04000:4717|Tsukuno|「いえ、違いますよ。気にしないでください」|"No, not at all. You need not feel bothered by it."
+seen04000:4719|Tsukuno|「よくあることなんです。最近はあまりなかったので油断していました」|"It happens all the time. It has been a while since the last fit, so I let my guard down."
+seen04000:4721|Kotarou|「よくあること…？」|"All the time...?"
+seen04000:4722||^|That was normal?
+seen04000:4723||あんな激しい状態になることが、よくある？ / 今は室内だから良かった。|It's good that we were inside a room when it happened, but...
+seen04000:4724||電車内だったら？|What if we were inside a train?
+seen04000:4725||学校だったら？|Or school?
+seen04000:4726||映画やレストランだったら？|Or a movie theater, or a restaurant?

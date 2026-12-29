@@ -1,0 +1,300 @@
+seen05001:2838|Sizuru|「………」|"......"
+seen05001:2840|Kotarou|「サイレン鳴ってるの、気付かなかったとか…」|"You didn't notice the sirens going off, either..."
+seen05001:2841||ふと、気付く。|Suddenly, it clicks.
+seen05001:2842||何でこんなにも口数が少なくなってるんだ？|Why has she been so silent this whole time?
+seen05001:2844|Kotarou|「………」|"......"
+seen05001:2845||他にも変なことはいっぱいあった。|There have been other weird issues, too.
+seen05001:2846||襲撃のときもだ。|Even during the initial raid.
+seen05001:2847||…静流はサイレンの音に気付いていなかった。|Sizuru didn't realize the sirens were blaring.
+seen05001:2849|Kotarou|「お前…」|"You..."
+seen05001:2851|Kotarou|「耳、聞こえてないのか？」|"Can you... not hear?"
+seen05001:2853|Sizuru|「………」|"......"
+seen05001:2855|Kotarou|「なあ」|"Hey."
+seen05001:2856||静流の肩を掴む。|I grab Sizuru's shoulder.
+seen05001:2857||……会話は成立してたけど。|We've been able to hold conversations with one another.
+seen05001:2858||静流、読唇術があるんだった。|But I forgot Sizuru can read lips.
+seen05001:2860|Sizuru|「………」|"......"
+seen05001:2861||コートの裾から、メモ帳とペンを取り出す。|She takes out a notepad and pen from the hem of her coat.
+seen05001:2862||『ごめんなさい』|"I'm sorry."
+seen05001:2863||俺に見せながら、そう記す。|She writes and shows the message to me.
+seen05001:2865|Kotarou|「………」|"......"
+seen05001:2866||何で気付いてやれなかったんだ…。|Why didn't I ever notice?
+seen05001:2868|Kotarou|「何で、言ってくれなかったんだ…」|"Why didn't you tell me...?"
+seen05001:2870|Sizuru|「………」|"......"
+seen05001:2871||『心配させたくなかった』|"I didn't want to worry you."
+seen05001:2872||『私が瑚太朗にしたことで、こうなったから』|"I ended up this way because of what I did for you."
+seen05001:2873||『それを知ったら、きっと瑚太朗はもっと無茶をする』|"I knew you would do something even more reckless if you knew."
+seen05001:2874||『黙ってるのが一番いいと思った』|"I thought not telling you was the best option."
+seen05001:2876|Kotarou|「………」|"......"
+seen05001:2877||確かにそうだ。|She has a point.
+seen05001:2878||…こうなったのは、俺を助けたせいだ。|She's like this because she saved me.
+seen05001:2879||俺のせいで…。|It's my fault...
+seen05001:2880||全部、全部、これから起こることだって、俺のせいで…。|All of it, everything, even what's about to happen―it's all my fault...
+seen05001:2881||『だいじょうぶ』|"It's okay."
+seen05001:2882||『こうして話だって出来るから』|"I can still talk to you like this."
+seen05001:2884|Kotarou|「………」|"......"
+seen05001:2885||こいつは…。|Why...
+seen05001:2886||どうしてこう、いつも…。|Why is she always like this...?
+seen05001:2888|Sizuru|「………」|"......"
+seen05001:2889||『瑚太朗には迷惑かけるかもしれないけど、私の事だったら気にしないでほしい』|"I may be inconveniencing you, but you don't have to worry about it."
+seen05001:2891|Kotarou|「違うだろ…」|"No, that's not it."
+seen05001:2893|Kotarou|「迷惑かけてるの俺じゃん…」|"I'm the one inconveniencing you."
+seen05001:2895|Sizuru|「………」|"......"
+seen05001:2896||首を横に振る。|She shakes her head.
+seen05001:2897||『そんなの、お互い様』|"We're both in the same boat."
+seen05001:2898||『私はもっと普通だったらよかった』|"I wish I were more normal."
+seen05001:2900|Kotarou|「………」|"......"
+seen05001:2901||普通だったら。|If she were normal...
+seen05001:2902||俺も、静流も、その普通をどれだけ求めていただろう。|I can only wonder how much both Sizuru and I have wanted "normalcy".
+seen05001:2903||『でも、私は瑚太朗と幸せになりたいだけ』|"But I just want to be happy with you."
+seen05001:2905|Kotarou|「………」|"......"
+seen05001:2906||…何も言えなかった。|I have no words.
+seen05001:2907||『だから行こう』|"So, let's go."
+seen05001:2908||『本当にほろんでしまったら何もできなくなっちゃう』|"If the world does end, we won't be able to do anything."
+seen05001:2910|Kotarou|「…うん」|"Yeah..."
+seen05001:2911||『だいじょうぶ、大好きだから』|"Don't worry. I love you."
+seen05001:2912||『終わってから、よくしていこう』|"Let's make things better after this is over."
+seen05001:2914|Kotarou|「………」|"......"
+seen05001:2915||違う。|No.
+seen05001:2916||静流は…。|Sizuru, she...
+seen05001:2917||きっと、静流だけが…。|Sizuru is the only one that...
+seen05001:2918||黙ってうなずく事しかできなかった。|I can only keep quiet and nod my head.
+seen05001:2919||俺なんかより、よっぽど静流の方が…。|Forget about me, Sizuru is way more...
+seen05001:2921|Kotarou|（…やっぱり、ヒーローなんだよ）|(She's a hero for sure.)
+seen05001:2922||静流の運転するバイクで高速道路を突っ走る。|Sizuru floors it down the highway.
+seen05001:2924|Kotarou|「ぶっ…」|"Bhh..."
+seen05001:2925||カーブの風圧で引き剥がされそうになる。|The blast of wind going around the curve almost tears me off.
+seen05001:2927|Kotarou|「………」|"......"
+seen05001:2928||メーターは振り切れてて、今が何百キロなのかはわからない。|The speedometer is going off the scale, so I can't tell how many kilometers per hour we're going.
+seen05001:2930|Kotarou|（落ちたら死ぬ…！）|(If I fall, I'm dead...!)
+seen05001:2931||静流にしがみ付く。|I cling to Sizuru.
+seen05001:2933|Sizuru|「……！」|"...!"
+seen05001:2935|Kotarou|「あれは！？」|"What's that?!"
+seen05001:2936||赤い二つの光点とすれ違う。|We pass by two glowing red dots.
+seen05001:2937||魔物…！？|Familiars...?!
+seen05001:2939|Kotarou|「ぐおっ…」|"Gwaah...!"
+seen05001:2940||急ブレーキがかかる。|She slams on the brakes.
+seen05001:2942|Sizuru|「………」|"......"
+seen05001:2943||俺の手を掴む。|She grabs my hand.
+seen05001:2945|Kotarou|「え」|"Huh?"
+seen05001:2946||それをハンドルへ。|And moves it to the handle.
+seen05001:2948|Kotarou|「も、持ってろってか！？」|"Y-You're telling me to drive?!"
+seen05001:2950|Sizuru|「………」|"......"
+seen05001:2951||静流が両手を離す。|Sizuru lets both of her hands go.
+seen05001:2953|Kotarou|「ま、前見えねえし！」|"I-I can't even see in front of me!"
+seen05001:2954||静流が懐から物々しい銃を取り出す。|Sizuru pulls out a pair of big guns from her coat pockets.
+seen05001:2956|Sizuru|「……！！」|"...!!"
+seen05001:2957||ぱらぱらぱら、と乾いた音が後方へ流れ響いた。|Ratatatatata. I hear a stream of dry, crackling sounds from behind me. 
+seen05001:2959|Kotarou|「うおっ…」|"Whoa...!"
+seen05001:2960||黒い塊が横に流れる。|A black figure passes by us.
+seen05001:2961||あの黒犬だ…！|It's one of those black hounds...!
+seen05001:2963|Sizuru|「………」|"......"
+seen05001:2964||自分のと俺のと二つ、ヘルメットを投げ捨て、任せた、と一つ頷く。|She throws away both of our helmets and gives me a nod, as if to say, "Handle the road for me".
+seen05001:2966|Kotarou|「へ、ヘルメットが邪魔で前見えなかったわけじゃねえよ！　待て、俺原付ぐらいしか触ったこと…！」|"Th-The helmet wasn't what was obstructing my view! Wait, I've never touched anything bigger than a scooter before...!"
+seen05001:2967||静流がバイクの上で立ち上がる。|Sizuru stands atop the bike.
+seen05001:2968||サイドミラー越しに銃火を見る。|I see a hail of gunfire in the side-view mirror.
+seen05001:2970|Kotarou|「………」|"......"
+seen05001:2971||この速さに追いついてくる魔物がいるのか…！|Those familiars are fast enough to catch up to us...?!
+seen05001:2973|Sizuru|「……！」|"...!"
+seen05001:2974||前を指差す。|She points forward.
+seen05001:2976|Kotarou|「飛ばせってか…」|"'Floor it'?"
+seen05001:2978|Kotarou|「わかったよちくしょうーーー！！！」|"Okay, fine. Dammiiiiit!!"
+seen05001:2979||アクセルを全開に回す。|I punch the accelerator to the max.
+seen05001:2981|Kotarou|「………」|"......"
+seen05001:2982||やばいほどハンドルが震える。|The handlebars are shaking like crazy.
+seen05001:2983||全力でハンドルを握り締めておかないと、本気で振り解かれかねない。|I might really get thrown off this thing if I don't grip the bars as hard as I possibly can.
+seen05001:2984||静流、こんなもん運転してたのか…。|I can't believe Sizuru was actually operating this thing...
+seen05001:2986|Kotarou|「来た！　正面！」|"They're here! Front and center!"
+seen05001:2987||目前に赤い双眸が光る。|A pair of red eyes glints before us.
+seen05001:2988||…そういや静流、耳聞こえないんだった！|Oh, wait. Sizuru can't freaking hear!
+seen05001:2990|Kotarou|「この…！」|"Dammit...!"
+seen05001:2991||オーロラを捻りだす。|I pull out my Aurora.
+seen05001:2992||少しハンドルを切り…。|I swerve a little, and...
+seen05001:2994|Kotarou|「…！！」|"...!!"
+seen05001:2995||すれ違いざまに、黒犬に剣を振るう。|I swipe the hound with my blade as we pass by it.
+seen05001:2997|Kotarou|「…よし！」|"...All right!"
+seen05001:2999|Kotarou|「うおっ！？」|"Whoa?!"
+seen05001:3000||車体のバランスが崩れる。|The whole bike is losing balance.
+seen05001:3002|Sizuru|「…！！」|"...!!"
+seen05001:3004|Kotarou|「や、やべ…！」|"Sh-Shit...!"
+seen05001:3005||震え暴れるハンドルを握り直し、強引に立て直す。|I attempt to grip the thrashing handlebar, forcing the bike back upright.
+seen05001:3007|Kotarou|（…俺も能力者で良かった…）|(Good thing I'm an ability user, too...)
+seen05001:3008||こんなとこで事故って終わりじゃ話にならん。|It'd be a sad state of affairs if the ROAD ended up killing us.
+seen05001:3009||散発的に黒犬は襲いかかって来る。|Black hounds sporadically assault us.
+seen05001:3010||静流の銃も、幾度かマガジンを取り替えていた。|Sizuru continues to swap out magazines in her guns.
+seen05001:3012|Kotarou|「…どこで降りりゃいいんだ！？」|"Where should we even get off?!"
+seen05001:3013||このままじゃ環状線一周しちまう。|At this rate, we're going to loop around the entire highway.
+seen05001:3015|Kotarou|「…また正面！」|"From the front again!"
+seen05001:3016||今度は多い…！|And a lot of them this time...!
+seen05001:3017||静流が向き直り、前方へ銃弾を打ち込む。|Sizuru turns around and fires a barrage of bullets.
+seen05001:3018||数体の足が止まるが…。|She stops a few of them, but...
+seen05001:3020|Kotarou|「やべえ…！」|"Oh shit...!"
+seen05001:3021||一匹が左横に並ぶ。|One of them approaches from our left.
+seen05001:3023|Black Hound|「ガアアァッ！」|"Gaaaah!"
+seen05001:3025|Kotarou|「この…」|"You sonova..."
+seen05001:3026||ハンドルを右に切り、距離を取るが…。|I swerve to the right to gain some distance, but...
+seen05001:3027||それを追って、こちらへ寄せてくる。|It does the same, moving closer.
+seen05001:3029|Kotarou|（何キロで走ってると思ってんだよ、この犬…！）|(How many kilometers per hour do you think you're running, you stupid mutt...?!)
+seen05001:3030||てか、静流は…！？|Wait, Sizuru...?!
+seen05001:3032|Sizuru|「………」|"......"
+seen05001:3033||マガジンを投げ捨てる。|She tosses her magazine.
+seen05001:3034||サイドミラーに、投げ捨てたマガジンが起こすオレンジ色の火花が映った。|I see the orange sparks from the discarded magazine as it hits the road in the side-view mirror.
+seen05001:3036|Kotarou|「弾切れか！？」|"Out of ammo?!"
+seen05001:3037||後静流の得物って言えば、ナイフくらいしかないんじゃ…。|The only other weapons Sizuru has are knives...
+seen05001:3039|Kotarou|「俺がやるしか…！」|"I'll just have to...!"
+seen05001:3040||とは言ったものの、オーロラは右手からしか出せない。|I can only use Aurora with my right hand, though.
+seen05001:3041||…両手なんて離せないし…。|I can't take both hands off the handles...
+seen05001:3043|Black Hound|「グアアアッ」|"Gwaaaaar!"
+seen05001:3044||考えてるうちに飛び掛ってくる…！|While thinking through my options, it jumps at us...!
+seen05001:3046|Kotarou|「う…」|"Urk..."
+seen05001:3047||刹那、紫電が黒犬を貫いた。|Just then, a purple bolt pierces the dog.
+seen05001:3049|Kotarou|「！？」|"...?!"
+seen05001:3050||上！？|From above?!
+seen05001:3051||見上げれば、タンデムローターのヘリが上空から迫ってきていた。|I look up, spotting a tandem rotor helicopter coming toward us.
+seen05001:3053|Kotarou|「な、なんだ！？」|"Wh-What the hell?!"
+seen05001:3054||更にスピードを上げ、前方で低空へ降りてくると、後方のハッチが開く。|It speeds up even more and descends to a low altitude in front of us, opening up its rear hatch.
+seen05001:3055||出てきたのは、赤いボディ。|Something red pops out of it.
+seen05001:3057|Kotarou|「西九条先生のクーパー…！？」|"Ms. Nishikujou's Mini Cooper...?!"
+seen05001:3058||クーパーは甲高い音と火花を上げ道路に降り、そのままバイクの横で併走を始める。|The Cooper hits the road with a shrill noise and sparks, proceeding to drive side-by-side with our bike.
+seen05001:3060|Nishikujou|「はぁ～い」|"Hello～!"
+seen05001:3061||ミニクーパーの天井に乗った西九条さんが笑顔で手を振る。|Ms. Nishikujou smiles and waves at us from the roof of her Mini Cooper.
+seen05001:3063|Nishikujou|「チヌークが手配できたの、すぐに追いつけたわー」|"I got a Chinook ready, so I managed to catch up with you quick!"
+seen05001:3065|Kotarou|「あの、あんまり余裕ないんですけど俺！」|"Um, I don't really have time to talk, Teach!"
+seen05001:3067|Nishikujou|「あらー、こっち乗るー？　飛び乗ってくれればいいわよー」|"Oh my, want to ride in here instead? All you have to do is hop aboard!"
+seen05001:3069|Kotarou|「むちゃくちゃいわんといてくださいっ！」|"I'd appreciate if you could cease the crazy talk!"
+seen05001:3071|Sizuru|「………」|"......"
+seen05001:3072||静流がひょいと頭の上を飛び越え、俺の膝の間に座り直る。|Sizuru hops over my head and takes a seat between my legs.
+seen05001:3074|Kotarou|「後任せた…」|"Okay, I'll leave that to you..."
+seen05001:3075||ハンドルを譲り、後部座席に移った。|I hand over the reins to her and shuffle back to the rear seat.
+seen05001:3077|Nishikujou|「じゃあ、露払いは任せておいてちょうだい」|"All right, just leave clearing the path to me."
+seen05001:3079|Kotarou|「任せるって…」|"Leave it to you...?"
+seen05001:3080||西九条先生がナイフを構える。|Ms. Nishikujou raises her knives.
+seen05001:3081||雷が次々に黒犬を地面に縫い付けていく。|A series of lightning bolts begins to pin the hounds to the ground.
+seen05001:3083|Nishikujou|「さ、行くわよ！　飛ばしてちょうだい！」|"Okay, let's go! Now, punch it!"
+seen05001:3085|Kotarou|「…すげえ…」|"Holy crap..."
+seen05001:3086||静流はクーパーの後方へバイクを寄せる。|Sizuru moves the bike to the back of the Cooper.
+seen05001:3087||西九条先生のレーザーは、次々に現れる黒犬を薙ぎ倒していく。|Ms. Nishikujou's lasers proceed to mow down each black hound that appears, one after another.
+seen05001:3088||…そのまま、俺達は高架を降りて行った。|We then take the exit off the overpass.
+seen05001:3089||森に突入すると、車両は放棄。|Once we reach the forest, we abandon our vehicles.
+seen05001:3090||そのまま徒歩で奥へ向かうことになった。|We're going to be heading in on foot.
+seen05001:3092|Nishikujou|「…町に戦力が集中しているみたいね。やはり今のうちに私たちで叩くわ」|"Looks like their forces are concentrated in town. We need to strike while the iron is hot."
+seen05001:3093||電話で連絡を取る西九条先生。|Ms. Nishikujou makes a phone call.
+seen05001:3094||その間に、辺りを見回す。|In the meantime, I check around the area.
+seen05001:3096|Kotarou|（あれ…）|(Huh...?)
+seen05001:3097||枯れ木を見つけた。|I find a dead tree.
+seen05001:3098||よくよく見れば、一本だけじゃない。|Upon closer inspection, it's not just one tree.
+seen05001:3100|Kotarou|（この森で、こんなに多くの枯れ木なんて…）|(This many dead trees in the forest?)
+seen05001:3101||偶然とは思えなかった。|This can't be a coincidence.
+seen05001:3102||西九条先生が携帯を閉じると、促されて歩き始める。|Ms. Nishikujou closes her phone, prompting me to start walking.
+seen05001:3103||…今は枯れ木どころじゃない。もっとやばいのが控えてるんだ。|Now's not the time to worry about some dead trees. We've got even bigger problems waiting for us.
+seen05001:3105|Nishikujou|「ガイアは正確に鍵の位置を把握しているわけではないみたいね。急げばまだ間に合うかも…」|"Gaia doesn't seem to have an accurate location on the Key. If we hurry, we might make it before them..."
+seen05001:3107|Kotarou|「でも、どうして急にこんなことに？」|"But why did all this just happen out of nowhere?"
+seen05001:3109|Nishikujou|「さあ…」|"No clue..."
+seen05001:3111|Nishikujou|「行きましょう。私たちが一番早いみたいだから」|"Let's hurry. We seem to be the first ones here."
+seen05001:3112||森の中にもガーディアンの部隊はいるはずだ。|There should be other Guardian units somewhere in the forest, as well.
+seen05001:3113||けれど、未だに通信は回復していない。|But they still haven't reestablished contact.
+seen05001:3114||何か通信を妨害する手段でもあるのか、それとももうやられたか…。|Either there's something jamming their signal, or they're already taken out...
+seen05001:3115||どちらにしろ、今位置を掴み、『目』を持っているのは俺たちだけということだ。|Either way, we're the only ones with a position and an Eye with us.
+seen05001:3117|Sizuru|「………」|"......"
+seen05001:3118||静流はバイクから外したライフルを背負う。|Sizuru removes a rifle from the bike and carries it with her.
+seen05001:3120|Kotarou|「このライフルは？」|"What's that rifle?"
+seen05001:3122|Nishikujou|「アンチマテリアル…鍵を破壊するための特殊な弾丸が込められているわ」|"An anti-materiel rifle... It's loaded with special ammunition to destroy the Key."
+seen05001:3124|Kotarou|「…効くんですか？　世界を破滅とかしようって相手でしょ…？」|"...Will that work? You're shooting something that's trying to destroy the world, right...?"
+seen05001:3125||確かにゴツい見た目だけど、所詮それは人を撃つ基準の判断だ。|It looks big enough to pack a punch, but that's assuming it's being used against human targets.
+seen05001:3126||人を殺すための銃で、星を殺すのか？|We're going to kill a planet with a gun designed to kill people?
+seen05001:3128|Nishikujou|「さあ。誰も試したことがないから」|"Not sure. No one has ever tried it before."
+seen05001:3130|Nishikujou|「ただ、効かないなら、本当にもうガーディアンに打つ手はないわね」|"But if it doesn't work, Guardian really will be flat out of options."
+seen05001:3132|Kotarou|「………」|"......"
+seen05001:3133||それは、そのちっぽけな弾丸を信じるしかないっていうことだった。|That basically means we have to stake our faith on a measly bullet.
+seen05001:3134||…『世界』を相手に？|Against what's essentially the world?
+seen05001:3135||とてつもなく無謀なことに思えた。|This seems utterly insane.
+seen05001:3137|Kotarou|（…信じるしかないんだ）|(...Just have to have faith.)
+seen05001:3138||元はといえば、そもそもが馬鹿げた話。|I mean, all of this has sounded ridiculous to begin with.
+seen05001:3139||…その無謀なことでも、信じなければ。|...No matter how insane it may be, we have to believe.
+seen05001:3140||二人が全力で森を走り出すと、俺にはついていくこともできなかった。|As the other two dash through the forest as fast as they can, I find myself unable to keep up.
+seen05001:3141||俺の全力に二人は合わせてくれるが、そこまでの体力も続かない。|They slow down to match my top speed, but I don't even have enough stamina to keep it going.
+seen05001:3143|Nishikujou|「少しだけ休みましょう」|"Let's take a short break."
+seen05001:3145|Kotarou|「…すんません」|"Sorry about that..."
+seen05001:3147|Nishikujou|「いいの、鍵が視認できるのは、この場にはあなたしかいないんだし…」|"It's fine. You're the only one here who can see the Key, after all..."
+seen05001:3149|Kotarou|「………」|"......"
+seen05001:3151|Nishikujou|「…しかし、変ね。森はガイアにとって緩衝地帯であるはず…」|"Still, it's strange. The forest is supposed to be a buffer zone for Gaia..."
+seen05001:3153|Nishikujou|「鍵がうろついているような状態で、魔物がうろついていないなんてことはないはずだけど…」|"Seeing how the Key is roaming around here, then I don't see why familiars wouldn't be roaming the area, as well..."
+seen05001:3155|Kotarou|「………」|"......"
+seen05001:3156||嫌な感じがした。|I have a bad feeling.
+seen05001:3157||こんなことしてる場合じゃない。|We don't have time to sit around here.
+seen05001:3158||…ついていけるくらいに強化するしか…。|I just have to power myself up enough to keep up with them, and...
+seen05001:3159||…その、集中を始める瞬間。|As soon as I start to focus my mind on doing that...
+seen05001:3161|Sizuru|「………」|"......"
+seen05001:3163|Nishikujou|「静流ちゃん！？」|"Sizuru?!"
+seen05001:3165|Sizuru|「………」|"......"
+seen05001:3166||平気、と顔を上げる。|She lifts her head, as if to say, "I'm fine".
+seen05001:3168|Kotarou|「………」|"......"
+seen05001:3169||俺の強化のせいか…？|Did my power do that...?
+seen05001:3171|Kotarou|「…先生」|"...Teach."
+seen05001:3173|Nishikujou|「…あなた達って…」|"Are you two..."
+seen05001:3175|Sizuru|「………」|"......"
+seen05001:3176||静流が首を横に振る。|Sizuru shakes her head.
+seen05001:3177||…そして、行こう、と指をさした。|Then, she points as if to say, "Let's go".
+seen05001:3179|Nishikujou|「………」|"......"
+seen05001:3180||確信した。|I'm positive.
+seen05001:3181||ここに来る前に、西九条さんに忠告されたこと。|What Ms. Nishikujou warned me about beforehand.
+seen05001:3182||ずっと感じていた、それは温かで、けれど身を裂くような不安。|A moderate, yet anxiety-inducing, fear that's always been at the back of my mind.
+seen05001:3183||…俺と、静流は…。|Sizuru and I, we're...
+seen05001:3185|Kotarou|「行きましょう」|"Let's go, shall we?"
+seen05001:3187|Nishikujou|「…そうね」|"Right..."
+seen05001:3188||急がなきゃ、大変なことになる気がする。|We need to hurry, or else it'll mean trouble.
+seen05001:3189||木々の合間から、白み始めた空を見る。|I can see the sky starting to lighten between the trees.
+seen05001:3190||夜明けが近い。|Dawn is near.
+seen05001:3192|Kotarou|「こっちって…」|"Hey, this place is..."
+seen05001:3193||見覚えのある道に入った。|We walk down a path I'm familiar with.
+seen05001:3195|Nishikujou|「あなたが前に神戸さんを探してくれって言っていたところね」|"This is the place you told me to search for Ms. Kanbe before, right?"
+seen05001:3197|Nishikujou|「以前にも調査はしていたんだけれど、この場所を見つけることはできなかった」|"I tried to investigate here in the past, but I wasn't able to find this location."
+seen05001:3199|Nishikujou|「神戸さん、もしかしたら何か気付いてたんじゃないかしら…」|"I have to wonder if Ms. Kanbe did something..."
+seen05001:3200||思い返してみれば、そんな節はあった。|That would explain some stuff, in retrospect.
+seen05001:3203|Kotarou|（何……？）|(What...?)
+seen05001:3204||ほんの一瞬だった。|It's only for a split second.
+seen05001:3205||何かが聞こえた。|But I hear something.
+seen05001:3206||前を進む二人は気にも留めていない。|Neither of the two in front give it any mind.
+seen05001:3207||気のせい…。|Maybe it's my imagination...
+seen05001:3208||にしては、なんだか…。|But even if so, still...
+seen05001:3210|Kotarou|（嫌な感じがする…）|(I have a bad feeling...)
+seen05001:3211||何もかもが悪い方向へ向かっているような。|It feels like everything is going down a bad path.
+seen05001:3212||木々の合間に、一際巨大な樹を目にする。|I see an extremely massive tree past all the others.
+seen05001:3213||…いる。|Someone's here.
+seen05001:3214||何かがいる。|Someone, or something.
+seen05001:3215||得体の知れない大きな存在を感じる。|I can feel a big, unfamiliar presence.
+seen05001:3216||全身の血が凍りついたまま蠢いているような気分。|It feels like all the blood in my body is wriggling in my veins while frozen solid.
+seen05001:3217||…これが鍵？|Is this... the Key?
+seen05001:3218||少女のように…人のようにしか見えない。|She looks like a young girl... A human being.
+seen05001:3219||これがいったい、どうやって世界を破滅させるような真似をするんだろうか。|How could this possibly bring about the destruction of the world?
+seen05001:3220||話しかければ、会話ができそうな気さえする。|It even feels like she could talk if I were to speak to her.
+seen05001:3222|Nishikujou|「…いるのね」|"It's here, isn't it?"
+seen05001:3224|Kotarou|「います…」|"Yes, ma'am."
+seen05001:3226|Sizuru|「………」|"......"
+seen05001:3227||ライフルを構える。|Sizuru readies her rifle.
+seen05001:3229|Key|「………」|"......"
+seen05001:3231|Kotarou|「こっちに気付いた！」|"She's on to us!"
+seen05001:3233|Sizuru|「………！」|"...!"
+seen05001:3234||静流が銃を水平に構えた。|She holds the gun steady.
+seen05001:3236|Kotarou|「幹のところ！」|"Shoot the trunk!"
+seen05001:3237||…乾いた音が響いた。|An explosive sound echoes.
+seen05001:3238||静流がトリガーを引いた銃の先に、確かにそれはあった。|It comes from the muzzle of Sizuru's gun as she pulls the trigger.
+seen05001:3239||弾丸は『鍵』の身体を撃ちぬく。|The bullet strikes through the body of the Key.
+seen05001:3240||…人が撃たれたときと変わらない、生々しい光景だった。|A graphic sight, no different from when a human gets shot.
+seen05001:3242|Kotarou|「…やった、みたいだ…」|"I think... we did it..."
+seen05001:3244|Nishikujou|「………」|"......"
+seen05001:3246|Sizuru|「………」|"......"
+seen05001:3248|Kotarou|「………」|"......"
+seen05001:3249||弾丸は確実に、鍵の身体を貫いた。|The bullet definitely struck the Key's body.
+seen05001:3250||貫いたはずなのに…。|I'm positive it did, but...
+seen05001:3252|Kotarou|「平然としてる…」|"She's perfectly fine..."
+seen05001:3254|Nishikujou|「そんな馬鹿な…」|"That's impossible..."
+seen05001:3256|??|「無駄よ」|"It's no use."
+seen05001:3257||声の主が、木の影から姿を現す。|A voice calls out, as its owner appears from behind the tree.
+seen05001:3259|Akane|「………」|"......"
+seen05001:3261|Kotarou|「会長…？」|"Prez...?"
+seen05001:3263|Akane|「もう鍵は安定期に入っている。ここにあるのはただの抜け殻よ」|"The Key has already stabilized. This is nothing more than its shell."
+seen05001:3265|Akane|「…残念ね」|"How unfortunate."
+seen05001:3267|Nishikujou|「遅かったって言うの…？」|"Are you saying we're too late...?"
+seen05001:3269|Akane|「遅くても早くても無駄よ。全ては予定調和だったのよ」|"Later or sooner, it wouldn't have mattered either way. This was all fated to be from the start."
+seen05001:3271|Akane|「…『鍵』は良い記憶を求めていると言う」|"The Key desires good memories."

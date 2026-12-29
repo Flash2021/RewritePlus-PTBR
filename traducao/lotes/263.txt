@@ -1,0 +1,300 @@
+seen06000:3233|Lucia|「…………」|"......"
+seen06000:3234||彼女は両目を覆い、自らの記憶を探るような仕草をする…。|Her eyes glaze over as she makes a gesture that suggests she's combing through her memories.
+seen06000:3235||やはり、記憶は曖昧なようだった。|Seems like her memories are a blur, like I expected.
+seen06000:3237|Lucia|「今朝、具合が悪くて起きられなくて…。……後のことは何も覚えていない」|"I felt so terrible this morning that I could not get out of bed... I don't remember anything after that."
+seen06000:3239|Kotarou|「委員長は今日、欠席したんだぜ。…ちなみに今は、もう夕方過ぎだ」|"You were absent today. And it's already evening, by the way."
+seen06000:3241|Lucia|「……そうなのか」|"...I see."
+seen06000:3242||委員長はぼんやりした眼差しで時計を見上げる。|Her groggy eyes look up at the clock.
+seen06000:3243||体内時計と実際の時間がかなり食い違ってしまっているのだろう。|Her body's internal clock is probably pretty off from the actual time.
+seen06000:3244||しかし、まだぼんやりとしているせいなのか、それをあまりショックには感じないようだった。|Maybe it's because she's still out of it, but she doesn't look particularly shocked.
+seen06000:3246|Kotarou|「この雨の中、傘も差さずに立ち呆けてたんだぜ。風邪を引かないといいんだけどな」|"You were just standing outside all zoned out, without an umbrella. I hope you don't catch a cold or anything."
+seen06000:3248|Lucia|「…割りに丈夫だ。問題ない」|"I'm actually quite fine. Don't worry."
+seen06000:3250|Kotarou|「カフェオレ、飲めるか」|"Can you take coffee?"
+seen06000:3252|Lucia|「苦いのは苦手だ…」|"I'm bad with bitter things..."
+seen06000:3254|Kotarou|「大丈夫。砂糖入ってる」|"Relax, it's got milk and sugar."
+seen06000:3255||マグカップを傍らの机に置こうとすると、それを受け取ろうと委員長が体を起こす。|I place the mug on the table beside her. She sits up in the bed to take it.
+seen06000:3256||毛布がはだけて、彼女の白い肌と白い下着があらわになった。|The blanket falls off her, exposing her porcelain skin and ivory underwear.
+seen06000:3258|Kotarou|「…あ、あ、勘違いするなよ！？　びしょ濡れだったから風邪引くと思って…、」|"A-Ah! Don't get the wrong idea! You were absolutely drenched, and I didn't want you to catch a cold or anything, so..."
+seen06000:3260|Lucia|「…………」|"......"
+seen06000:3261||絞れば水が滴るくらいに彼女の制服はびしょ濡れだった。|Her uniform was so wet that you could wring out all the water.
+seen06000:3262||そのまま着せているわけにも行かず、…まぁその、緊急措置として脱がせてもらったわけだ。|Of course, I couldn't just leave her in those clothes... so I, well, had to take them off to be safe.
+seen06000:3263||寝巻きでも着せてやれば良かったんだが…、意識のない彼女にそこまでをするのはかえって如何わしいように思えたので、毛布で包んで寝かせたのだ。|I considered dressing her up in pajamas, but going that far on an unconscious girl felt indecent, so I just wrapped her up in a blanket and put her to bed.
+seen06000:3264||赤面して怒鳴られるかなと思ったが、……彼女の表情は淡白なままだった。|I thought she would turn red and lose her temper, but her expression remains blank.
+seen06000:3266|Kotarou|「……とりあえずそれを飲んでろよ。今、何か服を持ってくる」|"...Anyway, just drink some. I'll go get you something to wear."
+seen06000:3269|Lucia|「昨夜。私の前にアサヒハルカが現れて言った」|"Last night, Asahi Haruka appeared before me."
+seen06000:3271|Kotarou|「…何を言った」|"...What did she say?"
+seen06000:3273|Lucia|「……呪われた少女という呼び名は、汚名でも悪口でもなく、…事実なのだと」|"She told me that what they say about her being cursed, about being unclean... It's all true."
+seen06000:3275|Kotarou|「……俺も聞いたぜ。ついさっきな」|"I heard the same earlier."
+seen06000:3277|Lucia|「え？　…天王寺のところにも、……あの少女が…？」|"Eh? She appeared before you as well...?"
+seen06000:3279|Kotarou|「委員長の体に取り憑いてな。そのせいで委員長は雨の中、びしょ濡れになるはめになったわけだ」|"She possessed you, even. That's what left you soaked in the rain in the first place."
+seen06000:3281|Lucia|「……アサヒハルカは、何と？」|"What did she do...?"
+seen06000:3283|Kotarou|「最後には、好きにしろ的なことを言ってたぜ」|"In the end, she told me to just do whatever I wanted."
+seen06000:3284||ポン。|Pop.
+seen06000:3285||軽い音がして、部屋が少しだけ暗くなる。……蛍光灯が一本、破裂したらしい。|I hear a burst. My room grows just a little darker. Seems like one of the fluorescent bulbs shattered.
+seen06000:3287|Kotarou|「へっ。そんなこと言ってないってか」|"Heh. What, you're telling me you DIDN'T say that?"
+seen06000:3288||軽口を叩いて見せるが、今の音は委員長を怯えさせたようだった。|I'm joking around, but that sound seems to have frightened Class Rep.
+seen06000:3290|Kotarou|「大丈夫だ。こんなこともあるだろうと、すでに蛍光灯の予備は用意してある」|"Don't worry. I figured this would happen, so I already prepared some spare bulbs."
+seen06000:3292|Lucia|「……ずっと、アサヒハルカの夢を、見ていた気がする」|"I think I... was seeing a dream of Asahi Haruka."
+seen06000:3294|Lucia|「その夢の中の私は、私でなくて。……ハルカと呼ばれていたから」|"Because in that dream, someone was talking to me... and they called me Haruka."
+seen06000:3295||俺が出したシャツ一枚の姿で、ついさっきまで見ていたに違いない夢を、思い返している…。|Dressed in just a T-shirt that I brought out for her, Class Rep recalls the dream she just had.
+seen06000:3297|Lucia|「そこは多分、彼女がいたと言われてる孤児院だったんだろう…」|"I think she was in the orphanage that was mentioned..."
+seen06000:3299|Lucia|「……彼女は高熱を出して寝込んだ。それを、……多分、養護の先生なんだと思う。若い女性が看護していた」|"She was in bed, sick from a high fever... There was a young lady with her, probably the caretaker. She was watching over her."
+seen06000:3301|Lucia|「……アサヒハルカの手を抱いて、…その手に頬を押し当てていた。……彼女を安心させるために」|"She held Asahi Haruka's hand, and then brought that hand to her cheek... to comfort her."
+seen06000:3303|Kotarou|「そしたら、その頬に手形の痣が残ったってのか」|"Then her cheek ended up with a hand-shaped mark?"
+seen06000:3305|Lucia|「…………」|"......"
+seen06000:3306||その話をする委員長に見られないように背を向け、…アサヒハルカに掴まれた腕を見る。|I turn my back to Class Rep as she talks... so that she doesn't see me check the arm that Asahi Haruka grabbed.
+seen06000:3307||意識すると、まだじくじくと痛んだ…。|If I concentrate on it, it does still feel a little painful.
+seen06000:3308||そこにははっきりと、……紫色の手形の痣が残されている。|And on it... is a clear purple mark in the shape of a hand.
+seen06000:3309||今、委員長が話しているアサヒハルカの夢。…それは多分、事実だろう。|The dream of Asahi Haruka that Class Rep is talking about... It's probably real.
+seen06000:3310||その看護した先生も、同じ痣を受け、…ひょっとすると俺のものよりもはるかにひどいものだったのかもしれない。|The caretaker got the same kind of mark that I have... In fact, she might have had it much, much worse than I do.
+seen06000:3311||俺の痣は、警告くらいの意味だから、この程度の痛みで済むのだろうか。|The mark I got is no more than a warning. I suppose she would have left it at only this level of pain.
+seen06000:3312||……しかし、度を超えれば、命にかかわることも、あるのかもしれない。|But if she went any further, it might actually have been life-threatening.
+seen06000:3313||少女の言葉が、蘇る。|Her words come to mind once more.
+seen06000:3314||――だって私は、本当に呪われているんだもの。|―Because I really am cursed.
+seen06000:3316|Lucia|「私が触れるとみんな死んじゃう。…アサヒハルカは私にそう言った」|"Whatever I touch will die... That's what Asahi Haruka told me."
+seen06000:3318|Kotarou|「……人間、いつかは死ぬさ」|"...People die eventually, one way or another."
+seen06000:3320|Lucia|「私たちはアサヒハルカのことを、……誤解されている少女だと思って助けようとしてきたが…」|"We tried to save Asahi Haruka because we thought she was a tragic, misunderstood girl..."
+seen06000:3322|Lucia|「…ひょっとしたら本当に彼女の言う通り、…私たちが勘違いしてるということはないのだろうか…」|"But maybe it's just as she says... Maybe we really are wrong about her...?"
+seen06000:3324|Kotarou|「認めるな、そんなこと」|"Don't put any stock in that."
+seen06000:3325||委員長は下着が見えることも気にせずに起き上がり、……ベランダの観葉植物を見つけ、それに近付く。|Class Rep gets off my bed, completely unfazed by how I can see her undies, and walks over to one of the plants I have on the veranda.
+seen06000:3326||ベランダのガラス戸が開くと、雨の静かな音と風が室内を通り抜けた。|She opens the glass door to the veranda. The sound of rain and the breeze enter the room.
+seen06000:3327||葉のよく茂ったプランターに近付くと、…その葉を一枚、ぷちりと千切り取る。|Approaching the veranda filled with leaves, she pulls off a single one.
+seen06000:3328||そしてその葉をよく見ろとでも言うように、無言で俺にかざす。|Without saying a word, she holds it in front of me, for me to see clearly.
+seen06000:3330|Lucia|「私たちはアサヒハルカのことを、……呪われた少女なんかじゃないと証明したくて、調査を始めた」|"We began our investigation... because we wanted to prove that Asahi Haruka is not a cursed girl."
+seen06000:3332|Kotarou|「あぁ。そうだ」|"Yeah. That's right."
+seen06000:3334|Lucia|「でも、………もしも彼女が、…本当に呪われているのだとしたら…」|"But... if she truly is cursed..."
+seen06000:3335||……彼女の名誉を回復するための調査は、むしろ逆。|...Then this investigation to clear her name would have the opposite effect.
+seen06000:3336||彼女が本当に呪われていたことを、証明するだけのものになる…。|It would only prove that she truly is cursed.
+seen06000:3338|Kotarou|「呪いなんて、存在するものか」|"As if curses really exist."
+seen06000:3340|Lucia|「私も最初はそう思ってた。……そしたら彼女は言った」|"I thought the same, too... but then this is what she told me:"
+seen06000:3341||――私と同じ呪いを、教えてあげる。|―I'll show you what it means to have the same curse as me.
+seen06000:3343|Kotarou|「………ぁ、」|"Ah―"
+seen06000:3344||彼女が摘んで、俺にかざしているその葉っぱが、……見る見る内に萎れて、黒ずんでいく…。|The leaf she's holding in front of me gradually wilts and darkens.
+seen06000:3345||新聞紙を火にくべた時に、薄い紙がぺりぺりと踊りながら燃え尽きていくような、……そんな様を見るかのように、あっという間だった。|Like a newspaper tossed into the fire, the leaf curls and cracks as it withers into nothing. It only takes moments.
+seen06000:3346||そしてぼろりと崩れ落ち、床に散る…。|Finally, it crumbles and falls to the floor.
+seen06000:3348|Kotarou|「い、……今のは一体……」|"Wh-What just..."
+seen06000:3350|Lucia|「……私の手、…昨夜からおかしいんだ…」|"...My hands... have been strange since last night."
+seen06000:3352|Lucia|「花に……、触れると……、……本当に、………枯れる……」|"When I... touch... flowers... they really wilt..."
+seen06000:3353||…相次ぐ怪現象に、ある程度の慣れはあった。|With all the strange occurrences happening one after the other, I'd grown accustomed to them.
+seen06000:3354||ついさっきも蛍光灯が割れたが、…アサヒハルカめ、不貞腐れてやがるなくらいにしか思わなかった。|The lightbulb popped earlier... I thought that Asahi Haruka was just throwing another of her tantrums.
+seen06000:3355||……でも、……これは…。|But... this...
+seen06000:3356||…委員長の手が、…本当に、……枯らすなんて…。|Class Rep's hands... They're really... making the plants wither.
+seen06000:3358|Lucia|「鳳さんがくれた花も、……こうして……、………枯れたんだ……。……っく、……えっく……」|"Even the flowers that Ohtori gave me... They withered... just like this... Ugh... Urk...!"
+seen06000:3359||その瞳から、ぽろぽろと涙が零れる…。|Tears flow freely from her eyes.
+seen06000:3360||アサヒハルカめ…。|How dare you, Asahi Haruka...
+seen06000:3361||委員長の悪夢を、……現実にしやがったんだ……。|You turned her nightmares into reality...!
+seen06000:3362||…そしてそれは同時に、…呪いが存在することは現実で、俺が一番最初の前提を間違えていることを見せ付けているのだ。|Not only that, but you're rubbing it in my face that I was wrong all along... That the curse does exist.
+seen06000:3363||…つまり、……アサヒハルカは、…本当に呪われているということ……。|Which means... Asahi Haruka is actually cursed...
+seen06000:3364||アサヒ…、ハルカめ……。|Damn you, Asahi Haruka...!
+seen06000:3365||これが、……お前の、……返事なのかよ……。|So this... This is your reply to me...?!
+seen06000:3367|Kotarou|「……何て…、こった……」|"Oh... My god..."
+seen06000:3369|Lucia|「天王寺は心がやさしいから」|"You can be so considerate, Tennouji."
+seen06000:3371|Lucia|「アサヒハルカが呪われた少女と呼ばれて、いじめられていると思い、親切心でこの調査を始めたんだろう」|"You started this investigation because you heard Asahi Haruka being called a cursed girl and thought she was getting bullied, right?"
+seen06000:3373|Lucia|「……私だってそうだった」|"...I thought the same, too."
+seen06000:3375|Kotarou|「…真相は、…本当に彼女は呪われていて怪談は真実…」|"But the truth is... she really is cursed, and the story is true...?"
+seen06000:3377|Kotarou|「当事者たちが口を噤み、ようやく静かになってきたのに、俺が勘違いして蒸し返してしまった。…そういうことなのか」|"And when things finally settled down when everyone involved went silent, my mix-up stirred the pot. Is that it?"
+seen06000:3379|Lucia|「私にはわからないっ！　でも、……私の手は、……もう、……本当に、……汚くて……。……ううぅ……」|"I don't know! But my hands... Now... they really are... unclean... Urgh..."
+seen06000:3380||彼女の手は一見、何も変わらない。真っ白な綺麗な手だ。|At a glance, her hands look normal with clear porcelain-white skin.
+seen06000:3381||しかし今の彼女は、草花に触れればそれを枯らせ、……人に触れれば、痣を残す。|But right now, when she touches flowers, they wilt... And if she touches a person, it leaves a mark.
+seen06000:3382||そして、その痣の刻印は、今この瞬間も俺の腕を苛んでいるのだ…。|And the kind of mark... It's the same as the one on my arm.
+seen06000:3384|Kotarou|「つまりその手の呪いは、…アサヒハルカの脅迫ってことなのか」|"You mean to say, the curse on your hands... Is that a threat from Asahi Haruka?"
+seen06000:3386|Lucia|「…………」|"......"
+seen06000:3388|Kotarou|「私を、起こさないで。…か。……まさにそのままだってのかよ。…くそッ」|"'Do not wake me up', eh? And she really meant that... Damn."
+seen06000:3389||アサヒハルカを恨むのは、…ある意味、お門違いなのだ。|I suppose we'd be barking up the wrong tree if we were angry at her.
+seen06000:3390||彼女の怪談は始めから真実だった。|From the very beginning, the ghost story about her was all true.
+seen06000:3391||だからこそ、そっと噂が潰えるのを彼女は待ったのだ。|That's why she just waited for the rumors to die down on their own.
+seen06000:3392||それを俺が勘違いして蒸し返した…。|Except I got everything all wrong and stirred the pot up.
+seen06000:3394|Kotarou|「全部、俺の、……せいなのか…」|"So everything... is my fault...?"
+seen06000:3396|Lucia|「……私はそうは思ってない。天王寺の、いじめを許さない気持ちには共感できた」|"...I don't think it is, Tennouji. I shared your sentiment against her being bullied."
+seen06000:3398|Kotarou|「だが、俺が色々と余計なことをしたせいで。……ガラスだの電球だのがバンバン割れて被害総額はいくらやら」|"But... because I did all those things that nobody asked for... I can't imagine the damage I caused with all the broken glass and light bulbs."
+seen06000:3400|Kotarou|「４年１組ＯＢは、ようやく忘れかけた怪談をもう一度思い出させられ、…その上、委員長の手に…」|"I even brought up those traumatic memories to the alumni of class 4-1 when they were so close to forgetting... And more than that, your hands―"
+seen06000:3402|Kotarou|「畜生…。………やり方が汚ぇ。…汚えぞ、アサヒハルカ…。その呪いを…、どうして委員長に…」|"Dammit...! You're playing dirty... Real frickin' dirty, Asahi Haruka...! Why would you cast that curse on Class Rep...?!"
+seen06000:3404|Kotarou|「……どうして、俺にじゃねぇんだよ…」|"Why... not me...?"
+seen06000:3406|Lucia|「…はは……。…だって天王寺は、……自分に何があっても意見を曲げない男だろう…？」|"Haha... Tennouji, are you not a man whose principles will never change, no matter what happens?"
+seen06000:3407||…悔しいが、そうだろうな。|Sucks to admit it, but that's probably why.
+seen06000:3408||俺の家に怪現象がバンバン起こっても、俺はむしろ闘志を燃やしただろう。|Even when the light bulbs in my house started popping one by one, that did nothing but get me even more fired up.
+seen06000:3409||……こうして、俺の親しい人間を攻撃された方が、百倍も堪えるからな…。|Attacking someone close to me like this is way, way more effective.
+seen06000:3411|Kotarou|「……やめた」|"...I quit."
+seen06000:3413|Lucia|「……え？」|"Eh?"
+seen06000:3414||俺はバリバリと頭を強く何度も掻き毟ってから、俺たちを見下ろしているに違いないあいつに向かって宣言する。|I claw at my hair in frustration over and over, then declare it out loud... To the girl who I bet is looking down on us as we speak.
+seen06000:3416|Kotarou|「もうやめたやめたッ。降参だ！」|"I quit, I quit already! I surrender!"
+seen06000:3418|Kotarou|「聞こえてるだろアサヒハルカ！　お前の勝ちだッ！　だから委員長のこの手を、元に戻してくれ…！！」|"You can hear me, can't you, Asahi Haruka?! You win! So just... please, turn Class Rep's hands back to normal...!!"
+seen06000:3420|Lucia|「………天王寺…」|"Tennouji..."
+seen06000:3421||返事の代わりに再び蛍光灯が割れるのを期待した。|I expect another light bulb to explode in reply.
+seen06000:3422||…しかし、今度は何の返事もなかった。|But this time, there isn't any kind of response.
+seen06000:3423||ふざけるな、返事をしてくれっ。俺はもうやめると言ったぞ、降参するといったぞっ！|What the hell? Say something! I said I quit already! That you win!
+seen06000:3424||降参したんだから、…委員長の手を元に戻してやってくれ！|I give up already, so... just turn Class Rep's hands back to normal!
+seen06000:3426|Kotarou|「ど、どうだ、手っ。治ったか…！」|"H-How are your hands? Are they better?!"
+seen06000:3428|Lucia|「わ、……わからない」|"I... I don't know."
+seen06000:3429||ベランダに飛び出し、また一枚、葉っぱを千切る。|I tear off another leaf from one of the plants on the veranda.
+seen06000:3430||それを彼女に突き出すが、…彼女は怯えたように後退りし、それを受け取ろうとはしなかった。|I thrust it out to Class Rep. In fear, she steps back, refusing to take it from me.
+seen06000:3431||……自分の無神経さに、思わず苦虫を噛み潰す。|God, I hate myself for being so insensitive.
+seen06000:3433|Kotarou|「……す、……すまない」|"...S-Sorry."
+seen06000:3435|Lucia|「き、気にするな…、天王寺瑚太朗…」|"I-It's nothing, Tennouji Kotarou."
+seen06000:3437|Lucia|「私は、……これまでと、…何も変わらないんだ…」|"This... This won't be any different than before."
+seen06000:3439|Lucia|「……ずっと手袋をして、…毎日手を洗って…。……誰にも触れないようにして…」|"I will always have my gloves on, washing my hands every day, never touching anyone."
+seen06000:3441|Lucia|「……手も握らない、肩も抱かない。……ジュースの回し飲みなんて出来ないし、私が口にした食器を他人に触れさせるなんてとんでもない…」|"I won't hold hands. I won't pull anyone close... I can't share a drink with anyone... and sharing tableware with anyone is absolutely out of the question."
+seen06000:3443|Lucia|「……だって、触れたら、枯れてしまうかもしれない。殺してしまうかもしれない…。……これまでと、何も変わらないんだ……、何も…」|"Because... anything I touch may wither; it might die... So everything will be just the same as it always has been."
+seen06000:3445|Lucia|「……だから、……辛くなんて……。……ひっく……、…うぅ…」|"That's why... it doesn't hurt... Hic... Urghh..."
+seen06000:3447|Lucia|「…私は、汚れてるんだ、…不潔なんだ……」|"I am dirty. Unclean..."
+seen06000:3449|Kotarou|「よせよ委員長…、よすんだ…」|"Quit it, Class Rep... Just stop..."
+seen06000:3451|Lucia|「猫を抱けないから、鳳さんと喧嘩した…。花に触れられないから、男子たちと喧嘩した…」|"I can't hold cats... That's why I got into a fight with Ohtori. I cannot touch flowers, either... That's why I got into a fight with the boys."
+seen06000:3453|Lucia|「……私を、……いいえ、…私たちを受け容れることの出来る人なんて」|"There... There isn't anyone who can accept me... Accept us."
+seen06000:3455|Lucia|「…うぅん、人だけじゃない」|"No, it's not just people."
+seen06000:3457|Lucia|「……草木も動物も人間も、この世界の全てが。……私たちを受け容れてくれないんだ…」|"Any plant, any animal... and of course, any person. Everything in this world... cannot accept us."
+seen06000:3459|Lucia|「………私は、…誰にも触れられず、……たった一人で……、ううッ！！」|"I will stay on my own, alone, without ever touching anyone... Uughh...!!"
+seen06000:3461|Kotarou|「やめろよ！！　俺が悪かったから…、そんな悲しいこと言うんじゃねぇ！」|"Stop it!! Look, it's my fault... Quit saying something so sad!"
+seen06000:3463|Lucia|「お前にはわからない！　私の悲しみも、アサヒハルカの苦しみもわからないッ！」|"You wouldn't understand! You can't understand my pain... or Asahi Haruka's suffering!"
+seen06000:3465|Lucia|「生涯、誰にも触れあうことなく、一人で孤独に生きていかなければならない…。……触れれば枯らし、殺すこんな私たちを…」|"I'll have to live the rest of my life like this, alone, without ever touching anyone... Whatever we touch will wither and die..."
+seen06000:3467|Lucia|「こんな私たちを、世界の誰が受け容れてくれるというんだ…！？」|"Just who in this entire world is going to accept us...?!"
+seen06000:3469|Lucia|「誰も受け容れられない！　誰も！　誰にも！！　うわぁあああああああああああぁあ！」|"No one! No one will accept us! Not a single person!! Uwaaahhhhh!"
+seen06000:3471|Kotarou|「…い、…委員長…」|"C... Class Rep..."
+seen06000:3472||涙をぼろぼろと零す彼女に掛ける言葉が思いつかない…。|I can't think of anything to say to Class Rep as she cries her heart out.
+seen06000:3473||でもせめて、…その心の傷口を庇ってやりたくて手を伸ばすが、その手を彼女は鋭く弾く。|At the least, I want to help soothe her wounded heart. I reach out for her, but she sharply rejects me.
+seen06000:3475|Lucia|「触るなッ！」|"Don't touch me!"
+seen06000:3477|Lucia|「今の私に触れたらきっと、……天王寺の指もきっと紫に染まって、…腐り落ちてしまうかもしれない、死んでしまうかもしれないッ！」|"If you touch me then... your fingers will turn purple... and then decay and crumble! You could die!"
+seen06000:3479|Lucia|「……………あ、」|"...Ah―"
+seen06000:3481|Kotarou|「…しまった…」|"Oh crap..."
+seen06000:3482||油断した…。……今のやり取りで、……俺の腕の手形の痣を見られてしまう。|I wasn't paying attention... Thanks to our heated exchange, Class Rep sees the hand-shaped mark on my arm.
+seen06000:3483||委員長の目が見る見る内に見開かれ…、…唇はわなわなと震えた。|Her eyes widen like saucers; her lips quiver.
+seen06000:3484||……俺の腕を掴んだのはアサヒハルカだ。しかし、委員長の手でもあった。|Asahi Haruka is the one who grasped my arm, but at the same time, it's Class Rep's hand that touched me.
+seen06000:3485||そして何より、今の委員長には、それが自らの手が刻印したものに違いないと理解できてしまう。|But more importantly, she now realizes that the mark is something that she left on me.
+seen06000:3487|Kotarou|「こ、…これは気にするな。ちょいと力の加減でも間違ったんだろ。すぐ消える」|"D-Don't worry about this... It probably just got gripped really hard. It'll go away in no time."
+seen06000:3489|Lucia|「それ……、わ、…私が……、ぅ…わあああああああう…」|"That... I... Waaaahhh!"
+seen06000:3491|Kotarou|「こんなのはすぐ消えるから！　気にするな！　忘れろ！」|"Look, it'll be gone before you know it! Don't worry about it! Just forget it!"
+seen06000:3493|Lucia|「消えない、消えない…！　夢の中の先生も、…その痣が腫れ上がって死んじゃった…！！　天王寺も死んじゃう、きっと死んじゃう…！！」|"It won't, it won't...! For the lady in my dream, the mark she had swelled up, and then she died...!! You're going to die too, Tennouji! You're going to die...!!"
+seen06000:3495|Kotarou|「お、俺は死なねぇ！　こんな程度でくたばってたまるか！」|"I-I'm not dying! Like hell I'm gonna be pushing daisies over something like this!"
+seen06000:3497|Lucia|「もし死んだら私のせいだ…、私のせいだっ…！！」|"If you die, then it's all my fault... All my fault!!"
+seen06000:3499|Lucia|「そんなことがあったら、…私は、……私は…ッ！！　……ぅううう、ううううう！！」|"If that happened, I... I'd...!! Uuuhhhh!!"
+seen06000:3501|Lucia|「もう一生、誰にも触れませんから…！」|"I will never, ever touch anyone for as long as I live!"
+seen06000:3503|Lucia|「……誰かに頭を撫でられたいとか、…肩を抱かれたいとか、……手を繋ぎたいとか、……そんなこと、……一生、一生、もう絶対に夢を見ないから…」|"Having someone pat me on the head... Pulling someone close... Holding hands... Never will I dream again of doing those things... Never again..."
+seen06000:3505|Lucia|「……だからもう、……私タチを、……放っておいて………」|"So please... Just... leave us alone..."
+seen06000:3506||床にしゃがみこみ、弱々しく泣き続ける彼女に、……あるいは、彼女タチに。|Class Rep falls to the floor, sobbing weakly.
+seen06000:3507||……俺は差し伸べる手も、…掛ける言葉も、…もはや何もなかった……。|The hand I offer, or the words I'm speaking... None of it can get through to her... or perhaps, them.
+seen06000:3508||俺の腕の痣が、…じくじくと痛み続ける。|Meanwhile, the mark on my arm continues to throb with pain.
+seen06000:3509||…それを痛みと認識することが即ち、…俺の体が彼女タチの存在を否定しているということだ。|The fact that my arm recognizes that pain... means that my body is spurning their existence as well.
+seen06000:3510||……それが、…悔しい。|And that... that is truly mortifying.
+seen06000:3511||こんな痣、どうして残りやがるんだ…。どうして、どうして、…俺の体は…。|Just why does this mark still remain...? Why... Why does my body react this way?
+seen06000:3512||腕を取られただけで、……痣を残す、脆弱な自分が、……悔しい…。|I'm frustrated at how weak I am, for getting marked just by having my arm grabbed.
+seen06000:3513||次の日、…委員長は登校した。|The next day... Class Rep returns to school.
+seen06000:3514||その手には、いつものように純白の手袋が覆われているのに。…なぜか、いつもよりも悲しく見えた。|She's wearing her white gloves, just like always, but she somehow seems... sadder than usual.
+seen06000:3516|Kotori|「おはよー、委員長。……具合、大丈夫…？」|"Morning! Hey, Class Rep... You feeling okay?"
+seen06000:3518|Chihaya|「だいぶ辛そうですね…。無理しないで今日も休めばいいのに…」|"You look terrible... You should've just taken today off too instead of forcing yourself."
+seen06000:3520|Lucia|「…………」|"......"
+seen06000:3521||彼女のあまりに悲しい表情は、昨夜の経緯を知らぬ者には、相当具合が悪いように見えたのかもしれない。|Her expression is somber. She probably looks really sick to anyone who doesn't know about what happened last night.
+seen06000:3522||小鳥たちは体調を気遣う言葉を掛けるが、委員長は素っ気無く無視する。|Kotori and the others express their worry for her health, but Class Rep just coldly ignores them.
+seen06000:3523||いや、……耳にも届いていないようだった。|No... It's like she can't even hear them.
+seen06000:3524||彼女の手は未だ、……花を枯らしてしまうのだろうか。|Do her hands... still make flowers wither?
+seen06000:3525||俺はもう調査を止めたのだから、アサヒハルカが呪いを解いてくれていると信じたい…。|I already stopped my investigation, so I'd really like to believe that Asahi Haruka already lifted the curse on her.
+seen06000:3526||しかし、それを確かめるには、……彼女に再び、草花に触れることを強要しなければならない。|But to test that, I'd have to force Class Rep to touch those flowers again.
+seen06000:3527||……枯れなければいい。|...And just hope they don't wither.
+seen06000:3528||しかし、……もしもやはり、…枯れたなら。|But... if they still do, then...
+seen06000:3529||……今度こそその残酷な現実に、…委員長の心は粉々に砕けてしまうだろう…。|The cruel reality of that might completely break Class Rep's heart.
+seen06000:3530||つまり、…昨日、委員長が自ら言ったとおり。それまでと、……何も変わらない。|That means that it'll be just as she said... That nothing will ever change for her for the rest of her life.
+seen06000:3531||これまで同様に、……何もかもに手を触れることを怯える、…潔癖症の委員長であり続けるだけなのだ…。|She would have to live in fear of touching anything. Class Rep would have continue living like a germaphobe like she always has.
+seen06000:3532||いや、……手だけならまだマシだったかもしれない。|No... It might still be okay if it was just her hands.
+seen06000:3533||乾いた音が聞こえた。…また蛍光灯が割れる音ではない。|I hear a cracking sound... but it's not another light bulb popping.
+seen06000:3534||熱を測ろうとして額に触れようとしたちはやの手を、委員長が弾いた音だった…。|Chihaya tried to touch Class Rep's forehead to check her temperature, but she slapped her hand away.
+seen06000:3536|Lucia|「不潔だから、……私に触るな…」|"I'm unclean... Don't touch me..."
+seen06000:3538|Chihaya|「……あ、……あぁ、そうですかっ。それはすみませんっ」|"Ah... Hah. Is that so! Well, sorry for that, then!"
+seen06000:3540|Kotori|「ちょ、ちょっと！　ちーちゃん！　委員長もっ。駄目だよ、仲直りしたのにーっ」|"H-Hey! Chii! And Class Rep! That's no good, didn't you two just make up?"
+seen06000:3541||……全てが元に戻った。|Everything's back to square one.
+seen06000:3542||委員長のことを理解し、打ち解けようとし、…ちはやと仲直りできるようにした。|Chihaya tried to understand Class Rep, get her to open up, and get along with her.
+seen06000:3543||彼女が、辛い過去を乗り越える手助けをしたつもりでいた。|She tried to help Class Rep overcome her painful past.
+seen06000:3544||…それが、全部、…掻き消えて、……元に戻った。|...But all that... is gone. We're back to where we started.
+seen06000:3545||委員長に食って掛かるちはや。割って入る小鳥。…全てを拒絶し、心の殻に閉じ篭る委員長。|Chihaya gets upset at Class Rep. Kotori steps in between the two to mediate, but Class Rep simply rejects everyone and retreats into her shell.
+seen06000:3546||それは見ようによっては、俺が余計なお世話をする以前よりも、悪そうに見えた…。|Looking at the situation, it's even worse than how their relationship was before I meddled in it.
+seen06000:3547||……俺は、……一体、この数日間、何をしたというのだろうか……。|Just... what did I even do, these past few days...?
+seen06000:3548||全てが、……台無しだ…。|It was all for nothing.
+seen06000:3549||アサヒハルカなどに、かかわらなければ……。|If only I didn't get involved with Asahi Haruka...
+seen06000:3551|Yoshino|「どうなってやがる。あいつら、仲直りしたはずじゃなかったのか」|"The hell's going on? I thought they made up?"
+seen06000:3553|Kotarou|「……吉野。すまねぇ」|"Yoshino... Sorry."
+seen06000:3555|Yoshino|「あん？」|"Huh?"
+seen06000:3557|Kotarou|「……アサヒハルカの件。…ちょいと都合でな。調査、…やめるわ」|"About Asahi Haruka... Stuff happened. I have to drop the investigation."
+seen06000:3559|Yoshino|「…………」|"......"
+seen06000:3560||俺がそんなことを言い出すとは、夢にも思わなかったのだろう。|He probably never imagined me, of all people, saying that.
+seen06000:3561||吉野は目を丸くしたが、すぐに不貞腐れたいつもの表情に戻り、肩を竦めた。|Though Yoshino's eyes grow wide at what I just told him, he quickly returns to his sullen expression and shrugs.
+seen06000:3563|Yoshino|「…ま、それで正解だぜ」|"Well. That's the right choice."
+seen06000:3565|Yoshino|「世の中にゃ、本物の呪いってのが存在するってこともわかっただろうが」|"Now you know that curses and stuff really do exist in this world."
+seen06000:3567|Kotarou|「呪いなんか認めねぇぞ。…ちょっと都合で調査をやめるだけだ。ビビって手を引くわけじゃねぇ…」|"I'm still not gonna admit they exist. Just... stuff happened and I have to drop it. I'm not stopping because I'm chickening out."
+seen06000:3569|Yoshino|「へっ。どうだかな…」|"Heh. Sure you're not."
+seen06000:3570||言い返す俺の言葉も弱い。|Even my response is weak.
+seen06000:3571||アサヒハルカの脅迫に屈して調査をやめたも同然なのだから、……ビビってやめたのと何も変わらない。|Dropping the investigation because I gave in to Asahi Haruka's blackmail... It's pretty much the same anyway.
+seen06000:3573|Yoshino|「こんなことなら、テメェに連絡網なんか貸すんじゃなかったぜ」|"If I knew this was going to happen, I wouldn't have given you the directory."
+seen06000:3575|Kotarou|「役には立ったぜ。…ありがとうな」|"It really helped out, though. Thanks."
+seen06000:3577|Yoshino|「懐かしきオレのフレンドたちはどうだった。みんな元気そうだったか」|"How were all my old friends? Were they doing okay?"
+seen06000:3579|Kotarou|「…アサヒハルカのことさえ切り出さなきゃな」|"Yeah... If I didn't bring up Asahi Haruka, anyway."
+seen06000:3581|Kotarou|「そうだ、一人だけ連絡がつかなかったな。お掛けになった電話番号は現在使われておりませんって言われたぜ」|"Oh right, there was this one guy I couldn't contact. Told me that the number I dialed wasn't in service."
+seen06000:3583|Yoshino|「あぁ、和田か。あいつは最近引っ越したからな」|"Ahh, Wada? He just moved recently."
+seen06000:3585|Yoshino|「どうする。引越し先の新居にまで電話してみるか？　一応、番号は知ってるぞ」|"What, you wanna call him up at his new place? I have his number, if you want it."
+seen06000:3586||……今さらだ…。|A bit too late for that...
+seen06000:3587||それに俺はもう、アサヒハルカの話からは手を引いた…。|Besides, I already dropped my investigation into Asahi Haruka.
+seen06000:3589|Kotarou|「いや、いい…。もうやめた。…どうせ掛けたところで、お前のせいでガラスが割れたんだと怒鳴られるだけだしな」|"Nah, I'm good. I already quit. No point calling when all they're gonna do is scream about how it's my fault the glass broke or something."
+seen06000:3591|Yoshino|「へっ。違いねぇ…」|"Heh. You got that right."
+seen06000:3592||吉野は小馬鹿にするように笑うと、とっとと背を向ける。|Yoshino smirks, condescendingly almost, and quickly turns his back to me.
+seen06000:3593||…後には、ぼんやりと寝ぼけた、いつもの学校の朝の風景があるだけだった。|He leaves me with no other companion but the sleepy view of the dreary classroom.
+seen06000:3594||いつも通りでないのは、…委員長とちはやが不機嫌そうに、まだ言い合いを続けている点だけか。|The only thing out of the ordinary is Class Rep and Chihaya having another quarrel.
+seen06000:3595||……いや、それが本当の、…いつも通りだったのかもしれない。|...Actually, I suppose that was the norm until just recently.
+seen06000:3596||もうアサヒハルカにも、…そして委員長にもかかわるのをやめよう。|It's time to stop meddling with Asahi Haruka, or with Class Rep.
+seen06000:3597||俺が無理やり巻き込んで、何もかも滅茶苦茶にしただけ。|I just had to stick my nose in and make a mess of everything.
+seen06000:3598||そんな俺を責めるかのように、…俺の腕に未だに刻印されているアサヒハルカの紫の痣が、しくしくと苛み続けている。|The purple mark that Asahi Haruka engraved onto my arm continues to throb even now, as if admonishing me for what I've done.
+seen06000:3599||一晩を経ても、まったく痣の色は変わらない。|Even after a whole night, the color hasn't faded at all.
+seen06000:3600||４年を経た原木先輩の痣も、薄れはしても消えなかった。この痣も、きっと消えずに残るだろう。|After four whole years, Baraki's mark is still there, too. This one'll probably be with me for the rest of my life.
+seen06000:3602|Kotarou|「…………」|"......"
+seen06000:3603||……俺に出来るのは、委員長がいつの日にか、あの手袋を外すことが出来るよう、祈ることだけなのか……。|All I can do is hope and pray that Class Rep will one day take those gloves of hers off.
+seen06000:3604||委員長は激情に涙を浮かべながら、ちはやとの罵り合いを続けている。|Class Rep is upset, already on the verge of tears as she quarrels with Chihaya.
+seen06000:3605||…仲介に入った女子の手が、触れたの触れないの不潔だのとまた言い合いになって、ますますに敵を増やしている…。|The other girls who jump into the fray only serve to upset her by trying to touch her. Class Rep lashes out at them, adding more fuel to the fire.
+seen06000:3607|Lucia|「私を受け容れることなんて、誰にも出来ないんだッ！！　だから構うな、私に構うなぁああああ！！」|"There is no one who can accept me. Not a single one!! So just leave me alone! Leave me alooone!!"
+seen06000:3608||……どうして、…そんな悲しいことを言うんだよ…。|...Why would you say something so sad...?
+seen06000:3611|Kotarou|「…………」|"......"
+seen06000:3612||無意識に携帯をいじり、送信記録を弄んでしまう…。|Before I realize it, I find myself fiddling with my phone, checking my call history.
+seen06000:3613||そこには電話を掛けまくった、ＯＢたちの電話番号がずらりと並んでいる。|Listed in rapid succession are the numbers of the class 4-1 alumni.
+seen06000:3615|Kotarou|「………まさか、…な」|"Nah, there's no way, right?"
+seen06000:3616||……ある、たった一つだけを、……確かめたくなった。|There's just... one other thing that's on my mind.
+seen06000:3617||アサヒハルカに降参すると宣言しておきながら、自分の往生際の悪さに呆れる。 / …しかし、…………。|Even though I already told Asahi Haruka that I gave up. I swear, my stubborn side almost got the better of me.
+seen06000:3618||このことだけを、確かめよう。…それで、今度こそ終わりだ。|Still...
+seen06000:3619||^|Let's just check this one last thing out. And then that'll be it.
+seen06000:3620||俺は放課後に、とあるマンションの、とある部屋を訪ねた。|After school, I find myself visiting a certain unit of a condominium.
+seen06000:3621||そこに住む老夫婦には何の面識もない。|I don't recognize the old couple living in it.
+seen06000:3622||もちろん相手だって、俺のことなど知らない。|Of course, they don't recognize me, either.
+seen06000:3623||そして、俺のある質問に対し、ある返事を得られ。|I ask them a few questions, and they reply.
+seen06000:3624||……全ての謎は解けた。|And from that, the mystery unravels.
+seen06000:3625||日曜日。|It's Sunday.
+seen06000:3626||俺は木々が青々と茂る林道を自転車で走り抜けていた。|On my bike, I pedal through the forest path, surrounded by the dense greenery of the trees.
+seen06000:3627||自転車を停め、携帯のＧＰＳを確認する。|I stop and check my location on my phone's GPS.
+seen06000:3628||…やはり、新しい携帯の機能はすげぇな。前の携帯よりも快適に目的地をガイドしてくれる。|Man, these new phones sure are packed with features. I managed to make my way to my destination way easier than if I had been using my old phone.
+seen06000:3629||目的地周辺ですと表示されているが、深い森の林道の中でそれは、少し疑わしかった。|This place looks exactly like where I have to go, but I'm still doubtful, what with all these trees around.
+seen06000:3630||この辺は広大な自然公園だ。風祭市の森林保護行政によって管理されている。|This place is a huge natural park, protected by the environmental conservation laws of Kazamatsuri.
+seen06000:3631||深い森ではあっても、剪定や病虫害対策などを適正に受けているので、とても心地いい。|Though the forest is dense, it's well taken care of and harmful bugs are kept away, so it's actually pretty pleasant to be in.
+seen06000:3632||もちろん、公園という名ではあっても、滑り台もブランコもないし、売店も自動販売機もない。|Of course, even though it's a "park", there are no slides or swings, nor are there stalls or vending machines.
+seen06000:3633||しかし、森林浴やウォーキング、サイクリングのために遊歩道が完備され、街路灯と手洗い所、ベンチ。地図や非常用電話などが細やかに設置してある。|Still, it is a nature park, so there are paths and esplanades paved for those who want to stroll around or bike. There are also street lamps, water fountains, benches, as well as maps and emergency phones here and there.
+seen06000:3634||自然と人とを互いに調和させた、実に風祭市らしい森林だった。|It's just the right blend of nature and civilization; very fitting for Kazamatsuri.
+seen06000:3635||しかし俺が今いる辺りは、それのかなり奥地で、人気のルートからは大きく外れる。|The place where I am, though, is pretty deep into the park, far removed from the paths normally taken by visitors.
+seen06000:3636||歩道も、人通りが滅多にないことを示す汚れ方をしていて、寂しさを感じさせた…。|Even the paths have this unmaintained look to them, typical of places with very little foot traffic. It looks almost desolate.
+seen06000:3637||自宅からＧＰＳに導かれるままに自転車で突っ走り、…１時間。|From the moment I activated the GPS tracking until I biked all the way from my house to here, it's taken... about an hour.
+seen06000:3638||ようやく俺は、目的地を間近にしていた。|I'm finally close to my destination.
+seen06000:3639||ＧＰＳが目的地ですと示す座標には、マップ上は何の記載もない。|There aren't any pins on the map to denote that my destination is a place of interest.
+seen06000:3640||広大な森林公園の中の、何もない場所。|This is just a spot in the vast nature park with a whole lotta nothing.
+seen06000:3641||……しかし、この自然公園の一角の土地は、数十年前からとある福祉団体に土地を無償貸与されている。|But... there's a particular spot in this park that used to be freely loaned to a social welfare organization.
+seen06000:3642||使用目的は、民間児童養護施設の運営。|Specifically, it was used for a civilian-owned orphanage.
+seen06000:3643||身寄りを失った子どもたちのための施設である。|In other words, a place for children who had no other relatives to stay with.
+seen06000:3644||原木先輩が取材時に使っていたというボイスレコーダーを、偶然にもあの日、彼は所持していて、それを借りることが出来た。|Baraki just happened to have his old voice recorder from when he did his interviews back then. I managed to borrow that from him.
+seen06000:3645||ボイスレコーダーには、同窓会当日の怪現象を生々しく伝える記録が残っていたが、……それ以上に大きな手掛かりが含まれていた。|The voice recorder contained some pretty vivid tales from the alumni themselves. But more than that, it had a pretty big lead.
+seen06000:3646||「サンタブローシア平安園」|"Santa Brosia Peace Garden".
+seen06000:3647||それが、岸田隆吾がいたという児童養護施設の名称。|That was the name of the orphanage that Kishida Ryuugo came from.
+seen06000:3648||取材に答えたうちの一人が、はっきりとそれを口にしていたのである…。|One of the students interviewed clearly mentioned that name.
+seen06000:3649||つまりはそここそが、アサヒハルカがいたという孤児院なのだ。|In other words, that's also the orphanage where Asahi Haruka came from.
+seen06000:3650||名前さえわかれば、あとはネットで調べるのは簡単だった。|Once I had the name, all that was left was looking it up online.
+seen06000:3652|Kotarou|「…この辺りのはずなんだがな」|"It should be around here..."
+seen06000:3653||その時、風雨に汚れた看板を見つける。|I come across an old sign, weathered from wind and rain.
+seen06000:3654||そこには、「この先は管理地です。立ち入りを禁じます」と書かれていた。|On it is written "PRIVATE PROPERTY NO TRESPASSING".
+seen06000:3655||自然公園の看板とは毛色が違う。|Its design is different from the other signs that I see in the park.
+seen06000:3656||…風祭市役所の看板でなく、孤児院を運営していた団体の看板ではないかと直感する。|It feels like this isn't a sign from Kazamatsuri's local government, but from whatever organization was running the orphanage.
+seen06000:3657||ここに間違いないと確信し、さらに自転車で進むと、蔦を幾重にも絡ませた金網のフェンスに出くわした。|Now I'm convinced this is the place. I pedal deeper in and find a chain link fence entangled with vines.
+seen06000:3658||道はフェンスの扉で閉ざされている。重そうな南京錠で閉ざされていた。|The path is blocked by the fence's gate, and there's a big padlock on the gate itself.
+seen06000:3659||しかし、その扉には枯れた蔦が絡まり、少なくとも、この数ヶ月、もしくは数年の間、開かれた形跡を認めることが出来なかった。|However, the gate is also tangled with vines. There aren't any signs that it's been opened in months... Maybe even years.
+seen06000:3661|Kotarou|「今はもう閉鎖したって感じだな…」|"Guess this place is already closed down..."
+seen06000:3662||ここにくれば誰かに会えて、何かを聞けるに違いないという淡い期待は薄れる。|I hoped to find someone here to talk to so I could get some answers, but those slim hopes are fading away.
+seen06000:3663||…しかし、アサヒハルカの怪談では、孤児院は滅びたことになっている。|Well, the ghost story itself mentioned that the orphanage closed down.
+seen06000:3664||もし本当にここがそうなら、矛盾はない。|If this is the place, then there's no contradictions.
+seen06000:3665||なら、このフェンスの向こうにはきっと、廃墟となった孤児院があるはず…。|Therefore, the orphanage's ruins should lie beyond this fence.

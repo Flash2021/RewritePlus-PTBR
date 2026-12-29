@@ -1,0 +1,300 @@
+seen01019:275||驚愕している。|Sizuru is astonished.
+seen01019:277|Sizuru|「あれ、くさい…」|"Farty..."
+seen01019:279|Sizuru|「へ、くさす！」|"Stinking... Toe!"
+seen01019:281|Yoshino|「区切るな！　臭くねえよッ！！」|"Don't spell it out! I don't stink!"
+seen01019:283|Yoshino|「テメエ…んなこええやつ相手にふざけた紹介してくれてんじゃねえよッ」|"You bastard! Don't introduce me to scary people like that!"
+seen01019:285|Kotarou|「ああ、嘘だし」|"Oh, that. It was a joke."
+seen01019:287|Yoshino|「ほう、嘘だったか」|"It was a joke?"
+seen01019:289|Kotarou|「ああ、全部うーそさ」|"Yup, I made everything up on the spot."
+seen01019:291|Yoshino|「…殺す。マジでぶっ殺す」|"...I'll kill you. I seriously can't let you live anymore."
+seen01019:292||ばきっ！！|*THUD*
+seen01019:294|Kotarou|「いたっ！！　肩パンマジでいたっ！！」|"Ouch!! What if you dislocated my shoulder?!"
+seen01019:296|Yoshino|「一度徹底的にシメてやらにゃわからねえみてぇだなぁ？」|"You'll never learn anything unless I seriously kick your ass."
+seen01019:298|Sizuru|「ケンカか」|"Is this a fight?"
+seen01019:300|Kotarou|「違うぞ静流。こいつはこう見えても俺のことが大好きなんだ」|"No, Sizuru. It might not be obvious at first glance, but he loves me deeply."
+seen01019:302|Yoshino|「ざけんじゃねえっ、テメエなんぞと馴れ合う気もさらさらねえッ！」|"SHUT UP! I don't want anything to do with you!"
+seen01019:304|Kotarou|「じゃあ、嫌い？」|"Then do you hate me?"
+seen01019:306|Yoshino|「ああ、嫌いだね。テメエと一緒にいると頭にくる事しかねえ」|"Of course I hate you! Just being around you is destroying my nerves!"
+seen01019:308|Kotarou|「こいつは天邪鬼だから、今のは大好きだという告白だ」|"He's a born contrarian, so that was pretty much a confession of love, you see."
+seen01019:310|Sizuru|「ほほぅ…」|"I see."
+seen01019:311||素直な静流さんは信じていた。|Sizuru believes me.
+seen01019:313|Yoshino|「いい加減ガチでぶっ殺すぞ？」|"I'm seriously going to kill you if you keep this up."
+seen01019:315|Kotarou|「どーどーどー、ジョークジョーク、イッツジョーク」|"Pipe down! It's a joke! A jest! Do you know what humor is?"
+seen01019:317|Yoshino|「…いつか殺す」|"...Your days are numbered."
+seen01019:318||まあ、とにかく紹介は済んだ。|Well, that's it for introductions.
+seen01019:320|Kotarou|「静流も財布をなくして困ってる人がいたら教えてくれ」|"Tell me if you find someone who's lost their purse recently, Sizuru."
+seen01019:322|Sizuru|「ラジャ」|"Copy."
+seen01019:324|Yoshino|「ま、よろしく頼むぜお静さんよ」|"Well, it was nice to meet you, Miss."
+seen01019:326|Sizuru|「さようならキリンさん」|"Goodbye, Mr. Giraffe."
+seen01019:328|Yoshino|「………」|"......"
+seen01019:330|Kotarou|「キジンだからな」|"He's not a giraffe, just a weirdo."
+seen01019:332|Yoshino|「いらん訂正するんじゃねえッ！！」|"Shut the hell up!!"
+seen01019:334|Sizuru|「さようなら江戸川クミンの探偵さん」|"Goodbye, Great Detective Edogawa Kumin."
+seen01019:336|Yoshino|「ちげえッ！！　江戸川に住んだことなんざ、生まれてこの方一度もねえっ！！」|"THIS AGAIN?! I haven't even been to Edogawa!!"
+seen01019:338|Sizuru|「さらばヘクサス」|"Farewell, Mr. Stinkingtoe."
+seen01019:340|Yoshino|「ちげえッ！　臭く…いや、屁はくせえがそこまで言うほどじゃねえ！　常人程度だ！！」|"I DON'T STINK!! Well, my toes might stink a little, but not more than an average person!"
+seen01019:342|Yoshino|「テメエのせいで下級生女子に変な噂が立つだろうがッ！！」|"I'm gonna be a laughing stock among the freshmen now because of you!!"
+seen01019:344|Kotarou|「まーまー、大丈夫だって」|"Nah, don't worry about it."
+seen01019:345||…静流もあんまり交友関係が広いようには見えないし。|...Sizuru doesn't seem like the kind to spread rumors.
+seen01019:346||そういえば。|Actually...
+seen01019:348|Kotarou|「しまった」|"Aw, crap."
+seen01019:350|Yoshino|「あ？　どした」|"Huh? What is it?"
+seen01019:352|Kotarou|「そういや俺、静流の苗字知らないんだよね。ついでに聞いときゃよかった」|"Come to think of it, I don't know her last name. I should've asked."
+seen01019:354|Yoshino|「１００％自業自得だな」|"Your own fault."
+seen01019:356|Kotarou|「うーん、まあ次の機会にしようか」|"Haah... I guess I'll do it next time."
+seen01019:357||なんか静流とは色々と接点も多いはずなのに、奇妙な話だ。|I keep running into her everywhere, yet I don't even know her last name. That's... probably a bit weird.
+seen01019:358||でもあいつ、名前でしか名乗らないからなぁ…。|But then again, she never once mentioned her surname in her introductions either.
+seen01019:360|Yoshino|「ところでさっきのやつ、眼でもわりいのか」|"By the way, what's up with that girl's eye?"
+seen01019:361||右目を指で指しながら言う。|Yoshino points at his own right eye.
+seen01019:362||眼帯のことだろう。やっぱり、あれは目立つ。|He probably meant the eyepatch. 
+seen01019:364|Kotarou|「いや…なんだろうな」|"I'm not sure myself."
+seen01019:366|Yoshino|「そうか。聞いちゃまじいんだな」|"I see. Guess it's not something you ask about."
+seen01019:367||なんだかんだで、俺は静流のことを何にも知らなかった。|After all is said and done, I realize that I don't really know Sizuru that well at all.
+seen01019:368||…なんでそんな俺に懐いてくるんだろう。|...Why, then, does she trust me so much?
+seen01019:371|Yoshino|「みつからねぇ…」|"Where the hell could they be..."
+seen01019:373|Kotarou|「うーん、財布落としたなら気付きそうなもんだけどなあ」|"Hmm... Normally, you'd realize you've dropped a purse."
+seen01019:374||数日前に落としたもので、持ち主は病気かなんかで今日学校にいない、とかも考えられるが。|It's possible that purse had been lying there for days and whoever it belongs to is absent from school today.
+seen01019:376|Kotarou|「あ」|"Ah."
+seen01019:378|Yoshino|「んだよ」|"What?!"
+seen01019:380|Kotarou|「自販機直ったみたい」|"Look, the vending machine seems to be working again."
+seen01019:381||通りがかった生徒が炭酸飲料を一本買っていった。|One of the students just bought a carbonated drink from it.
+seen01019:383|Kotarou|「ココア飲もーっと」|"I'll go get myself some cocoa."
+seen01019:385|Yoshino|「好きにしな…」|"I don't care."
+seen01019:387|Kotarou|「吉野は？」|"Want me to get something for ya?"
+seen01019:389|Yoshino|「いらねえよ…そんな気分じゃねえ…」|"No. I don't feel like drinking anything right now."
+seen01019:390||苛立ちが抑えきれないみたい。|It looks like he's having trouble suppressing his irritation.
+seen01019:392|Yoshino|「くそッ、くだらねえ誓いなんか立てるんじゃなかったぜ」|"Goddamn! I should have never made that stupid oath!"
+seen01019:394|Yoshino|「ええーい、もう止めだ止めっ！　やはりオレぁワルに生きる！」|"Screw this! I can't take it anymore! I'm returning to my evil ways!"
+seen01019:396|Kotarou|「まあ待ちなさい、吉野君や」|"It's still a bit too early to quit, Yoshino."
+seen01019:397||俺は吉野の好きなスポーツドリンクを買って、それを手渡してやる。|I hand him his favorite sports drink.
+seen01019:399|Kotarou|「人とはそうやって易かろう道へ流れやすいものだ。だがそれでは真の幸福と言うものは得ることは出来ない」|"This is how people stray from the path. They're always looking for an easy way out, but if you fall into that trap... you won't find true happiness in the end."
+seen01019:401|Kotarou|「確かにどれだけ成し難い道のりでも、得られるものは少ないこともある」|"Sure, there are times when your effort doesn't pay off."
+seen01019:403|Kotarou|「だが易かろう道ではそれに準じた易いものしか得られないが、難かろう道でなければ得られないものは往々にして存在するものさ」|"But there are things you can only gain by following the high road."
+seen01019:405|Yoshino|「…どっかで聞いたような説教だが…」|"...I feel like I've heard this somewhere before."
+seen01019:407|Kotarou|「うん、どうも最近、俺がなんも考えてないアホに思われてそうだから、ちょっと頑張ってみた」|"It looks like people are starting to think I'm a braindead fool lately, so I figured I might as well show off my true intellectual capacity."
+seen01019:409|??|「トレビアン！！」|"Tres bien!"
+seen01019:411|Kotarou|「ん」|"Huh?"
+seen01019:412||振り返る。|I turn around.
+seen01019:414|Sakuya|「フフフ、中々面白い言葉を聞かせていただきました。何も考えていない阿呆には思えませんね」|"Hahaha, those were indeed wise words. They certainly did not sound like they came from an empty-headed fool."
+seen01019:415||ヤツがいた。|It's him.
+seen01019:417|Kotarou|「…あんたの発言、普段は何も考えてないアホに思ってる、って聴こえるんですけど」|"...You make it sound like I normally come off as a babbling idiot."
+seen01019:419|Sakuya|「まあ、それは瑣末なこと」|"Well, one way or the other, that is of little significance."
+seen01019:421|Yoshino|「んだ、この…」|"Huh? Who's this?"
+seen01019:422||まじまじと咲夜を観察する吉野君。|Yoshino gives Sakuya a scrutinizing look.
+seen01019:424|Yoshino|「ぐっ…」|"Gh..."
+seen01019:426|Sakuya|「？」|"...?"
+seen01019:428|Kotarou|「どうしたよ、吉野」|"What's wrong?"
+seen01019:430|Yoshino|「な、何でもねえよ」|"N-Nothing."
+seen01019:432|Sakuya|「私は鳳咲夜と申します。あなたは…両ノ足クサ朗君のご学友ですか」|"My name is Ohtori Sakuya. I assume you are one of Stinkouji Fartarou's friends?"
+seen01019:434|Kotarou|「てんのうじこたろうです」|"The name's Tennouji Kotarou."
+seen01019:436|Sakuya|「似たようなものですね」|"One could barely tell the difference."
+seen01019:437||ちょっと似てるけど。|The words might sound a tiny bit similar, but...
+seen01019:439|Kotarou|「待てよ…吉野がヘクサスで俺がクサ朗じゃ、クサクサコンビになっちまうじゃないか！！」|"Wait, that'd make both Yoshino and myself into the Stink Duo!"
+seen01019:441|Yoshino|「オレはくさく…いや、多少はくせえがそんなに臭くねえ！！」|"I DON'T STINK! Well, maybe a little, but it's not that bad!"
+seen01019:443|Sakuya|「それは置いておいて、クサ朗君とそのご学友」|"That aside, Fartarou."
+seen01019:445|Kotarou|「こたろうです」|"It's Kotarou."
+seen01019:447|Sakuya|「なにやら財布を拾っていただいたようで」|"It came to my attention that you two have found a purse in this location."
+seen01019:449|Yoshino|「これ、あんたのか」|"Is it yours?"
+seen01019:451|Sakuya|「ええ、私のものです」|"Yes, it's mine."
+seen01019:453|Sakuya|「開いてタグの裏を確認してみてください」|"Please open it and read the tag inside."
+seen01019:455|Yoshino|「うん？　えーと、ＯＨＴ…」|"Huh? Umm... OHT..."
+seen01019:457|Sakuya|「オオトリと書いてあるでしょう」|"It has Ohtori written in there, does it not?"
+seen01019:459|Kotarou|「あー、ホントだ」|"Ah, yeah, that's true."
+seen01019:461|Sakuya|「今朝に落としてしまったようで、探していたのです。大変助かりました」|"I dropped it this morning and was looking everywhere for it. Thank you very much. You rescued me from a tight spot."
+seen01019:462||ムカつくから『ＯＨ！　ＴＯＲＩ』と、ちょっとバカっぽく書き換えて渡してやろうかしら。|This guy really pisses me off, so I'm considering tweaking the tag to spell out "OH! TORI" before handing it back...
+seen01019:463||考えてるうちにひょい、と小銭入れを持っていく咲夜。|But before I can, Sakuya snatches the purse out of my hands.
+seen01019:465|Sakuya|「ふむ、こちらのご学友のお名前は？」|"And that's one problem solved. What is your friend's name?"
+seen01019:467|Yoshino|「…吉野だ」|"...It's Yoshino."
+seen01019:469|Sakuya|「ありがとうございます、吉野君」|"Thank you very much, Yoshino."
+seen01019:471|Sakuya|「このお礼はいつでも致しましょう。有事の際はお声掛けください」|"I will be sure to return this favor. Don't hesitate to contact me if you find yourself in need of assistance."
+seen01019:473|Yoshino|「あ、ああ」|"O-Okay."
+seen01019:475|Sakuya|「遠慮はいりませんよ、吉野君」|"You don't need to act all modest with me, Yoshino."
+seen01019:477|Yoshino|「………」|"......"
+seen01019:479|Kotarou|「え、何で吉野には普通なん？」|"Huh? Why're you treating him normally?"
+seen01019:481|Sakuya|「はい？　クサ朗君の場合は私が嫌いだからです」|"Excuse me? That would be because I detest you on a personal level, Fartarou."
+seen01019:483|Kotarou|「…そうですか」|"...Thanks for making it so clear."
+seen01019:484||こたろうですしね。|My name is Kotarou, though.
+seen01019:486|Kotarou|「なんだってまたこんなに嫌われてるんですかね」|"Why do you hate me so much?"
+seen01019:487||あんまり身に覚えは無いんですけど。|I can't remember doing anything to warrant this treatment.
+seen01019:489|Sakuya|「さあ？　あなたを見たとき、私は私の運命に出会ったような気がしました」|"I wonder. I felt like I met with destiny when I first saw you."
+seen01019:491|Sakuya|「いずれ敵同士になるのかもしれませんね、フフフ」|"That we might stand on opposing sides when the time comes. Heh heh heh."
+seen01019:493|Kotarou|「よくわかんねえー」|"Wow, thanks for making sense."
+seen01019:495|Sakuya|「まあ、理由などちはやさんに馴れ馴れしく近づく軽薄男というだけで十分ではないでしょうか」|"Well, as for a more clearcut reason, I think the fact you are a frivolous man with the audacity to approach Lady Chihaya is more than enough."
+seen01019:497|Kotarou|「転校生に優しくしたらいかんのですか」|"What's so bad about being nice to a lonely transfer student?"
+seen01019:499|Sakuya|「大体クサ朗君には幼馴染の彼女がいるじゃないですか」|"Aren't you already in a relationship with your childhood friend, Fartarou?"
+seen01019:501|Kotarou|「いや、小鳥とはなんも進展しないし」|"No, uh... I wouldn't say I've gone quite that far with Kotori yet."
+seen01019:503|Sakuya|「キープ中ですか。最悪ですね」|"You're keeping her as a backup option? How revolting of you."
+seen01019:505|Kotarou|「違うし…」|"Yeah, no..."
+seen01019:507|Sakuya|「そんなあなたにこんな言葉を贈りましょう」|"Let me leave you with these words."
+seen01019:509|Sakuya|「『いつまでも　あると思うな　脈と金』」|"Money and friendships don't last forever."
+seen01019:511|Yoshino|「重い言葉だぜ…」|"Harsh but true..."
+seen01019:513|Sakuya|「肝に銘じて置いてください」|"Please keep that in mind."
+seen01019:515|Kotarou|「いやな格言だけどな…」|"I'm not sure I like your bullshit wisdom."
+seen01019:517|Kotarou|「てかあんた、こんなファンシーな小銭入れ…」|"Speaking of which, why would you own a pink―"
+seen01019:519|Sakuya|「………」|"......"
+seen01019:521|Kotarou|「う」|"Ugh."
+seen01019:522||人差し指で遮られる。|He interrupts me by raising a finger.
+seen01019:524|Sakuya|「しー」|"Shh."
+seen01019:525||ぽんぽん、と頭を叩かれる。|He pats me on the head.
+seen01019:527|Kotarou|「いや…んな女の子だったらときめいちゃうようなしぐさを俺にされても…」|"Um... I don't swing that way. Just saying..."
+seen01019:529|Sakuya|「ハハハ、ときめくだなんて気持ち悪いですねクサ朗君は」|"Hahaha... You sure have some disgusting thoughts in that little head of yours, Fartarou."
+seen01019:531|Kotarou|「ホントに腹立つなー」|"I'm gonna punch your teeth out one of those days."
+seen01019:533|Chihaya|「あれ、さくやー？」|"Huh? Sakuya?"
+seen01019:535|Sakuya|「はい、ちはやさん」|"It is indeed me, Lady Chihaya."
+seen01019:537|Chihaya|「来てたんですか」|"I didn't know you were at school today."
+seen01019:539|Sakuya|「ええ、お買い物ついでに少し」|"I dropped by on my way home from shopping."
+seen01019:541|Kotarou|「ついでな上に少しでわざわざ制服着込んで学校来るなよ」|"Did you change into the uniform on your way, too?"
+seen01019:543|Sakuya|「なに、登校後に衣装を変えるなど造作もない事です」|"It is not as complicated as you may think."
+seen01019:545|Kotarou|「ここで着替えたんかい…」|"You really did that? I was just kidding."
+seen01019:547|Sakuya|「ちはやさんはお飲み物をお求めでしょうか？」|"Did you come here to have a drink, Lady Chihaya?"
+seen01019:549|Chihaya|「そうですー」|"That's right!"
+seen01019:550||ごそごそとポケットを探る。|She begins rummaging through her pockets.
+seen01019:552|Chihaya|「あれ、財布どこやりましたっけ」|"Huh. Where'd I put my purse?"
+seen01019:554|Sakuya|「………」|"......"
+seen01019:555||あれ。|Huh.
+seen01019:556||あいつ、ちはやのポケットになんかしたぞ。|He does something to one of her pockets when she's not looking.
+seen01019:558|Sakuya|「もう一度ポケットを探ってみてはどうでしょう」|"I believe you should try checking one more time."
+seen01019:560|Chihaya|「え？」|"Huh?"
+seen01019:562|Chihaya|「あ、ありました。なんか勘違いしてたみたいです。えへへ」|"Ah, here it is. Looks like I missed it somehow. Ehehe."
+seen01019:563||…さっきも探ったポケットから取り出したのは、ピンク色の小さな小銭入れ。|She pulls out a pink coin purse from the same pocket she'd checked a moment earlier.
+seen01019:565|Kotarou|「いや、それって…」|"Wait, that's..."
+seen01019:567|Sakuya|「………」|"......"
+seen01019:568||しー、と人差し指を鼻先に当てる。|He raises a finger up to the tip of his nose in a "shh" gesture.
+seen01019:570|Kotarou|「………」|"......"
+seen01019:571||つい、黙ってしまった。|I end up falling silent.
+seen01019:572||兄妹（じゃないらしいけど）で同じもんを使ってたんだろうか。|Maybe they just use identical ones, being (self-proclaimed) siblings and all.
+seen01019:574|Yoshino|「…じゃ、オレはいくぜ」|"...I'm getting outta here."
+seen01019:576|Kotarou|「あ、そう？」|"You are?"
+seen01019:578|Yoshino|「テメエらと仲良しごっこする気はねえ」|"I'm not interested in being buddy-buddy with you people."
+seen01019:580|Sakuya|「そうですか？　ちはやさんとは仲良くしてあげてください」|"Is that so? Please look after Lady Chihaya if you are able."
+seen01019:582|Yoshino|「わりいな。狼が馴れ合いでつるむことはねえ」|"Sorry, but wolves do not flock with the herd."
+seen01019:584|Sakuya|「だからこそ、です。狼の牙は傷つけるだけのものではないと信じております」|"That is precisely why I'm asking you. I'm of the belief that the jaws of the wolf do not exist solely for causing pain."
+seen01019:586|Yoshino|「フ…どうだかな。血に濡れた赤い牙が、子羊を守ることがあるのか…オレ自身が知りたいもんだな」|"Hah. I wonder. I'd like to know myself... whether bloodstained fangs could one day end up serving to protect a little sheep like that."
+seen01019:587||なんか妙に馬が合うみたいだ、この二人は…。|Huh. Those two seem like they're on the same wavelength.
+seen01019:589|Kotarou|「え、だから俺は？」|"What about me?"
+seen01019:591|Sakuya|「あなたは嫌いです」|"I detest you."
+seen01019:593|Chihaya|「嫌いですねえ」|"Me, too."
+seen01019:594||そうでした。|Right...
+seen01019:596|Yoshino|「………」|"......"
+seen01019:597||吉野は無言で歩き出す。|Yoshino walks off in silence.
+seen01019:599|Kotarou|「あ、待てよ…」|"Ah, wait for me!"
+seen01019:601|Kotarou|「じゃ、またな」|"Anyway, see you later."
+seen01019:603|Sakuya|「それがあなたの残した最後の言葉になることを祈っております」|"I'll be praying that those are the last words I'll ever hear from you."
+seen01019:605|Kotarou|「…あんたに『また』とかは失言だった」|"...I wasn't talking to you."
+seen01019:606||兄妹（のようなもの）に手を振って、吉野を追い駆ける。|I wave the siblings (or whatever they are) goodbye and follow after Yoshino.
+seen01019:608|Yoshino|「んだ…ついてくんじゃねえよ」|"Don't follow me around."
+seen01019:610|Kotarou|「嬉しいくせに」|"I know it only makes you happy inside."
+seen01019:612|Yoshino|「殺すぞ」|"I'll bash your skull in."
+seen01019:614|Kotarou|「ごめんなさい」|"I'm sorry."
+seen01019:616|Yoshino|「……ちっ」|"...Tch."
+seen01019:618|Yoshino|「あの男、ただもんじゃねえな」|"That guy wasn't your average Joe."
+seen01019:620|Kotarou|「あー、世にも稀有な執事という人種だからな」|"Ah, yeah. I didn't know that butlers existed in the real world, either."
+seen01019:622|Yoshino|「…執事か…」|"He's a butler...?"
+seen01019:624|Yoshino|「少し憧れるぜ…」|"That's pretty cool."
+seen01019:626|Kotarou|「吉野君がＢＬに目覚めた」|"And that was how Yoshino turned gay."
+seen01019:627||ばき。|*thud*
+seen01019:629|Kotarou|「痛いです」|"Oh, the pain..."
+seen01019:631|Yoshino|「もう一度言ったらガチでぶっ殺す」|"Say that again, and you're dead."
+seen01019:633|Kotarou|「キミになら殺されてもかまわないさ」|"I wouldn't mind being killed by you."
+seen01019:635|Yoshino|「本気か？　今すぐ撲殺されるか？」|"Is that a fact? I can beat you to death right now."
+seen01019:636||胸倉をつかまれる。|He seizes me by the collar.
+seen01019:638|Kotarou|「ごめん、ウソ」|"Sorry, I was just kidding."
+seen01019:640|Yoshino|「ついてくんじゃねえっつってんだろ」|"I told you to stop following me around."
+seen01019:642|Kotarou|「帰り道一緒だし」|"We're going to the same class, my dude."
+seen01019:644|Yoshino|「ちっ、まあいい」|"Tch. Whatever."
+seen01019:646|Yoshino|「今はテメエと血祭り合う気分じゃねえ…」|"I don't feel like spilling blood tonight."
+seen01019:648|Kotarou|「色々な人と出会ったからねえ」|"Yeah, you must be exhausted after meeting that many new people."
+seen01019:649||吉野は人見知りするっぽいし。|Yoshino is actually pretty shy when it comes down to it.
+seen01019:650||にしても、さっきの。|That said...
+seen01019:652|Kotarou|（ちはやのポケットに素早く落し物を…？）|(Did that guy really put a purse in her pocket in just a split second?)
+seen01019:653||あ。|Ah.
+seen01019:654||ちはや落し物する|Chihaya drops something
+seen01019:655||→咲夜気付く| > Sakuya notices
+seen01019:656||→ちはやにバレないうちに元に戻す| > Sakuya returns it to the same place before Chihaya notices it
+seen01019:657||→本人恥をかかない| > Chihaya avoids an embarrassing situation
+seen01019:658||見事な図式が出来上がった。|It all makes sense.
+seen01019:659||いや、実際には俺に知れているわけだが、ちはや本人が気づかなければいいだけのこと。|I know the truth, but Chihaya will probably live to the end of her days without ever learning it.
+seen01019:661|Kotarou|（甘やかしにも程があるねぇ…）|(You're spoiling her too much, man.)
+seen01019:662||それとも、主人の気付かないレベルでこういう奉仕を行うのが、執事ってもんなんだろうか。|Or is that actually part of a butler's job?
+seen01019:664|Yoshino|「なに考えてやがる」|"What are you thinking about?"
+seen01019:666|Kotarou|「いやー、俺は憧れるどころかそんな人種にゃなりたくねーって思った」|"Nah, I just figured I'd never want to be like that. Much less think that it's cool."
+seen01019:668|Yoshino|「んだそりゃ」|"Huh?"
+seen01019:670|Kotarou|「執事さね」|"I mean, butlers."
+seen01019:672|Yoshino|「…ロマンってヤツだ」|"...There's something about the sound of that word that gets me fired up."
+seen01019:674|Kotarou|「ま、そりゃ悪いことじゃないと思うよ」|"Well, I'm not saying it's bad, just..."
+seen01019:676|Kotarou|「………」|"......"
+seen01019:678|Kotarou|「そういや俺、咲夜に小鳥のこと話なんてしたっけなあ…」|"Wait. I don't remember telling Sakuya about Kotori."
+seen01019:680|Yoshino|「あ？　見てりゃわかんだろ」|"Huh? Anyone can tell just by looking."
+seen01019:682|Kotarou|「見てって…」|"Looking, you say."
+seen01019:684|Kotarou|「あ」|"Ah."
+seen01019:686|Sakuya|『個人的にも私はあなたが嫌いです』|"I detest you on a personal level."
+seen01019:688|Sakuya|『…あまり余計なことに首を突っ込まないことです』|"...Don't stick your nose where it doesn't belong."
+seen01019:690|Sakuya|『私はあなたが『嫌い』ですから』|"I detest you."
+seen01019:692|Sakuya|『まあ、理由などちはやさんに馴れ馴れしく近づく軽薄男というだけで十分ではないでしょうか』|"Well, as for a more clearcut reason, I think the fact you are a frivolous man with the audacity to approach Lady Chihaya is more than enough."
+seen01019:694|Kotarou|「…まさか、転校初日から監視でもされてたんかな…」|"Don't tell me he's been observing me since her first day in school."
+seen01019:695||だとしたら恐ろしい。|It'd be scary if that were true.
+seen01019:696||ニンジャかあいつは。|Is he a ninja or something?
+seen01019:698|Yoshino|「なんだかしらねえが…」|"I dunno what's up, but..."
+seen01019:700|Yoshino|「オレに金魚のフンみてえにくっついてくるたあ、ようやくケリをつける覚悟が出来たってことか？」|"I take it the reason you're sticking to me like dog shit on the underside of a shoe is 'cause you want to finally put an end to everything today?"
+seen01019:702|Kotarou|「ケリ？」|"Put an end to what?"
+seen01019:704|Yoshino|「オレとお前のさ…」|"To our feud."
+seen01019:706|Kotarou|「ふん…」|"Haah..."
+seen01019:708|Kotarou|「いつまでもいつまでも、そればっかりだなお前は…」|"You keep droning on and on about that. I'm surprised you haven't grown tired of it yet."
+seen01019:710|Kotarou|「いいさ。着けてやるぜ、ケリ」|"Okay. Let's put an end to our feud, then."
+seen01019:712|Yoshino|「いい覚悟だ」|"I like the sound of that."
+seen01019:714|Kotarou|「けどお前、気が乗らないんじゃなかったのか」|"But I thought you didn't feel like it today."
+seen01019:716|Yoshino|「テメエとのデュエルとなりゃ、オレのテンションは瞬時にクライマックスだぜ…」|"My spirits jump to their apex the instant I smell a duel between us."
+seen01019:718|Yoshino|「さあ、場所はどこだ」|"Now tell me, where do you want to fight?"
+seen01019:720|Kotarou|「河原だな。橋げたの下が決闘にふさわしい。邪魔も入らない」|"Let's do it by the river. No one's gonna bother us under the bridge. It's the perfect place for a fight."
+seen01019:722|Yoshino|「いいだろう。で、いつだ」|"That's fine. When?"
+seen01019:724|Kotarou|「そのうち」|"Another day."
+seen01019:726|Yoshino|「そのうちっていつだよ」|"When the hell is that supposed to be?!"
+seen01019:728|Kotarou|「今日はとりあえずそんな気分じゃないや」|"I don't feel like it today."
+seen01019:730|Kotarou|「殴り合ってもお前が勝つと思うよ。今の俺テンションバリ低いし」|"You'd win if we brawled today. I'm too beat to even raise my fist."
+seen01019:732|Yoshino|「なにい…」|"What?!"
+seen01019:734|Yoshino|「んなフ抜けたテメエを殴り倒したところで意味ねえんだよッ！！」|"There's no point in me kicking your ass when you're not into it!!"
+seen01019:736|Yoshino|「いつだ、いつテンションがたけえんだっ！！」|"When?! When will you be in the mood to fight?!"
+seen01019:738|Kotarou|「だから、そのうち」|"I dunno. Another day."
+seen01019:740|Yoshino|「そのうちっていつだよぉーッ！！」|"WHEN THE HELL IS THAT?!"
+seen01019:741||ごめんな、『そのうち』ってのはズルい大人な逃げ方なんよ。|(Forgive me, Yoshino. "Another day" is something adults use to avoid making commitments.)
+seen01019:742||ほのぼのと会話しながら（一部ウソ）教室に戻った。|We return to the classroom having a cheerful conversation (not really).
+seen01019:744|Kotarou|「ＣＭをつくろう！」|"Let's make a commercial!"
+seen01019:746|Everyone|「………」|"......"
+seen01019:747||唐突に立ち上がった俺に、一同の視線が集まる。|Everyone's eyes fixate on me the moment I suddenly stand up.
+seen01019:748||だがみんな唖然としていたり呆れ顔だったり量産形のプラモを用意し始めていたりと、あまり意図が伝わっていないようだ。|However, it doesn't seem like I got through to them that well, since some are regarding me with confusion, some with exasperation, and some are too busy working on building a plastic model warship.
+seen01019:750|Kotarou|「………」|"......"
+seen01019:751||ホワイトボードを引っ張ってきて、そこに『オカ研ＣＭ製作』と書いてやる。|I pull a whiteboard out from the corner and write "ORS Commercial Plan" on it.
+seen01019:753|Kotarou|「コマーシャルをつくろう！」|"Let's make a commercial!"
+seen01019:754||ばん、とホワイトボードを叩いてやる。|I bang the whiteboard with the back of my hand.
+seen01019:756|Sizuru|「じむの間違いではなかったのか…！」|"Oh, I thought you said 'rehearsal'."
+seen01019:758|Kotarou|「イエス。シーエム」|"I didn't! A commercial!"
+seen01019:760|Kotori|「えーと…」|"Umm..."
+seen01019:762|Chihaya|「コマーシャルって…何ですか」|"What do you mean, a commercial?"
+seen01019:764|Kotarou|「テレビなんかで番組の合間に宣伝流してるだろう。アレのことだ。そんなことも知らないのかちはやは」|"...It's those things that keep interrupting your favorite shows on TV, telling you to buy stuff and so on. I can't believe you don't know about them."
+seen01019:766|Chihaya|「知ってますっ！　そーじゃなくてなんで突然ＣＭなのかってことです！！」|"I know what a commercial is! I was just asking why you suddenly started talking about one!"
+seen01019:768|Kotarou|「いや…時代は映像だと思うんだよ」|"Well, I just realized that we're living in the age of video."
+seen01019:770|Chihaya|「そんなのできるわけないです。そこがおかしいって言ってるんです」|"I'm trying to say that there's no way we can do one."
+seen01019:772|Kotarou|「『今までに例がない』『現状では無理』…そんな言葉は聞き飽きた。俺たちはより新しく先進的なことを目指して前へ突き進んでいくべきじゃないか？」|"I've grown tired of you pessimistic types. We have to push forward and break barriers, not sit back and cry about how big and scary they are."
+seen01019:774|Kotarou|「イッツ・ニューフロンティア！　アイハバ・ドリーム！！！　イエス・ウィーキャン！！！！」|"It's a new frontier! The landscape of our dreams!! Nothing can stop us now!!!"
+seen01019:776|Kotarou|「さあ目指そう！　輝ける大空を！　未開の大地を！　黄金の土地を！　俺たちだけの地平を目指すんだ！！」|"Let's head toward the sparkling skies! To the unknown lands! Our very own promised paradise!"
+seen01019:778|Akane|「馬鹿じゃないの？」|"Did you spend too much time in the sun?"
+seen01019:779||ぐさっ。|Urgh!
+seen01019:781|Akane|「天王寺は本当に馬鹿ね。ここまで馬鹿だとは思っていなかった。馬鹿すぎて開いた口が塞がらないわ。馬鹿な男。男って馬鹿ね！　あははっ、男って本当に馬鹿！！」|"You're such a fool, Tennouji. I honestly didn't think you were this bad. You're so ridiculous, I cannot close my gaping mouth. What a silly man you are. Men are stupid! Ahaha, men are so stupid!"
+seen01019:783|Kotarou|「男の魂完全否定どうもありがとう…」|"Thanks for crushing all of my self-worth."
+seen01019:785|Chihaya|「あはは、瑚太朗はばかですねー」|"Ahaha, Kotarou is so stupid!"
+seen01019:787|Kotarou|「………」|"......"
+seen01019:789|Chihaya|「な、何ですかその目はっ」|"Wh-Why are you looking at me like that?!"
+seen01019:791|Kotarou|「馬鹿にばかって言われてもなんだか逆に可哀想にしか…」|"I don't know... I just thought it was pretty sad for a dumbass like you to try and call someone stupid."
+seen01019:793|Chihaya|「な、何ですかそれっ！？　ばかっていうやつのほうがばかなんですっ！」|"Wh-What?! I'm rubber and you're glue, dummy!"
+seen01019:795|Kotarou|「まあ、熱血キャラはやっぱり向かないわ」|"Well, I'm fully aware I'm not fit for the role of the passionate leader."
+seen01019:797|Sizuru|「イエス…」|"Yes..."
+seen01019:799|Sizuru|「ゆーきゃん！」|"You can do it!"
+seen01019:800||約一名にだけは熱いパルスが伝わっていた。|It looks like my speech affected at least one listener.
+seen01019:802|Kotarou|「ありがたいことだが、時代はとうに冷めちまっていたみたいだ、静流よ…」|"I appreciate your vote of confidence, but it seems the times have left us behind, Sizuru."
+seen01019:804|Sizuru|「………」|"......"
+seen01019:805||そんなことは無いぜ、ダチ公…と首を横に振るが、自分自身あんまり暑苦しいことを言って先頭に立つキャラじゃないという自覚はあった。|"That's not true, buddy!!"... Sizuru vigorously shakes her head, but she's also aware that she isn't the type to stand up front and lead other people with her cheesy antics.
+seen01019:807|Lucia|「で、なんだ？　ＣＭなんてものが私たちに作れるのか？」|"You were saying you wanted to make a commercial? Is that even possible for us?"
+seen01019:809|Kotarou|「そうそう、そこなんだよ。ＣＭていうと、テレビでガンガン流してるようなアレを想像するだろう」|"Thank you for putting us back on track! Anyway, commercials are those things that come up on TV all the time, right?"
+seen01019:811|Kotarou|「俺が言ってるのはそうじゃない。もっとこじんまりとした…だが全世界に向けて発信できるものだ」|"I'm not talking about those, really. We can do something on a smaller scale, but still broadcast it to the entire world."
+seen01019:813|Kotori|「あ、なんかわかった気がするよ」|"Ah, I think I know what you've got in mind."
+seen01019:815|Kotarou|「さすが長年の付き合い。察しがいいね」|"After being my friend for over a decade, I'm sure you do."

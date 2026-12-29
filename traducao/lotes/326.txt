@@ -1,0 +1,300 @@
+seen08001:3977||まがりなりにも野生の存在だ。|She's a sort of wild creature.
+seen08001:3978||攻撃側もそれを知ってか、波状攻撃を仕掛けて、相手のミスを誘う狙いだった。|Her assailants seem to know that, and so they set up waves of attacks designed to trip her up.
+seen08001:3979||この作戦の本命は、待ち伏せポイントへの篝の誘い込みにある。|Their strategy culminates in leading Kagari right into their ambush point.
+seen08001:3980||そこには多数の魔物が配置されている。|There, they've placed vast swaths of familiars.
+seen08001:3981||飽和攻撃によって篝の足止めをし、捕らえようという腹だろう。|Their intent must be to use a saturation attack to trap and capture Kagari.
+seen08001:3982||今のところ、純情な篝は順調に罠に追い込まれつつある。|At the moment, naive Kagari is getting driven right into their trap.
+seen08001:3983||罠にはめる、という思考がそもそも篝にはない。|The notion of a trap is one that would never occur to her.
+seen08001:3984||警戒心だけは強いが、先を読むことをしない。|She's extremely wary, but she doesn't predict future actions.
+seen08001:3985||今の世で、篝が生存するためにはブレインが必要になる。|Brainpower is necessary to keep Kagari alive in this world.
+seen08001:3986||リーフバードからの伝わった情報と、端末の地図情報を照合する。|I compare the info coming in from the leaf bird with the map data on my device.
+seen08001:3987||待ち伏せポイントがわかった。|I see where the ambush point is.
+seen08001:3989|Kotarou|「…ススメ」|"...Advance."
+seen08001:3990||命令を受け、四頭の超小型マンモス型魔物が一斉に駆け出す。|Heeding my order, four miniature mammoth familiars run off all at once.
+seen08001:3991||小鳥が象牙をモチーフに作った魔物だ。|Kotori based their design on ivory tusks.
+seen08001:3992||中型犬の敏捷性と、長鼻目のパワーと牙を備えている。|They have the agility of medium-sized dogs combined with the power and tusks of proboscideans.
+seen08001:3993||奇襲を受けたら超人でさえ不覚をとりかねない。|A surprise attack from them would lead even a superhuman to suffer a humiliating defeat.
+seen08001:3994||戦況を引っかき回すには、うってつけの魔物だった。|They're the perfect familiars to throw the situation into confusion.
+seen08001:3995||多頭飼いでは複雑な個別操作は困難なので、自律的に行動させるため攻撃本能を色濃く持つ。|With multiple familiars, complex individual control of them is difficult, so they have strong attack instincts enabling them to act on their own.
+seen08001:3996||敵さえ指定すれば、オートで戦ってくれる。|I just have to give them an enemy target, and they'll fight on auto mode.
+seen08001:3997||ガイアではあまり流行ってないやり方だが、単独で複数の魔物を扱うことを宿命付けられるドルイドでは、その技術が発達していた。|It's not very popular in Gaia, but this is a technique developed by the druids, who were fated to handle multiple familiars unassisted.
+seen08001:3998||^|Looking down at the battlefield from on high, Kagari is getting driven into the trap at this very minute.
+seen08001:3999||ちょうかん / 鳥瞰|Perfect timing.
+seen08001:4001|Kotarou|「ヨーシヨシ、オソエ」|"There we go. Attack."
+seen08001:4002||命令が伝わり、マンモスたちが奇襲行動に移る。|I give the order, and the mammoths launch their surprise attack.
+seen08001:4003||潜んでいた魔物使いたちが次々と突き殺されていく様子が、別の鳥から伝えられた。|Another bird transmits how their tusks are stabbing hidden summoners to death one after another.
+seen08001:4004||魔物使いが死ねば魔物も止まる。|When a summoner dies, their familiar stops moving.
+seen08001:4005||その数を減じた包囲網を、篝が強引に抜けていくのが確認できた。|I confirm that Kagari is brute forcing her way through the dwindling number of ambushes.
+seen08001:4006||だとしても殺戮は止まらないが。|That doesn't stop the massacre, though.
+seen08001:4007||その場にいる全員を殺害するよう、魔物たちに指示を出した。|I've given the familiars the order to kill everyone there.
+seen08001:4008||篝を捕縛しようとした部隊には全滅してもらう。|I'll have them annihilate the squad trying to capture her.
+seen08001:4009||全て篝の犯行と思わせるため。|So it will all look like Kagari did it.
+seen08001:4010||でなければ、イレギュラーである俺の存在が浮かび上がってしまう。|If I don't, my irregularities will make me a target.
+seen08001:4011||人生に絶望した魔物使いでも、本能的な恐怖はあるらしい。|Even these summoners deep in despair have an instinctual fear of death.
+seen08001:4012||苦悶の表情と悲鳴。|Anguished faces and screams.
+seen08001:4013||いくつも、いくつも。|So, so many of them.
+seen08001:4014||大部隊だっただけに、凄惨なことになってしまった。|Because it was a large battalion, the scene is all the more gruesome.
+seen08001:4015||…そしてひとり逃れた。|And then one escapes.
+seen08001:4017|Kotarou|「…モドレ」|"...Retreat."
+seen08001:4018||魔物部隊を引き上げさせる。|I call my battalion of familiars back.
+seen08001:4019||逃亡者の移動がやけに速い。リーフバードの監視範囲から消える。|The runaway moves incredibly fast, disappearing from the leaf bird's monitoring range.
+seen08001:4020||魔物にまたがって逃げていることも有り得る。|It's possible they're riding a familiar to escape.
+seen08001:4021||こちらの方角に向かってきた。|They're headed this way.
+seen08001:4022||足首から大型ナイフを抜いて待つ。|I unsheathe a large knife from my ankle and wait.
+seen08001:4023||…来た。|Here they are.
+seen08001:4024||セントバーナードみたいな大きな影。魔物使いをのせていた。|A huge silhouette the size of a Saint Bernard appears, with a summoner on its back.
+seen08001:4025||前方に立ちふさがる俺を見つけて、そいつの顔が驚愕に歪む。|Noticing me standing in the way, the person's face contorts in shock.
+seen08001:4026||俺は真正面から飛び、額に膝蹴りを打ち込んだ。|I leap at them from head on, launching a knee strike at their forehead.
+seen08001:4027||カウンターで入った。|My counterpunch lands.
+seen08001:4028||頸椎があっけなく砕ける感触。|There's the sensation of their neck breaking all too easily.
+seen08001:4029||走りながら巨犬は崩壊していき、魔物使いの死体も投げ出された。|The giant dog disintegrates as it runs, and the summoner's corpse gets thrown off, too.
+seen08001:4030||フードをはらってみると、そいつは俺より若い女だった。|I pull off their hood and see a woman younger than me.
+seen08001:4031||顔に、大きな醜いアザがある。|She has a huge, ugly birthmark on her face.
+seen08001:4032||それさえなければ、じゅうぶんに可愛い顔立ちをしていた。|If not for that, she'd be quite cute indeed.
+seen08001:4034|Kotarou|「…」|"......"
+seen08001:4035||同情はする。|I feel sorry for her.
+seen08001:4036||だがそれだけだ。|But that's all.
+seen08001:4037||謝罪もできないし、後悔するつもりもない。|I can't apologize, and I don't plan on having any regrets either.
+seen08001:4038||使命で苦痛は消すことができる。|A higher calling can relieve the pain.
+seen08001:4039||この女も俺も、それを知っているという意味では同じ穴の狢なのだ。|In the sense that she and I both knew that, we've found ourselves in the same foxhole.
+seen08001:4040||とにかく篝は逃げ延びた。|In any case, Kagari's gotten away.
+seen08001:4041||今日の仕事は、これで終わりだ。|My work is done for the day.
+seen08001:4042||^|　
+seen08001:4043||　ただ、俺は、悪夢を見る。|But I have a nightmare.
+seen08001:4044||^|　
+seen08001:4045||　苦痛は消せても、傷は残る。|I can relieve the pain, but the wound remains.
+seen08001:4046||^|　
+seen08001:4047||　どれだけの傷を残しても、 / 俺は、|No matter how many wounds I sustain,
+seen08001:4048||前に進まなければならなかった。|　
+seen08001:4049||^|I must keep moving forwards.
+seen08001:4050||マーテル、大規模作戦発動の予兆あり。|The Martel Group shows signs of launching a large-scale operation.
+seen08001:4051||俺ひとりでは対処不可能と判断した。|I decided it would be impossible for me to handle that alone.
+seen08001:4052||今宮に報告を提出。ガイア側に不審な動き多数。|I submit a report to Imamiya saying that there's lots of suspicious movement on the Gaia side.
+seen08001:4054|Imamiya|「…マジかこれ？」|"...Is this for real?"
+seen08001:4056|Kotarou|「ああ」|"Yep."
+seen08001:4057||書類の他、口頭でも伝えた。|In addition to the submission, I tell him in person, too.
+seen08001:4058||今宮は書類を手に、ファミレスを出て行った。|Report in hand, Imamiya leaves the family restaurant.
+seen08001:4059||その翌日には、指揮所が手配された。|A command post is set up by the next day.
+seen08001:4060||わずか一日の間に、報告の精査・検討・決定が行われたということだ。|In the span of less than a day, my report has been scrutinized, analyzed, and used to make a decision.
+seen08001:4061||ガーディアンでは通例、作戦本部としては民間のテナントを借り上げる。|As is custom in Guardian, a civilian office block has been leased to use as Operation Headquarters.
+seen08001:4062||敵地において本部を固定で構えるようなことは、秘匿性を高める意味からもこれを厳に避ける。|Setting up a permanent HQ in enemy territory is strictly to be avoided in order to protect its hidden nature.
+seen08001:4063||これだけ防諜意識が高いと、盗聴器ひとつ仕掛けられない。|With how highly aware of spying countermeasures they are, I can't place a single bug there.
+seen08001:4064||しかしそれでも、手はあるものだ。|But despite that, there are ways.
+seen08001:4065||同日、西九条に案内されてゲストがやってきた。|That same day, Nishikujou escorts a guest in.
+seen08001:4067|Imamiya|「…同期の大西だ。覚えてっか？」|"This is Ohnishi, one of our fellow trainees. You remember him?"
+seen08001:4069|Kotarou|「ああ、おぼろげにな」|"Yes, vaguely."
+seen08001:4071|Ohnishi|「ウス、久しぶりだな。よろしく頼む」|"Hey, it's been a while. Looking forward to working together."
+seen08001:4072||柔道でも能くするような大柄な男が、勢いよく頭を下げる。|A man of such large build that he'd be great at judo gives a forceful bow.
+seen08001:4073||篝をも見通せるという、認識かく乱耐性を持つ超人。|Superhumans who can see through Kagari by sensing her and resisting her camouflage.
+seen08001:4074||そいつらの顔と名前は、たとえ同期でなくとも全員記憶してある。|Even if we hadn't been trainees together, I'd have all their faces and names memorized.
+seen08001:4075||『目』とも呼ばれる。|They're also called Eyes.
+seen08001:4076||この力だけで、俺の何倍もの年俸をもらっている男だ。|This guy makes so many more times my salary just because of that power.
+seen08001:4077||日本中でも数人しかいないという資質。|It's a talent only few in Japan have.
+seen08001:4078||篝は世界中で出現する可能性があるから、よほどのことがなければ送られてくる『目』はこいつだけだろう。|It's possible for Kagari to appear anywhere in the world, so barring a serious emergency, he's probably the only Eye that'll be sent out.
+seen08001:4080|Ohnishi|「天王寺だったな。あまり話したことはなかったけど、実戦経験したって？」|"Tennouji, was it? We didn't talk all that much, but I heard you went and got real combat experience?"
+seen08001:4082|Kotarou|「ああ…」|"Yeah..."
+seen08001:4084|Ohnishi|「そいつぁすげぇよな…」|"That's so cool, man."
+seen08001:4086|Ohnishi|「顔つきが、もうかなり強そうだもんな」|"Even your face looks super tough."
+seen08001:4088|Kotarou|「そんなことは…」|"No way..."
+seen08001:4090|Ohnishi|「いや、社会に出たら、成績なんて関係ねぇよ」|"It's true. Grades don't matter once you get out in the real world."
+seen08001:4092|Ohnishi|「結局、最後に勝つヤツがすげぇやつなんだ。成績表はその時の結果だけど、人生の結果じゃねぇ」|"If you win out in the end, that means you're damn good. Your report card shows a snapshot of that time, but it's not the results of your life."
+seen08001:4094|Ohnishi|「三国って覚えてるか？　あいつも俺たちも、それを取り違えてたんだよな」|"You remember Mikuni? He confused the two. So did all of us."
+seen08001:4096|Kotarou|「…」|"......"
+seen08001:4098|Ohnishi|「いい印象、与えてねぇはずだけど…ふたりとも俺のこと、江坂さんに推薦してくれたんだって？」|"I probably didn't leave that great of an impression, but I heard you two recommended me to Mr. Esaka?"
+seen08001:4100|Imamiya|「や、『目』はいるっしょ…ほんとそんだけよ」|"No, it's really just that you're an Eye..."
+seen08001:4102|Kotarou|「そうだな。ガキじゃあるまいし、昔のことなんて根に持ってない」|"Yeah. We're not kids or anything, so we're not holding ancient history against you or anything."
+seen08001:4104|Ohnishi|「…ありがてぇ」|"Thanks, man."
+seen08001:4106|Ohnishi|「デカい作戦に呼んでくれて感謝する。俺に、本当の実戦を教えてくれ」|"I'm grateful you called me for such a huge mission. Teach me all about real combat."
+seen08001:4107||また深々と頭を下げた。|He gives another super deep bow.
+seen08001:4109|Ohnishi|「よろしく頼む、先輩方！」|"Let's work hard together, seniors!"
+seen08001:4110||こいつとは、私語を叩かないことに決めた。|I'd decided not to discuss any personal topics with this guy.
+seen08001:4111||…気に入ってしまったら、殺せなくなるだろうから。|That's because I won't be able to kill him if I come to like him.
+seen08001:4112||現在、動いているのは洲崎派だ。|At present, it's the Suzaki faction making moves.
+seen08001:4113||加島派は、鍵の出現に対して静観を決め込んでいた。|I assumed the Kashima faction was waiting watchfully for the Key to appear.
+seen08001:4114||が、この日、神殿には合宿という名目で大勢の女たちがやってきた。|But today, a huge influx of women have come to the temple under the pretext of a retreat.
+seen08001:4115||聖歌隊。|The Choir.
+seen08001:4116||収穫祭などのセレモニーで、古代の民族音楽などを演奏したり歌ったりする団体だという。|I've heard they're an association that sings and performs ancient folk songs at ceremonies like the Harvest Festival.
+seen08001:4117||遠目にでも、女達のおそろしさが俺には理解できた。|Even from a distance, I can tell just how intimidating these women are.
+seen08001:4118||おそらくこの女たちは、誰ひとり世界を愛してはいないのだ。|I would bet that not a single one of these ladies has any love for the world.
+seen08001:4119||命が存在することさえ、重大な罪悪だと信じている。|They believe it's a great sin for life to even exist.
+seen08001:4120||全員そんな目をしていた。|All of them have that look in their eyes.
+seen08001:4121||洲崎などより、よほど得体が知れない相手だ。|They're a much more mysterious opponent than Suzaki.
+seen08001:4123|Kotarou|（…マジでヤバくなるな）|(...Things could get really dicey from here.)
+seen08001:4124||気がつけば、収穫祭まであと数週間に迫っているのだ。|I realize there's only a few weeks left until the Harvest Festival.
+seen08001:4125||同日、１８：００――|That same day at 6 p.m...
+seen08001:4126||初動調査班が、森に入った。|An initial investigative unit enters the forest.
+seen08001:4127||あの大西は実働班に配置されていた。|That Ohnishi guy has been placed in the fieldwork unit.
+seen08001:4128||それは今宮のノートパソコンに仕掛けた、新型の盗聴器が教えてくれた。|I learn that from the new model of bug that I planted in Imamiya's laptop.
+seen08001:4129||モニター側に仕込み、キー入力音と音声を記録するタイプの新型だ。|This brand-new type of device, placed on the monitor side, records key tapping sounds and voices.
+seen08001:4130||その同じ時間、待機要員にされた俺は、ヒラ魔物使いのひとりとして山中を歩いていた。|Relegated to standby personnel, I'm hiking through the mountains as a rank-and-file summoner at that very moment.
+seen08001:4131||鍵を見つけるための山狩りに参加させられているのだ。|I'm being made to participate in a mountain hunt to locate the Key.
+seen08001:4132||ローラー作戦が実施されていた。|A thorough search operation has been launched.
+seen08001:4133||扇状に捜索の輪を広げるガイア勢力。|Gaian forces spread out in a fan-shaped search arc.
+seen08001:4134||対して、側面から偵察を強硬するガーディアンという構図。|In contrast, Guardian is forcing through scouting parties from the side.
+seen08001:4135||魔物を前方展開している関係で、魔物使いは生身の脇腹を超人たちに向けている。|The summoners' flesh-and-blood flanks are exposed to the superhumans, while their familiars are deployed up ahead.
+seen08001:4136||こうも無防備なのは、相手の動きを掴んでいないからだ。|They're leaving themselves this vulnerable because they don't know where the enemy is positioned.
+seen08001:4137||この程度の動きでは、ガーディアンが嗅ぎつけるはずはないと高をくくっている。|They assume they're not taking enough action for Guardian to catch a whiff of them.
+seen08001:4138||焦燥から安易に動員された大捜索隊には、戦闘型魔物は極端に少ない。|In the search team, mobilized quickly out of impatience, there are very, very few combat familiars.
+seen08001:4140|Kotarou|（初戦はガーディアンの圧勝になる…）|(Guardian is going to crush Gaia in the first match...)
+seen08001:4141||俺の書いたシナリオに現実を合わせる。|I'm going to mold reality to the script I've written.
+seen08001:4142||そのために…|To that end...
+seen08001:4143||契約線を通じ、現場に待機させていた四匹の使い魔を呼び起こした。|I use contract lines to awaken the four familiars I've been keeping on standby in the area.
+seen08001:4144||実戦経験が乏しい戦闘集団を、暴発させるのは簡単だった。|It's all too easy to make such an inexperienced battalion lose cohesion.
+seen08001:4145||魔物による突然の襲撃を受け、ガーディアン初動調査班のひとつが浮き足立つ。|With this sudden attack by familiars, one of Guardian's initial investigative units panics.
+seen08001:4146||撤退した魔物を追尾し、その先に布陣していた魔物使いらへの報復を断行したのは、もちろん今宮の指示などではない。|Of course, it's not on Imamiya's orders that they track the familiars who had retreated and take revenge on the summoners who were positioned beyond them.
+seen08001:4147||現場の独断だった。|It's an on-site judgment.
+seen08001:4148||ガイア側はこの時、はじめてガーディアンの投入を察知。|For Gaia, this is their first inkling of Guardian's presence.
+seen08001:4149||大きな混乱に見舞われる。|Widespread chaos breaks out.
+seen08001:4150||もともと非戦闘要員ばかりが集められた捜索隊だ。|The search party is made up of personnel not originally trained for battle.
+seen08001:4151||人数こそ超人勢を凌駕していたが、戦闘能力という点では大きく下回る。|Although they far outnumber the superhumans, their combat skills are woefully lacking.
+seen08001:4152||いきおい反撃も稚拙なものとなった。|Their inevitable counterattacks are crude and artless.
+seen08001:4153||散発的な魔物による反撃。|Sporadic counterattacks using familiars.
+seen08001:4154||これがガーディアンをかえって刺激した。|Those only spur Guardian on all the more.
+seen08001:4155||狩猟者たちの殺戮本能は、子鹿の群のごとき獲物たちを前に、今むき出しにされた。|The hunters' instincts for slaughter are now bared before this group of prey, much like a flock of baby fawns.
+seen08001:4156||魔物使いたちが次々と狩り取られていく悲鳴で、森は静まりかえる。|After the screams of summoners hunted down one after another die out, the forest falls silent.
+seen08001:4157||陣形を立て直す、というのも高度な技術だ。|Reorganizing a battle formation is a sophisticated technique.
+seen08001:4158||烏合の衆では期待できない。|It can't be expected of a disorderly mob.
+seen08001:4159||自分で招いた状況にもかかわらず、俺はある種のもどかしさを感じた。|Although I engineered this situation myself, I still feel a sort of impatience.
+seen08001:4160||魔物を超人勢に向けて押しだし、これを盾として後退をはかる。|Push the familiars towards the superhumans and use that as a shield to retreat.
+seen08001:4161||セオリー中のセオリーだ。|That's the most basic theory.
+seen08001:4162||そうすべきなのに実行できないということが、往々にしてあるのが実戦だった。|In real combat, people often don't do what they know they should.
+seen08001:4163||魔物使いたちは命令もなしに、本能的に魔物を呼び戻しはじめる。|Instinctively and not on any sort of orders, the summoners begin to call their familiars back.
+seen08001:4164||自らの護衛をさせるためだ。|So the familiars can guard them.
+seen08001:4165||もはや統制も何もない。|There's no regulation or control of any kind.
+seen08001:4166||それは相手側にも言えることだが…|You could say the same for the other side too, but...
+seen08001:4168|Squad Leader|「待て、勝手に魔物を…」|"Wait, don't just direct the familiars without orders..."
+seen08001:4170|Kotarou|「でもこのままでは襲われてしまいます」|"But we're going to get attacked."
+seen08001:4172|Squad Leader|「なに？　いやしかし…」|"What? But..."
+seen08001:4174|Squad Leader|「上の連絡を待ってからでなければそんな勝手なことは…」|"You still can't take such impulsive action without waiting for your superiors' orders..."
+seen08001:4175||自身が典型的な事なかれ主義者であることを露呈していることにも気付かない中年男性に、淡々と語りかける。|I respond matter-of-factly to this middle-aged man who doesn't even realize that he is revealing himself to be a textbook don't-rock-the-boat type.
+seen08001:4177|Kotarou|「とても調査ができる状況じゃないです」|"But these are no conditions for conducting a search."
+seen08001:4179|Kotarou|「ここで防御に徹し、偵察を出すというのはどうです？」|"What if we hold the fort here and send out scouts?"
+seen08001:4181|Kotarou|「状況を把握しないと…あとで報告もできませんよ」|"If we don't get a handle on what's happening... we can't report on it later."
+seen08001:4183|Squad Leader|「ああ、それは確かに…」|"Ah, that's true..."
+seen08001:4185|Squad Leader|「なら君が行ってくれるか？」|"Will you go out and do that, then?"
+seen08001:4187|Kotarou|「はい」|"Yes."
+seen08001:4188||防御してくれている間は、混乱も続く。|While they focus on defending themselves, chaos continues to reign.
+seen08001:4190|Squad Leader|「よし、魔物を呼び戻すことを許可する。各自自衛を行ってくれ。他の班にも連絡を！」|"All right, I give permission for you to call your familiars back. Each of you, protect yourself. And let the other teams know, too!"
+seen08001:4192|Kotarou|「行ってまいります」|"I'm heading out."
+seen08001:4193||班を離れる。以降、単独行動。|I leave my group. From here on, I'm acting alone.
+seen08001:4194||もう今日は班に戻る気はなかった。|I have no plans to return to my team today.
+seen08001:4195||もし調査班が全滅しなくとも、あとでガーディアンに邪魔されて戻れなかったと言えばいい。|Even if my entire team doesn't get wiped out, I can just say that Guardian cut me off and I couldn't get back.
+seen08001:4196||このタイミングで、こなしておきたい予定もあった。|I have something I want to take care of at this point in time.
+seen08001:4197||端末が振動した。|My phone buzzes.
+seen08001:4198||着信は…小鳥からだ。|It's a call... from Kotori.
+seen08001:4200|Kotarou|「ちっ、察知したか…」|"Tch. Did she sense what's going on?"
+seen08001:4201||さすがは義務教育ニート。暇もてあましてやがる。|Well, she's not going to school. She's got loads of free time, I guess.
+seen08001:4202||今は往信できない。|I can't answer right now.
+seen08001:4203||篝の位置ビーコンが安全圏にあることだけ確認し、ベルトポーチに押し戻した。|Checking to make sure Kagari's marker is in the safety zone, I stuff the phone back into my belt pouch.
+seen08001:4204||森を走る。|I run through the woods.
+seen08001:4206|Kotarou|（もうだいぶ離れたな…）|(I'm pretty far away...)
+seen08001:4207||一気に脚力をトップギアに入れる。|Instantly, I speed up.
+seen08001:4208||大きく迂回し、調査班の後方に回る。|Taking a big detour, I circle around to the back of the unit.
+seen08001:4209||相手が相手なだけに油断はできない。|No matter who I'm facing, I can't let my guard down.
+seen08001:4210||木陰から四頭の魔物が現れ、併走しはじめた。|Four big familiars emerge from the shadows and start to run alongside me.
+seen08001:4211||転がっている死体の横を駆け抜けた。|I run past a dead body lying on the ground.
+seen08001:4212||魔物使いの誰かだ。|Some summoner.
+seen08001:4213||契約線をたぐる。|I reel in my contract lines.
+seen08001:4214||広域に散り、木の葉に擬態しているリーフバードたちにチャンネルを繋ぐ。|I connect to the leaf birds camouflaged as leaves, dispersed amongst the trees over a wide range.
+seen08001:4215||そのあたりにいるはずだった連中の姿がない。|There's no sign of the group that should have been around here.
+seen08001:4217|Kotarou|（移動したか）|(They moved?)
+seen08001:4219|Kotarou|（…どこだ？）|(...To where?)
+seen08001:4220||鳥たちを飛ばして、上空から捜してみる。|I send the birds up into the air to search from the skies.
+seen08001:4221||ほどなく発見した。|Before long, they find them.
+seen08001:4222||四人の男女が、森をかなりの速度で突き進んでいた。|Four men and women pushing on through the woods, fairly quickly.
+seen08001:4223||ひとりだけ突出して、前方に配置されている。|One sticks out, positioned at the head of the pack.
+seen08001:4224||そいつが大西だった。|It's Ohnishi.
+seen08001:4225||にしても、見当違いの方角に移動していた。|But they're moving in the wrong direction.
+seen08001:4226||ガイア勢力のいるあたりとは、まったく異なった場所に向かっている。|They're heading for a completely different location from where Gaia is.
+seen08001:4227||彼らの動きには、まったく揺らぎがない。|Their movements are steady and unswerving.
+seen08001:4228||また着信。|Another call.
+seen08001:4229||電波状態が悪く、樹上に出て確認する。|Reception is bad, so I climb up into the trees and check.
+seen08001:4230||相手は今宮だった。|It's from Imamiya.
+seen08001:4231||放っておくと、ボイスメッセージが録音された。|I ignore it, and he leaves a voicemail.
+seen08001:4233|Imamiya|『…Ｂ３７…』|"B37..."
+seen08001:4235|Imamiya|『３０分以内…合流できないようなら…Ａ０９に行って待機』|"If you can't rendezvous within 30 minutes... go to A09 and wait."
+seen08001:4236||簡潔なメッセージは、今宮からの指令だ。|The succinct message is an order from Imamiya.
+seen08001:4237||妙に雑音が多いのは、野外でしかも走っているからだろう。|There's a lot of noise in the background, most likely because he's outside and running.
+seen08001:4239|Kotarou|（Ｂ３７？）|(B37?)
+seen08001:4240||連中の向かっているあたりだ。合流とも言っていた。|That's where they're headed. He called it a rendezvous.
+seen08001:4242|Kotarou|「…待てよオイ」|"...Hold on a second here."
+seen08001:4243||篝の居場所を再度マップに表示する。|I display Kagari's location on the map again.
+seen08001:4244||ちょうどＢ３７地区と隣接している。|It's right next to the B37 sector.
+seen08001:4246|Kotarou|（じゃあ大西は…こんな遠距離から篝を感じ取れんのかよ！）|(That means Ohnishi... He can sense her from that far away!)
+seen08001:4247||であるなら、大西からの報告を受け、作戦重要度が大幅に引き上げられた公算が大きい。|In that case, chances are high that mission priorities have shifted hugely after getting a report from Ohnishi.
+seen08001:4248||ワレ、カギ、ハッケンセリ――|Eureka. The Key has been found...
+seen08001:4249||震えるほど危機感を覚えた。|The impending crisis leaves me shaking.
+seen08001:4250||今宮は増援を送って、ここで一気に篝を確保するつもりなのでは？|Did Imamiya call in reinforcements so he can capture Kagari here and now?
+seen08001:4251||歩兵の常識からすればずさん極まりない行いだ。|From a military common sense point of view, that's an extremely sloppy, careless move.
+seen08001:4252||計画性皆無の…|No planning or foresight...
+seen08001:4253||考えてみれば、それを止める立場の江坂さんや清水さんは市内にいない。|Come to think of it, the two people who could stop him―Mr. Esaka and Shimizu―aren't in town.
+seen08001:4255|Kotarou|（…やる）|(...He could do it.)
+seen08001:4257|Kotarou|（今宮なら、やる）|(It's Imamiya. He'd do it.)
+seen08001:4258||リーフバード群を北上させる。|I send the flock of leaf birds north.
+seen08001:4259||Ｂ３７を包む形で敷いた警戒網が、たちまち高速で移動する小集団をとらえた。|My surveillance network covering B37 immediately catches a small group moving at top speed.
+seen08001:4260||増援班と見る。|I see the reinforcements.
+seen08001:4261||人数は３人。取り急ぎ集めたという感がある。|There's three. They look like they've rushed here.
+seen08001:4262||大西班と合流するつもりか。|They plan to meet up with Ohnishi's group?
+seen08001:4263||なんとしても止めねばならない。|I have to stop them at any cost.
+seen08001:4264||とにかく大西班を篝と接触させないようにする。|In any case, I can't let Ohnishi come into contact with Kagari.
+seen08001:4265||それが最優先だ。きついが、やるしかない。|That's my top priority. It'll be tough, but I have to do it.
+seen08001:4266||最悪、複数の超人を倒さねばならなくなる。|Unfortunately, I have to take down several superhumans.
+seen08001:4267||今の力で可能だろうか？|Can I do it with the power I have now?
+seen08001:4268||上書きする|Rewrite myself
+seen08001:4269||上書きしない|Don't rewrite
+seen08001:4270||呼吸を整える。|I steady my breathing.
+seen08001:4271||目を閉じて、意識を整える。|Closing my eyes, I focus my mind.
+seen08001:4272||より強い自分、より速い自分をイメージする。|I picture a stronger me; a faster me.
+seen08001:4273||全身の血が、沸々と沸騰するようだった。|All the blood in my body simmers and boils.
+seen08001:4274||熱い。内側からの熱さだ。|It's hot. Hot from the inside out.
+seen08001:4275||それは耐え難いほどになり、ついには皮膚を破って溢れた。|It becomes unbearable, finally bursting forth from my skin.
+seen08001:4276||血液は足下に集まり、攻撃的な輪郭をともなって身を起こす。|Blood pools at my feet, then rises up as an aggressive silhouette.
+seen08001:4278|Kotarou|（…赤い魔物？）|(A red familiar?)
+seen08001:4279||そいつは、ハリネズミのような無数のトゲを威嚇するように立てた。|All of its innumerable hedgehog-like spines are pointed outwards threateningly.
+seen08001:4280||イメージが消散する。|The image dissipates.
+seen08001:4281||どこかで、ごっそりと何かが失われるのがわかった。|I can feel that something has been irrevocably lost somewhere.
+seen08001:4282||目を開くと、いきなりめまいに襲われる。|I open my eyes and immediately get hit with a wave of vertigo.
+seen08001:4283||書き換えた直後の感覚失認だ。|As usual, I've lost my senses right after rewriting.
+seen08001:4284||胃がぐるぐると暴れている。一回吐く。少し楽になる。|My stomach is churning. I throw up once, and I feel a little better.
+seen08001:4285||ゆっくりと休憩してもいられないのがつらいところだ。|It's awful that I can't stop and recover slowly.
+seen08001:4286||足を進める。|I start moving.
+seen08001:4287||違和感はあったが、体は以前より格段に軽い。|It feels strange, but my body is markedly lighter than before.
+seen08001:4289|Kotarou|（これなら…追いつける！）|(Now I can catch up!)
+seen08001:4290||森林を移動する、三つの光点。|Three points of light moving in the woods.
+seen08001:4291||鳥たちからの情報を、頭の中で視覚化するとそういうものになる。|That's what I see when I visualize the birds' data.
+seen08001:4292||光点はそれぞれ、大西班・増援班・俺となる。|The lights are Ohnishi's group, the reinforcements, and me.
+seen08001:4293||二つの点は、ほぼ等速で移動している。|Two of the lights are moving at almost the same speed.
+seen08001:4294||そのため先行する大西班との距離よりも、増援班と俺の接近が顕著だ。|Because of that, I'm much closer to the reinforcements than I am to the Ohnishi team up ahead.
+seen08001:4296|Kotarou|（このままじゃ、先に増援と接触しちまう…）|(I'm going to end up making contact with the reinforcements first...)
+seen08001:4297||しかも連中の方が、俺の大分前方に挟まれる形だ。|Plus, they're considerably further ahead, sandwiched between us.
+seen08001:4298||最後尾の俺に、足を止めて打ち合っている暇はない。|I'm at the tail end, with no time to stop and fight them.
+seen08001:4299||俺は内心でほぞをかむ。|Deep down, I'm filled with bitterness.
+seen08001:4300||できるだけのことを全てやってこれだ。|I did everything I possibly could, and this is what happened.
+seen08001:4302|Kotarou|（増援は俺には気付いていない…すみやかに殺さなければ）|(The reinforcements haven't noticed me... I have to kill them fast.)
+seen08001:4303||今度の相手は素人じゃない。|This time, I won't be up against amateurs.
+seen08001:4304||魔物使いをやった時のようにはいかないだろう。|It won't go like it went when I fought the summoners.
+seen08001:4305||魔物たちにふたり、俺がひとりを受け持つ。そう定めた。|I decide the familiars will take down two, and I'll take down one.
+seen08001:4306||^|My target is... the one in the rear
+seen08001:4307||俺のターゲットは… / しんがり|Suddenly, I get a hunch that something is flying in at high speed from up ahead.
+seen08001:4309|Kotarou|「…ッ！！」|"...!"
+seen08001:4310||横に身を投げ出す。|I throw myself to one side.
+seen08001:4311||耳の横を、槍のようなものが空気を穿ちながら通り過ぎていった。|A lance or spear or something whizzes right by my ear.
+seen08001:4313|Kotarou|（気付かれた！）|(They're onto me!)
+seen08001:4314||あんな大がかりな投擲をしたわりには、増援班の速度はほとんど落ちていない。|Despite how far-reaching that throw was, the reinforcements' speed has hardly slowed.
+seen08001:4315||移動しながらあんな芸当をしたことになる。|They pulled that off while they were running.
+seen08001:4317|Kotarou|（…あれは狩猟系だな）|(...That's a hunter's technique.)
+seen08001:4318||狩猟技術の拡大解釈による、投槍術の極致というやつだ。|The ultimate in spear throwing, a broad interpretation of hunters' arts.
+seen08001:4319||なるべく幹を盾にしながら追う。|I pursue them, using tree trunks as shields as much as I can.
+seen08001:4320||ほとんど前触れなく、幹を貫いて飛翔物が肩に当たった。|With almost no warning, a flying object pierces through a trunk and hits my shoulder.
+seen08001:4321||幹で勢いは削がれていたため、ダメージはなかった。|The trunk dampens the impact, so I'm not hurt.
+seen08001:4323|Kotarou|（なんだこりゃ…ただの枝切れじゃねぇか）|(What is this...? It's just a branch.)
+seen08001:4324||走りながら適当な枝をむしり取り、投げつけたか？|They just tore off a branch as they were running and threw it?
+seen08001:4325||増援班と俺との距離がじりじりと開いていく。|The gap between me and the reinforcements slowly widens.
+seen08001:4327|Kotarou|（なら！）|(If that's how it is...)
+seen08001:4328||樹上に飛びつく。|I jump into the trees.
+seen08001:4329||枝から枝に飛び移りながら最短距離を、忍者のように移動していく。|I move like a ninja, swinging from branch to branch in short bursts.
+seen08001:4330||大きく跳躍した瞬間だった。|As I'm making one big leap through the air...
+seen08001:4331||Ｕの字に折り曲げられて、テグスか何かで固定されていた枝が、解除されて俺を袈裟懸けに打ち落とした。|A branch tied into a U-shape using cord or something slashes down at me diagonally, knocking me down mid-flight.
+seen08001:4333|Kotarou|「ぐはっ！」|"Guh!"
+seen08001:4334||さすがにこの高さでは、悶絶ものだった。|I pass out after falling from so high, as expected.
+seen08001:4335||コンディションを整えるのに、１０秒近くもかかった。|I sort myself out, but it takes close to 10 seconds.

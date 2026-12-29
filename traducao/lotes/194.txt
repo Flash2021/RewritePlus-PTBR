@@ -1,0 +1,300 @@
+seen03001:6682|Chihaya|「咲夜…？」|"Sakuya...?"
+seen03001:6684|Sizuru|「………！」|"...!"
+seen03001:6686|Kotarou|「待った、静流」|"Sizuru, wait."
+seen03001:6688|Sizuru|「ちーが危ない！」|"Chii's in danger!"
+seen03001:6690|Kotarou|「あれ、咲夜だ」|"That's Sakuya."
+seen03001:6692|Kotarou|「あいつの事、俺もなんとなくわかるから…」|"I know what he's like..."
+seen03001:6693||蔓は、ちはやの眼前で動きを止める。|The vines stop right in front of Chihaya.
+seen03001:6695|Chihaya|「……咲夜」|"...Sakuya."
+seen03001:6697|Chihaya|「………」|"......"
+seen03001:6699|Chihaya|「止めろって…」|"Stop..."
+seen03001:6701|Chihaya|「ダメですよ…」|"You can't do this..."
+seen03001:6703|Chihaya|「咲夜はもういないって、ずっと言い聞かせてたんですから…」|"I've been telling myself over and over again that you're gone..."
+seen03001:6705|Chihaya|「そんなことされたら、またいるって思っちゃうじゃないですか…」|"You're making me think that you're still here..."
+seen03001:6707|Chihaya|「いるって思ったら、帰ってきて欲しいって思っちゃうじゃないですか…！」|"You're making me hope that you can come back...!"
+seen03001:6708||ちはやの表情は、こちらからは見えない。|I can't see Chihaya's face from here.
+seen03001:6709||けど、肩を震わせるその姿は。|But her shoulders are trembling.
+seen03001:6711|Kotarou|（…泣いてる）|(...She's crying.)
+seen03001:6712||そう映った。|That much is clear.
+seen03001:6713||ずっと、意地張ってたんだ。|She's been holding it in.
+seen03001:6714||あいつが、泣くなって言うから…。|Because she said she wouldn't cry...
+seen03001:6716|Kotarou|「！？」|"...?!"
+seen03001:6717||大きく魔物が動いた。|The giant familiar starts moving.
+seen03001:6719|Kotarou|「やばい…！」|"This is bad...!"
+seen03001:6720||咲夜の気配が消えた。|Sakuya's presence disappears.
+seen03001:6721||あの魔物本来の動き。|The familiar is now making its move.
+seen03001:6722||蔓は振りかぶられ…。|Its vines start slithering across the ground...
+seen03001:6724|Esaka|「いかんッ」|"No!"
+seen03001:6726|Sizuru|「………！」|"...!"
+seen03001:6727||二人が飛び出す。|The two jump away.
+seen03001:6728||刀とナイフが蔓を引き裂く。|They start cutting the vines with their swords and knives.
+seen03001:6730|Nishikujou|「この…！」|"You...!"
+seen03001:6731||西九条さんのナイフが、蔓に突き刺さる。|Nishikujou stabs the vines with her knives.
+seen03001:6733|Kotarou|「あの馬鹿野郎…」|"That idiot..."
+seen03001:6734||まだいるんじゃねえのか。|He's still alive.
+seen03001:6735||だったら、止めてみせろよ。|Then why can't you just put a stop to this?
+seen03001:6736||てめえは最強なんじゃないのか？|I thought you were supposed to be the strongest.
+seen03001:6738|Chihaya|「………」|"......"
+seen03001:6739||ちはやは再びナイフを手に取る。|Chihaya takes the knife again.
+seen03001:6741|Kotarou|「もうよせ、ちはやっ！」|"Chihaya, that's enough!"
+seen03001:6743|Chihaya|「……でも、私が……やらないと……」|"But... if I don't do this..."
+seen03001:6745|Kotarou|「…違う」|"...No."
+seen03001:6747|Kotarou|「違うッ！！」|"No!"
+seen03001:6748||^|There are two ways this can end.
+seen03001:6749||結末は二つ。 / 作戦が『奇跡的に』上手く成功して、魔物は消滅、ちはやは生き残る。|The plan "miraculously" works, and the familiar is destroyed with Chihaya alive.
+seen03001:6750||もう一つは、失敗して魔物もちはやも消滅する。|Or it fails, and both Chihaya and the familiar die.
+seen03001:6752|Chihaya|「…瑚太朗」|"...Kotarou."
+seen03001:6754|Kotarou|「違うだろう…」|"This isn't right..."
+seen03001:6756|Kotarou|「そんな結末、俺は納得しねえ」|"That's not how I want this to end."
+seen03001:6758|Kotarou|「これまで、生きてきて…咲夜とお前、それと俺の関係は、こんな終わりを迎えるためのものだったのか？」|"After everything you've been through... Is this how you want your life and Sakuya's to end? How you want your relationship with me to end?"
+seen03001:6760|Kotarou|「死ぬかもしれないから別れの言葉、なんてのは…俺は絶対聞かねえぞ！」|"If you're going to tell me goodbye because you might die... forget it!"
+seen03001:6762|Chihaya|「で、でも…」|"B-But..."
+seen03001:6764||……。 / そうだよ…。|That's right...
+seen03001:6765||あの野郎がやったことじゃねえか…。|That bastard did it to me once, so...
+seen03001:6767|Kotarou|「あんじゃねえか…」|"I've got it..."
+seen03001:6769|Kotarou|「一番シンプルで最良の終わりに繋がる道が」|"The simplest way out of this."
+seen03001:6771|Esaka|「天王寺君…何か策があるというのか？」|"Do you have a plan, Tennouji?"
+seen03001:6773|Kotarou|「いつだって俺達はそうしてきたんだ」|"Always do."
+seen03001:6774||^|He's still there.
+seen03001:6775||あいつは、まだあそこにいる。 / 確かにいる。|I know that for sure.
+seen03001:6776||だったら。|In that case.
+seen03001:6778|Kotarou|「あいつ、ぶん殴って…張り倒して、目え覚ませてやりゃあいい」|"I'll wake him up... by punching him really hard in the face."
+seen03001:6780|Esaka|「………」|"......"
+seen03001:6782|Nishikujou|「………」|"......"
+seen03001:6784|Sizuru|「………」|"......"
+seen03001:6786|Chihaya|「そ、そんなこと…」|"B-But that..."
+seen03001:6788|Kotarou|「無理だと思うか？　俺はそうは思わない」|"Won't work? I beg to differ."
+seen03001:6790|Kotarou|「…あの野郎は、実際意識の底に沈んだ俺を、ぶん殴って目え覚ましてくれただろう」|"...That bastard clocked me in the face when I was buried deep within my own subconscious."
+seen03001:6792|Sizuru|「教会のとき…」|"Back at the church..."
+seen03001:6794|Kotarou|「ああ、同じ事じゃねえか」|"That's right. It's the same thing here."
+seen03001:6796|Kotarou|「あいつはあそこにいる。見えてる。あれはあくまで咲夜って一個体だ」|"He's watching us somehow. Sakuya is still inside that thing."
+seen03001:6798|Kotarou|「…目が覚めりゃ、止めることくらいわけはねえよな」|"...If we wake him up, he might be able to stop it."
+seen03001:6800|Kotarou|「横っ面ぶん殴ってやるんだよ。ありったけの力で」|"So I'm gonna sock him with all my strength."
+seen03001:6802|Chihaya|「そ、そんなの、無茶です！　今の咲夜に近づいて、失敗でもしたら…」|"B-But that's too dangerous! If you can't make it to Sakuya..."
+seen03001:6804|Kotarou|「…そっくりそのままお前に返すよ」|"...I can say the same thing about your plan."
+seen03001:6806|Kotarou|「上手くいったら生き残るって言ってたけどさ」|"You said you'd survive if things turned out well."
+seen03001:6808|Kotarou|「…上手くいくのか？」|"...Do you think it'll go well?"
+seen03001:6810|Chihaya|「………」|"......"
+seen03001:6812|Kotarou|「一緒さ」|"We're in the same boat."
+seen03001:6814|Kotarou|「だったら…」|"Like I said..."
+seen03001:6816|Kotarou|「言ったろ。俺はお前が危なかったら、命賭けて守ってみせるって」|"If you're ever in danger, I'd risk my own life to save yours."
+seen03001:6818|Kotarou|「…ここまできたんだ」|"...We made it this far."
+seen03001:6820|Kotarou|「ふざけた理不尽な事ばっかりだった」|"And we defied the odds every step of the way."
+seen03001:6822|Kotarou|「けどさ…」|"But now that we're here..."
+seen03001:6824|Kotarou|「最後くらいスカッと終わらせてやってもいいんじゃねえか？」|"It doesn't mean we have to stop what we've been doing."
+seen03001:6826|Chihaya|「瑚太朗…」|"Kotarou..."
+seen03001:6828|Sizuru|「…コタロー」|"...Kotarou."
+seen03001:6829||静流はただ一つ。|Sizuru responds the only way she can.
+seen03001:6830||笑って頷いた。|She laughs and nods.
+seen03001:6832|Sizuru|「とーか」|"Touka."
+seen03001:6834|Nishikujou|「…何故かしら…」|"Why is it..."
+seen03001:6836|Nishikujou|「あなたなら、上手くやってくれそうな気がするの」|"...that I feel as if your little plan will work?"
+seen03001:6838|Sizuru|「うん」|"Heh."
+seen03001:6840|Kotarou|「先生…」|"Teach..."
+seen03001:6842|Nishikujou|「ごめんなさいね…私は、ガーディアンとしてあなたを殺そうとした」|"I'm sorry... I'm sorry that I tried to kill you as a member of Guardian."
+seen03001:6844|Nishikujou|「でも今は、ただ一個人としてあなたを手伝わせてほしい」|"I hope you'll let me help you as Nishikujou Touka."
+seen03001:6846|Kotarou|「…ありがとうございます」|"...Thank you."
+seen03001:6848|Nishikujou|「私の能力なら、あなたを乗せて、あそこまで飛ばせるかもしれない」|"My powers should be able to transport you there."
+seen03001:6850|Kotarou|「そっか、あのナイフ光線…」|"The knife rays..."
+seen03001:6852|Nishikujou|「もっと大きいものを投げるから、あなたはそれに乗ってくれればいいわ」|"All I need to do is throw something bigger for you to ride."
+seen03001:6854|Nishikujou|「…一直線、一切の減速無く目標まで辿り着ける」|"It's going to be a straight line... and it'll fly to its target without slowing down."
+seen03001:6856|Esaka|「ならば、私の刀を使え。これならば強度の心配はあるまい」|"You'll need something sturdy for that. Use my sword."
+seen03001:6858|Esaka|「若さゆえの暴走…我々にはもう出来ないことだ」|"Recklessness is a luxury of the young... It's not something we can afford anymore."
+seen03001:6860|Esaka|「私もそれに賭けてみたくなった」|"Let's ride on your little plan."
+seen03001:6862|Chihaya|「みんな…何を…」|"Why are you..."
+seen03001:6864|Kotarou|「ちはや」|"Chihaya."
+seen03001:6866|Chihaya|「………」|"......"
+seen03001:6868|Kotarou|「俺に、任せとけ」|"Leave this one to me."
+seen03001:6870|Kotarou|「一人で息巻いて、なんでも解決しようとするの、俺の役目だろ」|"I'm supposed to be the guy that solves everything in the flashiest way possible."
+seen03001:6872|Kotarou|「…これまで、咲夜はずっとそうしてきた。俺はこれからもそうし続ける」|"...That's what Sakuya's been doing, and I intend on continuing his role."
+seen03001:6874|Kotarou|「だからさ…任せろ」|"So... I've got this."
+seen03001:6876|Chihaya|「瑚太朗…」|"Kotarou..."
+seen03001:6878|Nishikujou|「天王寺君！」|"Tennouji!"
+seen03001:6880|Kotarou|「おう！」|"All right!"
+seen03001:6881||西九条さんが刀を水平に構える。|Nishikujou prepares to throw the sword like a javelin.
+seen03001:6882||刀身に電気のような光が伝わっていく。|Sparks of electricity dance around the blade.
+seen03001:6884|Nishikujou|「チャンスは一度だけよ。乗り損ねたら…」|"You have one shot. If you miss..."
+seen03001:6886|Kotarou|「カッコ悪いな」|"I'd look really bad."
+seen03001:6888|Nishikujou|「…そうね」|"...To say the least."
+seen03001:6889||ふ、と一つ笑う。|She smirks.
+seen03001:6891|Nishikujou|「天王寺君」|"Tennouji."
+seen03001:6893|Nishikujou|「もしかしたら…私たちはみんな、あなたに心を書き換えられたのかもしれないわね」|"Did you... rewrite our hearts?"
+seen03001:6895|Nishikujou|「こんなことに協力してるなんて、私もどうかしてる」|"I didn't think I'd ever cooperate with you like this."
+seen03001:6897|Sizuru|「コタローの道は最良に最短で走る道だ」|"Kotarou's path is the shortest and best one possible."
+seen03001:6899|Sizuru|「…そうなったら良い、ってみんな思う道だ」|"...It's the path that everyone wants to be true."
+seen03001:6901|Sizuru|「だから…切り開いてくれ」|"So... make a path for us."
+seen03001:6903|Kotarou|「………」|"......"
+seen03001:6904||俺は頷いた。|I nod.
+seen03001:6905||…敵だった。|...They were our enemies.
+seen03001:6906||殺されるって思った。|They were out to kill us.
+seen03001:6907||…そんな人たちに、こうして、協力してもらえてる。|...And yet, these people are now helping us.
+seen03001:6909|Chihaya|「あ…」|"Ah..."
+seen03001:6911|Kotarou|「どうした？」|"What's wrong?"
+seen03001:6913|Chihaya|「動きが…止まった…」|"It stopped moving..."
+seen03001:6914||次の瞬間、大地が揺らぐ。|The ground quakes the very next moment.
+seen03001:6915||…魔物が地に落ちた？|...Did the familiar fall?
+seen03001:6917|Nishikujou|「どういうこと？」|"What's going on?"
+seen03001:6919|Chihaya|「わからないですけど…これ、多分、エネルギーがないんです…」|"I don't know... but I think it's out of energy..."
+seen03001:6920||不意に、頭の中に声が響いた。|Suddenly, I hear a voice in my head.
+seen03001:6922|Gil|『…今だよ、一発ぶちかませ！』|"Now's your chance... Go for it!"
+seen03001:6924|Pani|『瑚太朗さんなら、きっと出来ますわ…！』|"You can do it, Kotarou...!"
+seen03001:6925||あいつら…。|Those two...
+seen03001:6927|Esaka|「これは…この辺りの大地が枯渇しきったということか？」|"Has it drained its surroundings of energy?"
+seen03001:6929|Kotarou|「違うよ…」|"No..."
+seen03001:6930||ぎるとぱにだ。|It's Gil and Pani.
+seen03001:6931||あいつらが、魔物に供給される流れを全て止めたんだ。|They've stopped the flow of energy that's powering the familiar.
+seen03001:6932||…みんな。|Everyone...
+seen03001:6933||みんな、応援してくれてる。|Everyone is helping us.
+seen03001:6934||ずっと、上手くいったと思ったら、また失敗ばっかりで。|I fail every time I think things are going well.
+seen03001:6935||色んな人、犠牲にしてきた。|We've lost a lot of people up until now.
+seen03001:6936||けど…。|But now...
+seen03001:6938|Kotarou|「ありがとう」|"Thanks."
+seen03001:6939||こう言える人たちが、やっと出来た。|I finally have people to be thankful for.
+seen03001:6940||無駄じゃなかった。|It wasn't all for nothing.
+seen03001:6941||…涙が出そうだ。|...I feel like crying.
+seen03001:6942||けど、そんな場合じゃない。|But now's not the time.
+seen03001:6944|Kotarou|「頼むよ」|"I'm counting on you."
+seen03001:6946|Esaka|「弱いぞ。血戦に赴く男なら…」|"Chin up, now. If a man's going into a battlefield..."
+seen03001:6948|Kotarou|「ああ…」|"I know..."
+seen03001:6950|Kotarou|「やってやるさ！」|"...He has to be ready to live!"
+seen03001:6952|Esaka|「それでいい」|"Excellent."
+seen03001:6954|Nishikujou|「準備はいい？」|"Are you ready?"
+seen03001:6956|Kotarou|「いつでも来い！」|"Ready when you are!"
+seen03001:6957||空回り気味の虚勢を張る。|I psych myself up.
+seen03001:6958||目標は、あの巨大な化け物。|My target is the giant familiar.
+seen03001:6959||…怖くはないって言えば、嘘になる。|...I'd be lying if I said I wasn't scared.
+seen03001:6960||ただ…。|But...
+seen03001:6961||全部、乗り越えてきた。|I've overcome every obstacle so far.
+seen03001:6962||…あのときの力、今ここにある。|...And the power that helped me do it is with me now.
+seen03001:6963||それも、何もかもを込めて…。|Not to mention everyone here...
+seen03001:6965|Nishikujou|「…行くわよ！！」|"...Here goes!"
+seen03001:6967|Kotarou|「……ッ！！」|"...!"
+seen03001:6968||俺は、その光の矢に飛び乗った。|I jump on the arrow of light.
+seen03001:6969||…考えてみれば、本当にくだらないこと。|...It really is a dumb idea if you stop and think about it.
+seen03001:6970||意地だとか、世界だとか、本当はそんなのどうだって良かったのかもしれない。|And my mind is as far as it can possibly be from things like "the survival of the species" or "the continuation of the world".
+seen03001:6971||ただ一つ。|I'm doing this for one person.
+seen03001:6972||…一人の少女。|...One girl.
+seen03001:6973||そいつを傷付けて終わる物語なんざ、俺にはいらねえってことだ。|I don't want a story that ends with that girl being hurt.
+seen03001:6974||俺はいつだって、その前に立っていてやるんだ…！|If there's harm coming her way, then I will stand in its way...!
+seen03001:6976|Kotarou|「ちはやっ！」|"Chihaya!"
+seen03001:6978|Kotarou|「行ってくるッ！！」|"I'll be back!"
+seen03001:6980||光に乗って、瑚太朗は咲夜へ向かっていく。|Kotarou speeds towards Sakuya upon the light.
+seen03001:6982|Chihaya|「………」|"......"
+seen03001:6984|Nishikujou|「平気よ、きっと」|"He'll be fine."
+seen03001:6986|Sizuru|「鳳咲夜は最強の魔物。私たちでもどうにもならなかった」|"Ohtori Sakuya is the strongest of familiars. There's nothing we can do to fight him."
+seen03001:6988|Sizuru|「それと唯一まともに対峙出来たコタローは…」|"Kotarou's the only one who stands a chance..."
+seen03001:6990|Sizuru|「あのときの力が宿るなら、今…コタローは間違いなく最強の能力者だ」|"And with the power he has from back then... he's definitely the strongest ability user."
+seen03001:6992|Chihaya|「…瑚太朗、どんどん前に進んでっちゃうんですね」|"...It feels like he's leaving me behind."
+seen03001:6994|Nishikujou|「それについていけるあなたも相当よ」|"Please, it won't take long for you to catch up."
+seen03001:6996|Sizuru|「…信じよう」|"...We have to trust him."
+seen03001:6997||頷く。|I nod.
+seen03001:6999|Chihaya|「きっと帰ってくるって―――」|"He'll be back."
+seen03001:7001||―――俺は目を閉じていた。|I close my eyes.
+seen03001:7002||全身が空気を斬る。|My body is cutting through the air.
+seen03001:7003||ありったけの力を込めて、オーロラを形成する。|I focus all my energy and form the Aurora.
+seen03001:7004||帰りだとか、この先だとか、そんなのは考えない。|I'm not thinking of coming back or what's next for me.
+seen03001:7005||今ある全てで、一番の力を込めた。|I'm just taking all the energy I have and concentrating it.
+seen03001:7007|Kotarou|「…派手なもんが出来上がったな」|"...It looks crazy, that's for sure."
+seen03001:7008||５メートル長の、長大な剣。|I create a five-meter-long greatsword.
+seen03001:7010|Kotarou|「最後にゃちょうどいいか…！」|"Perfect for the finale...!"
+seen03001:7011||目を開くと同時に。|I open my eyes.
+seen03001:7013|Kotarou|「こんなもんで…」|"Something like this..."
+seen03001:7015|Kotarou|「俺を止められるかああぁぁぁーーーっ！！」|"...won't stop me!"
+seen03001:7016||オーロラがその蔓を引き裂く。|The Aurora cuts right through the vines.
+seen03001:7017||今までの何よりも、重い手応え。|This is the heaviest it's ever been.
+seen03001:7019|Kotarou|（…けど、いける！！）|(...But it works!)
+seen03001:7020||切り裂いたそれを振り払い…。|I swing the greatsword again...
+seen03001:7021||また、薙ぎ払う。|More vines are cut.
+seen03001:7023|Kotarou|「うおらああああああぁぁぁーーーッ！！！」|"Raaaaah!"
+seen03001:7025|Kotarou|「！？」|"...?!"
+seen03001:7026||でかいのが…！！|Something huge is coming...!
+seen03001:7028|Kotarou|「やべえっ…」|"This is bad..."
+seen03001:7029||剣がそれに突き刺さり、止まる。|My sword stops when it makes contact.
+seen03001:7031|Kotarou|「減速無しで一直線じゃなかったのかよ…！！」|"So much for never slowing down...!"
+seen03001:7033|Kotarou|「くそっ！！」|"Dammit!"
+seen03001:7035|Kotarou|「再生能力が異常過ぎる…！」|"This thing's regenerating too fast...!"
+seen03001:7036||何か効くものは…！？ / 超高速で思考。|Is there anything else that might work...?!
+seen03001:7037||周囲が静止する。|My brain goes into overdrive.
+seen03001:7038||思考だけが瞬間を無限に駆け巡る。|My surroundings slow down to a crawl.
+seen03001:7039||イデア・オーバードライブとでも名付けようか、この一瞬。|My brain runs through one idea after another at inhuman speed.
+seen03001:7040||戦闘機の一斉砲撃を思い出す。|Maybe I should call this moment the Idea Overdrive.
+seen03001:7041||あの時は、こんな超高速で再生したりはしなかったはずだ。|I remember the bombing run.
+seen03001:7042||^|It didn't regenerate as fast back then.
+seen03001:7044|Kotarou|（熱…？）|(Was it the heat...?)
+seen03001:7045||焼けばいいのか？|Do I just burn it?
+seen03001:7046||無理だ。俺の能力じゃ、摩擦熱を起こす程度しか方法が無い。|I can't. The only heat my powers can give off is from friction.
+seen03001:7047||こんなくだらないとこで手詰まりかよ…！？|But I can't get stuck here...!
+seen03001:7049|Kotarou|「くそっ！」|"Dammit!"
+seen03001:7050||何か…。|Something...
+seen03001:7051||何か、無いか…！？|Is there anything I can do...?!
+seen03001:7052||これを焼ききるだけの熱量…！|Is there any way I can generate enough heat to burn this thing down...?!
+seen03001:7053||瞬間。|And then.
+seen03001:7055|Kotarou|「！？」|"...?!"
+seen03001:7056||これ…。|This is...
+seen03001:7058|Kotarou|「ミドウのフォゴ…！？」|"Midow's Fuego?!"
+seen03001:7060|Midow|『勘違いするな。俺はテメエを認めねえ』|"This doesn't mean I approve of you."
+seen03001:7062|Midow|『テメエは、どこまでも歩き続けなきゃならねえんだよ…』|"You still have a long way to go on your path..."
+seen03001:7064|Midow|『地獄で眺める俺をもっと楽しませてみせろ。まだまだ歩き続けてみせろ』|"You better keep walking so I don't get bored down here in hell."
+seen03001:7066|Midow|『俺の歩けなかった道を…』|"Keep walking down that path that I couldn't..."
+seen03001:7068|Midow|『そのふざけた足が絶望と破滅で崩れ落ちるまでなぁ！』|"Keep walking until your feet give out from despair and destruction!"
+seen03001:7070|Midow|『俺はテメエのその姿を拝むためにこうしてるんだよォォォ！』|"I'm only helping you to extend your suffering!"
+seen03001:7072|Midow|『ヒャハハハハハハハハハッ！！！！』|"Hyahahaha!"
+seen03001:7073||^|Fuego... The flames wrap around my sword.
+seen03001:7074||フォゴが…炎が、俺の剣へ宿る。 / オーロラと炎が融合し、激しく揺らめく…オーロラ色の炎に。|The flames dance around the Aurora... and eventually take on its color.
+seen03001:7075||この世の何とも形容しがたい状態を成す。|Its shape and colors are unworldly.
+seen03001:7077|Kotarou|「なんだよ…」|"Really..."
+seen03001:7079|Kotarou|「じゃあお前は一生俺に手を貸してくれるってことだなぁっ！！」|"I guess that means you'll be helping me for as long as I live!"
+seen03001:7081|Kotarou|「いける…！！」|"I can do this...!"
+seen03001:7083|Kotarou|「どきやがれぇぇぇーーーッ！！！」|"Out of the way!"
+seen03001:7085|Kotarou|（すげえぜ…！）|(So much power...!)
+seen03001:7086||最後の最後で最強の決め手になってくれた。|I received the ultimate trump card at the last minute.
+seen03001:7087||受け取ったぜ、ミドウ！|I'll take it, Midow!
+seen03001:7089|Kotarou|「………ッ！！」|"...!"
+seen03001:7090||眼前に迫る、聳え立つ魔物。|The monster looms in front of my eyes.
+seen03001:7092|Kotarou|「…見えた…！」|"I see it...!"
+seen03001:7093||来たぜ、鳳咲夜。|I'm here, Ohtori Sakuya.
+seen03001:7094||万感の丈、全てを込めて…。|A rush of emotions overwhelms me...
+seen03001:7095||その身一つでなく、俺の後ろに立つ全てを込めてッ！！|I let myself go and throw everything I have into it!
+seen03001:7097|Kotarou|「うおおおおおおおおおおおおおおぉぉぉっ！！」|"Uoooooh!"
+seen03001:7098||^|I jump off the arrow of light.
+seen03001:7099||光の矢を蹴る。 / 風に舞う。|I dance on gusts of wind.
+seen03001:7100||拳を握る。|I clench my fist.
+seen03001:7101||そして。|And finally.
+seen03001:7103|Kotarou|「目ぇ覚ませ…」|"Wake up..."
+seen03001:7104||吼え…。|I roar...
+seen03001:7106|Kotarou|「鳳咲夜あああぁぁぁああぁぁぁぁーーーーーーーーッ！！！！」|"Ohtori Sakuyaaaaaaaa!"
+seen03001:7107||張り、|I'll beat...
+seen03001:7108||倒すッ！！！！| the crap out of you!
+seen03001:7114|Kotarou|（………）|(......)
+seen03001:7116|Kotarou|（届いた、のか…？）|(Did it work...?)
+seen03001:7117||周囲が光に包まれていく。|Light envelops me.
+seen03001:7118||包み込むような暖かさと、飲み込まれるような恐怖を同時に覚える。|I simultaneously feel warmth and a fear of being consumed.
+seen03001:7119||…これは、あのパワースポットの光。|...This is the light of the power spot.
+seen03001:7120||大地の光。|The light of the land.
+seen03001:7121||俺はその中に沈んでいく。|And I'm now sinking into it.
+seen03001:7122||…光が、染み込んでいく。|...The light is everywhere.
+seen03001:7124|Sakuya|「…届きましたよ」|"...It worked, all right."
+seen03001:7125||肩を掴まれる。|Someone grabs my shoulders.
+seen03001:7127|Kotarou|「…大馬鹿野郎」|"...You stupid idiot."
+seen03001:7129|Sakuya|「ええ、大馬鹿野郎です」|"Stupid idiot, present."
+seen03001:7130||俺たちも、魔物の残骸も、地に落ちる。|We fall to the ground, alongside the crumbling familiar.
+seen03001:7132||…いや。 / 魔物は根を伸ばす。|The familiar is extending its roots.
+seen03001:7133||種のように。葉を出し、枝が伸びる。|Like a seed, it begins sprouting branches and growing leaves.
+seen03001:7134||光に包まれた視界に、ひとひら舞うものが見えた。|Something dances around me in my light-filled vision.
+seen03001:7136|Kotarou|「…桜…？」|"Cherry blossoms...?"
+seen03001:7138|Sakuya|「私が幾星霜の時を過ごすことが出来た所以です」|"This is why I was able to exist for aeons."
+seen03001:7140|Sakuya|「私はかつて、人から魔物へその身を窶（やつ）しました」|"At some point, I had turned from a human into a familiar."
+seen03001:7142|Sakuya|「そして、この霊木と融合し…朱音さんが成そうとしていた、魔物を越えた魔物となっていたのです」|"I fused with the sacred tree... and I became a familiar to surpass all familiars, like the one Akane tried to create."
+seen03001:7144|Sakuya|「…それは、私の能力があったからこそ成せた事でした」|"...She only succeeded because of my powers."
+seen03001:7146|Kotarou|「お前の力って、俺と同じじゃ…？」|"Do we have the same abilities...?"
+seen03001:7148|Sakuya|「厳密には違ったようです」|"They differ in the details."
+seen03001:7150|Sakuya|「私はあるものを書き換えていると思っていましたが…」|"I am able to rewrite existing things..."
+seen03001:7152|Sakuya|「あるもの以上になることは出来ませんでした」|"But I could never surpass them."
+seen03001:7154|Sakuya|「…今の瑚太朗君のように」|"...Unlike you."
+seen03001:7156|Kotarou|「へへ…」|"Heh..."
+seen03001:7158|Kotarou|「そりゃ、ようやく俺がお前を超えたってことか？」|"Does that mean I've finally surpassed you?"
+seen03001:7160|Sakuya|「いえ、そうはなりません」|"Well, I wouldn't go that far."
+seen03001:7162|Kotarou|「…こんだけ色々迷惑かけといて、その減らず口かよ…」|"Would it kill you to pay me a compliment after all the pain I went through to get you back?"
+seen03001:7164|Sakuya|「それを言われると辛い」|"I'm afraid it just might."
+seen03001:7167|Chihaya|「咲夜っ！」|"Sakuya!"
+seen03001:7169|Sakuya|「…ちはやさん」|"...Lady Chihaya."

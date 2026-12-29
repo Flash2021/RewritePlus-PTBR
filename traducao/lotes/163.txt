@@ -1,0 +1,300 @@
+seen03000:2337|Kotarou|「何だ、偉くミニマムな会だな。子ども会の延長か？」|"That sure sounds like the bare minimum effort to help the environment. Are you sure they're not the extension of a youth organization?"
+seen03000:2339|Sakuya|「後はビキニ環礁の生態系回復についての調査、北極圏におけるオゾンホールの影響、近年開発の進む新エネルギー、ガス田の環境への影響など」|"They are also looking into the restoration of Bikini Atoll, the effects of the ozone hole on the Arctic Circle, the development of new forms of energy, and the environmental impact of gas fields."
+seen03000:2341|Kotarou|「めちゃくちゃでけえ！？」|"Okay, I take it back."
+seen03000:2342||地球規模だ！|Now that's thinking globally!
+seen03000:2344|Sakuya|「環境と言う文字を見たらマーテル会の存在を裏に見てください」|"Whenever you see the word 'environment', you can be sure the Martel Group is behind it."
+seen03000:2346|Kotarou|「………」|"......"
+seen03000:2347||とんでもないとこに来たんじゃねえか…？|This is one hell of a meeting we're attending...
+seen03000:2349|Sakuya|「それと、一応」|"And one more thing."
+seen03000:2350||はい、と帽子とグラサンを渡される。|He hands me a hat and sunglasses.
+seen03000:2352|Sakuya|「一応あなたは、隠れていたほうが都合がいい」|"You should remain hidden for the time being."
+seen03000:2354|Kotarou|「はあ」|"Right."
+seen03000:2356|Sakuya|「それと、足の短い瑚太朗君のためにシークレットブーツなども用意しました」|"I have also prepared some elevator shoes to remedy your height deficiency."
+seen03000:2358|Kotarou|「嫌がらせですか」|"Now you're being a jerk."
+seen03000:2360|Sakuya|「背丈が変わるだけで、特徴と言うものが一つ消えることになりますから」|"You won't believe how much height can throw people off."
+seen03000:2361||なるほどねえ。|I see.
+seen03000:2363|Kotarou|「どうよ」|"How do I look?"
+seen03000:2365|Chihaya|「似合いませんねえー」|"Absolutely terrible."
+seen03000:2367|Kotarou|「似合うと言われても困る。顔が無い方がいいって事だからな」|"It'd be worse if I looked great in it. I'm trying to remain faceless."
+seen03000:2369|Chihaya|「…後、身長差が広がるの、微妙に腹が立ちますね」|"...I'm a bit annoyed at the height difference."
+seen03000:2371|Kotarou|「そりゃ、しょうがない」|"Well, what can ya do."
+seen03000:2373|Sakuya|「では、会場内ではおとなしくしてくださいね」|"Behave yourselves until we reach the inside of the facility."
+seen03000:2375|Kotarou|「そりゃまあ」|"But of course."
+seen03000:2376||そうせざるを得なさそう。|It's not like we have much of a choice.
+seen03000:2377||咲夜は俺たちを先導し、建物の中へ向かっていく。|Sakuya leads us inside the building.
+seen03000:2379|Chihaya|「…咲夜、今日機嫌いいみたいです？」|"...Sakuya seems like he's in a good mood today."
+seen03000:2381|Kotarou|「なんで？」|"How can you tell?"
+seen03000:2383|Chihaya|「なんだか瑚太朗に対してやさしめです」|"He's being so nice to you."
+seen03000:2385|Kotarou|「…そう？」|"...You think so?"
+seen03000:2386||言われてみたら罵倒はされてない。|I guess he hasn't been as insulting as usual today.
+seen03000:2388|Sakuya|「…行きますよ、ちはやさん」|"...Come on, Lady Chihaya."
+seen03000:2390|Chihaya|「あ、はいー」|"Oh. Coming."
+seen03000:2391||まあ、あの男の事なんか俺にはわからん。|I don't know what that guy's thinking anyway.
+seen03000:2393|Kotarou|「………」|"......"
+seen03000:2394||歩きづれー。|It's so hard to walk around in these.
+seen03000:2395||施設は真新しい、近代的なものだった。|The facilities look brand new; they have a futuristic look to them.
+seen03000:2397|Kotarou|（…環境団体、ね）|(...One hell of an environmental group.)
+seen03000:2398||屋上緑化などにも力を入れているのがわかる。光の当たる場所には、ほぼ確実に植物が備え付けられていた。|I can tell how much effort they've put into the rooftop greenery. It's set up so that all the plants receive direct sunlight.
+seen03000:2400|Kotarou|（…親父とおふくろ、来てたりしないよな…）|(...Did Mom and Dad really go here...?)
+seen03000:2402|Chihaya|「なんか瑚太朗の様子が変ですねえ」|"You're acting a bit strange."
+seen03000:2404|Kotarou|「ん…」|"Hm..."
+seen03000:2405||いや、そんなこと考えたってしょうがない。|I can't help thinking of such things.
+seen03000:2406||…どうせ、俺の事なんか外聞やなんかでしか気にしない両親だ。|...I mean, my parents care more for their reputation than for me.
+seen03000:2407||俺だって、もう気にしてたまるか。|How am I supposed to not be bothered by that?
+seen03000:2409|Kotarou|「いやー、えれえハイソなとこに来たんベーやーと思でな」|"Shucks, I was just thinkin' that this must be some upper crust gatherin' we're at."
+seen03000:2411|Chihaya|「なんで突然田舎モン化してるんです」|"Why do you sound like you came from the sticks?"
+seen03000:2413|Kotarou|「べーやー」|"Gawrsh."
+seen03000:2414||いつも通り行こう。|Just play it cool.
+seen03000:2415||施設内のホールへ通される。|We eventually reach the hall.
+seen03000:2417|Kotarou|「…ひろーい」|"...This place is huge."
+seen03000:2418||思わずきょろきょろと見回してしまう。|I deliberately look around left and right, up and down.
+seen03000:2420|Akane|「…田舎者？」|"...Did you come fresh from the countryside?"
+seen03000:2422|Kotarou|「や、申し訳ない。思わず」|"Hey. Sorry, can't help myself."
+seen03000:2423||既に席に座っていた会長殿に怒られた。|Prez is already seated in her chair.
+seen03000:2425|Kotarou|「って、ここ『うち』？」|"Wait, this is your house?"
+seen03000:2427|Akane|「まあ、そうね…」|"You could say that..."
+seen03000:2429|Akane|「どうでもいいけど、その怪しい格好は何事」|"Anyway, what's with the getup?"
+seen03000:2431|Kotarou|「変装した方がいいって」|"They said I should disguise myself."
+seen03000:2433|Akane|「………」|"......"
+seen03000:2434||会長殿が頭を抱えていた。|Prez leans her head into her hand.
+seen03000:2436|Chihaya|「え、何かまずかったです？」|"Uh, were we not supposed to?"
+seen03000:2438|Akane|「いや…いい…」|"Ugh... It's fine..."
+seen03000:2440|Akane|「それより問題はおまえがオオトリウィルスに感染していないかと言うことだわ…」|"I'm beginning to suspect you might be infected with the Ohtori Virus..."
+seen03000:2442|Kotarou|「え？　俺？　なんかやばいウィルス？」|"What's that? Is it bad?"
+seen03000:2444|Akane|「主に脳症」|"It goes straight to your brain."
+seen03000:2446|Kotarou|「げえ…やべえじゃん…」|"Ack... That's really bad..."
+seen03000:2448|Akane|「どうでもいい。始まるから静かに座ってなさい」|"Doesn't matter. We're about to begin, so quiet down and take a seat."
+seen03000:2451|Chihaya|「はーい」|"Okay."
+seen03000:2453|Kotarou|「はーい」|"Okay."
+seen03000:2455|Akane|「ハモり…やはりオオトリウィルスに感染中…」|"You're synchronizing... A definite symptom of the Ohtori Virus..."
+seen03000:2457|Chihaya|「なんです？」|"What's that?"
+seen03000:2459|Akane|「いいえ、なんでも」|"Nothing, don't worry about it."
+seen03000:2460||いってるうちに、ホール内の舞台の幕が上がった。|The curtains of the stage finally open.
+seen03000:2461||始まったのは、地球環境を真面目に考えるシンポジウム。|They start with a symposium, which seriously considers the state of the global environment.
+seen03000:2463|Kotarou|（ミーティングって、こんなのなんか…）|(So this is a meeting...)
+seen03000:2464||もっと小規模で会議室的なところを想像してた。|I was expecting it to be held in a smaller conference room.
+seen03000:2465||資料やらなんやらは細かくてよくわからない。|I don't understand anything they're talking about.
+seen03000:2467|Kotarou|（なげえ…）|(It's taking forever...)
+seen03000:2469|Voice|『ビキニ環礁での水爆実験は未だに記憶に残っている事でしょう。この実験で多くの環境に被害をもたらし…』|"We all remember the hydrogen bombs tested on Bikini Atoll. Unfortunately, the lingering damage is more than mere memory..."
+seen03000:2471|Voice|『さらにこの実験で２８種ものサンゴが絶滅し…』|"Twenty-eight species of coral were destroyed..."
+seen03000:2473|Voice|『現在８０％回復している、などと言われていますが、５０年以上たった今でも、あの広範囲の被爆圏、その『２０％も』回復が出来ていないのです』|"We've remediated 80% of it, but fifty years later, we have yet to remediate the remaining 20% of the area."
+seen03000:2475|Kotarou|「………」|"......"
+seen03000:2476||でもちょっとこの辺は真面目に聞いてしまう。|I guess I should try paying attention.
+seen03000:2478|Voice|『こちらは核というものが世間に深く認識されていなかった頃の映像で…』|"The effects of nuclear weapons were not well understood back then..."
+seen03000:2479||スクリーンにはなにやら亀が主役の白黒アニメが投影されていた。|A black and white cartoon plays on the screen with a turtle as its protagonist.
+seen03000:2481|Kotarou|（光が来たらさっと頭を隠して縮こまれ、ってか…）|(It pulls its head back in when the light approaches...)
+seen03000:2482||間違いなく熱線で焼き殺されるか爆風で吹き飛ばされる。|Although if the heat doesn't kill it, the impact of the explosion sure will.
+seen03000:2483||放射能は怖くなーい。|And never mind the radiation.
+seen03000:2485|Kotarou|「ひどい映像だ」|"What an awful picture."
+seen03000:2486||思わず呟いた。|I say to myself.
+seen03000:2488|Chihaya|「…すかー」|"Zzz..."
+seen03000:2489||隣のお嬢さんは既にご就寝。|Meanwhile, the young lady next to me is fast asleep.
+seen03000:2491|Kotarou|「ひどい聴衆だ」|"What a terrible attention span."
+seen03000:2492||思わず呟いた。|I say to myself again.
+seen03000:2493||で、会長殿はというと。|I turn to look at our president.
+seen03000:2495|Kotarou|（お、真面目にノートとってる…）|(Meanwhile, this one is actually taking notes...)
+seen03000:2496||と思ったら『だっかんかばー！！』とか叫んでるシュールな亀の落書きを描いていただけだった。|Or so I thought. When I take a closer look, she's actually drawn a rough picture of the turtle, who is now screaming "KABLOOIE!"
+seen03000:2498|Kotarou|「………」|"......"
+seen03000:2499||何のための会なんだ、これ。|What the hell is the point of this meeting?
+seen03000:2501|Akane|「有体に言って『私達こんなこと考えて真面目に活動してます』って言うアピール。今回は外部の人間も招いてのものだったから」|"We're not the only ones attending this meeting. They want to make a good impression on outsiders by saying, 'Here's all the work we've been doing'."
+seen03000:2503|Kotarou|「組織ってよくわかんねえな」|"I don't really get corps."
+seen03000:2505|Akane|「そうね。よくわかんないわ」|"Yes. They are quite strange."
+seen03000:2507|Akane|「まあ核反対とか言ってれば賛同者が山ほど来るから」|"But you'll always get a lot of supporters if you say you're against nuclear weapons."
+seen03000:2509|Kotarou|「…いや、実際俺だって反対だぜ」|"...I mean, I can't say I'm for them, either."
+seen03000:2510||あんなもん、必要なければ存在しないほうがいいに決まってる。|Who would want them to exist unless absolutely necessary?
+seen03000:2512|Akane|「亀みたいになればいいんじゃなくて？」|"So you don't want to end up like the turtle?"
+seen03000:2514|Kotarou|「塵になるぞ」|"And be vaporized into a pile of ash? No thanks."
+seen03000:2516|Kotarou|「あれだってひどいよなあ。あんなもん真面目に作られてたのか？」|"Still, that was a grim cartoon. I can't believe they actually made that."
+seen03000:2518|Akane|「実際『どうしようもないレベル』以外の場所じゃ、あの程度でも有効といえば有効だし。何も備えないよりは」|"It's actually good advice for the most part, hopeless cases notwithstanding. It's better than nothing, at least."
+seen03000:2520|Chihaya|「あれじゃだめなんです？」|"You mean ducking and covering still isn't enough?"
+seen03000:2522|Akane|「あなたはもう少しモノを知りなさい」|"You really need to get out more."
+seen03000:2524|Kotarou|「…世の中の情報ってこえー」|"...The world is a scary place."
+seen03000:2525||ちはやはまあ特別だとしても、こんなものが知識として知れ渡ったら、恐ろしいものを恐ろしいと思えなくなってしまう。|Chihaya might be a special case, but being exposed to this kind of stuff would desensitize you to scary things.
+seen03000:2527|Akane|「まあ、それはいいのだけど」|"Be that as it may."
+seen03000:2529|Sakuya|「どうぞ。今日はちはやさんの大好きな鶏のナゲットなどを用意しました」|"Here, Lady Chihaya. I've prepared your favorite chicken nuggets for today."
+seen03000:2531|Chihaya|「わーい」|"Yay."
+seen03000:2533|Kotarou|「ハムサンド美味いハムサンド美味い」|"Delicious ham sandwich. Delicious ham sandwich."
+seen03000:2535|Akane|「…表に出たと思ったら何故ピクニック」|"...I thought you'd left, but here you are with a veritable picnic."
+seen03000:2537|Sakuya|「前からここでこうしてみたかったのです」|"I've always wanted to have one here."
+seen03000:2539|Akane|「何をお茶目な発言を…」|"Such foolishness..."
+seen03000:2541|Sakuya|「芝生も青く気持ちのいい場所ですから。ああ、本日は加えてなんと風の爽やかなことか。本当にピクニックにでも行きたい気分ですね」|"It's wonderful here with all this luscious greenery. Oh, and the breeze is so refreshing. It really makes me feel like going out on a picnic."
+seen03000:2543|Akane|「どうぞご勝手に」|"As long as it pleases you."
+seen03000:2545|Sakuya|「いえいえ、職務程度は全う致します」|"Ah, but I must also carry out my duties."
+seen03000:2547|Kotarou|「無職だろ」|"You're unemployed."
+seen03000:2549|Sakuya|「いいえ」|"No, I'm not."
+seen03000:2550||ちらり、と視線を横に向ける。|I glance to the side.
+seen03000:2552|Kotarou|「ん」|"Mm."
+seen03000:2553||視線を追う。|I keep scanning the place.
+seen03000:2554||…その先に、黒服の男が巡回していた。|...Until my eyes eventually land on a man in a black suit.
+seen03000:2556|Kotarou|「………」|"......"
+seen03000:2557||警護？|A bodyguard?
+seen03000:2558||よく見渡してみたら、そこかしこに爽やかな庭園には似つかわしくない、物々しい男がうろついていた。|There are actually a lot of guards surrounding this garden, ruining its tranquility.
+seen03000:2560|Sakuya|「ああいった具合です」|"I'm doing my job, just as they are."
+seen03000:2562|Kotarou|「…なんか、危険施設ですかここ」|"...Is this a dangerous facility?"
+seen03000:2563||ＳＰ的な存在がうろついてるとか。|I mean, there's a bunch of security personnel snooping around.
+seen03000:2565|Akane|「ああ…ああいうのがいると抑止力になるでしょ」|"Oh... They're mostly a deterrent."
+seen03000:2567|Kotarou|「世間一般に怪しい立ち入り禁止区画だと思わせるような？」|"To stop civilians from loitering around?"
+seen03000:2569|Akane|「そうね」|"More or less."
+seen03000:2571|Kotarou|「何なんだよ、ここ」|"What is this place?"
+seen03000:2573|Akane|「日本マーテル会…いえ」|"The Japanese Martel Group... No."
+seen03000:2575|Akane|「ガイアの日本支部、聖女のおわす神殿」|"The Japanese branch of Gaia, the shrine of the Holy Woman."
+seen03000:2577|Kotarou|「………」|"......"
+seen03000:2578||ガイア。|Gaia.
+seen03000:2579||前にちはやの口からも聞いた。|A name Chihaya once mentioned.
+seen03000:2581|Akane|「天王寺瑚太朗。お前は今世界の命運を掛けた戦いに巻き込まれているのよ」|"Tennouji Kotarou. You are involved in a war which will determine the fate of the world."
+seen03000:2583|Kotarou|「なにい…」|"What...?"
+seen03000:2584||世界の命運ときた。|Fate of the world?
+seen03000:2585||いいのかこんなにあっさりピクニック気分で話してて。|Should she really be talking about such things during a picnic?
+seen03000:2587|Akane|「巻き込まれているだけで、あなたの力とかミジンコくらいのものだけど」|"Although your powers have all the potential of a flea to affect the tide of this war."
+seen03000:2589|Kotarou|「ああ、そうね」|"Oh, of course."
+seen03000:2590||要するに俺ごときに話しても、多勢に影響はないということね。|I guess telling me about it isn't going to change much.
+seen03000:2592|Kotarou|「つまり、こないだのは世界を滅ぼすモンスター一味？」|"Was the monster from the other day the harbinger of the apocalypse or something?"
+seen03000:2594|Chihaya|「瑚太朗はゲームとかやりすぎなんじゃないです？」|"You need to cut back on the video games."
+seen03000:2596|Kotarou|「あんなもん見せられたら誰だってこう考えるわい」|"Can't help thinking that way after seeing the thing."
+seen03000:2598|Akane|「…そうね。世界をありのままの形に戻すのが我々ガイアの思想」|"Fair enough. In any case, here at Gaia, we aim to return the world to its original state."
+seen03000:2600|Akane|「そういう意味ではその認識は間違っていない」|"That part of our facade is true enough."
+seen03000:2602|Akane|「…そして、ガイアは魔物使いの組織でもある」|"...But Gaia is also an organization of summoners."
+seen03000:2604|Kotarou|「………」|"......"
+seen03000:2606|Akane|「むしろこの世界を守るというのは、敵方…ガーディアンと呼ばれる組織のほうだわ」|"We aim to protect this world from the enemy... An organization called Guardian."
+seen03000:2608|Kotarou|「なんだよそれ」|"What the hell?"
+seen03000:2609||俺は悪の組織方に付いたのか？|Did I get roped into an evil organization?
+seen03000:2611|Akane|「世界はこのままでは滅ぶのよ」|"The world will be destroyed at this rate."
+seen03000:2613|Akane|「…それが正しいもののあり方だから」|"...And we wouldn't have it any other way."
+seen03000:2615|Kotarou|「言ってる事がわかりません」|"I don't understand what you're saying."
+seen03000:2617|Kotarou|「お前ら世界を滅ぼして自分らも全滅する危険思想の持ち主か？」|"Are you really going to destroy the world and then yourselves?"
+seen03000:2619|Akane|「そうね、そういう見方が出来るのは否定しない」|"From a certain point of view, that is undeniably the case."
+seen03000:2621|Akane|「…滅ぼすべきは滅ぼされるべき人間のみでいい、とは考えられないかしら」|"...In the end, the one thing that must be destroyed is humanity."
+seen03000:2623|Kotarou|「………」|"......"
+seen03000:2624||要するに。|That's blunt.
+seen03000:2626|Akane|「見たでしょ。世界には否定すべきものを公然と肯定し推進する輩で溢れている」|"You've seen it for yourself. The world is full of people who support things which should be destroyed."
+seen03000:2628|Akane|「私たちの敵はそういうものを容認し世界を蝕んでいくもの」|"Our enemy approves of that behavior in their effort to take over the world."
+seen03000:2630|Akane|「愚かだわ」|"Foolishness."
+seen03000:2631||そういうことだ。|That's how it is.
+seen03000:2633|Kotarou|「…納得いかねえな」|"...I can't agree with that."
+seen03000:2635|Akane|「そう？」|"No?"
+seen03000:2637|Kotarou|「いいのかよそれで。超利己主義じゃないか」|"How can you be so insanely selfish?"
+seen03000:2639|Akane|「立場をひっくり返してごらんなさい。どちらの立場もおまえが言う『超利己主義』に変わりはない」|"Well, look at it this way. From my perspective, you're being insanely selfish."
+seen03000:2641|Akane|「…滅ぶなら人の世界を曲げて、自然の世界を存続させる」|"...We will only destroy humanity so nature can survive."
+seen03000:2643|Akane|「それに、私達は能動的に滅びを起こすわけでもない。それを判断するのは、星そのものだから」|"Besides, it isn't as if we actively destroy. In the end, it is up to the stars to decide."
+seen03000:2645|Akane|「そういうことよ」|"That's all."
+seen03000:2646||人が滅べば、自然の世界が続く。|If humans were to die, nature could thrive.
+seen03000:2647||このままでは人の世界もろとも全てが滅ぶ。|At the rate we're going, humanity will destroy itself.
+seen03000:2648||…だったら、確かに自然が残るべき…。|If that happens... nature should remain...
+seen03000:2650|Kotarou|「いやいや」|"No."
+seen03000:2651||そこに『俺たち』が存在する余地があるんだろうか。|Will there be any room left for "us" in that world?
+seen03000:2652||俺が守りたいものは残るんだろうか。|Will there be anything left that I want to protect?
+seen03000:2654|Kotarou|「やっぱり納得いかねえ」|"I still can't agree to that."
+seen03000:2656|Akane|「…ま、別にあなたに納得してもらう必要もないのよ」|"...Well, I'm not looking for your approval."
+seen03000:2658|Akane|「協力してもらえれば」|"All I need is your cooperation."
+seen03000:2660|Kotarou|「協力？　ミジンコにですか」|"Cooperation? You just said I had all the significance of a flea."
+seen03000:2662|Akane|「そう卑下したものでもない。おまえはそれなりに重要なポジションにいるのよ」|"Which really isn't that bad. A flea can be quite important; as can you."
+seen03000:2664|Akane|「私達にはガーディアンのほかに、もう一つ敵がいる」|"We have another enemy aside from Guardian."
+seen03000:2666|Kotarou|「…まった」|"...Wait."
+seen03000:2668|Akane|「なに」|"What now?"
+seen03000:2670|Kotarou|「ちょっと胃が痛くなってきた。落ち着かせてくれ」|"I'm getting an upset stomach. Let me go handle this."
+seen03000:2671||話の規模がでかくなりすぎだ。|I'm way out of my league.
+seen03000:2673|Sakuya|「だから知らないほうが幸せなこともあると言ったんですよ」|"That's why I told you it's better if you didn't know."
+seen03000:2675|Kotarou|「…後悔はしねえ」|"...I don't have any regrets."
+seen03000:2677|Chihaya|「咲夜、瑚太朗に胃薬を」|"Sakuya, give him some antacids."
+seen03000:2679|Kotarou|「いや、平気へいき…」|"It's okay. I'm fine now..."
+seen03000:2681|Akane|「続けていいかしら」|"May I continue?"
+seen03000:2683|Kotarou|「はい」|"Yes."
+seen03000:2685|Akane|「えーと、どこまで話したっけ…」|"Now... Where was I?"
+seen03000:2687|Kotarou|「もう一つ敵がいるとか」|"The other enemy."
+seen03000:2689|Akane|「…そうそう」|"Ah, right."
+seen03000:2691|Akane|「それはガイア内」|"That would be Gaia itself."
+seen03000:2693|Kotarou|「はい？」|"What?"
+seen03000:2695|Kotarou|「ガイアってのはお前らのことじゃないの？」|"But I thought you were a part of Gaia."
+seen03000:2697|Akane|「…まあ、そうね」|"...Correct."
+seen03000:2699|Akane|「そこの呆けてる娘」|"You there. Girl who isn't very bright."
+seen03000:2701|Chihaya|「わ、私です？」|"M-Me?"
+seen03000:2703|Akane|「私が話すと重くなりすぎるみたいだから、あなたが話しなさい」|"You tell him. My explanations tend to land on the grim side."
+seen03000:2705|Chihaya|「え、えーとー」|"Uhhh..."
+seen03000:2707|Chihaya|「つまりー」|"Basically―"
+seen03000:2709|Chihaya|「………」|"......"
+seen03000:2711|Kotarou|「話が全く進まなくないか」|"You don't know either, do you?"
+seen03000:2713|Chihaya|「進められますっ！」|"I-I do! Give me a second!"
+seen03000:2715|Chihaya|「そのー…」|"Umm..."
+seen03000:2717|Chihaya|「あ！」|"Oh!"
+seen03000:2719|Chihaya|「そうそう、アレですよアレ」|"Yes. I have it now. It's... you know."
+seen03000:2721|Kotarou|「どれだ」|"What?"
+seen03000:2723|Chihaya|「同じ給食当番でも、あげパンは取り合いになるんです」|"It's like fighting over fried dough even when you're on lunch duty."
+seen03000:2725|Kotarou|「………」|"......"
+seen03000:2726||緊張感が一気になくなった。|The tension dissipates in an instant.
+seen03000:2728|Akane|「…ご苦労様もういいわありがとういい話ね」|"Very good thank you that will be all."
+seen03000:2730|Chihaya|「いえいえー」|"Don't mention it!"
+seen03000:2731||皮肉です。|She's being sarcastic.
+seen03000:2733|Kotarou|「内部抗争？」|"So there's infighting?"
+seen03000:2735|Chihaya|「そうそう、そんな感じです」|"Yeah, that's what I was going for."
+seen03000:2736||伝わってた、とちはやは満足気。|Chihaya looks pleased that I understood her analogy.
+seen03000:2738|Akane|「…で、まあ…そのあげパンなんだけど」|"So... about the fried dough..."
+seen03000:2740|Akane|「それが、私達がそれぞれ求めている『鍵』」|"We are all fighting over the Key."
+seen03000:2742|Akane|「滅びのスターターキーね」|"You can think of it as the ignition key to the apocalypse."
+seen03000:2744|Kotarou|「………」|"......"
+seen03000:2746|Akane|「つまり、それぞれがそれをめぐって動いている」|"Everything revolves around it."
+seen03000:2748|Akane|「我々は滅びを鍵に委ねるため」|"We seek the Key for the sake of destruction."
+seen03000:2750|Akane|「敵はそれを破壊するため」|"While our enemies seek the Key to destroy it."
+seen03000:2752|Akane|「給食当番は、それを政治手段、最終兵器として確保するため」|"Meanwhile, the lunch officers seek to use the Key as a super weapon to secure political power."
+seen03000:2754|Kotarou|「やべえ…給食当番一番悪そう…」|"Man... The lunch officers are the nastiest of the bunch..."
+seen03000:2756|Akane|「つまり…私達は一つのあげパンをめぐって争っているのよ…」|"Basically... We are all fighting over a single piece of fried dough..."
+seen03000:2758|Kotarou|「マジかよ…あげパンか…」|"All this... for a fried bit of dough..."
+seen03000:2761|Kotarou|「いいのかこの説明で」|"Are you sure this is the best explanation you've got?"
+seen03000:2763|Akane|「わかりやすいでしょ」|"It's easier to understand."
+seen03000:2765|Akane|「で、敵は…」|"So about our enemies..."
+seen03000:2767|Akane|「そうね。あなたのような『能力』を持った人間の集団」|"They are an organization of humans who can use superpowers. Much like you."
+seen03000:2769|Akane|「彼らは最低でも、あの黒犬程度なら単身であしらえる能力を持っている」|"They could have been the ones who sent those black dogs after you."
+seen03000:2771|Kotarou|「…能力っていわれても…」|"Superpowers..."
+seen03000:2773|Kotarou|「思うんだけど、そんな組織なら銃でも持ち出して、ぶっ放したほうが早いんじゃない？」|"But why don't you just arm yourselves and shoot up this rival organization? You know, with guns."
+seen03000:2775|Akane|「あなたが魔物相手に銃でも撃つ機会があればいいんだけど。残念だけど、ほぼ効果ないわよ」|"If only bullets worked against familiars. Regrettably, they have almost no effect."
+seen03000:2777|Kotarou|「へ」|"What."
+seen03000:2779|Akane|「…もちろんダメージは与えられるけど。人や動物に対して銃が有効なのは、内臓に効果を及ぼすから」|"They can still be physically harmed, yes... but bullets are only effective on people and animals because they damage their internal organs."
+seen03000:2781|Akane|「魔物はそういった組織で出来ているわけじゃないの」|"Familiars have a different makeup."
+seen03000:2783|Kotarou|「じゃあどうなってるのさ」|"So what happens to them?"
+seen03000:2785|Akane|「なんだかよくわからないもの」|"I don't really know."
+seen03000:2787|Akane|「死んだらどろどろになるでしょ。そういう感じ」|"They're reduced to a formless mass when they die. You've seen it before."
+seen03000:2789|Akane|「やるなら爆薬で一気に吹っ飛ばす、とかかしら」|"But to answer your question, I suppose we would have to fight them with explosives."
+seen03000:2791|Kotarou|「ふーん」|"Uh-huh."
+seen03000:2792||そういや、昨日黒犬のどてっぱらに剣突き刺してみたけど、あんまり効果無かったな。|That black dog from yesterday wasn't really hurt even after I stabbed it with my sword.
+seen03000:2794|Chihaya|「正確には地球のエネルギーみたいなもので構成されているみたいです。一応身体はあるから、打撃とかでも倒せますけど」|"They seem to be made of some kind of terrestrial energy. They have bodies, which means they are still affected by physical attacks."
+seen03000:2796|Kotarou|「その辺は詳しいのね」|"You sound pretty knowledgeable about this."
+seen03000:2798|Chihaya|「…魔物使いですから」|"...I'm a summoner."
+seen03000:2800|Akane|「ちなみに私達があなたに銃を用意する、なんてことは無いから」|"Speaking of which, we've prepared a gun for you so you don't go home empty-handed."
+seen03000:2802|Kotarou|「んなブッソーなもん、できれば持ちたくないわい…」|"I don't wanna go anywhere near that thing..."
+seen03000:2804|Akane|「敵…ガーディアンのエージェントは平気で持ち出したりするけどね」|"The enemy... The agents of Guardian always have them on hand."
+seen03000:2806|Kotarou|「………」|"......"
+seen03000:2807||俺じゃ死ぬわ、確かに。|I'd be dead in two seconds.
+seen03000:2809|Akane|「で、大体の状況は理解してくれたかしら？」|"So, do you understand the gist of the situation?"
+seen03000:2811|Kotarou|「まあ」|"For the most part."
+seen03000:2813|Akane|「…協力の要請は受けてもらえるのかしら」|"...Do we have your cooperation?"
+seen03000:2815|Kotarou|「………」|"......"
+seen03000:2817|Kotarou|「…小鳥、巻き込まれてないのか」|"...Is Kotori involved in all this?"
+seen03000:2819|Akane|「さあ。あの子は自宅で寝込んでるみたいだけど」|"I wouldn't know. The girl is probably asleep right now."
+seen03000:2821|Kotarou|「そうか」|"I see."
+seen03000:2822||一回くらい安全を確認しに行きたいところだ。|I was just about to visit her to make sure she's safe.
+seen03000:2824|Akane|「コンタクトを取るのは止めた方が良くてよ」|"It's better if you don't contact her."
+seen03000:2826|Kotarou|「なんで？」|"Why?"
+seen03000:2828|Akane|「もうおまえはマークされてるから」|"You're already marked."
+seen03000:2830|Kotarou|「どっちに」|"By who?"
+seen03000:2832|Akane|「敵にも給食当番にも」|"The enemy and the lunch officers."
+seen03000:2834|Kotarou|「…マジで」|"Seriously...?"
+seen03000:2836|Akane|「だから重要なポジションなのよ」|"Like I said, you are in a precarious position."
+seen03000:2838|Kotarou|「敵ってさ」|"So Sizuru and Lucia..."
+seen03000:2840|Kotarou|「静流とルチアもなんだよな」|"...are with the enemy."
+seen03000:2842|Akane|「確証は無い。ただ、現状そうと考えるのが自然ね」|"We don't know for sure, although I can see why you would think that."
+seen03000:2844|Kotarou|「だよな」|"Figures."
+seen03000:2846|Chihaya|「…まだ言ってるんです？」|"...You're still complaining?"
+seen03000:2848|Kotarou|「嫌だろ」|"Because this whole situation sucks."
+seen03000:2850|Kotarou|「…嫌だ」|"...I hate it."
+seen03000:2851||細かい理由付けなんかどうでもいい。|I don't care about the details.
+seen03000:2852||俺は嫌なんだ。|I just hate it.
+seen03000:2854|Akane|「とりあえず当面は給食当番が相手だから安心なさいな」|"Anyway, the lunch officers are your most immediate concern, but you don't need to worry about them."
+seen03000:2856|Kotarou|「………」|"......"
+seen03000:2857||何を言えばいいのか、わからなかった。|I don't know what she's trying to say.
+seen03000:2858||当面は？|"Immediate"?
+seen03000:2859||いずれルチアや静流と敵同士で向かい合う日が来るのか？|Does that mean I'll also have to face Lucia and Sizuru as enemies one day?
+seen03000:2861|Akane|「天王寺瑚太朗」|"Tennouji Kotarou."
+seen03000:2863|Akane|「本来お前は諦め、そして逃げるべき」|"What you should do now is give up and run."
+seen03000:2865|Akane|「私は逃げることを否定はしない。むしろ正しい行動として肯定するわ」|"I will not stop you. In fact, I think running away is your best option."
+seen03000:2867|Kotarou|「………」|"......"
+seen03000:2868||でも。|But.
+seen03000:2869||俺は首を横に振った。|I shake my head.

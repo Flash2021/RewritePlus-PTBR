@@ -1,0 +1,300 @@
+seen01005:274|Homeroom Teacher|「吉野君も席を元の位置に戻しておいてくださいねー」|"And please return your seat to its old position too, Yoshino, if you'd be so kind."
+seen01005:276|Yoshino|「………」|"......"
+seen01005:277||まあ、普通こんな作戦成功しませんよね。|Well, I didn't really expect it to work to begin with.
+seen01005:278||それよりこんな茶番に乗ってくれる担任の態度を評価したい。|But our teacher is pretty cool for going along with the joke.
+seen01005:280|Homeroom Teacher|「じゃ、連絡事項を…」|"Well then, on to other business..."
+seen01005:281||担任は黒板の隅に委員会の集合日をメモし始める。|Teach begins jotting down the dates for class representative meetings in the corner of the blackboard.
+seen01005:283|Ohtori|「………」|"......"
+seen01005:284||どっか、と机と椅子を俺の後ろに置く。|The desk lands behind me with a clank.
+seen01005:285||…何か気さくな言葉を掛けてみよう。意外と態度が軟化してくれるかもしれないし。|It'd be best to use the opportunity to say something nice to her. It's possible she's softened up since yesterday.
+seen01005:286||なんかこう、早速あだ名をつけて呼んでみるとか。昭和の刑事ドラマ的に。|I have an idea. I'll express my good will by giving her a nickname right off the bat, like they used to in those old detective shows.
+seen01005:287||えーと、とすると…。|Hmm...
+seen01005:289|Kotarou|「よう、さくらん…」|"Yo, Cherry."
+seen01005:290||がたあっ！！！|*CLANK*
+seen01005:292|Ohtori|「………」|"......"
+seen01005:293||片手で机を持ち上げた！！|She lifts the desk up with a single hand!!
+seen01005:295|Kotarou|「あ、いえ、錯乱するので気をつけてください、時に俺は」|"Ah, uh... People will get confused, so could you please not do that anymore?"
+seen01005:297|Ohtori|「………」|"......"
+seen01005:298||もどす。|She places it back on the floor.
+seen01005:300|Ohtori|「…よろしくお願いします。出来るだけ関わらないようにです」|"...Nice to meet you. Please don't talk to me."
+seen01005:302|Kotarou|「…よろしくお願いします」|"...Nice to meet you."
+seen01005:304|Yoshino|「………」|"......"
+seen01005:305||吉野もちょっとビビってる。|Yoshino looks shocked by the display.
+seen01005:306||信じがたいが、ちょっと並外れたレベルでパワーファイターです、この転校生。|It may be hard to believe, but our transfer student is actually a monster in women's clothing... at least as far as physical strength is concerned.
+seen01005:307||ホームルームが終わると、早速生徒達が鳳の周辺に集まってきた。|The students gather around Ohtori's desk as soon as homeroom ends.
+seen01005:309|Boy|「ね、どこから来たの？」|"Where'd you come from?"
+seen01005:311|Boy|「趣味とかは？　部活どっか入るの？」|"Do you have any hobbies? Are you thinking about joining a club?"
+seen01005:313|Boy|「ぶっちゃけ、カレシとかいるの？　ていうかいないなら俺立候補！」|"I'll just be upfront... Do you have a boyfriend? If not, keep me in mind!"
+seen01005:314||およそ転校生にぶつけられるであろう質問の大半が飛び交う。|Those are the usual stock questions any transfer student receives.
+seen01005:316|Kotarou|（…最後の調子こいてるやつとは友達になれそうもない）|(...That last guy will probably never become friends with her, though.)
+seen01005:317||さっきのパワーファイターっぷりは俺と吉野の二人しか目撃していないようだ。|Only Yoshino and I witnessed her monstrous display earlier.
+seen01005:319|Kotarou|「…居づらいっすね、吉野君」|"It seems like we won't have peace around our seats for a while, Yoshino."
+seen01005:321|Yoshino|「…ちっ」|"...Tch."
+seen01005:322||席から離れるわけにもいかず、喧騒に背を向ける吉野。|Unable to switch locations, he simply turns his back to the crowd.
+seen01005:323||人に埋もれつつある俺とは違って、敬遠されがちな吉野の席の周りは、ちょうど空白になっている。|While I'm drowning in the sea of people, everyone tries to keep a polite distance away from Yoshino.
+seen01005:324||なんとも中途半端な自分の立場。周りと一緒になって転校生フィーバーするわけにもいかないし。|I feel kind of awkward, being the only one not struck by the transfer student fever.
+seen01005:326|Kotarou|「とりあえずトイレいってこよーっと」|"Might as well go to the bathroom."
+seen01005:328|Kotarou|「連れション、どうよ？」|"Wanna go for a piss together, Yoshino?"
+seen01005:330|Yoshino|「気色わりい…ソロで行ってこい」|"Disgusting... Just get out of my sight."
+seen01005:331||まあ当然の反応か。|Well, I expected him to react like that.
+seen01005:333|Yoshino|「テメェといい…転校生といい…」|"First you... and now that transfer student..."
+seen01005:334||後ろに吉野の呟きを聞く。|I hear him mumble something as I turn to go.
+seen01005:336|Yoshino|「なんでオレの周りにはロクなヤツがいねぇんだ…頭に来るぜ…」|"Why do crazy people keep pestering me? I can't take this anymore."
+seen01005:337||それは俺に聞こえるように発した呟きだろうか。|He makes sure to say it loud enough for me to hear.
+seen01005:338||…まあ、それについては反応しないことにする。俺には何も聞こえていないから。|...I decide not to react, like I haven't heard anything.
+seen01005:339||と、喧騒から離れたところで、教室のドアが開いた。|As I'm about to leave the classroom, the door suddenly opens.
+seen01005:341|Homeroom Teacher|「あらら、ちょうどいいわ、天王寺君」|"Oh, Tennouji. Perfect timing."
+seen01005:343|Kotarou|「は、なんでしょう」|"Y-Yes?"
+seen01005:345|Homeroom Teacher|「職員室に鳳さんの教材がいくつか届いてるの。折角だから、校舎の案内も兼ねて連れてってくれないかしら？」|"Ohtori's textbooks have been delivered to the staff room. Could you bring her there and show her around the school while you're at it?"
+seen01005:347|Kotarou|「えー、俺ですか」|"Huh? Me?"
+seen01005:349|Kotarou|「てか、センセー持ってきてくれればよかったのに…」|"Why didn't you just bring them here yourself?"
+seen01005:351|Homeroom Teacher|「うん、先生うっかりやさんなのー♪」|"I forgot. Tehe."
+seen01005:352||茶目っ気たっぷりに言われても。|She's trying to act cute with me.
+seen01005:354|Homeroom Teacher|「じゃ、よろしくね。私は他の授業があるからー♪」|"I'll leave it up to you, then. I've got classes to teach, so see you later!"
+seen01005:355||冗談じゃない。|Is she kidding?
+seen01005:357|Kotarou|「いや、他の誰かに…」|"No, uh, can't you have someone else do it, or..."
+seen01005:358||って、もう行っちまった。|But she's already left.
+seen01005:360|Kotarou|「えー…」|"Seriously...?"
+seen01005:361||適材不適所じゃないでしょうか、これ。|I really don't feel like the best person for this job.
+seen01005:362||誰かに引き継いでもらおうか。|There's the possibility I could convince someone else to do it for me, but...
+seen01005:363||吉野は論外。完全に無視を決め込んでる。|Yoshino is out of the question. He probably wouldn't even reply to me at this point.
+seen01005:364||とすると…。|In which case...
+seen01005:365||小鳥に頼む|Ask Kotori
+seen01005:366||小鳥にお願いする|Appeal to Kotori
+seen01005:367||小鳥に任せる|Leave it to Kotori
+seen01005:368||一択です。|I literally have only one choice.
+seen01005:369||交友関係って大事だな…。|I... probably should have made more friends.
+seen01005:370||ま、悔やんでもいまさら遅い。|Well, too late for regrets.
+seen01005:372|Kotarou|「………」|"......"
+seen01005:373||そして肝心の小鳥がいない。|Kotori isn't around.
+seen01005:374||こんな時にいったいどこへ…。|Where could have she gone at such an important time?
+seen01005:375||小鳥は小鳥でソロ活動が多い。その辺のやつに居場所を聞いてもわかりゃしないだろう。|That said, she usually acts alone, so it's unlikely that asking anyone in the class will net me any useful information.
+seen01005:376||と、すると。|In which case...
+seen01005:379|Ohtori|「………」|"......"
+seen01005:381|Kotarou|「………」|"......"
+seen01005:383|Ohtori|「なんで、よりによってあなたなんですか」|"Why you, of all people?"
+seen01005:385|Kotarou|「ですよねー…はは」|"I wish I knew... Haha..."
+seen01005:386||険悪も険悪。|Animosity lingers in the air.
+seen01005:387||俺の後ろの鳳からは、常時なんらかの大いなるプレッシャーを感じる。|I can feel palpable pressure emanating from behind me.
+seen01005:388||まあ、案内をしなきゃいけない…。|But I still have to show her around, whether I like it or not.
+seen01005:390|Kotarou|「鳳さん、あれが２－Ｂの教室ですよ」|"Ohtori, this is class 2B's room."
+seen01005:392|Ohtori|「見れば解ります」|"I can tell from the sign above the door!"
+seen01005:394|Kotarou|「ですよねー」|"Of course you can. Haha."
+seen01005:396|Ohtori|「………」|"......"
+seen01005:398|Kotarou|「………」|"......"
+seen01005:399||会話終了。|That's the end of that conversation.
+seen01005:401|Ohtori|「………」|"......"
+seen01005:403|Kotarou|「………」|"......"
+seen01005:404||無言で進んでいく。|We continue on in silence.
+seen01005:405||なんか、廊下に響く足音がやたら大きい。|Our footsteps sound oddly loud in the empty corridor.
+seen01005:406||…やっぱ、会ったばっかりなのにこの状況は良くないと思う。|I know it isn't right to let things get so awkward when we've only just met.
+seen01005:407||一度、ちゃんと謝ろうかな。|(Maybe I should try apologizing properly.)
+seen01005:408||…いや、元を辿れば俺悪くないと思うんだけど。|...It's not like anything that she seems to blame me for is technically my fault.
+seen01005:409||なんだろう。性格の不一致？|Maybe our personalities are simply incompatible?
+seen01005:410||でも、お茶らけ過ぎたって所は反省しないといけないし。|Well, now that I think about it, I may have gone a bit overboard with the jokes at her expense.
+seen01005:411||よし。|Let's try it.
+seen01005:413|Kotarou|「なあ、鳳」|"Um, Ohtori..."
+seen01005:415|Kotarou|「正直さ、俺も本当に悪かったって思ってるんだ…」|"To be honest, I do feel bad about what happened..."
+seen01005:417|Kotarou|「その後の態度も悪かった。ちょっと改めるからさ…」|"And I'm sorry for making light of it. I won't do that again, so..."
+seen01005:418||振り返り。|I turn around.
+seen01005:420|Kotarou|「ごめんっ！」|"I'm sorry!"
+seen01005:421||頭を下げる。|I bow my head as low as I can.
+seen01005:423|Kotarou|「………」|"......"
+seen01005:425|Kotarou|「いねえ！！」|"Wait! There's no one here!"
+seen01005:426||って、どこ行った鳳っ！|Where on earth did she go?!
+seen01005:428|Kotarou|「おーい、鳳ーっ」|"Hey, Ohtori!"
+seen01005:429||角を戻ってみると、逆走する背中が見えた。|I return to the corner, only to glimpse her receding figure.
+seen01005:431|Ohtori|「あっ！　ど、どこ行ってたんですかっ」|"Ah! Where did you run off to?!"
+seen01005:433|Kotarou|「そいつは見事にこっちのセリフだな…」|"That's what I'd like to ask you..."
+seen01005:435|Kotarou|「何ですぐ後ろにくっついて来てて迷うんだよ」|"How can you get lost while following someone?"
+seen01005:437|Ohtori|「ちょっとよそ見してる間にいなくなってたのはそっちですっ」|"You disappeared right when I looked away!"
+seen01005:439|Ohtori|「おかげで居もしない誰かに『あそこに見えるのはなんですか？』とか訊いちゃったじゃないですかーっ！」|"I ended up talking to a complete stranger, thinking it was you!"
+seen01005:441|Kotarou|「そりゃまた…」|"That's..."
+seen01005:442||同じようなことが後ろでも繰り広げられていたらしい。|It sounds like I'm not the only one who experienced an awkward situation.
+seen01005:444|Ohtori|「うぅ…またしても屈辱です…」|"Oooh... You made me look stupid again..."
+seen01005:446|Kotarou|「いやー、悪意はないんだけどさ」|"Hey, that wasn't deliberate, okay?"
+seen01005:448|Ohtori|「………」|"......"
+seen01005:449||思いっきり睨まれる。なんかもう、少なくとも謝るような雰囲気じゃない。|She glares at me. It doesn't look like this is a good time to try apologizing again.
+seen01005:451|Kotarou|「…行きますか」|"...Let's go."
+seen01005:453|Ohtori|「あ、待ってください」|"Oh, wait."
+seen01005:455|Kotarou|「ん」|"Hm?"
+seen01005:457|Ohtori|「あそこに見えるの、なんですか？」|"What's that over there?"
+seen01005:458||窓の外を指差す。|She points at the window.
+seen01005:460|Kotarou|「ん、どれ？」|"Hm? Is there anything strange out there?"
+seen01005:461||そこから覗くと、見えるのは中庭と、その向こうの体育館。|I glance at the inner courtyard and the gym beyond it.
+seen01005:463|Kotarou|「ああ、ありゃ体育館だよ」|"That building there is the gym."
+seen01005:465|Ohtori|「たいいくかん…へー、そうなんですか」|"The gym? Hmm. I see."
+seen01005:467|Kotarou|「ちょっと珍しい形してるよな。でも中は割と普通だよ」|"It may look a bit unusual, I guess, but it's perfectly normal inside."
+seen01005:469|Ohtori|「そうですかー」|"I see."
+seen01005:470||あ、なんか割といい雰囲気じゃない？|It feels like the atmosphere is mellowing out a bit.
+seen01005:472|Ohtori|「じゃ、さっさと案内してください」|"Okay then, show me what else there is already."
+seen01005:474|Kotarou|「あ、はいよ」|"Ah, sure."
+seen01005:475||『興味＞俺嫌い』だっただけね…。|It looks like curiosity has momentarily overtaken her dislike for me.
+seen01005:476||なんかもう、完全にタイミング逃した感じだ。|I totally missed my chance to apologize.
+seen01005:477||階段に差し掛かる。|We reach the stairs.
+seen01005:479|Kotarou|「足元、気をつけてな…って」|"Be careful not to trip... Hey!"
+seen01005:480||鳳は窓の外を眺めていた。|Ohtori is still looking out the window.
+seen01005:482|Kotarou|「落ち着きのないやつだな…」|"I just can't let you out of my sight, huh?"
+seen01005:483||さっきもこんな調子で俺を見失ったんだろう。|That's probably exactly how she lost me last time.
+seen01005:485|Kotarou|「今度はなんですか、テンコーセーさん」|"What did you find this time, Ms. Transfer Student?"
+seen01005:487|Ohtori|「あ、いえー」|"Oh, it's nothing."
+seen01005:489|Ohtori|「こっちからだと街が全部見渡せるんですね」|"I just noticed that you can see the entire town from up here."
+seen01005:491|Kotarou|「ん、ああ、そうね」|"Hm? Well, yeah."
+seen01005:492||折角だから、と窓を開けてやる。|I open the window for her.
+seen01005:493||ちょっと身を乗り出す鳳。|Ohtori leans out through it.
+seen01005:495|Ohtori|「…わあ」|"Wow..."
+seen01005:496||吹き込んでくる風に髪を整えながら、息を漏らす。|Holding her hair down in the wind, she lets out an impressed gasp.
+seen01005:498|Ohtori|「本当に緑だらけですね、この街」|"This town really is all green, isn't it?"
+seen01005:500|Kotarou|「あー、緑化都市だからな、風祭は」|"That's why they call Kazamatsuri an eco-city."
+seen01005:502|Ohtori|「話には聞いてましたけど…」|"I heard stories, but..."
+seen01005:503||俺も、鳳の後ろから窓の外を眺める。|I look out the window from behind her.
+seen01005:504||ずっとこの街で育ってきた俺には、当たり前でありふれた風景。|As someone born and raised in this town, it looks perfectly ordinary to me.
+seen01005:505||…外から来た鳳には、新鮮なんだろうか。|Perhaps it looks different for someone like her, though.
+seen01005:507|Kotarou|「なんかもう、街ぐるみだからな。緑一色にするのは」|"You could say that people here are obsessed with greenery."
+seen01005:509|Kotarou|「あの辺、坂下りたところらへんさ。木に埋もれてる一角あるだろ」|"Like, down there you can see a spot that's totally covered in trees, right?"
+seen01005:511|Ohtori|「あ、はい」|"Ah, yeah."
+seen01005:513|Kotarou|「あの辺、子供のころはでかいコンクリの施設が建ってたんだ」|"Well, when I was a kid, there was a huge concrete building there."
+seen01005:515|Kotarou|「それが、火事で焼けちゃってさ」|"But the whole thing burned down in a fire."
+seen01005:517|Kotarou|「しばらくそのままだったんだけど、一年もしないうちに、緑地にしようって話になってな」|"The government left the ruins untouched at first, but then it didn't even take them a year to make another park out of the place instead of rebuilding it."
+seen01005:519|Kotarou|「…あっという間に緑いっぱいの区画になりましたとさ」|"And now it's all green, as you see."
+seen01005:520||元々、植物の生育に適した土地だったんだろう。そうした緑地化された土地は、どこも隆々と植物が育っている。|The soil there is probably good for vegetation, and this town never misses out on the chance to plant more trees.
+seen01005:522|Ohtori|「へえ…街全部がそうなんですか」|"Oh... So that's how the whole city became like this, huh."
+seen01005:524|Kotarou|「そもそもこの辺の土壌自体、植物が育ちやすいのかね。そういうのもあるんじゃない」|"The soil in these parts is good for plant growth, I'm told, so I guess it was just how things naturally turned out."
+seen01005:526|Ohtori|「あっちのほうはなんです？　街の向こう」|"What's over there beyond the city?"
+seen01005:528|Kotarou|「ああ、ありゃ田園地帯。ワレワレの食糧を農家の皆さんが生産してくれてます」|"Ah, those are the farmers' fields. They're responsible for producing the food for us city dwellers."
+seen01005:530|Ohtori|「へー…なんだか、緑の海みたいですね」|"I see... It looks like a sea of green from up here."
+seen01005:531||ちょっと詩的な言葉。|That sounds a bit poetic.
+seen01005:533|Kotarou|「でも俺、海なんて見たことないしなぁ」|"I've never seen the real sea myself."
+seen01005:535|Ohtori|「え、そうなんですか？」|"Huh? Really?"
+seen01005:537|Kotarou|「ずっとこの街に居るし。…珍しい？　こういう風景」|"I've lived here my entire life... Does this place look unusual to you?"
+seen01005:539|Ohtori|「珍しいかは知りませんが、私は好きです」|"A bit, yes, but I still like it."
+seen01005:541|Kotarou|「ふーん」|"Hmm..."
+seen01005:543|Ohtori|「…情緒というものがないんですね、あなた」|"...I can't believe you don't feel anything, looking at all that."
+seen01005:545|Kotarou|「見慣れちゃってますからね」|"I guess I'm just used to it."
+seen01005:546||残念ながら、俺はいつでもこの街を出たい、シティボーイに憧れる少年だ（誇張アリ）。|Unfortunately for her, I'm planning to leave as soon as I can live independently. I want to be a big city boy instead.
+seen01005:547||往々にしてそういうものだろう。人は『ここ』に無いものに憧れる。|People always want what they don't have. I wouldn't be surprised if I learned that most city dwellers would rather move to our town.
+seen01005:548||…そりゃ、小さいころからの思い出やなんやらで、多少の愛着はあるけど。|...Not to say that I don't have good memories of this place.
+seen01005:550|Ohtori|「…住むんだったら、向こうのひらけた辺りがよかったです。散歩道に困らなさそうですし」|"That area over there looks like it'd be the most convenient one to live in. There's a path there leading straight to school."
+seen01005:552|Kotarou|「そりゃ大層お気に召したようで」|"Well, I'm glad our humble town turned out to be to your liking."
+seen01005:554|Ohtori|「嫌いですか？　この街」|"You don't like it here?"
+seen01005:556|Kotarou|「…さあ、どうだろう」|"...I'm not sure."
+seen01005:558|Ohtori|「………」|"......"
+seen01005:560|Ohtori|「やっぱりあなたと解り合える気がしません」|"I don't think we'll ever see eye to eye after all."
+seen01005:562|Kotarou|「えー」|"Wait, what?"
+seen01005:564|Ohtori|「ま、行きましょう」|"Well, let's move."
+seen01005:566|Kotarou|「へいへい…」|"Whatever you say..."
+seen01005:567||促されて、俺は歩き出す。|At her urging, I resume our stroll.
+seen01005:568||外から来た人間の物の見方なんて、一生かかっても解らない気がする。|I feel like I'll never truly understand how people from the outside think about things.
+seen01005:569||この街は、たぶん特殊なんだろう。|This town might be special.
+seen01005:570||けれど、それは俺にとっては当たり前。|But for me, it's just a part of my ordinary life.
+seen01005:571||この時点で根本的に物の見方が違うのだ。理解し合うことなんて出来やしない。|My point of view and that of outsiders are on completely separate axes of judgment, making it impossible for us to understand each other.
+seen01005:572||…とことんまで俺と鳳の相性は悪い。|...In other words, it looks like Ohtori and I aren't very compatible.
+seen01005:573||そもそも、俺は外の街に住むことになったとき、その街を見て何を思うだろう？|I wonder how I'll feel about this place once I move elsewhere.
+seen01005:574||海辺の町だったとしたら？|Like a seaside town, for example.
+seen01005:575||コンクリートジャングルの真っ只中だとしたら？|Or the so-called concrete jungle of a big city.
+seen01005:576||…知り合いも誰もいない、初めて訪れる土地だとしたら？|Someplace completely new, where I'll have no friends or acquaintances at all.
+seen01005:578|Ohtori|「ぎゃああーーーーーっ！！！」|"Gyaaa...!!"
+seen01005:579||がんごろんどどごろんっ！|*tumble* *tumble* *tumble*
+seen01005:581|Kotarou|「………」|"......"
+seen01005:582||ついでに俺はこの、階段を空き缶とともに転がり落ちていく転校生と和解し、仲良くしていく必要はあるのだろうか？|I also wonder if there's truly any need for me to try and find common ground with this transfer student, who's currently tumbling down the stairs alongside an empty cola can.
+seen01005:584|Ohtori|「い、いたたぁ…」|"O-Ouch..."
+seen01005:586|Kotarou|「おい、大丈夫か？」|"Are you okay?"
+seen01005:588|Ohtori|「だ、大丈夫です～」|"I-I'm fine."
+seen01005:589||起き上がる。|She stands up.
+seen01005:591|Kotarou|「でもどっか怪我してたりしない？」|"Are you sure you didn't get hurt?"
+seen01005:592||相当に派手な転がりっぷりでしたが。|I've never seen someone tumble down the stairs like that before.
+seen01005:594|Ohtori|「おしり打ってあざになってるかもしれませんー。押すと痛いし…」|"I think I hit my butt. It hurts when I touch it, so I might end up with a bruise..."
+seen01005:596|Kotarou|「なに、そりゃ大変だ。見せてみろ」|"That sounds serious. Let me take a look."
+seen01005:598|Ohtori|「ええ、このちょうど…」|"It's around he―"
+seen01005:599||ぴら、とスカートを捲ろうとした所で止まる。|She freezes in the middle of lifting up her skirt.
+seen01005:601|Ohtori|「って見せますかぁーっ！」|"Like hell I'm going to show it to you!!"
+seen01005:602||がばあ、と立ち上がり、足をだん、と踏み鳴らす。|She jumps to her feet and tramples the ground like an angry velociraptor.
+seen01005:604|Kotarou|「まあ、そうね」|"I suppose you wouldn't."
+seen01005:605||元気そうだ。つくづく頑丈だなあ。|It doesn't look like she's seriously hurt at all. She really is one sturdy gal.
+seen01005:607|Ohtori|「とにかくっ！　大丈夫ですから、さっさと行きましょうっ！！」|"Anyway! I'm fine, okay?! So let's forget this and move on already!"
+seen01005:609|Kotarou|「いや…どっちかってーと足止めしてるのは鳳だろう」|"Um... You're the one who's been slowing us down..."
+seen01005:611|Ohtori|「うっ…」|"Oooh..."
+seen01005:612||あんまり遅れるのもまずい。手っ取り早いのは。|It'll be bad if we take too much time and end up late for class. The best course of action at the moment is...
+seen01005:613||鳳の手を取る。|I take Ohtori's hand.
+seen01005:615|Ohtori|「なっ！？」|"What?!"
+seen01005:616||ば、と手を引っ込める。|She promptly pulls it away from me.
+seen01005:618|Kotarou|「いや、もう手引いてった方が安全だし」|"I just thought it'd be safer if I kept you close."
+seen01005:620|Ohtori|「な、ななっ…」|"Wh-Wha..."
+seen01005:622|Ohtori|「な、何の根拠があってそんなこと言いますかっ」|"And just what basis do you have for saying that?!"
+seen01005:624|Kotarou|「①普通に歩いてるのに迷子になる|"1. You get lost when you walk by yourself 
+seen01005:625||②普通に歩いてるのに階段から転げ落ちる|2. You fall downstairs when you walk by yourself 
+seen01005:626||③過去にも同様の事件が発生している」|3. This has all happened multiple times before"
+seen01005:628|Kotarou|「根拠としては十二分じゃない？」|"I think that's quite enough reasons to be worried about you."
+seen01005:630|Kotarou|「ここまで誰とも会わなかったし、恥ずかしいこともないだろ」|"It's not like there's anyone in the corridors around this time anyway, so there's no point in being embarrassed."
+seen01005:632|Ohtori|「うっ…」|"Oooh..."
+seen01005:634|Ohtori|「じゃ、じゃあ手首なら…」|"I-I might be okay if it's just the wrist, I guess..."
+seen01005:636|Kotarou|「おっけ」|"Sure."
+seen01005:637||鳳の手首を引いて歩き出す。|I take Ohtori by the wrist and continue onward.
+seen01005:638||…なんかこうなると子供と保護者って感じだなぁ。|It feels like I'm looking after a little kid.
+seen01005:639||職員室で荷物を受け取ると、すぐ教室へ戻ることにする。|After retrieving Ohtori's textbooks from the staff room, we head straight back to class.
+seen01005:641|Kotarou|「じゃあ、はい」|"Well, come on."
+seen01005:642||鳳に向かって手を差し出す。|I hold out my hand.
+seen01005:644|Ohtori|「え？　あ、はい」|"Eh? Ah, here you go."
+seen01005:645||荷物を渡される。|She hands me the textbooks.
+seen01005:647|Kotarou|「違う…」|"That's not..."
+seen01005:649|Kotarou|「まあ、これはこれで持つけど」|"Well, I guess I can carry them for you."
+seen01005:651|Ohtori|「？？」|"...??"
+seen01005:653|Ohtori|「はっ」|"Ah!"
+seen01005:655|Kotarou|「再び手を引いて帰ります」|"I require your wrist to return you to our original location."
+seen01005:657|Ohtori|「うっ…」|"Uhh..."
+seen01005:659|Kotarou|「嫌だろうが、信用ならない行動ばかりの自分をまず恨んでくれ」|"I know you don't like it, but you've got no one but yourself to blame for how this turned out."
+seen01005:660||本当に怪我されたら困るし。|I don't want her to be dragged off in an ambulance again.
+seen01005:661||来た道と同じようにして歩く。|We return the same way we came.
+seen01005:663|Ohtori|「あっ」|"Ah!"
+seen01005:665|Kotarou|「おっと」|"Whoops."
+seen01005:666||…また階段でつまづいた。|...She stumbles on the stairs again.
+seen01005:668|Kotarou|「よく転ぶねえ、お客さん」|"You really like to fall a lot, Miss."
+seen01005:670|Ohtori|「て、手引かれてるから歩きづらいんですっ」|"I-It's hard to walk when you're pulling my hand!"
+seen01005:672|Kotarou|「まあこれだと怪我しないしー」|"At least you won't get hurt this way."
+seen01005:674|Ohtori|「う、ううぅ…」|"O-Ooooh..."
+seen01005:675||というわけで教室に到着。|And so, we finally reach our classroom.
+seen01005:677|Kotarou|「お疲れ様でした」|"Here we are, safe and sound."
+seen01005:679|Ohtori|「………」|"......"
+seen01005:681|Ohtori|「あ、ありがとうございました…」|"Th-Thank you very much."
+seen01005:683|Kotarou|「おう、案内くらいならまたいつでもするから、声を掛けてくれ」|"You're welcome. Don't be embarrassed to ask if there's anything else you want me to show you, too."
+seen01005:685|Ohtori|「ま、また！？」|"Y-You want to do this again?!"
+seen01005:686||そんな感じで、無事教室までエスコートする事が出来た。|In any case, I managed to escort her to the classroom in one piece.
+seen01005:687||…テンコーセーとの距離が縮まったかどうかは、また別のお話だが。|Though I'm not entirely sure if that helped us grow closer or not.
+seen01005:688||休み時間、廊下を歩いていると。|As I make my way down the corridor during lunch break...
+seen01005:690|Female Student|「天王寺君ってあなた？」|"Are you Tennouji?"
+seen01005:692|Kotarou|「そうだけど」|"That I am."
+seen01005:693||知らない女が話しかけてきた。|A girl I don't know suddenly calls out to me.
+seen01005:695|Female Student|「あたし新聞部の井上って言うの。はじめまして」|"I'm Inoue, from the Newspaper Club. Nice to meet you."
+seen01005:696||ぺこりと丁寧にお辞儀をした。|She politely bows her head.
+seen01005:698|Kotarou|「あ、どうも…」|"Ah, hello..."
+seen01005:699||俺も頭を下げる。|I bow in return.
+seen01005:701|Kotarou|「新聞部？　そんなのあったんだ」|"I didn't even know our school had a newspaper."
+seen01005:703|Inoue|「あったわけよ、これが」|"Well, now you do."
+seen01005:705|Kotarou|「見たことない」|"I've never seen any copies around, though."
+seen01005:707|Inoue|「ウェブ新聞だからね」|"That's 'cause it's an online newspaper."
+seen01005:708||学校のウェブサイト内では、部活や研究成果を発信することができる。|Our school website has a feature where we can post the achievements of our clubs and the like.
+seen01005:709||役員会の投票なんかもネットでやる。|We vote for the student council on that site, too.
+seen01005:710||ブログを開いたり、ネット会議を行ったりもできる。|It even has a message board and a blogging service.
+seen01005:711||教材のようなものだから、個人サイトのような無茶はできないが。|That said, since the site belongs to the school, no one uses it as freely as they would other similar anonymous sites, of course.
+seen01005:713|Kotarou|「ふーん」|"Hmm..."
+seen01005:715|Kotarou|「で、その新聞部さんが俺にどんな用？　告白？」|"So what does a member of the Newspaper Club want from me? Confessing your undying love, maybe?"
+seen01005:717|Inoue|「………」|"......"
+seen01005:718||井上は冷たい目をした。|Her eyes grow cold.
+seen01005:720|Kotarou|「俺のこと知りたいのかい。なんでも聞いてくれよ」|"You want to interview me? Ask away!"
+seen01005:722|Kotarou|「ちなみに俺今フリーだから、告白ならＯＫするし」|"By the way, I do not have a girlfriend at the moment, so I'm open to confessions of all kinds."
+seen01005:724|Inoue|「今までフリーじゃなかったことは？」|"Have you ever had a girlfriend?"
+seen01005:726|Kotarou|「実はないんだな、これが」|"You might find it hard to believe, but no, I haven't."
+seen01005:728|Kotarou|「ははっ」|"Haha..."
+seen01005:730|Kotarou|「そんなヤツを哀れと思うなら、体験版感覚でつきあってやってよ」|"If you pity me, then how about dating me for a while? Just to, like, try me out."
+seen01005:731||井上はメモ帳に何事か書き込む。|Inoue jots something down on her memo pad.
+seen01005:733|Kotarou|「なにメモしてんの？」|"What are you writing there?"
+seen01005:735|Inoue|「…人生で一度も彼女いたことなし、と」|"That you've never had a girlfriend in your entire life."
+seen01005:737|Kotarou|「おい」|"Hey..."
+seen01005:739|Inoue|「ところで、ちょっと訊きたいことがあるんだけど」|"Anyway, there's something I want to ask you."
+seen01005:741|Kotarou|「…個人情報は答えられないから」|"...I can't reveal any personal information."
+seen01005:743|Kotarou|「あとさっきのフリーってのは冗談。彼女いるし」|"Also, I was kidding earlier. I actually do have a girlfriend."
+seen01005:745|Inoue|「神戸さんでしょ」|"You're talking about Kanbe, correct?"
+seen01005:746||はたから見ると、やっぱそう見えるか。|That's probably how we look from the outside.
+seen01005:747||…切ない。|...It hurts.
+seen01005:749|Kotarou|「…で、質問ってのは？」|"...So, what do you want to know?"
+seen01005:751|Inoue|「天王寺君、裏口入学したって本当？」|"Is it true that you got into this school through illicit means?"

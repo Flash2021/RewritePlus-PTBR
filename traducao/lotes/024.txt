@@ -1,0 +1,300 @@
+seen01009:139|Kotarou|「中にチーズを詰めて揚げると大層うまいらしい」|"I've heard they're particularly good with cheese."
+seen01009:141|Kotarou|「しかしこいつは空っぽ、中身は空洞。そこがミソだ」|"But this one's empty... so I'll just add some miso."
+seen01009:143|Kotori|「ミソを詰めるの？　和風だー」|"Miso? How Japanese."
+seen01009:145|Kotarou|「なわけあるか。ここで取り出すのが先ほどの秘伝、激辛ペッパーソース！」|"Not...! This is where I'll be using the pepper sauce!"
+seen01009:147|Kotori|「え？　え？」|"Huh? What?"
+seen01009:149|Kotori|「うわぁ…。それをハラペーニョの中いっぱいに入れちゃうの…？」|"Wow... You're putting that inside... a jalapeno?"
+seen01009:151|Kotori|「うわ～…」|"Amazing..."
+seen01009:152||たぷん。真っ赤な地獄ソースが充填される。|I pack it full with the hellish sauce.
+seen01009:153||それはすでに、ただのハラペーニョの揚げ物ではない。|You can't really call it a deep-fried jalapeno any more.
+seen01009:154||もはや化学兵器とさえ言い切れる…！|It's become a genuine chemical weapon.
+seen01009:156|Kotarou|「こいつを先ほど、ひと舐めしてみたんだが、その辛さは先日の１７辛カレーを遥かに超えていた…」|"I tried tasting a drop of this, and it was even worse than the level 17 curry from yesterday."
+seen01009:158|Kotarou|「常人にはもはや劇物だが、……これなら今度こそ、此花ルチアに辛いと言わせられるのではないか…！」|"It might prove lethal to an average person... but we'll see if it'll be enough to make Konohana Lucia admit that it's spicy!"
+seen01009:160|Kotori|「どうして、委員長に？」|"Huh? Wait, why Class Rep?"
+seen01009:162|Kotori|「あー、あの人、実はかなりの辛党だって噂、聞いたことあるねぇ」|"Oh, right... I've heard rumors about how she can eat really spicy food."
+seen01009:164|Kotarou|「やはり噂になってたか」|"I knew people would start talking."
+seen01009:166|Kotarou|「そして、それは噂じゃない。事実だ」|"But those aren't just rumors. It's all true."
+seen01009:168|Kotarou|「俺はすでに、この世のものと思えない実験結果を二度も目撃してる」|"I've already tested it twice, and both times the results shattered the very foundation of my common sense."
+seen01009:170|Kotarou|「そしてそのいずれでも、俺は死に掛けた」|"Not to mention I barely escaped with my life both times."
+seen01009:172|Kotori|「女の子のお皿なんか舐めるからだよ」|"That's why you shouldn't lick plates that girls just ate off of."
+seen01009:174|Kotori|「そっちも噂になってるよ～？」|"That's become a rumor too, you know."
+seen01009:176|Kotori|「事実なのかい、瑚太朗君や？」|"Is it true, Kotarou?"
+seen01009:178|Kotarou|「いいや間違いだ」|"No, it's a misunderstanding."
+seen01009:180|Kotarou|「厳密には、委員長の皿に付着していた物質の測定が必要だったと言うべきだ」|"To be specific, it was of vital importance to promptly measure the substances remaining on her plate. For my research."
+seen01009:182|Kotori|「うわー、やっぱ事実なのかー」|"Wow... So it was true after all."
+seen01009:184|Kotori|「私、否定しちゃったよ、友達に謝らなくちゃいかんよ～」|"And I even denied it... Now I've got to apologize to my friend."
+seen01009:186|Kotarou|「謝らんでいい謝らんでいい」|"...You really don't need to do that."
+seen01009:188|Kotarou|「よし、ここで小鳥の出番だ」|"Anyway, now's your time to shine, Kotori."
+seen01009:190|Kotori|「えー？　私はそんなの食べないよ～」|"Huh? I'm not eating that thing."
+seen01009:192|Kotarou|「いや違う。女のお前なら警戒されないはず」|"That's not what I meant. She won't be as wary of you as of me."
+seen01009:194|Kotarou|「いいか、やることは簡単だ。よく聞け、……ごにょごにょごにょ」|"Look, what I need you to do is very simple... Whisper, whisper..."
+seen01009:195||委員長の食事の様子は、一言で言うとあれだ。|If I have to describe how Class Rep looks as she eats her lunch...
+seen01009:196||きりきり黙々。まるで黒板に書かれた内容をノートに取るかのように生真面目そのもの。|She's eating with the utmost precision and seriousness, all in complete silence. It looks almost like she's jotting down notes from the blackboard into her notebook using her chopsticks.
+seen01009:197||なかなかに凝った楽しそうな弁当も、その堅苦しい食べ方では泣いてるに違いない…。|That lavish lunch couldn't possibly be happy being eaten that way.
+seen01009:198||そこへひょっこり近付いていく神戸小鳥、我が刺客。|I observe Kanbe Kotori―my assassin―drawing closer to her.
+seen01009:200|Lucia|「……はむはむ。……はむはむ」|"...Munch, munch... Munch, crunch..."
+seen01009:202|Kotori|「お～い、委員長ぉ」|"Heeey, Class Rep."
+seen01009:204|Lucia|「おや、神戸さんか。何か用か？」|"Oh, Kanbe. Is there something you need of me?"
+seen01009:206|Kotori|「あのね、その。…委員長のお弁当、いっつも美味しそうだなぁって」|"Um... I've, uh, always thought your lunch just looks so delicious."
+seen01009:208|Kotori|「そう言え～って」|"That's what I was told to say."
+seen01009:210|Lucia|「そーいぇ～？」|"Excuse me?"
+seen01009:212|Kotori|「そ、…|"S-So yeah... Haha..."
+seen01009:214|Lucia|「何のことかさっぱりわからんが」|"I'm sorry, but I don't think I understand."
+seen01009:216|Lucia|「私のお弁当を褒めてくれたのか…？　ならばありがとう」|"Are you praising my lunch? In that case, thank you."
+seen01009:218|Lucia|「可愛くお弁当を作るのは好きなんだ」|"I like making it cute, you see."
+seen01009:220|Kotori|「う、うん。それでねぇ…」|"I-I see... Anyway..."
+seen01009:222|Kotori|「委員長とおかず交換がしたいな～って」|"I thought we could maybe exchange a few things."
+seen01009:224|Kotori|「そう言え～って。あひひ、|"That's what I was t― Ahihi, so... Yeah..."
+seen01009:225||～」 / 苦し紛れに笑いながら、親指を立てて、いかにも取り繕ってますというポーズを取る。|Kotori gives me a thumbs up as she laughs awkwardly... indicating that she has the situation under control.
+seen01009:226||あいつ、嘘はからきしだな。そこが良いところでもあるのだが。|Damn, she's terrible at lying... though I suppose that's not really a bad thing, is it?
+seen01009:227||作戦は簡単だ。まず、小鳥は女の子同士の友情モードで、さりげなく、おかず交換を申し出る。|My strategy is simple: First, Kotori has to utilize her position as a woman to insinuate herself into Lucia's circle of friends, and then she has to naturally suggest partaking in the modern schoolgirl ritual of food exchange.
+seen01009:228||^|And finally, plant my red chemical weapon―the Red Dead Mad Jalapeno RX-45―into the enemy's base.
+seen01009:229||そして、赤き化学兵器“レッドデッドマッドハラペーニョ / ”を送り込む！　というわけだ。|If I had brought it over myself, Class Rep would've most likely grown suspicious and turned it down, but she has no reason to keep her guard up around Kotori.
+seen01009:230||俺が持っていけば、警戒されて拒否されるだろう。だが小鳥ならばきっと委員長も油断する。|And even if the current plan ends in a resounding success
+seen01009:231||万一、委員長が激辛に咽び大騒ぎとなっても、下手人は小鳥。|―with Class Rep screaming in furious agony―all the blame will fall on Kotori anyway.
+seen01009:232||俺はしらばっくれて、知らんぷりというわけだ。うお、俺って黒幕完璧！|All I have to do is play dumb and I'll be off the hook. Damn, I'm so good at this whole behind-the-scenes mastermind thing.
+seen01009:234|Lucia|「……気持ちは嬉しいが、交換は辞退する」|"I appreciate the sentiment, but unfortunately, I'll have to refuse."
+seen01009:236|Kotori|「えー？　どうしてー？」|"Huh?! Why?"
+seen01009:238|Lucia|「見てくれはいいが、味に自信がない。恥ずかしくてとても交換など出来ない」|"My lunch might look nice, but I'm not very confident about the taste. I can't possibly have you eat any."
+seen01009:240|Lucia|「だから気持ちだけ受け取らせてくれ。すまん」|"Allow me to accept your friendly gesture, but not the proposal itself. Sorry."
+seen01009:242|Kotarou|（…うーむ、辞退とはな。その展開は読めなかった…）|(...Hmm. I didn't expect her to refuse.)
+seen01009:244|Kotori|「ど、どうしようかいねぇ、瑚太朗君～」|"Wh-What should we do now, Kotarou?"
+seen01009:246|Kotarou|「作戦変更だ」|"Change of plans."
+seen01009:248|Kotarou|「交換しなくてもいい。友情の証とか何とか言って、とりあえずそれを置いて来い…！」|"You don't need to exchange it with anything. Just tell her it's a gesture of friendship or whatever."
+seen01009:250|Kotarou|「って、うは」|"Wait, wah!"
+seen01009:252|Lucia|「……やはり黒幕はお前か、天王寺瑚太朗ぉおおおおお…」|"...So you were behind this after all, Tennouji Kotarou!"
+seen01009:254|Kotarou|「い、いえいえ私は無関係、善意の第三者デスヨ…」|"I-I've got nothing to do with it! I was just passing by!"
+seen01009:255||委員長は顔を真っ赤にして、怒りにフルフルとしながら、こっちへずかずかとやって来る。|Class Rep, her face a deep crimson color, crosses the room to my desk with heavy, menacing stomps.
+seen01009:257|Lucia|「お、お前は先日から何なんだ…！　私に何か恨みでもあるのかっ！」|"You've been harassing me ever since that day in the cafeteria! Have I done anything to deserve your malice?!"
+seen01009:259|Kotarou|「いやその、恨みなんて全然…。むしろ興味津々」|"No, not at all... Rather, I'm just curious. That's all."
+seen01009:261|Kotarou|「尊敬を超えて畏怖さえ覚えてマス……」|"You could say I'm quite awed by your very existence."
+seen01009:263|Kotori|「えっとその、瑚太朗君はきっと…、委員長と仲直りしたいんだよ～」|"Um... I think Kotarou just wants to make up with you, Class Rep."
+seen01009:265|Lucia|「仲…、直りだと？」|"Make... up...?"
+seen01009:266||小鳥の咄嗟の助け舟に感謝して、それに何とか便乗させてもらうことにしよう。|Grateful for Kotori's quick wit, I decide to use the opportunity to my advantage.
+seen01009:267||うまく言い繕わなきゃ、学食に続いて教室の天井まで舐めさせられることになっちまう。|If I don't get out of this quick, I'll probably end up tasting the ceiling of this classroom, too.
+seen01009:269|Kotarou|「まぁそのだな。先日以来、色々と迷惑を掛けてただろ」|"Well, I mean, I caused you a lot of trouble the other day, right?"
+seen01009:271|Kotarou|「ありゃ全て誤解なわけだ」|"It was all a misunderstanding, to be honest, but..."
+seen01009:273|Lucia|「誤解？」|"A misunderstanding?!"
+seen01009:275|Lucia|「……わ、……わわ、私のお皿を舐めてたのが、何の、どういう誤解だと言うのか…！」|"Wh-Wh... What kind of misunderstanding could there have been with you licking m-my plate?!"
+seen01009:277|Lucia|「くぅぅぅぅぅぅぅぅぅ……、不潔不潔不潔ぅぅっ！」|"Khhhhhh... Just remembering it makes my stomach turn!"
+seen01009:278||ざわざわざわ！　教室中の女子たちがざわめく。|I can hear the girls in the class whispering amongst themselves.
+seen01009:279||えー、ウッソー！　天王寺君のあの噂って本当だったの～！？|Huh?! No way! Then were the rumors about Tennouji true after all?!
+seen01009:280||さすがは女の皿を舐めた男レベル２！　そこに痺れる憧れるゥ！！|He really is the Boy Who Licked Up a Girl's Leftovers Level 2! I'm getting chills!
+seen01009:281||ざわざわひそひそ！　わいわいがやがや！|Pst, pst, pst! Whisper, whisper!
+seen01009:283|Kotarou|「スミマセン、マジゴメンナサイ」|"I'm sorry. I'm seriously sorry, so please forgive me."
+seen01009:285|Kotarou|「真っ赤になって泣きそうになりながらそれ言うのマジ反則です」|"How could you say that while blushing and on the verge of tears, in front of all these people?!"
+seen01009:287|Kotarou|「もうライフはゼロなので許して下さい…」|"I'm seriously running out of lives at this point, so please..."
+seen01009:289|Kotori|「よく事情は知らないけど、きっと誤解なんだよ～」|"I don't know the details, but I'm sure it has to be some sort of misunderstanding."
+seen01009:291|Kotori|「瑚太朗君も、その誤解を解いて仲直りがしたくて、こんなこと言い出したんだよ…」|"Kotarou just wants to explain himself and make up with you."
+seen01009:293|Lucia|「じゃあ、その揚げ物は天王寺瑚太朗のものなのか…！？」|"Then did that fried vegetable you offered belong to Tennouji Kotarou?"
+seen01009:295|Lucia|「こんな不潔男の不潔なおかずなど興味ない！」|"I'm not interested in disgusting food that comes from a filthy man like him!"
+seen01009:297|Kotori|「…そんなのひどいと思うな」|"...That's not a very nice thing to say, I think."
+seen01009:299|Kotori|「瑚太朗君、わざわざ委員長のために、一番の好物を用意してくれたのに」|"Kotarou even went out of his way to make your favorite dish."
+seen01009:301|Lucia|「私の、好物だと…？」|"My... favorite dish...?"
+seen01009:303|Kotori|「う、うん。委員長、こういうの大好きなんでしょ？」|"Y-Yeah. You love this kind of food, right?"
+seen01009:305|Kotori|「瑚太朗君、これの為に、わざわざ寄り道してまで買って来てくれたんだよ」|"Kotarou was almost late for school because he had to make a big detour to get all these ingredients."
+seen01009:307|Kotori|「委員長と仲直りするためにー」|"All to make up with you."
+seen01009:309|Lucia|「……そ、そうなのか」|"...I-I see."
+seen01009:311|Lucia|「それは本当か、天王寺瑚太朗…？」|"Is that true, Tennouji Kotarou?"
+seen01009:312||うわー。嬉しい助け舟だが、少し良心が痛むぜ。|Whoa... I appreciate Kotori's help, but this is starting to make me feel bad.
+seen01009:314|Kotarou|「まぁその、…そんなとこだ」|"Well... I guess it's something like that, yeah."
+seen01009:316|Kotarou|「恥ずかしいから小鳥に持ってってもらったんだよ」|"I got too embarrassed, so I had Kotori bring it to you instead."
+seen01009:318|Kotarou|「……回りくどいことして、悪ィな…」|"...Sorry for being so weird and roundabout."
+seen01009:320|Lucia|「ん、……む、……」|"Nm... Mh..."
+seen01009:321||ふっふっふ。こういう言い方はどうだよ、此花ルチアよ！|(Hahaha. How do you like this, Konohana Lucia?!)
+seen01009:322||表情を赤らめて、ちょっぴり泣きそうになりながら言う技はな、お前だけの専売特許じゃねぇぜ。|(You're not the only one who can blush and cry!)
+seen01009:323||こんなこと、しゃあしゃあと言われちゃ、委員長の性格上、許さざるを得まい。|With that, she can't possibly turn me down.
+seen01009:324||聖属性の相手には正攻法の謝罪が効果覿面（てきめん）だ。|Direct apologies are extra effective on those governed by the holy element, after all.
+seen01009:325||委員長も顔を赤らめたまま俯き、怒りの矛をどう収めるべきか困っているようだった。|Lucia lowers her flushed face, most likely wondering where to direct her anger.
+seen01009:327|Kotori|「瑚太朗君も謝ってるし…。委員長も許してあげて」|"Kotarou's apologizing and everything... I think you should find it in yourself to forgive him, Class Rep."
+seen01009:329|Kotori|「お皿を舐めたのはね、付着物の測定が必要だったんだって」|"He said he only licked your plate to research the substances on it... or something."
+seen01009:331|Lucia|「ふがーっ！！！　天王寺瑚太朗、殺すううううううううううう！！」|"Fghaaaaaah!!! Tennouji Kotarou!! I will kill youuuuuuuu!!"
+seen01009:333|Kotarou|「ぬおおお、馬鹿小鳥ぃいい！」|"Nghuooh! Kotori, you fool!!"
+seen01009:335|Kotarou|「止めて止めて委員長、それキマってるって、首はマズいって、マジで落ちちゃう、うぐえええええええええ…！」|"Stop it, Class Rep! Stop it, please! You're strangling me!! I'm going to die! Seriously!! Ughghghghghg...!!!"
+seen01009:336||えー、どーゆうことー？　わいわいがやがや！|Huh? What was that all about? Psst, psst, psst.
+seen01009:337||つまりこーゆうことよー。天王寺君がー委員長のこと好きでぇ。|It's all clear now. Tennouji's actually in love with our Class Rep.
+seen01009:338||あーそっかー、ちょっかい出してたんだねー！|Ah, I see. So that's why he keeps bugging her.
+seen01009:339||お皿とか舐めるのも、リコーダーを舐めたり、上履きの臭いを嗅いだりしてたのも全部、若々しい恋心ゆえだったんだねぇー！|Licking her plates, stealing her flute, and sniffing her shoes were all only his inexperienced expressions of love. That explains everything.
+seen01009:341|Lucia|「死ね死ね死ね、変態変態、ケダモノケダモノ！！」|"Die, you pervert! Die!! You beast! You monster!"
+seen01009:343|Lucia|「この場で死んで苗床になって二酸化炭素の分解に貢献しろー！！」|"Offer your body as compost and contribute to the biological capture of carbon dioxide!!"
+seen01009:345|Kotarou|「ふご、ふぎぎぎぎぎぎぎぎい…！！」|"Fghwhw... Fhghwhghwghwh...!!"
+seen01009:347|Kotarou|「止めて止めて、マジで喉仏が潰れちまうからあああああ…！！」|"S-Stop... You're gonna crush... my throat... for real...!!"
+seen01009:349|Lucia|「こ、来い…！！」|"C-Come with me!"
+seen01009:351|Kotarou|「あがががががが…！　せめて首だけでも離して…、ぐええ…」|"Aghghghghgh! Just let go of my neck! Ghhhh..."
+seen01009:352||怒りと恥ずかしさで真っ赤なままの委員長に首根っこを引っつかまれ、俺は廊下に引き摺り出されていく。|Class Rep, her face a scarlet mask of anger and humiliation, pulls me out into the corridor.
+seen01009:353||そして、廊下をどこまでも、教室がすっかり見えなくなるところまで引き摺られ、ようやく解放された。|She drags me along the floor until we're far enough away that the classroom is out of sight.
+seen01009:355|Kotarou|「げほ！　げほげほげほ…！」|"Khehh! Khohh... Khehh... Khehh!!"
+seen01009:357|Kotarou|「委員長、すげー握力だな…。胡桃とか素手で割れるだろ絶対…」|"You've got quite a grip, Class Rep. I bet you could crush an apple with one hand if you tried."
+seen01009:359|Lucia|「う、うるさい！」|"Sh-Shut up!"
+seen01009:361|Lucia|「とにかく、お前が全てを水に流したいという気持ちはわかった…！」|"Anyway. If I understand right, you, too, would rather forget everything that's happened!"
+seen01009:363|Lucia|「全部水に流すから、今後はもう、気持ち悪いことは絶対にするな！　いいな！？」|"I'm not going to talk about it to anyone, but only if you promise to never do disgusting things to me again! All right?!"
+seen01009:365|Kotarou|「了解だ、全部チャラにしてくれ。悪意はなかった」|"Roger that. I'd appreciate it. I had no ill intentions, I swear."
+seen01009:367|Kotarou|「あんたの食いっぷりに惚れ込んで、ついついちょっかいを出しちまったんだ」|"You could say that the way you ate positively captivated my heart... and I couldn't help but try and prank you a little."
+seen01009:369|Lucia|「んな、何に惚れたって…！？」|"Huh?! What did you say captivated you?!"
+seen01009:370||せっかく水に流してもらえることになったのに、また怒りに油を注ぎそうなムードになってしまった。|(Aw, crap... Did I accidentally fan the flames again?)
+seen01009:371||口は災いの元だな、少し自重しよう…。|I really have to be more careful about what I say.
+seen01009:373|Lucia|「と、とにかく」|"A-Anyway..."
+seen01009:375|Lucia|「このままではクラスのみんなにおかしな誤解をされたままだ」|"If we keep going on with this, everyone in the class will get the wrong impression."
+seen01009:377|Lucia|「お前とのいざこざはこれまでにしよう。それで、お前も相違ないな！？」|"Let's put an end to all of this nonsense. That's what you want too, right?!"
+seen01009:379|Kotarou|「あ、あぁ、相違ねえよ。それで手打ちにしようぜ」|"Y-Yeah, that sounds like a deal."
+seen01009:381|Kotarou|「仲直りってことにしよう」|"So we're cool now?"
+seen01009:383|Lucia|「うん、それでいい」|"Yes, I'm fine with that."
+seen01009:385|Lucia|「教室に戻ったら、元通りの普通の関係だぞ」|"Things will go back to how they used to be the moment we return to the classroom."
+seen01009:387|Lucia|「ちょっかい出すとか、そういうのはもうなしだ。わかったな！？」|"You're not going to bother me with anything ever again, understood?!"
+seen01009:389|Kotarou|「委員長こそ、顔を真っ赤にしてぷるぷる震えるのもなしだぞ」|"Yeah, and you don't need to blush and tremble all the time, either."
+seen01009:391|Kotarou|「あんたのそれが、一番誤解を招いてる」|"I think that's what's mainly giving everyone the wrong idea here."
+seen01009:393|Lucia|「な・ん・だ・とぉおおおおおおおお…！？」|"WHAT... DID YOU... SAYYYYY?!"
+seen01009:395|Kotarou|「ほらほらっ、元通りなんだろ！？」|"Hey, hey! We're back to normal, right?!"
+seen01009:397|Kotarou|「怒らない怒らない、落ち着いて落ち着いて！　どうどう！」|"Soothe thy fury! Calm down! It's all okay!"
+seen01009:399|Lucia|「ぐるるるるるる…！！　がるるるるるるるる…。……ぷしゅー……」|"Grrrrrrrrrr!! Grrrrrrrrrrrrrrrrrrrrrrr... Pshhhh..."
+seen01009:400||ようやくクールダウンする。|It looks like she's starting to cool down a little.
+seen01009:401||そして、やっと捩じ上げていた俺の襟首を解放してくれた。|Her grip on my collar finally loosens.
+seen01009:402||何度も捩じ上げられた襟首は、すっかりヨレヨレになってしまった。それに彼女も気付く。|The collar had gotten pulled out of shape throughout that whole exercise. Her eyes gaze down at it.
+seen01009:404|Lucia|「あ、……すまん」|"Ah... I'm sorry."
+seen01009:406|Lucia|「…そのシャツは洗わせてくれ。汚してしまい、悪かった」|"...Let me wash that shirt for you. I didn't mean to dirty it."
+seen01009:408|Kotarou|「別に汚れちゃいねぇよ」|"Uh, I don't think 'dirty' is how I'd describe it."
+seen01009:410|Kotarou|「潔癖の委員長はいつも手袋してるからな」|"I mean, you wear gloves and everything."
+seen01009:412|Kotarou|「指紋ひとつ残らず、綺麗なもんだぜ？」|"It doesn't even have your fingerprints on it."
+seen01009:414|Lucia|「そういうわけじゃ…」|"That's not what I..."
+seen01009:416|Lucia|「あ、洗わせてくれ。明日には必ず返すから」|"Let me wash it for you. I'll bring it back tomorrow."
+seen01009:417||教室での委員長が嘘みたいなくらいしおらしく、悪かった悪かったと謝る。|She suddenly becomes so modest that I almost wonder if she's even the same girl who was punching me repeatedly only yesterday.
+seen01009:418||…クラスでは絶対正義の豪腕委員長ってことで通ってる。|Definitely not the attitude you'd expect from our class's iron fist of justice.
+seen01009:419||頭ひとつ下げるにも、こうして人目を忍ばねばならない彼女なりの都合もあるのだろう。|Is that the reason she brought me to a corridor with nobody else around?
+seen01009:420||ま、可愛いとこもあるってことにしておくか。|Well, it's more than enough for me to learn that she has a cute side to her.
+seen01009:422|Kotarou|「気にするなって」|"Don't worry about it."
+seen01009:424|Kotarou|「この程度の取っ組み合いで揉みくちゃになることなんて、吉野との間じゃしょっちゅうだ」|"Yoshino messes up my shirt every time I try to talk to him anyway."
+seen01009:426|Kotarou|「気にするな。男の制服は多少歪むのも勲章の内だぜ」|"And for a guy, it's actually pretty cool to have your uniform a little crooked."
+seen01009:428|Lucia|「………」|"......"
+seen01009:429||俺にとってこの程度は、汚れの内にはまったく入らない。|For me, my shirt is hardly in the same galaxy as the concept of dirty.
+seen01009:430||しかし、潔癖の委員長にとっては許せないものがあるのかもしれないな。|But for a clean freak like our Class Rep, it might be pretty hard to ignore.
+seen01009:431||世話になるのも悪くないかと思ったが、それを理由に、またクラスのみんなに冷やかされるのも嫌だし。|For a moment, I wonder if I should let her have her way, but that would probably lead to even more misunderstandings, so...
+seen01009:432||それの照れ隠しにまた暴力を振るわれるのも御免被りたい。|I don't want to get my teeth knocked out if it ends up embarrassing her again.
+seen01009:434|Kotarou|「じゃ、そういうわけだ。これでお互い、全部チャラな」|"Anyway, I guess that's it. We're back to how we used to be."
+seen01009:436|Lucia|「あ、……チャラにする前に、その、一言いいか」|"Ah... Before we forget everything... can I ask you a question?"
+seen01009:438|Kotarou|「何だ？」|"What?"
+seen01009:440|Lucia|「さっきはその、………お前のおかずのこと、不潔とか言って、悪かった」|"I'm sorry for calling your food disgusting earlier."
+seen01009:442|Lucia|「……お前が仲直りのためにわざわざ持ってきてくれたのに」|"...You even went through all the trouble of cooking it just to make up with me."
+seen01009:444|Kotarou|「え？　あ、あれのことか…？」|"Huh? What?"
+seen01009:446|Kotarou|「あの揚げ物のことは気にするな…！」|"...Oh, don't worry about that."
+seen01009:448|Kotarou|「勝手に好物とか決め付けて悪かったな」|"I didn't even know what kind of food was your favorite, so I just guessed."
+seen01009:450|Kotarou|「あれは俺の方で処分するから気にするな」|"I'll dispose of it myself, so you can forget all about it."
+seen01009:452|Lucia|「そ、そういうわけにはいかん…」|"I-I can't let you!"
+seen01009:454|Lucia|「教室に戻ったら、ありがたくいただかせてもらう」|"I'll eat it once we return to the classroom."
+seen01009:456|Lucia|「……私が好むものに違いないと思って用意してくれたんだろう？」|"...You made it for me thinking I would like it, right?"
+seen01009:458|Kotarou|「え、……あ、あぁ」|"Huh...? Y-Yeah."
+seen01009:459||そんなつもりじゃなかったんだが。…今さら、良心が痛むぜ。|I hadn't planned on this happening... I'm seriously starting to feel bad.
+seen01009:461|Lucia|「ありがとう。…その謝罪と感謝が、水に流す前にしたかった」|"Thanks. I wanted to at least apologize before we put everything behind us."
+seen01009:463|Kotarou|「………」|"......"
+seen01009:464||此花ルチアはそう言って、初めて見せる落ち着いた笑顔で、笑った。|I feel like this is the first time I've seen her with a genuine smile.
+seen01009:465||普段の彼女は、眉間にしわを寄せて真っ赤な怒りの形相を浮かべてばかり。|Up until this point, I've pretty much only ever seen her with furrowed brows and a face flushed with seething anger.
+seen01009:466||それが半ば彼女の顔だと思いこんでいた。|Before I realized it, I ended up assuming that was how she always looked, so...
+seen01009:467||だからその、今、見せてくれている彼女本来の当たり前の表情が、なぜかその、新鮮だった…。|...an otherwise perfectly normal expression feels oddly fresh and unusual to me.
+seen01009:468||俺たちはその後、何食わぬ顔で教室に戻る。|We return to the classroom as though nothing happened.
+seen01009:469||俺の襟元がひどいことになっていたので、物陰に連れ込まれて鉄拳制裁を存分に受けただろうと同情された。|My collar looks like a mess, so everyone assumes I got a beating.
+seen01009:470||お陰で冷やかされずに済む。|I think that should at least eliminate any other weird rumors.
+seen01009:471||もうじき昼休みも終わりだ。|Lunch break is almost over.
+seen01009:472||みんなの関心は、俺たちを冷やかすより、次の授業のために理科室へ移動することに移っている。|Most students are more concerned about heading to the science classroom before the bell than making fun of us.
+seen01009:474|Kotori|「おや、瑚太朗君、お帰りぃ」|"Oh, Kotarou. Welcome back."
+seen01009:476|Kotori|「無事に誤解は解けたかね…？」|"Did you manage to straighten everything out?"
+seen01009:478|Kotarou|「ま、まぁな」|"I-I think so."
+seen01009:480|Lucia|「神戸さん。色々とありがとう」|"Thank you for everything, Kanbe."
+seen01009:482|Lucia|「天王寺に対する誤解は解けた」|"I had completely misunderstood Tennouji's intentions."
+seen01009:484|Kotori|「おぉ、良かったねぇ」|"Oh, that's good to hear."
+seen01009:486|Kotori|「怪しいコンビニに寄り道した甲斐があったねぇ」|"Your visit to that fishy convenience store totally paid off, huh?"
+seen01009:488|Kotarou|「は、はははは」|"Haha... Hahaha..."
+seen01009:490|Kotori|「仲直りの印に、瑚太朗君も委員長のおかず、ひとつもらったら？」|"How about you try some of Class Rep's food to show that you've made up too, Kotarou?"
+seen01009:492|Kotori|「交換した方が、より仲直りって感じがするよね」|"It'll feel more like you're back to being friends if you actually exchange stuff, don't you think?"
+seen01009:494|Kotarou|「そうだな。委員長の弁当は、確かにうまそうだ」|"Yeah. Everything in Class Rep's lunchbox looks pretty good, too."
+seen01009:496|Kotarou|「なぁ、味なんか気にしないから、やっぱり交換ってことにしねぇか？」|"And hey, I don't really mind how it tastes, so what do you think?"
+seen01009:498|Lucia|「ん、………」|"Ah..."
+seen01009:499||おかずで仲直りってんなら、本当は俺も彼女のおかずをひとつもらうべきなんだよな。|We really should exchange food if we're truly patching things up.
+seen01009:500||お世辞抜きで、委員長の弁当はなかなかの出来に見えた。|Besides, I'm quite curious about how her lunch actually tastes.
+seen01009:501||俺の悪戯じみたハラペーニョ爆弾との交換じゃ、何だか申し訳ない気もするけどな。|It makes me feel bad for offering a jalapeno bomb in exchange for something that delicious looking, though.
+seen01009:502||委員長も、俺のその申し出を、少しは嬉しそうにしてくれた。|Class Rep seems to be somewhat happy about my proposal, but...
+seen01009:503||でも、目を瞑って小さく首を横に振る。|She closes her eyes and shakes her head slightly.
+seen01009:505|Lucia|「……すまないが、それは許してほしい。一般的な味付けになってない」|"...I'm sorry, but I can't do that. My lunch isn't made for... normal tongues."
+seen01009:507|Lucia|「別の機会に別の形でご馳走するから、どうか今日は許してほしい」|"I'll give you something another day in exchange, so I'd appreciate if you could just let it go for today."
+seen01009:509|Kotarou|「そうか。ならいずれ、またの機会にな」|"I see. Then I'll be looking forward to it."
+seen01009:511|Lucia|「ありがとう」|"Thank you."
+seen01009:512||何もしていないのにお礼を言われてしまう。|I end up being thanked for doing nothing.
+seen01009:513||…参ったぜ。|...I kind of give up.
+seen01009:514||どうやら、俺も聖属性だったらしいな。真正面からの正攻法に弱いぜ。|I must be aligned with the holy element as well, since I find it hard to take kindness straight on like that.
+seen01009:516|Lucia|「天王寺のこの揚げ物、ありがたく頂戴する」|"But I'll make sure to try this fried vegetable of yours, so thanks."
+seen01009:517||そう言って微笑み、それを箸で摘み、口へ運ぶ…。|She smiles, seizes it with her chopsticks, and guides it to her mouth.
+seen01009:518||そいつは、激辛女王の彼女をギャフンと言わせたくて用意したものだ。|The jalapeno popper I'd created to force the Queen of Spice to finally admit defeat...
+seen01009:519||しかし、今となってはギャフンと言ってほしくない。|But... I no longer want to see that happen.
+seen01009:520||彼女の辛さ許容量が、俺の想像をはるかに超えていてくれと祈るしかない。|I can only pray that her ability to handle spicy food exceeds even my wildest dreams.
+seen01009:521||でも、あの辛さはハンパじゃない…！|That said... that jalapeno isn't just something spicy...!
+seen01009:522||もはや凶器の次元にまで届いた赤い激辛爆弾を、…本当に彼女は涼やかに食べて見せるだろうか…？|It could easily be classified as a murder weapon. Would she truly be able to keep it down?
+seen01009:524|Lucia|「……はむはむ。……もぐもぐ。ごくん」|"...Munch, munch... Munch, munch... Gulp."
+seen01009:526|Kotarou|「…………」|"......"
+seen01009:528|Kotori|「ど、どう…？　美味しかった…？」|"H-How was it...? Was it good...?"
+seen01009:530|Lucia|「これは変わった揚げ物だな。何だ？」|"I don't think I've ever tasted anything like this before. What do you call it, anyway?"
+seen01009:532|Kotori|「ハラペーニョ・ポッパー、だっけ？」|"A jalapeno popper, I think?"
+seen01009:534|Kotori|「ハラペーニョの揚げ物に、瑚太朗君特製の隠し味付きなんだって」|"It's a deep-fried jalapeno with Kotarou's special sauce inside."
+seen01009:536|Kotarou|「…ど、どうだ……」|"H...How was it...?"
+seen01009:538|Kotarou|「も、もし体の具合とか悪くなるようだったら、すぐに吐き出してもいいんだぞ…？」|"Y-You can spit it out if it's making you sick."
+seen01009:540|Kotarou|「お前にも女王としてのプライドがあるだろうが、無理するな…」|"I know you have your pride as the Queen, but..."
+seen01009:542|Lucia|「女王？　何の話かわからん」|"Queen? What are you talking about?"
+seen01009:544|Lucia|「天王寺がわざわざ私のために用意してくれた一品だ」|"You made this especially for me."
+seen01009:546|Lucia|「吐き出すなんて失礼はしないぞ」|"I could never spit it out."
+seen01009:548|Kotarou|「え、……ええええ！？」|"Huh? WHAAAA?!"
+seen01009:550|Kotarou|「ってことはつまりその、あ、味は…！？」|"Then... Wait... Do you mean..."
+seen01009:552|Lucia|「ハラペーニョだけあって、確かに辛かったが…美味しかったぞ」|"It was pretty spicy, but I liked it."
+seen01009:554|Lucia|「ありがとう。天王寺瑚太朗」|"Thank you, Tennouji Kotarou."
+seen01009:556|Kotarou|「は…、ははははは…」|"Haha... Hahaha..."
+seen01009:558|Kotori|「良かったねぇ、瑚太朗君…！」|"Isn't that great, Kotarou...!"
+seen01009:559||小鳥はどっちの意味で良かったと言ってるやら。|I no longer have any idea what Kotori is congratulating me for.
+seen01009:560||だが、俺も安堵せずにはいられない。そして同時に驚愕せずにはいられない。|However, I can't help but let out a sigh of relief... though I can't hide my astonishment, either.
+seen01009:561||いや、驚愕という次元を超えて、これはもはや苦笑いだ。|No, I've gone beyond astonishment... I can only laugh.
+seen01009:563|Kotarou|「……やれやれ。降参だぜ、くそ」|"Damn, I've really got no choice but to give up."
+seen01009:564||もはや激辛界の女王という肩書きすらも生温い。|Even the title of "Queen of Spice" is beneath her.
+seen01009:565||激辛界の現人神と呼ぶのが相応しいだろう。…神じゃ無理だ。降参するしかない。|I have just witnessed the ascension of a goddess. The Goddess of Spice. I have no way of defeating a god, so it's time to admit defeat.
+seen01009:566||と言ったところで、ドアが開く。|Suddenly, the classroom doors open.
+seen01009:568|Teacher|「おい、委員長。すまんがちょっといいかー」|"Can I have a moment of your time, Class Representative?"
+seen01009:570|Lucia|「はい、先生。…すまんがこれで失礼する」|"Of course... I'm sorry, but I've got to go."
+seen01009:572|Lucia|「次は理科室だぞ、遅れるな」|"Our next class is in the science room. Don't be late."
+seen01009:573||委員長は、その役職に相応しいセリフを残すと、廊下で呼んでいる先生のところへ向かうのだった。|And with a stock line befitting of class representatives everywhere, Class Rep stands up and strides to the teacher waiting in the corridor.
+seen01009:574||そして、昼休みの終了を告げるチャイム。|The bell signaling the end of lunch break reverberates through the room.
+seen01009:575||クラスメイトたちが一斉に立ち上がり、どやどやと理科室への移動を開始する。|All of our classmates promptly stand and begin heading to the science room.
+seen01009:577|Kotori|「じゃ、私は先に行くよ～。遅れないでねぇ」|"I'll be going on ahead. Don't be late."
+seen01009:579|Kotarou|「おいおい、すぐに片付けるから待てよ」|"Hey, I only need a few seconds. Can't you wait?"
+seen01009:581|Kotori|「だぁめー。私は甘やかさないのだよ～」|"Nope. I've pampered you enough today."
+seen01009:582||小鳥はさっさと教科書の用意をして、俺が弁当箱を片付けるのを待たず、出て行ってしまう。|Kotori picks up her textbook and leaves the classroom as I hurry to clean up my lunchbox.
+seen01009:583||何だよ、冷たいヤツめ。|What was that all about? How cold.
+seen01009:584||ぐうううう～。腹が鳴る。|My stomach rumbles.
+seen01009:585||そう言えば俺。委員長との騒ぎのせいで、結局、何も食ってないんだよな…。|...I guess I didn't eat the entire lunch break, huh?
+seen01009:587|Kotarou|「激辛弁当～地獄巡り～か」|"All I've got is the Tour of Hell, though."
+seen01009:589|Kotarou|「……俺って馬鹿だな」|"...I'm such an idiot."
+seen01009:591|Kotarou|「委員長に一泡吹かせることばかりで、肝心の自分の食う分を忘れてるぞ」|"I got so obsessed with defeating Class Rep that I forgot to eat anything myself."
+seen01009:592||一番辛くなさそうなレンコンの揚げ物をかじってみるが、とんでもない。|I try a bite of the tamest-looking piece of deep-fried lotus root I can find...
+seen01009:593||レンコンの穴にみっしりとカラシが詰め込まれたそれは、咳き込むほどの破壊力だった。|...and spit it out immediately. All of its holes are filled with mustard.
+seen01009:594||…駄目だ、この弁当は諦めよう。|...There's no way I could eat this thing.
+seen01009:596|Kotarou|「こんなことしてる場合じゃないな。早く理科室に行かないと」|"Got no time for this. Gotta hurry to the science room."
+seen01009:598|Kotarou|「今日は昼抜きだ。…ちぇ、自業自得だぜ」|"I guess I'm not having lunch today... Geez, I totally brought this on myself, huh?"
+seen01009:599||教科書一式を持ち、理科室へ向かおうとすると、……委員長の弁当箱が目に留まる。|But as I retrieve my textbook and begin heading to the door, my attention is drawn to Class Rep's lunchbox, still resting on her desk.
+seen01009:600||…妙にもったいぶってたけど、こっそり一口いただいてもいいんじゃないかな。|...She was making all sorts of excuses, but I feel like I have the right to a little taste of what she's been hiding in there.
+seen01009:601||と思い、弁当箱を覗き込むと、すでに空っぽだった。がっくり。|I glance inside, but it's already empty. Damn.
+seen01009:602||しかし委員長の弁当、興味あるな。|Still, I can't contain my curiosity.
+seen01009:603||自炊だそうだから、自分好みの味付けになってるんだろう。|She made it for herself, so it has to taste just the way she likes it.
+seen01009:604||そう言えば、おかず交換を固辞した時、一般的な味付けになっていない、みたいなことを言ったよな。|And she did mention it wasn't for normal tongues or whatever.
+seen01009:606|Kotarou|「……まさか。普段から当たり前のように、超激辛な弁当を食べてるんじゃないのか…？」|"Don't tell me she's eating super-spicy food all the time..."
+seen01009:608|Kotarou|「うん、その説はありえるな……」|"It sounds pretty plausible, though..."
+seen01009:609||辛さというのは慣れれば慣れるほど、それまでの辛さでは満足できなくなっていくという。|I've heard that the more you eat spicy food, the less effect it has on you.
+seen01009:610||あの、兵器と呼ぶのが相応しいハラペーニョ・ポッパーを美味しそうに食べて見せた委員長。|And she ate my jalapeno grenade like it was a delicious treat.
+seen01009:611||彼女の辛さ耐性は、恐らく常人のそれを遥かに超えているに違いない。|Her ability to handle spicy food exceeds that of any other human I know.
+seen01009:613|Kotarou|「何かもう、弟子入りしたくなるようなレベルだぜ」|"At this point, I'd honestly like her to take me as an apprentice."
+seen01009:615|Kotarou|「俺も鍛えてもらったら、学食で１０辛カレーを涼しげに完食できるようになれるか？」|"I wonder if I could conquer the cafeteria's level 10 curry if I underwent her training."
+seen01009:617|Kotarou|「それはすげえな、吉野に自慢できるぜ」|"That'd be pretty awesome. I could rub it in Yoshino's face."
+seen01009:618||委員長の空の弁当箱を手に取る。|I pick up Class Rep's empty lunchbox.
+seen01009:619||おかずは空っぽだが、匂いは残ってるはずだ。恐らくはかなりの辛さによる刺激臭のはず。|It's empty, but the smell has yet to dissipate. I'm pretty sure I can tell how spicy it was... if I take a little sniff.
+seen01009:620||そこから、彼女の恐るべき辛さ耐性の一端が垣間見れるはず…！|(This might give me a glimpse at the path she took to building up that superhuman spice resistance.)
+seen01009:621||匂いを嗅ごうと、弁当箱に鼻を寄せた時、どさり！と音がした。|But as the lunchbox draws closer to my nose, I hear something...
+seen01009:622||それは教室に戻ってきた委員長が、手に持っていた日誌を床に落とした音だ。|It's the sound of Class Rep dropping the class journal on the floor.
+seen01009:624|Kotarou|「俺の降参っす。これからは師匠と呼ばせて下さい」|"I admit defeat. Can I call you 'Master' from now on?"
+seen01009:626|Lucia|「お、おお、お前は、ま、……また、……私の食器を、舐めて………」|"Y-Y-You... were licking my... dishes... a-again..."
+seen01009:628|Kotarou|「いやその、今度こそ誤解です冤罪です。弁護士に小鳥さんを呼んできてもいいですか？」|"No, wait a second. This time it's really a misunderstanding. I'm innocent. Can I call Kotori to stand in as my lawyer real quick?"
+seen01009:630|Kotarou|「ダメ？　死体に弁護士を呼ぶ権利はありませんか、そうですか。天王寺瑚太朗終了のお知らせですね、わかります」|"No? Dead bodies don't need lawyers? I see. So you're saying this is the end of Tennouji Kotarou? Well, I understand."
+seen01009:632|Lucia|「死ね死ね変態変態、不潔不潔不潔不潔、女の敵ぃ、ケダモノケダモノ！！　天王寺瑚太朗ぉおおおおおおおおおおおおおおお！！」|"DIE, YOU PERVERT! YOU FREAK! YOU DISGUSING, FILTHY, GROSS ENEMY OF WOMEN! YOU BEAST! MONSTER!! TENNOUJI KOTAROUUU!!"
+seen01009:633||称号が「女の食器を舐めた男レベル３」になりました。|You've received title "Boy Who Licked Up a Girl's Leftovers Level 3".
+seen01009:635|Kotarou|「ううぅ…」|"Oooh..."

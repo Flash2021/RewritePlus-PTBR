@@ -1,0 +1,300 @@
+seen01019:817|Akane|「よーつべとかにっこにことかそういうの？」|"You're talking about Youbube and Nikoniko, right?"
+seen01019:819|Kotarou|「そーそー、さすがに会長様も察しがいい」|"Exactly. Quick of wit as always! That's our president."
+seen01019:821|Chihaya|「なんですそれ？」|"What're those?"
+seen01019:823|Kotarou|「お前にはガッカリだ」|"And I'm disappointed with you."
+seen01019:825|Chihaya|「な、何ですかそれっ！！　知らないんだから聞いてもいいじゃないですかっ！！」|"Wh-What's your problem?! Can't I even ask a question?!"
+seen01019:827|Kotarou|「要するに動画を作ってネットにアップってことだよ」|"In short, we'll make a video and upload it to the Internet."
+seen01019:829|Chihaya|「どーが？　あっぷ？」|"Video? Upload?"
+seen01019:831|Kotarou|「逆にレアキャラだから、そんな無知なちはやのままでいてくれ」|"You know, I'm actually starting to appreciate your feeble-mindedness when it goes this far. Please never change."
+seen01019:832||背を向ける。|I turn my back to her.
+seen01019:834|Kotarou|「さて、次の話だが」|"Anyway..."
+seen01019:836|Chihaya|「教えてくださいよっ！！」|"Tell me!"
+seen01019:838|Kotarou|「なんだ、質問は手を上げてするように、鳳君」|"Did nobody ever teach you that you need to raise your hand before asking a question?"
+seen01019:840|Chihaya|「なんなんですかその態度はぁっ！！」|"Why are you treating me like this?!"
+seen01019:842|Akane|「ほら、これよ」|"Look, this is what he's talking about."
+seen01019:843||朱音がノートパソコンを持ってきた。|Akane brings a laptop over to the table.
+seen01019:844||静流も一緒に覗き込む。こいつも知らなかったらしい。|Sizuru leans over to see as well. Apparently, she doesn't know either.
+seen01019:846|Lucia|「しかし私たちが作った程度のもの、みんなスルーしそうな気がするが」|"I don't think anyone would watch anything we could produce."
+seen01019:848|Kotarou|「そこは俺も考えた。だが、こういうのは視聴者に『ん？』と思わせるようなセンスと知名度さえあれば、それで後はどんどん広がってくもんさ」|"I thought about that, too. However, all you've gotta have is a single piece of viral imagery that makes the potential viewer pause for a moment, and that's enough to get the ball rolling."
+seen01019:850|Kotarou|「そんで、アップしたら巨大掲示板とかに全力で張りまくって話題作るんだよ。それもただ一個どっかに張るってわけじゃない」|"And after uploading the video, we can advertise all over the big boards on the 'net."
+seen01019:852|Kotarou|「人の多そうなとこに絨毯爆撃的に全力で書き込みまくるんだ。ウゼーとか言われるだろうけど、それすら広告になる」|"Just keep spamming the link everywhere people gather to discuss things. We'll probably get complaints, but that'll only work in our favor in the long run."
+seen01019:854|Kotarou|「実際に動画観て面白かったら、それでいいわけだしさ」|"Nothing will matter as long as our video's fun to watch."
+seen01019:856|Akane|「要するに大衆の煽動？　あなたがそんな器かしら？」|"You want to control the masses online? Are you sure you're up to the task?"
+seen01019:858|Kotarou|「そこはほら、カリスマ２５５の魔女様がいるから」|"Well, I mean, we've got a witch with 255 charisma on the team, so..."
+seen01019:860|Akane|「いいけど叩かれるのはあなたよ」|"I can try to help, but you'll be handling all the complaints."
+seen01019:862|Kotarou|「それは別に俺がなじられても耐え続ければいいだけっす」|"I'll just have to grit my teeth and bear it then."
+seen01019:864|Lucia|「そう上手くいくものか？」|"You really think it will be that easy?"
+seen01019:866|Kotarou|「否定的意見多いね」|"So many pessimists here, geez!"
+seen01019:868|Kotori|「うーん、まあやってみたらいいんじゃない？　楽しそう」|"Hmm... Well, we can try. At least it sounds fun."
+seen01019:869||うんうん、ちげえねえやハッさん！！　と隣で静流も頷いている。|"You said it, sister!"... Sizuru gives a big nod next to her.
+seen01019:871|Kotarou|「ハッさんってだれ？」|"Why'd you call her 'sister'?"
+seen01019:873|Sizuru|「………？」|"...?"
+seen01019:874||一生懸命考え出す。|I focus all of my brain power into processing this question.
+seen01019:875||だがその答えが出ることはない。世の中には|...But I find no answer. There are questions in this world that simply don't have one.
+seen01019:877|Akane|「ま、やるならやってみましょ」|"Well, it doesn't hurt to try."
+seen01019:879|Kotarou|「よし、じゃあ決定」|"It's settled, then."
+seen01019:881|Kotarou|「機材関係はここはひとつ、会長様のお力で…主に財力とか」|"We'll need materials. Uh, I'd love you to help us there too, Madame President... especially on the financial side."
+seen01019:883|Akane|「一応カメラくらいはあるけど」|"I do have a video camera here."
+seen01019:885|Kotarou|「お、まじで？」|"Seriously?!"
+seen01019:887|Akane|「色々使い道があるもの。こういうことは想定していなかったけど、これくらいは置いておいて損はないわね」|"It has many uses, though I didn't predict it ever being used in this fashion. It never hurts to be prepared, however."
+seen01019:888||何を想定してたのかは訊かないほうがいいでしょうか。|I wonder if I should even ask what she originally got it for.
+seen01019:889||朱音は棚をごそごそと探ると、箱に入ったカメラを取り出した。|Akane rummages through her shelves for a few minutes and finally finds a box with a big camera inside.
+seen01019:891|Kotarou|「おー」|"Whoa."
+seen01019:893|Sizuru|「おー」|"Whoa."
+seen01019:895|Chihaya|「………」|"......"
+seen01019:896||みんなでそれを取り囲む。|Everyone surrounds it.
+seen01019:898|Kotarou|「静流、持ってみるか？」|"Wanna hold the camera, Sizuru?"
+seen01019:900|Sizuru|「………」|"......"
+seen01019:901||ノーセンキューだ。１３年前にＬＡでカメラ型のＢＯＭＢにやられかけたことがある…と遠慮してきた。|"No, thanks. I can't touch cameras ever since that bomb incident in LA thirteen years ago"... says Sizuru's face as she turns me down.
+seen01019:902||くどいようだが嘘だ。|Just kidding.
+seen01019:904|Kotarou|「小鳥は？」|"How about you, Kotori?"
+seen01019:906|Kotori|「あたしゃ機械は苦手だよー」|"I'm not good with machines."
+seen01019:908|Kotarou|「ちはやは…持たないほうがいいな」|"Chihaya... I'm not even gonna ask."
+seen01019:910|Chihaya|「はい！？　なんで私だけ！？」|"Huh?! Why am I being singled out?!"
+seen01019:912|Kotarou|「破壊しそうだから…」|"I know you'll just destroy it on the spot."
+seen01019:914|Chihaya|「し、しませんよそんなこと」|"I-I wouldn't do that!"
+seen01019:916|Akane|「それ以前に使いこなせそうもないわね。あなたこないだ電子レンジの使い方もわからないで聞いてきたでしょ」|"Not like you could use it either way. I mean, you couldn't even figure out how to use a microwave."
+seen01019:918|Chihaya|「うぅ…」|"Uhh..."
+seen01019:920|Akane|「それに以前貸したドライヤーを壊したこともあった」|"And you broke the hair dryer I lent you the other day."
+seen01019:922|Akane|「ドライヤーを壊すってどういうこと？　そんな人間に今まで出会った事がなかったから衝撃だったわ」|"How is that even possible? I've never heard of that happening before, so it came as quite a shock."
+seen01019:924|Chihaya|「それは、ほら…えーと、ですよ」|"That's, uh... Umm... It went kinda..."
+seen01019:926|Kotarou|「そうら見ろ」|"See?"
+seen01019:928|Chihaya|「………」|"......"
+seen01019:930|Kotarou|「あー、はいはいわかったわかったから。とりあえず終わったら貸してやるから泣くな」|"Hey, hey! I get it, it's okay! I'll let you touch it after we're done, so don't cry, all right?"
+seen01019:932|Chihaya|「泣いてませんっ」|"I'm not crying!"
+seen01019:934|Akane|「まあ、そのときに壊しても弁償よ」|"You'll have to pay me if you break it, though."
+seen01019:936|Chihaya|「うぅ…そんなに壊したりしてないのに～」|"Uhh... I don't break everything I touch..."
+seen01019:937||自覚がないハカイ魔はたちが悪い。|The fact that she's not self-aware about it makes it even worse.
+seen01019:939|Kotarou|「さて」|"Well then."
+seen01019:940||マニュアルの各部説明だけ目を通し、とりあえずいじくってみることにする。|I skim through the manual and then try pushing a few buttons.
+seen01019:942|Kotarou|「あ、メディアが入ってないって」|"Ah, it's saying it doesn't have memory."
+seen01019:944|Akane|「４ＧＢのなら余ってるけど」|"I've got some 4GB cards lying around."
+seen01019:946|Kotarou|「６４ＧＢはない？」|"...How about 64GB?"
+seen01019:948|Akane|「どんな大作を撮るつもりよ」|"Just what kind of TV series are you planning to film, exactly?"
+seen01019:949||はい、とカードを渡される。|She hands me a card.
+seen01019:951|Kotarou|「よし、じゃあ試し撮り」|"Okay, let's give it a test run!"
+seen01019:952||ホラー映像|Film a horror movie
+seen01019:953||せくしー映像|Film a sexy movie
+seen01019:954||自分にカメラを向ける。微妙に俺の肩口に朱音が入るようにし。|I turn the camera on myself, making Akane appear in the frame slightly above my shoulder.
+seen01019:956|Kotarou|「 / ！！　魔女の呪いは存在してるんだ！！　 / ！！」|"OH MY GOD! THE WITCH CURSE IS REAL! THE WITCH CURSE IS REAL!! AAAAAAAAAAAAAAAAAGHHHHHHHHHHH!!"
+seen01019:958|Akane|「…なにそれ」|"...What are you doing?"
+seen01019:960|Kotarou|「ぶれあーでうぃっち的な映像をと。魔女様もいますし」|"I thought I'd make one of those modern horror movies."
+seen01019:961||騒がしすぎでよくわからない例の映像。あんまり魔女ではない。|I might have gone a bit overboard to match the subtle atmosphere of the witch one, though.
+seen01019:963|Akane|「なるほど。あなたが不可解な死を遂げた後にその映像が公開されるわけね」|"I see. I'll make sure to upload this movie right after you die in mysterious circumstances."
+seen01019:965|Lucia|「映画的にはそんな感じだな」|"That'd be good for advertising."
+seen01019:967|Kotarou|「…よく考えたら、今こんなのやったら洒落になってなくね…？」|"...Now that I think about it, I might've picked a poor time for this."
+seen01019:968||現状不可解なこと起こりまくりな気が。|After all, I'm already knee-deep in life-threatening supernatural phenomena.
+seen01019:970|Kotarou|「あれ…そしたら俺死んじゃう！？」|"Am I going to die?!"
+seen01019:972|Akane|「………」|"......"
+seen01019:973||カメラを取り上げられる。|Akane takes the camera away from me.
+seen01019:975|Akane|「あなたの馬鹿面がとてもよく撮れているわね。これを宣伝として公開していいかしら？」|"Looks like you got your silly mug on the screen all right. You want me to use this as our commercial?"
+seen01019:977|Akane|「あとはあなたが謎の死を遂げてくれたら完璧なＣＭよ。今から活動報告を捏造しておこうかしら」|"We only need you to die next. Worry not, I can render you legally dead in a matter of minutes."
+seen01019:979|Kotarou|「やめてぇーっ！　死んじゃう！！　それで死ななかったらヒンシュク買うくらい強制死亡フラグ！！」|"NOO! I don't want to die!! Neither for real, nor on paper!!"
+seen01019:981|Akane|「じゃ、謝罪」|"Then I believe you should apologize to me."
+seen01019:983|Kotarou|「すみません調子こきました」|"I'm sorry! I let it go to my head!"
+seen01019:985|Chihaya|「なんかこういう時だけやたら素直ですねえ…」|"These are the only times when he behaves himself."
+seen01019:987|Kotarou|「俺のさくせんは常に『いのちだいじに』だからな」|"I value my own safety above all else."
+seen01019:988||ファインダーを覗き込み、周囲を確認。|I look over everyone through the viewfinder.
+seen01019:990|Kotarou|「よーし小鳥せくしーショットを頼む」|"'Kay, Kotori, I need you to do something sexy."
+seen01019:992|Kotori|「え？　あー、うーんと」|"Huh? Ah, hmm."
+seen01019:994|Kotori|「いやぁ～ん☆」|"Yaaanh☆"
+seen01019:995||くねん、と腰をくねらせる。|She shakes her hips.
+seen01019:997|Kotarou|「いいねいいねー。じゃあ次、静流行ってみようか」|"Good. Very good. Okay, let's have Sizuru do it next."
+seen01019:999|Sizuru|「！？」|"...?!"
+seen01019:1001|Sizuru|「………」|"......"
+seen01019:1003|Sizuru|「…いやぁ～ん☆」|"...Yaaanh☆"
+seen01019:1004||くねん。|*shake* *shake*
+seen01019:1005||ノリのいい二人だ。（だが静流の演技には疑問を感じる）|Damn, this girl never disappoints (though her acting ability could use some work).
+seen01019:1007|Lucia|「全く、何をさせてるんだお前は…」|"Haah. What's gotten into you now?"
+seen01019:1009|Kotarou|「じゃ、次委員長」|"Okay, Class Rep, you're next."
+seen01019:1011|Lucia|「な！？　わ、私か？」|"Wh...?! M-Me?!"
+seen01019:1013|Kotarou|「流れ的にどうぞ」|"Gotta go with the flow."
+seen01019:1015|Lucia|「ぐ、む…」|"Ghrmh..."
+seen01019:1017|Lucia|「い…」|"Y..."
+seen01019:1019|Kotarou|「お、いいねいいね。ぐっとせくしーだよ」|"Oh, you're off to a good start."
+seen01019:1021|Lucia|「や…」|"Ya..."
+seen01019:1023|Kotarou|「うんうん」|"You can do it!"
+seen01019:1025|Lucia|「やっぱりできるかぁーッ！！　この破廉恥男めっ！！！　そこに直るがいい！！」|"Screw you, you shameless slug! I'll straighten you out right now!"
+seen01019:1026||ばきどごずごどがずどっ。（乱舞技）|*BANG* *CLANG* *WHOOSH*
+seen01019:1028|Kotarou|「あぐあぁっ！！　か、カメラっ！！　カメラは死守っ！！」|"Aghrgh! C-Camera! I've got to protect the camera!"
+seen01019:1029||カメラを朱音に手渡し。|I quickly hand the camera to Akane.
+seen01019:1030||ばきどごずごどがずどっ。|*BANG* *CLANG* *WHOOSH*
+seen01019:1031||そこからさらにまだ入る。|And receive another combo right to my face.
+seen01019:1033|Akane|「すごい映像だわ…」|"This is incredible..."
+seen01019:1035|Chihaya|「面白いですねえ」|"It is pretty interesting."
+seen01019:1037|Lucia|「あっ！！　こ、こらっ！！　撮り続けるなっ！！」|"Ah!! Hey!! Stop filming me!!"
+seen01019:1039|Kotarou|「踏みつけ続けるのも止めてください…」|"I would appreciate if you stepped off of me for a moment."
+seen01019:1040||脱出した。|I manage to escape.
+seen01019:1042|Akane|「とりあえず再生してみましょ」|"Let's see what we've got."
+seen01019:1043||朱音が再生を始めると、みんなカメラに群がる。|Everyone surrounds the camera as Akane pushes the play button.
+seen01019:1044||ばきどごずごどがずどっ。|*BANG* *CLANG* *WHOOSH*
+seen01019:1046|Kotarou|「………」|"......"
+seen01019:1047||俺にとってはいたたまれない映像が流れた…。|I don't know how to feel about looking at myself getting beaten up.
+seen01019:1049|Kotori|「なんかすごい迫力の映像が出来たね…」|"Well, it doesn't lack in impact, that's for sure."
+seen01019:1051|Akane|「これ、いいかもしれないわ」|"This could be good."
+seen01019:1053|Lucia|「だ、ダメだダメだっ！！　消してっ！！　今すぐ消してっ！！」|"N-No! NO WAY!! Delete it! Delete it RIGHT NOW!!"
+seen01019:1055|Kotori|「どして？　かっこいいよ」|"Why? You look cool."
+seen01019:1057|Lucia|「………は」|"It's..."
+seen01019:1059|Lucia|「はじゅかしいだろ…」|"It's embarrassing..."
+seen01019:1061|Akane|「そ、残念ね」|"You really think so? Well, that's too bad."
+seen01019:1062||ぴ、と削除完了。|Akane pushes the delete button.
+seen01019:1063||会長様はいつだって淡白だ。|Our president is as aloof as ever.
+seen01019:1065|Akane|「ちなみにこれ、液晶画面で撮影画像確認しながら撮れるから」|"By the way, you can use this screen to see what you've filmed."
+seen01019:1066||かしゃん、と液晶画面を開く。|She opens the lid to reveal a small screen on one end of the camera.
+seen01019:1068|Kotarou|「まあ最近は全部そうだな」|"Yeah, most cameras are like that nowadays."
+seen01019:1070|Chihaya|「うん、こっちのほうがわかりやすいですね」|"Oh, so now we can film all day without having to connect it to another screen."
+seen01019:1072|Kotarou|「てめえ！　うんこうんこ言ってりゃ笑いが取れると思うなよ！」|"Stop trying to be funny all the time, you wannabe comedian!!"
+seen01019:1074|Chihaya|「は、はい！？　いつ私がそんなこと言いました！？」|"Wh-What?! How was what I just said supposed to be funny?!"
+seen01019:1076|Kotarou|「うんこっち」|"Nowadays. Now we can film all day. You were trying to make a pun!"
+seen01019:1078|Chihaya|「うわあっ、言ってましたっ！？」|"Wah! I did THAT?!"
+seen01019:1080|Akane|「漫談はその辺にして進めてちょうだい」|"I think we've had enough comedy for now. Is it okay if I move on?"
+seen01019:1082|Kotarou|「おっけ」|"'Kay."
+seen01019:1084|Chihaya|「冷たい…」|"You're all so cold to me..."
+seen01019:1086|Kotarou|「さて、では…」|"Okay..."
+seen01019:1088|Kotarou|「まずコンセプトだ。オカ研らしくホラー的な映像にするのが望ましいと思う」|"First, we have to come up with a concept. I think it'd be best to go with something horror-themed, as we're the OCCULT Research Society and all."
+seen01019:1090|Kotori|「映像加工で心霊写真みたいなの入れたり？」|"Like editing a ghost into the video?"
+seen01019:1092|Kotarou|「捏造はいかん。その辺は目立ちたがり屋さんなゴーストが通りかかることを祈るしかないな」|"I cannot condone forgery. We'll have no choice but to pray we run into a spirit with a penchant for modeling."
+seen01019:1094|Kotarou|「俺の霊媒体質っぷりに期待してくれ。過去見事にツーショットになったことがある」|"Don't worry, I have an inborn ability to attract all sorts of supernatural things. I've already taken a picture of a ghost once before, after all."
+seen01019:1096|Kotori|「そりゃ期待大だねえ」|"That definitely sounds promising."
+seen01019:1098|Kotarou|「だがまた眠れない日々が訪れるのは避けたいところなので、できればそれには期待したくない…」|"Although I'd rather avoid having to spend my nights sleepless again, so I'm not sure how to feel about staking my expectations on that."
+seen01019:1100|Sizuru|「複雑だ…」|"It sounds complicated..."
+seen01019:1101||静流が神妙な顔で俺の身を案じてくれている。|Sizuru regards me with a serious look of compassion.
+seen01019:1103|Kotarou|「心配するな。この身などいつでも捧げる覚悟さ」|"Don't worry. I'm prepared to make any sacrifice if it comes down to it."
+seen01019:1104||そうか…だが一人で逝くことはないんだぜダチ公…と頷いてくれる。|"I see... But you won't be in it alone, buddy!"... says Sizuru's face as she nods.
+seen01019:1106|Akane|「本当に？」|"Really?"
+seen01019:1108|Kotarou|「や、身の危険がない程度には」|"...As long as it doesn't endanger my well-being."
+seen01019:1110|Kotori|「難儀な身の上だね、コタさんも」|"That sounds like it might be pretty hard to achieve, Mr. Kota."
+seen01019:1112|Kotarou|「まあなあ」|"I suppose so."
+seen01019:1113||確かに難儀だが、利用できるものについてはとことん利用したく思う。|It might end up being difficult, but I want to use all the cards I have.
+seen01019:1115|Kotarou|「しかし、そんな偶然のみに期待するのはＮＧだ。真面目に台本を考えてきたから、みんなそれぞれに演じてもらう」|"That said, I don't want to stake my hopes on coincidence alone. First we'll come up with a script, and then we'll act it out."
+seen01019:1117|Lucia|「役者か？　やったことないぞ、そんなもの」|"We'll have to act? I've got no experience with that."
+seen01019:1119|Kotarou|「心配すんな。みんな一言二言程度だよ」|"Don't worry. I'll make sure everyone has only one or two lines."
+seen01019:1121|Kotarou|「ただ一人だけナレーションが欲しいな。えーと」|"I'll just need one person to take care of the narration."
+seen01019:1123|Kotarou|「静流にお願いしよう」|"I think Sizuru would be the perfect choice for that."
+seen01019:1124||先ほどの演技にもかなりの疑問が残ったし。|I'm a bit uncertain about her acting ability.
+seen01019:1126|Sizuru|「………」|"......"
+seen01019:1127||こく、と頷く。|Sizuru nods.
+seen01019:1129|Kotarou|「次にゴーストの役だが、これはもはや会長以外に考えられない」|"Next, we'll need someone to play the ghost. I can't imagine anyone but our president doing that."
+seen01019:1131|Akane|「…私？　何で？」|"...Me? Why?"
+seen01019:1133|Kotarou|「髪がストレートで長いから。ほか色々妖怪的で怪しげな雰囲気レベルとかの要素を踏まえて」|"You've got long, straight hair, and... Well, the atmosphere about you is kinda spooky to begin with."
+seen01019:1135|Akane|「気になる単語がちらほらとあったけど、まあいいわ…」|"I'm not sure how to feel about that comment, but fine."
+seen01019:1137|Kotarou|「よし、じゃあまずは会長がテレビから這い出てくるカット。髪を振り乱して頼む」|"Okay. Let's start with a scene of you coming out of the TV."
+seen01019:1139|Akane|「どうやって」|"How am I supposed to do that?"
+seen01019:1141|Kotarou|「え、出来ないの？」|"Huh? You can't?"
+seen01019:1143|Akane|「さも当然のように返されると困るわね…」|"Is that something to be surprised about? I don't know what to say."
+seen01019:1145|Akane|「あなたこれまでテレビから出てくる人間にリアルで出会ったことある？」|"Have you ever met someone who can come out of the TV?"
+seen01019:1147|Kotarou|「そうか…出来そうだったんだけど」|"I see... You looked like you could."
+seen01019:1149|Kotarou|「じゃあ、テレビの中身をくりぬいてさ」|"I guess we've got no choice but to take the insides of the TV out then."
+seen01019:1151|Akane|「それは後で直してもらえるのかしら」|"Will you fix it for me afterwards?"
+seen01019:1153|Kotarou|「おそらく尊い犠牲に」|"I believe it'll have to become our noble sacrifice."
+seen01019:1155|Akane|「………」|"......"
+seen01019:1157|Kotarou|「な、なんだよっ、いいじゃんお金もちなんだからっ」|"Wh-What? You're rich, aren't you?!"
+seen01019:1159|Akane|「富める者は金銭を尊び重んずる事を知っているからこそ、富める者で在り続けられるのよ。無駄金を使う人間は例外なく没落していくのだわ」|"I am wealthy because I know the value of money. Those that spend it without a second thought fall to ruin, with no exception."
+seen01019:1160||結構ＰＣとかに無駄金落としてる気がするんですけど…。|That computer she plays her FPS on doesn't look like it came particularly cheap, though.
+seen01019:1162|Kotarou|「ちぇ、じゃあしょうがないな…」|"Tch. I guess we've got no choice then."
+seen01019:1164|Kotarou|「代わりにこのダンボールから出てきてくれ。髪を振り乱して」|"Let's use this box instead. Don't forget to mess up your hair so you look like the real deal."
+seen01019:1165||どん、と冷蔵庫でも入ってたようなでかいダンボールを差し出した。|I place a big cardboard box on the floor.
+seen01019:1167|Akane|「…いいけど」|"That's fine, but..."
+seen01019:1169|Chihaya|「これ『勝手に製氷！！』とか文字見えてるけどいいんですか」|"It has 'Industrial Ice' written on it."
+seen01019:1171|Kotarou|「問題ない」|"That's fine."
+seen01019:1173|Chihaya|「バカみたいですよこれ…」|"It makes us look pretty dumb."
+seen01019:1175|Akane|「いいじゃない、別にどうでも」|"Oh, that's going to be all right."
+seen01019:1177|Chihaya|「いや朱音さんがいいならいいですけど」|"Well, I've got nothing to say if you're fine with it, Akane."
+seen01019:1179|Kotarou|「よし、じゃあ次はそれを見た女が甲高い悲鳴を上げるカット」|"Okay, next I'll need a cut of a woman shrieking as she sees the ghost."
+seen01019:1181|Kotarou|「ここは小鳥かな」|"I guess Kotori can do that part."
+seen01019:1183|Kotori|「はーい」|"Okay."
+seen01019:1185|Kotori|「えーと、どういう風にやればいいの？」|"Umm... How exactly should I scream?"
+seen01019:1187|Kotarou|「ああ、とにかく恐ろしいものを見たときの悲鳴だ」|"Just scream like you would if you saw something REALLY terrifying."
+seen01019:1189|Kotori|「き…きぃやぁぁぁあぁぁあぁーーーっ！！」|"K...Kyaaaaaaaaaaaaaaaaaa...!!"
+seen01019:1191|Kotori|「こんな感じ？」|"Like that?"
+seen01019:1193|Kotarou|「ふむ、いい感じだが…インパクトが足りない」|"Hmm... Kinda like that, but with more impact."
+seen01019:1195|Kotarou|「『グ…ズ…ギャアアアァム！！』でやってみてくれ」|"Try going 'Urrrgh... Gaaaaaah!'"
+seen01019:1197|Lucia|「最後の『ム』ってなんだ…」|"Is that how you scream when you see a ghost?"
+seen01019:1199|Kotori|「グ…ズ…ギャアアアァム！！」|"Urrrgh... Gaaaaah!"
+seen01019:1201|Kotarou|「オーケー凄まじいインパクトだ。それで行こう」|"Okay, that sounded exactly like I wanted. Let's go with that."
+seen01019:1203|Chihaya|「これで行くんですか…」|"Are you sure...?"
+seen01019:1205|Kotarou|「そして次のカットだが…」|"As for the next cut..."
+seen01019:1207|Kotarou|「ここはあいつに頼むしかないな…」|"I've got no choice but to ask him."
+seen01019:1209|Kotori|「あいつって？」|"Who?"
+seen01019:1210||こいつだ。|Him.
+seen01019:1212|Yoshino|「直々のお呼びかと思えば、何だテメエらは…」|"What's with all the people here?"
+seen01019:1214|Yoshino|「観客か？　オレたちのデュエルは女子供にゃ刺激が強いぜ…血を見たくなきゃ、どこかへ行きな…」|"Are they spectators? Our duel's not something for women and children to watch. You should all go home if you've got a weak stomach."
+seen01019:1215||やる気満々だ。|I love how he's always so motivated.
+seen01019:1217|Kotarou|「よし、じゃあカメラの前を横切りながら『青春ってなんやー！』と叫んでくれ」|"Okay, pass through the shot, shouting 'what is youth?!'"
+seen01019:1219|Yoshino|「ざけんなっ！　んなもん誰が叫ぶかぁっ！」|"PISS OFF! I'll never say anything like that!"
+seen01019:1221|Kotarou|「頼むよ、ここはお前のキャラが必要なんだよ！」|"I beg you! We need you here!"
+seen01019:1223|Yoshino|「なめてんじゃねえ。何が悲しくてテメエらの仲良しごっこに付き合わなきゃいけねえんだ…」|"Stop mocking me! Why should I lower myself to play your stupid children's games?!"
+seen01019:1225|Akane|「仲良しごっことは言い得て妙ね」|"In fact, that's a pretty apt description."
+seen01019:1227|Kotarou|「なんだよ！　カメラの前を横切りながら『青春ってなんやー！』って叫んでくれよ！　好きなだけ殴らせてやるからさ！　蹴ってくれてもかまわねえ！」|"What's your problem?! All you've got to do is say one line! I'll let you hit me as many times as you want if you do that! You can even kick me!"
+seen01019:1229|Yoshino|「気持ちわりいよ！　んなくだらねえ事やらせるのに何そこまで必死になってんだテメエ！」|"What the hell is wrong with you?! Why're you so desperate for this nonsense?!"
+seen01019:1231|Kotarou|「お前がいないと完成しないんだよ」|"It'll never be complete without you."
+seen01019:1233|Yoshino|「興味ねえ」|"I'm not interested."
+seen01019:1235|Sizuru|「キリンさんは帰るのか？」|"Are you leaving, Mr. Giraffe?"
+seen01019:1237|Yoshino|「帰るさ…キリンさんではないが」|"Yes. Though I'm not a giraffe."
+seen01019:1239|Sizuru|「江戸川さんは帰るのか」|"Are you leaving, Mr. Edogawa?"
+seen01019:1241|Yoshino|「帰るさ…てかいつまでひっぱんだテメエ」|"Yes. And just how long are you planning on keeping that up?!"
+seen01019:1243|Sizuru|「ヘクサスは帰ると申すか…」|"Are you leaving, Mr. Stinkingtoe?"
+seen01019:1245|Yoshino|「…くさくねえ…」|"...I don't stink."
+seen01019:1246||呼び名を訂正しておかなかったことを後悔しているようだった。|It seems like he regrets not correcting his name when he had the chance.
+seen01019:1248|Yoshino|「とにかくオレぁ帰る」|"Anyway, I'm going home."
+seen01019:1250|Sizuru|「…じゃあやってくれないのか…」|"...So you won't do it?"
+seen01019:1252|Yoshino|「う…」|"Uh..."
+seen01019:1253||お、こいつ静流に弱そうだぞ。|Oh, it looks like Sizuru might be his weak point.
+seen01019:1255|Kotarou|「静流、参加して欲しいよな？」|"You want him to participate, don't you, Sizuru?"
+seen01019:1257|Sizuru|「………？」|"...?"
+seen01019:1258||状況を把握していないようだったので、耳打ちしてみる。|It doesn't look like she understands what I'm trying to do, so I pull her closer and whisper into her ear.
+seen01019:1260|Kotarou|「協力してくれ。あいつに参加して欲しいって」|"Go along with me. Tell him you want him to participate."
+seen01019:1262|Sizuru|「………」|"......"
+seen01019:1263||おっけ、とサインを出す。|Sizuru gives me an okay sign.
+seen01019:1265|Sizuru|「………？」|"...?"
+seen01019:1266||吉野の元へ向かう。|She walks over to Yoshino.
+seen01019:1268|Yoshino|「な、なんだテメエ…」|"Wh-What do you want?"
+seen01019:1270|Sizuru|「………」|"......"
+seen01019:1271||こっちに戻ってきた。|She returns to me.
+seen01019:1273|Sizuru|「…どうしたものか…」|"I do not know what to say."
+seen01019:1275|Kotarou|「簡単さ。静流の思う様あいつを誘ってくれればいい。あいつの好みそうな手段だとなお良いかもしれないが」|"It's easy. Just be yourself. Try inviting him in a way you think he'd like."
+seen01019:1277|Kotarou|「とりあえずいやーんは禁止だ」|"Just don't use the 'anhh' thing from earlier."
+seen01019:1278||先に潰しておく。寒い結果しか見えないし。|That has a high probability of developing into an awkward disaster, so I rule it out in advance.
+seen01019:1280|Sizuru|「………」|"......"
+seen01019:1281||ちょっぴり不満そう。|Sizuru seems slightly dissatisfied by my suggestion.
+seen01019:1283|Sizuru|「好きそうな手段か…」|"In a way he would like..."
+seen01019:1284||決心すると、吉野のほうへ向かう。|Looks like she's come to a decision. She walks over to Yoshino again.
+seen01019:1286|Yoshino|「んだ…あの野郎に何か入れ知恵されてきたんじゃねえだろうな」|"What? Did that asswipe tell you to do something?"
+seen01019:1287||ぶんぶんと横に首を振る静流。|Sizuru shakes her head.
+seen01019:1289|Sizuru|「………」|"......"
+seen01019:1290||いざ、と構える。|She faces him.
+seen01019:1292|Sizuru|「キミと…」|"You..."
+seen01019:1294|Sizuru|「ボクで…」|"And I..."
+seen01019:1295||ぐ、と拳を前に構え。|She raises her fists.
+seen01019:1297|Sizuru|「デキルヨ！」|"We can do it!"
+seen01019:1299||………。 / 数秒過ぎて。|A few seconds of silence pass.
+seen01019:1301|Kotarou|「どうしよう…意味がわからない…」|"Wh-What? I don't get it."
+seen01019:1303|Lucia|「あれはおそらくケインのモノマネだ」|"I think that was her Kane impression."
+seen01019:1305|Kotarou|「ケイン？　吉野はケイン好きそうか？　てかなんでそんなネタをチョイスするんだ？　やべえ！　どっからツッコんだらいいんだ！？」|"Kane? Sizuru likes Kane? Why'd she go there, of all things? I don't even know how to comment on that!"
+seen01019:1307|Yoshino|「仕方ねえな…」|"I guess I've got no choice."
+seen01019:1309|Kotarou|「引き受けてくれた！？」|"It worked?!"
+seen01019:1311|Yoshino|「で、なんだ…オレは叫びながら走ればいいのか」|"So what was it? You want me to run around screaming?"
+seen01019:1313|Kotarou|「吉野…」|"Yoshino..."
+seen01019:1314||肩をぽんと叩く。|I pat him on the shoulder.
+seen01019:1316|Kotarou|「ありがとう。お前ケイン好きだったんだな」|"Thanks. I didn't know you liked Kane so much."
+seen01019:1318|Yoshino|「何言ってんだてめえ」|"What the hell are you talking about?!"
+seen01019:1320|Kotarou|「俺は別に好きじゃねえが、今度一緒に筋肉しよう！」|"I don't like him that much myself, but let's do muscles sometime together."
+seen01019:1322|Yoshino|「好きとは一言も言ってねえ上に筋肉するってなんだ！　出来ねえだろうがんなもん！」|"I never said I liked anything like that! And what the hell does 'doing muscles' even mean?! You can't do a muscle!"
+seen01019:1324|Sizuru|「デキルヨ！」|"You can do it!"
+seen01019:1326|Yoshino|「ちっ、しょうがねえな」|"Tch... Guess I've got no choice."
+seen01019:1327||吉野：猛獣　静流：獣使い　的な構図が出来上がりつつあった。|Could it be that Sizuru was the beastmaster we needed to get Yoshino under control this whole time?
+seen01019:1329|Kotarou|「というわけで青春ってなんやー！　と叫びながら通り過ぎてくれ」|"Pass through the shot shouting 'what is youth?!'"
+seen01019:1331|Yoshino|「…言いたいことは山ほどあるが、仕方ねえ…」|"There's so many things wrong with this... but I've got no choice."
+seen01019:1333|Kotarou|「はい、じゃあ…スタート！」|"Well then... Let's go!"
+seen01019:1335|Yoshino|「青春ってなんやー」|"What is youth?"
+seen01019:1337|Kotarou|「カット」|"Cut."
+seen01019:1339|Kotarou|「やる気あるのかテメエ」|"Are you even trying, you damn slacker?!"
+seen01019:1341|Yoshino|「…めちゃくちゃふざけたことさせてるやつに、そう真顔で言われるとは非常に不本意なんだが…」|"...I don't know what to say or how to feel when you're trying to make me do something this ridiculous with a straight face."
+seen01019:1343|Kotarou|「うーん、もっとこう…青春の熱さを感じさせるようなものが欲しいんだ」|"Hmm... Look, I want to feel the heat... No, the passion of youth coming from your line!"
+seen01019:1345|Lucia|「…そんなもの、この部には皆無じゃないか？」|"...I don't think there's any of that in this club."
+seen01019:1347|Kotarou|「そこはほら、ＣＭってそういうものだから」|"Well, commercials don't have to reflect reality perfectly."
+seen01019:1349|Kotarou|「はいもう一回…スタート！」|"Okay, let's try it one more time... Action!"
+seen01019:1351|Yoshino|「青春ってなんやー！！」|"What is youth?!"
+seen01019:1353|Kotarou|「ぜんっぜん足りねえ！　もう一回！」|"That's nowhere near good enough! Try again!"
+seen01019:1355|Yoshino|「セェイシュンッテェェーッッ！！！　ナンヤァァアァァーーッ！！！！」|"WHAAAAAAAAAAAAAT IS YOOOOOOOOOOOOUTHHHHH?!?!?!"
+seen01019:1357|Kotarou|「ＯＫ！　バッチリだ」|"Great! That was perfect!"

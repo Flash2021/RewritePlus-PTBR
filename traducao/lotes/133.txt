@@ -1,0 +1,300 @@
+seen02000:1715|Anzai|『うちはそのあたり、のんびりしたものだからさ』|"We're pretty laidback about this kind of thing."
+seen02000:1717|Anzai|『いい記事、期待してるよ』|"I'm expecting a good article from you."
+seen02000:1718||行かないでいいことになった。|I guess I don't have to go after all.
+seen02000:1720|Kotarou|「…待っててもらえばよかったな」|"...I should have made her wait."
+seen02000:1721||小鳥はもう帰ってしまっただろうな。|Kotori is probably already on her way home.
+seen02000:1722||どうするか…|What should I do?
+seen02000:1723||適当に時間を潰すか…。|Might as well kill time with something random.
+seen02000:1724||そういえば、何か見落としてる気がする。|Though... I feel like I'm overlooking something.
+seen02000:1725||何だっけ？|What is it?
+seen02000:1726||思い出せそうで思い出せない。|I try my best to remember, but I can't.
+seen02000:1727||朱音の…|Akane...
+seen02000:1728||朱音絡みの何かなんだが。|It's something about Akane.
+seen02000:1729||しばらくして、やっと思い出す。|After racking my brains for a bit longer, I finally remember.
+seen02000:1730||秘書だ。|The secretary.
+seen02000:1731||朱音の秘書。|Akane's secretary.
+seen02000:1732||学校の教員をしているとかいう話だっけ。|I'm pretty sure I heard she was teaching at our school.
+seen02000:1733||…どの教科だっけ？|...What was her subject, again?
+seen02000:1735|Kotarou|「失礼します、天王寺です」|"Pardon my intrusion. It's Tennouji."
+seen02000:1737|Male Teacher|「おお、天王寺か」|"Ohh, Tennouji."
+seen02000:1739|Male Teacher|「元気か」|"Are you doing all right?"
+seen02000:1741|Female Teacher|「座ってちょうだい。水道水かお湯でも飲む？」|"Please sit down. Would you like tap water or hot water from the kettle?"
+seen02000:1743|Kotarou|「はあ…ども…」|"Huh... Thanks."
+seen02000:1744||なぜかちやほやされる。|Everyone appears very welcoming, for whatever reason.
+seen02000:1746|Kotarou|「なんで水道水かお湯なんですか…」|"What's up with these choices, though? Tap water?"
+seen02000:1748|Male Teacher|「ＰＴＡで問題になって、生徒にコーヒーとかお茶出すのは贈賄だってことになったんだ」|"There were some issues with the PTA. Offering a student tea or coffee has been deemed bribery, so..."
+seen02000:1749||アホの極致だな…。|That's the dumbest thing I've ever heard.
+seen02000:1751|Homeroom Teacher|「あら天王寺君、どうしたんですかぁ？」|"Oh, Tennouji. What are you doing here?"
+seen02000:1753|Kotarou|「いや、ちょっと人を捜していて」|"Ah, I was just looking for someone."
+seen02000:1755|Homeroom Teacher|「神戸さんでしたら、ここにはいませんよ～？」|"Kanbe's not here, though."
+seen02000:1757|Kotarou|「いや、先生を捜しています。パリッとした若い女の先生で、スーツを着た」|"No, I'm looking for a teacher. A sharp-looking young woman, usually dressed in a suit."
+seen02000:1758||職員室を見渡してみても、それらしき人物は見当たらない。|I glance around the staff room, but I don't spot anyone matching that description.
+seen02000:1760|Kotarou|「たぶん新任の方なんじゃないかと思いますが」|"I think she was probably new..."
+seen02000:1762|Homeroom Teacher|「スーツ姿で…新任の女性教諭ですか？」|"A new female teacher in a suit...?"
+seen02000:1764|Female Teacher|「天王寺君、ここ最近は新採用はされてないのよ」|"Um, Tennouji, we haven't hired anyone new for a while now."
+seen02000:1766|Kotarou|「え…でも最近見るようになった方ですよ？」|"Huh...? But I only started seeing her around school recently."
+seen02000:1768|Male Teacher|「あの人じゃないか？　音楽の」|"You think he's talking about her? The music teacher...?"
+seen02000:1770|Homeroom Teacher|「しかし新任ではないですよ」|"She's not new..."
+seen02000:1772|Homeroom Teacher|「たぶん天王寺君がお捜しの方は、音楽の先生だと思います」|"But I think it's our music teacher that you're looking for, Tennouji."
+seen02000:1774|Kotarou|「音楽ですか…わかりました、あたってみます」|"Music? Understood. I'll try checking out her classroom."
+seen02000:1776|Male Teacher|「なんだ天王寺、女教師と禁断の愛か？　ははっ」|"Don't tell me you've been entangled in a forbidden love, Tennouji. Haha!"
+seen02000:1778|Homeroom Teacher|「そうなんですかぁ？　でしたらちょおっと問題ですねぇ」|"Really? If that's the case, then we might have a problem."
+seen02000:1780|Homeroom Teacher|「ワンタッチで停学ですよ～」|"One touch spells suspension."
+seen02000:1782|Male Teacher|「ツータッチ以上では？」|"What about two touches or more, then?"
+seen02000:1784|Homeroom Teacher|「合意であっても謹慎か退学ですよ～」|"Surely house arrest or expulsion, even if there was consent."
+seen02000:1786|Male Teacher|「わはは」|"Wahaha!"
+seen02000:1788|Female Teacher|「あらウフフ」|"Oh, my. Ahaha!"
+seen02000:1789||何言いだすんだこの聖職者どもは…|The hell are they talking about?
+seen02000:1790||先生たちも自分で『はっ、俺たちは生徒の前で何を言ってるんだ？』と気付いたのか、しばし気まずそうな空気が流れた。|The teachers soon realize that wasn't something to joke about in front of a student, and the room descends into an awkward silence.
+seen02000:1792|Kotarou|「ちょっとわからないことがあって…質問したいだけですから」|"There was something I didn't understand, so I wanted to ask for her guidance."
+seen02000:1794|Homeroom Teacher|「おやおや、二年生は音楽の授業はないでしょう？」|"Oh, really? I thought second years didn't have music class."
+seen02000:1796|Kotarou|「ええと、昔の疑問です…」|"Uhh, it's an old thing... from a while back."
+seen02000:1797||ちと苦しいかな。|That's really not the best excuse.
+seen02000:1799|Homeroom Teacher|「そうでしたか」|"I see."
+seen02000:1801|Homeroom Teacher|「天王寺君がお捜しの方は、音楽室にいると思いますよ～」|"I think the person you're looking for is in the music room."
+seen02000:1803|Kotarou|「ありがとうございます」|"Thank you very much."
+seen02000:1806|Homeroom Teacher|「ああ、そういえばあの方は…ああ、行ってしまいました」|"Oh, but now that I think about it, she... Ah, he's gone already."
+seen02000:1808|Female Teacher|「どうかしたの？」|"What were you about to say?"
+seen02000:1810|Homeroom Teacher|「ええ、あの方は確か今週限りで…」|"Um, I think she was quitting this week..."
+seen02000:1812||ちょうど音楽室の前で、その人に会うことができた。|I manage to find her right in front of the classroom.
+seen02000:1814|Kotarou|「あの、すいません！」|"Um, excuse me!"
+seen02000:1816|Secretary|「…ああ」|"...Oh."
+seen02000:1817||音楽の教師だというその人は、事務的に会釈をした。|The alleged music teacher greets me with a businesslike nod.
+seen02000:1819|Kotarou|「千里朱音さんの…秘書の方でしたよね？」|"You were... Senri Akane's secretary, weren't you?"
+seen02000:1821|Secretary|「さあ…」|"Was I...?"
+seen02000:1823|Secretary|「そういう遊びかも知れませんよ」|"It may have been a game we played, yes."
+seen02000:1825|Kotarou|「遊びってこたないでしょ…手先になって人の金ゲットしといて…」|"What do you mean, game? You totally acted as her lackey. You even pilfered my hard-earned money at one point..."
+seen02000:1827|Kotarou|「会長はどこにいったんですか？」|"Where did Prez go?"
+seen02000:1829|Secretary|「さあ…存じません」|"I wouldn't know."
+seen02000:1831|Kotarou|「いや、誤魔化されても困る…」|"Come on, I know you're beating around the bush."
+seen02000:1833|Kotarou|「ぶっちゃけトークを強く希望します」|"I demand a serious conversation here."
+seen02000:1835|Secretary|「大人はぶっちゃけません」|"You shouldn't try to act like an adult at your age."
+seen02000:1837|Kotarou|「関係者だってバレバレじゃないですか」|"I know you're involved! I've seen you!"
+seen02000:1839|Secretary|「大人はぬけぬけと嘘をつくものです」|"Adults can easily lie to each other with a straight face."
+seen02000:1841|Kotarou|「えー…」|"Huh..."
+seen02000:1843|Kotarou|「萎えました」|"I feel sad now."
+seen02000:1845|Secretary|「大人とは、そういうものです」|"That's how adults are."
+seen02000:1847|Secretary|「しかも私は女ですから、本音と建前の強固な二重構造も勘案すべきでしょう」|"And on top of that, I am a woman. You should keep in mind that I am bound to possess a rigid dual structure of my real feelings and a facade to cover them."
+seen02000:1849|Kotarou|「あなたやることはすっごく子供っぽいですけどね…」|"What you're doing right now is really childish, though..."
+seen02000:1851|Kotarou|「会長に連絡取ってくれませんか？」|"Could you contact Prez for me?"
+seen02000:1853|Secretary|「残念ですが、応じかねます」|"Unfortunately, I cannot do that."
+seen02000:1855|Kotarou|「そこをなんとか」|"Please."
+seen02000:1857|Secretary|「無理ぷーです」|"Nope."
+seen02000:1859|Kotarou|「ぷーとか」|"Come on..."
+seen02000:1861|Kotarou|「じゃ…会長はどういう筋の人なんですか？　それくらいはいいでしょう」|"Then... what kind of group did Prez belong to, anyway? You can tell me that much, can't you?"
+seen02000:1863|Secretary|「さっぱりわかりません」|"I have no idea."
+seen02000:1865|Kotarou|「うせやん（訳：それは嘘です）」|"Nowai! (Translation: That's a lie!)"
+seen02000:1867|Secretary|「秘密なんてなーんもありません」|"I have no secrets～ None at all～"
+seen02000:1869|Kotarou|「…あ、そーいうこと言うんですか」|"...Haah. I see."
+seen02000:1871|Kotarou|「じゃバラしちゃおっかな…この街に…魔物がいるってこと」|"Then I might as well spill the beans, too... That this town is full of monsters."
+seen02000:1873|Secretary|「魔物…そのことを…知っていたとは…」|"Monsters... I didn't know you knew that much."
+seen02000:1874||秘書はうろたえた。|The secretary visibly staggers.
+seen02000:1875||弱点と見た俺は、果敢に攻め立てる。|Sensing weakness, I continue my assault.
+seen02000:1877|Kotarou|「なんてったって俺はジャーナリストですからね！」|"I'm a journalist, after all!"
+seen02000:1879|Secretary|「…認めるしかないようですね、魔物の存在を」|"...I suppose I have no choice but to acknowledge their existence now."
+seen02000:1881|Kotarou|「バラされたくなかったら、会長と引き合わせてくださいよ」|"Let me meet with Prez if you don't want me to reveal it to the world."
+seen02000:1883|Secretary|「バラしたらいかがです？」|"Why don't you go ahead?"
+seen02000:1885|Kotarou|「はい？」|"What?"
+seen02000:1886||突然、秘書は強気になった。|The secretary suddenly becomes bold.
+seen02000:1888|Secretary|「別にどうということはありません。女が魔物である、ということくらい」|"What's the big deal? Everyone already knows that women are monsters."
+seen02000:1890|Kotarou|「何言ってるだ」|"What in tarnation are ya talkin' about...?"
+seen02000:1891||訛ってしまった。|I can't suppress my provincial accent.
+seen02000:1893|Secretary|「女という魔物は、男性からすれば謎に満ちた存在なんです」|"Women are mystifying beings no different from monsters, as far as men are concerned."
+seen02000:1895|Kotarou|「そのとぼけ方は有り得ない」|"This is stupid."
+seen02000:1896||俺が言っているのは、黒犬とか緑竜とかの魔物のことだ。|I'm talking about black hounds and the goddamn green dragon.
+seen02000:1898|Secretary|「その年齢で女が魔物であることに気付くとは、なかなか見どころがあります」|"You're quite something, realizing this universal truth at your age."
+seen02000:1900|Kotarou|「…あの…マジで教えてもらえんのですかね？」|"...Um, you're not going to take me seriously, are you?"
+seen02000:1902|Secretary|「はい、マジです」|"Nope."
+seen02000:1904|Kotarou|「うわー…」|"Uwah..."
+seen02000:1905||白々しいどころの騒ぎじゃない。|This is brazen beyond words.
+seen02000:1907|Kotarou|「つ、つきまとってやる！　夜討ち朝駆けで」|"I-I'll follow you around! All day and night!"
+seen02000:1909|Secretary|「ストーキングですか。即通報します」|"You mean you're going to stalk me? I can call the police right now."
+seen02000:1911|Kotarou|「あ、ずる…」|"Nghh... That's so unfair..."
+seen02000:1913|Secretary|「言いましたよ、大人はそういうものだと」|"I told you... That's how adults are."
+seen02000:1915|Secretary|「それに私、今日限りで退職することになっておりますので」|"Besides, I'm quitting today."
+seen02000:1917|Kotarou|「げ…」|"Ugh..."
+seen02000:1918||秘書はにっと笑った。|The secretary gives me a malicious smile.
+seen02000:1919||みんなで一斉にいなくなるのか…|Everyone disappeared at the same time.
+seen02000:1920||どういうことなんだ、これは…|Just what is going on?
+seen02000:1922|Kotarou|「井上ってどうなったんですか…せめてそれだけでも…」|"What happened to Inoue? At least tell me that much..."
+seen02000:1924|Secretary|「井上さんですか。転校するそうですね。精神的に衰弱していたとかで」|"Ms. Inoue? I heard she was changing schools due to mental trauma or something."
+seen02000:1926|Kotarou|「やっぱり知ってるんじゃないですか」|"So you do know about her."
+seen02000:1928|Secretary|「教師ですから当然です」|"I'm a teacher at this school. That's only natural."
+seen02000:1930|Kotarou|「でも音楽の先生でしょ。普通は知らされないんじゃないですか？」|"You're a music teacher. I doubt that kind of information gets relayed to you."
+seen02000:1932|Secretary|「………」|"......"
+seen02000:1934|Kotarou|「転院したって聞きました。連絡もつかないし、携帯も解約されてるそうです。どこに行ったかもわからない」|"I heard she changed hospitals, but I can't contact her. She canceled her phone service. I don't even know where she is."
+seen02000:1936|Kotarou|「ただ、事情を全て知っていて、そこに働きかけのできる人をひとり知ってる。会長だ」|"But I know of one person who could have pulled something like that, and that's Prez."
+seen02000:1938|Kotarou|「井上はたぶん、見ちゃいけないものを見てます。そのことは、会長も察していたはずですよ」|"Inoue probably saw something she shouldn't have, and Prez figured that out."
+seen02000:1940|Kotarou|「…井上の入院は、その会長が手を回したことじゃないですか？」|"...Prez was involved in her hospitalization, wasn't she?"
+seen02000:1942|Secretary|「………」|"......"
+seen02000:1944|Kotarou|「新聞部でその辺の話がすでに出てます。これでいなくなられたら、会長の関与が疑われますよ？」|"There are rumors like that in the Newspaper Club already. And with Prez disappearing pretty much on the same day, it's impossible not to get suspicious, isn't it?"
+seen02000:1946|Kotarou|「秘密を知ったから口封じとか、そういう類の…」|"Like, you had to silence her because she learned something."
+seen02000:1948|Secretary|「さて、どこに秘密があったんでしょうか？　一介の音楽教師にはわかりません」|"Well, I wouldn't know about any secrets. I'm just a music teacher."
+seen02000:1950|Kotarou|「………」|"......"
+seen02000:1951||…駄目か。|...I'm getting nowhere.
+seen02000:1952||失意にうつむいた時、秘書が小さく嘆息した気配がした。|I hear the secretary let out a small sigh as I cast my head down in defeat.
+seen02000:1954|Secretary|「…彼女ならとある女生徒のはからいで、安全な場所に身柄を移されました」|"...She was transferred to a safe place due to the workings of a certain female student."
+seen02000:1955||顔を上げる。|I raise my face.
+seen02000:1957|Kotarou|「それって…！」|"You mean...!"
+seen02000:1958||根掘り葉掘り問いただしたい気持ちを抑える。|I suppress an overwhelming urge to ask for specifics.
+seen02000:1959||…子供の欲求を抑える。|...My childish side.
+seen02000:1961|Secretary|「あなたの言ったことを言い換えただけです」|"I just repeated what you said."
+seen02000:1963|Secretary|「千里さんの手配で病院に入った、そのことだけを表現しているのかも知れません」|"Ms. Senri arranged for the girl to be admitted to the hospital."
+seen02000:1965|Kotarou|「でも転院を含めて会長が手配しているのかも知れない…」|"But it's possible that she arranged her transfer and everything else, as well..."
+seen02000:1967|Secretary|「さて、わかりません。お好きな解釈を」|"Well, I wouldn't know about that. You're free to make your own assumptions."
+seen02000:1969|Secretary|「では私は行きます。もうお会いすることもないでしょうが」|"In any case, I have to go. I don't think we'll meet again."
+seen02000:1971|Kotarou|「あ、ありがとうございます…」|"Th-Thank you very much..."
+seen02000:1973|Secretary|「ご自分の生活を大切にすることです」|"Please treasure your own life."
+seen02000:1975|Kotarou|「はい、そのつもりです」|"Yes! I'm planning to!"
+seen02000:1976||声には我ながら力がこもった。|My voice rings out stronger than I meant it to.
+seen02000:1977||その決意は、とうに済ませている。|I made my mind up a long time ago.
+seen02000:1978||二兎は追わない決意を。|Not to chase after two hares.
+seen02000:1979||秘書は不敵に笑った。|The secretary gives me a bold smile...
+seen02000:1980||そしてきれいな歩き方で、去っていった。|...and walks off with a beautiful gait.
+seen02000:1981||井上は会長の手で、安全なところに移されたんだ。|Akane transferred Inoue to a safe place.
+seen02000:1982||そう確信した。|I'm convinced of that now.
+seen02000:1983||いろいろほっつき歩いていたら、こんな時間だ。|I walked around for so long that it got late.
+seen02000:1984||空腹だった。|I'm hungry.
+seen02000:1986|Kotarou|「何か食うもの…」|"I need to find something to eat..."
+seen02000:1987||冷蔵庫にはネギしかなかった。|There's nothing but onions in my fridge.
+seen02000:1988||今から買い物に行くのも億劫だ。|But going shopping at this hour feels like too much of a pain.
+seen02000:1989||無駄遣いしてないから、生活費にはだいぶ余剰がある。|I've been careful with my money, so I have quite a bit of living expenses saved.
+seen02000:1990||デリバリーのピザを取ることにした。|I decide to order a pizza.
+seen02000:1992|Kotarou|「ミックスピザＭ、あとコケコーラ」|"Medium supreme pizza and a cola."
+seen02000:1993||合計１７５０円也。お高い食事。|It ends up costing 1750 yen. An expensive dinner.
+seen02000:1994||あとで親に文句を言われるだろうが、たまにはいいだろう。|My parents will probably complain about it later, but I can let my hair down once in a while.
+seen02000:1996|Kotarou|「うめぇ」|"It's delicious!"
+seen02000:1997||ここ最近、何を食っても味気なかったが、また食事がうまくなってきた。|I haven't been able to taste anything I've eaten recently, but it seems like my sense of taste has returned.
+seen02000:1998||いいことだ。|That's good.
+seen02000:1999||腹を満たし、風呂に入り、テレビを観た俺は、眠気を覚えて自分の部屋に向かう。|Having filled myself up, I take a bath and then watch TV until I get sleepy and head to my room.
+seen02000:2001|Kotarou|「…」|"......"
+seen02000:2002||部屋の様子が変だった。|There's something off here.
+seen02000:2003||具体的にどうというのはないが、どことなくおかしい。|I don't exactly know what, but there's definitely something wrong.
+seen02000:2004||直感が告げていた。|I feel it.
+seen02000:2005||はじめての感覚ではない。|And it's not the first time this has happened to me.
+seen02000:2007|Kotarou|（一階で寝るか…？）|(Should I sleep downstairs...?)
+seen02000:2008||そんな考えも浮かぶ。|The thought crosses my mind.
+seen02000:2009||実行に移すほどの決意でもない。|But I'm not scared enough to actually act on it.
+seen02000:2010||自宅でなら、マイ布団（とベッド）が一番霊的防御力が高い気がするからだ。|Besides, I feel like one's own bed probably has the best spirit defense parameters anyway.
+seen02000:2011||我ながらわけのわからない理屈だ。|I know that doesn't make any sense.
+seen02000:2012||自分でも意味不明だ。|Not even to me.
+seen02000:2013||でも事実、そう思うのだから仕方ない。|But that's how I feel, and I can't help it.
+seen02000:2015|Kotarou|（俺には式神もいるんだ…）|(And I have shikigami, too...)
+seen02000:2016||自分を叱咤する。|I give myself some encouragement.
+seen02000:2017||さらに俺自身、超能力者じゃないか。|Besides, I have superpowers as well, right?
+seen02000:2018||恐れるものなどあまりない。|There's not much I should be afraid of.
+seen02000:2019||…弱めの野犬程度の相手までなら、ええ、なんとか…。|...I can handle a stray dog... if it isn't too strong.
+seen02000:2020||そんなわけで、断固ベッドで寝ることにした。|And as such, I decide to sleep in my own bed.
+seen02000:2021||寝る前に携帯をチェック。|I check my phone before drifting off.
+seen02000:2022||メールを返信したりするうち、気分が落ち着いてくる。|Replying to text messages always helps me calm down.
+seen02000:2023||最後に小鳥に電話して勇気をゲットすることにした。|I call Kotori to build up some courage.
+seen02000:2025|Kotarou|「小鳥、今から寝るから」|"Kotori, I'm going to sleep."
+seen02000:2027|Kotori|『いい歳しておやすみ報告…』|"Aren't you a little too old to be telling me that...?"
+seen02000:2029|Kotarou|「生きてる人間のエネルギーは、死んだ人間の怨念より強いよな？　な？」|"A living person's energy is stronger than a dead person's grudge, right? Right?"
+seen02000:2031|Kotori|『ホラー映画とかだと、怨霊の方が強いんじゃないの？』|"I think grudges are quite a bit stronger in horror movies, at least."
+seen02000:2033|Kotarou|「ひぃっ」|"EEEK!"
+seen02000:2034||心のゲージがぐっと下がってしまった。|My heart gauge plummets instantly.
+seen02000:2035||このゲージが一定以下になると…出る！（マイルール）|If it hits zero... IT will appear...! (According to my rules)
+seen02000:2037|Kotarou|「そんなことはない！」|"That's not true!"
+seen02000:2039|Kotori|『…夜なのに元気よしこさんだね』|"...You're so full of energy despite it being the middle of the night."
+seen02000:2041|Kotori|『小鳥さんもうねむねむ…切るよぉ？』|"I'm sleepy, so I'm gonna hang up, okay?"
+seen02000:2043|Kotarou|「心温まるイントネーションで羊を数えてくれないか？」|"Could you count sheep for me in a heart-warming voice?"
+seen02000:2044||自己中極まりない要求。|The most selfish request ever.
+seen02000:2046|Kotori|『………』|"......"
+seen02000:2048|Kotori|『オーブ（人魂）が一匹、オーブが二匹…』|"One ghost... Two ghosts..."
+seen02000:2050|Kotarou|「ぷぉっ！？」|"Phwah?!"
+seen02000:2051||耳から携帯をもぎとる。|I pull the phone away from my ear.
+seen02000:2052||電話は切れていた。|The call has ended.
+seen02000:2053||数秒後、メールが来る。|I receive a text a few seconds later.
+seen02000:2055|Kotarou|「小鳥からのメールだ…！」|"It's from Kotori...!"
+seen02000:2056||きっと励ましのメールだ。|It must be something to boost my spirits.
+seen02000:2057||あいつ女神か！？|Is she actually a goddess?!
+seen02000:2058||すぐに開封…|I quickly tap my phone to open it...
+seen02000:2059||件名『ワタシキレイ？』|Title: "Am I beautiful?" 
+seen02000:2061||開封をやめた。|I decide not to open it after all.
+seen02000:2062||添付画像とかファイル名だけでやばいってわかる。|The title and the fact it has an image attached already tell me more than I need to know.
+seen02000:2063||ネットにはイメージ検索しちゃいけない単語群というのがあって、口裂けというのもその一つだ。|There are certain phrases that should never be looked up on the Internet, like "split mouth".
+seen02000:2064||実際に事故などで口が裂けた女の画像や、悪戯目的で合成されたショッキング画像が出てくるのだ。|You'll get a bunch of pictures of people actually having their mouths torn open in accidents, or edited stuff to scare you.
+seen02000:2065||以前、オモシロ半分で検索してひどい目に遭ったことがある。|Curiosity had once gotten the better of me, so I'm speaking from experience.
+seen02000:2067|Kotarou|「うう…」|"Ugh..."
+seen02000:2068||頭ごと布団にくるまる。|I pull the blanket over my head.
+seen02000:2069||もう強引に眠るしかない。|I have no choice but to force myself to sleep.
+seen02000:2071|Kotarou|「………」|"......"
+seen02000:2072||ずるっ|*creep*
+seen02000:2073||…なんだ今の音は？|...What was that?
+seen02000:2074||ずるるっ|*creep* *creep*
+seen02000:2075||這いずる音。|It's the sound of someone crawling.
+seen02000:2076||部屋…|In the room.
+seen02000:2077||部屋の中に…|IN MY ROOM...
+seen02000:2079|Kotarou|「…っ！？」|"...?!"
+seen02000:2080||錯乱しかかる俺。|Panic overwhelms me.
+seen02000:2081||「あばばばば」と叫びながら窓に突っ込んで庭に落ちる準備は、とうにできていた。|I prepare to jump through my window glass and escape through the yard.
+seen02000:2082||這いずるモノの正体を確かめる気など、毫ほども起きない。|I have no inclination to even glance at what's making these sounds.
+seen02000:2083||できるのは布団の中で息を殺すだけ。|All I can do for the time being is play dead under the blanket.
+seen02000:2085|Kotarou|（俺に気づかず外に行け…）|(Please leave without noticing me...)
+seen02000:2086||ずるるっ|*creep* *creep*
+seen02000:2087||願いも虚しく近づいてくる。|But, ignoring my pleas, the sound approaches me.
+seen02000:2088||やがて…|And...
+seen02000:2089||ずるっ…|*creeeep*
+seen02000:2090||部屋の中央あたりで、気配は歩みを止めた。|It stops in the middle of the room.
+seen02000:2091||…冗談じゃない。|...Are you kidding me?
+seen02000:2092||どうしようどうしよう。|What am I supposed to do? What? What?!
+seen02000:2093||どうしようどうしたらどうしてる？|What to do? What to do? What to dooooo?!
+seen02000:2094||みんなどうしてる、こんな時？|What do others do in this kind of situation?
+seen02000:2095||メールください。|Please email me.
+seen02000:2096||宛先はこちら。（瑚太朗は錯乱中です）|My address is... (Kotarou is in a state of panicked confusion)
+seen02000:2097||発送は発表をもってかえさせていただきます。|I'll announce the best submissions.
+seen02000:2099|Kotarou|（助けてくれ…吉野…！）|(Please help me... Yoshino...!)
+seen02000:2100||心中、俺の知る最高の強面にすがる。|I cling to the image of the strongest man I know.
+seen02000:2102|Yoshino|『断る』|"No."
+seen02000:2103||心中、俺の知る最高の強面は拒絶した（現実でもそうだからリアルだ）。|The mental image of the strongest man I know rejects me. (It's very realistic)
+seen02000:2105|Kotarou|（なら癒しの神、小鳥）|(I've got no choice but to rely on the goddess of healing ― Kotori!)
+seen02000:2106||携帯をいじる。小鳥の番号を選ぼうとした。|I fiddle with my phone, trying to select Kotori's number.
+seen02000:2107||間違えて、さっきのスパムメールを開封してしまった。|But my trembling fingers accidentally open the spam text I got earlier instead.
+seen02000:2108||件名『ワタシキレイ？』|Title: "Am I beautiful?" 
+seen02000:2110||予想通り恐怖画像。|It's a horror image, just like I thought.
+seen02000:2112|Kotarou|「…ひぃぃっ」|"...EEEEEK!!"
+seen02000:2113||やべっ声出た！|Crap, I made a sound!
+seen02000:2114||運動部の一年じゃねぇんだから声なんか出さないでいいんだよっ！|I'm not a first year in a sports club! I don't need to shout all the time!
+seen02000:2115||ずるるるっ|*creep* *creep* *creep*
+seen02000:2117|Kotarou|（イッキに寄って来たぁぁぁぁぁっ！）|(IT'S APPROACHING ME!!!)
+seen02000:2118||^|*rustle*
+seen02000:2119||さすっ…|I freeze.
+seen02000:2120||俺は凍り付く。|Something touched my calf.
+seen02000:2121||ふくらはぎに、何か触れた。|Did it... get into my bed...?
+seen02000:2122||布団の中に侵入されたのか？ / この霊的砦に？|In this fortress of anti-spiritual energy?
+seen02000:2123||馬鹿な…|No way...
+seen02000:2124||衛兵は何をしていた？|What are my guards doing?
+seen02000:2125||たれかある！|Anyone!
+seen02000:2126||さすすっ…|*rustle* *rustle*
+seen02000:2127||冷たい感触が首元に上がってくる。|The cold sensation rises to my neck.
+seen02000:2128||そして。|And...
+seen02000:2131|?|「………」|"......"
+seen02000:2132||下品な描写だが、男特有のアレ…その…タマタマちゃんが、キューッと縮こまるのがわかった。|Though it's a vulgar expression, I feel my, well... balls... shrinking.
+seen02000:2133||恐怖が過ぎると、それは痛いほどに萎縮するのだ。|Apparently, they shrink to an almost painful level in the face of true terror.
+seen02000:2134||へー、知らなかった。勉強になります。|I never knew that. I learned something new.
+seen02000:2135||気絶するはずだった。|I should probably faint now.
+seen02000:2136||それは最後の逃げ道だ。|That's my last escape route.
+seen02000:2137||ところが、できない。気絶できなかった。|But... I can't. I can't lose consciousness.
+seen02000:2138||度重なるミステリー体験や魔物との戦闘が、俺を中途半端にタフにしていたのだ！|The many mysterious adventures and fights with monsters have toughened me in the least desirable way possible.
+seen02000:2140|Kotarou|「○×△□＃＄％＆っ！？」|"○×△□＃＄％＆?!"
+seen02000:2141||光の速さでベッドから転がり出る。|I roll out of the bed at the speed of light.
+seen02000:2142||リストブレードを展開。|And deploy my wristblade.
+seen02000:2143||こいつが…対ゴースト有効武器であることを願うばかりだ。|I can only hope it works on ghosts.
+seen02000:2144||ぼてっ|*thud*
+seen02000:2145||かけ布団ごと、そいつがベッドから落ちる。|The monster and my blanket both fall out of bed.
+seen02000:2146||立ちあがる。|It stands up.
+seen02000:2147||布団がずり落ちていく。|The blanket slides off.
+seen02000:2148||薄闇の中、姿があらわになった。|The dim light reveals its appearance.
+seen02000:2149||やはり女…|It's a woman, just like I thought.
+seen02000:2150||少女といってもいいくらいの…|Or rather, it's a girl.
+seen02000:2151||見たことがある。|Actually, I've seen her before.
+seen02000:2153|Kotarou|「おまえ…あの時の…」|"You... I remember you..."
+seen02000:2154||井上を助けに行った時見た、謎の女。|It's the mysterious woman I glimpsed while we were looking for Inoue.
+seen02000:2155||こいつが…今まで俺を苦しめた霊？|Is she the spirit that's been tormenting me all along?
+seen02000:2157|?|「………」|"......"
+seen02000:2158||人の形をしている。|She looks very much like a person.
+seen02000:2159||だけどわかる。|But I can tell.
+seen02000:2160||こいつは人じゃない。|She isn't human.
+seen02000:2161||人の形をしただけの、別の存在だ。|She's a different being that only appears like a member of our race.
+seen02000:2162||ただホラー映画の霊とは、少し印象が異なる感じはした。|However, she doesn't look much like the spirits from horror movies, either.

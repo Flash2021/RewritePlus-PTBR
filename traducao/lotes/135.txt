@@ -1,0 +1,300 @@
+seen02000:2620|Kotori|「式神のかわり」|"Something to replace your shikigami."
+seen02000:2622|Kotarou|「開けていいのかな？」|"Can I open it?"
+seen02000:2624|Kotori|「いいよ」|"Go ahead."
+seen02000:2625||取り出してみると、風変わりな作りが目を引く。|The eccentric design is the first thing that catches my attention.
+seen02000:2626||式神の束が入っているのかと思いきや、木彫細工だ。|I was expecting to find paper, but it's actually wood.
+seen02000:2627||マンモス型の木板。|A wooden slab in the shape of a mammoth.
+seen02000:2628||着色してない木の色は、遠目には動物クッキーのようにも見える。|The shape and color of the raw wood could be mistaken for an animal cookie from a distance.
+seen02000:2630|Kotarou|「…おまえ、マンモス好きだな」|"...You sure love mammoths."
+seen02000:2632|Kotori|「相性がいいから」|"They're a good match for me."
+seen02000:2634|Kotarou|「何のよ…」|"Huh...?"
+seen02000:2636|Kotarou|「これ、効果ってどんくらいありそう？」|"How effective do you think this should be?"
+seen02000:2638|Kotori|「あの式神よりかはあると思う」|"It should be much stronger than the shikigami you had."
+seen02000:2640|Kotori|「身につけた方がいいね」|"Make sure to always have it with you."
+seen02000:2642|Kotarou|「なるほど…そうさせてもらうか」|"I see... I'll do that, then."
+seen02000:2644|Kotarou|「でもよく調べがついたよ。作るところまでやってくれたなんてな」|"But I'm impressed you figured it out so quick, and you even made one."
+seen02000:2646|Kotarou|「サンキュー、小鳥」|"Thanks, Kotori."
+seen02000:2648|Kotori|「どういたしまして」|"You're welcome."
+seen02000:2649||効果があれば御の字だ。|I just hope it's as effective as she says it is.
+seen02000:2651|Kotarou|「なんだか心が軽くなった気がするよ」|"My heart feels lighter already."
+seen02000:2653|Kotori|「幽霊に悩まされることはなくなると思う」|"You won't need to worry about ghosts anymore."
+seen02000:2655|Kotarou|「そうあってくれ…」|"I really hope so..."
+seen02000:2656||お世辞ではなく、本当に効き目が体感できていた。|I'm not just saying that. I can seriously feel its effects already.
+seen02000:2657||日中に感じていた不安が、パッと晴れた気がする。|The anxiety that's been gnawing at me for days is disappearing like magic.
+seen02000:2658||思いこみの効果…プラシーボなんだろうが、お守りの力だと思っておくことにする。|It may just be a placebo effect, but I'm choosing to believe it actually works.
+seen02000:2660|Kotarou|「お礼しないとな」|"I've got to thank you somehow."
+seen02000:2662|Kotori|「ほんと？」|"Really?"
+seen02000:2664|Kotarou|「何がいい？」|"What would you like?"
+seen02000:2666|Kotori|「じゃあね…タウン誌の記事作り、一緒にやりたい」|"Then... I'd like to make an article about this town together."
+seen02000:2668|Kotarou|「おいおい、そんなの全然ＯＫだよ」|"Huh? I mean, sure."
+seen02000:2670|Kotarou|「もともとそんな話だったろ？」|"That's what we were going to do anyway though, isn't it?"
+seen02000:2672|Kotori|「うん。けどひとつお願い」|"Yeah, but I'd just like to ask for one thing."
+seen02000:2674|Kotori|「くれぐれもオカルトは、なしだよ？」|"Nothing occult, okay?"
+seen02000:2676|Kotarou|「あ、ああ…」|"Y-Yeah..."
+seen02000:2677||オカルトは小鳥的にＮＧワードになりつつあるな。|It's like "occult" is starting to become a swear word for her.
+seen02000:2678||基本的には同意見だから、問題はない。|That said, I wholeheartedly agree, so there's no issues on that front.
+seen02000:2679||もう関わるつもりはない。|I'm not planning to get involved anymore.
+seen02000:2680||小鳥のお守りがあれば、それが叶う気がした。|And now that I have Kotori's charm, I feel like I can make that happen.
+seen02000:2682|Kotarou|「大丈夫だ。これからは全力で目を逸らしていくから」|"It's all right. I'll do my best to avert my eyes from everything from now on!"
+seen02000:2684|Kotori|「前向きに後ろ向きだ！」|"I don't know if you're being positive or negative!"
+seen02000:2686|Kotori|「でも、それでお願いね」|"But yeah, I would like that."
+seen02000:2688|Kotarou|「小鳥もやたら拘るんだな」|"You like to tie a man up, don't you?"
+seen02000:2690|Kotori|「…ああいうの、こわいと思った」|"...I was scared back then."
+seen02000:2692|Kotori|「みんなバラバラになっちゃったでしょ？」|"And it made everything fall apart, didn't it?"
+seen02000:2694|Kotori|「瑚太朗君までいなくなっちゃいそうで…」|"I was scared that you would disappear, too."
+seen02000:2695||同じようなことで悩んでいたか。|It seems like she was worried about the same thing I was.
+seen02000:2697|Kotarou|「わかってるよ、もうあの手のことには関わらないから」|"I know. I won't get involved in that kind of thing anymore."
+seen02000:2699|Kotori|「うん。それがええて」|"Yeah. That's good."
+seen02000:2701|Kotori|「遊びの時間は終わっちゃったんだよ、きっとね」|"The time for games has come to an end."
+seen02000:2703|Kotarou|「…そうだな、いや」|"...Yeah."
+seen02000:2705|Kotarou|「本当の遊びの時間は、これからだろ」|"No, the real games start here."
+seen02000:2707|Kotarou|「人生の当たり前の楽しみを、普通に楽しむんだ…これからは」|"I'll enjoy the normal pastimes of the world from now on."
+seen02000:2709|Kotarou|「…できたら、おまえと一緒がいいなぁ」|"...And if possible, together with you."
+seen02000:2710||最後の一言だけは、小鳥の顔を見ながら言うことはできなかった。|I can't bring myself to look at her face as I say that last part.
+seen02000:2712|Kotori|「…あんがと」|"...Thanks."
+seen02000:2713||俯いた小鳥の、耳が赤くなっていたことだけ、横目でかろうじて見た。|I manage to catch a glimpse of Kotori's reddening ears as she looks away.
+seen02000:2714||よし。|All right.
+seen02000:2715||脈アリだぞ。|It looks like I have a chance.
+seen02000:2716||これで脈アリじゃなかったら、なんだっていうんだ。|If this isn't a chance, then I don't know what is.
+seen02000:2717||そうして俺たちは、ふたりで前夜祭を楽しむ。|And so, we enjoy the day before the festival together.
+seen02000:2718||たくさんの食べ物が売られていた。|There's lots of food on sale.
+seen02000:2719||小鳥は珍しく、素直に奢られてくれた。|And Kotori actually lets me treat her, for a change.
+seen02000:2720||だから俺もバンバン奢る。軍資金は十分だ。|Which I do. I have more than enough money saved.
+seen02000:2721||たくさん味わいたいからと、どんな屋台でもひと皿しか頼まなかった。|I want to try as many places as possible, so I never order more than one plate.
+seen02000:2722||ふたりで半分ずつつまむと、いかにもデートという気分になる。|Sharing a single plate feels very much like a date.
+seen02000:2723||けど結局、うまいものは２つ買ってそれぞれ食べることになった。|Whenever we discover something we both like, we snag a portion for both of us.
+seen02000:2724||人通りは激しかったが、それが故の他者への無関心さが、俺たちを個室にいるみたいな親密な空気に浸した。|Though the area is growing more crowded, we enjoy a unique mood between us, no different from being in an isolated room together, probably because neither of us has ever been too interested in other people.
+seen02000:2725||日本の縁日などにはない異国情緒。|An exotic atmosphere that you couldn't experience during a normal Japanese festival.
+seen02000:2726||具現したおとぎ話の趣だ。|It's like I'm living in a fairy tale.
+seen02000:2727||童話の世界で、俺と小鳥は遊び歩く。|Kotori and I play around in this world of fantasy.
+seen02000:2728||不都合なものは何一つ見えない。|There's nothing working against us.
+seen02000:2729||…見えなくなった。|...I can't see anything, anyway.
+seen02000:2730||あのお守りを手にして、何も見えなくなった。嬉しい。|I haven't been able to see anything since I touched that charm. That makes me happy.
+seen02000:2731||ついでに、もうひとつ見ないふりをすることにした。|And I've managed to avert my eyes from another thing, as well.
+seen02000:2732||小鳥が作ったお守りに、本当に効果があるかもという真実…。|The question of whether Kotori's charm is effective or not.
+seen02000:2733||冷静に考えれば、とても奇妙なことなのだ。|When you pause to think, the idea surely sounds ludicrous, but...
+seen02000:2735|Kotori|「あの屋台、民族衣装売ってる。どこの国のだろ？」|"They're selling interesting outfits over there. I wonder which country they're from."
+seen02000:2737|Kotarou|「あれ着て明日からの祭りでコスプレしろってことか…」|"Are you saying you want to cosplay in one of those outfits at the festival tomorrow?"
+seen02000:2739|Kotori|「瑚太朗君、買って？」|"Can you buy one for me, Kotarou?"
+seen02000:2741|Kotarou|「いいだろう」|"Sure."
+seen02000:2743|Kotori|「一着さんまんななせんえんだって。リーズナブル！」|"They say it's 37000 yen for one outfit. That's not too bad!"
+seen02000:2745|Kotarou|「…高ぇよ！」|"...Are you kidding me?!"
+seen02000:2747|Kotori|「本物ってことだぁね」|"I'm sure it means it's the real thing."
+seen02000:2749|Kotarou|「前夜祭だからどこもやりたい放題だな…」|"Everyone's going crazy just because it's the day before the festival."
+seen02000:2751|Kotarou|「世界の名水だって」|"It says this is world-famous water."
+seen02000:2753|Kotarou|「よし飲もう」|"Let's try having a sip."
+seen02000:2755|Water Vendor|「ヘラッシェー」|"HEALTHY!!"
+seen02000:2757|Kotori|「水ください」|"Can I have some water?"
+seen02000:2759|Water Vendor|「いろいろあるよ」|"We have all kinds."
+seen02000:2761|Kotori|「イギリスの鉱泉水、一杯５００円…おいしいけど…さすがに高い…」|"British mineral water... 500 yen per bottle. It tastes good... but that's too expensive."
+seen02000:2763|Kotarou|「こっちはトルコ地下貯水池の水…一杯３００円。普通にうまい」|"This one comes from an underwater pond in Turkey... 300 yen per bottle. It's good."
+seen02000:2765|Kotarou|「おじさん、この０円って水は産地どこ？」|"Mister, where does this 0-yen water come from?"
+seen02000:2767|Water Vendor|「国内水道水」|"The tap."
+seen02000:2769|Kotori|「………」|"......"
+seen02000:2771|Kotarou|「…屋台にオチはいらないと思うんだけど」|"...I don't think that kind of joke merchandise is necessary for a stall."
+seen02000:2773|Water Vendor|「ハンバーガー屋のスマイル的な」|"It's like the free smile you get at hamburger shops."
+seen02000:2775|Kotarou|「射的か？」|"Is this target shooting?"
+seen02000:2777|Kotori|「いや、ちょっと違うみたい…」|"It looks kind of different..."
+seen02000:2779|Kotori|「あけぼの射的だって」|"It says it's primordial target shooting."
+seen02000:2781|Kotarou|「どう違うんだ」|"How's that different?"
+seen02000:2783|Shooting Gallery Man|「５発で３００円。鉄砲じゃなくて吹き矢か弓で当ててもらう」|"It's 300 yen per five shots, but instead of a rifle, you use a blowgun or a bow."
+seen02000:2785|Kotarou|「人類のあけぼのかよ…」|"So that 'primordial' refers to human development, then..."
+seen02000:2787|Shooting Gallery Man|「さあ兄ちゃん、どれで挑むんだい？」|"Well, what do you think, brother? Would ya like a shot?"
+seen02000:2789|Kotarou|「ブーメラン」|"I'll take a boomerang."
+seen02000:2791|Shooting Gallery Man|「あいよ、ブーメランは（死ぬほどうまく使えば）戻ってくるから１発で３００円だ」|"Right up! Boomerangs can return to you (if you put in hundreds of hours of practice), so it's 300 yen for one."
+seen02000:2793|Kotarou|「…用意されてたよ。しかも罠だし」|"...You actually have one. And it's a trap, too."
+seen02000:2795|Kotori|「オッサマの方が一枚上手だったね」|"It seems the old man was one step ahead of you."
+seen02000:2796||楽しい時間が過ぎていく。|The fun times continue.
+seen02000:2797||だがやがて終わりは来る。どんな楽しみにも。|But everything has to come to an end eventually, no matter what it is.
+seen02000:2799|Festival Organizer|「馬車が来まーす！　ご注意くださーい！」|"A carriage is coming! Watch out!"
+seen02000:2801|Kotarou|「おお、小鳥、馬車だぞ」|"Ohh, Kotori! It's a carriage!"
+seen02000:2803|Kotori|「馬車だ馬車だ」|"Yay! It's a carriage!"
+seen02000:2804||歩行者天国になった道路を、４頭立てのバスみたいな大型馬車がやってきた。|A carriage as large as a bus appears on the pedestrian-filled street, dragged by four horses.
+seen02000:2805||花輪で華やかに飾り立てられていた。|It's decorated with floral wreaths.
+seen02000:2807|Passerby|「いい馬体じゃないか、なんて馬なんだい？」|"Those horses are quite something, aren't they?"
+seen02000:2809|Festival Organizer|「馬の名前はそれぞれコウカガクスモッグ、スパムメール、ナリタリコン、ネガティブシンキングでーす」|"Their names are Photochemical Smog, Spam Mail, Narita Divorce, and Negative Thinking."
+seen02000:2811|Kotarou|「馬いじめか」|"What kind of horse bullying is that?"
+seen02000:2813|Kotori|「あははははっ」|"Ahahahaha!"
+seen02000:2815|Festival Organizer|「収穫祭本番でのパレードで活躍しまーす。ご期待くださーい」|"They're going to participate in the Harvest Festival's parade! Make sure you don't miss it!"
+seen02000:2816||馬車は歩道に立ち止まった市民たちの前を、悠然と横切る。|The horses calmly pass the citizens lined up along the edges of the road.
+seen02000:2818|Kotori|「笑ったー、なにあれおもしろーい」|"That totally caught me off guard. What was that? It was so funny!"
+seen02000:2820|Kotarou|「一番最初のやつは風祭市的にいいのか？　ていうか誰がつけたんだ…」|"The first one in particular sounds like something Kazamatsuri would definitely not appreciate. Who named them like that?"
+seen02000:2822|Kotori|「お腹もいっぱいだし、幸せ」|"My belly's completely full, too. I'm in heaven."
+seen02000:2824|Kotarou|「何よりだ。散財の甲斐もあったってもんだ」|"That's good to hear. It was more than worth blowing my savings, then."
+seen02000:2826|Kotori|「うん。来てよかった。いっぱい奢ってもらえた」|"Yeah, I'm glad I came. You treated me to so much stuff."
+seen02000:2828|Kotori|「タダメシ…プライスレス！」|"There's nothing better than a free meal!"
+seen02000:2830|Kotarou|「複雑なニュアンスを含んだ言い回しだ…」|"I'm not sure how to feel about that statement..."
+seen02000:2831||前夜祭もそろそろ峠を越えた。|The pre-festival is slowly coming to a close.
+seen02000:2832||少しずつ人が減っていく。|The crowds slowly disperse.
+seen02000:2834|Broadcast|『こちらは収穫祭実行委員会事務局です。只今をもちまして前夜祭プログラムを終了致します。引き続き会場設営を…』|"This is the Harvest Festival's Executive Committee. We're announcing the end of the pre-festival event. All participants, please begin setting up your venues for..."
+seen02000:2835||そこらに設置されたスピーカーからの放送。|An announcement bursts from some nearby speakers.
+seen02000:2836||人々はいっせいに拍手で応じた。|Everyone starts clapping.
+seen02000:2837||露店や屋台も撤収がはじまり、かわりに設営スタッフが活発に動きはじめる。|The vendors begin dismantling their street stalls and stands, while the construction staff energetically resume their activities.
+seen02000:2838||本番は明日からなのだ。|The real deal starts tomorrow.
+seen02000:2839||俺と小鳥はぼんやりと拍手に参加しながら、今や小さな点になりつつある馬車を惜しげに見守った。|Absentmindedly joining the applause, Kotori and I stare at the receding carriage in the distance with a tinge of regret.
+seen02000:2841|Kotarou|「楽しかったな」|"It was fun."
+seen02000:2843|Kotori|「うん」|"Yeah."
+seen02000:2845|Kotarou|「こういうの、本当にいいな」|"This kind of stuff... is pretty cool."
+seen02000:2847|Kotori|「うん」|"Yeah."
+seen02000:2849|Kotarou|「…デートなのかな、これって？」|"Was this a date...?"
+seen02000:2851|Kotori|「…まあねぇ」|"...I suppose so."
+seen02000:2852||小鳥に目を移した。|I turn to Kotori.
+seen02000:2853||雰囲気がずいぶんと柔らかい。|The mood feels... very tender.
+seen02000:2854||いつもと比べてもそう思う。|Compared to usual, at least.
+seen02000:2855||今なら行けるかも知れない。|I feel like it can work this time.
+seen02000:2856||…押し。|...It just needs a little push.
+seen02000:2857||押しの一手だ。|Just a small one.
+seen02000:2858||親父も俺をクリエイト（下ネタ御免）した夜は、押しの一手だったと語っていた。|My dad said that it all came down to a push... on the night I was conceived, too (sorry).
+seen02000:2859||俺も親父の人生訓に倣うぜ！|And now it's time to put the wisdom of my progenitors to use!
+seen02000:2861|Kotarou|「なあ、小鳥…」|"Kotori..."
+seen02000:2863|Kotori|「ん？」|"Hm?"
+seen02000:2864||顔を近づけていく。|I draw my face to hers.
+seen02000:2865||小鳥の瞳がかすかに見開かれ、次には迷いに潤む。|Kotori's eyes widen, swathed in doubt.
+seen02000:2866||揺れる心がこちらに透けてくる。|I can tell her heart is swaying.
+seen02000:2867||本当に拒む気持ちがあるなら、とうに反応している頃合い。|If she really wants to stop me, now is the time.
+seen02000:2868||行けるか？|Can I do it?
+seen02000:2869||一気に吸いつきたい衝動を必死に抑えた。|I suppress my instinct to jump at her and do it forcefully.
+seen02000:2870||ゆっくりと、驚かせないよう確かめるよう唇を寄せていく…。|I slowly draw my lips toward her, avoiding shocking her so I can confirm her intent...
+seen02000:2871||あとほんの数ミリで触れるという段になって、|But when our lips are only a few millimeters away...
+seen02000:2873|Kotori|「ぁ…」|"Ah..."
+seen02000:2874||顔はわずかに横にずれた。|Kotori slightly turns her face.
+seen02000:2875||…失敗だ。|...I failed.
+seen02000:2876||二度失敗している俺は、たいして動揺することもない。|But I'm not fazed. This is the second time already.
+seen02000:2877||顔を引き戻して、何事もなかったように振る舞うことができた。|I pull my face back, acting as though nothing happened.
+seen02000:2879|Kotarou|「…祭りはもうおしまいだな」|"...The festival's over."
+seen02000:2881|Kotori|「う、うん…」|"Y-Yeah..."
+seen02000:2883|Kotarou|「…明後日から取材、一緒に頑張ろうぜ」|"...Let's do our best interviewing people the day after tomorrow."
+seen02000:2885|Kotori|「明日からじゃなくて？」|"Not tomorrow?"
+seen02000:2887|Kotarou|「小鳥には月曜から手伝ってもらおうと思ってるんだ」|"I was thinking of having you help starting on Monday."
+seen02000:2889|Kotarou|「明日くらいはのんびりしてておくれ」|"You should take some time and relax tomorrow."
+seen02000:2891|Kotori|「そお？　じゃ用事ができたら携帯にかけてきて」|"You sure? In that case, call me if you happen to need me."
+seen02000:2893|Kotarou|「ああ、明日の夜にでも一度連絡をするよ」|"All right. I'll call you tomorrow night."
+seen02000:2895|Kotori|「うん…」|"Okay..."
+seen02000:2897|Kotori|「…ごめんよ」|"...I'm sorry."
+seen02000:2898||小鳥の頭を、裏拳で軽く叩く。|I give Kotori's head a light tap with the back of my hand.
+seen02000:2900|Kotori|「あいた」|"Ouch."
+seen02000:2902|Kotarou|「もう謝らないでいいぞ…男を手玉に取る女」|"You can stop apologizing, you man-eater."
+seen02000:2904|Kotori|「…いけず」|"...Rude."
+seen02000:2905||夜中、俺はごくごくわずかな異変に気付き、目を覚ます。|Sensing a barely perceptible change, I wake up in the middle of the night.
+seen02000:2906||気配が室内にないことにまず安心する。|I let out a sigh of relief, realizing the presence isn't inside my room, at least.
+seen02000:2907||枕元の巾着が、つよい木の匂いを放っていた。|The purse by my pillow is emanating a strong wooden smell.
+seen02000:2908||電気…はつけないでもいいか。|I... probably don't need to turn on the lights.
+seen02000:2909||中身を取り出してみる。|I take the charm out.
+seen02000:2910||マンモス盤の一部が焦げていた。|A part of the mammoth-shaped slab seems to have been burned.
+seen02000:2911||匂いの発生源だろう。|That's where the smell is coming from.
+seen02000:2912||なぜ焦げたのか。|What could have caused this?
+seen02000:2913||強い負荷がかかったからだと考えられた。|It's probably because it was exposed to a strong force.
+seen02000:2914||とはいえ裂けもせず、形をしっかり留めている。|But unlike the shikigami, it didn't fall apart.
+seen02000:2915||式神よりマンモス盤が強力な証だ。|That proves the mammoth is stronger.
+seen02000:2916||ヤツは室内にはいない。|The spirit isn't inside my room.
+seen02000:2917||外だ。|She's outside.
+seen02000:2918||サッシを開き、街灯に照らされた道路のあたりに視線をやる。|I open the latch and look out over the road in the light of the street lamps.
+seen02000:2920|?|「………」|"......"
+seen02000:2921||…立っていた。|...She's standing there.
+seen02000:2922||お守りがあるため近寄れないでいる、と考えられる。|She probably can't get any closer because of my charm.
+seen02000:2923||小鳥の仕事、技ありだ。|It seems like Kotori knew what she was doing after all.
+seen02000:2924||リボン女の顔には、表情というものがない。|The ribbon woman has no expression on her face.
+seen02000:2925||虫の振るまいに喜怒哀楽を見出すことができないのと似ている。|I can't read her any more than I can read the emotions of insects.
+seen02000:2926||やがてリボン女は、森に向かって歩み去った。|Eventually, she turns and walks off into the forest.
+seen02000:2927||立ち入り禁止となってしまった森へ。|The very same place that became forbidden for entry just the other day.
+seen02000:2929|Kotarou|「…ひとまずは防げたか」|"...It seems I managed to stop her for now."
+seen02000:2930||もう二度と来てくれるなと願う。|I wish she'd never come back.
+seen02000:2931||俺に対してどんな執着があり、いかなる目的があったのか…。|I have no idea why she's so obsessed with me or what her goal is.
+seen02000:2932||幽霊ではないのであれば、興味も湧く。|If she's not a ghost, then just who or what is she?
+seen02000:2933||もうオカルトに関わらないと決めてさえいなければ。|But I already decided not to get involved with the occult anymore.
+seen02000:2934||強化してしまった感覚は、どうしたっておまえを捉えてしまう。|My reinforced senses are picking her up, regardless of my will.
+seen02000:2935||だとしても、盲目でいなければならないのだ。|Nonetheless, I have to remain blind to her.
+seen02000:2937|Kotarou|（だからもう来るな…）|(So, don't come again...)
+seen02000:2938||悪いやつではないかも知れない。|She may not be an evil being.
+seen02000:2939||困っているのかも知れない。|Perhaps she's in some sort of trouble.
+seen02000:2940||でももう関与しない。|But I won't get involved.
+seen02000:2941||そうして俺はサッシを閉め、ベッドに戻った。|I latch the window and return to bed.
+seen02000:2942||日曜。俺は早起きだった。|I rise early on Sunday.
+seen02000:2943||スッキリと目覚めた。|I had a good night's sleep.
+seen02000:2944||眠気もなく、疲労もなかった。|I'm neither sleepy nor exhausted in any way.
+seen02000:2945||新たなことをはじめるのに、ふさわしい気分。|It's the perfect condition to start something new.
+seen02000:2947|Kotarou|「ネッフィンでもするか」|"Let's do some nerfing."
+seen02000:2948||ネットサーフィンのことをそう略す人間を、俺以外であまり見たことがない。|I haven't seen many others who abbreviated Internet surfing like that.
+seen02000:2949||小鳥にメールを出す。|To start, I text Kotori.
+seen02000:2950||『件名：朝から』|"Title: Morning"
+seen02000:2951||『早起き成功！|"I managed to get up early! 
+seen02000:2952||ネッフィン楽しいのー、|Nerfing's so much fun! 
+seen02000:2953||ネット界は今日も人々の悲喜こもごもが渦巻いていた。|So much fun (*^_^*)"
+seen02000:2954||^|The emotions of countless people swirl in the whirlwind that is the Internet, as they do every day.
+seen02000:2955||巡回しているサイトをいくつか流し読む。|I check a bunch of sites I usually frequent.
+seen02000:2956||世界中の風変わりなニュースが好みだ。|I like reading unusual news from all over the world.
+seen02000:2957||でかでかと更新されている特集記事を見て、俺はのけぞった。|I lean back, spotting a special feature article.
+seen02000:2958||『未確認生物都市・風祭大特集“風祭未知生物群”』|"The Town of Unidentified Animals: Kazamatsuri"
+seen02000:2959||^|　
+seen02000:2960||　風祭市周辺で新種のＵＭＡ目撃報告が多数寄せられている。|There have been numerous reports of cryptids spotted in the vicinity of this town.
+seen02000:2961||^|　
+seen02000:2962||　元々風祭市はこうしたＵＭＡの棲息が噂されていたが、ここ数週間において件数が劇的に増加している。|Furthermore, the already large number of cryptid-related rumors has spiked in the past few days.
+seen02000:2963||^|　
+seen02000:2964||　しかも従来の報告とは異なり、単なる影や見間違いではない、極めて信憑性の高い情報が多数見受けられるのだ。|Unlike previous reports that usually consisted of shadows and blurry pictures, most of the recent ones have very clear-cut and believable information.
+seen02000:2965||^|　
+seen02000:2966||　同一の情報が、複数のまったく異なる人物から寄せられたケースもある。|There have also been multiple corroborating reports from individuals with no connection to one another.
+seen02000:2967||^|　
+seen02000:2968||　まずはこの写真を見て欲しい。|First, I'd like you to check this picture.
+seen02000:2969||写真１－Ａ：森の中に潜む子象のようなシルエットの生物|Picture 1-A ― A silhouette of a small elephant discovered in the forest
+seen02000:2970||^|　
+seen02000:2971||　一見して、小型の象のように見えるだろうか。しかしよく考えて欲しい。|It looks like an elephant at first glance, but I'd like you to pause and think about it.
+seen02000:2972||^|　
+seen02000:2973||　ここは日本で、しかも動物園などではないのだ。|We're in Japan, and we're not close to any zoos or anything.
+seen02000:2974||^|　
+seen02000:2975||　前方に張りだした巨大な牙にも注目してもらいたい。|I'd like you to pay special attention to the enormous tusks extending from its mouth area.
+seen02000:2976||　体格に比してあまりにも巨大すぎないだろうか？|　
+seen02000:2977||^|Aren't they a little too big for an elephant this size?
+seen02000:2978||　現代の象でもたとえばアフリカ象などは、大きな牙を（略）|　
+seen02000:2979||^|Not even African elephants sport such large tusks.
+seen02000:2980||写真を見た瞬間、机に突っ伏す。|I throw my upper body on the desk when I see the picture.
+seen02000:2982|Kotarou|「撮られてんじゃん…」|"They got him on film..."
+seen02000:2983||どこかの誰かを呪う。|I curse the random photographer whose name I don't know.
+seen02000:2984||目撃例や写真は、他にもある。|There's more sighting reports and pictures, too.
+seen02000:2985||小型マンモス、木人、怪虫…|Small mammoths, wooden people, giant insects...
+seen02000:2986||未確認生物の豊作だ。|It's a whole parade of unidentified mysterious animals.
+seen02000:2987||念のため、他のサイトも見回ってみる。|I try checking other sites, just in case.
+seen02000:2988||予感した通り、基点となった特集サイトは、面白ニュース系サイト界隈でかなりの話題となっていた。|As expected, lots of people are discussing this on the forums of exciting news sites.
+seen02000:2989||掲示板などどこも活発な意見交換がかわされていて、ＵＭＡ捜索隊を出そうなんてノリも多数見受けられた。|There's countless opinions flying around the boards, and a lot of people are volunteering to form cryptid search parties.
+seen02000:2990||怖いのは、その現地来訪だ。|I'm a bit worried about them barging into our town.
+seen02000:2991||とか考えているうちに、また更新されたページが出てきた。|The page updates again while I'm lost in thought.
+seen02000:2992||『風祭マンモス＝コビトマンモスの末裔説』|"Kazamatsuri's mammoth = pygmy mammoth"
+seen02000:2994|Kotarou|「あーもーひでーな…」|"Ah, damn, these guys sure don't pull any punches."
+seen02000:2995||今日から収穫祭がはじまる。|The Harvest Festival begins today.
+seen02000:2996||かなりの騒動に発展しそうな勢いだ。|I can already see it turning into quite the riot.
+seen02000:2997||森が立ち入り禁止になったことは結果オーライに思える。|The government outlawing entering the forest might not have been for the best.
+seen02000:2998||出来過ぎなくらいのタイミングだ。|Though the timing is surely convenient, come to think of it.
+seen02000:3000|Kotarou|「はい、終了ー」|"All right, that's enough."
+seen02000:3001||気にはなったが、ブラウザを閉じた。|I'm still curious, but I close the browser.
+seen02000:3002||俺はもう現実界で生きる。|I've decided to live in the real world.
+seen02000:3003||ＵＭＡとかプラーナとかサイキックとか風水とはオサラバだ。|I have to say my farewells to cryptids, psychic powers, and feng shui.
+seen02000:3004||パソコンの電源を落とし、外出の準備をする。|I shut down my computer and begin preparing to leave.
+seen02000:3005||取材に行くのだ。|I'll go out and interview people.
+seen02000:3006||明日から手伝ってもらう分はデートも兼ねているから、今日はソロ活動で稼ぎに行く。|I'll have some help tomorrow, which will probably make the interviews more like a date, so I figure I should do some serious work while I can.
+seen02000:3007||他のバイト記者と競合しそうにない地味めなイベントはあたりをつけてある。|I've marked down a few small, bland events that I won't have to worry about competing with other reporters over.
+seen02000:3008||人気のあるイベントは、他の者が殺到するだろう。|Popular events will most likely get enough coverage as it stands.
+seen02000:3009||バイト代は記事の人気にかかわらず同額。|And my pay doesn't change based on the event I cover.
+seen02000:3010||ならば俺は、むしろマイナー需要を押さえるつもりだ。|As such, it actually makes more sense to go after minor ones.
+seen02000:3011||小鳥から借りたデジカメもある。|I have the digital camera I borrowed from Kotori.
+seen02000:3012||…使い方、教えてもらってないけど。|...I forgot to ask her how to use it.
+seen02000:3013||準備が整った頃、小鳥から返信があった。|There's a reply waiting from Kotori by the time I'm ready to leave.
+seen02000:3014||『Ｒｅ：朝から』|"Re: Morning"
+seen02000:3015||『ねっふぃんって何？』|"What's nerfing?"
+seen02000:3017|Kotarou|「…ちっ」|"...Tch."
+seen02000:3019|Kotarou|「うーわ…」|"Uwah..."
+seen02000:3020||呆気に取られてしまった。|I can't help feeling overwhelmed.
+seen02000:3021||なんじゃこの人の数は…|What's up with this crowd...?
+seen02000:3022||多すぎる。|It's surely too many people in one place.
+seen02000:3023||車道も歩行者専用になっているのに、駅前は完全に人で埋まっていた。|The road is reserved for pedestrian use today, but even so, the station is completely filled with people.
+seen02000:3024||駅前に設置されたレストランなどのテント類は、どれも満席のようだ。|All the restaurants and tents in the area seem full.
+seen02000:3025||催し物のパビリオンや収穫祭限定のフェアを開催している店舗も、ほとんど入場制限がかかっている。|Most of the pavilions and other establishments offering Harvest Festival fairs and events have lines in front of them.
+seen02000:3026||例年を上回る、凄まじい混雑だ。|I've never seen a crowd this big before, even during previous years.
+seen02000:3027||何枚か写真におさめる。|I take a couple of photos.
+seen02000:3028||他のバイト記者たちも多数動いているはずだが、これじゃまともに取材できるかどうかも怪しい。|A bunch of other part-time reporters should be working in the area right now, but I'm worried whether I'll be able to interview anyone under these conditions.
+seen02000:3029||年々ひどくなっているとは聞いていたけど…。|I heard it was growing worse with every passing year, but...
+seen02000:3030||広場に詰まった群衆は、大海のようだ。|The crowd in the central plaza looks like an ocean.
+seen02000:3031||しかも海流ならぬ人流？|Streams not of water, but of people, spreading in all directions.
+seen02000:3032||幾本もの流れが絡まり合って、迷路と化している。|There are many places where multiple flows intersect, creating a true labyrinth.
+seen02000:3033||一度人混みに入れば、オートでどこかに連れ去られてしまいそうだ。|Once you enter the crowd, you'll automatically get carried to one of the locations.
+seen02000:3035|Kotarou|（テレビゲームの床トラップでこんなんあったな…）|(This is like a floor trap in video games...)
+seen02000:3036||いち早く脱するのがお利口さんだろう。|The sooner you manage to escape, the better.
+seen02000:3037||…と思ったら、駅前から逃れる道はもう人で塞がっていた。|...Or so I thought, but my escape route from the station area is already blocked by other people.

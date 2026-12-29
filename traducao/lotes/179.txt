@@ -1,0 +1,300 @@
+seen03000:10425|Tenjin|「キリマンジャロを甘く見るな。傷付いたクリボイログのようにはいかない」|"Don't expect to be able to hurt Kilimanjaro like Krivoy Rog."
+seen03000:10427|Sakuya|「いいでしょう。早々に片付けて、ちはやさんの元へ向かわねば」|"Very well. I shall take care of you swiftly so I can return to Lady Chihaya's side."
+seen03000:10429|Tenjin|「見くびるな！　キリマンジャロッ！！」|"Don't underestimate me! Kilimanjaro!"
+seen03000:10431|Sakuya|「見くびる？　それはあなただ」|"I'm afraid you are the one who has underestimated me."
+seen03000:10433|Sakuya|「最強とは恥ずかしい二つ名ですが…その由縁をあなたに見せて差し上げましょう…！！」|"The strongest familiar. I admit that nickname makes me blush... but I'll show you how I earned it!"
+seen03000:10435||…対峙する。|...We stare each other down.
+seen03000:10436||今現在、俺の日常を最も脅かす存在。|This is the biggest threat to the return of my ordinary routine.
+seen03000:10438|Midow|「やっぱり、テメエと俺は同じだよ」|"You and I really are the same."
+seen03000:10440|Kotarou|「なに？」|"What?"
+seen03000:10442|Midow|「テメエもそうだろう…テメエが思うもののため戦う」|"You're doing what I'm doing... You fight because you feel like it."
+seen03000:10444|Midow|「テメエの道を塞ぐもんを排除するために戦う！　同じだろうが！！」|"You fight to eliminate everything that stands in your way! There's no difference between us!"
+seen03000:10446|Kotarou|「…お前、何のためにこんなことしてるんだ…？」|"...Why are you doing this?"
+seen03000:10448|Midow|「テメエは目の前で両親が焼き殺されるガキの気持ちがわかるか」|"Do you know what a kid feels like when he sees his parents get burned to death?"
+seen03000:10450|Kotarou|「………」|"......"
+seen03000:10452|Midow|「面白半分に身体を焼かれそれでも生きていくガキの気持ちがわかるか」|"Do you know what a kid feels like when he still clings to life even with half his body covered in burns?"
+seen03000:10454|Midow|「俺はそんなヤツを山ほど見てきた」|"I've seen loads of them."
+seen03000:10456|Midow|「そんなヤツらをさらに虐げるようなヤツさえいた…！」|"And I've seen even more who've had it worse...!"
+seen03000:10458|Midow|「ふん！　テメエだってそうだぜ…！　他人のことなんざどこまでも鈍感になれる！」|"But as for you...! You live your life in blissful ignorance of others!"
+seen03000:10460|Kotarou|「そんなことない…！！」|"That's not true...!"
+seen03000:10462|Midow|「俺がそうだった…一瞬だぜ。裏を返しゃあ誰だってそうだ！」|"I was like that once... but it all changed once the tables were turned!"
+seen03000:10464|Midow|「テメエがどれだけ正義面したところで…その裏にゃあ俺がいるんだよおぉおぉーッ！！」|"You can act righteous all you want... but you're one bad day away from being me!"
+seen03000:10465||ミドウが手をかざすと。|Midow holds out his hand.
+seen03000:10466||床を突き破り、炎が噴出した。|Flames burst from the floor.
+seen03000:10468|Midow|「俺は俺の気にいらねえヤツを全てぶち壊すために戦う！　テメエみてえな何も知らない甘っちょろいヤツらもなぁ！！」|"I fight to kill everyone I hate! Naive idiots like you are on top of the list!"
+seen03000:10470|Midow|「俺はもう殺す側の力を手に入れた…！　俺は俺が殺されるまで、この世界が滅ぶまでぶち壊すことを続ける！！」|"I have the power to kill, now...! I'm going to destroy the world before it can kill me!"
+seen03000:10472|Midow|「それが俺の戦う意味だ！　理想だ！！　全てだ…！！」|"That's why I fight! My ideal! My everything...!"
+seen03000:10473||ゆらり、と火柱から影が揺らめく。|The shadows in the room flicker as the pillar of flame dances about.
+seen03000:10475|Midow|「テメエに鍵はわたさねえ…テメエみたいな甘っちょろいやつにはなぁ！」|"I won't let you have the Key... I won't let a naive moron like you have it!"
+seen03000:10477|Midow|「世界など滅べばいい。そのためにも…」|"If I have to burn the entire world down, then so be it..."
+seen03000:10479|Midow|「テメエはケシズミにして|"Now
+seen03000:10480||^| I'm going to turn you into charcoal!"
+seen03000:10481||やるァーーーッ！！」 / 火球が渦を巻きながら向かってくる。|A fireball spirals toward me.
+seen03000:10483|Kotarou|「………！！」|"...!"
+seen03000:10484||この程度なら軽く回避できる…！！|I can dodge this easily...!
+seen03000:10486|Midow|「ハハハッ！！　逃げ回るか！！」|"Hahaha! Running away?!"
+seen03000:10488|Midow|「どこまで続くかぁぁーーッ！！」|"But how long can you keep it up?!"
+seen03000:10490|Kotarou|「でたらめだ…！！」|"This is absurd...!"
+seen03000:10491||これじゃ近づけない。|I can't get close to him.
+seen03000:10492||…辺りの炎が勢いを増していく。|...And the flames are beginning to spread all around me.
+seen03000:10494||俺とミドウの間に、天井から何かが落下してきた。|Something falls from the ceiling right between me and Midow.
+seen03000:10495||…バスケットゴールだ。|...A basketball hoop.
+seen03000:10496||焼け落ちるまで何分だ…？|How fast is this place burning...?
+seen03000:10498|Kotarou|「………」|"......"
+seen03000:10499||今のうちに、強化を…！|Time to enhance myself...!
+seen03000:10500||全身が強化されてるお陰か、一酸化炭素中毒とかにはならないようだ。|I haven't succumbed to carbon monoxide poisoning, probably because I've strengthened my entire body.
+seen03000:10501||ミドウはあの溶岩の魔物と契約している影響か…この炎の中でも動きに支障はないらしい…。|Midow seems unfazed in the inferno... I guess that's part of his contract with the lava familiar.
+seen03000:10502||となれば、炎がこの体育館を焼き尽くすまでに…！！|It's only a matter of time before the whole auditorium burns down...!
+seen03000:10504|Midow|「もう一度言う！　『お前を殺す！！』　さもなくば『俺を殺せッ！！』」|"I'll say it again! 'Kill me before I kill you!'"
+seen03000:10506|Kotarou|「てめえに指図される言われはねえッ！」|"I don't take orders from you!"
+seen03000:10508|Midow|「ヒャハハハハ！！　|"Hyahaha! 
+seen03000:10509||面白いッ！！」|Funny guy!"
+seen03000:10511|Kotarou|「………！！」|"...!"
+seen03000:10512||避けるしかすべがない…！！|I can't just keep dodging...!
+seen03000:10513||でも何とかして懐に飛び込んで…！！|I need to come up with a real plan...!
+seen03000:10515|Kotarou|（魔物を無力化するしかない…！！）|(I have to weaken his familiar somehow...!)
+seen03000:10516||この火力、直撃食らったら多分その時点で終わりだ。|It's the end for me if any of his fire attacks score a direct hit.
+seen03000:10517||でも、これだってずっと連打し続けられるわけじゃないはず…。|But even he can't attack endlessly...
+seen03000:10519|Kotarou|「途切れた瞬間…！！」|"Wait for a break in his attacks...!"
+seen03000:10520||今だ…！！|Now...!
+seen03000:10522|Midow|「！？」|"...?!"
+seen03000:10523||火柱を横から真っ二つにする。|I cut the flame pillar in half.
+seen03000:10525|Kotarou|「なっ…」|"What...?"
+seen03000:10526||分かれた二つが、それぞれ炎を噴出す。|But each half continues to burn.
+seen03000:10528|Midow|「フォゴは溶岩の魔物！　だがそれだけじゃねえ…！！」|"Fuego is a lava familiar! But that's not all...!"
+seen03000:10530|Midow|「こいつは原生生物のように分裂し個体を増やす！　分断されても再生する！！　つまり一個体としてみた場合ほぼ不死身！！」|"It can multiply itself like a protozoan! Cut it in half, and it regenerates! It's practically immortal!"
+seen03000:10532|Midow|「見せてやろう！！　その様をなぁあぁーーッ！！」|"I'll show you the full extent of its power!"
+seen03000:10534|Kotarou|「！？」|"...?!"
+seen03000:10535||火柱が縮んだと思うと、そこから火球が浮かび上がる。|A fireball emerges from the shrunken pillar.
+seen03000:10537|Midow|「爆ぜろォオォォォォォーーッ！！」|"Explode!"
+seen03000:10538||^|The fireball expands...
+seen03000:10539||火球は一瞬膨張し…。 / 轟音とともに、灼けた飛礫が襲いかかってくる。|Hot rock fragments launch out of it with a roaring sound.
+seen03000:10541|Kotarou|「………！！」|"...!"
+seen03000:10542||避けられない…！！|I can't dodge all of it...!
+seen03000:10543||思わず眼を閉じた。|I reflexively shut my eyes.
+seen03000:10545|Kotarou|「………？」|"...?"
+seen03000:10547|Chihaya|「大丈夫ですか、瑚太朗」|"Are you all right, Kotarou?"
+seen03000:10549|Kotarou|「ちはや！？」|"Chihaya?!"
+seen03000:10551|Chihaya|「あの二人はちゃんと外に逃がしておきましたよ」|"I took the two to safety, as you said."
+seen03000:10553|Kotarou|「それより、お前なんで逃げてないんだよ！」|"But why did you come back?!"
+seen03000:10555|Chihaya|「瑚太朗が心配だったからじゃないですか！」|"Because I'm worried about you!"
+seen03000:10557|Midow|「フン、魔物使いか…」|"Hmph. A summoner..."
+seen03000:10559|Chihaya|「…咲夜を呼びます。こいつ、危な過ぎます」|"...I'll call Sakuya. This man is too dangerous."
+seen03000:10561|Midow|「残念だが、そいつなら今頃テンジンと遊んでる最中だ」|"Unfortunately, he's stuck playing with Tenjin at the moment."
+seen03000:10563|Chihaya|「ええっ」|"What?"
+seen03000:10565|Midow|「表に出ている以上、喚起の法で呼ぶこともできねえだろう…」|"You can't force summon him while he's still out..."
+seen03000:10567|Midow|「てめえらはてめえらで何とかするしかねえってことさ」|"Which means you two are on your own."
+seen03000:10569|Kotarou|「…元々そのつもりだよ」|"...Wouldn't have it any other way."
+seen03000:10571|Kotarou|「ちはや、下がっててくれ」|"Chihaya, stand down."
+seen03000:10573|Chihaya|「は、はい？」|"Wh-What?"
+seen03000:10575|Kotarou|「俺が戦う…！！」|"I'll fight...!"
+seen03000:10576||とはいえ、どうする…？|But how...?
+seen03000:10577||あの魔物を無力化するには、全部を一箇所に集めてまとめて叩かなきゃいけない。|I need to gather that familiar's form in one place if I'm going to attack it.
+seen03000:10578||そんなことは事実上不可能だ。既に何匹かに分かれていてもおかしくはないし、剣やハンマーじゃ致命傷を与えられない。|But that's virtually impossible. A sword or hammer wouldn't fatally wound it with so many pieces flying around.
+seen03000:10580|Kotarou|（俺の能力、使えねぇ…）|(I can't use my powers...)
+seen03000:10581||だとすれば…。|In that case...
+seen03000:10582||本体を叩く。|I'll go after the master.
+seen03000:10584|Kotarou|「………」|"......"
+seen03000:10585||漫画とかじゃ、負けた敵は倒れてるだけでなんも出来なくなってたりするけど…。|Comic books always end with the villain incapacitated but not dead...
+seen03000:10587|Kotarou|（出来るか…そんなの…）|(But is that even possible...?)
+seen03000:10588||魔物使いとはいえ、一応は人間に違いはない。|He's a summoner, but he's still human.
+seen03000:10589||…切り裂いてしまえば出血多量、打撃が強すぎれば内臓破裂。|...A gash would cause a lot of bleeding. An impact would cause internal damage.
+seen03000:10590||殺してしまう。|Either one could kill him.
+seen03000:10591||それ以前に。|I gotta stop before that happens.
+seen03000:10592||魔物が複数になったって事は、隙がそれだけなくなったってことだった。|There aren't many openings with how much his familiar's multiplied.
+seen03000:10593||不意打ちでどうにかするのは、多分難しい。|And it's going to be hard to land a surprise attack.
+seen03000:10595|Kotarou|「…難しいって」|"...So damn hard."
+seen03000:10597|Kotarou|「それっきゃないわけだ…」|"But that's the only way..."
+seen03000:10599|Chihaya|「なんです？」|"What is?"
+seen03000:10601|Kotarou|「張り倒して無力化する」|"We have to incapacitate him somehow."
+seen03000:10603|Kotarou|「…魔物を封印する方法とかねえのか？」|"...Is there any way to seal familiars?"
+seen03000:10605|Chihaya|「そういうことが出来る人はいますけど、私には…」|"There are people who can do that, but I'm not one of them..."
+seen03000:10607|Chihaya|「でも、術者の生命力が弱まれば、自動的に強力な魔物は呼び出せなくなります」|"But if the summoner's life force is weakened enough, he shouldn't be able to maintain his familiar."
+seen03000:10609|Kotarou|「ＯＫ、やるしかねえ」|"Okay, then we'll have to go for that."
+seen03000:10611|Chihaya|「…はい」|"...All right."
+seen03000:10613|Midow|「どうした？　殺しあう気になったか？」|"What's wrong? Finally decided to kill me?"
+seen03000:10615|Kotarou|「てめえみたいな殺人者と一緒にするなよ…」|"Don't lump me in with a murderer like you..."
+seen03000:10617|Kotarou|「てめえを、|"I'll just
+seen03000:10618||はっ倒す！！」| have to beat your ass!"
+seen03000:10620|Midow|「なんだそりゃ…」|"The hell are you on about..."
+seen03000:10622|Midow|「その言い草に腹が立つッ！　殺しゃはええだろうがよぉおぉオォーーッ！！！」|"Cut the bullshit and let's start killing each other!"
+seen03000:10624|Kotarou|「！！」|"...!"
+seen03000:10626|Chihaya|「大丈夫、炎なら少しは防げます！！」|"This will protect you against the flames!"
+seen03000:10627||千切れて飛んで来た包帯の先がうねると、俺の身体に巻きついていく。|The frayed tip of the bandage shoots out and wraps around my body.
+seen03000:10629|Kotarou|「ありがてえ…！！」|"Thanks...!"
+seen03000:10631|Midow|「対火結界か。厄介な…」|"A fire-resistant barrier. That's annoying..."
+seen03000:10633|Midow|「だったらそれごと丸焼きにしてやらああぁァーーーッ！！」|"Guess I'll just have to burn right through it!"
+seen03000:10635|Kotarou|「…！！」|"...!"
+seen03000:10636||これならオーロラで振り切れば耐えられる！！|I can attack him with the Aurora now!
+seen03000:10638|Kotarou|「うりゃあああぁぁーーっ！！」|"Yaaaargh!"
+seen03000:10639||^|I close in swiftly...
+seen03000:10640||間合いを一気に詰め…。 / 棍棒にして、殴り倒すッ！！|Turn the Aurora into a club, and smash him!
+seen03000:10642|Chihaya|「瑚太朗、避けてーッ！！」|"Kotarou, look out!"
+seen03000:10644|Kotarou|「あ？」|"Huh?"
+seen03000:10645||踏み出す足元から…。|Just as I'm about to leap forward...
+seen03000:10647|Kotarou|「うわあぁぁーーっ！？」|"Waaaah!"
+seen03000:10649|Chihaya|「瑚太朗！！」|"Kotarou!"
+seen03000:10650||間一髪、避けきる。|I dodge by a hair's breadth.
+seen03000:10652|Kotarou|「…！！」|"...!"
+seen03000:10653||包帯が一気に焼けて崩れる。|The bandage instantly burns away.
+seen03000:10655|Kotarou|「…こりゃあ」|"...Crap."
+seen03000:10657|Chihaya|「そんな火力には持ちません！！」|"It won't hold against that kind of heat!"
+seen03000:10659|Midow|「ちッ、後ほんの数秒で炭クズだったものを」|"Tsk. You would've turned to ashes there."
+seen03000:10660||…ガスの炎の温度って、１８００℃ほどだと聞いたことがある。|...The heat of a gas fire is 1800 degrees Celsius.
+seen03000:10661||マッチの着火直後が２５００℃。|A matchstick at the instant it's struck is 2500 degrees Celsius.
+seen03000:10663|Kotarou|（…魔物の溶岩だからそれ以上…？）|(I guess this lava familiar's even hotter than that...)
+seen03000:10664||一瞬遅かったら、本当にその時点で炭クズだった…。|I really would've been burnt to cinders if I was a second too late...
+seen03000:10666|Kotarou|「この包帯、一瞬なら耐えられるけど…」|"The bandage is good for a single strike..."
+seen03000:10667||複数回の攻撃受けたら…。|But against a barrage...
+seen03000:10669|Midow|「フォゴの火力を甘く見るな…」|"Don't assume that Fuego's an ordinary fireball..."
+seen03000:10671|Midow|「てめえの能力がどんなものだろうとッ！！　捕らえられればまっ黒焦げだッ！！」|"It doesn't matter what powers you have! I'll turn you into charcoal!"
+seen03000:10673|Kotarou|「く…！！」|"Urgh...!"
+seen03000:10674||一回引くしかない。|I have to fall back.
+seen03000:10676|Kotarou|「飛び道具は…」|"Maybe a projectile..."
+seen03000:10677||オーロラの投槍を作れば…！！|If I turn the Aurora into a javelin...!
+seen03000:10679|Kotarou|「行けッ！！」|"Go!"
+seen03000:10681|Midow|「フン！　そんなもの！！」|"Hah! You think that's going to work?!"
+seen03000:10682||炎でオーロラがかき消される。|The Aurora is engulfed by the flames.
+seen03000:10683||…ダメだ。元が血だからか…火で簡単に焼き尽くされてしまう…。|That didn't work. The blade is originally made of blood, so I guess it's not very flame resistant...
+seen03000:10685|Chihaya|「瑚太朗っ」|"Kotarou!"
+seen03000:10686||また包帯が俺の全身を覆う。|Bandages wrap around my body again.
+seen03000:10688|Kotarou|「…ちはや、これ二重に出来るか！？」|"Chihaya, can you make a double layer of this?!"
+seen03000:10690|Chihaya|「で、出来ますけど…作るのに少し時間が」|"I can... but it's going to take time to set up."
+seen03000:10692|Kotarou|「いっぺんに出来ねえの！？」|"So you can't just make it all at once?!"
+seen03000:10694|Chihaya|「ちょっと間が要るんです！！」|"I need some time!"
+seen03000:10696|Kotarou|「！！」|"...!"
+seen03000:10697||あぶねえ…！！|Oh no...!
+seen03000:10699|Chihaya|「きゃああっ！！」|"Kyaaa!"
+seen03000:10700||ちはやを突き飛ばす。|I lunge at Chihaya.
+seen03000:10702|Kotarou|「あちっ…」|"That was hot..."
+seen03000:10703||また包帯が焼け落ちる。|The bandages are burnt away again.
+seen03000:10705|Kotarou|「ちはやっ！！」|"Chihaya!"
+seen03000:10707|Chihaya|「だ、大丈夫…ちょっとびっくりしただけです」|"I-I'm fine... I'm just a bit rattled."
+seen03000:10709|Midow|「俺の狙いは天王寺瑚太朗、てめえだけだ！！　魔物使いの嬢ちゃんは端でおとなしく見ていろッ！！」|"Tennouji Kotarou is the only one I'm after! Do yourself a favor, Little Miss Summoner, and go cower in a corner!"
+seen03000:10710||やっぱり、強引に突っ込むしかない。|I have to charge in.
+seen03000:10711||炎を突き破れるほどのスピードが要る。|But I'll need enough speed to outrun his flames.
+seen03000:10712||足の強化を…！！|Time to enhance my legs...!
+seen03000:10714|Kotarou|「うわあっ！！」|"Whoa!"
+seen03000:10715||とてもそんな暇がない…。|If only he would give me a break...
+seen03000:10717|Chihaya|「瑚太朗っ」|"Kotarou!"
+seen03000:10718||包帯が巻きつけられる。|Another layer of bandages.
+seen03000:10720|Chihaya|「繋がったままならさっきより強いはずです…！！」|"It should be stronger as long as it's still connected...!"
+seen03000:10722|Kotarou|「そうか…！！」|"Okay...!"
+seen03000:10723||ナイス機転だ、ちはや。|Good thinking, Chihaya.
+seen03000:10724||…一か八か、これに掛けるしかない。|I don't know if this is going to work... but it's our only shot.
+seen03000:10725||今の俺の全力で突っ込むッ！！|I'll have to go in at full force!
+seen03000:10727|Midow|「く…！！」|"Urgh...!"
+seen03000:10729|Kotarou|「うおおおおぉおおぉぉぉーーーッ！！！」|"Uooooh!"
+seen03000:10731|Midow|「……！！」|"...!"
+seen03000:10732||もらった…！！！|Got him...!
+seen03000:10734|Kotarou|「な…」|"What..."
+seen03000:10736|Kotarou|「なんだよ…！！！」|"What the hell is this...?!"
+seen03000:10737||ミドウの前に、ガラスのような盾が…！！|A glass-like shield protects Midow...!
+seen03000:10739|Kotarou|「くっ…」|"Urgh...!"
+seen03000:10740||砕けない…！！|I can't break through...!
+seen03000:10742|Midow|「教えておいてやろう。フォゴは自在に構成成分を操ることが出来る」|"Fuego can shift between different states of matter, you see."
+seen03000:10744|Midow|「溶岩の構成は大半が珪素、体内の熱を放出し組成を組み上げれば」|"Lava is mostly made up of silica. Apply enough heat to it..."
+seen03000:10746|Midow|「ご覧の通り、二酸化珪素が結晶化だ…！！」|"...and it becomes crystallized silicon dioxide...!"
+seen03000:10747||結晶の合間からミドウの手が…！！|Midow reaches his arm through a gap in the crystal...!
+seen03000:10749|Kotarou|「ぐっ！？」|"Urgh!"
+seen03000:10750||首を掴まれる。|He grabs my neck.
+seen03000:10752|Kotarou|「…あ、ぐ…」|"Aaagh..."
+seen03000:10754|Midow|「火焙りだ…！！！」|"Now, burn...!"
+seen03000:10756|Kotarou|「うあああああああぁぁぁあぁぁぁーーーッ！！！」|"Uwaaaaah!"
+seen03000:10758|Chihaya|「瑚太朗ーーーッ！！！」|"Kotarou!"
+seen03000:10761|Firefighter|「どうした、なぜ突入できない！！」|"Why haven't you gone inside?!"
+seen03000:10763|Firefighter|「それが…ドアと言うドアに、変な水晶みたいなのが張り付いていて…！！」|"It's these doors... There's some kind of crystal blocking them!"
+seen03000:10765|Firefighter|「水晶！？　ハンマーとバールを用意しろ！！　とにかくこじ開ける！！」|"Crystals?! Then get the sledgehammer out! Just break through!"
+seen03000:10767|Yoshino|「なにやってんだてめえらああぁーーーッ！！」|"What the hell are you doing?!"
+seen03000:10769|Teacher|「よ、吉野…！！　落ち着け！！」|"Y-Yoshino, calm down!"
+seen03000:10771|Yoshino|「落ち着いてられるかあぁーーッ！！　まだ…中にいんだよッ！！　天王寺に鳳がッ！！」|"How can I calm down?! Tennouji and Ohtori... They're still inside!"
+seen03000:10773|Teacher|「だとしても、お前に何が出来る！！　消防隊に任せておとなしく避難していろ！！」|"Even so, there's nothing you can do! Leave it to the firefighters! We have to evacuate!"
+seen03000:10775|Yoshino|「うるせえ…」|"Shut up..."
+seen03000:10777|Yoshino|「オレはこんな状況前にして、テメエだけおずおず逃げてられるチキンじゃねえんだよ…！！」|"I'm not some coward who's going to run away in a situation like this...!"
+seen03000:10779|Teacher|「待て、吉野！！　どこへ行く！！」|"Yoshino, where are you going?! Get back here!"
+seen03000:10781|Yoshino|「………」|"......"
+seen03000:10783|Nishikujou|「吉野君」|"Yoshino."
+seen03000:10785|Yoshino|「…なんだ、センコーはすっこんでろ」|"...What? Get out of the way."
+seen03000:10787|Nishikujou|「車、使うんでしょ」|"You're going to drive there, aren't you?"
+seen03000:10789|Yoshino|「……！！」|"...!"
+seen03000:10791|Nishikujou|「私の、使っていいわ。ちょーっと特別仕様だから、多分他の車より頑丈なの」|"Use mine. It's slightly modified, so it might prove to be sturdier than most cars."
+seen03000:10793|Yoshino|「…なんだ、あんた…」|"What are you..."
+seen03000:10795|Nishikujou|「気にしてる場合じゃないわよ～。急がなきゃ、火って怖いのよ」|"Don't worry about that right now. You have to hurry before the fire destroys everything."
+seen03000:10797|Yoshino|「…借りるぜ、どいつだ」|"...Show me which one."
+seen03000:10800|Sakuya|「…ちょこまかと、うるさい蚊トンボですね…」|"Quite the troublesome dragonfly..."
+seen03000:10802|Gil|「また飛ばしてくるぞ！！」|"It's swooping in!"
+seen03000:10804|Sakuya|「………」|"......"
+seen03000:10806|Sakuya|「！！」|"...!"
+seen03000:10808|Sakuya|「…く…」|"Urgh..."
+seen03000:10810|Pani|「だ、大丈夫ですの！？」|"A-Are you all right?!"
+seen03000:10812|Sakuya|「ちはやさんの対撃結界ですが…なるほど、これを砕くとは…」|"I see... So it's strong enough to break through Lady Chihaya's barrier..."
+seen03000:10814|Sakuya|「足止め程度にはなるわけです」|"This is providing quite the distraction."
+seen03000:10816|Gil|「どーすんだ！！　次食らったらやべえんじゃねえ！？」|"What now?! You're probably done for if you take another hit!"
+seen03000:10818|Sakuya|「平気です」|"I'll be fine."
+seen03000:10820|Gil|「平気って…」|"Fine...?"
+seen03000:10822|Gil|「おまえ、どう見ても平気じゃねえだろ…！！」|"You are definitely not fine!"
+seen03000:10824|Gil|「やっぱり、おまえの身体、古過ぎんだよ！！」|"I knew it! Your body is far too old!"
+seen03000:10826|Sakuya|「…やはりそう思われますか。いえ、実を言うと自分でも違和感はあったのですが」|"I suspected that's what you would think... although I already had suspicions of my own."
+seen03000:10828|Gil|「わかってて、おまえ…」|"So you knew...?"
+seen03000:10830|Sakuya|「まあ、それはさておき」|"Well, all that aside."
+seen03000:10832|Sakuya|「少しばかり体を張らなければならない相手のようですね…」|"I suppose I must put my body through its paces for once..."
+seen03000:10835|Kotarou|「…！！」|"...!"
+seen03000:10836||生きてる…？|I'm alive...?
+seen03000:10838|Midow|「ちッ、味な真似を」|"Tch. Quite a clever trick."
+seen03000:10839||ミドウの手をむりやり引っぺがして逃げたのは覚えている。|I remember escaping by prying Midow's hand away.
+seen03000:10840||でも、炎は…？|But what about the flames...?
+seen03000:10842|Chihaya|「間に合いましたね…」|"It looks like I made it..."
+seen03000:10844|Kotarou|「………？」|"...?"
+seen03000:10846|Kotarou|「この…！！」|"What...!"
+seen03000:10847||ちはやに向き直る。|I turn to Chihaya.
+seen03000:10849|Chihaya|「………」|"......"
+seen03000:10851|Kotarou|「ちはや、離れろッ！！」|"Chihaya, get away!"
+seen03000:10852||…様子がおかしい。|...She doesn't look too good.
+seen03000:10853||やがて、膝を突いてその場にへたり込む。|She's already on her knees.
+seen03000:10855|Kotarou|「………！！」|"...!"
+seen03000:10857|Chihaya|「ちょっと…手持ちのを使ってしまったので…」|"I had to use... what was available..."
+seen03000:10859|Chihaya|「結界、ないときついですね…」|"It's pretty rough without a barrier..."
+seen03000:10861|Kotarou|「あいつ…！！」|"That girl...!"
+seen03000:10862||手持ちのって、自分を守ってたのを使ったのか…？|What was available? Did she use the one that was protecting her...?
+seen03000:10863||ちはやは怪力やら能力やらは使えても、基本的に常人の身体のままだ。|Despite her ferocious strength and abilities, Chihaya is mostly an ordinary human.
+seen03000:10864||…こんな状況には長く耐えられない。|...She won't last in these conditions for long.
+seen03000:10866|Chihaya|「平気です、ちょっとすぐ戻します…から…」|"I'm fine. It'll be up again soon..."
+seen03000:10868|Kotarou|「！！」|"...!"
+seen03000:10870|Midow|「どうした…嬢ちゃんにはこの修羅場も限界か…！！」|"I guess the girl can't last very long in this hell...!"
+seen03000:10871||このままじゃ巻き込まれる…！！|She's going to get dragged into this...!
+seen03000:10873|Kotarou|「くそっ！！」|"Dammit!"
+seen03000:10874||炎をかいくぐり、ちはやの元へ駆け寄る。|I slip past the flames and rush to Chihaya's side.
+seen03000:10876|Kotarou|「大丈夫かっ」|"Are you okay?"
+seen03000:10878|Chihaya|「へ、平気ですってば…！！」|"I-I said I'll be fine...!"
+seen03000:10880|Kotarou|「くっ」|"Urgh."
+seen03000:10881||ちはやを抱きかかえ、離れる。|I carry Chihaya and flee.
+seen03000:10883|Kotarou|（このままじゃやられる…）|(We're gonna get killed like this...)
+seen03000:10884||ミドウ本体を叩かなきゃ、他に手はない。|The only way out is to attack Midow himself.
+seen03000:10885||…けど、炎をかいくぐった上、あの水晶を砕く方法は…？|But is there any way of breaking through the crystal while avoiding the flames...?
+seen03000:10887|Kotarou|（あれ、クリボイログよりはマシかもしれないけど…）|(I don't think it's as hard as Krivoy Rog...)
+seen03000:10889|Kotarou|（多分、同じ位には堅い…）|(At worst, they might be equal...)
+seen03000:10890||強化じゃ追いつかない。|I can't keep up even if I enhance myself.
+seen03000:10891||けど、今のままじゃ弾き返されちまう…。|But my attacks will bounce off if I remain the same...
+seen03000:10892||何か、現状のまま威力を上げる方法を考えなきゃ…。|I have to figure out a way to increase my damage under the current circumstances...
+seen03000:10893||クリボイログのときみたいに…。|Just like when I fought Krivoy Rog...
+seen03000:10895|Kotarou|「………」|"......"
+seen03000:10896||弾き返される。|My attacks will be reflected.
+seen03000:10897||…クリボイログのときみたいに？|...Like when I fought Krivoy Rog?
+seen03000:10898||あった。|There is a way.
+seen03000:10899||でも…。|But...
+seen03000:10901|Kotarou|「ちはや、普通の防御の包帯と耐火の包帯って同時に出せるか？」|"Chihaya, can you activate both your defensive and fireproof bandages at the same time?"
+seen03000:10903|Chihaya|「無理ですって…」|"I can't..."
+seen03000:10905|Chihaya|「私を守ってる分使っても、違う種類を同時には…」|"Even if I use the one that's on me, I can't use a different type at the same time..."
+seen03000:10907|Kotarou|「そうか…」|"I see..."
+seen03000:10908||ダメだ。|There goes that.
+seen03000:10909||砕く方法が見つかっても、今度は炎にやられる…。|Even if I can break through, the flames will burn me before I get there...
+seen03000:10911|Kotarou|「くそ…」|"Dammit..."
+seen03000:10912||方法は、もう一つ思いついてる。|I can think of one other way.
+seen03000:10913||ただ、強化してる時間が…。|But I'll need time to enhance myself...
+seen03000:10915|Midow|「この状況でまだまだやる気か？」|"You insist on fighting under these conditions?"
+seen03000:10917|Midow|「やはりテメエと俺は同じだなぁ…！！」|"We really are the same...!"
+seen03000:10919|Kotarou|「…何がだよッ」|"...Care to elaborate?"
+seen03000:10921|Midow|「俺は俺の思う様、テメエはテメエの思う様戦うッ！！」|"I fight because I want to, just as you fight because you want to!"
+seen03000:10923|Midow|「それもくだらねえ命の張り方をしてなあッ！！」|"We're both insanely stubborn about our stupid lives!"
+seen03000:10925|Midow|「テメエだって十分ぶっ壊れてるよぉおぉぉぉーーッ！！」|"Now I know you're as crazy as me!"
+seen03000:10927|Chihaya|「さっきから…！！」|"You're wrong...!"

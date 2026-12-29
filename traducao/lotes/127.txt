@@ -1,0 +1,300 @@
+seen01310:376|Akane|「ちょっとむせてしまっただけだわ」|"I just choked on it a little! That's all."
+seen01310:378|Kotarou|「まったく…にしても安倍君の芸、けっこうすごいなー」|"Good grief... Geez, your trick is pretty awesome, Abe."
+seen01310:380|Abe|「恐縮です」|"Thank you very much."
+seen01310:382|Abe|「歩かせることもできますよ」|"I can make it walk, too."
+seen01310:383||人形は頼りない足取りではあったが、ちゃんと自力で歩いてみせた。|The mannequin takes a few wobbly steps forward.
+seen01310:384||でもそこまでだった。|But that's about the full extent of it.
+seen01310:385||ぱた、と倒れて、もう動かなくなった。|It falls and stops moving.
+seen01310:387|Abe|「…すいません、限界です」|"...I'm sorry. This is about as much as I can do."
+seen01310:389|Kotarou|「演目は終了か。もっと見たい気もするけど」|"Oh, it's over already? I would have liked to see more."
+seen01310:391|Abe|「ダンスくらいできたらお金取れるんでしょうけど…はは」|"I could probably make money from this if I could make it dance or something, but..."
+seen01310:393|Abe|「これやると、めっちゃ疲れて…」|"It really exhausts me..."
+seen01310:395|Kotarou|「それ、タネ知りたいなぁ」|"What's the trick to this, anyway?"
+seen01310:397|Abe|「それが自分でもわからなくて…」|"I don't know myself..."
+seen01310:399|Kotarou|「会長は今の芸、どう見ます？　彼はどんくらいまで芸能界に羽ばたけますかね？」|"What's your opinion on this performance, Prez? How far do you think he could go as a performance artist?"
+seen01310:401|Akane|「…ああ、そうね…その仕組みは…たぶん…空気抵抗、いいえ…レイノルズ数を計算に入れれば、説明は可能よ」|"...A-Ahh, yes... I think this has something to do with... air resistance... No, you can probably explain this if you use Reynolds number... I think."
+seen01310:403|Kotarou|「なんすかそれ」|"What's that?"
+seen01310:405|Akane|「そういうのがあるのよ」|"Something that explains all of this."
+seen01310:407|Kotarou|「だって安倍君。良かったじゃん」|"Did you hear that, Abe?"
+seen01310:409|Abe|「はい、勉強になりました」|"Yes, thank you very much for telling me."
+seen01310:411|Abe|「やっぱりオカ研さんはすごいですね！　僕、感動しました！」|"I knew I could trust the Occult Research Society to figure this out for me! You're amazing!"
+seen01310:413|Kotarou|「おだてるなよ…ストラップもってく？　式神シールも余ってるけど」|"Haha, you're making me blush. Would you like a strap as a souvenir? We've got some extra shikigami seals, too."
+seen01310:415|Kotarou|「調子こきまろで一万枚も刷っちゃってさ。生徒数より多いことにあとで気付いたという」|"I got a bit ahead of myself and printed ten thousand of them. I only realized that was more than the number of students in this school later."
+seen01310:417|Abe|「はい、ください！　友達に自慢します！」|"Oh, thank you very much! My friends will be so jealous!"
+seen01310:419|Kotarou|「…君はなかなか見所がある」|"...I think you have talent."
+seen01310:421|Akane|「友達に…自慢は…しない方がいいわね…」|"I wouldn't... brag about it to friends... if I were... you..."
+seen01310:423|Abe|「ええ、なぜです？」|"Huh? Why?"
+seen01310:425|Akane|「そ、それは…いろいろと、大騒ぎになったりすると、大変でしょうから」|"I-I mean... It'd be bad if word spread and it got blown out of proportion..."
+seen01310:427|Kotarou|「ならんでしょ。人形がちょっと歩くだけじゃ、芸能界は制覇できませんって」|"That wouldn't happen. All he can do is make a mannequin walk for a few seconds. That won't get him far in the harsh world of entertainment."
+seen01310:429|Akane|「…安倍君は、何かどこかの団体に通っていたりするの？」|"...Do you belong to some kind of organization, Abe?"
+seen01310:431|Abe|「いいえ、どこにも」|"No. not really."
+seen01310:433|Akane|「人形以外は操れて？」|"Can you control anything besides dolls?"
+seen01310:435|Abe|「…いいえ、試したことはありますけど、こいつだけです」|"...No. I tried, but it only seems to work with this guy."
+seen01310:437|Akane|「そう…」|"I see..."
+seen01310:438||安堵したように背もたれに身を沈めた。|Akane leans against her chair in a palpable display of relief.
+seen01310:440|Kotarou|「会長、さっきからいったい何を気にしてんですか？」|"You're not acting like yourself, Prez."
+seen01310:442|Akane|「…それは」|"That's..."
+seen01310:444|Kotarou|「それは？」|"Hm?"
+seen01310:446|Akane|「レイリー数を利用した人形操作術は、最新の軍事機密と関わりが深いこともなくはないと妄想されるため、身の危険が迫っているからよ」|"Using the Rayleigh number to control dolls might be something I heard was being used in testing for military use lately, and, uh... I thought we might all be in danger if word got out."
+seen01310:448|Kotarou|「レイリーじゃなくてレイノルズ数でしょ？」|"I thought you said it was Reynolds number."
+seen01310:450|Akane|「…ぐぬぅ」|"...Gngh."
+seen01310:451||ぐぬぅが出た。|I've never heard her make that sound before.
+seen01310:452||これぞ会長が真に追いつめられている証拠。|This is definitely proof that Akane is finally feeling cornered for once.
+seen01310:453||追いつめられている理由がわからないが…|...Although I can't quite figure out the reason for her sudden loss of confidence.
+seen01310:455|Akane|「…く、黒い服の男たち…だっけ？　が来るのよ…」|"M-Men in black... suits? Will show up... and..."
+seen01310:457|Kotarou|「ＭＩＢ？　マジッスカ！？」|"You mean the MIB?! Seriously?!"
+seen01310:459|Kotarou|「安倍君、このドールテクニックは人に見せない方がよかろう！」|"Abe! It might be a good idea to keep your doll technique hidden from others!"
+seen01310:461|Abe|「え？　どうしていきなり、そんな紳士顔で言うんですか…」|"Eh? Why are you saying that to me with such a grim face?"
+seen01310:463|Kotarou|「メンインブラック…黒い服の男たちは、政府が隠蔽したがっている情報を守る秘密組織なんだ」|"The Men in Black are a secret organization that works to conceal the government's darkest secrets."
+seen01310:465|Kotarou|「軍事機密が関わってるとなれば…最悪、消される」|"You might get erased if they suspect you of leaking military secrets."
+seen01310:467|Abe|「え…そんな？　僕はこれを偶然できただけなのに」|"Wh-What? B-But I just happened to be able to do this out of sheer coincidence."
+seen01310:469|Kotarou|「黒服を舐めるな！　そんなの関係ない！」|"Don't underestimate the MIB! They won't care!"
+seen01310:471|Kotarou|「レッドラム！」|"Redrum!"
+seen01310:473|Abe|「そ、それは？」|"Wh-What's that?"
+seen01310:475|Kotarou|「さかさから読むとＭＵＲＤＥＲ…」|"It becomes MURDER if you read it backwards."
+seen01310:477|Kotarou|「殺人鬼って意味さ！」|"It means you're going to die!!"
+seen01310:479|Abe|「ひえええっ」|"Yeeek!!"
+seen01310:481|Abe|「秘密にします！」|"I won't tell anyone!"
+seen01310:482||こうして少年を、政府の魔の手から守ることができた。|And so, I manage to save a young man from the evils of the government.
+seen01310:484|Akane|「…おまえ、ある意味、才能あるわ」|"...You're talented, in a certain sense of the word."
+seen01310:486|Kotarou|「え、どんな？」|"Huh? Talented at what?"
+seen01310:488|Akane|「お調子者も役に立つことがあるのね…」|"I suppose those overly easily influenced can sometimes be useful in their own right."
+seen01310:490|Kotarou|「あんたは本当に失敬だ！」|"Rude!!"
+seen01315:1|Kotarou|「ぐわぁっ！　何にもネタがねー！」|"Guh! There's nothing!"
+seen01315:3|Akane|「では今日は探索はなしね」|"Guess there isn't going to be an investigation today."
+seen01315:5|Kotarou|（真面目にネタ探ししておけばよかった…）|(I should've looked for clues more seriously.)
+seen01315:6||『七不思議の１　異次元への入り口』|Wonder #1, Entrance to the Alternate World!
+seen01315:7||『七不思議の２　あかずの扉』|Wonder #2, Unopenable Door
+seen01315:8||『七不思議の３　ベートーベンの謎』|Wonder #3, Beethoven's Secret
+seen01315:9||『七不思議の４　トイレの花子さん』|Wonder #4, Ms. Hanako of the Toilet
+seen01315:10||『七不思議の６　理科室で歩くアレ…？』|Wonder #6, Something Moving in the Lab!
+seen01315:11||『七不思議の７　あかいひと』|Wonder #7, Red Man
+seen01315:12||『七不思議の８　？？？』|Wonder #8, ???
+seen01315:14|Kotarou|「異次元への入り口が校内にあるって件です」|"I'd like to consider the possibility of there being an entrance to an alternate dimension within the school grounds."
+seen01315:16|Akane|「ああ、あの有名な錯覚」|"Ah, that famous hallucination."
+seen01315:18|Kotarou|「錯覚ではない…」|"It's not a hallucination."
+seen01315:20|Kotarou|「そいつをこれから調べに行きましょう」|"Let's go investigate it now."
+seen01315:22|Akane|「はあ…めんどうくさいわね。３０分で終わらせてちょうだい」|"Haah... It sounds like such a pain in the neck. I'll go if we can finish in thirty minutes."
+seen01315:24|Kotarou|「………」|"......"
+seen01315:26|Kotarou|「………そんな馬鹿な」|"...How can this be?!"
+seen01315:27||俺は会長を連れて、校内を探索した。|I investigate the school grounds with Akane.
+seen01315:28||だが異次元空間に迷い込むことはできなかった。|However, we fail to wander into an alternate dimension of any kind.
+seen01315:30|Akane|「あと２５分」|"Twenty-five more minutes."
+seen01315:31||朱音は携帯のタイムウォッチ機能で時間をはかっていた。|Akane is monitoring the time with her phone's stopwatch.
+seen01315:32||本当に３０分で帰るつもりか。|She's really planning to call it quits after exactly thirty minutes.
+seen01315:34|Kotarou|「くそ、俺は異次元に行ける男のはず…」|"Dammit, I thought I was the man with the power to travel through dimensions..."
+seen01315:35||ダストシュートをあけて叫ぶ。|I open the garbage chute and bellow loudly.
+seen01315:37|Kotarou|「開け、異次元門！」|"Open up, gates to an alternate dimension!"
+seen01315:39|Akane|「あと２４分」|"Twenty-four more minutes."
+seen01315:41|Kotarou|「くうぅ…」|"Khh..."
+seen01315:43|Kotarou|「…ん？」|"...Hm?"
+seen01315:44||ダストシュートの奥のところに、写真を見つけた。|Looks like there's a picture in the garbage chute.
+seen01315:45||四隅をテープで貼り付けてある。|It's attached to the fourth floor wall with duct tape.
+seen01315:46||普通ではまず暗くて見えない位置だ。|Normally, it wouldn't be visible in the darkness.
+seen01315:47||おそらく、昼間でも…|Even during the day.
+seen01315:48||俺はまあ、夜間視力は良い方だ。|But my eyes are somewhat special.
+seen01315:49||手を伸ばして取ってみる。|I reach out and snatch it.
+seen01315:50||写真は…森を上空から撮影したものだった。|The picture shows the sky above a forest.
+seen01315:52|Akane|「市の外に広がってる森ね。山側から撮っているようだけれど…」|"That's the forest outside of town. It seems that whoever took the picture was coming back from the mountains."
+seen01315:53||裏返して、ぎょっとした。|I check the other side of the picture and freeze.
+seen01315:54||『見つけたね。これで呪いは君に移るよ』|"So you found it. The curse now falls onto you."
+seen01315:56|Kotarou|「…な、なんだよこれ。よせよ…」|"...Wh-What is this? Stop kidding around."
+seen01315:57||本気で怖かった。|I'm seriously getting spooked.
+seen01315:58||ただの森が写っているだけの写真…|The picture only shows a forest, but...
+seen01315:59||だけどどこか不気味なイメージが漂う。|There's something creepy about it.
+seen01315:60||どこかに霊でもいないかと探してみるが、直接的におそろしいものは写っていない。|I scan the picture again, looking for any sort of ghost-like image, but I don't find anything.
+seen01315:62|Kotarou|「七不思議、呪いの怪写真！」|"It's one of the seven wonders, the cursed picture!"
+seen01315:64|Akane|「書き換わってるじゃないの」|"Is it me, or has the name changed?"
+seen01315:65||裏側のすみっこに、さらに別の書き込み群を見つけた。|I find another inscription along the corner of the picture.
+seen01315:66||病的に小さな字…執念を感じるほどに。|The letters are impossibly small... It almost feels obsessive.
+seen01315:67||『撮影場所発見、南東の断崖中程。１９８８年１１月１１日』|"I discovered the location of the photograph: the southeastern cliff; November 11, 1988."
+seen01315:68||短い文章だが、追いつめられたような怯えを感じた。|The fear emanating from this short inscription is palpable.
+seen01315:69||念仏や呪文のようなものも書き込まれている。|A bunch of prayers and spells follow it.
+seen01315:71|Kotarou|「どうもこの持ち主、自分で撮影した写真じゃないみたい」|"It doesn't look like this person took the picture themselves."
+seen01315:73|Kotarou|「嫌な写真を手に入れただけなら、焼き払うなりお祓いすりゃいいのに」|"I wonder why they didn't just burn it or get an exorcism or something."
+seen01315:75|Akane|「…焼くのは恐ろしいし、お祓いも断られた」|"...They might have been too scared to burn it, and maybe the priest refused."
+seen01315:77|Kotarou|「そんな時、俺なら…」|"If that happened to me, I'd..."
+seen01315:78||写真は単体ではおかしなところはない。|The picture itself looks perfectly normal.
+seen01315:79||ほとんどの霊能力者も、問題なしと判断するだろう。|Even most psychics probably wouldn't spare it a second glance.
+seen01315:80||でも本人はそれが信じられない。|However, this person couldn't bring themselves to believe it.
+seen01315:81||そしてこう考える。|They probably thought something like this...
+seen01315:82||『呪いが強すぎて、誰にも対処できないのだ』|"The curse is so strong that even professionals can't handle it."
+seen01315:83||霊的に見捨てられたような気分になる…|They'd think they were totally abandoned.
+seen01315:84||精神が病み、追いつめられていく…|And they'd eventually wear down mentally...
+seen01315:85||そして…誰かに感染させれば助かるのではないかと考える。|Finally, they might come up with an idea to transfer the curse to someone else.
+seen01315:87|Akane|「確かに呪いというものの多くは、術者のもとに帰ってきたり、別の誰かに向かうといった、憑依の性質があるとされているわね」|"Indeed. It's a common alleged trait of curses to return to the spellcaster or possess others through some medium."
+seen01315:89|Kotarou|「ホラーでその手のは多いですよ」|"You see that in horror movies a lot."
+seen01315:91|Akane|「手っ取り早いのは手紙などで送りつけることだけど、それでは相手に凄みが伝わらない」|"The fastest way to do it would be to send it to someone through a letter, but that would lack in impact."
+seen01315:93|Akane|「それでは繋がりが弱い、とも考えられる。より強力な霊的ラインが必要」|"Most would assume that'd be too weak to work and look for a stronger psychic connection."
+seen01315:95|Akane|「そこで、あえて高度な隠し方をすることで、より強力な呪的接続を期待した…という線はおいかが？」|"For example, hiding it so well that only those most susceptible to the curse would be attracted and stumble on it."
+seen01315:97|Kotarou|「…勘弁してください」|"...Give me a break."
+seen01315:99|Kotarou|「でもこの写真、おかしいところなんてないんだけどなぁ」|"I don't even see anything wrong with this picture."
+seen01315:101|Akane|「ただの森の写真ね。ヒントは場所だけ」|"It looks like a simple image of a forest. The only hint is the location."
+seen01315:103|Kotarou|「今から行くのはさすがに非現実的だな」|"It's a bit too late to try and go there immediately."
+seen01315:105|Kotarou|「これは解析不能に回しますか」|"I'll file this as 'impossible to investigate' for now."
+seen01315:107|Akane|「ちょっと、それだと私がポイントを取られるということになるじゃない」|"Wait, what? Wouldn't that mean that I'd lose the bet on this?"
+seen01315:109|Akane|「だめよ。だめだめよ。科学で説明よ」|"No. I can't allow it. We have to explain this with science."
+seen01315:111|Kotarou|「ちっ…」|"Tch..."
+seen01315:113|Akane|「調べさせるわ」|"I'll have it investigated thoroughly."
+seen01315:115|Kotarou|「今からどうやって」|"At this hour?"
+seen01315:116||会長は端末で写真を取り込み、どこかに送信した。|Akane snaps a picture of the image and sends it somewhere.
+seen01315:118|Akane|「今から言う場所を至急調べてちょうだい」|"Investigate the designated area immediately."
+seen01315:119||そして電話で追加の指示を出す。|She continues barking orders at someone on the other end of the line.
+seen01315:120||数分後、会長のもとに電話がかかってきた。|A few minutes after she hangs up, her phone rings again.
+seen01315:122|Akane|「…捜索隊に速攻で確認させてみたところ」|"...I had my team investigate it."
+seen01315:124|Kotarou|「その手際の方がありえないんだけど…」|"I'm creeped out by how capable you can be when you need something."
+seen01315:126|Akane|「この写真の撮影場所、切り立った高い崖の真ん中にある、人ひとりが座れる程度のでっぱりかららしいわ」|"This picture has been taken from the mid-point foothold of a steep cliff that only has enough space for a single person to sit."
+seen01315:128|Akane|「他に撮影の足場となるポイントはないそうよ」|"There are no other areas nearby that it could have been taken from."
+seen01315:130|Kotarou|「で、おかしいところというのは？」|"Well, is there anything strange about it?"
+seen01315:132|Akane|「垂直に近い絶壁は高さが数百メートルあり、足場はその中程にある…」|"The cliff is about two hundred meters tall, and this vantage point is around the middle of it."
+seen01315:134|Akane|「壁面は渇いていて崩れやすく、フリークライムはもとより、登山家でも移動は困難だそうよ」|"Its surface is dry and prone to collapsing, so even experienced mountain climbers would have trouble with it."
+seen01315:136|Akane|「要するに縦方向の孤島、そこに立つための方法がない場所ということね」|"In other words, it's like a solitary island up in the sky; you can't get to it through any logical means."
+seen01315:138|Kotarou|「………」|"......"
+seen01315:140|Kotarou|「人が行けない場所から撮影された写真？」|"So this picture was taken from a place no person could go to?"
+seen01315:141||なるほど、言われてみれば不気味だ。|The picture has suddenly become a lot creepier.
+seen01315:142||心霊写真と思いこむ者がいたのも理解できる。|I can understand how someone would think it was possessed.
+seen01315:143||でも、おかしいところもある。|But, then again...
+seen01315:145|Kotarou|「ならそこに立った人は、どこにも移動できないじゃないですか」|"The person that was standing there would have been totally stuck!"
+seen01315:147|Kotarou|「写真だけが学校に存在するのは矛盾ですよ」|"It doesn't make sense that this picture somehow made it to our school."
+seen01315:148||１９８８年ならカメラ付き携帯だってないはずだ。|They didn't even have phones with cameras back in 1988.
+seen01315:150|Akane|「本人はね。でも写真だけなら不可能ではないわよ」|"The person themselves may not have moved, but that doesn't mean this picture couldn't have been found."
+seen01315:152|Kotarou|「どうすんですか」|"What do you mean?"
+seen01315:154|Akane|「カメラを落とせば良いじゃない」|"They could have dropped the camera down."
+seen01315:156|Kotarou|「…なる」|"...I see."
+seen01315:158|Kotarou|「待ってください。そもそも、その人はでっぱりにどうやって移動したんですか？」|"Wait a second. How did the person move there to take the picture in the first place, then?"
+seen01315:160|Kotarou|「その同じ方法で帰ればいいんだ」|"They could have used the same path to get back."
+seen01315:162|Akane|「…一方通行の移動をしてしまった、とか」|"...They might've just gone one way."
+seen01315:164|Kotarou|「そうか！」|"I see!"
+seen01315:165||キュピーンと来た。|I have a revelation.
+seen01315:167|Kotarou|「異次元トンネルを抜けて！」|"They used a transdimensional tunnel!"
+seen01315:169|Akane|「あほたんちん」|"Nincompoop."
+seen01315:171|Kotarou|「創作罵倒はやめてください」|"Please stop insulting me the moment I say something."
+seen01315:173|Kotarou|「…他に一方通行の移動方法なんてありません」|"...There's no other explanation."
+seen01315:175|Akane|「崖の上から撮影しようとして、足を滑らせたという線はいかが？」|"How about the possibility of them slipping the moment they tried to take a picture from the top of the cliff?"
+seen01315:177|Akane|「運良く、あるいは運悪く、即死することなく足場に落下した…」|"Luckily... or perhaps unluckily... they might have landed on the foothold."
+seen01315:179|Kotarou|「………怖」|"...That's terrifying."
+seen01315:180||垂直に近い絶壁を転がり落ちて、なんとか出っ張りに受け止められて助かる。|You fall from a steep cliff, and you luckily manage to save yourself by latching onto a random foothold.
+seen01315:181||しかし骨折に全身打撲、無傷でも登るも下るもできない場所。|However, your bones are broken, and your body is covered in countless bruises. You're unable to climb up or down in that state.
+seen01315:182||それは…絶望そのものだ。|The sensation one must feel in that kind of situation would be despair in its purest form.
+seen01315:183||よく思いつくなと思う。|Akane certainly has a morbid imagination.
+seen01315:185|Kotarou|「でもその状況だと、写真なんてどうでもいいんじゃないかなぁ」|"I wonder if anyone would take a photo in that kind of situation, though."
+seen01315:187|Akane|「でも誰かが落としたカメラから写真を現像してくれて、撮影場所の不自然さにも気付いてくれれば、助かる可能性はあるわよ」|"Perhaps they hoped for someone to find the camera, develop the film, realize how strange it was, and ultimately find them."
+seen01315:189|Kotarou|「それは…すごく低い見積もりだ…」|"That... sounds like a pretty desperate plan."
+seen01315:190||鬱蒼とした森にあるカメラを誰かがひろう。|Someone would have to find the camera in the middle of an uninhabited forest.
+seen01315:191||現像する。|Then, they'd have to develop it.
+seen01315:192||フィルムの中には、居場所を知らせるための様々なショットもあったろうが、なにぶん高度からの落下。|Even if the photographer took several shots to help identify their location, the camera would have to survive a long fall.
+seen01315:193||何枚現像できるかは運頼み。|Having any of the film develop properly would totally be up to luck.
+seen01315:194||いや、この一枚だけしか現像できなかったのかも。|Perhaps this is the only picture that made it.
+seen01315:195||乏しい希望だということは誰にでもわかる。|Anyone could see that would be grasping at straws, at best.
+seen01315:196||それでも…すがらないといけない…|But... you have to do something, even in a desperate situation like that.
+seen01315:198|Kotarou|「いやな話になってきた…」|"I'm not sure how to feel about this story now."
+seen01315:200|Kotarou|「ねえ、この写真にビビってた人、撮影場所を発見してますよね」|"Um, the person who was terrified by this picture discovered where it was taken as well, right?"
+seen01315:202|Kotarou|「なのに、ありえない、心霊写真だって判断した理由は何でしょう？」|"Why do you think they assumed it was related to the supernatural?"
+seen01315:204|Kotarou|「下からのアングルでは人影は見えないでしょうけど、上の崖からは見えるはずですよ」|"You wouldn't see a person from below, but you surely would from the top of the cliff."
+seen01315:206|Akane|「見えなかったんじゃない？　角度の問題などで」|"Maybe you can't see the foothold from above due to the angle."
+seen01315:208|Kotarou|「…ふむ」|"...Hmm."
+seen01315:209||でっぱりに撮影者を見つけることができない。|You couldn't spot the photographer on the foothold.
+seen01315:210||絶望した犠牲者は飛び降り自殺をした…しかしそれなら、下側に死体は残る。|If they jumped down and killed themselves in desperation, someone would have found the body below.
+seen01315:211||それも見つからなければ、不審な出来事と感じるのも無理はない。|But if they didn't, then you could hardly blame one for assuming the supernatural was at work here.
+seen01315:212||誰かが森でカメラを拾った。|Someone picked up the camera in the middle of the forest.
+seen01315:213||現像した。|...And developed the film.
+seen01315:214||出回った写真が、前の持ち主（たぶんうちの学校のＯＢ）に霊的恐怖を与え…|The photograph traded hands, eventually terrifying the most recent owner (most likely a graduate of our school).
+seen01315:216|Kotarou|（そういう熱心さって、オカ研の先輩かもなぁ…）|(From the passion in that inscription, I wouldn't be surprised to learn they used to belong to the ORS...)
+seen01315:217||その辺に詳しそうなヤツへ電話をかける。|I decide to call someone who might be knowledgeable about things like this.
+seen01315:219|Kotarou|「井上よ、一分で調べてくれ」|"Inoue, drop what you're doing and look something up for me."
+seen01315:220||怒られた。とても怒られた。無理もない、夜遅くだ。|She's pissed. Furious, even. I can't blame her, though. After all, I'm calling in the middle of the night.
+seen01315:221||だがヤツも剛の…いや業の者。|However, she's a professional.
+seen01315:222||業が深いのである。|She values the integrity of her work more than that of her body.
+seen01315:223||しかし、事情を説明すると、一分で調べてくれた。|As soon as I explain the situation, she hops right on it.
+seen01315:225|Kotarou|「…１９８２年に、市内のホテルに宿泊したカメラマンが、そのまま失踪してるって話があるそうです」|"...There seems to be a story about a photographer staying in our town going missing in 1982."
+seen01315:227|Kotarou|「結局見つからず、すでに死亡扱いになってるって」|"They never found a body and presumed him dead."
+seen01315:229|Kotarou|「ただこの人物が撮影者かどうか、断定材料はないですけどね」|"There's not enough information to tell whether it's the same person we're talking about, though."
+seen01315:231|Akane|「捜索隊に再確認させたところ、やはりでっぱり上に死体は存在しないそうよ」|"I had my investigation team look it up, and there doesn't seem to be a body on the foothold in question."
+seen01315:233|Kotarou|「それ…どうやって調べてるの…？」|"How... did they manage that?"
+seen01315:234||そっちも負けず劣らずミステリーだ。|That's almost as mysterious as the incident itself.
+seen01315:236|Akane|「消えた死体の謎…これは少々厄介ね」|"The body disappearing is quite a mystery. This might be a tough one."
+seen01315:238|Kotarou|「！！」|"...!!"
+seen01315:239||またキュピーンと来た。|I've just had another revelation.
+seen01315:241|Kotarou|「見えた。答えは…異次元空間にロスト！」|"Got it! The answer is... that it was lost in an alternate dimension!"
+seen01315:243|Akane|「異次元は甘え。もっとリアルに考えて」|"You're using that as a convenient excuse. Think more realistically."
+seen01315:245|Kotarou|「説明不可能です。ゆえに超常」|"It's impossible to explain, hence it's a supernatural phenomenon."
+seen01315:247|Kotarou|「異次元説を否定したいなら、死体を発見してください！」|"Find a body if you want to refute my alternate dimension theory!"
+seen01315:249|Akane|「なんですって？」|"What did you just say?"
+seen01315:250||しまったという顔をしていた。|A hint of anxiety crosses her face.
+seen01315:251||不幸話への不謹慎な好奇心が、朱音のおっぱいを滅ぼすのだと思った。|Our inconsiderate curiosity towards a sad story might have brought me a step closer to Akane's boobs.
+seen01315:253|Kotarou|「さあ、どうです？」|"Well?"
+seen01315:255|Akane|「ぐ、ぐぬ…やむを得ないようね」|"Gngh... I've got no choice."
+seen01315:257|Akane|「全権力開放！」|"I'm unleashing all of my influence!"
+seen01315:258||全身から波動を放ちながら、朱音は民間業者のヘリを呼んだ！|Emanating waves of power, Akane summons a private helicopter!
+seen01315:259||バラバラバラバラ！|*whirl* *whirl* *whirl*
+seen01315:261|Kotarou|「おおおお…」|"Ohhh..."
+seen01315:262||それに乗って森に移動した。|We board it and continue to the forest.
+seen01315:263||ヘリはサーチライトと暗視装置をはじめとする最新夜間飛行システムを搭載した、夜間救助用のものだ。|The helicopter turns out to be an actual rescue helicopter, equipped with search lights and night-vision technology.
+seen01315:264||管制なしで、複雑な地形を捜索できる最新型だという。|It's a new model specialized for discovering people in difficult terrain.
+seen01315:266|Helicopter Pilot|「朱音様、遺体を発見しました！」|"Ms. Akane. We found the body!"
+seen01315:268|Akane|「大儀である」|"You did well."
+seen01315:270|Helicopter Pilot|「これより警察立ち会いのもと、ご遺体の引き上げ作業を開始します！」|"We'll rendezvous with the police and hand it over immediately!"
+seen01315:272|Kotarou|「おおおおおお…っ」|"Ohhhhh...!"
+seen01315:273||最新のシステムで、作業は３分で終わった。|It only took three minutes or so.
+seen01315:275|Kotarou|「あーりーえーねー！」|"Impossible!"
+seen01315:276||ちらっと目にしたそれは、立派な白骨死体だった。|I only caught a glimpse, but it's definitely an old decomposed body.
+seen01315:277||警察はひとしらべして、さっさと運搬してしまった。|The police collect it from us right away.
+seen01315:278||で、なんだかんだといろいろあって…|One thing follows another, and...
+seen01315:279||バラバラバラバラ…|*whirl* *whirl* *whirl*
+seen01315:280||校庭におろされた。|We end up getting transported back to school.
+seen01315:282|Akane|「教えてもらった話によると」|"According to what they told me..."
+seen01315:283||携帯であちこち連絡していた会長が、やっと通話を終えて話しかけてきた。|Akane, having spent all of the trip on her phone, finally hangs up and addresses me.
+seen01315:285|Akane|「遺体が見えなかったのは、壁際の土中になかば埋没していたからだそうよ」|"The reason they couldn't find the body was because it was mostly buried in the cliff's wall."
+seen01315:287|Kotarou|「状況がわかりませんね」|"I don't understand."
+seen01315:289|Akane|「指先が関節ひとつ分、短くなっていたんですって。いやぁね」|"Apparently, the fingertips were missing, down to the first joint. It's quite awful."
+seen01315:291|Kotarou|「？？？」|"...???"
+seen01315:293|Akane|「だから、掘ったのよ。手で」|"He tried to dig himself out. With his hands."
+seen01315:295|Kotarou|「………指がすり減るまで？」|"...Until he scraped off his fingers?"
+seen01315:297|Akane|「カメラを捨てて救助を待っていたが、来なかった」|"He dropped the camera, but no matter how long he waited, rescue never came."
+seen01315:299|Akane|「そのうち恐怖と空腹と苦痛に耐えかね、斜め下に穴を掘っていけば少しでも地上に近づけると考えたのでしょうね」|"Eventually, unable to fight back fear, starvation, and pain, he probably thought he could get closer to the ground by digging a hole diagonally downward."
+seen01315:301|Akane|「むごたらしい話だこと」|"Quite a grotesque story, don't you think?"
+seen01315:303|Kotarou|「怖ぇぇぇぇっ！」|"Ugh...!"
+seen01315:304||体が隠れるくらいは掘り進めたということだ。|He dug so far that his body pretty much disappeared into the wall.
+seen01315:305||すさまじい執念。|Talk about tenacity.
+seen01315:306||そんな行動に駆り立てる精神状態を考えると、身震いがする。|I shiver, trying to imagine how he must've felt.
+seen01315:307||ああ、こんなことでショックを受けてるだなんて、スタンドでバイなミー…|Ah, I'm not even connected to this case, and it's still rattling me...
+seen01315:309|Akane|「消えた死体は異次元ではなく執念。よろしくて？」|"It wasn't an alternate dimension, but instead, human tenacity that hid the body. Okay?"
+seen01315:311|Kotarou|「…異論ないっす…」|"...I won't try to refute you."
+seen01315:313|Akane|「あと警察から捜査協力費を５万ぶんどってきたわ。山分けでいいわね」|"I also received 50,000 yen compensation from the police for our cooperation. We can share."
+seen01315:315|Kotarou|「金まで発生させちゃって…」|"You even profited from it too, huh..."
+seen01315:317|Akane|「あら、いらないの？」|"Oh, you don't want it?"
+seen01315:319|Kotarou|「いります！」|"I do!"
+seen01315:321|Kotarou|（…ああ俺…なんだか知らないが、金をひっつかんでいる…みっともねぇぇ）|(...Ugh, I'm being swayed by money. Talk about pathetic.)
+seen01315:322||七不思議を調査しようとして、見知らぬ誰かに呪われかけ、死体を見つけ、金を握らされる。|I tried to investigate one of the seven wonders, but instead, I almost ended up cursed, found a body, and got paid.
+seen01315:323||これこそ一種の異次元体験ではないかと思えた。|In a sense, this experience itself feels like something from an alternate reality.
+seen01315:324||朱音の携帯がアラームを発した。|Akane's phone alarm suddenly rings.
+seen01315:326|Akane|「あら、ちょうど３０分経ったのね。キリが良いこと」|"Oh, thirty minutes have passed. Perfect timing."
+seen01315:328|Kotarou|「………そんな馬鹿な」|"...How can this be?!"
+seen01315:329||あかずの扉…|An unopenable door...
+seen01315:330||開けるととんでもない災厄に見舞われるという、呪いの扉だ。|The cursed gates that cause misfortune to befall you if you try prying them open.
+seen01315:331||それは校内のどこかにあるとされ、一説によると大戦中多くの人が生き埋めになった防空壕に繋がっているとか。|Supposedly, it's somewhere in our school, and it's believed to lead to an old air-raid shelter where countless people ended up buried alive during the war.
+seen01315:333|Kotarou|「扉の場所も、その時々で変わるそうです」|"It looks like its precise location changes depending on the time, though."
+seen01315:335|Kotarou|「だからどの扉があかずの扉かは、そのときになってみないとわからない…」|"As such, you never know which of the doors it could be."
+seen01315:337|Akane|「扉を開けてしまったらどうなるの？」|"What happens if you open it?"
+seen01315:339|Kotarou|「…なかなか開かないとされてますが、もし開いてしまったら…」|"Well, they say it's impossible, but if you do manage to pry it open..."
+seen01315:341|Kotarou|「出口のない部屋に閉じこめられ、二度と出られなくなると」|"You'll end up trapped in a room with no exit and perish."
+seen01315:343|Kotarou|「ただしそれは男だけで、女は平気なんだそうです」|"Ah, but it only works on men, apparently. Women are safe from this."
+seen01315:345|Akane|「ふうん。どういう事件が、そういう伝説に変化したのかしら」|"Hmm. I wonder what kind of incident led to a rumor like that."
+seen01315:347|Kotarou|「単純に、閉じこめられた生徒がいたとか」|"Maybe there was a student that managed to get themselves locked in?"
+seen01315:349|Akane|「そうね。開かず、というのは内側からも開かない、という意味なのかも」|"Indeed. Perhaps 'unopenable' denotes the door's condition from the inside."
+seen01315:351|Akane|「でもそんな事件が起きたなんて聞いたことないわね」|"I've never heard of an incident like that, though."
+seen01315:353|Kotarou|「記録に残ってないだけだったりして…」|"Maybe it was never recorded."
+seen01315:355|Kotarou|「つまり、生き埋めになったまま未発見」|"In other words... the body was never discovered."
+seen01315:357|Akane|「なら誰がその伝説を残したのかしらね」|"If that was the case, then who was left to spread the urban legend?"
+seen01315:359|Kotarou|「なんとなく伝わって…」|"It, uh, just appeared by itself...?"
+seen01315:361|Akane|「馬鹿馬鹿しい」|"That's stupid."
+seen01315:363|Akane|「あかずの扉は停電中の自動ドア」|"The unopenable door is actually an automatic door during a blackout."
+seen01315:365|Kotarou|「今まで聞いた中で最強ランクの暴論だ」|"Wow. Out of all the times you've told me off, this one feels the most forceful."
+seen01315:367|Kotarou|「この伝説を調べるためには、とにかく扉を開けて開けて開けまくる他ないっす」|"In any case, we've got no choice but to open all the doors we come across to test this legend."
+seen01315:368||こうして俺たちは、深夜の校舎でオープン・ザ・ドアーしまくった。|And so, we spend most of the night opening doors in the school building.
+seen01315:369||鍵は会長の政治魔法で入手。|Akane obtained all the relevant keys through her political magic.
+seen01315:370||警備員も会長の政治魔法でお休みしてもらった。|Her magic also gave the security guards some convenient time off.
+seen01315:371||権力者様最高と思うひとときだ。|This is one of those times when I wish I was born into an influential family.
+seen01315:372||だが…|However...
+seen01315:374|Kotarou|「…校舎内の扉は、これでだいたい全部か」|"...I think that's pretty much every door in this building."
+seen01315:375||予想できたことだが、そう簡単に怪奇現象には出会えない。|I expected as much, but I guess it's not that easy to run into a supernatural phenomenon.

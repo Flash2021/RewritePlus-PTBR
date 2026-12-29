@@ -1,0 +1,300 @@
+seen01006:299||顔を覗き込むと、ちょっと赤面する。|She blushes as I continue to stare at her.
+seen01006:300||さっきのは照れ隠しでしょうか。|Maybe that earlier line was an attempt to conceal her embarrassment.
+seen01006:301||考えが読めるようで読めない。|Sometimes I feel like I can read her perfectly, but other times, she's a total enigma.
+seen01006:303|Kotarou|「なんだかよくわからんが…こういうときは罰則とかがあるんじゃないか？」|"I don't really get what you're trying to do, but for a foul, there's usually some sort of penalty involved."
+seen01006:305|Sizuru|「ばっそく」|"Penalty..."
+seen01006:307|Kotarou|「ああ、罰則だ。スピード違反で減点とか、校則違反で掃除当番とか」|"Yep. Like how you've got to pay a fine for going over the speed limit, or when you end up with cleaning duty for breaking school rules."
+seen01006:309|Sizuru|「………」|"......"
+seen01006:310||もう一度生徒手帳を見直す。|She gives her rule book another once-over.
+seen01006:312|Sizuru|「残念ながらそんな罰則は定められていない…」|"Unfortunately, I cannot find a description of that kind of penalty."
+seen01006:314|Kotarou|「じゃあフーキーンの静流さんの裁量でいいんじゃない？」|"You can decide on one yourself, as a Disciplinary Committee member."
+seen01006:316|Sizuru|「…ばっそく、バッソク…」|"Penalty... Penalty..."
+seen01006:317||うーむ、と考え込む。|She falls deep into thought again.
+seen01006:318||ぽん、と手を叩く。|After a bit, she claps her hands.
+seen01006:320|Sizuru|「お庭でおべんとー食べよう。ふたりで」|"Let's have lunch in the courtyard. Together."
+seen01006:321||さも名案といった雰囲気で言うが。|She makes it sound like a brilliant idea, but...
+seen01006:323|Kotarou|「変わった罰則だな？」|"That doesn't sound much like a penalty to me."
+seen01006:325|Sizuru|「むう…」|"Mh..."
+seen01006:326||なにい、そうなのか…と考え込む。|"What? Is that so?"... says the confused expression on her face as she starts thinking again.
+seen01006:328|Kotarou|「ひょっとして、最初から俺を誘うつもりだったんじゃないか？」|"Wait. Could that have been your plan all along?"
+seen01006:330|Kotarou|「まあ、別にいいけど」|"Well, it's not like I mind."
+seen01006:332|Sizuru|「………」|"......"
+seen01006:333||赤面。|She blushes.
+seen01006:334||どうやら図星のようです。|I must've gotten it right.
+seen01006:336|Kotarou|「じゃ、行くか」|"In that case, let's go."
+seen01006:338|Sizuru|「………」|"......"
+seen01006:339||もじもじとこちらを、ちらちら見る。|She fidgets for a moment, stealing furtive glances at me while she does.
+seen01006:341|Kotarou|「どうしましたか静流さん」|"Whatever is the matter, little lady?"
+seen01006:343|Sizuru|「………」|"......"
+seen01006:344||とことこと俺の後ろについてくる。|She follows me at a distance, taking tiny steps.
+seen01006:346|Kotarou|「ま、いい天気だしなー」|"Well, the weather's great today."
+seen01006:348|Kotarou|「庭で日向ぼっこしながらランチってのも、悪くない」|"Might not be too bad of an idea to eat lunch in the sun every once in a while."
+seen01006:350|Sizuru|「………」|"......"
+seen01006:351||うむうむ、と頷く。|She nods.
+seen01006:353|Kotarou|「で、問題は飯の準備がまだということだが、購買いけっかな…」|"The issue at hand, however, is that I have yet to secure my meal. Can we drop by the cafeteria before we go?"
+seen01006:354||『ろくなもんない』と判断してからさらに時間が経過している。今残ってるのは不人気商品だけだろう…。|Quite a bit of time has already passed since I decided that my options were going to be limited. At this point, I'd probably only be able to get my hands on the leftovers of the leftovers.
+seen01006:356|Sizuru|「………」|"......"
+seen01006:357||そいつは大問題だ、と腕を組んで考え込む。|Sizuru crosses her arms, thinking seriously.
+seen01006:359|Sizuru|「コタロー」|"Kotarou."
+seen01006:361|Kotarou|「はいはい」|"That's me."
+seen01006:363|Sizuru|「がんばれ」|"Good luck."
+seen01006:364||びっ、と親指を立てる。|She gives me a thumbs up.
+seen01006:366|Kotarou|「おう、がんばるぜ」|"Thanks."
+seen01006:367||び、と親指を返す。|I respond with a thumbs up of my own.
+seen01006:369|Kotarou|「惨敗だった…」|"Well, I failed..."
+seen01006:370||あんぱん二個しか買えなかった。|All I could get was two red bean buns.
+seen01006:372|Kotarou|「どうもここ最近昼飯に運がない気がするぞ…」|"I feel like I've got terrible luck with food lately."
+seen01006:374|Sizuru|「そいつらはダメな子なのか…」|"The junk that got left behind..."
+seen01006:375||哀しげな目であんぱんを見る。|She considers the red bean buns with a sad look in her eye.
+seen01006:377|Kotarou|「ダメっ子と言うほどじゃないけど、ダメな部類には入るかね」|"I wouldn't call it junk, but I admit it's far from a feast."
+seen01006:379|Kotarou|「購買で買うにしても、行くのが遅れたからなぁ」|"Not a good idea to go to the cafeteria that late, huh?"
+seen01006:381|Sizuru|「………！」|"...!"
+seen01006:383|Sizuru|「………」|"......"
+seen01006:384||おずおずと自分の弁当箱を差し出す。|She slowly points at her lunchbox.
+seen01006:385||…ついでに、ぺこぺこ頭を下げる。|...Then she bows her head.
+seen01006:387|Kotarou|「いや…別に静流が悪いわけじゃないから」|"Hey, it's not like it's your fault."
+seen01006:388||さっきのやり取りに時間が掛かってしまったことを、悪いと思っているんだろう。|She probably feels guilty for holding me up earlier.
+seen01006:390|Sizuru|「………」|"......"
+seen01006:391||しょぼーん。|Dejection.
+seen01006:393|Kotarou|「そんなに気にするなってさ…」|"Don't take it that hard..."
+seen01006:395|Sizuru|「………」|"......"
+seen01006:396||そう？　という顔をする。|She gives me a questioning look.
+seen01006:398|Sizuru|「………」|"......"
+seen01006:399||でもぅ、という顔をする。|"But..." says her expression.
+seen01006:401|Sizuru|「………」|"......"
+seen01006:402||やはりこのままでは武士の名折れ、拙者に出来ることなら何でも致そう、という顔をする。|"It would bring shame to my clan if I did not redeem myself for my transgression. I will do everything in my power to provide you with worthy compensation"... says the look in her solemn eye.
+seen01006:403||あんまり時代がかってはいないがそんな感じで。|The historical drama I watched the other day may have influenced my impression, but that's more or less what she means.
+seen01006:405|Kotarou|「じゃあおかずを一個くれ。何でもいいからさ」|"Then give me one of your side dishes. I'm fine with anything."
+seen01006:407|Sizuru|「………」|"......"
+seen01006:408||こく、と頷く。|She nods.
+seen01006:409||そのやりとりで、ちょっと復活したようだ。|It seems like that cheered her up.
+seen01006:410||さて。|Well then.
+seen01006:412|Kotarou|「うーむ」|"Hmm..."
+seen01006:413||再び考える。|I consider my options.
+seen01006:414||さすがに仮にも風紀委員を連れて、外に買出しに行くのもまずい。|It's probably a bad idea to follow through with my original plan of leaving the school if I have a Disciplinary Committee member at my side.
+seen01006:416|Kotarou|「こういうときは…物々交換だ」|"But this... is where bartering comes into play!"
+seen01006:418|Sizuru|「………？」|"...?"
+seen01006:420|Kotarou|「まあ見てな」|"Well, just watch."
+seen01006:421||教室に戻る。|I return to my classroom.
+seen01006:423|Kotarou|「おーい、こっとりー」|"Hey, Kotori!"
+seen01006:425|Kotori|「はいはい、なんでしょ瑚太朗さんや」|"What's up, Kotarou?"
+seen01006:427|Kotarou|「ちょうどいい。飯はまだだな」|"I see you haven't eaten yet. Perfect."
+seen01006:429|Kotori|「今まさに食べんとすってところだあね」|"You barged in just when I was about to start."
+seen01006:431|Kotarou|「運がいいよ小鳥さん。もう食べ終わってたら貴重な取引の機会を失うところでしたぜ」|"Luck is on your side today, Ms. Kanbe. If you had already eaten, you would've lost out on this amazing deal."
+seen01006:433|Kotori|「え、取引って何？」|"Huh? What deal?"
+seen01006:435|Kotarou|「まず先に、解説をさせてもらおう」|"Allow me to explain..."
+seen01006:437|Kotori|「うん」|"Okay."
+seen01006:439|Kotarou|「北海道というとどういうイメージを抱く？」|"What's the first thing that pops into your mind when you hear 'Hokkaido'?"
+seen01006:441|Kotori|「ほっかいどう…ほっかいどうねぇ」|"Hokkaido... Hokkaido..."
+seen01006:443|Kotori|「さむい？」|"Cold?"
+seen01006:445|Kotarou|「確かに寒いな。じゃあ、食べ物に関してはどうだろう」|"Indeed, it is cold there. But what about the food?"
+seen01006:447|Kotori|「食べ物ときたね。うーん」|"The food? Hmm..."
+seen01006:449|Kotori|「おいしい？」|"It's tasty?"
+seen01006:451|Kotarou|「うん、正解」|"Yes, that's right!"
+seen01006:453|Kotarou|「北方の自然が育む海産物や農産物の味の良さは、皆の知るところだね」|"Everyone knows about the quality of Hokkaido's local produce!"
+seen01006:455|Kotori|「自然がいっぱい。ロマンチックだぁね」|"It does have a lot of untouched nature. Seems like a nice place to go on a romantic holiday."
+seen01006:457|Kotarou|「で、これがその北の大地の恵みをいっぱいに受けて作られたあんぱんだ」|"And here I have a red bean bun that's been produced using the wonders of that faraway northern land."
+seen01006:459|Kotori|「ををっ、そりゃあすごいよ瑚太朗さん！」|"Th-That's amazing!"
+seen01006:461|Kotarou|「ここを見てくれ。十勝産小豆１００％使用と書いてある」|"Look at this. It says it was made using 100% Tokachi Azuki Red Beans!"
+seen01006:463|Kotarou|「十勝平野といえば農作物…質、量ともに日本屈指の土地さ」|"Just think of the beautiful farms in those vast and lush Tokachi fields. This here is easily one of the highest-quality food products in the country."
+seen01006:465|Kotori|「十勝平野！」|"The lush fields of Tokachi!"
+seen01006:467|Kotarou|「つまりこのあんここそ、北の大地そのものと言えるってわけよ」|"You could go as far as saying that the bean paste in this red bean bun embodies the northern lands themselves!"
+seen01006:469|Kotori|「すごーい！　そりゃあ美味しいに決まってるね！」|"Incredible! It must be delicious!"
+seen01006:471|Kotarou|「たべたい？」|"Wanna taste?"
+seen01006:473|Kotori|「十勝平野と聞いちゃあ引き下がれないねぇ」|"I can't say no after hearing about the Tokachi fields."
+seen01006:475|Kotarou|「よし。じゃあ取引といこう」|"In that case, we can move to negotiations."
+seen01006:477|Kotori|「でもいいの？　それお昼ご飯じゃない？」|"Are you sure? Isn't that your lunch?"
+seen01006:479|Kotarou|「だからその小鳥のお昼ご飯の一部とあんぱんを交換しようってことね」|"I want to exchange this red bean bun with something from your lunchbox."
+seen01006:481|Kotori|「おー、ナイスアイディア！」|"Oh, good idea!"
+seen01006:483|Kotarou|「というわけでふりかけご飯＆漬物をゲットした」|"And that's how I got seasoned rice and pickles."
+seen01006:485|Sizuru|「………」|"......"
+seen01006:486||おおぉ…と感動する。|Respect is written all over her face.
+seen01006:488|Sizuru|「さすがだ…」|"I knew you were meant for great things..."
+seen01006:490|Kotarou|「違うね。すごいのは北の大地さ」|"No, it's the noble northern lands of our nation that brought us victory today."
+seen01006:492|Kotarou|「特に十勝平野の食いつきはすごかったな」|"I knew I had her as soon as I brought up Tokachi."
+seen01006:494|Sizuru|「北海道…侮りがたし」|"I will never underestimate Hokkaido again..."
+seen01006:495||まあ、小鳥もおかずとあんぱんあるなら十分だろう。|Well, it wasn't a huge loss on Kotori's part, either.
+seen01006:496||食べ合わせがどうかは知らないけど。|Though the question of whether a red bean bun is a good fit alongside her other dishes remains unanswered.
+seen01006:498|Kotarou|「さて、これで済ませてもいいけど…」|"Well, that's one problem solved, but..."
+seen01006:500|Kotarou|「せっかくだからさらに上を目指してみよう」|"We came this far, so why not challenge even greater heights?"
+seen01006:502|Sizuru|「………！！」|"...!!"
+seen01006:503||なにぃ、まだ上を行くというのか…この瑚太朗という男、なんと恐ろしい輩よ…！　という顔をする。|"What?! You're planning to take things even further...? Kotarou... you're such a terrifying man!"... says her astounded expression.
+seen01006:504||なんか静流のアテレコが楽しくなってきた。|Heh, narrating her is getting more and more fun lately.
+seen01006:506|Kotarou|「おーい、よっしのー」|"Heya, Yoshino!"
+seen01006:508|Yoshino|「テメェ、オレを気安く呼ぶんじゃねえ…ぶっ殺すぞ」|"Don't talk to me. I'll kill you!"
+seen01006:510|Kotarou|「えー」|"H-Huh?"
+seen01006:511||おっと、ご機嫌斜めのようだ。|He seems to be in a bad mood.
+seen01006:513|Yoshino|「今のオレはまさに餓えた狼だ…狂犬に気安く近づくと怪我すんぜ…」|"Currently, I'm nothing more than a starving wolf. Even little children know they'll get hurt if they get too close to a mad dog."
+seen01006:514||狼なのか狂犬なのかどっちなんだろう。|Um... So is he a wolf or a dog?
+seen01006:515||要するにお昼ごはんをまだ食べておらずに餓えており、今まさにＭＡＤだと、そういうことだろう。|In any case, he probably means that he's in a bad mood because he hasn't eaten lunch yet.
+seen01006:516||お腹がすいて癇癪を起こす。子供のような吉野くんだ。|Such a kid, getting worked up over an empty stomach.
+seen01006:517||とりあえず、こういうときは吉野くんのペースに合わせるに限る。|At times like this, it's usually best to just play along.
+seen01006:519|Kotarou|「てめえ、俺の話を聞くんじゃねえ。ブッ殺すぞ」|"You shithead, don't listen to me! I'll kill you!"
+seen01006:521|Yoshino|「んだと？　上等だ…聞きまくってやんよ」|"What'd you just say?! Bring it on! I'll listen until you can't talk anymore!"
+seen01006:523|Kotarou|「これを見るんじゃねえ。ブッ殺すぞ」|"Don't look at this or I'll bash your skull in!"
+seen01006:525|Yoshino|「はっ、ざけんじゃねえ。見まくってやんよ」|"Piss off! I'll look at it as much as I want!"
+seen01006:526||天邪鬼さんめ。|Talk about reverse psychology.
+seen01006:528|Kotarou|「じゃあしょうがねえ。これだ」|"Well, if that's what you want, then... here you go."
+seen01006:529||あんぱんを取り出す。|I show him my red bean bun.
+seen01006:531|Yoshino|「ほう？　これがどうした」|"Oh? And what about it?"
+seen01006:533|Kotarou|「食べたことある？」|"Have you ever eaten one of these before?"
+seen01006:535|Yoshino|「いや…そういえばねえな」|"Now that you mention it... I don't think so."
+seen01006:537|Kotarou|「どうだい、やってみっかい、あんぱん」|"Wanna try?"
+seen01006:539|Yoshino|「見くびんじゃねえ。オレぁこの野菜サンドで血液サラッサラにするとこなんだよ」|"Don't mock me! I'm about to infuse my bloodstream with the power of this lettuce sandwich!"
+seen01006:541|Kotarou|「まてまて。このあんぱんが身体に悪いとでも？」|"Are you implying that red bean buns aren't good for you?"
+seen01006:543|Kotarou|「みろ。小麦は１００％国産だぞ」|"Look, it's made of 100% local wheat."
+seen01006:545|Yoshino|「…なにぃ？」|"Wh-What?!"
+seen01006:547|Kotarou|「ほら、かいでみろ。すーはーすーはー」|"Go on, try smelling it."
+seen01006:548||袋をあけ、鼻先を突っ込んで匂ってみる。|I open the package and give it a sniff.
+seen01006:549||同じように吉野にもさせてみる。|Then, I stick it out to Yoshino.
+seen01006:550||ちなみにこいつがこれをやると、絵的には非常にマズい。|That... probably looked very strange to anyone watching.
+seen01006:552|Yoshino|「くあぁ…こいつは…」|"Khh... I see..."
+seen01006:554|Yoshino|「香ばしく甘いスメルだぜ…」|"What a sweet fragrance..."
+seen01006:555||甘いスメルだぜ…と復唱してやりたかったが、とりあえず我慢。|I almost parrot his words back to him in a silly voice, but I manage to restrain myself.
+seen01006:557|Kotarou|「よし、というわけでその野菜サンドと交換しようぜ。差額は払うから」|"I'm open to exchanging it for your sandwich. I'll pay the difference in their initial cost."
+seen01006:559|Yoshino|「要はそれが最初から目的なんだろ？　まだるっこしいことしやがって」|"This was your goal all along, wasn't it? You roundabout bastard."
+seen01006:561|Kotarou|「だってほら、あんは十勝平野の豆１００％使用だぜ」|"Look, it's got 100% Tokachi Azuki Red Beans in it."
+seen01006:563|Yoshino|「へっ、１００％たぁ、そこまで十勝じゃしょうがねえ…持っていきな」|"Hah. If it's 100% Tokachi, then I've got no choice. Take my sandwich and begone."
+seen01006:565|Kotarou|「見たまえ。見事に成功した」|"Just look at the spoils of my campaign."
+seen01006:567|Sizuru|「………」|"......"
+seen01006:568||きらきらと目を輝かせて羨望のまなざしを向ける。|I can see envy sparkling in her eyes.
+seen01006:570|Sizuru|「さすがコタロー…」|"I knew you were amazing..."
+seen01006:572|Kotarou|「しかし、十勝平野…なんというすさまじい威力だ…」|"Who would've guessed Tokachi was this influential?"
+seen01006:574|Sizuru|「………」|"......"
+seen01006:575||うむうむ、と頷く。|She nods.
+seen01006:577|Sizuru|「しかし彼はあんぱんを嗅いで何をあんなに喜んでいたんだ…」|"But why was he so happy when smelling that red bean bun...?"
+seen01006:579|Kotarou|「そういうやつなのさ」|"That's just the kind of guy he is."
+seen01006:581|Sizuru|「………？」|"...?"
+seen01006:582||うーん？　と複雑な表情だった。|She makes a puzzled face.
+seen01006:583||というわけで、昼飯には十分な食糧が揃った。|In any case, I've obtained enough food for a satisfying lunch.
+seen01006:585|Kotarou|「よーし、じゃあわくわくランチターイムと行こうかね」|"All right, it's finally time for our exciting picnic!"
+seen01006:587|Sizuru|「わくわくらんちたーいむ」|"Exciting picnic!"
+seen01006:588||もう少し感情を込めておっしゃっていただきたい。|Her voice sounds a little lacking in the excitement department, but I know better.
+seen01006:589||とことことくっついてくる静流を後ろに、中庭へ。|I continue into the courtyard as Sizuru follows me with her tiny steps.
+seen01006:591|Kotarou|「さて、この辺りにすっか」|"This place looks good enough."
+seen01006:592||こく、とうなずくと、スカートの中から新聞紙を一部取り出す。|She nods and pulls out a piece of newspaper from underneath her skirt.
+seen01006:594|Kotarou|「………」|"......"
+seen01006:595||秘密ポケットでも仕込んでるんだろうか。|She... probably has a secret pocket in there or something.
+seen01006:597|Sizuru|「………？」|"...?"
+seen01006:598||なんでしょう？　という顔。|"What is it?"... says her expression.
+seen01006:600|Kotarou|「や、めくるときは周囲に気をつけろよ」|"J-Just don't do that in front of other people."
+seen01006:602|Sizuru|「………」|"......"
+seen01006:604|Kotarou|「ぱんつ見えそうだったぞ」|"I almost saw your underwear."
+seen01006:606|Sizuru|「問題ない」|"No problem."
+seen01006:608|Kotarou|「そうですか」|"If you say so..."
+seen01006:609||『見えないから問題ない』ということか、『見えても問題ない』ということか、どっちかわからん。|Was it fine because I didn't end up seeing them, or because she didn't care whether I saw them or not?
+seen01006:611|Sizuru|「………？」|"...?"
+seen01006:612||何をくだらないことを気にしているんだいジョニー？　という表情。|"Why are you bothered by such silly things, Johnny?"... says her expression.
+seen01006:614|Kotarou|「気にするな。なんでもないから」|"Don't mind me. It's nothing."
+seen01006:616|Sizuru|「………？」|"...?"
+seen01006:617||そんなことよりジョニーって誰？　という顔で俺を見る。|"Who's Johnny, anyway?"... says the look in her eye as she stares at me.
+seen01006:618||まあその訳は嘘だが、あんまり納得がいっていないご様子。|Okay, okay, I'm just messing around. She does look unconvinced, though.
+seen01006:619||まあいいか、と気を取り直し、新聞紙を地面に敷く作業に戻る。|Well, whatever. I spread some newspaper pages on the ground for us to sit on.
+seen01006:620||俺の分と静流の分、２枚が芝生に並べられた。|One for me and one for Sizuru.
+seen01006:622|Sizuru|「………」|"......"
+seen01006:623||ちょっと考えた末、俺の分の新聞紙は静流の正面へ移動。|After a few moments of thought, she moves my page in front of hers.
+seen01006:625|Sizuru|「コタロー」|"Kotarou."
+seen01006:626||ぽんぽんとそこを叩く。|And taps it a few times.
+seen01006:627||面と向かって食べたいということでしょうか。|She probably wants us to eat while facing each other.
+seen01006:628||ご要望どおり、向かい側に座る。|I decide to indulge her whims and sit in front of her.
+seen01006:630|Sizuru|「うむ」|"Good."
+seen01006:631||満面の笑みを浮かべてちょこんと俺の前に座った。|She lowers herself down onto her page while wearing a broad smile.
+seen01006:633|Kotarou|「さて、弁当だが」|"Well then. Time to eat, I guess."
+seen01006:634||小鳥から仕入れた弁当箱を開ける。|I open the lunchbox I got from Kotori.
+seen01006:635||理香子さん特製、海苔とおかかのご飯だ。|It has Mrs. Kanbe's special seaweed-seasoned rice inside.
+seen01006:636||これだけでも十分食えるが、やはりおかずは欲しい。|That's pretty good in and of itself, but I want something more meaty to go with it.
+seen01006:637||静流のほうへ視線を向けると、ストローを紙パックに挿したところで、中身を噴出させていた。|I turn my eyes to look at Sizuru... and see her spill juice all over her hands as she awkwardly sticks a straw into her juice pack.
+seen01006:639|Kotarou|「おいおい、角を持たなきゃだめだぞ」|"Hey, you've got to hold it at an angle if you don't want half of the juice to come out at you."
+seen01006:640||ポケットティッシュを一枚取り出し、持つ手を拭いてやる。|I wipe her hands with a tissue I find in my pocket.
+seen01006:642|Sizuru|「………」|"......"
+seen01006:643||しくじった…と少し肩を落とす。|"I've brought shame upon my house"... says her expression as her shoulders slump.
+seen01006:645|Kotarou|「まあ、元気出せよ。全部溢したわけじゃないじゃん」|"Cheer up. It's not like you spilled all of it."
+seen01006:647|Sizuru|「………」|"......"
+seen01006:648||そうかなぁ…？　と、あまり晴れない表情。|She doesn't look too convinced.
+seen01006:650|Kotarou|「そういやおかずをもらうんだったな」|"Oh right. You promised to give me something, didn't you?"
+seen01006:651||おお、と顔を上げると。|Her head jolts upright.
+seen01006:653|Sizuru|「どーぞめしあがれ」|"Have a nice meal."
+seen01006:654||弁当箱を差し出される。|She presents her lunchbox to me.
+seen01006:655||たこさんウインナーが何匹かと、ほうれん草とベーコンの炒め物、ミニトマトが二個。|It contains a number of wieners shaped into octopuses, fried bacon with spinach, and two mini tomatoes.
+seen01006:656||静流はそれにくわえて、わかめのふりかけご飯を手にしている。|She also has seasoned rice of her own in a separate container.
+seen01006:657||手軽だがバランスの取れたおかず群だ。|Her lunch doesn't look too complicated, but it's very well balanced.
+seen01006:659|Kotarou|「んじゃたこさんをいただきますかね」|"I guess I'll take an octopus wiener then."
+seen01006:661|Sizuru|「半分」|"Half."
+seen01006:662||俺の弁当箱にたこさんが３匹乗る。|Three octopus wieners land in my lunchbox.
+seen01006:664|Kotarou|「や、そんなに食ったらお前の分が無くないか」|"Will you really have enough left after that?"
+seen01006:666|Sizuru|「私にはこれがある」|"I have this."
+seen01006:667||弁当箱を膝の上に、準備万端の静流さん。|Sizuru looks like she's prepared for everything with her lunchbox on her knees.
+seen01006:669|Kotarou|「なんだそりゃ、さんまの蒲焼か」|"What's that? Canned saury?"
+seen01006:671|Sizuru|「………」|"......"
+seen01006:672||欲しいのかい？　と俺の顔を覗き込む。|Her look inquires as to whether I want some, too.
+seen01006:674|Kotarou|「いや、取って置きならお前が食べればいいんじゃない？」|"Nah, it looks like you've been looking forward to this."
+seen01006:676|Sizuru|「残念だが…」|"Unfortunately..."
+seen01006:678|Sizuru|「こればかりは譲るわけにはいかない」|"...this alone I cannot give up."
+seen01006:679||プライドがあるらしい。|Those words leave her lips with an odd hint of pride.
+seen01006:680||まあ別に俺はそれほど食べたいわけでもない。|I didn't really want fish at the moment anyway.
+seen01006:682|Kotarou|「じゃ、たこさんいただきます」|"Well, I'm going to help myself to those wieners then."
+seen01006:684|Sizuru|「いただいてください」|"Please do."
+seen01006:685||ぱく。|*munch*
+seen01006:686||うむ、うまい。|Ah, that's a good taste.
+seen01006:687||しかし、肉を腸詰めにして煙で燻すなんて、誰が考えたんだろう。|Who was it that first came up with the idea to dry and smoke meat, anyway? Why would you even think of something like that?
+seen01006:688||今日のウインナーはその発想の賜物だ。俺たちはその偉大なる先人に感謝しなきゃいけない。|The wiener of the present day is the culmination of that idea. We have to be grateful to whoever invented them.
+seen01006:690|Sizuru|「………」|"......"
+seen01006:692|Sizuru|「むっ」|"Mh..."
+seen01006:693||足元に置いた野菜ジュースに目をやる。|Her eyes wander to the vegetable juice pack she left by her feet.
+seen01006:695|Sizuru|「ありさんがっ！　ありさんがっ！！」|"An ant! An ant!!"
+seen01006:696||静流さん、大慌て。|Panic overtakes her.
+seen01006:697||野菜ジュースの側面をせっせとアリが登っていた。|An ant is climbing the side of her juice pack.
+seen01006:698||どうしたらいいんだ！？　とばかりにありさんと俺を交互に見る。|Sizuru looks at me with desperate eyes, appealing to me for guidance.
+seen01006:699||なぜそこまで慌てるのかは、俺にはわからん。|I honestly have no idea why a mere ant is flustering her this much.
+seen01006:700||ひとまず助けてやろう。|She clearly needs help, though.
+seen01006:701||野菜ジュースを摘みあげる。|I pick up the juice pack.
+seen01006:703|Kotarou|「ふっ」|"Phew."
+seen01006:704||一息、アリを吹き飛ばした。|And blow the ant away with a breath.
+seen01006:706|Kotarou|「はい、もう大丈夫」|"There. It's been saved."
+seen01006:707||野菜ジュースを手渡す。|I hand her the juice pack.
+seen01006:709|Sizuru|「………」|"......"
+seen01006:710||落ち着いた様子だった。|She seems to have calmed down.
+seen01006:712|Sizuru|「むむ…」|"Mhh..."
+seen01006:713||と思ったら、またすぐに表情が曇る。|However, her face soon clouds over again.
+seen01006:714||受け取ってしまったことで、両手が塞がってしまったらしい。|Now that she's taken the juice pack from me, both of her hands are occupied.
+seen01006:715||だが、地面に置いてはまたありさんに襲われてしまう。|But if she puts it back on the ground, it might get assaulted by more ants.
+seen01006:716||しかしながら、両膝はすでにお弁当箱と缶詰で満席だ。|And there's no space on her knees what with the lunchbox and the saury can in the way.
+seen01006:718|Sizuru|「………」|"......"
+seen01006:719||再びすがる様な目で俺を見る。|She gives me another pleading look.
+seen01006:720||そういう目で見られると、なんだか悪戯心が湧き上がってくる。|It triggers my mischievous tendencies. I really can't help myself.
+seen01006:722|Kotarou|「よし、じゃあこうしよう」|"All right. Let's do it like this then."
+seen01006:723||静流の頭に載せた。|I place the juice pack on top of her head.
+seen01006:725|Sizuru|「………」|"......"
+seen01006:726||納得した様子で食べ始めた。|She begins eating, clearly satisfied.
+seen01006:728|Kotarou|「………」|"......"
+seen01006:729||『おっとっと～』とかなって慌てるのを期待した俺としては不満だ。|I was hoping she'd begin panicking again, so that's a little disappointing.
+seen01006:731|Kotarou|「あれはなんだっ！？」|"What's that over there?!"
+seen01006:732||無駄に首を動かさせてみる。|I'll force her to move if she won't by herself.
+seen01006:734|Sizuru|「………？」|"...?"
+seen01006:735||なんでしょう？　と首をかしげる。|"What could it be?"... says the look in her eye as she cocks her head.
+seen01006:736||が、頭のジュースはまったく動かない。|But the juice pack remains motionless.
+seen01006:737||異常にバランスがいい…。|Sizuru must possess an amazing sense of balance.
+seen01006:739|Kotarou|「いや、なんでもない」|"No... It's nothing..."
+seen01006:741|Sizuru|「………」|"......"
+seen01006:742||そうですか、とさんまに箸をつける。|She begins eating again.
+seen01006:744|Sizuru|「………」|"......"
+seen01006:746|Kotarou|「………」|"......"
+seen01006:747||なんという幸せそうな表情だ…。|Her face transforms into a mask of bliss.
+seen01006:748||なんだろう。例えるなら、陽だまりで日向ぼっこをする猫に近い。|It reminds me of a cat basking in the sun.
+seen01006:749||見るものを慈愛の心で満たすような表情だ。|The kind of face that fills your heart with love and benevolence.
+seen01006:751|Sizuru|「♪」|"...♪"
+seen01006:752||とても上機嫌に他のものへ手をつけ始める。|She happily nibbles at the contents of her lunchbox.
+seen01006:753||一通り食べた後、再びさんまへ。|And after a few bites, she moves to the saury can.
+seen01006:755|Sizuru|「………」|"......"
+seen01006:756||幸福の絶頂がここにある、と言わんばかりの表情だ…。|If you were poetically inclined, you could describe the look on her face as the zenith of ecstasy.
+seen01006:758|Kotarou|「そんなにさんまが好きか」|"You sure like saury, don't you?"
+seen01006:759||こくりと頷く。|She nods.
+seen01006:761|Kotarou|「そうか…」|"I see..."
+seen01006:763|Sizuru|「………？」|"...?"
+seen01006:764||何を当たり前の事を？　と見返される。|She gives me a quizzical look, as though puzzled as to why I'm asking something so obvious.
+seen01006:766|Sizuru|「………」|"......"
+seen01006:768|Sizuru|「食べたいのか」|"You want some?"
+seen01006:770|Kotarou|「そうだなぁ…」|"Maybe just a bit..."
+seen01006:772|Sizuru|「だがこれはひとつしかない…」|"But I only have one can..."
+seen01006:774|Sizuru|「一口だけならあげる」|"You can have a bite, but that's all."
+seen01006:776|Kotarou|「あ、そう？」|"Really?"

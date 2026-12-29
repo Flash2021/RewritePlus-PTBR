@@ -1,0 +1,300 @@
+seen08001:862|Suzaki|「いるのだよ」|"Those people do exist."
+seen08001:864|Suzaki|「テロ行為も辞さない連中でな。我々の秘密を狙っている」|"An unscrupulous lot that doesn't balk at acts of terrorism. They're after our secrets."
+seen08001:866|Suzaki|「君は憲兵というものを知っているかな？」|"Do you know what military police are?"
+seen08001:868|Kotarou|「はい」|"Yes."
+seen08001:870|Suzaki|「マーテルにはそういう機能が存在していない」|"We don't have that in the Martel Group."
+seen08001:872|Suzaki|「表向きには必要ない部門だからね。だが実際は必要だ」|"Outwardly, we have no need for such a department, but in reality, we do."
+seen08001:874|Suzaki|「組織改革を行っているが、情報漏洩も慢性化していてね」|"Despite organizational restructuring, we have a chronic information leak problem."
+seen08001:876|Suzaki|「今後、この問題に対処するためのサンプルが欲しいと思っている」|"I'm hoping to obtain some samples to help me deal with this issue going forward."
+seen08001:878|Kotarou|「自分に、内部調査を行えということでしょうか？」|"Are you asking me to do an internal investigation?"
+seen08001:880|Suzaki|「素人の君に専門的なことをやれとは言わんさ」|"I'm not asking a newcomer like you to do something so specialized."
+seen08001:882|Suzaki|「うわさ話に耳を傾け、ひとりの魔物使いの立場から、率直な印象を教えてくれれば良い」|"I'd just like you to keep an ear to the ground for any rumors and give me your honest impressions as a familiar summoner."
+seen08001:884|Suzaki|「誰が漏洩しているのか、といったことまでわかればそれに超したとこはないがね」|"The best thing for us to do is find out who's been leaking info."
+seen08001:886|Suzaki|「無理はしないでいい」|"Don't go to any extremes."
+seen08001:888|Kotarou|「なぜ、自分にそのような重要な仕事を？」|"Why would you assign me such an important task?"
+seen08001:890|Suzaki|「君は新人だが、魔物使いとしては珍しく、私たちに近い考えを持っている」|"You're new here, but you're a rare type of summoner, and your views are similar to ours."
+seen08001:892|Suzaki|「そういう人材は貴重だと考えるからだよ」|"That makes you very prized here."
+seen08001:893||てのひらサイズの円筒が机に置かれる。|He sets a palm-sized cylindrical tube on the table.
+seen08001:895|Suzaki|「この魔物を使うといい。安心していい。植物系で代謝に酸素を使わないから、寿命もほとんど減らんよ。それと」|"Use this familiar, and rest assured. It's a plant type that doesn't use oxygen in its metabolism, so it shouldn't shorten your lifespan much at all. Also..."
+seen08001:896||洲崎は分厚い封筒をさらに並べた。|He places a thick envelope next to it.
+seen08001:898|Suzaki|「支度に使ってくれ。働き次第では、またこれとは別に考える」|"Use this to prepare. Depending on how hard you work, I'll consider giving you another task."
+seen08001:900|Kotarou|「…」|"......"
+seen08001:901||日本人の性か、つい遠慮しそうになってしまった。|Maybe because of my nature as a Japanese person, I'm about to refuse it.
+seen08001:902||俗物を演じねばならない。|I have to act like a groveler.
+seen08001:904|Kotarou|「ありがとうございます」|"Thank you."
+seen08001:905||封筒と筒を懐におさめた。|I put the envelope and tube in my pockets.
+seen08001:906||森の監視任務にかこつけて相談に来たのに、篝がいない。|Using my forest surveillance job as an excuse to talk to Kagari, I come looking for her, but she's not here.
+seen08001:907||いつもなら黙っていても出てくるのに、気配自体がない。|Usually she'll come out even if she stays silent, but I don't even sense her around.
+seen08001:908||３０分ほどあたりを捜したが、付近にもいないようだ。|I search for about 30 minutes, but can't seem to find her nearby.
+seen08001:910|Kotarou|（まさかひとりで…）|(Don't tell me she went in alone...)
+seen08001:911||篝は人間ほどせせこましく物事を考えない。|Kagari isn't as narrow-minded in her thinking as humans are.
+seen08001:912||その弊害だ。|But that's not always a good thing.
+seen08001:913||安全は、どんな細かいことも見逃さないようにして、ようやく得ることができる。|She'll finally be safe as long as no detail is overlooked, no matter how tiny.
+seen08001:914||篝には根本的に危機意識というものが欠如していた。|At a basic level, Kagari lacks any sense of impending doom.
+seen08001:915||いくら待っても篝は帰ってこなかった。|She doesn't return no matter how long I wait.
+seen08001:916||俺は確かに、彼女に憧憬を抱いている。|I really do like and admire her.
+seen08001:917||けど、こうも無防備に行動されると腹が立つ。|But I get irritated if she acts in a way that puts her at risk.
+seen08001:918||体を張って守っている立場として、納得できない。|I'm the one putting my life on the line to protect her. I can't accept this.
+seen08001:919||俺の警戒を当の本人がすべて無駄にしているようなものだ。|It's like she's rendering all of my careful, prudent actions futile.
+seen08001:921|Kotarou|「見張りをつけるわけにもいかないよな…」|"And it's not like I can set up a lookout for her..."
+seen08001:922||ガイア側には鍵を探知できる魔物がいる。|The Gaians have familiars that can sense the Key.
+seen08001:924|Kotarou|「くそ、もし今あいつが見つかったら…」|"Dammit, if they find her now..."
+seen08001:925||どう考えてもゲームセットだ。|It'll be game over no matter how you look at it.
+seen08001:926||その場合、俺は篝を見捨ててでも保身をはかる選択を強いられるだろう。|And if that happens, I'll be forced to protect myself, even if that means deserting Kagari.
+seen08001:928|Kotarou|（…あいつのために、死ねるか？）|(Would I... die for her?)
+seen08001:929||導かれるように、篝と出会った。|I met Kagari as if I was guided to her.
+seen08001:930||胸も高鳴った。|It even made my heart race.
+seen08001:931||気にはなる。独占欲もある。|I'm curious about her. I feel possessive of her, too.
+seen08001:932||今の逢い引きにも似た状態は、それなりに心躍るものでもある。|Each clandestine little rendezvous like the ones we've been having gets me a little excited and happy.
+seen08001:933||それらが遊び気分の延長線上だと指摘されたら否定できるのか？|If someone were to point out that this is just me wanting to keep playing around, could I deny it?
+seen08001:934||いざとなったら、篝の盾になって死ねるか？|If worst comes to worst, could I be her shield and die for her?
+seen08001:935||篝に関わるなら、その想定もしておかねばならない。|I have to consider that possibility, since this is Kagari we're talking about.
+seen08001:936||ふところから円筒を引き抜く。|I pull the cylinder from my pocket.
+seen08001:937||中身は丸めた葉の束だ。これでも魔物だという。|Inside is a bundle of rolled-up leaves. He said this is a familiar, too.
+seen08001:939|Kotarou|「契約線…これか」|"The contract line... Is this it?"
+seen08001:940||魔物との契約と同時に、視覚的なタグ情報が感じられた。|When I formed a contract with the familiar, I sensed visual tag info.
+seen08001:941||斬新な技術だ。|Innovative technology.
+seen08001:942||手触りのある情報は、一種のマニュアルをなしている。|The tangible info functions as a sort of manual.
+seen08001:943||リーフバード。|The leaf bird.
+seen08001:944||葉を素材として生み出された、完全設計型の魔物だ。|A familiar designed from scratch, born of leaves.
+seen08001:945||小さな筒に三羽も入っている。|There are three in the small tube.
+seen08001:946||芳香による近距離での送受信を行う能力がある。|It can use fragrances to send and receive information over short distances.
+seen08001:947||単体でも使えるが、ひとつの群れを個体として扱うこともできる。|One leaf bird can be used on its own, but a flock can also be controlled together.
+seen08001:948||そのかわり個々の感受性は少々低いが、その他の特色で充分にカバーできる。|While that does result in slightly decreased individual sensitivity, their other features more than make up for it.
+seen08001:949||なるほどたいした設計思想だ。|I see. What a great design concept.
+seen08001:950||魔物創出を生命エネルギーの加工術として見た時、可能性めいたものを俺は感じる。|When I looked at familiar creation as a technique for processing life energy, I could sense that it was rife with potential.
+seen08001:951||虚しい希望だ。|My hopes were in vain.
+seen08001:952||魔物使いはネガティブによってのみ、この力を引き出す。|Summoners only draw out this power through negativity.
+seen08001:954|Kotarou|「行け。篝を探すんだ」|"Go. Find Kagari."
+seen08001:955||ハチドリほどの三体は、一斉に飛び立つ。|The three avian familiars the size of hummingbirds launch into the air as one.
+seen08001:956||篝そのものは感知できないにしても、においを辿ることはできる。|Even though they can't sense Kagari, they can follow her scent.
+seen08001:957||篝は森の気配をまとっている。|The aura of the forest surrounds her.
+seen08001:958||それをたどればいい。|All they have to do is follow that.
+seen08001:959||幸い、リーフバードには乏しい視力のかわりに優れた嗅覚が付与されている。|Fortunately, the leaf birds have powerful senses of smell to compensate for their poor eyesight.
+seen08001:960||…篝は町にいた。|...Kagari is in the city.
+seen08001:961||出歩いていた。|Walking around.
+seen08001:962||俺の血相は変わっていたはずだ。|I must have an intense look on my face.
+seen08001:963||森を飛ぶように駆け抜け、町に向かった。|She fled from the woods into the city.
+seen08001:965|Kotarou|「なぜこんな真似をする！？」|"Why did you do this?!"
+seen08001:967|Kagari|「ホモ・サピエンスについての理解を向上するためにです」|"To increase my understanding of humans."
+seen08001:969|Kagari|「それが目的の達成に寄与すると判断しました」|"I decided that would contribute to the completion of my mission."
+seen08001:971|Kotarou|「あんたを狙っている連中のふところに飛び込んでどうする！」|"What do you think you're doing, diving right into a place crawling with people who are after you?!"
+seen08001:973|Kagari|「…篝に敵意を向けてはならない」|"...Don't direct your hostility at me."
+seen08001:974||俺の怒鳴り声に、リボンが反応して大きく展開する。|Her ribbons react and unfurl at my angry outburst.
+seen08001:976|Kotarou|「心配で怒ってるんだぞ！」|"I'm upset because I'm worried about you!"
+seen08001:978|Kagari|「…」|"......"
+seen08001:979||リボンが収束していく。緊張緩和。|The ribbons settle back down. Tensions have eased.
+seen08001:981|Kagari|「…ホモ・デメンス（錯乱するヒト）、合理的とは呼べない有様です」|"You Homo demens are insane and not at all rational."
+seen08001:983|Kagari|「篝が育成するには、群れに接近しなければならない」|"I must join the herd if I am to learn and grow."
+seen08001:985|Kagari|「言葉もそのようにして得たものです」|"That is also how I learned to speak."
+seen08001:987|Kotarou|「何度も言わせないでくれ。あんたの存在はバレたらまずい」|"Don't make me repeat myself over and over. You'll be in trouble if they find you."
+seen08001:989|Kotarou|「常に隠れていてもらわねば困るんだ」|"It causes problems for me if you don't keep yourself hidden at all times."
+seen08001:991|Kagari|「篝は今、迷っているのです」|"I am confused at the moment."
+seen08001:993|Kagari|「あなたの判断に従っても良いものか」|"I don't know if I should bow to your judgment."
+seen08001:995|Kotarou|「星を救いたいんだろう」|"You want to save this planet, don't you?"
+seen08001:997|Kagari|「ですが事態は停滞したままです」|"But as it stands, things aren't progressing."
+seen08001:998||げんなりする。|I'm so tired of this.
+seen08001:999||もううんざりなやりとりだった。|We've had this conversation so many times that I'm sick of it.
+seen08001:1001|Kotarou|「今、両方の組織に潜入して、内部からかく乱する準備を進めてる」|"I've infiltrated both organizations, and I'm laying the groundwork to shake things up from the inside."
+seen08001:1003|Kotarou|「もう少しだけ待ってくれ…社会を知らないあんたにはわからないだろうが、それなりのプランに則って行動してるつもりだ」|"Wait just a little bit longer. You probably don't understand because you don't know the ways of the world, but I'm following a plan and taking steps."
+seen08001:1005|Kagari|「…」|"......"
+seen08001:1007|Kotarou|「頼む」|"Please."
+seen08001:1009|Kagari|「わかりました。待つことにしましょう」|"All right. I'll wait."
+seen08001:1011|Kotarou|「…恩に着る」|"...I appreciate that."
+seen08001:1013|Kagari|「篝を失望させないでください」|"Do not disappoint me."
+seen08001:1014||はじめて出会った時、運命的なものを感じたのは確かだ。|I know I felt something akin to fate when we first met.
+seen08001:1015||だが今、どうしようもなく苛立ちが募った。|But right now, my irritation with her mounts daily, no matter what I do.
+seen08001:1016||マーテルにスパイがいる、と洲崎は言う。|Suzaki said there are spies in the Martel Group.
+seen08001:1017||その件で、俺は江坂さんにそれとなく探りを入れてみたが、機密なのか事実なのは答えは否。|I tried to ask Mr. Esaka about that, but he said there was no such thing. Of course, that might be because the information is confidential.
+seen08001:1019|Esaka|「資質が超人と魔物使いをわかつ。我々には彼らのフリはできない」|"They separate people into superhumans and summoners. We can't fake that."
+seen08001:1020||その通りだった。|He's right.
+seen08001:1021||超人がスパイとして潜り込んでいる、という話には信憑性がない。|It's hard to believe that a superhuman would be a spy undercover.
+seen08001:1022||まさかスニーキングしているということか？|Then again, what if they're in hiding?
+seen08001:1023||物陰や送風口に隠れて、ガイアを探っている？|Spying on Gaia from hiding spots and ventilation ducts?
+seen08001:1025|Kotarou|（スパイ映画のノリだ…）|(That sounds more like a spy thriller.)
+seen08001:1026||状況いかんではやらないこともないだろうが…|Depending on the situation, nothing is off the table, but...
+seen08001:1027||マーテル本部では、主に魔物を管理・運用するセクションに配置された。|At Martel Group HQ, I've been assigned to the division that mainly handles control and use of familiars.
+seen08001:1028||ガーディアン側と労働時間面でのバッティングがあったが、洲崎の依頼を受けていたためか、調整の要望はすんなりと通った。|There are some conflicts with my working hours for Guardian, but my requests for schedule changes get approved easily, perhaps because of my special task for Suzaki.
+seen08001:1029||マーテル本部には魔物はごく少数しかいない。|There's only a very small number of familiars at HQ.
+seen08001:1030||本部を護衛する兵力、といったものは存在しなかった。|There's no sort of army to guard it.
+seen08001:1031||法治国家であることが、最大の守りか。|The law of the nation is the main thing protecting it.
+seen08001:1032||ただし建物内部は、２エリアに分断されて相互の行き来は制限されている。|But the space inside the building is partitioned into two areas with restricted access.
+seen08001:1033||一般会員が行き来できる部分と、秘儀に触れた実践者（魔物使い）が利用するゾーンは、独立している。|There's an area open to any Martel Group member, and then there's the independent zone used by the practitioners of secret rituals (summoners).
+seen08001:1034||厳重なのはゾーン横断時のセキュリティだ。|Security when crossing from one zone to another is tight.
+seen08001:1035||いったん外に出ると、内に戻るのは一手間だ。|Once you've left the restricted zone, it's not easy to get back inside.
+seen08001:1036||研究者の多くが、一度研究室にこもると数日は出てこないという生活をしていた。|Most of the researchers stay holed up in the lab for days without coming out.
+seen08001:1037||俺はその中で、連絡係のような仕事をこなしている。|I'm among them, working as a sort of liaison.
+seen08001:1038||…いろいろな人間と出会った。|I've met all kinds of people.
+seen08001:1039||世界を憎み、排斥され、その情動を魔物として表現する者たちだった。|People who hate the world, who were rejected by it, and whose familiars take the form of those emotions.
+seen08001:1040||研究の邪魔さえされなければ、誰にでもつくような手合い。|The sort that will engage with anyone as long as they don't get in the way of their research.
+seen08001:1041||あのカエル男もこのセクションで働いていた。|That frog man works in this section, too.
+seen08001:1042||暗殺用の魔物が担当だという。|He's in charge of lethal familiars.
+seen08001:1043||その様子は、楽しげでさえあった。|He even seems to relish it.
+seen08001:1045|Kotarou|（…俺も、こうなっていたかも知れない）|(I could've wound up like that, too.)
+seen08001:1046||彼らがスパイというのは考えにくい。|It's hard to conceive that they could be spies.
+seen08001:1047||世界を憎んでいる。|They hate the world.
+seen08001:1048||マーテルだけが受け入れた。|Only the Martel Group accepted them.
+seen08001:1049||他のことに意識を割いているようには見えなかった。|It doesn't seem like they could pay attention to anything else.
+seen08001:1050||組織には洲崎派の他に、もうひとつ、聖女派という人々がいる。|Inside the organization, besides those in Suzaki's faction, there are those who belong to the Holy Woman's faction.
+seen08001:1051||聖女というのは今では名誉ある位でしかないが、かつては巫女のような存在だったらしい。|Nowadays, the title of Holy Woman is an honorary position, but she was apparently once regarded as some sort of high priestess.
+seen08001:1052||宗教的指導者だ。|A spiritual leader.
+seen08001:1053||今では組織が宗教色を払拭しており、象徴として扱われている。|Now that the organization has cast off its spiritual roots, she's treated like a symbol.
+seen08001:1054||このことを実行したのは洲崎だ。|Suzaki was the one who did that.
+seen08001:1055||聖女派は彼に良い印象を抱いてはいないだろう。|The Holy Woman faction don't have a good impression of him.
+seen08001:1056||聖女派は古い教えを守りたい。|They want to preserve the old teachings.
+seen08001:1057||洲崎派はより世俗のことに関わっていきたい。|The Suzaki faction wants to get more involved with worldly matters.
+seen08001:1058||マーテルは少数の守旧派と大多数の強硬派に分裂しているのだ。|The Martel Group is split into a minority of purists and a majority of radicals.
+seen08001:1060|Kotarou|（…洲崎からすると、聖女派のカリスマは目障りで、削いでおきたい）|(Suzaki must see the charisma of the Holy Woman's faction as an eyesore and wants to weaken it.)
+seen08001:1062|Kotarou|（暗に、その仕事をしろということだろうか…）|(He was probably implicitly telling me to do that.)
+seen08001:1063||現状で聖女派の勢力は縮小傾向だ。|Currently, the Holy Woman's faction's influence is on the decline.
+seen08001:1064||女性が多いせいもあるし、年配者も多い。|It's also mostly women, skewing elderly.
+seen08001:1065||閉鎖的なグループを形成しているが、洲崎を脅かすような存在とは思えない。|It's an insular clique, but they don't seem to be threatening Suzaki.
+seen08001:1066||ガイアの分裂。|Gaia's split.
+seen08001:1067||利用できないものだろうか。|I guess it's not so hard to understand.
+seen08001:1068||聖女派が力をつければ、洲崎は苦しくなる。|If the Holy Woman's faction gains power, things will get harder for Suzaki.
+seen08001:1069||ガーディアンとの小競り合いも加われば、三つどもえの構図ができる。|Add in the skirmishes with Guardian, and we've got a three-way fight.
+seen08001:1071|Kotarou|（…泥沼化するだけだな）|(...It's just getting messier.)
+seen08001:1072||もう少し調査を進めてみよう。|I'll investigate a little more.
+seen08001:1073||入手した魔物創出のデータを、ヤスミンに解析してもらうことにした。|I decide to have Jasmine analyze the familiar creation data I extracted.
+seen08001:1075|Jasmine2015|『怒ってます|"I'm mad. >:-("
+seen08001:1077|Koko1010|『そうか』|"Yeah?"
+seen08001:1079|Koko1010|『データは受け取れたか？』|"Did you get the data?"
+seen08001:1081|Jasmine2015|『連絡がなさすぎます|"You've barely contacted me. >:-("
+seen08001:1083|Koko1010|『そうだな』|"Guess so."
+seen08001:1085|Koko1010|『送ったデータはそちらの魔物使いで調べてみてくれ。どんなことでもわかれば報告を頼む』|"Have the summoners over there take a look at the data I sent. Report to me on whatever you find out."
+seen08001:1087|Jasmine2015|『みんな心配していました|"Everyone was worried. >:-("
+seen08001:1089|Koko1010|『そうか』|"Yeah?"
+seen08001:1091|Jasmine2015|『人の話を聞き流していますか？』|"Are you ignoring what I'm saying?"
+seen08001:1093|Koko1010|『巻き込みたくない』|"I don't want to get you involved."
+seen08001:1095|Jasmine2015|『家族です！』|"We're family!"
+seen08001:1096||そういうことになっていたとは驚きだ。|I'm shocked to hear that.
+seen08001:1098|Koko1010|『報酬は先払いだ。送金しといたので確認を』|"Payment is upfront. I've sent the money, so make sure you got it."
+seen08001:1100|Jasmine2015|『心配なのです|"I'm worried about you :-("
+seen08001:1102|Koko1010|『大丈夫だ。元気だ』|"You don't need to be. I'm fine."
+seen08001:1104|Jasmine2015|『日本に行っても良いですか？』|"Can I come to Japan?"
+seen08001:1106|Koko1010|『来られたら俺の立場が危うくなる。来るな』|"It would put me in a dangerous position if you did. Don't come."
+seen08001:1108|Jasmine2015|『あなたはリーダーです』|"You're our leader."
+seen08001:1110|Koko1010|『姿なきリーダーだ』|"A faceless leader."
+seen08001:1112|Koko1010|『うまく活用して、グループをまとめていけ』|"Make use of everyone and pull the group together."
+seen08001:1114|Jasmine2015|『データはもう見ました』|"I already looked at the data."
+seen08001:1116|Koko1010|『悪いな。拙い英語で』|"Sorry for my bad English."
+seen08001:1118|Jasmine2015|『これはジンではない。命を人の都合にあわせて加工するようなものです』|"These aren't djinn. This is something that processes life in accordance with human convenience."
+seen08001:1120|Koko1010|『魔物というのはもともとそういうものだったんだ』|"That's what familiars originally were."
+seen08001:1122|Jasmine2015|『恐怖を感じます…』|"I'm scared..."
+seen08001:1124|Koko1010|『だろうな』|"Right."
+seen08001:1126|Koko1010|『では解析はしてもらえないか？』|"Could you analyze it?"
+seen08001:1128|Jasmine2015|『あなたがやれと言うなら、やります』|"If you tell me to, I will."
+seen08001:1130|Jasmine2015|『でも恐ろしい。こんなことに関わっていてはいけない。そう思います』|"But it's frightening. I feel like this is not good to get involved with."
+seen08001:1132|Koko1010|『心にとめておくよ』|"I'll bear that in mind."
+seen08001:1134|Jasmine2015|『…くれぐれも、危険なことは』|"I hope you're not doing anything dangerous."
+seen08001:1136|Koko1010|『しないさ』|"I'm not."
+seen08001:1138|Jasmine2015|『ではお引き受けします』|"Then I'll do it."
+seen08001:1139||俺よりも、彼女らの方がセンスがある。|Jasmine and her group have a better feel for this than I do.
+seen08001:1140||良い結果を引き出してくれるはずだ。|They should provide me with some good results.
+seen08001:1141||篝の隠れ家を、モニター担当区域内に移した。|Kagari's hiding spot changes to an area under surveillance.
+seen08001:1143|Imamiya|「魔物の動きはどうよ？」|"What have the familiars been up to?"
+seen08001:1145|Kotarou|「静かなもんだよ」|"Nothing. They've been quiet."
+seen08001:1147|Imamiya|「…あ、おまえ、森に入りたがる小学生の話、知ってるだろ？」|"H-Hey, you've heard about those elementary school kids who keep getting into the forest, right?"
+seen08001:1149|Kotarou|「いや？」|"No?"
+seen08001:1151|Imamiya|「んだよ、こんくらいおさえとけよな」|"C'mon, you gotta be aware of this stuff."
+seen08001:1153|Imamiya|「なんでも市内の小学生が森に入って迷子になるって事件が相次いでよ、問題になってんよ」|"Elementary school kids from the city keep getting lost in the woods one after another. It's turning into a problem."
+seen08001:1155|Kotarou|「なんで？」|"Why are they doing that?"
+seen08001:1157|Imamiya|「なんでもすげー珍しいカブトとかが出るって噂になっちゃっててよ」|"There's apparently rumors of a super rare rhinoceros beetle."
+seen08001:1159|Imamiya|「角が７本もあったりすんだと」|"A seven-horned one."
+seen08001:1161|Kotarou|「………………」|"......"
+seen08001:1163|Imamiya|「ガキ見たら止めとけな。遭難されたらシャレんなんねー。担当区域で遭難出たらおめーの責任だかんな」|"If you see any kids, stop 'em. It'd be hell if something happened to one of 'em, and it'd also be on your head as the area monitor."
+seen08001:1165|Kotarou|「…あ、ああ、気をつけるよ」|"Uh, sure, I'll keep an eye out."
+seen08001:1167|Imamiya|「しかしそんな珍しいカブトなんてこのあたりいたか？」|"And did a rhinoceros beetle that rare even exist around here to begin with?"
+seen08001:1169|Kotarou|「…ど、どうだろうな、わからないな」|"Uh... I wonder. I'm not sure."
+seen08001:1170||俺たちは毎日命がけなのにガキはのんきだ…|We're out here with our lives on the line every day, and kids are just wandering happily on in...
+seen08001:1172|Kotarou|「…ん？」|"Hmm?"
+seen08001:1173||地形の違和感にはすぐに気付く。|I sense something off in the terrain immediately.
+seen08001:1174||命に関わるからだ。|Something life-threatening.
+seen08001:1176|Kotarou|（この位置で間違いないはず）|(I'm positive this is where it is.)
+seen08001:1177||篝の隠れ家の場所を、俺が間違うはずがない。|There's no way I'd mistake Kagari's hiding spot.
+seen08001:1178||だが今、見たことのない場所に放り出されていた。|But right now, I've been thrown into a place I've never seen before.
+seen08001:1180|Kotarou|「…篝？」|"Kagari?"
+seen08001:1181||シーンとしている。|Dead silence.
+seen08001:1182||何か仕掛けられている。間違いない。|This is some sort of trick. I know it is.
+seen08001:1183||右手首を意識する。|I concentrate on my right wrist.
+seen08001:1184||生々しい切り傷。|A bloody gash opens up.
+seen08001:1185||塞がっているはずのそこに、赤いものが滲む。|Red drops ooze from the long-healed wound.
+seen08001:1186||皮膚が内側から破れ、血が溢れてきた。|Blood spills over, the skin torn apart from the inside.
+seen08001:1187||下方に垂れたそれは、氷柱のような鋭いピックとして固まる。|It drips down, hardening into a sharp pick, like an icicle.
+seen08001:1189|Kotarou|「………」|"......"
+seen08001:1190||襲撃は…してこない。|No attack comes.
+seen08001:1191||違和感の正体がわかる。景色と音にズレがあった。|Now I know why I felt something was off. What I was seeing and hearing didn't match up.
+seen08001:1192||目を細め、音に集中する。|Narrowing my eyes, I concentrate on listening.
+seen08001:1194|Kotarou|（…聴覚はかく乱されてないようだ）|(Something's disrupting my sense of hearing.)
+seen08001:1195||篝の姿は人には見えないらしい。|Apparently, humans can't see Kagari.
+seen08001:1196||同じ技を、俺も仕掛けられているのか。|Is she using the same trick on me?
+seen08001:1197||…居場所は…|Where is she...
+seen08001:1198||足下の石をその方向に蹴る。|I kick one of the stones on the ground in that direction.
+seen08001:1199||短い悲鳴があがった。|Someone lets out a cut-off shriek.
+seen08001:1200||そちらに飛ぶ。|I leap over.
+seen08001:1201||片手で枝を掴み、頭上から奇襲を仕掛けた。|Grabbing a branch with one hand, I land a sneak attack from above.
+seen08001:1203|Young Girl|「ま、待って！」|"H-Hold on!"
+seen08001:1204||小さな影が走り出て、両手をあげた。|A little shadow runs out, both hands up.
+seen08001:1206|Kotarou|「なにぃ？」|"What is it?"
+seen08001:1208|Kotori|「あたし…神戸小鳥！」|"I'm... Kanbe Kotori!"
+seen08001:1210|Kotori|「こ、瑚太朗君…でしょう？」|"Y-You're Kotarou... right?"
+seen08001:1211||俺の記憶より多少育ってはいたが…そいつは小鳥だ。|She was a bit smaller in my memories... but this is Kotori.
+seen08001:1212||さらに背後から、篝が歩み出る。|And from behind her walks out Kagari.
+seen08001:1214|Kagari|「結界とやらは、効果があったのですか？」|"Did it work? The... barrier thing."
+seen08001:1216|Kotarou|「あ？」|"Huh?"
+seen08001:1218|Kagari|「この娘に問いました」|"I am asking the little girl."
+seen08001:1220|Kotarou|「待てよ」|"Wait a minute."
+seen08001:1222|Kotarou|「どうして篝と小鳥が一緒にいる？」|"Why are the two of you together?"
+seen08001:1224|Kotori|「あの…」|"Um..."
+seen08001:1225||質問には小鳥が答えた。|Kotori answers me.
+seen08001:1226||俺が家を出た直後、神戸一家は峠で自動車事故を起こした。|Right after I left home, the Kanbes had a car accident on a mountain road.
+seen08001:1227||投げ出された森で、小鳥は枝に引っかかって命をとりとめた。|Flung out into the woods, Kotori escaped death by getting caught in the trees.
+seen08001:1228||森の中で小鳥は、天恵のようなものを得た。|In the forest, Kotori obtained something like nature's blessing.
+seen08001:1229||古代の魔物使い…古い派閥の知恵だ。|The wisdom of the ancient summoners... A long-forgotten faction of them.
+seen08001:1230||繁茂する植物に宿り、適合した者にのみ読み取れる。|They make their home amidst abundant flora and can only be perceived by compatible individuals.
+seen08001:1231||だからドルイドとも称される。|That's why they're also known as druids.
+seen08001:1232||古い魔物使いの派閥は、篝を崇拝していた。|This ancient summoner faction has long worshiped Kagari.
+seen08001:1233||力を短期間に与える代価を、篝に仕えることで支払う。|As the price for the surge of power granted to them, they serve her.
+seen08001:1234||そういうものらしい。|That's apparently how it is.
+seen08001:1236|Kotarou|「それで篝と？」|"So you found Kagari?"
+seen08001:1238|Kotori|「篝さんを助けないといけないって、書いてあったから…」|"It was written that I had to save her."
+seen08001:1240|Kotori|「そうしないと、ふたりを助ける力も得られないって」|"If not, I wouldn't receive the power to save them."
+seen08001:1242|Kotarou|「ふたりって」|"Who's them?"
+seen08001:1244|Kotori|「お父さんと、お母さん」|"My mother and father."
+seen08001:1246|Kotarou|「…そうか」|"I see."
+seen08001:1247||…亡くなったのか。|I guess they passed away.
+seen08001:1249|Kotarou|「それは残念だったよ、本当に」|"I'm really sorry for your loss."
+seen08001:1251|Kotori|「いいの…生き返ってくれたから」|"It's okay. They came back to life."
+seen08001:1253|Kotarou|「なんだと？」|"What did you just say?"
+seen08001:1255|Kotori|「まだ少しぎこちないけど…」|"They're still a little stiff, but..."
+seen08001:1257|Kotarou|「どういうことだ？」|"What did you do?"
+seen08001:1259|Kotori|「だから、この力で」|"I used my powers."
+seen08001:1260||小鳥の説明は、ただひとつの可能性しか示していない。|Kotori's explanation leaves just one possibility clear.
+seen08001:1262|Kotarou|「魔物にしたのか？」|"You turned them into familiars?"
+seen08001:1264|Kotori|「…」|"......"
+seen08001:1266|Kotarou|「人間を、魔物にしたのかっ？」|"You turned humans into familiars?"
+seen08001:1268|Kotarou|「大バカか！　何考えてやがる！」|"Are you a complete idiot?! What were you thinking?"
+seen08001:1270|Kotarou|「それは生き返ったんじゃない！　ただの魔物だ！　ゾンビだよ！」|"You didn't bring them back to life! They're just familiars! They're zombies!"
+seen08001:1272|Kotori|「そんなことないです、生き返るって…時間はかかるけど…いつかっ」|"No they're not. They're going to come back to life... It'll take some time, but someday."
+seen08001:1274|Kotarou|「亡くなった人がそう簡単に生き返るか！」|"Dead people can't come back to life that easily!"
+seen08001:1276|Kotarou|「おまえ、賢い子なんだろ？　間違ったことをしてるって、わかるだろ！」|"You're a smart girl, aren't you? Can't you tell when you've made a mistake?"
+seen08001:1278|Kotori|「だって」|"But..."
+seen08001:1280|Kotori|「…わかんないじゃないっ」|"You just don't understand."
+seen08001:1282|Kotarou|「バッカおまえ…」|"How could you be so stupid..."
+seen08001:1283||頭を抱える。獣のように唸る。|At my wits' end, I let out an aggravated, beastlike groan.
+seen08001:1284||納得が追いつかない。|I can't accept this at all.
+seen08001:1286|Kotarou|「…その話は、あとで改めてする」|"We'll talk about that later."
+seen08001:1288|Kotarou|「今は篝との関係について聞きたい」|"Right now, I want to ask you about your relationship with Kagari."
+seen08001:1289||今までは黙っていた篝が口を開く。|Kagari, silent up until now, pipes up.
+seen08001:1291|Kagari|「娘からやってきたのです」|"The girl came to me."
+seen08001:1293|Kagari|「この蔓を手にして」|"Bearing these vines."
+seen08001:1294||篝は蔓草のようなものを手にしていた。|Kagari's carrying what appears to be vines.
+seen08001:1296|Kotarou|「これが…その植物なのか」|"Are those... that plant?"
+seen08001:1297||普通の草に見える。|They look like ordinary weeds.
+seen08001:1298||触っても何も感じない。|I sense nothing upon touching them.
+seen08001:1300|Kotarou|「俺に適性はないみたいだな」|"Guess I don't have the aptitude."
+seen08001:1301||ただまったく異なる方法で創出された魔物のようだ。|It's a sort of familiar created through entirely different means.
+seen08001:1302||記録媒体として利用するとは…|Using it as a storage medium means...
+seen08001:1304|Kagari|「森の賢者とは、大地の化身たる篝を助け、支えるものとあります」|"The sages of the forest rescue and support me, the incarnation of the Earth."
+seen08001:1306|Kagari|「そのための結界というものを、娘は張りました」|"That is why the girl put up the barrier."
+seen08001:1308|Kotarou|「…あれか」|"So that's what it was."

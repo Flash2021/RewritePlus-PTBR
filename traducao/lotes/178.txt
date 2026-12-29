@@ -1,0 +1,300 @@
+seen03000:9898|Kotarou|「どこまでだっていい。聞きたいこと、山ほどあるんだ」|"To the ends of the earth if it comes to it. I have so many questions saved up."
+seen03000:9900|Lucia|「………」|"......"
+seen03000:9901||ルチアは針路先をちょいちょい、と指差す。|Lucia points to her destination.
+seen03000:9903|Kotarou|「………」|"......"
+seen03000:9904||女子トイレ。|The girls' room.
+seen03000:9906|Chihaya|「…行かないんです？」|"...You're not going?"
+seen03000:9908|Kotarou|「幼い頃からこの場所だけは入らないよう、魂に植えつけられているんだ…」|"It was imprinted upon me as a child that I must never enter that place..."
+seen03000:9910|Kotarou|「逃げられないか、と言う心配もあるが、昼休み前の女子トイレだ。それなりに人もいる…無茶な動きも出来ないだろう」|"I'm worried she might get away, but it's the girls' room before lunch; there's going to be people there... I couldn't do anything reckless even if I wanted to."
+seen03000:9912|Kotarou|「だがそれは同時に俺の帰る場所を失う危険性を孕んでいると言うことでもある…」|"And there's a risk that things will never be the same if I enter there..."
+seen03000:9913||いずれ日常に回帰することを望む俺にとって、ここへの進入は超えてはならないデッドラインのようなものだった。|I'm still hoping for a return to normality, and I can kiss normality goodbye if I cross this line in the sand.
+seen03000:9915|Chihaya|「仕方ないですね…じゃあ、私が行きます」|"Then I suppose I'll go..."
+seen03000:9917|Kotarou|「マジか…」|"Are you sure?"
+seen03000:9919|Chihaya|「私だって聞きたいこと、いっぱいあります…」|"I have questions for Lucia, too..."
+seen03000:9920||そう言い、女子トイレの扉をくぐるちはや。|Chihaya opens the door to the girls' room.
+seen03000:9922|Kotarou|「………」|"......"
+seen03000:9923||会話は聞こえない。|I can't hear their conversation.
+seen03000:9924||聞きたいことは山ほどある。|I have so many questions.
+seen03000:9925||…お前らは、ガイアに敵対する組織…ガーディアンと言ったか…の一員なのか。|Are you really working for Gaia's enemies? Guardian?
+seen03000:9926||お前らは、今どこにいるのか。静流も一緒なのか。|Where have you been? Is Sizuru with you?
+seen03000:9927||その辺は多分、ちはやも同じ事を聞くだろう。|I'm sure Chihaya wants to ask her those questions, too.
+seen03000:9929|Kotarou|「………」|"......"
+seen03000:9930||どがんばらんがんがらがっしゃんっ！！|*CRASH* *BAM* *BOOM*
+seen03000:9932|Kotarou|「うおおおおおおいっ！！！」|"Oyyyy!"
+seen03000:9933||…普通に喧嘩してた…。|Or they could just start fighting...
+seen03000:9935|Chihaya|「なんなんですかっ！！　言えない言えないってそればっかりっ！！」|"'Can't tell you anything'?! What is your problem! Is there anything you can tell me at all?!"
+seen03000:9937|Lucia|「あなたに話す必要もないからだ！　それに先に手を出してきたのはそっちだろうっ！！」|"I don't need to tell you anything! You're the one who started it!"
+seen03000:9939|Kotarou|「あーはいはい…」|"Aah, of course..."
+seen03000:9940||…こいつら、別にガイアとかガーディアンとか関係なく、普通に仲悪かったのね…。|These two never got along with each other regardless of their affiliations...
+seen03000:9942|Chihaya|「にしたって、ちょっとくらい取り合ってくれてもいいじゃないですかっ！」|"You could tell me something, at least!"
+seen03000:9944|Lucia|「じゃあ聞くが…お前らが組織の一員だと私が聞いたら、それに答えるのか？」|"Let me ask you this... If I asked you if you were part of a certain organization, could you answer that question?"
+seen03000:9946|Chihaya|「………」|"......"
+seen03000:9948|Kotarou|「応える」|"I can."
+seen03000:9950|Kotarou|「俺、今ガイア側についてる」|"I'm on Gaia's side for now."
+seen03000:9952|Kotarou|「…でも、ガイアの方針だとか、やり方に賛同してるわけじゃない」|"...But I don't agree with their policies and ideals at all."
+seen03000:9954|Kotarou|「俺は俺の思うように動いてる」|"I'm just doing what I want to do."
+seen03000:9956|Lucia|「………」|"......"
+seen03000:9958|Lucia|「本当に答えるとは…」|"I wasn't expecting a straight answer."
+seen03000:9960|Kotarou|「ちなみにちはやはガイアの魔物使いだ」|"By the way, Chihaya's a summoner for Gaia."
+seen03000:9962|Chihaya|「わ、わーーっ！！　何言ってるんですかっ！！！」|"Aaaah! What are you saying?!"
+seen03000:9964|Kotarou|「それくらい調べついてるだろ」|"But you probably already knew that."
+seen03000:9966|Lucia|「そうだな、その通りだ」|"Yes. You're right."
+seen03000:9968|Lucia|「…忘れていた。天王寺瑚太朗はバカだった」|"...I forgot that Tennouji Kotarou is an idiot."
+seen03000:9970|Kotarou|「おうさ、バカだともさ」|"A huge idiot, mind you."
+seen03000:9972|Kotarou|「バカだから、未だに前の日常に縋り付いてる」|"I'm such a huge idiot that I'm still clinging to my ordinary life."
+seen03000:9974|Kotarou|「…オカ研、復活させたいんよ」|"...I want to bring back the ORS."
+seen03000:9976|Lucia|「は？」|"What?"
+seen03000:9978|Kotarou|「オカ研。楽しかったよな」|"We had fun, didn't we?"
+seen03000:9980|Kotarou|「出来ればお前らにも戻ってきて欲しい」|"I want you guys to be a part of it, too."
+seen03000:9982|Lucia|「ほ…本気で言ってるのか…？」|"Are you... serious?"
+seen03000:9984|Kotarou|「本気だ」|"Serious as a heart attack."
+seen03000:9986|Kotarou|「そのためにガイアのなんかすげえ魔物使いと一回思いっきりやりあった」|"I even fought one of the best summoners in Gaia for it."
+seen03000:9988|Lucia|「…知っているさ。あの男が魔物だったこともな」|"...I know. And I know that man is a familiar, too."
+seen03000:9990|Kotarou|「咲夜？」|"Sakuya?"
+seen03000:9992|Lucia|「ガーディアンでも交戦した記録がある」|"There are records of him fighting Guardian."
+seen03000:9994|Kotarou|「…そうなのか」|"...Is that so."
+seen03000:9996|Chihaya|「咲夜、私の知らないところでも動いていたことがありますから…」|"Sakuya does things without me knowing sometimes..."
+seen03000:9998|Kotarou|「そうか…」|"I see..."
+seen03000:10000|Kotarou|「じゃあ、俺が倒したとか嘘ついても無駄か」|"I guess you wouldn't buy it if you said I beat him on my own."
+seen03000:10002|Lucia|「よく生きていたな」|"I'm impressed you're still in one piece."
+seen03000:10004|Kotarou|「そうだな」|"You're not the only one."
+seen03000:10006|Kotarou|「で、今もう一人につけ狙われ中」|"Anyway, I'm being targeted by one of his associates now."
+seen03000:10008|Lucia|「いいのか…ガイアの内戦事情など話してしまって」|"Are you sure you should be getting involved with Gaia's internal squabbles?"
+seen03000:10010|Kotarou|「もう終わってるし」|"I mean, that part's over now."
+seen03000:10012|Lucia|「…バカだ…本物のバカがここにいる…」|"You're an idiot. You are a genuine moron."
+seen03000:10013||頭を抱える。|She holds her head in her hands.
+seen03000:10015|Lucia|「…フフフ」|"...Hehe."
+seen03000:10017|Kotarou|「ん」|"Hm?"
+seen03000:10019|Lucia|「バカだバカだとは思ってたけど、こんなにバカだって、知らなかった」|"I knew you were an idiot, but I didn't think you'd be this much of an idiot."
+seen03000:10021|Lucia|「…そうだな。オカ研…楽しかった、かもしれない」|"The ORS... Yes, I suppose I had fun in the ORS."
+seen03000:10023|Kotarou|「うん」|"Great!"
+seen03000:10025|Lucia|「でも、無理だ」|"But it's impossible."
+seen03000:10027|Lucia|「現実を見ろ」|"Get a reality check."
+seen03000:10029|Lucia|「…何もかもが、こうなるしかなかった」|"...Everything's a mess now."
+seen03000:10031|Lucia|「そしてもう、どうしようもない」|"And there's nothing we can do about it."
+seen03000:10033|Kotarou|「それをどうにかする方法を考えてんだ」|"I'm working something out."
+seen03000:10035|Lucia|「…普通の生活に戻りたいなら、こちら側につくことをオススメするが」|"...If you want a return to normality, I suggest joining our side."
+seen03000:10037|Kotarou|「あ、それＮＧ」|"Can't do that."
+seen03000:10039|Kotarou|「会長殿と、こっちにいないと連絡も取れない」|"I can't get a hold of Prez if I'm not on this side."
+seen03000:10041|Lucia|「当然だろう。相当地位が上の存在のようだ」|"Of course not. She's quite high up the food chain."
+seen03000:10043|Kotarou|「なんかうまい方法があれば一緒に考えてくれないかね」|"Would you consider it if I can figure something out?"
+seen03000:10045|Lucia|「お断りする」|"I'll pass."
+seen03000:10047|Lucia|「…そんな方法があれば、とっくに誰かがそうして、この争いなど疾うに終わっている」|"...Someone would've ended this conflict long ago if a way out existed."
+seen03000:10049|Kotarou|「…そうだけどさぁ」|"Sure, but..."
+seen03000:10051|Lucia|「天王寺…」|"Tennouji..."
+seen03000:10053|Lucia|「…残念だ」|"This is all... unfortunate."
+seen03000:10055|Lucia|「心底、そう思う」|"I genuinely feel that way."
+seen03000:10057|Kotarou|「諦めるなよ」|"Don't quit on me now."
+seen03000:10059|Lucia|「お前が守りたい以上に、守りたいものが私にだってある…」|"You have things you want to protect. I have things I want to protect..."
+seen03000:10061|Lucia|「せめて、敵としてお前とは会いたくないな」|"I just hope we never confront each other as enemies."
+seen03000:10063|Kotarou|「………」|"......"
+seen03000:10065|Kotarou|「いいさ」|"Sure."
+seen03000:10067|Kotarou|「良かった」|"That's great, actually."
+seen03000:10069|Lucia|「………」|"......"
+seen03000:10071|Kotarou|「やっぱ、みんな戻りたいんだよな」|"Everyone really wants things to go back to the way they were."
+seen03000:10073|Kotarou|「俺、間違ってない」|"I'm not wrong thinking that."
+seen03000:10075|Lucia|「……バカだ」|"...You're dumb."
+seen03000:10077|Lucia|「バカだよ、お前…本当に…」|"You are so... so dumb."
+seen03000:10079|Kotarou|「世の中に足りないのはバカだ。そう思わないか？」|"Don't you think the world is lacking in dumbasses?"
+seen03000:10081|Lucia|「私はバカにはなりきれない」|"I can't bring myself to be an idiot."
+seen03000:10083|Lucia|「…静流だって、きっとそうだ」|"...I'm sure Sizuru feels the same."
+seen03000:10085|Kotarou|「なれるって、バカ」|"Sure you can."
+seen03000:10087|Lucia|「無理だ」|"No."
+seen03000:10089|Lucia|「…無理なんだよ」|"...No, I can't."
+seen03000:10091|Chihaya|「…瑚太朗」|"...Kotarou."
+seen03000:10093|Kotarou|「………」|"......"
+seen03000:10094||ちはやは首を横に振る。|Chihaya shakes her head.
+seen03000:10096|Kotarou|「第三勢力、オカ研復活友の会…現在会員二名、いつでも会員募集中」|"We are the Occult Research Society Reformation faction. The third faction in this war. There are only two members right now, but we're always accepting applicants."
+seen03000:10098|Chihaya|「は、はい！？　私もです！？」|"Wh-What?! I'm included in this?!"
+seen03000:10100|Kotarou|「うん」|"Yeah."
+seen03000:10102|Lucia|「残念ながら、未来永劫入会することはない」|"Unfortunately, I don't see myself joining in the foreseeable future."
+seen03000:10104|Lucia|「…もし…なら…」|"But... then..."
+seen03000:10106|Lucia|「………」|"......"
+seen03000:10108|Kotarou|「ん」|"Yeah?"
+seen03000:10110|Lucia|「…私たちのことは忘れるんだな」|"...Just forget about us."
+seen03000:10112|Kotarou|「………」|"......"
+seen03000:10114|Lucia|「これ以上は話しても無駄だ。失礼する」|"There's no point talking about it anymore. Excuse me."
+seen03000:10116|Kotarou|「………」|"......"
+seen03000:10118|Lucia|「そんな顔したってダメだ」|"Don't give me that look."
+seen03000:10120|Lucia|「世界は変えられない」|"The world can't change."
+seen03000:10122|Lucia|「そういう、運命だ」|"We're all bound by fate."
+seen03000:10124|Kotarou|「…変えてやるさ」|"...Yeah it can."
+seen03000:10126|Kotarou|「運命なんて後付けの言葉だ。未来は誰にだってわからない」|"Fate only exists in hindsight. No one can tell the future."
+seen03000:10128|Lucia|「……バカ」|"...Idiot."
+seen03000:10130|Lucia|「じゃあな、天王寺、瑚太朗」|"Goodbye, Tennouji Kotarou."
+seen03000:10132|Lucia|「それと…鳳ちはや」|"You too, Ohtori Chihaya."
+seen03000:10134|Chihaya|「………」|"......"
+seen03000:10135||こちらに背を向け、歩き去っていくルチア。|Lucia turns her back to us and starts walking away.
+seen03000:10137|Kotarou|「………」|"......"
+seen03000:10139|Chihaya|「瑚太朗…」|"Kotarou..."
+seen03000:10141|Chihaya|「変えるって…何か手段でもあるんです？」|"Change the world? Do you have a plan for that?"
+seen03000:10143|Kotarou|「うん、無い」|"Nope. None."
+seen03000:10145|Chihaya|「………」|"......"
+seen03000:10147|Kotarou|「でも、これから先思いつくかもしんない」|"But I might think of something at any minute."
+seen03000:10149|Chihaya|「……本当にバカですね」|"...You really are an idiot."
+seen03000:10151|Kotarou|「バカですとも」|"Never denied that for a second."
+seen03000:10153|Chihaya|「…私も、バカだからなぁ…」|"And I suppose I'm as big of an idiot as you are..."
+seen03000:10155|Kotarou|「そうだな」|"Yep."
+seen03000:10157|Chihaya|「同意されても…」|"Thanks for the vote of confidence..."
+seen03000:10159|Chihaya|「………」|"......"
+seen03000:10161|Chihaya|「ってああっ！！　何人の情報敵に漏らしてるんですかーっ！！」|"Wait a second, did you just leak all that information to the enemy?!"
+seen03000:10162||遅すぎ。|Took her long enough.
+seen03000:10164|Kotarou|「全部向こうが掴んでる情報だと思うよ。一応そういうのだけ選んで話したつもりだし」|"I was careful to only talk about things the other side already knew about."
+seen03000:10166|Kotarou|「言っておくが、俺はガイアの人間じゃないからな」|"And just to remind you, I'm not exactly with Gaia."
+seen03000:10168|Chihaya|「知りませんよ…朱音さんからアサシン差し向けられても…」|"Even so... Akane might sic her assassins on you."
+seen03000:10170|Kotarou|「そんときゃ一緒に駆け落ちしような」|"I guess we'll have to elope if that happens."
+seen03000:10172|Chihaya|「は、はいっ！？　な、何で私がっ」|"W-We?! Why do I have to run, too?!"
+seen03000:10174|Chihaya|「………」|"......"
+seen03000:10176|Chihaya|「あぁ…しちゃいそうな自分が…」|"Yeah... I guess I'll have to..."
+seen03000:10178|Kotarou|「うん」|"Of course."
+seen03000:10179||ラブラブでした。|We are very much in love with each other.
+seen03000:10181|Kotarou|「………」|"......"
+seen03000:10182||でも俺、こいつの事振り回してばっかりだ。|But I keep roping this girl into doing what I want.
+seen03000:10183||俺がいなかったら、ちはやはどう生きていたんだろう。|I wonder how she would live without me.
+seen03000:10184||悩むことなんてなく生きていけたんじゃないだろうか。|She'd probably live without a care in the world.
+seen03000:10185||…俺の無茶苦茶に付き合ってくれてんだよな、こいつは。|I mean, she's agreed with all my crazy ideas so far...
+seen03000:10187|Kotarou|「ごめんな」|"Sorry about this."
+seen03000:10189|Chihaya|「あ、いえー、別に謝ってもらうほどのことじゃ…」|"Oh, it's nothing you should apologize for..."
+seen03000:10190||振り回されてる、とか思われてないだろうか。|Maybe she doesn't feel like I'm dragging her along.
+seen03000:10191||…少しだけ、不安だった。|...But still, I'm a little worried.
+seen03000:10192||集会。|The gathering.
+seen03000:10193||…ルチアの姿は無い。|...I don't see Lucia anywhere.
+seen03000:10195|Kotarou|（あいつ…何をしに来たんだ？）|(Why did she come today to begin with...?)
+seen03000:10196||『敵』…ガーディアンの目的は『鍵』のはずだ。|The enemy―Guardian's goal should be the Key.
+seen03000:10197||ここに、何かあったのか？|Does this place have something to do with it?
+seen03000:10199|Kotarou|「………」|"......"
+seen03000:10200||…テンマのとき、確かに裏の空間は存在していた。|...It's certainly connected to the other dimension, like when we met Tenma.
+seen03000:10201||けど、あいつの言葉を信用するなら、『鍵』はここにはないはずだ。|But if he was speaking the truth, the Key shouldn't be here.
+seen03000:10203|Kotarou|（そこを疑うべきか…）|(I'm not sure I can trust that information...)
+seen03000:10204||でも、空間を操って迷路を入れ替えたり出来るようなやつだ。|He clearly has enough control over the other dimension to turn it into a maze, though.
+seen03000:10205||…いたなら、とっくに見つけてるはず。|...If it was really here, he would've found it a long time ago.
+seen03000:10207|Kotarou|（でも、何らかの情報がここにあった、って考えると…）|(But considering all the information we have so far...)
+seen03000:10208||それでも、平日、生徒がこれだけいる中にわざわざ潜入する意味はなんだ？|Why would anyone infiltrate the school on a normal day when it's packed full of students?
+seen03000:10209||もしかして…。|Unless...
+seen03000:10211|Kotarou|（…この中に、『鍵』を持ってるやつが…）|(The Key is held by one of us...)
+seen03000:10212||ばたーん。|*whump*
+seen03000:10214|Kotarou|「………」|"......"
+seen03000:10215||風祭名物、集会の貧血…。|The famous fainting spell of Kazamatsuri ceremonies...
+seen03000:10217|Kotarou|「もう秋だってのになあ…」|"It's already fall..."
+seen03000:10218||無理もない。この暑さじゃ。|You can't help it in this kind of heat.
+seen03000:10220|Kotarou|「………」|"......"
+seen03000:10221||暑い…？|Heat...?
+seen03000:10222||十一月のこの時期に？|In the middle of October?
+seen03000:10224|Kotarou|「……？」|"...?"
+seen03000:10225||暖房でも入れてるのか？|Did someone turn on the heater?
+seen03000:10226||それにしても…。|But even then...
+seen03000:10228|Kotarou|「なんか、いくらなんでもこりゃあ異常だぞ…」|"This kind of heat doesn't make sense..."
+seen03000:10229||暑過ぎる…！！|It's way too hot...!
+seen03000:10231|Student|「お、おい！　あれ！！」|"H-Hey! Over there!"
+seen03000:10233|Student|「燃えてる！！」|"Something's burning!"
+seen03000:10235|Kotarou|「……！！」|"...!"
+seen03000:10236||壇上。|The stage curtains.
+seen03000:10237||…カーテンに火が。|...They're on fire.
+seen03000:10238||瞬く間に燃え広がり、炎が四角く縁取っていく…。|The flames have spread along the edges of the curtains and formed a complete square in the blink of an eye.
+seen03000:10240|Kotarou|「これ…！！」|"That's...!"
+seen03000:10241||ミドウ…！！|Midow...!
+seen03000:10242||出口に殺到していく生徒達。|Students rush to the exit.
+seen03000:10243||大混乱だった。|It's pandemonium.
+seen03000:10244||悲鳴、怒号…。|Screaming, crying...
+seen03000:10246|Teacher|「順番に非常口から出ろ！！　慌てるな！！」|"Remain calm! Make your way to the exit in an orderly fashion!"
+seen03000:10248|Student|「早く出ろよ！！」|"Just open the damn door!"
+seen03000:10250|Student|「開かないんだよ！！」|"I can't, it won't open!"
+seen03000:10252|Kotarou|「……！！」|"...!"
+seen03000:10253||消火器、どこだっけ！？|Where's the fire extinguisher?
+seen03000:10254||探してる間に、もっと早く動いてるやつがいた。|Someone else gets to it while I'm still looking.
+seen03000:10255||白い煙が、炎に向かって噴出される。|The flames are sprayed with white fire suppressant.
+seen03000:10256||…が、ダメだ。炎の勢いは止まらない。|...But it isn't working. The flames continue raging.
+seen03000:10257||そもそも、これは普通の炎じゃない。消火器程度でどうにかなるわけがなかった。|These flames aren't exactly normal. An ordinary fire extinguisher won't do anything.
+seen03000:10259|Teacher|「ダメだ！　全員逃げろ！！」|"It's not working! Everyone get out!"
+seen03000:10261|Student|「ドアが開かないそうなんです！！」|"The door won't open!"
+seen03000:10263|Teacher|「なに！？」|"What?!"
+seen03000:10265|Kotarou|「………」|"......"
+seen03000:10266||どうする…。|What now...?
+seen03000:10267||どうすればいい…？|What should I do...?
+seen03000:10269|Chihaya|「瑚太朗、これ…多分塞がれてます」|"Kotarou, I think it's being blocked..."
+seen03000:10271|Kotarou|「え」|"Huh?"
+seen03000:10273|Chihaya|「瑚太朗、行って開けてください！　私、逃げ遅れてる人いないか見てきます！！」|"Kotarou, open the door for them! I'll go look for people who are left behind!"
+seen03000:10275|Kotarou|「お、おうっ」|"A-All right."
+seen03000:10276||…こういうときは、ちはやのほうが落ち着いてるようだった。|...Chihaya's a lot calmer than I am in a situation like this.
+seen03000:10277||俺も、ドアのほうへ向かう。|I head towards the door.
+seen03000:10279|Kotarou|「ほら、どけどけーっ！！」|"Come on, out of the way!"
+seen03000:10280||なんかで塞がれてても、俺の力なら無理やりこじ開けることが出来る。|I should be able to open the door with my strength, even if it is blocked.
+seen03000:10281||…人が多過ぎて、なかなか進めない。|...But there are so many people that I can't even get to it.
+seen03000:10283|Kotarou|「くそっ…どけってばっ」|"Come on, guys... Move it!"
+seen03000:10284||押しのけ、何とか扉の前に。|I push my way through the crowd and eventually reach the door.
+seen03000:10286|Student|「くそっ、開けってばっ」|"Just open!"
+seen03000:10287||ガンガンと扉を叩いている生徒が。|A student is now banging desperately at the door.
+seen03000:10289|Kotarou|「やってみるから…！！」|"I'll give it a shot...!"
+seen03000:10290||そいつをどけ、ノブに手をかける。|I push him out of the way and grab the doorknob.
+seen03000:10292|Kotarou|「あちっ」|"Ow!"
+seen03000:10293||…焼けるように熱い。|...It's so hot that it burns.
+seen03000:10294||ドアが焼けてる…。|The door is on fire...
+seen03000:10296|Kotarou|（ぶち壊して…）|(I'll just break through it...)
+seen03000:10298||…いや。 / ここでそんなことしていいのか…？|Should I really be doing that here...?
+seen03000:10299||一瞬ためらう。|I hesitate.
+seen03000:10301|Yoshino|「どけ！　天王寺！！」|"Out of the way, Tennouji!"
+seen03000:10303|Kotarou|「ちょっ…」|"Hey―"
+seen03000:10304||吉野に押しのけられる。|Yoshino shoves me away.
+seen03000:10306|Yoshino|「…くっ！？」|"Urgh!"
+seen03000:10307||ノブを掴むと、一瞬ひるむ吉野。|He flinches after grabbing the knob.
+seen03000:10309|Kotarou|「待てって！　ドアが焼けてる！！」|"Wait! The door's on fire!"
+seen03000:10311|Yoshino|「く、うおおおぉぉ…！！」|"Aaaaaargh...!"
+seen03000:10313|Kotarou|「よせ！！　手が燃えちまうぞ！！」|"Stop, you'll burn your hand!"
+seen03000:10315|Yoshino|「うるせぇ…」|"Shut up..."
+seen03000:10317|Yoshino|「オレに…」|"You don't get..."
+seen03000:10319|Yoshino|「指図すんじゃねえぇぇえぇーーッ！！！」|"...to order me around!"
+seen03000:10320||ばきっ…。|*click*
+seen03000:10322|Kotarou|「あ、開いた…」|"It... opened..."
+seen03000:10324|Yoshino|「うらぁーーーっ！！！」|"Raaaah!"
+seen03000:10325||…逆側の扉にも蹴りを入れ、強引に開く。|...Yoshino forcefully kicks the door open.
+seen03000:10327|Yoshino|「おらッ！！　さっさと逃げろッ！！」|"Come on, get out of here!"
+seen03000:10328||風呂桶の栓を抜いたように、一斉になだれ込む生徒達。|Students rush out of the auditorium like water in an unplugged bathtub.
+seen03000:10330|Kotarou|「……！！」|"...!"
+seen03000:10331||でも、まだちはやが中に…。|But Chihaya's still inside...
+seen03000:10333|Yoshino|「天王寺ッ！！　何してやがる！！」|"Tennouji, what are you doing?!"
+seen03000:10335|Kotarou|「ちはやがまだなんだ！！」|"I don't see Chihaya!"
+seen03000:10337|Yoshino|「あぁ！？」|"What?!"
+seen03000:10339|Kotarou|「先に逃げとけ！！」|"Just go! I'll catch up!"
+seen03000:10341|Yoshino|「…ざっけんなっ…！！　くそっ、てめえらぁあぁぁーーっ！！」|"Are you shitting me...?! Wait! Dammit, you guys!"
+seen03000:10342||人波に飲まれていく吉野。|Yoshino is carried away by the torrent of people.
+seen03000:10344|Kotarou|「ちはやーーーっ！！」|"Chihaya!"
+seen03000:10346|Chihaya|「放送部の人たちです！　機材のほうで倒れてました！！」|"It's the broadcast club! They're unconscious by the equipment!"
+seen03000:10347||両肩に二人かついで、壇の脇から出てくる。|She makes her way down the platform with two people on her shoulders.
+seen03000:10349|Kotarou|「他は！？」|"Anyone else?!"
+seen03000:10351|Chihaya|「多分、平気です！！」|"I think we're fine!"
+seen03000:10353|Kotarou|「出るぞ！！」|"We're getting out of here!"
+seen03000:10355|Chihaya|「はいっ！！」|"All right!"
+seen03000:10357|Voice|「どこへいく？　俺はここだぞ」|"Leaving so soon? I'm right here."
+seen03000:10359|Kotarou|「ミドウ…！！」|"Midow...!"
+seen03000:10361|Midow|「テメエのために用意した修羅場だ。もう少し楽しんでってくれ」|"After all I went through to make a diorama of hell for you, the least you could do is enjoy it."
+seen03000:10363|Kotarou|「ふざけやがって…」|"You heartless lunatic...!"
+seen03000:10365|Chihaya|「…瑚太朗」|"...Kotarou."
+seen03000:10367|Kotarou|「その二人頼む。あいつ…」|"Take care of those two."
+seen03000:10369|Kotarou|「今俺が逃げ出したら、何しでかすかわかんねえ…」|"I don't know what he'll do next if I let him go now..."
+seen03000:10371|Chihaya|「でも…」|"But..."
+seen03000:10373|Kotarou|「急がないとその二人、やばいから」|"Their lives will be in danger if you don't hurry."
+seen03000:10375|Kotarou|「…それに」|"...Besides."
+seen03000:10377|Kotarou|「個人的にもあの野郎、いっぱつぶん殴ってやらないと気がすまねぇ…！！」|"I won't be satisfied until I clock this bastard in the face...!"
+seen03000:10379|Chihaya|「…わかりました」|"...All right."
+seen03000:10380||オーロラ、両手剣を…！！|Aurora, two-handed sword...!
+seen03000:10383|Pani|「見つかりませんわねぇ～」|"I can't find them anywhere."
+seen03000:10385|Sakuya|「当てもなくうろついているだけですからね。探索に有用な魔物でもいれば話は楽なのですが」|"You are just wandering about. A familiar designed specifically for search and rescue would've found them by now."
+seen03000:10387|Pani|「お役に立てずに申し訳ないですわ～」|"I'm sorry for being so useless."
+seen03000:10389|Sakuya|「いえ、空からの探索は私には出来ませんし、話し相手になっていただけるのはとても心が和みます」|"Not at all. I can't fly like you can, and besides, I truly appreciate your company."
+seen03000:10391|Pani|「そう言っていただけると嬉しいですわ～」|"I'm glad to hear that!"
+seen03000:10393|Gil|「おいっ！　い、いたっ！！」|"Th-There! I found it!"
+seen03000:10395|Sakuya|「本当ですか？　見つかるとは微塵も思ってませんでしたが」|"Really? I didn't expect to find it so soon."
+seen03000:10397|Gil|「来る！　構えろ！！」|"Well, it's coming! Get ready!"
+seen03000:10399|Sakuya|「………？」|"......?"
+seen03000:10401|Pani|「キリマンジャロ…！！」|"It's Kilimanjaro...!"
+seen03000:10403|Sakuya|「どうやら、私が狙われたようですね」|"And it seems to be after me."
+seen03000:10405|Voice|「その通りだ」|"That's right."
+seen03000:10407|Sakuya|「………」|"......"
+seen03000:10409|Tenjin|「最強の魔物、お前が…」|"So you're the strongest familiar..."
+seen03000:10411|Tenjin|「なるほど。ヒト型がそれと言うのは、ある種納得の話だ」|"Yes. You do look the part, being a humanoid familiar."
+seen03000:10413|Sakuya|「…あなたもガイアから外れて単独の行動を？」|"...Have you left Gaia to pursue your own ends, too?"
+seen03000:10415|Tenjin|「ミドウには義理がある。それに、テンマは長年連れ添った仲間だった」|"Midow is on a mission. Tenma was our long-time compatriot."
+seen03000:10417|Tenjin|「何より…ミドウの行動と私の理想が一致している」|"But above all else... Midow's actions line up perfectly with my ideals."
+seen03000:10419|Tenjin|「もはや行く宛てもない旅をするにも、私は疲れきっている」|"I'm getting tired of this journey without a destination."
+seen03000:10421|Tenjin|「貴様にミドウの邪魔はさせん…」|"I won't let you get in Midow's way..."
+seen03000:10423|Sakuya|「時間稼ぎですか。義理堅いですね、あなたは」|"So you're buying him time. You have quite the sense of duty."

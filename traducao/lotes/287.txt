@@ -1,0 +1,300 @@
+seen07000:819||例の巨大用紙にへばりついて、指先でなぞるような作業をしている。|Clinging to the huge piece of paper, running her fingers over it.
+seen07000:821|Kotarou|「…篝？」|"Kagari?"
+seen07000:823|Kagari|「…」|"......"
+seen07000:824||少女は俺の呼びかけに、素直に顔をあげた。|When I call her name, the girl raises her head.
+seen07000:825||…背筋が冷える。|My blood freezes in my veins.
+seen07000:826||視線が俺を素通りしている気がする。|It feels as though her gaze is passing right through me.
+seen07000:827||骨髄の機能や脳の電気的発信、あるいは遺伝的機能を俺の主体として見透かしているような…|Like she's looking into the very core of my being; into the electric impulses in my brain, the marrow of my bones, my genetic makeup.
+seen07000:828||そういう不気味な見られ方に感じた。|It's uncanny.
+seen07000:830|Kotarou|「その、あんたの足下にある図は…」|"Um, so, that chart at your feet..."
+seen07000:831||近寄るとリボンが大増殖し、それぞれ刺々しく変形した。|When I move closer, the ribbons multiply, each of them forming into a sharp point.
+seen07000:833|Kotarou|「…待て、敵意はない…見るだけだよ…」|"Wait! I'm not here to fight you... I just want to look."
+seen07000:834||両手をあげたまま、巨大な紙に目を落とす。|With both arms raised placatingly, I drop my gaze to the paper.
+seen07000:835||樹木――|A tree...
+seen07000:837|Kotarou|「…っ！」|"Guh!"
+seen07000:838||一瞬で、吐き気がした。|A flash of nausea rolls over me.
+seen07000:839||それは危険な知識だった。|That knowledge is dangerous.
+seen07000:840||毒性を持つ…！|It's poisonous!
+seen07000:841||慌てて目を閉じる。|Hurriedly, I scrunch my eyes shut.
+seen07000:842||それで霧散せずに済んだ。|This way, I can keep myself from dispersing.
+seen07000:843||見続けていたら、ものの数秒で存在ごと引き裂かれていたところだ。|If I keep looking, my very being will be torn to shreds in a matter of seconds.
+seen07000:844||ズキズキと痛む眉間を指でおさえながら、深呼吸して回復をはかる。|Pain lances through my forehead. I press my fingers to my brow and take deep breaths.
+seen07000:846|Kotarou|「理論…これが…？」|"This is a... theory?"
+seen07000:847||拾った情報の粒子ひとつぶで、人の専門書数千冊分もの教えが含まれていた。|That single particle of information that made its way through contained the teachings of many thousands of specialized textbooks.
+seen07000:849|Kagari|「…」|"......"
+seen07000:850||篝は俺に対する興味を失い、巨大紙に意識を戻した。|Losing interest in me, Kagari turns her attention back to the paper.
+seen07000:851||指先でなぞると、書かれていた図形が一本線に展開し、再び密集して別の図形へと変わる。|As she traces her finger over it, the figure unfolds into straight lines that then cluster together again, forming a different pattern.
+seen07000:852||そのようにして書き換えているらしい。|She's rewriting it.
+seen07000:854|Kotarou|「あんた、ずっとひとりか？」|"Are you always alone?"
+seen07000:856|Kagari|「…」|"......"
+seen07000:858|Kotarou|「なあ、篝」|"Hey, Kagari."
+seen07000:860|Kagari|「…」|"......"
+seen07000:861||ため息をつく。|I sigh.
+seen07000:862||長い戦いになりそうだった。|This is gonna be a long battle.
+seen07000:863||寝そべって、夜空を眺める。|Sprawling out on my back, I stare up at the night sky.
+seen07000:864||明るい夜は、暗い昼のようでもある。|The bright night could be a dark day.
+seen07000:865||寒くもない夜は、暖かくもない昼と似ている。|The warm night air resembles a cool afternoon.
+seen07000:866||すべてが平均化されたような。|It's like everything has been averaged out.
+seen07000:867||月見は睡魔を誘う。|Gazing up at the moon, I start to feel drowsy.
+seen07000:868||目を閉じると、すぐに自我も溶けた。|As soon as I close my eyes, my self dissolves.
+seen07000:869||そういえば。|Now I remember...
+seen07000:870||…俺は、現世で篝と出会っている。|I met Kagari in the real world.
+seen07000:871||一度や二度じゃない。|Not just once or twice.
+seen07000:872||かなりの頻度で。|Many times.
+seen07000:874|Kotarou|（いつ会ったって？）|(When?)
+seen07000:875||^|I can't remember.
+seen07000:876||思い出せない。 / もやっとした記憶の奥に、真相は隠れている。|The truth is hidden somewhere deep in my hazy recollections.
+seen07000:877||こんな夜に出現してしまった代償か、すべてが遠く感じられた。|Perhaps as recompense for being manifested here on this night, it all feels far away.
+seen07000:878||まるで水面に映った月のようだ、俺は。|I am the moon reflected on water.
+seen07000:879||関係があることは確実だ。|I'm certain we have a connection.
+seen07000:880||対話は困難だが…|Conversing is difficult, but...
+seen07000:881||少しずつ態度は軟化している。|Bit by bit, she's softening.
+seen07000:882||歩み寄ろう。|Let's meet her halfway.
+seen07000:883||遺伝子が互いの情報を持ち寄って、新たな命のパターンを編むように。|Just as genes combine their information to compile the pattern of a new life.
+seen07000:884||多様性を生み、可能性に至るために。|Fostering diversity and birthing possibility.
+seen07000:886|Kagari|「…」|"......"
+seen07000:888|Kotarou|「…よう」|"...Yo."
+seen07000:889||挨拶すると、篝は俺をチラ見した。|When I greet her, she sends a glance my way.
+seen07000:890||少しだけリボンがささくれ立つ。|The ribbons twitch slightly, on the alert.
+seen07000:892|Kotarou|（あと二歩近寄ったら…攻撃されるなこりゃ…）|(If I can get just two steps closer without her launching an attack...)
+seen07000:893||触れることも話すこともできない。|I can't touch or speak to her.
+seen07000:894||なら今は、情報を集めて分析するくらいしかできない。|Which means that all I can do right now is gather and analyze information.
+seen07000:895||情報。|Information.
+seen07000:896||彼女の足下にそれはある。|It's right there at her feet.
+seen07000:897||巨大用紙に書き込まれているのは、複雑な図形だ。|Complicated diagrams scrawled across the huge sheet of paper.
+seen07000:898||数列と記号、線と辺。|Sequences and symbols, lines and arches.
+seen07000:899||それら高密度の集積体が、さらに圧縮されて理論の一部をなす構造。|The dense accumulation of information forms one part of a further-compressed theory.
+seen07000:900||すべてが人知を超えた記述で、全体として流れ図になっていることしか理解できない。|The glyphs are beyond human comprehension. All I can really work out is that their entirety forms a flowchart.
+seen07000:901||流れ図…|A flowchart...
+seen07000:902||それは薄目で眺めると、巨大な樹木のようにも見えた。|If I narrow my eyes, it kind of looks like a giant tree.
+seen07000:903||最初はただ一つの流れが、枝を張り出し、扇状に広がって…|One single trunk splits into overhanging branches that spread out like a fan.
+seen07000:905|Kotarou|（見たらヤバい）|(I can't look.)
+seen07000:906||目を閉じる。|I close my eyes.
+seen07000:907||…引き込まれかけていた。|I was almost drawn in.
+seen07000:908||ごろっとした高密度の塊を、脳に埋められた。|My brain is buried under a dense, weighty mass.
+seen07000:909||焼け石と誤認してしまうほどの、硬く圧縮された情報。|The information is compressed as hard and tightly packed as a hot coal.
+seen07000:910||表面がほんの少し揮発しただけで、何年もかけて学ぶような体系化された知識が、俺の内に刺激臭とともに広がっていく。|My slight disturbance of the outermost surface sends accumulated, systematized knowledge that would take years to acquire flooding through me, bringing with it a sharp, irritating smell.
+seen07000:911||先ほどの樹木イメージが、それらの解凍データと結びつくや否や――|I don't know how this uncompressed data relates to that tree-like image I just saw...
+seen07000:913|Kotarou|「………ッ」|"Ngh..."
+seen07000:914||電流めいた衝撃が、鼻の奥から脳天まで突き抜けた。|An electric shock runs from the back of my nose right up to the top of my head.
+seen07000:915||頭と四肢を繋ぐ回線が焼き切れる。|The circuitry that connects my head to my limbs is on fire.
+seen07000:916||地面に膝をつく。|My knees hit the ground.
+seen07000:917||もう指一本動かせない。|I can't move a finger.
+seen07000:919|Kotarou|（これは…命の理論なのか）|(Is this... the Theory of Life?)
+seen07000:920||ひとつの理解と引き替えに、俺は砕けた。|With this realization, I shatter into pieces.
+seen07000:921||【因果の断片】|Fragments of Fate
+seen07000:922||鍵について思い出してみる。|I try to recall the Key.
+seen07000:923||誰もがそれを追っていた。|Everyone was after it.
+seen07000:924||鍵を巡って、たくさんの血が流れた。|Much blood was shed over that Key.
+seen07000:925||時には俺もそのひとりだった。|Sometimes, it was my blood.
+seen07000:926||鍵は不可視の存在。|The Key was invisible.
+seen07000:927||だが確実なものではなく、知覚できる者もいた。|It wasn't a tangible existence, but some people could perceive it.
+seen07000:928||時には俺自身も彼女を目にした。|Sometimes, I saw her for myself.
+seen07000:929||力が高まったり、不安定になったりすると、鍵の姿をとらえることができた。|Occasionally, I would be able to perceive her alongside increases in my power or decreases in my stability.
+seen07000:930||鍵は文明を融かすものだ。|The Key existed to destroy civilization.
+seen07000:931||傲慢な人類を裁く、大地の使者という説があった。|There was a theory that she was an emissary of the Earth, sent to pass judgment on humanity's hubris.
+seen07000:932||有害な人類を駆除するための免疫的存在という説も。|Another theory believed her to be akin to a vaccine designed to eradicate the harmful disease of humanity.
+seen07000:933||地底人説なんてのも聞いたことがある。|I even heard a theory that she came from the Hollow Earth.
+seen07000:934||みんな、鍵について何も知らないまま死んでいった…|Everyone died without ever learning the truth about the Key.
+seen07000:935||鍵と同じ姿をした篝は、無人の夜で命の記述に没入している。|Kagari has taken the form of the Key, and here in this empty night, she immerses herself in her account of life.
+seen07000:937|Kotarou|「あんたの研究…」|"Your research..."
+seen07000:938||答えはないと知りつつ、話しかけてみる。|I try talking to her, even though I know I'll get no answer.
+seen07000:940|Kotarou|「世界を滅ぼすためのものなのかな」|"Is its aim to destroy the world?"
+seen07000:942|Kagari|「…」|"......"
+seen07000:944|Kotarou|「人間は環境を破壊しすぎた。温暖化や環境汚染は人が引き起こしたものだ」|"Humans destroyed the natural world with pollution and global warming."
+seen07000:946|Kotarou|「だから滅ぼすのか？」|"Is that why you want to destroy us?"
+seen07000:948|Kagari|「…」|"......"
+seen07000:950|Kotarou|「…だよな」|"...Figures."
+seen07000:951||ショックで崩壊してしまったとはいえ、篝の理論を見たことで、俺の知的段階は引き上げられている。|Although the shock of it broke me, that glimpse into Kagari's theory expanded my intellect.
+seen07000:952||^|And it brought with it an understanding.
+seen07000:953||それで理解したことがある。|Changes here aren't borne by time.
+seen07000:954||たとえばここでの変化は、時間によって発生しない。|It's more like a phase transition in matter, brought on by specific events.
+seen07000:955||ただ事象だけが推移する。|I don't know what incites these transitions.
+seen07000:956||どんな振る舞いが推移のきっかけになるかはわからない。|I suppose the only way to find out is by experimenting.
+seen07000:957||行動してみる他ないだろう。 / つまり、ただ待っているだけでは物事は進まないという意味だ。|In other words, sitting around on my ass isn't gonna get me anywhere.
+seen07000:958||俺は立ち上がる。|I get to my feet.
+seen07000:959||また街を歩いてみようという気分になっていた。|I feel like taking a walk around the town.
+seen07000:960||森の中…|Deep in the forest...
+seen07000:961||懐かしい雰囲気が漂っていた。|Something feels familiar.
+seen07000:962||近くに来なければ気付けないほどの、かすかな気配だ。|A faint presence that can only be sensed once you get near.
+seen07000:963||人影があった。|There's the silhouette of a person.
+seen07000:965|Kotarou|「…小鳥…か？」|"Kotori...?"
+seen07000:966||近寄ってみると、苔に覆われた木像のようなものが立っているだけだった。|But when I get closer, I see that it's just a wooden statue, overgrown with moss.
+seen07000:967||朽ちた木が、丸みを帯びてできた自然物にも思えた。|The soft edges of the rotting wood seem like they could have been created by nature.
+seen07000:968||だが俺は、どうしようもなく小鳥を感じた。|But I feel Kotori's presence.
+seen07000:969||触れてみる。|I reach out and touch it.
+seen07000:971|Kotarou|「なあ？」|"Hey?"
+seen07000:972||言葉も発さない。|It doesn't respond.
+seen07000:973||ただ同じ場所にとどまっているだけだ。|It simply remains in place.
+seen07000:974||形と意味を持たないのだ。|It has no form, no meaning.
+seen07000:976|Kotarou|「こんな…寂しい場所で、ひとりなんだな」|"You're all alone here."
+seen07000:977||あいつの有り様をあらわしているようで、胸が痛んだ。|My heart aches, as though the lump of wood is Kotori herself.
+seen07000:978||いつも朱音が座っていた椅子に、人の形をした紙切れが寄りかかっていた。|A person-shaped scrap of paper leans against the chair where Akane used to sit.
+seen07000:979||人型には見覚えがある。|The humanoid outline sparks a memory.
+seen07000:980||あの式紙だ。|The shikigami.
+seen07000:982|Kotarou|「…朱音さんか？」|"Akane?"
+seen07000:983||^|No answer.
+seen07000:984||反応はない。 / これが彼女に縁深いことは間違いがないが…|I don't doubt that it's deeply related to her in some way, but...
+seen07000:986|Kotarou|「うすっぺらいじゃないか…はは」|"You're looking a little flat there... Haha."
+seen07000:987||いい気味だ、と思おうとした。|I try to convince myself that it serves her right.
+seen07000:988||…その試みは、失敗した。|...I fail.
+seen07000:989||持って帰ろうかとも思ったが、おそらくは無意味だろう。 / 立ち去ることにした。|I consider taking the paper with me, but there's probably no point.
+seen07000:990||無人のデパートは、なにひとつ損なわれていないにも関わらず、廃墟のようだった。|I leave.
+seen07000:991||^|Despite being in perfect condition, the empty mall feels like a ruin.
+seen07000:992||そこにあいつがいた。|She's here.
+seen07000:994|Kotarou|「おまえは…」|"You're..."
+seen07000:995||布に覆われたものが置いてある。|There's an object covered in a piece of fabric.
+seen07000:996||通路の真ん中に、ぽつんと。|Right in the middle of the aisle.
+seen07000:997||大きさは、立った子どもほどだ。|It's about the height of a child.
+seen07000:998||オブジェめいている。|It looks like some kind of art installation.
+seen07000:999||布をめくって、内側をのぞいてみた。|I lift up the fabric and peek underneath.
+seen07000:1000||ふわっと布がふくらみを失った。|The fabric deflates.
+seen07000:1001||中には何もなかった。|There's nothing under it.
+seen07000:1003|Kotarou|「…逃げられちまったかな」|"Guess she ran away."
+seen07000:1004||布越しにしか触れることはできない。|I can't touch her, unless it's through a fabric barrier.
+seen07000:1005||そのことを忘れていた。|I forgot about that.
+seen07000:1007|Kotarou|「ここは…」|"This is..."
+seen07000:1008||庭先に七輪が置いてあった。|In the garden, there's a shichirin grill.
+seen07000:1010|Kotarou|「…使おうにも、魚も炭もないな」|"Even if I wanted to use it, I don't have any charcoal. Or any fish to grill."
+seen07000:1011||かたん、と音がした。|I hear a clatter.
+seen07000:1012||見れば、焼きたてのさんまが置いてあった。|When I look back, there's a freshly grilled saury atop the grill.
+seen07000:1014|Kotarou|「…おまえはいつでも優しいな、静流」|"You always were kind, Sizuru."
+seen07000:1016|Kotarou|「でも、今はいいや…」|"But I'm good for now."
+seen07000:1017||館があった。|There is a manor house.
+seen07000:1019|Kotarou|「…相変わらず豪勢で羨ましいですこと」|"As lavish and luxurious as ever."
+seen07000:1020||入ってみることにした。|I head inside.
+seen07000:1021||こんな中でも朽ちることはない建物。|This building, too, shows no signs of decay.
+seen07000:1023|Kotarou|「ランドマークにでもするつもりだったのかよ、ここ建てたアホは…」|"Did the egomaniac who built this place want it to be some kinda landmark?"
+seen07000:1024||机の上にペンダントが一つ置いてあった。|A single pendant lies on the desk.
+seen07000:1026|Kotarou|「…こんなのしかなかったんだな、あいつ」|"...This is all she had."
+seen07000:1027||勝手に持ってったら、あいつなら絶対に怒るだろうな。|She'd be pissed if I took it without asking.
+seen07000:1028||埃だけ軽く落としてから、出て行くことにした。|After lightly dusting it off, I decide to leave.
+seen07000:1029||…無人の街だと思っていた。|I thought the town was deserted.
+seen07000:1030||でも、そんなことはないようだ。|But that's not the case.
+seen07000:1031||あれらは薄まってはいたが、命に似たものだ。|It's faint, but there are imitations of life all around.
+seen07000:1032||この場所で形を持つほどではないが、無関係でもない命だ。|Life, not strong enough to hold a physical form, but not completely unmoored from this place.
+seen07000:1033||余韻や残響とでも解釈できるもの…|Perhaps you could call it an echo, or an afterimage.
+seen07000:1035|Kotarou|（たぶん、すべて関係しているんだ…きっと）|(I'm sure it's all connected.)
+seen07000:1036||どうしてか俺と篝は、このことの中心にいる。|And Kagari and I are at the center of this web.
+seen07000:1037||【三杯のコーヒー】|Third Coffee
+seen07000:1038||以前に比べて、篝は俺を許容している。|Kagari now tolerates me, at least compared to before.
+seen07000:1039||とはいえ、急に接近したりすると、篝は敵意を向けてくる。|Having said that, if I make any sudden moves toward her, she immediately turns hostile.
+seen07000:1040||今、３メートルほど横に座っている。|Right now, I'm sitting about three meters away from her.
+seen07000:1041||ちょうど巨大用紙のすぐ外だ。|I'm just at the edge of the huge piece of paper.
+seen07000:1042||ここなら篝も気にしない。|This is the boundary she's okay with.
+seen07000:1043||もっと接近しようと紙を踏むと、攻撃されてしまう。|Step on the paper, and I'm dead.
+seen07000:1044||あれからも何度か殺されていた。|I've been killed plenty more times already.
+seen07000:1045||土足がまずかったのかと素足で踏んでみたが、やはり殺られてしまった。|Thinking maybe she didn't want to get it dirty, I tried stepping onto the paper with bare feet, but no luck.
+seen07000:1046||紙を踏む、という行為自体が敵対行動とされているらしい。|It seems she interprets stepping on the paper as an act of aggression.
+seen07000:1047||停滞していた。|I'm at a standstill.
+seen07000:1049|Kagari|「…」|"......"
+seen07000:1050||篝の研究は熱心を通り越している。|In her research, Kagari has gone beyond fervor.
+seen07000:1051||彼女は一時も休むことがない。|She doesn't rest, not even for a moment.
+seen07000:1052||生身ではない以上、飢えも乾きもないのは俺も同様だ。|Since I'm no longer made of flesh and blood, I don't experience hunger or thirst, either.
+seen07000:1053||が、こちらは乾きくらいは覚えた。|But I do remember the feeling of thirst.
+seen07000:1054||別に飲まずとも死ぬことはない。|I won't die without liquid.
+seen07000:1055||どうしても落ち着かなくなれば街に行き、ドリンクで喉を潤した。|But sometimes, I get the itch to walk into town and grab a drink to quench my not-thirst.
+seen07000:1056||街のインフラは生きていた。|The town's infrastructure is all in working order.
+seen07000:1057||水道も出たし、自動販売機も動いた。|The water is running, and the vending machines are on.
+seen07000:1058||持ち去った商品も、死んで復活すれば元の場所に復元した。|Every time I die, any goods I took with me respawn in their original place.
+seen07000:1059||ただ電気だけがつかず、街は夜であることが強く規定されていた。|The electric lights are the only thing that's not working; the town must remain in the dark of night.
+seen07000:1060||規定…|It must...
+seen07000:1061||皆、規定されている。|We all have things we must do.
+seen07000:1062||篝も研究することが定められている。|For Kagari, she's compelled to continue her research.
+seen07000:1063||俺だけが、やるべきことを持たない。|I am the only one not fulfilling my obligations.
+seen07000:1064||見ているだけだ。|I'm simply watching.
+seen07000:1065||篝を手伝えたら…と思わなくもない。|Sometimes, I wish I could help Kagari.
+seen07000:1066||言葉が通じないことがもどかしい。|It's frustrating that I can't communicate with her.
+seen07000:1067||だがそれは、演技も、腹芸も、綺麗事も、嘘も、すべてが排除された間柄とも言える。|Although you could also say it means that our relationship is free from performance, passive aggression, superficiality, or lies.
+seen07000:1068||純然たる関係性。|A totally pure connection.
+seen07000:1069||とても大切なものに思えて、充足感さえある。|It's something special and fulfilling.
+seen07000:1070||今の篝との距離は、言葉のうまさで勝ち取ったものじゃないからだ。|Because the proximity I have to her right now wasn't won with smooth words.
+seen07000:1071||篝の手が止まる。|Kagari's hand stalls.
+seen07000:1072||長い時間、微動だにしなくなる。|She stays that way for a long time, not moving a muscle.
+seen07000:1073||篝の研究は決して順調ではない。|Her research isn't going well.
+seen07000:1074||ときにこうして、停滞することがあった。|She comes to a standstill like this from time to time.
+seen07000:1075||…本当にできることはないだろうか。|Is there really nothing I can do?
+seen07000:1076||しばし考えて、俺は街におりた。|After thinking on it for a while, I descend into the town.
+seen07000:1077||魔法瓶に、淹れたてのコーヒーを詰めて戻った。|I return with a vacuum flask of hot coffee.
+seen07000:1078||久しぶりにコーヒー豆を挽いて、じっくりとドリップして淹れた。|I milled the beans myself and brewed it slowly with the greatest of care.
+seen07000:1079||真っ白い内カップになみなみと注いだものを、腕を伸ばして篝に差し出す。|I fill a white cup to the brim with the dark liquid and then hold it out towards Kagari.
+seen07000:1080||これなら、紙は踏まないで済む。|This way, I don't have to step on the paper.
+seen07000:1082|Kagari|「………」|"......"
+seen07000:1083||一瞥。|A glance.
+seen07000:1084||周囲を漂うリボンがささくれ立つ。|The ribbons dancing in the air start to twitch and fray.
+seen07000:1085||今日はそれ以上には凶暴化しなかった。|But today, they don't form into blades.
+seen07000:1086||ふい、と篝が図面に顔を戻す。|Kagari whips her gaze back toward her diagrams.
+seen07000:1087||いらない、と態度が語った。|The gesture tells me she doesn't want the coffee.
+seen07000:1088||自分で飲む。旨い。|I take a sip myself. It tastes amazing.
+seen07000:1089||久しぶりの味だ。|It's been a long time since I last tasted coffee.
+seen07000:1091|Kotarou|「うめぇ…」|"Mm..."
+seen07000:1092||俺がコーヒーを飲む姿を、篝は横目で見た。|Kagari watches me out of the corner of her eye.
+seen07000:1093||………|………
+seen07000:1094||次に彼女の手が止まったのは、主観的には数ヶ月後だ。|The next time she pauses in her work is a few months later, subjectively speaking.
+seen07000:1095||長く同じ姿勢のまま立っていたため、足の裏が根を張りかけていた。|I've been standing in the same place for so long that the soles of my feet have taken root in the ground.
+seen07000:1096||強引に引っこ抜く。|With great effort, I pull them out.
+seen07000:1097||考えることさえ止まっていたらしい。|It seems my thoughts ground to a halt, too.
+seen07000:1098||全身が凝っていて、バキバキと鳴った。|My entire body creaks stiffly.
+seen07000:1099||なぜか俺は両腕を天に突き上げ、自己陶酔したような表情になっていた。|For some reason, both my arms are raised toward the sky, my face frozen in a narcissistic mask.
+seen07000:1100||爪の先から葉っぱが生えていた。|Leaves are sprouting from the ends of my nails.
+seen07000:1102|Kotarou|「俺は人間だっ」|"I am human."
+seen07000:1103||そういうものを全部払い落とす。|I brush everything else off.
+seen07000:1104||人間様としてここらでひとつ、コーヒーの一杯も飲むべきだった。|As a human being, it's time for me to drink a cup of coffee.
+seen07000:1105||魔法瓶からカップに注ぐ。|I fill a cup from the flask.
+seen07000:1106||ふと篝と目があう。|Out of the blue, Kagari meets my eyes.
+seen07000:1107||珍しいこともあるものだ。|This is different.
+seen07000:1109|Kotarou|「…どうぞ」|"...Here you go."
+seen07000:1110||差し出してみる。|I hold the cup out to her.
+seen07000:1112|Kagari|「………」|"......"
+seen07000:1113||目を細めて、それを凝視する。|She narrows her eyes, scrutinizing it.
+seen07000:1114||主観時間で４日くらいそうしていた。|This goes on for about four days, by my own personal definition of time.
+seen07000:1115||やがて、カップを手に取った。|Finally, she accepts the cup from me.
+seen07000:1117|Kotarou|「…」|"......"
+seen07000:1118||期待していなかっただけに、息をのんだ。|I gasp. I wasn't expecting this.
+seen07000:1119||篝は「仕方なくこの濁った泥水のようなものを飲んであげるわ」といった態度で、カップのふちに口をつけた。|Kagari brings her lips to the rim of the cup, giving off a a vibe of "Fine, I'll drink your weird muddy-pee-looking liquid".
+seen07000:1121|Kotarou|（飲んでる…）|(She's drinking it!)
+seen07000:1123|Kagari|「…」|"......"
+seen07000:1124||空になったカップを差しだしてくる。|She holds the now-empty cup back out to me.
+seen07000:1125||もういらないのか、おかわりなのかで迷う。|I can't tell whether she's done or if she wants a refill.
+seen07000:1126||二杯目をじかに注ごうとする。|I decide to fill it up again while she's still holding it.
+seen07000:1127||リボンが俺の手元から、魔法瓶を弾いた。|The ribbons whip out and knock the flask from my grip.
+seen07000:1128||いらない、という意思表示だったらしい。|I take it as a sign that she doesn't want another.
+seen07000:1129||篝は非人間的な横目で、魔法瓶を拾う俺を眺めている。|Kagari's inhuman eyes follow me as I pick up the flask.
+seen07000:1130||その感じはなんだか、|I feel like I can tell what she's thinking.
+seen07000:1131||「そんな飲み物で私の気をひこうだなんて、下等な人間風情が考えそうなことね」|"Trust a lowly human to think they can attract my attention with that slop."
+seen07000:1132||とでも言いたげだった。|That's what she wants to say to me.
+seen07000:1133||悪い気は少しもしない。|I don't feel bad about it.
+seen07000:1134||意思表示…！|She expressed herself!
+seen07000:1135||大事件だった。|This is big.
+seen07000:1136||そしてまた、時ではない時が過ぎる。|Time, or not time, passes by again.
+seen07000:1137||百年も千年も、今の俺には変わりがない。|One hundred years or one thousand years; it makes no difference to me.
+seen07000:1138||そのうち主観時間をカウントすることもやめてしまった。|At some point, I cease even my subjective measurement of time.
+seen07000:1139||気がつくと、目の前に透けるような手が輝いていた。|When I next come to, a glowing, almost translucent hand is before my eyes.
+seen07000:1140||篝の手だ。|Kagari's hand.
+seen07000:1142|Kotarou|「…え？」|"...Huh?"
+seen07000:1143||久方ぶりに声を出す。|I haven't spoken in so long.
+seen07000:1144||篝の手が、まっすぐに俺に伸ばされている。|Kagari's hand is extended toward me.
+seen07000:1145||てのひらを上に向け、何かを要求するように。|The palm faces upward, as though seeking something from me.
+seen07000:1146||理解に数秒を要した。|It takes a few seconds for me to comprehend what.
+seen07000:1148|Kotarou|「あ…今用意するっ」|"Oh... Let me get you some."
+seen07000:1149||魔法瓶からコーヒーを注ぐ。|I pour coffee from the flask.
+seen07000:1150||コーヒーは今沸かしたばかりみたいに湯気を立てている。|Steam rises from the liquid, as though it's freshly made.
+seen07000:1151||震える手で、カップを渡した。|With a trembling hand, I pass the cup to her.
+seen07000:1153|Kagari|「………」|"......"
+seen07000:1154||細い喉が鳴る。|Her delicate throat moves.
+seen07000:1155||かなり熱いはずだが、ものともしない。|It must be pretty hot, but she doesn't seem fazed.
+seen07000:1156||一息に干して、カップだけを返してきた。|She drains the cup in one gulp, then hands it back to me.
+seen07000:1157||その際、指が触れる。|As she does, our fingers brush.
+seen07000:1158||突然、篝が俺の指をつかみ取った。|Suddenly, she's grasping at my hand.
+seen07000:1160|Kotarou|「お、おいっ…」|"Whoa there..."
+seen07000:1161||乱暴な幼児の手つきで引き寄せた。|She pulls me toward her like a rambunctious toddler.
+seen07000:1162||用紙を踏まないようつま先で踏みとどまり、上体だけを傾けて踏みとどまった。|Leaning forward, I manage to dig my toes in before I'm dragged onto the paper.
+seen07000:1164|Kagari|「………」|"......"
+seen07000:1165||篝は俺の手を天に掲げるようにして眺めた。|She raises my hand up toward the sky, staring at it.
+seen07000:1166||においをかぎ、両手で撫でさする。|Then she sniffs it and runs her hands over it.
+seen07000:1167||「なぜこの手は私に飲み物を渡してくるんだろう？」と無垢に問いかけるようだった。|I understand her innocent question: "Why did this hand give me that drink?"
+seen07000:1168||そして、それは起きた。|And that's when it happens.
+seen07000:1169||少女が俺に向き直る。|The girl turns to face me.
+seen07000:1170||異端の眼で見据えてくる。|She fixes her gaze directly on me.
+seen07000:1171||手を取ったまま、手前にぐいと引いた。|With my hand still in hers, she tugs forcefully.
+seen07000:1172||俺のつま先が、彼女の領土を侵害してしまう。|My toes encroach upon her territory.

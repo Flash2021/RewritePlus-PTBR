@@ -1,0 +1,300 @@
+seen05000:5684|Kotarou|「美味そうだったから買ってきちった」|"They looked good, so I wound up buying them."
+seen05000:5686|Kotarou|「毎日さんまじゃ飽きるしさ」|"I'd get sick of saury every single day, after all."
+seen05000:5688|Sizuru|「なんということを…」|"How dare you say that..."
+seen05000:5689||静流さんがお怒りだった。|I've earned Sizuru's ire.
+seen05000:5690||『さんまが飽きる』とは逆鱗に触れる発言だった。|Saying that "I'd get sick of saury" is a great offense to her.
+seen05000:5692|Kotarou|「…いや、失言だった。たまには変化があってもいいだろうと」|"...Wait, slip of the tongue. I meant that some variation doesn't hurt once in a while."
+seen05000:5694|Sizuru|「それはその通りだ」|"That I can agree with."
+seen05000:5696|Sizuru|「…コタロー」|"...Kotarou."
+seen05000:5698|Kotarou|「はい」|"Yes?"
+seen05000:5700|Sizuru|「さんまは飽きない」|"I won't get sick of saury."
+seen05000:5702|Kotarou|「…そうだろうよなあ」|"...I wouldn't expect you to."
+seen05000:5703||だがその思考はごく一部の限られた人だけのものなのです。|Though, only a very select handful of people share that power.
+seen05000:5705|Sizuru|「…でも、コロッケもおいしい」|"...But croquettes are tasty."
+seen05000:5707|Kotarou|「うん、こりゃあ美味いな」|"Yeah, these are mighty tasty."
+seen05000:5709|Sizuru|「どこで買ったの？」|"Where did you get them?"
+seen05000:5711|Kotarou|「商店街の外れんとこ。コックの豚人形がおいてあったとこ」|"A place on the outskirts of the shopping district. It has a statue of a pig in a chef's hat out front."
+seen05000:5713|Sizuru|「あそこか」|"Oh, there?"
+seen05000:5715|Kotarou|「カレーコロッケとか、種類もあったし、また買ってこようか」|"They had a variety, like curry croquettes and whatnot. Maybe I should shop there again."
+seen05000:5717|Sizuru|「うん」|"Yeah."
+seen05000:5719|Gil|「うめえ！　コロッケうめえ！」|"This is great! Croquettes are great!"
+seen05000:5720||バリバリ食う謎の生物。|A mysterious lifeform munches away.
+seen05000:5722|Pani|「ぎるちゃん、はしたないですわよ」|"Gil, mind your manners!"
+seen05000:5724|Gil|「ばかやろう！　うめえもんはこうやってがーッと食う方がうめえんだよ！」|"You dummy! Great food tastes better if you scarf it down like this!"
+seen05000:5726|Kotarou|「そう言ってすぐ無くなって文句言うのお前だろ…」|"You say that, but you complain when you run out of food too quickly..."
+seen05000:5728|Gil|「その通りだ！　もっとくれよ！」|"That's right! Give me more!"
+seen05000:5730|Kotarou|「いっぱい買ってきたし、もう一個だけな」|"I bought a lot, so just one more."
+seen05000:5732|Gil|「わーい！」|"Yay!"
+seen05000:5734|Sizuru|「…おかしい」|"...How odd."
+seen05000:5735||静流の真剣な眼差しがぎるを貫く。|Sizuru is staring at Gil with a serious expression.
+seen05000:5737|Gil|「あ、あい？　なんでしょか？」|"Y-Yeah? What is it?"
+seen05000:5739|Kotarou|「なんだ…何か問題でもあったのか？」|"What? Is there a problem?"
+seen05000:5741|Sizuru|「………」|"......"
+seen05000:5742||しばし思考を巡らせている。|She mulls it over for a bit.
+seen05000:5743||その考えは俺にも読めない。|I can't tell what's on her mind.
+seen05000:5745|Sizuru|「前から疑問に思っていたが…」|"I've been wondering this for a while, but..."
+seen05000:5747|Sizuru|「それが今まさに顕現した」|"It finally manifested itself."
+seen05000:5749|Gil|「な、なんだよ…」|"Wh-What has?"
+seen05000:5751|Sizuru|「数々の魔物を見てきたが、こんな疑問は初めてだ」|"I've seen a lot of familiars, but I've never questioned this before."
+seen05000:5753|Gil|「なんだ！？　俺のルーツに関わる問題でも見つけたのか！？」|"What is it?! Do you have some sort of issue with my roots?!"
+seen05000:5755|Sizuru|「明らかに食べた量が胃の大きさと比例していない」|"The amount you're eating clearly doesn't reflect the size of your stomach."
+seen05000:5757|Gil|「………」|"......"
+seen05000:5759|Kotarou|「言われてみりゃそうだな」|"Now that she mentions it, yeah."
+seen05000:5761|Gil|「あれ…」|"Huh...?"
+seen05000:5763|Pani|「そう言えばそうですわね」|"That is true, come to think of it."
+seen05000:5765|Gil|「オレどうなってんだ！？」|"What's wrong with me, then?!"
+seen05000:5766||こいつら自身にも分からんのか…。|Even they don't have a clue...
+seen05000:5768|Sizuru|「………」|"......"
+seen05000:5770|Kotarou|「いや…さすがに動作回路も無くここまでの活動はできんだろうよ…」|"No... I don't think he'd be able to function without any working circuits..."
+seen05000:5772|Kotarou|「でもどうなってんだろうな」|"But I do wonder what the deal is."
+seen05000:5773||むんずとぎるの胴体を掴む。|I grab Gil.
+seen05000:5775|Gil|「あっ！　て、てめえそういう掴み方はよせよ！」|"Ah! Q-Quit touching me like that!"
+seen05000:5776||腹を親指で押さえてみる。|I place my thumb on his stomach.
+seen05000:5778|Gil|「いやん」|"No～!"
+seen05000:5779||ぷにぷに。|It's squishy.
+seen05000:5781|Kotarou|「コロッケ感はねえな…」|"Sure doesn't feel like croquettes..."
+seen05000:5783|Kotarou|「ん」|"Hm?"
+seen05000:5784||なんか手のひらがむずむずする。|My palm feels itchy.
+seen05000:5785||ぎるの背中が当たってる辺りだ。|It's where Gil's back is touching.
+seen05000:5786||ひっくり返して見てみる。|I flip him over and check.
+seen05000:5788|???|「オロロロロ～ム…」|"Ororororo～m..."
+seen05000:5790|Kotarou|「………」|"......"
+seen05000:5791||背中の顔が唸っていた。|The face on his back groans.
+seen05000:5793|Kotarou|「…………」|"......"
+seen05000:5794||触れるのはよそう…。|I should stop touching him...
+seen05000:5795||片付けが済むと、しばしの歓談タイムだった。|Once things are cleaned up, we have some time to chat.
+seen05000:5797|Sizuru|「………」|"......"
+seen05000:5798||ＴＶに映るもっふもふの犬に心を奪われていた。|Sizuru is captivated by a soft, fluffy dog on TV.
+seen05000:5800|Sizuru|「触ってみたい…」|"I want to touch it..."
+seen05000:5802|Kotarou|「心地よさそうだな」|"It does look comfy."
+seen05000:5803||画面内の犬がごろごろ寝転がる。|The dog on screen rolls around on the ground.
+seen05000:5805|Sizuru|「………！」|"...!"
+seen05000:5806||その姿がツボだったようだ。|Seems the sight is hitting the right spot for her.
+seen05000:5808|Kotarou|「静流、ペットとか飼ったこと無いの？」|"Sizuru, have you ever had a pet?"
+seen05000:5810|Sizuru|「…残念ながら」|"...No, unfortunately."
+seen05000:5812|Sizuru|「コタローは？」|"What about you?"
+seen05000:5814|Kotarou|「まともなのは無いな」|"Not a proper one, no."
+seen05000:5816|Sizuru|「…きっとあんなのが一家に一匹いたら、癒されるとともに幸福なゴールデンタイムを送れるに違いない…」|"If my family had one of those, I'm positive that my life would've been golden, filled with happiness and healing..."
+seen05000:5817||傍らに抱えたクッションをぽふぽふと叩く。|She pats the cushion beside her.
+seen05000:5819|Kotarou|「もふもふがいいか…」|"You like 'em fluffy, huh?"
+seen05000:5821|Sizuru|「うむ…もふもふがいい…」|"Yeah, I like them fluffy."
+seen05000:5823|Kotarou|「まあ…現状いてもなんかよく分からん物体だけだしな…」|"Well, even if I had one now, I wouldn't really know what to do with it..."
+seen05000:5825|Gil|「んだよ！　あんなもんただの毛じゃねえか！　トゲにまみれた俺の方が百倍カッコイイ！」|"What the heck?! That thing's just a buncha' fur! I'm covered in spikes and a hundred times cooler!"
+seen05000:5827|Kotarou|「可愛さって点じゃぱにはいいけどな」|"In terms of cuteness, I'd go with Pani, though."
+seen05000:5829|Sizuru|「うむ」|"Yeah."
+seen05000:5831|Pani|「ま、まあ！　おだてても何もでませんですことよおおほほほほほ！」|"O-Oh my! Flattery will get you nowhere, you know! Ohohohoho!"
+seen05000:5833|Gil|「露骨に無視すんのもいじめだぞ」|"Hey, blatantly ignorin' me is bullying."
+seen05000:5835|Kotarou|「小鳥んとこのちびもすも見た目はいい感じだったんじゃない？」|"Chibimoth at Kotori's place looked pretty good, don't you think?"
+seen05000:5837|Kotarou|「触ってみると結構毛が硬くてごわごわしてたけど」|"Though, its fur was pretty hard and stiff to the touch."
+seen05000:5839|Sizuru|「…もふもふがいい」|"...Fluffy is better."
+seen05000:5841|Kotarou|「そうか…」|"I see..."
+seen05000:5843|Kotarou|「てか、あれか。静流は犬派か」|"So, wait. Are you a dog lover?"
+seen05000:5845|Sizuru|「？」|"...?"
+seen05000:5847|Kotarou|「大抵猫か犬かどっちかって話になるんよ」|"People usually ask which you like better―dogs or cats."
+seen05000:5849|Sizuru|「どっちか…？」|"Which...?"
+seen05000:5851|Sizuru|「………」|"......"
+seen05000:5853|Sizuru|「…………！」|"......!"
+seen05000:5854||苦悩していた。|She agonizes over the decision.
+seen05000:5856|Kotarou|「うん…将来は両方飼おうな…」|"Right... Let's have both in the future."
+seen05000:5858|Sizuru|「それは…世話が大変そうだ」|"That seems... like a lot of work."
+seen05000:5860|Kotarou|「静流なら出来そうだけどな」|"You seem like you could handle it."
+seen05000:5862|Sizuru|「………」|"......"
+seen05000:5864|Sizuru|「コタローでは心配だ」|"I'm worried about you, Kotarou."
+seen05000:5866|Kotarou|「え、何でよ」|"Huh? And why's that?"
+seen05000:5868|Sizuru|「ベランダの植物が…」|"The plants on the veranda..."
+seen05000:5870|Pani|「あー、パリパリですわねえ」|"Aah, yes. They are quite wilted."
+seen05000:5872|Kotarou|「…すんません」|"...Sorry."
+seen05000:5873||そういえば世話してなかった。|Yeah, come to think of it, I haven't been taking care of them.
+seen05000:5875|Sizuru|「コタロー、ＰＣを貸して欲しい」|"Kotarou, let me borrow your laptop."
+seen05000:5877|Kotarou|「ん」|"Hm?"
+seen05000:5879|Sizuru|「新しいＣＤを貰った」|"I got new CDs."
+seen05000:5880||手提げバッグから、何枚かのアルバムを取り出す。|She pulls out several albums from her handbag.
+seen05000:5882|Kotarou|「ああ、変換な。別にかまわないけど…」|"Aah, you wanna convert them? Sure, I don't really mind..."
+seen05000:5884|Sizuru|「じゃ、借りる」|"Okay, I'll be borrowing it, then."
+seen05000:5886||………。|No, wait.
+seen05000:5887||いや、待て。 / 静流がＰＣをいじる|Sizuru fiddles with my laptop
+seen05000:5888||→操作がよくわからない| > Doesn't know how to operate it
+seen05000:5889||→迂闊にエクスプローラをいじる| > Fiddles with the file explorer
+seen05000:5890||→Ｄドライブを閲覧| > Browses my D drive
+seen05000:5891||→秘密のフォルダを展開| > Opens my secret folder.
+seen05000:5892||　　　　　　　→俺という精神の破滅|　　　　　　　
+seen05000:5893||^|> My spirit gets demolished.
+seen05000:5895|Kotarou|「いや、やっぱ待て！　俺がやる！」|"On second thought, hold on! I'll do it!"
+seen05000:5897|Sizuru|「このあいだのでやり方は覚えた」|"I learned how to do it the other day."
+seen05000:5899|Kotarou|「いやいや、何、任せておけ」|"No, no. I insist, leave it to me."
+seen05000:5901|Sizuru|「むう」|"Hrm."
+seen05000:5902||静流をどかし、変換作業を始める。|I move Sizuru out of the way and start ripping the CDs.
+seen05000:5903||ついでに一緒に変換中の曲もかけてみた。|I also play some of the songs while they're converting, for good measure.
+seen05000:5905|Kotarou|「８０’ｓポップか…」|"80's pop, huh?"
+seen05000:5906||ＣＤの持ち主があっという間に特定できる。|I can instantly identify the owner of these CDs.
+seen05000:5907||西九条先生らしいといえばらしいが…。|I'd say they fit the bill for Ms. Nishikujou, honestly...
+seen05000:5909|Sizuru|「………」|"......"
+seen05000:5910||スピーカーから流れる音に耳を傾け始める。|I listen closely to the tunes coming from my speakers.
+seen05000:5911||しかし…。|However...
+seen05000:5913|Kotarou|（Ｄドラのフォルダを残しておくのは危険だ…）|(Leaving that folder on my D drive is dangerous...)
+seen05000:5914||今度消しておかねばなるまい…。|I am going to need to delete it the next chance I get.
+seen05000:5915||いや、しかし。|But then again...
+seen05000:5916||数年にわたり蓄積された神霊エル・ガゾゥ様（神霊エロホム様と双璧を成す月の神）を捨てる勇気が俺にあるのか…！？|Do I have the courage to throw away the years-long accumulated mass of the Divine Spirit Ero Pics (the moon god that rivals Divine Spirit Erohim)?
+seen05000:5918|Kotarou|「いずれやらねばならぬ定めなのか…」|"I guess I'm beholden by fate to eventually carry out that deed..."
+seen05000:5920|Sizuru|「？」|"...?"
+seen05000:5921||ひとまず隠しフォルダとして、容易には閲覧できないようにしておこう。|In the meantime, I'll make it harder to find by setting it as a hidden folder.
+seen05000:5923|Sizuru|「心配するな。えろがぞーをいっぱい保存しているのは思春期の男子として普通の事ととーかに聞いた」|"Don't worry. Touka told me that it's normal for an adolescent boy to have a lot of sexy pictures saved on their computer."
+seen05000:5925|Kotarou|「聞くなあぁぁぁあぁーーーっ！」|"Don't ask her thaaaaaat!!"
+seen05000:5926||いやな汗かいてきたよ！|I'm sweating up a storm!
+seen05000:5928|Sizuru|「気にしないのに」|"I don't even mind."
+seen05000:5930|Kotarou|「…すまん、気にしてくれたほうがよほど気が楽なのだと今知りました」|"...Sorry, but I just learned that it's way easier on me if you do mind."
+seen05000:5931||理解があり過ぎるのもティーンエイジのグラスハートにはブレイクショットでダメージなのサ…（８０’ｓポップ風）。|You understand too much, babe. It's like a break shot at the billiards table. You're nailing my teenage heart of glass... (Yeesh, 80's pop song vibes much?)
+seen05000:5933|Sizuru|「むう…オトコゴコロはわからない」|"Hmph... I don't get how boys think."
+seen05000:5935|Kotarou|「…という感じでして…」|"...And that's the full story."
+seen05000:5936||日々の暮らしを江坂さんに報告する。|I'm reporting how my daily life is going to Mr. Esaka.
+seen05000:5938|Esaka|「仲良くやっているようだな。安心した」|"You seem to be hitting it off well. That's a relief."
+seen05000:5940|Esaka|「そうだな。私も若い時分にはそのような経験があった」|"Yes, I had that sort of experience when I was young, as well."
+seen05000:5942|Kotarou|「へー、江坂さんも」|"Oh wow. You too, Mr. Esaka?"
+seen05000:5943||なんか想像がつかない。|I can't quite picture it in my head.
+seen05000:5945|Esaka|「私が生まれながらにナイスミドルだったとでも？」|"Did you think that I was born a handsome middle-aged man?"
+seen05000:5947|Kotarou|「いや、そうは思わないっすけど」|"Oh, no. Not quite, sir."
+seen05000:5949|Esaka|「実は私は生まれながらにナイスミドルでな。金星人は生まれながらに顔だけは大人だという」|"I actually was born a handsome middle-aged man. Venusians are said to be born with adult faces."
+seen05000:5951|Esaka|「そして月日が経ち、こうして金星人である私もナイスシニアと相成ったわけだ」|"And as time marched on, my Venusian body developed into that of a handsome senior citizen."
+seen05000:5953|Kotarou|「………」|"......"
+seen05000:5955|Esaka|「って何故かぁああああぁぁあぁーーっ！」|"WHYYYYYYYYYY?! THAT MAKES NO SENSE!!"
+seen05000:5957|Esaka|「金星人がこんなところでアンティークショップなどを経営しているものかああぁぁあぁーーっ！！」|"Like bloody hell a person from Venus would be running an antique shop here of all PLACESSSSSSS!!"
+seen05000:5959|Kotarou|「………」|"......"
+seen05000:5960||ネタが怖けりゃ顔も怖い。|His face is just as scary as his joke.
+seen05000:5962|Esaka|「…などのＧＡＧを駆使し、和やかに流してしまうのが一番ではないだろうか」|"There you have it. Employing a gag and letting it gently pass is one of the best ways to do it, don't you think?"
+seen05000:5964|Kotarou|「ありがとうございました」|"Yes, thank you for that."
+seen05000:5965||さて、仕事しよーっと…。|Now then, I should get to work.
+seen05000:5966||午前中に納品書のチェックと計算、午後は品物の搬出。|I spend the morning checking and calculating receipts. I spend the afternoon carrying goods.
+seen05000:5967||仕事量は少ないが、頭脳と肉体労働、両方やるのは気が疲れる。|The workload is small, but the mental and physical labor it entails is draining.
+seen05000:5968||けど、やっていたら段々と古物にも興味がわいてくる。|But the more I work, the more I find myself interested in antiques.
+seen05000:5969||江坂さんから色々と手ほどきを受けた。|Mr. Esaka has taught me a lot of the ropes.
+seen05000:5970||我流だが、と前置きをおいて、コツを色々と聞く。|I pick up a lot of tips, most prefaced with "This is just how I do it, so take it with a grain of salt".
+seen05000:5971||まずは、木と紙を知ること。|First, I learn about wood and paper.
+seen05000:5972||一番多いものが、鑑定書の偽造や、飾り箱への細工らしい。|Apparently, the most common issues are forging certificates of authenticity and doctoring ornamental chests.
+seen05000:5973||そういうのや、家具なんかの年代物できちんと見ることが出来れば、鑑定の精度は飛躍的に上がる。|If you can check for those, along with learning about antiques like furniture and the like, then your appraisal accuracy skyrockets.
+seen05000:5974||物を見る目が一番重要な商売だ。|In this business, having a knack for judging things is paramount.
+seen05000:5975||壷や刀剣なんかは、助平根性丸出しの贋作だらけ。|Vases and swords are rife with extremely crafty forgeries.
+seen05000:5976||江坂さん自身も何度か痛い目を見ているらしい。|It seems like Mr. Esaka himself has been burned by that a few times.
+seen05000:5977||大きな取引で贋作をつかまされれば、それだけで経営は一気に悪化する。ギャンブルのような商売。|If you wind up with a forgery in a high-value transaction, it can cause your business to suffer. This occupation can be a gamble.
+seen05000:5978||経営は甘くない。甘く見れば、破産はすぐ目の前だ。|You can't take this business for granted. If you do, you'll be bankrupt before you know it.
+seen05000:5979||それでも、魅力的なことはいっぱいある。|Even so, there's a lot of appealing aspects, as well.
+seen05000:5980||こういったものもある、と江坂さんから変なプレートを見せてもらった。|Mr. Esaka tells me "there are things like this as well" and shows me a strange plate.
+seen05000:5981||ロンゴロンゴとか、そういう類。|It looks like Rongorongo... or something like that.
+seen05000:5982||ガーディアンでも研究中で、数万年単位の古いものらしい。|According to him, it's tens of thousands of years old and currently being researched by Guardian, too.
+seen05000:5983||年代測定でも、確かな結果らしいが…。|He says the dating of the item seems to be solid, but...
+seen05000:5985|Kotarou|「でもなんか、眉唾もんですね…」|"Still, it seems kind of fishy..."
+seen05000:5987|Esaka|「そう思うかね」|"Is that so?"
+seen05000:5989|Esaka|「以前に私の所有する土地の情報を渡したことがあったろう」|"I told you about the plot of land that I own before, did I not?"
+seen05000:5991|Kotarou|「ええ」|"Yes."
+seen05000:5993|Esaka|「そこから出土したものだ。地下には実在を信じる他ない遺跡群が発見されているよ」|"This was excavated from there. There was a complex of ruins discovered underground that I can only believe to be real."
+seen05000:5995|Kotarou|「ええー」|"Wow, what?"
+seen05000:5996||コーラのビンが出土されたんじゃなかったのか？|Didn't he say they excavated a soft drink bottle from there?
+seen05000:5998|Esaka|「君はそうしたことにも興味があるかと思ってね」|"I just figured you'd be interested in things of this nature."
+seen05000:6000|Kotarou|「そういうの、むっちゃわくわくします」|"I am. Stuff like that really gets me fired up."
+seen05000:6001||学校では知ることの出来ないようなものばかりだった。|This is all stuff I never would have been able to learn in school.
+seen05000:6003|Esaka|「…ガーディアンでは、その場所を有用に使えないか検討中でな。よほどのことがない限りは必要にはならんと思うのだが」|"Guardian is currently investigating whether that location can prove useful. Although, I don't see it being necessary outside of something extraordinary."
+seen05000:6005|Kotarou|「よほどの時で、地下っていいますと…」|"Going underground for an extraordinary reason?"
+seen05000:6007|Esaka|「当ててみたまえ」|"Give it a guess."
+seen05000:6009|Kotarou|「シェルターとか」|"A shelter?"
+seen05000:6011|Esaka|「ほう？　なかなか面白いところを突く」|"Oho? You've touched on an interesting idea."
+seen05000:6013|Kotarou|「…そういう言い方って、大抵ハズレなんすよねー、経験上…」|"...By your phrasing, I'm going to assume I'm wrong. Going off of experience..."
+seen05000:6015|Esaka|「どうだろうな。いずれ自分で調べて見るのもいいだろう。この商売にはそうした好奇心も必要だ」|"I wonder. It might be good for you to investigate it for yourself one day. A sense of curiosity is essential in this business."
+seen05000:6016||江坂さんは笑いながら、棚に並べたものの手入れを始める。|Mr. Esaka laughs and begins performing maintenance on the items on the shelf.
+seen05000:6018|Kotarou|（…個人商店か）|(...A privately run business, huh?)
+seen05000:6019||江坂さんはあの年で独り身らしい。|Mr. Esaka is a bachelor at his age.
+seen05000:6020||跡継ぎらしい跡継ぎもいない。|And he doesn't have any successors to his name, either.
+seen05000:6021||…冗談抜きに、この店を継ぐのも悪くないかもしれない。|...Jokes aside, maybe it wouldn't be so bad to take over this shop.
+seen05000:6022||考えながら、在庫品のチェックをしていると。|The thought lingers in my head while I'm checking inventory, until...
+seen05000:6023||カラン、と音を立ててドアが開く。|The front door opens with a ring.
+seen05000:6025|Imamiya|「よ、バイト頑張ってんね」|"Heya! Hard at work, I see."
+seen05000:6027|Kotarou|「あ、今宮さん」|"Oh, it's you, Mr. Imamiya."
+seen05000:6029|Esaka|「今宮…その格好でこの店をうろつくなと言っただろう」|"Imamiya, I've told you not to hang around this shop dressed like that."
+seen05000:6031|Imamiya|「いや…新人バイト君の知り合いって設定で」|"No, y'see, I'm in character. Friend of the new part-timer."
+seen05000:6033|Esaka|「…まあいい。何か用か？」|"Well, whatever. What do you need?"
+seen05000:6035|Imamiya|「何、いつものお役所仕事ですよ。『目』の班への加入を許可して欲しいんす」|"Oh, you know, the same ol' bureaucratic formalities. I'd like permission to join the Eyes squad."
+seen05000:6037|Imamiya|「…元江坂さん班で、未だに所属が動いてねーんです。隊長の許可がないと」|"I'm a former member of your squad, and I'm still associated with it, so I need the captain's permission."
+seen05000:6039|Esaka|「成る程。その件については許可を出そう。所属者の確認は改めて行わねばならんな」|"Understood. I'll give it to you, in that case. I'll have to do a check of affiliated members."
+seen05000:6041|Imamiya|「お願いしまーす」|"Thanks a bunch."
+seen05000:6043|Kotarou|「『目』？」|"'Eyes'?"
+seen05000:6045|Imamiya|「そ。見えねーもんが見えちゃう『目』」|"Yeah. 'Eyes' that can see what can't be seen."
+seen05000:6046||江坂さんが今宮さんを睨む。|Mr. Esaka glares at Mr. Imamiya.
+seen05000:6048|Imamiya|「おっと…失礼いたしました」|"Whoops, a thousand apologies."
+seen05000:6050|Esaka|「用は済んだな」|"Our business is done here, I assume."
+seen05000:6051||江坂さんは店の奥へ消えていった。|Mr. Esaka walks off into the back of the shop.
+seen05000:6053|Imamiya|「相変わらずおっかねー…」|"Man, he's just as scary as always..."
+seen05000:6055|Imamiya|「どうよ、何発くらい貰った？」|"Well? How many licks have you taken?"
+seen05000:6057|Kotarou|「貰ったって？」|"Licks?"
+seen05000:6059|Imamiya|「殴られたかってこと」|"Yeah, as in punches."
+seen05000:6061|Kotarou|「怒鳴られたことなら何回もありますけど」|"I've gotten yelled at several times, if that counts."
+seen05000:6063|Imamiya|「あー…江坂さんのアレな」|"Aah, you mean that thing he does."
+seen05000:6065|Imamiya|「アレは病気みたいなもんだ」|"That's kind of a bad habit he's got."
+seen05000:6066||…ガーディアンの所属者は病気だらけなんだろうか…。|...Is Guardian just teeming with people with "bad habits"?
+seen05000:6068|Imamiya|「アレもキッツいよな」|"That's gotta be just as rough."
+seen05000:6070|Kotarou|「最初はびっくりしたけど、今はあんまり」|"It startled me at first, but it's not too bad now."
+seen05000:6072|Imamiya|「大物かよ、あんた」|"What are you, some kind of big shot?"
+seen05000:6074|Imamiya|「しかし、一発も貰ってねえのか？」|"Still, you haven't gotten hit once?"
+seen05000:6076|Kotarou|「…一度も」|"...No, not once."
+seen05000:6078|Imamiya|「マジか！？　かー、鬼の江坂も丸くなったもんだなぁ…」|"Are you serious?! Geez, I guess Esaka the Demon has mellowed out over the years..."
+seen05000:6080|Kotarou|「江坂さん、昔ってそんなに厳しかったんですか？」|"Was Mr. Esaka really that strict back in the day?"
+seen05000:6082|Imamiya|「本人に聞いてみなよ。俺は未だにあの人前にするとビビっちまうね」|"Go ask the man himself. I still get freaked out whenever I stand in front of him."
+seen05000:6084|Imamiya|「じゃ、頑張んな、バイト少年」|"Anyway, good luck, part-timer."
+seen05000:6085||足早に出て行く今宮さん。|Mr. Imamiya briskly walks out the store.
+seen05000:6087|Kotarou|「…殴られたって」|"...'Getting punched'?"
+seen05000:6088||今の江坂さんからは想像が出来ない。|Given Mr. Esaka now, I can't imagine that.
+seen05000:6090|Esaka|「殴られたいのかね」|"Would you like to get punched?"
+seen05000:6092|Kotarou|「…いえ、全くそんな気は」|"...No, absolutely not, sir."
+seen05000:6093||かつての事を聞くと、真面目な顔でそう応えられた。|I ask Mr. Esaka about the past, and he replies to me with a serious expression on his face.
+seen05000:6095|Esaka|「君が学ぶべきは全く別のものだ。私はサディストのつもりはない」|"What you need to learn is completely different. I have no intention of being a sadist."
+seen05000:6097|Kotarou|「今宮さんが江坂さんの下にいたときって？」|"And when Mr. Imamiya served under you?"
+seen05000:6099|Esaka|「戦士の訓練を行っていたときだな」|"That's when I was training soldiers."
+seen05000:6100||…納得する。|...I see now.
+seen05000:6101||生き死にが掛かっているなら、生半可じゃすまない。|If life or death hangs in the balance, you can't afford to be half-hearted.
+seen05000:6103|Esaka|「さて、店じまいだな」|"Now then, time to close up the shop."
+seen05000:6105|Kotarou|「え、今日は早いっすね」|"Huh? It's pretty early, isn't it?"
+seen05000:6107|Esaka|「ああ。それと、だ。おい」|"Right. One more thing. Hey."
+seen05000:6108||店員を呼びつける。|He calls over another employee.
+seen05000:6110|Esaka|「今月の給金だ」|"This month's pay."
+seen05000:6111||言いながら店員から受け取った封筒を、俺に突きつけた。|He hands me an envelope the worker gave him.
+seen05000:6113|Kotarou|「え…」|"Huh...?"
+seen05000:6115|Esaka|「なんだ、こんな薄い封筒では不服かね」|"What? Is this envelope too thin for your liking?"
+seen05000:6117|Kotarou|「い、いや、全く逆で…そんな貰えるなんて思ってなかったもんで…」|"N-No. The complete opposite... I never thought I'd get this much..."
+seen05000:6119|Esaka|「取っておけ。必要なこともあるだろう」|"Take it. You may find yourself needing it."
+seen05000:6120||手にねじ込まれる。|He shoves it into my hand.
+seen05000:6122|Esaka|「初任給だ。静流君に何か買ってやるのが甲斐性というものではないかね」|"It's your first paycheck. Buying something for Sizuru would make you look quite good in her eyes, wouldn't it?"
+seen05000:6124|Kotarou|「…ありがとうございますっ」|"...Thank you very much!"
+seen05000:6125||立ち上がり、頭を下げた。|I stand up and bow.
+seen05000:6126||これまでの人生ではなかったくらい、俺は素直に、深々と頭を下げた。|It's a deep, thorough bow―deeper than any I've ever given in my entire life.
+seen05000:6128|Kotarou|「なんという金満な財布なのか…」|"I can't believe how stuffed my wallet is..."
+seen05000:6129||薄いなんてとんでもねえ。|That envelope was in no way thin.
+seen05000:6130||二つ折りの財布が曲がりにくくなるという、かつてない事態だ。|I've never seen my folding wallet bursting at the seams like it is now.
+seen05000:6131||懐が暖かくなると心まで暖かくなるなぁ…。|Full pockets really do make for a full heart...
+seen05000:6133|Kotarou|「………」|"......"
+seen05000:6134||ファストフードのチェーン店が目に入る。|I catch sight of a fast food chain restaurant.
+seen05000:6136|Kotarou|「ハンバーガーだといったい何個買えてしまうんだ…！？」|"How many hamburgers could I buy at the moment...?!"
+seen05000:6137||買って帰ったら静流は喜ぶだろうか。|If I bought them and took them home, would Sizuru be happy?
+seen05000:6139|Kotarou|「ほーら静流のためにハンバーガー各種大量に買ってきたぞぉー！」|"Lookie here! I'm back, and I've got one of every burger just for you!!"
+seen05000:6141|Sizuru|「うわーいコタロー大好きー！」|"Wowie, I love you, Kotarou!"
+seen05000:6142||…などと言う展開を妄想してみるが、多分あんまり喜ばれない。|...A daydream. I don't think she'd be too pleased, though.
+seen05000:6143||脳内での静流は常にメイドだ。|The Sizuru in my mind is usually a maid.
+seen05000:6145|Kotarou|「静流も年頃の女の子だからな…」|"Well, Sizuru is about the right age for that..."
+seen05000:6146||チキンナゲットならいけるか？　とも思うが、大して差のない思考であることに気付く。|Maybe chicken nuggets would work? I guess that's not too different from my last idea.
+seen05000:6148|Kotarou|（俺がやりたかったことじゃねえか…）|(That's what I'VE always wanted...)
+seen05000:6149||大人買いという言葉の響きを身に染みて感じた。|I can feel the words "shopping spree" in my bones.
+seen05000:6151|Kotarou|「…ガキの頃できなかったことをやってみたくなるんだなあ」|"...This sure is making me want to do what I couldn't do when I was a kid, isn't it?"
+seen05000:6152||しかし、せっかくの機会だ。何か買っていってやりたい。|However, this is the perfect opportunity. I want to go out and buy something.
+seen05000:6153||…普通、こういう時ってどんなものを買ってったら喜ばれるんだろうか？|...What kind of purchase would usually make someone happy in this situation?
+seen05000:6155|Kotarou|「うーん」|"Hmm..."
+seen05000:6156||考え込んでしまう。|I ponder to myself.
+seen05000:6157||ふと、ケーキ屋が目に入る。|Suddenly, I spot a cake shop.
+seen05000:6159|Kotarou|「…こっちかね」|"...Maybe that'll do?"
+seen05000:6161|Sizuru|「おおぉ…」|"Oooh..."
+seen05000:6163|Sizuru|「………」|"......"
+seen05000:6164||さまざまな角度からケーキの箱を眺める。|She looks at the cake box from every angle.
+seen05000:6165||色々とセットにしてもらったものだ。|I had the shop make a variety set.
+seen05000:6166||中にはショートやらモンブランやら、色々と入っている。|There's shortcake, Mont Blanc, and an assortment of others inside the box.
+seen05000:6168|Sizuru|「おおおぉ……」|"Ooooh..."
+seen05000:6169||「お」しか言っていないが、その目は何これ超素敵！　コタロー買ってきてくれたのキャー素敵！　と語っていた。|All she's saying out loud is "ooh", but her eyes are saying, "This is incredible! I can't believe you bought this for me! Eeee, it's so lovely!"
+seen05000:6170||素直な反応って、なんて嬉しくなるものなんだろう。|An honest reaction is such a wonderful thing to behold.
+seen05000:6172|Sizuru|「今日の晩御飯はこれなのか…！」|"So, this is tonight's dinner...?!"
+seen05000:6174|Kotarou|「待て待て待て」|"Wait, wait, wait."
+seen05000:6176|Sizuru|「？」|"...?"
+seen05000:6178|Kotarou|「…これはデザートだ」|"This is dessert..."

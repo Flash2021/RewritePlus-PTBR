@@ -1,0 +1,300 @@
+seen08000:3112|Não recuar
+seen08000:3113|Fugir pro lado
+seen08000:3114|...Isso mesmo.
+seen08000:3115|Numa luta de faca, é preciso aceitar alguns ferimentos.
+seen08000:3116|Não é elegante, mas é uma decisão inevitável.
+seen08000:3117|Num instante, várias linhas vermelhas aparecem na minha mão esquerda.
+seen08000:3118|...É feio, mas soldado raso só pode buscar vencer do jeito de soldado raso.
+seen08000:3119|Nem preciso dizer, mas o melhor é evitar, pra começo de conversa, uma luta de faca frente a frente.
+seen08000:3120|Por isso, isto aqui não passa de um jogo.
+seen08000:3121|Aguentei os ataques da adversária, e chegou a minha hora de atacar.
+seen08000:3122|Concentro a mente.
+seen08000:3123|Atacar pela esquerda
+seen08000:3124|Atacar pela direita
+seen08000:3125|Jogar a faca
+seen08000:3126|Pegá-la de surpresa
+seen08000:3128|...Pela direita. Não é algo vago como intuição.
+seen08000:3129|Um lampejo tão intenso que parece quase um poder de previsão.
+seen08000:3130|O instinto está me dizendo qual é a resposta certa. Foi o que senti.
+seen08000:3131|Me movi sem hesitar.
+seen08000:3133|"...!"
+seen08000:3134|Peguei a adversária completamente de surpresa.
+seen08000:3135|...Vai dar.
+seen08000:3136|Não basta enganar; o embalo também é importante.
+seen08000:3137|Ataquei de uma vez.
+seen08000:3138|A Nagai, com os pés se embolando, mal consegue dar os passos.
+seen08000:3139|Encurto a distância com uma passada larga.
+seen08000:3140|As nossas pernas de apoio se cruzam.
+seen08000:3141|O lado esquerdo da Nagai estava todo aberto.
+seen08000:3142|Deitei a ponta da lâmina e golpeei direto de lado.
+seen08000:3144|"...?!"
+seen08000:3145|A mão da Nagai brilha num lampejo.
+seen08000:3146|...A outra mão, a que não segura a faca.
+seen08000:3147|A minha faca foi cortada ao meio.
+seen08000:3148|A faca da Nagai traça uma linha vermelha diagonal no meu peito.
+seen08000:3149|Caímos embolados.
+seen08000:3151|"Haa, haa, haa."
+seen08000:3153|"...Essa... foi por pouco."
+seen08000:3154|...Era pra eu ter vencido.
+seen08000:3155|Era pra eu ter arrancado a minha primeira vitória.
+seen08000:3156|Mas... perdi.
+seen08000:3157|Foi por causa de uma coisa sem explicação que aconteceu no último instante.
+seen08000:3158|A minha faca foi cortada e voou longe.
+seen08000:3159|As duas são facas de treino. Nenhuma de verdade.
+seen08000:3160|Por que só a minha foi cortada?
+seen08000:3161|O corte é bem afiado.
+seen08000:3163|"...Nagai, você está escondendo alguma lâmina?"
+seen08000:3165|"........."
+seen08000:3166|Ela parece ter dificuldade pra responder.
+seen08000:3167|Com isso, entendi.
+seen08000:3168|O que bagunça a teoria é sempre a irregularidade.
+seen08000:3169|A exceção, neste caso, só pode ser a habilidade própria de um super-humano.
+seen08000:3170|De modo geral, são três linhas: tipo caçador, tipo cortador e tipo contaminação.
+seen08000:3171|O tipo caçador tem técnicas de caça, o tipo cortador tem técnicas de corte... e assim por diante; cada um tem a sua especialidade.
+seen08000:3173|"Então você é do tipo cortador."
+seen08000:3175|".........É."
+seen08000:3176|Talvez achando que não dava mais pra disfarçar, ela admitiu com sinceridade.
+seen08000:3177|Usuária do tipo cortador.
+seen08000:3178|Cortar.
+seen08000:3179|É gente que põe eficiência e técnica extremas nessa simples ação e faz o impossível.
+seen08000:3180|A faca de um super-humano do tipo cortador corta fácil até uma chapa de ferro.
+seen08000:3181|E, como o nome "cortador" sugere,
+seen08000:3182|o verdadeiro valor deles aparece mesmo diante de inimigos de natureza orgânica.
+seen08000:3183|A humanidade sempre derrubou árvores e retalhou as presas que abatia.
+seen08000:3184|É uma técnica de eficiência extrema que se manifesta no auge de todo esse conhecimento acumulado.
+seen08000:3185|Diziam que o tipo cortador era a linha mais forte no combate corpo a corpo.
+seen08000:3186|Me levanto.
+seen08000:3187|A Nagai continuava deitada.
+seen08000:3189|"...Fui descoberta."
+seen08000:3191|"Pensando bem, você era ruim de tiro."
+seen08000:3192|Quem é ruim de tiro não pode ser do tipo caçador.
+seen08000:3193|Seja com arco ou com lança, a base da caça é acertar de longe.
+seen08000:3194|Pela demora em recuperar o fôlego, também não é do tipo contaminação.
+seen08000:3195|Os do tipo contaminação muitas vezes também têm um poder secundário que controla o sistema circulatório do corpo.
+seen08000:3197|"Você não cortou a minha faca com uma faca de borracha, né?"
+seen08000:3198|Trazer uma lâmina de verdade é considerado trapaça.
+seen08000:3200|"...Não é trapaça."
+seen08000:3202|"Eu cortei com isto aqui."
+seen08000:3203|Ela abriu os dedos.
+seen08000:3204|As unhas estão cortadas curtas.
+seen08000:3205|Não... estão um tiquinho compridas e, ainda por cima, afiadas.
+seen08000:3207|"Com isso...?"
+seen08000:3208|A Nagai assentiu.
+seen08000:3209|Por mais que estejam um pouco pontudas, cortar uma borracha grossa com a ponta das unhas...
+seen08000:3210|Mas quem consegue isso é um super-humano, do tipo cortador.
+seen08000:3212|"Entendi."
+seen08000:3214|"Ei... isso, pras pessoas..."
+seen08000:3216|"Não vou contar."
+seen08000:3218|"Nem tenho pra quem contar."
+seen08000:3220|"...Obrigada."
+seen08000:3222|"Além disso, quem perdeu fui eu."
+seen08000:3223|...Perdi totalmente por descuido.
+seen08000:3224|Se eu tivesse mantido a concentração um pouco mais, o resultado teria sido outro.
+seen08000:3225|Se eu tivesse mantido sempre várias opções em mente e continuado pensando, por mais trabalhoso que fosse...
+seen08000:3227|"...Se eu perdesse pra você, ia ficar em último lugar."
+seen08000:3229|"...Dessa vez você ganhou, ué."
+seen08000:3231|"Ei. Que clube você fazia?"
+seen08000:3232|É a primeira vez que a gente conversa sobre isso.
+seen08000:3234|"...Não, eu já era assim desde criança, então não fiz clube nenhum."
+seen08000:3236|"Então aquele boato é verdade."
+seen08000:3238|"Achei que você estava mentindo pra se exibir."
+seen08000:3239|A Nagai falava baixinho, desviando o olhar.
+seen08000:3240|O completo oposto da Nishikujou, que fala de um jeito claro e decidido.
+seen08000:3241|É introvertida, pra uma super-humana.
+seen08000:3243|"Quando falo com alguém, não tenho cabeça pra mentir."
+seen08000:3245|"...Parece que você também sofre, né."
+seen08000:3247|"Eu jogava vôlei. Por volta do sexto ano, o meu impulso começou a aparecer."
+seen08000:3249|"Logo bati o recorde da escola de salto vertical. Disseram que eu tinha talento. Que eu levava jeito pro vôlei."
+seen08000:3251|"Mas, quando passei pro fundamental dois, entrei no clube e virei titular, eles apareceram."
+seen08000:3253|"...Em troca de aceitar as condições, pelo menos me deixaram terminar o fundamental lá."
+seen08000:3255|"As condições eram continuar no vôlei?"
+seen08000:3257|"Não, eu não pude. Virei assistente do time."
+seen08000:3259|"Foi divertido ser assistente?"
+seen08000:3261|"...Claro que não, né."
+seen08000:3263|"........."
+seen08000:3265|"E foi com esse sentimento que me trouxeram pra cá."
+seen08000:3266|Neste mundo também existe fracasso.
+seen08000:3267|Pra nós, que não conseguimos viver lá fora, o que será que significa fracassar?
+seen08000:3268|Eu não queria pensar muito nisso.
+seen08000:3270|"...Não deu. Os seus movimentos são óbvios demais."
+seen08000:3272|"Já falei, você não tem força nem velocidade, então pensa um pouco, pô."
+seen08000:3274|"Sinceramente, não sei bem o que dizer..."
+seen08000:3275|Perdendo tanto assim, até eu fico preocupado.
+seen08000:3276|Nenhum super-humano é só força e velocidade.
+seen08000:3277|A percepção também é fora do comum.
+seen08000:3278|Eles têm grande capacidade de decisão rápida, de movimento e de perceber o perigo.
+seen08000:3279|Como seres humanos, têm precisão alta de movimento e de reação.
+seen08000:3280|Não encontro nenhuma brecha pra aproveitar.
+seen08000:3281|Se tem algo que eu possa fazer...
+seen08000:3283|(Será que... faço aquilo?)
+seen08000:3284|O poder de conseguir o poder que eu desejar.
+seen08000:3285|A minha habilidade...
+seen08000:3286|Lembro de uma aula teórica de um tempo atrás.
+seen08000:3288|"A maioria dos super-humanos tem uma especialidade própria."
+seen08000:3290|"Não é nada como soltar raio pelos olhos ou transformar cartas de baralho jogadas em explosivos, entenderam?"
+seen08000:3292|"Ei, vocês aí, da turma de reciclagem dos quase de meia-idade, não riam. Não tem outro jeito de dizer."
+seen08000:3294|"São técnicas especializadas inatas."
+seen08000:3296|"Os super-humanos do grupo chamado tipo caçador são bons de caça."
+seen08000:3298|"Entenderam? Bons ao extremo. Isso é assustador. Imaginem."
+seen08000:3300|"Pra quem não sabe desenhar, quem desenha bem é praticamente um mago, não é?"
+seen08000:3302|"Uma técnica especializada a um nível extremo e doentio... pode ser considerada uma habilidade própria, como se fosse magia."
+seen08000:3304|"Um bom arqueiro acerta cem de cem tiros, isso é o normal. Tem quem aplique resistência do ar de propósito na flecha e faça tiros curvos à vontade."
+seen08000:3306|"Na maioria dos casos, cada um desperta uma habilidade própria."
+seen08000:3308|"Raramente, existem multiportadores, que manifestam duas ou mais habilidades... mas é exceção."
+seen08000:3310|"Se alguém aqui já descobriu a própria habilidade, informe, na medida do possível."
+seen08000:3312|(Se controlar os fluidos do corpo é a minha habilidade própria... então o que é esse outro superpoder?)
+seen08000:3313|Será que eu sou um raro portador duplo?
+seen08000:3314|Não sei...
+seen08000:3315|Consigo melhorar o meu condicionamento básico sem treinar.
+seen08000:3316|Existe uma habilidade assim?
+seen08000:3318|"...Contar a habilidade? Você é idiota?"
+seen08000:3320|"O instrutor Shimizu também disse, né? Informem na medida do possível."
+seen08000:3322|"Isso quer dizer que, se não quiser informar, não precisa, seu tapado."
+seen08000:3324|"Você não é meio ingênuo, não?"
+seen08000:3326|"Só porque você é de um tipo contaminação raro, não vem tirar onda com a minha cara, que sou do tipo caçador!"
+seen08000:3327|...Eu não odeio tanto assim o Imamiya, que é ácido mas fala demais.
+seen08000:3328|A habilidade de melhorar as capacidades básicas só de desejar.
+seen08000:3329|Dá pra chamar de... poder de reescrita.
+seen08000:3330|O poder de reescrita tem algo estranho.
+seen08000:3331|Fico mais forte na medida do que desejo.
+seen08000:3332|É conveniente demais.
+seen08000:3333|De fato, até hoje, nunca tive dificuldade em educação física ou em esportes.
+seen08000:3334|E não paguei nenhum preço por isso.
+seen08000:3335|Será que existe uma trapaça assim?
+seen08000:3336|Se eu continuar reescrevendo, talvez consiga alcançar o Imamiya e a Nishikujou.
+seen08000:3337|Mas... de onde vem o custo disso?
+seen08000:3338|Fico mais forte desejando.
+seen08000:3339|De onde vem essa energia?
+seen08000:3340|Pensando bem, antes e depois de reescrever, sempre sinto algo parecido com anemia.
+seen08000:3341|Uma sensação de ter a energia sugada de uma vez.
+seen08000:3342|Estou perdendo alguma coisa.
+seen08000:3343|É com o que eu perco que aumento a minha força.
+seen08000:3345|(...É perigoso.)
+seen08000:3346|Não é algo pra usar assim, à toa.
+seen08000:3347|Nas marchas, eu também aumentei a capacidade do sangue de transportar oxigênio e elevei a minha resistência além do meu nível real.
+seen08000:3348|Isso é uma das coisas que passei a conseguir fazer quando reescrevi antes.
+seen08000:3349|Se dá pra resolver com o que já tenho, usando a cabeça, não devo me fortalecer sem pensar.
+seen08000:3350|Algum dia, posso ter que usar.
+seen08000:3351|Mas senti que ainda não era a hora.
+seen08000:3353|(É isso... vou fazer com a minha própria força.)
+seen08000:3355|"Rá!"
+seen08000:3357|"Ai!"
+seen08000:3358|A bola de borracha de treino que a Nishikujou jogou ricocheteou na parede e acertou em cheio a minha nuca.
+seen08000:3359|...Só determinação não basta pra vencer.
+seen08000:3360|Treino de madrugada.
+seen08000:3361|Quando saí antes de todo mundo, o Esaka-san estava lá com o instrutor Shimizu.
+seen08000:3363|"Esaka-san, olá."
+seen08000:3365|"Tennouji. Como está indo?"
+seen08000:3367|"Está indo mal."
+seen08000:3369|"Idiota, que conversa é essa?"
+seen08000:3371|"Quanto tempo."
+seen08000:3373|"Vim ver como os aprendizes estão."
+seen08000:3375|"...Acho que eu decepcionei o senhor."
+seen08000:3377|"É mesmo?"
+seen08000:3379|"Já viu as minhas notas?"
+seen08000:3381|"Sim."
+seen08000:3383|"Então... é isso aí que o senhor viu."
+seen08000:3385|"A colocação atual não significa nada. Precisamos de força de combate, não de alunos com boas notas."
+seen08000:3387|"...Como assim?"
+seen08000:3389|"Shimizu, esta é a peça que eu trouxe. Vou treiná-lo um pouco."
+seen08000:3391|"Fique à vontade."
+seen08000:3393|"Hã, essa injustiça não é ruim...?"
+seen08000:3395|"Por quê?"
+seen08000:3397|"O Esaka-san parece ser popular... se alguém como eu o monopolizar, todo mundo vai se incomodar."
+seen08000:3398|Levei um soco na cara.
+seen08000:3399|Um golpe bem forte. Fui jogado no chão.
+seen08000:3400|Um sangue quente escorreu do nariz.
+seen08000:3402|"Largue essa submissão. A baixeza o transforma em lixo."
+seen08000:3404|".........D-desculpe."
+seen08000:3405|Não consegui entender o que tinha acontecido.
+seen08000:3406|Hoje em dia, nem professor bate em aluno.
+seen08000:3407|Aqui não é escola.
+seen08000:3408|Senti na pele que eu não estava mais sob a proteção de ninguém.
+seen08000:3410|"Vou ter que consertá-lo desde a raiz. Venha."
+seen08000:3411|Sou arrastado como se fosse um objeto.
+seen08000:3413|"...O sangramento já parou."
+seen08000:3415|"Sim."
+seen08000:3417|"Esse jeito de parar não é natural."
+seen08000:3418|Tenho a mania de estancar sangramentos sem perceber.
+seen08000:3419|Se esconder a habilidade é vantagem, eu devia corrigir isso, mas...
+seen08000:3421|"Hã... é a minha habilidade."
+seen08000:3423|"Você é sincero."
+seen08000:3425|"Não me importo que o Esaka-san saiba."
+seen08000:3427|"Sincero até a burrice."
+seen08000:3428|Sem nenhum sinal de cautela, o Esaka-san segura, abaixada, uma espada de lâmina cega.
+seen08000:3430|"Não vou atacar. Venha você."
+seen08000:3432|"Antes disso, posso falar uma coisa?"
+seen08000:3434|"O que foi?"
+seen08000:3436|"Esta aqui é comprida demais, é difícil de manejar..."
+seen08000:3437|A espada de treino que me deram é longa e meio difícil pra mim.
+seen08000:3439|"É importante dar valor a essa sensação."
+seen08000:3441|"Escolha a que quiser."
+seen08000:3443|"Sim."
+seen08000:3444|Do jeito normal, não vou ganhar.
+seen08000:3445|Preciso de uma estratégia.
+seen08000:3447|Arma de arremesso
+seen08000:3448|Arma de curto alcance
+seen08000:3449|É melhor atacar de uma posição distante.
+seen08000:3450|Reviro os armários de armas de treino enfileirados junto à parede.
+seen08000:3451|Eu esperava uma metralhadora de treino que não doesse quando acertasse, mas, infelizmente, não tinha.
+seen08000:3452|Então procurei um lança-foguetes de treino que fosse seguro quando acertasse, mas também não tinha.
+seen08000:3453|Uma mina terrestre de treino que fosse segura de pisar...
+seen08000:3455|"Não tem armas de fogo."
+seen08000:3457|"Pois é."
+seen08000:3458|...No fim.
+seen08000:3460|"...Esta aqui está bom."
+seen08000:3462|"Uma faca?"
+seen08000:3464|"Mesmo com habilidades iguais, você fica em desvantagem pelo alcance."
+seen08000:3466|"Não dá pra dizer que é uma escolha de arma adequada."
+seen08000:3468|"É verdade. Então,"
+seen08000:3470|"vou usar o meu golpe especial também."
+seen08000:3472|"Hum."
+seen08000:3474|"Quer dizer que eu não posso usar os meus truques?"
+seen08000:3476|"Não chego a tanto... e tenho interesse na habilidade dos outros."
+seen08000:3478|"Você vai morrer. Tudo bem?"
+seen08000:3479|"Pode ser pão de frutas, já que vou passar na padaria?"
+seen08000:3480|Foi nesse tom que ele me perguntou.
+seen08000:3482|"...Não está nada bem."
+seen08000:3484|"Sou do tipo cortador. A minha habilidade é cortar ou errar; não existe pegar leve."
+seen08000:3485|Murmurando coisas assustadoras, o Esaka-san... não entra em posição de luta.
+seen08000:3487|(Quer dizer que a diferença de força é desse tamanho...)
+seen08000:3489|(Bom, como vou atacar?)
+seen08000:3490|Fico de frente pro Esaka-san.
+seen08000:3491|E penso em como atacar.
+seen08000:3492|Ele não está em posição de luta. Mesmo assim, como eu esperava, não tem brecha.
+seen08000:3493|O próprio ato de atacar,
+seen08000:3494|ainda não está entranhado em mim.
+seen08000:3496|(Não tem... algum ponto de apoio?)
+seen08000:3497|Forço a vista.
+seen08000:3498|Várias imagens de ataque passam pela minha cabeça.
+seen08000:3499|Pela esquerda, pela direita, de frente.
+seen08000:3500|E ainda postura, forma de ataque, sequência, finta.
+seen08000:3501|As combinações viram ramificações infinitas, um enxame de opções que dá pra chamar de reino das possibilidades.
+seen08000:3502|Qual rota é a certa?
+seen08000:3503|Preciso descobrir.
+seen08000:3505|De frente
+seen08000:3506|Mantendo distância
+seen08000:3507|Avançando
+seen08000:3508|Com a faca
+seen08000:3509|Jogar a faca e partir pro corpo a corpo
+seen08000:3510|Cegá-lo com terra
+seen08000:3511|Usando a habilidade
+seen08000:3512|Mirar num ponto vital
+seen08000:3513|Mirar em qualquer lugar que dê pra acertar
+seen08000:3514|Misturar fintas
+seen08000:3515|Atacar em sequência
+seen08000:3516|Apostar num único golpe
+seen08000:3517|Com isso... até onde consigo resistir?
+seen08000:3518|De qualquer forma, a escolha foi feita, e eu me movi.
+seen08000:3520|"...Me rendo."
+seen08000:3521|Não deu nada certo. Derrota completa.
+seen08000:3522|Não consegui fazer nada.
+seen08000:3524|"Mais uma vez, por favor!"
+seen08000:3526|"Muito bem."
+seen08000:3527|As dez lutas seguintes, todas perdidas.
+seen08000:3528|No fim, o Esaka-san nem usou a espada.
+seen08000:3529|Com a espada pesando como um fardo, ele bloqueou todos os meus ataques com um braço só.
+seen08000:3530|Uma diferença de técnica esmagadora.
+seen08000:3531|Senti um vazio como se tentasse quebrar uma rocha batendo nela com um feixe de palha.
+seen08000:3533|"Já chega?"
+seen08000:3535|"Sim..."

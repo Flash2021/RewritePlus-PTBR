@@ -1,0 +1,300 @@
+sys40_mp50_01003_m00:121|||???
+sys40_mp50_01003_m00:123|||???
+sys40_mp50_01004_m00:16||道路|Road
+sys40_mp50_01004_m00:18||道路|Road
+sys40_mp50_01004_m00:20||道路|Road
+sys40_mp50_01004_m00:22||道路|Road
+sys40_mp50_01004_m00:24||学校周辺へ|To School Area
+sys40_mp50_01004_m00:26||学校周辺へ|To School Area
+sys40_mp50_01004_m00:28||学校周辺へ|To School Area
+sys40_mp50_01004_m00:30||学校周辺へ|To School Area
+sys40_mp50_01004_m00:48||道路|Road
+sys40_mp50_01004_m00:50||道路|Road
+sys40_mp50_01004_m00:52||道路|Road
+sys40_mp50_01004_m00:54||道路|Road
+sys40_mp50_01004_m00:56||道路|Road
+sys40_mp50_01004_m00:58||道路|Road
+sys40_mp50_01004_m00:60||道路|Road
+sys40_mp50_01004_m00:62||道路|Road
+sys40_mp50_01004_m00:64||自宅|Home
+sys40_mp50_01004_m00:66||自宅|Home
+sys40_mp50_01004_m00:68||自宅|Home
+sys40_mp50_01004_m00:70||自宅|Home
+sys40_mp50_01004_m00:72||道路|Road
+sys40_mp50_01004_m00:74||道路|Road
+sys40_mp50_01004_m00:76||道路|Road
+sys40_mp50_01004_m00:78||道路|Road
+sys40_mp50_01004_m00:80||田村家|Tamura Residence
+sys40_mp50_01004_m00:82||田村家|Tamura Residence
+sys40_mp50_01004_m00:84||田村家|Tamura Residence
+sys40_mp50_01004_m00:86||田村家|Tamura Residence
+sys40_mp50_01004_m00:88||路地|Alley
+sys40_mp50_01004_m00:90||路地|Alley
+sys40_mp50_01004_m00:92||路地|Alley
+sys40_mp50_01004_m00:94||路地|Alley
+sys40_mp50_01004_m00:96||民家|Private House
+sys40_mp50_01004_m00:98||民家|Private House
+sys40_mp50_01004_m00:100||民家|Private House
+sys40_mp50_01004_m00:102||民家|Private House
+sys40_mp50_01004_m00:104||池|Pond
+sys40_mp50_01004_m00:106||池|Pond
+sys40_mp50_01004_m00:108||池|Pond
+sys40_mp50_01004_m00:110||池|Pond
+sys40_mp50_01004_m00:112||カミナリさんち|Mr. Kaminari's House
+sys40_mp50_01004_m00:114||カミナリさんち|Mr. Kaminari's House
+sys40_mp50_01004_m00:116||カミナリさんち|Mr. Kaminari's House
+sys40_mp50_01004_m00:118||カミナリさんち|Mr. Kaminari's House
+sys40_mp50_01004_m00:120||空き地|Empty Lot
+sys40_mp50_01004_m00:122||空き地|Empty Lot
+sys40_mp50_01004_m00:124||空き地|Empty Lot
+sys40_mp50_01004_m00:126||空き地|Empty Lot
+sys40_mp50_01004_m00:128||学校|School
+sys40_mp50_01004_m00:130||学校|School
+sys40_mp50_01004_m00:132||学校|School
+sys40_mp50_01004_m00:134||学校|School
+sys40_mp50_01004_m00:136||民家|Private House
+sys40_mp50_01004_m00:138||民家|Private House
+sys40_mp50_01004_m00:140||民家|Private House
+sys40_mp50_01004_m00:142||民家|Private House
+sys40_mp50_01004_m00:144||民家|Private House
+sys40_mp50_01004_m00:146||民家|Private House
+sys40_mp50_01004_m00:148||民家|Private House
+sys40_mp50_01004_m00:150||民家|Private House
+sys40_mp50_01004_m00:152||道路|Road
+sys40_mp50_01004_m00:154||道路|Road
+sys40_mp50_01004_m00:156||道路|Road
+sys40_mp50_01004_m00:158||道路|Road
+sys40_mp50_01004_m00:160||道路|Road
+sys40_mp50_01004_m00:162||道路|Road
+sys40_mp50_01004_m00:164||道路|Road
+sys40_mp50_01004_m00:166||道路|Road
+sys40_mp50_01004_m00:168||交差点|Intersection
+sys40_mp50_01004_m00:170||交差点|Intersection
+sys40_mp50_01004_m00:172||交差点|Intersection
+sys40_mp50_01004_m00:174||交差点|Intersection
+sys40_mp50_01004_m00:176||工場|Factory
+sys40_mp50_01004_m00:178||工場|Factory
+sys40_mp50_01004_m00:180||工場|Factory
+sys40_mp50_01004_m00:182||工場|Factory
+sys40_mp50_01004_m00:184||道路|Road
+sys40_mp50_01004_m00:186||道路|Road
+sys40_mp50_01004_m00:188||道路|Road
+sys40_mp50_01004_m00:190||道路|Road
+sys40_mp50_01004_m01:16||裏通り|Backstreet
+sys40_mp50_01004_m01:18||裏通り|Backstreet
+sys40_mp50_01004_m01:20||裏通り|Backstreet
+sys40_mp50_01004_m01:22||裏通り|Backstreet
+sys40_mp50_01004_m01:24||バス停|Bus Stop
+sys40_mp50_01004_m01:26||バス停|Bus Stop
+sys40_mp50_01004_m01:28||バス停|Bus Stop
+sys40_mp50_01004_m01:30||バス停|Bus Stop
+sys40_mp50_01004_m01:32||大通り|Main Street
+sys40_mp50_01004_m01:34||大通り|Main Street
+sys40_mp50_01004_m01:36||大通り|Main Street
+sys40_mp50_01004_m01:38||大通り|Main Street
+sys40_mp50_01004_m01:40||道路|Road
+sys40_mp50_01004_m01:42||道路|Road
+sys40_mp50_01004_m01:44||道路|Road
+sys40_mp50_01004_m01:46||道路|Road
+sys40_mp50_01004_m01:48||道路|Road
+sys40_mp50_01004_m01:50||道路|Road
+sys40_mp50_01004_m01:52||道路|Road
+sys40_mp50_01004_m01:54||道路|Road
+sys40_mp50_01004_m01:56||道路|Road
+sys40_mp50_01004_m01:58||道路|Road
+sys40_mp50_01004_m01:60||道路|Road
+sys40_mp50_01004_m01:62||道路|Road
+sys40_mp50_01004_m01:64||道路|Road
+sys40_mp50_01004_m01:66||道路|Road
+sys40_mp50_01004_m01:68||道路|Road
+sys40_mp50_01004_m01:70||道路|Road
+sys40_mp50_01004_m01:72||自販機|Vending Machine
+sys40_mp50_01004_m01:74||自販機|Vending Machine
+sys40_mp50_01004_m01:76||自販機|Vending Machine
+sys40_mp50_01004_m01:78||自販機|Vending Machine
+sys40_mp50_01004_m01:80||道路|Road
+sys40_mp50_01004_m01:82||道路|Road
+sys40_mp50_01004_m01:84||道路|Road
+sys40_mp50_01004_m01:86||道路|Road
+sys40_mp50_01004_m01:88||空き地|Empty Lot
+sys40_mp50_01004_m01:90||空き地|Empty Lot
+sys40_mp50_01004_m01:92||空き地|Empty Lot
+sys40_mp50_01004_m01:94||空き地|Empty Lot
+sys40_mp50_01004_m01:96||道路|Road
+sys40_mp50_01004_m01:98||道路|Road
+sys40_mp50_01004_m01:100||道路|Road
+sys40_mp50_01004_m01:102||道路|Road
+sys40_mp50_01004_m01:104||空き地|Empty Lot
+sys40_mp50_01004_m01:106||空き地|Empty Lot
+sys40_mp50_01004_m01:108||空き地|Empty Lot
+sys40_mp50_01004_m01:110||空き地|Empty Lot
+sys40_mp50_01004_m01:112||道路|Road
+sys40_mp50_01004_m01:114||道路|Road
+sys40_mp50_01004_m01:116||道路|Road
+sys40_mp50_01004_m01:118||道路|Road
+sys40_mp50_01006_m00:13||先へ進む|Proceed onward
+sys40_mp50_01006_m00:15||先へ進む|Proceed onward
+sys40_mp50_01006_m00:17||先へ進む|Proceed onward
+sys40_mp50_01006_m00:19||先へ進む|Proceed onward
+sys40_mp50_01006_m00:46||先へ進む|Proceed onward
+sys40_mp50_01006_m00:48||先へ進む|Proceed onward
+sys40_mp50_01006_m00:50||先へ進む|Proceed onward
+sys40_mp50_01006_m00:52||先へ進む|Proceed onward
+sys40_mp50_01006_m00:67||先へ進む|Proceed onward
+sys40_mp50_01006_m00:69||先へ進む|Proceed onward
+sys40_mp50_01006_m00:71||先へ進む|Proceed onward
+sys40_mp50_01006_m00:73||先へ進む|Proceed onward
+sys40_mp50_01006_m00:100||先へ進む|Proceed onward
+sys40_mp50_01006_m00:102||先へ進む|Proceed onward
+sys40_mp50_01006_m00:104||先へ進む|Proceed onward
+sys40_mp50_01006_m00:106||先へ進む|Proceed onward
+sys40_mp50_01007_m00:13||窓際|Windowsill
+sys40_mp50_01007_m00:15||窓際|Windowsill
+sys40_mp50_01007_m00:17||窓際|Windowsill
+sys40_mp50_01007_m00:19||窓際|Windowsill
+sys40_mp50_01007_m00:34||窓際|Windowsill
+sys40_mp50_01007_m00:36||窓際|Windowsill
+sys40_mp50_01007_m00:38||窓際|Windowsill
+sys40_mp50_01007_m00:40||窓際|Windowsill
+sys40_mp50_01007_m00:42||窓際|Windowsill
+sys40_mp50_01007_m00:44||窓際|Windowsill
+sys40_mp50_01007_m00:46||窓際|Windowsill
+sys40_mp50_01007_m00:48||窓際|Windowsill
+sys40_mp50_01007_m00:50||窓際|Windowsill
+sys40_mp50_01007_m00:52||窓際|Windowsill
+sys40_mp50_01007_m00:54||窓際|Windowsill
+sys40_mp50_01007_m00:56||窓際|Windowsill
+sys40_mp50_01007_m00:58||窓際|Windowsill
+sys40_mp50_01007_m00:60||窓際|Windowsill
+sys40_mp50_01007_m00:62||窓際|Windowsill
+sys40_mp50_01007_m00:64||窓際|Windowsill
+sys40_mp50_01007_m00:66||窓際|Windowsill
+sys40_mp50_01007_m00:68||窓際|Windowsill
+sys40_mp50_01007_m00:70||窓際|Windowsill
+sys40_mp50_01007_m00:72||窓際|Windowsill
+sys40_mp50_01007_m00:74||窓際|Windowsill
+sys40_mp50_01007_m00:76||窓際|Windowsill
+sys40_mp50_01007_m00:78||窓際|Windowsill
+sys40_mp50_01007_m00:80||窓際|Windowsill
+sys40_mp50_01007_m00:82||扉|Door
+sys40_mp50_01007_m00:84||扉|Door
+sys40_mp50_01007_m00:86||扉|Door
+sys40_mp50_01007_m00:88||扉|Door
+sys40_mp50_01007_m00:90||扉|Door
+sys40_mp50_01007_m00:92||扉|Door
+sys40_mp50_01007_m00:94||扉|Door
+sys40_mp50_01007_m00:96||扉|Door
+sys40_mp50_01007_m00:111||池|Pond
+sys40_mp50_01007_m00:113||池|Pond
+sys40_mp50_01007_m00:115||池|Pond
+sys40_mp50_01007_m00:117||池|Pond
+sys40_mp50_01007_m00:119||２階へ|To 2nd floor
+sys40_mp50_01007_m00:121||２階へ|To 2nd floor
+sys40_mp50_01007_m00:123||２階へ|To 2nd floor
+sys40_mp50_01007_m00:125||２階へ|To 2nd floor
+sys40_mp50_01007_m00:140||廊下|Hallway
+sys40_mp50_01007_m00:142||廊下|Hallway
+sys40_mp50_01007_m00:144||廊下|Hallway
+sys40_mp50_01007_m00:146||廊下|Hallway
+sys40_mp50_01007_m00:148||壁|Wall
+sys40_mp50_01007_m00:150||壁|Wall
+sys40_mp50_01007_m00:152||壁|Wall
+sys40_mp50_01007_m00:154||壁|Wall
+sys40_mp50_01007_m00:156||１－Ｃ教室|Room 1-C
+sys40_mp50_01007_m00:158||１－Ｃ教室|Room 1-C
+sys40_mp50_01007_m00:160||１－Ｃ教室|Room 1-C
+sys40_mp50_01007_m00:162||１－Ｃ教室|Room 1-C
+sys40_mp50_01007_m00:164||３階へ|To 3rd floor
+sys40_mp50_01007_m00:166||３階へ|To 3rd floor
+sys40_mp50_01007_m00:168||３階へ|To 3rd floor
+sys40_mp50_01007_m00:170||３階へ|To 3rd floor
+sys40_mp50_01007_m00:185||壁|Wall
+sys40_mp50_01007_m00:187||壁|Wall
+sys40_mp50_01007_m00:189||壁|Wall
+sys40_mp50_01007_m00:191||壁|Wall
+sys40_mp50_01007_m00:193|||???
+sys40_mp50_01007_m00:195|||???
+sys40_mp50_01007_m00:197|||???
+sys40_mp50_01007_m00:199|||???
+sys40_mp50_01007_m00:201||廊下|Hallway
+sys40_mp50_01007_m00:203||廊下|Hallway
+sys40_mp50_01007_m00:205||廊下|Hallway
+sys40_mp50_01007_m00:207||廊下|Hallway
+sys40_mp50_01007_m00:209||４階へ|To 4th floor
+sys40_mp50_01007_m00:211||４階へ|To 4th floor
+sys40_mp50_01007_m00:213||４階へ|To 4th floor
+sys40_mp50_01007_m00:215||４階へ|To 4th floor
+sys40_mp50_01007_m00:230||廊下|Hallway
+sys40_mp50_01007_m00:232||廊下|Hallway
+sys40_mp50_01007_m00:234||廊下|Hallway
+sys40_mp50_01007_m00:236||廊下|Hallway
+sys40_mp50_01007_m00:238||壁|Wall
+sys40_mp50_01007_m00:240||壁|Wall
+sys40_mp50_01007_m00:242||壁|Wall
+sys40_mp50_01007_m00:244||壁|Wall
+sys40_mp50_01007_m00:246|||???
+sys40_mp50_01007_m00:248|||???
+sys40_mp50_01007_m00:250|||???
+sys40_mp50_01007_m00:252|||???
+sys40_mp50_01007_m00:254||３－Ｂ教室|Room 3-B
+sys40_mp50_01007_m00:256||３－Ｂ教室|Room 3-B
+sys40_mp50_01007_m00:258||３－Ｂ教室|Room 3-B
+sys40_mp50_01007_m00:260||３－Ｂ教室|Room 3-B
+sys40_mp50_01007_m00:262||渡り廊下へ|To passage
+sys40_mp50_01007_m00:264||渡り廊下へ|To passage
+sys40_mp50_01007_m00:266||渡り廊下へ|To passage
+sys40_mp50_01007_m00:268||渡り廊下へ|To passage
+sys40_mp50_01007_m00:270||５階へ|To 5th floor
+sys40_mp50_01007_m00:272||５階へ|To 5th floor
+sys40_mp50_01007_m00:274||５階へ|To 5th floor
+sys40_mp50_01007_m00:276||５階へ|To 5th floor
+sys40_mp50_01007_m00:291||教室|Classroom
+sys40_mp50_01007_m00:293||教室|Classroom
+sys40_mp50_01007_m00:295||教室|Classroom
+sys40_mp50_01007_m00:297||教室|Classroom
+sys40_mp50_01007_m00:299||トイレ|Toilet
+sys40_mp50_01007_m00:301||トイレ|Toilet
+sys40_mp50_01007_m00:303||トイレ|Toilet
+sys40_mp50_01007_m00:305||トイレ|Toilet
+sys40_mp50_01007_m00:307||部室|Club Room
+sys40_mp50_01007_m00:309||部室|Club Room
+sys40_mp50_01007_m00:311||部室|Club Room
+sys40_mp50_01007_m00:313||部室|Club Room
+sys40_mp50_01007_m00:315||階段|Stairs
+sys40_mp50_01007_m00:317||階段|Stairs
+sys40_mp50_01007_m00:319||階段|Stairs
+sys40_mp50_01007_m00:321||階段|Stairs
+sys40_mp50_01007_m00:323||部屋|Room
+sys40_mp50_01007_m00:325||部屋|Room
+sys40_mp50_01007_m00:327||部屋|Room
+sys40_mp50_01007_m00:329||部屋|Room
+sys40_mp50_01007_m00:331||廊下|Hallway
+sys40_mp50_01007_m00:333||廊下|Hallway
+sys40_mp50_01007_m00:335||廊下|Hallway
+sys40_mp50_01007_m00:337||廊下|Hallway
+sys40_mp50_01011_m00:13|||Female Student
+sys40_mp50_01011_m00:15|||Female Student
+sys40_mp50_01011_m00:17|||Female Student
+sys40_mp50_01011_m00:19|||Female Student
+sys40_mp50_01011_m00:21|||Female Student
+sys40_mp50_01011_m00:23|||Female Student
+sys40_mp50_01011_m00:25|||Female Student
+sys40_mp50_01011_m00:27|||Female Student
+sys40_mp50_01011_m00:29||男子生徒|Male Student
+sys40_mp50_01011_m00:31||男子生徒|Male Student
+sys40_mp50_01011_m00:33||男子生徒|Male Student
+sys40_mp50_01011_m00:35||男子生徒|Male Student
+sys40_mp50_01011_m00:37||男子生徒|Male Student
+sys40_mp50_01011_m00:39||男子生徒|Male Student
+sys40_mp50_01011_m00:41||男子生徒|Male Student
+sys40_mp50_01011_m00:43||男子生徒|Male Student
+sys40_mp50_01011_m00:62||教室|Classroom
+sys40_mp50_01011_m00:64||教室|Classroom
+sys40_mp50_01011_m00:66||教室|Classroom
+sys40_mp50_01011_m00:68||教室|Classroom
+sys40_mp50_01011_m00:70||廊下|Hallway
+sys40_mp50_01011_m00:72||廊下|Hallway
+sys40_mp50_01011_m00:74||廊下|Hallway
+sys40_mp50_01011_m00:76||廊下|Hallway
+sys40_mp50_01011_m00:78||階段|Stairs
+sys40_mp50_01011_m00:80||階段|Stairs

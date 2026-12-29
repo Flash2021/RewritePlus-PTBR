@@ -1,0 +1,300 @@
+seen08001:3624||常人なら骨折は免れない衝撃がかかったはずだが、篝は微動だにしない。|I crashed into her with enough force to break an ordinary person's bones, but Kagari doesn't even tremble.
+seen08001:3625||根を張った巨木のような堅牢さで、直立している。|With all the solidity of a great tree rooted to the ground, I stand up tall.
+seen08001:3626||懐に入った異物を排除すべく、リボンが閃いた。|Her ribbons flutter, ready to eliminate the foreign intruder.
+seen08001:3627||防刃処理を施した左腕でガードする。|I guard against it with my left arm, which I've armored to be knife-proof.
+seen08001:3628||皮膚が浅く切り裂かれるが、問題ない。|My skin receives some shallow tears, but it's fine.
+seen08001:3630|Kotarou|「篝！」|"Kagari!"
+seen08001:3632|Kagari|「―――――――――――！！」|"―――――!"
+seen08001:3633||^|My eardrums are about to explode.
+seen08001:3634||鼓膜が破れそうだ。 / 聴覚がやられると、戦闘センスまで狂ってしまう。|With my hearing damaged, my battle senses are going to go out of whack, too.
+seen08001:3635||どうしたものか。|What am I gonna do?
+seen08001:3636||興奮の極みにある篝。鎮静剤にかわる行為はあるか？|She's whipped into a frenzy. Is there anything I can do that would placate her?
+seen08001:3637||頬を張る|Slap her
+seen08001:3638||脳天を叩く|Knock her on the head
+seen08001:3639||精神攻撃|Psychological warfare
+seen08001:3640||能力攻撃|Attack using my powers
+seen08001:3641||攻撃すれば敵対と見なされる。|If I attack her, she'll interpret it as an act of hostility.
+seen08001:3642||和解の道がなくなるおそれがある。|Which is liable to render us unable to reconcile.
+seen08001:3643||どうにかして味方だと知らせるしかない。|I have to do something to get her to see me as someone on her side.
+seen08001:3644||もっとも衝撃的な、好意を示す振るまい。それは…|Some sort of action that'll shock her out of it and display my affection for her. Which is...
+seen08001:3645||隙を見つけて、篝の唇に吸いついた。|Seizing my opportunity, I press my lips to hers.
+seen08001:3647|Kagari|「………………」|"......"
+seen08001:3648||暴風雨が停止した。|The storm dies down.
+seen08001:3649||リボンは宙に漂ったまま、回転運動だけがモーターが切れたみたいに止まった。|Though still fluttering in the air, the ribbons stop rotating, as if their motor's been cut.
+seen08001:3650||篝に触れていると、深い森に立っている錯覚を覚えた。|Getting this close to Kagari gives me the sense that I'm standing in the depths of a forest.
+seen08001:3651||身を離す。|I let her go.
+seen08001:3652||リボンのギザギサがおさまって、怒りの気配が失せている。|The ribbons' grinding and whirring dies down, and her aura of rage dissipates.
+seen08001:3653||…鎮まったか。|Is she calm now?
+seen08001:3655|Kotarou|「無反応だったら、困り果てるところだった」|"If you hadn't had any reaction at all, I would have truly been out of options."
+seen08001:3656||それどころじゃ済まなかったろうが。|It would have been even worse than that.
+seen08001:3658|Kagari|「…辱めを受けました」|"...I've been disgraced and insulted."
+seen08001:3659||篝ははらはらと涙をこぼしていた。|Tears stream down Kagari's cheeks.
+seen08001:3661|Kagari|「あなたは何なのですか」|"Who do you think you are?"
+seen08001:3663|Kotarou|「味方のつもりだ」|"I'm trying to show you I'm on your side."
+seen08001:3665|Kagari|「篝を翻弄し、どうしようというのですか」|"What is toying with me like that supposed to accomplish?"
+seen08001:3667|Kotarou|「俺があんたの手伝いをするのは、星を救いたいからじゃない」|"I'm not helping you because I want to save the planet."
+seen08001:3669|Kotarou|「単に、あんたに惹かれたからだ」|"It's because I'm attracted to you. That's all it is."
+seen08001:3671|Kotarou|「特別な居場所を、与えてくれると思ったから」|"I thought you would give me a special place to belong."
+seen08001:3673|Kotarou|「だから、こういうこともする」|"That's why I did that, and everything else."
+seen08001:3675|Kagari|「理解できません」|"I don't understand."
+seen08001:3677|Kagari|「あなたはホモ・レリギオス（宗教するヒト）として、篝を崇拝していたと言うのですか」|"Do you mean you were a Homo religiosus worshiping me?"
+seen08001:3679|Kotarou|「違う、崇拝じゃない」|"No, not worship."
+seen08001:3681|Kotarou|「惹かれているってのは」|"Feeling attracted to someone means..."
+seen08001:3683|Kotarou|「…好きってことだ」|"...that you love that person."
+seen08001:3684||篝が深海色の瞳で、俺を貫く。|Her deep ocean-blue eyes pierce straight through me.
+seen08001:3686|Kagari|「…それは体ににおいをつけられるより、屈辱的です」|"...That's more humiliating than how you rubbed your scent on me."
+seen08001:3688|Kotarou|「ああそうだ、よこしまな感情だよ」|"Ah yes, it's a vile emotion."
+seen08001:3689||排斥され続けた俺は、普通の人生じゃもう満足できなくなってしまったんだ。|Continually rejected as I was, I could no longer feel satisfied with a normal life.
+seen08001:3690||小さな幸せ、ささやかな幸福、そんな綺麗事じゃ我慢できない。|A tiny bit of happiness, a modest amount of joy... I can't stand all that fake lip service.
+seen08001:3691||だから人が滅ぶことに抵抗はない。|So I feel no resistance to the idea of the fall of man.
+seen08001:3692||命が惜しくないわけじゃないが…諦めてもいいものだ。|It's not that I don't consider my own life to be precious, but... I could abandon it easily.
+seen08001:3693||同時に、人から認められたくも思う。|At the same time, I want to be acknowledged by others.
+seen08001:3694||果てしなく認められたいと願望する。承認欲求とかいう感情だ。|I have a boundless desire to be validated. A need for social approval.
+seen08001:3695||俺は欲深い。|I'm greedy.
+seen08001:3696||欲深くなった。|I turned greedy.
+seen08001:3697||得損なった分、それ以上に得たいと思った。|I want to acquire even more than all the things I missed out on getting.
+seen08001:3698||そのためには人とは異なった人生を歩まなければならない。|To that end, I have to lead a life different from others.
+seen08001:3699||単なる例外程度では、とうてい充足は得られない。|Just being a mere exception is nowhere near enough.
+seen08001:3700||だからガーディアンやガイアでは、俺は満たされない。|That's why I'm unfulfilled in Guardian and Gaia.
+seen08001:3701||唯一無二の人生だけが、俺を慰める唯一の可能性になった。|My one and only life has become my one and only possible consolation.
+seen08001:3702||孤独をこじらせた結果、そうなってしまった。|Chronic isolation made me like this.
+seen08001:3704|Kagari|「…篝を辱めないでください」|"...Do not cause me to suffer any more indignities like that."
+seen08001:3706|Kotarou|「無理だ」|"I can't promise that."
+seen08001:3708|Kotarou|「…もう無理だ」|"Not anymore."
+seen08001:3710|Kagari|「ならあなたの助力はいりません」|"Then I don't need your help."
+seen08001:3712|Kagari|「篝の前から立ち去りなさい」|"Leave me."
+seen08001:3714|Kotarou|「それも断る」|"I refuse to do that, too."
+seen08001:3715||俺はまた唇を寄せた。|I bring my lips close to hers again.
+seen08001:3716||既成事実。そんな単語がちらつく。|The notion that we're bound together now floats through my mind.
+seen08001:3717||だけどそれは、人間同士のルールであることを忘れていた。|But I'd forgotten that only humans would abide by those rules.
+seen08001:3719|Kagari|「…であるならば」|"If that's how you're going to be..."
+seen08001:3720||触れる寸前、強い力で突き飛ばされる。|Just before our lips brush, she sends me flying with a powerful force.
+seen08001:3721||尻餅をついて、地べたから篝を見上げた。|Landing on my backside, I stare up at her from the ground.
+seen08001:3723|Kagari|「篝が去るまでです」|"Then I will be the one to leave."
+seen08001:3724||言葉通りに、篝は俺に背を向けた。|True to her word, she turns her back on me.
+seen08001:3725||止めることができなかった。|I can't stop her.
+seen08001:3726||目に圧された。|I'm struck by her eyes.
+seen08001:3727||失意と決意の混在した目は、一個のヒトとしての尊厳に満ちていて、俺に篝を尊重させた。|Her own autonomous sense of dignity shines through in her disappointed, yet also determined gaze, compelling me to respect her.
+seen08001:3728||篝は森の奥に向かって、音もなく歩いていった。|She walks away silently into the forest.
+seen08001:3729||解雇された、という扱いなのだろうか。|I guess I've been dismissed.
+seen08001:3730||居場所も破壊され、戻る場所はなくなった。|My place to belong has been destroyed, and I no longer have anywhere to go back to.
+seen08001:3731||元の生活に戻るチャンス…とは思えない。|It doesn't seem like my chance to get back to my old life, either.
+seen08001:3732||もともと俺には、戻る場所なんてなかった。|I never had somewhere to go back to in the first place.
+seen08001:3733||店と部屋を往復する毎日が続いた。|I spend every day just going from home to the shop and back again.
+seen08001:3734||小鳥は結界を作り直すといったが、いったん自宅に戻らせた。|Kotori said she'd rebuild the barrier, but I sent her home for now.
+seen08001:3735||あいつには帰るべき生活がある。|She has a life she should return to.
+seen08001:3736||今はまだ、どちらの組織にも動きは見られなかった。|At the moment, neither organization has noticed anything.
+seen08001:3737||例の一件以降、洲崎からの呼び出しはない。|Ever since what happened, Suzaki hasn't called for me.
+seen08001:3738||神殿では、淡々と与えられた仕事をこなしている。|At the temple, I do the work I'm assigned indifferently.
+seen08001:3739||ガーディアンでも、とりたててやることはなかった。|At Guardian, I haven't really had much to do.
+seen08001:3740||俺の担当エリアは、常時見張っている必要はないとされている。|It's no longer necessary for me to keep a constant watch on my sector.
+seen08001:3741||定期的なパトロールを実施し、異状なしと報告すれば、立派に仕事を果たしていることになる。|As long as I patrol it periodically and report that there's nothing out of the usual, I've done my job admirably.
+seen08001:3742||店の管理などは、仕事とも呼べないものだ。|Minding the antique shop doesn't count as work.
+seen08001:3743||ずっと、どこかに属することばかり考えてきた。|All my life, I've thought about nothing but where I belonged.
+seen08001:3744||居場所がなくなるだけで不安になる。|Just losing that place makes me anxious.
+seen08001:3745||自分にさえなれていないからだ。|Because I haven't even come into myself.
+seen08001:3746||どこかの誰かではなく、何者かになるべきだった。|I should have become somebody, not some random guy.
+seen08001:3747||俺というものになるべきだった。|I should have become the person that I really am.
+seen08001:3748||なら、それは何だ？|So what is it, then?
+seen08001:3749||いろんな人々の顔が脳裏をよぎる。|So many different faces swim up in my mind's eye.
+seen08001:3750||皆、自分で決めた人生を歩んでいた。|All of them are living the lives they decided on.
+seen08001:3751||今宮は、学校の外で落ちこぼれスタートでも、立派に挽回してみせた。|Imamiya had a rough start dropping out of school, but he's made an impressive turnaround.
+seen08001:3752||長居も一度は脱落したが、新たな自分を見つけた。|Nagai fell behind once too, but she's found a new self.
+seen08001:3753||ルイスは俺と出会った時にはすでにルイスだった。|Luis was already himself by the time I met him.
+seen08001:3754||江坂さんや、加島桜、あの洲崎や三国だって疑うことなく自我だったはずだ。|Mr. Esaka, Kashima Sakura, and even Suzaki and Mikuni are all their own authentic selves, not doubting it for a second.
+seen08001:3756|Kotarou|「俺は」|"I..."
+seen08001:3757||家まで出て、過去だって捨てた。|I ran away from home and even threw away my past.
+seen08001:3758||篝を手伝うと決めたはずが、どこかで守りに入っていた。|I thought I was helping Kagari, but somewhere along the way, I started playing it safe.
+seen08001:3759||…じゃあ冷酷になれるのか。|Should I just go full coldhearted, then?
+seen08001:3760||知っている人たちを犠牲にできるのか。できるはずがない。|Could I sacrifice people I know? Impossible.
+seen08001:3761||できると思っていても、実際にそういうことになったら迷いが生じる。|I may think I can, but when push comes to shove, I hesitate.
+seen08001:3762||俺が支払うことのできるコストは、もうないのか？|Is there no longer a cost I'm willing to pay?
+seen08001:3763||右手首のリストバンドをはずす。|I remove the wristband from my right wrist.
+seen08001:3764||ダミーの切り傷が、まだ残してある。|The fake cut is still there.
+seen08001:3765||それは、ひとつの手だった。|That's one option.
+seen08001:3767|Kotarou|（…そう、いざとなれば）|(Right... If I need to...)
+seen08001:3768||閉店時間が来ると、小鳥のもとに行った。|When the shop closes, I head to Kotori's house.
+seen08001:3769||子供ひとりで暮らしているせいか、やけに冷えたリビングで、小鳥に魔物を借りる相談をした。|In her living room, which is probably freezing because she's a kid living alone, I discuss borrowing familiars from her.
+seen08001:3770||獣型を数体、鳥型を手持ちの分すべてを借り受けた。|I borrow several animal types and as many bird types as I can carry.
+seen08001:3771||小鳥専用の象だか犬みたいな個体もいたが、強力なのだが俺には扱えない。|There are also elephant and dog-like units Kotori made by herself, but while they may be powerful, I can't handle them.
+seen08001:3773|Kotarou|「あと…圭介さんと、理香子さんの手も借りたい」|"Also... I'd like to get Mr. and Mrs. Kanbe's help, too."
+seen08001:3775|Kotori|「お父さんとお母さん？」|"My mom and dad?"
+seen08001:3776||ふたりは普段、寝室で保存されている。|Normally, the two of them are stored in the bedroom.
+seen08001:3777||無論、俺には契約できない。|Naturally, I can't make a contract with them.
+seen08001:3778||だから小鳥に操作を頼んだ。|That's why I ask Kotori to control them.
+seen08001:3780|Kotarou|「今後、俺が連絡したら、この場所に網を張ってもらいたい」|"When I contact you in the future, I want you to set up a net in this area."
+seen08001:3782|Kotori|「どうするの？」|"What are you going to do?"
+seen08001:3784|Kotarou|「やっぱり篝を手助けする。嫌がられるだろうけど、やれるだけやる」|"I'm going to lend Kagari a hand after all. She probably won't like it one bit, but I'm going to do what I can."
+seen08001:3786|Kotori|「手伝う！」|"I'll help!"
+seen08001:3788|Kotarou|「…わかった。よろしくな」|"...Okay. Thanks."
+seen08001:3790|Kotori|「うん！」|"Yeah!"
+seen08001:3791||さて、次は…|Next...
+seen08001:3792||セーフハウスに向かう。|I head for the safe house.
+seen08001:3793||…準備だけは整えてある。|Everything is set up, at least.
+seen08001:3794||必要な機材は市内三カ所に分散させてある。|The necessary equipment has been divided among three places in the city.
+seen08001:3795||市内での仕事になる。|The work will need to be done there.
+seen08001:3796||そう見越した上での備えだ。|Those provisions have been made in anticipation of that.
+seen08001:3797||状況が動かないのなら、動かすべきだった。|If nothing's happening, I should set things in motion.
+seen08001:3798||それが篝の希望でもあったのに。|That was also what Kagari wanted.
+seen08001:3799||リスクを恐れて行動をためらっていた。|But I wavered over what to do, afraid of the risks.
+seen08001:3801|Kotarou|「その生き方は、もうやめだ」|"I'm done living that way."
+seen08001:3802||おまえは何者だ。|Who are you?
+seen08001:3803||自分に問う。|I ask myself.
+seen08001:3804||答えはすぐに生じた。|The answer comes immediately.
+seen08001:3806|Kotarou|（俺は、篝を追う者）|(I am someone in pursuit of Kagari.)
+seen08001:3807||くらやみの海で、遠くに浮かぶ篝火を追う、ひとりきりの船頭。|A lone boatman in a sea of darkness pursuing the light of a torch far in the distance.
+seen08001:3808||そういうものが俺だ。|That is who I am.
+seen08001:3809||過酷な道に、仲間は連れていない。|The road is harsh, and I brought no companions.
+seen08001:3810||だからひとりだ。|Thus, I walk it alone.
+seen08001:3811||もうこのビジョンを見失うまい。|I won't lose sight of that vision again.
+seen08001:3812||知らず知らずのうちに俺は笑っている。|Entirely unwittingly, a smile comes to my lips.
+seen08001:3813||余裕などないはずなのに、心が落ち着いていた。|I thought I was stretched to my limits, but my emotions have calmed.
+seen08001:3814||そうして俺は、機材のスイッチを次々と入れていった。|One by one, I flip the switches on the equipment.
+seen08001:3815||篝の居場所が、市内から出ていないことはわかっていた。|I know that Kagari hasn't left the city.
+seen08001:3816||ＧＰＳにより、わずか月額５００円でトレースできる。|For just 500 yen a month, I can track her with GPS.
+seen08001:3817||たまに位置が細かく動いていることから、ケータイを捨てたわけじゃないことがわかる。|Occasionally, her marker will move around a little, so I know she hasn't abandoned her cell phone.
+seen08001:3818||篝はあの丘にいる。|She's on that hilltop.
+seen08001:3819||地図上の等高線からそう判断する。|That's what I conclude based on the contours of the map.
+seen08001:3820||どういった気持ちで、何日も町を見渡しているのだろう。|I wonder what she's been feeling while watching over the city for days on end.
+seen08001:3821||彼女の言う良い記憶が、そこにあるとは思えない。|I can't see her finding the good memories she speaks of there.
+seen08001:3822||そもそも良い記憶とは何なのか。|What are those good memories anyway?
+seen08001:3823||俺は人類が闘争本能を理性で制御することこそ、そうだと決めつけていたが。|I had assumed it must be how the human race controls its warlike instincts with reason.
+seen08001:3824||本当にその推測で正しいのだろうか？|Is that guess actually correct?
+seen08001:3825||篝自身もわからないと言っていた。|Kagari herself said she didn't know.
+seen08001:3826||確かめてみるしかない。|All we can do is find out.
+seen08001:3827||ガイアとガーディアンの長きに渡る闘争を破壊し、それがどのくらい良く映るか、篝自身に判断させる。|Destroy Gaia and Guardian's longstanding conflict, and make Kagari decide how good things look then.
+seen08001:3828||わずか一匹の個体である俺にできる仕事としては、最大級のものだろう。|As just one individual person, that's the thing I can do with the greatest impact.
+seen08001:3829||環境破壊と資源浪費は止められない。|I'm powerless to stop environmental destruction and the waste of resources.
+seen08001:3830||差別も、戦争も、同様だ。|Same for racism and war.
+seen08001:3831||このことにだけ、俺の手は届く。|This is the one thing I can affect.
+seen08001:3832||体液コントロールによる、顔面のマスク処理。“雰囲気別人”になる。|I manipulate my bodily fluids to perform facial mask processing. It gives the illusion that I'm a different person.
+seen08001:3833||森を監視している魔物の位置は把握している。|I'm aware of where all the familiars monitoring the forest are positioned.
+seen08001:3834||両組織の全警備網を、俺は知り抜いている。|I have thorough knowledge of both organizations' total security network.
+seen08001:3835||…いた。|...There it is.
+seen08001:3836||高い枝に留まっている、場違いなフクロウ。|A very out-of-place owl perched on a high branch.
+seen08001:3837||あれは視力強化型の魔物。|It's a familiar with enhanced eyesight.
+seen08001:3838||一羽で広域をカバーする。|One owl can cover a wide area.
+seen08001:3839||視線を遮る位置から、別の木をのぼって同じ高さに。|From a location in its blind spot, I climb up a different tree to the same height.
+seen08001:3840||^|Drawing out a tube, I extend it like a telescope.
+seen08001:3841||懐から筒を取り出し、望遠鏡のように引き延ばす。|I load in a poison blowdart that I brought, pushing it in until I hear a click.
+seen08001:3842||持参してきた|That should be good.
+seen08001:3843||シリンジ / 薬液筒矢|I place the tube in my mouth and take aim.
+seen08001:3844||をセット。カチリと音がするまで押し込む。|It's custom-made by a small arms manufacturer with ties to Guardian, so it's solidly constructed.
+seen08001:3845||…これでよし。 / 口でくわえ、狙いをつけた。|I blow, and the lock in the tube releases, launching the syringe silently into the dark.
+seen08001:3846||ガーディアン側のコネで、銃器メーカーに特注させただけあり、作りは堅牢だ。|Bullseye.
+seen08001:3847||^|The liquid poison is a high-concentration blend of contaminants.
+seen08001:3848||吹くと筒内のロックが外れ、シリンジは無音で闇に吸い出された。|While it's not strong enough to kill a human if imbibed, the formula is lethal to its target regardless of its general toxicity.
+seen08001:3849||魔物に命中。|It's 100% effective.
+seen08001:3850||薬液は汚染物質の高濃度ブレンド。|The outline of the familiar crumples and bends. Structural collapse. It turns to dust.
+seen08001:3851||人間が飲んでも即死させられない程度だが、毒性ではなく属性で殺すための配合だ。|Familiars that use animal corpses and plant husks have genetic weaknesses to environmental contamination.
+seen08001:3852||効果は抜群だった。|No going back now.
+seen08001:3853||魔物の輪郭がぐにゃりと歪む。組織崩壊。塵になる。|I feel the truth of that in my heart, along with a faint sense of accomplishment.
+seen08001:3854||^|The next day, I shoot down two more avian scout familiars.
+seen08001:3855||素材に動植物の骸を採用している魔物は、遺伝的資質により環境破壊因子に弱くなる。|Late at night that same day, I drop by the temple and find it in a state of chaos.
+seen08001:3856||^|We aren't told what work other departments do, but I can tell some sort of trouble has happened.
+seen08001:3857||…もう引き返せない。|The day after that.
+seen08001:3858||かすかな達成感とともに、その事実を心で受けた。|The threat level in the forest has visibly increased.
+seen08001:3859||翌日、二羽の偵察型魔物をさらに仕留めた。|Multiple bird types soar in the air.
+seen08001:3860||同日深夜、顔を出した神殿は騒然としていた。|Their flight patterns are as erratic and hectic as a flock of bats at dusk.
+seen08001:3861||他部署の仕事は教えてもらえないが、トラブルが起きたことだけは伝わってきた。|Based on that, there should be dog types running around on the ground, too.
+seen08001:3862||さらに翌日。 / 森の警戒レベルは目に見えて上がっていた。 / 鳥型が多数舞っている。|I can see they're performing a wide-ranging investigation centered around the zone where the familiars were destroyed.
+seen08001:3864|Kotarou|（…まあまあだけど、もう少し賑やかな方がいいな）|(Not bad, but there should be a little more fuss.)
+seen08001:3865||そこで１０キロほどエリアをまたいで、魔物を狩った。|I hunt down the familiars in a ten-kilometer radius.
+seen08001:3866||明日の反応が楽しみでならない。|I'm so excited to see how they react tomorrow that I can't stand it.
+seen08001:3868|Kotarou|（久々のＲＰＧ感覚）|(Haven't felt the sensation of being in an RPG in a long time.)
+seen08001:3869||楽しめるのは楽だからだ。|It's too easy to enjoy it.
+seen08001:3870||情報的に圧倒的優位にいるとはいえ、魔物処理スキルが格段に上がっているのを感じた。|Though I have an overwhelming advantage in terms of information, I can feel a dramatic improvement in my familiar-handling skills.
+seen08001:3871||予想通り、翌日早朝には緊急招集を受けた。|As predicted, an emergency meeting is held first thing the next morning.
+seen08001:3872||アンティークは閉店することにし、招集に応じた。|I close the antique shop and attend the assembly.
+seen08001:3873||魔物使いが集められ、仕事が割り振られた。|Summoners are rounded up and given jobs to do.
+seen08001:3874||末端には不必要な情報は降りてこない。|Those at the bottom tier don't get any extra info.
+seen08001:3875||ただ命じられるだけだ。|They're just told to follow orders.
+seen08001:3876||その会議で、ついに丘周辺に調査の手が及ぶことを知った。|At that meeting, I learn that the investigation has already reached the hilltop area.
+seen08001:3877||俺の仕事は、開発中の魔物の数体を調整・提供することだった。|My job is to adjust and supply a number of familiars in development.
+seen08001:3878||開発の連中がごねることは明白だった。|It's obvious that the development team is grumbling about this.
+seen08001:3879||連中は未完成のものを出したがらない。|They don't want to put out unfinished familiars.
+seen08001:3880||だがまあ、なだめすかせば数匹、すぐにでも出せるものもある。|But with some coaxing, they admit that a few of them could be released right away.
+seen08001:3881||その中から、諜報面で高い特性を持った個体を外す算段をつけた。|I devise a way to remove any familiars with high intelligence-gathering characteristics from that group.
+seen08001:3882||篝を検出できる個体も、その中には含まれている。|That includes familiars that could detect Kagari.
+seen08001:3883||ただかく乱能力にも、個体差というものがある。|However, there are individual differences in camouflage abilities.
+seen08001:3884||特に魔物は、人より篝を感知しやすい。|It's easier for familiars in particular to sense Kagari than it is for humans.
+seen08001:3885||どのみち行動は必要だろう。|At any rate, I need to take action.
+seen08001:3887|Kotarou|（…そろそろステージが上がるな）|(...It'll be time to move on to the next stage soon.)
+seen08001:3888||深夜、神殿を抜け出す。|In the dead of night, I sneak out of the temple.
+seen08001:3889||魔物使いたちは人工来世側から現世側の森に直接、移動している。|Summoners are coming in directly from the man-made afterlife to the forest in the real world.
+seen08001:3890||裏表の風祭を繋ぐ、便利な抜け道。|A convenient secret path linking both sides of Kazamatsuri.
+seen08001:3891||怪しいローブ男たちの移動は、こうして隠蔽される。|That's how they conceal the movement of those sketchy robe-clad men.
+seen08001:3892||俺も便乗したいところだが、出口にはきっちり見張りが置かれているだろう。|I want to hitch a ride with them, but the exit is well-protected by guards.
+seen08001:3893||なにしろ特殊な樹液（粘菌型の魔物）で、出入り口の二カ所を繋ぐための魔法陣を描く必要がある。|In any case, drawing a magic circle in a special kind of sap (from a slime-type familiar) is necessary to connect the entrances of the two places.
+seen08001:3894||機密保持のため、管理は厳密だ。|To maintain secrecy, control is strict.
+seen08001:3895||俺はタクシーと足で、じかに現場に向かった。|I head directly there via taxi and on foot.
+seen08001:3896||他の魔物使いは回避しつつ、丘担当のパトロール班を発見する。|Avoiding the other summoners, I locate the patrol group in charge of the hilltop area.
+seen08001:3897||四人班。|It's a four-person group.
+seen08001:3898||四匹の魔物が先行していることになる。|Preceded by four familiars.
+seen08001:3899||こと魔物使いを相手どった時、篝が発見される確率は、実はけっこう高い。|When going up against other summoners, the likelihood of them finding Kagari is actually quite high.
+seen08001:3900||魔物だけが感知した場合、使い手が見えなくとも違和感は伝わる。|If a familiar alone detects her but their summoner doesn't see her, they will still notice a sense that something is off.
+seen08001:3901||逆に魔物が篝をとらえずとも、使い手の個人差で見える場合がある。|On the other hand, varying levels of abilities in summoners means that one may be able to see her even if a familiar doesn't sense her.
+seen08001:3902||つまり魔物か魔物使いのいずれかが、かく乱に耐性を持っていたらアウト。|In other words, if either the familiar or the summoner can see through her camouflage, we're finished.
+seen08001:3904|Kotarou|（発見率にして、２０％ってところか）|(I'd estimate that she has a 20% chance of getting discovered.)
+seen08001:3905||馬鹿にならない数字。|That's not a figure to sneeze at.
+seen08001:3906||気取られないよう、四人を追跡した。|I track the group of four, careful not to arouse their suspicion.
+seen08001:3907||…と、ひとりが違和感を訴えはじめた。|And then, one starts to pick up on a sense that something is off.
+seen08001:3908||何かいる。しきりにそう主張している。|Something's there, they insist eagerly.
+seen08001:3910|Kotarou|（…そうなったか）|(...So it's come to this.)
+seen08001:3911||かく乱されたままスルーしてくれれば、それで済ませた。|If they hadn't seen through her camouflage, we could have left it here.
+seen08001:3912||しかし、発見してしまった。|But they found her.
+seen08001:3913||残念なことに。|Unfortunately.
+seen08001:3914||しかしためらわない。|Still, I have no hesitation.
+seen08001:3915||守るべきものは知人までと決めている。|I decided that I should only protect the people I know.
+seen08001:3916||その外側は、状況次第。|Anyone outside of that... It depends on the situation.
+seen08001:3918|Summoner|「…魔物がやられたようです」|"...I think my familiar's gone down."
+seen08001:3920|Summoner|「…狩猟者か？」|"...A hunter?"
+seen08001:3922|Summoner|「…いいえ、こちらでは何も」|"...No, there's nothing here."
+seen08001:3924|Summoner|「…三匹で包囲を。それで確かめられる」|"...Have the other three familiars circle the perimeter. We'll check things out that way."
+seen08001:3925||魔物は前方に展開しており、視界内には確認できない。|The familiars are deployed ahead; the summoners can't look and check on them.
+seen08001:3926||無防備な魔物使いの背中に、一気に肉薄した。|I close in on the summoners' vulnerable back flank.
+seen08001:3927||一人目の口を塞ぎ、物陰に引き込みながらナイフで喉を貫く。|I cover the first one's mouth, drag them into the shadows, and plunge a knife into their neck.
+seen08001:3928||腕の中で、体がびくんと強ばった。|The summoner jerks and tenses in my arms.
+seen08001:3929||刃は気管を塞いでいるから、声も出ない。|With a blade in their trachea, they can't speak.
+seen08001:3930||絶命まで数秒かかった。|It only took seconds for them to die.
+seen08001:3931||無音でやれたから気付かれなかった。|I did it all silently, so no one has noticed.
+seen08001:3932||他の三人は気付かず先行していく。|The other three proceed onward, unaware.
+seen08001:3933||二人目に向かって静かに近づいた。|I sneak up on the second person quietly.
+seen08001:3934||全員処理するのに１５秒かかった。|It takes 15 seconds to take out all of them.
+seen08001:3935||端末を確認する。|I check my device.
+seen08001:3936||篝の位置を示す光点が、すぐ目の前に灯っていた。|The glowing dot that shows Kagari's location is blinking just up ahead.
+seen08001:3937||ひとりは魔物がやられた、と言っていた。|One of them said their familiar went down.
+seen08001:3938||状況から、篝が仕留めたに違いない。|Based on the situation, there's no doubt that it was Kagari's doing.
+seen08001:3939||組織だった敵との戦いははじめてだったはず。|That was probably her first fight against an enemy from the organization.
+seen08001:3940||不安だろうなと思う。|She must be anxious.
+seen08001:3941||彼女の精神は、そういう多感な段階に発達しつつあるのだから。|That's how sensitive of a stage her mental development is in.
+seen08001:3943|Kotarou|（…でも今は会えない）|(...But I can't go see her now.)
+seen08001:3944||篝には、もう少しだけ囮でいてもらう必要がある。|I need her to keep acting as a decoy for just a little while longer.
+seen08001:3945||残酷な仕打ちだ。|It's a cruel act.
+seen08001:3946||けど当事者である俺達だからこそ、最大のリスクを踏まねばならない。|But because we're the ones involved, we're the ones who have to take the highest risks.
+seen08001:3948|Kotarou|（安心しろよ篝）|(Rest assured, Kagari.)
+seen08001:3950|Kotarou|（俺も、ちゃんと代価を支払うからさ）|(I'll pay a price of my own, too.)
+seen08001:3951||四つの死体状況はマーテルによって捜査される。|The Martel Group will do a forensic analysis of the four summoners' bodies.
+seen08001:3952||人為的な死と特定されないためには、加工する必要があった。|I have to arrange things so that the autopsy won't label their deaths as human-caused.
+seen08001:3953||それは、魔物を用いて徹底的にやった。|Using familiars, I do a thorough and exhaustive job of it.
+seen08001:3954||篝がやったと勘違いしてくれれば最上だが、正体不明の何かにやられた、でも一向に構わない。|The best case scenario is if they mistakenly conclude Kagari did it, but it's no problem if they decide something unidentifiable did it.
+seen08001:3955||無秩序なこの有様を見て、超人の関与を疑われなければ良い。|As long as they don't suspect a superhuman was involved, thanks to the disorderly state of the bodies.
+seen08001:3957|Kotarou|「…」|"......"
+seen08001:3958||血を見慣れすぎたのか、吐き気ひとつしない。|Perhaps I'm too used to the sight of blood, because I don't feel nauseous at all.
+seen08001:3959||こんな惨状なのに…|Despite how horrific the scene is...
+seen08001:3960||その後、いったん神殿に戻り、推移を見守る。|After that, I return to the temple for the moment to monitor the changes.
+seen08001:3961||調査班のひとつが未帰還であることが判明。|I confirm that one investigative unit hasn't returned.
+seen08001:3962||その数時間後、惨殺された魔物使いの遺体が発見されたとの報が入る。|Several hours later, a report comes in that murdered summoners have been found.
+seen08001:3963||事態は急展開を迎えた。|Things escalate fast.
+seen08001:3964||そしてようやく、例の単語も出てくるようになった。|And finally, a certain keyword enters the stage. A "Key" word, in fact.
+seen08001:3966|Summoner|「…これは鍵ではないのか？」|"...Didn't the Key do this?"
+seen08001:3967||あとはもう、|From there,
+seen08001:3968||怒濤の勢い。| the situation develops in leaps and bounds.
+seen08001:3969||篝が走っている。|Kagari is running.
+seen08001:3970||無表情に、人間離れした速度で。|Expressionlessly and with inhuman speed.
+seen08001:3971||魔物が飛びかかる。|Familiars spring at her.
+seen08001:3972||リボンがひゅんと上空に伸び、枝に巻きつく。|Ribbons shoot up high and twine around a branch.
+seen08001:3973||伸縮自在で、怪力。|Flexibly, with superhuman strength.
+seen08001:3974||篝の体は一瞬で樹上に運び去られる。|She's carried away up into the trees in a flash.
+seen08001:3975||枝を次々と渡っていき、鳥型魔物が襲ってくるとまた緑濃い森に逃げ戻る。|She crosses from branch to branch, and when bird familiars attack, she flees into the dark green depths of the forest.
+seen08001:3976||篝は決して戦闘的な存在ではないが、小型の魔物で対処できるほどか弱くもない。|Kagari is not aggressive at all, but she's not so weak that she can't handle small familiars.

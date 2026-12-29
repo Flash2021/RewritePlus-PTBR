@@ -1,0 +1,300 @@
+seen03000:4390|Kotarou|「…マジかよ」|"...Seriously?"
+seen03000:4391||この犬でもけっこう強かったんですけど…。|This dog gave me enough trouble...
+seen03000:4393|Kotarou|「…ま、とりあえずいいや…」|"Well, we'll worry about that later..."
+seen03000:4394||べちょべちょの上着を拾い上げる。|I retrieve my drenched coat.
+seen03000:4395||…気持ちわりい…。|So gross...
+seen03000:4397|Kotarou|「とりあえずここ、離れよう…」|"Let's get out of here..."
+seen03000:4399|Gil|「あ、おい！　おまえ今どこに住んでんだ！？」|"Hey, wait! Where are you staying right now?"
+seen03000:4401|Kotarou|「クラスメイトのうち」|"A classmate's place."
+seen03000:4403|Pani|「あの、私たちもそっちに移って大丈夫なのかしら」|"Would it be all right if we moved there, as well?"
+seen03000:4405|Kotarou|「いいんじゃない」|"Don't see a problem with it."
+seen03000:4407|Kotarou|「魔物使いの家だし」|"The owner is a summoner anyway."
+seen03000:4409|Gil/Pani|「………」|"......"
+seen03000:4411|Gil/Pani|「ええぇーーっ！！！」|"Whaaaaaaat?!"
+seen03000:4413|Kotarou|「いや、さっきの連中とは別口ね…」|"But she's not like the ones we just ran into..."
+seen03000:4414||話すと長くなりそうだ。|Explaining every last detail is going to take a while.
+seen03000:4424|Gil|「そっか…外では色々めんどくせえことになってんだなあ」|"I see... Things are turning into a real mess."
+seen03000:4426|Pani|「でも、かくまってもらえるなら安心ですわ～」|"But it's nice of them to shelter you."
+seen03000:4427||事情を話しながら、公園を歩く。|I walk back to the park while explaining the circumstances.
+seen03000:4428||…ちはや、どこいったんだ。|...Where'd Chihaya go?
+seen03000:4430|Chihaya|「あぁーっ！　見つけましたっ！！」|"Aaah, there you are!"
+seen03000:4432|Gil|「げ、ヒトだっ」|"I-It's a person!"
+seen03000:4434|Pani|「か、隠れませんとっ」|"W-We have to hide!"
+seen03000:4435||ぴた、と俺の頭の後ろにくっつく。|The two flit behind my head.
+seen03000:4437|Kotarou|「だいじょぶ、身内」|"It's okay. She's on our side."
+seen03000:4439|Gil|「そ、そうか」|"O-Oh."
+seen03000:4441|Chihaya|「うわあ！　こ、瑚太朗血だらけじゃないですか！」|"Huh?! K-Kotarou, you're covered in blood!"
+seen03000:4443|Kotarou|「ちょっとそこでバトってきた…」|"Yeah, I ran into a bit of a predicament earlier..."
+seen03000:4445|Chihaya|「だ、大丈夫なんです？」|"A-Are you all right?"
+seen03000:4447|Kotarou|「だいじょぶ…ほとんど相手の血」|"I'm fine... It's not my blood."
+seen03000:4449|Kotarou|「でも、ひどいわぁ…置いてくとかさぁ…」|"Anyway... I can't believe you just left me like that..."
+seen03000:4451|Chihaya|「う…」|"Uhh..."
+seen03000:4453|Sakuya|「いいじゃないですか。無事で何よりです」|"Now, now. At least you're both safe."
+seen03000:4454||後ろからにゅ、と咲夜が顔を出す。|Sakuya suddenly materializes behind me.
+seen03000:4456|Kotarou|「え、なんでいんの」|"When'd you get here?"
+seen03000:4458|Sakuya|「さあ？　瑣末なことですね」|"Good question, though it's irrelevant."
+seen03000:4460|Kotarou|「心配で追っかけてきてくれたとか」|"Did you get worried and follow us?"
+seen03000:4462|Sakuya|「…瑣末なことです」|"...As I said, irrelevant."
+seen03000:4463||多分、そうなのね。|Yeah, that's probably what happened.
+seen03000:4465|Sakuya|「ところで瑚太朗君の頭にしがみついているのはなんです？」|"By the way, what are those things hiding behind your head?"
+seen03000:4467|Gil|「ぎく」|"Urk."
+seen03000:4469|Pani|「ぎ、ぎるちゃん心の声が漏れてますわ！！」|"Th-They can hear you, Gil!"
+seen03000:4471|Chihaya|「なんです？　可愛いですねえ～」|"What is it? Oh, they're so cute."
+seen03000:4473|Kotarou|「ああ、これ多分魔物」|"I think these are familiars."
+seen03000:4475|Chihaya|「えーっ」|"Really?"
+seen03000:4477|Sakuya|「瑚太朗君の、ですか？」|"Yours?"
+seen03000:4479|Kotarou|「いや、俺が操ってるとかじゃないけど…」|"I can't say I'm controlling them..."
+seen03000:4481|Kotarou|「そもそもこいつら、野良っぽいし」|"I think they're strays."
+seen03000:4483|Chihaya|「の、野良？　そんな魔物、いるわけが…」|"Stray familiars? Do those even exist...?"
+seen03000:4485|Gil|「ああぁーーっ！！！！」|"Aaaaaaah!"
+seen03000:4487|Pani|「ま、まぁ！　どうしましたの！？」|"What! What is it now?!"
+seen03000:4489|Gil|「め、めっさかわえぇーーっ！！　嫁にしてぇーーっ！！」|"Y-You're so cute! Marry me!"
+seen03000:4491|Chihaya|「はい？　私です？」|"Are you talking to me?"
+seen03000:4493|Gil|「僕ぎるです！！　ギルティのぎるです！！　よろしければお名前お聞かせ…」|"My name is Gil! As in guilty! Wh-What's your name..."
+seen03000:4495|Gil|「むぎゅっ」|"Urmph."
+seen03000:4497|Kotarou|「ざけんな、こいつは俺のだ」|"Piss off. This one's mine."
+seen03000:4498||あ、つい。|Uh, whoops.
+seen03000:4500|Chihaya|「は、はい！？　いつから瑚太朗のものに！？」|"E-Excuse me?! When did I become yours?!"
+seen03000:4502|Kotarou|「い、いやー、そりゃ言葉のアヤで…」|"I, uh... meant that as a figure of speech..."
+seen03000:4504|Sakuya|「ハハハあまりふざけたことを言っていると本気で死にますよ」|"Hahaha. You know, people have lost their lives due to a bad joke."
+seen03000:4506|Gil|「俺、このヒトにつく！！」|"I'm sticking with this one!"
+seen03000:4508|Pani|「もー！！　なんですのー！？　めちゃくちゃですわー！！」|"Oh, everyone needs to calm down! You're acting crazy!"
+seen03000:4510|Sakuya|「…そういえば、この魔物、言葉を」|"By the way... these familiars can talk."
+seen03000:4512|Chihaya|「あーっ！！　そういえばそうですっ！！」|"Oh! Now that you mention it!"
+seen03000:4514|Gil|「嫁ーー！！！」|"Wife!"
+seen03000:4516|Kotarou|「発情すんな小動物ッ」|"It's not mating season for you yet."
+seen03000:4518|Pani|「もー！！　話になりませんわー！！！」|"One at a time!"
+seen03000:4519||喧々囂々（けんけんごうごう）の騒ぎがしばらく続いた…。|The pandemonium continues for a while...
+seen03000:4520||血まみれの服を洗濯機に突っ込んだ咲夜が戻ってくる。|Sakuya returns after putting my blood-soaked clothes in the wash.
+seen03000:4522|Sakuya|「…で、瑚太朗君は見事に襲われて来たと」|"...And thus you were attacked."
+seen03000:4524|Kotarou|「…はい」|"...Yes."
+seen03000:4526|Sakuya|「ちはやさんは瑚太朗君を置いて周辺を探りに行ったと」|"After Lady Chihaya left you to check the surroundings."
+seen03000:4528|Chihaya|「…待っててって言ったんですよー…」|"I told him to wait..."
+seen03000:4530|Kotarou|「んなこといわれたって心配になるわい」|"And that only made me worry even more."
+seen03000:4532|Chihaya|「は、はい！？　心配されるのは瑚太朗のほうじゃないですか！　私は大丈夫です！！」|"Wh-What?! I was the one worried about you! I was perfectly fine!"
+seen03000:4534|Sakuya|「…しかし、ちはやさんでも危ない相手のようですね」|"Still... They sound like they would've posed a threat even to Lady Chihaya."
+seen03000:4536|Gil|「当然だ！　あいつら普通じゃねえ！！」|"Damn right! Those people aren't normal!"
+seen03000:4538|Pani|「並みの魔物使いじゃ太刀打ちできませんわよ！」|"An ordinary summoner is no match for them."
+seen03000:4540|Sakuya|「…で、こちらは瑚太朗君の拾った魔物、と」|"And these are the familiars you found..."
+seen03000:4542|Kotarou|「ああ、前に学校の地下で見つけたんだ」|"Yeah. In the school's basement, actually."
+seen03000:4544|Sakuya|「…なるほど」|"...I see."
+seen03000:4546|Pani|「では、もう全てお話したほうがよろしいですわね」|"I suppose it's time we told you everything."
+seen03000:4548|Gil|「オレたちはガイアの研究の産物さ」|"We are products of Gaia's research."
+seen03000:4550|Chihaya|「研究って」|"Research?"
+seen03000:4552|Kotarou|「なにそれ」|"What?"
+seen03000:4554|Chihaya|「…魔物の研究？」|"...Research into familiars?"
+seen03000:4556|Sakuya|「聞いたことがありますね。すでに破棄されたセクションですが」|"I've heard of it once. I thought it was shut down."
+seen03000:4558|Chihaya|「『画期的な』魔物の研究ですね。数年前に事故があって、危険過ぎるってことで中止になったはずです」|"They were trying to make a breakthrough in the realm of familiars, but research stopped a couple years ago because of an accident."
+seen03000:4560|Gil|「その事故、俺たちの母体が引き起こしたのさ…」|"The accident was caused by our host..."
+seen03000:4562|Pani|「強大且つエネルギーの消費が最も少ない形の魔物の研究でしたわ」|"They were researching familiars that could be powerful and energy-efficient at the same time."
+seen03000:4564|Pani|「そのためには、完全なる自我を持つものの作成が必要」|"A familiar with a complete ego was necessary for their goals."
+seen03000:4566|Kotarou|「自我？」|"An ego?"
+seen03000:4568|Chihaya|「魔物は普通、命令されて動くだけのものなんです」|"Usually, familiars only act when they are told."
+seen03000:4570|Chihaya|「全くそういうのがいないわけじゃないですけど…基本的には魔物使いや何かからエネルギーを受けて動くだけですし」|"There are exceptions, of course... but most of them need a constant flow of energy from an external source to function."
+seen03000:4572|Chihaya|「たぶん、自我があるってことは、そういうエネルギーを自分で用意しようって気になるって事で」|"An ego would likely allow them to provide that energy for themselves."
+seen03000:4574|Kotarou|「それを進化させていくって感じか」|"So it's like their next evolutionary stage."
+seen03000:4576|Chihaya|「でも、魔物は子供作ったり成長したりするわけでもないですしねえ…」|"But familiars aren't known to reproduce or change over time..."
+seen03000:4578|Gil|「魔物を使って魔物を作るって発想はしたことあるかい、嬢ちゃん」|"'Use familiars to make familiars'. Ever heard of that one, lady?"
+seen03000:4580|Chihaya|「はい？　そんなことできるんです？」|"What? You can do that?"
+seen03000:4582|Sakuya|「…聞いたことがありませんが…」|"Not to my knowledge, no..."
+seen03000:4584|Gil|「だから研究してるんだろ。で、それを実験段階まで持ってきたんだ」|"That's why they were looking into it. Their research made it to the experimental stages."
+seen03000:4586|Pani|「ところが、その実験は失敗…」|"But it ended in failure..."
+seen03000:4588|Gil|「暴れるだけ暴れてすぐに消滅しちまう失敗作が出来ちまったのさ」|"Test subject after test subject went berserk, and they all ended up having to be disposed of."
+seen03000:4590|Gil|「崩壊の寸前、何人かの魔物使いを取り込んでな」|"Now, some summoners happened to be present at the time of these failures."
+seen03000:4592|Sakuya|「つまり…」|"So..."
+seen03000:4594|Sakuya|「あなた達はその魔物使いと失敗作の合成体ということですか」|"You are a combination of the summoners and failed test subjects?"
+seen03000:4596|Gil|「多分、そうなんだよ。オレらの記憶は、オレらが生まれたと思った瞬間、既に持っていた」|"That's probably right. Those are our first memories."
+seen03000:4598|Gil|「廃棄された数年間、オレらはずっとごみの中を漂ってただけのはずなんだ」|"We were just floating around in the debris several years after the experiments were called off."
+seen03000:4599||数年間。|Several years.
+seen03000:4600||つまりこいつらは、廃棄されてすぐ出来たものじゃなく、何年もかけて今の形まで持ってきた、ってことか。|I guess they weren't formed immediately after the failed experiments. It took them several years to reach this form.
+seen03000:4601||生きようとする自我が、その長い間をかけて、ぎるとぱにという、二体の魔物になったってところだろう…。|The egos that would eventually become Gil and Pani wanted to live so much that they became familiars...
+seen03000:4603|Pani|「そういう意味では、私たちが成功だったってことかしらねえ…」|"I guess we're successful test subjects, in a sense..."
+seen03000:4605|Kotarou|「でも、弱いけどな」|"You're really weak, though."
+seen03000:4607|Gil|「そりゃあおめえ、天は荷物を与えずよ」|"Well, nobody's prefect."
+seen03000:4609|Kotarou|「ニブツだからな」|"'Perfect', you mean."
+seen03000:4611|Chihaya|「でも、すごいです。自我があってエネルギーも自分で供給できる魔物なんて」|"Still, you're quite amazing. You're familiars with your own egos who can supply your own energy."
+seen03000:4613|Gil|「お？　そ、そうか？　しょうがねえな、じゃあオレが今度からお前の守護に…」|"Oh? Y-You think so? I mean, I guess if you insist on making me your bodyguard, I can..."
+seen03000:4615|Kotarou|「お前俺についてるんだろ」|"You're bound to me, aren't you?"
+seen03000:4617|Gil|「しまったぁーーっ！！！　余計なこといわなきゃよかったぁーーッ！！　男に二言はねぇええーーッ！！！」|"Dammit! I shouldn't have said that! As a man, I'm honor bound now!"
+seen03000:4619|Chihaya|「別にいいですけどねえ」|"Not that I particularly mind."
+seen03000:4621|Sakuya|「しかし、そんな施設があったことは聞いていますが、廃棄物は建物ごと封印されたはず」|"I've heard of such a facility, but the waste products should've been sealed off along with the building."
+seen03000:4623|Gil|「ふういん？　そんなもんなかったぞ」|"Sealed off? You sure about that?"
+seen03000:4625|Sakuya|「なるほど。つまり今その施設が再起動していると」|"I see... So it's up and running again."
+seen03000:4627|Chihaya|「そうなんです？」|"Is it?"
+seen03000:4629|Sakuya|「いえ、もしかしたら秘密裏に研究は続いていたのかもしれません」|"I don't know for sure, but research might be going on behind the scenes."
+seen03000:4631|Sakuya|「もちろん、ガイアでは魔物の作成は続いていましたし、技術の進歩もあったとは思うのですが」|"Gaia is still producing familiars, not to mention developing new technology."
+seen03000:4633|Sakuya|「…それにしては近頃、強大な戦闘用魔物の数が増えすぎている」|"...And large combat familiars have been growing in number lately."
+seen03000:4635|Kotarou|「強大なって、前に見た緑の竜みたいなヤツとか？」|"Large? You mean like the green dragon I saw last time?"
+seen03000:4637|Chihaya|「ああいうタイプは長い時間を掛けてようやく一匹、ってレベルでしか作られないはずなんですよ」|"One of those takes an incredibly long time to produce."
+seen03000:4638||さすがに魔物のことに関してはちはやも詳しい。|Chihaya's quite knowledgeable about familiars.
+seen03000:4640|Gil|「…でも、今日会った三人の魔物使い…」|"But what about the three summoners just now...?"
+seen03000:4642|Pani|「あいつらは私たちが施設から這い出したときに見かけましたわ…」|"We saw those three when we were crawling out of the facility..."
+seen03000:4644|Pani|「多分、新型の魔物の実験中でしたのよ」|"I think they were experimenting on a new form of familiar."
+seen03000:4646|Gil|「全員、やばいレベルの魔物持ってるぜ…」|"They've all got some super nasty familiars for sure..."
+seen03000:4648|Chihaya|「三匹もです？」|"All three of them?"
+seen03000:4650|Kotarou|「………」|"......"
+seen03000:4651||緑の竜を思い出す。|I recall the green dragon.
+seen03000:4652||…あれ、俺で倒せるか？|...Could I really beat that on my own?
+seen03000:4653||黒犬でひいひい言ってるのに…。|I was wheezing just trying to survive some black hounds...
+seen03000:4655|Kotarou|「………」|"......"
+seen03000:4657|Chihaya|「はい？」|"Yes?"
+seen03000:4659|Kotarou|「いや…」|"It's nothing..."
+seen03000:4660||こいつの身体能力だって、多分無理だ。|I don't think Chihaya could do it even with her strength.
+seen03000:4661||基本的に人間の馬鹿力とか、素早い動きとか、そんなのでどうにかなる相手とは思えなかった。|She is incredibly strong and fast as far as humans go, but we're not exactly going up against humans here.
+seen03000:4663|Kotarou|「なあ」|"Hey."
+seen03000:4665|Chihaya|「なんです？」|"What is it?"
+seen03000:4667|Kotarou|「ああいうの襲ってきたら、お前で勝てるのか」|"Could you beat that thing if you were attacked by it?"
+seen03000:4669|Chihaya|「うーん…」|"Hmm..."
+seen03000:4671|Chihaya|「私一人って事じゃ無理ですけど」|"Not with just my own strength."
+seen03000:4673|Chihaya|「勝つには勝てると思います」|"But I think I could handle it."
+seen03000:4675|Kotarou|「そりゃ、魔物使い的な意味でか」|"As a summoner, you mean."
+seen03000:4677|Chihaya|「そうですねえ」|"Yes."
+seen03000:4679|Kotarou|「マジすか…」|"Wow..."
+seen03000:4680||要するに、ちはやもそんな切り札の魔物を持ってるってことか。|Chihaya must have one hell of a familiar up her sleeve.
+seen03000:4682|Kotarou|「そういや、お前は？」|"And what about you?"
+seen03000:4684|Sakuya|「私ですか？」|"What about me?"
+seen03000:4686|Kotarou|「うん。そんなすごい魔物操れるの？」|"Yeah. Do you have powerful familiars, too?"
+seen03000:4688|Sakuya|「私は魔物使いではありませんから」|"Well, I'm not a summoner."
+seen03000:4690|Kotarou|「え、そうなん」|"Huh. You're not?"
+seen03000:4691||よく考えたら、こいつは俺と同じ『能力者』のほうなんだった。|Come to think of it, Sakuya seems to be an ability user like myself.
+seen03000:4693|Kotarou|（ああ、そうか）|(Oh, I see.)
+seen03000:4694||そういやそうだ。|I get it now.
+seen03000:4695||だから俺の能力のこととかも、色々詳しいんだろうな。|No wonder he knows a lot about my powers.
+seen03000:4697|Sakuya|「ひとまず、今後はより警戒しつつ街を歩かなければなりませんね」|"In the meantime, you have to be more cautious walking about the city."
+seen03000:4699|Kotarou|「…止めろとか言わないの？」|"...You won't stop me?"
+seen03000:4701|Sakuya|「朱音さんが暴れろとおっしゃったわけですから、あなたには暴れてもらわないと」|"Lady Akane told you to run wild, and run wild you must."
+seen03000:4703|Kotarou|「ハハ…」|"Haha..."
+seen03000:4705|Chihaya|「じゃあ頑張って暴れましょう」|"Let's do our best to run as wild as we can."
+seen03000:4707|Kotarou|「…そうね」|"...Yeah."
+seen03000:4708||こいつはどこまでもお気楽だ。|She's so casual about everything.
+seen03000:4710|Gil|「で、オレらはどこに住んでりゃ良いんだ？　そもそも住んでていいものか？」|"So, where should we stay? Can we stay?"
+seen03000:4712|Kotarou|「あー、できればこいつらも匿ってやって欲しいんだ」|"About that. I was hoping you could shelter them, too."
+seen03000:4714|Sakuya|「そうですね。おそらくこんなものを自分達が造ったと知ったら、研究所から真っ先に追っ手が伸びるでしょう」|"I suppose the research facility would've sent for them if they knew they had created them."
+seen03000:4716|Sakuya|「存在そのものを知られていなかったのが幸いでしたね」|"Fortunately, no one seems to know of your existence for now."
+seen03000:4718|Pani|「大変でしたのよ～」|"We've been through so much."
+seen03000:4720|Chihaya|「じゃあ、空き部屋の一つを使ってください。二人で一つで良いですか？」|"You're free to use one of our vacant rooms. The two of you won't mind sharing it, will you?"
+seen03000:4722|Gil|「げえ！！　部屋丸まる一個！？」|"Hurk! An entire room?!"
+seen03000:4724|Pani|「クローゼットから急激な躍進ですわー！！」|"That is infinitely better than a cramped closet!"
+seen03000:4729||…ちはやに連れられて二匹は出て行った。|...The two leave, following Chihaya.
+seen03000:4731|Kotarou|「…大丈夫なんかね」|"...Is this really okay?"
+seen03000:4733|Sakuya|「心配要りません。ここは安全ですよ」|"This is a safe place. No need to worry."
+seen03000:4735|Kotarou|「なんでまた」|"What makes you so sure?"
+seen03000:4737|Sakuya|「私がいますから」|"Because I am here."
+seen03000:4739|Kotarou|「………」|"......"
+seen03000:4741|Kotarou|「今日のヤツらさ」|"Those guys from tonight."
+seen03000:4743|Sakuya|「はい」|"Yes?"
+seen03000:4745|Kotarou|「人を殺してんだよ」|"They killed people."
+seen03000:4747|Sakuya|「はい。そのようですね。おそらくその３人は…」|"Indeed they did. Those three are most likely..."
+seen03000:4749|Sakuya|「いつまでも給食当番では緊張感がありませんね。強硬派としましょうか」|"Let's stop calling them lunch officers; too silly. We can call them radicals instead."
+seen03000:4751|Sakuya|「我々は穏健派ということで」|"As contrasted with us moderates."
+seen03000:4753|Kotarou|「…そうね」|"...Yeah."
+seen03000:4755|Sakuya|「で、その三人は強硬派の暗殺者か何かでしょうか」|"Anyway, I wonder if the three radicals are also assassins."
+seen03000:4757|Kotarou|「………」|"......"
+seen03000:4759|Sakuya|「ちなみにあなたは、人の死を見たことは」|"By the way, have you ever seen a person die?"
+seen03000:4761|Kotarou|「………」|"......"
+seen03000:4763|Sakuya|「当然、命を奪ったことなどないでしょうから」|"I didn't think so. You've never killed before."
+seen03000:4765|Kotarou|「…昔、親戚の葬式に出たことがある」|"...I've been to a relative's funeral once."
+seen03000:4767|Kotarou|「火葬場まで行ってさ…」|"Even made it to the crematorium..."
+seen03000:4769|Kotarou|「あれ、子供心に結構えぐいんだよな。遺体が窯に入れられて、出てきたら…」|"That was pretty intense for a kid. I saw the body go in, and by the time it came out..."
+seen03000:4771|Kotarou|「本当に骨だけになってて…」|"Only ashes and bones were left..."
+seen03000:4772||怖いとかじゃない。人が死んで焼かれたらこうなるんだ、と妙な気分になった事を思い出す。|It didn't really scare me. It just drove home the cold reality of what happened to a human body when you burned it.
+seen03000:4773||ただそれは、少なくとも暗い方面の感情だった。|Still, the sight left me feeling quite gloomy.
+seen03000:4775|Kotarou|「殺された人、誰だったんだろう…」|"I wonder who they killed..."
+seen03000:4777|Sakuya|「まだ何も報道はされていないようです。それに、ただの行方不明者として扱われた場合は、それほど大きく取り上げられることもありませんよ」|"Whoever they were, there's been no coverage of them yet. Missing persons don't garner much attention from the media."
+seen03000:4779|Kotarou|「………」|"......"
+seen03000:4780||行方不明者。|Missing persons.
+seen03000:4781||ここ最近の風祭で、どれだけの人が行方不明になってるだろう。|How many people have gone missing in Kazamatsuri lately?
+seen03000:4783|Kotarou|「でもさ、風祭だけそんなに行方不明者多かったら問題にならないか？」|"Won't the city have problems if people keep going missing?"
+seen03000:4785|Sakuya|「年間、国内だけで行方不明者は１０万人ほどと言われています。ここ数年は８万人強といったところを推移しているようですが」|"Every year, a hundred thousand people go missing in this country. Recently, that number has dropped to the high eighty thousands, but still."
+seen03000:4787|Sakuya|「…そのうち、発見されたのが９割ほど。捜査本部が設置された件数は１３００件ほどです」|"...90% eventually get found, but only 1300 cases are actually investigated."
+seen03000:4788||１％ちょいしか取り扱っちゃくれないのか…。|What is that, one percent at best...?
+seen03000:4790|Sakuya|「遺体の有る無しは大きいですよ。ただ居なくなっただけでは、それほど警察も動いたりはしません」|"The presence of a corpse plays a big part in it. The police won't make a move for no reason."
+seen03000:4792|Kotarou|「…じゃあさ、もし俺が調べたとしても」|"So let's say I look into it..."
+seen03000:4794|Sakuya|「殺されたのが誰か、などは知ることは出来ないでしょうね」|"You'll never figure out who the victims were."
+seen03000:4795||じゃあ、あの犬に殺された人の家族は、いつまでも帰りを待ち続けるのだろうか。|The families of the people killed by that dog will be stuck waiting for them forever.
+seen03000:4796||帰る事のない家族を…。|Waiting for a family member who'll never come home...
+seen03000:4797||…なんだかやりきれない気分だ。|...The situation sickens me.
+seen03000:4799|Sakuya|「人は何故死を忌避するのだと思いますか？」|"Why do you think people are averse to death?"
+seen03000:4801|Kotarou|「え？」|"What?"
+seen03000:4803|Kotarou|「殺すって事？」|"You mean like getting killed?"
+seen03000:4805|Sakuya|「自然死についてもです」|"All deaths; natural causes included."
+seen03000:4807|Kotarou|「…そりゃ、自分が死にたくないからじゃ…」|"Well... People don't wanna die..."
+seen03000:4809|Sakuya|「では自らの命が危険に晒された時、相手の命を平然と奪えるものでしょうか」|"But let's say they were in a life-threatening situation. Could they easily take another life to extend their own?"
+seen03000:4811|Kotarou|「………」|"......"
+seen03000:4812||出来るか…？|Can I do that...?
+seen03000:4813||いや。|I mean.
+seen03000:4814||でも…。|Uhh...
+seen03000:4816|Kotarou|「わかんねえ…」|"I don't know..."
+seen03000:4818|Sakuya|「そうですね。私にもわかりません」|"I didn't think so. Neither do I, really."
+seen03000:4820|Kotarou|「お前さ」|"You say that..."
+seen03000:4822|Kotarou|「そういうけど、ちはやのためなら平気で人くらい殺しそうだよな」|"But you'd probably have no qualms killing someone if it meant protecting Chihaya."
+seen03000:4824|Sakuya|「…平気に見えますか」|"...Does it really seem that way?"
+seen03000:4826|Kotarou|「手段は選ばなそうな」|"If your hand was forced, sure."
+seen03000:4828|Sakuya|「そうでもありませんよ」|"That is not the case."
+seen03000:4829||苦笑する。|Sakuya gives me a wry smile.
+seen03000:4830||…でも、それくらいの覚悟は持ってる、と俺は解釈した。|...Despite that, he's prepared to do it should the situation arise.
+seen03000:4831||否定しないんだから。|He never said he couldn't.
+seen03000:4833|Sakuya|「まあ、私の事など瑣末なことです」|"What I do is irrelevant, in any case."
+seen03000:4835|Sakuya|「ですが、暗殺者という職種は、命のやり取りを平然と行う方達です」|"But assassins deal precisely in trading lives for money."
+seen03000:4837|Sakuya|「瑚太朗君はこの国で育ったわけですよね」|"You grew up in this country, I assume."
+seen03000:4839|Kotarou|「ああ」|"Yeah."
+seen03000:4841|Sakuya|「けれど、目の前で人が平気で殺される国がこの世には存在します」|"Well, there are nations where people can be killed in public and no one would bat an eye."
+seen03000:4843|Sakuya|「そんなところで育ったなら、瑚太朗君と同じ考え方はしないでしょうね」|"Would you still feel the way you do if you grew up in such a place?"
+seen03000:4845|Kotarou|「………」|"......"
+seen03000:4847|Sakuya|「…殺さなければ殺される。そんな状況なども今後は存在するかもしれませんね」|"Imagine. Everywhere you look, it's kill or be killed. It doesn't take long before you realize that the same thing might happen to you."
+seen03000:4849|Kotarou|「いやだよ…」|"That's awful..."
+seen03000:4851|Sakuya|「なら簡単です。殺さなければいい」|"The solution is simple. Kill before you are killed."
+seen03000:4853|Sakuya|「もっとも、そのためには相手を生かしたまま完全に無力化するという、ただ倒すより遥かに高度な力が必要ですが」|"Killing takes far less effort compared to incapacitating an opponent while keeping him alive."
+seen03000:4855|Kotarou|「………」|"......"
+seen03000:4856||考えれば考えるほど…。|The more I think about it...
+seen03000:4858|Kotarou|（俺…）|(What...)
+seen03000:4860|Kotarou|（何してるんだろう…）|(...have I been doing...?)
+seen03000:4861||自分を見失っていく気がした。|...the less I know myself.
+seen03000:4863|Kotarou|「ちはやはどうなんかなぁ…」|"What would Chihaya do...?"
+seen03000:4865|Sakuya|「…ちはやさんは心の弱い方です。人の命を自ら奪うことなど、耐えられないかもしれません」|"Lady Chihaya... doesn't have the heart for it. Taking another life would kill her."
+seen03000:4867|Kotarou|「………」|"......"
+seen03000:4869|Sakuya|「ですから、私はちはやさんの手を汚させはしません」|"Which is why I will not let her hands be tainted."
+seen03000:4871|Sakuya|「私が誰かを守るということは、そういうことだと思います」|"For me, that is what it means to protect someone."
+seen03000:4873|Kotarou|「つまり、ちはやはこれまで、そういう命のやり取りをする戦いをしてきちゃいないってことか」|"So you've kept Chihaya from battles which would end in bloodshed."
+seen03000:4875|Sakuya|「はい」|"Yes."
+seen03000:4877|Kotarou|「安心したっつったらおかしいかなぁ…」|"I feel weird for thinking that's reassuring..."
+seen03000:4879|Sakuya|「…瑚太朗君も、ちはやさんと同じですね」|"...In a way, you're just like Lady Chihaya."
+seen03000:4881|Kotarou|「ん」|"Huh?"
+seen03000:4883|Sakuya|「心が弱い」|"You have a weak heart."
+seen03000:4885|Kotarou|「残念ながらあらゆる点が、漏れなく弱いんですよ俺は」|"Unfortunately, my heart's not the only weak part of me."
+seen03000:4886||胃腸とか。|I don't have the stomach for it, either.
+seen03000:4888|Sakuya|「そう自虐しないでください」|"Oh, don't be so hard on yourself."
+seen03000:4890|Sakuya|「まあ、事実ですが」|"Although it is very much true."
+seen03000:4892|Kotarou|「むかつく」|"You're being annoying, butler."
+seen03000:4894|Sakuya|「それは何より」|"Well, jokes aside."
+seen03000:4896|Sakuya|「ですが、弱さも貫き通せばそれは強さですよ」|"Weakness can become strength when you stick by it."
+seen03000:4898|Sakuya|「…もっとも」|"Although..."
+seen03000:4900|Sakuya|「今のあなたにはそれを貫き通す意思もないように見えますが」|"It doesn't look like you have any intention of pushing through it at the moment."
+seen03000:4902|Kotarou|「………」|"......"
+seen03000:4904|Kotarou|「俺…なんで戦うことになったんだっけ…」|"Why did I end up fighting...?"
+seen03000:4906|Chihaya|「オカ研、復活させるんじゃないです？」|"To bring back the ORS, right?"
+seen03000:4908|Kotarou|「ん…」|"Uhh..."
+seen03000:4909||ちはやが戻ってきてた。|Chihaya returns.
+seen03000:4911|Chihaya|「瑚太朗、そう言ってました」|"That's what you said, Kotarou."
+seen03000:4913|Kotarou|「…そう言ったっけ…」|"Did I...?"
+seen03000:4914||そう明言したことはなかった気がするけど…。|I don't remember having said such a thing...
+seen03000:4916|Chihaya|「………」|"......"
+seen03000:4918|Kotarou|「ああ、うん、言った言った」|"Oooh. Oh yeah, I did. I remember now."
+seen03000:4919||でも、俺の意思はそれで間違ってない。|Still, I know I have the right intentions.
+seen03000:4920||楽しかった日々。|I want to bring those days back.
+seen03000:4921||取り戻したい。|Those days when we could enjoy ourselves.
+seen03000:4922||それだけ。|That's all.
+seen03000:4924|Kotarou|「………」|"......"
+seen03000:4925||なんてちっぽけな意思だ。|It's pretty measly as far as intentions go.
+seen03000:4926||でも。|However.
+seen03000:4927||…さっきの三人みたいなやつらがのさばってたら、そんな日々は永遠にやってこない気がする。|As long as people who throw their weight around like those three exist, those days will never return.
+seen03000:4928||朱音の言葉を思い出した。|I remember what Akane said.
+seen03000:4929||世界を変えなさい、ってか。|Go and change the world.
+seen03000:4930||あいつらに侵食されている、俺の世界。|My world, which they threaten to consume.
+seen03000:4931||俺が否定する、あいつらの世界。|Their world, which I absolutely abhor.
+seen03000:4932||…変えることは出来るんだろうか？|...Can I really change it?
+seen03000:4933||この俺の、ちっぽけな意思で。|Can I change it with my measly intentions?
+seen03000:4934||いや、出来ることがある。|Well, there is something that I can do.
+seen03000:4935||３つの勢力の中で、共通する一つの目標。|The three factions are all looking for one thing.
+seen03000:4936||鍵だ。|The Key.
+seen03000:4937||それを俺が押さえてしまえば…？|What if I just kept it to myself...?

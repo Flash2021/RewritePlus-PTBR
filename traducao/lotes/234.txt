@@ -1,0 +1,300 @@
+seen05000:1665|Sizuru|「………」|"......"
+seen05000:1667|Esaka|「ふむ…静流君は天王寺君をかばっているというわけか」|"Hmm. So you're going to cover for Tennouji, then."
+seen05000:1669|Sizuru|「………」|"......"
+seen05000:1671|Esaka|「フフ、いいだろう。ここは私に任せて、静流君は一度戻るといい。再度連絡の必要がある場合は私宛にくれたまえ」|"Heh heh, fine. Leave this matter to me. You can return, Sizuru. If you need to contact him again, make sure to go through me."
+seen05000:1673|Sizuru|「わかった」|"Okay."
+seen05000:1675|Sizuru|「コタロー、ちょっと行ってくる」|"Kotarou, I'll be back."
+seen05000:1677|Kotarou|「よくわからんが、そうしろってんなら」|"I don't really know what's going on, but if you say so..."
+seen05000:1678||静流はうむ、と一つうなずき、そそくさと出て行った。|Sizuru gives a single nod and bolts out the door.
+seen05000:1680|Kotarou|「よくわからないんすけど…」|"I'm kind of lost, but..."
+seen05000:1682|Kotarou|「てか、江坂さん、ガーディアンの人だったんですね」|"So, wait. Mr. Esaka, you're a member of Guardian, right?"
+seen05000:1684|Esaka|「その通りだ。今は隠居同然の身だが」|"Precisely. I'm practically retired now, though."
+seen05000:1685||世間って案外狭い…。|It's an awfully small world...
+seen05000:1686||いや、どう考えても接点のなさそうな静流と付き合いがあった時点で、それはそうなんだろうが…。|Then again, I wouldn't peg Mr. Esaka and Sizuru to share ties at all, so I guess it really is...
+seen05000:1688|Esaka|「君は我々の名を知っていた。一体どこまで踏み込んでいるのかね」|"You knew of our group's name. Just how deep in are you?"
+seen05000:1690|Esaka|「我々の組織は常に秘密裏に活動する事を余儀なくされている。おいそれと第三者に話をするわけにもいかないのだが…」|"Our organization has been forced to work behind closed doors. We wouldn't just talk to an unrelated third party so carelessly..."
+seen05000:1692|Kotarou|「いや、知ってるも何も、本当に名前と概要だけっす」|"Wait, all I know is the name and the general gist. Honest."
+seen05000:1694|Kotarou|「あと、ガイアのほうが魔物操ってるとか、ガーディアンが超人集団とか…」|"Also, that Gaia is the one controlling the familiars, and that Guardian is a group of superhumans. Stuff like that."
+seen05000:1696|Esaka|「なるほど。参考までに聞こう。君は能力者だね」|"I see. I'll ask for reference. You're an ability user, yes?"
+seen05000:1698|Kotarou|「………」|"......"
+seen05000:1699||話すべきだろうか。|Should I answer?
+seen05000:1701|Esaka|「そうであれば、我々の同志となりうるということだ」|"If so, that means that you can become one of our comrades."
+seen05000:1703|Esaka|「…何かを守るための、同志だ」|"...A comrade who will help our cause."
+seen05000:1704||同志。|Comrade.
+seen05000:1705||少なくとも、ここで隠すよりは、腹を割ってしまったほうが、協力関係にたどり着きやすいと思う。|I think that being frank will help us come to a partnership better than hiding things.
+seen05000:1706||警戒されるよりは…。|Much better than being suspected, at least.
+seen05000:1708|Kotarou|「…はい、そうです」|"...Yes, that's right."
+seen05000:1709||答えてしまったほうがいい、と考えた。|I figure it's better to come clean.
+seen05000:1711|Esaka|「なるほど。良かったら話してみないかね？　他意はない。君が良かったら、でいい」|"I see. Would you mind going into detail? I bear no ill will. Only if you wouldn't mind, of course."
+seen05000:1712||俺は江坂さんに全てを話した。|I explain everything to Mr. Esaka.
+seen05000:1713||ガキの頃の事。|My childhood.
+seen05000:1714||今でも使ってしまう力のこと。|The powers I still use to this day.
+seen05000:1715||…ずっとそれを、隠してきたこと。|...The fact that I've been hiding them.
+seen05000:1716||江坂さんは黙って俺の話に耳を傾けてくれた。|Mr. Esaka silently and attentively listens to everything.
+seen05000:1718|Kotarou|「………」|"......"
+seen05000:1720|Esaka|「なるほど」|"So I see."
+seen05000:1722|Kotarou|「あとは…本当に細かいことですけど」|"Also, it's a really minor detail, but..."
+seen05000:1724|Esaka|「話したいかね？」|"Care to tell me?"
+seen05000:1726|Kotarou|「………」|"......"
+seen05000:1728|Kotarou|「あの…ひょっとして、ただ俺の話を聞いてくれたんですか？」|"Um... I hate to ask, but are you just listening to all this for my sake?"
+seen05000:1730|Esaka|「他意はない、と最初に言ったはずだが」|"I believe I prefaced things by saying I bear no ill will."
+seen05000:1732|Kotarou|「ありゃ…」|"Oh. Yeah..."
+seen05000:1734|Esaka|「だが、君自身は多少は溜飲の下がる思いではないかな」|"Still, it seems that you found talking quite the relief."
+seen05000:1735||…確かに。|...He has a point.
+seen05000:1736||これまでの人生、ずっと隠し続けてきたことを誰かに話すのは…。|Talking about all the things that I've been hiding in my life certainly feels...
+seen05000:1738|Kotarou|（すっきりする…）|(Refreshing...)
+seen05000:1739||それは重荷であったのだ。|I've been carrying a lot of baggage.
+seen05000:1741|Kotarou|（やっぱ人生経験豊富な人は違うんかなぁ…）|(I guess it's different when you talk to someone who's been around the block...)
+seen05000:1743|Esaka|「もしまだ静流君に話をしていないなら、早めに話をしておくことだ」|"If you haven't talked about it to Sizuru yet, then I suggest you do so quickly."
+seen05000:1745|Esaka|「…隠し事はイカンぞ。特に男女の間にはな」|"...Keeping secrets is no good. Especially between a man and a woman."
+seen05000:1747|Kotarou|「き、肝に銘じておきます…」|"I-I'll bear that in mind, sir..."
+seen05000:1748||サンドイッチの残りを平らげていると、江坂さんの携帯が鳴った。|While I continue downing the rest of my sandwich, Mr. Esaka's cell phone rings.
+seen05000:1750|Esaka|「静流君か」|"That you, Sizuru?"
+seen05000:1752|Kotarou|（なんか…ダンディな人は『もしもし』って言わないもんなんかなぁ…）|(I guess dandy gentlemen don't say "hello" when they answer the phone...)
+seen05000:1753||どうでもいいことを思う。|That inconsequential thought crosses my mind.
+seen05000:1755|Esaka|「…それは問題ないのかね？　ああ、わかった」|"...And that'll be no problem? Right. Okay, then."
+seen05000:1756||電話を切る。|He hangs up.
+seen05000:1758|Esaka|「君の自宅に戻ってきて欲しいそうだ」|"She says she wants you to return to your house."
+seen05000:1760|Kotarou|「自宅に？」|"My house?"
+seen05000:1762|Esaka|「車で送ってもいいかと思ったのだが…一人で、とのご要望があるようでね」|"I offered to drop you off in my car, but she requested you go alone."
+seen05000:1764|Kotarou|「…まあ、大丈夫じゃないでしょうか」|"...Well, that means it must be fine, right?"
+seen05000:1765||今朝の黒服がガーディアンだったら、とりあえずもう来る事はないだろう。|If the suits from this morning were from Guardian, then they probably won't be coming anymore.
+seen05000:1767|Esaka|「天王寺君」|"Tennouji."
+seen05000:1769|Esaka|「もし今後私でなにか力になれることがあるなら、またここを訪ねてくるといい」|"If there's anything I can do to help you from here on, then drop by here again."
+seen05000:1771|Esaka|「そうだな…連絡先を教えておこう」|"Right. I'll give you my contact information."
+seen05000:1773|Kotarou|「あ、はい」|"Oh, okay."
+seen05000:1775|Esaka|「特定の個体でしかつながらない専用の回線だ。番号を登録しておきたまえ」|"This is a private line that only specific individuals can access. Log the number into your contacts."
+seen05000:1777|Kotarou|「専用回線…スパイみたいっすね」|"A private line? Feels sort of spy-like."
+seen05000:1779|Esaka|「そうした側面もあるからな、ガーディアンは。これは私の趣味のようなものだが」|"Guardian does have that sort of aspect to it. Still, this is more of a personal preference."
+seen05000:1780||なるほど、さっきの静流からの電話もそれを使ったわけか。|I see. He used that for Sizuru's phone call a second ago, then.
+seen05000:1781||本部とやらへの連絡以上に、江坂さんの回線は信頼度が高いと…。|Seems Mr. Esaka's line is more reliable than contacting headquarters or whatever...
+seen05000:1782||ひとまず、番号を登録しておいた。|I save the number in my phone.
+seen05000:1784|Esaka|「後ほど君の携帯を登録しておこう」|"I'll add your cell number later."
+seen05000:1786|Kotarou|「助かります」|"Appreciate it."
+seen05000:1788|Esaka|「それと…念のため、この番号はどこかにメモを残しておきたまえ」|"Also, make sure to jot this number down somewhere, just to be safe."
+seen05000:1790|Kotarou|「え、なんでです？　この携帯からしかつながらないんじゃ」|"Huh? But why, sir? I thought you'd only take calls from my cell phone."
+seen05000:1792|Esaka|「公衆電話からはつながる。不慮の事故に備えて、だ」|"Payphones as well. In case of some unforeseen event."
+seen05000:1794|Kotarou|「なるほど…」|"Oh, that makes sense..."
+seen05000:1795||確かに、携帯じゃ電池が切れたらもう番号を確認することすら出来ない。|He has a point. I wouldn't have any way to check his number if my battery died.
+seen05000:1796||以前貰った江坂さんの名刺の裏に書き記しておくことにした。|I decide to write down the info on the back of the business card Mr. Esaka gave to me before.
+seen05000:1799||言われたとおり、一人で自宅へ戻ってきた。|I then proceed to do as I'm told and return home alone.
+seen05000:1801|Kotarou|「…静流が来てるわけじゃないのか」|"...Does this mean that Sizuru's coming?"
+seen05000:1802||怪しい影もない。自宅は静まり返っていた。|Nothing seems suspicious. My place is dead silent.
+seen05000:1803||仕方ないので、そのまま待つことにする。|I decide to wait, since there's not much else I can do.
+seen05000:1805|Kotarou|「そういや居候二匹は…」|"Oh yeah, what about my two resident freeloaders?"
+seen05000:1806||クローゼットを開ける。|I open the closet.
+seen05000:1808|Gil|「んごー」|"Mm-ghh..."
+seen05000:1810|Pani|「すやっ」|"Zzz..."
+seen05000:1811||寝てた。|Both asleep.
+seen05000:1813|Kotarou|（このまま寝ててくれりゃいいが…）|(I'd like to let them sleep, but...)
+seen05000:1814||こいつら魔物なわけで、静流に見つかったら厄介なことになりそうだ。|These guys are familiars, and I feel like it'll be troublesome if Sizuru finds them.
+seen05000:1816|Kotarou|「こら、起きろ」|"C'mon, rise and shine."
+seen05000:1818|Pani|「ま、まあっ、何ですの！？」|"O-Oh my. What's the matter?!"
+seen05000:1820|Gil|「うへへ…鉄くぎにトマトジュース…」|"Heheh... Then you put tomato sauce on the nail..."
+seen05000:1821||擬似血液っぽいものを編み出す夢を見ているようだが…。|Looks like he's having a dream of fabricating something with fake blood...
+seen05000:1823|Kotarou|「起きれって」|"Hey, wake up!"
+seen05000:1824||中指で額をはじく。|I flick his forehead with my middle finger.
+seen05000:1826|Gil|「でっ！？　な、何だよてめえ！　|"Wha?! What the hell're ya doing?!
+seen05000:1827||あれ？　オレの研究空間が…」| Huh? My research space..."
+seen05000:1829|Kotarou|「それはいいんだが、ちょっとこれからまた人が来る」|"Research later, I've got company coming over."
+seen05000:1831|Pani|「まあ、じゃあ身を隠さなければですわね」|"Oh, we'll need to keep ourselves hidden, then."
+seen05000:1833|Kotarou|「そうだな…ちょっとしばらく親父の書斎にでも潜伏しておいてくれ」|"Right... Hide out in Dad's study for a little bit, will you?"
+seen05000:1835|Pani|「わ、わかりましたわー」|"V-Very well!"
+seen05000:1836||程なくして、呼び出しのチャイムが鳴る。|It's not long before the doorbell rings.
+seen05000:1838|Kotarou|「あいあい、っと…」|"Yup, coming. Wait..."
+seen05000:1839||インターホンから出ようかと思ったが…。|I stop myself before I answer the intercom.
+seen05000:1841|Kotarou|「一応警戒しておくか…」|"I should err on the side of caution..."
+seen05000:1842||物音をさせないように玄関へ向かう。|I head to the entryway, careful not to make a sound.
+seen05000:1843||覗き穴の向こうには静流の顔があった。|I see Sizuru's face on the other side of the peephole.
+seen05000:1845|Kotarou|（ま、念のための用心か…）|(Well, better safe than sorry...)
+seen05000:1846||取り越し苦労ではあったが、たぶんそうして損はない。|I guess I've just been worried for nothing.
+seen05000:1848|Sizuru|「………」|"......"
+seen05000:1849||静流は背中に登山家のようなごっついリュックを背負っていた。|Sizuru has a big, bulky hiker's knapsack on her back.
+seen05000:1851|Kotarou|「…静流さん？」|"...Sizuru?"
+seen05000:1853|Sizuru|「………」|"......"
+seen05000:1854||一つ頷くと庭へ向かう。|She nods once and heads into the yard.
+seen05000:1855||残念ながら意思疎通は図られていなかった。|Unfortunately, I can't really get a read on her from her gestures alone.
+seen05000:1857|Sizuru|「………」|"......"
+seen05000:1858||荷物を降ろすと、てきぱきと作業を始める。|She unloads her stuff and quickly gets to work.
+seen05000:1859||瞬時にテントが完成した。|She instantly builds a tent.
+seen05000:1861|Kotarou|「待て静流…そこは住む場所じゃない」|"Wait, Sizuru. That's not a living space."
+seen05000:1863|Sizuru|「………」|"......"
+seen05000:1865|Kotarou|「食べられる雑草を物色しない！　サバイバルか！！」|"Don't go searching for edible weeds! What are you, a survivalist?!"
+seen05000:1867|Sizuru|「ノビル…軽く湯がいて酢味噌で食べるととても美味しい」|"A wild shallot... They're tasty if you lightly steep them in hot water and add some miso vinegar."
+seen05000:1869|Kotarou|「………」|"......"
+seen05000:1871|Sizuru|「？」|"...?"
+seen05000:1873|Kotarou|「その表情はこっちがするもんだ…」|"I should be the one making that face..."
+seen05000:1875|Sizuru|「むう…」|"Hrm..."
+seen05000:1876||テントの撤去を始める。|She starts breaking down the tent.
+seen05000:1878|Kotarou|「なんなんだ、これは」|"What's the big idea, anyway?"
+seen05000:1880|Sizuru|「最も合理的で安全なコタローの保護方法」|"It's the most rational and secure way to safeguard you."
+seen05000:1881||保護と来ましたか。|This is safeguarding, huh?
+seen05000:1883|Kotarou|「番犬はいいアイディアだが、お前がやらなくてもいいだろうに」|"Being a watchdog is a good idea, but you really don't have to do that."
+seen05000:1885|Sizuru|「もっとも迅速且つ抑止力にもなる。合理的」|"It's also the quickest way to deter enemies. It's most rational."
+seen05000:1887|Kotarou|「静流さん」|"Sizuru."
+seen05000:1889|Sizuru|「……？」|"...?"
+seen05000:1891|Kotarou|「却下です」|"Overruled."
+seen05000:1893|Sizuru|「………」|"......"
+seen05000:1895|Kotarou|「ショックを受けてるとこ悪いが、中入ってくれるか」|"I know you're reeling from the shock, but would you mind coming inside?"
+seen05000:1897|Sizuru|「………」|"......"
+seen05000:1899|Sizuru|「お邪魔します」|"Okay. Pardon the intrusion, then."
+seen05000:1900||静流を招き入れた。|I invite Sizuru inside.
+seen05000:1902|Kotarou|「両親共に不在だし、空き部屋もあるし…どうせ軟禁するならせめて家で暮らしてくれ」|"Both my parents are out, and we have empty rooms. If you're keeping me under guard, you should at least live indoors."
+seen05000:1904|Sizuru|「………」|"......"
+seen05000:1905||やや不満げだった。|She seems somewhat dissatisfied.
+seen05000:1907|Sizuru|「コタロー」|"Kotarou."
+seen05000:1909|Sizuru|「コタローは今は比較的安全だ」|"You're relatively safe for now."
+seen05000:1911|Sizuru|「…けど、この先はどうかわからない」|"But we don't know what the future holds."
+seen05000:1913|Kotarou|「…って言われても」|"Yeah, I get your point, but..."
+seen05000:1915|Sizuru|「新聞部の井上さん」|"Inoue from the Newspaper Club."
+seen05000:1917|Kotarou|「……！」|"...!"
+seen05000:1919|Sizuru|「行方がつかめた」|"We've tracked down her location."
+seen05000:1921|Kotarou|「つかめたって、無事だったのか！？」|"Tracked? So she's safe?!"
+seen05000:1923|Sizuru|「…おそらくガイアのものと思われる施設へ搬入後、家族と共に風祭市外へ転居」|"...After being taken in to a suspected Gaia facility, she moved out of Kazamatsuri with her family."
+seen05000:1925|Kotarou|「生きてたんだな…」|"She's alive, then..."
+seen05000:1926||ほっとする。|I feel relieved.
+seen05000:1928|Sizuru|「ただし、重度の…記憶障害を…」|"However, she has severe amnesia..."
+seen05000:1930|Kotarou|「………」|"......"
+seen05000:1932|Sizuru|「ほとんどの事を覚えていないらしい。学校の事も、事件の事も」|"She doesn't seem to remember much of anything. Neither school, nor the incident."
+seen05000:1933||重苦しく語る。|Her tone is gloomy.
+seen05000:1934||静流の過去を思う。|I think back to Sizuru's past.
+seen05000:1935||井上のそれが精神的なものなのか、それとも…。|Maybe Inoue's amnesia is a mental thing, or...
+seen05000:1937|Kotarou|（ガイアに同じようなことを出来る人間がいるのか…）|(Maybe Gaia has a person who can do the same thing Sizuru can...)
+seen05000:1938||だとすると…。|In which case...
+seen05000:1940|Kotarou|「小鳥は…？」|"Where's Kotori...?"
+seen05000:1942|Sizuru|「………」|"......"
+seen05000:1945|Kotarou|「そこははっきり聞かせてくれ」|"Please give it to me straight."
+seen05000:1947|Kotarou|「小鳥はどこに行ったんだ」|"Where did Kotori go?"
+seen05000:1949|Sizuru|「行方は掴めていない」|"We haven't tracked her down yet."
+seen05000:1951|Kotarou|「…ガーディアンでは追ってるのか？」|"...Guardian has been following her?"
+seen05000:1953|Sizuru|「あの現場に居合わせた人間として」|"As a person who was there at the scene of the incident."
+seen05000:1955|Sizuru|「ガイアに所属していたものかどうかは否定材料が少ない」|"There's not enough data to confirm whether or not she's affiliated with Gaia."
+seen05000:1957|Kotarou|「あいつはそんなんじゃないよ、１００％」|"She's not. I can tell you 100%."
+seen05000:1959|Sizuru|「だとしたら、私たちと同じ超人の疑いもある」|"In any case, we have reason to suspect she might be a superhuman like us."
+seen05000:1961|Kotarou|「いや…」|"No..."
+seen05000:1962||そんな馬鹿な。|That's impossible.
+seen05000:1963||…でも、思い返してみれば、そんな節が…。|...But something did always stand out, now that I think about it...
+seen05000:1964||ガーデニングの技程度じゃ説明が出来ないものを作っている時だってあった。|She would sometimes create things that simple "gardening techniques" couldn't adequately explain.
+seen05000:1966|Kotarou|「じゃあ、探してくれよ…」|"Then, please try to find her..."
+seen05000:1968|Sizuru|「………」|"......"
+seen05000:1970|Sizuru|「失踪した人間を探すことは難しいことだ…」|"Tracking down someone who's disappeared is no easy task..."
+seen05000:1972|Sizuru|「それに、大規模な捜索は出来ない」|"Also, we can't conduct a large-scale search."
+seen05000:1974|Sizuru|「発見できれば、保護は最優先だが…」|"If we can find her, then safeguarding her would be our top priority, but..."
+seen05000:1976|Kotarou|「なんだよ…」|"What...?"
+seen05000:1977||要するに小鳥に割く人員はないってことか？|Does that basically mean that they don't have enough people to spare on Kotori?
+seen05000:1979|Sizuru|「こればかりは私の一存でも、上告しても…」|"This isn't something I have control over..."
+seen05000:1981|Kotarou|「じゃ、俺が探す」|"Okay, then I'll look for her."
+seen05000:1983|Sizuru|「それは出来ない」|"You can't do that."
+seen05000:1985|Kotarou|「なんでさ」|"Why not?"
+seen05000:1987|Sizuru|「危険だ」|"It's dangerous."
+seen05000:1989|Kotarou|「小鳥の身の危険は無視なのか？」|"So, to hell with the danger Kotori might be in?"
+seen05000:1991|Sizuru|「………」|"......"
+seen05000:1992||いや…。|Ah, whoops...
+seen05000:1994|Kotarou|「…悪い、言い過ぎた」|"Sorry, I was out of line."
+seen05000:1995||静流を責めてもしょうがない。|No point in blaming Sizuru over this.
+seen05000:1997|Sizuru|「もちろん、なにかの折には探すようにはする…」|"Of course, we will look for her at some point..."
+seen05000:1998||静流だって気には掛けてくれてる。|Sizuru has been worrying as well.
+seen05000:1999||そのガーディアンという組織に所属している以上、迂闊には動けないというのが…。|As long as she belongs to that "Guardian" organization, she can't act recklessly...
+seen05000:2000||そもそも、俺の命だって危ないのだ。|Not with my life in danger as well.
+seen05000:2002|Sizuru|「………」|"......"
+seen05000:2004|Kotarou|「そうか」|"I see."
+seen05000:2005||そういう事実があるからこそ、静流は懸命に考えた『最善策』を採ったのだろう。|That fact is exactly why Sizuru is trying to adopt the most optimal plan for all of this.
+seen05000:2006||俺はあの犬とかの魔物に追われている可能性がある。|There's a chance that familiars like those dogs are after me.
+seen05000:2007||そして、やつらの襲撃があるとしたら、室内よりは外にいたほうが、即時対応にはつながる。|And if they do launch an attack, then it's far easier to respond to them if we're outdoors.
+seen05000:2008||とはいったものの…。|That being said...
+seen05000:2010|Kotarou|（いくらなんでも犬小屋作戦は却下だわ…）|(I'm fully opposed to the whole doghouse strategy...)
+seen05000:2011||物置代わりになっていた部屋を静流に提供することにした。|I end up giving Sizuru the room we've been using as a storage closet.
+seen05000:2013|Kotarou|「布団とかそっちの収納な」|"The futons are stored in there."
+seen05000:2015|Sizuru|「揃えて来た」|"I've got my own."
+seen05000:2017|Kotarou|「いや、寝袋よりはいいだろう」|"Uh, I think a futon's better than a sleeping bag."
+seen05000:2019|Sizuru|「むう」|"Hrm..."
+seen05000:2021|Kotarou|「他にもなんか必要だったら言ってくれたら、大抵のもんは用意するよ」|"If you need anything else, just let me know. I'll have you pretty much covered."
+seen05000:2023|Sizuru|「………」|"......"
+seen05000:2024||かたじけのうござる、と頭を下げる。|She humbly and respectfully bows.
+seen05000:2026|Kotarou|「じゃ、俺自分の部屋戻っとくわ」|"All right, I'll be going back to my room."
+seen05000:2028|Sizuru|「うむ」|"Okay."
+seen05000:2030|Kotarou|「………」|"......"
+seen05000:2032|Sizuru|「………」|"......"
+seen05000:2034|Kotarou|「静流さん」|"Hey, Sizuru."
+seen05000:2036|Sizuru|「？」|"...?"
+seen05000:2038|Kotarou|「なぜ布団を俺の部屋に持ってきますか？」|"Why are you bringing the futon to my room?"
+seen05000:2040|Sizuru|「抑止力にはならないがもっとも迅速に対応できる。２番目に合理的」|"It may not act as a deterrent, but it will allow me to deal with threats the fastest. It's the second most rational option."
+seen05000:2042|Kotarou|「待て」|"Wait."
+seen05000:2044|Sizuru|「………？」|"...?"
+seen05000:2046|Kotarou|「ちょっとそこに座りなさい」|"Sit there for a second."
+seen05000:2048|Sizuru|「………」|"......"
+seen05000:2049||ちょこん、と座る。|She sits in place.
+seen05000:2051|Kotarou|「いいかい、仮にも嫁入り前の娘さんがだ、無防備にそういうことしちゃいけない」|"Listen, no young girl of marriageable age should make themselves so vulnerable."
+seen05000:2053|Kotarou|「大体男の家に泊まりこみでしかも同じ部屋で寝泊りするとかだな…」|"I mean, not only are you staying at a guy's house, but you're trying to sleep in the same room as him..."
+seen05000:2055|Kotarou|「そりゃ俺は静流だったらかまわないんだが、さすがに寝食全て共にするとかさすがにちょっと」|"Now, I don't really mind because it's you, but, well, living under the same roof like this is, you know..."
+seen05000:2057|Sizuru|「コタロー」|"Kotarou."
+seen05000:2059|Kotarou|「なんだ」|"Yeah?"
+seen05000:2061|Sizuru|「なぜ言動は真面目な説教なのにニヤニヤしているのか…」|"Why are you giving such a stern lecture with such a goofy smile on your face?"
+seen05000:2063|Kotarou|「………はっ」|"...Oof."
+seen05000:2064||表情筋は正直者だった。|My face muscles are just too honest.
+seen05000:2066|Sizuru|「残念だがそこは譲れない」|"Sorry, but you're barking up the wrong tree."
+seen05000:2068|Kotarou|「ヒュウ！」|"Ack!"
+seen05000:2070|Kotarou|「やっぱりまずいんじゃないか？」|"Yeah, that wouldn't be too good, would it?"
+seen05000:2072|Sizuru|「嬉しいのかいやなのかどっち？」|"Are you happy or sad about that?"
+seen05000:2073||言動も正直になりつつあった。|My words are getting too honest, as well.
+seen05000:2074||で、結局正直になった。|Which means I'm an open book in general.
+seen05000:2076|Kotarou|「………」|"......"
+seen05000:2078|Sizuru|「………」|"......"
+seen05000:2079||静流は俺のほうをじっと見ていた。|Sizuru stares straight at me.
+seen05000:2080||何かしないのか、と聞いても『見ている』の一点張り。|Every time I ask what she's doing, her only response is, "Watching you".
+seen05000:2081||最初の十分くらいはバッカオメエ見つめんなテレるヨ！！　といった有頂天だったが、次第に単純に監視対象となっていることに気づき始めた。|The first ten minutes or so, I was elated. "Oh, you silly thing. Quit starin', you're making me blush." However, I gradually started to realize that I'm being less "watched" and more "monitored".
+seen05000:2082||静流にしてみれば組織の任務もある。あまり遊ぼうとか言える状態じゃない。|To Sizuru, this is a mission for the organization. Not exactly a situation for fun and games.
+seen05000:2083||仕方ないので漫画でも読み始めることにする。|Since this is going nowhere, I start reading some manga.
+seen05000:2085|Sizuru|「………」|"......"
+seen05000:2086||それにしても…。|Still...
+seen05000:2088|Sizuru|「………」|"......"
+seen05000:2090|Kotarou|「静流…」|"Sizuru..."
+seen05000:2092|Sizuru|「？」|"...?"
+seen05000:2094|Kotarou|「飽きてこないか？」|"Aren't you getting tired of that?"
+seen05000:2096|Sizuru|「今のところは平気」|"I'm fine for the moment."
+seen05000:2098|Kotarou|「そうか」|"Oh, I see."
+seen05000:2099||しばらく監視されることにしよう…。|I'll let her monitor me for a little while longer...
+seen05000:2100||一冊読み終わった。|I finish reading the book.
+seen05000:2102|Sizuru|「………」|"......"
+seen05000:2104|Kotarou|「静流さん飽きませんか」|"Um, are you sure you're not tired of that?"
+seen05000:2106|Sizuru|「コタローは飽きない」|"I'd never get tired of you."
+seen05000:2108|Kotarou|「………」|"......"
+seen05000:2109||少々照れくさい。|Well, that's making me blush a little.
+seen05000:2111|Kotarou|「だがそのまま毎日過ごしていくとなると」|"But if you keep doing this every day?"
+seen05000:2113|Sizuru|「多少…」|"Maybe a little..."
+seen05000:2115|Kotarou|「そうだろうよ…」|"Well, yeah. I bet."
+seen05000:2117|Sizuru|「だが任務だ」|"But it's my mission."
+seen05000:2119|Kotarou|「それってのは、付きっ切りで無言でやらなきゃいけないことなのかい」|"Does that mean you have to stay with me around the clock, not saying a word?"
+seen05000:2121|Sizuru|「………」|"......"
+seen05000:2123|Sizuru|「監視というのはそういうものと教わってきた…」|"I was taught that's what monitoring entailed."
+seen05000:2125|Kotarou|「世の中はテキストに書かれていることが全てではないのだぞ」|"You know, the world doesn't always work the way it's written in textbooks."
+seen05000:2127|Sizuru|「むう」|"Hrm..."
+seen05000:2129|Kotarou|「そういうわけでもう少しフランクに頼む」|"So, yeah, I'd appreciate if you'd be more open."
+seen05000:2131|Sizuru|「うむ…」|"Okay..."
+seen05000:2133|Kotarou|「そうだな…ゲームでもやるか？」|"I know, wanna play a game?"
+seen05000:2135|Sizuru|「………」|"......"
+seen05000:2137|Kotarou|「てか、こういうのはやらんか…」|"Oh, uh, you wouldn't want to play these..."
+seen05000:2138||二人でやるゲームは格ゲーばっかりだ。|I've got nothing but fighting games.
+seen05000:2140|Kotarou|「えーと、何か別の…」|"Hmm, something different..."
+seen05000:2142|Sizuru|「………」|"......"
+seen05000:2144|Kotarou|「………」|"......"
+seen05000:2146|Kotarou|「ゲーム」|"Games..."
+seen05000:2148|Kotarou|「他の…」|"Other..."
+seen05000:2150|Kotarou|「ゲーム？」|"Games?"
+seen05000:2152|Kotarou|「…やりたい？」|"...Are you interested?"
+seen05000:2153||ぶんぶんと頷く。|She nods her head profusely.
+seen05000:2155|Kotarou|「好きなんか」|"You like them?"
+seen05000:2157|Sizuru|「じーちゃんちでとてもよくやった」|"I played them a lot at Grandpa's house."
+seen05000:2159|Kotarou|「ほー」|"Oho."
+seen05000:2160||江坂さんか…。|Mr. Esaka, huh?
+seen05000:2162|Sizuru|「時には朝になってしまっているときもあった…」|"There'd be times where I'd play into the morning, as well..."
+seen05000:2164|Sizuru|「あの時はさすがに反省した」|"But I'm free of the habit nowadays."
+seen05000:2165||結構駄目な大人なのは変わりないのかもしれん…。|I think Mr. Esaka is still as undependable as ever, though...
+seen05000:2167|Sizuru|「じーがＲＰＧをやっているのを見るのが大好きだった」|"I loved watching Grandpa playing RPGs."
+seen05000:2169|Kotarou|「へぇー…」|"You don't say..."
+seen05000:2171|Sizuru|「対戦も好きだ」|"I like versus play, too."
+seen05000:2173|Sizuru|「おそらくコタローでは私には勝てない」|"You probably can't beat me."
+seen05000:2175|Kotarou|「そりゃ面白い。じーちゃんとの対戦とゲーセンでの対戦の差を思い知らせてやらあ」|"Well, now I'm interested. Let me show you the difference between playing against your grandpa and playing in an arcade!"
+seen05000:2177|Sizuru|「だが最近のはあんまり…」|"But I haven't really played any recent ones..."
+seen05000:2179|Kotarou|「古いのもあるぜ」|"I've got old ones, too."
+seen05000:2180||棚からゲームのケースを引っ張り出してくる。|I pull out my case of games from the shelves.

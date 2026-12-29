@@ -1,0 +1,300 @@
+seen03000:5443|Yoshino|「それが…！」|"And now...!"
+seen03000:5445|Yoshino|「くそッ！　なに言ったらいいかわかんねえッ！！」|"Dammit! I don't even know what I'm saying anymore!"
+seen03000:5447|Kotarou|「…落ち着けって…」|"Look... Just calm down."
+seen03000:5449|Yoshino|「…くそッ」|"...Shit."
+seen03000:5451|Kotarou|「小鳥な、俺、今は会いにいけないんだよ」|"Listen, I can't see Kotori right now."
+seen03000:5453|Kotarou|「…心配だったらさ、お前…」|"If you're really worried about her, then..."
+seen03000:5455|Kotarou|「会いに、行ってやってくれよ」|"You can go see her yourself."
+seen03000:5457|Yoshino|「………！！」|"...!"
+seen03000:5459|Yoshino|「この、屑が…！！」|"You worthless sack of shit...!"
+seen03000:5461|Kotarou|「屑でもいい。とにかく俺は無理なんだよ」|"I won't deny that. All I'm saying is that I can't see her right now."
+seen03000:5463|Yoshino|「………」|"......"
+seen03000:5465|Kotarou|「わかんねえけど、お前はなんか思い違いをしてる」|"You probably have the wrong idea about me."
+seen03000:5467|Kotarou|「…行けないんだよ」|"...But I really can't see her."
+seen03000:5469|Yoshino|「理由はなんだ」|"Care to say why?"
+seen03000:5471|Kotarou|「俺が今やばい事に巻き込まれてるから」|"I got involved in something dangerous."
+seen03000:5473|Yoshino|「………」|"......"
+seen03000:5475|Kotarou|「本当はお前にだって話すのやばいと思ったんだけど」|"Honestly, I shouldn't be talking to you, either. I don't wanna get you in trouble."
+seen03000:5477|Kotarou|「…納得してもらえっかね」|"...I hope you understand."
+seen03000:5479|Yoshino|「…チッ」|"...Tsk."
+seen03000:5481|Yoshino|「半分納得した。だが、半分お前に失望した」|"Half of me does. The other half still thinks you're a major disappointment."
+seen03000:5483|Kotarou|「悪いか」|"Is that bad?"
+seen03000:5485|Yoshino|「…悪いね。わりいともさ」|"...Yeah. Pretty bad."
+seen03000:5487|Yoshino|「オレはもう、二度とテメエのことを目標と思ったり、デュエルを望んだりしねえだろうよ」|"Anyway, I won't bother to make you my goal anymore. You can forget about our duel, too."
+seen03000:5489|Yoshino|「…どこへでも行っちまいな…この尻軽男が」|"Just... screw off, Manslut."
+seen03000:5491|Kotarou|「………」|"......"
+seen03000:5492||言い残して、吉野は去っていった。|Yoshino turns around to leave.
+seen03000:5494|Kotarou|「吉野…」|"Yoshino..."
+seen03000:5495||尻軽男、って普通言わないんじゃないだろうか…。|Manslut... I think it's supposed to be manwhore, but oh well.
+seen03000:5497|Kotarou|「そうか…」|"Right..."
+seen03000:5499|Kotarou|「小鳥かぁ…」|"Kotori..."
+seen03000:5500||そんな気が無かったわけじゃない。|It's not that I never had feelings for her.
+seen03000:5501||今だってあいつのことは好きだ。|I still like her now.
+seen03000:5502||…でも、今となったら…好きってのだったり、一緒にいたいってのは、幼馴染っていうポジションだったから、って考えてしまう。|I like her, and I want to be with her... but she'll always be a childhood friend to me.
+seen03000:5503||告白もした。|I told her how I felt once.
+seen03000:5504||でも振られた。|But she turned me down.
+seen03000:5505||今までこうやって、なかよしで居られたのが奇跡と言える状況だったわけだ。|It's a miracle we're still good friends.
+seen03000:5507|Kotarou|「そうだよなぁ…」|"Man's got a point..."
+seen03000:5508||小鳥に恋人でも出来たら、なんかこのモヤモヤした気分も晴れるだろうか。|My conflicted feelings would go away if Kotori got a boyfriend.
+seen03000:5510|Kotarou|「吉野か…」|"But Yoshino..."
+seen03000:5511||意外といいカップルのような、そうでないような…。|They'd make an odd couple, but maybe they'd be good together...
+seen03000:5512||でも、吉野のあの調子じゃそう話が上手くまとまるわきゃねえな…。|Although I don't think he has a chance the way he is now...
+seen03000:5514|Chihaya|「瑚太朗ー」|"Kotarou."
+seen03000:5516|Kotarou|「ん」|"Yeah?"
+seen03000:5518|Chihaya|「もう授業始まりますよ？」|"Class is about to start."
+seen03000:5520|Kotarou|「ん、そうね」|"Oh, right."
+seen03000:5522|Chihaya|「ほらー、急いで戻ってくださいっ」|"Come on, hurry up."
+seen03000:5524|Kotarou|「へいへい…」|"Okay, okay..."
+seen03000:5526|Kotarou|「………」|"......"
+seen03000:5528|Chihaya|「なんです？」|"What is it?"
+seen03000:5530|Kotarou|「俺らってお似合いのカップルかね」|"Do you think we'd make a good couple?"
+seen03000:5532|Chihaya|「…だ、だからっ、なんでそんなことっ」|"...L-Look, you can't just ask me these questions."
+seen03000:5534|Kotarou|「ちょっとそう思った」|"I think we would."
+seen03000:5535||割と悪くないかなーって。|We wouldn't be half bad.
+seen03000:5536||普通、どうでもいいやつ相手に命なんて掛けられない。|You don't put your life on the line for someone you don't care about.
+seen03000:5537||つまりはそういうことだ。|So I guess that's how it is.
+seen03000:5538||とりあえず思う。|For now, at least.
+seen03000:5540|Kotarou|（わりいな、吉野）|(Sorry, Yoshino.)
+seen03000:5541||あいつの性格上、俺は一生尻軽扱いされそうだが。|Going by his personality, he'll probably think I'm a womanizer for the rest of his life.
+seen03000:5542||昼休み。|Lunch.
+seen03000:5543||クラスメイト達は俺についての話題を出し尽くしたのか、いつも通りの様相。|Things proceed as usual, probably because my classmates have expended their theories about my disappearance.
+seen03000:5544||井上の噂を聞いた。|I heard them talk about Inoue.
+seen03000:5545||あれから、あいつは結局街の中で見つかったそうだ。|Apparently, she was already found somewhere in the city.
+seen03000:5546||その後、どこかへ転校していった、とのこと。|She then transferred out. That's about it.
+seen03000:5547||森でさまよい、極限状態だったのは間違いない。|She was definitely wandering the forest in critical condition.
+seen03000:5548||助けてやれなかったことを悔やんだ。|I regret not being able to help her back then.
+seen03000:5549||…ちなみに吉野はあれからしっかり教室に戻ってきて、授業を受けていた。|As for Yoshino... He returned to class some time after our confrontation and actually paid attention.
+seen03000:5550||教室からは早々に出て行ってしまったらしく、今はいない。|But he left as soon as the lunch bell rang.
+seen03000:5552|Kotarou|「………」|"......"
+seen03000:5553||いつも俺は、誰と飯食ってたっけ？|Who do I usually eat with, again?
+seen03000:5554||そんなことで迷ってしまう。|That's my biggest concern at the moment.
+seen03000:5555||…いつも通りの日常がここにあった。|...My same old routine is still here.
+seen03000:5556||二人ほど欠けた教室でも、何も変わらない。|A classroom isn't changed that much by two absentees.
+seen03000:5557||穏やかだった。|It's still bustling.
+seen03000:5558||本当に、昨日までの何もかもが、嘘だったんじゃないかってくらい。|It feels like everything that happened up until yesterday is imaginary.
+seen03000:5559||けど、俺にあるのは、そこを遠くから眺めている感覚。|And yet, it feels like I'm watching the classroom from a great distance.
+seen03000:5560||浮いてた。|I'm floating.
+seen03000:5561||俺だけ、真っ白だ。|I'm the only one that's a blank among the rest.
+seen03000:5563|Kotarou|「…ホントにさ」|"...I mean, really."
+seen03000:5564||俺が求めていたものはなんだったんだろう。|What is it that I want?
+seen03000:5565||それは手を伸ばせば、そこにあったものなんじゃないだろうか。|I thought I wanted something that was within arm's reach.
+seen03000:5566||いや、そんなことは知ってた。|But now I know.
+seen03000:5567||…俺の手は伸びなかったし、俺はそれを見ないふりしていたんだ。|...I'm not even reaching out for it; in fact, I'm pretending not to see it.
+seen03000:5569|Kotarou|「なんだかんだでさあ…」|"You wanna know something...?"
+seen03000:5571|Chihaya|「なんです？」|"Yes?"
+seen03000:5573|Kotarou|「頭隠してるだけで核兵器から逃れられるって信じてたらさ」|"I genuinely believed I could survive a nuclear blast by hiding my head under my desk."
+seen03000:5575|Kotarou|「夜眠れなくなることとか、恐怖を感じることも無かったと思うんだよね」|"I mean, I'm not terrified to the point of losing sleep."
+seen03000:5577|Chihaya|「そうですねえ」|"I see."
+seen03000:5578||知ればそれは力になる。|But knowledge can be power.
+seen03000:5579||この場合は生存本能。恐怖を知らなければ容易に人は命を失う。|Take survival, for instance. Without fear, people would easily die.
+seen03000:5580||ダンプカーに突っ込んだら死ぬと知らない猫が、地べたに張り付くことになるのだ。|A cat who isn't aware that a dump truck will kill it will end up flat on the asphalt.
+seen03000:5582|Kotarou|（だから俺は野良猫か）|(I guess that's why I'm a stray cat.)
+seen03000:5583||魔物使いたちの言葉を思い出した。|I remember the summoners' nickname for me.
+seen03000:5585|Chihaya|「でも、知らなかったら死んじゃうんじゃないです？」|"But wouldn't you end up dead if you didn't know?"
+seen03000:5587|Kotarou|「そうだな。死ぬわ」|"You're right. I would."
+seen03000:5588||多分そもそも、核が頭上に落ちてきたらみんな死ぬんだろう。|Anybody would die if a nuke fell on their head.
+seen03000:5589||…ただ、危機感とそれ以外の対策を模索すること。その思考の発展を俺たちは得ることができる。|...But at least you can take countermeasures and prepare for the worst. Knowledge affords you that much.
+seen03000:5590||ここにいる生徒達は、自分が命の危機に晒されている事を知らない。|The students here don't know their lives are in actual danger.
+seen03000:5591||容易に人の命を刈り取る存在が、夜の町にうろついてることを。|They don't know that people who have no qualms about ending lives are walking the streets under the cover of night.
+seen03000:5592||…俺はそれに抗うことができ、またその恐怖を恐怖として捉えていることを。|...I am able to resist this complacency and see fear as fear.
+seen03000:5593||だから俺は、真っ白に浮いているのだ。|That's why it feels like I'm floating in a sea of white.
+seen03000:5595|Chihaya|「…楽しくないんです？」|"...You don't like it here?"
+seen03000:5597|Kotarou|「ん」|"Mm."
+seen03000:5599|Chihaya|「学校にいる瑚太朗はもっと楽しそうでした」|"You used to enjoy yourself at school."
+seen03000:5601|Kotarou|「前は、ね」|"Used to, yeah."
+seen03000:5602||今は違う。|But things are different now.
+seen03000:5604|Kotarou|「みんないないしな」|"Can't have fun without everyone here."
+seen03000:5606|Kotarou|「小鳥も、委員長も」|"Kotori's gone, Class Rep's gone."
+seen03000:5608|Kotarou|「中庭に行っても静流はいないし」|"Sizuru's not in the courtyard."
+seen03000:5610|Kotarou|「部室に行っても会長だっていない」|"Prez isn't even in the club room."
+seen03000:5612|Chihaya|「…そうですか」|"...I see."
+seen03000:5613||寂しそう。|She looks sad.
+seen03000:5615|Kotarou|「いいさ。二人でなんか楽しいことでも探すか」|"But it's fine. We'll just have to find ways of having fun with the two of us."
+seen03000:5617|Chihaya|「はい」|"Yeah."
+seen03000:5618||ちはやと飯を食った。|I have lunch with Chihaya.
+seen03000:5619||ちはやと中庭を歩いた。|I walk through the courtyard with Chihaya.
+seen03000:5620||ちはやと一緒にうろついていると、昼休み終了のチャイムに気づかず、遅刻しかけた。|The bell signaling the end of lunch rings, and I'm late to class because I'm still wandering with her.
+seen03000:5621||午後の授業は寝た。|I sleep for the remainder of my classes.
+seen03000:5622||ちはやに起こされた。|Until Chihaya wakes me up.
+seen03000:5623||…放課後だ。|...School is over.
+seen03000:5624||驚くほど何も無く、ただ過ぎていく時間だった。|An ordinary day of school goes by without a single anomaly.
+seen03000:5625||いつもの日常は、これでおしまい。|This would've marked the end of my old routine.
+seen03000:5627|Kotarou|「…いや」|"...Wait."
+seen03000:5629|Chihaya|「なんです？」|"What is it?"
+seen03000:5631|Kotarou|「部活があるじゃん」|"We still have club activities."
+seen03000:5633|Chihaya|「…誰もいませんよ」|"...But nobody's around."
+seen03000:5635|Kotarou|「俺とおまえがいる」|"There's you and me."
+seen03000:5637|Chihaya|「そうですけどー」|"I suppose..."
+seen03000:5639|Kotarou|「それに、会長のお付きの人とかもいるかも」|"And maybe Prez's lackey will be there."
+seen03000:5641|Chihaya|「…それはいないかもしれません」|"...I don't know about that."
+seen03000:5643|Secretary|「…今は無期限活動停止中です」|"...Club activities have been indefinitely suspended."
+seen03000:5644||いたし。|And here she is.
+seen03000:5646|Kotarou|「…いいじゃん、別に俺たちだって部員だし、部室に入れないのはおかしいだろ」|"Come on, we're club members... The least you can do is let us in."
+seen03000:5648|Kotarou|「大体あんたは自由に入れて、俺らが入れないのはおかしい。俺らのほうがよっぽど真面目に活動してたじゃん」|"It doesn't make sense that you're allowed in and we're not. We take our club activities more seriously than you do."
+seen03000:5650|Chihaya|「…もう、瑚太朗はほとんどの事知ってます。朱音さんのこととか、ガイアのこととか」|"...Kotarou has been filled in. About Akane and Gaia."
+seen03000:5652|Secretary|「………」|"......"
+seen03000:5653||無言で通してくれた。|She lets us pass without a word.
+seen03000:5655|Secretary|「知っていながら、まだ日常に縋るのですか、あなた方は」|"And do you plan to carry on your old routines despite knowing?"
+seen03000:5657|Kotarou|「縋るね」|"Yep."
+seen03000:5659|Kotarou|「どこまででも、縋ってやるね」|"I'll keep it up till I'm dead."
+seen03000:5661|Kotarou|「あんたと違って、学校生活を楽しみたいんだ、俺らは」|"Unlike you, we would like to enjoy our student life."
+seen03000:5663|Secretary|「………」|"......"
+seen03000:5664||それだけ聞くと、朱音の秘書は俺たちに背を向けた。|Just like that, Akane's secretary turns her back to us.
+seen03000:5666|Kotarou|「そういやあんたの名前聞いたことなかった」|"You know, I never got your name."
+seen03000:5668|Kotarou|「同じ部員なのにさ」|"Despite us being in the same club."
+seen03000:5670|Secretary|「宮島です。私の名などどうでもいいですが」|"It's Miyajima. You really don't have to remember."
+seen03000:5672|Kotarou|「じゃな、宮島さん」|"Catch you later, Miyajima."
+seen03000:5674|Miyajima|「………」|"......"
+seen03000:5675||宮島さんはじゃらり、と鍵の束を取り出し、俺に突きつけてくる。|Miyajima takes a ring of keys and gives it to me.
+seen03000:5677|Miyajima|「もう、あなたの好きにしなさい」|"...Do as you please."
+seen03000:5679|Kotarou|「するともさ。俺たちはいつだってフリーマンだ」|"I have every intent to. We're freemen to the end."
+seen03000:5680||宮島さんは歩き出す。|She walks away.
+seen03000:5681||一瞬、笑った気がした。|I think she laughed for a split second.
+seen03000:5682||明るいものだったか、侮蔑の物だったかはわからないけど。|Whether out of contempt or goodwill, I'll never know.
+seen03000:5686|Chihaya|「…瑚太朗」|"...Kotarou."
+seen03000:5688|Kotarou|「ん」|"Mm."
+seen03000:5690|Chihaya|「俺らはとか俺たちはって言いますけど、私は別にふりーまんじゃないです」|"I know you said we were freemen earlier, but I'm really not."
+seen03000:5692|Kotarou|「なんだ？　フリーダムソルジャーのほうが良かったか」|"What, would you have preferred freedom fighter?"
+seen03000:5694|Chihaya|「そうじゃなくてー」|"That's not what I'm saying..."
+seen03000:5696|Chihaya|「いや…」|"Then again..."
+seen03000:5698|Chihaya|「そうかもしれませんねえ」|"You might have a point."
+seen03000:5700|Kotarou|「ん」|"Heh."
+seen03000:5701||今の感じだと、いつもの『そういうところが嫌いなんです』がくるかと思ったが。|I thought I was going to get her signature "that's what I hate about you" just now.
+seen03000:5703|Chihaya|「なんです」|"What?"
+seen03000:5705|Kotarou|「俺のこういうところは好きか」|"Is this what you like about me?"
+seen03000:5707|Chihaya|「なっ…」|"Wha...?!"
+seen03000:5709|Chihaya|「そ、そういうところは嫌いですっ！！！」|"Th-This is exactly what I hate about you!"
+seen03000:5711|Kotarou|「アハハハ」|"Ahahaha."
+seen03000:5713|Chihaya|「腹立つ笑いしないでくださいっ！！」|"Right down to your annoying laugh. Stop that!"
+seen03000:5714||今度はちはやに苦笑しながら部室のドアを開けた。|I open the door with a smirk on my face.
+seen03000:5716|Kotarou|「ちーっす」|"Greetings."
+seen03000:5718|Chihaya|「誰もいないんじゃないです？」|"But nobody's here."
+seen03000:5720|Kotarou|「野球部とか、グラウンドに挨拶するだろ。あれみたいなもん」|"Well, the baseball team and other sports clubs say their greetings regardless of who's present. It's kind of like that."
+seen03000:5721||部室の中は閑散としていた。|The room is dead silent.
+seen03000:5723|Kotarou|「でも、家具とかは残ってんのね」|"At least the furniture's still here."
+seen03000:5724||そもそもこれとか存在するほうがおかしいと思うんだけど。|It's a little weird that the place is still furnished at all.
+seen03000:5726|Kotarou|「…ふむ」|"...Hm."
+seen03000:5727||会長の机の上はもぬけの殻だ。|Especially when the president's table has been cleared off.
+seen03000:5728||いつも使ってたゲーミングノートＰＣは残っていない。|Her faithful gaming laptop is nowhere to be found.
+seen03000:5730|Kotarou|「まあ、しゃーないわな」|"Well, what else did I expect."
+seen03000:5731||…ただ、俺たちがネット更新に使ってた、予備のＰＣが残っていた。|However, the spare PC we used for site updates is still here.
+seen03000:5732||立ち上げる。|I turn it on.
+seen03000:5733||久々にブログのチェックをしてみた。|It's been a while since I checked out the blog.
+seen03000:5735|Kotarou|「………」|"......"
+seen03000:5736||スパムコメントだらけだ…。|Spam reigns supreme in the comments section...
+seen03000:5737||前はこんなことなかったのに。|It wasn't like this before.
+seen03000:5739|Kotarou|「…ひょっとしてさ」|"You know..."
+seen03000:5741|Chihaya|「なんです？」|"Yes?"
+seen03000:5743|Kotarou|「会長がこういうの消してくれてたんだったり」|"Do you think Prez regularly deleted this stuff before?"
+seen03000:5745|Chihaya|「あー」|"Maybe."
+seen03000:5747|Kotarou|「いや、でもあの人がそんなことするタイプでもないか」|"Then again, she doesn't seem to be the type to do that."
+seen03000:5749|Chihaya|「そうですねえ」|"That's true."
+seen03000:5751|Chihaya|「今度訊いてみましょうか」|"We should ask her the next time we see her."
+seen03000:5753|Kotarou|「絶対言わないよ、本当だとしても」|"Even if she did, she'll never admit it."
+seen03000:5755|Chihaya|「でもそうだったら嬉しいじゃないですか」|"But it'd be nice to know for sure."
+seen03000:5757|Kotarou|「…そうね」|"...Yeah."
+seen03000:5758||くだらない部活だった。|It was a dumb club.
+seen03000:5759||けど、くだらないことって、本当に楽しかったのだ。|But as dumb as it was, it was a lot of fun.
+seen03000:5760||ブログや活動記録を見ながら、ちはやと二人、語り合った。|We talk as I go through the blog updates.
+seen03000:5761||お互いに知ってること。|The things we both know.
+seen03000:5762||俺だけが知ってたこと。|The things only I know.
+seen03000:5763||一つ一つ思い出す。|We go through each one of them.
+seen03000:5764||仲良しってわけではなかった。|We didn't always get along.
+seen03000:5765||対立もあったし、確執もあった。|We had conflicts and argued with each other.
+seen03000:5766||今思えば、それは組織の敵同士って言う牽制の仕合だったのかもしれない。|Now that I think about it, our little feuds made for the perfect check-and-balance for the club.
+seen03000:5767||…そんなにいい思い出では、なかったのかもしれない。|...I don't think we have sweet memories.
+seen03000:5768||ただ、どうして。|So why...
+seen03000:5769||こんなにちょっと前のことを話していることが、楽しいんだろう。|Why do I like talking about the things that happened a while ago?
+seen03000:5771|Kotarou|「なあ」|"Hey."
+seen03000:5773|Chihaya|「…なんです」|"...Yes?"
+seen03000:5774||過ぎたことばかりを美しくしてしまうのは、人の悪いくせだ。|Nostalgia is one of humanity's worst habits.
+seen03000:5776|Kotarou|「なんかさ」|"I've been thinking."
+seen03000:5778|Chihaya|「だから、なんです」|"Yes? Go on."
+seen03000:5779||けど、俺はそれを、この先へも持って行きたかった。|And yet that's the only thing pushing me forward.
+seen03000:5781|Kotarou|「…あ、ダメか」|"...No, that won't work."
+seen03000:5783|Kotarou|「会長、三年だから卒業だ」|"Prez is a senior, so she's graduating soon."
+seen03000:5785|Chihaya|「だーかーらー」|"What are you on about?"
+seen03000:5786||いずれすぐに終わってしまうこと。|Everything will come to an end.
+seen03000:5787||有限の穏やかな時間。|Pretty soon, by the looks of it.
+seen03000:5789|Kotarou|「来年も続けられたらなあってさ」|"You know, if this thing still exists by next year."
+seen03000:5790||俺はそれを日常と呼ぼう。|The thing that I call my routine.
+seen03000:5791||『今』なんて時間は今この瞬間だって過ぎていく。|The present lasts for as long as a moment.
+seen03000:5792||過ぎ去っていけば鍍金（めっき）を張られる、偽もんみたいなものだ。|When it becomes the past, it's immediately coated with a shiny layer of paint.
+seen03000:5794|Kotarou|「ああ、会長とか大学から呼びつけてさ」|"Oh, I guess we can always call Prez over from university."
+seen03000:5796|Kotarou|「また事件の調査とかすんの」|"Then we can go investigating incidents again."
+seen03000:5798|Kotarou|「静流とか、ルチアもいてさ」|"Sizuru and Lucia will be there."
+seen03000:5800|Kotarou|「吉野も混じってさ」|"We can even invite Yoshino."
+seen03000:5802|Kotarou|「そうだな、咲夜もいてもいい」|"You know what, we might as well throw Sakuya into the mix, too."
+seen03000:5804|Kotarou|「…多分、退屈しないよな」|"...Try getting bored with that crew around."
+seen03000:5805||でも、鍍金でも、はがさなきゃそれは輝くものなんだろう、と。|A layer of paint might not be natural, but it sure makes things look pretty.
+seen03000:5807|Chihaya|「…楽しそうですよね」|"...It does sound fun."
+seen03000:5808||違うんだ。|But then I realize.
+seen03000:5809||はっきり気づいた。|It's not quite right.
+seen03000:5810||…俺のために動くんだと思ってた。|...I thought I was acting for my own sake.
+seen03000:5812|Kotarou|（俺…こいつのために動いてる気がしてきた…）|(But really... I'm acting for hers...)
+seen03000:5813||目の前にいる、初めて日常を手にした少女に。|For this girl to whom this routine is so new and fresh.
+seen03000:5814||鍍金の張られる、輝く青春を。|For her brightly colored youth.
+seen03000:5815||昨日のことを思う。|I think back to what happened yesterday.
+seen03000:5816||死ぬかもしれない戦い。|I could've died in that fight.
+seen03000:5817||その先に、そんな未来は待ってるだろうか？|Will that happen again?
+seen03000:5818||わからない。|I don't know.
+seen03000:5819||マクロな世界で繰り広げられているものに対して、俺の存在はあまりにミクロな気がした。|Compared to the vast macro world, my existence is so micro that it might as well be insignificant.
+seen03000:5820||世界が滅ぶ？|Destroy the world?
+seen03000:5821||そんなもん、俺にどうこうできることじゃない。|That's not something I can do.
+seen03000:5822||ただ、俺は俺の世界を守りたいと思った。|What I want is to protect the world.
+seen03000:5823||もう壊れているなら、直したいと思った。|I want to fix this broken world.
+seen03000:5824||泣いている女の子の涙なら、拭ってやりたいんだよ。|I want to wipe the tears away from a girl who is crying.
+seen03000:5825||…それで命をかけられるんだ。俺も大概だ。|...That's what I'm staking my life for. It's the only thing I can do.
+seen03000:5826||恋に生きる少年は、野良猫並みに無謀なんだと知った。|Big words for a boy who's living only for love.
+seen03000:5828|Kotarou|（変えてやるさ、世界…）|(But I'll change this world...)
+seen03000:5830|Kotarou|（俺とちはやが、変わらないためにも…）|(I'll change it so Chihaya and I can stay the same...)
+seen03000:5832|Sakuya|「遅かったですね」|"You're late."
+seen03000:5834|Kotarou|「部活動が長引きましてね」|"Club went on for a while."
+seen03000:5836|Chihaya|「いや、ただ話してただけですけど」|"Though we were just talking the whole time."
+seen03000:5838|Sakuya|「そうですか」|"I see."
+seen03000:5840|Sakuya|「ところで、学校は何か変わった点はありましたか？」|"By the way, has anything changed at school?"
+seen03000:5842|Kotarou|「いや、何も」|"Not a thing."
+seen03000:5844|Sakuya|「…真面目に調査していたんですか」|"...Did you bother to investigate?"
+seen03000:5846|Kotarou|「それを言われると自信がないが」|"Investigate might be too strong a word."
+seen03000:5848|Chihaya|「調査？　してたんです？」|"Huh? Did you actually look around?"
+seen03000:5850|Sakuya|「…なるほど」|"...I see."
+seen03000:5852|Kotarou|「いやいや、元々夜が本命なんだってば。異世界の噂は深夜ってことになってたし」|"I mean, the rumors say that this otherworld thing only happens at night. Can't do much during the day."
+seen03000:5854|Sakuya|「まあ、逆に好都合といえば好都合でしょう」|"I suppose that is convenient for all of us."
+seen03000:5856|Kotarou|「へ、なんで」|"Uh, why's that?"
+seen03000:5858|Sakuya|「もうちょっと君を鍛えてあげようと思います」|"I have more time to train you now."
+seen03000:5860|Kotarou|「げっ」|"Ech."
+seen03000:5862|Sakuya|「手の次は脚ですね」|"We've trained your hands. Next is your feet."
+seen03000:5864|Man 1|「チョイサーーー！！」|"Chooo!"
+seen03000:5866|Man 2|「エイサーーーー！！」|"Wataaaaaaah!"
+seen03000:5867||男二人が庭にスタンバっていた。|Two men are standing by in the garden.
+seen03000:5869|Man 1|「フンッ！！」|"Hunh!"
+seen03000:5871|Man 2|「ハッ！！」|"Shaaa!"
+seen03000:5872||なにやら二本の竹ざおを二人で両端を掴み、向かい合って構える。|They are holding the ends of two bamboo poles while facing each other.
+seen03000:5874|Kotarou|「えーと…非常にリアクションに困るんだが、この方々は何」|"I'm not sure how to react to this... Uhh, what is this?"
+seen03000:5876|Sakuya|「私の友人のザンブラコ村田さんとウンパッパ加藤さんです」|"These are my friends London Bridge Murata and Went Up the Clock Katou."
+seen03000:5878|Kotarou|「もう名前で想像できるんだけど…」|"Okay, the names do help..."
+seen03000:5880|Chihaya|「何でしたっけ、バンブーダンス？」|"Is that the bamboo dance?"
+seen03000:5882|Sakuya|「こちらでフットワークの修行を」|"This is how you will work on your footwork today."
+seen03000:5884|Kotarou|「………」|"......"
+seen03000:5886|Sakuya|「は、何か？」|"Is there a problem?"
+seen03000:5888|Kotarou|「何かって言われても、これアホくさ過ぎないか」|"The problem is that it looks really dumb."
+seen03000:5890|Sakuya|「与太郎君に合わせて準備したつもりですが」|"But I made it just for you, Yotarou."
+seen03000:5892|Kotarou|「………」|"......"
+seen03000:5893||いや、前回のスピードを思い出せ。|No, remember last time.
+seen03000:5894||…こんなアホ臭いのでもきっと役に立つんだろう。|This might be stupid... but it's definitely going to come in handy.
+seen03000:5896|Kotarou|「………」|"......"
+seen03000:5897||だがちょっと、踏ん切りつけるのにワンテンポ必要だった。|I just need a second to process this...
+seen03000:5899|Kotarou|「いいだろう。やってやらあ…」|"Fine. Fine, I'll do it..."
+seen03000:5900||竹ざおを跨ぐ。|I approach the bamboo poles.
+seen03000:5902|Kotarou|「あ、よろしくお願いします」|"Uh, let's have a good one."
+seen03000:5905|Katou|「ハイッ！！」|"Yes!"
+seen03000:5907|Murata|「ハイッ！！」|"Yes!"
+seen03000:5909|Kotarou|「ひいっ！　なんかこの人たち気合入りすぎてないか！？」|"Geez, these guys are so in sync!"
+seen03000:5911|Sakuya|「バンブーダンスに命を掛けるお二人です。まさに今回の特訓にうってつけと言えるでしょう」|"These two have dedicated their entire lives to the bamboo dance, making them perfect for this training session."
+seen03000:5913|Kotarou|「あ、はい。そうですか」|"Oh. I see."
+seen03000:5915|Sakuya|「では、スタート」|"You may begin."
+seen03000:5917|Kotarou|「あ、はい？　えーと…」|"O-Okay? Uhhh..."
+seen03000:5921|Katou|「ルン・タッタッ！！」|"London Bridge is falling down!"
+seen03000:5923|Murata|「ルン・タッタッ！！」|"London Bridge is falling down!"
+seen03000:5925|Kotarou|「いて」|"Ow!"
+seen03000:5926||いきなり引っかかった。|The rope smacks into me.

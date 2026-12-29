@@ -1,0 +1,300 @@
+seen05000:6671||ホームセンターを何件か回って、一番大きい七輪を購入。|I go to a few hardware stores and purchase the biggest shichirin I can find.
+seen05000:6672||背中にしょって家路についた。|I head home, carrying it on my back.
+seen05000:6674|Kotarou|（明日か～）|(Tomorrow, eh?)
+seen05000:6675||楽しみだ。|This should be a treat.
+seen05000:6676||七輪は家の物置にでも隠しておこう。|I'll hide the shichirin in the shed back home.
+seen05000:6677||…静流、喜んでくれるといいなぁ。|...I sure hope Sizuru likes this.
+seen05000:6678||なんか、よくある新婚の話を思い出す。|This kind of reminds me of those things newlyweds do all the time.
+seen05000:6679||びっくりさせようと部屋を花束でいっぱいにする人間の気持ちは、きっとこうに違いない。|This has to be how it feels to be that guy who covers a room in bouquets to surprise their sweetheart.
+seen05000:6680||この先はどうなるかわからない。|I don't know what the future may hold.
+seen05000:6681||ただ、今できるなら、出来るだけの事をしたい。|But right now, I want to do as much as I can.
+seen05000:6682||たとえそれが、すごくささやかなものであったとしても。|Even if what I want to do isn't very much.
+seen05000:6683||街を歩いていく。|I walk the streets.
+seen05000:6684||バスを待つ人を横目に、家路を急いだ。|I hurry back home, walking past the people waiting for the bus.
+seen05000:6686|Kotarou|「…しかし結構重いな」|"...This thing is pretty heavy."
+seen05000:6687||背負っているバッグが肩に食い込む。|The bag's straps are digging into my shoulders.
+seen05000:6688||ちょっとジュースでも飲んで休憩しよう。|I'll grab a drink and take a break.
+seen05000:6689||近くの自販機を探す。|I look for a nearby vending machine.
+seen05000:6690||道路を挟んだ向こう側に自販機を発見した。|I spot one on the other side of the street.
+seen05000:6692|Kotarou|「うわ、逆側…」|"Crap, on the other side?"
+seen05000:6693||いいか、渡っちゃおう…。|Oh well. Gotta cross, then...
+seen05000:6694||車の流れが途切れるのを待つ。|I wait until there's a break in traffic.
+seen05000:6695||バスが目の前を横切る。|The bus cuts in front of me.
+seen05000:6696||これ行ったらいけるか…。|I should be good to cross now...
+seen05000:6699|Kotarou|「！？」|"...?!"
+seen05000:6700||目に入るもの。|Something catches my eye.
+seen05000:6701||見知った顔。|A familiar face.
+seen05000:6702||後部座席に座り、俯いていた人物。|A person with their head hanging, sitting near the back.
+seen05000:6704|Kotarou|「…小鳥！？」|"...Kotori?!"
+seen05000:6705||バスはそのまま過ぎて行く。|The bus passes.
+seen05000:6707|Kotarou|「くそっ！」|"Dammit!"
+seen05000:6708||この先に信号はない。どんどん離されていく。|There's no traffic light ahead. It's going to get further away.
+seen05000:6709||ウインカーが点滅。曲がっていく。|It puts on its blinker and makes a turn.
+seen05000:6711|Kotarou|「バス停は…！？」|"Where's the next bus stop...?!"
+seen05000:6712||今通り過ぎたばっかりだ。しばらくは止まることもない。|It just passed through here, so it probably won't be stopping again for a while.
+seen05000:6714|Kotarou|「くそぉっ」|"Dammit!"
+seen05000:6715||とにかく走るしか…！|Whatever. Just gotta book it...!
+seen05000:6716||タクシーなんて気の利いたもん、そうざらにはこんなところ走ってるわけないし…！|It'd be convenient to get a taxi, but they hardly ever run through these parts...!
+seen05000:6718|Kotarou|「見失った…」|"Lost sight of it..."
+seen05000:6719||バス停を確認する。|I spot the bus stop.
+seen05000:6720||…住宅街を抜けていくルートだ。最後は山の方へ向かっていき、直前が終点になる。|That route goes through the residential area. The last leg goes towards the mountains, stopping just before it reaches them.
+seen05000:6721||少なくとも、小鳥の自宅へ向かうようなルートじゃない。|At the very least, it's not a route to Kotori's house.
+seen05000:6722||どちらかと言うと…。|If I had to say, it's probably...
+seen05000:6724|Kotarou|（森…？）|(The forest...?)
+seen05000:6725||いつもの秘密基地。|Our usual hidden base.
+seen05000:6726||あそこだったら西九条さんにも伝えたし、探してみつからないなんてことは…。|I told Ms. Nishikujou about that place as well, so I can't imagine she didn't find it...
+seen05000:6727||どっちにしろ、森に行くのは危険なはずだ。|Either way, going to the forest would be dangerous.
+seen05000:6729|Kotarou|「せっかくの手がかりなんだ…」|"I finally got a clue..."
+seen05000:6730||何とかして見つけないと…！|I need to find her...!
+seen05000:6731||小鳥の服装はいつもの私服だった。|Kotari was dressed in her usual outfit.
+seen05000:6733|Kotarou|「すみません、ピンク色の服きて、髪の長い…高校生くらいの女の子って見ませんでしたか！？」|"Excuse me, did you see a girl in pink clothes, long hair, about high school age?!"
+seen05000:6735|Townsperson|「さあ…見てないねえ…」|"Hmm, nope. I haven't..."
+seen05000:6737|Kotarou|「すみません、ありがとうございます」|"Sorry. Thank you."
+seen05000:6738||聞き込みをしながら走る。|I run around asking for info.
+seen05000:6739||バスの停留所付近では特に念入りに聞いた。|I focus especially near the bus stops.
+seen05000:6740||途中で降りていたら、その先は全て無駄足になる…。|If she got off halfway, then everything beyond that would be a waste of time...
+seen05000:6741||夕方の住宅街は人も多い。|There are a lot of people in the residential area this evening.
+seen05000:6742||…けど、目撃情報は一切得られなかった。|But I'm not able to find a single witness.
+seen05000:6743||もうじき終点だ。|The last stop is coming up.
+seen05000:6745|Kotarou|（バスは折り返してくるはず…）|(The bus should be turning back...)
+seen05000:6746||そうだ。|That's it.
+seen05000:6747||運転手に確認すれば一発じゃないか。|All I have to do is ask the driver.
+seen05000:6748||対向車線に移動する。|I move to the opposite side of the street.
+seen05000:6749||と、先の停留所に止まっているバスを見つけた。|Then, I spot the bus parked at the stop ahead.
+seen05000:6751|Kotarou|「すみませええーーーんっ！！」|"Excuse meeeee!!"
+seen05000:6752||両手を振りながら走る。|I run with both hands waving.
+seen05000:6753||…バスは停まっていてくれた。|...The bus remains stopped for me.
+seen05000:6755|Kotarou|「すみません、ピンク色の服の、髪の長い高校生、どこで降りました！？」|"Excuse me, that long-haired high school student in pink clothes? Where did she get off?!"
+seen05000:6757|Driver|「はい？　あー…終点で降りたと思うよ」|"Huh? Oh, I think she got off at the last stop."
+seen05000:6759|Driver|「こんな時間にだから、どこに行くのかと思ったけど」|"I wondered where she was off to considering how late it was, though."
+seen05000:6761|Kotarou|「………」|"......"
+seen05000:6762||間違いない。|There's no doubt about it.
+seen05000:6763||小鳥は森へ向かったのだ。|Kotori is heading to the forest.
+seen05000:6764||秘密基地までならＧＰＳが効く。|My GPS can lead me to the secret base.
+seen05000:6765||何度も来た道だ。マッピーにも登録されているし、迷うことはない。|I've traveled this path plenty of times. I've got it logged in Mappie too, so I won't be getting lost.
+seen05000:6766||…夕闇の木々がざわめきを立てる。|...The dusky trees rustle in the wind.
+seen05000:6767||いつも何気なく通っていた道とは思えない。|It's hard to believe it's the same path I used to walk.
+seen05000:6768||こんな浅いところででも、幹の向こうから何かが襲い掛かってくるんじゃないかと不安になる。|Even here in the outskirts of the forest, I'm already afraid of something leaping out at me from behind a tree trunk.
+seen05000:6769||森は、危険だ。|The forest is dangerous.
+seen05000:6770||そう言われ続けてる。|I've been told that repeatedly.
+seen05000:6771||けど、そんな危険な森に小鳥が入っているとしたら…。|But if Kotori went into this dangerous forest, then...
+seen05000:6773|Kotarou|「小鳥ーーーーッ！」|"Kotoriiiii!!"
+seen05000:6774||声を振り絞って呼びかける。|I yell her name at the top of my lungs.
+seen05000:6775||…それに答えるものは何もない。|...But I get no answer.
+seen05000:6776||走りながら、幾度となく繰り返した。|I repeat myself over and over, running all the while.
+seen05000:6778|Kotarou|「小鳥、俺だ！　いるなら返事をしてくれーーーッ！」|"Kotori, it's me! If you're here, answer meeee!!"
+seen05000:6779||かえって来るのは、葉擦れの虚しい音だけだった。|The only thing I hear is the empty sound of the rustling leaves.
+seen05000:6781|Kotarou|「……とにかく、静流に連絡を取ろう」|"...I should contact Sizuru in the meantime."
+seen05000:6782||近づくなとは言われているけど、事態が事態だ。|She told me not to come near here, but the situation is what it is.
+seen05000:6783||…手伝ってくれるなら、それがありがたい。|...I'd appreciate if she would help me.
+seen05000:6785|Sizuru|『小鳥が…？』|"Kotori...?"
+seen05000:6787|Kotarou|「間違いなく小鳥だった。森にいるみたいなんだ」|"I'm positive it was Kotori. She seems to be in the forest."
+seen05000:6789|Sizuru|『森は今本当に危ない』|"The forest is not safe at all right now."
+seen05000:6791|Sizuru|『コタローはどこにいるんだ』|"Where are you, Kotarou?"
+seen05000:6793|Kotarou|「今森に入ったところだけど」|"Well, I just got into the forest."
+seen05000:6795|Sizuru|『今すぐ出るんだ』|"Get out of there now."
+seen05000:6797|Kotarou|「…っても、小鳥がいるんだよ…」|"...I want to, but Kotori's here."
+seen05000:6799|Kotarou|「俺なんかよりよっぽど危ないんじゃないか！？」|"She's in way more danger than I am, isn't she?!"
+seen05000:6801|Sizuru|『まず落ち着くこと…。二次遭難が一番まずい』|"You need to calm down. You getting killed trying to save her helps no one."
+seen05000:6803|Sizuru|『ことりは心配だけど、だからと言ってコタローを危険な目に遭わすのは…』|"I know you're worried about Kotori, but that doesn't mean you need to jump into danger because of it..."
+seen05000:6805|Kotarou|「…いや、入ったばっかりったけど、実際はもう結構進んじゃってるんだ」|"...No, you see, I just got here, but I'm actually already pretty far in."
+seen05000:6807|Sizuru|『………』|"......"
+seen05000:6809|Sizuru|『じゃあ、奥に行くのは止めて…その場で待っていて欲しい』|"Then stop moving further in and wait right where you are."
+seen05000:6811|Sizuru|『じーの携帯に発信すれば、位置情報はこっちで把握できる』|"If you call Grandpa's phone, I can get your location."
+seen05000:6813|Kotarou|「江坂さんの？」|"Call Mr. Esaka?"
+seen05000:6814||そう言えば前に番号は聞いていた。|I almost forgot he told me his number previously.
+seen05000:6816|Kotarou|「…分かった」|"...Okay."
+seen05000:6818|Sizuru|『…とにかく、無理は絶対にしないで欲しい』|"...Just don't do anything reckless in the meantime."
+seen05000:6820|Sizuru|『もし近くに魔物がいたら、その周辺には魔物使いがいる』|"If there are any familiars around, there will be summoners nearby."
+seen05000:6822|Sizuru|『一匹なら大丈夫なんて考えは絶対に止めて欲しい』|"Don't assume you're safe if there's only one, either."
+seen05000:6824|Kotarou|「…わかった」|"...Okay, I won't."
+seen05000:6825||電話を切る。|I hang up the phone.
+seen05000:6826||…さて。|Now then...
+seen05000:6828|Kotarou|（…危険だってのくらい、分かってる）|(...I'm well aware this place is dangerous.)
+seen05000:6829||そんな中に小鳥がいるんだ。|But Kotori is somewhere in here.
+seen05000:6830||見捨てるわけには行かない。|I can't just abandon her.
+seen05000:6831||だって…何かあってからじゃ、全て遅いんだ。|I mean... if anything happens, it'll be too late.
+seen05000:6832||静流は動いてくれているかもしれないが、組織としてのガーディアンは小鳥の捜索はしてくれない。|Sizuru might be trying to help, but Guardian as an organization isn't going to search for Kotori.
+seen05000:6833||俺が行くしかないんだ。|I have no choice but to act myself.
+seen05000:6834||俺は…。|I'll...
+seen05000:6835||強化を使って少しでも奥へ行く|Power myself up first
+seen05000:6836||今のままで奥へ行く|Go further in right away
+seen05000:6837||…魔物が出るんだ。|...There will be familiars.
+seen05000:6838||出来るだけ使わないようにしないといけないが…。|I need to hold back on using this power as much as possible, but...
+seen05000:6840|Kotarou|（…今のままじゃ、集団には絶対対抗できない）|(...If I go in as-is, I won't be able to fight back at all against a pack of them.)
+seen05000:6841||ほんの少しだけ、強化を使う。|I'll power myself up just a little bit.
+seen05000:6842||ほんの少しだけ…。|Just a bit...
+seen05000:6843||心の中でアクセルを踏む。|I hit the gas in my mind.
+seen05000:6844||今回は、全身を。|This time, I'll do my whole body.
+seen05000:6845||血管を通じて、熱い粒子が駆け巡っていく。|Hot particles course through my veins. 
+seen05000:6846||見えないけど、知覚する。|I can't see it, but I can sense it.
+seen05000:6847||俺の中に走っているものは、あのオーロラだ。|The thing running inside of me is Aurora.
+seen05000:6848||…命そのもののように思う。|...It's pretty much my life force itself.
+seen05000:6849||強化は、俺の生命そのものに干渉して、構成素材を強靭なものへ変貌させているんじゃないだろうか。|I suppose powering myself up interferes with my life force by morphing my material composition into something tougher.
+seen05000:6851|Kotarou|「………」|"......"
+seen05000:6852||強化が終わる。|The power-up is complete.
+seen05000:6853||変貌…。|Morphing...
+seen05000:6854||このまま続けて行くと、俺はどうなってしまうんだろう？|If I keep doing this, I wonder what will happen to me?
+seen05000:6855||腕を指でなぞり、確かめる。|I trail my fingers over my arm to check.
+seen05000:6856||…変質した箇所が大きくなったように感じる。|...The altered spots feel bigger.
+seen05000:6857||それに、言い知れぬ恐怖を覚えた。|Also, I feel an indescribable dread.
+seen05000:6858||…強化はなしだ。|...I won't power myself up.
+seen05000:6859||いくら危険だからって、俺自身がそのままどうにかなってしまったら、何にもならない。|No matter how dangerous it may be, if my body ends up going haywire, I'm not gonna get anywhere.
+seen05000:6860||…とにかく、行こう。|...Anyway, let's go.
+seen05000:6861||１分間、全力で奥へ突き進んで、そこで江坂さんの番号に連絡を取ることにしよう。|I'll take a minute to dash into the forest, and then I'll get in contact with Mr. Esaka.
+seen05000:6863|Kotarou|「…ふぅッ！」|"...Hmph!"
+seen05000:6864||一息、矢のように駆け出した。|And just like that, I dart off.
+seen05000:6865||周囲に変化はない。|No changes around me.
+seen05000:6866||音は、木々のざわめきだけ。|Just the sound of leaves rustling in the wind.
+seen05000:6868|Kotarou|「…念のため持ち歩いてて良かったな」|"...I'm glad I kept this around just in case."
+seen05000:6869||ペンライトを取り出す。数時間はこれで明かりが確保できる。|I pull out a penlight. This'll secure me some light for a few hours.
+seen05000:6870||さて、江坂さんに連絡を…。|Now, to call Mr. Esaka...
+seen05000:6872|Kotarou|「………」|"......"
+seen05000:6873||コール音。|I get a dial tone.
+seen05000:6875|Voice|『おかけになった番号への通話は、現在お取り扱いしておりません。番号をお確かめになって…』|"The number you have dialed is not in service. Please check the number and try..."
+seen05000:6876||え…？|Huh...?
+seen05000:6877||番号、間違ったか？|Did I dial the wrong number?
+seen05000:6878||通話したまま、メモを取り出し、表示されている番号と照らし合わせる。|Without hanging up, I check the note I wrote and compare it to the number on the screen.
+seen05000:6880|Kotarou|（間違ってないけど…）|(No, I didn't...)
+seen05000:6881||不意に、不通のメッセージが途切れる。|The out-of-service message suddenly cuts off.
+seen05000:6882||…何かにアクセスしているように、断続的に何かが千切れるような音がする。|...I hear an intermittent sound, as if something's being accessed.
+seen05000:6883||そして、電話は切れた。|Then, the call drops.
+seen05000:6884||そういう仕掛けなのか？|Is that how this line is set up?
+seen05000:6886|Kotarou|「これでいいんかな…」|"I guess that's it, then..."
+seen05000:6887||後はおとなしく待つか…。|All I can do now is sit and wait.
+seen05000:6889|Kotarou|「…っと」|"Oh, whoops..."
+seen05000:6890||そう言えば、七輪背負ったまんまだった。|I nearly forgot I was carrying this shichirin the whole time.
+seen05000:6892|Kotarou|（重いと思ってたけど…）|(I thought it would be heavy, but...)
+seen05000:6893||この程度じゃ問題にならないくらいには、今の俺の力は強くなってたってことか。|It must mean that I've gotten so strong that this bit of weight feels like nothing now.
+seen05000:6895|Kotarou|「…ひとまず下ろすか」|"I should set it down for now..."
+seen05000:6896||肩にかかっているバッグのストラップに手をやる。|I put my hand on the bag strap around my shoulder.
+seen05000:6898|Kotarou|「………」|"......"
+seen05000:6900|Kotarou|「！？」|"...?!"
+seen05000:6901||顔の横を突風が抜けていく。|A gust of wind whips past my side.
+seen05000:6902||同時に、左肩に猛烈な痛みと熱さが走る。|At the same time, a fierce pain and heat run through my left shoulder.
+seen05000:6904|Kotarou|「な…！？」|"Wha...?!"
+seen05000:6905||息を飲む。|I gasp.
+seen05000:6906||肩口に手をやると、赤い血がべっとりと…。|I put my hand on my collar and find thick red blood...
+seen05000:6908|Kotarou|（魔物！？）|(A familiar?!)
+seen05000:6909||バササササ、と俺の周囲、円を描くように何かが…。|I hear something flapping in a circle around me...
+seen05000:6911|Kotarou|「飛んでる…！？」|"It's flying...?!"
+seen05000:6912||木の幹を背に、音を耳で追う。|I put my back to a tree trunk and follow the sound with my ears.
+seen05000:6913||木々の合間を、時に枝をへし折りながら、何かが飛び回っている。|Something is flying around, darting between trees and occasionally snapping branches in its path.
+seen05000:6914||…速い。|...It's fast.
+seen05000:6915||今と同じように襲いかかってきたら…。|If it attacks me again like it did just now...
+seen05000:6917|Kotarou|（かわせるか…！？）|(Could I even dodge it...?!)
+seen05000:6918||待っているのはまずい。|Waiting is asking for trouble.
+seen05000:6919||俺は飛び出す。|I sprint.
+seen05000:6920||瞬間、背中に迫るものがあった。|At that moment, it descends upon my back.
+seen05000:6922|Kotarou|「……！」|"...!"
+seen05000:6923||身体が反応しきれない…！|My body won't react in time...!
+seen05000:6924||振り向きざまに…。|Just as I turn around...
+seen05000:6925||…俺の眉間を何かが貫いた、らしい。|Something pierces me between the eyes... I think.
+seen05000:6926||意識が途切れるのは一瞬だった。|It takes a second for me to lose consciousness.
+seen05000:6927||…ああ。|Aah...
+seen05000:6928||七輪、大丈夫かな。|I wonder... if the shichirin is okay.
+seen05000:6929||最後の思考は、そんなくだらないものだった。|That's the last thought that goes through my head. My last stupid thought.
+seen05000:6930||≪ＧＡＭＥ ＯＶＥＲ≫ 選択肢の直前に戻ります…|<GAME OVER> Go back to the last option
+seen05000:6932||後ろに気配を感じる。|I feel something behind me.
+seen05000:6933||…追ってきている。|...It's chasing me.
+seen05000:6934||確実に迫ってくる。|It's chasing me for sure.
+seen05000:6936|Kotarou|「くそっ…」|"Dammit..."
+seen05000:6937||…何とかするしかない…！|...I'm gonna have to deal with it!
+seen05000:6938||オーロラの刃を…！|Gotta make a blade of Aurora...!
+seen05000:6939||波状のオーロラが、三本の刀身を成す。|The wavelike Aurora forms into three blades.
+seen05000:6940||得物があれば、少しは…！|If I have a weapon, then at least...!
+seen05000:6942|Kotarou|「！？」|"...?!"
+seen05000:6943||振り向きざま、右手で迫るものから身を庇う。|As soon as I turn around, I defend myself from my pursuer with my right hand.
+seen05000:6945|Kotarou|「…くっ」|"...Grk."
+seen05000:6946||弾き返した。|I repelled it.
+seen05000:6947||…一瞬で確かなことは分からなかったけど、何か、鳥のような…。|...It went by too fast for me to be certain, but it's some sort of bird...
+seen05000:6949|Kotarou|「…やべえぞ…」|"This sucks..."
+seen05000:6950||こんな中を尋常じゃない速度で飛び回ってくる。|That thing is flying around here at extraordinary speeds.
+seen05000:6951||犬なんかと違って、動きの予測も出来ない。|Unlike the dogs, I can't predict its movements.
+seen05000:6952||俺の脳みそを抉り取るくらいの力は軽く持っているだろう。|It easily has enough power to gouge my brains right out of my skull.
+seen05000:6953||油断したら、一瞬であの世逝きだ…。|If I let down my guard, it's an instant trip to the afterlife...
+seen05000:6955|Kotarou|（…くそ）|(...Damn.)
+seen05000:6956||何でさっきまで普通の人生噛み締めてたのに、こんなことになってんだ。|How did I go from enjoying a normal life a second ago to this mess?
+seen05000:6958|Kotarou|「！？」|"...?!"
+seen05000:6959||頬をかすめる。|It grazes my cheek.
+seen05000:6961|Kotarou|（…やっぱりクリティカル狙いかよ…！）|(...It's aiming for a critical hit!)
+seen05000:6962||どんだけ強化してるったって、頭をやられて生きているとは思えない。|No matter how much I power myself up, I don't think I'll survive getting my head knocked off.
+seen05000:6963||一撃も貰えない。|I can't find a single opportunity to counterattack.
+seen05000:6964||相手の何かは、品定めするように俺の周囲を飛び回っている。|Whatever is chasing me is flying around me to size me up.
+seen05000:6965||風に木々が揺れれば、その中に混じり、反響する。耳じゃとても追う事は出来ない。|When the trees sway in the wind, it blends in with the echoes, making it really hard for my ears to follow.
+seen05000:6966||何とかして目で追おうとするが…。|I try to track it with my eyes, but...
+seen05000:6968|Kotarou|（木が揺れてるだけじゃ判断つかねえ…！）|(I can't tell it apart from the trees swaying...!)
+seen05000:6969||ダメだ、ここじゃ視界が悪過ぎる。|No good. My vision is just too poor here.
+seen05000:6970||もう少し開けたところに移動しないと…。|I need to get to someplace a little more open...
+seen05000:6971||…次はいつ来る？|...When will it strike next?
+seen05000:6972||攻撃の直後に一気に移動するか…。|I'll make a break for it right afterwards...
+seen05000:6975|Kotarou|「！！」|"...!!"
+seen05000:6976||身を屈めて避ける。|I bend over and avoid its attack.
+seen05000:6977||今だ。|Now.
+seen05000:6978||身を翻して、飛び出す。|I turn around and sprint.
+seen05000:6980|Kotarou|（どこでもいい、広いとこ…！）|(Anywhere is fine. Just somewhere with space...!)
+seen05000:6981||影が目の前を横切った。|A silhouette cuts in front of me.
+seen05000:6983|Kotarou|「…追いつかれた！」|"...It's caught up to me!"
+seen05000:6985|Kotarou|「…！？」|"...?!"
+seen05000:6986||足に木の根がからまって…！？|My foot's caught on a tree root...?!
+seen05000:6988|Kotarou|「ぐあっ！？」|"Gahh?!"
+seen05000:6989||俺の足は根を引きちぎり、そのまま体が前のめりに転がっていく。|My foot tears through the root, sending me tumbling.
+seen05000:6990||しまった…！|Dammit...!
+seen05000:6991||転がりながら左手をつき、そのまま飛び起きる。|I place my left hand on the ground as I fall and spring to my feet.
+seen05000:6992||反射的に、後ろへ右手を振るう。|I reflexively swing my right hand behind me.
+seen05000:6994|Kotarou|「…！！」|"...!!"
+seen05000:6995||手応え。|I feel something.
+seen05000:6996||見れば、カラスほどの…よく分からない、見たこともない…鳥のようなものが転がっていた。|I see what seems to be a crow... or something? I don't know. It's something I've never seen before. Whatever the bird-like thing is, it's there lying on the ground.
+seen05000:6997||やがてそれは砂のように崩れていく。|Eventually, it starts to crumble like sand.
+seen05000:6999|Kotarou|「…やった…？」|"...Did I do it?"
+seen05000:7000||偶然だった。|It was a fluke.
+seen05000:7001||本当に、ごくたまたま…振るった腕が、これを捉えただけだ。|Really, a stroke of super dumb luck. I just swung my arm and got a hit.
+seen05000:7002||…殺されていても、おかしくなかった。|...I definitely could've been killed.
+seen05000:7004|Kotarou|「………」|"......"
+seen05000:7005||喜ぶ気にも、安心する気にもなれない。|I can't be happy or relieved. 
+seen05000:7006||俺は今、間違いなく命の危機に晒されている。|I'm being exposed to mortal danger right now.
+seen05000:7007||ここにいるのはまずい。|I can't stay here.
+seen05000:7008||日も落ちる。夜になれば、さらに視界は悪くなる…。|The sun is setting. Once night falls, it's going to be even harder to see...
+seen05000:7010|Kotarou|（小鳥は…）|(Kotori...)
+seen05000:7011||これはもう、きっと…。|This is probably as far as I can go...
+seen05000:7013|Kotarou|（俺にはどうにもならない…）|(I'm not gonna be able to do anything here...)
+seen05000:7014||まず第一に自分の身を考えるべきだった。|I need to think about my own safety first and foremost.
+seen05000:7015||だから俺は。|That's why I'm...
+seen05000:7017|Kotarou|（俺は…）|(I'm...)
+seen05000:7019|Kotarou|（俺は、ヒーローじゃないんだ…）|(I'm not a hero...)
+seen05000:7020||…脇役なりの行動をするべきだったんだ。|...I should be acting like a supporting character.
+seen05000:7021||警戒しながら、マッピーを頼りに街の方向へ歩く。|I use Mappie and walk towards town, being careful all the while.
+seen05000:7023|Kotarou|「………」|"......"
+seen05000:7024||そろそろ、誰か助けにきてくれないだろうか。|Someone must be coming to help me by now.
+seen05000:7025||江坂さんたちには、俺の位置が分かってるはずだ。|Mr. Esaka and the others should have my location.
+seen05000:7026||携帯は心強い。|My cell phone brings me a sense of reassurance.
+seen05000:7027||…これだけはとにかく守っておけば…。|...I need to make sure I keep this safe, at least.
+seen05000:7028||しばらく歩を進めると、なにか…なんとも形容しがたい臭いが鼻をつく。|I trek on for a bit until something hits my nostrils; a smell I can't quite place.
+seen05000:7030|Kotarou|「なんだ…？」|"What...?"
+seen05000:7031||酸のような、鼻の奥を直接突き刺す感覚だが、どこか甘ったるいような…奇妙な刺激臭だった。|It's a bizarre odor... It gives me a sharp sensation like acid of some kind, but it's somewhat sweet at the same time.
+seen05000:7032||俺の向かっている先が街の方のはずだ。|I should be heading toward town right now.
+seen05000:7033||その方向へ進めば進むほど、臭いが強烈になってくる。|The further I head in that direction, the more intense the smell becomes.
+seen05000:7035|Kotarou|（どうなってんだよ…）|(What is going on here...?)
+seen05000:7036||臭いの正体がわからない以上、このまま進むのも危険な気がする。|I think that going any further is dangerous, so long as this odor remains a mystery.
+seen05000:7037||けれど、向かう先が間違いなく街の方向だった。|But the direction I'm heading is toward town, without a doubt.
+seen05000:7038||引き返すわけには行かない。|I can't afford to turn back now.
+seen05000:7039||迂回するように、進行方向を右側へずらす。|I shift myself to the right side of the path as a detour.
+seen05000:7040||ＧＰＳのコンパスは、こういうときにも役に立った。|These are the times when a GPS's compass comes in handy.
+seen05000:7041||それでも、進めば進むほど…。|Even so, the more I proceed forward...
+seen05000:7043|Kotarou|（耐えられん臭気になってきた…）|(The stench is getting unbearable now...)
+seen05000:7044||地面の感覚が変わる。|The ground feels different.
+seen05000:7045||泥のような、粘ついた土。|It's sticky like mud.
+seen05000:7046||靴の端が糸を引いているのが見えた。|I can see trails of residue hanging from the tips of my shoes.
+seen05000:7047||地面が噛み掛けのガムのような状態だ。|The ground feels like it's made out of half-chewed gum.
+seen05000:7048||…こちら側の道を選んだことを後悔する。|...I regret ever picking this side of the road.
+seen05000:7049||前に進んでいくことは、冷静な判断ではなかったのかもしれない。|Maybe choosing to move forward wasn't the most rational decision.
+seen05000:7050||そして、その光景を目にする。|Then, I lay eyes on a sight in front of me.
+seen05000:7052|Kotarou|「………」|"......"
+seen05000:7054|Kotarou|「なんだ、これ…」|"What is this?"
+seen05000:7055||異世界の光景だった。|It's otherworldly.
+seen05000:7056||極彩色の青と赤、泡の白が入り混じる流れ。|A host of vibrant reds, rich blues, and foamy whites are intermingling.
+seen05000:7057||時折、ぼこりと大きな泡が音を立てていた。|Interspersed throughout is a loud bubbling sound.
+seen05000:7058||白と青と赤が、渦のようにうねりながら、ゆったりと蠢く。|The red, white, and blue all wriggle and swell like a cyclone.
+seen05000:7059||それが森の地面を川のように…。|It's turning the forest floor into a river...
+seen05000:7060||いや、川と言う表現では、全く足りない。|No, a "river" doesn't aptly describe it at all.
+seen05000:7061||一帯が悪意の塊のような色の、虹色湖と化していた。|The whole area is a bubbling, malicious mass, a twisted rainbow-colored lake of ill intent.

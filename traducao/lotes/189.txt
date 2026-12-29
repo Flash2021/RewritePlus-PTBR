@@ -1,0 +1,300 @@
+seen03001:4244|Chihaya|「う…うぅ…」|"Ugh..."
+seen03001:4246|Kotarou|「や、めろよ…てめえ…！！」|"Stop that, you bastard...!"
+seen03001:4248|Akane|「残念ね。これでおしまい」|"Too bad. This is the end."
+seen03001:4249||キリマンジャロが身を翻し、翼をはためかせる。|Kilimanjaro turns around and spreads its wings.
+seen03001:4250||その翼の先が白く光ると。|They begin glowing white.
+seen03001:4252|Kotarou|「………！！」|"...!"
+seen03001:4253||^|A flash.
+seen03001:4254||一閃。 / それは確実にちはやを捉えていた。|Chihaya was definitely caught in it.
+seen03001:4255||舞い上がる煙が視界を遮る。|My vision is obstructed by smoke.
+seen03001:4256||…どうなった？|...What happened?
+seen03001:4257||思考回路が加速する。|My thoughts are racing.
+seen03001:4258||俺は、ちはやを守りきれなかったのか…？|Have I failed to protect her...?
+seen03001:4260|Sakuya|「――ジャストタイミングでしたね」|"I was just in time."
+seen03001:4261||ちはやの前に、壁が。|A wall stands in front of Chihaya.
+seen03001:4262||…守る、壁が。|...A wall that protected her.
+seen03001:4264|Chihaya|「さ、咲夜…」|"S-Sakuya..."
+seen03001:4266|Sakuya|「余裕を持って、がモットーでしたが…申し訳ありません」|"Taking things slowly has always been my motto... but I apologize for the inconvenience it has caused you."
+seen03001:4267||微笑を浮かべ、いつもの口調で。|Sakuya smiles while talking with his usual snark.
+seen03001:4268||…その、ちはやを常に守り続けてきた壁は語る。|...He is the wall that has always protected Chihaya.
+seen03001:4270|Kotarou|「どうやって…？」|"How...?"
+seen03001:4272|Pani|「空間転移ですわ…」|"He teleported..."
+seen03001:4274|Kotarou|「お前が？」|"Did you help him?"
+seen03001:4276|Pani|「私にそんな力は無いですわ。ただ、彼が飛ぶときに一緒に乗ってきただけですの…」|"I don't have that ability. I was transported here after trying to stop him..."
+seen03001:4278|Chihaya|「咲夜…今の、背中…」|"Sakuya... Your back..."
+seen03001:4280|Sakuya|「ええ、ちょっと大幅に打撃を受けました」|"Yes, it has taken quite a bit of damage."
+seen03001:4281||光条の直撃を受けた背は、痛々しく焼け焦げていた。|The ray has left an awful burn on his back.
+seen03001:4282||そこにうっすらと見える、異質な皮膚。|The skin on his back has a strange texture to it now.
+seen03001:4283||…俺の背中にある、異常な皮膚に酷似していた。|...I recognize it because it looks similar to my own.
+seen03001:4285|Sakuya|「ですが、実を言うともう痛くもないんです」|"Honestly, it doesn't really hurt."
+seen03001:4287|Sakuya|「どうも、すでに痛覚も無くなっているようで」|"But it also seems that I have lost my sense of pain."
+seen03001:4289|Chihaya|「ど、どういうことです！？」|"H-How is that possible?!"
+seen03001:4291|Sakuya|「有体に言いまして…」|"To put it simply..."
+seen03001:4293|Sakuya|「もう、限界のようです」|"I am at my limit."
+seen03001:4295|Chihaya|「………」|"......"
+seen03001:4297|Pani|「…あんな身体で、空間転移なんて無茶までしてきたんですもの…」|"Teleporting in his condition was a reckless thing to do..."
+seen03001:4299|Gil|「馬鹿…みんな馬鹿だ…」|"Idiots... You're all idiots..."
+seen03001:4301|Sakuya|「ちはやさん、私はあなたに謝らなければいけないようです」|"I must apologize to you, Lady Chihaya."
+seen03001:4303|Sakuya|「私は、贖罪として…かつて守れなかったものの代わりとして、ちはやさんを見ていたようです」|"I only protected you as a substitute... To atone for my sins of not being able to protect the one under my charge."
+seen03001:4305|Chihaya|「そ、そんなの…」|"But that's..."
+seen03001:4307|Chihaya|「咲夜がずっといてくれたのに、そんな理由は関係ありません…」|"That doesn't change the fact that you were always by my side..."
+seen03001:4309|Sakuya|「…そうですか」|"...I see."
+seen03001:4311|Chihaya|「そんなことを謝るよりも、咲夜の身体が…！！」|"Never mind apologies... Your body...!"
+seen03001:4313|Sakuya|「ちょっとそれは、出来そうもありません」|"There's nothing I can do about it now."
+seen03001:4315|Sakuya|「もしよろしければ、わがままを三つほど聞いていただきたいのですが」|"But I would like to make three requests of you, if that is all right."
+seen03001:4317|Chihaya|「………」|"......"
+seen03001:4319|Sakuya|「これまで、色んなわがままで私を困らせてきた、報酬と言うことでどうか一つ」|"First, I've acted annoyed by the selfish things you've done and made me put up with in the past..."
+seen03001:4321|Chihaya|「そんなの…」|"Sakuya..."
+seen03001:4323|Sakuya|「一つ」|"So I ask for one thing."
+seen03001:4325|Sakuya|「…こんな私を許していただきたいのです」|"...Your forgiveness."
+seen03001:4327|Sakuya|「二つ」|"Second."
+seen03001:4329|Sakuya|「多分初めてになりますが…ちはやさんの命令に背かせてください」|"This is probably the first time this has happened... but allow me to disobey your orders."
+seen03001:4331|Sakuya|「三つ」|"Third."
+seen03001:4333|Sakuya|「…私は、元よりただの塵と消えるはずでした」|"...I was supposed to fade into dust from the beginning."
+seen03001:4335|Sakuya|「塵は塵に」|"Dust and ashes."
+seen03001:4337|Sakuya|「…そんな塵のことを、悲しまないでください」|"...I ask you not to mourn for mere dust."
+seen03001:4339|Chihaya|「………」|"......"
+seen03001:4341|Sakuya|「いかがでしょうか」|"Is that all right with you?"
+seen03001:4343|Chihaya|「頷くわけ…ないじゃないですか…」|"I can't... agree to that..."
+seen03001:4345|Chihaya|「わからないとでも思うんですか！？　咲夜、死のうとしてるんじゃないですか！！」|"Do you think I don't get it?! You're going to die!"
+seen03001:4347|Chihaya|「嫌です！　そんなの嫌です！！」|"I don't want that! I don't want you to die!"
+seen03001:4349|Chihaya|「咲夜なら、いつも何かすごい力で解決してくれるじゃないですか！　今回もそうしてください！！」|"You're powerful enough to solve every situation with your strength! Just do what you've always done!"
+seen03001:4351|Sakuya|「…ちはやさん」|"Lady Chihaya..."
+seen03001:4353|Sakuya|「ごめんなさい。わがままですから、それは聞けません」|"I cannot do that. I apologize for my selfishness."
+seen03001:4355|Kotarou|「ざけんな…！！　てめえ、それでも…」|"Look, you can't just...!"
+seen03001:4357|Sakuya|「瑚太朗君。武士道とは己のために死ぬ道ですが、騎士道は誰かのために死ぬ道なのですよ」|"Kotarou. A warrior dies for himself, but a knight dies for the one he loves."
+seen03001:4359|Sakuya|「そういうつもりで私はいつも言っていましたが」|"I believe I've always said that."
+seen03001:4361|Kotarou|「だからなんだよ！　死んだら誰も守れねえだろうが！！」|"So?! You can't protect anyone when you're dead!"
+seen03001:4363|Sakuya|「………」|"......"
+seen03001:4364||す、と人差し指を。|He raises his finger.
+seen03001:4365||…俺に向けた。|...And points right at me.
+seen03001:4367|Kotarou|「馬鹿野郎…！！」|"Asshole...!"
+seen03001:4369|Sakuya|「………」|"......"
+seen03001:4370||咲夜が動く。|Sakuya makes his move.
+seen03001:4371||クリボイログの触手に手を掛けると。|He puts his hand over Krivoy Rog's tentacle.
+seen03001:4373|Sakuya|「……はっ！！」|"...Ha!"
+seen03001:4374||…それを、手刀で両断する。|...And chops right through it.
+seen03001:4376|Kotarou|「うわっ…」|"Whoa..."
+seen03001:4377||俺は触手ごと地面に投げ出される。|I hit the floor, along with the tentacle.
+seen03001:4379|Kotarou|「なんだよ…」|"What the hell..."
+seen03001:4381|Kotarou|「俺、またお前に助けられるのかよ…」|"I keep getting saved by you..."
+seen03001:4383|Sakuya|「…瑚太朗君」|"...Kotarou."
+seen03001:4385|Kotarou|「………」|"......"
+seen03001:4387|Sakuya|「ちはやさんのナイトは、貴方なんですよ」|"You are Lady Chihaya's knight now."
+seen03001:4389|Sakuya|「出来ますね」|"I trust you will serve her well."
+seen03001:4391|Kotarou|「…お前…」|"You..."
+seen03001:4393|Sakuya|「本当のことを言うと、ちょっぴり残念です」|"I must admit, I'm a little disappointed."
+seen03001:4395|Sakuya|「もう少し早く、ちはやさんが瑚太朗君に出会えていればよかった」|"If only she had met you sooner."
+seen03001:4397|Sakuya|「…時間があまりにも不足していましたね」|"...We could've had more time with each other."
+seen03001:4399|Kotarou|「………」|"......"
+seen03001:4400||解った気がする。|I think I understand now.
+seen03001:4401||こいつのちはやに対する想い。|About his feelings towards Chihaya.
+seen03001:4403|Kotarou|「…馬鹿親父…」|"Thanks a lot, Dad..."
+seen03001:4405|Sakuya|「親父はひどい。兄と呼んでいただけますか」|"'Dad'? How awful of you. At least call me 'Brother'."
+seen03001:4406||止めなきゃいけない。|I have to stop him.
+seen03001:4407||最後までちはやのことだけを口にする男を。|The man with Chihaya on his mind.
+seen03001:4408||けど…。|But...
+seen03001:4410|Kotarou|「う…」|"Urgh..."
+seen03001:4411||身体が自由に動かない…。|I can't move my body...
+seen03001:4413|Sakuya|「さて…」|"Well then..."
+seen03001:4415|Sakuya|「時間が、あまりないようです」|"Time is running short."
+seen03001:4417|Kotarou|「ぎる…！　止めてくれよ、あいつ…！！」|"Gil...! Stop him...!"
+seen03001:4419|Gil|「どうやって…」|"How...?"
+seen03001:4421|Gil|「この場にあいつを止められるやつなんていないんだよ」|"There's no one that can stop him at this point."
+seen03001:4423|Gil|「…魔物にだって、限界ってもんがあるんだ。あいつは長く在り過ぎてた」|"Even a familiar has limits... and he's already gone past that."
+seen03001:4425|Gil|「元々、なんだよ」|"What the hell was he?"
+seen03001:4427|Chihaya|「何ですそれ…」|"What..."
+seen03001:4429|Gil|「…やっぱ、知らなかったか」|"...I guess you don't know, either."
+seen03001:4431|Chihaya|「だって、だって…！！」|"I mean...!"
+seen03001:4433|Pani|「ちはやさん」|"Chihaya."
+seen03001:4435|Pani|「…彼、ほっといてもいずれ崩れてしまう身体ですの」|"...His body is going to fall apart sooner or later."
+seen03001:4437|Pani|「その最後の時間、せめてそれだけわがままを聞いてあげてもらえないかしら」|"He knows he doesn't have long, so could you let him do what he wants just one final time?"
+seen03001:4439|Chihaya|「だって…私…」|"But then I..."
+seen03001:4441|Chihaya|「なんで…そんなこと、全然…」|"Why... I didn't..."
+seen03001:4443|Sakuya|「…ちはやさん」|"Lady Chihaya..."
+seen03001:4445|Sakuya|「なぜだか、昔を思い出しました」|"This takes me back somehow."
+seen03001:4447|Sakuya|「…ちはやさんが、桜が散ってしまうことを悲しんでいた時」|"...To that time when you got sad over the cherry blossoms withering."
+seen03001:4449|Chihaya|「さくやー、もっと見てたいです」|"Sakuya, I want to see more of them."
+seen03001:4451|Sakuya|「は、桜ですか？　もう散り始めていますね」|"Of the cherry blossoms? They're already withering away."
+seen03001:4453|Chihaya|「きれいですからー」|"But they're so pretty!"
+seen03001:4455|Sakuya|「ですが、ちはやさん。それは出来ません」|"Unfortunately, you cannot do that, Lady Chihaya."
+seen03001:4457|Chihaya|「なんで？　何で出来ないんです？」|"What? Why not?"
+seen03001:4459|Sakuya|「…困りました。桜はずっと花を付けていられないものなんです」|"Well... The cherry blossoms aren't always in bloom."
+seen03001:4461|Chihaya|「でも、もっと見ていたいです」|"But I want to see more of them..."
+seen03001:4463|Sakuya|「うーん…」|"Hmm..."
+seen03001:4465|Sakuya|「ちはやさん」|"Lady Chihaya."
+seen03001:4467|Sakuya|「…桜は、散るものなんです」|"...Cherry blossoms are supposed to wither."
+seen03001:4468||そして咲夜は、 / 影のように、|Sakuya slips into the herd of familiars...
+seen03001:4469||魔物の群れの中へ駆けていく。|...as swiftly...
+seen03001:4470||^|...as a shadow.
+seen03001:4471||黒犬が喰らいつく。|The black hounds bite at him.
+seen03001:4472||光条が襲う。|Rays of light attack him.
+seen03001:4473||飛礫が飛び交う。|Rubble flies at him.
+seen03001:4474||その身体は、見る間に傷ついていく。|His body becomes more battered with every passing moment.
+seen03001:4475||だが、その腕は確かに魔物たちを引き裂き、|But he is still fending off the familiars...
+seen03001:4476||傷など負っていないかのように、|...as if the wounds mean nothing to him.
+seen03001:4477||ただ戦い、|He keeps fighting.
+seen03001:4478||戦い、|And fighting.
+seen03001:4479||戦い続け、|And fighting.
+seen03001:4480||戦っていた。|And fighting.
+seen03001:4481||俺の目には焼き付く。|The image is burned into my mind.
+seen03001:4482||…彼は、戦っている。|...He is fighting.
+seen03001:4483||花と騎士。|The flower and the knight.
+seen03001:4484||彼は騎士。|He is a knight.
+seen03001:4485||彼は、花。|He is a flower.
+seen03001:4486||絶望的なまでに美しかった。|The images are heartbreakingly beautiful.
+seen03001:4487||ただ、何もできずに、その姿を見ていた。|I can do nothing but watch him fight.
+seen03001:4488||…誰もが、そうだった。|...That's all anyone can do now.
+seen03001:4490|Sakuya|「…ミナタさん」|"...Lady Minata."
+seen03001:4492|Sakuya|「かつて、私が守るといった人」|"You were the one I swore to protect."
+seen03001:4494|Sakuya|「私は、あなたを守れませんでした」|"But I failed you."
+seen03001:4496|Sakuya|「けれど…」|"However..."
+seen03001:4498|Sakuya|「今度は、誓いを果たせそうです」|"I shall try to fulfill my vow."
+seen03001:4500|Sakuya|「…許して、頂けるでしょうか」|"...I hope it is pleasing to you."
+seen03001:4502|Kotarou|「……ばかやろう……」|"Idiot..."
+seen03001:4503||咲夜の想いが伝わってくる。|I grasp the full meaning of his intent.
+seen03001:4504||贖罪。|Atonement.
+seen03001:4505||ただそれだけで。|That's all.
+seen03001:4506||あいつは、ただ…。|That's all he wanted to do...
+seen03001:4507||その身を散らして誰かを守るためだけに、これまで現世に身を残し続けていたんだ。|He's carried on living thus far so he could wither away while protecting someone.
+seen03001:4508||どれだけの後悔を重ねてきたんだろう。|How much regret he must have.
+seen03001:4509||どれだけの悲しみを背負ってきたんだろう。|How much sadness must rest on his shoulders.
+seen03001:4510||どれだけの強い想いを…。|For his intentions to be so powerful...
+seen03001:4512|Kotarou|「けどよ…」|"But..."
+seen03001:4514|Kotarou|「違うだろう…」|"It's not right..."
+seen03001:4516|Kotarou|「お前、守るべき人、泣かせてんじゃねえか…」|"You made the one you wanted to protect cry..."
+seen03001:4518|Kotarou|「手前勝手に…」|"If you're gonna wither..."
+seen03001:4520|Kotarou|「手前勝手に散らしてんじゃねえよ！！」|"Don't go withering in front of us!"
+seen03001:4522|Sakuya|「大丈夫でしょう」|"She'll be all right."
+seen03001:4524|Sakuya|「あなたがいるじゃないですか」|"She has you now."
+seen03001:4526|Sakuya|「―――ちはやさんの涙は、あなたが拭ってあげてください」|"I trust you will wipe her tears away for her."
+seen03001:4527||…最後の魔物が倒れる。|...The last familiar falls.
+seen03001:4528||この場に立っているのはただ一人。|And a man stands alone among the carnage.
+seen03001:4529||最強の魔物と言われた男がただ一人、この場に立っていた。|This man is the one known as the most powerful familiar.
+seen03001:4531|Chihaya|「…咲夜？」|"...Sakuya?"
+seen03001:4533|Chihaya|「咲夜…」|"Sakuya..."
+seen03001:4535|Chihaya|「咲夜ーーーーッ！！！」|"Sakuya!"
+seen03001:4536||^|He no longer responds.
+seen03001:4537||もう、呼びかけに応えることは無い。 / 男は、もう望みを果たしたのだ。|The man's wishes that spanned aeons...
+seen03001:4538||幾星霜の望みを、この場で…。|...are finally fulfilled.
+seen03001:4542|Gil|「…よく、もったよ…ここまで…」|"You did good. Real good..."
+seen03001:4544|Kotarou|「………」|"......"
+seen03001:4545||ざけんじゃねえよ、あの野郎…。|That bastard has to be kidding me...
+seen03001:4546||勝ち逃げかよ…。|You can't just win and leave like that...
+seen03001:4548|Chihaya|「………」|"......"
+seen03001:4550|Kotarou|「ちはや…」|"Chihaya..."
+seen03001:4552|Chihaya|「私…」|"I..."
+seen03001:4554|Chihaya|「何も知らなかった…」|"I didn't know anything about him..."
+seen03001:4556|Chihaya|「あんなにずっと一緒にいたのに…」|"After being with him for so long..."
+seen03001:4558|Kotarou|「…ちはや」|"Chihaya..."
+seen03001:4560|Chihaya|「どうして言ってくれなかったんですか…」|"Why didn't he tell me...?"
+seen03001:4562|Kotarou|「多分な…言ったってどうしようもねえからだと思うよ…」|"Maybe... because he thought it wouldn't help even if he did..."
+seen03001:4564|Kotarou|「あいつ、最後まで軽口叩いてたじゃん…」|"He was always joking to the end..."
+seen03001:4566|Kotarou|「お前が泣くの見る回数、出来るだけ減らしたかったんじゃねえかな」|"I think it was because he wanted to lessen your tears as much as possible."
+seen03001:4568|Pani|「…短い間でしたけど、咲夜さんはそういうところがありましたわね…」|"I didn't know him for very long, but that does sound like something he'd do..."
+seen03001:4570|Akane|「…悲しいわね」|"Oh, how sad."
+seen03001:4572|Kotarou|「………」|"......"
+seen03001:4574|Akane|「私は一体何をしているのかしら」|"What on earth have I been doing?"
+seen03001:4576|Kotarou|「会長？」|"Prez?"
+seen03001:4578|Akane|「…もっと早く事を起こすべきだった」|"...I should've finished this sooner."
+seen03001:4580|Akane|「世界にはどれだけの悲劇が溢れているのかしら」|"The quicker the world ends, the more tragedies can be prevented."
+seen03001:4582|Akane|「あなた達もそう。私だってそう」|"That would be best for both you and I."
+seen03001:4584|Akane|「何もかもが暗い運命を持つなら、やはり世界なんて滅ぶべきなのだわ」|"The destiny of all creatures is dark indeed, thus the world must be ended."
+seen03001:4586|Kotarou|「あんたまだそんな事…！」|"How can you still say that...?!"
+seen03001:4588|Akane|「だって…見つかってしまったんですもの」|"Because I've finally found it..."
+seen03001:4590|Akane|「人の形をした人ならざるものが、人を滅ぼす。一番の皮肉ね」|"The humanoid thing which is not quite human will destroy humanity. How ironic."
+seen03001:4592|Kotarou|「……！！」|"...!"
+seen03001:4593||まだ、魔物を…！！|The familiars...!
+seen03001:4595|Akane|「…葬る機会を与えてあげたいのよ、本当は」|"Honestly... I wanted to give you a proper burial."
+seen03001:4597|Akane|「けど、残念。この抜け殻は貰って行くわね」|"Unfortunately, I have need of your husk."
+seen03001:4598||魔物が咲夜の身体を掴む。|The familiars swarm around Sakuya.
+seen03001:4600|Chihaya|「何を！？　咲夜をどうする気です！？」|"What are you doing to him?!"
+seen03001:4602|Akane|「…器が見つかったの」|"...I've found the vessel."
+seen03001:4604|Akane|「ふふ…ごめんなさいね。私もう壊れてるみたいで、この場面で笑みがこぼれるの」|"Hehe... Oh, I apologize. I'm so far gone that the only thing I can do now is laugh."
+seen03001:4606|Akane|「あはははは！　これで完成するわ！！　何もかも滅べばいいのよ！！　あははははははは！！！」|"Ahahaha! Now it is complete! Now everything will come to an end! Ahahaha!"
+seen03001:4608|Kotarou|「待てよ！！　この…」|"Wait a minute, you...!"
+seen03001:4610|Kotarou|「くそーーーッ！！！」|"Dammit!"
+seen03001:4611||…会長は魔物と共に、大穴へと身を躍らせる。|...Prez throws herself into the pit alongside her familiars.
+seen03001:4613|Kotarou|「…まだ続くのかよ…」|"It's not over..."
+seen03001:4614||何とかしないと…。|We have to do something...
+seen03001:4616|Kotarou|「なんであんなになっちまったんだよ…」|"What happened to her...?"
+seen03001:4618|Chihaya|「………」|"......"
+seen03001:4620|Chihaya|「朱音さんを追いましょう」|"We have to go after her."
+seen03001:4622|Kotarou|「ん…」|"Hm..."
+seen03001:4623||毅然とした言葉。|Chihaya's words are as unyielding as stone.
+seen03001:4624||意外だった。|I wasn't expecting that.
+seen03001:4626|Kotarou|「平気…なのか？」|"...Will you be all right?"
+seen03001:4628|Chihaya|「…はい」|"...Yes."
+seen03001:4630|Kotarou|「…そっか」|"...Okay."
+seen03001:4631||あれだけ長いこと一緒にいて、慕ってたものがあんなことになってしまったのに。|She just lost someone she knew all her life.
+seen03001:4632||…それは強いと言うんだろうか。|...I guess you can say that's a form of strength.
+seen03001:4633||ただ少し、人間味と言うか…冷たい気がする。|But my conscience recoils at it... At how cold all this is.
+seen03001:4635|Kotarou|（…俺がウェット過ぎるんだろうか…）|(Maybe I'm being too sentimental...)
+seen03001:4637|Pani|「追いかけるなら、私に任せてくださいませ」|"You can leave that to me."
+seen03001:4639|Kotarou|「わかるのか？」|"You know the way around?"
+seen03001:4641|Pani|「多分、このパワースポットに私が飛び込んで、さっきの方々をたどれば」|"If I jump inside the power spot and go after them...."
+seen03001:4643|Pani|「…ぎるちゃんには場所が伝わるはずですわ」|"...Gil should be able to know where I am."
+seen03001:4645|Pani|「それに、多分ここからそれほど遠くはない場所だと思いますの。おそらく繋がりがあるいくつかのパワースポットのどれかにいったはずですもの」|"Besides, they couldn't have gotten far. At worst, they're at another power spot that's connected to this one."
+seen03001:4647|Kotarou|「そっか…じゃ、頼んでいいか」|"All right... We're counting on you."
+seen03001:4649|Pani|「ええ、もちろんですわ」|"No problem."
+seen03001:4651|Pani|「私だって、瑚太朗さんの役に立ちたいんですのよ」|"I want to be of use to you too, Kotarou."
+seen03001:4653|Kotarou|「ああ、ありがとな」|"Thanks. I appreciate it."
+seen03001:4655|Pani|「…ええ」|"...You are very welcome."
+seen03001:4657|Pani|「では…」|"Well then..."
+seen03001:4659|Pani|「瑚太朗さん、負けないでくださいましね」|"You have to win, Kotarou..."
+seen03001:4661|Kotarou|「ん…」|"You got it."
+seen03001:4663|Pani|「じゃ、行ってきますわーー！！」|"Here I go!"
+seen03001:4664||最後に一つ、満面の笑みを浮かべて、ぱには穴に飛び込んでいった。|Pani smiles before flying into the pit.
+seen03001:4666|Kotarou|（…あいつ、何であんな明るいんだ？）|(...How can she be so cheerful?)
+seen03001:4668|Kotarou|「…そうだ、もう一つ」|"...Right, one more thing."
+seen03001:4670|Kotarou|「篝、どこいった？」|"Where'd Kagari go?"
+seen03001:4672|Gil|「………」|"......"
+seen03001:4673||ぎるはぱにが飛び込んでいった穴をじっと見つめていた。|Gil is stuck staring at the pit.
+seen03001:4675|Kotarou|「ぎる？」|"Gil?"
+seen03001:4677|Gil|「ん、ああ、あいつか…あいつなら、穴の周りに」|"Huh? Oh, her... She's around the pit somewhere."
+seen03001:4679|Kagari|「………」|"......"
+seen03001:4680||穴からの光にまぎれるように、篝は立っていた。|Kagari stands before the pit, lit up by its glow.
+seen03001:4682|Kotarou|「…おい」|"...Hey."
+seen03001:4684|Kotarou|「教えてくれ。なんで会長があんなになっちまったか」|"Tell me. How did Prez become like that?"
+seen03001:4686|Kagari|「………」|"......"
+seen03001:4688|Kagari|「知りたいのか」|"Do you wish to know?"
+seen03001:4690|Kotarou|「………」|"......"
+seen03001:4691||一瞬、気圧される。|I feel intimidated.
+seen03001:4692||少女の見た目に似合わない、どこか荘厳で萎縮する響き。|Her voice is solemn and terrifying, in contrast to her childish exterior.
+seen03001:4694|Kotarou|「…教えてくれ」|"...Yes."
+seen03001:4695||けど、びびってる場合じゃない。|But now's not the time to get cold feet.
+seen03001:4697|Kagari|「………」|"......"
+seen03001:4698||俺の額に手をかざす。|She points her hand at my chin.
+seen03001:4700|Kotarou|「………」|"......"
+seen03001:4702|Kotarou|「………！！！？？？」|"...?!?!"
+seen03001:4703||^|I can see it.
+seen03001:4704||見える。 / 何だこれ。|What is this...?
+seen03001:4705||人。|People.
+seen03001:4706||人が赤い何かを蹴り飛ばし…。 / う、うわぁ…。|People wading through a red something...
+seen03001:4707||………！！|Urgh...
+seen03001:4708||……………！！！|...!
+seen03001:4709||^|...!!!
+seen03001:4711|Kotarou|「う、うわぁあぁぁああぁぁぁーーーーッ！？」|"Waaaaaaah!"
+seen03001:4712||篝から飛び退く。|I jump away from Kagari.
+seen03001:4714|Chihaya|「ど、どうしたんです瑚太朗！？」|"K-Kotarou?! What's wrong?!"
+seen03001:4716|Kotarou|「はぁ…はぁっ…」|"Huff... Huff..."
+seen03001:4717||息が切れる。|I'm out of breath.
+seen03001:4718||目眩がする。吐き気もする。|I feel dizzy. Nauseous.
+seen03001:4719||俺が見せられたものは、人類のおそらく最も醜い部分で…。|I think I just saw the worst of humanity...
+seen03001:4721|Kotarou|「ひ、人が人を…」|"People were..."
+seen03001:4722||虐殺…いや、屠殺に等しい。|Killing other people... Massacring them. Slaughtering them.
+seen03001:4723||何だ…？　『あんなもの』が現実に行われていたものなのか？|What was that...? Was it a premonition of what's going to happen?
+seen03001:4724||されるもの、するもの、両側の精神が同時に襲い来る不条理。|It was as if I was put in the place of victim and oppressor at the same time. Absurd and horrifying.
+seen03001:4726|Kagari|「まだ、ほんのさわりも見せていない」|"I haven't shown you the worst of it."
+seen03001:4728|Kagari|「私の中に蓄積された記憶。黒い記憶」|"The black memories accumulated within me."
+seen03001:4730|Kotarou|「あぁ…」|"Oh..."
+seen03001:4731||…どんな映画、映像より生々しく直接頭の中に投影された。|...The direct projection to my mind felt more real than any picture or video.
+seen03001:4732||解った気がする。|I think I understand.
+seen03001:4733||こいつの中に残っていたのは、人類が積み上げてきた、限りなく醜悪な部分全て。|The memories accumulated inside her are the ugliest parts of humanity.
+seen03001:4734||行うもの、行われるものの思考全てを同時再生するスペシャルコースだ。|And by sharing those memories, she can make you suffer and inflict that ugliness at the same time.
+seen03001:4735||こんなものを『さわり』まで見せられたらああなる。|Anyone would go crazy if they experienced that for too long.
+seen03001:4737|Kagari|「…見る？」|"...Do you want to see?"
+seen03001:4739|Chihaya|「わ、私ですか…？」|"M-Me...?"
+seen03001:4741|Kotarou|「よせ、止めろ、本気でまずい」|"Stop. Don't. Please, I'm serious."
+seen03001:4743|Kagari|「…私の役目はもうおわり」|"...I have played my part."
+seen03001:4745|Kagari|「人の子らは人の子によって断罪されるべきか」|"Should a son of man condemn the sons of men?"

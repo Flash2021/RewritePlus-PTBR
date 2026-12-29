@@ -1,0 +1,300 @@
+seen08001:4717||昼も夜もフル稼働で、ほとんど睡眠もとれない日々が続いた。|I'm working a full-time schedule day and night, and I don't have much time for sleep.
+seen08001:4718||ときにガーディアンとして偵察に参加し、|Sometimes I go on patrols for Guardian...
+seen08001:4719||ときにガイア側で魔物を操った。|And sometimes I manipulate familiars for Gaia.
+seen08001:4720||あまりの慌ただしさに、つい本来の目的を忘れかけるほどだ。|I'm so busy that I've half-forgotten what my true mission is.
+seen08001:4721||収穫祭まで二週間を切った頃、江坂さんが帰国した。|Less than two weeks before the Harvest Festival, Mr. Esaka returns to Japan.
+seen08001:4722||元教導部隊の長として、勇退した今でも忙しく活動していた江坂さんだが、|As the head of the former tactical training unit, he's hard at work even though he retired.
+seen08001:4723||ここ最近は国際会議みたいなものに参加していた。|Recently, he attended something resembling an international conference.
+seen08001:4724||ガーディアンは遍在性の高い組織だ。|Guardian is an omnipresent organization.
+seen08001:4725||英雄は古来、各地にいた。|Since ancient times, heroes have existed everywhere.
+seen08001:4726||近代化にともなって組織化した流れはガイア主義者と同様だ。|Just like the Gaians, Guardian organized itself with the onset of modernization.
+seen08001:4727||特にヨーロッパを本拠地とする特別教区、|Special Dioceses, which have made Europe in particular into a stronghold...
+seen08001:4728||対する環太平洋一帯に強固な連携を作り上げた全人会議、|And the People's Congress, which has built a strong alliance in the Pacific Rim...
+seen08001:4729||このふたつが双肩と言える。|Those are its two shoulders.
+seen08001:4730||俺や江坂さんは後者に属するが、系統的に前者に属する者も多い。|Mr. Esaka and I belong to the latter, but there are many who are organized under the former system.
+seen08001:4731||西九条は前者なのだと言う。とても意外だ。|Apparently, Nishikujou belongs to the former. Very unexpected.
+seen08001:4732||このあたりは派閥のようなものと理解していい。|Think of them as factions.
+seen08001:4733||歴史は『教区』の方が遥かに長く、最高決定機関をも有する。|The Dioceses have a far longer history, and they possess the supreme deciding body.
+seen08001:4734||一応、機関の決定は絶対ということになっているが、そこは派閥意識がある。|Apparently, that body's decisions are absolute, though biased towards its faction.
+seen08001:4735||悪魔狩りセクションなんて前時代的なものを保持する『教区』側と、|Character-wise, there's a huge gulf between the Dioceses, which retain antiquated elements like the demon-slayer section...
+seen08001:4736||兵器・航空・海運産業を支配する『会議』側では、気風自体に大きな差があった。|And the Congress, which controls weapons, aviation, and marine transport industries.
+seen08001:4737||鍵を巡り、両者の方針に差異が出るのは当然のことだ。|Naturally, each side has a different opinion on how to proceed regarding the Key.
+seen08001:4738||ただし風祭戦線においては、作戦支援班の長であり事実上の指揮官である江坂さんの意向により、そうした派閥意識は封じ込められているのだ。|However, on the wishes of Mr. Esaka―the de facto commanding officer as the head of the operational support unit―
+seen08001:4739||^|factional bias over the front lines in Kazamatsuri is being held in check.
+seen08001:4740||このくらいの立場になると、お上の意向を調停するのも仕事のひとつだ。|When you get to the position he has, part of your job is mediating with the higher-ups and their wishes.
+seen08001:4741||さぞや大変な出張だったのだろう。|It was probably one hell of a tough business trip.
+seen08001:4742||ストレス解消のためか、帰宅後は毎日、ジャンクフードを食い散らかしていた。|Possibly as a form of stress relief, he's been binging on junk food every day since returning.
+seen08001:4743||…なんか、激辛チップスみたいなやつを。|Some sort of flaming hot potato chips.
+seen08001:4744||そんな中、突然声を掛けられた。|All of a sudden, he speaks to me.
+seen08001:4746|Esaka|「天王寺、久しぶりに腕試しをしてみるか」|"Tennouji, want to spar with me? It's been a while."
+seen08001:4748|Kotarou|「いいですね、久しぶりだ」|"Sure. It really has."
+seen08001:4750|Esaka|「上達のほど、見せてもらおうか」|"Let's see how much progress you've made."
+seen08001:4751||斬りかかる。|I slash at him.
+seen08001:4752||防がれる。|He dodges.
+seen08001:4753||斬られる。|He slashes at me.
+seen08001:4754||受け流す。|I fend it off.
+seen08001:4755||交互に技を披露しあうような、理想的な立ち会い。|It's the ideal session for us to take turns showing off our moves to each other.
+seen08001:4756||かつては天井が見えなかった相手の力量も、今ではかなり正確に分析できる。|Before, I couldn't gauge the full range of his abilities, but now I can assess them accurately.
+seen08001:4757||江坂さんは本気を出していない。|Mr. Esaka's not putting his full strength into it.
+seen08001:4758||いつだか、教官の誰かに言われたことを思い出した。|I recall the words of some commander or another.
+seen08001:4759||相手のフォームが美しいうちは、まだ余裕がある。|If your opponent's form is still impeccable, that means there's room to push them to the edge.
+seen08001:4760||優美さをかき乱してからが、本当の闘争だと。|The real fight begins once that perfect form is ruined.
+seen08001:4761||刀とナイフではリーチが段違いだから、不利を覆すには懐に飛び込み、その間合いを維持する必要がある。|A sword and a knife have wildly different reaches, so to reverse that disadvantage, I need to get in close and stay there.
+seen08001:4762||その難題を、以前より格段に向上した脚力をもって達成した。|With my dramatically improved leg strength, I pull off that feat.
+seen08001:4763||さすがのマスター江坂も、最弱の弟子が、かつての数倍近い脚力を身につけたとまでは予測できなかった。|Even Grandmaster Esaka couldn't have predicted that his weakest protégé would have enhanced his leg strength several times over.
+seen08001:4764||だがこちらの初撃も、反射神経だけで防がれてしまい、立ち会いは長期化した。|But he defends against my initial attack with his reflexes alone, prolonging our bout.
+seen08001:4765||江坂さんの認識が上書きされてしまった以上、次からは対応される。|Now that his perception of me has been rewritten, he'll be able to handle me from now on.
+seen08001:4766||距離をとられたら苦しい。|It'll be tough if he puts distance between us.
+seen08001:4767||が、今のところ、引きはがされずにやれている。|But for the time being, I'm not letting him get away.
+seen08001:4768||斬る。|Slash.
+seen08001:4769||かわす。|Dodge.
+seen08001:4770||身をひねる。|Twist away.
+seen08001:4771||江坂さんが逆袈裟気味に刀を閃かせる。|Mr. Esaka's blade flashes diagonally across his torso.
+seen08001:4772||その攻撃に勢いが乗る前に、こちらの刃をぶつけて押しとどめる。|Before the momentum from that thrust can hit home, my knife strikes against his sword to hold it back.
+seen08001:4773||ナイフと模造刀が十字に拮抗した。|The knife and metal fake sword form the shape of a cross as they battle for dominance.
+seen08001:4774||刃と刃の押し合い。|Blade grates against blade.
+seen08001:4775||あいている手で掌打を狙うが、そう簡単には打たせてくれず、不発となる。|With my other hand, I aim for his palm, but he doesn't let me land a strike that easily. I misfire.
+seen08001:4776||絶妙のタイミングで相手が刃を引き、俺はつんのめる。|With superb timing, he draws his blade back, and I pitch forward.
+seen08001:4777||落下感。|I sense myself falling.
+seen08001:4778||本能は踏みとどまりたいと願う。気持ちではつま先立ちになっている。|My instincts scream at me to fall. By sheer will, I stay balanced on my tiptoes.
+seen08001:4779||従えば、隙になる。|If I follow my instincts, I'll create an opportunity for him.
+seen08001:4780||崩しとはそういうものだ。|That's what's known as unbalancing your opponent.
+seen08001:4781||崩されないのがベストだが、一度傾いてしまった身を助けるのは、反射速度だけとなる。|It's best not to get unbalanced at all, but the only thing that can save you if you're already lurching to one side is the speed of your reflexes.
+seen08001:4782||恐怖をねじ伏せ、大胆に片足を蹴り出す。ためらうことなく軸足とする。|Forcing aside my fear, I boldly kick one leg out. Without hesitation, I use it as a pivot.
+seen08001:4783||江坂さんにすがる。|I curl it around him.
+seen08001:4784||両者の空間が狭まり、膝が激突した。|The space between us narrows, and our knees crash.
+seen08001:4785||相手の二の手を、寸の差で封じた。|In the nick of time, I block his next move.
+seen08001:4787|Esaka|「…」|"......"
+seen08001:4788||休む間もなく、相手の体が反転する。|Without missing a beat, he does a total 180.
+seen08001:4790|Kotarou|「っ」|"...!"
+seen08001:4791||練達の足さばき。|Expert footwork.
+seen08001:4792||絡められた軸足に負荷がかかり、一方的につまずかされることを予感する。|I can sense I'm about to trip, with too much of my weight on my pivot leg entwined with his.
+seen08001:4793||軸足に乗った体重を、後ろ足に移したくなるのを理性で制御する。|I control the urge to shift my weight from my pivot leg to my back foot.
+seen08001:4794||あえて動かず、腰を落とし、安定性を保つ。|Purposely, I don't move, lower my hips, and maintain stability.
+seen08001:4795||重心で体を押し留め、かろうじて転ばずに済む。|Using my center of gravity to keep my body in check, I narrowly manage to not fall over.
+seen08001:4796||攻守が入れ替わる。|Offense and defense swap places.
+seen08001:4797||焦らず急がず、ナイフで押した。|Without rushing or hurrying, I push with the knife.
+seen08001:4799|Kotarou|「…」|"......"
+seen08001:4801|Esaka|「…」|"......"
+seen08001:4802||きっちり俺が加えた分の力を吸い取ってくる。|He absorbs exactly as much power as I put out.
+seen08001:4803||５の力で押せば、５の力で。|If I use 5% of my strength to push, he absorbs 5%.
+seen08001:4804||１０の力で打てば、１０の力で受け止める。|If I hit him with 10%, he stops the blow with 10%.
+seen08001:4805||いきおい勝負は拮抗する。|We struggle for supremacy.
+seen08001:4806||花を持たせてくれているというのはある。|There is such a thing as letting someone else have the glory.
+seen08001:4807||学ばせるため、あえて長期戦を演じてくれている。|I purposely draw out our fight in order to learn from him.
+seen08001:4808||それでも匹敵しなければ叩き潰してくるのがこの人だ。|Even so, he's so good that if I can't match his power, he'll crush me.
+seen08001:4809||手加減した江坂さんに、なんとかついていけるのが今の俺の正確な力量ということだろう。|I have the precise amount of strength right now to keep up with Mr. Esaka going easy on me.
+seen08001:4810||このやりとりは、なんだか将棋かチェスに似ていた。|It's like we're playing shogi or chess.
+seen08001:4811||多様性があったのは序盤だけで、中盤から終盤にかけては、可能性の奪い合いになる。|We used a variety of tactics during our opening moves, but from the middle to the endgame, it's a scramble to find moves we can make.
+seen08001:4812||ミスをした方が追いつめられていき、最後は選択不可能な終局に達する。|Whoever makes a mistake will end up cornered, left with no options.
+seen08001:4813||全神経を動員して両手両脚を操る。|I mobilize every single nerve ending to move my arms and legs.
+seen08001:4814||つま先からかかとまで、グラム単位で体重を移すような精密動作を心がける。|I endeavor to make precise movements that transfer my weight from my toes to my heel, gram by gram.
+seen08001:4815||それでも俺は、頻繁にリズムを乱された。|But my rhythm is still thrown off often.
+seen08001:4817|Kotarou|（なぜかな）|(Why am I doing this?)
+seen08001:4819|Kotarou|（先のことを考えたら、本気でやるべきではないのに）|(Considering what's to come, I shouldn't go all out.)
+seen08001:4821|Kotarou|（今の力量は、伏せておくべきなのに）|(I should conceal my current physical strength.)
+seen08001:4822||眼前に火花が爆ぜて散る。|Sparks burst in front of my eyes.
+seen08001:4823||鋼糸を爪弾くような金属音が心地よい。|The twang of metal against metal is comforting.
+seen08001:4825|Kotarou|（…成果を見せたい）|(...I want to show him what I've accomplished.)
+seen08001:4826||見せる|Show him
+seen08001:4827||見せない|Don't show him
+seen08001:4828||降参する|Surrender
+seen08001:4829||…よし。|...Okay then.
+seen08001:4830||見てもらおう。|I'm going to show him.
+seen08001:4831||タイミングをはかる。|I judge my timing.
+seen08001:4832||コンマ数秒先、自分の肉体がどれだけ可動できるかを思い描きながら動く。|Visualizing what I will be physically capable of a few milliseconds ahead, I move.
+seen08001:4833||危険そうな動作は早めに検証し、より隙の少ないものに差し替える。|I test out a risky movement first, and then I replace it with an even tighter one.
+seen08001:4834||見逃さず、過たず。|Without overlooking anything and without messing up.
+seen08001:4835||それでも経験にも器量にも乏しい俺は、小さなミスを積み上げてしまう。|Even so, inexperienced and untalented as I am, I make one little mistake after another.
+seen08001:4836||敗北が近づいてきた。|My defeat is looming.
+seen08001:4837||数秒先、俺はどう回避しようと致命傷を負う、確定的な窮地に立たされる。|Seconds later, I'll reach a crucial dilemma, fatally wounded no matter how I try to evade it.
+seen08001:4838||チェスゲームを崩壊させるもの。|I'll make the blunder that collapses this game of chess.
+seen08001:4839||それはイレギュラーだけだ。|Just from one wrong move.
+seen08001:4840||最後の一撃を繰り出す。この後、俺は敗北する。|I unleash a flurry of final blows. After this, I'll admit defeat.
+seen08001:4841||刃先が受けた模造刀の腹に乗る。銀光が火片を吐きながら弧状に滑る。|He attacks and I counter it, the tip of my knife skating along the middle of his sword, creating a silver arc that launches sparks.
+seen08001:4842||腕が伸びきる機をとらえ、刀が平に横たわる。|Seizing his chance to use an elongated arm movement, he draws his sword out horizontally.
+seen08001:4843||わずかな回転に釣られ、ナイフは俺の手からこぼれ落ちた。|Tricked by the smallest of turns, my knife falls to the floor.
+seen08001:4844||この時、俺の脇腹はがらあきになった。|That leaves my sides virtually defenseless.
+seen08001:4845||模造刀が吸い寄せられる。|His sword is homing in on me.
+seen08001:4846||右手首から噴射した血糊が、瞬時に小さな刃を作る。|In the blink of an eye, clots of blood spraying from my right wrist form a little blade.
+seen08001:4847||赤い一閃が、江坂さんの首を狙った。|A red slash of my blade flies towards Mr. Esaka's throat.
+seen08001:4848||相打ち狙い――|We hit each other at the same time―
+seen08001:4850|Esaka|「…！」|"...!"
+seen08001:4851||江坂さんの剣速が一気に増した。|His sword strikes suddenly speed up.
+seen08001:4852||リストカッター / 手首の刃 / が届くより早く、脇腹に衝撃が打ち込まれる。|Faster than the sword from my wrist can reach, something slams into my side.
+seen08001:4854|Kotarou|「――っ」|"...Ngh."
+seen08001:4855||寸前でブレーキをかけてくれたはずだが、それでも重圧は臓腑にじかに通った。|I know he hit the brakes just in time, but the impact still has my guts roiling.
+seen08001:4856||俺はその場にすとんと落ちる。|I topple over.
+seen08001:4857||実刀だったら輪切りになっていたところだ。|If that had been a real sword, I'd be sliced to pieces.
+seen08001:4858||尾を引くダメージは、しばし俺を悶絶させた。|The lasting damage leaves me in agony for a while.
+seen08001:4860|Kotarou|「まいりま…した…」|"I... give up."
+seen08001:4862|Esaka|「たいした成長ぶりだ、天王寺」|"You've made serious progress, Tennouji."
+seen08001:4863||感情のこもった称賛だった。|I can hear the emotion in his praise.
+seen08001:4864||最高のケーキに出会った時にしか、こんな声は出さない人だ。|I've only ever heard him sound like this when he encounters a delicious cake.
+seen08001:4866|Esaka|「いやはや、よくここまで仕上げたものだ」|"Wow. Just wow. You've really polished yourself up."
+seen08001:4868|Esaka|「喜べ、及第点をやる！」|"Rejoice! I give you a passing grade!"
+seen08001:4870|Kotarou|「やっと赤点からは脱出っすか」|"No more scores in the red, finally?"
+seen08001:4871||苦笑してしまう。|I give a strained laugh.
+seen08001:4873|Esaka|「そうだ。ゆえに、もう落ちこぼれではない」|"That's right. You're no longer a failure."
+seen08001:4875|Kotarou|「…」|"......"
+seen08001:4877|Esaka|「私の想像をはるかに超えた力量だった。よく錬磨した」|"Your strength blew away my expectations. You've done some serious training."
+seen08001:4879|Kotarou|「ど、どうも…」|"Uh, thanks..."
+seen08001:4880||両肩をつかまれる。|He places his hands on my shoulders.
+seen08001:4882|Esaka|「その力があれば組織は必ず、貴様にとってホームとなるはずだ」|"With this strength, this organization will absolutely become home for you."
+seen08001:4884|Kotarou|「いえ…」|"No, I..."
+seen08001:4885||後ろめたさが出てきて、つい目を伏せる。|Guilt assails me and I deflect, looking away.
+seen08001:4887|Esaka|「報われぬ仕事だ」|"This work isn't worth it."
+seen08001:4889|Esaka|「この仕事が終わったら現場を若い者に任せ、自分の組織を立ち上げてみるかな」|"Once this job is over, I can leave the field to younger people and maybe start my own organization."
+seen08001:4891|Kotarou|「そんなことができるんですか？」|"You can do that?"
+seen08001:4893|Esaka|「一定年数を勤め上げた超人は、下部組織という形で起業が許される」|"Superhumans who have served their time for a set number of years are permitted to start their own businesses as subordinate organizations."
+seen08001:4895|Esaka|「ヘルプ要員の多くは、そうした警備会社や鳥獣駆除業者に転身した下請けから出向してきているのだよ」|"Most of our support workers are subcontracted out to us from security companies and wildlife control groups that started that way."
+seen08001:4897|Kotarou|「へえ、知らなかったです…」|"Oh, I had no idea..."
+seen08001:4899|Esaka|「自分の城を持ちたい者も多いだろうからな」|"It's because a lot of people want to establish their own domain and all."
+seen08001:4901|Kotarou|「江坂さんが独立したなら、俺を雇ってくださいよ」|"Once you've gone independent, you should hire me."
+seen08001:4903|Esaka|「…物好きなヤツだな」|"...You're a strange one."
+seen08001:4905|Esaka|「いいだろう。だが給料は期待するなよ」|"Fine, then. But don't expect much when it comes to pay."
+seen08001:4907|Kotarou|「…っ」|"......"
+seen08001:4908||認められたうれしさと、同じくらいの痛みが、心ではせめぎあっていた。|The joy of winning his approval and an equal amount of pain are battling within me.
+seen08001:4909||だが痛みのその奥には、長年の裏切りにより育まれた打算の心が隠されていた。|But deep within the pain hides a calculating heart fostered by long-term betrayal.
+seen08001:4911|Kotarou|（…あれが、あの一瞬だけ見せた、あれこそが、江坂さんの本気の速度か）|(...What I caught a glimpse of for just one second back there... That's Mr. Esaka's true speed.)
+seen08001:4912||^|　　
+seen08001:4913||　　手が届くまで、 / あと二段階――|Two stages to go until it's in reach...
+seen08001:4914||久しぶりに洲崎とも話した。|I speak to Suzaki for the first time in a while.
+seen08001:4916|Suzaki|「しばらくだった。例のローラー作戦ではご苦労だったね」|"It's been some time. Thanks for your hard work during that search operation."
+seen08001:4918|Kotarou|「いえ、ろくな成果を挙げられませんで」|"Oh no, I hardly achieved anything there."
+seen08001:4920|Suzaki|「生き残っただけでも成果と思いなさい」|"Think of simply surviving that as an achievement."
+seen08001:4922|Suzaki|「その…手はどうしたのかな？」|"Er... What happened to your hand?"
+seen08001:4923||俺の右手を、分厚い包帯が覆っていた。|My right wrist is wrapped in a thick bandage.
+seen08001:4925|Kotarou|「…少し怪我をしまして」|"...I got a bit of an injury."
+seen08001:4927|Suzaki|「大事ないのかな？」|"Is it anything to be worried about?"
+seen08001:4929|Kotarou|「ええ」|"No."
+seen08001:4931|Suzaki|「ならいいが」|"That's good, then."
+seen08001:4933|Suzaki|「報告を見たんだが、いくつかわからない点があってね。教えてもらえるかな」|"I've looked at your report, and there's quite a few places that are unclear. I'd like you to explain."
+seen08001:4935|Kotarou|「はい」|"Yes, sir."
+seen08001:4937|Suzaki|「いくつかの報告によると、親子連れの姿が目撃されているということなのだが…君は？」|"Several people in their reports said they witnessed a parent and child in the woods. Did you?"
+seen08001:4939|Kotarou|「さあ、自分は見なかったですね」|"Hmm, no, I didn't see that."
+seen08001:4941|Suzaki|「そうか。君たちのいたポイント付近なのだが、まあいい」|"I see. It was close to your group's location, but no matter."
+seen08001:4943|Suzaki|「ガーディアンの動きについてなんだが…」|"About Guardian's actions..."
+seen08001:4944||えにしの家での件は問いつめられなかった。|He didn't cross-examine me about the Enishi House thing.
+seen08001:4945||だからといって、まったく疑われていないとも思えない。|But that doesn't mean I'm off the hook.
+seen08001:4946||その疑念は、友好的に洲崎の執務室を辞した今も、なお消えない。|His doubts remain all the more present despite amicably leaving his office.
+seen08001:4947||俺はもう、ガイアの中核には近づけてもらえないだろうという予感もした。|I get a feeling I'm not going to be invited to get close to the core of Gaia.
+seen08001:4948||洲崎はケチのついた駒を二度は信用しないタイプだ。|Suzaki's the type to never put his trust in one of his pawns that's suffered a setback.
+seen08001:4950|Kotarou|（ここにとどまる意味が薄くなっていくな…）|(It's getting more pointless to stick around here, huh...)
+seen08001:4951||行き詰まりを感じる。|I sense that I'm at a dead end.
+seen08001:4952||まだ調べきれないことがたくさんある。|There's still a lot I haven't thoroughly investigated.
+seen08001:4953||もっと秘儀に触れたいところだが。|I'd like to learn more about their secret ceremonies.
+seen08001:4954||今からでも加島につくか？|Should I join Kashima's side now?
+seen08001:4955||カバー（仮の身分）を変え、顔もいじれば…|Change my fake ID and rework my face...
+seen08001:4957|Kotarou|（…加島は見抜くさ）|(...Kashima will see right through that.)
+seen08001:4958||自販機でカップコーヒーを買い、吹き抜けのコンサートホールに面した手すりに身を預ける。|I get a cup of coffee from a vending machine and lean against the railing that overlooks the atrium and concert hall.
+seen08001:4959||あれだけ引っかき回した状況も、いともたやすく硬直してしまった。|I've gotten completely stuck all too easily, even though I'm the one who created all this chaos.
+seen08001:4960||腕力で解決できる問題など、たかが知れている。|Issues that brute strength can solve are fairly inconsequential.
+seen08001:4961||闘争のひとつを抑止する。|Staving off the battle for now...
+seen08001:4962||そうすれば良い記憶が生まれると俺は考えたが…今になると浅薄だったとも思える。|I thought that would make for a good memory, but now that we're here, it seems so shallow.
+seen08001:4964|Kotarou|「良き記憶」|"A good memory."
+seen08001:4965||星の記憶は、悲しいものであってはならない。|A memory for the planet can't be a sad one.
+seen08001:4966||それが滅びと再進化を引き起こす。|That would trigger destruction and re-evolution.
+seen08001:4967||地球は枯渇している。|The Earth is drying up.
+seen08001:4968||再進化で大量のエネルギーをロスしてしまったら、死の星になってしまう。|If re-evolution results in the loss of mass amounts of energy, it'll become a dead planet.
+seen08001:4969||だから良い記憶とは、今の命あふれる状態を維持することに貢献するものであるはずだ。|So a good memory should be one that contributes to preserving the Earth's current state, rich with vitality.
+seen08001:4970||環境保護。エコ。リサイクル。低燃費社会。|Environmental protection. Eco-friendliness. Recycling. Low fuel consumption.
+seen08001:4971||篝はそういうものを、どう思うだろう？|What does Kagari think of those things?
+seen08001:4972||これらの活動では、まだ足りないんだろうか？|None of that is enough, is it?
+seen08001:4973||考えに没頭していると、歌声が聞こえてきた。|I get lost in my thoughts. Then, I hear singing.
+seen08001:4974||吹き抜けのコンサートホールからだ。|It's coming from the concert hall in the atrium.
+seen08001:4976|Kotarou|（聖歌隊ってやつか）|(The Choir, is it?)
+seen08001:4977||加島桜が見守る前で、数十名の白服の女たちが声を揃えていた。|Dozens of white-clothed women are joining their voices in song as Kashima Sakura looks on.
+seen08001:4978||伴奏もなく、旋律もひとつだけしかない。|It's a cappella, with only one melody.
+seen08001:4979||古くさいというか、原始的な歌だ。|It's an antiquated song... or perhaps I should say a primitive one.
+seen08001:4980||ひとつきりの旋律を皆で唱えるように歌っている。|It's as if they're chanting that one single melody together as they sing.
+seen08001:4981||以前はよく見えなかったが、フードをとった今、聖歌隊の中に見知った顔を発見する。|I couldn't see much before, but now that I've pulled down my hood, I can pick out a familiar face in the choir.
+seen08001:4983|Kotarou|「井子さん…」|"Miss Iko..."
+seen08001:4984||かつての日々が記憶をよぎる。|Memories of those halcyon days replay in my mind's eye.
+seen08001:4985||もう二度と戻れない日々が…|Those days we can never go back to...
+seen08001:4987|Kotarou|「…ただいま」|"...I'm back."
+seen08001:4989|Kagari|「…瑚太朗」|"...Kotarou."
+seen08001:4990||篝が目覚めたのは、何日か前だ。|Kagari woke up a few days ago.
+seen08001:4992|Kotarou|「あんたには悪いが、今日も状況は動かずだったよ」|"I'm sorry. No progress again today."
+seen08001:4994|Kotarou|「ま、あんな大作戦のあとじゃな」|"But it is right after a major mission and all."
+seen08001:4996|Kagari|「…時間…ありま…せ…」|"No... time..."
+seen08001:4997||篝は、言葉をうまく操れなくなっていた。|Kagari has lost some of her language skills.
+seen08001:4998||どういう理由でこうなったのかわからない。|I don't know why.
+seen08001:4999||小鳥もわからないと言っていた。|Kotori said she doesn't know either.
+seen08001:5000||以前のように、言葉を操ることはできなくなってしまった。|She now has a hard time talking, like she did before.
+seen08001:5002|Kotarou|「わかってる。また何か考えるさ」|"I know. I'll think of something else."
+seen08001:5004|Kagari|「時間ない…もう、間に合わなく…」|"No time... You won't make it anymore..."
+seen08001:5005||猫のように窓ガラスを爪でひっかく。|She scratches at the window like a cat.
+seen08001:5006||腕の間で、リボンが力無く垂れて床をこすっていた。|Between her arms, her ribbons droop lifelessly, grazing the floor.
+seen08001:5008|Kotarou|「外には出られない。出ても街中だよ」|"You can't go outside. You'd be smack dab in the middle of the city."
+seen08001:5010|Kagari|「いそぐ…いそぐます…」|"Hurry... Rush..."
+seen08001:5012|Kotarou|「わかった、急ぐよ。今日も明日もフル稼働だ」|"I know, I'm hurrying. I'm going all-out today and tomorrow."
+seen08001:5014|Kotarou|「テレビでも見ないか？　ほら、勉強になるぞ？」|"Want to watch TV? Come on, it'll help you study."
+seen08001:5015||ほとんど使うことのないテレビをつけてみる。|I turn on the TV I hardly ever use.
+seen08001:5017|Kotarou|「ニュースだ。うってつけだろ？」|"It's the news. That's perfect, huh?"
+seen08001:5019|Kotarou|「なに、また新しいリサイクル技術が開発されたってさ」|"Oh? Looks like they've developed another new recycling technology."
+seen08001:5021|Kotarou|「今までより低コストで資源の再利用ができるって」|"They're saying it costs less than previous ones and allows for reuse of resources."
+seen08001:5023|Kotarou|「なあ、どうだよこれ？」|"Hey, what do you think of that?"
+seen08001:5025|Kagari|「価値…ないです…」|"Worth...less..."
+seen08001:5026||画面を一瞥し、興味なさげにまた窓にはりつく。|She glances at the TV, uninterested, and returns her gaze to the window.
+seen08001:5028|Kotarou|「エコロジーには興味なしか？　うーん…」|"You're not interested in ecology? Hmmm..."
+seen08001:5030|Kotarou|「ならこれはどうだ。植林のニュースだ」|"Then how about news on afforestation?"
+seen08001:5032|Kotarou|「外国で、砂漠地帯を緑化する計画がはじまったんだ」|"Overseas, they're starting a plan to plant trees in a desert region."
+seen08001:5034|Kotarou|「この広い荒れ地が、全部森になったらすごいことだよな」|"It'll be amazing to see a huge wasteland completely transform into a forest."
+seen08001:5036|Kagari|「どうでもいい…です…」|"What...ever..."
+seen08001:5038|Kotarou|「確かに植林は時間がかかるけどさ。長い目で見たら…」|"I mean, yeah, it'll take time to get the trees planted and growing, but if you look at the long term..."
+seen08001:5040|Kagari|「長い目…ない…」|"No... long... term..."
+seen08001:5042|Kagari|「間に合わない…」|"Won't make it..."
+seen08001:5043||これでもダメか、と息をつく。|I sigh. This isn't working, either.
+seen08001:5044||篝が悪化し、さすがに焦りは隠せない。|Kagari's deteriorating, and I can't hide my panic over it.
+seen08001:5045||終わりが近づいているのだろうか。|Is the end upon us?
+seen08001:5046||相変わらず人類は、資源浪費も森林減少も砂漠化も、解決できていない。|As always, humans haven't solved the problems of wasting resources, disappearing forests, or desertification.
+seen08001:5047||篝がエコロジーに興味を示さないのは、歩みの鈍さにあるのだろう。|Kagari's lack of interest in ecology must mean that we're moving too slow.
+seen08001:5049|Kotarou|「焼け石に水だもんな」|"Guess it's just a drop in the bucket."
+seen08001:5051|Kagari|「悲しい…悲しいです…」|"Sad... So sad..."
+seen08001:5053|Kotarou|「ああ、悲しい記憶ばかりだな」|"Yeah, it's nothing but sad memories."
+seen08001:5055|Kagari|「だから良いこと、して欲しい…はやく、急いで…」|"That's why I want you to do something good... Hurry, right away..."
+seen08001:5056||ずっとこの調子だ。|She's like this all the time now.
+seen08001:5057||もし篝の知性が、さらに失われていくとしたら…|If Kagari keeps losing her intelligence...
+seen08001:5058||心が冷える。|Fear makes my heart go cold.
+seen08001:5060|Kagari|「…急ぎなさい…一刻も早く…」|"Hurry... As quickly as possible..."
+seen08001:5061||珍しく、西九条から呼び出された。|Unexpectedly, Nishikujou invites me out.
+seen08001:5062||いつものファミレスで、若者っぽくだらだらと待っていると、西九条が女の子を連れてやってきた。|As I loiter outside our usual family restaurant like any other young kid, Nishikujou arrives with a little girl in tow.
+seen08001:5063||小鳥と同じくらいの歳。|She's the same age as Kotori.
+seen08001:5065|Imamiya|「…で」|"...So."
+seen08001:5067|Imamiya|「いつ生んだ？」|"When did you have a baby?"
+seen08001:5069|Nishikujou|「生んでませんっ」|"I didn't!"
+seen08001:5071|Nishikujou|「この子は中津静流ちゃん。私たちの同類」|"This is Nakatsu Sizuru, one of our kind."
+seen08001:5072||超人か…|A superhuman...
+seen08001:5074|Kotarou|「なんで俺たちに紹介する？」|"Why are you introducing her to us?"
+seen08001:5076|Nishikujou|「…年齢的なこともあって今すぐじゃないんだけど、ここで教師をやろうかなと思ってるの」|"...Well, it won't be right away considering my age, but I'm going to be a teacher here."
+seen08001:5078|Imamiya|「え、カザコー？」|"What? At Kazamatsuri Academy?"
+seen08001:5080|Nishikujou|「そう。今、誰も配置されてないでしょあそこ」|"Yes. Currently, no one is stationed there."
+seen08001:5082|Nishikujou|「それをいいことに、怪しい噂もいくつかあるんだって」|"That's our chance. I've heard of several fishy rumors about the school."
+seen08001:5084|Nishikujou|「何人か生徒を送り込む計画があってね、そのバックアップ要員としてね」|"The plan is to send some students in undercover as backup personnel."
+seen08001:5086|Kotarou|「その子が送り込む候補か」|"And she's one of the candidates for that?"
+seen08001:5088|Nishikujou|「そうなの」|"Yes."
+seen08001:5089||西九条は、隣にちょこんと座ってパフェをつついている少女の頭を撫でる。|Nishikujou pats the head of the quiet little girl next to her pecking at a parfait.
+seen08001:5090||こんな子供なのに…|But she's just a kid...
+seen08001:5091||いや、それを言えば俺たちだってそうだった。|Well, I can't say that. We were the same.
+seen08001:5092||自制心のない少年時代に超人に目覚めてしまえば、おのずとこういうことになる。|When you awaken to your superhuman status as a teen with no self-control, that's the natural progression.
+seen08001:5093||俺たちは社会では生きられない。|We can't survive in society.
+seen08001:5095|Imamiya|「お嬢ちゃん、イカしたアイパッチつけてんね」|"Little miss, you've got a rockin' eyepatch."
+seen08001:5097|Sizuru|「…」|"......"
+seen08001:5098||むしっ、としていた。無視っと。|She totally ignored him.
+seen08001:5100|Nishikujou|「こわがらせないでくれる？」|"Can you not scare her?"
+seen08001:5102|Imamiya|「話しかけただけよ俺っ？」|"All I did was talk to her!"
+seen08001:5104|Nishikujou|「それでね、あんたたちにも、今の内から面を通しておきたくて」|"So that's why I wanted to introduce her to you now."
+seen08001:5106|Imamiya|「現場レベルで繋いでおきたいわけね」|"You want us to have a bond when we're out in the field?"
+seen08001:5108|Nishikujou|「そゆこと」|"Exactly."
+seen08001:5109||政治的になったなぁこいつ…|She's gotten so political...
+seen08001:5110||性格もだんだん明るくなってきてるし。|Her personality is slowly growing brighter and brighter, too.
+seen08001:5111||狩猟者らしくなってきている、そういうことか。|Is it that she's becoming more like a hunter?
+seen08001:5113|Kotarou|「気が早くないか？」|"Isn't it a bit too soon?"
+seen08001:5115|Nishikujou|「そんなことないでしょう？　ふたりとも、もう結構な立場じゃない」|"Not at all. Both of you have pretty important positions."
+seen08001:5117|Nishikujou|「今宮はリーダーやってるし、天王寺だって江坂さんを補佐してる」|"Imamiya, you're a team leader, and Tennouji, you're helping Mr. Esaka."
+seen08001:5119|Nishikujou|「落ちこぼれの三人が、こうやって頑張ってるって、すごいことよね」|"Isn't it amazing how us three rejects are doing so well?"
+seen08001:5121|Nishikujou|「私、しばらく前に、学校に通わせてもらったことあるでしょう？」|"A while ago, you helped me get back into school, right?"
+seen08001:5123|Imamiya|「ああ」|"Yeah."
+seen08001:5125|Nishikujou|「楽しかった…」|"That was fun..."
+seen08001:5127|Nishikujou|「それまではどこかいじけてたんだと思う。人生めちゃくちゃになったって」|"Up until that point, I was pretty shy and withdrawn. My life was all messed up."

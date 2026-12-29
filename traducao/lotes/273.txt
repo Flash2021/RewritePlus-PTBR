@@ -1,0 +1,300 @@
+seen06002:45||でも心配しないでほしい。そう書かれていた。|She did say in the message not to worry, though.
+seen06002:47|Kotarou|「一体、何があったんですか！　ルチアの、……毒は、……今はもう大丈夫だったんじゃ…」|"Just what happened here?! Lucia's... poison... I thought that was already fixed...?"
+seen06002:49|Nishikujou|「そういうことになってたんだけどねぇ」|"Well, it should have been..."
+seen06002:51|Kotarou|「じゃ、じゃあ、…静流は、……ルチアの毒に！？」|"Th-Then what, Sizuru... was affected by Lucia's poison?!"
+seen06002:53|Nishikujou|「ルチアちゃんが特別な体であるように、静流ちゃんも特別な体なの」|"Just as Lucia has a special body, so does Sizuru."
+seen06002:55|Kotarou|「それは確かに、静流も言ってた…。特別な体で、ルチアの毒が大丈夫だって」|"Sizuru did tell me something along those lines... That she's okay with Lucia's poison because she has a special body."
+seen06002:56||だからこそ、ルチアの唯一の友人になれる資格を持っていた。|That's why she was qualified to be Lucia's one and only friend.
+seen06002:57||それがどれほど彼女の支えになったことか。|I can't even imagine just how greatly that has helped Lucia.
+seen06002:58||静流も、そんなルチアのことを誰よりも理解して、無二の親友として身近にいてくれたはずだ。|No one understands Lucia as well as Sizuru does, either. She's always been by her side as a truly irreplaceable confidant.
+seen06002:59||しかし、深く考えたことはなかった。|I never gave it any deeper thought, though.
+seen06002:60||俺がルチアの毒に耐えられるのは、……アクセルの力を使って、ルチアの毒を受け容れることの出来る体に、自らを作り変えたからだ。|I can withstand Lucia's poison because I used my body's "accelerator" to remodel myself in order to be able to accept Lucia's poison.
+seen06002:61||しかし、静流はどうして、ルチアの毒が平気だったんだろう…。|But just how is Sizuru able to withstand it?
+seen06002:63|Nishikujou|「静流ちゃんの体はね。歩く製薬工場って呼ばれてる」|"They call Sizuru's body a walking medicine factory."
+seen06002:65|Kotarou|「製薬工場…？」|"Medicine factory...?"
+seen06002:67|Nishikujou|「彼女の体は特別なの。必要な薬物を体内で自己精製し自己投与できる」|"Her body is special. Her body will internally create and dispense any sort of medication that she needs automatically."
+seen06002:69|Nishikujou|「そして、有害物質に接した場合にも、自己分析して、それを相殺する薬物を自己精製、自己投与できるの」|"On top of that, whenever she comes into contact with any toxic substance, her body will automatically analyze it, synthesize a medicine to purify the toxin, and administer it."
+seen06002:71|Nishikujou|「つまり、どんな悪食をしても、絶対に食中毒にならない能力ということかしら。くす、静流ちゃんにぴったりよね」|"In other words, I suppose it's an ability that lets Sizuru never get food poisoning, no matter what strange things she eats. Heh... Fits her to a tee, doesn't it?"
+seen06002:73|Kotarou|「そんな力のある彼女が、どうして倒れることに…！」|"If she has that power, then why would she collapse...?!"
+seen06002:75|Nishikujou|「２つの不幸が重なったわ」|"Two unfortunate things happened to coincide."
+seen06002:77|Nishikujou|「１つは、その静流ちゃんの能力がむしろ、裏目に出てしまったこと」|"First, Sizuru's ability backfired."
+seen06002:79|Nishikujou|「もう１つは、ルチアちゃんが投与を受けている、毒の抑制剤が完璧ではなかったこと」|"The other is that the medicine Lucia takes to suppress her poison isn't perfect."
+seen06002:81|Kotarou|「抑制剤…？」|"Her medicine? What's wrong with it...?"
+seen06002:83|Nishikujou|「ルチアちゃんもまた、静流ちゃんと同じで歩く製薬工場なの」|"Lucia is similar to Sizuru, in that they're both walking chemical factories."
+seen06002:85|Nishikujou|「悪い言い方を承知で言うと、歩く公害工場ね。猛毒の煤煙を常に排出する、公害工場」|"I know this sounds rude, but more specifically, she's a walking pollutant factory. She's constantly emitting deadly toxins like a smokestack."
+seen06002:87|Kotarou|「……でもそれは、昔の話で…！」|"But that was in the past...!"
+seen06002:89|Nishikujou|「抑制剤を欠かさず飲んでいるから抑えられているだけ」|"She's been taking the suppressants consistently, so it's being held back."
+seen06002:91|Nishikujou|「彼女の体内工場は、今も昔も変わらず、猛毒の煤煙の排出を続けている」|"Her body's internal synthesis hasn't changed, though. She's still giving off deadly toxins like a factory spews smoke."
+seen06002:93|Nishikujou|「それを抑制剤を使って、体内で分解しているだけ」|"The suppressants she takes just break down those toxins within her."
+seen06002:94||俺はてっきり、その抑制剤とやらのお陰で、今はもう、ルチアは毒を出さなくなっていると解釈していた。|I'd just presumed that Lucia wasn't giving off toxins anymore thanks to the suppressants.
+seen06002:95||しかし、少し事情が違うようだった。|Looks like that isn't quite the case, though.
+seen06002:96||ルチアは、今もなお毒を作り続けているが、その毒が外へ出ないよう、薬で抑えているだけなのだ…。|Lucia's body still produces poison, but she takes medicine to make sure it isn't released from her body.
+seen06002:98|Nishikujou|「第１の不幸は、どうも抑制剤が完全にそれを抑え切れていなかったらしいこと」|"The first unfortunate thing is that it seems the suppressants weren't doing a perfect job of keeping the poison down."
+seen06002:100|Nishikujou|「私たちの推測では、極めて微弱ではあっても、常時、彼女から毒の排出は行なわれていたらしいの」|"We're guessing that her body has always been emitting the poison, albeit extremely weakly."
+seen06002:102|Kotarou|「ルチアはそれに怯えて、人との接触も絶ち、潔癖な生活をしていた…」|"Lucia was afraid of that, which is why she shunned contact with others and acted like a clean freak."
+seen06002:104|Nishikujou|「そうね。だから私たちはルチアちゃんに感謝しないといけない」|"Yes... We have to be thankful to her for that."
+seen06002:106|Nishikujou|「もしも彼女がそういう慎重な生活を送ってくれなかったら。被害はもっと致命的な形で拡大していた可能性が高いわ」|"If she hadn't lived so cautiously, then it's very likely that the damage done would have been much more severe, and much more widespread."
+seen06002:108|Nishikujou|「……静流ちゃんも、もっと早い段階で倒れていたかもしれない」|"Sizuru might have collapsed a lot sooner, too."
+seen06002:110|Kotarou|「でも、静流は今まで平気だったのに、なぜ今になって突然…！？」|"But Sizuru was perfectly fine until now. Why did this happen so suddenly?"
+seen06002:112|Nishikujou|「それが第２の不幸」|"That would be the second unfortunate thing."
+seen06002:114|Nishikujou|「静流ちゃんが非凡な抵抗能力を持っていたせいで、発見が遅れたの」|"Sizuru had such a powerful resistance that we were too late in discovering it."
+seen06002:116|Kotarou|「静流は製薬工場なんだろ！？　ルチアの毒を中和する薬を自己精製して云々ってさっき先生が！」|"But Sizuru's a medicine factory, right?! Didn't you tell me that her body automatically makes a drug that counteracts Lucia's toxin and all that stuff?!"
+seen06002:118|Nishikujou|「私たちも、静流ちゃんはルチアちゃんの毒を中和できていると信じていたわ」|"We all believed that Sizuru could neutralize Lucia's poison, as well."
+seen06002:120|Nishikujou|「しかし、今回わかったの。静流ちゃんの体内工場が生成していたのは、抵抗物質であって、中和物質ではなかった」|"But what we've discovered thanks to this incident is that the medicine Sizuru synthesizes internally isn't something to neutralize the poison, but merely resist it."
+seen06002:122|Kotarou|「抵抗？　中和？」|"What's the difference?"
+seen06002:124|Nishikujou|「静流ちゃんはルチアちゃんの無二の親友として、短くない期間を密接に過ごしたわ」|"Sizuru has spent a considerable amount of time close to Lucia."
+seen06002:126|Nishikujou|「その期間の間に、静流ちゃんの体内に少しずつ毒が堆積していったの」|"And over that period of time, Sizuru's body has been slowly accumulating that poison."
+seen06002:128|Nishikujou|「静流ちゃんの体内は、その毒に対する抵抗物質を生成して相殺したわ。でも、抵抗していただけ」|"Her body has been creating the drug to resist the poison, so it had balanced out until now, but all her body was able to do was resist it."
+seen06002:130|Nishikujou|「堆積していく毒を、消し去っているわけではなかったの」|"The poison accumulating in her wasn't actually removed."
+seen06002:132|Kotarou|「……つまり、自覚症状はなくとも、ルチアの毒は、堆積していく一方だった…？」|"You mean to say that even without any symptoms, Lucia's poison was just building up inside her...?"
+seen06002:134|Nishikujou|「悪い例え方をすると、堆積していく悪臭のゴミ山みたいなものね」|"It's a pretty distasteful analogy, but it's like a pile of garbage whose smell only gets worse and worse."
+seen06002:136|Nishikujou|「静流ちゃんの体内工場はそのゴミに対し、消臭剤を掛けることで悪臭を相殺してた。でも、ゴミそのものを除去するには至ってなかったわけ」|"Sizuru's internal factory reacted to the garbage by making a deodorizer to combat the smell, but the garbage itself was never removed in the first place."
+seen06002:137||体内の毒はどんどん増えていくのに、静流も大量の抵抗物質で抵抗するので、一件、それは健康に見える…。|Even though the poison within her continued to build up, her body created medicine to resist it, so it seemed as if she was in perfect health.
+seen06002:138||まるで、どんどん両端の重さを増して、無理やりバランスを取るヤジロベエみたいだった。|It's like a scale with more and more weights added to both ends to keep both sides balanced.
+seen06002:140|Nishikujou|「その状態を動的平衡状態っていうの」|"She stayed in that equilibrium for some time."
+seen06002:142|Nishikujou|「……表向きは健康に見えるけど、体内では熾烈な戦闘が行なわれていて、ぎりぎり均衡が保たれている状態」|"On the outside, she looked just fine, but on the inside, there was a fierce battle going on against the poison. She was just barely managing to keep both sides in balance."
+seen06002:144|Kotarou|「それは無自覚なものなんですか」|"Is that something that she wouldn't even notice?"
+seen06002:146|Nishikujou|「えぇ。そのせいで、これほど重篤になるまで発覚が遅れたの。これが、第２の不幸ってわけ」|"Yes... Thanks to that, we were late in discovering how critical her condition really is. This is the second unfortunate part of the equation."
+seen06002:148|Nishikujou|「私たちも衝撃を受けているわ。……静流ちゃんの力を持ってしても、解毒できないなんてね…」|"We're all in shock, ourselves... That even with Sizuru's ability, she wasn't able to detoxify herself."
+seen06002:149||静流の体にも限界がある。抵抗物質を生成する量にも限界がある。|Even Sizuru's body has its limits. Her ability has a limit on how much of the resistance drug she can synthesize, as well.
+seen06002:150||ルチアの毒は際限なく堆積していくのに、抵抗する静流には限界があり……。|While Lucia's poison continued to accumulate in her without end, Sizuru's body could only resist so much.
+seen06002:151||……それがとうとうある日、そのバランスが決壊した…。|...And one day, that delicate balance finally crumbled.
+seen06002:153|Nishikujou|「つまり、ルチアちゃんの毒の慢性中毒というわけ」|"Basically, Sizuru has chronic poisoning from Lucia's toxins."
+seen06002:155|Nishikujou|「今、静流ちゃんが受けているのは、それを除去する血液透析よ」|"She's undergoing hemodialysis to get rid of that poison."
+seen06002:157|Kotarou|「な、治るんですか」|"W-Will she get better?"
+seen06002:158||早く静流に元気になってほしい。|I really hope Sizuru gets well soon.
+seen06002:159||今の静流の姿は、ルチアにとって、あまりに痛まし過ぎる…。|Seeing Sizuru in this condition is only going to hurt Lucia deeply.
+seen06002:161|Nishikujou|「もちろん」|"Of course."
+seen06002:163|Nishikujou|「時間をかけてゆっくり治療すれば必ず元気になるわ。それは約束できる」|"If we take our time and treat her properly, then she will get better. That I can promise you."
+seen06002:165|Kotarou|「……よかった…。それを、ルチアは聞いてますか？」|"Thank god... Have you told Lucia that, too?"
+seen06002:167|Nishikujou|「もちろん」|"Of course."
+seen06002:168||小さく安堵する。|I'm a little relieved.
+seen06002:169||ルチアは今もなお自分を責めているだろうが、それは時間と共に癒せる痛みだ。|Lucia still probably blames herself for what happened, but that wound will heal over time.
+seen06002:170||それは俺も一緒に支える。そして静流だって、支えてくれる。|I'll be there to support her along the way, and I'm sure Sizuru will, too.
+seen06002:171||大丈夫。……俺たちはルチアを、絶対に孤独になどしない。|It'll be fine... We aren't going to let Lucia be alone.
+seen06002:172||内線電話が鳴り、西九条先生が取る。|The room's extension phone rings, and Ms. Nishikujou answers.
+seen06002:173||短いやり取りだった。俺をちらりと見ながらの話だったので、多分、俺の採血の結果だろう。|The call is over in a flash. She glanced at me a few times during the call, so it's probably the results of my blood test.
+seen06002:174||手短で気楽なやり取りから、楽観的な結果が口にする前から見て取れた。|Because of how short the call is, I infer that the results look positive even before she tells me anything.
+seen06002:176|Nishikujou|「天王寺君の検査結果が出たわ。……本当に君はすごいわね」|"The results of your tests just came out... You really are quite impressive."
+seen06002:178|Kotarou|「俺はルチアの毒とは無縁ですから」|"Lucia's poison's got nothing on me."
+seen06002:180|Nishikujou|「…………君は何者なの？」|"...Just what ARE you?"
+seen06002:182|Kotarou|「天王寺瑚太朗。……此花ルチアを、生涯独りぼっちにしないと誓っただけの、普通の男ですけど何か」|"I'm Tennouji Kotarou... Just an ordinary guy who pledged that he would never let Konohana Lucia be alone for the rest of my life."
+seen06002:184|Nishikujou|「……それは誇張でも何でもないわね」|"You're not just exaggerating either, are you?"
+seen06002:186|Nishikujou|「研究室は、千年に一人どころか、有史以来に一人の奇跡の体質と評価を改めたわ」|"The lab changed their impression of your miraculous constitution from someone who appears once in a thousand years to once in all of mankind's history."
+seen06002:188|Nishikujou|「君は、ルチアちゃんの毒に対して抵抗どころか、こともなげに受け入れ、当たり前のように素通ししている」|"Your body isn't even resisting her poison. It's just taking it in and letting it pass through, like it was the most natural thing in the world."
+seen06002:190|Nishikujou|「にもかかわらず彼女と違い、毒を体外に排出しない」|"But unlike her, your body isn't emitting those poisons."
+seen06002:192|Kotarou|「…………」|"......"
+seen06002:193||彼女とその毒を、全て受け容れられる体を欲し、俺のアクセルを全て踏み込んだ。|I floored the accelerator in my search for a body that can accept her poison.
+seen06002:194||だから今の俺にとって、ルチアの毒は何の意味も持たない。|That's why Lucia's poison means absolutely nothing to me.
+seen06002:195||……そして静流もまた、そうであってくれれば良かった……。|...If only Sizuru's body could be that way, too.
+seen06002:197|Nishikujou|「……君という奇跡の存在が発見されていたなら」|"If we'd found someone with a miraculous constitution like yours..."
+seen06002:199|Nishikujou|「次世代人類プロジェクトに百億ドルもの無駄な予算を投じる必要はなかったかもしれない」|"Maybe we wouldn't have had to blow through that ridiculous ten billion dollars spent on the Next Generation Humanity Project."
+seen06002:201|Nishikujou|「……それだけの莫大な予算を投じて、千年の後に人類を受け継ごうとして生み出したのは、一人の不幸な少女だけだった」|"After spending all that money, the only thing born from formulating a new humanity that can survive the next thousand years... is one unfortunate girl."
+seen06002:203|Kotarou|「次世代人類プロジェクトって何ですか」|"What exactly is the Next Generation Humanity Project?"
+seen06002:205|Nishikujou|「ルチアちゃんから聞かされてない？」|"Lucia didn't tell you?"
+seen06002:207|Kotarou|「一応は」|"Only the gist of it."
+seen06002:209|Kotarou|「……千年後に地球は、人類の住めない過酷な環境になるって。その未来に耐えられる人類の研究をって」|"It's about how in a thousand years, the earth will turn into a harsh place that people won't be able to live in, and that they were doing research on how humans could withstand it."
+seen06002:211|Nishikujou|「正気を無くした連中が始めた実験よ」|"That was an experiment concocted by a bunch of maniacs."
+seen06002:213|Nishikujou|「どんな過酷な環境にも耐えられる改造人間を作って、それを冷凍睡眠で未来に送り込もうとしてた」|"They were trying to create modified humans that could withstand any extreme environment and put them in cryogenic sleep to send to the future."
+seen06002:215|Nishikujou|「その為に世界中の孤児を集めて、酷い実験の被験者にしたの」|"To that end, they took orphans from all over the world and put them through some cruel experiments."
+seen06002:217|Kotarou|「ルチアも、その一人…？」|"And Lucia was one of them?"
+seen06002:219|Nishikujou|「えぇ」|"Yes."
+seen06002:221|Nishikujou|「彼女は孤児よ。ガーディアンジャパンの施設に、生まれてすぐ引き取られたわ」|"She was an orphan. Guardian Japan took her in just shortly after she was born."
+seen06002:223|Nishikujou|「そして、そのプロジェクトの被験者に選ばれて、連中の施設に引き取られた」|"After that, she was chosen as one of the participants of their experiment, so they took her to their facility."
+seen06002:225|Nishikujou|「それが彼女の最大の不幸。……そして、生きてプロジェクトを出られたのが、最大の幸運だった」|"That was the most unfortunate thing that happened to her... Surviving and managing to escape that project is the luckiest."
+seen06002:227|Kotarou|「俺はあの日、何となくはぐらかされたような気がしてました」|"Ever since that day, I always felt that something was missing from the equation..."
+seen06002:229|Kotarou|「……ルチアの毒の体質は、そのプロジェクトと関係があるんじゃないかって」|"...That maybe Lucia's poisonous body has something to do with her involvement with the project."
+seen06002:231|Kotarou|「一体、ルチアは何者なんです？　ルチアの毒ってのは一体？」|"Just what is Lucia, exactly? What is that poison of hers?"
+seen06002:233|Nishikujou|「……千年後」|"In a thousand years..."
+seen06002:235|Nishikujou|「地球と言う、人類が知りうる最大の生物が、死ぬと考えられてるわ」|"It's believed that the earth―the greatest living being known to humans―will die."
+seen06002:237|Nishikujou|「知ってる？　地球は生き物で、人類はその恩恵で生きているって話」|"There's a story about how the earth is actually alive, and that we humans are just living through its good graces. Are you familiar?"
+seen06002:239|Kotarou|「テレビか何かで見たことは…」|"I think I saw something like that on TV..."
+seen06002:241|Nishikujou|「地球という生物は、体内に生命の力を蓄えてる」|"This living being, the earth, stores its life force within itself."
+seen06002:243|Nishikujou|「それを時々、パワースポットと呼ばれる穴から放出し、地表を潤していると考えられているの」|"Sometimes, it leaks out of these places called 'power spots', helping to enrich the area around it."
+seen06002:245|Nishikujou|「地球生命の誕生は、地球という巨大生命の存在なくして有り得ない、という仮説よ」|"One theory says that life on earth would never have come into existence without the earth's own life force."
+seen06002:246||その地球が死ぬと、地表を潤していた生命の力は枯渇する。|Once the earth itself dies, all the beings that live on it will also eventually wither and die.
+seen06002:248|Nishikujou|「それはつまり、地球上の全生物が死滅する、という意味よ」|"That is to say, that would mean all life on earth would cease to exist."
+seen06002:250|Nishikujou|「我々人類など、地球という巨大生物を宿主とした細菌に過ぎない」|"The likes of us humans are really nothing more than bacteria atop the colossal living earth."
+seen06002:252|Nishikujou|「宿主が死ねば、人類も当然、道連れになるわ」|"If the host dies, then we humans will follow suit."
+seen06002:254|Kotarou|「……そんな壮大な話とルチアの毒に、何の関係が」|"...So what does all that have to do with Lucia's poison?"
+seen06002:256|Nishikujou|「次世代人類プロジェクトの連中が百億ドルを費やした研究によると。千年後に地球は滅ぶ」|"According to research the Next Generation Humanity nutjobs burned ten billion dollars on, the earth will fall to ruin in a thousand years."
+seen06002:258|Nishikujou|「すると地球体内の生命エネルギーは腐って瘴気となり、それが地表に噴き出して、猛毒の瘴気となって全生物を滅ぼすと推測されたの」|"The life energy from within the earth will decay into some kind of miasma and seep out onto the earth's surface, becoming toxic air that will eradicate all life... At least, that's what their theory says."
+seen06002:260|Kotarou|「猛毒の、……瘴気」|"Toxic... miasma..."
+seen06002:262|Nishikujou|「生命の力と真逆の力。……生命を奪うだけの、何よりも純粋な有害物質よ」|"It's the complete opposite of life-giving energy: a toxin purer than anything else out there that only serves to take life away."
+seen06002:264|Kotarou|「…………」|"......"
+seen06002:266|Nishikujou|「地球上には現在でも膨大な種類の毒物が存在するわ」|"Countless other poisons exist on the earth."
+seen06002:268|Nishikujou|「しかし、それらは何らかの作用によって、結果的に人体に害となるだけ」|"But those just happen to cause people harm in the process of serving some other purpose."
+seen06002:270|Nishikujou|「それらも上手に扱えば、何かの特効薬になったりという話は、聞いたことがあるでしょう」|"If handled correctly, they could actually be turned into a special kind of medicine instead. I'm guessing you might have heard of cases like that."
+seen06002:271||しかし、その瘴気は異なる。|Meanwhile, that miasma is different.
+seen06002:272||生命を奪うことを唯一の目的とする。全ての生物が忌避すべき、死の毒なのだ。|Its sole purpose is to take life away. It's a poison of death that any living being should steer clear of.
+seen06002:273||この毒に、千年後の未来は飲み込まれる。そしてそれは不可避なのだ。|A thousand years from now, everything will be engulfed by this poison, and there's nothing we can do to escape it.
+seen06002:274||つまり、千年後の未来を生きるには、この「死の毒」を、受け容れなければならない。|In short, to be able to live in the world of a thousand years in the future, you'd have to be able to accept that poison.
+seen06002:276|Nishikujou|「シェルターやスーツで防ぐとか、薬物で中和するとか。連中は模索したわ」|"Shelters, suits, neutralizing medicines... They looked into all sorts of solutions."
+seen06002:278|Nishikujou|「その結果、……毒に抵抗するのではなく、毒を当たり前なものとして受け容れる体を作るべきではないかという、とんでもない話に行きつくの」|"And what they came up with... is that rather than trying to resist the poison, they'd have to create a body that can naturally accept the poison instead. Absurd, isn't it?"
+seen06002:280|Kotarou|「……それが、ルチアなんですか」|"...And that's Lucia?"
+seen06002:282|Nishikujou|「だいぶ端折るとそういうことよ」|"That would be the highly abridged version, yes."
+seen06002:284|Nishikujou|「ルチアちゃんは体を、千年後の死の世界が基本になるように作り変えられたわ」|"Lucia's body was reconstructed using the world of death a thousand years from now as its basis."
+seen06002:286|Nishikujou|「つまり、ルチアちゃんにとっては、死の世界こそが当たり前で、逆に、私たちのこの世界が毒となるようになってしまった」|"To put it another way, that world of death is now the norm for her, and our world actually ends up being poison to her instead."
+seen06002:288|Kotarou|「この世界が、……ルチアには毒？」|"This world... is poisonous for Lucia?"
+seen06002:290|Nishikujou|「えぇ。だからルチアちゃんは体内で常に死の世界の毒を自己生産して、自己投与をしているのよ」|"Yes. That's why Lucia's body continues internally producing and administering the poison to herself."
+seen06002:292|Kotarou|「……その、自己生産している毒が、体外に溢れ出すと…」|"And then... when the poison that her body creates leaks out of her..."
+seen06002:294|Nishikujou|「恐ろしいことになるわ。天王寺君はもう、サンタブローシアで何があったか、知っているはずよ」|"The results are terrifying. You should already be familiar with what happened at Santa Brosia."
+seen06002:296|Kotarou|「…………」|"......"
+seen06002:298|Nishikujou|「当時、製薬会社の過失で、抑制剤にミスがあったの」|"At the time, it was negligence from the pharmaceutical company. They made a mistake with her suppressant."
+seen06002:300|Nishikujou|「長期間にわたり不適切な抑制剤が与えられ、彼女の毒が滲み出しはじめていた」|"Over a long period of time, she was given an incorrectly formulated suppressant. That caused the poison to slowly leak out of her."
+seen06002:302|Nishikujou|「……その兆候は大いにあったでしょうね。植物が枯れたり、病人が出たりという兆候は、事故の数か月前からあったと想像できるわ」|"There were a lot of signs that it was happening, I'm sure. The plants withering, and many people getting sick... I can imagine all of that happening in the few months leading up to the accident."
+seen06002:304|Kotarou|「……アサヒハルカの、…呪いか」|"You mean... the curse of Asahi Haruka?"
+seen06002:306|Nishikujou|「あれは事故よ。彼女に責任はない」|"That was an accident. Not her fault."
+seen06002:308|Kotarou|「彼女が触れたら、……花が枯れ、人が死んだ。彼女の手形を残して！」|"Whatever she touched... Plants withered, and people died... with the mark of her hand still left on them!"
+seen06002:310|Kotarou|「それをまざまざと見せ付けられて、自分の責任だと思わないわけないだろっ！　ルチアはそれで、……どれほど苦しんだことかッ！」|"After she saw that happen before her very eyes, how could she NOT think it's her fault?! Just how much do you think she suffered from that?!"
+seen06002:312|Nishikujou|「えぇ。私も何度もそれを彼女に諭したわ。……あなたに責任はない。あなたに過酷を強いた運命のせいであると」|"I know... I've told her repeatedly that it wasn't her fault; that she was just forced into a cruel fate."
+seen06002:314|Kotarou|「違うッ！！　ルチアをそんなわけのわからない体に改造した連中が悪いに決まってるだろ！」|"No!! You know who's at fault here? Those bastards who screwed her body up and turned it into what it is today! Isn't that obvious?!"
+seen06002:316|Kotarou|「元の体には戻せないのか？　元の普通の人間の体に！」|"Can't you turn her back to normal? Change her body into a regular human again!"
+seen06002:318|Nishikujou|「不可逆的な手術だった。彼女はその体を受け容れる他なかった」|"It was an irreversible surgery. There was no other choice but for her to accept that body."
+seen06002:320|Kotarou|「ルチアはそんな手術を、本当に望んで受けたのか！？　俺にはそうとは思えない！」|"And did Lucia really go under that surgery willingly?! I can't imagine she would!"
+seen06002:322|Nishikujou|「……彼女は自ら望んで受けたわ。承諾書に拇印もある」|"...She herself wished for it. We have her thumbprint on a letter of consent."
+seen06002:324|Nishikujou|「ただし、物心もつかない、子供の頃にだけれどね」|"But it was still when she was young, and she didn't know any better."
+seen06002:326|Kotarou|「お、お前らは何て惨いことをしてんだよッ！！！」|"H-How dare you bastards put innocent kids through shit like that!!!"
+seen06002:328|Nishikujou|「えぇ。これは許されざる非人道的行為だわ」|"Yes, it was truly inhumane and utterly unforgivable."
+seen06002:330|Nishikujou|「総本部の耳に入ってすぐにこのプロジェクトは強制的に解散させられた」|"When Headquarters caught wind of it, they immediately put a stop to the project and dissolved it."
+seen06002:332|Nishikujou|「関係者はことごとく処分され、事実は全て闇に葬られた」|"Everyone involved was disposed of without question, and the truth was buried in the darkness."
+seen06002:334|Nishikujou|「でも、それまでの十数年もの間。……この悪魔のプロジェクトは、大勢の孤児たちに犠牲を強いたわ。恐ろしいことよ」|"Still, that project ran for well over ten years... It horrifies me to think of how many orphans were sacrificed for this devil's project."
+seen06002:336|Kotarou|「何も終わってなんかいないッ」|"It still isn't over!"
+seen06002:338|Kotarou|「プロジェクトとやらは潰えたかも知れねぇが、ルチアの苦悩は続いてる！　そしてこれからも、お前らの望む通り千年の未来までッ！！」|"Even though the project's already dead, Lucia's still suffering here! And she'll keep on suffering for a thousand years, just like you all wanted!"
+seen06002:340|Kotarou|「なのにルチアは今もガーディアンに尽くしてる！　地球の楯となり槍となるって、今でも言っているんだぜ！？」|"But after all that, Lucia's still working with you guys! She still says she'll be this earth's shield and spear!"
+seen06002:342|Kotarou|「どうしてだよ！？　自分をそんなおかしな体にしたガーディアンを、どうして憎めないんだ！？」|"How?! How doesn't she bear a grudge, even though Guardian is what screwed her body up?!"
+seen06002:344|Nishikujou|「生後すぐにプロジェクトの施設に引き取られた彼女は、そこでヤツらの終末思想に染め上げられたわ」|"Immediately after birth, she was taken in by the project's facility. She'd been indoctrinated by their apocalyptic rhetoric early on."
+seen06002:346|Nishikujou|「……千年の後、人類は滅亡する。その未来に、文明を伝える崇高な使命を、神はあなたに与え給われたってね」|"'In a thousand years, humanity will go extinct. God has bestowed upon you the noble duty of carrying our civilization forward'... is what they told her."
+seen06002:348|Kotarou|「それは洗脳だろ！？」|"That's just brainwashing, isn't it?!"
+seen06002:350|Kotarou|「洗脳して、おかしな実験の被害者にしただけじゃないかッ！！」|"All they did was brainwash her and turn her into a victim of their sick experiment!"
+seen06002:352|Nishikujou|「……研究所から救出された後。元々日本人であったルチアちゃんはガーディアンジャパンが引き取ったわ」|"After she was rescued from their research lab, Guardian Japan took her in, given that she's originally Japanese."
+seen06002:354|Nishikujou|「経緯を知る私たちは、彼女の心のケアを第一に考え、専門家チームに面接とケアを行なわせた」|"Since we knew exactly what happened to her, we prioritized her mental healthcare and brought in a special team for her to talk with for that purpose."
+seen06002:356|Nishikujou|「……彼らの見解は、彼女に対し、次世代人類プロジェクトを否定しない方がいいというものだったの」|"According to their advice, it was best not to denounce the Next Generation Humanity Project... at least not when talking with her."
+seen06002:357||ルチアは生まれた時から。……彼らの終末思想で染められていた。|Lucia was indoctrinated with their apocalyptic rhetoric... ever since she was born.
+seen06002:358||ルチアは自分が、地球が滅んだ後の未来に文明を残す、崇高な使命を神に与えられたと、信じていた。|She believes that God really gave her the noble mission of carrying on human civilization into the future after the earth falls to ruin.
+seen06002:359||だからこそ、恐ろしい手術や訓練、数々の犠牲や恐怖にも耐えて来られたのだ。|That's how she was able to bear that terrible surgery, the training, and all the fears and sacrifices.
+seen06002:360||彼女は自分が、すでに千年後の、死の世界でのみ生きることの出来る体に改造されていることを知っている。|Lucia herself knows that her body has been modified only to live in that world of death in the future.
+seen06002:361||それが不可逆的なもので、現在の世界では有害なだけの存在であることも知っている。|She knows that the procedure to modify her is irreversible, and that her existence on this earth will only serve to harm others.
+seen06002:362||しかし、千年後の未来に生きるという使命のために、誰かが引き受けなければならなかったことだと、自分を納得させている。|Despite that, she's also convinced herself that someone must take on the duty of living on a thousand years into the future.
+seen06002:363||だから、過酷な運命にも耐えて来られた。|That's why she was able to bear the cruel fate thrust upon her.
+seen06002:364||人の命を、ただ居るだけで脅かす有害な存在となっても、自分の存在意義を信じることが出来た。|Even though she became someone whose very existence threatens people's lives, she was able to find a reason to live.
+seen06002:366|Nishikujou|「プロジェクトの否定と非難は、ルチアちゃんに自分の存在意義を失わせる」|"Criticizing or rejecting that project means that Lucia would lose her reason to exist."
+seen06002:368|Nishikujou|「……専門家チームは、彼女のデブリーフィングは慎重であるべきであり、安易な同情はむしろ危険であると診断したわ」|"The specialists' diagnosis told us to be very careful in debriefing her, and any cheap, half-hearted sympathy would only be dangerous."
+seen06002:369||ルチアは、千年後の未来のために、危険かつ崇高な任務についていた。|Lucia took on a dangerous, yet noble, duty for the sake of our future a thousand years from now.
+seen06002:370||……そういうことにしたまま、彼らは彼女の傷口に、触れないことを選んだのだ。|With things as they were, they decided to leave her wounds untouched.
+seen06002:371||そう。その傷口は、ルチアが物心ついた時から、もう開いていた。|Indeed... Those wounds have been opened ever since she learned to judge things for herself.
+seen06002:372||だからルチアは当たり前に思い、その痛みも当然として受け入れ、……疑問にも思わなかった。|That's why Lucia assumes it's natural. She accepts the pain... without thinking anything of it.
+seen06002:373||普通の人間だったら、泣き叫んでもいいような痛みを、生まれながらに強いられていたから、……痛みとして自覚さえしていなかった。|Since birth, she'd been forced to shoulder pain that would cause any normal person to scream and cry. That's why she never even recognized it as pain.
+seen06002:375|Nishikujou|「天王寺君はルチアちゃんに親身な立場だから、今は義憤に駆られてると思う。気持ちは私も同じよ」|"Tennouji, you're close with Lucia, so you're furious about this... and rightly so. I felt the same."
+seen06002:377|Nishikujou|「同じガーディアンの同志に、幼い子供たちに犠牲を強いる悪魔が混じっていたなんて、想像するだけでも吐き気がするわ」|"Just thinking that there was a demon lurking among my comrades in Guardian, someone who wouldn't hesitate to sacrifice small children... It makes me sick to my stomach."
+seen06002:379|Nishikujou|「でも、その怒りを彼女にぶつけても、それは逆効果なの。それをわかって」|"But venting that anger on her will only be counterproductive. I hope you understand."
+seen06002:381|Nishikujou|「だから、私にはいくら怒りをぶつけてくれても構わない。悪魔どもの片割れと、私を罵ってくれても構わない」|"You can vent your anger at me all you want, and that's fine. Curse me or those damned devils responsible, and that's fine."
+seen06002:383|Nishikujou|「でも、彼女のことを本当に心配しているなら」|"But if you really are concerned for her..."
+seen06002:385|Nishikujou|「それを彼女の前で見せないで」|"Please don't let her see that."
+seen06002:387|Kotarou|「むしろ、……ルチアを苦しめると、……そう言うのかよ……」|"What, are you telling me... that'll only cause her more pain...?"
+seen06002:389|Kotarou|「そんな……ことって……！」|"But that...!"
+seen06002:391|Nishikujou|「カウンセリングの結果。彼女の根底には強い正義感と使命感。そしてそれに対する依存があることがわかった」|"After our counseling with her, we discovered that she has a strong sense of justice and duty, but also a tendency to depend on those."
+seen06002:393|Nishikujou|「……ルチアちゃんも無意識に苦しんでいるの」|"...Lucia is suffering, just not consciously."
+seen06002:395|Nishikujou|「自分のしていることは正しいと誰かに認められ、そして誰かに常に使命を与えられていなければ……」|"She's always looking for validation that whatever she's doing is right, and she wants someone else to give her a sense of purpose."
+seen06002:397|Nishikujou|「自分が気付かないふりをしている何かに気付いてしまうかもしれない恐怖に、ずっと怯えているの」|"She's constantly terrified; terrified that she'll realize that she's just pretending not to notice it."
+seen06002:398||もう、元には戻れない毒の体。|Her poisonous body can't return to normal anymore.
+seen06002:399||それは受け入れなければならないことで、人類の未来のために必要なことである…。|She has to accept that, and that it's for the sake of humanity's future.
+seen06002:400||そう信じ込まなければ、……ルチアの心はばらばらに砕け散ってしまうのだ。|If she doesn't firmly believe in that... then her heart will be crushed into pieces.
+seen06002:401||いや、……俺は多分、もう知っている。|No... I probably already knew that.
+seen06002:402||ルチアの心にはもう、亀裂は入っていた。|There's already a deep crack in Lucia's heart.
+seen06002:403||自分の毒が誰かを脅かさないかと、常に怯え。|She's always afraid of her poison scaring someone.
+seen06002:404||千年後の世界で生きられるのは自分だけだという、未来の孤独に怯え。|She's always afraid of her future alone, being the only one who can live in the world of a thousand years in the future.
+seen06002:405||……彼女の人生は、いつも何かに脅かされ続けていたのだ。|...Her entire life, she's always been living in fear.
+seen06002:406||それから逃れるために、彼女には、それが正しいことであると信じる心と、使命が必要だった。|To escape from that, she needed the conviction and sense of purpose to believe what she's doing is right.
+seen06002:408|Nishikujou|「サンタブローシアの一件後。セラピストは彼女に母親的な上司が存在するべきであると診断したわ」|"After the incident at Santa Brosia, the therapist said that she needed a superior who could serve as her mother figure."
+seen06002:410|Nishikujou|「彼女の経緯を知る私が名乗り出たの」|"Since I'm familiar with her circumstances, I volunteered myself."
+seen06002:412|Kotarou|「“鍵”探索のため、だっけ？」|"And so you ordered her to search for the Key?"
+seen06002:414|Nishikujou|「……ルチアちゃん、結構話してるのね。天王寺君は本当に信頼されてるわ」|"Lucia's told you quite a lot, hasn't she? She must place a great deal of trust in you."
+seen06002:416|Kotarou|「“鍵”は地球を滅ぼすかもしれない危険な存在で、それを捕らえるために色々活動してる、みたいに言っていた」|"The Key is some dangerous entity that might possibly destroy the world, and you're doing a bunch of things to try and catch it... That's what she said, at least."
+seen06002:418|Nishikujou|「えぇ。彼女に自分の存在意義を感じさせるには充分な使命よね」|"That's right. That mission is more than sufficient to make her feel like she has a reason to live, isn't it?"
+seen06002:420|Kotarou|「………そうして今も、……ルチアを騙し続けて、…いるんだな」|"So you've... been manipulating Lucia like that... all this time?"
+seen06002:422|Nishikujou|「……そうね。彼女がその痛みに耐えることが出来る日が来るまでね」|"I suppose so... And I will until the day comes that she can come to terms with her pain."
+seen06002:424|Kotarou|「………………」|"......"
+seen06002:426|Nishikujou|「今日、……ルチアちゃんとデートしたんだっけ？　静流ちゃんに聞いたわ」|"You... went on a date with Lucia today, right? I heard from Sizuru."
+seen06002:428|Kotarou|「あぁ。楽しかったぜ」|"Yeah. It was awesome."
+seen06002:430|Nishikujou|「デートってとこは、真っ赤になって茶化したりしないのね」|"You're not going to get all embarrassed or crack a joke about me calling it a date?"
+seen06002:432|Kotarou|「紛れもないデートだぜ。否定なんかするかよ」|"It was an honest to goodness date. Why would I deny it?"
+seen06002:434|Nishikujou|「………………」|"......"
+seen06002:436|Kotarou|「それがどうかしたってのかよ」|"What about it?"
+seen06002:438|Nishikujou|「……もう、その日は来てるのかもしれない」|"...Maybe that day isn't far off, then."
+seen06002:440|Nishikujou|「ルチアちゃんは君に、打ち明けることが許されないはずのことを、少しずつ打ち明け始めてる」|"Lucia is slowly opening up to you, about things that she would never normally lay bare."
+seen06002:442|Nishikujou|「それは、あなたになら。……いいえ。あなたとなら、真実を受け入れることが出来ると、信じ始めたからかもしれない」|"It's possible that she's starting to believe that maybe she could tell you... No, share with you and accept the reality of it all."
+seen06002:444|Kotarou|「…………」|"......"
+seen06002:446|Nishikujou|「もうルチアちゃんには、地球を守る秘密結社なんて大義名分は、必要ないんじゃないかしら」|"Maybe Lucia might not need an excuse, like having to protect the earth as a member of a secret society anymore."
+seen06002:448|Nishikujou|「……ガーディアンなどなくとも、あなたと一緒になら、耐えて行けると、思い始めてるんじゃないかしら」|"Perhaps she's beginning to think that even without Guardian, your company alone can be enough to help her endure."
+seen06002:450|Kotarou|「俺は、生涯を孤独にしないと誓った」|"I swore to her that I would never let her be alone for as long as I live."
+seen06002:452|Kotarou|「……それは、独りぼっちにしないというだけの意味じゃない」|"...And I don't mean that I'd just be there with her."
+seen06002:454|Kotarou|「ルチアの心の痛みを、生涯支えていく覚悟もだ」|"I'm prepared to support her wounded heart for the rest of my life."
+seen06002:456|Nishikujou|「それ、ルチアちゃんに言ってあげた？」|"Did you tell Lucia that?"
+seen06002:458|Kotarou|「あぁ。言ったぜ」|"Yeah, I did."
+seen06002:460|Nishikujou|「……そう。喜んだでしょうね、ルチアちゃん」|"I see. Lucia must have been overjoyed."
+seen06002:462|Kotarou|「………………」|"......"
+seen06002:464|Nishikujou|「その誓い、生涯本当に守れる？」|"Can you really hold fast to your promise for your whole life?"
+seen06002:466|Kotarou|「生涯でも千年でもいい。ずっと永遠に、俺が守る」|"My entire life, a thousand years, whatever. I'll protect her forever."
+seen06002:467||西九条先生は、遠くを見ながら深く溜め息を吐き、緩やかに笑った。|Ms. Nishikujou looks off into the distance and breathes a deep sigh. She smiles gently.
+seen06002:468||それは、不思議な安堵を感じさせる笑み。|Her smile is strangely reassuring.
+seen06002:469||まるで、西九条先生が長年背負い続けてきた何かが、ようやく肩から下りたような。……そんな笑みだった。|It's as if something that she'd been bearing the burden of for so many years has finally been lifted from her shoulders... That's what her smile looks like to me, anyway.
+seen06002:471|Nishikujou|「この一件が片付いたら。ルチアちゃんをガーディアンから除名するわ」|"Once this all blows over, I'll formally dismiss Lucia from Guardian."
+seen06002:473|Nishikujou|「地球の未来もガイアとの暗闘も、もはやな～んにも関係ない」|"Earth's future, or our secret fight with Gaia... She'll have nothing to do with any of that anymore."
+seen06002:475|Nishikujou|「あなたと二人きりで生きていけるように手配してあげる。安心して、抑制剤の手配もちゃんとするから」|"I'll arrange everything so that the two of you can live in peace. Oh, and don't worry, I'll make sure she still gets her suppressants."
+seen06002:477|Kotarou|「うれしいやら、大きなお世話やら」|"I'm not sure whether I should feel happy, or overwhelmed."
+seen06002:479|Nishikujou|「これからは、あなたがルチアちゃんを支えてあげて」|"You need to support Lucia with everything you've got."
+seen06002:481|Nishikujou|「それが出来るのは、あなたしかいない。……出来るわよね？」|"You're the only one who can do that... Can I count on you?"
+seen06002:483|Kotarou|「女ってのは、同じ誓いを何度もさせるな」|"Why do girls keep asking me to repeat my promises?"
+seen06002:485|Kotarou|「俺は一度口にしたことは翻さねぇ。……今、ルチアはどこに？」|"I'm not going to go back on my word. Now, where's Lucia?"
+seen06002:487|Nishikujou|「設備を持った隣県の研究所に行ったわ」|"She's in a more well-equipped laboratory one prefecture over."
+seen06002:489|Nishikujou|「今回の一件が、抑制剤の欠陥によるものか、彼女の体質の変化によるものか、究明が必要だからね」|"We need to investigate whether this incident was caused by a defect in the suppressants, or a change in her physiology."
+seen06002:491|Nishikujou|「それがわかるまで、……当分はちょっと、お家には帰れないかもしれないわ」|"Until we figure that out... I doubt she'll be able to go back home."
+seen06002:493|Kotarou|「どのくらい？」|"How long will that take?"
+seen06002:495|Nishikujou|「さぁ。……数週間になるか、数ヶ月になるか。…明日にも聞いてみるわ」|"Who knows? Maybe a few weeks, or even a few months. I'll ask tomorrow."
+seen06002:497|Nishikujou|「見通しが聞けたら、天王寺君にも連絡するわ」|"Once we have an idea of how long, I'll let you know, too."
+seen06002:499|Kotarou|「ルチアとは会っても？」|"Can I meet with Lucia?"
+seen06002:501|Nishikujou|「……施設の都合上、面会は無理かもしれない」|"Depending on the facility, face to face might not be possible."
+seen06002:503|Nishikujou|「でも、携帯があるんでしょう？　電話やメールは禁止されてないはずよ」|"Oh, but she has a phone, right? Calls and messages aren't forbidden."
+seen06002:505|Kotarou|「今、電話しても？」|"Can I call her now?"
+seen06002:507|Nishikujou|「してあげて。きっと喜ぶわ」|"Please do. I'm sure she'd be ecstatic."
+seen06002:508||携帯を取り出し、電話する。|I pull my phone out and call her.
+seen06002:509||しかしコール音を何度繰り返しても、ルチアが電話に出ることはなかった。|However, it just rings over and over; Lucia doesn't pick up.
+seen06002:511|Nishikujou|「検査中かもね。ならメールを送ってあげて」|"Maybe she's undergoing an exam. Send her a text instead."
+seen06002:513|Nishikujou|「……心細い彼女はきっと、君のメールに元気付けられるわ」|"She gets easily disheartened. I'm sure a message from you would cheer her up."
+seen06002:515|Kotarou|「は、はい。後でメールしてみることにします」|"S-Sure. I'll try sending her a message later."
+seen06002:516||俺の検査結果がシロだったということで、もう未明だったが、俺は解放された。|Seeing as my test results came out looking good, they finally set me free... though dawn's just about to break.
+seen06002:517||静流はしばらく入院治療が必要だという。|Sizuru still has to stay in the hospital for a while for treatment.
+seen06002:518||……静流にとっても、それは辛いだろう。|...That'd be best for her, though.
+seen06002:519||今の自分が、ただベッドで横になってるだけでルチアを傷つけてしまうことを、……静流は痛いくらいに理解してるはずなんだ…。|Just her lying in bed like this could actually hurt Lucia... I'm sure Sizuru is painfully aware of that.
+seen06002:520||静流も悪くない。ルチアだって悪くない。|Sizuru isn't at fault here, and neither is Lucia.
+seen06002:521||何を憎めばいいのか。……そして、ルチアの前でそれを怒りにして吐き出すことも許されない。|Just where do I direct my anger, then...? And I'm not even allowed to express my anger in front of Lucia.
+seen06002:522||何が、今の彼女の救いになるのか……。|What exactly will be her salvation here...?
+seen06002:523||とにかく、自分がそばに居てあげるのが、何よりの救いになるはず。|Anyway, being by her side would definitely lift her spirits more than anything else.
+seen06002:524||それが出来ないなら、今はとにかくメールしよう。彼女を孤独になんか、させるものか。|If that isn't possible, then I should at least send her a message. I have to let her know that she isn't alone...
+seen06002:525||静流のことは心配しなくていいこと。|That she doesn't have to worry about Sizuru...
+seen06002:526||そして俺は当然、へっちゃらなこと。|And that I'm fit as a fiddle, of course.
+seen06002:527||電話が出来そうならいつでも電話してほしいこと。|I ask her to call me whenever she's able to make calls over there...
+seen06002:528||そして、毎日メールするから読んでほしいこと。|And that I'll be sending messages every day, so I hope she reads them.
+seen06002:529||そして最後に、……今日のデートが本当に楽しかったこと、…またデートに、あのショッピングモールに行こうと書いて締め括った。|Finally, I finish up the text saying that today's date was amazing, and that I want to go on another date to that shopping mall sometime.
+seen06002:530||枕元に携帯を置く。|I leave my phone by my pillow.
+seen06002:531||ルチアが何かの返事をくれたら、すぐに返事するために。|That way, if Lucia replies, I can reply back as soon as possible.
+seen06002:532||突然の着信音。|Suddenly, I hear my ringtone.
+seen06002:533||がばっと飛び起き、ディスプレイを見ると、「委員長」と表示されていた……。|I jump out of the bed and look at the screen, seeing the words "Class Rep".
+seen06002:534||きっと、メールを読んですぐに電話してくれたのだろう。|She must have called right after reading my text.
+seen06002:536|Kotarou|「も、もしもしっ、俺だっ！」|"H-Hello?! It's me!"
+seen06002:538|Lucia|『………こんな時間に、ごめん。メール、ありがとう』|"...Sorry for calling so late. Thanks for the message."
+seen06002:540|Kotarou|「時間なんか気にすんなっ。そっちこそ電話ありがとう。病院で会えなかったから心配したんだぜ」|"Don't mind the time! And thanks for calling back. I was really worried because we couldn't see each other in the hospital."
+seen06002:542|Lucia|『心配させて済まなかった…。静流はどうだった……？』|"Sorry to make you worry... How was Sizuru?"
+seen06002:544|Kotarou|「メールした通りだぜ。すぐによくなるってさ。だから心配するな」|"Just like I said in the text. She'll be better in no time, so relax."
+seen06002:546|Lucia|『…………私のせいで…』|"...This is all my fault..."
+seen06002:548|Kotarou|「ルチアのせいじゃないだろっ」|"That's not true at all...!"
+seen06002:549||つい感情的になってしまう。それを堪え、その先をぐっと飲み込む…。|I'm a little heated. I restrain myself and rein in my emotions.
+seen06002:551|Lucia|『……私、……何の為に、…生まれてきたのかな…』|"I... Why was I... even born...?"
+seen06002:553|Kotarou|「それを探すのが人生だろ。人生の意味はみんなで見つけるんだ」|"Life's all about finding out why, isn't it? You spend life figuring out the meaning of living."
+seen06002:555|Lucia|『私が生きてることに、……意味なんてない……』|"There is... no meaning in my life..."
+seen06002:557|Lucia|『……私は、……ただ生きてるだけで、……誰かを毒で蝕むんだ……』|"By just living... I... bring poison onto others..."
+seen06002:559|Lucia|『……親友だった、……静流まで……。…そしてきっと、………瑚太朗も………』|"Even my best friend, Sizuru... And I'm sure I'll... I'll do the same to you, Kotarou..."
+seen06002:561|Kotarou|「俺はへっちゃらだッ！」|"I'm perfectly fine!"
+seen06002:563|Kotarou|「検査を受けたが、呆れるほどに大丈夫だと、西九条先生にも呆れられたぜ。だから安心しろ！」|"I took the tests, and they were just astonished at my condition. Even Ms. Nishikujou was floored at how fine I was. Relax!"
+seen06002:565|Kotarou|「先生も言ってたぞ、抑制剤の不都合のせいかもしれないってな。今は大人しく検査に応じて様子を見よう。すぐに戻って来られるさ！」|"Ms. Nishikujou said it could have just been a defect with the suppressants. Just take the tests for now and see how it goes. I'm sure you'll be back with us in no time!"

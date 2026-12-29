@@ -1,0 +1,300 @@
+seen08000:4402||ふと井子さんが表情を暗くする。|Iko's expression suddenly turns grim.
+seen08000:4404|Iko|「人材は不足がちだけどね」|"We're always short on hands, though."
+seen08000:4406|Kotarou|「金で解決できそうですが」|"But you can fix that with money, right?"
+seen08000:4408|Iko|「…うちの子供たちは、少し難しいの」|"The children here are... a little difficult."
+seen08000:4410|Kotarou|「え…」|"Oh...?"
+seen08000:4412|Iko|「会話ができない子も多いし…その、わかるでしょう？」|"There are so many kids that can't even talk... You understand, I'm sure?"
+seen08000:4414|Iko|「社会では生きにくい子たちを預かる施設だから…」|"We're a place that takes in children who find it difficult to live in society."
+seen08000:4416|Kotarou|「そうだったんですか…」|"So that's how it is..."
+seen08000:4417||それで朱音も…あんなだったのか。|That's why Akane's... like that.
+seen08000:4419|Iko|「みんなお話したり、勉強をしたり、自分を管理したり、ということが苦手ね」|"They're not very good at talking, studying, or taking care of themselves."
+seen08000:4421|Iko|「人の助けがいる子もいて…」|"Some of them need constant assistance."
+seen08000:4423|Kotarou|「それで人が集まりにくい」|"That's why it's hard to find people, I take it?"
+seen08000:4425|Iko|「ええ…」|"Yes..."
+seen08000:4426||大変なんてレベルじゃなさそうだな。|It doesn't look like she's in a dire situation.
+seen08000:4427||確かに、働き手を選ぶ仕事だ。|I guess her job is to just choose someone.
+seen08000:4428||ドアが開いて、朱音が入ってきた。|The door opens, and Akane enters.
+seen08000:4430|Akane|「…」|"......"
+seen08000:4432|Iko|「朱ちゃん、おいでー」|"Come here, Akane."
+seen08000:4433||とたとたと井子さんに駆けより、膝の上によじのぼる。|She totters over to Iko and sits on her lap.
+seen08000:4434||小学校の低学年。|Akane should be in the lower grades of elementary school.
+seen08000:4435||この歳にしては、行動が幼いところがあるようだ。|But her behavior seems immature for her age.
+seen08000:4437|Iko|「朱ちゃんは芸人のお兄さんが好き好き～なのよね？」|"Look, it's the nice comedian! He's such a nice person, isn't he～?"
+seen08000:4439|Akane|「…ちっ」|"...Tch."
+seen08000:4441|Kotarou|「舌打ちしましたよ今？」|"She just clicked her tongue at me."
+seen08000:4443|Iko|「照れてる」|"She's just feeling shy."
+seen08000:4445|Kotarou|「いや、顔…ぶっちょですけど」|"Uhh, her expression looks kinda..."
+seen08000:4447|Akane|「…」|"......"
+seen08000:4448||こいつ苦手だ俺…|I'm not good at dealing with her.
+seen08000:4449||膝の上で朱音はぐでっと脱力した。|While still seated on Iko's lap, Akane starts nodding off.
+seen08000:4450||居心地は良いらしい。|Guess it must feel comfortable for her.
+seen08000:4451||その頭を撫でる井子さんの顔には、裕福になった今でも拭えない影がある。|Despite having no more issues with money, a shadow still lurks behind Iko's expression.
+seen08000:4454||三日後、作戦部に顔を出す。|Three days later, I show up at the command center.
+seen08000:4456|Esaka|「よし、来たな」|"All right, you're here."
+seen08000:4458|Kotarou|「よろしくお願いします」|"Good to be here."
+seen08000:4459||作戦部とはいっても、大仰な設備など何一つない。|Well, I call it a command center, but there's nothing fancy here.
+seen08000:4460||職員さんらしき人が数名、出入りしていた。|Just a few people who look like staff moving in and out of the place.
+seen08000:4461||機材が運び込まれている真っ最中で、接続も完了していない。|They're still bringing equipment in; not all of it has been set up yet.
+seen08000:4462||江坂さんもサンドイッチを片手に、書類に目を通している最中だった。|Esaka also has a sandwich in one hand while looking through some documents.
+seen08000:4463||忙しそう、というより、これから忙しくなりそうな雰囲気。|Everyone looks busy. Or rather, things look like they're about to get busier still.
+seen08000:4465|Esaka|「骨休めはできたか」|"Have you managed to relax?"
+seen08000:4467|Kotarou|「はい、万全です」|"Yes, I'm completely refreshed."
+seen08000:4469|Kotarou|「それで、どうしたらいいんでしょう？」|"So what should I do?"
+seen08000:4471|Esaka|「うむ。鍵の探索に協力してもらう」|"Mm, you'll be helping us with searching for the Key."
+seen08000:4473|Kotarou|「鍵、ですか？」|"The Key?"
+seen08000:4475|Esaka|「この街はガイア勢力にとって大きな意味を持つ」|"This city means a great deal to Gaia's forces."
+seen08000:4477|Kotarou|「聖地なんでしたね」|"It's their holy land, right?"
+seen08000:4479|Esaka|「鍵と呼ばれる存在が、この地に発生する可能性があるためそう呼ばれるのだ」|"They call it that because there is a possibility that this being called the Key will appear here."
+seen08000:4481|Kotarou|「その鍵というのは？」|"And what is the Key exactly?"
+seen08000:4483|Esaka|「魔物だ。だが、ただの魔物ではない」|"It's a familiar... but also no mere familiar."
+seen08000:4485|Esaka|「強大な力を秘めている」|"It hides a great power within."
+seen08000:4487|Kotarou|「そんなものがいたんですか…」|"So it's that kind of thing..."
+seen08000:4489|Esaka|「極めて特殊な存在だ。滅多にあらわれることはないが…」|"It is an exceedingly special being. It very rarely appears, but..."
+seen08000:4491|Esaka|「ひとたび現れれば無視はできん。なんとしても討伐しなければならんし、現れずとも永続的な監視が必要になる」|"Once it does appear, we absolutely cannot turn a blind eye to it. We absolutely must subjugate it at all costs. Even if it doesn't show up, we need to monitor for its appearance permanently."
+seen08000:4493|Kotarou|「そいつは、どういうものなんです？」|"So what is it like?"
+seen08000:4495|Esaka|「人の形をしているそうだ」|"It takes the form of a human."
+seen08000:4497|Esaka|「ある種の魔物が持つ、認識をかく乱する能力を備えているため、私もこの目にしたことはない」|"It's a certain kind of familiar that has an ability that disrupts perception. I've never seen it with my own eyes before."
+seen08000:4499|Kotarou|「認識をかく乱…目に入っても見えないとか」|"Disrupting perception... Even if it's in front of you, you can't see it?"
+seen08000:4501|Esaka|「それに近いものと考えて良い」|"In a manner of speaking."
+seen08000:4503|Esaka|「個人差があり、目視できてしまう者もいる」|"There are differences between each individual; some people can actually perceive it."
+seen08000:4505|Esaka|「もし貴様がその資質を持っているなら、莫大な報奨金がもらえる」|"If you possess that ability, then you'll receive a huge reward."
+seen08000:4506||俺は苦笑した。|I grimace.
+seen08000:4507||今持ってる現金だけでも持て余しているのに。|I've got more than enough money as it is.
+seen08000:4509|Esaka|「鍵は特殊な魔物だ」|"The Key is a special familiar."
+seen08000:4511|Esaka|「人間によって生み出されたものではない。操る魔物使いはいない」|"It isn't something born from human hands, nor is there a summoner that controls it."
+seen08000:4513|Esaka|「鍵は大地から生まれてくる」|"The Key is born from the land itself."
+seen08000:4515|Kotarou|「大地から、そんなことが？」|"From the land itself? Really?"
+seen08000:4517|Esaka|「星の化身ではないかという意見もあるくらいだからな」|"Some people are even of the opinion that it's the incarnation of the planet itself."
+seen08000:4519|Kotarou|「で、そいつは何をしでかすんです？」|"So what does it actually do?"
+seen08000:4521|Esaka|「救済」|"Salvation."
+seen08000:4523|Kotarou|「救済…？」|"Salvation...?"
+seen08000:4525|Esaka|「彼らの言葉だ。人の滅びを意味する」|"It's their own term. It means to purge humanity."
+seen08000:4527|Kotarou|「滅びって…」|"Purge..."
+seen08000:4529|Esaka|「最後の審判などと同様、終末思想の一種だ」|"In an apocalyptic sense. Like the Last Judgment."
+seen08000:4531|Esaka|「それを引き起こす鍵は、ガイア思想における救済のしるしとされている」|"Since the Key will cause it, Gaia's ideology considers that to be Salvation."
+seen08000:4533|Esaka|「鍵はガイア主義者たちを狂信的な行いに走らせる原因ともなる」|"The Key has also led Gaians to fanaticism."
+seen08000:4535|Esaka|「だからこそ、鍵が発生したならなんとしても確保あるいは排除しなければならん」|"That is exactly why we have to secure or eliminate the Key at all costs once it appears."
+seen08000:4537|Kotarou|「その言い方からすると、鍵ってのは何匹も生まれてくるものなんですか？」|"From the way you put it, do you mean there have already been several Keys that have been born?"
+seen08000:4539|Esaka|「そうだ。頻繁ではないが」|"Indeed. Though not frequently."
+seen08000:4541|Esaka|「一度仕留めても、数十年から数百年の単位でまた生まれてくる」|"After taking one down, another one appears after several decades, or several centuries."
+seen08000:4543|Kotarou|「地球が魔物を生み出すなんて…」|"So the earth itself is creating familiars..."
+seen08000:4545|Esaka|「一度、外国での討伐作戦に参加したことがある」|"I was part of an operation abroad to take one out."
+seen08000:4547|Esaka|「私には鍵は見えないから、作戦支援に徹するだけだったが」|"I couldn't see the Key, though, so I was relegated to operational support."
+seen08000:4549|Esaka|「その時も、鍵は人口密集地の近くに発生した。地元の者から、神の森と呼ばれる聖なる土地に」|"But at that time, the Key manifested near a densely populated area. It was in a holy land, referred to by the locals as 'God's Forest'."
+seen08000:4551|Esaka|「風祭が古代信仰のメッカだったことは知っているかね？」|"Did you know that Kazamatsuri was a mecca for an ancient religion?"
+seen08000:4553|Kotarou|「歴史の授業でそんなことを聞いた気がします」|"I think I heard something like that in history class."
+seen08000:4555|Kotarou|「古墳とかも多いですよね。聖地ってそういうことですか」|"There are also a lot of ancient tombs. Is that what a holy land is like?"
+seen08000:4557|Esaka|「いかにも」|"Indeed."
+seen08000:4559|Esaka|「風祭こそ、古代から連綿と続く闘争の中心地なのだ」|"This land of Kazamatsuri is the center of a struggle that has been going on since ancient times."
+seen08000:4561|Esaka|「驚いたかね？」|"Surprised?"
+seen08000:4563|Kotarou|「…とても」|"...Definitely."
+seen08000:4565|Esaka|「ＲＰＧゲームみたいだと思ったか」|"Did you think it's the stuff of a role playing game?"
+seen08000:4567|Kotarou|「ＲＰＧゲームって言い方が気になりますが…そうですね」|"Well, I dunno about calling it an RPG... but I suppose so."
+seen08000:4569|Esaka|「よってこの作戦には、多くのスタッフが関わることになる」|"That is why this operation involves so many boots on the ground."
+seen08000:4571|Esaka|「我々作戦部は、その中核で実働部隊として動く。心しておけ」|"We here in the command center are to serve as the core of the entire operational force. Best keep that in mind."
+seen08000:4573|Kotarou|「は、はい」|"Y-Yes, sir."
+seen08000:4575|Esaka|「不安か？」|"Feeling nervous?"
+seen08000:4577|Kotarou|「いきなりですから…」|"This is all so sudden..."
+seen08000:4579|Esaka|「実戦経験のある日本人は少ない」|"There are very few Japanese with real combat experience."
+seen08000:4581|Kotarou|「そういやそうですね」|"That is true, now that you mention it."
+seen08000:4583|Esaka|「時間さえあれば、貴様にも経験を積ませたかったが…状況が差し迫っている」|"I would have loved to let you get some experience under your belt first... but the situation is rather urgent."
+seen08000:4585|Esaka|「彼らも警戒している。この局面では、下手に外国人の腕利きを連れてきてもマークされてしまうだろう」|"The other side is wary, as well. If we carelessly bring in a highly trained agent from abroad, he'll be marked."
+seen08000:4587|Esaka|「風祭は貴様にとっては地元だが、同時に敵地と考えろ」|"Kazamatsuri may be your hometown, but also consider it as enemy territory."
+seen08000:4589|Esaka|「しつこいようだが、昔の知り合いとの接触は回避しろ。親だろうと友人だろうと連絡をとってはならん」|"I don't mean to nag, but absolutely do not make any contact with old acquaintances. Regardless of whether they are your parents or friends, do not get in touch with them."
+seen08000:4590||しまった、井子さんと出会ってしまっている…|Oh crap, I've already met with Iko...
+seen08000:4591||変身していたから、バレてはいないはずだ。|But because I disguised myself, she shouldn't have recognized me.
+seen08000:4592||でもこれからは注意しないといけない。|I'd better be more careful from now on, though.
+seen08000:4594|Esaka|「働いてくれるな、天王寺」|"You will participate, right, Tennouji?"
+seen08000:4596|Kotarou|「はい、もちろん」|"Yes, of course, sir."
+seen08000:4598|Esaka|「作戦の開始まで時間がある。くれぐれも目立つような真似はするな」|"There's still time left until the operation. Do try your best not to stand out."
+seen08000:4600|Esaka|「…個人的に魔物を狩ったりとかな」|"Like hunting familiars on your own."
+seen08000:4602|Kotarou|「勘弁してください…」|"Please let that go, sir."
+seen08000:4603||それは今や赤面ものの汚点だ。|It's now become an embarrassing stain on my career.
+seen08000:4604||地球救済ハンターは休業だ。|Looks like the Earth Rescue Hunter's gonna have to hang up his cape for now.
+seen08000:4606|Esaka|「体調は万全に保て。通常の連絡にはこの携帯電話を使用したまえ。問題は？」|"Make sure you're in tip-top condition. Use this phone for any routine contact. Any questions?"
+seen08000:4608|Kotarou|「いいえ」|"No, sir."
+seen08000:4610|Esaka|「清水が明日、三時よりブリーフィングをするそうだ。参加したまえ」|"Shimizu will conduct a briefing at three o'clock. Be there."
+seen08000:4612|Kotarou|「わかりました」|"Understood."
+seen08000:4614|Kotarou|「あの…ひとついいですか？」|"Also, one more thing..."
+seen08000:4616|Esaka|「ああ、何だ」|"What is it?"
+seen08000:4618|Kotarou|「鍵が人の形をしているって言いましたけど、どのくらいそれは人間なんですか？」|"You mentioned that the Key takes the form of a human, but just how human is it?"
+seen08000:4620|Esaka|「…無垢なる者の姿をとることが多いという」|"They say it often takes an innocent form."
+seen08000:4622|Kotarou|「無垢…」|"Innocent..."
+seen08000:4624|Esaka|「擬態だとも考えられるな。人が恐ろしい狩人だと、この星も知っているのだろう」|"You could consider it mimicry. Perhaps the planet itself knows that people are terrifying hunters."
+seen08000:4626|Kotarou|（無垢って、純真って意味だよな？）|(By innocent, does he mean pure?)
+seen08000:4628|Kotarou|（それって子供とか赤ちゃんとか…そういうことだ）|(So like a child, or a baby... Something like that.)
+seen08000:4629||任務は、鍵と呼ばれる存在の確保あるいは“排除”。|My mission is to either capture, or "dispose" of this being called the Key.
+seen08000:4630||言葉の意味が、打撃のような強さで心を叩いた。|The meaning of those words hits me like a fist straight to the heart.
+seen08000:4631||翌日。|The next day.
+seen08000:4632||作戦部の体裁は、ほぼ整っていた。|The command center is almost completely up and running.
+seen08000:4633||通信装置や床を這うコード束、貝みたいにそこかしこで口を開くノートパソコン。|There are communication devices, bundles of cords strewn all over the floor, and laptops opened up like shells.
+seen08000:4634||それらを扱うオペレーターたち。|Operators are all working on the devices.
+seen08000:4635||物々しい光景だ。|It's a pretty impressive scene.
+seen08000:4636||特に壁面のモニター群が壮観だ。|The array of monitors on the wall in particular is awe-inspiring.
+seen08000:4637||街中に設置された隠しカメラからの映像が、リアルタイムで映し出されていた。|Footage from hidden cameras set up all over the town is being streamed in real time and shown on the monitors.
+seen08000:4638||偵察衛星も併用するようだ。|They're used jointly with surveillance satellites.
+seen08000:4639||超々高度から撮影された画像が、デスクトップマシンに表示されている。|A super high resolution image capture is shown on the desktop computer.
+seen08000:4640||驚いたことに対象の表情までわかる。|To my surprise, I can even see the expression of the person in the photo.
+seen08000:4641||対象は味方のようだ。|They look like they're one of us.
+seen08000:4642||天を仰ぎ見て変顔を作っている。アホだ。|He's looking up at the sky and making a weird face. What a dork.
+seen08000:4643||そのまま視線をスライドさせていくと、片隅で居心地悪そうに缶コーヒーをすする二人組と目があった。|As I slide my gaze down the hall, my eyes meet with a rather uncomfortable-looking duo in the corner as they sip coffee from cans.
+seen08000:4644||ふたりはうんこ座りをしていた。|They're squatting like a couple of delinquents.
+seen08000:4646|Imamiya|「あ？　何見てんだぁクラァ！」|"Ahh? The hell are you looking at, punk?!"
+seen08000:4648|Nishikujou|「見せ物じゃないわよ」|"We're not a sideshow, you know."
+seen08000:4650|Kotarou|「…知ってるよ」|"...I know."
+seen08000:4652|Imamiya|「つか何、そのスーツ？　著しく似合ってねぇんですけど？」|"And what the hell is with the suit? Looks terrible on you."
+seen08000:4654|Nishikujou|「やめたら。無意味な挑発」|"Stop. Don't provoke him pointlessly."
+seen08000:4656|Kotarou|「おまえたちも参加するのか？」|"What, you two are part of this, too?"
+seen08000:4658|Shimizu|「今宮班揃ったな。来てくれ」|"Looks like Imamiya's squad is together. Come here."
+seen08000:4659||奥のデスクから清水教官が手招きする。|From a desk deeper inside the room, our instructor Shimizu beckons us over.
+seen08000:4660||テーブルの上に段重ねになったカップラーメンの空容器を横にずらし、巨大な市内の地図を広げた。|He pushes aside the stacks of empty cup noodle containers that sit atop his table and spreads open a giant map of the city.
+seen08000:4662|Shimizu|「さてルーキー組の受け持ちだが、ふむ」|"All right, rookie squad. Your orders. Hmm..."
+seen08000:4664|Shimizu|「おまえらは三人班…か」|"So you're a three-man squad..."
+seen08000:4666|Imamiya|「うす」|"Yessir."
+seen08000:4668|Nishikujou|「………」|"......"
+seen08000:4669||長居は抜けていることを知っているのか、ふたりとも動じない。|Neither of the two seems startled. Maybe they already know that Nagai quit?
+seen08000:4671|Shimizu|「モニター要員だな。街でたむろする心ない遊ぶ若者になりきり、特定エリアの監視を行え」|"You're going to be monitors. You play the role of some dumb punks hanging around the city while conducting surveillance on a certain area."
+seen08000:4673|Imamiya|「俺と天王寺は地元なんすけど、いいんですかね？」|"This place is me and Tennouji's hometown. Is that okay?"
+seen08000:4675|Shimizu|「構わない。まだマークされてはいないはずだ」|"That's fine. Neither of you should have been marked yet."
+seen08000:4677|Shimizu|「今宮と天王寺はそれだ。西九条は…夜遊び顔ではあるようだが」|"That'll be the job for you two. Nishikujou... You look like a night kind of person."
+seen08000:4679|Nishikujou|「え…？」|"Eh...?"
+seen08000:4681|Shimizu|「おまえらのひとり、昼間は市内の学校に通ってもらいたい」|"I want one of you to attend a school in the city during the day."
+seen08000:4683|Shimizu|「まあ西九条が適任だろう」|"Well, Nishikujou's the best person for the job."
+seen08000:4685|Nishikujou|「本当ですか！？　や、やったっ！」|"R-Really?! Sweet!"
+seen08000:4687|Esaka|「…あまり喜ぶな。一時的にだ。無事に仕事が終われば、次の任地に行くことになる」|"Don't celebrate just yet. It's only temporary. Once our job is over, you're going to have to go to your next assignment."
+seen08000:4689|Nishikujou|「そ、そうですよね…」|"O-Oh... You're right..."
+seen08000:4690||がっかりする西九条。|Nishikujou has the wind taken out of her sails.
+seen08000:4692|Shimizu|「まだ吹っ切っていないのか…早くこの生き方に慣れろよ」|"You still haven't gotten over it? You need to get used to this way of living."
+seen08000:4694|Nishikujou|「いえ、大丈夫…です…」|"No, I'm... I'm fine..."
+seen08000:4695||シュークリームの箱を手に、江坂さんが入ってきた。|Esaka enters the room with a box of cream puffs.
+seen08000:4697|Esaka|「よく働いてくれたなら、高校卒業資格くらいはそのうち配慮してやれるぞ」|"If you manage to do a good job, we can consider giving you the rights to graduate from high school."
+seen08000:4699|Nishikujou|「え、あ、高校資格…あの、欲しいです」|"Oh, ahh... I would like... to be able to graduate from high school."
+seen08000:4701|Esaka|「ならばプロの仕事をしてみせたまえ」|"Well then, show us the sort of work a professional can accomplish."
+seen08000:4703|Nishikujou|「は、はいっ」|"Y-Yes, sir!"
+seen08000:4705|Imamiya|「俺とかでももらえるんすか？」|"Can I get that, too?"
+seen08000:4707|Esaka|「ああ」|"Of course."
+seen08000:4709|Shimizu|「独断専行するなって意味だぞおまえら」|"That means you'd better not go off acting on your own."
+seen08000:4711|Imamiya|「わかってますって」|"I get it, I get it!"
+seen08000:4713|Imamiya|「ガクレキね。ま、一応もらっておくことにしますか」|"School records, eh? Might as well take the opportunity."
+seen08000:4715|Kotarou|「………」|"......"
+seen08000:4716||俺はどっちでも良かった。|I don't really care either way.
+seen08000:4717||学校にいい思い出はない。|I don't have any good memories of school.
+seen08000:4719|Shimizu|「今宮と天王寺は地元だったな。地区はどこだ？」|"Imamiya and Tennouji, you're from here, right? What district were you in?"
+seen08000:4720||俺たちはそれぞれを指さす。|He and I point on the map.
+seen08000:4722|Shimizu|「ならそのあたりは外そう。このあたりはどうだ？」|"All right, those parts are off the list. What about here?"
+seen08000:4724|Imamiya|「行ったことないっすね」|"Never been there before."
+seen08000:4726|Kotarou|「俺もです」|"Me, neither."
+seen08000:4728|Shimizu|「ではここだな。この地域からは森に入れるポイントがある。出入りする人間を監視しろ」|"This place, then. There's also an entry point to the forest in this area. Keep an eye on people who go in and out."
+seen08000:4730|Imamiya|「森に誰も入らないようにするんすか？」|"Do you mean we're supposed to keep people from going in?"
+seen08000:4732|Shimizu|「いざという時には動いてもらうが、基本は監視と報告だ」|"We'll have to mobilize you if the time comes, but otherwise, you'll primarily be observing and reporting."
+seen08000:4734|Nishikujou|「…それだけですか？」|"...That's it?"
+seen08000:4736|Shimizu|「ルーキーなんだから欲張るな。あとで先任のモニター要員から引き継ぎをさせる。細かいことはそいつに聞け」|"You're just rookies; don't ask for more. You'll be taking over for someone else monitoring the area. Ask them for the details."
+seen08000:4738|Imamiya|「うーす」|"Yessir."
+seen08000:4740|Shimizu|「今のうちに現地も確認しておけ」|"Go get the lay of the land for now."
+seen08000:4741||部屋を出るなり今宮がつぶやいた。|Right as we leave the room, Imamiya grumbles.
+seen08000:4743|Imamiya|「くそ、重要度の低いエリアを割り当てやがった…」|"Damn, they had to put us in a place that isn't even important..."
+seen08000:4745|Nishikujou|「仕方ないよ。成績悪いんだから」|"That's just how it is. We have such terrible ratings, after all."
+seen08000:4747|Imamiya|「おめーは上機嫌だな。学校行けるからっすか」|"Well, YOU'RE in a good mood. What, because you can go to school?"
+seen08000:4749|Nishikujou|「…悪い？」|"Anything wrong with that?"
+seen08000:4751|Imamiya|「いや、いいけどな…」|"Nah, it's whatever..."
+seen08000:4753|Imamiya|「どんなゴミ仕事でもこなしてやるよ…上、行きてーし」|"I'll do whatever shit jobs they throw at us. I'm gonna climb to the top."
+seen08000:4755|Kotarou|「独断専行は…」|"They said not to act on your―"
+seen08000:4757|Imamiya|「うるせーよ。真面目でも無能じゃ意味ねーだろおめー」|"Oh, can it. Even if you're serious about this, it doesn't matter 'cause you're useless."
+seen08000:4759|Kotarou|「…」|"......"
+seen08000:4761|Imamiya|「結果がすべてなんだよ」|"Results are all that matters."
+seen08000:4762||超人はたいてい、こういう考え方をする。|Superhumans generally think that way.
+seen08000:4763||けれど俺は、いまいち馴染まない。|But for me, that's not really the case.
+seen08000:4764||成績、能力の低さが俺を不安にする。|My poor ratings and ability make me anxious.
+seen08000:4765||確かにどんなクソ仕事でもこなしていかないとならない。|Sure, we need to do any crappy jobs they give us.
+seen08000:4766||それだけは今宮と同感だった。|That's the only thing I agree with Imamiya on.
+seen08000:4768|Imamiya|「あ、三国君じゃん。チス！」|"Yo, Mikuni! Wassup?"
+seen08000:4770|Mikuni|「ああ」|"Hey."
+seen08000:4771||教官の所に三国チームが顔を出していた。|Near the instructor, Mikuni's team shows up.
+seen08000:4773|Imamiya|「担当どこ？」|"Where're you guys assigned?"
+seen08000:4775|Mikuni|「偵察班。詳しくは言えないから」|"We're on recon. Can't say any more than that."
+seen08000:4777|Imamiya|「森の中じゃん。当然って感じ？」|"In the forest then, huh? I'd expected as much."
+seen08000:4779|Mikuni|「そこまで言ってないって」|"Hey, I didn't say that."
+seen08000:4781|Shimizu|「大抜擢なんだぞ、三国」|"This is a big job, Mikuni."
+seen08000:4783|Mikuni|「いや、もうありがたいですよ、本気で」|"I'm really grateful for the opportunity, seriously."
+seen08000:4785|Shimizu|「まあ敵の状勢を探るのがおまえらの仕事だから、戦闘にはならんだろうが、不満に思って突出するなよ」|"Well, it's your job to find out the enemy's status. I doubt it'll turn into a real fight, but don't get antsy and charge in."
+seen08000:4787|Mikuni|「それはないです。俺に限っては」|"That will absolutely not happen. Not while I'm around."
+seen08000:4789|Imamiya|「その言い方からして、自信ありげなんだけど」|"The way you talk, you're sounding pretty confident already."
+seen08000:4790||^|　
+seen08000:4791||　笑い声。|Laughs all around.
+seen08000:4792||　今宮たちの楽しい会話は、どこか遠くから響くようだった。|　
+seen08000:4793||^|Imamiya's fun little conversation sounds like it's echoing from somewhere far away.
+seen08000:4794||本部は日に日に慌ただしくなり、街並みも賑々しくなっていった。|With each passing day, the command center grows more and more hectic, and the streets get more and more crowded.
+seen08000:4795||俺と今宮は、街でだべってばかりだった。|All Imamiya and I do is chat on the street.
+seen08000:4796||これも仕事だ。|But this is also work.
+seen08000:4798|Imamiya|「あー、俺も諜報班あたりに加えてくれたらなー」|"Man, if only they'd put me on the intelligence team."
+seen08000:4799||今宮が四本目のチョコバーをかじりながらつぶやく。|He grumbles to himself as he munches down on his fourth bar of chocolate.
+seen08000:4801|Nishikujou|「足手まといになるだけでしょ」|"You'd just drag them down, you know?"
+seen08000:4802||これまた三段重ねのアイスを食べながら、西九条。|Meanwhile, Nishikujou is chowing down on yet another three scoops of ice cream.
+seen08000:4803||江坂さんもそうだが、みんな食欲は旺盛だ。|Everyone sure has an appetite. The same goes for Esaka, too.
+seen08000:4804||カロリー消費が普通の人間より高いせいだ。|It's because we consume more calories than the average person.
+seen08000:4805||比べると、俺は人並み程度しか食わない。|In comparison, I only eat about as much as the typical guy.
+seen08000:4806||…だから弱いのか？|...Is this why I'm weak?
+seen08000:4808|Kotarou|「なあ、俺たち浮いてないか？」|"Aren't we, like... sticking out?"
+seen08000:4810|Imamiya|「おめーらのせいだろ」|"That's both of your fault."
+seen08000:4812|Kotarou|「なんでだよ」|"What makes you say that?!"
+seen08000:4814|Imamiya|「そのスーツだよ。街中でんな格好されてもな」|"It's that freakin' suit of yours. Who even wears that out in the city?"
+seen08000:4815||今宮がストリート系だから、組み合わせると異様な感じだ。|Imamiya's in street wear, so it is weird to put the two of us together.
+seen08000:4817|Nishikujou|「確かにこの三人は変ね」|"I suppose it would be strange for us three to be seen like this."
+seen08000:4819|Imamiya|「おめーらふたりとも俺にあわせろよ。街のワルガキって設定だろ」|"You two need to sync up with me. We're supposed to be a bunch of punks, right? That's the cover story."
+seen08000:4821|Imamiya|「西九条もどうせなら制服とかで来いよ。なんだよそのスーツ」|"Nishikujou, you shoulda just come in your school uniform. Why the heck are you wearing that suit?"
+seen08000:4823|Nishikujou|「普段着がこれなんだもの、しょうがないでしょ」|"What am I supposed to do? This is what I usually wear."
+seen08000:4825|Imamiya|「いいとこの嬢ちゃんはこれだから…せっかくかわいい制服あんだから、見せて回るくらいのサービス精神を…」|"This is why little rich chicks are just... Look, you got a cute uniform. You're supposed to twirl around and give us a little show."
+seen08000:4827|Nishikujou|「殺されたいの？」|"Do you want to die?"
+seen08000:4828||マジだこの人。|She's dead serious.
+seen08000:4829||西九条はどうも、あの学校の制服を恥ずかしがっているらしい。|It seems like Nishikujou is embarrassed when it comes to the school uniform.
+seen08000:4830||着て歩いたら可愛いだろうに、とは俺も思う。|She'd look so cute walking around in it, though. I think so, anyway.
+seen08000:4832|Imamiya|「やってみろよ。俺の逃げ足なめんなよ」|"Just try it. Don't underestimate how fast I can run."
+seen08000:4834|Nishikujou|「逃げるんかい…」|"So you're just gonna run...?"
+seen08000:4835||たむろっているには理由がある。|There is a reason why the three of us are just hanging around.
+seen08000:4836||このあたりにいつもいることを、地域住民に不審に思われないようにするためだ。|As for why... It's to make sure that the locals don't get suspicious about why we're always loitering around here.
+seen08000:4837||作戦までまだ日がある。|There's still a few days left until the operation.
+seen08000:4838||今のうちに、少しでも馴染ませるためである。|We need to get them used to our presence here as much as we can.
+seen08000:4839||風祭市は敵地だ。|Kazamatsuri is enemy territory.
+seen08000:4840||ガイア勢力が強い。|Gaia's presence here is strong.
+seen08000:4841||市の人間、誘致企業、関係者の多くがガイアと繋がっている。|Many of the city's residents, the companies brought in, and the people involved are all connected with Gaia.
+seen08000:4842||鍵が誕生する聖地なのだ。|It is the holy land where the Key will appear.
+seen08000:4843||そんな土地で、俺たちは鍵を見つけなければならない。|We have to find the Key in a place like this.
+seen08000:4844||幸いなのは、ガイア勢力がこうした軍事的な動きに通じていないことだ。|Thankfully, Gaia's forces haven't seemed to notice our own military actions yet.
+seen08000:4845||大半は素人集団といって良い。|Most of them can be considered amateurs.
+seen08000:4846||専門の訓練を受けた超人が、優位に立てる点だ。|This is where a specially trained superhuman has the advantage.
+seen08000:4847||対して、鍵についてはガイア側の情報が数段、信頼度が高い。|On the other hand, Gaia's side has information on the Key that is many degrees more reliable.
+seen08000:4848||ガイアも鍵を発見すれば大きく動かざるを得ないから、それを探知するために情報戦を仕掛ける。|Once Gaia detects the Key, they'll have to make a big move. We're holding a war of information so that we can detect it.
+seen08000:4849||情報戦というのは、狩猟系の分野なのだそうだ。|Information warfare is apparently the field of hunters.
+seen08000:4850||今宮のぼやきは、そのあたりから来ているのだ。|That's what Imamiya's grumbling pertains to specifically.
+seen08000:4852|Kotarou|「どうして情報戦が狩猟系の領分だ？」|"So why is information warfare under the hunters' realm?"
+seen08000:4854|Imamiya|「痕跡を調べるのは、狩猟本能の領分だろ」|"Tracking is part of a hunter's instincts, right?"
+seen08000:4856|Nishikujou|「同じ系統でも、人によって違うけどね。飛び道具が得意な人、追跡が得意な人…」|"Even within the same type, people have individual differences. There are some who specialize in thrown weapons, others who are good at tracking..."
+seen08000:4858|Imamiya|「逃げるのが得意なヤツとかな」|"And some who're only good at running away."
+seen08000:4860|Kotarou|「へえ…知らなかった」|"Huh, I didn't know that."
+seen08000:4862|Imamiya|「おまえ、クソ真面目なくせにもの知らなすぎ、つうかそれはただのクソ」|"Damn, man, you're always so frickin' serious, and you still don't know jack shit? Guess that's all you are: shit."
+seen08000:4863||こいつらみたいに、気軽な情報交換ができる友達がいないためだ。|That's because I don't have any friends who I can easily learn things from like him.
+seen08000:4864||聞いた話では、三国も狩猟系だったはず。|From what I've heard, Mikuni is also a hunter type.
+seen08000:4865||三国が仲間とふざけて、転がっていた廃車を片手でひっくり返す光景を目にしたことがある。|I've seen Mikuni and his friends fooling around and flipping a wrecked car that was lying on the ground with a single hand.
+seen08000:4866||腕力を活かすには、威力が決まっている銃器より、原始的な武器が望ましい。|To make the most of his physical strength, primitive weapons are preferable to firearms that have a fixed power.
+seen08000:4867||たとえば斧や槍だ。|Weapons like axes or spears.
+seen08000:4868||そういうものを多用するのは、銃刀法のある日本が適している。|Japan, with its strict gun control laws, is perfect for those sorts of weapons.
+seen08000:4869||逆に俺のように非力な超人は、銃器を扱う方がいいこともある。|Meanwhile, a weak superhuman like me would probably find it better to use a firearm.
+seen08000:4870||つくづく、うまくない。|Except I'm terrible at it.
+seen08000:4872|Kotarou|（…あいつが俺の上司になったりすることも）|(Maybe he's gonna be my boss...)
+seen08000:4873||すごく抵抗がある。|I definitely would not like that.
+seen08000:4874||そうならないよう、頑張るしかない。|I need to do the best I can so that doesn't happen.
+seen08000:4876|Imamiya|「そういやおまえ、どんなことできんの？」|"Oh right, so what CAN you do?"
+seen08000:4877||今宮が思い出したように話を振ってきた。|Imamiya asks me, as if he just remembered.
+seen08000:4879|Kotarou|「…止血が早い」|"I can stop my bleeding really fast."
+seen08000:4881|Nishikujou|「他には？」|"What else?"
+seen08000:4883|Kotarou|「持久力を向上させたりとか」|"I can increase my stamina."
+seen08000:4885|Imamiya|「マラソン早くてどうすんだよ」|"And what does it matter if you can run a marathon fast?"
+seen08000:4887|Nishikujou|「…戦闘向きではないわね」|"You're not very suited for combat, huh?"
+seen08000:4889|Imamiya|「もともと汚染系ってそうなんだ」|"That's just how polluter types are."
+seen08000:4891|Nishikujou|「体から毒を生み出せる人って聞いたけど？」|"I heard that some can actually exude poisons from their body, though."
+seen08000:4893|Kotarou|「生物濃縮か」|"Bioconcentration, huh?"
+seen08000:4895|Kotarou|「俺にはそういう芸当は無理だ。薬物への耐性はあるけど」|"I can't do crazy stuff like that. I do have resistance against poison, though."
+seen08000:4897|Nishikujou|「そう…」|"I see..."
+seen08000:4899|Imamiya|「しょべぇなぁ、先生」|"Damn, you're lame."
+seen08000:4901|Nishikujou|「私たちもたいした能力じゃないけどね」|"Not like we have any strong abilities, either."
+seen08000:4903|Imamiya|「…そうな」|"I s'ppose."

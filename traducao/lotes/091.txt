@@ -1,0 +1,300 @@
+seen01101:2008|Akane|「他で没になった程度のものをこっちで再利用しないでいただける？」|"Don't recycle your rejected articles on our site."
+seen01101:2010|Kotarou|「え、あんたそんな、部活に全然興味なかったのに…」|"Huh? I thought you didn't care about the club."
+seen01101:2012|Akane|「ゴミのリサイクルをさせるため、おまえを拾ったわけではないの」|"I didn't recruit you to recycle your garbage here."
+seen01101:2014|Kotarou|「ひでぇ…」|"That's so mean..."
+seen01101:2016|Akane|「誰か」|"Someone."
+seen01101:2018|Secretary|「はい」|"Yes!"
+seen01101:2019||奥の扉からひとりの女性が出てきた。|A woman appears in the doorway.
+seen01101:2020||スーツ姿の真面目そうなタイプ…校内ではたまに見る顔だ。|She's wearing a suit and looking quite serious... I've seen her around school before.
+seen01101:2022|Kotarou|「………」|"......"
+seen01101:2023||朱音はグラボを抜くと、箱やマニュアルとともに秘書に渡した。|Akane removes the graphics card and hands it to the woman, along with its box and manual.
+seen01101:2025|Akane|「最低落札価格は８万以下にはしないこと」|"Never bid on anything below eighty thousand yen again."
+seen01101:2027|Secretary|「はい」|"Understood."
+seen01101:2029|Kotarou|「高ぇぇ…」|"That's so expensive..."
+seen01101:2030||パーツを受け取ると、女性は俺にも一礼をして、入口から出て行く。|The woman takes the parts, gives me a small bow, and disappears through the doorway.
+seen01101:2031||…近くで見ると、やっぱり美人だ。思春期ドキドキ系だ。|She's quite the beauty from up close. My pubescent urges are going crazy.
+seen01101:2033|Kotarou|「…あの人、ここの教師かと思ってました」|"...I thought she was teaching here."
+seen01101:2035|Akane|「教員免許は持っていたはずだから、間違いではないわね」|"I think she does possess a teacher's license, so you're not far off the mark."
+seen01101:2037|Akane|「本職は私の秘書よ」|"But her main job is my secretary."
+seen01101:2039|Kotarou|「ヒショ！」|"Secretary!"
+seen01101:2041|Secretary (noun)|【秘書／ひしょ】要職につく人物の身の回りで、重要な業務を補佐する役。|A person employed by an individual or in an office to assist with important tasks.
+seen01101:2043|Kotarou|「重要な業務？」|"Was that an important task?"
+seen01101:2045|Akane|「それなりにいろいろとあるのよ」|"In its own way."
+seen01101:2047|Kotarou|「ネットオークションでパーツ売りさばくことが？」|"Buying parts for your computer in Internet auctions?"
+seen01101:2049|Akane|「なかなか機微が必要なのよ、あれは」|"They actually require quite a bit of finesse."
+seen01101:2051|Kotarou|「そんなんで小銭回収するより、秘書の人件費の方が高くつくでしょうに…」|"I kinda doubt you save more on those auctions than that secretary's salary."
+seen01101:2053|Akane|「その嫉妬にまみれた目は何のつもり？」|"What's with those jealousy-filled eyes?"
+seen01101:2055|Kotarou|「…富裕層憎しという庶民の本音ですかね」|"I feel our society could make use of some wealth redistribution right about now."
+seen01101:2056||朱音は机に積まれていた大型の封筒から、一部を引き抜いた。|Akane pulls out a big envelope from the stack on her desk.
+seen01101:2057||上に積まれていた封筒がどさどさと崩れたが、お構いなしだ。|The ones underneath fall into chaos, but it doesn't look like she cares.
+seen01101:2058||封筒の中身は書類の束だった。|Inside it are a bunch of papers.
+seen01101:2060|Akane|「おまえの両親、けっこうな高給取りじゃない」|"Your parents seem to be making quite a bit of money."
+seen01101:2062|Akane|「分野を転向してからは収入も大幅に上がって…ああ、でも一人息子の小遣いは据え置きと」|"Their salaries increased drastically after they transferred... Ah, but they kept their son's allowance minimal."
+seen01101:2064|Akane|「無闇に金銭を与えてあまり自由にはさせたくないとの意向があるようね」|"It seems they want to teach their progeny the value of money."
+seen01101:2066|Kotarou|「それは？」|"What's that?"
+seen01101:2068|Akane|「興信所のレポート」|"A report from my detective agency."
+seen01101:2070|Kotarou|「人の家庭事情を勝手に調べんでくださいよ！」|"Don't investigate me without permission!"
+seen01101:2072|Akane|「これも深遠なる魔術の奥義」|"This, too, is one of the ultimate secret arts of my sorcery."
+seen01101:2074|Kotarou|「もろに人力でしょ」|"You're just having other people do work for you!"
+seen01101:2076|Kotarou|「ていうか…人の身辺…そんなことしてまで探るかなぁ…」|"I can't believe you actually looked up our families and everything..."
+seen01101:2077||信じられない行いだった。|In what world is going that far excusable?
+seen01101:2079|Akane|「そもそも探偵とは、勝手に調べる職業だわ」|"That's what detectives are for. I wouldn't need them if I were at liberty to ask for permission."
+seen01101:2081|Kotarou|「そうだろうけど、そういうことを言ってんじゃなく…」|"You know that's not what I'm talking about..."
+seen01101:2083|Akane|「情報は必要」|"Information rules the world."
+seen01101:2085|Kotarou|「そ、その興信所って…どこまで…？」|"So... H-How far did you make them go?"
+seen01101:2087|Akane|「全部」|"I had them look up everything."
+seen01101:2089|Kotarou|「全部って」|"As in?"
+seen01101:2091|Akane|「天王寺家のすべて」|"Everything related to the Tennouji family."
+seen01101:2093|Kotarou|「ま、まさか…」|"N-No way..."
+seen01101:2095|Akane|「今朝方、届けられたばかりの情報によると…おまえが月刊テラ編集部に出した記事、没を食らっているでしょう？」|"According to the report I received this morning, your article has been rejected by the magazine that employs you. Isn't that correct?"
+seen01101:2097|Kotarou|「…げっ」|"Ugh."
+seen01101:2098||当たってる。|It was.
+seen01101:2099||本気で調べ入ってる。|She's seriously investigating me...
+seen01101:2101|Akane|「没の理由、知りたくはなくて？」|"Would you like to know the reason it happened?"
+seen01101:2103|Kotarou|「上司の一存だったと聞いてますけど」|"I heard it was some higher-up's decision."
+seen01101:2105|Akane|「そうだけど、その決断に至る背景があったのよ」|"That's true, but there was an order of events that led up to it."
+seen01101:2107|Akane|「…風祭巨大生物群」|"...Kazamatsuri's Giant Animals."
+seen01101:2109|Kotarou|「ああ、ネットロアで有名な」|"Ah, I've seen that on Netroa."
+seen01101:2110||ネットロア。|Netroa.
+seen01101:2111||ネット伝承とでも訳せるのかな。ネット上の噂話のこと。|A site for rumors and urban myths on the Internet.
+seen01101:2113|Akane|「この街は都市伝説が多いのだけれど、特に目立つのが巨大生物の目撃報告ね」|"This town is full of urban legends, but the number of reports of giant animal sightings stands out."
+seen01101:2115|Akane|「巨獣、巨人、巨大昆虫…自然に囲まれているとはいえ、ひとつの都市が抱えるにはあまりにも多すぎる…」|"Humongous beasts. Colossal insects. Giants. We might live surrounded by more nature than any other city, but the amount of rumors regarding those matters is quite out of proportion here."
+seen01101:2117|Kotarou|「聖地らしいですよ、その手のマニアの」|"I've heard it's a place to go if you're into tracking giant animals, yeah."
+seen01101:2119|Akane|「巨大生物の死体ネタはね、とてもありふれているのよ」|"In other words, you're hardly the first to discover a giant carcass."
+seen01101:2121|Kotarou|「げ…」|"Ugh..."
+seen01101:2123|Akane|「過去に何度か同様の騒ぎがあり、どれも確たる結論が出ぬまま終わってしまったため、その手の記事は御法度とされているわけね」|"There have been multiple incidents like that already, and none of them led anywhere in the end. As such, media organizations are avoiding the subject for the time being."
+seen01101:2125|Kotarou|「でも俺は確かに見たんですけどね」|"But I really saw it."
+seen01101:2127|Akane|「おまえを尾行させた者がその死体らしきものを調べたそうなのだけど」|"The man I had tailing you investigated that body further after you left, but..."
+seen01101:2129|Kotarou|「俺のいなくなったあとにですか？」|"...After I left?"
+seen01101:2131|Akane|「ええ」|"Yes."
+seen01101:2132||興信所って徹底的なんだな…|Just what kind of detective agency is she using?
+seen01101:2134|Kotarou|「じゃ、あったはずですよ、死体」|"So we agree there was a dead body there, then."
+seen01101:2136|Akane|「こういうものがあったそうよ」|"This is what he found, apparently."
+seen01101:2137||朱音は、数枚の写真を机にぺっと投げる。|Akane scatters a bunch of pictures on the desk.
+seen01101:2138||すべて森で見た大蛇（？）死体を撮影したものらしい。|They're all apparently the same giant snake (?) I found in the forest yesterday.
+seen01101:2140|Kotarou|「これ…」|"This is..."
+seen01101:2141||俺が見た時、死体は白煙をあげて何らかの反応を引き起こしていたが、環形生物の姿は残していた。|White steam was rising from the carcass when I discovered it, but it definitely still retained the shape of an animal at that time.
+seen01101:2142||だがこの写真では、すでに体表は崩壊し、潰れかけている。|However, there's nothing left in these except some sort of goo.
+seen01101:2144|Akane|「酸化カルシウム…つまり生石灰だそうよ」|"Calcium oxide. Better known as quicklime."
+seen01101:2146|Kotarou|「はあ？」|"Huh?"
+seen01101:2148|Akane|「生石灰は水分と混和すると発熱する」|"It produces heat if it comes into contact with water."
+seen01101:2150|Akane|「おまえが見たコレは、生石灰の塊なのではないかしら」|"Are you sure it wasn't just a pile of quicklime that you found?"
+seen01101:2152|Kotarou|「いやいや、そりゃ変だ」|"No, wait. That doesn't make sense."
+seen01101:2154|Kotarou|「まず大蛇の目撃報告があって、移動の痕跡だって見つかったんですよ？」|"I heard about sightings of a big snake, and I followed its trail and found it."
+seen01101:2156|Akane|「おまえが大蛇さがしをしている前後、森林部に不審な二人組の男が出入りしているのが目撃されているわ」|"Two suspicious men were seen entering the forest just before you."
+seen01101:2158|Akane|「おまえはその二人組の移動したあとを追跡していた可能性が高い」|"There's a fairly high possibility you were following those two."
+seen01101:2159||^|For a moment, I'm confused.
+seen01101:2160||一瞬、混乱しかかる。 / 整理する。|I slowly digest the information she's providing me.
+seen01101:2162|Kotarou|「つまり、こうだと？」|"Are you saying that..."
+seen01101:2164|Kotarou|「あの蛇の移動痕跡は、二人組の男が何かを引きずった跡だった、と」|"The trail was actually two dudes pulling something into the forest?"
+seen01101:2166|Akane|「おそらく」|"Yes."
+seen01101:2168|Akane|「市内に限定して、ここ最近の生石灰の売買記録を確かめさせたわ」|"I had a look at the trade records of quicklime within this city."
+seen01101:2170|Akane|「するとある農家が、何ヶ月か前に大量の生石灰を購入していたことがわかった」|"I found that a certain local farmer bought quite a large amount of it a few months ago."
+seen01101:2172|Akane|「目的は土壌改良」|"To improve the quality of his soil, apparently."
+seen01101:2174|Akane|「ところが発注ミスによって本来必要とされた量より多くの石灰が搬入されてしまい、農家はその処理に頭を悩ませていたとか」|"It turns out that he mistakenly ordered too much of it, and now he has no idea what to do with the rest."
+seen01101:2176|Kotarou|「………」|"......"
+seen01101:2177||言葉がなかった。|I have no words.
+seen01101:2178||でも答えはすぐに出た。|I already know where this is heading.
+seen01101:2180|Kotarou|「…違法投棄？」|"...Illegal dumping?"
+seen01101:2182|Akane|「ご名答」|"Exactly."
+seen01101:2184|Akane|「ちなみにこの風祭市では、土壌改良剤の大量処理は有料」|"Just so you know, getting rid of large quantities of fertilizer costs a fair amount of money in Kazamatsuri."
+seen01101:2186|Akane|「処理に困った農家が、明け方に石灰を森に運搬したという線が極めて濃厚だわ」|"As such, I think it's natural to assume our poor farmer decided to dump it all in the forest just after dawn."
+seen01101:2188|Akane|「ソリのようなものに積んで、引きずっていったのでしょうね」|"They most likely pulled it on some sort of sled."
+seen01101:2190|Kotarou|「それで蛇の這ったような跡が…」|"And that left a trail like a giant snake..."
+seen01101:2192|Akane|「土中に埋めたところまでは良かったが、水分が侵入してしまったことで袋が膨満、爆発するなどして表土とまざり、半固形化した」|"It was fine until they started burying it in the soil, which probably exposed it to water. The bag most likely began bloating and exploded, and with even more soil in the mix, the quicklime solidified."
+seen01101:2194|Akane|「白煙をあげながら高熱を発する、巨大な茶色い塊のできあがりね」|"The resulting structure must have been a big brown lump emanating high heat and white smoke."
+seen01101:2196|Kotarou|「くっ、理路整然と…」|"Khh... That makes perfect sense..."
+seen01101:2198|Kotarou|「でも、水と反応するようなものを川中で運搬はしないでしょう。おかしい点はまだありますよ」|"Ah, but would they drag a substance that reacts with water through a stream? That's kinda weird."
+seen01101:2200|Akane|「運搬人が無知だったか、認識が甘かったのか、あるいは見間違いか」|"The drivers might not have known, may have underestimated the effect, or maybe just didn't even notice it."
+seen01101:2202|Kotarou|「…不自然です」|"...I dunno. This bit feels a bit forced to me."
+seen01101:2204|Akane|「現実なんだから意外とこういうものでしょ」|"As surprising as it may be, that's how things usually happen in the real world."
+seen01101:2206|Kotarou|「水と反応するようなモンを水路で運んだと？」|"They pulled something that reacts with water through a literal stream for a few dozen meters."
+seen01101:2208|Akane|「危険な行動だとは思うけど、最初から水中に落とすつもりなわけじゃないでしょうし」|"I think it was a very dangerous decision, but it wasn't like they were planning to drop it."
+seen01101:2210|Akane|「水路なら移動の手間は軽減できるし、人目につかずに街中を横断できる」|"You can travel easily on a body of water, and it makes it easier to avoid being noticed."
+seen01101:2212|Kotarou|「ああ、なるほどね…人に見られないように、か」|"Ah, so they were trying to keep from getting caught."
+seen01101:2213||くそ、隙がなくなってきたな。|Damn. Now her theory really is out of holes for me to criticize.
+seen01101:2215|Akane|「よくよく注意して調べていけば、付近に足跡を見つけることはできたはずよ」|"If you were more attentive, you might have spotted footsteps around the area."
+seen01101:2217|Akane|「歩いたあとに重量物を満載したソリが通るのだから、そのほとんどは掻き消えていたはずだけれど」|"That said, a sled with an extra-heavy load was sliding right behind these men, so it probably erased most of their tracks."
+seen01101:2219|Kotarou|「あー、もう科学の勝利でいいです」|"Haah... It's fine. I yield."
+seen01101:2221|Akane|「この一件、なかなか楽しめたわ」|"I had quite a bit of fun with this one."
+seen01101:2223|Kotarou|「未発見の巨大生物なんてそうそういるわきゃないですよね…」|"I guess it was dumb for me to believe I could find an unidentified giant animal within the vicinity of my house."
+seen01101:2225|Akane|「巨大生物は望み薄だけれど、深海など未調査地域や、ごく小さな新種ならまだいるでしょう」|"I don't know about giant animals, but I'm sure there are a lot of small species we haven't discovered in untraversed areas like the deep sea."
+seen01101:2227|Kotarou|「そういうのはもう完全に科学の領域ですよ」|"That's the territory of science no matter how I look at it."
+seen01101:2228||ここまで結論が提示されてしまうと、反論のしようがない。|I have no way to respond after a meticulous explanation like that.
+seen01101:2230|Kotarou|「…あ」|"...Ah."
+seen01101:2231||思いつく。|I have an idea.
+seen01101:2232||今の話をそっくりそのまま記事化してしまってもいいのだ。|(I could turn this entire story into an article instead.)
+seen01101:2233||よく考えると、巨大生物が実在オチでなければいけないというルールはない。|There's no rule that I have to make it about the existence of unidentified giant animals.
+seen01101:2234||科学完全勝利とはいえ、全体としてはエキサイティングな内容のはずだ。|Science might have won, but it's still an interesting story in itself.
+seen01101:2235||朱音が楽しめたと言うくらいで、ある意味、お墨付きだ。|Even Akane said she had fun with it.
+seen01101:2237|Kotarou|「…そうするか」|"...Let's do that."
+seen01101:2239|Akane|「どうしたの？」|"Is something the matter?"
+seen01101:2241|Kotarou|「あ、いえ、別に」|"Ah, not really..."
+seen01101:2242||そんな会話中も、朱音はせっせとデスクトップマシンを組み立てていた。|Akane has been tinkering with her rig all throughout our conversation.
+seen01101:2243||グラボを元に戻すだけだから、時間はほとんどかからない。|It shouldn't be much longer, since she's only replacing her old graphics card in its original spot.
+seen01101:2245|Akane|「これでいいわ。天王寺、ノートを持っていってもいいわよ」|"Okay, I'm done. You can have the laptop now, Tennouji."
+seen01101:2247|Kotarou|「じゃ、また借ります」|"Thanks."
+seen01101:2248||一時間ほどかけて、記事の結末を差し替える。|I spend about an hour rewriting my article.
+seen01101:2249||読み直してみると、最初のあやふやな結末より、印象が締まった気がした。|After revisiting it, I actually feel like it's even clearer. The ending is less mysterious, too.
+seen01101:2250||月刊テラ編集部に再送信した。|I send it off to Terra's editorial department again.
+seen01101:2251||すぐに電話がかかってきた。|My phone rings after a few minutes.
+seen01101:2253|Anzai|『採用』|"We'll be using this."
+seen01101:2255|Kotarou|「やったー」|"Hurray!"
+seen01101:2257|Anzai|『仕事早いね、君。これは面白いよ』|"You're fast. This is really interesting, too."
+seen01101:2259|Kotarou|「先生のご指導のおかげです」|"I learned from the best."
+seen01101:2261|Anzai|『ははは』|"Hahaha."
+seen01101:2263|Anzai|『バイト代はすぐ欲しい？　ウチは初回支払いはわりと融通が効くけど』|"Do you want to be paid right away? We're pretty flexible when it comes to compensation."
+seen01101:2264||朱音をチラ見する。|I steal a glance at Akane.
+seen01101:2265||マシンの起動チェックに夢中だ。|She seems completely preoccupied with watching over her machine as it boots up.
+seen01101:2266||声を落とす。|I lower my voice to a whisper.
+seen01101:2268|Kotarou|「可能であれば」|"If it's possible."
+seen01101:2270|Anzai|『じゃ編集部においで。取っ払いで用意しておくよ』|"In that case, come straight to the department. I'll prepare it in cash."
+seen01101:2272|Kotarou|「すぐに伺います」|"I'll be there right away."
+seen01101:2274|Kotarou|「現金ゲット」|"Hoo hoo! I'm rich!"
+seen01101:2275||初のバイト代を手に、俺は満悦だった。|I walk through the town, my heart aflutter and my hand heavy with my first-ever paycheck.
+seen01101:2276||記事を書いて送信し、金がもらえる。|Write articles. Send them off. Get the green.
+seen01101:2278|Kotarou|「…いい」|"...Awesome."
+seen01101:2279||わかりやすい。シンプル。ビューティフル。|Easy to understand. Simple. Beautiful.
+seen01101:2280||一回のギャラにしては結構な額。|And I even got more than I'd expected.
+seen01101:2281||冷静に考えると、土日を費やして、わずかとはいえ危険をおかして、かつ文章と写真も用意して…とけっこうな労働量ではある。|Though, thinking back, I spent my entire weekend, risked my health, and wrote up an article with pictures. That was quite the workload.
+seen01101:2283|Kotarou|（楽しんだ割合が多いせいかね…）|(Well, I did have fun along the way...)
+seen01101:2284||ワリは合わないのかも知れないが、俺には向いていると思った。|It might not be for everybody, but I kind of liked this job.
+seen01101:2286|Kotarou|「金は心の余裕だ」|"Money is freedom!"
+seen01101:2287||父親は「器の大きな男なら、いつも財布には年齢×１０００円を入れておけ」と教えてくれた。|My father once told me that a real man always carried at least "his age x 1000 yen" in his wallet.
+seen01101:2288||だがうちの小遣いでは、三ヶ月貯めても実現は叶わないのだった。|However, with my allowance, I can't even get close to that level after saving for three months.
+seen01101:2289||実に無意味な教えだ。|(Thanks for nothing, Father.)
+seen01101:2290||これでは器の小さな男になってしまう。|(Your stinginess has put my manhood into question.)
+seen01101:2291||だが今、俺は器の大きな男だった。|But right now, I'm feeling pretty manly.
+seen01101:2292||軽くひとり焼肉を堪能しても、まだ器の大きい男でいられるくらいだ。|Plus, I can still remain a real man after treating myself to a feast of grilled meat.
+seen01101:2294|Kotarou|「…いい」|"...I love this."
+seen01101:2295||金のにおいがプンプンする男になりたい…|I want to turn into a man that's constantly surrounded by the smell of green.
+seen01101:2296||シュッ|*swoosh*
+seen01101:2297||ぼーっとしていた俺の手から、給料袋が一瞬で消えた。|My salary envelope suddenly disappears from my hand.
+seen01101:2299|Kotarou|「何！？」|"What?!"
+seen01101:2301|Secretary|「………」|"......"
+seen01101:2302||朱音の秘書が、俺の給料袋を手にしていた。|Akane's secretary is holding my money.
+seen01101:2304|Secretary|「…では」|"...So long."
+seen01101:2305||走り去る。|She walks off into the darkness.
+seen01101:2307|Kotarou|「では、じゃ」|"So... long...?"
+seen01101:2309|Kotarou|「ないでしょぉぉぉぉぉっ」|"ARE YOU KIDDING ME?!?!?!"
+seen01101:2310||夜の街を、秘書と俺は駆け抜けた。|I chase after her.
+seen01101:2312|Kotarou|「俺の金ぇぇぇぇぇぇっ！」|"IT'S MY MONEYYYYY!!!!"
+seen01101:2313||追いかけながら朱音に電話する。|I dial Akane as I dash after her.
+seen01101:2315|Kotarou|「今あんたの秘書がっ」|"Your secretary just robbed me!"
+seen01101:2317|Akane|『その金は、オカ研の部費として徴収する』|"I shall confiscate that money as funds for the Occult Research Society."
+seen01101:2319|Kotarou|「ちょ、記事書いたの俺なんですけど！」|"Wha... I wrote the article!"
+seen01101:2321|Akane|『没を覆す情報を提供したのは私』|"It was I who provided you with the information that led to you getting published."
+seen01101:2322||正論を並べはじめた。|She begins explaining her position with her usual ironclad logic.
+seen01101:2324|Akane|『その情報を入手するのに大枚を投じたのも私』|"And it was also I who spent a pretty penny to acquire it."
+seen01101:2326|Kotarou|「ぐうう…う…」|"Ghhh..."
+seen01101:2328|Akane|『おまえの所持品の持ち主も全て私』|"Not to mention that all your property belongs to me anyway."
+seen01101:2330|Kotarou|「最後なんかガキ大将っぽいこと言った！」|"That last part sounded like something a school bully would say!"
+seen01101:2332|Kotarou|「くそ、こうなったら本気で追っかけてやる」|"Okay, screw all of this. If that's how you're gonna be, I'll go all out and chase your flunky down."
+seen01101:2334|Akane|『その子は元陸上経験者よ。追いつけるといいわね』|"She used to be a track and field athlete. You might have trouble achieving that goal."
+seen01101:2336|Akane|『そうね、追いつけたら金は返してあげてよ』|"But fine. If you actually catch up to her, you can have your money back."
+seen01101:2338|Kotarou|「上等っすよ！」|"That's what I like to hear!"
+seen01101:2339||電話を切って、スピードを上げる。|I hang up and increase my speed.
+seen01101:2340||あたりの通行人に気をつけながら、速度を上げていく。|Faster, faster... Gotta be careful not to crash into the people on the street.
+seen01101:2341||開くばかりだった先行する秘書との距離が、じりじりと縮まりはじめた。|The distance between me and the secretary is now shrinking at a steady pace.
+seen01101:2343|Kotarou|「待てーっ」|"Waaaaait!!"
+seen01101:2345|Secretary|「！」|"...!"
+seen01101:2346||秘書はタクシーを止めた。|The secretary hops into a taxi.
+seen01101:2347||またたくまに走り去る。|...And it drives off.
+seen01101:2349|Kotarou|「あ、ちくしょう！」|"Ah, goddammit!!"
+seen01101:2350||さすがに車には追いつけない。|I'm fast, but I can't possibly keep up with a car.
+seen01101:2351||…直線距離なら。|...If we're talking about a straight path, anyway.
+seen01101:2353|Kotarou|「近道！」|"A shortcut!"
+seen01101:2354||横道に飛び込む。|I jump into a nearby alleyway.
+seen01101:2355||スラムだ。|It's the slum.
+seen01101:2356||ここを抜ければ近道になる。|If I cut through this, I'll get ahead of the car.
+seen01101:2358|Winter Fang|「おお、兄弟！」|"Oh! Cheers, Brother!"
+seen01101:2360|Kotarou|「だっしゃあぁぁぁっ」|"AAAAAARGHHH!!"
+seen01101:2362|Winter Fang|「ぶほぉぉっ」|"BWAAAAAAAAHHH!!"
+seen01101:2363||誰か跳ねとばした。|I just ran over someone.
+seen01101:2364||でも止まれない。|But I can't stop at this point.
+seen01101:2366|Punk|「ンダコラテメッ！」|"The hell are you...?!"
+seen01101:2368|Kotarou|「だっしゃあぁぁぁっ！」|"AAAAAARGHHH!!"
+seen01101:2370|Bunk|「ぶほぉぉっ」|"BWAAAAAAAAHHH!!"
+seen01101:2371||また誰か跳ねた。|I just ran over someone again.
+seen01101:2372||誰か跳ねとばした。|Someone just went flying out of my way.
+seen01101:2373||でも止まれない。|But I can't stop.
+seen01101:2374||俺に負けたやつは自動的にチンキーになることになったようだ。|It seems like everyone that loses to me will automatically be demoted to bunks.
+seen01101:2375||とてもシステマティックで結構なことだ。|It's very systematic and convenient.
+seen01101:2377|Punk|「フーアーユー？　フーアーユー？」|"Who are you?! Who are you?!"
+seen01101:2379|Bunk|「ぎゃばーっ」|"GYABWHH!!"
+seen01101:2381|Punk|「ナメテンジャネゾコラァァ！」|"Whatcha think yer doin'?!"
+seen01101:2383|Bunk|「どぅわーっ」|"DWOOGHH!!"
+seen01101:2385|Punk|「ヘイヘイヘイヘイヘイ！」|"Hey! Hey, hey! Hey, hey!"
+seen01101:2387|Bunk|「うわわーっ」|"UAAAAAAAGHH!!"
+seen01101:2388||何人か跳ねつつ（ついでに更正させつつ）、通りを抜けた。|I make it through the alleyway running over (and demoting) a bunch of unlucky punks.
+seen01101:2389||かなりの長距離だったが、なんとかバテることなく駆け抜けることができた。|That was quite a distance, but I managed to cover it without standing out too much.
+seen01101:2390||ちょうどタクシーが停車していた。|I catch up to the taxi right as it stops.
+seen01101:2391||秘書が降りるところだった。|The secretary is getting out at this very moment.
+seen01101:2393|Secretary|「…む！？」|"...Mh?!"
+seen01101:2395|Kotarou|「金返せよ！」|"GIVE MY MONEY BACK!!"
+seen01101:2396||がっしと肩を掴んだ。|I catch her by the shoulder.
+seen01101:2397||秘書が一瞬、にっと笑った。|The secretary smiles for a split second.
+seen01101:2398||切り札。|Trump card.
+seen01101:2399||そんな単語が脳裏をかすめた。|The word flashes through my mind.
+seen01101:2401|Secretary|「いやーーーーっ、痴漢よーーーーーっ！」|"Kyaaaaaaaaaaa...!! It's a pervert!!"
+seen01101:2403|Kotarou|「何ぃぃぃっ！？」|"What?!"
+seen01101:2405|Police Officer|「手を挙げろ！」|"Put your hands up!"
+seen01101:2407|Kotarou|「うわ、国家権力！」|"Ugh! I can't fight the government!"
+seen01101:2409|Police Officer|「おとなしく性欲を捨てるんだ！」|"Drop your perverse lust! Slowly!"
+seen01101:2410||武器を捨てろみたいに言われたぞ。|It's not some kind of gun I can drop!
+seen01101:2412|Secretary|「…フッ」|"Hah."
+seen01101:2414|Kotarou|「あっ」|"Ah."
+seen01101:2415||警官と俺がもみあっているうちに、秘書は逃げてしまった。|The secretary runs away while I'm dealing with the policeman.
+seen01101:2417|Police Officer|「こいつ、署に来い！」|"You're coming with me!"
+seen01101:2419|Kotarou|「くっそぉぉぉぉぉぉ…！」|"DAAAAAAAAAAAMN YOUUUUUUUUUUUUU!!!"
+seen01101:2420||あたりの通行人に気をつけながら、速度を上げていく。|I speed up, careful not to crash into other people on the sidewalk.
+seen01101:2421||…それでも全然追いつけない。|...And yet I still can't catch up.
+seen01101:2423|Kotarou|「なんだあの速さ！？」|"What's with her speed?!"
+seen01101:2424||うちの陸上部でもあんな速いやついないぞ！？|I've never seen anyone that fast in our track and field club!
+seen01101:2425||見た目デキるＯＬ風ではあったが、最近のデキるＯＬはストライド走法までマスターしているのか！？|She looks like a capable office lady, but since when was running a part of their job description?
+seen01101:2427|Kotarou|「くそぉぉおぉぉーっ」|"Dammit...!"
+seen01101:2428||差は広がる一方だ。|The distance between us keeps increasing.
+seen01101:2430|Kotarou|「俺の金えぇぇーーっ！！」|"My money...!!"
+seen01101:2432|Kotarou|「うおおぉぉぉーっ！！」|"Uooooh!!"
+seen01101:2433||それでも全力で追い縋った。|But I can still hold my own if I go all out.
+seen01101:2435|Secretary|「まだ追ってくるとは…」|"I haven't lost him yet...?"
+seen01101:2437|Kotarou|「身体能力で劣るなら執念で勝ってみせらぁあぁーっ！」|"If I can't keep up through strength of body alone, I'll win through sheer will!"
+seen01101:2438||体力ならこっちが上だ。見失いさえしなければ、向こうにだって疲れは…。|And I probably have more endurance, too. All I have to do is make sure not to lose sight of her.
+seen01101:2440|Secretary|「ふ」|"Hah."
+seen01101:2441||余裕を見せたのか、こちらを向いて立ち止まる。|Suddenly, she stops and faces me with a bold expression.
+seen01101:2443|Kotarou|「とうとう追いついたぜぇ…はぁ、はぁ…」|"I've finally... caught up with... you... Haah... Hahh..."
+seen01101:2445|Secretary|「………」|"......"
+seen01101:2446||余裕の眼差しだ。|There's confidence in her eyes.
+seen01101:2448|Kotarou|「高校生なめてもらっちゃ困るんすよ…小遣いだけでやりくりしてる中、そんな大金を諦められるわきゃねえでしょうがぁ…」|"Don't underestimate high schoolers. We can't give up on a tiny treasure like this when all we have to live off of is a tiny allowance."
+seen01101:2450|Kotarou|「おとなしく返しゃあそれでいい…」|"Now, if you know what's good for you..."
+seen01101:2451||手をわきわきさせながら秘書に近寄る俺。|I draw closer to the secretary, wriggling my palms.
+seen01101:2453|Kotarou|「じゃなきゃ、どんな目に遭うかわかんねぇぜぇ…」|"Give my money back, or I don't know what might happen."
+seen01101:2455|Secretary|「………」|"......"
+seen01101:2456||秘書はす、と息を吸った。|The secretary inhales deeply.
+seen01101:2458|Secretary|「ストーカーに追われてるんです！　助けてくださーーーい！」|"A stalker is chasing me! Someone help, please!"
+seen01101:2460|Kotarou|「は、はぁ！？」|"What?!"
+seen01101:2462|Police Officer|「手を挙げろ！」|"Put your hands up!"
+seen01101:2464|Kotarou|「うわ、国家権力！」|"Ugh! I can't fight the government!"
+seen01101:2466|Police Officer|「おとなしく性欲を捨てるんだ！」|"Drop your perverse lust! Slowly!"
+seen01101:2467||武器を捨てろみたいに言われたぞ。|It's not some kind of gun I can drop!
+seen01101:2469|Secretary|「…フッ」|"Hah."
+seen01101:2471|Kotarou|「あっ」|"Ah."
+seen01101:2472||警官と俺がもみあっているうちに、秘書は逃げてしまった。|The secretary runs away while I'm dealing with the policeman.
+seen01101:2474|Police Officer|「こいつ、署に来い！」|"You're coming with me!"
+seen01101:2476|Kotarou|「くっそぉぉぉぉぉぉ…！」|"DAAAAAAAAAAAMN YOUUUUUUUUUUUUU!!!"
+seen01101:2478|Kotarou|「…だあ」|"......"
+seen01101:2479||大変な目にあった。|Today was the worst day of my life.
+seen01101:2480||朱音が手を回しでもしたのか、３０分だけ拘束され、調書も取られず不自然なタイミングで解放された。|Akane might have done something, though, since they released me in less than thirty minutes. They didn't even record my personal details.
+seen01101:2481||もちろん秘書はいなくなっていた。|The secretary was long gone by then, of course.
+seen01101:2483|Kotarou|「会長～」|"Prez..."
+seen01101:2484||恨みつらみの電話。|I call her to complain.
+seen01101:2486|Akane|『天王寺、あとになさい』|"Whine later, Tennouji."
+seen01101:2488|Kotarou|「どうかしたんですか？」|"Is something up?"
+seen01101:2490|Akane|『取り込み中なの。金はあとで返してあげるわ。規程の会費を抜いたあとで』|"I'm busy right now. I'll return your money later... after deducting the club membership fee."
+seen01101:2492|Kotarou|「なんすか規程の会費って！」|"Wait, what fee?!"
+seen01101:2494|Kotarou|「初耳なんですけどねぇ？」|"It's the first time I'm hearing about this!"
+seen01101:2496|Akane|『今、電話待ちをしているの。細かい話はあとにして』|"I have a call waiting on another line. We can talk about this later."
+seen01101:2497||一方的に切られた。|The line cuts off.
+seen01101:2498||やけに焦っていたけど、どうしたんだ？|She sounds quite agitated. I wonder what happened.
+seen01101:2500|Kotarou|（あとっつっても、もう夜中だぞ）|(It's already the middle of the night, too.)
+seen01101:2501||今から部室に行って、会長の空き待ちというのも億劫すぎる。|It's probably not wise to head to the club room at this hour.

@@ -1,0 +1,300 @@
+seen01020:1487|Kotarou|「そうか…」|"I see..."
+seen01020:1489|Chihaya|「で、えーと、お湯を沸かすと…」|"So, um... You have to boil water first, and..."
+seen01020:1491|Chihaya|「ヤカンどこでしたっけ」|"I wonder where we kept our kettle..."
+seen01020:1493|Kotarou|「ヤカン…？」|"Did you just say 'kettle'?"
+seen01020:1494||こいつ、火を使うつもりか…？|Wait... She's planning on using fire?
+seen01020:1495||火…。|Fire...
+seen01020:1496||そしてここは見た目は洋館…。|Western mansion...
+seen01020:1498|Kotarou|「ここ洋館だぞ！　炎上するだろ！　止めろ！！」|"You can't burn it down! Please, no!!"
+seen01020:1500|Chihaya|「なんですかその理不尽な引き止め方は」|"I don't know how to react to you saying something like that."
+seen01020:1502|Kotarou|「俺がやる。お前は座っていろ」|"I'll do it. Sit here and don't move an inch."
+seen01020:1504|Chihaya|「いやそんなシリアスに止められても…」|"Look, there's no need to get so serious about this..."
+seen01020:1506|Kotarou|「洋館ってのは炎上するもんなんだよ！　しかもこんな下らん理由で炎上したらミステリーにもならねえ！」|"Western mansions are susceptible to fire, okay? And it won't even be a good mystery if you burn it down over something stupid like this!"
+seen01020:1508|Chihaya|「い、意味がわかりません！！」|"I-I don't understand what you're talking about!"
+seen01020:1510|Kotarou|「とにかく任せろ」|"Anyway, leave everything to me!"
+seen01020:1512|Chihaya|「…そんな言うなら別にいいですけど」|"Well, you can do it if you really want to."
+seen01020:1513||ふう、無駄な映像だけのクライマックスは避けることが出来た。|Phew, I managed to avoid the worst-case scenario for now.
+seen01020:1515|Kotarou|「えーと」|"So..."
+seen01020:1516||ヤカンを探し出し、水を入れて火にかけた。|I find a kettle, fill it with water, and place it on the stove.
+seen01020:1518|Kotarou|「広っ…」|"This place is humongous."
+seen01020:1519||キッチンがちょっとしたお洒落なバーくらいの広さだ。|The kitchen alone is probably bigger than an average bar in town.
+seen01020:1521|Chihaya|「あ、そうだ。お香があったんです。ちょっと炊いてみましょう」|"Ah, right. I had some incense. Let's light it."
+seen01020:1522||お香…。|Incense...
+seen01020:1523||煙…。|Smoke...
+seen01020:1524||カーテンに引火…。|A curtain catches fire...
+seen01020:1525||クライマックス！？|Smoldering ruins...
+seen01020:1527|Kotarou|「止めろぉおおぉぉーッ！！」|"NOOOOOOOOOO!!!"
+seen01020:1528||だだだばっ、と駆け飛び込み、ばしーん、と今にも火を着けんとする、ちはやの手のライターを払い落とす。|I dash to her side and thwack the lighter out of her hands just as she's about to light it up.
+seen01020:1530|Chihaya|「な、なんですかっ！！！」|"Wh-What now?!"
+seen01020:1532|Kotarou|「馬鹿ヤロウ！　ライターでお香に火をつけるなんてとんでもねえ、死にたいのか！」|"You fool!! How could you think of lighting incense sticks?! Do you want to die?!"
+seen01020:1534|Chihaya|「お香つけたくらいで死んだりしませんし！」|"I'm not going to die from lighting incense!"
+seen01020:1536|Kotarou|「とにかくお前はこの場で自分に火を近づけるな。危険すぎる」|"Anyway, I'm not letting you play with fire on my watch. It's way too dangerous."
+seen01020:1538|Chihaya|「なんだかよくわからないんですが…」|"I don't understand why you're so obsessed with this..."
+seen01020:1540|Chihaya|「じゃあ夕方に備えてお風呂でも沸かしてきます」|"I'll go heat the bath water for the evening, then."
+seen01020:1541||お風呂…。|Bath...
+seen01020:1542||ボイラー…。|Boiler...
+seen01020:1543||爆発！？|Explosion?!
+seen01020:1545|Kotarou|「止めろぉおおぉぉーッ！　洋館のボイラーは異常に熱されるか爆発するものと相場が決まっているッ！！」|"NOOOOOOOOOO!!! Boilers in western mansions tend to either overheat or explode all the time!!"
+seen01020:1547|Chihaya|「そんなの今までなったことないです！」|"I've been using that boiler since I moved in!!"
+seen01020:1549|Chihaya|「もー、大丈夫ですから瑚太朗こそ大人しくしててください！」|"Geez! I'm gonna be perfectly okay!! Can you just leave me alone?!"
+seen01020:1551|Kotarou|「死にたいのか！　俺を信じろ！」|"Don't you want to survive? Believe in me!"
+seen01020:1553|Chihaya|「信じる要素０ですっ！！！」|"I'm not going to listen to a word you say from now on!"
+seen01020:1555|Kotarou|「ん」|"Hm?"
+seen01020:1556||かたんかたんかたん、とキッチンのほうから音が。|I hear a rattling noise from the kitchen.
+seen01020:1558|Kotarou|「やべえ！　お湯もう沸いたのか！！」|"Aw crap! The water's boiling already!"
+seen01020:1560|Kotarou|「火、消えてる！　ガス漏れてる！！　換気換気！！！」|"The flame's out! The gas is leaking into the room!! I've gotta let it out before it explodes!!"
+seen01020:1562|Chihaya|「瑚太朗のほうが危険じゃないですかー！！」|"You're the one who's endangering lives here!!"
+seen01020:1563||やんややんやと騒ぎながらの給湯となった…。|And so we heat up some water, causing twice as much racket as is warranted.
+seen01020:1564||こぽこぽこぽ。|*clug* *clug* *clug*
+seen01020:1566|Kotarou|「で、なにをのんきに俺は紅茶などを淹れてるワケだね」|"So... Why am I hanging around here making tea as if we don't have more pressing matters at hand?"
+seen01020:1568|Chihaya|「自分でやるって言ったんじゃないです？」|"You wanted to do it?"
+seen01020:1570|Kotarou|「いやそうではなく」|"That's not what I meant."
+seen01020:1571||この行動に一体どんな意味があるのかを問うているのだが。|I'm questioning the meaning of my current actions.
+seen01020:1573|Chihaya|「それにそれ、ジャスミンティーです」|"And that's jasmine tea."
+seen01020:1575|Kotarou|「ほう」|"Oh?"
+seen01020:1576||確かに立ち昇ってくる湯気のそれは、いかにもハーブといった風情の香りだ。|Indeed, the vapor steaming from its hot surface has the smell of herbs to it.
+seen01020:1578|Kotarou|「どうでもいいけどリアルジャスミンとか普通にくさいよな…」|"Not that it matters, but actual jasmine plants stink pretty bad, don't they?"
+seen01020:1579||ジャスミンの匂いがする時期、俺のベランダはかなりえらい勢いで匂いが充満していた。|Sometimes they smell particularly bad and take over the olfactory landscape of my veranda.
+seen01020:1580||あの強烈なインパクトは今でも忘れられない。ジャスミンの香りって聞くと微妙にノーセンキューな気分になるほどだ。|I'll never forget the first time I smelled that; ever since then, whenever I hear the word "jasmine", I feel like running away.
+seen01020:1581||ちなみにそのジャスミンの強烈過ぎる個性が祟り、当時の我が家のベランダガーデンは、水分の供給がされずにドライフラワーガーデンと化した。|Needless to say, I stopped going out on the veranda during that period, and it soon turned into a desert, little different from what Kotori found in my room the other day.
+seen01020:1582||いや悪いのは俺だが。|Well, I knew it was me and not the jasmine at fault there, but still...
+seen01020:1583||だがハーブティーという形態をとると、これがまた芳しいものになっているからおかしなものだ。|That said, when turned into a herbal tea, it actually smells quite pleasant, as weird as that is.
+seen01020:1585|Kotarou|「ふむ」|"Hmm."
+seen01020:1586||味見。|I take a little sip.
+seen01020:1588|Chihaya|「あーっ」|"Ah!!"
+seen01020:1590|Kotarou|「うむ…」|"Hmm..."
+seen01020:1591||別にただのお茶だった。|It tastes like ordinary tea.
+seen01020:1593|Kotarou|「マッタリズムを感じる」|"I already feel like a gentleman."
+seen01020:1595|Chihaya|「なに飲んでるんですかっ」|"Who gave you permission to drink it?!"
+seen01020:1597|Kotarou|「いいじゃん客人なんだから」|"Don't be such a cheapskate. I'm a guest."
+seen01020:1599|Kotarou|「まあそれはおいといて、これどうするんだ」|"Anyway, what are you intending to do with this?"
+seen01020:1601|Chihaya|「咲夜の前に置きます」|"We have to place it in front of Sakuya."
+seen01020:1603|Kotarou|「はあ」|"Okay?"
+seen01020:1605|Chihaya|「さくやー、ジャスミンティーですよー」|"Sakuya! It's jasmine tea!"
+seen01020:1606||むくり。|*CREAK*
+seen01020:1608|Sakuya|「これはちはやさん、ありがとうございます。やはり眠気覚ましにはジャスミンティーに限りますね」|"Thank you very much, Lady Chihaya. Jasmine tea is without a doubt the most pleasant way to greet the morning."
+seen01020:1609||巻き戻し映像のように咲夜が復活し、優雅にティータイムを始めていた。|Sakuya resurrects like a rewound record, beginning to elegantly sip at the tea the moment he returns.
+seen01020:1611|Kotarou|「………」|"......"
+seen01020:1612||解呪に成功したようだが、復活時の態度がやはり気に食わなかった。|It seems like we managed to bring him back, but his attitude still pisses me off.
+seen01020:1614|Sakuya|「おっと、失礼いたしました。すぐにちはやさんも一杯お出ししましょう」|"Oh, my apologies. I shall provide you with a cup of your own right away."
+seen01020:1616|Chihaya|「私は遠慮しておきますー。夜眠れなくなりますし」|"I don't need one. I won't be able to sleep tonight if I drink any now."
+seen01020:1618|Sakuya|「そうですか。ところで…」|"I see. By the way..."
+seen01020:1620|Sakuya|「何故ヘナチョコ太郎君がここに？」|"Why is Mushtarou here?"
+seen01020:1622|Kotarou|「へなちょ外せよ」|"It's Kotarou!!"
+seen01020:1624|Kotarou|「てか倒れたお前をここまで運んできてやったんだ。感謝のひとつもして然るべきだろう」|"I carried you here! You could at least thank me!"
+seen01020:1626|Sakuya|「なるほど。では…」|"I see. In that case..."
+seen01020:1627||咲夜は立ち上がると、棚のひとつをごそごそと探り出す。|Sakuya stands and rummages through one of the shelves.
+seen01020:1629|Sakuya|「感謝の印にこれを贈りましょう」|"I shall present you with this as a token of my gratitude."
+seen01020:1631|Kotarou|「え、なんかくれんの？」|"Huh? You're gonna give me something?"
+seen01020:1633|Sakuya|「はい、ヘナチョコ太郎君の欲しがっていた牛乳瓶のふたコレクションですよ」|"Yes. Here you are. It's the collection of milk bottle caps you always wanted, Mushtarou."
+seen01020:1635|Kotarou|「まっじでー！！　超ウレシー！！」|"Really?! Awesome!!"
+seen01020:1637|Kotarou|「なめてんじゃねえぞ」|"Stop messing with me or I'll turn YOU into mush..."
+seen01020:1639|Sakuya|「冗談ですよ」|"It was merely a light jest."
+seen01020:1641|Kotarou|「あんたの冗談で笑えたこと一度もないんすけど」|"I've yet to laugh at a single one of your jokes."
+seen01020:1643|Sakuya|「まあそれはそれとして、最近はプラスティックのふたが主流で、貴重な品になりつつあるのですが」|"That said, most brands have long shifted to using plastic caps, so metal ones are actually starting to become quite hard to find these days."
+seen01020:1645|Sakuya|「ほら、このようにしてメンコ遊びも可能ですよ」|"Look, you can even play pogs with them."
+seen01020:1647|Chihaya|「わーい」|"Yay!"
+seen01020:1649|Kotarou|「それよりメンコ遊びとは思えん、無闇にパワフルな音が響くことに興味を引かれるのだが…」|"Uh, can't say I've ever heard someone react like that to pogs before..."
+seen01020:1651|Sakuya|「おや。メンコ遊びはお嫌いですか」|"Oh? You are not a fan?"
+seen01020:1653|Kotarou|「いや割と俺現代っ子だし、そもそもこの年だし、何よりお前らとやっても、一切面白いことも無く俺が一方的に敗北するだけだと思う」|"No, uh... I believe myself to be a modern kid, and on top of everything else, I feel I'd just be beaten to a pulp if I tried playing with you two."
+seen01020:1655|Chihaya|「ふぉたろーはなんじゃくれふからふぇー」|"It'sh twoo bwad yhou're shuch a wheakling."
+seen01020:1657|Kotarou|「こっちはこっちでなんかもぐもぐ食ってるし！　自由過ぎるぞお前ら！！」|"And you're stuffing your face with something already! You two live like animals!!"
+seen01020:1659|Chihaya|「動いたらお腹空いたんですー」|"I got hungry after moving around."
+seen01020:1660||バウムクーヘンをちぎり、もしゃもしゃと口に運ぶ。|She takes another piece of baumkuchen and shoves it into her mouth.
+seen01020:1662|Kotarou|「ちょっとください」|"Give me a piece."
+seen01020:1664|Chihaya|「まあ、あげます」|"Well... You can have one."
+seen01020:1665||口に運ぶ。うむ、美味い。|I put it into my mouth. It's good.
+seen01020:1667|Kotarou|「美味いが…」|"Yes, it's good, but..."
+seen01020:1669|Kotarou|「俺何しに来たんだっけ…」|"What did I come here for, again?"
+seen01020:1671|Chihaya|「咲夜を運んできたんじゃないですか」|"You helped me carry Sakuya."
+seen01020:1673|Kotarou|「まあ、そうね…」|"Oh, that's right..."
+seen01020:1675|Sakuya|「では夕食でも…」|"In that case, would you like to stay for dinner?"
+seen01020:1677|Sakuya|「といってもヘナチョコ君は遠慮して断るでしょうし引き止めるのも申し訳が無い。残念ですが笑顔でお見送りさせていただくとしましょうか」|"...Is what I'd like to say, but I know Mushtarou wouldn't be so shameless as to accept such an invitation, and it would be rude to waste more of his time. It's unfortunate, but we should bid him farewell with a smile."
+seen01020:1679|Kotarou|「実に慇懃無礼に帰れって言ってますよね」|"You're telling me to pack up and leave, aren't you."
+seen01020:1681|Kotarou|「別にやることもないし帰るけどさ」|"It's not like I've got anything else to do here, so I will, but..."
+seen01020:1683|Kotarou|「でもバウムクーヘンはもう一口くれ」|"Before that, I demand one more piece of that baumkuchen."
+seen01020:1685|Chihaya|「食い意地張ってますねえ」|"You're such a glutton."
+seen01020:1686||こいつには言われたくねえ。|This is the last person in the world I want to hear that from.
+seen01020:1688|Kotarou|「いや、俺も別に用事はないし」|"Nah, it's not like I've got any business over there, so..."
+seen01020:1690|Chihaya|「…来ないんですか？」|"You're not coming?"
+seen01020:1692|Kotarou|「いいじゃん、こいついるんだし」|"Yeah. You've already got him, anyway."
+seen01020:1694|Chihaya|「うーん」|"Hmm..."
+seen01020:1696|Sakuya|「まあ、本人がそう言っているんです。アホ朗君にはお帰りいただけばいいのではないでしょうか」|"Well, if he wishes to do so, we should not inconvenience Dorkarou any further and allow him to leave."
+seen01020:1698|Kotarou|「瑚太朗ですけどね」|"My name's Kotarou."
+seen01020:1700|Chihaya|「じゃ、また明日です」|"See you tomorrow, then."
+seen01020:1702|Kotarou|「おう、また明日な」|"Yeah, catch you later."
+seen01020:1704|Sakuya|「さようならアホ朗君」|"Farewell, Dorkarou."
+seen01020:1706|Kotarou|「瑚太朗ですがさようなら」|"I'm Kotarou, but goodbye."
+seen01020:1707||手を振って別れる。|I wave and walk off.
+seen01020:1709|Kotarou|「………」|"......"
+seen01020:1710||そういや、このちくわどうしよう。|So, what should I do with these fish sticks?
+seen01020:1712|Kotarou|「食うか…」|"Guess I can eat them myself."
+seen01020:1713||ちくわを咥えながら家路に着いた。|I head home with fish sticks in my mouth.
+seen01020:1715|Kotarou|「うむ…」|"Hmm."
+seen01020:1716||結構美味かった。|They're actually pretty good.
+seen01020:1718|Kotarou|「おーい、ねこ殿～」|"Heyho, Mr. Cat!"
+seen01020:1719||ちくわをちらつかせながら、道端を悠々と歩いていた猫を誘う。|I stroll around the park, swinging the fish sticks around to lure the nearby cats to me.
+seen01020:1721|Cat|「ん～にゃっ」|"Meow."
+seen01020:1722||寄ってきた。|And look, I already got one.
+seen01020:1724|Kotarou|「よっしゃよっしゃ」|"Here you go, little buddy."
+seen01020:1725||ちぎったちくわを与える。|I give it a piece of fish stick.
+seen01020:1727|Kotarou|「さて、次だ」|"Next..."
+seen01020:1728||見かけた猫にちくわを与えながら歩いていくと、何匹かが後ろをついてくるようになった。|I drop a piece for every cat I pass, and before I know it, I have a whole train of them following me.
+seen01020:1730|Kotarou|「人懐っこいな…」|"They're not afraid of humans at all."
+seen01020:1731||と思ったら、ベンチに座ってるおじいちゃんのほうへ全員向かっていった。|Just as I say that, they change directions toward an old man sitting on a bench.
+seen01020:1733|Old Man|「おー、よしよし」|"Aw, you cute little things."
+seen01020:1734||おじいちゃんは懐からニボシを取り出し、それを与え始める。|The old man pulls out a pack of dried sardines and begins feeding them to the cats.
+seen01020:1736|Kotarou|「なるほど、こうやって訓練されているわけか」|"I see. They've been trained."
+seen01020:1737||ここの猫たちの人懐っこさは、おじいちゃんたちの慈愛の賜物というわけだ。|The friendly attitude of the cats is no doubt the result of the old man's long-lasting kindness.
+seen01020:1739|Kotarou|「…んで、まあ」|"So..."
+seen01020:1741|Hissy Cat|「シャー」|"Hissss!"
+seen01020:1742||相変わらずだった。|I see some things never change.
+seen01020:1744|Kotarou|「元気そうで何よりだ」|"I'm glad to see you're doing all right."
+seen01020:1745||ちくわをちぎって差し出してやるも、こいつに限っては近寄ってこない。|I proffer a piece of fish stick, but this one doesn't approach so easily.
+seen01020:1747|Kotarou|「しゃーないねえ…」|"Well, if you insist."
+seen01020:1748||ちくわをシャー猫のほうへ放り投げてやる。|I throw the fish stick in the cat's direction.
+seen01020:1749||殊更に警戒する素振りを見せ、俺とちくわを交互に見る。|It glances between me and the fish stick with suspicious eyes.
+seen01020:1751|Kotarou|「食べんさいて」|"Just go ahead and eat it."
+seen01020:1752||しゅば、と機敏な動きを見せ、ちくわを咥えると、ひとっとび距離をとり、それを食べ始めた。|It quickly pounces towards the fish stick, clasps it in its jaws, jumps back, and then begins eating, its eyes fixed on me the entire time.
+seen01020:1754|Kotarou|「………」|"......"
+seen01020:1756|Hissy Cat|「シャー」|"Hissss!"
+seen01020:1757||さらにこっちを見て一声鳴く。|It lets out another threatening growl.
+seen01020:1759|Kotarou|「もっと欲しいんか…」|"You want more?"
+seen01020:1760||ほれ、と差し出してやるが、その動きに警戒したのか、さらに距離をとられた。|I hold out another piece of fish, but that only surprises it and makes it retreat.
+seen01020:1762|Kotarou|「どんどん離れていくわけだが…」|"Uh, it's getting further and further away."
+seen01020:1763||やはりコイツを手懐けるのは難しい。|I should have known it wouldn't be so easy to tame.
+seen01020:1765|Mr. Gen|「おっ、こないだの少年じゃねえか！　こりゃまた奇遇だな！」|"Oh. Ain't you the laddie from the other day? What a coincidence!"
+seen01020:1766||後ろから声を掛けられる。|Someone outside my field of vision calls out to me.
+seen01020:1768|Kotarou|「あ、えーと、ラーメン屋の」|"Ah, um... You're the ramen guy."
+seen01020:1769||ゲンさんだ。|Mr. Gen, that is.
+seen01020:1771|Mr. Gen|「がははははは！　動物愛護の精神たあ、えれえこっちゃねえか！」|"Gahahahahaha! I see you love animals!"
+seen01020:1773|Mr. Gen|「おれっちもちょうどダシのガラを持ってきたとこだったのよ！　おめえら今日はごちそうだなぁ！」|"I just brought leftovers from my shop, too. Looks like the little kitties are gonna 'ave a feast tonight."
+seen01020:1775|Cat|「なーうー」|"Meow."
+seen01020:1777|Kitten|「みゃー」|"Mew."
+seen01020:1779|Cat|「にゃうーん」|"Miaon."
+seen01020:1780||次々に集まってきた。|They gather one after another.
+seen01020:1781||こうして聞くと、猫の鳴き声にも個性があるもんだ。|Listening in, I realize each of them has a slightly different voice, too.
+seen01020:1783|Mr. Gen|「ほうれ食え食え！」|"Fill your bellies, little ones!"
+seen01020:1785|Kotarou|「へー、ゲンさんもここの常連なんですか」|"You come here a lot, Mr. Gen?"
+seen01020:1787|Mr. Gen|「おう、たまにな」|"Aye. Whenever I get the time."
+seen01020:1788||この辺り猫が多いの、こういう人が多いからなんだろうなあ。|He and other people like him must be why there are so many cats around here.
+seen01020:1790|Mr. Gen|「うちゃあトラ様とミケ様が家にいっからよ、毎日（まいんち）ってわけにゃあいかねえがなあ」|"I've got Tora and Mike at my own house, so I can't come every day."
+seen01020:1792|Kotarou|「へー」|"Is that so."
+seen01020:1793||話しながら、二人で猫にエサを与え続ける。|We feed the cats as we chat.
+seen01020:1794||ゲンさんの持ってきたのは、ダシガラの軟骨や肉くずを骨から外したもののようだ。|Mr. Gen seems to have brought meat scraps and pieces of cartilage.
+seen01020:1795||そういや、鳥の骨は割ると尖って、猫にやるのは危険って聞いたことがある。|That reminds me that it's dangerous to feed bird bones to cats.
+seen01020:1796||もっさもっさと食欲旺盛に食べ続ける猫たち。|The cats feast on our offerings like there's no tomorrow.
+seen01020:1798|Mr. Gen|「こういうのもよ、ゴミ漁りやら糞尿垂れ流しが増えるって言われるけどよ」|"They say stuff like this propagates trash plunderin' and stray excrement all over town, but..."
+seen01020:1800|Mr. Gen|「その分こいつら、狩りもしてくれっからな。持ちつ持たれつだよなぁ」|"In exchange, they also hunt vermin for us. It's a fair trade-off, I say."
+seen01020:1802|Kotarou|「あー、ネズミとか」|"Ah, they take care of mice and rats, you mean?"
+seen01020:1804|Mr. Gen|「天敵がへりゃ、そういうのも増えるって寸法よ」|"If cats didn't keep their population in check, it'd explode."
+seen01020:1805||確かに。|Indeed.
+seen01020:1807|Kotarou|「あ、ちくわ切れた」|"Ah, I'm out of fish sticks."
+seen01020:1809|Mr. Gen|「おう、こっちゃあ残飯残してくわけにゃあいけねえからよ、もうちょいこいつら眺めていかぁ」|"I can't leave their leftovers lying in the middle of the park, so I'll be staying until they're done."
+seen01020:1811|Mr. Gen|「またうちのメンラーも食いに来いよな！　今度は金ぁ取るがサービスはすんぜ！」|"Come eat my menra again! This time I'll be chargin' you, but the service's gonna be as impeccable as before!"
+seen01020:1813|Kotarou|「はい、じゃあまた機会があれば」|"I'll come if I ever get the chance."
+seen01020:1815|Mr. Gen|「お嬢もつれてな！」|"Don't forget to bring the lassie with you."
+seen01020:1817|Kotarou|「そういいタイミングがあればいいんすけどね」|"If our schedules allow for it, sure."
+seen01020:1819|Mr. Gen|「がはははは！　苦労すんぜ、少年！」|"Gahahahaha! Work hard while you're still young, laddie!"
+seen01020:1821|Kotarou|「じゃ、失礼しまっす」|"Well, I'll see you around then."
+seen01020:1823|Mr. Gen|「おっと、待ちな」|"Ah, hold up a sec."
+seen01020:1825|Kotarou|「ん、なんでしょ？」|"What is it?"
+seen01020:1827|Mr. Gen|「おめえ、町のなんかよくわかんねえもん調べてるっつってたよな」|"You said you were investigatin' the weird whatnot in town, aye?"
+seen01020:1829|Mr. Gen|「こういうもんがあるぜ！　なんかの役に立てな！」|"I found this. It might come in handy for you."
+seen01020:1830||ネタ『街中に謎の建造物・心霊スポットの噂』を入手した！|You've received Clue "Rumors of a mysterious structure in town / ghost location"! 
+seen01020:1832|Kotarou|「おお、こりゃありがとうございます！　使えるかも！」|"Thank you very much! This sounds really promising!"
+seen01020:1834|Mr. Gen|「あんまやべえもんにゃ首突っ込むんじゃねえぞ！」|"Just don't stick your nose in anything too dangerous, laddie."
+seen01020:1836|Mr. Gen|「特に森には気を付けな！」|"Beware of the forest in particular!"
+seen01020:1838|Kotarou|「森？」|"The forest?"
+seen01020:1840|Mr. Gen|「動物は全然見かけねえ場所だったはずだがよ、最近色々噂が絶えねえ」|"There used to be no animals in there, but lately I've been hearin' rumors."
+seen01020:1842|Mr. Gen|「まあ、あれよ！　気ぃつけていきな少年！」|"Well, what I mean is, uh... Take care, laddie!"
+seen01020:1844|Kotarou|「はい、あんがとーございます」|"I will. Thank you very much."
+seen01020:1845||この町にもいい大人はいるもんだなあ。|This town has its fair share of nice adults, too.
+seen01021:3||１０月２１日(木)|Thursday, October 21st
+seen01021:4||授業開始のチャイムが鳴る。|The bell signals the beginning of the class.
+seen01021:5||あちこちの教室から、起立する時の、椅子がドタドタガタガタする音が聞こえてくる。|I can hear the clatter of chairs all the way from the other classrooms as everyone stands up to greet the teacher.
+seen01021:6||しかし、うちのクラスのそれはまだだ。|Ours alone remains silent, though.
+seen01021:7||おいおいおいおい。うちのクラスの教師はいつ来るんだ？|Huh? When's our teacher getting here?
+seen01021:9|Kotori|「どうしたんだろ。先生、遅いねぇ」|"I wonder what happened. It's not like her to be this late."
+seen01021:11|Kotarou|「あぁ、実にけしからん。俺たちの遅刻は厳しく取り締まるくせに」|"Absolutely unforgivable. I'll be bringing this up next time I'm late."
+seen01021:13|Kotori|「じゃあ、遅刻した分もしっかり延長して授業してもらわないとねぇ」|"In that case, we should make sure she stays behind to make up for lost time."
+seen01021:15|Kotarou|「そこは時間厳守で結構です」|"No, uh... I'd much rather we stick to the normal schedule."
+seen01021:16||遅れた分、授業時間を延長されて、その後の休み時間にまで食い込まれたら堪ったもんじゃない。|It'd be even worse if I had to sacrifice my precious break time on top of being bored right now.
+seen01021:17||まぁ、先生も人の子。たまには遅れることもあるだろう。|Well, teachers are human, too. Nobody can avoid being late once or twice in their lives.
+seen01021:18||遅刻して、静まり返った教室にコソコソと入る気まずさは身に染みてる。|I know from experience how hard it is to step into a deathly silent classroom.
+seen01021:19||だからこそ、安心して教室に入れるよう、賑やかにしてやるのが生徒の務めってもんだ。|As such, it's the duty of good students to make it as lively as possible to minimize the teacher's anxiety later.
+seen01021:20||という、俺の考えに賛同してくれたかどうかは知らないが、クラスメイトたちはぺちゃくちゃとおしゃべりを始め、とても賑やかになった。|As though hearing my thoughts, the entire class begins whispering, which soon makes way for casual break-like chatter.
+seen01021:22|Lucia|「みんな静かに自習を！　私は職員室に先生を呼びに行ってくる！」|"Silence! Please study by yourselves while I go check the teacher's room!"
+seen01021:23||委員長は静粛を訴えるが、みんなは勝手にお喋りで実にフリーダムだ。|Class Rep tries to silence us, but few students actually listen.
+seen01021:24||重ねて自習するように言うと、委員長は職員室へ出掛けていった。|She leaves the classroom with only that direction.
+seen01021:25||俺はどうするか…。|(What should I do?)
+seen01021:26||さすがに自習なんてする気にはならない。|I definitely don't feel like studying by myself at a time like this.
+seen01021:27||平和にぼんやり、退屈に、居眠りでもして過ごしてしまおうか。|I could use this time for a peaceful afternoon nap.
+seen01021:28||いやいや。盛大に騒ぎ、帰ってきた委員長がコラーと怒って、さらに賑やかになるのも面白いだろう。|Or I could make the class even more lively to tease Class Rep when she comes back.
+seen01021:29||これ幸いと寝る|Get some sleep while I can
+seen01021:30||吉野とコラボる|Have some good clean fun with Yoshino
+seen01021:31||寝よう。|Goodnight.
+seen01021:32||すやっ。|Zzzz.
+seen01021:35|Kotori|「ありゃ、寝てる…」|"Oh, he's out cold."
+seen01021:37|Kotori|「あたしも寝よっと」|"I guess I can catch some shut-eye, too."
+seen01021:39|Chihaya|「寝ていいものなんでしょうか…」|"Is it really okay to sleep at a time like this?"
+seen01021:41|Chihaya|「まあ、寝ましょう」|"Well, I suppose it doesn't hurt anyone. I'll join in, too."
+seen01021:43|Kotarou|「………」|"......"
+seen01021:44||目覚めれば授業はすでに終わっていた。|The class is already over by the time I wake up.
+seen01021:46||秋眠も暁を覚えなかった。 / 騒いでかまってもらおう。|It's more fun to raise hell.
+seen01021:47||小学生か俺は。|How old am I, again?
+seen01021:49|Kotarou|「吉野、コラボろうぜ」|"Yoshino, let's have some fun."
+seen01021:51|Yoshino|「うぜえ…テメエと演るのはデュエルだけだ」|"Shut up. The only thing I'll do with you is duel."
+seen01021:52||早速吉野節が炸裂した。|Yoshino declines my offer outright.
+seen01021:54|Kotarou|「てか、こういうときもお前さん、出てったりしないんだな」|"It's kinda weird you don't leave class at times like this."
+seen01021:56|Yoshino|「教師という秩序が失われれば、そこは無法の荒野も同じ。……この騒がしきカオスの教室こそが、オレの居場所ってわけさ」|"Without the teacher to maintain order, this classroom turns into a lawless wilderness. This vociferous chaos is precisely the habitat of someone such as myself."
+seen01021:58|Kotarou|「お前の想像する無法の荒野ってのはどういうところなんだ。何だか、サボテンと幌馬車が似合いそうだな」|"What kind of place is this wilderness in your mind? I kind of imagine cacti and wagons when you say it."
+seen01021:60|Yoshino|「信用できるのは自分だけ。あとはライオンとハイエナだけのコンクリートジャングルさ」|"A place where I can only trust myself; a concrete jungle that contains nothing but lions and hyenas."
+seen01021:62|Kotarou|「お、猛獣だぞ、おい。ライオンとハイエナの仲間じゃねぇのか、あれ」|"Oh, I like carnivorous beasts. Speaking of which, isn't there one right over there?"
+seen01021:64|Yoshino|「何ぃ？　ど、どこにだ！」|"What?! Wh-Where?!"
+seen01021:65||俺は、すっと廊下を指差す。|I point at the corridor
+seen01021:66||開け放たれた扉の向こうに広がる廊下に、……自らの四肢だけで地上を支配する猛獣の姿を。|Through the open door, we spot a wild beast that's conquered this microcosm with its fangs and claws.
+seen01021:67||他のクラスメイトたちも、俺が指差す先にいる猛獣の存在に気付く。|Other classmates begin noticing, as well.
+seen01021:69|Kotori|「どうしたの、瑚太朗君。……あー」|"Is something wrong, Kotarou? ...Ah."
+seen01021:71|Kotarou|「ライオンとハイエナの仲間だ」|"Here comes a relative of those lions and hyenas."
+seen01021:73|Chihaya|「確かにどっちもネコ科ですねえ。お腹へって学校入り込んできたんじゃないでしょうかー」|"Right, all of them are in the cat family. I wonder if it wandered in here looking for food."
+seen01021:74||ハイエナはネコ科ではなかった気がするが、サバンナの愉快な仲間たち（肉食）であることには違いない。|I'm pretty sure hyenas aren't part of the cat family, but they're kin in the sense that they're also carnivorous beasts.
+seen01021:75||ぐるるるる、がるるるるる|Grrrrrrrr.
+seen01021:77|Kotori|「ウィンナー、食べるかねぇ？　ほれ」|"You want a wiener, little one? Here you go."
+seen01021:79|Feline Beast|「にゃ～～～～！」|"Meow!"
+seen01021:80||ネコ科の猛獣、もとい、ネコ科の猫は、小鳥が放ったお弁当のウィンナーに嬉々として飛び掛る。|The beast... or rather, the cat jumps toward the wiener Kotori threw its way.
+seen01021:81||クラス中の女子が気付き、カワイ～を連呼しながら群がってきた。|Noticing it, the girls in the class surround the cat, gushing over how cute it is.
+seen01021:83|Cat|「にゃ～～、にゃ～～」|"Meow! Meow!"
+seen01021:85|Chihaya|「すごい猫です。全然怖がりませんねえ」|"That cat is quite strange. It's not scared of people at all."
+seen01021:87|Kotarou|「エサもらってる間はな。この学校周辺に出没する猫どもは人間のことを、媚びればエサを出すと信じきってるぞ」|"As long as it's getting food, at least. Most of the cats in this area think of people as no more than easy food dispensers."
+seen01021:89|Kotori|「ある意味、共生してるねぇ」|"You could say we're in a symbiotic relationship."
+seen01021:91|Kotarou|「片利共生だな。人間側は得るものがないぞ」|"It's more like commensalism. There's nothing humans gain from them."
+seen01021:93|Chihaya|「可愛らしさと安らぎが貰えますよ。とても貴重な成分です。猫からしか得られません」|"We get cuteness and relaxation. Those are very important nutrients that only cats can provide."
+seen01021:95|Kotori|「ほらほら、こっちにおいで～。わー、お利口さんだね、なでなで」|"Hey, come over here. Waah, what a clever critter. Pet, pet..."
+seen01021:97|Chihaya|「すごいですね、撫でても逃げません。おー、ヨチヨチ」|"It's incredible. It doesn't mind being touched by strangers at all. Come here, little kitty."
+seen01021:98||猫はたちまち教室に迎え入れられ、ちやほやされながら、次々に弁当のおかずを頂戴している。|Welcomed to the classroom, the cat helps itself to all sorts of treats from my peers' lunchboxes.
+seen01021:99||多分、一日に必要な摂取カロリーを易々とゲットできてしまったに違いない。|It must've already consumed a whole day's worth of calories by now.
+seen01021:100||一体、どこから紛れ込んだやら。これに味を占めて、何度も校舎に出入りして教師に見つからないことを祈るばかりだ。|Where'd it come from anyway? Hopefully, the teachers don't discover its secret route.
+seen01021:102|Kotori|「あれ、どこ行くの？　もう食べないの？」|"Huh? Where're you going? Full already?"
+seen01021:104|Chihaya|「お腹いっぱいなんでしょうか」|"I imagine it is."
+seen01021:106|Yoshino|「腹がふくれたらサヨナラか。ワイルドな野郎だぜ」|"Heh. It leaves as soon as it eats its fill. That's how a wild beast should be."
+seen01021:108|Chihaya|「人間とは違います！　猫の半分はやさしさで出来てるんですっ」|"It's different from people! Cats are made out of gentleness!"
+seen01021:110|Kotarou|「頭痛に効きそうだな…」|"I wonder if that helps with headaches..."
+seen01021:112|Kotori|「何だか様子が変だねぇ。……あ、見て見て！　廊下にもう１匹いるよっ」|"There's something strange going on outside... Ah, look! There's another one in the corridor!"
+seen01021:114|Another Cat|「シャーッ」|"Hsssss!"
+seen01021:116|Kotarou|「おうっ、もう一匹は実にワイルドだな」|"Oh, this one definitely looks like a wild beast."
+seen01021:117||校内に紛れ込んできたのは２匹だったみたいだ。|It seems like two cats got inside the school today.
+seen01021:118||しかし、もう１匹の猫の方は、何と言うか、愛想が悪い。|This other one doesn't seem as friendly as the first, though.
+seen01021:119||あ、こいつ。公園でお馴染みの凶暴シャー猫だ。|Ah, right. I met that one in the park before.
+seen01021:120||最初の猫は、どうもシャー猫を教室に招きたいみたいだ。|The first cat seems to be urging it into the classroom.
+seen01021:121||きっと、教室に入ればエサを恵んでもらえると伝えているのだろう。|It's probably trying to communicate that there's free food inside.
+seen01021:123|Cat|「にゃ～、にゃ～」|"Meow! Meow!"
+seen01021:125|Hissy Cat|「シャーッ！」|"Hsssss!"
+seen01021:127|Chihaya|「仲、悪そうですねえ」|"They don't seem to get along."
+seen01021:129|Kotori|「何だろう、話し合いがうまく行ってない感じだね」|"Hmm. It doesn't look like their conversation is going well."
+seen01021:131|Kotarou|「シャー猫の方は、人間からエサをもらうのに抵抗があるみたいだな」|"It seems like the grumpy one doesn't like the idea of getting food from humans."
+seen01021:133|Yoshino|「…ヤツは媚びてエサをもらうことが許せないのさ」|"Its pride doesn't allow it to beg for food."
+seen01021:135|Yoshino|「どんなに腹を空かせたとしてもな。ハンターに生まれた者のプライドだろうぜ」|"No matter how hungry it is, it's still a hunter at heart."
+seen01021:137|Chihaya|「凶暴な方の猫は結構、痩せてます。エサ、食べればいいのに」|"The angry one looks pretty thin, though. It should lighten up."
+seen01021:139|Kotarou|「シャー猫は不器用なヤツなんだろうな。奇妙な親近感を覚えるぜ」|"The hissing cat's not good at dealing with others. I feel an odd sense of kinship with it."
+seen01021:141|Kotori|「男はいつまで経ってもプライド優先だねぇ。何て会話してるのか、想像がつくなぁ」|"Men always favor pride over everything else. I can imagine what they're talking about."

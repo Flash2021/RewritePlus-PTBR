@@ -1,0 +1,300 @@
+seen01113:441|Kotarou|「そんな遠くに行ってるのか…？」|"How far did they go?"
+seen01113:443|Kotarou|「…小鳥ー」|"...Kotori!"
+seen01113:444||シーン…|*silence*
+seen01113:446|Kotarou|「静流ー、ちはやー」|"Sizuru! Chihaya!"
+seen01113:447||シーン…|*silence*
+seen01113:450||「………」 / デフコン４から、デフコン３へ移行。|The DEFCON level just shifted from a 4 to a 3.
+seen01113:451||これにより、女子のトイレ現場への無許可突撃が可能となる。|Now I've got the authority to invade the girls' bathroom premises without permission.
+seen01113:453|Kotarou|「正義！」|"For justice!"
+seen01113:454||万が一にも勘違いだった場合、罪が軽減されそうな言葉とともに茂みに突進した。|I advance through the shrubbery, thinking of excuses I'll use if it all happens to be a big misunderstanding on my part.
+seen01113:455||…人の気配がなかった。|...I can't sense anyone's presence.
+seen01113:457|Kotarou|「…はあ？」|"What the...?"
+seen01113:458||森は静まりかえっている。|The forest is dead silent.
+seen01113:459||明らかに、付近が無人である雰囲気だ。|It's pretty obvious that there's not even a soul nearby.
+seen01113:460||足跡を探す。|I check for footprints.
+seen01113:461||見つからなかった。|But there's nothing.
+seen01113:463|Kotarou|「どういうことだよ…」|"What the hell is going on?"
+seen01113:464||小鳥たちが…消えた？|Kotori and the others just up and disappeared?
+seen01113:465||…辺りを慎重に探してみたが、見つからなかった。|I investigate the area for a while, but I can't find a single trace of them.
+seen01113:466||どうやら、本当に誰もいないらしい。|There's seriously nobody here.
+seen01113:467||^|They just disappeared.
+seen01113:468||忽然とその姿を消した。|Did they decide to go home, leaving me behind?
+seen01113:469||勝手に帰った？|No, they wouldn't do that.
+seen01113:470||そんなことをする連中じゃない。|Were they spirited away?
+seen01113:471||神隠し？ / 五人一斉に？|All five at the same time?
+seen01113:473|Kotarou|「そだ…」|"Right..."
+seen01113:474||五人に電話をかけてみる。|I try calling them on the phone.
+seen01113:476|Kotarou|「………」|"......"
+seen01113:477||携帯は繋がらなかった。|There's no signal.
+seen01113:479|Kotarou|「どーなってんだこりゃ…」|"What is going on..."
+seen01113:480||悩んだが、先に進んだ。|After deliberating for a bit, I decide to continue forward.
+seen01113:481||小鳥たちが連れだって消えた方向に。|In the direction Kotori and the others disappeared.
+seen01113:482||ずっと歩き続けている。|I walk for a while.
+seen01113:483||…同じ場所でじっとしているべきだったかも知れない。|...Maybe I should've stayed in the same spot.
+seen01113:484||そんな不安にも見舞われる。|Anxiety begins welling up in my chest.
+seen01113:485||もう一時間は進んでいた。|An hour has passed since we were separated.
+seen01113:486||明らかに異変だった。|This is obviously an abnormal development.
+seen01113:487||思考はほとんど停止していて、機械的に両脚を動かしているだけだ。|My mind has pretty much frozen at this point, while my limbs are keeping me moving like some kind of machine.
+seen01113:488||自分の立てるかすかな足音だけが、静寂の森をうがつ唯一の物音に思えた。|The only sounds amidst the deafening silence are me wading through the shrubbery.
+seen01113:489||気がつくとそれは、ふたつ重なっていた。|Suddenly, I realize I'm not the only one making rustling sounds.
+seen01113:491|Kotarou|「…」|"......"
+seen01113:492||立ち止まる。|I stop.
+seen01113:493||もうひとつの足音も、止まる。|The sound of the other footsteps ceases, as well.
+seen01113:494||歩き出す。|I begin walking.
+seen01113:495||もうひとつの足音も、歩き出す。|The sound of the other footsteps resumes.
+seen01113:496||…誰かが尾けてきている。|...Someone is following me.
+seen01113:497||誰かのイタズラだったらどんなに良いか。|I wish it was just a prank, but...
+seen01113:498||だが一時間ごしにイタズラを仕込む余裕なんてないことは、全員がわかっていたはず。|None of us would have sacrificed an hour of our time for something like that under the current circumstances.
+seen01113:499||振り返りたくない。|I don't want to look behind me.
+seen01113:500||正体を確かめたくない。|I don't want to know.
+seen01113:501||なのに恐怖に操られるように、俺は振り向いてしまった。|But I can't fight the fear any longer. I eventually turn around.
+seen01113:502||無人だった。|There's no one there.
+seen01113:503||安堵も束の間、すぐに五感が異変を知らせる。|Within that moment of relief, I realize there's something wrong with my senses.
+seen01113:504||ひた、ひた、ひた…|*tap* *tap* *tap*
+seen01113:505||音だけが|A sound.
+seen01113:506||ひた、ひた、ひた…|*tap* *tap* *tap*
+seen01113:508|Kotarou|「だ、誰だ？」|"Wh-Who is it?"
+seen01113:509||ひた…|*tap*
+seen01113:510||足音が止まる。|The footsteps stop.
+seen01113:511||そして次の瞬間…|And the next moment...
+seen01113:512||ひたひたひたひたひたひた！|*taptaptaptaptaptap*
+seen01113:513||途端、駆け足、 / そいつ、|It turns into the sound of running.
+seen01113:514||見えないのに、迫って、|Something invisible...
+seen01113:515||思考がかき乱される。|...is chasing me.
+seen01113:516||俺はたぶん悲鳴をあげていた。|My thoughts plunge into a dazed confusion.
+seen01113:517||そして逃げた。|I think I let out a scream.
+seen01113:518||我を失い、走り続けた。|Running.
+seen01113:519||^|Forgetting myself, I dash with all my strength.
+seen01113:520||理性を取り戻したのは、２０分後のことだ。|I regain my senses about twenty minutes later.
+seen01113:521||森の中を闇雲に駆け、やっとで追手を振り切った。|It looks like I managed to shake my pursuer off.
+seen01113:523|Kotarou|「…はぁ、はぁ」|"Haah... Haah..."
+seen01113:524||追跡者の気配は消えていた。|I can't feel their presence anymore.
+seen01113:525||そのかわり、途中でリュックはおろか、地図やコンパスまで落としていた。|But in exchange, I ended up losing my bag, along with my map and compass.
+seen01113:527|Kotarou|（呪的逃走…？）|(A cursed getaway?)
+seen01113:528||呪的逃走というのは、多くの神話に出てくる類型の一つだ。|It's something that often happened in old myths and legends.
+seen01113:529||追ってくる怪物にものを投げつけて難を逃れる、というモチーフ。|The idea is that you can escape the monster chasing you by sacrificing your worldly possessions.
+seen01113:530||追手がそれに構っている間に逃走が成功する…|You get away while your pursuer is too busy inspecting your belongings.
+seen01113:531||というようなパターンを持つ神話が、なぜか世界中にあるのだ。|For some reason, it's an extremely popular plot device in old legends.
+seen01113:532||恐怖に屈して、逃げる途中でポケットのものを投げつけてしまったに違いない。|I probably just unconsciously threw everything my hands could reach, thinking only of escaping.
+seen01113:533||ただ今回、地図やコンパスを投げつけた結果、逃走が成功したのかは疑問があるが…|I'm not sure I can call the escape successful if it cost me the map and the compass, though.
+seen01113:535|Kotarou|（重要アイテムを失ってしまった）|(I lost my most important items.)
+seen01113:536||下手をすれば、帰宅は夜中になってしまうかも知れない。|(It might take a while to get home like this.)
+seen01113:537||この時は、まだその程度の危機感でしかなかった。|At this point, that's all I can think about in this situation.
+seen01113:539|Kotarou|「…！」|"...!"
+seen01113:540||前方から、影が歩いてきた。|I spot a silhouette approaching from ahead of me.
+seen01113:541||得も言えぬ恐怖を感じ、俺は物陰に身を隠した。|Taken over by inexplicable fear, I hide behind a tree.
+seen01113:542||前方からならさっきの追跡者ではない。|It couldn't be my pursuer if it's coming from that direction.
+seen01113:543||気配も違う。|It has a different presence, too.
+seen01113:544||もっと…生っぽいというか、生きた人間の感じがした。|It's more... alive, reminding me of a human this time around.
+seen01113:545||影の姿があらわになる。|The silhouette comes close enough for me to make it out.
+seen01113:547|Robed Man|「…」|"......"
+seen01113:548||フードつきコートみたいな、ゆったりとした服で全身を隠した人物…|It's a person wearing a long cloak, a hood covering their face.
+seen01113:550|Kotarou|（前に犬に追いかけられた時にいたのと同じだ…）|(I saw these guys back when those dogs chased me.)
+seen01113:551||助けを求めるべきか。|(Should I ask him for help?)
+seen01113:552||だが本能は警戒を訴えている。|But all of my instincts are screaming at me to stop.
+seen01113:554|Kotarou|（…たぶんやばい、これ…）|(...This guy's probably bad news.)
+seen01113:555||結局、無言のまま影が通り過ぎるのを待った。|I decide to wait for him to pass.
+seen01113:556||すれ違う一瞬、かすかに首が俺の方を向いた気がした。|I feel like he turned his head slightly in my direction as he walked by me, though.
+seen01113:558|Robed Man|「…」|"......"
+seen01113:559||相手の姿が見えなくなってから、急いでその場を離れた。|I hurry away as soon as the creepy person disappears into the distance.
+seen01113:561|Kotarou|（あいつら大丈夫かな…）|(I wonder if the girls are okay...)
+seen01113:562||引き返して、警察に駆け込むべき事態だと思った。|This might be the time to turn back and report this to the police.
+seen01113:563||なのに俺の足は、さらに奥を目指した。|Still, my legs carry me even deeper.
+seen01113:565|Kotarou|（この先に、何かある）|(What's beyond this point?)
+seen01113:567|Kotarou|（まずい…日が暮れた…）|(Shit... The sun's gone down.)
+seen01113:568||辺りが闇に覆われる中、そいつは気配もなく現れた。|As everything is engulfed by darkness, THAT thing appears, as though from thin air.
+seen01113:570|Kotarou|（なんだ…こいつ？）|(This again?)
+seen01113:571||目の前に、一匹の犬が立ちふさがっていた。|A huge black dog is barring my path.
+seen01113:572||大型犬だ。黒い。 / ドーベルマンを一回り逞しくしたような。|It looks like something you'd get if you bred an extra muscular doberman.
+seen01113:573||ローブ男同様、以前に見たことがある。|It's not my first time seeing it, just like the robed man.
+seen01113:574||路地裏で俺を追い回した黒犬――|The black dog that chased me through the alleyways.
+seen01113:575||あの時は半信半疑だったが、こいつは明らかに殺意を秘めている。|I wasn't sure back then, but now I can tell that it definitely wants to kill me.
+seen01113:576||冷静な殺意だ。|It's emanating cold killing intent.
+seen01113:577||殺そうと決めている者の静かさだ。|The serenity of a being that has already decided to kill.
+seen01113:578||あの時は、街中。|Back in town...
+seen01113:579||うまく逃げることができた。|...I managed to escape it.
+seen01113:580||でも今回は…|But now...
+seen01113:581||チリ、とうなじのあたりが焼けた。|I feel a burning pain on the back of my neck.
+seen01113:582||犬は吠えたてることもなく、唸ることもなく、ただ頭を低くしている。|The dog has neither barked nor growled; instead, it just lowers its head.
+seen01113:583||^|Almost as though it's not planning to attack me.
+seen01113:584||まるで敵意などないように見えるのだ。|However, I know it's only waiting for an opportunity.
+seen01113:586|Kotarou|（…逃げられる距離じゃないな）|(...There isn't enough distance between us to escape.)
+seen01113:587||大型犬と一対一で戦って勝てる人間などまずいない。|A normal human being could never beat a large dog in a one-on-one fight.
+seen01113:588||俺はこれからそれを、しないといけない。|But it looks like that's exactly what I'm in for.
+seen01113:589||まず心を落ち着かせた。|I calm myself down.
+seen01113:590||拳を開く。てのひらは緊張で湿っていた。|My fists open, revealing my sweaty palms.
+seen01113:592|Kotarou|（さて…どうする？）|(Well... What do I do?)
+seen01113:593||獣相手で、押し倒されたらおしまいだ。|I have to avoid ending up on the ground at all costs, for one.
+seen01113:594||右手が熱く疼いていた。|My right hand twitches from the heat.
+seen01113:595||タッ|*tap*
+seen01113:596||黒犬が自身をもぎ取るように地を滑った。|The black dog takes a step toward me.
+seen01113:597||背を波打たせながら迫る。|It continues to draw even closer, bending its back.
+seen01113:598||緩慢な動作に見えて、素早い。|Its movements look languid to the eye, but they're actually surprisingly fast.
+seen01113:599||たちまち距離が詰まった。|The distance between us shrinks before I even have time to react.
+seen01113:600||対応して、突進してきた犬の眼前にこちらから踏み込んだ。|I take a step towards the dog, and then it suddenly breaks into a sprint.
+seen01113:601||タイミングに間違いはなかった。|The timing is perfect.
+seen01113:602||繰り出した前蹴りが、カウンターで頭部に入る。|My foot rams right into its head mid-flight.
+seen01113:603||強い衝撃が、膝から腰まで伝わってきた。|The impact travels through my knee and up to my hips.
+seen01113:604||わずかに体が浮いた。|My body becomes momentarily airborne.
+seen01113:605||後ろに押し出され、木の幹に背中が当たった。|My back rams against the trunk of the tree behind me.
+seen01113:606||対する犬も数歩、よろめいた。|The dog, on the other hand, only staggers slightly.
+seen01113:607||けど、それだけだった。|That's all my attack achieved.
+seen01113:609|Dog|「………」|"......"
+seen01113:610||再び俺に目線を定める挙動に、さしたるダメージは認められない。|It fixes its gaze on me, displaying no signs of serious damage.
+seen01113:611||犬が身をたわめる。再攻撃の気配が強まる。|The dog bends its back again, preparing for another attack.
+seen01113:613|Kotarou|「…やばいな」|"...This isn't good."
+seen01113:614||今ので戦意をくじけないのなら、何をしても無駄な気がした。|I feel like it'll be hopeless if even that wasn't enough to drain its fighting spirit.
+seen01113:616|Kotarou|（なら、やるしかないぞ…）|(Guess I've got no choice.)
+seen01113:617||心のかけがねを外す。|I unfasten the lock on my heart.
+seen01113:618||俺はそれができる。|I still have my trump card.
+seen01113:619||扉の向こうから、源泉から、力の奔流が流れ出てくる。|A stream of power pours forth from beyond the doors.
+seen01113:620||気を抜くと、自我がバラバラになりかねない激流だ。|A violent surge that can sweep away my mind if I don't hold myself together.
+seen01113:622|Kotarou|（ここまでだ！）|(This is enough!)
+seen01113:623||これまでよりは大きな力を引き出し、扉を閉じる。|I draw more power than ever before and seal the doors.
+seen01113:624||流出したものが、全身に染み渡る。|It slowly spreads throughout my body.
+seen01113:625||力が増大するまで多少の時間がかかる。|It'll take some time for the power to activate.
+seen01113:626||もちろん相手はそれまで待ってはくれない。|Unfortunately, my current opponent doesn't seem like the patient type.
+seen01113:628|Kotarou|「…っ！」|"...!"
+seen01113:629||突進してくる犬を、横っ飛びで回避を試みる。|I try rolling away from the trajectory of the dashing dog.
+seen01113:630||…失敗！|...But it doesn't work.
+seen01113:631||横滑りする俺の裾を、犬の牙が引っかけた。|The dog's fangs graze my sleeve.
+seen01113:633|Kotarou|「くぁっ！？」|"Khuahh?!"
+seen01113:634||勢いそのままに縫い取られ、引き倒される。|The impact causes me to lose my footing, sending me sprawling to the ground.
+seen01113:635||黒い巨体がのしかかってきた。|A dark, giant shape leaps on me.
+seen01113:637|Kotarou|「…ッ！」|"...!"
+seen01113:638||ぞろりと生えた牙が、口内に密集しているのが見えた。|Knife-sharp teeth are bared right in front of my eyes.
+seen01113:639||鉄板でも咀嚼できそうな犬歯。|They look like they could bite through metal.
+seen01113:640||咄嗟に顔をかばった右腕に、それが食い込む。|And without any hesitation, they dig into my right arm as I desperately use it to shield my face.
+seen01113:641||果実が潰れたような音がした。|A sound reminiscent of crunching fruit reverberates across the forest.
+seen01113:642||冗談みたいに血が溢れた。|Blood pours from my wound.
+seen01113:644|Kotarou|「…は…ははっ」|"Hah... Haha..."
+seen01113:645||衝撃のあまり目がチカチカした。|My vision momentarily blurs.
+seen01113:646||痛みより圧力を感じた。|I'm feeling more pressure than pain in my arm.
+seen01113:647||万力のような圧が、腕をひしいでいる。|The dog is latched on with all its weight, attempting to bite through it.
+seen01113:648||右腕を振り払おうとした。|I try to shake the monster away.
+seen01113:649||激痛が走る。|A surge of pain washes over me.
+seen01113:651|Kotarou|「がぁぁぁ…っ」|"Ghhh...!"
+seen01113:652||苦痛のあまり、身が竦んだ。|I flinch, afraid to move.
+seen01113:653||じっとしていても好転することはないとわかっているのに、何もできない。|I know this is hardly the best course of action to take with a predator on top of you, but my body is too afraid of the pain.
+seen01113:654||痛い。痛すぎる。胃が縮み上がって、吐き気さえした。|It hurts. It hurts like hell. I feel like puking my guts out.
+seen01113:655||思考も停止していた。|On top of that, my mind has frozen.
+seen01113:657|Kotarou|「痛ッ…ちくしょう…この…」|"Argh... Damn you... Shit..."
+seen01113:658||あと少し…|Just a little while longer...
+seen01113:659||あともう少しだけこの膠着を保てば…|If I can hold on for a little while longer...
+seen01113:660||力が全身に巡った。|The power surges within me.
+seen01113:661||このときを待っていた。|I've been waiting for this moment.
+seen01113:663|Kotarou|（…巻き返せるか！）|(...Time to turn the tables!)
+seen01113:664||倍加した力で、一気に押し戻す。|I begin pushing the dog away with my multiplied power.
+seen01113:665||それを実行しようとした時、違和感に気付いた。|But the moment I do, I realize something is off.
+seen01113:666||のしかかる犬の体が、力を失っていた。|The dog seems to be lying limp on top of me.
+seen01113:667||視界は俺の腕で埋まっていて、よく見えない。|My own arm was blocking my vision, so I have no idea what happened.
+seen01113:668||のけてみる。|I push it away.
+seen01113:669||犬の頭部が、半ばからなくなっていた。|Half of the dog's head is missing.
+seen01113:671|Kotarou|（なんだ…こりゃ？）|(What the hell...?)
+seen01113:672||上顎から上が内側から弾け飛んだかのように、消滅している。|The upper area of its head has been cleanly blown off.
+seen01113:673||下顎に張り付いた犬歯の一部が、かすかに残っているだけだ。|Only the jaw and the teeth digging in my arm remain.
+seen01113:674||口にくわえた爆弾が爆発すれば、こうもなるだろうか。|I guess this might be what it looked like if something exploded in its mouth.
+seen01113:675||だけど何が爆発したというのか。|But what could that have been?
+seen01113:676||とりあえず黒い巨体の下から、這うように抜け出る。|In any case, I hurriedly crawl out from under the giant dog.
+seen01113:677||自分の腕に目線をやる。|I direct my attention to my arm.
+seen01113:678||輝く被膜が、手首のあたりから何枚も生えている。|A couple of strange shining membranes are rising from my wrist.
+seen01113:679||それはワカメのようにゆらゆらと蠢き、四方八方に広がっている。|They're swaying and twitching in all directions like seaweed caught in a current.
+seen01113:680||まるで…神話の怪物、メデューサの頭部を連想させた。|It reminds me of depictions of Medusa's hair I've seen on the Internet.
+seen01113:682|Kotarou|「はい？」|"What the...?"
+seen01113:683||極光の色を、していた。|They sparkle in the colors of an aurora.
+seen01113:684||すぐに犬の死体に異変が見られた。|I soon realize there's something wrong with the dog's body.
+seen01113:685||嗅いだこともない異臭を放ちながら、ぐずぐずと液化していく。|Letting out a stench I've never smelled before, it quickly dissolves into some sort of liquid.
+seen01113:686||フライパンに溶けるバターみたいに。|Like butter on a hot frying pan.
+seen01113:687||そして最後には、水気を失い粉末のようになった。|All the water in its body boils away, leaving behind some kind of powder.
+seen01113:688||左手で携帯を取り出す。 / 犬の死体、そして右腕を撮影する。|I take out my phone with my left hand and snap some pictures of that and my right arm.
+seen01113:689||こんな時にこんなことをしているのだから、俺にも多少はジャーナリスト魂みたいなものがあるのかも知れない。|I might truly be waking up to my calling as a journalist, if I can remember to do that even in a situation like this.
+seen01113:690||撮影した画像を確認して、眉根を寄せる。|I check the photos and furrow my brow.
+seen01113:691||何も写っちゃいなかった。|There's nothing in them.
+seen01113:692||地面と、噛み傷のついた腕だけだ。|Just the ground and a wounded arm.
+seen01113:694|Kotarou|（こんな穴だらけになって…）|(It's full of holes...)
+seen01113:695||ちょうどそれらの傷口から皮膜は生えている。|And these membranes are growing out of them.
+seen01113:696||風もないのに重力に逆らうように揺らめいている。|They sway back and forth despite the lack of wind, even defying gravity.
+seen01113:698|Kotarou|「生きてる…のか？」|"Are they... alive?"
+seen01113:699||指先でつつく。 / 感触はなんとも言えない。|I poke one with the tip of my finger.
+seen01113:700||布のようでも、紙のようでもあった。|I can't quite describe the sensation.
+seen01113:701||温かくて、繊細な手触りだった。|It feels like cloth... or maybe more like paper.
+seen01113:702||^|Warm and soft.
+seen01113:703||ぱき…ぱき…|*wobble* *wobble*
+seen01113:705|Kotarou|「おお？」|"Ohh?"
+seen01113:706||リボンが硬化しはじめる。|They suddenly begin hardening.
+seen01113:707||固まった部分が輝きを失っていくから一目でわかる。|The hardened parts quickly lose their glow.
+seen01113:708||蛍光色から、くすんだ淡紅色へ。|From fluorescent, to a faint dark red.
+seen01113:709||数十枚のリボンが硬化してしまうのに、３０秒もかからなかった。|It takes no more than thirty seconds for them to harden completely.
+seen01113:710||ぱきん|*crack*
+seen01113:711||そしてあっけなく、根本から折れてしまう。|They break off at the base...
+seen01113:712||落下途中で、粒子になって消えた。|...and disperse into tiny particles before disappearing.
+seen01113:713||腕に痛みはなかった。|I didn't feel any pain.
+seen01113:714||傷口も埋まっている。|My wounds are gone, as well.
+seen01113:715||さっきのアレが、埋めてしまったのだろうか。|Did that thing heal me?
+seen01113:717|Kotarou|（大丈夫なのか、これ？）|(Is this really okay...?)
+seen01113:718||血も止まっていたし、指も普通に動く。|I'm not bleeding anymore, and my fingers are moving fine.
+seen01113:719||あれだけの大怪我をしていたのに、一瞬で治癒していた。|That was a hospital-tier wound, but it healed up in just a few minutes.
+seen01113:720||胸元に染みた血飛沫だけが、惨劇の証拠だ。|Only my bloodstained shirt stands as a testament to what had transpired.
+seen01113:722|Kotarou|「なんだよこれ」|"What the hell is going on?"
+seen01113:723||わけがわからない。|I don't understand anything anymore.
+seen01113:724||こんなことははじめてだった。|This has never happened to me before.
+seen01113:725||ぐっと拳を握った。|I clench my fists.
+seen01113:726||ぞろっ|*wobble*
+seen01113:727||手首から皮膜が四、五枚ほど突き出た。|A couple of membranes stretch from my wrists.
+seen01113:729|Kotarou|「うおおっ、やべっ」|"Uohh! Creepy!"
+seen01113:731|Kotarou|「なしなし、今のなし！」|"I wasn't calling for you!"
+seen01113:732||念じていると、皮膜はすらりと弧を描いたまま硬化する。|As if answering my will, the membranes harden.
+seen01113:733||今度は、輝きを保ったまま。|But they retain their glow this time.
+seen01113:735|Kotarou|「…こいつは」|"This is..."
+seen01113:736||長さ５０センチくらいだろうか。|They're each about fifty centimeters long.
+seen01113:737||刃物のようにも見える。|In a way, they look like some sort of weapon.
+seen01113:738||映画に出てくるライトサーベルを彷彿させた。|They almost remind me of a lightsaber.
+seen01113:739||あれほどまっすぐしたものじゃないが…|Though they don't form a straight line.
+seen01113:740||初めて見るものだが…|I've never seen anything like this before, but...
+seen01113:741||なぜか、妙に俺を不安にもさせた。|...they're making me anxious in a hard-to-describe way.
+seen01113:743|Kotarou|（…これが、あの犬をやったってんなら）|(If these things killed that dog...)
+seen01113:744||すぐ近くにある腕くらいの枝に、軽く振り下ろしてみる。|I try swinging them at a nearby branch that's about as thick as my arm.
+seen01113:745||すぱっ…|*slash*
+seen01113:747|Kotarou|「切れた…」|"It works..."
+seen01113:748||たやすく切断できてしまった。|It sliced the branch clean off.
+seen01113:749||包丁で豆腐を切るときだって、もうちょっと手応えがある。|I usually have more trouble slicing butter with a knife than I just did with that.
+seen01113:750||おそろしい切れ味だ。|That's some pretty unsettling sharpness.
+seen01113:751||完全に銃刀法違反だ。 / こんな力が俺にあったなんて…いや…|If this doesn't infringe on the sword possession act, then I don't know what would.
+seen01113:752||なかったはずだ。|I never knew I possessed this kind of power... No, wait...
+seen01113:753||これが肉体の一部であると、まったく感じられない。|It's probably more accurate to say I didn't possess it up until now.
+seen01113:754||まるでとってつけたような…|These things don't feel like an extension of my body.
+seen01113:755||そう、言うなれば接ぎ木のような…|It's more like someone haphazardly attached them to me while I wasn't looking.
+seen01113:756||^|Almost like grafting.
+seen01113:757||いや、今はそれよりも。|Well, I can think about that later.
+seen01113:759|Kotarou|「…えっと、これ収納は？」|"...So, uh, does this have an expiration date or something?"
+seen01113:760||意識が乱れた途端、刃は色を失いはじめた。|The moment I lose focus, the glow begins waning.
+seen01113:761||数秒ほどでくすみ、根本からぽっきりと折れてしまう。|It takes a few more seconds for them to harden and break off at their base.
+seen01113:762||落ちた刃の破片を拾ってみる。|I try retrieving some of the scattered remains, but...
+seen01113:763||ぱきん、とそれは粉状に砕け散った。|...they crumble to dust and disperse in response to my touch.
+seen01113:764||さっきと同じだ。|Just like before.
+seen01113:766|Kotarou|（…アクセルの踏み込みすぎ、ってことか？）|(...Did I go too hard on my accelerator?)
+seen01113:767||そう考えるのが妥当な気がした。|That explanation makes the most sense right now.
+seen01113:769|Kotarou|「これは、しかし、また…」|"That said..."
+seen01113:770||どうせなら、大砲みたいのが備われば良かった。|I would've preferred a cannon or some other long-range weapon.
+seen01113:771||おそろしいものとは、遠距離から戦いたいからだ。|I want to stand as far from the scary things as possible.
+seen01113:772||まあとにかく、助かった。|In any case, it seems like I made it through this one.
+seen01113:773||むざむざ食い殺されずに済んだ。|Anything is better than being devoured alive by a mad dog.
+seen01113:775|Kotarou|「は…」|"Hah..."
+seen01113:776||笑い飛ばそうとしたその時、体の芯がぶるっと震える。|The core of my body trembles the moment I start trying to laugh it off.
+seen01113:777||全身に広がり、情けないことに膝まで笑いはじめた。|The shivering creeps through me, causing my legs to quiver pathetically.
+seen01113:779|Kotarou|（死んでいた）|(I could've died.)
+seen01113:780||本当なら死んでいた。|I would have been dead if I didn't have my powers.
+seen01113:781||一歩間違えれば死んでいた。|...Or if I made one stupid mistake.
+seen01113:782||たまたま生存できた。たまたま！|I just happened to pull through alive thanks to a little luck. By chance!
+seen01113:783||その場にしゃがみこんで、顔を覆う。|I slide to the ground and cover my face.
+seen01113:785|Kotarou|「…」|"......"
+seen01113:786||気持ちのおさまりを待っていると、唐突に皮膚に鳥肌が立った。|As I'm waiting for my emotions to calm, my skin suddenly breaks out in goosebumps.
+seen01113:787||遅れて、かすかな物音の接近を五感がとらえた。|I can hear a faint rustling sound.
+seen01113:788||物音はかすかな時間差でふたつ重なっている。|Or rather, two coming in such quick succession that they overlap.
+seen01113:789||…二頭だ。|...It's two enemies this time.
+seen01113:791|Kotarou|「っ！」|"...!"
+seen01113:792||あれを複数相手にすることは不可能だ。|There's no way I can take two of those dogs at the same time.
+seen01113:793||逃げねばならなかった。|(I should run while I still have the chance.)
+seen01113:794||森を疾駆する。 / 体が軽い。|I dash through the forest.
+seen01113:795||脚が軽い。|My feet feel light.
+seen01113:796||走りはじめて一瞬でトップスピードに達する。|It's like my body doesn't weigh anything.

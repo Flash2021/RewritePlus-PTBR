@@ -1,0 +1,300 @@
+seen01305:24||風祭の地図を広げる。|I lay a map of Kazamatsuri on the table.
+seen01305:26|Kotarou|「見てくれよ。風祭って、竜の字の入った町もあるんだよ」|"Look. Kazamatsuri has a district that uses dragon kanji in its name."
+seen01305:28|Kotarou|「でさ、この流川通りの名前も、『流』って字が入ってるけど、これって元々は『竜』だったんじゃないか？」|"Ryuukawa. It's written differently now, but it used to be spelled with the kanji for dragon."
+seen01305:30|Kotarou|「流れる川、って言ったって、この町に川なんか流れてやしないし、意味深な名前なんだよ」|"It sounds like it should mean 'flowing river' right now, but there're no rivers in Kazamatsuri, so that name makes no sense."
+seen01305:32|Akane|「…竜の字は災害があった地域などに、治水の意味を込めてつけられる名だったそうよ」|"...In the past, people used to name places where a disaster had struck with dragon kanji hoping that it would protect them."
+seen01305:34|Akane|「何らかの原因で今は流れていない、氾濫をたびたび起こす川があった…というのは考えられるわね」|"Perhaps hundreds of years ago, there used to be a river that continuously overflowed around that area."
+seen01305:36|Kotarou|「ぐ…つまり？」|"Huh? Meaning...?"
+seen01305:38|Akane|「字面だけで恐竜に結びつける超思考には付き合ってられないわ」|"I'm not even going to grace this half-baked theory with a rebuttal."
+seen01305:40|Akane|「そもそも、風祭の古代史は謎に包まれているのよ。戦中に資料がすべて焼失してしまったとかでね」|"Besides, there's next to no information on the history of Kazamatsuri. All of the records were lost in a fire during World War II."
+seen01305:42|Kotarou|「その辺突っ込まれるのは、織り込み済みなんすよ…」|"Heh, I knew you'd bring that up."
+seen01305:44|Kotarou|「この写真を見てください！」|"But just look at this picture!"
+seen01305:45||江坂さんの持っていた、恐竜埴輪の画像をノートＰＣで開く。|I open the picture of the clay dinosaur figure that Mr. Esaka provided.
+seen01305:47|Chihaya|「…子供の粘土細工です？」|"...Is this some grade schooler's art project?"
+seen01305:49|Akane|「子供の粘土細工ね」|"This is some grade schooler's art project."
+seen01305:51|Kotori|「子供の粘土細工にしか見えないねぇ…」|"It looks like some grade schooler's art project no matter how I look at it..."
+seen01305:53|Kotarou|「だー！　埴輪だ埴輪っ！」|"Gah! It's a haniwa figure! Haniwa!"
+seen01305:55|Kotarou|「この町の遺跡から出土したんだって！」|"This was found in the ancient ruins below the town!"
+seen01305:57|Lucia|「どんどんおかしな話になっていくぞ。なぜこんな歴史的発見がマスコミに取り上げられたりしないんだ」|"This is starting to sound fishy right off the bat. If this was such a historical discovery, then why was there nothing on the news about it?"
+seen01305:59|Kotarou|「そ、それは…」|"Th-That's..."
+seen01305:61|Akane|「簡単よ。ガセだから」|"That's easy. It's because it's a fake."
+seen01305:63|Kotarou|「ちがーう！　大スクープを物にした人間が一人もいないだけだ！」|"It's not!! No one decided to make an article out of it yet!!"
+seen01305:65|Kotarou|「とにかく、これが出土した土地の調査に行くぞ！」|"Anyway, we're gonna investigate the area where this was found today!"
+seen01305:67|Akane|「許可も取らず？」|"Without permission?"
+seen01305:69|Kotarou|「残念でした！　土地の所有者にはもう話ついてるんだ」|"Sorry, but I already got permission from the landowner!"
+seen01305:71|Akane|「………」|"......"
+seen01305:73|Kotori|「止めても無駄かねぇ」|"Doesn't seem like we can stop him."
+seen01305:75|Sizuru|「楽しそうだ」|"It sounds fun."
+seen01305:76||言いながら、静流はピッケルやらブラシやら、考古学の先生御用達のグッズを揃え出す。|Sizuru pulls out a pickaxe and a brush―professional archaeology tools no matter how you look at them―from her bag.
+seen01305:78|Kotarou|「見ろ、見習え！　静流はやる気満々だぞ」|"Look! Just look at her! That's what I'd call a model member!"
+seen01305:80|Lucia|「まあ、そういうことなら私も行こうか。貝の化石くらいは見つかるといいな」|"Well, I can tag along. It'd be cool if we found a fossil of a clam or something."
+seen01305:82|Akane|「…付いて行かざるを得ないわね」|"...I suppose I've got no choice."
+seen01305:84|Kotarou|「うそ、会長来てくれるの？」|"Wow! You're actually coming, Prez?!"
+seen01305:86|Akane|「別に…ただの気紛れよ」|"Don't read too much into it. I just felt like it today."
+seen01305:88|Chihaya|「じゃ、私も」|"I'm coming too, then."
+seen01305:90|Kotori|「まあ、とりあえず行くだけ」|"Well... I'll go, but I can't promise anything else."
+seen01305:92|Kotarou|「よっし、決まりだ！」|"Okay! Then it's decided!"
+seen01305:94|Sizuru|「おー」|"Hurrah!"
+seen01305:95||風祭の街中には、深い森のような木が密集した地帯がいくつかある。|Kazamatsuri contains multiple areas with thick woods that are almost like fully-fledged forests.
+seen01305:96||今回もその中の一つだ。|And this is one of them.
+seen01305:98|Kotarou|「…開発のときもちょうど手を入れられなくて、江坂さんがたまたま競売で落札した土地なんだってさ」|"Mr. Esaka told me he actually bought this land in an auction."
+seen01305:100|Chihaya|「誰です？」|"Who's that?"
+seen01305:102|Kotarou|「ああ、おまえらは知らなかったか。知り合いの古物商の人なんだ」|"Ah, right... You guys don't know him. He's an acquaintance of mine running an antique shop in town."
+seen01305:104|Sizuru|「じーか」|"Oh, you mean Grandpa."
+seen01305:106|Kotarou|「静流は知り合いだな。江坂さんからも静流が一緒だったらよろしく頼む、って伝言預かってるよ」|"Yeah. Mr. Esaka told me to look after you if we happened to come together."
+seen01305:107||江坂さんとのやり取りはメールだった。|I contacted him through email.
+seen01305:108||その中で、画像で地図や土地の情報をもらっている。|He sent me pictures, maps, and other information pertaining to this land.
+seen01305:109||それらは携帯で開ける形式に変換して、持ってきた。|I then converted their file formats and put them on my phone.
+seen01305:111|Lucia|「む…立ち入り禁止のロープが張られているぞ」|"Mm... There's a no-trespassing rope blocking the way."
+seen01305:113|Kotarou|「だいじょぶ、越えていこう」|"It's okay. Just step over it."
+seen01305:114||所有者の許可は得てるんだ。何も心配することはない。|We have permission from the owner. There's nothing to worry about.
+seen01305:116|Kotarou|「このあたり…かな…？」|"I guess it should be... around here...?"
+seen01305:117||ごつごつとした地肌がむき出しの地帯に差し掛かる。|Rough patches of rock peek from the ground.
+seen01305:119|Chihaya|「何にもないですねえー」|"There's nothing here."
+seen01305:121|Lucia|「この辺りといっても、どういうところを探るんだ」|"So what is it that you wanted to investigate in here?"
+seen01305:123|Kotarou|「そりゃ、地面を掘り返して…」|"Guess we'll have to dig."
+seen01305:125|Chihaya|「そんな道具持ってきてませんよー」|"We didn't bring any tools for that."
+seen01305:127|Kotarou|「まずはちはやファイヤーで周囲の木を焼き払うところからか」|"Let's start with blasting the surrounding trees away with your fire powers."
+seen01305:129|Chihaya|「いやそんなのないですから」|"...I can't do that."
+seen01305:131|Lucia|「ちはやファイヤーがないとなると、こんなところ探すことも出来ないぞ」|"There's nothing we can do here without Chihaya's fire powers."
+seen01305:133|Sizuru|「ちー、頼む」|"Chii, please!"
+seen01305:135|Chihaya|「だからそもそも出来ないんですってばぁっ！」|"Hey, seriously, I've never been able to do stuff like that!"
+seen01305:137|Kotori|「………」|"......"
+seen01305:138||小鳥がむき出しになった岩壁に目をやっていた。|Kotori stares at the hard rocks protruding from the grass.
+seen01305:140|Kotarou|「どうした？」|"Did you find something?"
+seen01305:142|Kotori|「これ、なんかおかしくない？」|"This looks kind of strange."
+seen01305:144|Kotarou|「うん？」|"Huh?"
+seen01305:145||岩肌に目を凝らすと、それぞれ長さは違うが、縞模様が浮かび上がっていた。|I glance over the rocks and realize that they're covered in a pattern of lines, although the width and spacing are irregular.
+seen01305:147|Kotarou|「…これ、地層か？」|"Are these... strata?"
+seen01305:148||こんなところに断層が？|Why would there be a fault line in a place like this?
+seen01305:149||聞いた事ないぞ…。|I've never heard of anything like that.
+seen01305:151|Lucia|「地震で少しずつ隆起した物のようだな。見ろ、上の方は風雨で削られて丸くなっているが、下の方はまだ突起が多い」|"It was probably forced up during an earthquake. Look, the top has been eroded by wind and rain, but the bottom is still sharp."
+seen01305:153|Kotarou|「へー…大自然の力だな」|"I see. That's the power of Mother Nature, I guess."
+seen01305:154||こんな大きな岩が、少しずつとはいえ押し上げられるのか。|It's hard to imagine a rock this big getting forced out of the ground.
+seen01305:156|Sizuru|「………」|"......"
+seen01305:157||静流が手にしたピッケルでこつこつと足元の岩を叩いていた。|Sizuru strikes the rock with her pickaxe.
+seen01305:159|Kotarou|「なんだ、化石でも見つけたのか？」|"What are you doing? Did you find a fossil or something?"
+seen01305:161|Sizuru|「………」|"......"
+seen01305:162||夢中になって叩いている様だ。|She continues to strike the rock with such focus that she doesn't even hear me.
+seen01305:164|Kotarou|「どれどれ…」|"Let's see..."
+seen01305:165||覗いてみる。|I take a peek at what she's hitting.
+seen01305:167|Sizuru|「…砕けてしまった」|"...I think I smashed it."
+seen01305:169|Kotarou|「………」|"......"
+seen01305:170||いやまて、これは…。|Wait...
+seen01305:172|Kotarou|「粘土質のかけら…」|"This looks like a piece of hardened clay."
+seen01305:173||岩の質感とはまるで違う。|Its texture feels completely different from the surrounding rock.
+seen01305:175|Sizuru|「さっきこれが掘れた」|"That's what I found."
+seen01305:176||静流から粘土の塊を渡される。|Sizuru hands me a lump of hardened clay.
+seen01305:178|Kotarou|「…これ」|"This is..."
+seen01305:179||見たことがある。|I recall seeing something like this before.
+seen01305:180||江坂さんの店で。|In Mr. Esaka's shop.
+seen01305:181||これはナスのような形だが、表面に掘り込みがあり…。|It looks like an eggplant, but it has these indentations on its surface...
+seen01305:183|Kotarou|「埴輪だこれ！？」|"Is this a haniwa?!"
+seen01305:185|Sizuru|「コタロー、埴輪というのはもっとこう、穴の開いた顔で…」|"No, haniwa have deep holes in their faces."
+seen01305:187|Kotarou|「いやいやいや、それ典型的なのってだけだから！　間違いない、これ土器だよ！」|"That's just the traditional ones! There's no doubt about it, we've found some ancient pottery here!"
+seen01305:189|Sizuru|「むう」|"Mm..."
+seen01305:191|Chihaya|「瑚太朗、ちょっときてくださいー」|"Kotarou, can you come over here for a bit?"
+seen01305:193|Kotarou|「なんだよ、今静流が世紀の発見を…」|"What do you want? I'm busy making a historical discovery with Sizuru right now."
+seen01305:195|Chihaya|「ほら、ここ」|"Look at this."
+seen01305:197|Kotarou|「ん…？」|"Hm?"
+seen01305:198||ちはやが指差す先には、縦に線の入った岩場がある。|Chihaya points at a slight split on a rock.
+seen01305:200|Kotarou|「別におかしいところは…」|"What? I don't see anything strange about this."
+seen01305:201||いや、待て。|Wait...
+seen01305:202||線を境に左右で色が変わっている。|The areas to the left and right of the split are different colors.
+seen01305:203||地下に埋まっていた地層が隆起して、こんな状態になるはずがない。|There's no way this could've happened to a rock that had been lying underground.
+seen01305:205|Kotarou|「まさかこれ、人の手で積み上げられた岩なのか…？」|"Are you telling me this was artificially made?"
+seen01305:206||でも、隆起してきたものには間違いない。|It was mostly stuck in the ground, though, so it had to come from there at some point.
+seen01305:207||…仮説を立てる。|...It's time for a hypothesis.
+seen01305:208||これは人の作ったものだとする。|Let's say that humans made this.
+seen01305:209||こういう岩が積みあがったものというと、ピラミッドのように高く上に積み上げていくものだが…。|Normally, you pile rocks on top of each other to build something big, like a pyramid.
+seen01305:211|Kotarou|（地下に埋めていく必要のあるものだって存在するはずだ）|(But there are ancient structures that go underground, too.)
+seen01305:212||それは…墓だ。|Like graves.
+seen01305:213||古墳の棺を納める玄室なんかも、穴を掘った地面の中に埋めることがある。|People have buried their dead underground since ancient times.
+seen01305:214||その上に土を盛り、山のように仕立てる形式の古墳もあった気がする。|There's an old tradition in Japan where you piled earth on top of a grave like a mountain.
+seen01305:215||ピラミッドにだって地下室はある。あれはその上に山のように石を積み上げて出来ているものだ。|Pyramids also had underground foundations. You had to pile rocks on top of them to form the pyramid afterwards.
+seen01305:216||何らかの原因でその山が崩れ、地下室だけが残り、ここにまた隆起してきた…。|It's possible that the actual structure has somehow been removed, leaving only the underground section.
+seen01305:217||つまりこれは…。|In other words, this is...
+seen01305:219|Kotarou|「古墳だ…古代古墳だ！」|"An ancient tomb! We've found an ancient tomb!!"
+seen01305:221|Lucia|「墳丘墓というやつかもしれないな」|"It could be a tumulus, or whatever they called it."
+seen01305:223|Chihaya|「なんですそれ？」|"What's that?"
+seen01305:225|Lucia|「弥生時代の墓の形式に多いらしい。前方後円墳なんかの大規模なものが出現し始めるもっと前だな」|"It's a kind of grave that originated in the Yayoi period. They're from before the large-scale tombs became commonplace."
+seen01305:227|Lucia|「…確かに、恐竜はともかく、未発掘の遺跡という線は有りえない話ではなくなってきたな」|"...We might not have found any dinosaurs, but this whole business about an undiscovered ruin is starting to sound plausible."
+seen01305:229|Kotarou|「すっげえじゃん！　大発見！」|"This is incredible! The discovery of the century!"
+seen01305:231|Akane|「………」|"......"
+seen01305:232||会長は興味なさそうに携帯をいじっていた。|Akane fiddles with her phone, paying us no mind.
+seen01305:234|Kotarou|「かいちょおぉ…せっかくこんなの見つかったんですからテンション上げてくださいよ…」|"Ms. Preeeeesident!! You could at least show some spirit when we make a huge discovery!!"
+seen01305:236|Akane|「………」|"......"
+seen01305:237||シカトですかい。|She's completely ignoring me.
+seen01305:239|Kotarou|「いいさ…きっとこんなかには、恐竜の骨とかそんなんが眠ってるんだ…」|"Well, whatever. I bet we'll find dinosaur bones inside this thing."
+seen01305:241|Kotori|「入り口あったよー」|"I found an entrance!"
+seen01305:242||藪の向こうから声が聞こえた。|I hear a voice from the other side of the thicket.
+seen01305:244|Kotarou|「ナイス森ガール！　さすが植物関係の妨害は物ともしないなっ」|"Awesome! Shrubbery walls are nothing for our resident forest girl!"
+seen01305:245||がさがさと繁みをかき分けて小鳥の元へ向かった。|I push some bushes out of my way and head towards Kotori.
+seen01305:246||僅かに見えた岩の周りの、繁みと枯れ草をどかすと。|Finally, after clearing some plants and withered weeds away from the barely visible rock...
+seen01305:248|Kotarou|「これか…」|"Is this it?"
+seen01305:249||巨石が門のように積まれた入り口だ。|...We find an enormous gate-like entrance.
+seen01305:250||三分の一ほどが土砂に埋まっているが、入るには問題ない。|About a third of it has been buried in the ground, but it looks like we can squeeze through.
+seen01305:251||小鳥、よくこんなのに気付いたな…。|It's pretty impressive that Kotori actually found it.
+seen01305:253|Kotarou|「よし、行ってみよう」|"Okay, let's see what's inside."
+seen01305:254||こういうときのために、ペンライトをいつも懐に忍ばせてある。|I carry a penlight with me at all times in case something like this happens.
+seen01305:256|Kotarou|「さすがに暗いな」|"I can't see anything."
+seen01305:258|Sizuru|「………」|"......"
+seen01305:259||静流もライトを用意していたようだ。|Sizuru seems to have brought a light, as well.
+seen01305:261|Kotarou|「足元気をつけろよ」|"Watch your step."
+seen01305:263|Chihaya|「滑りそうなので、慎重にいきます…」|"It looks slippery, so I'll be careful."
+seen01305:264||今日は珍しくちはやが慎重派だ。|Chihaya seems to be wary of her surroundings for a change.
+seen01305:265||壁に手を当てながら進んでいる。|I continue further, brushing my hand against the wall.
+seen01305:267|Kotarou|「じゃ、はぐれないように少しずつ行こう」|"Let's take it slow. Make sure not to fall behind, everyone."
+seen01305:268||どざざざざざ。|*rattle* *rattle* *rattle*
+seen01305:270|Chihaya|「わあぁぁーーっ！！」|"Waaaahh!!"
+seen01305:272|Kotarou|「………」|"......"
+seen01305:274|Lucia|「中に入り込んでいた土砂が崩れたようだな」|"It seems like the gravel foundation collapsed."
+seen01305:276|Chihaya|「解説はいいから早く助けてください～」|"Help me before you bother explaining it!"
+seen01305:278|Kotarou|「もうおまえはそういう星の下に生まれついてんだな…」|"At this point, you should just accept your fate."
+seen01305:279||頭だけ出して土に埋もれていたちはやを掘り出してやる。|We excavate Chihaya from the mountain of gravel.
+seen01305:281|Chihaya|「うぅー、助かりました～」|"Ugh... I thought I was gonna die..."
+seen01305:283|Kotori|「服の中とか大丈夫？　土だらけじゃない？」|"Did any get inside your clothes? You're covered in dirt."
+seen01305:285|Chihaya|「ちょっとざらざらします…」|"It feels pretty uncomfortable, yeah."
+seen01305:287|Kotarou|「仕方ないな。手を貸してやるから少し脱げ」|"Guess we've got no choice. C'mere and take off your clothes."
+seen01305:289|Chihaya|「はい、えーと…」|"Okay. Umm..."
+seen01305:291|Chihaya|「ってなんで瑚太朗の前で脱ぐんですかぁっ！」|"Hold on a second... Why should I undress in front of YOU?!"
+seen01305:293|Kotarou|「親切心だろ」|"Because I'm a kind man here to help you."
+seen01305:295|Chihaya|「真面目な声で言わないでください…もうこのまま我慢しますっ」|"Don't say that in such a serious voice! Geez. I don't like it, but I'd rather put up with gravel inside my clothes than do that in front of you!"
+seen01305:297|Kotarou|「しかし、土砂で生き埋めになったりしたらまずいな…なるべく振動は抑えていこう」|"That aside, it'll be no joke if we all end up buried alive. Be extra careful, everyone."
+seen01305:299|Sizuru|「………」|"......"
+seen01305:300||再びピッケルで壁を叩く静流。|Sizuru begins striking the wall with her pickaxe again.
+seen01305:302|Kotarou|「それ振動！」|"You're causing vibrations through the whole thing!"
+seen01305:304|Sizuru|「模様がある」|"There is a pattern."
+seen01305:306|Kotarou|「何……？」|"What...?"
+seen01305:307||壁を覆っていた土が剥げたところに、彫り込みと思われる模様があった。|A carving-looking pattern emerges from underneath a layer of dirt.
+seen01305:309|Kotarou|「これは…」|"This is..."
+seen01305:310||手で慎重に土を剥がしていく。|I brush the remaining dirt off the wall with my hand.
+seen01305:312|Kotarou|「…恐竜じゃないか、これ」|"...This is a dinosaur, isn't it?"
+seen01305:313||江坂さんに見せてもらった埴輪と同様の、ティラノサウルスを模した絵だ。|It's a picture of a T. rex, just like that haniwa that Mr. Esaka showed me.
+seen01305:314||その恐竜の足元には小さい人々まで描かれている。|There's even small people drawn at its feet.
+seen01305:316|Kotarou|「しゃ、写真…！」|"G-Gotta take a pic of this!"
+seen01305:317||懐のデジカメを取り出し、壁画を撮影する。|I take out my digital camera and snap a picture of the wall.
+seen01305:319|Kotarou|「………」|"......"
+seen01305:320||デジカメを持つ手が、いや…全身が震えてきた。|My hands... No, my entire body is shaking.
+seen01305:321||これはすごい。|This is incredible.
+seen01305:322||正確な年代はわからないが、弥生時代とかその辺りに恐竜が目撃されていたんだ。|I have no clue about the exact date, but it looks like a dinosaur was witnessed during the Yayoi period.
+seen01305:323||…だって、現実的に考えたら、例えば化石を発見したとして、この姿を想像できるだろうか？|...There's just no way they could have imagined this much detail if they only found bones.
+seen01305:324||世界で最初に発見されたイグアノドンだって、今の想像図とはかけ離れたものだったわけじゃないか。|The old pictures of the Iguanodon―the first dinosaur ever discovered―look nothing like what we have now.
+seen01305:325||ついでに言うと、日本にこれに近い動物なんてのもいない。|And as far as we know, nothing similar lived in the area of Japan, so the possibility of them mistaking something for it sounds unlikely.
+seen01305:326||想像力だけで今のティラノサウルスと一致した、なんて考えるほうが余程不自然だ。|It's unnatural to assume this could merely be the result of human imagination.
+seen01305:328|Kotarou|（日本史、いや…世界を揺るがす大発見…）|(This discovery will send shock waves through the study of Japanese history... No, the entire world's!)
+seen01305:329||未来の想像が膨らむ。|I can already see it.
+seen01305:330||俺たちが壇上で記者会見を開いている姿が想像できた。|We're sitting at a podium, being interviewed by countless reporters.
+seen01305:331||テレビにも引っ張りだこになっていた。|TV cameras are filming us from further behind.
+seen01305:332||この発見が元で、俺は冒険家として世界に名を馳せていた。|My name will be engraved in the history of the world.
+seen01305:333||つまらないリーマン人生とは無縁の、ロマンとスペクタクルに満ちたアドベンチャー人生だ。|And it'll launch my career as a professional adventurer; a life of excitement and spectacle that has nothing to do with being a wage slave at some dumb company.
+seen01305:334||自伝は全世界ベストセラーのバカ売れ本だ。|My memoirs will become international best-sellers.
+seen01305:335||翻訳されて、合計一億部くらい印刷されるのだ。|Translated into dozens of languages, selling tens of millions.
+seen01305:336||小学校の図書室にも、キュリー夫人とかライト兄弟の隣とかに並ぶのだ。|They'll occupy shelves in elementary schools right next to Marie Curie and the Wright Brothers.
+seen01305:337||俺の自伝は映画化もされるのだ。|Then, there will be a movie adaptation.
+seen01305:338||その金で再び冒険へ…。|And I'll use that money to set out on a whole new adventure.
+seen01305:340|Kotarou|（楽しい！　絶対楽しいこの人生！）|(Awesome!! My life's gonna be so awesome!!)
+seen01305:342|Kotarou|「つーわけですよ会長！」|"I believe our battle is over, Prez!"
+seen01305:344|Akane|「………」|"......"
+seen01305:345||大あくびをかいていた。|I turn to Akane just in time to see her yawning.
+seen01305:347|Kotarou|「会長…」|"Prez..."
+seen01305:348||ダメだこの人。|This girl needs help.
+seen01305:349||きっと感動っていう情緒がそもそも欠落してるんだ。|Perhaps she went through some sort of head trauma in the past, leaving her with an inability to be excited over anything.
+seen01305:350||俺が全世界を股に掛けるアドベンチャー男で印税様になっても、絶対この子彼女になんかしてやらないんだから！|It'll be too late for her to beg for my attention after I become a legendary rich adventurer with the entire world under my heel.
+seen01305:352|Kotarou|「いいさ…ならこの奥にあるであろう、さらに衝撃的な事実を拝みに行こうじゃないか…」|"Fine. Let's go further in and marvel at the other mind-blowing things we'll find!"
+seen01305:354|Chihaya|「そんなのあるんです？」|"You think there's more?"
+seen01305:356|Kotarou|「宝があるのは最深部と決まっている」|"The best treasure is always hidden in the deepest part. That's just common sense."
+seen01305:358|Kotori|「ゲーム脳…」|"You've played too many games."
+seen01305:360|Kotarou|「よーしいくぞ！」|"Let's go!!"
+seen01305:361||さらにテンションを上げて進むことにした。|I continue, my heart fluttering in my chest.
+seen01305:362||部屋に出た。|We emerge into a room.
+seen01305:363||中は奇妙な臭いがする。|There's an odd smell filling the area.
+seen01305:364||カビっぽい感じではない。むしろ湿った雰囲気はほとんどない。|It's not the scent of moss... Rather, it feels kind of dry instead.
+seen01305:365||思えば、地下だっていうのに中は湿度というものもなく、乾燥しきっているように感じた。|Come to think of it, the air in this place is nowhere near as humid as I'd expect from an underground tomb.
+seen01305:366||地下水なんかがなかったから、ここは崩れず残っていたとも考えられる。|Maybe it's preserved this well precisely because there's no underground water in this area.
+seen01305:368|Kotarou|「そう広くはないな…」|"It's not that big..."
+seen01305:369||写真を撮りながら、ライトで照らしてみると、いくつか壷が並んで置かれていた。|I shine my light around and spot a few tall pots.
+seen01305:371|Kotarou|「なんだろう…」|"What's up with those?"
+seen01305:373|Chihaya|「見てみましょう」|"Let's take a closer look."
+seen01305:375|Akane|「見るなら覚悟をしておいたほうがいいわよ」|"I'd recommend you prepare yourselves before doing that."
+seen01305:377|Kotarou|「え？　なんで？」|"Huh? Prepare for what?"
+seen01305:378||言われる前に首を突っ込んでしまっていた。|I peek into a pot before she has time to reply.
+seen01305:380|Kotarou|「………」|"......"
+seen01305:381||中に人がいた。|There's a person inside.
+seen01305:382||茶色い感じ。|All yellow...
+seen01305:383||ほっそりしてる。|Thin as a twig...
+seen01305:384||なんかこうガリガリというかそもそも肉がねえっていうかホネホネロック的な|Almost like it doesn't have a single piece of meat on it...
+seen01305:386|Kotarou|「ギャーーーーーーーー！！！」|"Gyaaaaaaaaaa...!!"
+seen01305:387||骨だよ！|Those are bones!
+seen01305:388||人骨！|Human bones!
+seen01305:390|Kotarou|「けけけ警察ぅー！！」|"P-P-Police!!"
+seen01305:392|Chihaya|「ぎゃーーーー！」|"Gyaaaaaaaaaa...!!"
+seen01305:393||中身を見たと思われるちはやと二人で部屋の中をぐるぐる駆け回った。|Chihaya―who was investigating the other pot―and I begin running in circles, screaming.
+seen01305:394||バターにならんばかりの勢いだった。|I fancy we could've made pretty good batters with this speed.
+seen01305:396|Lucia|「こ、これは…」|"Th-This is..."
+seen01305:398|Sizuru|「遺跡殺人事件…！」|"A murder in the ancient ruins!"
+seen01305:400|Kotori|「千年以上経過して時効だと思うよ」|"I don't think laws apply to murders over a thousand years old."
+seen01305:402|Kotarou|「うへー…キモかった…」|"Uegh... It's so creepy..."
+seen01305:403||ようやく落ち着いてきた。|I finally calm down.
+seen01305:405|Akane|「壷に屈葬されていたのね」|"A flexed burial, from the looks of it."
+seen01305:407|Kotarou|「くっそう？」|"Flexed?"
+seen01305:409|Sizuru|「くやしい？」|"Were they showing off their muscles?"
+seen01305:411|Kotarou|「くっそー、ちくしょー、的な意味ではないと思うが…」|"I don't think that's what she meant..."
+seen01305:413|Akane|「壷の中に膝を抱えた状態で埋葬されたのよ。古代宗教で、魂を封じる意味などを込めてこの形を取られることがあったそうよ」|"They were buried with their arms around their knees in those pots. According to ancient religions, this position helped to seal one's soul from escaping."
+seen01305:415|Akane|「夏場はさぞ臭ったことでしょうね」|"It must have smelled terrible during the summer."
+seen01305:417|Kotarou|「うおおぉぉ…生々しい…」|"Uwooohh!! Stop that!!"
+seen01305:418||古代史ってこええ…。|Ancient history terrifies my olfactory sensibilities.
+seen01305:420|Lucia|「それより、こんなところをあんなに走り回って大丈夫だったのか？　貴重な品が破壊されでもしていたら…」|"More importantly, are you sure it's a good idea to run around an ancient tomb like that? What if you stepped on something important?"
+seen01305:422|Akane|「大丈夫よ。何も残ってはいないようだわ。すでに盗掘に遭っていたのね」|"It's okay, there's nothing important left behind. Somebody has already been here before us."
+seen01305:424|Kotarou|「えぇー」|"Huh?!"
+seen01305:425||言われてみれば、部屋の中には壷以外目立った物は何もない。|Now that she mentions it, there's nothing but those pots in the room.
+seen01305:427|Kotarou|「黄金のマスクとか黄金の燭台とか黄金のアクセサリは！？」|"Where are all the golden masks and jewels?!"
+seen01305:429|Lucia|「在ったとしてももう持ち去られた後だな」|"Even if they used to be here, someone has already taken them."
+seen01305:431|Kotarou|「うおぉ…マジかよ…」|"Uwoohh... Seriously...?"
+seen01305:433|Kotarou|「………」|"......"
+seen01305:435|Kotarou|「え、何でそんなのされたことがあるのに、世に出てないんだ？」|"Huh? But how come nobody knows about this place, then?"
+seen01305:437|Akane|「中世等だったら物だけ盗んで終わりでしょ。こんな墓の価値など認められていない時代もあったはずだから」|"It could have happened during the Middle Ages. It's not like ancient holes in the ground had any value in those times."
+seen01305:439|Kotarou|「…そういうもんか…」|"That makes sense."
+seen01305:441|Kotori|「下があるよ…」|"There's a path below."
+seen01305:443|Kotarou|「うん？　マジで？」|"Huh? Really?"
+seen01305:445|Sizuru|「………」|"......"
+seen01305:446||静流が早速そっちへ向かった。|Sizuru hurries over immediately.
+seen01305:448|Kotarou|「あ、待て！　迂闊に近づくと古代文明の呪いが…」|"Ah, wait! If you're not careful, you might catch some ancient curse!"
+seen01305:450|Lucia|「そんなもんあるか…」|"Just shut up."
+seen01305:451||とにかく、俺も階段へ向かった。|I hurry to the stairs myself.
+seen01305:453|Kotarou|「あ、あれ？」|"H-Huh?"
+seen01305:454||ペンライトが点滅を始め。|My penlight begins blinking.
+seen01305:455||消えた。|And vanishes.
+seen01305:457|Kotarou|「や、やべ…電池切れだ」|"C-Crap. Is it the battery?"
+seen01305:459|Kotarou|「静流、待ってくれ！　もうおまえの持ってるのしか明かりがない！」|"Sizuru, wait! You've got our only light!"
+seen01305:461|Sizuru|「………」|"......"
+seen01305:463|Kotarou|「静流？」|"Sizuru?"
+seen01305:464||返事がない。|No response.
+seen01305:466|Kotarou|「まさか…すでに古代文明の呪いが謎の熱病を…！？」|"Don't tell me... Have you fallen under a fever from an ancient curse already?!"
+seen01305:467||呟いた瞬間。|The moment I utter those words...
+seen01305:468||べし、と頭に突っ込みをもらった。|I receive a light blow to my head.
+seen01305:470|Kotarou|「いてぇ」|"Ouch!"
+seen01305:472|Kotarou|「んなわきゃないってか小鳥さん」|"Thanks for the swift slapstick reaction, Ms. Kotori."
+seen01305:474|Kotori|「………」|"......"
+seen01305:476|Kotarou|「ん？」|"Hm?"
+seen01305:477||一番近くにいたのは小鳥だが、数段上にいて、手は届きそうにない距離。|Kotori is the closest person to me, but she's standing at the top of the stairs, quite a distance from me.
+seen01305:478||今突っ込んだの誰だ？|...Who just hit me?
+seen01305:480|Sizuru|「………」|"......"
+seen01305:481||静流が戻ってきた。|Sizuru returns.
+seen01305:482||ライトがこっちを照らす。|Her light illuminates our surroundings.
+seen01305:484|Kotarou|「………」|"......"
+seen01305:485||隣にツッコマーがいた。|The slapstick joker is standing right next to me.
+seen01305:486||骨。|Bones.
+seen01305:487||ドアップ。|A few centimeters from my face.
+seen01305:488||さっきのツッコミは掲げていた腕が外れたとか何とかそんな感じでして。|Its hand probably slid out of its place and hit me when we disturbed the air in the room.
+seen01305:490|Sizuru|「……いっぱいです」|"...It's full of them."
+seen01305:491||静流が階段下を照らす。|Sizuru shines her light down the stairs.
+seen01305:492||そこには骨と骨が骨など骨も骨なんかが骨骨骨骨骨骨骨|It's filled with bones; bones and bones and bones, as far as the eye can see.
+seen01305:494|Kotarou|「■×○☆ーーーーー！」|"■×○☆!!!"
+seen01305:495||^|I run.
+seen01305:496||俺は走った。|Kotori runs.
+seen01305:497||小鳥も走った。|Chihaya runs, too.
+seen01305:498||ちはやも走った。 / みんな思い思いの奇声を上げた。|All of us scream at the top of our lungs.
+seen01305:499||静流は怖がってないはずだが一緒に奇声を上げた。|Sizuru doesn't seem too scared, but she shouts alongside of us for some reason.
+seen01305:500||オカ研が恐怖で一つになった。|The Occult Research Society has been united through fear.
+seen01305:502|Kotarou|「ほほほほ骨ーーーー！」|"B-B-Bones!!"

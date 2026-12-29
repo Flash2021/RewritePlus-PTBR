@@ -1,0 +1,300 @@
+seen04001:1201||心の成長が著しい。|It means her mind has been growing up.
+seen04001:1202||今ではふるまいの端々に、少女らしい感情と明確な意思表示が見て取れるほどだ。|Now, from time to time, you can witness a hint of an average girl peeking through her demeanor.
+seen04001:1204|Kotarou|「なんだしまこ、またトランプか」|"What is it, Shimako? Did you come to play cards again?"
+seen04001:1206|Shimako|「…」|"......"
+seen04001:1207||親指を立てた。|She gives me a thumbs up.
+seen04001:1209|Kotarou|「おまえのトランプブームも長いよな…」|"You really don't get tired of it, do you..."
+seen04001:1210||籠城に入ってから、毎日数時間も遊んでやってる。|We've spent at least a few hours a day playing ever since we were forced to go into hiding.
+seen04001:1211||しまこは朱音の腕を引っ張る。|Shimako pulls Akane's arm.
+seen04001:1213|Akane|「…はいはい。やればいいのね」|"...Okay, okay. I will join you two."
+seen04001:1214||三人で卓を囲む。|The three of us surround the table.
+seen04001:1216|Kotarou|「で、何で遊ぶんだ？」|"So, what are we gonna play?"
+seen04001:1217||一種類だけじゃ飽きるってんで、いろんなゲームを片っ端から試している。|It would get boring real quick if we played the same thing all the time, so we've been trying all sorts of new games.
+seen04001:1218||ババ抜き、７並べ、ダウト、大貧民、神経衰弱、ブラックジャック、ページワン、ポーカー、スカート、フリーセル…|Old Maid, Sevens, Doubt, Memory, Blackjack, Page One, Poker, Skirt, FreeCell...
+seen04001:1219||トランプといってもいろんな遊びがあるもんだ。|It's just a bunch of cards, but you can find a plethora of ways to enjoy them.
+seen04001:1220||ちなみに記憶勝負だとしまこは強い。|Incidentally, Shimako is exceedingly good at memory-related games.
+seen04001:1221||こいつは見たものを完全に記憶できる。|She can memorize almost anything she sees with a single glance.
+seen04001:1222||だから神経衰弱では、ほぼ必ずしまこが勝つ。|In other words, it's almost guaranteed she'd win any game of Concentration.
+seen04001:1223||反射神経を使う遊びでは俺が圧勝できる。|However, the girls have no chance of keeping up with me when it comes to games that require quick reflexes.
+seen04001:1224||ふたりの手の動きは止まって見える。|Their hands move in slow motion, as far as I'm concerned.
+seen04001:1225||…ま、ズルだが。|...Well, it's cheating on my part, though.
+seen04001:1226||マンネリ防止のために一時導入されたカルタが禁止になったのは、俺のせいだ。|It's my fault that we had to ban karuta, which we tried temporarily for some variety.
+seen04001:1227||朱音は何をしても弱い。|Akane is bad at all of the games.
+seen04001:1228||遊ぶセンスが根本的に欠如している。|She severely lacks a gaming sense in general.
+seen04001:1230|Shimako|「…」|"......"
+seen04001:1231||今日のしまこはダウトを選んだ。|Shimako wants to play Bluff today.
+seen04001:1233|Kotarou|「…エンドレスダウトがまた始まるのか」|"...We're gonna get stuck on endless call-outs again."
+seen04001:1234||少人数でやると決着がつきにくいのだ。|It's a hard game to finish with a small number of players.
+seen04001:1236|Kotarou|「ダウト」|"Bluff."
+seen04001:1238|Akane|「…」|"......"
+seen04001:1240|Shimako|「（ダウトの合図）」|"(Bluff sign)"
+seen04001:1242|Akane|「…」|"......"
+seen04001:1243||場に出たカードを朱音が引き取りまくる。|Akane adds one card after another to her ever-growing hand.
+seen04001:1244||カード資産が増えてくるとさすがに朱音も強くなる。|But after collecting half of the cards, even she gradually becomes able to predict our bluffs.
+seen04001:1245||黙々とゲームは続く。|The game continues in silence.
+seen04001:1247|Tsukuno|「会議のお時間です」|"It is time for the meeting."
+seen04001:1249|Akane|「…ああ、もうそんな時間ね」|"...Ah, I didn't realize it was so late already."
+seen04001:1251|Kotarou|「また会議で？」|"Another meeting?"
+seen04001:1253|Akane|「ええ、ごめんなさいしまこ、瑚太朗と遊んでいて」|"Yes. I'm sorry, Shimako. Kotarou will stay to play with you."
+seen04001:1255|Kotarou|「あ、いや、朱音さん俺も護衛するから」|"Ah, wait. I need to guard you."
+seen04001:1257|Akane|「ただの会議だし、いいわよ」|"It's just a meeting in the next room. It's fine."
+seen04001:1259|Kotarou|「どの案件なんです？」|"What's the topic of this meeting?"
+seen04001:1260||朱音と津久野さんが顔を見合わせる。|Akane and Ms. Tsukuno exchange glances.
+seen04001:1262|Kotarou|「もし洲崎と立ち会うのであれば…」|"If Suzaki's going to be present..."
+seen04001:1264|Tsukuno|「違いますよ。聖女会の身内の会議です」|"No, it is a meeting exclusive to the Disciples."
+seen04001:1266|Kotarou|「だとしても、それが俺の仕事なんだから」|"But it's still my job to make sure Ms. Akane is safe."
+seen04001:1268|Akane|「清掃業者との契約を破棄したから、当番で女子トイレ掃除することになったの」|"The cleaning company canceled the contract with us, so we now have to clean the women's bathroom in shifts."
+seen04001:1270|Kotarou|「…」|"......"
+seen04001:1272|Akane|「何か力になってくれて？」|"Can you help us with that?"
+seen04001:1274|Kotarou|「…なれません」|"...I don't think so."
+seen04001:1276|Kotarou|「最近、すれ違いばっかりですね」|"I feel like we're never in the same place lately."
+seen04001:1278|Akane|「一頃より、一緒にいる時間は長くなったじゃない」|"What are you talking about? We are spending more time together than ever before."
+seen04001:1279||髪を乾かしながら朱音は言う。|Akane replies while drying her hair.
+seen04001:1280||部室は今でも誰からもマークされていない、心のオアシスだ。|The reporters have yet to sniff out the existence of the club room. It's the sole oasis of our hearts.
+seen04001:1281||俺たちは大切な時間を、よくここで過ごしている。|We spend our most important time together here.
+seen04001:1283|Kotarou|「いや、そういう物理的なものじゃなく…」|"No, uh... I didn't mean in the physical sense, but..."
+seen04001:1285|Kotarou|「心のすれ違いの方が、ちょっと」|"It's like our hearts aren't on the same wavelength."
+seen04001:1287|Akane|「すれ違い？　気のせいじゃないの？」|"Not on the same wavelength? Are you sure you're not just imagining things?"
+seen04001:1289|Kotarou|「…だといいんだけど」|"...I hope that's the case."
+seen04001:1291|Kotarou|「いつまで状況に甘んじているつもりなんです？」|"How long are you planning to let this go on?"
+seen04001:1293|Akane|「そのうち落ち着くと思うけど」|"I think it should peter out sooner or later."
+seen04001:1295|Akane|「秘儀まで露見したわけではないもの。所詮は醜聞よ」|"It's not like any of our real secrets were exposed. No reason to get worked up over some bad gossip."
+seen04001:1297|Kotarou|「余裕っすよね…なんか」|"You seem pretty relaxed about this."
+seen04001:1299|Akane|「私が落ち着いてなかったら、皆が不安がるわ」|"I'd make everyone anxious if I lost my cool."
+seen04001:1300||朱音は俺の背後から、首に腕を回した。|Akane wraps her arms around my neck from behind.
+seen04001:1302|Akane|「せっかくの休暇を楽しんだら？」|"Why don't you enjoy your long-awaited vacation?"
+seen04001:1304|Kotarou|「…あー」|"Ah..."
+seen04001:1305||言葉にできない不安がある。|An anxiety I can't quite describe in words wells up within me.
+seen04001:1306||なぜかそれを朱音には伝えにくいと感じた。|But for some reason, I feel like I can't let Akane know.
+seen04001:1307||イヤだな、と思う。|I don't like this about myself.
+seen04001:1308||好きな人なのに、万が一を想定してしまう自分は。|My tendency to come up with vile conjectures even about people I love.
+seen04001:1310|Akane|「どうしてそんなことを気にするの？」|"Why are you so worried about it?"
+seen04001:1312|Kotarou|「…男のカンってやつですかね」|"...It's a man's intuition."
+seen04001:1314|Akane|「普通は女でしょう」|"I thought that expression only applied to women."
+seen04001:1316|Kotarou|「ほら、洲崎さんが出て行ったじゃないですか」|"Well, I mean, Suzaki left, didn't he?"
+seen04001:1317||劣勢に追い込まれた洲崎は、日本マーテルの本部を移転すると一方的に宣言して、本部ビルを引き払った。|Suzaki, who'd been losing his battle for power, suddenly announced he was changing the headquarters for the Japanese Martel Group and left.
+seen04001:1318||新しい本部は市外に設置されたが、そこに聖女会のための居場所は用意されなかった。|He built a new headquarters outside of town, but it lacks the facilities to accommodate the Disciples.
+seen04001:1319||もちろん俺たちに、そんな一方的な決定に従うつもりはない。|There's no way we'd ever follow a one-sided decision like that.
+seen04001:1320||ただこのことは、両者の分裂がもう話し合いでは避けられないことを示していた。|However, at the same time, it proved that no discussion will be able to stop the two sides from splitting at this point.
+seen04001:1321||だから今の神殿は、文字通り聖女会だけの拠点になっている。|As such, the temple has turned into the Disciples' personal headquarters.
+seen04001:1323|Kotarou|「ああいう人、遠くで放置してるのってまずくないですか？　なんかしそう」|"You sure it's wise to leave him just like that? I'm sure he's planning something."
+seen04001:1325|Akane|「近くにいても、していたじゃない」|"He was scheming and conniving enough even when he was here."
+seen04001:1327|Akane|「…これは話しておこうかしら」|"...I suppose I should tell you."
+seen04001:1329|Akane|「今回の騒ぎについても、洲崎の差し金という可能性があるみたいなの」|"There's a possibility Suzaki was involved in this commotion."
+seen04001:1331|Kotarou|「え…それじゃ内部告発じゃないですか」|"Huh? You mean he reported on his own organization?"
+seen04001:1333|Akane|「だから魔物のことにまで話が及んでいないのね」|"That would explain why none of the leaks were related to familiars."
+seen04001:1335|Kotarou|「それって洲崎に得ありますか？」|"But what does Suzaki gain from it?"
+seen04001:1337|Akane|「彼は組織の正常化をはかりたいのね」|"He wants to normalize the organization."
+seen04001:1339|Kotarou|「…正常化ってなんだ」|"What does that even mean?"
+seen04001:1341|Akane|「人間的な組織に持っていきたいのよ」|"He wants to turn it into a normal organization."
+seen04001:1343|Akane|「魔物や破壊活動によって立つのではなく、社会の中で居場所を築きたい」|"Not a cult that stands on familiars and destruction, but an organization that has a proper place in human society."
+seen04001:1345|Akane|「そのために、皮膚を切開することになろうとも、膿を出す必要があると考えたのね」|"I imagine he felt that it was worth clearing away the pus even if it meant cutting into his own skin."
+seen04001:1347|Akane|「で、この荒療治よ」|"And these are the drastic measures he took."
+seen04001:1349|Kotarou|「ああ、なるほど…」|"Ah, I see..."
+seen04001:1350||今回のことで組織がダメージを受ける。|The organization would suffer damage from the recent events.
+seen04001:1351||朱音を失脚させ、市外の本部グループを中心に立て直しをはかる。|He'd distance himself from Akane, relocating outside of the city, and start rebuilding the Group from there.
+seen04001:1352||信用は失墜するし、規模も縮小することになるが、|The organization would lose trust from the masses and probably shrink to an extent, but...
+seen04001:1353||洲崎のワンマンで仕切れる新組織ができる。|It would eventually be reborn as an institution that Suzaki could control all by himself.
+seen04001:1355|Akane|「今頃、足場固めに奔走しているはずよ」|"He's probably extra busy trying to establish himself over there right now."
+seen04001:1357|Akane|「彼は体面をとても気にするの」|"He's extremely self-conscious about appearances."
+seen04001:1359|Akane|「宗教家や不審な組織とは見られたくないのでしょう」|"I imagine he doesn't want to be seen as part of a suspicious religious organization."
+seen04001:1361|Akane|「そういう意味では、彼も世界に対する不服を抱えた、立派なガイア主義者ね」|"In that sense, he is still worthy of being called Gaian due to his dissatisfaction with the current state of the world."
+seen04001:1363|Kotarou|「そう聞くと実は情けない人だな」|"Listening to this is making me feel sorry for him."
+seen04001:1365|Akane|「じゅうぶん立派に最初から情けないわよ」|"Oh, he's been pathetic from the very start."
+seen04001:1367|Akane|「問題意識も中途半端だから、魔物も扱えない」|"His awareness of the problem is lackluster at best, so he could never even control a single familiar."
+seen04001:1369|Akane|「コンプレックスが一周してそれらを嫌悪し、管理しようと考えさせる動機となったのね」|"His complex came full circle, and now doing something about this self-loathing has become his main motivation."
+seen04001:1371|Akane|「自衛官として成功者だった分、挫折を許容できないのよ」|"Having been extra successful with security made him even more unable to admit failure."
+seen04001:1373|Kotarou|「でもこれだけ悪評がついたマーテルを、立て直せるものかな」|"But is it even possible to rebuild the Martel Group after its reputation has been ruined to this extent?"
+seen04001:1375|Akane|「洲崎は魔物を科学的アプローチで解析しようとしていて、それを独占的技術として利用するつもりだったのよ」|"Suzaki was planning to scientifically research and use familiars for the development of unique technology."
+seen04001:1377|Kotarou|「…一家に一匹、魔物をって？」|"...Make it so that every household could afford to own a familiar of their own?"
+seen04001:1378||朱音が小さく笑った。|Akane chuckles.
+seen04001:1380|Kotarou|「で、どうなんです、膿の当事者としては」|"So... what's your opinion, as the leader of the so-aptly-described pus?"
+seen04001:1382|Akane|「そうね。放置でいいんじゃないかしら？」|"Hmm. I suppose we can leave him be."
+seen04001:1384|Kotarou|「…いい加減だ」|"...You don't sound like you wracked your brains over that decision for long."
+seen04001:1386|Akane|「私は別に、マーテルがお取りつぶしになっても構わないもの」|"I personally don't care whether the Martel Group falls apart or not."
+seen04001:1388|Kotarou|「おっと…」|"Oh..."
+seen04001:1390|Akane|「だっていつでも逃げられるんでしょう？」|"I mean, we can always run away together, no?"
+seen04001:1392|Kotarou|「…まあ、やぶさかではないです」|"...Well, I'm not against the idea."
+seen04001:1393||西九条先生の言葉が思い出された。|I'm reminded of Ms. Nishikujou's words.
+seen04001:1394||彼女が世界を滅ぼす…|That Akane is supposed to destroy the world.
+seen04001:1395||気にしないようにすればするほど、意識を占領する。|The more I try to put it out of my head, the more it slips into my consciousness.
+seen04001:1397|Akane|「ニートというのも楽しそうだわ」|"I'm sure it'd be great fun to live as a NEET, too."
+seen04001:1399|Kotarou|「その楽しさはまやかしだ…」|"That fun is just an illusion..."
+seen04001:1401|Akane|「今の仕事がすべて終わったなら、そういう生き方も検討しましょう」|"Let's consider it seriously once my current job is done."
+seen04001:1403|Kotarou|「…終わるんですよね？」|"...It does have an end, doesn't it?"
+seen04001:1405|Akane|「どんな物事にも終わりはあるものよ」|"Eveything has an end."
+seen04001:1406||所用を済ませた帰路、フリーのジャーナリストと名乗る男に声をかけられた。|I pop outside to take care of some quick business, and on my way back, a man calling himself a freelance journalist approaches me.
+seen04001:1408|Man|「ちょっとだけお話、伺ってもいいですか？」|"Could I ask you a few questions?"
+seen04001:1410|Kotarou|「申し訳ないありませんが、そういうのお断りしてるんですよ」|"I sincerely apologize, but I'm not allowed to comment on anything."
+seen04001:1412|Man|「そうですか、そうですよね」|"I see. I'd imagine so."
+seen04001:1414|Man|「わかりました。じゃちょっとだけ、話させてくださいよ。すぐ済むから」|"I understand. In that case, could you let me talk for a little instead? It'll only take a few minutes of your time."
+seen04001:1416|Man|「天王寺瑚太朗さん、でしょうあなた？」|"You are Tennouji Kotarou, aren't you?"
+seen04001:1419|Akane|「…それ、公安じゃないの？」|"...Are you certain that wasn't national security?"
+seen04001:1421|Kotarou|「え？」|"Huh?"
+seen04001:1423|Akane|「話からすると、そんな気がするわ」|"That's how it sounded to me from your story."
+seen04001:1424||男はマーテルについて、ほとんど探りは入れてこなかった。|The man asked almost nothing about the Martel Group.
+seen04001:1425||親しげに世間話から入り、俺個人のことを心配する風だった。|He started with a friendly conversation, sounding like he was worried about me personally.
+seen04001:1426||学校をやめていること、日本マーテルの現状と今後の予測、マスコミをどう回避したら良いか…|He talked about the fact I quit school, about the present and future of the Martel Group, and about the best way to avoid the press...
+seen04001:1427||最後に名刺を渡して、去っていった。|In the end, he handed me his business card and left.
+seen04001:1428||困ったことがあれば何でも相談に乗ると言って。|He said I could contact him any time I found myself in trouble.
+seen04001:1430|Kotarou|「スパイ小説みてぇ…」|"This sounds like something from a spy novel."
+seen04001:1432|Akane|「彼らは長期戦略だから、こういうこともするのよ」|"They operate on long-term gains, so they do these things from time to time."
+seen04001:1434|Akane|「でもいいのじゃない？　その名刺は持っていたら」|"But this is fine, don't you think? You should hold on to that business card."
+seen04001:1436|Akane|「おまえが第三の人生を歩みたいと思った時、相談してみなさいよ」|"You can use it when you feel like shifting to a third life."
+seen04001:1438|Kotarou|「何すかそれ…」|"What's that supposed to mean?"
+seen04001:1440|Akane|「ガイアを抜けたいと思ったときとかよ」|"There might come a time you feel like quitting Gaia."
+seen04001:1442|Kotarou|「………」|"......"
+seen04001:1443||あまりに頭に来たので、思い切り抱きしめてやった。|Her remark pisses me off so much that I embrace her with all of my strength.
+seen04001:1445|Akane|「ちょっと…昼間っ」|"Hey! It's the middle of the day!"
+seen04001:1447|Kotarou|「………」|"......"
+seen04001:1448||別に何をするでもない。|I'm not planning to do anything beyond that.
+seen04001:1449||ただ抱きしめる。|I just want to hold her.
+seen04001:1450||もつれあうようにしてソファに倒れ込んだ。|We fall onto the couch together.
+seen04001:1452|Kotarou|「…俺は途中で抜けたりなんかしない」|"...There's no way I could ever quit."
+seen04001:1454|Akane|「瑚太朗…」|"Kotarou..."
+seen04001:1456|Kotarou|「この道って決めたんですよ、もう」|"I decided on this path. For life."
+seen04001:1458|Akane|「…でもガイアの考えは、おまえには受け入れにくいでしょう？」|"But Gaia's philosophy is not something you feel that comfortable with, is it?"
+seen04001:1460|Kotarou|「そこまでガキじゃないですよ、俺」|"I'm not a child."
+seen04001:1462|Kotarou|「一番大切なものがあれば、他のことにはこだわるつもりはない」|"I got my hands on the most important thing, so I'm not going to obsess over the rest."
+seen04001:1464|Kotarou|「朱音さんが望むなら、なんだってやるよ」|"I'll do anything you wish. You just gotta tell me."
+seen04001:1466|Akane|「私は…瑚太朗を利用してる気がする」|"I... I feel like I'm using you."
+seen04001:1468|Akane|「愛される資格なんてないんじゃないかって…」|"I keep questioning if I have the right to be loved by you."
+seen04001:1470|Kotarou|「気になる人がいて…」|"There was a person I was curious about."
+seen04001:1472|Kotarou|「その人が、いつか好きな人に変わった」|"Then before I knew it, that curiosity turned into love."
+seen04001:1474|Kotarou|「好きな人のために頑張ってたら、こうなった。それだけのことでしょ」|"And when I tried to become of use to the object of my affection, I ended up here. There's nothing to this beyond that."
+seen04001:1476|Kotarou|「朱音さんは男心がわかってない」|"You don't understand how a man's mind works, Akane."
+seen04001:1478|Kotarou|「頼ってくれれば、それでめいっぱい幸せなんだ…」|"There's nothing that makes me happier than you relying on me."
+seen04001:1480|Kotarou|「いくらだって頑張れる」|"I can do my best as long as I know that."
+seen04001:1482|Akane|「…ありがとう」|"...Thanks."
+seen04001:1484|Akane|「瑚太朗、愛………|"Kotarou, I lo―
+seen04001:1485||これからも警備しっかりね」| I leave my security to you!"
+seen04001:1487|Kotarou|（途中でやめたっ！？）|(She changed it mid-sentence?!)
+seen04001:1488||改めて開眼した。|My eyes have been opened once more.
+seen04001:1489||この人は、隠れヘタレだ…|Truthfully, this person is a closet klutz.
+seen04001:1491|Akane|「…それと」|"And..."
+seen04001:1492||身をひねって、俺の顔を両手で挟む。|Akane twists her body and seizes my head in her hands.
+seen04001:1493||双方から、唇を寄せた。|Then, she draws her face to mine, making our lips touch.
+seen04001:1494||数日後、状況悪化。|The situation worsens a few days later.
+seen04001:1495||やっと報道ラッシュが落ち着いてきた矢先だった。|It happens right when the media circus has just about started to calm down.
+seen04001:1496||市とマーテルの癒着が暴かれ、地元新聞の一面に掲載された。|The connection between the Martel Group and Kazamatsuri City was discovered and published in the local newspaper.
+seen04001:1497||不透明な資産運用。|An opaque stream of money.
+seen04001:1498||献金、補填。|Donations with strings attached. 
+seen04001:1499||金銭の流れを調査されれば、どんな組織だって弱みはある。|You can discover the weaknesses of any organization if you follow the trail of money.
+seen04001:1500||そこを露骨に突かれた。|And now they've got us trapped.
+seen04001:1501||聖女会の多くが、心にハンディを抱えている人々だ。|Most of the members of the Disciples are people with a history of emotional problems.
+seen04001:1502||朱音や加島桜に癒され、組織に加わった人も多い。|A lot of them joined the organization after being healed by Kashima Sakura, and later, Akane.
+seen04001:1503||そういった人々の抱え込みを、さも問題であるように書き立てられた。|And the article used them as another means of attacking us.
+seen04001:1504||洗脳して奴隷にしているとまで報じられた。|It reported that we were brainwashing people to join us.
+seen04001:1505||世論はマーテル憎しのムードに染まりつつある。|The public has slowly started detesting the very notion of the Martel Group.
+seen04001:1506||皆は忙しそうだったが、政治のことでは俺は力にはなれない。|Everyone seems to have gotten extra busy at headquarters, but I can't assist anyone when it comes to politics.
+seen04001:1507||せめて外出を控え、ボロを出さぬようにした。|The best I can do is not go outside so I don't accidentally release anything else that could potentially damage us.
+seen04001:1508||あくる日には、善意の市民活動団体様が、風祭市のかわいそうな洗脳少女らを救いにやってきた。|One day, a certain activist group storms our headquarters to rescue the poor brainwashed girls we've been imprisoning.
+seen04001:1509||彼らは施設前の道路に陣取ると、|They line up on the road in front of our building...
+seen04001:1510||ビラ撒きやスピーカーマイクを使った強圧的呼びかけを開始。|...and begin handing fliers to anyone nearby while using megaphones to put pressure on us.
+seen04001:1511||メンバーは中年女性が多かった。|Most of the members look like middle-aged women.
+seen04001:1512||彼女らは人権侵害を訴え、会の解散を説いた。|They're blaming us for infringing on human rights and demanding that the Disciples disband.
+seen04001:1515|Akane|「とうとうはじまったわね」|"It's finally begun."
+seen04001:1516||関係者が出入りする度に、団体はマーテルとの関係を断つよう呼びかけた。|The activist group is calling for the Martel Group to cut their ties with us.
+seen04001:1517||これではいずれ、誰も建物に近づけなくなってしまう。|From the way things look, people will soon be unable to even get close to our building.
+seen04001:1519|Tsukuno|「念のため、警察には通報しておきます」|"I will report it to the police just in case."
+seen04001:1521|Akane|「そうしてちょうだい。もっとも…」|"Please do. Although..."
+seen04001:1523|Akane|「まともに対応してくれるとは思えないけれど」|"I doubt they will be in a hurry to help us."
+seen04001:1524||警察が通報を受けてやってきたのは、|It takes the police...
+seen04001:1525||デモがはじまって５時間も経ってからだ。|...five hours to mobilize and arrive to the protest.
+seen04001:1526||怠慢なんてレベルじゃない。|That can't be explained by mere laziness.
+seen04001:1527||それも騒音について、口頭で軽く注意をしただけ。|And all they end up doing is warning them for making noise in public.
+seen04001:1528||さっさと立ち去った。|They quickly leave afterwards.
+seen04001:1529||基本的に警察も、こちらの味方ではないようだ。|It seems like the police aren't exactly on our side, either.
+seen04001:1532|Akane|「現代で癒しの技をおおっぴらにふるうと、こういうことになるのよね」|"So this is what happens when you use healing powers in a modern society."
+seen04001:1534|Kotarou|「…どうして、あんな性急に？」|"...Why were you in such a hurry to show them off?"
+seen04001:1536|Kotarou|「もっとこっそりやることもできたでしょう」|"You could've tried to be more discreet."
+seen04001:1538|Akane|「人手が欲しかったからよ。少しでも早く」|"I needed more people. As soon as possible."
+seen04001:1540|Akane|「洲崎との決別も決定的だったし、政治力では彼らにはかなわない。てっとりばやく地盤を固めるためには、こうしたあやしげな奇跡も有効だもの」|"Our split with Suzaki was inevitable, and we could never compare to their political influence. The fastest way to cement my position was to use these inexplicable miracles to shift people to my side."
+seen04001:1541||でもその代価は大きかった。|But the cost of that has proven to be enormous.
+seen04001:1542||デモ活動は日に日に過激さを増した。|The demonstrations become worse with every passing day.
+seen04001:1543||住宅街から離れているのをいいことに、しばしば夜中まで続けられた。|Using the fact that we're far from the residential district to their advantage, the activist group keeps pressure on us even through the night.
+seen04001:1544||市の公安条例では、住宅街でもない限り、迷惑騒音の基準はあってなきに等しい。|Noise laws don't apply to areas where people don't officially live.
+seen04001:1545||同じことを俺たちがやったら、たちまち非難の的だろうが。|Though you can bet that if we were doing that, we'd end up spending the rest of the night in a cell.
+seen04001:1546||マスコミはデモ活動を支援した。|And the press is helping the demonstrations, too.
+seen04001:1547||テレビ効果は絶大だった。|TV is particularly effective for that.
+seen04001:1548||人々は活動団体の味方をした。|Most people end up siding with the activists.
+seen04001:1549||監視の目は２４時間光った。|We're being observed twenty-four hours a day.
+seen04001:1550||出入りするあらゆる人物・業者を威嚇し、関係者と知るやその不実を詰った。|Anyone who enters and leaves the building ― individuals or agencies ― ends up accosted and threatened for their involvement with us.
+seen04001:1551||相手が若い女性や子供でもお構いなし。|It doesn't even matter if they're young women and children.
+seen04001:1552||善意が輝きわたっていた。|Their good intentions are so bright that they're making everyone blind.
+seen04001:1554|Tsukuno|「…かなり悪質な職業活動団体に近いですね」|"...It's starting to remind me of an organized criminal group."
+seen04001:1555||津久野さんが彼女らについて調査をした。|Ms. Tsukuno ended up investigating the group targeting us.
+seen04001:1557|Tsukuno|「相談役の弁護士もいますし、他の活動団体との連帯によって各地を転戦し、和睦金などの名目で活動資金を得ています」|"They have their own lawyers, and through connections with other groups, they're dispersed all over the country. On top of that, they collect donations for what you might call their war funds."
+seen04001:1559|Tsukuno|「出版事業などにも手を出していますね。おそらく今回の件も、遠からず告発本が書店に並ぶことでしょう」|"It seems they are also affiliated with a few publishing companies. I imagine we will see a book about this in the stores before long."
+seen04001:1561|Tsukuno|「その本を、彼女たちと和睦した企業や団体にまとめて購入させることで、書店などでベストセラーになるシステムです」|"And it seems they generally make the businesses they support buy these books in huge amounts to manufacture them into best sellers."
+seen04001:1563|Akane|「あら、合理的ね」|"Oh, that's actually quite clever."
+seen04001:1565|Tsukuno|「ええ、まったく」|"Yes, indeed."
+seen04001:1567|Akane|「うちも苦しい時期にそういうことをやれば良かった」|"I should have done that when we were lacking in funds."
+seen04001:1569|Kotarou|「…のんきっすね、あんたら」|"You two sure are taking this well."
+seen04001:1571|Tsukuno|「こうなったら焦っても仕方ありません」|"No good will come out of being anxious in this situation."
+seen04001:1573|Akane|「そうよ。楽しめるうちに楽しまないと」|"Exactly. You have to enjoy it while it lasts."
+seen04001:1575|Kotarou|「楽しみ要素ゼロなんですけど」|"I'm not seeing how anyone could possibly find enjoyment in this."
+seen04001:1577|Akane|「子供ね、瑚太朗は」|"You're such a child, Kotarou."
+seen04001:1578||ころころと笑った。|Akane chuckles.
+seen04001:1579||最近、朱音は不自然に明るい。|She's... uncannily cheerful lately.
+seen04001:1581|Akane|「洲崎はしてやったりといったところかしら」|"I bet Suzaki is very satisfied with himself right about now."
+seen04001:1583|Tsukuno|「あの団体に資金提供もしているようですよ」|"I believe he is supplying that activist group with funds."
+seen04001:1585|Akane|「馬鹿な男。加島を愛し続けていられたなら、ここまで落ちぶれはしなかった」|"What a foolish man. He would have never fallen this low if he had managed to love Kashima to the end."
+seen04001:1587|Kotarou|「加島と洲崎がそうだったって話、本当なんですね」|"Oh, so that thing about Kashima and Suzaki was true?"
+seen04001:1589|Akane|「そうよ。あれは一度は聖女を支える決意をしたけれど、恐れて逃げだしたのよ」|"Yes. That miserable man once resolved to support the Holy Woman, but he ended up running away in fear."
+seen04001:1591|Kotarou|「何を恐れるんです」|"What was he so scared of?"
+seen04001:1593|Akane|「加島の力…いや、本質を恐れたのでしょうね」|"Of Kashima's power. Or rather, her essence, I suppose."
+seen04001:1595|Kotarou|「…よくわかりません」|"...I'm not sure I understand."
+seen04001:1597|Akane|「加島は…理念に生きた人だったから」|"Kashima lived true to her ideals."
+seen04001:1599|Akane|「徹底したガイア主義者…それは洲崎のような俗物にとって、理解不能な存在だったのね」|"There was no stronger Gaian than her, and that was impossible for a mundane man like Suzaki to comprehend."
+seen04001:1601|Kotarou|「…」|"......"
+seen04001:1602||誰よりもガイア的であること。|More Gaia-like than anyone else.
+seen04001:1603||それは誰よりも、この世に絶望しているということ…|To paraphrase, there was no one as distraught by the state of the world as her.
+seen04001:1604||聖女だから、そうなのか。|Is that the true essence of the Holy Woman?
+seen04001:1605||いつか朱音もまた同じようになるのか。|Will Akane end up like that as well?
+seen04001:1606||だとしたら…|If so...
+seen04001:1607||この手で支えなければならない。|I have to support her with these hands.
+seen04001:1608||俺は逃げたりはしない。|I can't run away.
+seen04001:1609||だけど俺と洲崎が、同じ立場にいたという事実。|But it's true that my position now is the same as Suzaki's once was.
+seen04001:1610||それだけが小骨のように喉に引っかかっていた。|The thought of that sticks in my throat like a fish bone.
+seen04001:1611||また収穫祭が近づいてきた。|The time of the Harvest Festival once again draws near.
+seen04001:1612||だが祭りを主導するべきマーテル会が、活動を自粛している。|The Martel Group usually acted as the main organizers for the event, but all of their activities have been suspended.
+seen04001:1613||小さな催しなら中止するのだろうが、なにぶん収穫祭は規模が大きすぎた。|Any smaller event would most likely be canceled on the spot, but the Harvest Festival is too big for that.
+seen04001:1614||住民もどう対応するべきか決めかねている。|The locals seem to be having trouble deciding on how to proceed.
+seen04001:1615||リーダーなき今、いかに数十万人規模の来場者がある収穫祭を取り仕切るのか。|How can they manage the tens of thousands of visitors with their central leadership gone?
+seen04001:1617|Kotarou|「津久野さん、ネットは見てます？」|"Ms. Tsukuno, have you been checking the Internet?"
+seen04001:1619|Tsukuno|「担当の者がチェックをしておりますけど」|"I have a person assigned to those duties at headquarters. Why are you asking?"
+seen04001:1621|Kotarou|「これ」|"Look."
+seen04001:1622||ノートパソコンのモニターを津久野さんに向ける。|I turn the laptop's screen towards Ms. Tsukuno.
+seen04001:1624|Tsukuno|「…ああ、洲崎さん…ついに」|"Ah, Mr. Suzaki has finally..."
+seen04001:1626|Akane|「どうしたの？」|"What is it?"
+seen04001:1627||しまことあやとりをしていた朱音も、こちらにやってくる。|Akane stops playing with Shimako and walks over to us.
+seen04001:1629|Tsukuno|「見てください」|"Look at this."
+seen04001:1631|Akane|「これは…」|"This is..."
+seen04001:1632||俺が見ていたページとは、日本マーテル会の公式ホームページだ。|It's the Japanese Martel Group website.
+seen04001:1633||渦中のページ。|The very center of the maelstrom.
+seen04001:1634||ここのところずっと、一日数十万という勢いで閲覧者が訪れていて、|It's had tens of thousands of visitors every day since the media circus started.
+seen04001:1635||カウンターも吹っ飛んでしまった。|The actual count ended up bugging out at some point.
+seen04001:1636||専有の光回線ならともかく、モバイルだと世にも重いページに成り下がっている。|It's getting hard to access with an average mobile phone connection.
+seen04001:1637||日本マーテルのＨＰは、ここのところトップに謝罪文を掲載していた。|Regardless, this very website now has a long apology letter on the front page.
+seen04001:1638||ウェブ管理は洲崎たちの管轄だ。|Suzaki's people are responsible for all things online within our organization.
+seen04001:1639||こちらからはどうこうできない。|We're powerless when it comes to this.
+seen04001:1640||だから一方的な内容をいくらでも発信できた。|As such, they've been utilizing that to publish lots of one-sided information.
+seen04001:1641||～会員、協賛会員の皆様へ～|"To all members and supporters."
+seen04001:1642||先頃報道された件につきまして、日頃よりご支援を賜っております皆様方に、大変なご迷惑とご心配をおかけいたしますこと、謹んでお詫び申し上げます。|"Thank you for your unending support, and at the same time, allowing us to express our sincere apologies in connection to the recent events."
+seen04001:1643||今回の不祥事につきまして、当会は事態を重く受け止め、全容の解明に取り組んで参りましたが、その実態につきまして以下のようにご報告申し上げます。|"Our organization has taken the complaints to heart and has worked tirelessly to investigate the veracity of the claims pertaining to one of our subsidiaries known as the Disciples."
+seen04001:1644||財団法人　日本マーテル会の一内部組織『聖女会』が、市内外の福祉施設に対し、支援と引き替えに入所児童の抱え込みを行っていたことが判明いたしました。|"Unfortunately, we have discovered that it has indeed been connected to numerous welfare facilities, trading its financial support for the right to adopt a large number of orphans."
+seen04001:1645||ハンディキャップを持つ児童たちの中で、特に回復途中の子どもを選び、独自の洗脳的教育を施すことで…|"Most of the orphans in question had been those in the middle of recuperation from a wide variety of handicaps, leading to a high possibility of a unique approach to indoctrina―"
+seen04001:1647|Kotarou|「だあっ、うぜーーーっ！！」|"Gah! Go to hell!!"
+seen04001:1648||イラついてとても読んでいられない。|I'm too irritated to read any further.
+seen04001:1650|Kotarou|「これじゃ、聖女会が子どもを人身売買してたみたいじゃん！」|"He made it sound like you're trafficking children over there!"
+seen04001:1652|Akane|「…いいところを突いているわよ、これ」|"...This strikes where it hurts us the most."
+seen04001:1654|Akane|「蘇生の奇跡ではなく、単に回復途中の者を選んで取りあげている…と読み取らせたいのね」|"It seems he's trying to make it look like we were targeting children that were already showing signs of improvement instead of healing them."
+seen04001:1656|Tsukuno|「悪意の有無を別とすれば、書いてあることは嘘ではありませんね」|"However, if you disregard the malicious intent, none of what is written here is strictly false."
+seen04001:1658|Kotarou|「しまこだって、ここに来て急速に回復してるってのに…」|"Shimako started getting better after coming here, not the other way around."
+seen04001:1660|Akane|「人助けが目的であの子を置いているわけじゃない。それは事実だわ」|"At the same time, we don't keep her in our organization merely out of benevolence, either."
+seen04001:1662|Kotarou|「ん…」|"Ngh..."
+seen04001:1663||聖女会に属する者は、例外なく魔物使いだ。|All members of the Disciples control familiars.
+seen04001:1664||そして魔物使いである以上、時に実戦にも駆り出される。|And being summoners, from time to time, they have to participate in life-threatening situations.
+seen04001:1665||しまこだって危険な任務に従事していたんだ。|I've witnessed Shimako risking her life with my own eyes.
+seen04001:1667|Tsukuno|「我々のやっていることは虐待ですからね」|"What we are doing is no doubt child abuse."

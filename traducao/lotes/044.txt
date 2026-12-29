@@ -1,0 +1,300 @@
+seen01016_m00:254||ネタ『七不思議の８　？？？』を入手した！|You've received Clue "Wonder #8, ???"!
+seen01016_m00:256|Kotarou|「ありがたく使わせてもらおう…」|"I'll put it to good use."
+seen01016_m00:258|Kotarou|「てか、七不思議なのに８ってなんだよ！」|"Aren't there supposed to be seven of those, though?"
+seen01016_m00:261||■マッピー／既読■　ID:| (Z
+seen01016_m00:265|Kotarou|「あ、そうだ」|"Ah, that's right."
+seen01016_m00:267|Lucia|「なんだ」|"What?"
+seen01016_m00:269|Kotarou|「いいことを教えてやろう。ここから見えるあの階段がＰスポットだ」|"I'll let you in on something good. These stairs here are a p-spot."
+seen01016_m00:271|Lucia|「Ｐスポット…まさかパワースポットか！？」|"P-spot? You wouldn't mean... it's a power spot?!"
+seen01016_m00:273|Kotarou|「いや…あそこから上を見上げるとちょうど見えるんだよな。つまりぱん…」|"No, see... If you look up at girls from this angle, you can see their pan―"
+seen01016_m00:275||どがっしゃあああぁぁぁーーーんっ！！！|*KA-BAAAAAAAAAM*
+seen01016_m00:277|Lucia|「この助平男があぁぁぁーーーッ！！！」|"YOU PERVERT!!!"
+seen01016_m00:279|Kotarou|「ぐえええぇぇ…」|"Guehh!!"
+seen01016_m00:281|Lucia|「情報提供には感謝するが、そこは物を置いて入れないようにしておく！」|"I appreciate the information. I'll put something here so no one can look up from this spot anymore."
+seen01016_m00:283|Kotarou|「迂闊だった…我が校５００のえろ生徒のみんな、すまねえ…」|"I was so foolish. Forgive me, my 500 ero-comrades."
+seen01016_m00:285|Lucia|「総男子生徒数上回ってるじゃないか…」|"We don't even have that many boys in this school!"
+seen01016_m00:288||■マッピー／既読■　ID:| (Z
+seen01016_m00:291||■マッピー／コンプリート■ / いい具合に、種をまいても良さそうな地面がある。|The soil here looks good enough to plant seeds in.
+seen01016_m00:293|Kotarou|（そういや、小鳥から種まきの依頼をされてた…）|(Right, Kotori did ask me to do something along those lines.)
+seen01016_m00:295|Kotarou|（ここにまいていくか）|(I guess I can plant something here.)
+seen01016_m00:297||もらった種を、その土地にまいた。|I place the seeds I received from her in the soil.
+seen01016_m00:299||■マッピー／既読■　ID:| (Z
+seen01016_m00:302||■マッピー／コンプリート■ / 池のほとりにいい地面がある。|I find a nice patch of soil next to the pond.
+seen01016_m00:304|Kotarou|（そういや、小鳥から種まきの依頼をされてた…）|(Right, Kotori did ask me to plant seeds around town.)
+seen01016_m00:306|Kotarou|（花でも咲いたら美しい光景になるだろう）|(This place might look pretty rad with some flowers growing about.)
+seen01016_m00:308||もらった種を、その土地にまいた。|I plant the seeds I'd gotten from Kotori in the ground.
+seen01016_m00:310||■マッピー／既読■　ID:| (Z
+seen01016_m00:314|Kotarou|「そろそろ部室へ向かおう」|"I guess it's time to head to the club room."
+seen01016_m00:317|Kotarou|「そろそろ部室へ行きたいのですが…」|"Um, I'm thinking of returning to the club room."
+seen01016_m00:319|Lucia|「そうか、なら私はここまでだな」|"I see. I suppose that's it for me, then."
+seen01016_m00:321|Lucia|「…活動の中でもへんな真似はするなよ」|"...Don't think of doing anything indecent during your club activities."
+seen01016_m00:323|Kotarou|「信用がない…」|"You should trust me a little more."
+seen01016_m00:325||ルチアと別れた。|Lucia has left the party.
+seen01016_m00:327|Kotarou|「さて、部室へ行こう」|"Well then, let's head back."
+seen01016_m00:330|Kotarou|「生徒に連絡用の黒板だ」|"It's a notice board for the students."
+seen01016_m00:332|Kotarou|「ＸＹＺ名義で依頼を書いておこう。きっとサイバーなリョーさんが助けてくれる」|"Let's write up a request on it. I'm sure Batman will do it for me."
+seen01016_m00:334|Kotarou|「…などということはない」|"...It's not that kind of board."
+seen01016_m00:337||■マッピー／既読■　ID:| (Z
+seen01016_m00:341|Kotarou|「加堂君と伊藤君がいる」|"Kadou and Itou are here."
+seen01016_m00:344|Kadou|「伊藤！」|"Itou!"
+seen01016_m00:346|Itou|「よぅ、加堂！」|"Yo, Kadou!"
+seen01016_m00:348|Kotarou|「イトウヨゥカドウが完成する奇跡的な一瞬に立ち会った」|"I bore witness to the birth of Ito-Yokado."
+seen01016_m00:351||■マッピー／既読■　ID:| (Z
+seen01016_m00:355|Kotarou|「後ろの黒板に落書きがしてあるぞ」|"There's graffiti on the blackboard."
+seen01016_m00:357|Kotarou|「さーて、来週のザザエさんはー？」|"Well then, I wonder who next week's Zazae is going to be?"
+seen01016_m00:359|Kotarou|「…その後が何も書かれていない」|"...Nothing else is written after that."
+seen01016_m00:362|Kotarou|「ちゃんと書き足しておこう」|"I guess I can add something myself."
+seen01016_m00:364|Kotarou|「ワカメ　政党批判したい年頃です」|"Wakame. I'd like to criticize the government."
+seen01016_m00:366|Kotarou|「ナミヘー　アリゾナの空に翔ぶ」|"Namihe. Let's traverse the Arizona skies."
+seen01016_m00:368|Kotarou|「タラオ　ローリングソバット」|"Tarao. Rolling bat."
+seen01016_m00:370|Kotarou|「の三本でーす！　ンッガッグッグンっ」|"I'll go with those three! Nghghghgh!"
+seen01016_m00:372|Kotarou|「よし」|"Okay."
+seen01016_m00:375||■マッピー／既読■　ID:| (Z
+seen01016_m00:379|Kotarou|「下級生の教室だ」|"It's a first-year classroom."
+seen01016_m00:381|Kotarou|「明らかに奇異の目が俺の目に向けられている…さっさと出よう」|"Everyone's looking at me... I'd better leave."
+seen01016_m00:384|Younger Student|「あの、何か用でしょうか」|"Um, is there anything you need from us?"
+seen01016_m00:386|Kotarou|「いや、ごめん…特にないんだけど」|"Nope, not really."
+seen01016_m00:389|Younger Student|「…で、天王寺先輩、結構カッコいい先輩の話題になると名前挙がりますよ」|"Ah, we know the names of the cool and unusual seniors here, Tennouji."
+seen01016_m00:391|Kotarou|「マジで！　だれだれ！？　誰が言ってんの！？」|"Really?! Wh-Who told you about me?!"
+seen01016_m00:394|Younger Student|「いえ、誰ってわけじゃないですけど…吉野先輩と一緒にいるから、目立つし」|"Oh, no one in particular. We know you because you hang out with Yoshino a lot, though."
+seen01016_m00:396|Younger Student|「うちのクラスでも話題になるよな」|"Yeah, we hear rumors about you two even in our class."
+seen01016_m00:398|Kotarou|「あいつのせいか…」|"So it's his fault..."
+seen01016_m00:401|Younger Student|「人気で言ったら吉野先輩のほうが上ですけどね」|"Yoshino is the more popular one, though."
+seen01016_m00:403|Kotarou|「マジかよ！　あいつバカだぞ！」|"Seriously?! But he's just a dumbass!"
+seen01016_m00:406|Younger Student|「いえ、バカかは知りませんが…」|"Uh, I can't really comment on his mental capacity."
+seen01016_m00:408|Kotarou|「って、普通に下級生の情報収集を始めてしまった…」|"I started feeling at home before I knew it."
+seen01016_m00:411|Kotarou|「吉野はバカだからな」|"Yoshino's a fool. Just remember that."
+seen01016_m00:414|Younger Student|「あの…真偽は置いとくとして、友人の悪口を陰で言ってたら、評判下がりますよ」|"Um, regardless if that's true or not, you'll only tarnish your name by talking behind your friend's back."
+seen01016_m00:416|Kotarou|「げえっ、そういえばそうだ！　ヨシノイイヤツ！」|"Agh, I didn't think about that! Yoshino's a great guy!"
+seen01016_m00:419|Younger Student|「あはは。先輩、面白いっすね」|"Ahaha! You're pretty funny, Tennouji."
+seen01016_m00:421|Kotarou|「ヨシノ、イイヤツ！　オレ、ダイスキ！」|"Yoshino's a great guy! I love him!"
+seen01016_m00:424|Younger Student|「変なファンが付きますよその発言」|"You'll only end up attracting weird people if you keep saying stuff like that."
+seen01016_m00:426|Kotarou|「そういうひと増えてっからなあ…」|"I think I already have experience with that kind of thing."
+seen01016_m00:429|Kotarou|「入り浸るのもまずい。行こうぜ」|"I can't hang around their classroom forever. Let's go."
+seen01016_m00:432||■マッピー／既読■　ID:| (Z
+seen01016_m00:436|Kotarou|「ん」|"Hm?"
+seen01016_m00:437||委員長だ。|It's Class Rep.
+seen01016_m00:439|Kotarou|「どーすっかなぁ…仲良く二人で校内散策って感じでもないしなぁ…」|"What should I do? I don't think we're exactly on 'hanging around school together' kind of friendly terms right now."
+seen01016_m00:441||幸い、こちらには気づいていない。スルーしたいなら出来そうな感じだ。|Luckily, she hasn't noticed me yet. I can still avoid her.
+seen01016_m00:442||付いて来てくれれば楽しいかもしれないが、変なところへ行くことはできなくなりそうだ。|It might be more fun to hang with her, but I'll also be sacrificing the ability to go to weirder places.
+seen01016_m00:444|Kotarou|「声をかけるのか…」|"Guess I can approach her after all."
+seen01016_m00:446|Lucia|「ん、天王寺瑚太朗…」|"Hm? Tennouji Kotarou..."
+seen01016_m00:448|Kotarou|「ウッス」|"Hey."
+seen01016_m00:450|Lucia|「また良からぬことを企んでいるんじゃないだろうな…」|"You're not planning anything indecent again, are you?"
+seen01016_m00:452|Kotarou|「いや、別に何も」|"Not really."
+seen01016_m00:454|Lucia|「ほう？　じゃあなぜこんなところをうろついているんだ」|"Is that so? Then what are you doing here?"
+seen01016_m00:456|Kotarou|「部活動の一環です」|"I'm merely fulfilling the duties of my club."
+seen01016_m00:458|Lucia|「お前が言うとこれほど怪しい言葉もないな…」|"It sounds very suspicious when you say it that way."
+seen01016_m00:460|Kotarou|「んなことないぞ。俺だって校内のためになることを探しているところだ」|"You misunderstand me. I'm looking for things that would benefit this school."
+seen01016_m00:462|Lucia|「死ぬほど怪しいんだが…」|"I'm becoming even more suspicious."
+seen01016_m00:464|Lucia|「時間もあることだ。お前を監視しておくことにしよう」|"I've got some free time, so I'll keep an eye on you for now."
+seen01016_m00:466|Kotarou|「オッケー」|"Sure."
+seen01016_m00:468|Lucia|「…なんだか墓穴を掘ってしまった気がした…」|"...I wonder why I feel like I just wandered into a trap."
+seen01016_m00:470||ルチアが付いてくることになった！|Lucia has joined the party!
+seen01016_m00:472||■マッピー／既読■　ID:| (Z
+seen01016_m00:476|Kotarou|「うーむ…」|"Hmm."
+seen01016_m00:478||気軽にオッケーしたものの、視線が気になって動きづらい。|I let her follow me without thinking, but I soon realize I'll have trouble coming up with things to do with her gaze burning a hole in my back.
+seen01016_m00:480|Lucia|「どうした、元気がなくなったな」|"What's wrong? You don't seem as energetic as usual."
+seen01016_m00:482|Kotarou|「そんなことはない。いつでも元気いっぱいだ」|"That's not true. I'm always brimming with energy."
+seen01016_m00:484|Lucia|「そうか？」|"Really?"
+seen01016_m00:486|Kotarou|「むしろ女の子連れて散策とかデートみたいでヒュウ！　位のテンションさ」|"Rather, I'm super excited about having a girl walk around with me! It's like I'm on a date!"
+seen01016_m00:488|Lucia|「なっ…で、デート！？」|"Wh...?! A date?!"
+seen01016_m00:490|Kotarou|「かわいい女の子つれて歩くというのは男子の本懐というもの」|"No man could refuse a stroll with such a cute girl."
+seen01016_m00:492|Lucia|「か、かか、かわいいって…」|"C-C-Cute...?!"
+seen01016_m00:494|Lucia|「ふ、ふん…お世辞も大概にしておけ」|"H-Hmph! Your flattery won't get to me!"
+seen01016_m00:496|Kotarou|「照れてらっしゃる」|"You're blushing."
+seen01016_m00:498|Lucia|「照れるかあぁっ！！」|"I am not!!"
+seen01016_m00:499||この方向で攻めて行くのが良いのかもしれない…。|This kind of approach seems like the most fun.
+seen01016_m00:502||■マッピー／既読■　ID:| (Z
+seen01016_m00:506|Student|「お、天王寺。いいんちょと一緒とか珍しいね」|"Oh, Tennouji! Never seen you hanging out with Class Rep before!"
+seen01016_m00:508|Kotarou|「参ったな。ラブラブだからさ」|"Haha, you spotted us on our secret tryst."
+seen01016_m00:510||どがっしゃあああぁぁぁーーーんっ！！！|*KA-BAAAAAAAAAM*
+seen01016_m00:512|Lucia|「だ・れ・がラブラブだこのケーハク男ッ！！」|"What did you just say, you frivolous jerk?!"
+seen01016_m00:514|Kotarou|「ぐえええぇぇ…」|"Guehh!!"
+seen01016_m00:516||■マッピー／既読■　ID:| (Z
+seen01016_m00:520|Student|「此花先輩、こんにちは」|"Konohana! Hello!"
+seen01016_m00:522|Lucia|「ああ、こんにちは」|"Ah, hello."
+seen01016_m00:524|Kotarou|「後輩か」|"An underclassman of yours?"
+seen01016_m00:526|Lucia|「委員会のな」|"Yes, from the committee."
+seen01016_m00:528|Kotarou|「そうか…なら後輩さん、天王寺ルチアと此花瑚太朗だったらどっちがいい？　婿入りするか悩んでる」|"In that case, Ms. Underclassman, which do you think sounds better: Tennouji Lucia, or Konohana Kotarou? I've been thinking about what to do after the wedding."
+seen01016_m00:530||どがっしゃあああぁぁぁーーーんっ！！！|*KA-BAAAAAAAAAM*
+seen01016_m00:532|Lucia|「何の話だあぁぁぁーーーッ！！！」|"WHAT ARE YOU TALKING ABOUT?!"
+seen01016_m00:534|Kotarou|「ぐえええぇぇ…」|"Guehh!"
+seen01016_m00:536|Student|「仲がいいんですね、お二人とも」|"I see you two are getting along well."
+seen01016_m00:538|Lucia|「なっ！？　なぜ私がこんなやつと！？」|"What?! How on earth does it look like that to you?!"
+seen01016_m00:540||着々と作戦は進行していた。|Everything is going according to the plan.
+seen01016_m00:542||■マッピー／既読■　ID:| (Z
+seen01016_m00:545||■マッピー／コンプリート■ / 教室に鉢植えがある。|There's a pot for plants in the classroom.
+seen01016_m00:547|Kotarou|（そういや、小鳥から種まきの依頼をされてた…）|(Right. Kotori asked me to plant those seeds.)
+seen01016_m00:549|Kotarou|（緑の多い学校だが、さらに緑でいっぱいにしてやろう）|(Our school is already pretty green, but that doesn't mean I can't make it even greener!)
+seen01016_m00:551||もらった種を、その鉢植えにまいた。|I plant the seeds in the pot.
+seen01016_m00:553||■マッピー／既読■　ID:| (Z
+seen01017:3||１０月１７日(日)|Sunday, October 17th
+seen01017:4||夢を見ていた。|I have a dream.
+seen01017:6|Kotarou|「ん…」|"Hm...?"
+seen01017:7||霧の向こうに誰かいた。|There's someone standing in the mist.
+seen01017:9|???|「ようやっと気付いてくれたな、あんちゃん」|"Teuk ye a while tae notice me, laddie."
+seen01017:10||くたびれたトレンチコートを着て、くわえタバコの中年男がそこにいた。|It's a middle-aged man in a ragged trench coat with a cigarette between his lips.
+seen01017:12|???|「いいかげん待ちくたびれたっ…ちゅうねん」|"Ah git tired o' waiting. Geez."
+seen01017:14|Kotarou|「…誰？」|"...Who are you?"
+seen01017:16|???|「わしゃオートセーブ担当のモンやっ…ちゅうねん」|"A'm th' guy in charge o' th' autosave. Och."
+seen01017:18|Kotarou|「わかんない…です…」|"I don't... understand..."
+seen01017:20|???|「あかんなぁ。毎日自分のためにオートセーブしてやっとるっちゅうに」|"Och. A'm doin' autosaves fur ye every day, laddie."
+seen01017:22|???|「はぁ、冷たいなぁ自分。こんなら、別に詫びに来んでも良かったかもなぁ」|"I didnae expect ye tae be sae cauld. Wasted mah time comin' tae apologize."
+seen01017:24|Kotarou|「詫び？」|"Apologize?"
+seen01017:26|???|「いや実はな、わしこうしてオートセーブの仕事やらしてもろとるやんかぁ？」|"Well, tae confess... A'm doin' autosaves fur ye, richt?"
+seen01017:28|Kotarou|「だから」|"Uh..."
+seen01017:30|Kotarou|「そのオートセーブの仕事ってのがわからんっ…ちゅうねん！」|"I don't understand what that is...! Geez!"
+seen01017:32|???|「けあぁっ！　どこがわからんのや！」|"Khahh! Whit pairt o' it dinnae ye understand?!"
+seen01017:34|???|「小学生でもわかるっ…ちゅうねんっ！」|"Even grade schoolers ken whit that is! Och!"
+seen01017:36|Kotarou|「説明もなしにわかるかっ…ちゅうねんっ！」|"How can I understand it with no explanation?! Och yourself!"
+seen01017:38|???|「や、や、せやからな？　こう…出るやん？　右下んトコに、オートセーブしました～、みたいなよさげなモンが。な？」|"I mean, tae time ye git th' line at th' bottom right, sayin' th' gam wis saved or whitevur, richt?"
+seen01017:40|Kotarou|「右下ってどこの？」|"At the bottom right of what?"
+seen01017:42|???|「はぁ、もうええわ。話通じる気ぃせぇへん。住んどる国違うわ、自分」|"Haah. A'm spent oot. I dinnae even feel lik' talkin' anymair. We bide in different worlds, laddie."
+seen01017:44|Kotarou|「どう反応していいかわかんないし…俺のキャパ超えてるしでもう…」|"I don't know how to react. This is way beyond my capacity for understanding."
+seen01017:46|???|「とにかく、オートセーブな。告白するけどな、実は何度かなぁ、サボってもうてなぁ。ま、表示は普通にセーブしました～て出とった思うんやけど」|"Anyway, aboot autosave... Tae confess, ah kinda slacked aff a few times. 'Twas displayed that it git saved, bit..."
+seen01017:48|???|「実際はまったくセーブしとらんかったんやな。こりゃ大事や。もしロードしとったら、だいぶ前まで戻されたっちゅうこっちゃ」|"In truth, it wasn't saving at a'. If ye wanted tae load, ye would've gotten kicked tae th' very stairt o' th' adventure."
+seen01017:50|???|「何日も前に戻されたらどえらいこっちゃ。訴えられても文句言えへん」|"I coudnae complain if ye decided tae sue me fur that."
+seen01017:52|Kotarou|「…やべぇ…本っ気で話がわかんねぇ…」|"Damn... I don't understand a word you're saying..."
+seen01017:54|???|「これなー、でもなー、しゃーないねん。どしてもなー、毎日完璧ってわけにはいかん。それが人間っちゅうもんや」|"Bit ye see... Ye know... Na one's perfect. Na one kin keep up daein' everything lik' tis suppose tae be dane all th' time. 'Tis how folk are."
+seen01017:56|???|「ま、幸い？　今回はそうトラブルも起こらんかった。結果オーライや」|"Well, fortunately... We didnae run intae any muckle troubles this time. All's well that ends well, richt?"
+seen01017:58|???|「だとしてもな、わしとしても筋だけは通しておこ思てな、こうしてまかりこした次第や。本当に悪かった」|"That said, I thought I hud tae git it straightened oot wi' ye. 'N' 'ere a'm. A'm truly sorry."
+seen01017:60|Kotarou|「…はあ、そうっすか」|"...Huh. I see."
+seen01017:62|???|「おお、理解してくれてよかったわー。ビューティフルやわー」|"So ye get it?! Beautiful!"
+seen01017:64|???|「あ、普段は真面目に働いとんねんで？　たまにそういうことがあるっちゅう話で。そこ勘違いしたらあかんよ？」|"Hey, but a'm workin' seriously under normal circumstances! 'Tis wis an exception! Dinnae misunderstand that point, laddie."
+seen01017:66|???|「あのな、これ忠告なんやけど…オートセーブ言うてもな、しょせんは人力やさかい」|"Ye see... Count this as a warnin, bit even stuff lik' autosaves... A' rely oan human power in th' end."
+seen01017:68|Kotarou|「はあっ？」|"Huh?"
+seen01017:70|???|「裏でわしがタイムカードみたいなモン押して記憶しとって…面倒なんやなぁこれが」|"Behind th' scenes ah push a thing lik' a time caird 'n' memorize everything that happened tae that point. It ain't easy, ye know."
+seen01017:72|???|「だからあんま頼らんで、自力でな？　わかるやろ？　手動のやつあるやろ？　あれでな、自衛してくれるとええ思うわ。ＷＩＮ－ＷＩＮの関係やわ、それが」|"Sae dinnae rely oan me awfy much 'n' save yersel', 'kay? Ye can dae it manually. Ye know that, richt? I think ye shuid dae it manually. That's whit you'd call a win-win scenario."
+seen01017:74|Kotarou|「さっぱりわかんないけど…わかりました」|"I've got no idea what you're saying, but okay."
+seen01017:76|???|「いやいや、別に楽はしとらんっ…ちゅうねん！」|"Och no, I'm not tryin' tae slack aff! Geez!"
+seen01017:78|???|「ただこの歳になるとなー、いろいろ大変でなー、自分若いさかいわからんやろけどなー」|"Bit whin ye reach mah age... Life's hard, ye know... A young laddie lik' ye wouldn't understand, though."
+seen01017:80|???|「…あ、そうそう、なんや変なのが来とったんで、追っ払っといたわ」|"Ah, richt. I found something weird 'ere, sae I kicked it oot fur ye."
+seen01017:82|Kotarou|「変なの？」|"Something weird?"
+seen01017:84|???|「なんやろあれ…わからん。はじめて見たわ。なんや、ひらひらしとった」|"A dinnae know whit that 'twas meself. First time I clocked anythin' lik' that. 'Twas floating in th' air."
+seen01017:86|Kotarou|「ひらひら？」|"Floating...?"
+seen01017:88|???|「どないやっ…ちゅうねん！　不思議なことばっかや！」|"Th' weirdest thing I've ever seen! Geez! This world is stowed oot o' surprises! "
+seen01017:90|???|「ほんじゃ！　毎度！」|"Anyway, see ye 'round."
+seen01017:94|Kotarou|「………」|"......"
+seen01017:96|Kotarou|「…変な夢見ちゃった」|"Well, that was one weird dream."
+seen01017:97||冷蔵庫をあさり、エサを食う。|I rummage through the fridge and feed myself.
+seen01017:98||父上様と母上様はあいかわらず不在だった。|Father and Mother aren't home, as usual.
+seen01017:99||ほとんど職場に住んでいるようなものだ。|They pretty much live at work.
+seen01017:100||日曜はテレビもろくなものがやっていない。|There's never anything good on TV on Sundays, either.
+seen01017:101||ガチャガチャとチャンネルを変えてみるが、気を引くような番組はない。|I flip through a few channels, but there's nothing interesting.
+seen01017:102||すぐにすることがなくなった。|I have nothing to do.
+seen01017:103||ソファにぐでっと横たわる。|So, I lie down on the couch.
+seen01017:105|Kotarou|（俺、今までこういう時間ってどうやって潰してたんだっけ？）|(How did I use to spend time like this?)
+seen01017:106||今まで、午前は寝っぱなしだった気がする。|I feel like I mostly slept until noon.
+seen01017:107||一週間に５時間ムダに過ごしてるとして、一年で計算すると…。|If I wasted five hours every week, then in a year, that'd make...
+seen01017:109|Kotarou|「！！」|"...!!"
+seen01017:110||がばっと跳ね起きた。|I jump to my feet.
+seen01017:112|Kotarou|「そんなに！？」|"No way!"
+seen01017:113||もう時間は無駄にしたくない。|I don't want to waste any more time.
+seen01017:114||すぐに行動しなければならなかった。|I have to take action as soon as possible.
+seen01017:115||気がつくと俺は、制服を着て街でアイスを食らっていた。|Before I know it, I've changed into my uniform, and I'm soon eating ice cream in town.
+seen01017:116||ここまでの記憶はあいまいだ。|My memory up to this point is vague.
+seen01017:117||学校の部室に行った気もする。|It feels like I went to the club room.
+seen01017:118||昼飯を食った気もする。|I think I had lunch.
+seen01017:119||衝動的に行動しすぎたせいだ。|It's probably because I gave myself over to my instincts again.
+seen01017:121|Kotarou|（目的なき暴走…）|(A purposeless rampage...)
+seen01017:122||考えれば、部活動をするにも、調査のひとつくらい準備してくれば良かった。|If I wanted to do anything meaningful at the club, I should've laid the foundation for a new investigation or something.
+seen01017:124|Kotarou|（調査って、どうやるんだろう？）|(How does one investigate, anyway?)
+seen01017:125||素人調査ではなく、プロの技が知りたい。|I want to handle it like a pro.
+seen01017:126||誰か教えてくれる人はいないものか。|I wonder if I can randomly catch someone and have them teach me.
+seen01017:127||不意に電話が鳴った。|My phone suddenly rings.
+seen01017:129|Kotarou|「はい、天王寺です」|"Hello. Tennouji here."
+seen01017:131|Anzai|『あなたと地域を繋ぐ旬のライフマガジン、月刊テラ編集部の安西です』|"This is Anzai from the editorial department of Terra, the lifestyle magazine connecting you to your surroundings."
+seen01017:133|Kotarou|「あ、お疲れさまです」|"Ah, hello."
+seen01017:135|Kotarou|「もしかして、記事の催促的なご連絡でしょうか」|"Are you calling because my article is late?"
+seen01017:137|Anzai|『そこまで大げさなものではないよ』|"It's nothing that serious."
+seen01017:139|Anzai|『ただはじめたばかりだし、何かアドバイスできることはないかと思ってね。研修って言ったら大げさだけど』|"You've just started, so I was thinking I could perhaps give you some advice. Maybe training, though calling it that would be a bit of an exaggeration."
+seen01017:141|Kotarou|「ちょうど良かった…」|"You called just at the right time."
+seen01017:143|Anzai|『うん？』|"Hm?"
+seen01017:144||安西さんに相談をした。|I ask Mr. Anzai for his advice.
+seen01017:146|Anzai|『…うちのライターさんはみんな手なりでやってるようだから、プロの技ってのは特にないはずだけど、だいたいはこんな感じかなぁ…』|"All of our writers just figure it out as they go. I don't think there's a single professional approach to investigation, but if I had to sum up the basics..."
+seen01017:147||クエスト / について|Quest "Weekend Quest" Description:
+seen01017:148||暇な週末はみんなとクエストに行きましょう。|Let's utilize a boring weekend to set out on a quest with everyone.
+seen01017:149||廃墟を探索したり、地下に潜ったり、中には危険なものもありますが、そこは若さゆえの無謀さでカバーしましょう。|Investigate abandoned buildings, underground tunnels, and so on. It might be dangerous, but let's cover for it with youthful foolhardiness for the time being.
+seen01017:150||クエストは選択制です。|You will be faced with choices during this quest.
+seen01017:151||シナリオ上やＭＡＰ上などで入手した一部のネタが、そのまま調査対象クエストになります。|Some of the clues you find during the story or on the map will become possible targets for investigation.
+seen01017:152||好みのネタを選んで、冒険に出発しましょう。|Choose the clues closest to your heart and head out on an adventure.
+seen01017:153||クエストによっては仲間の新たな一面が見られたり、友人が増えたり、さらにネタを入手できる可能性があります。|You might discover new things about your comrades, make new friends, and even find more clues as you investigate.
+seen01017:154||また調査結果をレポートにまとめることで、喜ぶキャラクターが数人存在します。|Some characters may be pleased if you end up with a successful investigation report.
+seen01017:155||彼らから課せられたクエストと、この週末クエストは連動しているのです。|Their quests are intertwined with this weekend quest.
+seen01017:156||週末は、クエスト。|Weekends exist for adventure.
+seen01017:157||これはもはや風祭キッズにとっての常識と言えるのです。|That's just common sense among the kids of Kazamatsuri.
+seen01017:159|Anzai|『…という感じかな』|"...I suppose that's about it."
+seen01017:161|Kotarou|「ありがとうございました、チュートリアルみたいでよくわかりました！」|"Thank you very much. It sounded exactly like a game tutorial, so I understood everything."
+seen01017:163|Anzai|『君が面白いと思えれば、ネタはなんだっていいんだ』|"Anything you think is interesting will do."
+seen01017:165|Anzai|『編集部のサーバーにアクセスしてごらん。ウェブ版テラの原稿が置いてあるから、参考になると思うよ』|"Try accessing our editorial department's web server. We've got the online version of our magazine there, so you can use it for reference."
+seen01017:167|Kotarou|「俺は風祭の都市伝説系とか狙ってるんですけど、そういうのどうですか？」|"I'm investigating Kazamatsuri's urban legends. Is that okay?"
+seen01017:169|Anzai|『いいと思うよ。最近はＵＭＡ（未確認の巨大生物）とか熱いよね。そういうの好き？』|"Oh, that's good! I've heard lots of rumors about cryptids lately. You like that kind of thing?"
+seen01017:171|Kotarou|「大好物です！」|"I love it!"
+seen01017:173|Anzai|『いいよいいよ。興味のあることを面白がって調べることが大切なんだ』|"That's good. The most important part is to have fun as you investigate something you're genuinely curious about."
+seen01017:175|Anzai|『うちのテーマはね、いい歳こいて自由研究』|"Our motto is 'you're never too old for research projects'."
+seen01017:177|Kotarou|「ははは」|"Hahaha!"
+seen01017:179|Kotarou|「わかりました。やってみます」|"I got it. I'll see what I can do."
+seen01017:181|Anzai|『うん、頑張ってみて』|"Okay. Good luck."
+seen01017:183|Kotarou|「よし、さっそくネタ集めだ…！」|"All right! Let's go look for clues!"
+seen01017:184||夜は手持ちのネタの整理と、ネットでの調査に費やすことにした。|I decide to spend the evening organizing my clues and investigating stuff on the Internet.
+seen01017:185||風祭のオカルト情報については、結構な量のページがあった。|I find quite a few sites dealing with occult happenings in Kazamatsuri.
+seen01017:186||玉石混交もいいところだが、実際に参考になるページもある。|Most of them are a load of nonsense, but some prove useful.
+seen01017:188|Kotarou|「むう…」|"Hmm."
+seen01017:189||行き詰った。|I hit a dead end.
+seen01017:190||こういうときは気分転換だ…。|At times like this, one needs a change of pace.
+seen01017:192|Kotarou|「ジュースでも買いにいこーっと」|"Let's go buy a soft drink."
+seen01017:193||実際、詰め込んでもいいことはないのだ。|No point sitting around when I'm out of ideas.
+seen01017:194||というわけで夜の空気でリフレッシュ。|As such, I recharge myself with the beautiful night sky.
+seen01017:196|Kotarou|「平和だねぇ…」|"It's so peaceful."
+seen01017:197||都会じゃ色々と物騒な話を聞くが、この辺の住宅街の治安はかなりいいほうだ。|I've heard stories about petty crime around the town center, but residential areas like this are usually pretty safe.
+seen01017:198||何かの拍子でカツ上げのいかついアンちゃんとかに出くわしても、俺なら速攻逃げ切れるし。|Besides, I'm confident I can easily run away even if some cash-extorting bro suddenly pops out of the darkness.
+seen01017:199||今はそれより、自分の部屋のほうがよっぽど怖い。|I'm more afraid of my own room these days, to be honest.
+seen01017:200||フィジカルな怖さはあんまりないが、メンタルな怖さには弱いのだ、俺は。|I don't get scared by physical force much, but I really can't handle mental terrors.
+seen01017:201||３分ほど歩いたところで、いつもの自販機にたどり着く。|After about three minutes, I reach my usual vending machine.
+seen01017:203|Kotarou|「…あれ？」|"Huh?"
+seen01017:204||電気、ついてない。|Its lights are out.
+seen01017:206|Kotarou|「………？」|"...?"
+seen01017:207||おかしいな。|Weird.
+seen01017:209|Kotarou|「…停電？」|"...A blackout?"
+seen01017:210||でも夜目が利いてるのは建物の明かりがあるからだ。|But I can see light coming from the windows of the nearby buildings.
+seen01017:211||^|Huh.
+seen01017:212||参ったな。 / 仕方ない、他のとこまで歩くか…。|Well, no choice. I'd better go look for another vending machine.
+seen01017:213||行きつけのところと同じ会社の自販機を探して歩く。|I stroll around, searching for the same brand of machine.
+seen01017:215|Kotarou|「コンビニ近けりゃ、そこでも良かったんだけどなぁ…」|"If only there was a convenience store nearby."
+seen01017:216||聞くところによれば、都会では同じ道にいくつものコンビニが存在しているらしい。|I've heard that in big cities, they sometimes have multiple convenience stores on the same street.
+seen01017:217||交差点の各角にコンビニ、という状況すらあるそうだ。|At times, they even occupy every corner of a four-way stop.
+seen01017:218||一体そんなに同じような店が並んで何の意味があるんだろう…。|Honestly, I have no idea what the point of having the same kind of shops in the same area is.
+seen01017:220|Kotarou|「信号渡るのめんどくさいからとかかねぇ…」|"I guess some people are just too lazy to cross the street."
+seen01017:222|Kotarou|「都会っ子は贅沢だあね…」|"City-dwellers are so spoiled."
+seen01017:223||こっちにも一軒分けて欲しいところである。|I wish they'd lend one store out to this area for my sake, though.
+seen01017:225|Kotarou|「お、あった」|"Ah, here it is."
+seen01017:226||ボロっちいビルの前に、青色の自販機を発見。|I find a blue vending machine near a decrepit building.
+seen01017:227||ウーロン茶はここの以外は認めていない。|This thing has the best oolong tea in town.
+seen01017:228||早速１５０円投入。|I insert 150 yen right away.
+seen01017:230|Kotarou|「さて、ウーロン茶ウーロン茶…」|"Let's see, oolong tea..."
+seen01017:231||ふと、隣にあったカロリーゼロの新製品ドリンクが目に入る。|I spot a new zero-calorie energy drink right next to it.
+seen01017:232||ガキのころに好きだったジュースだ。見慣れたパッケージに『０』と銘打たれている。|It's the brand I used to love as a kid, though its familiar label now has a big zero plastered on it.
+seen01017:234|Kotarou|「………」|"......"
+seen01017:235||ちょっと悩む。|I hesitate.
+seen01017:236||最近は何でもカロリーゼロだ。これみたいに、意外なものまでゼロになっている。|Everything is zero calories these days; even things you wouldn't expect, like this.
+seen01017:237||夜にこの手のドリンクなんて飲んだら、果糖とかの摂り過ぎになると思っていた。|I'll be ingesting too much sugar if I opt for an energy drink in the middle of the night, but...
+seen01017:238||これならいけるんじゃない…？|...this might solve my problem.
+seen01017:239||よし、決めた。|All right, I've decided.
+seen01017:240||ボタンに指を伸ばす。|I reach my hand out to the button.
+seen01017:241||と、瞬間、ふっと自販機の電気が消えた。|At that moment, the lights of the vending machine go dark.
+seen01017:243|Kotarou|「………え？」|"...Huh?"
+seen01017:244||ぽち。|*push*
+seen01017:246|Kotarou|「………」|"......"
+seen01017:247||ぽち。ぽち。|*push* *push*
+seen01017:249|Kotarou|「食われた…」|"It swallowed my money."
+seen01017:250||なんだこれ…。|What the hell...
+seen01017:251||また停電？　よく見たら、この付近の街灯も消えている。|A blackout, again? Looking around, I realize the lights all across the area have gone out.
+seen01017:253|Kotarou|「なんかおかしいぞ…」|"Something's not right here..."
+seen01017:254||どっかの送電線がやられたんだろうか？|Did a power line snap or something?
+seen01017:255||電信柱の上を見上げる。|I glance up at the telephone pole.
+seen01017:256||さらにその上。ビルの給水塔の、ちょうど真上。|Above it... Right over the water tower, atop one of the buildings...
+seen01017:258|Kotarou|「月…」|"The moon..."
+seen01017:259||煌々と月が照っている。|A pale moon hangs in the dark sky.
+seen01017:260||月の光って、案外明るい。|Its light feels surprisingly bright.
+seen01017:261||どこへ行っても明かりのある今の街じゃ、誰も気になんてしないだろうけど。|Not like it matters to modern people whose towns are artificially illuminated all day and night.

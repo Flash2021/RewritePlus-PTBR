@@ -1,0 +1,300 @@
+seen01014:1938||なんとか編集で誤魔化すしかないか。|I'll have to figure out how to make this article more interesting during the editing process.
+seen01014:1940|Kotarou|「すいません、あの、お姉さんのことＵＭＡハンターってことにさせてもらっていいですか？」|"Excuse me, um... Should I assume that you're a cryptid hunter, Miss?"
+seen01014:1942|Female Tsuchinoko|「それはとても的確な表現です」|"I believe those words are quite apt to describe me, yes."
+seen01014:1944|Female Tsuchinoko|「ＵＭＡハンター津久野と名乗ることに致しましょう」|"You can call me Cryptid Hunter Tsukuno."
+seen01014:1946|Kotarou|「津久野さんね…」|"Ms. Tsukuno..."
+seen01014:1948|Kotarou|「俺たち、この学校のオカルト研究会の者なんです」|"Well, we belong to this school's Occult Research Society."
+seen01014:1950|Kotarou|「ブログに書きたいんで、お写真一枚撮らせてもらっていいですか？」|"We'd like to write about this on our blog. As such, I'd like to ask if it would be okay to take a picture of you."
+seen01014:1952|Tsukuno|「写真ですか…面割れは少々困りますね」|"A picture? I would rather not have my face on the Internet."
+seen01014:1954|Tsukuno|「きっぱりとお断りします。職務上の問題などもありますので」|"I will have to refuse. It might negatively affect my position at work."
+seen01014:1956|Kotarou|「美人に撮りますから」|"I'll make sure you look like a real beauty."
+seen01014:1958|Tsukuno|「…わかりました。あなたの熱意に打たれ、私の心もほだされました」|"...Understood. Your passionate appeal has melted my heart."
+seen01014:1959||はえぇよ。|That was quick.
+seen01014:1960||アイスクリームみたいな心だな。|Her heart must be made of ice cream.
+seen01014:1962|Kotarou|「そこまでほだされなくてもいいですけど…つうか軽いなこの人…まあいいけど…じゃお願いします」|"I don't think I'm that persuasive... This person sure is easy to manipulate... not that I'm complaining... Okay. Let's take that picture."
+seen01014:1964|Tsukuno|「はい」|"Understood."
+seen01014:1966|Kotarou|「じゃさっそく…いただきますね。釣り竿を持って、はい、そう」|"Okay, uh, hold your fishing pole like that... Yeah."
+seen01014:1968|Kotarou|「では撮りまーす。１たす１は？」 / 「田」|"I'm taking the picture. Say cheese."
+seen01014:1970|Tsukuno|ちょっと変な写真になってしまった。|"Beaufort d'Ete."
+seen01014:1971||^|That turned out a bit weird.
+seen01014:1973|Kotarou|「あの、津久野さん…」|"Um, Ms. Tsukuno..."
+seen01014:1975|Tsukuno|「なんでしょうか？」|"What is it?"
+seen01014:1977|Kotarou|「セクシーポーズはしないで結構です…」|"You really didn't need to make a sexy pose."
+seen01014:1979|Kotarou|「津久野さんポーカーフェイスでいらっしゃるから、すごく不自然に見えますし…クールなイメージでお願いしますよ」|"It's a bit unnatural with your poker face. I think you should go for a cool and serious look instead, if possible."
+seen01014:1981|Tsukuno|「左様でございますか。これは失礼いたしました」|"I see. I apologize."
+seen01014:1982||まともな写真も何枚かもらう。|I take a few normal pictures.
+seen01014:1984|Kotarou|「ご協力、どうもありがとうございました」|"Thank you for helping us out."
+seen01014:1986|Tsukuno|「では私は仕事がありますので、これで失礼したいと思います」|"I have a few errands to run, so I shall excuse myself."
+seen01014:1988|Kotarou|「あ、はい、教師には見つからないようにして脱出してくださいね」|"Ah, okay. Be careful not to get spotted by the teachers."
+seen01014:1990|Tsukuno|「お気遣い痛み入ります。それでは失礼いたします」|"Thank you for your concern. I shall be off."
+seen01014:1991||深々と頭を下げ、ちゃかちゃかと立ち去った。|She gives me a deep bow and marches away.
+seen01014:1992||背筋もぴんと伸びてデキる女風だったが、残念ながらネジが何本か外れているようだ。|With her back straight as an arrow, she looks like a very capable woman... but unfortunately, she's a bit on the crazy side.
+seen01014:1994|Kotarou|「こわかった…あの人、軽くサイコ入ってそうだった…」|"Well, that was scary. I wouldn't be surprised if she was a psychopath."
+seen01014:1996|Kotori|「おつかれさま」|"Glad to see you safe and sound."
+seen01014:1998|Akane|「ご苦労様」|"Well done."
+seen01014:2000|Ohtori|「目的達成です？」|"Does that mean we've achieved our goal?"
+seen01014:2002|Kotarou|「ああ、一応は…」|"I guess you could say that..."
+seen01014:2003||ショボい結末だが、これでなんとか煽り気味に記事を作るしかない。|The ending lacked a bit of punch. I have no choice but to figure out how to make an interesting article out of this somehow.
+seen01014:2004||なんとかうまく出来るといいのだが…|Hopefully it'll turn out okay.
+seen01014:2006|Kotarou|「あれ？」|"Huh?"
+seen01014:2007||できあがった記事を見て、首をかしげた。|I cock my head as I check over my own article.
+seen01014:2009|Akane|「何？」|"What is it?"
+seen01014:2011|Kotarou|「津久野って人の目線、黒で隠れてますよ？」|"Why are Tsukuno's eyes censored by a black bar?"
+seen01014:2013|Akane|「それはフィルター設定で、人の顔には自動的にかかるようになっているのよ」|"The filter settings do that automatically."
+seen01014:2015|Kotarou|「あ、そうなんですか」|"Ah, I see."
+seen01014:2017|Ohtori|「せっかく美人に撮れてるんですけどねえ」|"You made her look pretty nice, but that ruined everything."
+seen01014:2019|Akane|「たわけ。第三者の顔を写して問題になったら、またブログ炎上するわよ？」|"Fool. Posting a person's face online can lead to countless problems. I think our blog has seen enough negative publicity already."
+seen01014:2021|Ohtori|「たわけ…」|"Um..."
+seen01014:2023|Ohtori|「案外喜んでくれたりしないですかー」|"But don't you think she would be happy to have that picture up?"
+seen01014:2025|Akane|「たわけ。再び嵐が巻き起こっても良いなら、あなたの責任でそうしなさい」|"Fool. If you don't mind causing another cybernetic storm, then you can take responsibility for it."
+seen01014:2027|Ohtori|「たわけ二回目…」|"You've called me a fool twice now..."
+seen01014:2029|Kotarou|「まあ、ですよねぇ」|"Yeah, I get your point."
+seen01014:2031|Akane|「生徒が賞を取ったとか、部活で勝ち抜いたとか、そういう場合は顔を写すのも問題ないというのが、暗黙の了解らしいわね」|"Apparently, you're only allowed to show faces if you're posting about some students winning a competition or a similar sort of prize."
+seen01014:2033|Kotarou|「ネットは見えないルールばっかりだ…」|"The Internet's full of invisible rules."
+seen01014:2035|Akane|「当然でしょう。認識が甘いのよ、おまえは」|"That's only natural. You are clearly too naive to understand how human society works."
+seen01014:2037|Kotarou|「…むー」|"Mh..."
+seen01014:2038||ま、いいか。無事に記事も完成したし。|Well, whatever. At least I managed to write an article out of this.
+seen01014:2040|Kotori|「おつかれサマータイム」|"I think we all deserve a good, long rest."
+seen01014:2042|Kotori|「塩茶、塩茶と…」|"Salt tea. Gotta love that salt tea."
+seen01014:2043||よからぬ響きの単語を唱えながら、小鳥が人数分の湯飲みを運んできた。|Kotori carries a big kettle, murmuring something unsettling.
+seen01014:2044||俺は即座に逃げ帰る準備をはじめた。|I ready myself to bolt as soon as the opportunity arises.
+seen01015:3||１０月１５日(金)|Friday, October 15th
+seen01015:5|Kotarou|「………」|"......"
+seen01015:6||いつもの朝だ。|Morning comes, as usual.
+seen01015:7||伸びをひとつして、身を起こす。|I stretch and raise my upper body out of bed.
+seen01015:9|Kotarou|「………」|"......"
+seen01015:10||枕もとの携帯に目をやる。|My cell phone is lying by the pillow.
+seen01015:11||そうだ。昨日鳳のアドレス貰ったんだった。|Right. I got Ohtori's mail address yesterday.
+seen01015:12||こういうときに気軽にメールしてこそ仲の良い友達というもの。|A light-hearted text every day or two is proof of a good-natured friendship.
+seen01015:13||早速送ることにした。|I decide to send one.
+seen01015:15|Kotarou|「………」|"......"
+seen01015:16||なんて送ろうか。|(But what should I write?)
+seen01015:17||気軽におっはよう！　とか送っても良いのだが、それはなんとなく面白くない。|Going with the easy answer and saying something like "Good morning!" is boring.
+seen01015:18||とはいえ、寝起きの頭では気の利いた文面が思いつかなかった。|That said, my head is too drowsy to come up with anything better.
+seen01015:20|Kotarou|「おはようでいいか…」|"Whatever. 'Good morning' should be good enough."
+seen01015:21||文を打つ。|I type out the message.
+seen01015:23|Kotarou|「あ」|"Ah."
+seen01015:24||押し過ぎて『ぁ』まで行ってしまった。|I push the button one too many times, passing over the letter I need.
+seen01015:25||めんどくさい。|What a pain in the neck.
+seen01015:26||じゃあ『な』行でいいか…。|Whatever. It should still be fine.
+seen01015:27||変換候補筆頭にそれっぽい文字がある、これでいいだろう。|I can just substitute some of the letters with similar-looking ones.
+seen01015:28||よし。|All right.
+seen01015:30|Kotarou|「………」|"......"
+seen01015:32|Kotarou|「あ！？」|"Huh?!"
+seen01015:33||いや待て。俺今何送った！？|Wait. Did I just send that?
+seen01015:34||てか、今思いっきり寝惚けてた！！|Aw crap, I'm totally still half asleep!
+seen01015:35||内容を確認する。|I check what I wrote.
+seen01015:36||本文：|Text: 
+seen01015:37||『なめろう！』|"Good moaning!"
+seen01015:39|Kotarou|「………」|"......"
+seen01015:40||実に似て非なるものである。|I-It looked similar at a glance!
+seen01015:42|Kotarou|「やべっ」|"Shit."
+seen01015:43||鳳はこの俺からのメール第一号を見てなんと思うだろう。|That's my first text sent to Ohtori ever. What will she think?
+seen01015:44||『ああ、おはようって打とうと思ったらなめろうってなったのね…』 / 『ってんなわけあるかーい！！』|"Ahaha, I was trying to write 'good morning', but it turned into that. Soz."
+seen01015:45||といい感じに解釈してくれれば良いのだが、残念ながら鳳は俺がそんな陽気でファンキーなウィット小僧だとは思っていないだろう。|"How?!?!"
+seen01015:46||^|It'll be nice if she understands, but... unfortunately, Ohtori has yet to understand my harmlessly witty side.
+seen01015:48|Kotarou|「うわあああやべええ」|"Awwwwww, crap."
+seen01015:49||寝惚けテンションで狼狽する。|I think back on how exactly I got in this mess.
+seen01015:50||『じゃあ『な』行でいいか…。』|"Whatever. It should still be fine."
+seen01015:51||『変換候補筆頭にそれっぽい文字がある、これでいいだろう。』|"I can just substitute some of the letters with similar-looking ones."
+seen01015:53|Kotarou|「この思考がまずおかしいんだよぉーーーっ！！！」|"That made no sense at all!!"
+seen01015:54||おかしいよ俺！|What's wrong with me?!
+seen01015:55||だが一度発した電波はもう返っては来ない。|But an electromagnetic wave, once sent, can never return.
+seen01015:57|Kotarou|「………」|"......"
+seen01015:58||どきどきしながら時間ぎりぎりまで待ってみたが、返信はなかった。|I wait until it's time for school, but I never receive anything back.
+seen01015:59||絶望である。|This is how despair feels.
+seen01015:60||さながら暗澹（あんたん）たる夜を行く我である。|A dark and stormy night has descended upon my soul.
+seen01015:61||重い気分で自宅の門をくぐった。|I pass through the front gate of my home with a heavy heart.
+seen01015:63|Student|「あ、天王寺君おはよう」|"Oh, Tennouji. Good morning."
+seen01015:65|Kotarou|「おっす」|"Yo."
+seen01015:66||外に出て５分ほどで暗夜のことは忘れていた。|I've forgotten all about it five minutes after stepping outside.
+seen01015:68|Kotarou|「よう、おはよう鳳」|"Good morning, Ohtori!"
+seen01015:70|Ohtori|「あ、おはようございます…」|"Ah, good morning..."
+seen01015:72|Ohtori|「………」|"......"
+seen01015:74|Kotarou|「ん、なに？」|"Hm? What is it?"
+seen01015:76|Ohtori|「…なんだったんですか朝のメール」|"...What was up with that text this morning?"
+seen01015:78|Kotarou|「………」|"......"
+seen01015:79||思い出した。|I just remembered.
+seen01015:81|Kotarou|「いや…寝惚けてて」|"Uh... I was half asleep, and..."
+seen01015:83|Ohtori|「なめろうが好きなんです？」|"You like moaning?"
+seen01015:85|Kotarou|「いや、嫌いじゃないけど」|"Err... I don't feel strongly about it either way."
+seen01015:87|Ohtori|「そうですかー」|"I see."
+seen01015:89|Ohtori|「よくわからないですが、私は結構好きです」|"That message was weird, but it didn't bother me or anything."
+seen01015:91|Kotarou|「はあ」 / ちょっと親しげになめろう談義が出来た。|"...I'm glad to hear that."
+seen01015:92||悪球のほうが鳳好みなのかもしれない。|We have a surprisingly normal conversation.
+seen01015:93||^|It feels like everything I do comes out backwards when it comes to her.
+seen01015:97|Kotarou|（…７人目）|(...That's the seventh.)
+seen01015:98||体育館では朝会が行われていた。|A morning meeting in the gymnasium.
+seen01015:100|Kotarou|「…あふ」|"...Pwaah."
+seen01015:101||あくびを噛み殺す。|I suppress a yawn.
+seen01015:102||壇上からはあくびをする者がよく見えるのだ。|It's easy to spot someone yawning from the stage.
+seen01015:103||ちょうど今、そこには校長が立って弁舌を振るっている。|Currently, our principal is standing right there, droning endlessly.
+seen01015:104||ギラギラした目をしていた。|His eyes glisten.
+seen01015:106|Kotarou|（おっと…）|(Oh.)
+seen01015:107||過去の経験上、生徒の不敬度（あくびとか）が一定以上に達すると、校長の演説継続度という名のパラメーターがアップするようだった。|According to my experience so far, when a certain threshold of student misbehaviors (like yawning) is reached, the continuum of the principal's speeches increases.
+seen01015:109|Kotarou|（パラメーターというかエントロピーか…）|(I bet it's all because of entropy.)
+seen01015:110||要するにヒートアップしていくのだ。|In other words, the principal heats up.
+seen01015:111||それはもう、校長の脳内をカオス化させていくほどに。|To the extent that his head ends up engulfed in chaos.
+seen01015:112||ただでさえ校長の話は長い。|His speeches are long to begin with...
+seen01015:113||それは今を充実させることに夢中な俺たちには、少しばかし退屈で、説教めいていた。|And to us, who wish to live our lives to the fullest, they're boring and sound far too much like lectures.
+seen01015:114||収穫祭についての話だった。|He's talking about the Harvest Festival.
+seen01015:115||風祭市で開催される国内最大規模の農業祭。|The biggest agriculture festival in the country.
+seen01015:116||近隣の農家、多数の企業と提携し、地域ぐるみで実施される。|Farmers from the entire region, together with quite a few businesses from all over Japan, come here to participate in it.
+seen01015:117||一週間という期間で、のべ入場者数１８０万人を記録するとか。|I've heard the festival has over 1,800,000 visitors during the week it's running.
+seen01015:118||並行して、市内大学や研究施設が、学術的な発表を行う場でもある。|It's also where local universities and labs announce their newest scientific findings.
+seen01015:119||アートを発表する連中もいる。|Some even use it to show off their art.
+seen01015:120||なぜ農業でアートかと思っていたが、ランドアートという地形の芸術があるとか何とか。|At first, I had no idea how that was related to agriculture, but later I learned about land art and its relation to nature.
+seen01015:121||まさに学芸というやつだ。|It mixes art with science to create something new.
+seen01015:122||風祭は最先端の緑化実験都市だから催し物も年中あるが、中でも最大のものがこの収穫祭だ。|Kazamatsuri is a state-of-the-art experimental eco-city, so we have lots of environment and agriculture-related events all year round. Still, the Harvest Festival is without doubt the biggest of them all.
+seen01015:123||遊びじゃあないんだ、と校長は叫ぶ。|The principal is shouting about how we shouldn't treat it like a game.
+seen01015:124||収穫祭の期間中、生徒は笑顔になってはいけない、楽しんではいけない、と続けた。|He continues on, saying that students shouldn't smile or enjoy themselves during the festival.
+seen01015:125||さらに授業の一環として、私語なく真面目に過ごせ、と…。|And that we shouldn't chitchat, either, since we should treat it like being in class...
+seen01015:127|Kotarou|（まさにカオス…） / 話は校長だけで終わらない。|(Okay, I think we just hit the threshold. He's going off the deep end.)
+seen01015:128||事務連絡や生活指導、そして市担当職員なども補足説明に立つ予定だ。|And the torment doesn't end with just the principal's speech.
+seen01015:129||^|We still have to listen to extra explanations from other people.
+seen01015:130||校長のエントリーナンバーは１番なのだ。|The principal is only the first speaker.
+seen01015:131||で、すでに４５分が過ぎている。|And yet, 45 minutes have already passed.
+seen01015:132||ひとり４５分も話されたら、トリの市職員が出てくる頃には貧血系女子は全滅するかも知れない。|If all of them plan to take that long, we'll no doubt lose our entire population of frail girls by the end.
+seen01015:134|Kotarou|（…オー、８人目）|(...Oh, the eighth one now.)
+seen01015:136|Kotarou|（カワイソ…）|(Poor gal...)
+seen01015:137||小鳥の方（隣の女子列、先頭の方）を確認する。|I glance to the side to check how Kotori is doing.
+seen01015:139|Kotori|「………」|"......"
+seen01015:140||自然体でぼーっと立っている。|She's standing there motionlessly with a blank look on her face.
+seen01015:141||調子が悪いということはなさそうだ。|It doesn't seem like she feels sick, at least.
+seen01015:142||校長の貧血女子を倒すトーク術は毎度だが、季節を考慮すると８人はさすがに多すぎる。|The principal's frail-girl-killing talk is nothing new, but given the season, eight victims is a bit on the excessive side.
+seen01015:143||校長はヒートアップしている。|But the man himself seems to be heating up further.
+seen01015:144||遊びではないのだ、と力強く繰り返した。|He keeps repeating that we shouldn't treat the festival like a game.
+seen01015:145||校長閣下が何に腹を立てているのか、実はよくわからない。|I have no idea why he gets so worked up.
+seen01015:146||誰もわかってないだろう。|No one does, most likely.
+seen01015:147||いかん、いかんと連呼する。|Now he's repeating how this or that is no good.
+seen01015:148||気持ちが緩んでいてはいかん。不真面目ではいかん。問題を起こしてはいかん。|We can't relax. We have to be serious. We cannot cause problems.
+seen01015:149||とにかくいかん。全部いかん。漏れなくいかん。一切合切いかん。|We can't do anything, basically. All of it is no good.
+seen01015:150||いかかかかかかかかかん。|No good. No good. No good. No good. No good. Nooo goooood.
+seen01015:151||スピーカーがキュピーと音割れする。|The loudspeakers, unable to keep up with the principal's ever-raising voice, start distorting its sound.
+seen01015:153|Kotarou|（…９人目）|(...And that's nine.)
+seen01015:154||ダメだこれ。|Completely ridiculous.
+seen01015:155||控えの教師らもそう思ったのか、ひとりがおずおずと校長のもとに近寄る。|One of the teachers seems to be thinking the same thing and slowly walks up to the passionately gesticulating principal.
+seen01015:156||話している横から声をかけた。|He addresses him in the middle of his speech.
+seen01015:157||たぶん「校長もうそろそろ終わりにしては…」とか何とかだ。|Probably something along the lines of, "I believe it might be a good time to move to the closing comments, Mr. Principal."
+seen01015:158||校長がじっと教師を睨んだ。|The principal glares at the teacher for a few long moments.
+seen01015:159||そして突き飛ばす。|And then he pushes him back.
+seen01015:160||教師が校長にしがみつく。取っ組み合いに。|The teacher seizes the principal by the collar. It's turned into a fight.
+seen01015:161||生徒たちのどよめき（そして喝采）。|The students cheer.
+seen01015:163|Kotarou|「うはっ、すげっ。エキサイティング！」|"Whoa, awesome! Emocionante!"
+seen01015:164||こういうの大好き。|I love this kind of thing.
+seen01015:165||次々と壇上にのぼる筋肉自慢の体育教師たち。|Heavy-muscled PE teachers climb onto the stage.
+seen01015:166||捕り物劇。|They separate the two.
+seen01015:167||数に屈し、袖に連れ去られる校長。|Unable to resist the sheer numbers, the principal is pulled away.
+seen01015:168||しばし後、何事もなく出てくる事務連絡担当の教師。|After a minute or so, the teacher who was supposed to be the second speaker walks up to the mic and begins his speech as though nothing happened.
+seen01015:170|Kotarou|（久しぶりに見たな…ああいうの）|(It's been a while since I've seen anything like that.)
+seen01015:172|Teacher|『えー、では収穫祭についての諸注意を…』|"Ahem. As such, the main points to remember in regards to the Harvest Festival..."
+seen01015:173||何事もなかったかのように、淡々と説明が再開される。|The explanation continues as usual.
+seen01015:174||^|The Harvest Festival is a very special event for our city.
+seen01015:175||収穫祭は特別のイベントだ。|We don't have classes over the entire week it's running.
+seen01015:176||一週間、ぶっ通しで行われるこのお祭りの期間中、授業は休みになる。|That might surprise a lot of people who don't live here.
+seen01015:177||^|I suppose that's what had the principal so riled up, too.
+seen01015:178||人に話すとまず驚かれるところだ。|We don't have classes, but it's not really a holiday.
+seen01015:179||そしてたぶん、校長が納得できていない部分もここだろう。|As students, we're bound by duty to participate in the festival.
+seen01015:180||休みといっても、休日とは違う。|It's basically a special kind of class.
+seen01015:181||収穫祭の活動に参加することが義務づけられている。|We even have to submit reports about our activities after it's all over.
+seen01015:182||一種の特別授業。 / 活動後はレポート提出まである。|While we're allowed to take part-time jobs for the festival, they prefer us to volunteer instead.
+seen01015:183||期間中は短期アルバイトをしてもいいが、ボランティアなどの課外活動への参加が推奨されている。|I've heard that they used to have our school's culture festival at the same time, but that changed before I enrolled.
+seen01015:184||昔はこの時期に並行して文化祭をやっていたそうだが、今はなくなっている。 / 不純異性交遊が原因らしい。|From what I've heard, the reason for that was illicit relationships forming between the students or something.
+seen01015:186|Teacher|『アルバイトなどの課外実習をするには、事前に申請をするように』|"Be sure to submit the proper forms early on if you wish to earn your extracurricular credits in the form of a part-time job."
+seen01015:187||一番人気は、やはりアルバイトだ。|Everyone wants to go with a part-time job if they have the option, of course.
+seen01015:188||短期で実入りも良く、お祭り気分も味わえる。異性とも知り合える。|It only lasts for a week, you make money, enjoy the festival in the process, and usually make many friends of the opposite sex.
+seen01015:189||だからこそ毎年のように問題も起こり、教師の話も年々長くなる。|That also tends to escalate into a lot of problems of its own, which is the reason why these speeches grow longer and longer every year.
+seen01015:191|Teacher|『学校としてはボランティア活動を推奨しますが、最終的な判断は各自よく考えてするように』|"The school strongly recommends that you volunteer, but ultimately, it is up for you to decide how to participate."
+seen01015:192||持ってまわった言い方。|Now that's what they call talking out of both sides of your mouth.
+seen01015:193||内申書に関わる、という噂もあるくらいだ。|I've heard they keep records on those who don't volunteer.
+seen01015:195|Boy Student|「おまえどうする？」|"Which one are you going to do?"
+seen01015:197|Boy Student|「もちろんアルバイトだ。フロー型経営に寄与するぜ」|"A part-time job, of course. I'm gonna contribute to the flow of commerce."
+seen01015:199|Boy Student|「おお、ビジネス戦士だな」|"Oh, like a true businessman."
+seen01015:201|Boy Student|「そっちは？」|"How about you?"
+seen01015:203|Boy Student|「ＫＦＣ。収穫祭限定ビアホールのボーイ。時給５割アップ」|"KFC. If you work as a waiter in the beer hall during the festival, you'll make 50% extra pay."
+seen01015:205|Boy Student|「ああ、そのバイトめちゃ大変らしいぞ。兄貴の話だと、収穫祭が終わる頃には人として一回り大きくなってるとか」|"Ah, I've heard that job is pretty rough. My brother told me that by the end of it, you feel like you've aged a couple of years."
+seen01015:207|Boy Student|「どんだけ大変なんだよ」|"That sounds... awful."
+seen01015:208||あちこちで同様の密談が行われている。|I can hear students whispering all around me.
+seen01015:209||収穫祭のバイト戦線は毎年熱い。|Everyone always tries to find the very best job they can.
+seen01015:210||どうしてもやることがない場合や健康上の問題がある者は、校内で自習しても良い。|Those who fail to do that or have health issues are also allowed to study by themselves in school as an alternative.
+seen01015:211||通は、こちらを好むらしい。|Normally, I'd prefer to do that.
+seen01015:212||期間中も出欠だけは毎日取られる。|They take attendance even during the event.
+seen01015:213||そのまま学校で過ごすのがもっとも楽であることは間違いない。|And spending that time in school requires the least amount of effort.
+seen01015:215|Kotarou|（…バイト用の記事、そろそろ考えたいもんだな）|(...I'd better come up with an article for my job already.)
+seen01015:216||あなたと地域を繋ぐ旬のライフマガジン、月刊テラ。|Terra, the lifestyle magazine that connects you to your surroundings.
+seen01015:217||本命は収穫祭枠とはいえ、予行演習くらいはしておくべきだ。|Although my main goal is to write an article about the Harvest Festival, I want to write at least one beforehand just to get a feel for the job.
+seen01015:218||それは、オカ研の活動からスピンオフが期待できるはず。|I expect the ORS will help me get there.
+seen01015:220|Teacher|『収穫祭開催期間中のアルバイト申請〆切は…』|"The deadline for the part-time job application submissions is..."
+seen01015:221||またひとり、どこかで倒れた。|Another student collapses somewhere.
+seen01015:222||人の倒れるリズム、体育館内の熱気、そして長く呪文のように続く事務連絡…|The rhythm of falling bodies... the heat in the gym... and the endless speeches that have begun to sound more and more unintelligible...
+seen01015:223||酩酊にも似た意識の混濁に、俺は心を委ねる。|I surrender myself over to the chaos.
+seen01015:224||倒れる音のわずかな差で、その柔らかさがイメージできる気がした。|The latest thud of someone hitting the ground sounds somewhat soft.
+seen01015:225||今のはセクシー系の音だから女子三年生だろうか。|A bit sexy, even. It must've been a third-year girl who collapsed.
+seen01015:226||軽い音は、スレンダー体型の下級生だろう。|Ah, and now a light thud... Probably a slender first year.
+seen01015:228|Kotarou|（三年生のグラマラス姉さんを介抱してみたい…）|(I wish I could nurse that glamorous third year back to health.)
+seen01015:229||よからぬ考えも浮かぶ。|Wicked thoughts invade my head.
+seen01015:230||思考が低下すると、時間の経過がどうでもよくなる。|Once your head wanders that far into itself, even the passage of time stops bothering you.
+seen01015:231||ぼんやりとしていると、耳慣れた声がスピーカーから流れた。|After blankly staring at nothing for some unknown amount of time, I suddenly hear a familiar voice burst from the speakers.
+seen01015:233|Kotori|『み、緑を増やそう委員会からお知らせです…』|"I-I have an announcement from the Spread the Green Committee."
+seen01015:234||壇上に小鳥が立っていた。|Kotori stands on the stage.
+seen01015:236|Kotarou|「ぶっ」|"Bwh!"
+seen01015:237||いつの間にか諸連絡は終わり、生徒会からの連絡になったのだ。|Before I knew it, the teachers' turn had ended, and the student council took over the stage.
+seen01015:239|Kotarou|（ああそういやあいつ…そんな委員会に突っ込まれてたな…）|(Right... I forgot she got forced into some weird committee like that.)
+seen01015:240||ロングＨＲのある時に欠席してしまう者は、妙な委員会に放り込まれやすいのだ。|It usually happens to people who skip extended homeroom periods.
+seen01015:242|Kotori|『緑を増やそう委員会では、収穫祭が終わるまでの期間、街の各所にハーブの鉢植えを置くことになりました』|"The Spread the Green Committee will be placing potted herbs at specific locations around the city for the duration of the festival."
+seen01015:244|Kotori|『あの、ボランティアになります』|"Um, helping us would count as volunteer duty."
+seen01015:246|Kotori|『鉢植え作りと、鉢植えを置く仕事があって…ありまして、手分けしてやることになります』|"The two main jobs... um, tasks of the project would be preparing the potted plants and setting them around town. We'll split into two different teams for that purpose."
+seen01015:248|Kotori|『それで…えーと…参加してくれる方は、職員室前で用紙に必要事項を記入して、隣に設置されるこのミニポストに投函してください』|"And, um... those of you that would like to participate, please fill out the application form you can find in front of the staff room and insert it into the postal slot that you'll find nearby."
+seen01015:250|Kotori|『で………』|"And..."
+seen01015:251||言葉を探す。|It seems like she's forgotten what she was going to say next.
+seen01015:253|Kotori|『あ！　それと、ボランティアなので、お金は出ません』|"Ah! It's a volunteer duty, so you won't get paid."
+seen01015:255|Kotarou|（それさっき言ったよ小鳥…）|(You already said that, Kotori...)
+seen01015:256||ハラハラする光景だ。|This whole thing makes me nervous.
+seen01015:258|Kotori|『日程ですが、毎週金曜日の夕方と、土日の昼間に活動してます』|"As for our schedule, we're operating on Friday evenings and Saturday afternoons."
+seen01015:260|Kotori|『出られる日だけでも良くて、あと一日だけとかでも大丈夫です』|"You don't need to participate every time. It's completely okay if you can only show up on one day."
+seen01015:262|Kotori|『それと…』|"And..."
+seen01015:263||また詰まる。|She pauses again.
+seen01015:264||無理もないことだけど、緊張しているのがよくわかる。|I can tell she's nervous... Not like I could've handled it any better, though.
+seen01015:266|Kotori|『………………』|"......"
+seen01015:267||^|She's petrified.
+seen01015:268||石化してしまった。 / 今すぐ抱えて体育館から出してやりたいが、そうもいかない。|I want to jump in and carry her away, but that isn't how things work in the real world.
+seen01015:269||３０秒くらい空白があったろうか。|About thirty seconds pass in complete silence.
+seen01015:270||体育館がざわざわとしはじめる。|I can hear students in the gym whispering.
+seen01015:272|Kotarou|（頑張れぇ…）|(You can do it...!)
+seen01015:273||心の中でエールを送る。|I send her encouragement from my heart.
+seen01015:275|Kotori|『………あ』|"...Ah."
+seen01015:276||思い出したように、ポケットからメモを取り出した。|She takes a memo out of her pocket.
+seen01015:278|Kotori|『れ、連絡は事務局からお電話で行きます。希望された方は、全員参加してもらえる形になります』|"Th-The office will contact you via phone call. Everyone interested will be able to participate."
+seen01015:280|Kotori|『一日でも参加してくれた人には、わずかな水ですくすく育つ芝生ワッペン、３日以上参加してくれた人には、ミニサラダガーデンを差し上げます』|"Those that participate for one day will receive a special grass emblem that will grow if you provide it with water. Those that participate for three days or more will receive a mini salad garden."
+seen01015:282|Kotori|『また希望者にはハーブ鉢植えをおわけすることができます』|"In addition, you can receive some of the potted herbs after the festival is over if you are interested."
+seen01015:284|Kotori|『あと、直接現場に来てくれても参加は大丈夫です』|"All you need to do to participate is show up at the designated area."
+seen01015:286|Kotori|『お家族やご友達を誘って、是非ご参加ください』|"You can even invite your f-fiends and framily."
+seen01015:288|Kotarou|（ご家族やお友達だよ小鳥…）|(It's "friends and family", Kotori...)
+seen01015:290|Kotori|『えっと…』|"Um..."
+seen01015:292|Kotori|『おわりっ』|"And that's it!"
+seen01015:293||ぴゅん、と逃げるように引っ込んだ。|She rushes away from the stage like a frightened little rabbit.
+seen01015:295|Kotarou|「…はあ」|"...Haah."
+seen01015:296||見守るだけで、どっと疲れてしまった。|I'm exhausted just from looking at her.
+seen01015:297||放課後、ブログ用の記事を書いた。|I write an article for our blog after school.
+seen01015:298||慣れない作業に戸惑ったものの、なんとか形にすることができた。|It's a long process due to it being the first time I've done something like this, but I manage to come up with something serviceable by the end.
+seen01015:300|Kotarou|「会長、この記事チェックお願いしたいんですけど…って、聞いてないな」|"Hey, Prez, could you check my article before posting...? You're not listening, are you?"
+seen01015:302|Akane|「………」|"......"
+seen01015:303||ボスは画面を睨みつけ、キーボードを連打している。|Our boss is staring at her computer screen in utmost concentration, fingers vigorously dancing on the keyboard.
+seen01015:304||ゴツいヘッドフォンまでつけて、声だって届いちゃいないだろう。|I doubt she heard a word I said with those bulky headphones over her ears.
+seen01015:305||その右手に握るは、よく見ればゲーミングマウスだ。|Her right hand is clutching a professional gaming mouse.
+seen01015:307|Kotarou|「ダメだなあれ…」|"It's hopeless..."
+seen01015:309|Kotarou|（ちっ、素アップしちまえ）|(Tch, I guess I'll upload it like this.)
+seen01015:310||文章や画像が用意できれば、テンプレート通りに記事を出力できる。|You can easily create an article through a template if you already have the text and pictures ready.
+seen01015:311||誤字脱字はそのままだが…|It can't do anything about typos, unfortunately...
+seen01015:313|Kotarou|「…完了と」|"Done."
+seen01015:314||またしばらくすれば、コメントがつくだろうか。|We'll probably receive comments again after a while.
+seen01015:315||楽しみでもあり、恐くもある。|I'm both anticipating and scared of the prospect.
+seen01015:316||何度か画面を更新してみたが、今日はなかなかコメントがつかない。|I refresh the page a couple of times, but it doesn't seem like we'll be receiving comments today.
+seen01015:317||江頭みたいな起爆剤がなければこんなものか。|That's probably how it works when you write attention-attracting cyberterrorists like Egashira out of the equation.
+seen01015:318||無反応というのは虚しいものだ。|But then again, getting no reaction fills me with a feeling of futility.
+seen01015:319||せめて形だけでも賑やかになれば…|I only want our cyberspace to become more lively and cheerful, even if only on a superficial level.
+seen01015:321|Kotarou|「自作…自演…？」|"Wait... I could make multiple accounts and do it myself..."
+seen01015:323|Akane|「それは罠よ天王寺」|"That's a trap, Tennouji."
+seen01015:325|Akane|「ブログは…手数」|"Blogs, you see... depend on numbers."
+seen01015:326||いつの間にか背後に立った朱音が、俺の未熟さを嘲るがごとく妖しく囁いた。|Akane, who had snuck up behind me before I knew it, points out my ignorance with her usual enigmatic smile.
+seen01015:328|Kotarou|「手数…？」|"Numbers...?"

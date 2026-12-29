@@ -1,0 +1,300 @@
+seen05000:298||静流はどうなったんだ…？|What happened to Sizuru...?
+seen05000:300|Yoshino|「テメエ、まさか…」|"Hey, don't tell me..."
+seen05000:302|Yoshino|「記憶喪失か…」|"You have amnesia...?"
+seen05000:304|Kotarou|「………」|"......"
+seen05000:305||無意識に額を押さえていた。|I unconsciously put my hand to my forehead.
+seen05000:306||実際、頭が痛いわけでも重いわけでもない。|I'm not doing it because my head hurts or feels heavy.
+seen05000:307||ただ、そんなポーズをとりたくなる心境だった。|It's just that my mind is urging me to assume this pose.
+seen05000:309|Yoshino|「ちッ…」|"Tch."
+seen05000:311|Yoshino|「とにかく、テメエはこんな所をうろうろしてんじゃねえ。キナくせえ匂いがしやがる…」|"Anyway, you shouldn't be hanging around here. You're giving off shady vibes..."
+seen05000:313|Yoshino|「何より、教室にもうテメエの机はねえ」|"More importantly, you don't have a desk in the classroom anymore."
+seen05000:315|Kotarou|「………」|"......"
+seen05000:316||机がない。|I don't have a desk?
+seen05000:317||学校の教室に、あるべきはずの自分のものが。|The space that belonged to me in the classroom is long gone.
+seen05000:318||なんというか、薄ら寒い心持ちだ…。|This feels sort of... I dunno, cold-hearted?
+seen05000:319||…いじめのネタでこんなのがあったりするけど、それはきっと、想像以上に堪えるものだろう。|...This kind of thing happens in stories about bullying, but I'm sure it's way more stressful there than I could ever imagine.
+seen05000:321|Kotarou|「そういや、俺と関わってた連中全員って…」|"By the way, you mentioned the whole group involved with me..."
+seen05000:323|Yoshino|「調べてみりゃ、全員だ…神戸と鳳は行方知れず、委員長と一年のガキは転校、怪しい三年はそもそも姿を見せやがらねえ」|"Yeah, after checking, it was all of them. Kanbe and Ohtori have gone missing. The class representative and the first year kid transferred, and the shady third year never turned up in the first place."
+seen05000:324||全員…？|All of them...?
+seen05000:325||そういえば、部室にはいつも会長の秘書みたいな人が居た。|That reminds me, there was always a person who was like Prez's secretary.
+seen05000:326||…何か聞けるかもしれない。|...I might be able to get some answers from them.
+seen05000:328|Yoshino|「おい、どうした」|"Hey, where are you off to?"
+seen05000:330|Kotarou|「部室…」|"The club room..."
+seen05000:332|Yoshino|「ちッ…仕方ねえ」|"Tch... Whatever."
+seen05000:333||吉野も後ろについてきた。|Yoshino follows behind me.
+seen05000:334||部室は閑散としていた。|The club room has been deserted.
+seen05000:335||あれだけあった物は全てどこかへ行っていて。|Everything that was in here is missing, too.
+seen05000:337|Kotarou|「…なあ、吉野」|"...Hey, Yoshino."
+seen05000:339|Yoshino|「んだ…」|"'Sup?"
+seen05000:341|Kotarou|「俺、夢でも見てたんかな」|"Have I been dreaming?"
+seen05000:342||そう思えてくる。|It's all I can imagine at this point.
+seen05000:343||ただの空き教室となった部室の角に、一つの机がおいてあった。|I see a single desk off in the corner of the now-empty club room.
+seen05000:344||歩み寄り、その表面をなぞる。|I walk over to it and run my fingers over the surface.
+seen05000:345||角のほうに落書きを見つけた。|I find a doodle on the corner.
+seen05000:346||見覚えのある、適当な絵。|A random drawing that looks familiar.
+seen05000:347||俺の机だった。|This is my desk.
+seen05000:348||吉野はひとまず授業に戻り、俺一人が自宅へ帰ってくることになった。|Yoshino ends up returning to class, and I end up walking back home by myself.
+seen05000:349||ぎるたちはもうすでに引き払ってしまったようだ。|It looks like Pani and Gil have already moved out.
+seen05000:351|Kotarou|「一ヶ月…」|"One month..."
+seen05000:352||…何があった？|...What happened?
+seen05000:353||ＰＣをつける。|I turn on my laptop.
+seen05000:354||確かに、あれからそれだけの時間が過ぎていた。|It's true. That's how much time has passed since then.
+seen05000:355||放置され続けたオカ研ＢＢＳは、スパムだらけで見る影もない。|The Occult Research Society's forum has been neglected, filled with spam messages. It's now a shadow of its former self.
+seen05000:357|Kotarou|（どうなっちまったんだよ…）|(What happened here?)
+seen05000:359|Kotarou|（静流も、連絡つかないし…）|(I can't get in touch with Sizuru, either...)
+seen05000:361||………。 / 静流。|Sizuru.
+seen05000:363|Kotarou|「記憶だ…！！」|"Memories...!!"
+seen05000:364||思い出した。|My brain recalls it.
+seen05000:365||静流は確かに、人の記憶をいじる力を持っていた。|Sizuru has the power to tinker with people's memories.
+seen05000:366||俺は記憶を消されてるんだ。|I've had my memories erased.
+seen05000:368|Kotarou|「なんだよ…」|"What the hell?"
+seen05000:370|Kotarou|「この一ヶ月、何があったんだよ…！！」|"What happened in the past month...?!"
+seen05000:371||ふと、壁を見る。|I turn my eyes toward the wall.
+seen05000:372||ぎるの落書き。|I see a scrawling from Gil.
+seen05000:374|Kotarou|「………」|"......"
+seen05000:375||あいつら、ひょっとして一ヶ月前にも同じようなやり取りして…。|Could it be that we had a similar exchange a month ago, as well...?
+seen05000:376||それで、ずっとここにいたってことは、俺があいつらを信用してたってことだよな…。|So, the reason that they've been here this entire time was because I trusted them...
+seen05000:378|Kotarou|「それを…」|"That wasn't..."
+seen05000:379||俺はなんも考えず、ただ疑って追い出してしまった。|I suspected them and drove them out without any consideration.
+seen05000:380||…あいつらがいれば、まだ状況の把握が出来ただろう。|...If they were still around, I could've gotten a grasp on the situation.
+seen05000:381||そんな後悔よりも、なによりも。|That regret aside...
+seen05000:383|Kotarou|「悪いことしちまった…」|"I really did something bad..."
+seen05000:384||会えたら、事情話して謝りたかった。|I'd like to explain the situation and apologize if I see them again.
+seen05000:385||…とにかく、今は出来ることを探そう。|...In any case, I'll look for anything I can do for the time being.
+seen05000:386||まずは携帯屋に壊れた携帯を持ち込んでみることにした。|I decide to take my broken cell phone to the cell phone shop.
+seen05000:387||返答は『無理』。|Their response? "Can't do anything."
+seen05000:388||メモリまで破損しているらしい。|Apparently, even the phone's memory was destroyed.
+seen05000:390|Employee|「ところで、手のほうは大丈夫ですか？」|"By the way, is your hand all right, if you don't mind me asking?"
+seen05000:392|Kotarou|「はい？」|"Excuse me?"
+seen05000:394|Employee|「ここ、血みたいのがついてますよ」|"There's something resembling blood on it."
+seen05000:395||携帯の縁を指差す。|They point to the edge of the phone.
+seen05000:397|Kotarou|「あ、ホントだ…」|"Oh, you're right..."
+seen05000:398||手に傷は見当たらないけど、どっかで切ってたんだろうか。|I can't spot any scarring, but maybe I cut myself somewhere?
+seen05000:400|Kotarou|「くそ…」|"Dammit..."
+seen05000:401||ここからの情報を得ることは出来なさそうだ。|It doesn't seem like I'll be able to gain any info from here.
+seen05000:402||家戻って、他の手がかりを探そう…。|Time to head back home and look for some other clues...
+seen05000:403||もう一度ＰＣを見直してみる。|I try taking another look at my laptop.
+seen05000:404||…ちょうど１ヶ月前から、メールのやり取りはなし。|...I haven't had any conversations for the past month.
+seen05000:405||ネットの履歴は、ホームセンターやら備長炭やら、よくわからん検索の跡のみ。|My internet history just has a bunch of strange search results... Hardware stores, white charcoal, and other stuff like that.
+seen05000:406||『さんま』で検索しているあたり、静流の痕跡を伺えるが…。|I can see traces of Sizuru once the searches for "saury" come up, but...
+seen05000:407||それでどうこう出来るはずもなかった。|There's no way that helps me at all.
+seen05000:409|Kotarou|「なんか…なんでもいい、なんかねえか…」|"Come on, anything will do. Is there nothing?"
+seen05000:410||部屋を漁る。|I dig around my room.
+seen05000:411||代わり映えしない、記憶のままの俺の部屋。|It's just as I remember it, same as it's always been.
+seen05000:413|Kotarou|「…ん」|"...Hmm?"
+seen05000:414||机の片隅に、見慣れないものがひとつ。|On the corner of my desk, I spot something unfamiliar.
+seen05000:415||髪を束ねるゴムだ。|It's an elastic hair tie.
+seen05000:417|Kotarou|「誰のだ…」|"Who could this belong to?"
+seen05000:418||さっきのＰＣの検索ワードを思い出す。|I remember the search terms on my laptop from a second ago.
+seen05000:419||静流だ。|It's Sizuru's.
+seen05000:420||静流がここに来ていた？|Sizuru was here?
+seen05000:421||想像する。|I can guess.
+seen05000:422||髪ゴムをはずして、残していくような状況。|I can imagine a situation in which she would take off her hair tie and leave it.
+seen05000:423||…それは少なくとも、宿泊を意味する。|...That means she stayed over, if nothing else.
+seen05000:424||もっと言えば、長い滞在の可能性も…。|There's a chance that it was a long stay, too.
+seen05000:426|Kotarou|「………」|"......"
+seen05000:427||ふと、思いつく。|A thought dawns on me.
+seen05000:428||客間の布団を調べた。|I investigate the futons in the guest room.
+seen05000:429||タンスの匂いじゃない、何か香料的な匂いがする。|Doesn't smell like the chest of drawers. It has a somewhat fragrant aroma.
+seen05000:430||少なくともこれは、ずっとここに放置されてたものじゃない。|I can tell, at the very least, that this hasn't been sitting here unused this entire time.
+seen05000:431||…静流が使ったんだ。|...Sizuru used it.
+seen05000:433|Kotarou|「………」|"......"
+seen05000:434||余計わからなくなった。|This is making even less sense now.
+seen05000:435||学校へは行かず、俺はここで静流と…？|I stayed here with Sizuru, never going to school...?
+seen05000:437|Kotarou|「うわぁぁ…」|"Oh God..."
+seen05000:438||なんだ？　何があったんだ？|What the hell? What happened?
+seen05000:439||俺、ひょっとしてとんでもないことやってたんじゃないか？|Could it be that I did something outrageous in that time?
+seen05000:441|Kotarou|（ダメだ…自分を信じよう）|(No... Gotta trust myself.)
+seen05000:442||そうしなきゃいけない何かがあったはずだ。|There has to be something that forced her to stay.
+seen05000:443||もっと何かないか…。|Is there nothing else?
+seen05000:445|Kotarou|「………」|"......"
+seen05000:446||部屋中を探し回ってみたが、これ以上は何も出てこなかった。|I search around the room, but nothing else is standing out.
+seen05000:448|Kotarou|（こんなことなら、ネットででも秘密日記書いときゃ良かった…）|(If I knew this would happen, I should've kept a secret blog online or something...)
+seen05000:449||自分のやっていたことが思い出せないなんて、こんなにもどかしいことはない。|I've never felt so frustrated from not being able to remember what I've done in my life.
+seen05000:451|Kotarou|（そうだ、手持ちのもんは…）|(Oh, right. What about what I have on hand?)
+seen05000:452||財布を取り出す。|I take out my wallet.
+seen05000:453||これは肌身離すことなく持ち歩いてるはずだ。|I should've been walking around with it on me the entire time.
+seen05000:455|Kotarou|（………）|(......)
+seen05000:456||開いた瞬間、凄まじい違和感があった。|The moment I open it, I feel an immense discomfort.
+seen05000:457||茶色い札が、数枚。|Light brown bills. Several of them.
+seen05000:458||たまに１枚くらいは財布の中に顔を出すことがあるが、一万円以上なんてほとんど入れた事はない。|I sometimes have at least one bill in here, but I never have more than 10000 yen in here at any given time.
+seen05000:459||…盛大に数万円入っている。高校生の持つ金額じゃないし、俺がこんなに金を持っているはずがない。|...There's tens of thousands of yen stuffed in here. This isn't a normal amount for a high school student to have. I shouldn't have this much money on me.
+seen05000:461|Kotarou|（なんだよ…本当に何やってたんだ、俺…）|(What the hell? Seriously, what did I do?)
+seen05000:462||謎が深まってしまった。|The mystery thickens.
+seen05000:463||他になんか怪しいもんは…。|Is there anything else suspicious here?
+seen05000:465|Kotarou|「ん」|"Hm?"
+seen05000:466||名刺が一枚入っていた。|There's a single business card inside.
+seen05000:467||これは覚えてる。江坂さんのものだ。|I remember this. It belongs to Mr. Esaka.
+seen05000:469|Kotarou|「ここに入れっぱなしだったっけ…」|"Huh. Did I leave this in here the whole time?"
+seen05000:470||取り出して見てみる。|I take it out and examine it.
+seen05000:471||…裏に走り書きがあった。|...There's something scribbled on the back.
+seen05000:472||『ガーディアン』『０４０－××××－○○○○』。|"Guardian" "040-xxxx-○○○○"
+seen05000:474|Kotarou|「…なんだ、これ…」|"...What's this?"
+seen05000:475||俺の字だ。|This is my handwriting.
+seen05000:477|Kotarou|（ガーディアン…？）|(Guardian...?)
+seen05000:478||耳慣れない言葉に、後の数字は電話番号だろうか。|An unfamiliar phrase, followed by a set of digits that I assume is a phone number.
+seen05000:479||でも、０４０ナンバーなんて聞いたことがない。|But I've never heard of a number starting with 040 before.
+seen05000:480||…掛けてみるか。|...Guess I'll give it a call.
+seen05000:481||めったに使うことのない電話ボックスから、さっきの番号をコールしてみる。|Although I rarely ever use phone booths, I use one to dial the mystery number.
+seen05000:483|Kotarou|「………」|"......"
+seen05000:484||間が空く。|There's silence.
+seen05000:486|Voice|『おかけになった番号への通話は、現在お取り扱いしておりません。番号をお確かめになって…』|"The number you have reached is not in service. Please check the number, and..."
+seen05000:487||繋がらない。|Nothing.
+seen05000:488||なんだ、この番号…？|What's up with this number...?
+seen05000:489||とりあえず、０４０ナンバーをネットで検索してみることにした。|I decide to search for 040 numbers on the web for the time being.
+seen05000:491|Kotarou|「０４０…あった」|"040... There it is."
+seen05000:492||…有体に言って、今は使われていない番号のようだ。|...In short, it's apparently a number that's not used nowadays.
+seen05000:493||何でそんなもんが…。|So why was something like this in my...?
+seen05000:495|Kotarou|「………」|"......"
+seen05000:496||とりあえず、これが書かれていたのは、江坂さんの名刺だ。|Well, in any case, I know that this is written on Mr. Esaka's business card.
+seen05000:497||ただのメモ代わりに使っただけかもしれないが、そこに何らかの意味があるのかもしれない。|I might've just written on it because it was the first thing I had on hand, but there might actually be some meaning behind it.
+seen05000:499|Kotarou|（…行ってみるか）|(...I should take a trip there.)
+seen05000:500||藁にもすがる思いで、あのアンティークショップに向かうことにした。|Hoping against hope, I decide to head over to the antique shop.
+seen05000:501||相変わらず、俺みたいなのには敷居の高い店構え。|As always, the storefront's high-class appearance makes it hard for someone like me to approach it.
+seen05000:502||今日は殊更に緊張する。|I'm especially nervous about it today.
+seen05000:504|Kotarou|「あれ…」|"Huh...?"
+seen05000:505||店のドアには『ＣＬＯＳＥＤ』の看板が掛けられていた。|I see a sign hanging on the door that reads "CLOSED".
+seen05000:506||…いないのか？|...He's not here?
+seen05000:507||ガラス越しに店の中を見れば、電気が点いていた。|I peer into the shop through the glass pane; the lights are still on.
+seen05000:508||ドアノブに手を掛ける。鍵はかかっていない。|I try the doorknob. It's not locked.
+seen05000:510|Kotarou|「とにかく、入んなきゃしょうがねえ…」|"Well, no point in not going in..."
+seen05000:511||店内は誰も居ない。|No one's inside the shop.
+seen05000:513|Kotarou|「すみません」|"Hello, anyone home?"
+seen05000:515||………。 / 返事がない。|No response.
+seen05000:517|Kotarou|「すみませーん！！！」|"Anyone hooome?!"
+seen05000:518||大声を張り上げた。|I shout my greeting instead.
+seen05000:520|Voice|「天王寺君か」|"That you, Tennouji?"
+seen05000:521||奥の部屋から、重く通る声が届いた。|A hearty voice replies from the back room.
+seen05000:523|Kotarou|「はい」|"Yes, it's me."
+seen05000:525|Voice|「少し待ってくれたまえ」|"Wait out there a moment."
+seen05000:527|Kotarou|「わかりました」|"Will do."
+seen05000:529|Esaka|「今日は一体どうした？」|"What in the world are you here today for?"
+seen05000:531|Kotarou|「…聞きたいことがあるんです」|"...I have something to ask you."
+seen05000:533|Esaka|「ほう」|"Oh-ho."
+seen05000:535|Esaka|「申し訳ないが、私はこれから商談があってね。出来れば手短にお願いしたい」|"Sorry, but I've got a business meeting right now. Would you mind making it brief, if you could?"
+seen05000:536||なんだか、邪険に扱われているようだ。|He seems to be giving me the cold shoulder.
+seen05000:537||これまでの江坂さんなら、もう少しかまってくれそうなものだが…。|I feel like Mr. Esaka is normally a little more hospitable...
+seen05000:538||ひとまず、名刺を取り出す。|But I put that aside and pull out the business card.
+seen05000:540|Kotarou|「こういうものがありまして」|"I happen to have this."
+seen05000:542|Esaka|「確かに、これは私の名刺だが…それがどうしたのかね」|"Yes, this is my business card. What of it?"
+seen05000:543||裏返す。|I flip it over.
+seen05000:545|Esaka|「ふむ」|"Hmm."
+seen05000:547|Esaka|「ガーディアン、それに…これは電話番号か」|"'Guardian'... And a phone number?"
+seen05000:549|Kotarou|「知ってるはずでしょう」|"I assume you must know something."
+seen05000:550||カマを掛けてみた。|I try to lead him on.
+seen05000:552|Esaka|「…フフフ」|"...Heh heh heh."
+seen05000:554|Esaka|「何か、探偵小説のような展開だが…」|"This feels like something out of a detective novel..."
+seen05000:556|Esaka|「君は私に『これを知っているはずだ』と言った」|"You said 'I assume you must know something' to me."
+seen05000:558|Esaka|「今私が『知らない』と応えたらどうするつもりかね」|"What do you plan on doing if I were to reply 'I know nothing'?"
+seen05000:560|Kotarou|「………」|"......"
+seen05000:561||変な乗り方をされた。|He's getting oddly cocky with me.
+seen05000:562||この人の性格なら、本当に知らなくても、こういう言い回しをしかねない。|Given his personality, I feel like he would speak like this even if he DID know something.
+seen05000:564|Esaka|「…いいだろう。どちらでもいいことか」|"...Fine. I suppose it doesn't matter either way."
+seen05000:565||ふ、と息を吐く。|He lets out a small sigh.
+seen05000:567|Esaka|「先に私から聞こう。君は覚えているのかね」|"I'll ask you first: do you remember?"
+seen05000:569|Kotarou|「………」|"......"
+seen05000:570||ビンゴだった。|Bingo, I was right.
+seen05000:571||江坂さんは、俺の一ヶ月を知っている。|Mr. Esaka does know about what I've been doing the past month.
+seen05000:572||それを明かしてくれたということは、協力者であると判断する。|It seems like he's willing to help me, since he's divulging this info to me.
+seen05000:574|Kotarou|「…ほんの少しだけ」|"...Only a little."
+seen05000:575||嘘だ。|I'm lying.
+seen05000:576||でも、こう応えた方が、話は通りやすいと思う。|But I think answering this way will make the conversation go smoother.
+seen05000:578|Esaka|「ほんの少し、か。なるほど。静流君の能力を少々買いかぶりすぎていたかもしれんな」|"Only a little, huh? I see. I may have given Sizuru's ability a little bit more credit than I should've."
+seen05000:580|Kotarou|「記憶を消すことですか」|"Erasing memories?"
+seen05000:582|Esaka|「その通りだ」|"That's right."
+seen05000:584|Esaka|「もっとも、それは君の身体能力を賞賛すべきなのかもしれんがな」|"Then again, maybe I should be praising your physical abilities."
+seen05000:586|Kotarou|「………」|"......"
+seen05000:587||俺のことまで…？|Praising ME...?
+seen05000:589|Esaka|「さて、すまないが商談というのは事実でな。少し出なければならん」|"All right, sorry, but I was serious about having a business meeting. I'll need to step out for a bit."
+seen05000:591|Kotarou|「…そうですか」|"...I see."
+seen05000:593|Esaka|「すまないが、君はここで少し待っていてもらってかまわんだろうか」|"Hate to ask, but would you mind waiting here for a bit?"
+seen05000:595|Kotarou|「時間つぶしなら、どっかそのへんブラブラしておきますよ」|"If I need to kill some time, I can always just float around the area."
+seen05000:597|Esaka|「平日の昼に高校生が、かね」|"Yeah, but a high school student out and about on a weekday?"
+seen05000:599|Kotarou|「…そうでした」|"...Oh, right."
+seen05000:601|Esaka|「出ている間はその辺りのものでも眺めていてくれたまえ。雑誌等も多少だがカウンターの裏に置いてある」|"Go ahead and take a look at the stuff around here while I'm out. I've got a few magazines and whatnot stashed behind the counter."
+seen05000:603|Kotarou|「はい」|"Right."
+seen05000:605|Esaka|「では」|"See you later."
+seen05000:607|Kotarou|「あ、すんません」|"Oh, one question."
+seen05000:609|Esaka|「何かね」|"What is it?"
+seen05000:611|Kotarou|「すぐ終わる商談って、なんです？　なんか、そういうのってどれくらいかかるか知らないんですけど…」|"Just what kind of business meeting ends right away? I mean, I don't really know how long things like that are supposed to take, but..."
+seen05000:613|Esaka|「商品の仕入れだ」|"I'm adding merchandise to my stock."
+seen05000:615|Kotarou|「はあ。ここにあるみたいなアンティークですね」|"Ah, right. More antiques like the ones here, I assume."
+seen05000:616||巨額の金が動いてそうな予感。|Sounds like some big money is going to be changing hands.
+seen05000:618|Esaka|「うむ、アンティークもアンティーク…以前より目をつけていたものだ」|"Yes, it's an antique all right. Something I've had my eye on for a while now."
+seen05000:620|Kotarou|「へえ…」|"Oh wow..."
+seen05000:622|Esaka|「ここの商品も半ば趣味のようなものだがな。今回の品物は簡単に売る気にはならん。しばらくは置いておくことになるだろう」|"What I have in stock here is partially out of preference as well, but the item I'm getting this time around isn't something I'll be selling very easily. I'll probably keep it around for a while."
+seen05000:623||なんだろう。この人がそこまで入れ込むものって。|What could it be to make him fixate over it that much?
+seen05000:625|Esaka|「君も気に入るかもしれん。もし君が欲するものなら、将来的に格安で譲ってもいい」|"I think you might like it, too. If it's something you want, then I can sell it to you in the future for a reasonable price."
+seen05000:627|Kotarou|「え、マジですか」|"Huh? Really?"
+seen05000:629|Esaka|「うむ。物というものは収めるべき人間が収めてこそ価値がある。最終的に解る人間の手元に収まるのが最良だと私は考えている」|"Yes, items only have worth if they're in the hands of those who deserve them. I'm in favor of every item going to someone who truly appreciates it."
+seen05000:631|Esaka|「ここの商品達もそうだ。確かな価値を持つものを売るのは、私の眼鏡に適った人間だけだ」|"All my merchandise here is the same. I only sell things of solid value to those who meet my standards."
+seen05000:633|Esaka|「前職の経験上、人を見る目には自信があるのでね」|"Given my past job experience, I have a knack for judging a person's character."
+seen05000:635|Kotarou|「そうですか」|"Is that so?"
+seen05000:636||俺も眼鏡に適ったってことだろうか。|I guess that means I meet his standards?
+seen05000:638|Kotarou|「で、その商品ってのはなんです？」|"So, what exactly is it?"
+seen05000:640|Esaka|「けろぴん人形だ」|"A Keropi doll."
+seen05000:642|Kotarou|「………」|"......"
+seen05000:644|Esaka|「薬局の軒先に置いてあるのを見たことがあるだろう。あれの初期型が倉庫に眠っていたらしい。保存状態も良好、間違いなくこの国中で見ても…」|"You've seen them in front of drugstores, right? The little standing frog dolls. Apparently, there's a first-gen model in great condition stored in a warehouse. Why, you could scour the country and not find better..."
+seen05000:645||熱く語りだす江坂さんを眺めながら、この人は物を見る目はねえな、と思う俺だった。|I watch as Mr. Esaka passionately rants about his frog doll, thinking that he doesn't have much of a knack for judging merchandise.
+seen05000:646||で、三十分後。|Then, thirty minutes later.
+seen05000:648|Esaka|「むふう…素晴らしい」|"Heh... Stupendous."
+seen05000:649||ダンディにアンティーク（カエル）を眺める江坂さん。|Mr. Esaka admires his antique (frog) in a dandy manner.
+seen05000:651|Kotarou|「…で、話なんですが、いいでしょうか」|"...Right, mind if we have that talk now?"
+seen05000:653|Esaka|「うむ、といっても、どこから話したものか解らん。まずは君が知りたいことを挙げてくれたまえ」|"Yes, though I don't know where I should start. Tell me something you want to know, and I'll answer it."
+seen05000:655|Kotarou|「静流は今どこにいるんですか」|"Where is Sizuru right now?"
+seen05000:657|Esaka|「まずそこか。やはりというべきか…今、静流君はガーディアンの施設にいるようだな」|"That's your lead-off question, huh? I guess I should say I'm not surprised. I believe Sizuru is in the Guardian facility."
+seen05000:659|Kotarou|「ガーディアンの？」|"Guardian?"
+seen05000:660||名刺に書かれていた単語だ。|That's the word written on the back of the card.
+seen05000:661||施設。そこから推察するに、それは組織の名と見ていい。|A facility? Judging from that, it's safe to assume it's the name of some kind of organization.
+seen05000:663|Kotarou|「会いたいです。今すぐ」|"I'd like to see her. Right away."
+seen05000:665|Esaka|「…会って何を話すというのかね」|"...See her and talk about what, pray tell?"
+seen05000:667|Kotarou|「色々。俺の一ヶ月間のこととか、全部」|"A lot of things, up to and including how I spent the past month."
+seen05000:669|Esaka|「………」|"......"
+seen05000:671|Kotarou|「静流、俺の家に居たんですよね？　何でこんなことになってるのか、出来れば静流の口から聞きたい」|"Sizuru was at my house, wasn't she? I want to hear how things turned out this way straight from Sizuru's mouth, if I can."
+seen05000:673|Esaka|「後悔するかもしれんぞ」|"You might come to regret it."
+seen05000:675|Kotarou|「………」|"......"
+seen05000:676||なぜ記憶を消したのか。|Why did she erase my memories?
+seen05000:677||それは都合の悪いことがあったから。|Because something was inconvenient enough to warrant it.
+seen05000:679|Esaka|「それでもいいのかね？」|"Are you absolutely sure?"
+seen05000:681|Kotarou|「かまいません」|"Absolutely."
+seen05000:682||自分でも驚くほどきっぱりとした答えだった。|My response is so clean that it even surprises myself.
+seen05000:684|Esaka|「…そうか」|"...I see, then."
+seen05000:686|Esaka|「前にも話したかな。君は覚えていないかもしれないが…」|"I think I talked about it before. You might not remember, though."
+seen05000:688|Esaka|「静流君はうちで過ごしていた時期があってね」|"Sizuru used to stay at my place for a time."
+seen05000:689||聞いた覚えはなかった。|This is news to me.
+seen05000:691|Esaka|「覚えていないか」|"Don't remember, huh?"
+seen05000:693|Kotarou|「はい…」|"No..."
+seen05000:695|Esaka|「…幼少の頃だ。当時の私は子供に慣れていなくてね…懸命に慣れ親しもうと思った」|"...Back when she was a child. I wasn't used to kids back then, you see, so I tried my hardest."
+seen05000:697|Kotarou|「へえ…」|"Oh wow..."
+seen05000:698||なんとなく、小さい静流相手にあたふたする江坂さんを想像する。微笑ましい。|I can somewhat picture Mr. Esaka getting all flustered having to deal with a small Sizuru. Brings a smile to my face.
+seen05000:700|Esaka|「子供への接し方の研究にも余念がなかった。必死で面と向かったが、まずは呼び名から…と思い」|"I dedicated my all to researching how to interact with kids. I tried my hardest to tackle it head-on, but I figured I'd start by giving her a nickname."
+seen05000:702|Esaka|「私は彼女をしーちゃんと呼んだのだ。精一杯甘くな」|"I called her Shii Shii. I tried my very best with that."
+seen05000:704|Kotarou|「………」|"......"
+seen05000:705||表情も変わらず、声だけアレな姿が容易に想像できた。|I can easily imagine him saying that silly name with the same expression on his face.
+seen05000:706||強面の江坂さんが必死な表情でしーちゃん言いながら寄ってきたら、俺でも逃げる。|If Mr. Esaka, with his strong-looking face, came over to me saying 'Shii Shii', then I'd head for the hills myself.
+seen05000:708|Esaka|「彼女も人見知りでな。私は優しく振舞ったつもりだったが、物陰に隠れてしまった」|"She was pretty shy, honestly. I tried to treat her nicely, but she'd always cower behind the furniture."
+seen05000:709||怖かったんでしょう。|She was probably afraid.
+seen05000:710||この人は表層から他人の心を理解する力が足りない気がした。|I feel like he kind of lacks the ability to understand others' feelings on a surface level.
+seen05000:712|Esaka|「だが、次第に彼女とも打ち解けていってね」|"Still, I gradually got her to warm up to me."
+seen05000:714|Esaka|「孫を持つ爺の気分を理解したよ」|"I understood what old men with grandchildren felt like."
+seen05000:716|Kotarou|「………」|"......"
+seen05000:717||つまり、それだけ静流を可愛がっていた、ということだ。|So, basically, he devoted a lot of care and attention to Sizuru.
+seen05000:719|Esaka|「君は記憶を失ってなお、ここへ来て、静流君のことを最初に尋ねた」|"Even though you lost your memories, you've come here, and the first thing you ask about is Sizuru."
+seen05000:721|Esaka|「もう一度訊こう。いいのかね」|"So, I'll ask you again. Are you sure?"
+seen05000:723|Kotarou|「はい」|"Yes."
+seen05000:725|Esaka|「心底、君は好感を覚える男だ。そういう返事をする」|"Honestly, you're a likable guy. Your response reflects that."
+seen05000:727|Esaka|「いいだろう。君の力になろう」|"Fine. I'll help you out."
+seen05000:729|Kotarou|「あ、ありがとうございます」|"Th-Thank you very much."
+seen05000:730||深く頭を下げた。|I bow deeply.
+seen05000:732|Kotarou|「あの、ガーディアンって」|"So, um, what does Guardian mean?"
+seen05000:734|Esaka|「…ガーディアンとは、ある組織の通称だ」|"...Guardian is the name of a certain organization."
+seen05000:736|Kotarou|「組織…」|"Organization..."
+seen05000:737||思い出す。|I remember.
+seen05000:738||あの時、化け物と退治する人たちのこと。|I remember the monsters and the people slaying them from before.
+seen05000:740|Kotarou|「魔物と戦う組織ですか」|"Are they an organization that battles familiars?"
+seen05000:742|Esaka|「大筋は間違っていないが、魔物と、ではないな。正確には魔物を操る組織、ガイアとだ」|"You're not far off, but not against the familiars themselves. Against the organization controlling familiars; Gaia, to be precise."
+seen05000:744|Kotarou|「ガイア…」|"Gaia..."
+seen05000:746|Esaka|「古い戦いだ。おそらく人類が歴史をなしてより、二つの勢力は存在し、対立している。静流君も私も、その一員というわけだ」|"It's an age-old battle. Ever since the dawn of human history, two powers have existed and opposed one another. Both Sizuru and I are members."
+seen05000:748|Kotarou|「ルチアもですか」|"Lucia, as well?"
+seen05000:750|Esaka|「ルチア君もだ」|"Yes, Lucia too."
+seen05000:751||なんとなく思い出してきた。|I'm starting to remember.

@@ -1,0 +1,300 @@
+seen01106:3205||弱者を殺して。|Kill the weak.
+seen01106:3206||残された資源と環境を見つめながらの余生。|Live your entire life obsessed with running out of resources.
+seen01106:3207||あと何年生存できるかの試算。|Calculating how many years you still have left.
+seen01106:3208||きっと地獄のような未来なのだろう。|A future like that sounds like hell itself.
+seen01106:3210|Kotarou|「こわ…」|"Ugh! Terrifying!"
+seen01106:3211||日本も食料自給率は低い。|Japan imports most of its food.
+seen01106:3212||風祭は市外に農地が広がっているが、都心部ではそうはいかないだろう。|We have farms outside of Kazamatsuri, but most of our land is taken over by giant cities.
+seen01106:3213||朱音の言うとおりだ。|It's just like Akane said.
+seen01106:3214||そんな地獄が来るなんて、俺たちはひとかけらも思っていない。|None of us expects that kind of hell to suddenly befall us.
+seen01106:3215||温室栽培されている身には、まるで現実味がないためだ。|It sounds too unreal to someone raised in greenhouse conditions.
+seen01106:3216||そしてふと、俺自身についても連想させられる。|I turn my thoughts to myself.
+seen01106:3217||道ばたに転がっていた石を握る。|I pick up a pebble off the ground.
+seen01106:3218||大きい。子供の拳ほどのサイズだ。|It's a big one; almost as big as a child's fist.
+seen01106:3219||タイヤが弾き飛ばせば危険なことになりかねない。|It'd be dangerous if a car ran over it and popped a tire.
+seen01106:3220||指先に力を込めた。|I focus my strength into my fingers.
+seen01106:3221||石はあっけなく砕け散った。|The pebble crunches into dust.
+seen01106:3222||かなり硬い石だった。|It was a pretty hard rock, too.
+seen01106:3223||てのひらに切り傷のひとつもない。|Regardless, my hand is unscathed.
+seen01106:3225|Kotarou|「………」|"......"
+seen01106:3226||ポイント・オブ・ノーリターン。帰還不能地点。|The point of no return ― the line after which you can no longer turn back.
+seen01106:3227||もしかすると、とうに踏み越えていたのかも知れない。|Perhaps I already crossed it long ago.
+seen01106:3229|Kotarou|「やべぇ…調子のりすぎたかも…」|"Shit... I might've let it go to my head."
+seen01106:3231|Kotarou|「…くっ」|"...Kh."
+seen01106:3232||頑張ったが、石には何の変化もなかった。|I try my best, but the rock remains the same.
+seen01106:3234|Kotarou|（リンゴくらいなら割れるんだが…やっぱ無理か）|(I can crush an apple, but this might be a bit too much.)
+seen01106:3235||人間の力では石を砕くなんて無理らしい。|It's impossible to crush a rock with human strength alone.
+seen01106:3237|Kotarou|「ははは…」|"Hahaha..."
+seen01106:3238||妙におかしな気分になり、声をあげて笑った。|I don't know why, but I find it extremely funny.
+seen01106:3239||月のキレイな晩だった。|Ah, the moon is beautiful tonight.
+seen01106_m00:0||地図に従って歩くと、すぐに川に出る。|It doesn't take us long to reach the river.
+seen01106_m00:1||ここまではピクニックコースの範疇だ。|It really feels like we're on a picnic.
+seen01106_m00:3|Kotori|「きれいな川」|"It's beautiful."
+seen01106_m00:4||さらさらと輝く水は、まさに清流という感じだった。|The peacefully flowing water sparkles in the sunlight.
+seen01106_m00:5||小鳥が片手にひとすくいした水を口に近づけようとすると、|Kotori scoops some up with her right hand and brings it to her mouth.
+seen01106_m00:7|Akane|「おやめなさい」|"Stop."
+seen01106_m00:9|Lucia|「よすんだ」|"Don't do it!"
+seen01106_m00:10||何人かの人間が、いっせいに小鳥を止めた。|Others jump to stop her.
+seen01106_m00:12|Kotori|「ど、どうしたの？」|"Wh-What's wrong?"
+seen01106_m00:14|Akane|「川の水はじかに飲まない方がいいわ」|"I would strongly advise against drinking river water."
+seen01106_m00:16|Lucia|「おなかを壊すぞ」|"You'll get sick."
+seen01106_m00:18|Kotori|「…これでもおなかは丈夫なんだよ？」|"I might not look it, but I've got a strong stomach."
+seen01106_m00:20|Akane|「水は自前のものを飲みなさい」|"If you're thirsty, drink the water you brought instead."
+seen01106_m00:22|Kotori|「はーい…」|"Okay..."
+seen01106_m00:24|Kotarou|「そうか、自然の中の水じゃあまり清潔ではないか」|"I see... You can't trust water to be clean in nature..."
+seen01106_m00:26|Akane|「この川は上流でいくつかの人里を経由してきているから、口にしないに越したことはないでしょうね」|"This river passes through a couple of inhabited areas upstream, so I don't think it would be wise to risk it."
+seen01106_m00:28|Chihaya|「生活排水がまざってるかもしれないですしねえ」|"There might be waste in it."
+seen01106_m00:30|Kotori|「あ、そうか。ばっちいかも」|"Ah, I see. That was dumb."
+seen01106_m00:32|Lucia|「だめだぞ、そこらにあるものを口に入れたら」|"You can't just put anything you find in your mouth."
+seen01106_m00:34|Kotori|「うかつに飲んで、川インフルエンザにでもなったらたいへんだね」|"It would've been bad if I'd gotten river influenza from this stuff!"
+seen01106_m00:36|Kotori|「パンデミック！」|"Instant pandemic!"
+seen01106_m00:38|Akane|「…新病を作らないで」|"...Don't make up new diseases, please."
+seen01106_m00:40|Chihaya|「口にする前で良かったじゃないですか」|"Good thing they managed to stop you in time."
+seen01106_m00:42|Kotori|「うん。あの止めっぷりは一流のチームワークを感じさせたよ」|"Yeah. That was some top-tier teamwork."
+seen01106_m00:44|Chihaya|「オカ研オーエス！」|"Occult Research Society! ORS!"
+seen01106_m00:46|Kotori|「オーエス！」|"ORS!"
+seen01106_m00:48|Sizuru|「ごくごくごく」|"Gulp, gulp, gulp, gulp..."
+seen01106_m00:50|Lucia|「まて…それ、うしろ…」|"Wait... Look behind you..."
+seen01106_m00:52|Sizuru|「ごくごくごくごく」|"Gulp, gulp, gulp, gulp, gulp..."
+seen01106_m00:54|Kotarou|「思いっきり飲んでるじゃねぇか静流！」|"Why the hell are you drinking that, Sizuru?!"
+seen01106_m00:56|Sizuru|「………」|"......"
+seen01106_m00:58|Sizuru|「………！」|"...!"
+seen01106_m00:60|Sizuru|「グッテイスッ」|"Delicious."
+seen01106_m00:62|Kotarou|「そんなＣＭ的反応を待っていたわけじゃない！」|"I'm not asking you to pose for a commercial!"
+seen01106_m00:64|Kotori|「へ、平気なのかな？　汚いかもしんないのに？」|"A-Are you okay? It might've been dirty."
+seen01106_m00:66|Sizuru|「………」|"......"
+seen01106_m00:67||なんでしょう？　とけろりとした顔をする。|"What is the matter?"... Sizuru regards us with a puzzled look.
+seen01106_m00:69|Kotarou|「だめでしょ！　ちゃんとこういうのは煮沸するとかろ過するとか！」|"You can't do that!! You've got to boil or filter water like that before drinking it!!"
+seen01106_m00:71|Sizuru|「舌がちょっとピリピリする」|"My tongue hurts a little."
+seen01106_m00:73|Kotarou|「やばいって！　絶対やばいってそれ！」|"Aw crap! It's too late now!!"
+seen01106_m00:75|Kotarou|「おなかピーピー言っても知らんぞ！」|"Don't come complaining to me with a stomachache later!"
+seen01106_m00:77|Sizuru|「………」|"......"
+seen01106_m00:79|Kotarou|「いや…もういい…」|"Haah... Forget it..."
+seen01106_m00:81||■マッピー／既読■　ID:| (Z
+seen01106_m00:85|Kotori|「これは、どういうコースで進んでるの？」|"What path are we taking here?"
+seen01106_m00:87|Kotarou|「簡単だよ。川に沿って下ってるだけ」|"It's simple. We're just following the river downstream."
+seen01106_m00:88||地図を見せる。|I show her the map.
+seen01106_m00:89||マーカーが引いてあるのでわかりやすい。|The route is annotated with markers to make it easier to understand.
+seen01106_m00:91|Kotori|「へー、ちゃんと計画してんだ」|"Oh, so you really did plan this out."
+seen01106_m00:93|Kotarou|「そりゃもう」|"You don't know the half of it."
+seen01106_m00:94||事故でも起こったら、俺ひとりの問題じゃなくなるからな。|If some kind of accident happened, I wouldn't be the only one affected this time.
+seen01106_m00:96|Kotori|「今どのあたり？」|"Where are we right now?"
+seen01106_m00:98|Kotarou|「ここらへんかな」|"Around here."
+seen01106_m00:99||指さした位置は、予定している行程の三分の一も超えていない。|I point my finger around the one-third mark on the route.
+seen01106_m00:101|Chihaya|「これ、最後まで進んだらどうするんです？」|"What will we do once we reach the end?"
+seen01106_m00:102||後ろからちはやが肩越しにのぞきこんでくる。|Chihaya peeks at the map over my shoulder.
+seen01106_m00:104|Kotarou|「肩に体重かけないで。疲労が疲れるから」|"Hey, don't lean against me. It's making me weary."
+seen01106_m00:106|Chihaya|「疲労が疲れてるんですか…」|"What's there to be wary about...?"
+seen01106_m00:108|Kotarou|「予定したコースまで行って収穫がなかったら、引きあげる」|"If we don't find anything by the end, we'll turn back."
+seen01106_m00:110|Kotori|「ふーん、いさぎよい」|"Hmm, sounds like a bold plan."
+seen01106_m00:112|Kotarou|「今日一日でクリアせんでもいーのよ」|"We don't need to clear it all in one day."
+seen01106_m00:114|Chihaya|「ピクニックみたいでいいですね。気持ちいいです」|"It's like a picnic. I like it."
+seen01106_m00:116|Kotarou|「そうだろ？　緑の街ですから」|"Right? That's what we get for living in such a green town."
+seen01106_m00:118|Chihaya|「本当、キレイすぎるくらいですし…」|"Yeah, it's almost too beautiful."
+seen01106_m00:119||風祭市はキレイ。|Kazamatsuri is beautiful.
+seen01106_m00:120||キレイな緑の街。|A beautiful green town.
+seen01106_m00:121||でもふと思う。|Still, a thought crosses my mind.
+seen01106_m00:122||大自然にしてはキレイすぎるかも知れない。|It might just be a bit too beautiful compared to actual nature.
+seen01106_m00:124||■マッピー／既読■　ID:| (Z
+seen01106_m00:128|Kotarou|「腹が…ヘリリングだな」|"I'm hangry."
+seen01106_m00:130|Lucia|「…ふむ」|"...Hm."
+seen01106_m00:132|Lucia|「なら背中は…スリリングだろう」|"Like a bear with a sore stomach."
+seen01106_m00:134|Kotarou|「いや、適当に口にしただけなので、そんな会話の繋げ方はしないでいい…」|"No, uh... I just said that randomly, so I wasn't looking for someone to chime in..."
+seen01106_m00:136|Kotori|「なら頭は…イカリングだね」|"You need to keep a cool stomach."
+seen01106_m00:138|Kotarou|「繋げるなっちゅーに」|"Ahh, stop it already!"
+seen01106_m00:140|Chihaya|「この流れなら私にも乗れる…！」|"This exchange of jokes... I feel like I can finally contribute!"
+seen01106_m00:142|Chihaya|「お尻はスリランカですね！」|"Don't let it get to your butt!"
+seen01106_m00:144|Kotarou|「それだけ仲間外れ」|"You're not my friend anymore."
+seen01106_m00:146|Chihaya|「一生懸命考えたんだからもっと肯定的な反応してください！」|"Hey! I did my best to come up with it, so you could at least show some appreciation!"
+seen01106_m00:148|Kotarou|「リング繋がりにしないと」|"You've gotta stick to the theme."
+seen01106_m00:150|Kotarou|「くるぶしボーリングとか」|"Something like you want my stomach on a platter, or..."
+seen01106_m00:152|Chihaya|「それだと意味わかんないです」|"I don't get it."
+seen01106_m00:154|Kotarou|「いや、最初から全部意味わかんないから」|"I don't think you were supposed to get any of those."
+seen01106_m00:156|Lucia|「チョコリング…」|"Get your stomach together."
+seen01106_m00:158|Kotarou|「もういいから」|"Geez, we've had enough of those already!!"
+seen01106_m00:160|Kotarou|「そうだなーアチキも腹減ったぜーとか、そういう普通の反応でいい」|"Can't you guys react like normal people? Like, 'I'm 'ungry too, broski!' or something."
+seen01106_m00:162|Lucia|「どこが普通なんだ」|"How's that normal?"
+seen01106_m00:164|Lucia|「行動食は持参してきてないのか？」|"Didn't you bring any backpacking rations with you?"
+seen01106_m00:166|Kotarou|「あるにはあるんだが…」|"I did, but..."
+seen01106_m00:168|Lucia|「行動食は必須だぞ」|"You won't get far without backpacking rations."
+seen01106_m00:170|Lucia|「天然の地形を移動するのは体力の消耗が激しい。定期的にものを口にしないとすぐに意識がもうろうとしてくる」|"Moving through uneven terrain requires quite a bit of energy. You'll soon start feeling light-headed if you don't keep yourself full."
+seen01106_m00:172|Lucia|「高い負荷のかかる環境では、地上とはルールが異なると理解しておくべきだな」|"You've got to keep in mind that our everyday common sense doesn't apply in extreme conditions."
+seen01106_m00:174|Kotarou|「ああ…そうだな、わかってる」|"Yeah... I'm aware of that."
+seen01106_m00:176|Kotarou|「ただ俺の行動食ってこれだ」|"This is what I brought, though."
+seen01106_m00:177||チューブチョコとチューブコンデンスミルク。|A tube of chocolate and a tube of condensed milk.
+seen01106_m00:179|Lucia|「へえ」|"I'm impressed."
+seen01106_m00:181|Kotarou|「本当に行動用エネルギーになりそうなものを選んだんで、腹は膨れない」|"The best stuff to keep you in a consistent high-energy state doesn't fill your stomach."
+seen01106_m00:183|Lucia|「ふふ、天王寺はなかなか本格的なチョイスをするな」|"Haha, I see you go all out when you really try, Tennouji."
+seen01106_m00:185|Kotarou|「そうなのかこれ？」|"You think so?"
+seen01106_m00:187|Lucia|「緊急用のエネルギー食になるものだぞ、それらは」|"Both of these can be used as emergency food."
+seen01106_m00:189|Lucia|「いざという時に湯にといたり、脱水時にも口にできる点で、良いな」|"You can melt them in boiling water or consume them even when dehydrated."
+seen01106_m00:191|Lucia|「固形でない分、すぐにエネルギーに変わってくれそうだ」|"They turn into energy right away, since your body doesn't need to liquefy them."
+seen01106_m00:193|Kotarou|「そんな局面まで考えないといかんのか、登山って」|"Ah, so you've got to take that kind of stuff into consideration when you go into the mountains, huh."
+seen01106_m00:195|Chihaya|「ビスケットとかだと、水がないとつらい時ありますよねぇ」|"It's like how it's sometimes hard to eat crackers without water."
+seen01106_m00:197|Kotarou|「面白いな登山」|"This whole survival thing is pretty cool."
+seen01106_m00:199|Lucia|「なんだ、知らないで選んだのか？」|"Huh? So you didn't know that when you picked those?"
+seen01106_m00:201|Kotarou|「直感でこれかなって」|"My intuition told me they were the best choice."
+seen01106_m00:203|Kotarou|「隠れた登山センスとかあんのかも」|"Maybe I possess innate survival instincts."
+seen01106_m00:205|Kotori|「瑚太朗君はやればできる子なんだよねー？」|"Kotarou is a capable boy. He's able to do anything if he puts his heart into it."
+seen01106_m00:207|Kotarou|「うん、そうなの」|"Yep, that's right."
+seen01106_m00:209|Kotarou|「普段はのらくらしてるけど、いざって時は覚醒してすごいの、俺。もう、すごいの」|"I may look like I'm messing around all the time, but I'm amazing when it really counts."
+seen01106_m00:211|Kotori|「えらいえらい」|"Good boy."
+seen01106_m00:213|Kotori|「最中いっこあげるよ」|"You can have one saichuu as a reward."
+seen01106_m00:215|Kotarou|「おお、サンキュー」|"Ohh! Thanks!"
+seen01106_m00:216||もらった菓子をガツガツ食べた。|I promptly wolf the snack down.
+seen01106_m00:218|Akane|「…男を駄目にする女」|"That's the kind of woman that ruins men if I ever saw one."
+seen01106_m00:219||朱音が小鳥を見て呟く。|Akane glances at Kotori.
+seen01106_m00:221|Kotori|「え？　なにですか会長さん？」|"Huh? What do you mean, Prez?"
+seen01106_m00:223|Akane|「…いいえ、何でもないわよ」|"...No, it's nothing."
+seen01106_m00:225|Kotarou|「長時間歩いてて、エネルギー足りてないとクラッと来るよな」|"You start to get light-headed and easily annoyed when you start running out of sustenance on a long trek."
+seen01106_m00:227|Chihaya|「そうですね。一日歩いてると、よくなっちゃいますねえ」|"Yeah, it always happens to me after a day's worth of walking."
+seen01106_m00:229|Kotarou|「ちはやレーダーは相変わらず故障したままなのか」|"I see the Chihaya Radar is out of whack, as usual."
+seen01106_m00:231|Chihaya|「いや元々レーダーとかないですし…」|"Um, I don't have a radar."
+seen01106_m00:233|Kotori|「ちまちまとでも食べてると違うよね」|"You can avoid it by constantly snacking on the way."
+seen01106_m00:235|Kotarou|「それ甘納豆？」|"Is that sweet natto?"
+seen01106_m00:236||ルチアは持参の菓子を歩きながらつまんでいた。|Lucia stuffs her own snack into her mouth as we walk.
+seen01106_m00:238|Lucia|「そうだ。登山家にもっとも愛された菓子だぞ」|"That's right. It's the most beloved snack among survivalists."
+seen01106_m00:240|Kotarou|「いっこくれ」|"Gimme some."
+seen01106_m00:242|Lucia|「悪いが断る」|"I respectfully refuse."
+seen01106_m00:243||…だと思った。|...I thought she'd say that.
+seen01106_m00:245|Kotarou|「そういや静流がさっきから静かだけど…」|"Speaking of which, why're you so quiet over there, Sizuru?"
+seen01106_m00:246||食い物系の話で一番乗ってきそうなやつだ。|She's usually the first to react when it comes to food.
+seen01106_m00:247||なのに、なぜかずっと最後尾でぱりぱりと音を立てているばかりで、実に静かな…|But she's just silent as a mouse behind us... outside of the faint crunching sounds coming from her direction.
+seen01106_m00:249|Kotarou|「…ぱりぱり？」|"Wait, crunching sounds?"
+seen01106_m00:250||俺たちは同時に振り返った。|We all turn in unison.
+seen01106_m00:252|Sizuru|「ぱりぱりぱり」|"Crunch, crunch, crunch."
+seen01106_m00:253||植物を食っていた。|She's eating some sort of plant.
+seen01106_m00:254||両手にそれぞれ、いろいろな植物を握りしめている。|She's holding a ton of green things, actually.
+seen01106_m00:256|Kotarou|「待てや」|"Hold it there!"
+seen01106_m00:258|Chihaya|「なんかそこらに生えてるの食べてますーっ！」|"She's eating all the random stuff from the trail!!"
+seen01106_m00:260|Kotori|「あーだめだよ、そんな葉っぱなんて食べたら。かっぱん病がうつるよ？」|"Ah, you shouldn't eat leaves... You'll end up catching something!"
+seen01106_m00:262|Kotarou|「吐くんだ！」|"SPIT IT OUT!!"
+seen01106_m00:264|Sizuru|「………？」|"...?"
+seen01106_m00:266|Sizuru|「もぐもぐ」|"Munch, munch."
+seen01106_m00:268|Sizuru|「ぱりぱり」|"Crunch, crunch."
+seen01106_m00:269||力ずくで止めようとするが、静流は気にもしないし止まらない。|I try to stop her by force, but she pays me no attention. Her chewing doesn't even slow down.
+seen01106_m00:270||ひたすら機械のように両手の植物を交互に口に運んでいく。|She's just stuffing her mouth with one plant after another, like a machine programmed to perform only one action.
+seen01106_m00:271||ダブルバナナに夢中なゴリラかこいつは。|Is she a gorilla with two bananas in its hands?!
+seen01106_m00:273|Sizuru|「ぱりぱりぱりぱり」|"Crunch, crunch, crunch, crunch."
+seen01106_m00:275|Kotarou|「食うなぁ！」|"Stop it!"
+seen01106_m00:277|Lucia|「ああ、その植物は平気だ」|"Ah, those plants should be fine."
+seen01106_m00:279|Akane|「食用のものばかりね。食べても害はないはずよ」|"All of those are edible. I don't think there's any danger in eating them."
+seen01106_m00:281|Kotarou|「え、そうなのか…それ、食えるの？」|"Huh? Really...? They don't look that edible to me."
+seen01106_m00:282||妙に毒々しいものもあるんだが…|One of them looks totally poisonous.
+seen01106_m00:284|Kotori|「おいしいの？」|"Is it good?"
+seen01106_m00:286|Sizuru|「………」|"......"
+seen01106_m00:288|Sizuru|「グッテイスツ」|"Delicious."
+seen01106_m00:290|Kotarou|「青虫みたいだぞおまえ」|"I didn't know you were a caterpillar."
+seen01106_m00:292|Sizuru|「とりあえずお腹を満たして…」|"Now that I'm full..."
+seen01106_m00:293||静流は飴玉を口に放り込んだ。|Sizuru puts a candy in her mouth.
+seen01106_m00:295|Sizuru|「これで、甘いものをたくさん食べたつもりになれる」|"I can feel like I ate a lot of sweets."
+seen01106_m00:297|Kotarou|「…高等テクすぎてもうさ…」|"...That's too high-level for me."
+seen01106_m00:299|Sizuru|「………」|"......"
+seen01106_m00:300||みんなもどう？　と差し出してくる。|"Would you like to try, too?"... Sizuru holds her plants out to us.
+seen01106_m00:302|Kotarou/Kotori/Chihaya|「いらない」|"No, thanks."
+seen01106_m00:304|Sizuru|「………」|"......"
+seen01106_m00:305||残念そうだった。|A look of disappointment crosses her face.
+seen01106_m00:307||■マッピー／既読■　ID:| (Z
+seen01106_m00:311|Akane|「………」|"......"
+seen01106_m00:313|Kotarou|「…」|"......"
+seen01106_m00:315|Kotori|「…」|"......"
+seen01106_m00:317|Chihaya|「…」|"......"
+seen01106_m00:319|Akane|「………痛い…」|"...It hurts."
+seen01106_m00:321|Kotarou|「だ、大丈夫っすかあ？」|"A-Are you okay?"
+seen01106_m00:322||会長の顔を枝がひっかいたのだ。|A branch I pushed out of the way snapped back and hit Akane right in the face.
+seen01106_m00:324|Kotarou|「うん、顔に傷はないみたいですね。よ、よかったですね…」|"Doesn't look like it left any marks. Ph-Phew."
+seen01106_m00:326|Akane|「………」|"......"
+seen01106_m00:328|Kotarou|「…す、すいません」|"...I-I'm sorry."
+seen01106_m00:329||無言で歩いていく。|She continues to walk in silence.
+seen01106_m00:330||こわいよ。|I wish she would at least say something...
+seen01106_m00:331||先ほどから、気の休まる暇がない。|We haven't had a chance to rest for a while.
+seen01106_m00:332||会長の機嫌が悪化していた。|And Akane's mood seems to worsen with every step.
+seen01106_m00:334|Akane|「………なんと煩わしい…」|"...So irritating."
+seen01106_m00:335||一挙手一投足に不機嫌さが滲み出ている。|She's been muttering disconcerting remarks under her breath for a while now.
+seen01106_m00:336||原因は…虫だ。|The main cause seems to be the bugs.
+seen01106_m00:337||風祭市に隣接している地域は、人里近いせいなのか虫は少なかった。|There weren't many when we first started, most likely because we were still relatively close to the city.
+seen01106_m00:338||ところが少し奥に入った途端、森は本来の性質を取り戻したのだ。|However, the further we get, the more the forest reverts to its natural state.
+seen01106_m00:339||つまり虫。|In one word: bugs.
+seen01106_m00:340||虫も森の一部なのだよ。|Bugs are an important part of the forest.
+seen01106_m00:341||だから活発かつ大量に。|As such, we've found them in high spirits and large numbers.
+seen01106_m00:342||大量に…|Enormous numbers...
+seen01106_m00:343||もう１１月だというのに、奴らはどこにでもいた。|It's already November, but they're still crawling everywhere.
+seen01106_m00:344||森のあたたかさと豊かさが、彼らを支えているのだ。|I know that the warmth and richness of the forest supports their numbers, but...
+seen01106_m00:345||朱音は虫が嫌いらしい。|Akane isn't a big fan of them.
+seen01106_m00:347|Chihaya|「好きな人なんていませんよ…」|"No one likes bugs."
+seen01106_m00:348||朱音とちはやのダメージが、特に大きい。|Akane and Chihaya have been suffering from their sudden appearance the most.
+seen01106_m00:350|Kotori|「…植物いじってると、虫はそのうち平気になる」|"...You get used to insects after playing with plants for a while."
+seen01106_m00:352|Lucia|「私はまあ触らなければ平気だ。そうえぐい虫でなければ」|"I'm fine as long as they don't touch me... and don't look overly nasty."
+seen01106_m00:353||静流はどうだろう。|What about Sizuru?
+seen01106_m00:354||あいかわらず最後尾をふらついている。|She's still nonchalantly lagging behind at the tail end of the group.
+seen01106_m00:356|Sizuru|「もぐもぐもぐ」|"Munch, munch, munch."
+seen01106_m00:357||まだ食べている。|And she's eating something again.
+seen01106_m00:358||ときおり、キーキーという小さな悲鳴が聞こえるのが、たまらなく不安だ。|I've been hearing this weird screeching coming from her direction, and it's starting to worry me.
+seen01106_m00:360|Sizuru|「さらば…トノサマ…」|"So long, Mr. Locust."
+seen01106_m00:361||びびびび、と羽音がうっすら聞こえる。|I can hear the faint flapping of wings behind me.
+seen01106_m00:362||とても振り返る勇気が出せない。|However, I don't have the courage to turn around and look.
+seen01106_m00:364|Akane|「…不愉快な思いばかり………どうしてこんな目に…」|"...This is the most unpleasant experience of my life... What have I done to deserve this...?"
+seen01106_m00:366|Kotarou|「………」|"......"
+seen01106_m00:367||特に誰かに向けて文句を言っているのではない。|It's not like she's focusing her complaints on anyone in particular, but...
+seen01106_m00:368||独り言、不平不満のたぐいだ。|Her mumbling is getting more and more concerning.
+seen01106_m00:369||近くで聞かされると、これがまたつらい。|And I have the bad luck to be in close enough proximity to hear it.
+seen01106_m00:371|Akane|「…不愉快だわ…とても不愉快…どうしてこんなところに私はいるの？　おかしいじゃない…」|"This is unpleasant... This is most unpleasant... How on earth have I ended up in this place? It doesn't make sense..."
+seen01106_m00:372||ぶつぶつぶつぶつ…|*grumble* *grumble* *grumble*
+seen01106_m00:374|Lucia|「…天王寺瑚太朗」|"...Tennouji Kotarou."
+seen01106_m00:375||後ろから呼びかけられる。|I hear my name from behind me.
+seen01106_m00:377|Lucia|「…これでは空気が悪い。なんとかお気を鎮めてはいただけないのか」|"...This isn't good for morale. Can't you do something about her?"
+seen01106_m00:379|Kotarou|「気難しい人だからなぁ…」|"That... could prove a bit difficult."
+seen01106_m00:381|Kotarou|「誰か仲の良い人でないと、あれはちょっと触れられないよ」|"I don't think it's a good idea to approach her in this state unless you're on exceptionally good terms with her."
+seen01106_m00:383|Kotori|「うまく話せるの瑚太朗君しかいないよ？」|"You're the only one who can talk to her, Kotarou."
+seen01106_m00:385|Kotarou|「え…そうだっけ？」|"Huh? Really?"
+seen01106_m00:386||皆を見ると、そうだそうだと頷く。|I glance at the others, and they all nod.
+seen01106_m00:388|Kotarou|（まあ、そりゃそうか…）|(I guess they've got a point.)
+seen01106_m00:389||グループＡ…朱音|Group A ― Akane.
+seen01106_m00:390||グループＢ…それ以外|Group B ― everyone else.
+seen01106_m00:391||俺が唯一、間を行ったり来たりしている…らしい。|And I'm the only one going back and forth between the two, apparently.
+seen01106_m00:393|Kotarou|「でもみんな話してんじゃん」|"But you all talk to her."
+seen01106_m00:395|Chihaya|「話しはしてますけど…私が言うと逆に不機嫌になっちゃいそうですしー」|"I do, but I feel like I'd only make it worse if I tried to say something."
+seen01106_m00:397|Lucia|「話してるだけって感じだな」|"We've talked, but it's only been superficial."
+seen01106_m00:399|Kotori|「ちょっと距離があるんだよ」|"I think there's a bit of a distance between us."
+seen01106_m00:401|Kotarou|「そんなもんか…？　女って物の見方がウェットだよな」|"You really think so? You women are way too delicate about these things."
+seen01106_m00:403|Kotori|「そういうのもあるとは思うんだけどね」|"Well, that's how it is."
+seen01106_m00:405|Lucia|「仲良さそうでも、打ち解けているとは限らない」|"We might look friendly on the surface, but that doesn't mean we've opened our hearts to each other."
+seen01106_m00:406||しんどい話だ。|That sounds like a pain in the neck.
+seen01106_m00:407||男同士は単純で…ってほどでもないか。|The world of men is a lot simpler... Well, maybe not by a lot, but somewhat at least...
+seen01106_m00:408||男は男でいろいろあるし。|There's delicate trouble between us at times, too.
+seen01106_m00:410|Kotori|「会長さんのケアしたげて」|"Prez's mental care is in your hands, Kotarou."
+seen01106_m00:412|Kotarou|「ケアね…」|"I've turned into a counselor overnight."
+seen01106_m00:413||朱音に近づく。|I move closer to Akane.
+seen01106_m00:415|Kotarou|「…ねえ会長」|"Um... Prez."
+seen01106_m00:417|Akane|「………」|"......"
+seen01106_m00:418||世の怨嗟のすべてを飲み込んだような目だった。|She returns my look with eyes that seem to contain all the malice in the world.
+seen01106_m00:420|Akane|「………何？」|"...What?"
+seen01106_m00:421||やっぱり、こわい。|Crap. This is terrifying.
+seen01106_m00:422||女のこわさにもいろいろあるだろうが、朱音のそれは威圧感だ。|Women are scary in a multitude of different ways, but few can rival Akane when it comes to the undiluted pressure she emanates.
+seen01106_m00:423||いつもひとりでいる朱音だが、どこかカリスマを思わせる。|She might spend most of her time alone, but she has a certain kind of charisma about her.
+seen01106_m00:425|Kotarou|「…えっと…なんか…静かでいいっすよね、ここ」|"Uh... Isn't it... um, nice here... far away from the noise of the city, I mean..."
+seen01106_m00:427|Akane|「静か？」|"Far away from the noise?"
+seen01106_m00:429|Akane|「生命の立てる騒音で満ち満ちているように思えるけれど」|"It's filled with the aggravating noise of lifeforms all around us."
+seen01106_m00:431|Kotarou|「いつの間にこんな…」|"Huh? You're right. I didn't even notice it got that bad."
+seen01106_m00:433|Kotarou|「さっきまであんなシンとしてたのに」|"I swear it was really quiet just a few minutes ago."
+seen01106_m00:435|Akane|「これが本来の姿よ」|"This is the true face of nature."
+seen01106_m00:437|Kotarou|「でも俺たちが遊んでた森は、いつももっと静かだったはずなのに…」|"The forest we used to play in as kids was always real silent, though."
+seen01106_m00:438||歩いている場所は違うけど、同じ森のはずだ。|We're heading in a different direction, but it's still the same forest.
+seen01106_m00:440|Akane|「殺虫処置が施されているのよ」|"That's because insects were exterminated in the area you've been to."
+seen01106_m00:442|Kotarou|「殺虫処置？」|"What do you mean?"
+seen01106_m00:444|Akane|「あまり知られてはいない話ね」|"It's not widely known amongst the public, but..."
+seen01106_m00:446|Akane|「年に何度か、市街と接する森林部に、強力な殺虫剤を撒布しているの」|"The government scatters a strong insect repellent around the woods at the outskirts of town a couple of times a year."
+seen01106_m00:448|Kotarou|「虫が生活圏に入ってこないように？」|"So that insects won't bother us during our daily lives?"
+seen01106_m00:450|Akane|「…それもあるでしょうね」|"That's part of it, yes."
+seen01106_m00:452|Kotarou|「他にも理由が？」|"Is there something else?"
+seen01106_m00:454|Akane|「たいした理由ではないけれど」|"Nothing of any great significance."
+seen01106_m00:455||しかし話す気はないようで、朱音は口をつぐんだ。|Akane closes her mouth, as if she's tired of speaking.
+seen01106_m00:457|Kotarou|「そんなことをしていたんだ…」|"I didn't know they were doing that..."
+seen01106_m00:459|Kotarou|「緑化都市なのに…」|"I thought we were supposed to be a cutting-edge natural town or whatever."
+seen01106_m00:461|Akane|「風祭は整った街でしょう？」|"Kazamatsuri is a beautiful town, isn't it?"
+seen01106_m00:463|Kotarou|「はい」|"Sure."
+seen01106_m00:465|Akane|「けど、虫が大量に発生していたら、住みたいと思う？」|"Would you like to live there if it was full of insects everywhere?"
+seen01106_m00:467|Kotarou|「…チョウチョとかなら」|"I could handle it if they were butterflies or something along those lines..."
+seen01106_m00:469|Akane|「ヤスデ、毛虫、ミミズ」|"Millipedes, caterpillars, worms."
+seen01106_m00:471|Kotarou|「蛇口ひねってどぼどぼ出てきたら失神しそうな虫、ベスト３そろい踏みっすね」|"Oh, you picked the three that have the highest potential to instantly knock you out by crawling out of your faucet."
+seen01106_m00:472||どすっ|*thud*

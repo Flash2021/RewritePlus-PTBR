@@ -1,0 +1,300 @@
+seen03000:820|Sakuya|「………」|"......"
+seen03000:821||服を捲り上げた両腕をテーブルに置かれた。|He tells me to roll up my sleeves and lay my arms on the table.
+seen03000:823|Kotarou|「………」|"......"
+seen03000:824||それは、一種異様な。|Well, this is a strange sight.
+seen03000:825||何より俺にとってショッキングな光景だった。|Honestly, it's a bit shocking.
+seen03000:827|Kotarou|「こんなになってたんか…」|"I didn't realize it'd gone this far..."
+seen03000:828||並べてみるとよくわかる。|It's easy to see once they're side by side.
+seen03000:830|Chihaya|「全然違いますね…」|"They're very different..."
+seen03000:831||右腕が、明らかに左腕より太い。手も右のほうが大きいようだ。|My right arm is a lot thicker than my left. Even my hand is bigger.
+seen03000:832||原因は一つしかない。ここ最近、急激に進んだ俺の強化だ。|I can think of only one reason behind this growth. The sudden increase of my strength.
+seen03000:834|Kotarou|「………」|"......"
+seen03000:835||手と手の皺を合わせてみる。|I clasp my hands together.
+seen03000:837|Kotarou|「やべえ…合わねえ…」|"Crap... They don't match up..."
+seen03000:839|Chihaya|「つまり瑚太朗からしあわせが逃げていったってことですね…」|"I suppose that means your happiness will escape you..."
+seen03000:841|Kotarou|「マジかよ…俺のしあわせが…」|"No... My happiness..."
+seen03000:843|Sakuya|「さすがちはやさん。上手いことをおっしゃいますね」|"That was excellent, Lady Chihaya. Very clever."
+seen03000:845|Sakuya|「…などと茶化したい事態ですが…」|"...As much as I would like to poke fun at this situation..."
+seen03000:847|Sakuya|「あなたはこの腕を…Ｒｅｗｒｉｔｅ（書き換え）ましたね？」|"You used Rewrite on this hand, didn't you?"
+seen03000:849|Kotarou|「は？」|"Huh?"
+seen03000:851|Chihaya|「なんですそれ？」|"What do you mean?"
+seen03000:853|Sakuya|「与太郎君はそういう力を持っているようです」|"It is a power which Yotarou apparently possesses."
+seen03000:855|Kotarou|「なんか、そんな気がしてたけど…やっぱあんた知ってたんか」|"I had my suspicions... You knew all along, didn't you?"
+seen03000:857|Sakuya|「ええ、初めて出会ったときからそんな気がしていました」|"Yes, and I had my suspicions ever since we first met."
+seen03000:859|Chihaya|「それで、瑚太朗は大丈夫なんです？」|"Will Kotarou be all right?"
+seen03000:861|Sakuya|「それは本人の自覚が無ければ…どうですか？」|"That depends on him... How do you feel?"
+seen03000:863|Kotarou|「いや、特には…」|"All right... Mostly."
+seen03000:865|Kotarou|「そもそも腕がこんなになってるって気付いたの、まさに今だし」|"Although I only noticed what happened to my arm just now."
+seen03000:867|Sakuya|「どうやらここが大丈夫ではないようです」|"I suppose this part of you isn't all right."
+seen03000:868||自分の頭をとんとんと叩く。|Sakuya taps at his own head.
+seen03000:870|Kotarou|「失礼にも程があるなあんた…」|"There's only so much rudeness a man can take..."
+seen03000:872|Chihaya|「瑚太朗のそれはまあ、前からですし」|"Kotarou's been that way from the beginning."
+seen03000:874|Kotarou|「お前に言われたくないやい」|"I don't wanna hear that from you."
+seen03000:876|Chihaya|「な、なんでですかっ！！」|"Wh-What!"
+seen03000:878|Kotarou|「さっきだってなんで執事が知ってて、俺と一緒に聞き返してんだよ。お前むしろそっち側の人間だろ？」|"Why'd you ask your butler the same question I had if you're one of them? You ARE one of them, right?"
+seen03000:880|Chihaya|「そ、そっち側ってなんです」|"Wh-What do you mean by that?"
+seen03000:882|Kotarou|「だから、その…」|"Uhh, you know..."
+seen03000:884|Kotarou|「なんか、化け物とか…そういうのを当たり前に知ってるほう」|"You're one of those people who would know about that monster."
+seen03000:886|Chihaya|「まあ…それはそうなんですけど」|"Oh... Well, that is true."
+seen03000:888|Kotarou|「大体お前事情も何も知らなすぎるんだよ。どうなってんだ」|"You sure don't know much even though you're one of them."
+seen03000:890|Chihaya|「瑚太朗だって似たようなもんじゃないですか！」|"You know about as much as I do!"
+seen03000:892|Kotarou|「俺は今まで一般人だったしー」|"Yeah, but I'm a regular civilan."
+seen03000:894|Sakuya|「お二人が険悪なのは大変結構なのですが、話を進めてよろしいでしょうか」|"As much as you are enjoying your argument, may we proceed with the subject at hand?"
+seen03000:896|Kotarou|「何言ってんだよ！　超仲良しだろ！？」|"What?! We get along real well!"
+seen03000:898|Chihaya|「誰と誰がですかっ！！」|"What are you talking about!"
+seen03000:900|Sakuya|「実に険悪で結構ですね」|"I take it that you two don't get along, then."
+seen03000:902|Chihaya|「です！！」|"We don't!"
+seen03000:904|Kotarou|「ちっ…まあいい。いつか二人で歌を口ずさみながら自転車で並木道を駆け抜けるほどなかよしになってやる」|"Tch... Whatever. Someday we'll be such good friends that we'll sing together while riding our bikes down the tree-lined streets."
+seen03000:906|Sakuya|「見果てぬ夢ですね」|"An impossible dream."
+seen03000:908|Kotarou|「で、なんだっけ」|"Anyway. You were saying?"
+seen03000:910|Sakuya|「要するに与太郎君が人間じゃなくなるかもしれないということですね」|"I was wondering whether you were human in the first place."
+seen03000:912|Kotarou|「………」|"......"
+seen03000:914|Sakuya|「比喩じゃありませんよ」|"I mean that in the technical sense."
+seen03000:916|Kotarou|「…そんな深刻なのか？」|"...It's that bad?"
+seen03000:918|Sakuya|「かなり」|"Quite."
+seen03000:920|Sakuya|「そんな状態で自分の身体に気を配らないのですから、さすが与太郎君といったところです」|"Although I suppose it would be fitting that Yotarou wouldn't know his own body."
+seen03000:922|Kotarou|「………」|"......"
+seen03000:923||これまで、俺の力について『知っている』人間に出会った事はない。|I've never actually met anyone who knows about my powers before.
+seen03000:924||それだけに、知識を持っている人間の言葉は重く響いた。|Sakuya's words have the weight of truth to them.
+seen03000:926|Sakuya|「ひとまず…現状ではバランスが悪いでしょう」|"But first things first... You are incredibly off balance."
+seen03000:928|Sakuya|「左手も同様にしてみましょう」|"You should do the same thing to your left hand."
+seen03000:930|Kotarou|「ま、まて…これ以上強化したらやばいんじゃねえか」|"H-Hold on... Wouldn't it be worse if I strengthened this side, too?"
+seen03000:932|Sakuya|「そうですね。危険ではあります」|"Yes, I suppose there is a danger in that."
+seen03000:934|Sakuya|「ですが…」|"However..."
+seen03000:936|Sakuya|「これから魔物たちを相手にするつもりならば、片手のみで戦うほうが余程危険かと」|"In the event you face a familiar, you will be in far greater danger."
+seen03000:938|Kotarou|「………」|"......"
+seen03000:940|Sakuya|「あなたのことだ。これからあの森にでも行って、さらに真相の追究を続けるつもりじゃないですか」|"You know yourself best. You intend to go back to the forest to get to the bottom of all this."
+seen03000:942|Kotarou|「たしかに、そんなような事はこの後に言うつもりだったんだが…」|"Yeah, I was going to tell you that later..."
+seen03000:944|Sakuya|「あなたに真相を知らせないのは、知らないほうがいいからですよ」|"The reason why we haven't told you the truth is because you're better off not knowing it."
+seen03000:946|Sakuya|「…朱音お嬢様のやさしさが垣間見える、貴重な場面ではありますが」|"...Consider it a kindness on Lady Akane's part."
+seen03000:948|Kotarou|「じゃあ、何しろってのさ」|"What do you expect me to do, then?"
+seen03000:950|Sakuya|「大人しくここで保護されているべきです。ここの安全は私が保証します」|"Stay put and let us take care of you. I will personally guarantee the safety of this place."
+seen03000:952|Kotarou|「そうして俺は事の真相を知ることが出来るのか？」|"Will I get to know the truth if I do?"
+seen03000:954|Sakuya|「世の中には絶望するしかない回答も存在するものですよ」|"There are answers which will leave you in despair."
+seen03000:956|Sakuya|「…あなた一人では何も変えることが出来ない」|"...Things which will make you realize how powerless you are to change anything."
+seen03000:958|Kotarou|「何から何まで先に言われっと腹が立つな…」|"You're talking about things I don't know and it's pissing me off..."
+seen03000:959||…ただの好奇心じゃない。|...It's not just for curiosity's sake.
+seen03000:960||俺が求めるのは、『これまで』を取り戻すことだ。|I want to take back our "before".
+seen03000:961||あんな化け物がいて、ルチアと静流が俺たちから離反して…そんなふざけた状況をぶち壊してやることだ。|Before the monster, before Lucia and Sizuru left us... Everything that was destroyed after the incident.
+seen03000:962||そのための解決法を探す。真相を知る。|I want to find the truth so I can get it all back.
+seen03000:963||恐怖がないわけじゃない。それでも、まだ俺はそこから完全に離れたわけじゃないと信じているし、少しでもそこから離れたくない。|Of course I'm scared. How could I not be? But I believe that there's something left for me to do. I want to investigate while I still can.
+seen03000:964||…じゃないと俺は絶望すら出来ない。|Otherwise... I won't even know enough to fall into despair.
+seen03000:965||何もわからない状態で、ただ『無理』なんて言われて諦められるほど俺は聞き分けのいい人間じゃない。|I'm not the kind of reasonable person who can just quit with a mystery on my mind.
+seen03000:967|Kotarou|「…やってみなきゃわかんねえだろ」|"...I can't know until I try."
+seen03000:969|Sakuya|「………」|"......"
+seen03000:971|Kotarou|「それに…」|"Also..."
+seen03000:972||見せてやる。|I'll show them.
+seen03000:974|Kotarou|「俺にはこれだってあるんだ」|"I have this."
+seen03000:975||^|I'm not helpless.
+seen03000:976||俺は何も出来ない人間でもない。|I channel anger into my fists.
+seen03000:977||憤りを右手に込めた。 / …特大のやつを見せてやる。|...I'll show them something worth talking about.
+seen03000:979|Chihaya|「これ…」|"Oh my..."
+seen03000:981|Sakuya|「なるほど、驚いた」|"Isn't this a surprise."
+seen03000:983|Kotarou|「どうだ」|"Well?"
+seen03000:985|Sakuya|「………」|"......"
+seen03000:987|Kotarou|「こいつで、俺はすでにあの化け物と渡り合って倒してるんだぜ」|"I'm pretty sure I can beat the shit out of that monster with this."
+seen03000:989|Kotarou|「もっと強化しさえすりゃ、もっと…」|"I just have to strengthen it..."
+seen03000:991|Sakuya|「止めたほうがいい」|"It is better that you don't."
+seen03000:992||…拍子抜けした。|...Well, that's anticlimactic.
+seen03000:993||なんか、こりゃすげえとか、そういう反応を見せるもんだと思ってたのに…。|I was hoping for a better reaction. Maybe some "ooohs" and a couple of "aaahs".
+seen03000:995|Sakuya|「驚いたのは、あなたがふたつの力のホルダーだという点に、ですよ」|"What surprises me is the fact that you have two powers."
+seen03000:997|Sakuya|「その剣、美しいですが…ただそれだけです。多分何の役にも立ちはしませんよ」|"That weapon is beautiful... but that's about it. I doubt it will do you any good."
+seen03000:999|Kotarou|「んだと…」|"What did you say...?"
+seen03000:1001|Sakuya|「試してみますか？」|"Would you like to try it?"
+seen03000:1003|Kotarou|「試すって」|"Try it on what?"
+seen03000:1005|Sakuya|「私を斬り伏せてみてください」|"Me. Cut me down."
+seen03000:1007|Kotarou|「は？」|"Huh?"
+seen03000:1009|Sakuya|「心配要りません。全力で来てもらっても」|"Don't worry. Cut me down. Hold nothing back."
+seen03000:1011|Chihaya|「わーわー！！　ちょっと待ってくださいっ！！」|"Whoa, whoa! Wait just a minute!"
+seen03000:1013|Sakuya|「ちはやさん、瑚太朗君には身体で知ってもらったほうが早いかと」|"Lady Chihaya, I think Kotarou would understand much sooner if he saw with his own eyes."
+seen03000:1015|Kotarou|「やってやろうじゃねえか」|"You asked for it."
+seen03000:1017|Chihaya|「瑚太朗も止めてくださいよ～！」|"Kotarou, please!"
+seen03000:1019|Kotarou|「心配すんな。寸止めしてやるから、執事サマにゃ怪我させたりしねえよ」|"Don't worry. I'll hold back just enough so I don't put your butler's life in danger."
+seen03000:1020||そもそもこの剣の威力、咲夜は過小評価しすぎだ。|Sakuya is underestimating the power of this weapon.
+seen03000:1021||表に出て庭木の一本でも真っ二つにしてやれば…。|I could split the tree out in the yard in half if I wanted to...
+seen03000:1023|Chihaya|「そうじゃなくて…」|"No, but..."
+seen03000:1025|Kotarou|「よし、表に…」|"Let's take it outside..."
+seen03000:1026||瞬間。|And then.
+seen03000:1027||地球の重力は俺を突き放した。|I feel the force of gravity pressing down on me.
+seen03000:1029|Chihaya|「あ、あちゃあ…」|"Oh, geez..."
+seen03000:1031|Chihaya|「絶対瑚太朗が怪我しますから…」|"I was worried that you would get hurt..."
+seen03000:1032||………あ？|...Huh?
+seen03000:1034|Sakuya|「室内で十分ですね」|"The room will do just fine."
+seen03000:1035||俺を見下す咲夜。|Sakuya is looking down on me.
+seen03000:1036||…何された？|...What happened?
+seen03000:1037||とりあえず俺はひっくり返っているようだった。|I was thrown upside down at some point.
+seen03000:1039|Kotarou|「ふ、ふざけんなっ！　完全に不意打ちじゃねえかっ！！」|"What the hell was that?! You caught me off guard!"
+seen03000:1040||立ち上がる。|I stand up.
+seen03000:1042|Sakuya|「結構な勢いで倒しましたが、怪我はないようですね。結構です」|"I put a bit of force into that one, but you seem unharmed. That will do."
+seen03000:1044|Chihaya|「…部屋壊さないでくださいね…」|"...Just don't destroy the room..."
+seen03000:1046|Kotarou|「まてまてまてまて」|"Wait, wait, wait."
+seen03000:1048|Kotarou|「なんだお前ら！！　この剣がすげえってのを見せちゃろうっつってんのに…」|"What is wrong with you people?! I was just about to show you how powerful this weapon is..."
+seen03000:1050|Sakuya|「そんな剣など何も役に立たないと言うことを、見せてあげているんですよ」|"And you've succeeded in showing how useless it is."
+seen03000:1052|Kotarou|「く…」|"Urgh..."
+seen03000:1053||咲夜が踏み込んできた刹那。|Sakuya steps within reach.
+seen03000:1054||俺の身体は盛大に宙を一回転した。|And my body immediately flies through the air.
+seen03000:1056|Kotarou|「げふっ」|"Hergh."
+seen03000:1057||…ソファーに頭から落下。|...I fall headfirst onto the sofa.
+seen03000:1058||気が抜けたせいか、剣は消えてなくなっていた。|The blade is gone, probably because I lost focus.
+seen03000:1060|Sakuya|「と言うわけです」|"There you have it, then."
+seen03000:1062|Sakuya|「別にその剣がどれだけ切れるかなどとは、特に問題ではないのです」|"The problem isn't with how sharp the blade is."
+seen03000:1064|Chihaya|「…瑚太朗、弱いですね…」|"Kotarou... is just weak..."
+seen03000:1066|Kotarou|「う、うるせー！！」|"Sh-Shut up!"
+seen03000:1068|Kotarou|「見てろ…こーなったら…」|"I'll show you... I'm not finished yet..."
+seen03000:1069||もう一度剣を…。|I summon my blade again...
+seen03000:1070||まだ試したことはないが…オーロラの形は自在に動かすことが出来る。|I haven't tried it yet... but I remember controlling the Aurora's shape once.
+seen03000:1071||槍みたいに伸ばして…。|Extend it like a spear...
+seen03000:1073|Kotarou|「うおおおおぉっ…！！」|"Uooooh...!"
+seen03000:1075|Kotarou|「…あ、あれ？」|"H-Huh...?"
+seen03000:1076||伸びたはいいが、縄状になってしまった…。|It extended, all right. But it looks more like a rope than a spear...
+seen03000:1078|Sakuya|「やれやれ」|"Goodness me."
+seen03000:1079||…そして、そのときの記憶はここまで。|...And that's where my memory cuts out.
+seen03000:1080||俺は盛大にサッシを突き破って庭に放り出されたと言います。|I suppose I was thrown through the window out into the yard.
+seen03000:1082|Sakuya|「というわけです」|"So there you have it."
+seen03000:1084|Kotarou|「………」|"......"
+seen03000:1085||眼が覚めた。|I wake up.
+seen03000:1086||ふかふかのベッドだ。|What a fluffy bed.
+seen03000:1088|Sakuya|「魔物は野生の猛獣と同じですよ。不意打ちをかけてくることもあれば、集団で戦略的に襲い掛かってくることもある」|"Familiars are just like wild animals. They attack without warning, and in packs when the opportunity arises."
+seen03000:1090|Sakuya|「有体に言って、今の瑚太朗君に圧倒的に足りないのは戦闘経験です。今のままではそのあたりの雑魚が３～４匹襲い掛かってきてもあっさり殺されるでしょう」|"To put it bluntly, Kotarou lacks combat experience. It would take no more than three or four of those things to kill him as he is now."
+seen03000:1092|Chihaya|「瑚太朗、おとなしくしてた方がいいですって…」|"You should really lay low..."
+seen03000:1094|Kotarou|「う、うるせー！！」|"Sh-Shut up!"
+seen03000:1096|Kotarou|「くそ…！！」|"Dammit...!"
+seen03000:1097||今の感覚、覚えがある。|I remember this feeling.
+seen03000:1098||自慢のおもちゃがゴミだと言われた子供だ。|It's like the time when another kid called my beloved toy a piece of trash.
+seen03000:1099||…悔しくてたまらないが、言ってくる相手の持っているおもちゃは、確かに自分と比べようのない、上等なもの。|...As vexed as I was, I couldn't help admitting that the toy the other kid had was better than mine.
+seen03000:1101|Sakuya|「わかりましたね」|"I hope you understand."
+seen03000:1103|Kotarou|「………」|"......"
+seen03000:1105|Sakuya|「あなたは保護されているべき立場なのです」|"You are to be protected."
+seen03000:1107|Sakuya|「………」|"......"
+seen03000:1109|Sakuya|「聞いてますか？」|"Did you hear me?"
+seen03000:1111|Kotarou|「聞いてるよ…」|"Yeah, I did..."
+seen03000:1112||何か言われるたびに腹が立った。|The more he says it, the more pissed I get.
+seen03000:1113||別に、こいつはムカつくが、それだけじゃない。|I'm angry at him, sure; but that's not all.
+seen03000:1114||…ヒーロー気取りだった自分にも、だ。|...I'm angry at myself for thinking I was a superhero.
+seen03000:1115||超能力を身につけた。必殺武器まで手に入れた。|I have superpowers. I got a superweapon.
+seen03000:1116||なのに俺は、素手のこの男にいいようにあしらわれただけだ。|And yet, this unarmed man just wiped the floor with me.
+seen03000:1118|Kotarou|「もう一つ聞きたい事が出来た」|"I have one more question."
+seen03000:1120|Sakuya|「答えられることなら答えましょう」|"I'll answer if it is within my ability to."
+seen03000:1122|Kotarou|「…てめえ、何もんだよ」|"...What the hell are you?"
+seen03000:1123||俺だって、超人クラスに身体を強化しているはずだ。|My body should have superhuman strength at this point.
+seen03000:1124||…なのになんでこうもあっさり…。|So how the hell did he whoop me so easily...?
+seen03000:1126|Sakuya|「私はちはやさんの御付のナイトです」|"I am Lady Chihaya's knight."
+seen03000:1128|Kotarou|「…はあ、そうですか」|"Uh-huh... I see."
+seen03000:1130|Sakuya|「では、おとなしくなさることをお勧めしますよ」|"In any case, I recommend you take it easy for a while."
+seen03000:1131||咲夜はそういい残し、出て行った。|Sakuya leaves after making that remark.
+seen03000:1133|Kotarou|「くそっ、あのヤロウ…」|"Ugh, asshole..."
+seen03000:1135|Chihaya|「瑚太朗は咲夜に好かれてますねえ」|"He likes you."
+seen03000:1137|Kotarou|「はい？」|"Excuse me?"
+seen03000:1138||言ってる意味がわからん。|I don't know what she's talking about.
+seen03000:1140|Kotarou|「お前さっきの状況見てあいつが俺のこと気に入ってるとか思うのか？　もう少し本とか読んで日本語勉強したほうがよくないか？」|"You saw what happened just now, and you say he likes me? Maybe you should look up the definition of the word 'like'."
+seen03000:1142|Chihaya|「だ、だって咲夜が人にあんな事言うのってまずないですから」|"Sakuya doesn't usually speak that much to other people."
+seen03000:1144|Kotarou|「だったらもうちょっと俺のお気に召すセリフを選んで発言して欲しいが」|"Yeah? Well, he should be more considerate with his words if that's the case."
+seen03000:1146|Chihaya|「照れてるんですよ」|"He's being shy."
+seen03000:1148|Sakuya|「照れてません」|"I am not."
+seen03000:1150|Kotarou|「うおっ」|"Whoa."
+seen03000:1151||…窓から突然顔を出した。|...Guy just poked his head in from the window.
+seen03000:1153|Sakuya|「失礼。汚れが気にかかったもので」|"Excuse me. There was a smudge I simply had to get rid of."
+seen03000:1154||はー、きゅっきゅ、と布巾で窓を拭く。|He breathes on a bit of cloth and wipes the glass.
+seen03000:1156|Kotarou|「…あんた監視しにきてたろ…」|"You're definitely observing me..."
+seen03000:1158|Sakuya|「いえ、たまたま聞き捨てならない単語がちらほらと耳に入ってきたもので」|"No, I just happened to hear something which I couldn't leave alone."
+seen03000:1160|Sakuya|「ちはやさん、別に私がこう言った事をしているのは、ただ迷惑を被りたくないからです」|"Lady Chihaya, I am only doing this so I don't cause you any trouble."
+seen03000:1162|Sakuya|「特に個人的な感情などは差し含めておりません」|"I am not emotionally invested in the matter."
+seen03000:1164|Chihaya|「そ、そうですか？」|"R-Really?"
+seen03000:1166|Sakuya|「ええ、では」|"Yes. Well, then..."
+seen03000:1167||…また出て行った。|...And he's gone.
+seen03000:1169|Kotarou|「…ツンデレ？」|"...He's a tsundere?"
+seen03000:1171|Chihaya|「ものすごく久しぶりに咲夜に否定された気がします…」|"It's been such a long time since Sakuya disagreed with me..."
+seen03000:1172||そりゃあ甘やかし過ぎだろう。|How spoiled can you get?
+seen03000:1174|Chihaya|「やっぱり嫌われてる気もしてきました…」|"Maybe he hates me now..."
+seen03000:1176|Kotarou|「いやー」|"Naaah."
+seen03000:1177||…なんかこう、ムキになって否定するあたりとかちょっと…。|...The way he got upset just now was...
+seen03000:1178||キモイから考えないことにしよう。|Let's not think about that. It's gross.
+seen03000:1180|Chihaya|「…で、瑚太朗」|"Anyway... Kotarou."
+seen03000:1182|Kotarou|「なんだよ」|"What?"
+seen03000:1184|Chihaya|「おとなしくしてられないんですか？」|"Will you stay put?"
+seen03000:1186|Kotarou|「られない」|"No."
+seen03000:1187||…だって。|I mean...
+seen03000:1189|Kotarou|「いやだろ…こんなの」|"I don't like it... The way things are."
+seen03000:1191|Chihaya|「………」|"......"
+seen03000:1193|Chihaya|「とりあえず、怪我無いですか」|"Are you injured?"
+seen03000:1195|Kotarou|「ちょっと打った」|"I think I got a bruise."
+seen03000:1196||右ひじが痛い。倒れたときに打ったらしい。|My right elbow hurts, probably from when I was knocked down.
+seen03000:1197||…宙を舞った後の全体重がここにかかった倒れ方だった。下手すりゃ骨が折れてる。|...It bore the weight of my entire body when I fell. My bone could've snapped if I wasn't careful.
+seen03000:1199|Kotarou|「頑丈になったもんだ…」|"But I'll be fine..."
+seen03000:1200||それで、打ち身程度で済んでるわけだから。|It's just a couple bruises here and there.
+seen03000:1202|Chihaya|「包帯巻いてあげます」|"I'll get you some bandages."
+seen03000:1204|Kotarou|「はい？」|"What?"
+seen03000:1206|Chihaya|「よく、あるじゃないですか。スポーツ選手が怪我したところにまくやつ」|"You know, bandages. The ones athletes usually wear when they get injured."
+seen03000:1208|Chihaya|「あれだと思ってください」|"It'll do you some good."
+seen03000:1210|Kotarou|「いや…意味が…」|"Uh... Not really..."
+seen03000:1212|Chihaya|「お守りみたいなもんです」|"It'll act as a good luck charm, at least."
+seen03000:1214|Kotarou|「………」|"......"
+seen03000:1215||ちはやはどこからともなく、包帯と思われる布を取り出す。|Chihaya disappears and returns with some cloth to use for bandages.
+seen03000:1216||そしてそれを両腕のひじから手首にかけて、ぐるぐると巻きだした。|She wraps it around both of my arms, starting from my elbow all the way to my wrists.
+seen03000:1218|Kotarou|「明らかに無駄なんだが…」|"This is a huge waste of supplies..."
+seen03000:1219||怪我したの右だけだし…。|Only the right side of me is injured...
+seen03000:1221|Chihaya|「お・ま・も・りですっ」|"Good. Luck. Charm."
+seen03000:1223|Kotarou|「へいへい…」|"Yeah, all right..."
+seen03000:1224||無下に断る気にもなれなかった。|I don't feel like arguing right now.
+seen03000:1225||それになんか…。|And besides...
+seen03000:1227|Kotarou|（近い…）|(She's so close...)
+seen03000:1228||ちょっとドキドキイベントだった。|This situation makes my heart race a little.
+seen03000:1229||ちはやに言うと、また理不尽な被害をこうむりそうなので黙っておくことにする。|I keep my mouth shut, careful so I don't cause undue damage to Chihaya again.
+seen03000:1231|Kotarou|「…で、さあ」|"So, uh..."
+seen03000:1233|Chihaya|「はい？」|"Yes?"
+seen03000:1235|Kotarou|「もうお前でいい。答えてくれよ」|"You know what, you'll do. Just answer my question."
+seen03000:1237|Chihaya|「…私でいいってなんですか」|"...And what do you mean by that?"
+seen03000:1239|Kotarou|「あんまりまともな答えは期待していない」|"I'm not expecting much of an answer from you."
+seen03000:1241|Chihaya|「確かに答えられませんけど～」|"And you would be right in doing so."
+seen03000:1243|Kotarou|「何なんだよ、お前ら」|"Who are you people?"
+seen03000:1245|Chihaya|「えーと…」|"Uhh..."
+seen03000:1247|Chihaya|「答えていいのかわからないですけど…」|"I'm not sure if I'm allowed to answer that one..."
+seen03000:1249|Chihaya|「とりあえず普通の人じゃないみたいです」|"But we're not ordinary people, I guess."
+seen03000:1251|Kotarou|「そりゃそうじゃんなあ…」|"Yeah, I thought as much..."
+seen03000:1252||なんで今まで疑問すら抱かなかったんだ。|Why had I never bothered to question it before?
+seen03000:1253||こいつの怪力とか、普通じゃ説明つかないじゃん。|This girl's brute strength is beyond ordinary explanation.
+seen03000:1255|Kotarou|「で、こないだのでかい化け物はお前か会長のペットか何かか？」|"So was that monster yours or the Prez's pet?"
+seen03000:1257|Chihaya|「ち、ちがいます」|"N-No."
+seen03000:1258||^|Denial.
+seen03000:1259||否定の言葉が聞けた。 / …それだけでどこかほっとしてしまう。|...And yet it brings me relief.
+seen03000:1261|Kotarou|「で、会長は？」|"Okay, what's the story with Prez then?"
+seen03000:1263|Chihaya|「はい？」|"What?"
+seen03000:1265|Kotarou|「あの人もなんだかよくわからない素性の持ち主だろ」|"I'm sure that girl has some shady background to her, too."
+seen03000:1267|Chihaya|「え、ええーと…」|"Uhhh..."
+seen03000:1269|Chihaya|「私の先輩って言うか、上の人っていうか…」|"She's kind of my superior, I guess..."
+seen03000:1271|Kotarou|「そういう組織があるのね」|"So it's that kind of organization."
+seen03000:1273|Chihaya|「まあ、そんな感じです」|"Something like it, yes."
+seen03000:1275|Kotarou|「…じゃあ、静流とルチアは」|"Okay... What about Sizuru and Lucia?"
+seen03000:1277|Chihaya|「………」|"......"
+seen03000:1279|Chihaya|「多分、私たちの敵側です…」|"They are probably on the enemy's side..."
+seen03000:1281|Kotarou|「…なんだよ」|"What the hell..."
+seen03000:1283|Kotarou|「そうだ、小鳥は関係あるのか？」|"By the way, is Kotori involved in any of this?"
+seen03000:1285|Chihaya|「多分、どっちにもないです。ないと思います」|"No, I don't think she's on either side."
+seen03000:1287|Kotarou|「………」|"......"
+seen03000:1288||無言で息を吐いた。|I sigh quietly.
+seen03000:1289||要するに。|To sum up.
+seen03000:1290||朱音＆ちはやはある組織に所属していて、静流＆ルチアはその敵対する組織に所属していて…。|Akane and Chihaya belong to the same faction, and Sizuru and Lucia belong to a faction which opposes theirs.
+seen03000:1291||んで、あの化け物…『魔物』とふたつとも絡んでいる…。|And that monster―a familiar―is involved with both of them...
+seen03000:1293|Kotarou|「………」|"......"
+seen03000:1295|Kotarou|「やっぱ、追いかけないとダメじゃん…」|"I have to go after it..."
+seen03000:1297|Chihaya|「何をです？」|"After what?"
+seen03000:1299|Kotarou|「魔物」|"The familiar."
+seen03000:1301|Chihaya|「………」|"......"
+seen03000:1303|Kotarou|「お前らが教えてくれなきゃ、俺は自分で探すしかない」|"I have to look for it now that you've told me about it."
+seen03000:1305|Kotarou|「それに、まずさ…」|"Let's see. First of all..."
+seen03000:1306||そうだ。|That's it.
+seen03000:1308|Kotarou|「そうだった」|"Of course."
+seen03000:1310|Chihaya|「どうだったんです？」|"What course?"
+seen03000:1312|Kotarou|「静流とルチアんち、行ってみよう。住所は控えてあるし」|"I should go to Sizuru's and Lucia's. I have their addresses."
+seen03000:1313||静流の家にいたっては、実際に訪ねたことさえあるほどだ。|I've even been to Sizuru's house once.
+seen03000:1315|Chihaya|「多分もういませんよ」|"I don't think they're there anymore."
+seen03000:1317|Kotarou|「そうかなぁ…」|"You think so...?"
+seen03000:1318||でも、あいつらと会って話がしたかった。|I really wanted to talk to them.
+seen03000:1319||たぶん、まずそうするべきだ。|I get the feeling that's what I'm supposed to do first.
+seen03000:1321|Kotarou|「見てくる」|"I'll check it out."
+seen03000:1323|Chihaya|「ダメですってば」|"You can't."
+seen03000:1325|Kotarou|「ちょっと外に出るだけだし」|"I'm just going out for a bit."
+seen03000:1327|Chihaya|「絶対他のところにも寄るじゃないですか」|"You can't afford to go anywhere now."
+seen03000:1329|Kotarou|「ぽてこ買って来てやるから」|"I'll get you some snacks on the way back."
+seen03000:1331|Chihaya|「それくらい自分で買いますからっ」|"I can buy my own snacks."
+seen03000:1333|Kotarou|「だってさぁ」|"I mean―"

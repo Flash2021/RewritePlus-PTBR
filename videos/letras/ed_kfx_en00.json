@@ -1,0 +1,566 @@
+{
+ "original": "backup/omv_original/ed_kfx_en00.omv",
+ "fades": "videos/letras/ed_kfx_en00_fades.npy",
+ "linha_cor": 600,
+ "linha_mascara": 840,
+ "fonte": "videos/fontes_licenciadas_NAO_PUBLICAR/Caviar_Dreams_Bold.ttf",
+ "tamanho": 33,
+ "espaco": 0,
+ "borda": 2.0,
+ "base": 86,
+ "bases2": [
+  67,
+  105
+ ],
+ "centro": 639.5,
+ "modelo": "reto",
+ "fps": "30",
+ "linhas": [
+  {
+   "pt": "Os ponteiros do relógio que eu olhava",
+   "en": "The hands on the clock I was looking at",
+   "jp": "僕が見ていた時計の針は",
+   "preench": [
+    202,
+    250,
+    217
+   ],
+   "contorno": [
+    1,
+    63,
+    19
+   ],
+   "ini": 911,
+   "fim": 1376,
+   "patamar": [
+    930,
+    1359
+   ]
+  },
+  {
+   "pt": "seguem apontando o mesmo lugar, num descanso passageiro...",
+   "en": "Continue to point at the same place during their brief repose...",
+   "jp": "同じ場所を指し続ける仮初めの安息で…",
+   "preench": [
+    202,
+    250,
+    217
+   ],
+   "contorno": [
+    1,
+    63,
+    19
+   ],
+   "ini": 1388,
+   "fim": 1876,
+   "patamar": [
+    1413,
+    1852
+   ]
+  },
+  {
+   "pt": "O mundo cruel começa a avançar",
+   "en": "The cruel world begins to proceed",
+   "jp": "進み始める過酷な世界",
+   "preench": [
+    202,
+    250,
+    217
+   ],
+   "contorno": [
+    1,
+    63,
+    19
+   ],
+   "ini": 1923,
+   "fim": 2399,
+   "patamar": [
+    1940,
+    2375
+   ]
+  },
+  {
+   "pt": "Vão se afastando aquele sorriso, a alegria, as lágrimas, tudo",
+   "en": "And the smiles, happiness, tears... all of it fades away",
+   "jp": "離れていく あの笑顔も、喜びも、涙も全部",
+   "preench": [
+    202,
+    250,
+    217
+   ],
+   "contorno": [
+    1,
+    63,
+    19
+   ],
+   "ini": 2403,
+   "fim": 2988,
+   "patamar": [
+    2428,
+    2966
+   ]
+  },
+  {
+   "pt": "Quanto mais preciosa a coisa, mais fácil de quebrar",
+   "en": "Being as fragile as something precious",
+   "jp": "大切な物ほど壊れやすく",
+   "preench": [
+    202,
+    250,
+    217
+   ],
+   "contorno": [
+    1,
+    63,
+    19
+   ],
+   "ini": 3006,
+   "fim": 3239,
+   "patamar": [
+    3027,
+    3220
+   ]
+  },
+  {
+   "pt": "e tão ofuscante que não há o que fazer",
+   "en": "And unbearably dazzling",
+   "jp": "どうしようもないほど、眩しくて",
+   "preench": [
+    202,
+    250,
+    217
+   ],
+   "contorno": [
+    1,
+    63,
+    19
+   ],
+   "ini": 3260,
+   "fim": 3491,
+   "patamar": [
+    3277,
+    3475
+   ]
+  },
+  {
+   "pt": "A realidade que eu anotei agora está tão longe",
+   "en": "The reality that was chronicled is now so very far away",
+   "jp": "書き留めた現実 今は遠く",
+   "preench": [
+    202,
+    250,
+    217
+   ],
+   "contorno": [
+    1,
+    63,
+    19
+   ],
+   "ini": 3515,
+   "fim": 3748,
+   "patamar": [
+    3540,
+    3730
+   ]
+  },
+  {
+   "pt": "Na minha mão, um laço frágil",
+   "en": "All that remains is a faint bond in my hand",
+   "jp": "手の中には、僅かな絆が",
+   "preench": [
+    202,
+    250,
+    217
+   ],
+   "contorno": [
+    1,
+    63,
+    19
+   ],
+   "ini": 3758,
+   "fim": 3996,
+   "patamar": [
+    3777,
+    3980
+   ]
+  },
+  {
+   "pt": "amparou com carinho a chama trêmula",
+   "en": "A wavering light that gently supports me",
+   "jp": "揺れる灯火 優しく支え",
+   "preench": [
+    202,
+    250,
+    217
+   ],
+   "contorno": [
+    1,
+    63,
+    19
+   ],
+   "ini": 4023,
+   "fim": 4512,
+   "patamar": [
+    4043,
+    4487
+   ]
+  },
+  {
+   "pt": "e não a deixou se apagar",
+   "en": "And keeps me connected",
+   "jp": "繋ぎ止めた",
+   "preench": [
+    202,
+    250,
+    217
+   ],
+   "contorno": [
+    1,
+    63,
+    19
+   ],
+   "ini": 4529,
+   "fim": 4631,
+   "patamar": [
+    4546,
+    4612
+   ]
+  },
+  {
+   "pt": "O fim de um sonho é a porta para o amanhã",
+   "en": "The end of a dream is a door to tomorrow",
+   "jp": "夢の終わりは明日への扉",
+   "preench": [
+    202,
+    250,
+    217
+   ],
+   "contorno": [
+    1,
+    63,
+    19
+   ],
+   "ini": 5676,
+   "fim": 6143,
+   "patamar": [
+    5694,
+    6118
+   ]
+  },
+  {
+   "pt": "Abrindo os olhos fechados, existe um caminho a seguir",
+   "en": "A path forward which forms upon opening your closed eyes",
+   "jp": "閉じた瞳、開くことで進むべき道がある",
+   "preench": [
+    202,
+    250,
+    217
+   ],
+   "contorno": [
+    1,
+    63,
+    19
+   ],
+   "ini": 6154,
+   "fim": 6644,
+   "patamar": [
+    6175,
+    6619
+   ]
+  },
+  {
+   "pt": "O passado é a força que nos dá apoio",
+   "en": "The past is a strength that pushes you forward",
+   "jp": "過去は背中を支える力",
+   "preench": [
+    202,
+    250,
+    217
+   ],
+   "contorno": [
+    1,
+    63,
+    19
+   ],
+   "ini": 6692,
+   "fim": 7159,
+   "patamar": [
+    6711,
+    7141
+   ]
+  },
+  {
+   "pt": "Não vou desistir daquele tempo, do calor, das promessas, de nada",
+   "en": "Don't give up that time, warmth, oath... anything",
+   "jp": "あきらめない、あの時間も、温もりも、誓いもすべて",
+   "preench": [
+    202,
+    250,
+    217
+   ],
+   "contorno": [
+    1,
+    63,
+    19
+   ],
+   "ini": 7168,
+   "fim": 7759,
+   "patamar": [
+    7193,
+    7734
+   ]
+  },
+  {
+   "pt": "Plantei a semente que eu guardava com carinho",
+   "en": "I planted a treasured seed",
+   "jp": "大切にしていた種を植えた",
+   "preench": [
+    202,
+    250,
+    217
+   ],
+   "contorno": [
+    1,
+    63,
+    19
+   ],
+   "ini": 7770,
+   "fim": 8004,
+   "patamar": [
+    7788,
+    7990
+   ]
+  },
+  {
+   "pt": "e a reguei, para que um dia vire um marco",
+   "en": "And water it so that one day it will become a marker",
+   "jp": "水をそそぎ、いつかの目標に",
+   "preench": [
+    202,
+    250,
+    217
+   ],
+   "contorno": [
+    1,
+    63,
+    19
+   ],
+   "ini": 8025,
+   "fim": 8257,
+   "patamar": [
+    8047,
+    8238
+   ]
+  },
+  {
+   "pt": "Que os olhares desencontrados são só por agora",
+   "en": "Reminding us that these passing glances are only temporary",
+   "jp": "すれ違う視線は 今だけだと",
+   "preench": [
+    202,
+    250,
+    217
+   ],
+   "contorno": [
+    1,
+    63,
+    19
+   ],
+   "ini": 8279,
+   "fim": 8518,
+   "patamar": [
+    8301,
+    8493
+   ]
+  },
+  {
+   "pt": "e que vai chegar o dia de sorrirmos juntos outra vez",
+   "en": "And that a day will come when we can smile again",
+   "jp": "また笑いあえる日が来ること",
+   "preench": [
+    202,
+    250,
+    217
+   ],
+   "contorno": [
+    1,
+    63,
+    19
+   ],
+   "ini": 8523,
+   "fim": 8762,
+   "patamar": [
+    8541,
+    8746
+   ]
+  },
+  {
+   "pt": "Nós acreditamos nisso e fizemos esse pedido",
+   "en": "We believed and wished for that",
+   "jp": "僕たちはそう信じ願った",
+   "preench": [
+    202,
+    250,
+    217
+   ],
+   "contorno": [
+    1,
+    63,
+    19
+   ],
+   "ini": 8787,
+   "fim": 9287,
+   "patamar": [
+    8805,
+    9263
+   ]
+  },
+  {
+   "pt": "Debaixo desta árvore",
+   "en": "Under this tree",
+   "jp": "この木の下で",
+   "preench": [
+    202,
+    250,
+    217
+   ],
+   "contorno": [
+    1,
+    63,
+    19
+   ],
+   "ini": 9294,
+   "fim": 9407,
+   "patamar": [
+    9311,
+    9392
+   ]
+  },
+  {
+   "pt": "estendo a mão para esta flor que desabrocha na chuva",
+   "en": "I reach my hand out for this flower that blooms in the rain",
+   "jp": "雨に咲くこの花、手を差し伸べ",
+   "preench": [
+    202,
+    250,
+    217
+   ],
+   "contorno": [
+    1,
+    63,
+    19
+   ],
+   "ini": 9424,
+   "fim": 9659,
+   "patamar": [
+    9445,
+    9640
+   ]
+  },
+  {
+   "pt": "e também para a promessa escrita ao pôr do sol",
+   "en": "As well as the promise made while the sun was setting",
+   "jp": "夕陽の中綴った、約束も",
+   "preench": [
+    202,
+    250,
+    217
+   ],
+   "contorno": [
+    1,
+    63,
+    19
+   ],
+   "ini": 9677,
+   "fim": 9911,
+   "patamar": [
+    9701,
+    9888
+   ]
+  },
+  {
+   "pt": "Sentindo no rosto o som do vento impetuoso",
+   "en": "With the sound of a ferocious wind upon my cheek",
+   "jp": "ちはやぶる風の音、頬に受けて",
+   "preench": [
+    202,
+    250,
+    217
+   ],
+   "contorno": [
+    1,
+    63,
+    19
+   ],
+   "ini": 9930,
+   "fim": 10174,
+   "patamar": [
+    9950,
+    10149
+   ]
+  },
+  {
+   "pt": "fiquei olhando as nuvens cor de carmim",
+   "en": "I gazed up at the rose madder clouds",
+   "jp": "茜色の雲を眺めた",
+   "preench": [
+    202,
+    250,
+    217
+   ],
+   "contorno": [
+    1,
+    63,
+    19
+   ],
+   "ini": 10175,
+   "fim": 10416,
+   "patamar": [
+    10193,
+    10399
+   ]
+  },
+  {
+   "pt": "Atraído pelos passarinhos que voam para o céu",
+   "en": "Then, fascinated by the little birds flying through the sky",
+   "jp": "空へ飛び立つ小鳥に引かれ",
+   "preench": [
+    202,
+    250,
+    217
+   ],
+   "contorno": [
+    1,
+    63,
+    19
+   ],
+   "ini": 10439,
+   "fim": 10931,
+   "patamar": [
+    10464,
+    10908
+   ]
+  },
+  {
+   "pt": "comecei a andar",
+   "en": "I began to walk",
+   "jp": "歩き出した",
+   "preench": [
+    202,
+    250,
+    217
+   ],
+   "contorno": [
+    1,
+    63,
+    19
+   ],
+   "ini": 10947,
+   "fim": 11059,
+   "patamar": [
+    10968,
+    11038
+   ]
+  }
+ ]
+}

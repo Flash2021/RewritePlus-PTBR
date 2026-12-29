@@ -1,0 +1,300 @@
+seen01106_m00:1111|Mother|「君の言う通りね…ありがとう」|"You're right. Thank you for the advice."
+seen01106_m00:1112||親子は森を出て行った。|The two leave the forest.
+seen01106_m00:1115||俺はスクモンバトルに勝利した！|You won the Sukumon battle!
+seen01106_m00:1116||ツノバッタンがレベルアップ！|Horny-Hopper leveled up!
+seen01106_m00:1118|Kotarou|「なんでだ！？」|"Why?!"
+seen01106_m00:1121|Kid|「…さすがだね、兄ちゃん。戦わずして勝つ」|"...That's impressive, Bro. You've found a way to win without even fighting."
+seen01106_m00:1123|Kotarou|「おまえは俺のあとでもつけているのか」|"Are you following me?"
+seen01106_m00:1126|Kid|「ち、ちげーよ。そんな暇じゃないし」|"N-No! It's not like I've got that much free time or anything!"
+seen01106_m00:1128|Kid|「ただ、ビギナーだからちょっと気にかけてやってるだけだろ」|"I'm just looking out for you since you're a beginner!"
+seen01106_m00:1130|Kotarou|「…いいけどさ」|"...Whatever you say."
+seen01106_m00:1133|Kid|「スクモンの世界の奥深さは、まだまだこんなもんじゃないからな！」|"You've still only scratched the surface of the Sukumon world, okay?!"
+seen01106_m00:1134||少年は走り去った。|The kid runs away.
+seen01106_m00:1136|Kotarou|「この世界は…すっげー奥が浅いと思うんだがよ…」|"I dunno... It feels pretty shallow to me."
+seen01106_m00:1139||■マッピー／既読■　ID:| (Z
+seen01106_m00:1143|Daisaku of Water|「うおおおっ、おいどんと勝負するたい！」|"Uooooohh!! Fight meh!"
+seen01106_m00:1144||スクモンブリーダーが現れた。|A Sukumon breeder appears.
+seen01106_m00:1145||みんなは空気を読んで先に行ってくれた。|Everyone has the good sense to hurry on ahead.
+seen01106_m00:1147|Kotarou|「…いいけど」|"...Fine."
+seen01106_m00:1156|Kotarou|「…勝ったけど」|"...I won."
+seen01106_m00:1159|Daisaku of Water|「負けたか…！」|"I lost...!"
+seen01106_m00:1161|Daisaku of Water|「勝負の世界は厳しかー！」|"Th' world o' battles be tough!"
+seen01106_m00:1163|Kotarou|「おまえさ、小学校とかでもそんな話し方なの？」|"Um, kid... Do you talk like that in school, too?"
+seen01106_m00:1166|Daisaku of Water|「いや、学校じゃ普通にオレって言ってるよ」|"No, I speak normally in school."
+seen01106_m00:1168|Kotarou|「…」|"......"
+seen01106_m00:1171|Daisaku of Water|「キャラが大事だからさ」|"It's important to have a unique personality here."
+seen01106_m00:1173|Kotarou|「………」|"......"
+seen01106_m00:1175||少年はポケットから金を出す。|The kid takes some cash out of his pocket.
+seen01106_m00:1177|Daisaku of Water|「じゃこれ、少ないけど」|"Here. I don't have much, but..."
+seen01106_m00:1179|Kotarou|「いらねぇよ」|"You can keep it."
+seen01106_m00:1182|Daisaku of Water|「マジ？　あんがと、兄ちゃん！　またな！」|"Seriously?! Thanks, Bro!! See ya!!"
+seen01106_m00:1184|Kotarou|「…おう」|"...See you."
+seen01106_m00:1188||俺はスクモンバトルに勝利した！|You won the Sukumon battle!
+seen01106_m00:1189||ツノバッタンがレベルアップ！|Horny-Hopper leveled up!
+seen01106_m00:1191||■マッピー／既読■　ID:| (Z
+seen01106_m00:1194||■マッピー／コンプリート■ / 森を歩いていると、美少年がオレを待っていた。|As I make my way through the forest, I run into a good-looking kid.
+seen01106_m00:1195||そのたたずまいはラスボス風だ。|He has the air of a final boss about him.
+seen01106_m00:1197|Pretty Boy|「フフフ、私のスクモンに勝てますか？」|"Heh heh heh. Do you believe you can defeat my Sukumon?"
+seen01106_m00:1198||言うことも唐突だ。|He's straight to the point, at least.
+seen01106_m00:1199||ちなみにみんなは見ない振りをして歩き去っていった。|By the way, the others pretended they didn't notice him and continued ahead without me.
+seen01106_m00:1200||静流が興味を示したが、委員長がそれを制して先に行かせた。|Sizuru seemed curious, but Class Rep pulled her away.
+seen01106_m00:1201||…普通、そういう感じだ。|...I suppose that's a natural reaction in these circumstances.
+seen01106_m00:1203|Kotarou|「誰？」|"Who are you?"
+seen01106_m00:1205|Pretty Boy|「チャンピオンです」|"I am the champion."
+seen01106_m00:1207|Kotarou|「ああ、そうなんだ…」|"Ah, I see."
+seen01106_m00:1209|Champion|「私に勝たねば、スクモンチャンピオンにはなりませんよ」|"You cannot become the Sukumon champion unless you defeat me."
+seen01106_m00:1211|Kotarou|「そうね…じゃあ、やるか…」|"Okay. Let's do it then, I guess."
+seen01106_m00:1212||やった。|We fought.
+seen01106_m00:1213||負けた。|I lost.
+seen01106_m00:1214||ツノバッタンは、チャンピオンのスクモンに破れた。|Horny-Hopper was forced to yield to the champion's Sukumon.
+seen01106_m00:1215||相手は体長数十センチ以上の大物だったのだ。|His thing is a monster at least a few dozen centimeters in length.
+seen01106_m00:1216||完全に敗北したツノバッタンは、さらさらと粉になって消滅してしまった。|Suffering complete defeat, Horny-Hopper turns into motes of light and scatters into the air.
+seen01106_m00:1218|Champion|「私のカイザービートルの勝ちですね」|"It seems my Kaiser Beetle proved to be victorious."
+seen01106_m00:1220|Kotarou|「そうだね。お疲れさん」|"Yeah. GG."
+seen01106_m00:1222|Kid|「くそ！　このまま終わっちまうのかよ！　ちくしょおおおおおっ！」|"Damn! Is this how it all ends?! DAAAAMNNN!!"
+seen01106_m00:1224|Kotarou|「いつ来たおまえ」|"Just when did you get here?"
+seen01106_m00:1226|Kotarou|「盛り上がりすぎだろ、ひとりで」|"It's your fault for getting too caught up in this, kid."
+seen01106_m00:1228|Kid|「死んでいったツノバッタンのためにも、おれたちが負けるわけにはいかないんだ！」|"We can't lose! Not after the Horny-Hopper's sacrifice!"
+seen01106_m00:1230|Kotarou|「でも負けは負けだぜ？」|"A loss is still a loss, right?"
+seen01106_m00:1232|Kid|「…そうな」|"...Yeah."
+seen01106_m00:1234|Kotarou|「予備のスクモンもねーし」|"I don't have any other Sukumon, either."
+seen01106_m00:1236|Kid|「…そうね」|"...Yeah."
+seen01106_m00:1237||少年はいきなり萎えた感じになった。|The boy visibly deflates.
+seen01106_m00:1239|Kotarou|「じゃ俺、用事あるから」|"Anyway, I'm kinda busy, so I'll be on my way."
+seen01106_m00:1241|Kid|「ああ、うん…ばいばい」|"Ah, yeah... Bye bye."
+seen01106_m00:1242||やったぞ、スクモン絡みから解放された！|Yes! I finally managed to get out of this nonsense!
+seen01106_m00:1243||その時だった。|Suddenly, it happens.
+seen01106_m00:1244||俺の右腕が光り始めた。|My right arm begins shining.
+seen01106_m00:1245||そして、ヤツが出てきた。|And HE appears.
+seen01106_m00:1247|Legendary Sukumon|「ガオー」|"Gar!"
+seen01106_m00:1249|Kid|「そ、それは伝説のスクモン、ギガザウラー！」|"Th-That's the legendary Sukumon, Gigasaurus!"
+seen01106_m00:1253|Kotarou|「忘れてたけど、なんかゲットしてたんだ俺」|"Oh yeah, I forgot I got this a while back."
+seen01106_m00:1255|Kid|「やれる…こいつなら勝てる！」|"We can do it! We can win with this on our side!"
+seen01106_m00:1257|Champion|「やはりあなたは一筋縄ではいかない人でしたね…」|"Hm, I knew you wouldn't go down so easily."
+seen01106_m00:1259|Champion|「しかしそんな古い伝説が、今の伝説である我がカイザーに通用するとでも？」|"But do you truly believe some old legend is enough to defeat my Kaiser?"
+seen01106_m00:1260||そしてアツいバトル。|A blood-boiling battle ensues.
+seen01106_m00:1261||だがチャンピオンは強く、苦戦を強いられた。|But the champion is strong, holding his own against a legend.
+seen01106_m00:1263|Kid|「くっ…伝説のスクモンでも、ひとりでは勝てないというのか…！」|"Kh... Are you telling me that not even a legendary Sukumon is enough to defeat him alone?!"
+seen01106_m00:1265|Shun of Lightning|「ひとりじゃないさ！」|"He's not alone."
+seen01106_m00:1266||脈絡なくみんなが来た。|They appear out of nowhere.
+seen01106_m00:1268|Ran of Wind|「みんなの力を！」|"If we unite...!"
+seen01106_m00:1270|Ran's Mother|「ひとつに！」|"Everyone's...!"
+seen01106_m00:1272|Daisaku of Water|「合わせれば！」|"Power...!"
+seen01106_m00:1274|Sukumon Trainer|「どんな相手だって！」|"We can win...!"
+seen01106_m00:1276|Unfamiliar Ally|「倒せる！」|"Against anyone...!"
+seen01106_m00:1277||とにかく数の暴力によって、俺は勝利した。|I end up winning by relying on numbers.
+seen01106_m00:1279|Champion|「…参った。私の完敗です…」|"...I lost. You've won fair and square."
+seen01106_m00:1281|Kotarou|「あー、なんか説教しないといけない流れだな…？」|"Ah... Is this one of those scenes where I'm supposed to give an uplifting speech?"
+seen01106_m00:1283|Kotarou|「そうだな…じゃ人の可能性とか、優しさとか、絆とか、そういうの大切にしていけよ」|"Okay, well... Treat things like the possibilities of people and gentleness and friendship with more importance, I guess."
+seen01106_m00:1285|Champion|「はい、そうします」|"Yes, I shall do that."
+seen01106_m00:1288||スクモンキングを目指す旅は終わった。|The journey to become the Sukumon king has come to an end.
+seen01106_m00:1289||めちゃ虚しかった。|I feel like I wasted my time.
+seen01106_m00:1291|Kotarou|「…ここまで手間暇かけさせられたんだから、なんかご褒美欲しいが」|"...I'd like a reward after all this trouble, honestly."
+seen01106_m00:1293|Kid|「あるよ」|"There is one."
+seen01106_m00:1295|Kotarou|「期待していいんだな？」|"Is it something good?"
+seen01106_m00:1296||少年はもじもじした。|The boy hesitates.
+seen01106_m00:1297||そして帽子を取った。|Then, he takes off his cap.
+seen01106_m00:1298||長い髪がわさーと垂れた。|Long hair tumbles down his shoulders from underneath.
+seen01106_m00:1300|Kid|「実は、おれ女だったんだ…叙述トリックで誤魔化してたけど」|"To tell you the truth, I was a girl all along. I used narrative tricks to hide my identity."
+seen01106_m00:1302|Kotarou|「え…？」|"Huh...?"
+seen01106_m00:1304|Kid|「おれ…実はずっと兄ちゃんのこと…」|"I'm actually in lo―"
+seen01106_m00:1306|Kotarou|「サイナラ」|"Bye."
+seen01106_m00:1308|Kid|「ああ、待ってくれよぉぉ！」|"Ah, wait!"
+seen01106_m00:1309||慌ててその場を離れた。|I hurriedly shuffle away.
+seen01106_m00:1313|Kotarou|「色物枠のキャラはもういらない…」|"I already have enough weirdos in my life..."
+seen01106_m00:1314||とんだ自由時間になってしまった。|I sure did waste my time today.
+seen01106_m00:1315||スクモンチャンピオンの称号を手に入れた！|You've received the title of "Sukumon Champion"!
+seen01106_m00:1317||■マッピー／既読■　ID:| (Z
+seen01106_m00:1320||■マッピー／コンプリート■|Sukumon Champion: 
+seen01107:3||１１月７日(日)|Sunday, November 7th
+seen01107:4||今日は電話で目が覚めた。|A phone call wakes me up.
+seen01107:6|Kotarou|「…はい」|"...Hello?"
+seen01107:8|Inoue|『井上だけど』|"It's Inoue."
+seen01107:10|Kotarou|「ああ、井上君。覚えてる覚えてる、ひさしぶりじゃーん」|"Ah, Mr. Inoue! Yeah, I remember you! It's been a long time!"
+seen01107:12|Inoue|『…女だっての』|"...I'm a girl."
+seen01107:14|Inoue|『ついこないだ話したばっかじゃないっ』|"And didn't we just speak the other day?"
+seen01107:16|Kotarou|「…悪い、今思い出した。井上さんな」|"...Sorry. I remember you now, Ms. Inoue."
+seen01107:18|Inoue|『忘れたならそう言ってよ…今、平然と誤魔化そうとしてたでしょ』|"You can just say if you forgot me... You were desperately trying to avoid admitting that just now, weren't you?"
+seen01107:20|Kotarou|「寝起きでさ、悪かったよ」|"Sorry. You woke me up, so my head's still..."
+seen01107:22|Inoue|『もう１０時だよ。それより、ちょっと聞きたいんだけど』|"It's already ten! Anyway, I wanted to ask you something."
+seen01107:24|Inoue|『オカ研って昨日、森に調査に行ったでしょう？』|"The Occult Research Society went to investigate the forest yesterday, correct?"
+seen01107:26|Kotarou|「…俺、もしかして井上に盗聴器とか仕掛けられてるのかな？　当たりだよ…」|"...You didn't bug any of my belongings, did you? Anyway, you're right."
+seen01107:28|Inoue|『そ、そんな盗聴器だなんて携帯に仕掛けたりしてないわよ？』|"I-I would never think of bugging your phone! Who do you think I am??"
+seen01107:30|Kotarou|「携帯！」|"My phone!"
+seen01107:31||あとで調べなくちゃ…。|I should probably check it later.
+seen01107:33|Inoue|『ねえ、それより調査ってさ、川の水質汚染の件なんじゃない？』|"Anyway, was your investigation related to the river pollution?"
+seen01107:35|Kotarou|「………」|"......"
+seen01107:36||もうこいつは魔法使いとか超能力者とか、そういう部類なんだと思うことにしよう。|She's some kind of magician... or a mutant with superpowers.
+seen01107:38|Kotarou|「もうそっちの言うことは全部当たりってことでいいよ」|"Let's just say you're right about everything and cut to the chase."
+seen01107:40|Inoue|『じゃあひとつ確認。川を最後まで調べてみた？』|"Just one last confirmation... Have you gone to where the river ends?"
+seen01107:42|Kotarou|「…思い出したくもないけどな」|"...I don't even want to remember."
+seen01107:44|Inoue|『その口ぶりなら、見たみたいね。あたしは虹沼って呼んでる』|"It sounds like you did. I call it the rainbow swamp, myself."
+seen01107:46|Kotarou|「虹沼ね…そりゃピッタリだ」|"Rainbow swamp? That's quite apt."
+seen01107:48|Inoue|『オカ研けっこう頑張るなぁ。ねえ、じゃ汚染の原因まではわかってる？』|"I see the ORS isn't messing around. In that case, do you already know what caused it?"
+seen01107:50|Kotarou|「いいや。何なの？」|"No. Do you?"
+seen01107:52|Inoue|『…教えられるわけないじゃない。君、すかぽんたんなの？』|"...I can't tell you that. Are you simple-minded or something?"
+seen01107:54|Kotarou|「自分はずけずけ質問しておきながら！」|"You brought it up yourself!!"
+seen01107:56|Inoue|『情報を吐き出させて自分は溜め込む。基本よ基本』|"I make others leak their intel while keeping my own tightly guarded. That's the basics of being a good reporter."
+seen01107:58|Kotarou|「ひっでーな。まあいいけどな…こっちは別に。調査やめたし」|"You're one mean gal, you know that? Anyway, it doesn't matter. We're not pursuing that lead any further."
+seen01107:60|Inoue|『中止するんだ？』|"You're quitting?"
+seen01107:62|Kotarou|「重すぎるからうちのブログには合わないってんで」|"It's too heavy for our blog."
+seen01107:64|Inoue|『考えてみればそうね。あれはうちの領分だわ』|"Now that you mention it... It's more like something I'd write about."
+seen01107:66|Kotarou|「原因…上流の人里からの生活排水じゃないかってうちのボスは言ってた」|"Our boss suspects it was caused by the domestic drainage of people living upstream."
+seen01107:68|Inoue|『よし、勝ち』|"Yay! I win!"
+seen01107:70|Kotarou|「ふーん、やっぱ生活排水だけじゃ説明できないってことなのか」|"Hmm. I thought that wouldn't be enough to cause it."
+seen01107:72|Inoue|『オカ研って森の情報掴んでるでしょう？』|"The ORS knows what's going on with the forest lately, right?"
+seen01107:74|Kotarou|「森の情報…？」|"Forest...?"
+seen01107:75||そんなネタも来てた気がするが…。|I vaguely remember seeing a clue like that.
+seen01107:77|Kotarou|「掴んでたよーな、そうでないよーな」|"I guess we do in a sense... but not really."
+seen01107:79|Inoue|『うそ！？　調査行ってないの！？』|"Seriously?! You haven't investigated it?!"
+seen01107:81|Kotarou|「んな行くのが当然のように言われましても」|"Is that strange?"
+seen01107:83|Inoue|『はぁー、がっかりだよそれ』|"Haah... You've disappointed me."
+seen01107:85|Inoue|『じゃ、もういいや。ありがとね』|"If that's the case, I've got nothing else to say. Thanks."
+seen01107:87|Kotarou|「まてまて、そっちではなんか掴んだってのか？」|"Wait, wait, wait! What'd you find out about it?"
+seen01107:89|Inoue|『情報は開示しない。独り占めが記者の基本よ』|"You can't be a journalist if you don't know how to keep information to yourself."
+seen01107:90||こいつ…。|That vixen...
+seen01107:91||だが…対抗するにもネタは何もなかった。|But... I don't have anything to argue with at the moment.
+seen01107:93|Kotarou|（だが気になる…）|(Still, I'm curious.)
+seen01107:94||もしかしたらネタのご相伴に預かるチャンスかもしれないのだ。|Perhaps it's my chance to squeeze a very useful lead out of her.
+seen01107:95||こうなれば…。|And if so...
+seen01107:97|Kotarou|「井上よ…こんなとき、お前のような人間がするりとネタを吐いてしまいたくなる言葉を今教えてやる」|"Inoue... I shall tell you the words that make all people like you spill the beans."
+seen01107:99|Inoue|『え、なにそれ？』|"Huh? What's that?"
+seen01107:101|Kotarou|「教えてくださいお願いします！」|"Please tell me! I beg you!"
+seen01107:103|Inoue|「……」|"......"
+seen01107:104||井上ポイントが急激に下がっていくのを感じる。|I can feel Inoue's respect for me draining.
+seen01107:105||だが、プライドなど微塵もない。|But I have no concept of pride.
+seen01107:106||俺は駄々っ子のように教えろ、と続けた。|I continue nagging her like a spoiled child.
+seen01107:107||ネタのためならプライドなど溝に投げ捨てるのが記者の魂だ。|You can't be a prized reporter if you can't sacrifice your pride for a lead.
+seen01107:108||やがて井上も折れたようだった。|Eventually, Inoue gives in.
+seen01107:110|Inoue|『私が見つけたのはね…虹沼よ』|"What I found was a rainbow swamp."
+seen01107:112|Kotarou|「にじぬま？」|"Rainbow... swamp...?"
+seen01107:114|Inoue|『そ。写真もバッチリ収めてきてる。凄いよ。川が一面虹色なの』|"Yep. I've got pictures and everything. It's incredible. The entire river is colored like a rainbow."
+seen01107:116|Inoue|『周囲にはその汚染が原因と思われる凄惨な動植物の残骸が…』|"And it's surrounded by the creepy remains of dead vegetation, most likely from pollutants in the general area."
+seen01107:118|Kotarou|「なんかグロそうだな…」|"That sounds pretty grotesque."
+seen01107:120|Kotarou|「あれだろ、そういうのって汚染が原因だろ？」|"You think pollution caused it?"
+seen01107:122|Inoue|『わかんない。じゃあ逆に聞くわ。なんだと思う？』|"I'm not sure. Let's flip that around, then. What do you think?"
+seen01107:124|Kotarou|「何って言われても…生活排水とか？」|"Uh... Domestic drainage or something?"
+seen01107:126|Inoue|『残念』|"Rejected."
+seen01107:128|Kotarou|「虹色って、合成洗剤とか油とかのじゃねえの？」|"Don't synthetic detergents and oil cause that rainbow-colored water effect?"
+seen01107:130|Inoue|『全然違う全然違う。もうほーんとに全くの虹色なの』|"It's nothing like that. It's literally a rainbow-colored swamp at this point."
+seen01107:132|Kotarou|「…生活排水なんかじゃとても説明できないほどってか？」|"...It's so bad that you think it can't be explained by domestic waste?"
+seen01107:134|Inoue|『もっちろん。だって川の上流にある人里って、もうほとんど人数がいない寒村だったり農耕の時期にしか人が住まなかったりするんだもん』|"Of course not. I mean, most of the villages upstream of that river are already abandoned, and the remaining ones are only occupied during the farming season."
+seen01107:136|Inoue|『全部集めても１００世帯もないんだよ？』|"I doubt there's even a hundred families, even if you counted every single person."
+seen01107:138|Kotarou|「他にも大きな団体が暮らしてるって話を聞いたけど」|"I heard there was some big self-sustaining commune living there, though."
+seen01107:140|Kotarou|「森の奥になんかの施設があったりするとか？」|"Are there any special facilities in the forest?"
+seen01107:142|Inoue|『サンペース会ってエコ団体が山中で原始的な共同生活をしてる。けどあそこ、ずっと前に大麻の違法栽培で警察の手入れを食らってるのね』|"You're probably talking about the Sanpess Association that decided to return to primitive living in the mountains. They got in trouble with the police over illegal tree clearing, but that was years ago."
+seen01107:144|Inoue|『そのあとは組織も一新されたけど、規模は何十分の一になってしまって…とても川を汚染するほどの汚水は出てないはずよ』|"They reformed themselves afterwards, but their numbers aren't even ten percent of what they used to be. I highly doubt they could produce enough waste to pollute the river like that."
+seen01107:146|Kotarou|「よく調べたな」|"I'm impressed you managed to find so much information."
+seen01107:147||感心するわ、ほんと…。|It's honestly pretty amazing...
+seen01107:149|Kotarou|「井上は原因に心当たりがあるってのか？」|"Do you know what might have caused it, then?"
+seen01107:151|Inoue|『うん。さっき有力情報を入手したの』|"Yep. I got my hands on a total bomb earlier."
+seen01107:153|Inoue|『最近、市内が慌ただしくなって、いろんな情報が手に入りやすくなってるんだ』|"The town has been a bit tumultuous lately, so it's getting easier to sniff out things that used to be out of reach."
+seen01107:155|Kotarou|「情報に入りやすくなる時期なんてあるのか？」|"There's good and bad times for information gathering?"
+seen01107:157|Inoue|『そう、収穫祭の影響なのかな？　まさに情報収穫期よ』|"Yep. It's probably the Harvest Festival. You could say it's the best time to harvest information, haha!"
+seen01107:159|Kotarou|「汚染源って何」|"So what polluted that river that bad, then?"
+seen01107:161|Inoue|『殺虫剤』|"Pesticides."
+seen01107:163|Kotarou|「よし」|"Thanks."
+seen01107:164||言わせた。|I got her to spill it.
+seen01107:166|Inoue|『しまったぁぁぁぁ…！』|"Noooo...!!"
+seen01107:168|Kotarou|「殺虫剤かぁ、なるほどなぁ」|"Pesticides... I see... I see..."
+seen01107:170|Inoue|『口が滑ってしまったぁぁぁ…』|"I can't believe I let that slip...!!"
+seen01107:172|Kotarou|「詳細も聞こうか」|"Have any more details?"
+seen01107:174|Inoue|『ＩＴどろぼう！』|"Information thief!"
+seen01107:176|Kotarou|「その罵倒、生まれてはじめて」|"I've never been called that before."
+seen01107:178|Kotarou|「悪いけど、騙される方が悪いんだよ」|"I'm sorry, but it's your own fault for falling for it."
+seen01107:180|Inoue|『うー…』|"Grrr..."
+seen01107:182|Kotarou|「もうここまで話したんだ。ゲロッちゃえよ」|"You've already incriminated yourself. Might as well spit it all out."
+seen01107:184|Inoue|『刑事か』|"What kind of police interrogator are you?!"
+seen01107:186|Inoue|『…もういいわ。つまり』|"Well, fine. In short..."
+seen01107:187||井上の話はこうだった。|According to Inoue, it's something like this.
+seen01107:188||川の上流、とある場所に昔、殺虫剤がドラム缶単位で埋められたことがある。|Some time ago, a bunch of pesticide barrels were buried upstream of that river.
+seen01107:189||農薬はそれまで使えたものに危険性が発見されると、使用が禁止されることがある。|Certain agricultural chemicals are outlawed once it's discovered that they're dangerous.
+seen01107:190||特定化学物質として指定されると、使うことも売却もできなくなる。|After that, you can't use or sell them.
+seen01107:191||多くの近隣農家が、その処理に困ったのだという。|Apparently, a lot of local farmers didn't know what to do with their remaining stock.
+seen01107:192||県は残存農薬を土中に埋めるよう指導を行った。|So, the government allegedly ordered them to bury it underground.
+seen01107:193||そうして大量の農薬が、人里離れた森の奥に埋められたのだった。|It ended up in the forest, far away from any inhabited areas.
+seen01107:195|Kotarou|「昔ってずさんだな」|"Huh. They definitely didn't think that through."
+seen01107:197|Inoue|『本当は掘り起こして処理しないといけないんだけど、免れてしまったのね』|"The government should've unearthed and disposed of it later, but it slipped through the cracks somehow."
+seen01107:199|Inoue|『あたしは、農薬成分が土中に漏出したんじゃないかって考えてる』|"I think that pesticide ended up leaking into the soil."
+seen01107:201|Kotarou|「そうだろうな…」|"That makes sense..."
+seen01107:203|Kotarou|「なあ、埋められた場所と汚染箇所が違ってるのって、けっこうヤバくない？」|"Isn't it kinda messed up that it ended up polluting a different place than where it was buried?"
+seen01107:205|Kotarou|「汚染が川を通して広がったってことじゃん」|"That means it must have spread through the river, right?"
+seen01107:207|Inoue|『そう、それそれ』|"Yeah, exactly."
+seen01107:209|Inoue|『街に汚水が流れてくる可能性だってあるよね。大スクープかも』|"It's even possible this polluted water could've gotten into our town. I might be onto something really big here!"
+seen01107:211|Inoue|『埋めた場所は調べがついてんの。これから調べに行こうと思ってるんだ』|"I'm on my way to check the area where that stuff was buried with my own eyes right now."
+seen01107:213|Kotarou|「うお、本気だな…」|"Whoa, you're going all out."
+seen01107:215|Inoue|『この話、人には漏らさないでよ？』|"Just don't tell anyone else about this, okay?"
+seen01107:217|Kotarou|「誰に漏らすんだよ…オカ研の内部でも空回り気味だってのに」|"Who could I tell? No one in the ORS wants to have anything to do with this anymore."
+seen01107:219|Inoue|『辞めたら？　ウチで雇ってあげてもいいけど』|"You can quit. I'd hire you."
+seen01107:221|Kotarou|「将来井上が大企業の社長にでもなった時に、もっかい誘ってくれ」|"Ask me again when you're running your own national newspaper."
+seen01107:223|Inoue|『そろそろ準備しなきゃ。プロの仕事、見せてあげるわ』|"I need to get ready. I'll show you how the pros do it."
+seen01107:225|Kotarou|「あー、うーん、まー、気をつけて」|"Ah, yeah, well... Take care, I guess."
+seen01107:227|Inoue|『投げやり』|"I can't hear any excitement in your voice!"
+seen01107:229|Kotarou|「気をつけては本当だよ。森行くなら、準備は怠るなよ」|"I'm serious. Don't skimp on the preparations if you're going into the forest."
+seen01107:231|Inoue|『あんがと。でもあたしの危機意識は万全だから心配ご無用。じゃあね』|"Thanks, but you've got nothing to worry about. I always keep my eye out for danger. See you."
+seen01107:232||この日、ボスにアポを取ってもらった。|I made an appointment with Prez today.
+seen01107:233||俺は部室に顔を出した。|I enter the club room.
+seen01107:235|Kotarou|「会長、どうも」|"Hello, Prez."
+seen01107:237|Akane|「言われた通り、時間を作ってあげたけど…わざわざどういう用件なの？」|"I opened my schedule for you like you asked, but what exactly do you want?"
+seen01107:239|Kotarou|「調査に付き合ってもらいます」|"I'm going to have you join me in an investigation today."
+seen01107:241|Kotarou|「嫌そうな顔してもだめです！　絶対付き合ってもらいますからね！」|"Don't bother making that face! You'll be going with me, and that's final!"
+seen01107:243|Akane|「強引ね…何様のつもり？」|"That's quite forceful... Who do you think you are?"
+seen01107:245|Kotarou|「困ったときはお互い様です」|"One hand washes the other."
+seen01107:246||強引に押し切り、ネタを出した。|I promptly end the conversation and ready my leads.
+seen01107:247||なんだかんだで、会長はいつも俺に付き合ってくれている（付き合わされているとも言う）。|Despite all of her complaints, Akane always accompanies me in the end.
+seen01107:248||目的はアレだが、付き合ってくれるならそれに甘えることにした。|My ultimate goal isn't exactly commendable, but if she doesn't mind keeping me company, all the better.
+seen01107:250|Kotarou|「さて、どれがいいか…」|"Well then... Which one should I pick?"
+seen01107:253|Akane|「で、もう帰ってもらえるのかしら」|"I think it's time for you to leave."
+seen01107:254||朱音はあくびをかみ殺した。|Akane stifles a yawn.
+seen01107:256|Kotarou|「のんきさんですね、会長…」|"You don't seem tense at all, Prez."
+seen01107:258|Kotarou|「でも余裕こいていられるのも、今のうちですよ」|"But it's only a matter of time before you'll be crying tears of defeat."
+seen01107:260|Akane|「…何このピノキオ。電池抜くわよ？」|"...Did you turn into Pinocchio or something? I'll take out your batteries."
+seen01107:262|Kotarou|「ピノキオはイカサマじゃない！」|"Hey, Pinocchio isn't a cheater!!"
+seen01107:264|Kotarou|「会長…観念してください」|"It's time to relent, Prez."
+seen01107:266|Akane|「観念…？」|"Relent...?"
+seen01107:268|Akane|「世界とは、目や脳といった器官を通して意識に投影された、一種の幻のようなもの…」|"The world is a certain kind of illusion that your brain creates from the information perceived by your sensory organs."
+seen01107:270|Kotarou|「いや、観念論じゃなくて。普通に覚悟してくれって話で」|"I'm not letting you change the subject this time!"
+seen01107:272|Kotarou|「こいつですよ！」|"Behold!"
+seen01107:273||俺は手帳を広げて見せつけた。|I stick the notebook into her face.
+seen01107:275|Akane|「こ、この記録は！」|"Th-This record!"
+seen01107:277|Kotarou|「会長がぐぬった数ですよ…」|"This is the number of times you've uttered the word 'Gngh'."
+seen01107:279|Kotarou|「あなたは、超常現象を否定しきれなかった時、こう呻くのです」|"That's what you always say when you find yourself unable to deny a supernatural event."
+seen01107:281|Akane|「………」|"......"
+seen01107:283|Akane|「…ふん、しかし呻いたところで、超常現象が実在すると決まったわけではないでしょう」|"...Hmph. My words don't prove supernatural phenomena by themselves, though."
+seen01107:285|Kotarou|「否定できないケースの数にもよりますでしょ」|"With this number, they might as well."
+seen01107:287|Kotarou|「この数ですよ？」|"Just take a look at this."
+seen01107:289|Akane|「…一回も呻いていないじゃない」|"...You've written that I haven't said that a single time."
+seen01107:291|Kotarou|「あれ！？」|"Huh?!"
+seen01107:292||…そうだった…か？|...Is that... so...?
+seen01107:293||記録を読み直してみる。|I check over my record.
+seen01107:295|Kotarou|「本当だ、ぐぬってない！」|"That's true! You haven't gngh'd a single time!"
+seen01107:297|Akane|「つまり勝負は私の完全勝利ということ」|"In other words, our bet concludes with my perfect victory."
+seen01107:299|Kotarou|「そんな…」|"No..."
+seen01107:301|Kotarou|「…そんなぁ…」|"It can't be..."
+seen01107:303|Kotarou|「ぐぬぅ！」|"Gngh!"
+seen01107:305|Akane|「…おまえの言うとおり、科学では説明しきれないケースがあったことは認めるわ」|"...I admit there were a few cases I couldn't quite explain with my knowledge of science."
+seen01107:307|Kotarou|「なら！」|"Then...!"
+seen01107:309|Akane|「しかしこの回数では、乳には遠い…」|"However, this is far from a breast-worthy amount."
+seen01107:311|Kotarou|「なら…どこまでならタッチＯＫだと？」|"So, uh, what's it worth, then...?"
+seen01107:313|Akane|「…あくまで女体に触りたいと言うのね」|"...I see you want to touch a woman's body no matter what."
+seen01107:315|Akane|「そう、なら…」|"In that case..."
+seen01107:317|Akane|「ひざこぞう、なら」|"I suppose I can allow you to touch my knee."
+seen01107:318||と、スカートのすそを少し持ち上げる。|She lifts her skirt a little.
+seen01107:320|Kotarou|「全っ然えろくねぇなぁ！」|"That's not sexy at all!"
+seen01107:322|Akane|「そ。ならナシね」|"Is that so? Let's both forget it, then."
+seen01107:324|Kotarou|「…待った！　やっぱ触ります！」|"...Wait! I still want to touch it!"
+seen01107:326|Akane|「男とは…あほね」|"Men are so... stupid."
+seen01107:328|Akane|「いっそ普通に誰かと付き合えば？」|"Why don't you find yourself a girlfriend or something?"
+seen01107:330|Akane|「そちらの方が手っ取り早いでしょうに」|"I believe that would solve your problem much more efficiently."
+seen01107:332|Kotarou|「それはわかるんですが…今までこの路線で来たわけだし…積み上げてきたものが…」|"I know that... but I've been working on this for too long. I can't let all of my effort go to waste."
+seen01107:334|Kotarou|「ひざこぞうはえろい、ひざこぞうはえろいっ」|"Knees are sexy! Knees are sexy!"
+seen01107:336|Akane|「自己暗示をかけてまで…」|"You're going so far as to attempt self-hypnosis?"
+seen01107:338|Kotarou|「…いきます」|"...Prepare yourself."
+seen01107:340|Akane|「膝から上は触らないように」|"Don't touch anything above it."
+seen01107:341||さすっ…|*touch*
+seen01107:342||俺は手を伸ばして、会長のひざこぞうをさすった。|I extend my arm and stroke Prez's knee.
+seen01107:344|Kotarou|「…」|"......"
+seen01107:346|Akane|「…」|"......"
+seen01107:347||俺はいったい、何をしているんだ？|What on earth am I doing?
+seen01107:348||勉学やスポーツに励まねばならないこの大事な時期…|During this critical period, when I need to be concentrating on studies and sports...
+seen01107:349||一生を左右する重要な日々…|These days that might decide the course of the rest of my life...

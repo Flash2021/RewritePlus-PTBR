@@ -1,0 +1,300 @@
+seen05000:6180|Sizuru|「デザート…」|"Dessert..."
+seen05000:6182|Sizuru|「そんなものはパーティーや何かのお祝い事のときに食べるものだと…」|"But these are things you eat at parties or some sort of celebration..."
+seen05000:6184|Kotarou|「いいんだぞ…食後はいつでもデザートを食べて…」|"It's fine. You can eat dessert whenever you'd like after dinner."
+seen05000:6185||いったいどんな経済状態だったんだろう…。|Man, what the hell kind of financial situation has she had to endure?
+seen05000:6187|Kotarou|「とりあえず、初給金祝いだから」|"Besides, this is to celebrate my first paycheck."
+seen05000:6189|Sizuru|「なるほど…それはめでたい」|"I see. That's a reason to celebrate."
+seen05000:6191|Sizuru|「でも、こんなに食べられない」|"But I can't eat all of this."
+seen05000:6193|Kotarou|「やっぱそう思うか…」|"You don't say..."
+seen05000:6194||改めて見るに、俺ですら尻込みしてしまう量だ。|Taking another look at it, this is so much that it'd even make me hesitate.
+seen05000:6195||完全に左団扇（主に千円札）と化していた俺は、静流の好きそうなものが分からなかったため…。|After becoming a total high roller (with mostly 1000-yen bills), I didn't know what Sizuru would like, so I told them:
+seen05000:6196||『適当に詰めてください』|"Pack it with whatever's available, please."
+seen05000:6197||という実に恐れを知らぬ暴挙に出てしまったのだ。|Which was truly a reckless, devil-may-care thing to do.
+seen05000:6198||全ては後の祭りである。|But it's too late for regrets.
+seen05000:6200|Kotarou|「ん、まあ、ごはん少なめにしとくから」|"Mm, welp, we'll just have a light dinner."
+seen05000:6202|Sizuru|「うむ…」|"Okay..."
+seen05000:6204|Kotarou|「ぐぼぉっ…」|"Burrp..."
+seen05000:6206|Sizuru|「………」|"......"
+seen05000:6207||…買い込みすぎた結果が生クリーム地獄だった。|...The result of my overspending is a fresh hell of whipped cream.
+seen05000:6209|Sizuru|「とてもおいしいが…」|"It's really delicious, but..."
+seen05000:6211|Sizuru|「あまりたくさん食べるものじゃない…」|"You really can't eat too much of this..."
+seen05000:6213|Kotarou|「別腹とは都市伝説だったか…」|"I guess 'always having room for dessert' is just an urban legend..."
+seen05000:6215|Sizuru|「カロリー的にはこれ一つでもオーバーしてしまう」|"Calorie-wise, just one of these is going overboard."
+seen05000:6217|Gil|「う、うぶええぇ…」|"U-Urghhh..."
+seen05000:6219|Pani|「もー食べられませんわー」|"I can't eat another bite..."
+seen05000:6220||サイズ上仕方のないことだが、この二匹もあまり戦力にはならなかった。|It's inevitable due to their size, but these two aren't going to be much help in tackling this.
+seen05000:6221||しかし賞味期限は当日のみ…。|But these have same-day expiration dates...
+seen05000:6223|Sizuru|「ごはん残すなんてもったいない真似は私には出来ない…！」|"I cannot do something so wasteful as leaving food on my plate...!"
+seen05000:6224||ショコラにフォークをつける。|She puts her fork to the chocolate.
+seen05000:6226|Sizuru|「………」|"......"
+seen05000:6227||一口で止まった。|She stops at one bite.
+seen05000:6228||静流は元々少食だから…。|Sizuru is a light eater by default.
+seen05000:6230|Kotarou|（こんなときあの大食いわんぱく娘がいたら…）|(Sure could use that glutton girl here right about now...)
+seen05000:6231||この程度なら３０秒で片付けてくれたろうに…。|She could finish all this off in thirty seconds flat...
+seen05000:6233|Kotarou|「ちはや…お前の胃袋を俺に一時でいい、分けてくれぇ…！！」|"Chihaya... Please, if only for a second, lend me your stomach...!!"
+seen05000:6235|Sizuru|「コ、コタロー！」|"K-Kotarou!"
+seen05000:6237|Pani|「漢ですわ…漢がいますの…」|"What a man... So gallant, so debonair..."
+seen05000:6238||…その晩は唸りながらの就寝となった。|...That night, we retire, moaning all the while.
+seen05000:6240|Kotarou|「静流…大丈夫か…」|"Sizuru... Are you okay?"
+seen05000:6242|Sizuru|「私はもう大丈夫だ…」|"I'm fine now."
+seen05000:6244|Kotarou|「今日はすまんかった」|"Sorry about today."
+seen05000:6246|Sizuru|「いい。嬉しかった」|"It's fine. It made me happy."
+seen05000:6248|Kotarou|「そうか…」|"That a fact?"
+seen05000:6249||そう言ってもらえると助かるが。|I appreciate her saying that, but still.
+seen05000:6251|Sizuru|「デザートとは素晴らしいものだ」|"Dessert is such a wonderful thing."
+seen05000:6253|Kotarou|「うまかったか」|"Was it good?"
+seen05000:6255|Sizuru|「うまかった」|"It was."
+seen05000:6257|Kotarou|「テンション上がったか」|"Did it get you excited?"
+seen05000:6259|Sizuru|「てんしょんあがった」|"It sure did."
+seen05000:6261|Sizuru|「…でも、たまにでいい」|"...But it can just be a occasional thing."
+seen05000:6263|Kotarou|「そうだなあ」|"Yeah, I agree."
+seen05000:6265|Sizuru|「…で、少しでいい」|"...Also, it can just be a tiny treat."
+seen05000:6267|Kotarou|「マジすみませんでした…」|"Listen, I really am sorry..."
+seen05000:6269|Sizuru|「責めてない」|"I'm not criticizing you."
+seen05000:6270||…しかし、こっそりサプライズなんてもんは俺にはまだ難しいらしい。|...Still, it seems that giving surprise gifts is too difficult of a task for me.
+seen05000:6271||今回は極端にしても、静流が一番して欲しいことをしてあげるのが一番いいことじゃないか。|Even though I took it to the extreme this time around, doing whatever Sizuru wants me to do is the best way to go.
+seen05000:6273|Kotarou|（デキるイイ男なんてのはまだまだ遠いな…）|(I'm a long way away from being a suave, capable man...)
+seen05000:6274||ならば、俺がやることは一つ。|In that case, there's one thing I need to do.
+seen05000:6275||むしろ、初めからそうすべきだった。|In fact, it's what I should've done from the start.
+seen05000:6277|Kotarou|「なあ、静流」|"Say, Sizuru?"
+seen05000:6279|Sizuru|「ん」|"Hm?"
+seen05000:6281|Kotarou|「なんか俺にして欲しいことあるか」|"Is there anything you'd like me to do for you?"
+seen05000:6283|Sizuru|「………」|"......"
+seen05000:6285|Sizuru|「なんで？」|"Why?"
+seen05000:6287|Kotarou|「何でと言われると…」|"You're asking why?"
+seen05000:6289|Kotarou|「そんな気分だから」|"Well, because I feel like it."
+seen05000:6291|Sizuru|「むう…」|"Hmm..."
+seen05000:6293|Sizuru|「………」|"......"
+seen05000:6295|Sizuru|「じゃあ」|"Okay, then..."
+seen05000:6297|Kotarou|「うん」|"Yeah?"
+seen05000:6299|Sizuru|「一緒に寝ていい？」|"Can we sleep together?"
+seen05000:6301|Kotarou|「………」|"......"
+seen05000:6303|Sizuru|「………」|"......"
+seen05000:6304||予想外の事態だった…。|This is an unexpected situation...
+seen05000:6305||バッオメェソンナヤベエテレルヨ！　とまったく身にならない抵抗をしてみたものの、実際にすでに静流は隣で寝ている。|"Dummy, you can't, no way, omigod, I can't, my nerves!" I try to think of some kind of resistance, but before I can, it's already too late. Sizuru is already sleeping by my side.
+seen05000:6307|Sizuru|「くかー」|"Zzz..."
+seen05000:6309|Kotarou|「………」|"......"
+seen05000:6310||見事に熟睡中。|She's sleeping like a log.
+seen05000:6311||ほっぺたをぷにぷにしてみるが全く反応はない。|I poke at her squishy cheeks, but no response.
+seen05000:6312||しかも寄り添うように腕にしがみついているので、動けない。|Plus, she's clinging and snuggling up to my arm, so I can't move.
+seen05000:6314|Kotarou|「………」|"......"
+seen05000:6315||俺の二の腕はちょうど静流の胸の辺り…。|My upper arm is right against Sizuru's chest...
+seen05000:6316||ということは…。|Which means...
+seen05000:6318|Kotarou|（お…）|(Boo...)
+seen05000:6320|Kotarou|（おっぱ…）|(Bob...)
+seen05000:6322|Kotarou|（Ｏｐｙ…）|(Boobi...)
+seen05000:6323||死ぬほどどきどきしながら肩をもぞもぞさせてみるが…。|My heart is beating like crazy. I try wriggling my shoulders.
+seen05000:6325|Kotarou|（………）|(......)
+seen05000:6327|Kotarou|（…………）|(.........)
+seen05000:6328||残念ながら俺の腕と静流の胸の間にはエッシャー空間的ともいうべき無限の歪みが生じており永久に隔たれているようだった。|Unfortunately, there seems to be an endless Escher-like rift between my arm and Sizuru's chest, causing an infinite separation.
+seen05000:6329||だってほら…静流は、かなりの勢いで無いから…。|I mean, you know... Sizuru isn't exerting much force, so...
+seen05000:6331|Kotarou|「………」|"......"
+seen05000:6332||いや、もう止めよう…。|No, let's stop right there.
+seen05000:6333||こんな盗みみたいなまね、男らしくは無い。|This feels underhanded, like stealing. It's not becoming of a man.
+seen05000:6335|Kotarou|（もう何とかして寝よ…）|(I should just deal with it and sleep...)
+seen05000:6336||まぶたを閉じる。|I close my eyes.
+seen05000:6339|Sizuru|「…コタロー」|"...Kotarou."
+seen05000:6341|Kotarou|「ん」|"Hm?"
+seen05000:6342||起きてたのか？|She's awake?
+seen05000:6344|Sizuru|「さんま…焼く…」|"Saury... grill..."
+seen05000:6346|Kotarou|「………」|"......"
+seen05000:6347||なにやら幸福な夢を見ているようだが…。|Seems that she's having a pretty happy dream, but...
+seen05000:6349|Kotarou|「夢までさんまか…」|"She even dreams of saury, huh?"
+seen05000:6350||微笑ましかった。|It brings a smile to my face.
+seen05000:6351||ついでに、色々考えすぎてた自分が馬鹿らしくなる。|It also makes me feel silly for overthinking things.
+seen05000:6352||普通だとか女の子っぽいプレゼントだとか、そんなことを考えなくて良かったんだ。|I don't need to give thought to finding her a "normal" or "girly" present.
+seen05000:6353||こいつは静流だ。他の誰でもない。|This is Sizuru. Nobody else.
+seen05000:6354||…らしいものを用意してやればいいんだ。|...I should set her up with something that fits her.
+seen05000:6356|Kotarou|（ふむ…）|(Hmm...)
+seen05000:6357||いい機会だ。|This is a good chance.
+seen05000:6358||こんな同棲みたいな事までしておいて、未だに静流に面と向かって好きだ、とか伝えたことが無い。|Even though we're both practically living together, I still haven't told her straight to her face that I love her.
+seen05000:6359||ここらで一つ、きちんと伝えておこう。|I should use the opportunity to tell her properly.
+seen05000:6361|Kotarou|（…結婚しよう、とかまで言ったら引かれるかなぁ…）|(...I think she'd shrink away if I went into a full-blown marriage proposal...)
+seen05000:6362||色々と計画を練らなきゃいけない。|I'm going to have to hash out a plan for all this.
+seen05000:6363||…楽しみだ。|...I'm looking forward to it.
+seen05000:6364||思索を巡らせている内に、俺もいつの間にか寝に入っていた。|As I let the thoughts course through my mind, I soon find myself falling asleep.
+seen05000:6366|Kotarou|「…つってもどうしたもんだかなあ」|"...Still, what should I do?"
+seen05000:6367||ネットでさんまを検索し、色々と調べてみる。|I look up a bunch of stuff about saury on the net.
+seen05000:6368||できればなにか特別なものがいい。|To find something special, preferably.
+seen05000:6369||その辺のスーパーで売ってるようなのだったらいつも食ってるし。|After all, if I just look in the local supermarkets, I'll only find the same old stuff she's been eating.
+seen05000:6371|Kotarou|「通販か…」|"Maybe an online order?"
+seen05000:6372||有りだとは思うが、なんか味気ない。|I consider the option, but it lacks flair.
+seen05000:6373||…なんか普通じゃ食えないようなものってないだろうか。|...Is there anything that she'd like to eat, but normally can't?
+seen05000:6375|Pani|「どうしましたの？」|"What might you be doing?"
+seen05000:6377|Kotarou|「いや…ちょっと調べ物してて」|"Oh, just doing a little research."
+seen05000:6379|Pani|「あら、ネットで？」|"Oh my, on the web?"
+seen05000:6381|Kotarou|「なんだけど、良くわかんなくてさ」|"Yeah, but I'm kind of lost."
+seen05000:6383|Kotarou|「通販以外で物を何とか手に入れたいんだけど…」|"I want to get something, but not by ordering it online, and..."
+seen05000:6385|Pani|「瑚太朗さん。ネットですぐに出てこないようなもの、いくら探しても無駄じゃないかしら」|"Mr. Kotarou, there's no use searching for something that doesn't immediately pop up online."
+seen05000:6387|Kotarou|「ふむ？」|"Hmm?"
+seen05000:6389|Pani|「実際に探してみないと分からないこと、いっぱいありますわよ」|"There are so many things that you'll never know unless you actually go out and look."
+seen05000:6391|Pani|「ネットは便利ですけれど、あくまで取っ掛かりだけですわよ」|"The internet is handy, but it's simply a starting point."
+seen05000:6393|Kotarou|「ん、わからんでもないけど…」|"Mm, I can see where you're coming from, but..."
+seen05000:6395|Pani|「まあ、お店のことを探してるんですのね」|"Well, you're looking for a shop now, right?"
+seen05000:6396||ぱにが画面に目をやる。|Pani catches a glimpse of the screen.
+seen05000:6398|Pani|「だったら実際に商売をしている方に話を聞くのが一番ですわ～」|"In that case, it's best to talk to people actually in the business～"
+seen05000:6400|Pani|「仕入れのことや実売なんて、お店に行ってみなければ分からないですものね」|"You'll never know about their stock or what's actually being sold unless you go to the shops and see."
+seen05000:6402|Kotarou|「そりゃそうだ」|"You raise a good point."
+seen05000:6404|Pani|「通販は便利ですけどねえ」|"Online shopping is a useful tool, though."
+seen05000:6406|Kotarou|「そうだな…仕事終わったら店に行って聞いてみるか…」|"Right... I'll go to a shop and ask around after work, then..."
+seen05000:6408|Pani|「あら…」|"Oh my..."
+seen05000:6410|Kotarou|「ん？」|"Hm?"
+seen05000:6412|Pani|「なんだか仕事だなんて、しっかりした大人みたいですわね」|"Hearing you speak about work makes you seem like a reliable adult."
+seen05000:6414|Kotarou|「いやいや」|"Please, come on."
+seen05000:6416|Pani|「なんだか一回りたくましくなったように見えますわ～」|"You're starting to look much more resolute than before～"
+seen05000:6418|Kotarou|「別に変わっちゃいねえよ」|"I haven't changed, though."
+seen05000:6419||変わったのは周りじゃないだろうか？|I mean, what's changed here is everyone else around me.
+seen05000:6420||俺はそれに影響されて…。|Maybe that's influencing me...
+seen05000:6423|Kotarou|（自分を変える、か…）|(I'm causing a change in myself, huh?)
+seen05000:6424||強制的に変えられただけかもしれないけど…。|It might just be that I'm getting forced into changing myself, but...
+seen05000:6425||何か、頑張るためのものが出来たってことは、変化の原動力になったことは確かだ。|It's true that gaining something to work toward has become the driving force of this change.
+seen05000:6427|Kotarou|（…男ってやつは単純だな）|(...Guys sure aren't complicated, are we?)
+seen05000:6428||絶対俺、女詐欺師とかにだまされるタイプだよ。|I'm definitely the type to get swindled by a female con artist.
+seen05000:6429||こんなに思い込み激しいとか、自分でも思ってなかった。|I never pegged myself as someone to be so quick to jump to the wrong conclusions, but here I am.
+seen05000:6431|Kotarou|「ま、目指せたくましい一人前の男ってとこだな」|"Well, let's just say I'm shooting to be a resolute, full-fledged man."
+seen05000:6433|Pani|「ファイトですわ～」|"You can do it～"
+seen05000:6434||静流に相応しい男にならなきゃ。|I've gotta be a man suitable for Sizuru.
+seen05000:6436|Gil|「ふあああぁ…何騒いでんだ…」|"Yaaaawn, what's all the hubbub?"
+seen05000:6438|Gil|「あ！　ソクラテスイッチの時間じゃねえか！　見なきゃ！」|"Ah! It's time for SocrateSwitch! Gotta tune in!"
+seen05000:6440|Pani|「こっちはダメな人に向かって邁進してるようですわねぇ…」|"But it looks like he is on the fast track to being unreliable..."
+seen05000:6442|Kotarou|「…お前も大概だけどな」|"...You're not too far off, yourself."
+seen05000:6443||ネット依存症様だし。|What with that internet dependency and all.
+seen05000:6445|Kotarou|「あ！　やべ、んなこと言ってたら遅刻する！」|"Ah, crap! All this yapping is making me late!"
+seen05000:6447|Pani|「いってらっしゃいませ～」|"Have a good day～"
+seen05000:6448||謎生物に見送られ、家を出た。|The mysterious lifeforms see me off as I leave the house.
+seen05000:6449||ダッシュで江坂さんの店へ向かう。|I dash to Mr. Esaka's shop.
+seen05000:6450||…仕事とプライベートの両立が、まず出来るいい男への第一歩なんだろうなぁ…。|...I guess balancing your work and personal life is the first step to becoming a good, capable man.
+seen05000:6451||仕事の方も無事に終わり。|Work ends without any issues.
+seen05000:6453|Kotarou|「…さて」|"Now then..."
+seen05000:6454||立場上、夜はあんまりうろつけない。|Thanks to the position I'm in, I can't really wander around at night.
+seen05000:6455||早足に商店街へ向かう。|I power walk to the shopping district.
+seen05000:6456||商店街の端の方、まだ古い建物が残っている辺り。|The end of the district, where the older buildings are.
+seen05000:6457||夕飯の買い物袋を提げた主婦たちに混じって、店を探す。|I slip in with the housewives clutching their shopping bags holding the night's meal and look for a shop.
+seen05000:6459|Kotarou|（この辺りに魚屋ってあった気がするんだが…）|(I'm pretty sure there's a fish market around here somewhere...)
+seen05000:6460||こないだコロッケを買った肉屋さんを横目に、さらに奥を探す。|Passing the meat market I bought the croquettes from the other day, I look even further.
+seen05000:6462|Kotarou|（…馴染みなんて全く無いからな）|(...Yeah, I'm not familiar with these parts at all.)
+seen05000:6463||買い物はほとんどスーパーだったし。|Most of my shopping is done at the supermarket, after all.
+seen05000:6464||住んでる街でも、自分の知らない領域って結構ある。|Despite living in this city for so long, there are a lot of areas I'm unfamiliar with.
+seen05000:6466|Kotarou|「お…」|"Oh..."
+seen05000:6467||あった。|There it is.
+seen05000:6468||タオルを頭に巻いた、エプロン姿のおっちゃんがきびきびと動いていた。|An old man with a towel around his forehead and wearing an apron moves around briskly.
+seen05000:6469||伝統の魚屋スタイルだ。|Traditional fish market style.
+seen05000:6471|Kotarou|「………」|"......"
+seen05000:6472||あったはいいが、この時間だと結構お客さんが入ってる。|I found it, but there's a lot of customers at this hour.
+seen05000:6473||話かけ辛い…。|It's gonna be hard to talk to him...
+seen05000:6474||とりあえず途切れるタイミングを待ってから突撃することにする。|I decide to go for it when there's a break in the flow of people.
+seen05000:6476|Kotarou|「…すみません」|"...Excuse me."
+seen05000:6478|Fishmonger|「えいらっしゃい」|"Welcome!"
+seen05000:6480|Kotarou|「あの、ちょっと話を聞きたいんですけど…」|"Pardon me, but there's something I'd like to ask you..."
+seen05000:6482|Fishmonger|「話？　申し訳ないけど、今忙しい時間でね」|"Ask me something? Sorry, but I'm busy at the moment."
+seen05000:6483||にべもなく断られる。|He bluntly turns me down.
+seen05000:6485|Kotarou|「すみません、ちょっとでいいですから！」|"Sorry, it'll only be a second!"
+seen05000:6487|Fishmonger|「なんだい…」|"Geez, what is it?"
+seen05000:6488||めんどくさそうに返事をする魚屋さんに、事情を話す。|The fish dealer seems annoyed, but I explain my situation to him.
+seen05000:6489||さすがに静流の両親のことについては信じてもらえないだろうと、そこは伏せた。|I doubt he'll believe the part about Sizuru's parents, so I omit it.
+seen05000:6491|Kotarou|「…で、喜ばせてやりたいんです。お願いします！」|"...And so, I want to make her happy. I'd appreciate any help!"
+seen05000:6492||まっすぐに頭を下げた。|I move straight into a bow.
+seen05000:6494|Fishmonger|「…なるほどね」|"...Hmm, I see."
+seen05000:6496|Fishmonger|「そういうことじゃ、出来るだけ手を回してみるが…」|"In that case, I'll try pulling as many strings as I can, but..."
+seen05000:6498|Kotarou|「本当ですか！？　ありがとうございます！」|"Really?! Thank you, sir!"
+seen05000:6500|Fishmonger|「何、いまどきそんなことで女の気を引こうなんざ、見上げた小僧だと思ってな」|"I gotta give you credit, boy. Never thought someone'd try to get a girl's affection like that in this day and age."
+seen05000:6502|Fishmonger|「そう言われちゃあ、無下に断るわけにもいかねえ」|"I can't just turn you down now that I've heard your story."
+seen05000:6504|Kotarou|「い、いやあ…」|"O-Oh, I mean..."
+seen05000:6506|Fishmonger|「おい、ばーちゃん！」|"Hey, honey!"
+seen05000:6508|Old Woman|「…きいとるよ」|"...I'm a-comin'."
+seen05000:6509||奥からおばあさんが出てくる。|An old lady comes from the back.
+seen05000:6511|Old Woman|「…どんな男かと思ったら、また若いのが来たもんだねえ」|"...I wondered what kind of man he was, but this is just a boy."
+seen05000:6513|Fishmonger|「ちっと色々当たってみっから、店のほうたのまあ」|"I'm gonna do some askin' around, so hold down the store."
+seen05000:6515|Old Woman|「しょうがないねえ」|"Go ahead, if ya have to."
+seen05000:6516||魚屋さんが入れ替わりに店の奥へ消えて行く。|The fish dealer swaps out and disappears into the back of the store.
+seen05000:6518|Old Woman|「…いつだって男ってのは見栄っ張りだねえ」|"...Men are always such show-offs."
+seen05000:6520|Kotarou|「…すみません、俺、こういうことくらいしか思いつかなくって」|"...Sorry. This was the only thing I could think of."
+seen05000:6522|Old Woman|「そんなことで喜ぶ娘なんて、今の世の中にもいるんだろうかねえ」|"There's a girl who'd be pleased with something like that in the world today?"
+seen05000:6524|Kotarou|「特殊な事情でして…」|"Yes, special circumstances, you see..."
+seen05000:6526|Old Woman|「…ふん」|"Hmph..."
+seen05000:6527||なんだが不機嫌そうだ。|She seems pretty displeased.
+seen05000:6528||あんまり軽いこととか言わないほうがよさそうな雰囲気。|I get the feeling I should keep any casual remarks to a minimum.
+seen05000:6530|Old Woman|「七輪なんて使ったことあんのかい、若いの」|"Have you even used a shichirin grill before, boy?"
+seen05000:6532|Kotarou|「いや、キャンプで炭焚いたことくらいは…」|"Well, I used charcoal while camping before..."
+seen05000:6534|Old Woman|「ふうん？」|"Hmm?"
+seen05000:6536|Kotarou|「着火剤入れて、火回すだけですよね」|"You just put the igniter agent in and circulate the fire, right?"
+seen05000:6538|Old Woman|「…馬鹿だね。何でせっかく炭で焼くってのに、油臭くしちまうんだい」|"...You're not bright, are you? You're grilling with charcoal, so why make things smell all oily?"
+seen05000:6540|Kotarou|「え？　いや…」|"Huh? Oh, I mean..."
+seen05000:6542|Old Woman|「薬なんか使っちまったらもうおしまいだよ」|"If you use chemicals, you'll ruin it."
+seen05000:6544|Kotarou|「そ、そうなんですか…」|"O-Oh, I see..."
+seen05000:6546|Housewife|「すみません」|"Excuse me?"
+seen05000:6548|Old Woman|「あいよ、いらっしゃい」|"Yes! Welcome."
+seen05000:6550|Old Woman|「…若いの、上がって待ってな」|"Boy, come inside and wait."
+seen05000:6552|Kotarou|「あ、いや…」|"Oh, no, I couldn't..."
+seen05000:6554|Old Woman|「いいから、そこに突っ立ってると商売の邪魔になるんだよ」|"Just do it. You're getting in the way of business by just standing around there."
+seen05000:6556|Kotarou|「す、すんません、お邪魔しますっ」|"S-Sorry about that. Pardon me, then!"
+seen05000:6557||追い立てられるように中へ。|I'm shooed inside.
+seen05000:6559|Old Woman|「庭の方に回ってな」|"Go 'round to the yard."
+seen05000:6561|Kotarou|「は、はいっ」|"Y-Yes, ma'am!"
+seen05000:6562||なんかよく分からん事態になってきた…。|I'm really not sure what's going on here...
+seen05000:6564|Fishmonger|「おう、市場と話しついたぜ。何とか用意できそうだ」|"Hey, reached a deal with the folks at the marketplace. Looks like I can get it for ya."
+seen05000:6566|Kotarou|「あ、ありがとうございます！」|"Th-Thank you very much!"
+seen05000:6568|Fishmonger|「時期で良かったな。さんまは鮮度が命だ。生かしておくことも出来ねえ」|"Good thing it's in season. Freshness is make or break for saury. You can't keep 'em live, either."
+seen05000:6570|Fishmonger|「今度の日曜、いちんちかけて直送してきてやらあ。冷凍じゃねえのだから、飛ばしていかねえとな」|"I'll spend the day making a direct delivery this Sunday. It's not gonna be in cold storage, so I'll have to rush."
+seen05000:6572|Kotarou|「何から何までありがとうございます」|"Thank you so much for everything!"
+seen05000:6574|Fishmonger|「なに、おめえさんが上手くいってくれりゃそれでいいよ」|"Don't mention it. You just focus on makin' sure things work out."
+seen05000:6575||笑いながら店へ戻る。|He returns to his shop, smiling.
+seen05000:6577|Kotarou|（いい人だ…）|(What a good guy...)
+seen05000:6578||…また入れ替わりに、おばあさんが来る。|...The old woman swaps out with him.
+seen05000:6580|Old Woman|「ちょっと待ってな」|"Hold it."
+seen05000:6582|Kotarou|「あ、はい…」|"Oh, yes?"
+seen05000:6583||相変わらず不機嫌そう…。|As nasty of a tone as usual...
+seen05000:6584||ちょっと苦手だ。|Not real keen on her.
+seen05000:6586|Old Woman|「ほれ、準備できたよ」|"C'mon, I've got things set up."
+seen05000:6588|Kotarou|「あ、はい？」|"Um, excuse me?"
+seen05000:6590|Old Woman|「火熾しを教えてやるって言ってんだよ、分からない子だねえ」|"I'm tellin' you that I'm gonna teach you how to build a fire. You sure are dense."
+seen05000:6592|Kotarou|「あ、そうだったんですか…」|"Oh, that's what you meant..."
+seen05000:6593||おばあさんの背について庭に出る。|The old lady leads me into their yard.
+seen05000:6594||縁側の下の石段の前に、風格のある七輪が置かれていた。|In front of the stone steps below the porch, a distinctive-looking shichirin grill is set up.
+seen05000:6596|Kotarou|「年代ものですね、こりゃ…」|"Wow, this is pretty vintage..."
+seen05000:6598|Old Woman|「もう何十年になるかねえ…」|"We've had it for decades now."
+seen05000:6600|Old Woman|「ほれ、ちょっとそこの松の下から葉っぱ取ってきておくれ」|"C'mon, gather up some pine needles from under that there tree."
+seen05000:6602|Kotarou|「あ、はい」|"Oh, okay."
+seen05000:6604|Old Woman|「乾いたのとって来るんだよ」|"Bring the dry ones."
+seen05000:6605||一握り集めて、おばあさんに渡す。|I collect a handful and bring them to the old lady.
+seen05000:6607|Kotarou|「へー、こういうの使うんだ…」|"Oh wow. So this is what you use..."
+seen05000:6609|Old Woman|「油なんか使わなくても、これで十分」|"These get the job done. No oil necessary."
+seen05000:6610||金属の箸で、七輪の中に炭を積む。|She stacks charcoal into the shichirin with a pair of metal chopsticks.
+seen05000:6611||炭同士が触れるたび、キン、と硬い音がした。|The pieces of charcoal make a loud "ting" every time they touch.
+seen05000:6613|Kotarou|（なんだっけ、これ…いい炭じゃなかったっけ？）|(Ah, wait. It's coming back to me. This is supposed to be good charcoal, right?)
+seen05000:6614||テレビとかで見たような気がする。|I think I've seen this kind on TV before.
+seen05000:6616|Old Woman|「そしたら、半紙に火をつけて入れるんだよ」|"Then, y'light a piece of rice paper and put it in."
+seen05000:6618|Kotarou|「へー…半紙がいいんですか？」|"Wow. Rice paper is the best, then?"
+seen05000:6620|Old Woman|「あんまり良くないね。うちのじいさんがそうしろってうるさかったんだわ」|"Not really. My grandfather insisted that I do it this way, though."
+seen05000:6622|Old Woman|「もったいないから新聞でいい、って言うのにねぇ。インクの臭いがつくだのなんだの…」|"I think it's a waste of good calligraphy paper, so I tell 'im we can just use newspaper. But then he gives me a spiel about the fish smellin' like ink, or whatever..."
+seen05000:6624|Old Woman|「んなものわかりゃしないだろうに」|"Not like you'd ever tell the difference anyway."
+seen05000:6626|Kotarou|「そうだったんですか…」|"Oh, I see..."
+seen05000:6627||おばあさんが家の中に目をやる。|The old lady looks inside the house.
+seen05000:6628||視線の先には、欄間に立てかけられた、おじいさんの写真。|Her eyes are focused on a photo of an old man set against the top of the ceiling.
+seen05000:6630|Kotarou|「………」|"......"
+seen05000:6631||なんとなく、厳かな気分になる。|Somehow the mood feels more serious all of a sudden.
+seen05000:6632||大事なものを教えてもらっている気がした。|I feel she's teaching me something really important.
+seen05000:6634|Old Woman|「ほれ、よそ見してんじゃないよ」|"C'mon, keep your eyes focused."
+seen05000:6636|Kotarou|「あ、すみません…」|"Oh, sorry..."
+seen05000:6638|Old Woman|「団扇であおぎな。風を送って、火を回さないと」|"Use the uchiwa to fan the flames. You gotta move the air to spread the fire."
+seen05000:6640|Kotarou|「はい」|"Yes, ma'am."
+seen05000:6642|Old Woman|「さんま焼くなら、煙がすごいからね。風向きとかも注意すんだよ」|"If you're grillin' saury, there's gonna be a lot of smoke. Be careful of which way the wind's blowing."
+seen05000:6644|Kotarou|「ちゅ、注意します」|"I-I will, ma'am."
+seen05000:6645||色々と細かいアドバイスをもらい、お墨付きを貰う。|After receiving a lot of specific advice, I finally earn her seal of approval.
+seen05000:6647|Fishmonger|「じゃあ、日曜の四時にきてくんな。用意しとくからよ」|"All right, come back at 4 o'clock on Sunday. We'll have things ready for ya."
+seen05000:6649|Kotarou|「はい、色々ありがとうございます」|"Yes, thank you for all your help."
+seen05000:6651|Old Woman|「炭なんかは分けてあげるよ。しくじるんじゃないよ」|"I'll give you some of our charcoal. Don't screw things up."
+seen05000:6653|Kotarou|「が、頑張ります」|"I-I'll try my best."
+seen05000:6654||何度も頭を下げながら、二人と別れた。|After a few bows, I head out.
+seen05000:6656|Kotarou|「ふわー…」|"Whew..."
+seen05000:6657||なんだかえらく緊張した…。|That did a number on my nerves...
+seen05000:6658||でも、いい人達だったな。|But they both ended up being good people.
+seen05000:6660|Kotarou|「…頑張らねば」|"...I gotta do my best."
+seen05000:6661||土曜日。|Saturday.
+seen05000:6662||江坂さんの店は早仕舞いだった。どうやら、なにかの用事で外に出るらしい。|Mr. Esaka closed up the shop early. He said he'd be stepping out on some business.
+seen05000:6664|Kotarou|（ガーディアンの事かな…）|(Must be something with Guardian...)
+seen05000:6665||せっかく時間がある。先に七輪を用意しておくことにした。|Since I have some time on my hands, I decide to get a shichirin ready ahead of time.
+seen05000:6666||…あの調子だと魚屋のおばあさん、七輪までくれそうな勢いだったけど…。|...With how things went back there, I kind of expected the fish dealer's wife to give me the shichirin, while she was at it...
+seen05000:6668|Kotarou|「あれは貰うわけにはいかないしな…」|"Not like I could ever accept that anyway..."
+seen05000:6669||おばあさんの手に残しておくべきものだと思う。|I think that grill belongs in the old lady's hands.
+seen05000:6670||…それに、出来れば、あんな風格のある七輪を、自分らの手で作ってみたい。|...Besides, I'd want to imbue one with history and memories like that on my own, if possible.

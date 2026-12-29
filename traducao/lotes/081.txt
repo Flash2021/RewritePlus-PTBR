@@ -1,0 +1,300 @@
+seen01027:2260||あれ、皮膚が破けただけで血なんか出ないぞ。|The skin is all messed up, and it hurts like hell, but it's not bleeding.
+seen01027:2261||漫画だと簡単に血出してたのに…。|I knew I shouldn't have based my perception of the world on manga.
+seen01027:2262||もっと盛大に噛み千切ればいけるのかもしれないが、それも結構怖い。|I'd probably have to tear in further to reach blood vessels, but I'm kind of too scared to do that.
+seen01027:2263||しかたない。ささくれを剥いてみよう。|Maybe I can just peel away the ruined skin, and...
+seen01027:2265|Kotarou|「むっ…」|"Mh..."
+seen01027:2266||一気に引き裂く。|I tear it off in one quick motion.
+seen01027:2268|Kotarou|「………」|"......"
+seen01027:2269||やべ、めっちゃ痛い…。|Oh god... This hurts like hell.
+seen01027:2270||けどそれなりに血が出た。|But I manage to get some blood.
+seen01027:2272|Pani|「どうしましたの？」|"What are you doing?"
+seen01027:2274|Kotarou|「いや、こいつにくれてやろうかと…ほれ」|"No, uh... I thought I could feed him since he seemed to be in pretty bad shape. Here you go, pal."
+seen01027:2275||そのまま傷口を舐めさせるのもなんか怖い（病気持ってたらやだし）ので、逆の手の指で血を採って差し出してやる。|I don't want him to lick my wound directly (it'll be bad if he carries some disease or something), so I scoop some blood onto my other hand's finger and stick it out to the little thing.
+seen01027:2277|Gil|「えっ…まじで？」|"Huh? Seriously?"
+seen01027:2279|Kotarou|「飲みたいんだろ？　飲むってほどはねえが舐めさせてやる」|"You want it, don't you? There's not enough to drink, but you can lick some."
+seen01027:2280||ちなみに剥いたささくれがとても痛いが、そこはやせ我慢だ。|My finger still hurts like hell, but I endure it.
+seen01027:2282|Gil|「………」|"......"
+seen01027:2284|Gil|「お前、実は超いいやつなんじゃ」|"Could it be you're actually a really cool guy?"
+seen01027:2286|Kotarou|「まあ、人並みには」|"I try to be kind to animals."
+seen01027:2288|Gil|「うおおぉーっ！！　血だあーっ！！」|"Uooohh!! It's blood!!"
+seen01027:2289||がば、と俺の手に取り付いてくる。|He glues himself to my hand.
+seen01027:2291|Kotarou|「うおっ…べろべろすんな、気持ちわりい」|"Uoh... Having your finger licked feels pretty creepy."
+seen01027:2293|Pani|「よかったですわねえ、ぎるちゃん」|"Aren't you glad, sweetie?"
+seen01027:2295|Gil|「よーしこれでオレ様とお前は血で血を洗い合った仲だ！！」|"Hurrah! Now we're blood brothers!"
+seen01027:2297|Kotarou|「言葉の意味も事実も全く違うが満足したか？」|"I don't think you know what that means, but I'm glad you're satisfied."
+seen01027:2299|Gil|「なに？　オレ様に守護して欲しい？　しょうがねえなぁ。守護霊とかそんなんじゃねえが上で飛んでて蚊を追い払うくらいには役に立つぜ！」|"What? You want me to protect you? Well... Darn, you got me. I'm not really a guardian spirit, but I can fly above you and scare the mosquitoes away or something!"
+seen01027:2301|Kotarou|「遠慮します」|"I think I'd rather go with a spray."
+seen01027:2302||引き返すことにした。|I begin to leave.
+seen01027:2304|Gil|「うわあぁーんそんなつれない態度取るなよぉーっ！！」|"Uahh!! Don't act so cold to me!!"
+seen01027:2306|Kotarou|「正直お前うざい部類に入ると思う」|"If I'm being completely honest, you're pretty annoying."
+seen01027:2307||仮に連れて行ったとして、今後の調査でこいつが役に立つことはあるんだろうか？|Would it benefit my investigation in any way if I took this thing with me?
+seen01027:2309|Pani|「あたくしからもお願いさせていただきますわ。立場は逆ですけど」|"I would like to kindly ask you the same thing... although for an opposite reason."
+seen01027:2311|Pani|「もしよろしければ、あなたに匿って欲しいんですの。身の潔白は保証しますわ」|"I would like you to protect us for the time being, if you're willing. I can guarantee we mean you no harm."
+seen01027:2313|Kotarou|「うーん、こっちに頼まれると悩む」|"Hmm. It's harder to refuse when you ask."
+seen01027:2315|Gil|「えー！？　オレのほうが明るくてちょっと気の合いそうないいヤツじゃね？」|"What?! Wasn't my proposition more cheerful and friendly?!"
+seen01027:2316||無視する。|I ignore him.
+seen01027:2318|Kotarou|「………」|"......"
+seen01027:2319||違う。忘れてた。|Oh... How could I not realize it?
+seen01027:2320||こいつら自身がＵＭＡなんだ。|Those two are cryptids themselves.
+seen01027:2322|Kotarou|「えーと、Ｐのほう」|"Umm... P... Whatever your name was."
+seen01027:2324|Pani|「はい、あたくしですの？」|"Yes. Is something the matter?"
+seen01027:2326|Kotarou|「匿うのはかまわない」|"I don't mind keeping you around for now."
+seen01027:2328|Kotarou|「けどさ、お前らの正体とかその辺を教えて欲しい」|"But in return, I want to know who you are."
+seen01027:2330|Kotarou|「これは取引だ。お前らの正体も何もわからん状態で一緒にいろといわれても、俺は安全なのか？」|"That's the deal. I don't feel safe leaving you by my side when I don't even know who you are."
+seen01027:2332|Pani|「正論ですわね」|"That makes sense."
+seen01027:2334|Gil|「ああ？　だからオレの正体はさっきも言ったろ。オレ様はぎる！！　ギルティの」|"Huh? I already told you who I am! I'm Gil! As in guilty!"
+seen01027:2336|Pani|「じゃあ、まずはちょっとだけ…」|"In that case, I'll just tell you a little something for starters."
+seen01027:2338|Gil|「さっきからオレ、ガン無視じゃね…」|"Why do I feel like everyone's ignoring me lately?"
+seen01027:2340|Pani|「街の異変を調査とのことですけど、あたくしたちは投棄されてこのかた、人の目に触れたことはございませんわ」|"Regarding your investigation, I am quite certain we've never showed ourselves in front of humans ever since we were cast off."
+seen01027:2342|Kotarou|「投棄…？」|"Ever since you were what?"
+seen01027:2344|Pani|「あたくしたちはゴミから生まれましたの」|"We were born from garbage."
+seen01027:2346|Kotarou|「まてまて…それは重大な事実じゃないか」|"Hold on a sec... That sounds like a pretty big reveal."
+seen01027:2347||メモメモ。|I pull out my memo.
+seen01027:2349|Kotarou|「廃棄物から新種の知的生物誕生…？　ＳＦだなそりゃ…」|"New species of intelligent animals born from waste? Whew, talk about science fiction."
+seen01027:2351|Pani|「ですがあたくしたちは見ての通り清潔ですわよ」|"But we come pure and clean, as you can very well see."
+seen01027:2353|Kotarou|「なるほど。で、そのゴミってのは」|"I see. So what kind of waste would that be exactly?"
+seen01027:2355|Pani|「…それは言えませんわ」|"...I can't say."
+seen01027:2357|Pani|「あなたのためにも知らないほうがいいことだと思います」|"I think it'd be better for your own sake if you didn't know."
+seen01027:2359|Kotarou|「えー」|"Huh?"
+seen01027:2360||そこが肝心なのに。|But that's the most important part!
+seen01027:2362|Pani|「あなたがもし真実に近づいていったとき、少しずつ語ることにしますわ」|"I'll tell you about it little by little as you come closer to the truth, if you are willing to continue."
+seen01027:2364|Kotarou|「ま、もしそれが事実だってんなら、お前らは貴重な情報源になるわけだ」|"Well, if that's true, that means you're an important source of information for me."
+seen01027:2366|Pani|「そういうことですわ。あなたの調査の情報と引き換えに、あたくしたちは寝床を得る」|"Indeed. And in return for this information, we shall receive shelter."
+seen01027:2368|Kotarou|「取引成立ってヤツですか」|"Looks like we've got a deal."
+seen01027:2370|Pani|「ですわ～」|"Yep!"
+seen01027:2371||小指と手で握手をする。|We shake hands (I only use my little finger).
+seen01027:2373|Gil|「なんだよてめら！！　超仲良くなってるじゃん！！」|"The hell?! Why're you so buddy-buddy already?!"
+seen01027:2375|Kotarou|「うざいけどお前も一緒だ。ついてきな」|"You're an annoying little shit, but you can come along, too."
+seen01027:2377|Pani|「おとなしくついてくるんですのよ？」|"Don't cause any more trouble, okay?"
+seen01027:2379|Gil|「けっ、いきたかねえけど、いってやらあ」|"I-I don't want to go with you, but I guess I've got no choice!"
+seen01027:2381|Kotarou|「あ、そ」|"Whatever you say, buddy."
+seen01027:2382||こういう言動には後で投げ飛ばすなりで仕返しをしようと思う。|I'll make sure to punish him for insolence by throwing him like a ball later.
+seen01027:2383||…というわけで、謎の生物というオプションをゲットした。|...And so, I've made friends with mysterious animals.
+seen01027:2385|Kotarou|「で、まず教えて欲しい」|"Okay, so the first thing I'd like you to tell me..."
+seen01027:2387|Pani|「はい、なんですの？」|"Yes? What is it?"
+seen01027:2389|Kotarou|「…出口ってどっち？」|"...How do I get out of this place?"
+seen01027:2394||二匹に案内されて廊下を進む。|I follow the two through the corridor.
+seen01027:2395||倉庫の扉から出ると同時に、携帯が鳴った。|The moment I step through the heavy metal doors, my phone rings.
+seen01027:2397|Kotarou|「あ」|"Ah."
+seen01027:2398||…電波が届いたってことは、戻ってきたってことだ。|...That probably means I'm back in the real world.
+seen01027:2399||安堵の息を吐く。|I breathe a sigh of relief.
+seen01027:2400||メールは小鳥から。早めに切り上げるとの報告だった。|It's an email from Kotori, saying she's heading to the club room early.
+seen01027:2402|Kotarou|「…一時間も経ってないのか」|"...Not even an hour has passed yet."
+seen01027:2403||それ以上に歩いていた気もするが…。|I feel like I was walking for far longer than that.
+seen01027:2405|Kotarou|「これから仲間と合流するけど、どうする？」|"I'm gonna meet my friends now. Is that okay with you?"
+seen01027:2407|Pani|「まあ…では、私たちはそれが解散しましたら合流しますわ」|"Oh my... In that case, we will rejoin you once they leave."
+seen01027:2409|Kotarou|「ん、まあ大丈夫だと思うけどな」|"Hm. Well, I guess that works."
+seen01027:2410||人目に付きたくないならしょうがない。|If they don't want to show themselves in front of humans, then I won't force them.
+seen01027:2411||二匹をドアの向こうに残したまま、部室へ向かうことにした。|I leave the two on the other side and continue to the club room.
+seen01027:2413|Kotarou|「…ども」|"...Hello."
+seen01027:2414||部室に入ると、帰ってきていたのは小鳥とちはやのチームだけみたいだった。|I enter the club room and find Kotori and Chihaya's team already there.
+seen01027:2415||シズルチアの二人はまだ校内を探索中らしい。|Sizuru and Lucia are probably still investigating.
+seen01027:2417|Kotori|「お帰り。どうだった？」|"Welcome back. How'd it go?"
+seen01027:2419|Kotarou|「どうだったもなにも」|"You won't believe me."
+seen01027:2420||自信満々にデジカメを手渡す。|I hand her the digital camera with absolute confidence.
+seen01027:2422|Kotori|「え…まさか」|"Huh? You're not telling me..."
+seen01027:2424|Chihaya|「なんか撮ってきたんです？」|"Did you take a picture of something?"
+seen01027:2426|Akane|「…ふうん？」|"...Hmm?"
+seen01027:2427||三人がデジカメに群がる。|The three surround the camera.
+seen01027:2429|Kotarou|「どうだよ会長！　そいつが学校の異世界ってやつだよ！」|"How'd you like that, Prez?! This is the view of the other world lurking within our school!"
+seen01027:2431|Kotori|「………」|"......"
+seen01027:2433|Chihaya|「………」|"......"
+seen01027:2435|Akane|「これが？」|"This is the other world?"
+seen01027:2437|Kotarou|「……え？」|"...Huh?"
+seen01027:2438||期待してたような『きゃーすごーい』的な反応はゼロだった。|That doesn't sound like the reaction I expected.
+seen01027:2440|Kotarou|「ちょ、ちょっと見せて」|"L-Let me have a look."
+seen01027:2441||デジカメの画像を確認する。|I check the camera.
+seen01027:2442||真っ黒い画像が数枚続くだけだった。|All of the pictures are pitch black.
+seen01027:2444|Kotarou|「馬鹿な…」|"No way..."
+seen01027:2446|Akane|「真っ暗な密室でフラッシュもたかずに撮影するとこうなるわね」|"This is what happens when you take photos in a dark room without flash."
+seen01027:2448|Kotarou|「いやいや！　フラッシュつけてたし何も写ってないなんて、そんな馬鹿な…！」|"Are you kidding me?! I did use flash!! This is impossible! How?!"
+seen01027:2450|Kotarou|「あ！　じゃあこれこれ！」|"Ah! Look at this!"
+seen01027:2451||あの奇妙な壁を撮影した画像を提示する。|I find the picture of that strange not-concrete wall.
+seen01027:2453|Akane|「…逆に聞きたいわね。ただのコンクリの壁を見せられてどう反応しろと？」|"...I'd like to know how you expect us to react to a picture of a wall."
+seen01027:2455|Kotarou|「………」|"......"
+seen01027:2456||しまった…。|How could I be so stupid...
+seen01027:2457||そもそもあの場に、奇妙なものや絵的に面白いものなんて何一つ無かった。|Now that I think about it, there's nothing particularly outstanding that grabs your attention there.
+seen01027:2458||奇妙な手触りだったこの壁だって、写真からじゃそんなもの伝わりはしない。ただのコンクリの壁にしか見えない。|That wall might feel weird to the touch, but a picture doesn't convey that. It looks like a regular concrete wall.
+seen01027:2460|Kotarou|「ジーザス…」|"Geez..."
+seen01027:2462|Kotori|「瑚太朗君、本当に何かあったの？」|"Did something really happen, Kotarou?"
+seen01027:2464|Kotarou|「あったんだよ…」|"It did..."
+seen01027:2466|Sizuru|「帰還」|"Reporting back."
+seen01027:2468|Lucia|「…何もなかったぞ」|"...We didn't find anything."
+seen01027:2470|Kotarou|「聞いてくれよ二人とも！」|"You won't believe me, you two!"
+seen01027:2472|Lucia|「い、いきなりなんだ」|"Wh-What do you want?!"
+seen01027:2473||二匹の謎生物に出会ったこと以外の出来事を語って聞かせた。|I tell them the full story, except I leave out the two mysterious animals.
+seen01027:2475|Akane|「ふうん…ではお前は、一人で校内を歩き回っている間、そんな不可思議な体験をしてきた、とこう主張するわけね」|"Hmm... So you insist that you've experienced this mysterious phenomenon as you walked around the school all on your own?"
+seen01027:2477|Kotarou|「そうです。ザッツライトです」|"Yes. That's right." 
+seen01027:2479|Akane|「では…お前のその不可思議体験とやらの全貌を自分の目で確かめてみる？」|"Then would you like to confirm the full picture of your experience with your own eyes?"
+seen01027:2481|Kotarou|「え？」|"What?"
+seen01027:2483|Akane|「御覧なさい」|"Here."
+seen01027:2484||ノートＰＣをこちらに向ける。|She turns her laptop so we're facing her screen.
+seen01027:2485||そこには校内の廊下の様子が映し出されていた。|On it is a video of our school corridors.
+seen01027:2487|Kotarou|「これ…」|"This is..."
+seen01027:2489|Lucia|「暗視カメラの画像か？」|"Feed from the security cameras?"
+seen01027:2491|Akane|「秘書に言ってモニタリングさせてたのよ。何か問題が起こってもまずいから」|"I made the secretary set them up. I would've gotten in trouble if you ran into any actual accidents."
+seen01027:2493|Chihaya|「じゃあずっと監視されてたんですかー」|"So you were watching us all this time?"
+seen01027:2495|Kotori|「あらやだ」|"How embarrassing."
+seen01027:2497|Akane|「これね」|"Here."
+seen01027:2498||階段付近の倉庫前と思しき映像。|The screen displays the storeroom by the stairs.
+seen01027:2499||会長がシークバーをスライドさせると、階段を下りてくる人影が写る。|Akane slides the bar back, and we see a silhouette descending the stairs.
+seen01027:2501|Kotarou|「俺だ…」|"It's me..."
+seen01027:2503|Kotori|「別れて少し経ったくらいだね」|"This is a couple of minutes after we split up."
+seen01027:2505|Kotarou|「う、うそだ…」|"N-No way..."
+seen01027:2506||あんなに教室のドア開けて回ってたのに…。|I checked like a hundred classrooms before going down those stairs.
+seen01027:2507||俺は倉庫のドアを開けると、しばし逡巡した後、中へ消えていった。|After opening the storeroom's door, I hesitate for a few moments and then disappear inside.
+seen01027:2508||再びシークバーをいじる。今度は小鳥とちはやが歩いてきた。|Akane slides the bar again, and now we can see Kotori and Chihaya passing by.
+seen01027:2510|Kotarou|「…あれ？」|"...Huh?"
+seen01027:2512|Akane|「お前の話だと、ここはすでにその異空間とやらの中だったのよね」|"According to your story, this was already inside your alternate world, correct?"
+seen01027:2514|Kotori|「別に変なところはなかったけど…」|"I didn't notice anything strange back then."
+seen01027:2516|Chihaya|「普通でしたねえ」|"Everything was normal."
+seen01027:2518|Akane|「この１０分後くらいにお前が出てくる映像もあるわけだけど、何か画期的な言い訳があるのかしら」|"I also have a video of you coming out after ten or so minutes. What kind of impressive excuse do you have for us now, hm?"
+seen01027:2520|Kotarou|「ぐっ…」|"Ghh..."
+seen01027:2522|Kotarou|「…証拠が無い以上、俺の負けです」|"...I guess I've got no choice but to admit defeat, since I don't have any evidence or anything."
+seen01027:2524|Akane|「おや、素直」|"Oh well. I didn't expect that."
+seen01027:2526|Kotarou|「でも、本当にあったんすよ…」|"But it really happened."
+seen01027:2528|Akane|「疲れてるのね。明日はゆっくり休んだほうがいいんじゃなくて？」|"You're tired. I think you should take a long rest tomorrow."
+seen01027:2530|Akane|「虚言癖や妄想癖に効く薬品はこの世のどこにも無くてよ」|"There's no medicine that can fight off delusions."
+seen01027:2531||アレな子扱いされとる…。|Wow... Now she's treating me like a mental case.
+seen01027:2532||本当は謎生物って言う最強の証拠があるんだけど、それを出すわけにはいかない。|I have the ultimate kind of proof―the mysterious animals themselves―but I can't reveal them without their permission.
+seen01027:2533||ここでうかつな事をしてあの二匹に逃げられてしまえば、そのほうが後々のスクープを逃すことになってしまう。|If I upset them and they ran away, I'd lose my chance at the scoop of the century.
+seen01027:2534||今はアレな子の汚名に甘んじるしかあるまい…。|I have no choice but to accept being the local nutcase for now.
+seen01027:2536|Sizuru|「………」|"......"
+seen01027:2537||静流はしばし、一時停止されている倉庫前の映像をじっと見つめる。|Sizuru stares at the paused storeroom video.
+seen01027:2539|Sizuru|「…実際に行ってみよう」|"...Let's examine it."
+seen01027:2541|Akane|「無駄だと思うけれどね」|"I think it'll be a waste of time."
+seen01027:2542||静流を先頭に、件の倉庫のドアを開けに行った。|Sizuru leads us to the storeroom, and we open its doors.
+seen01027:2543||が、当然のように目ぼしい出来事も何も無く。|Of course, there's nothing of note inside.
+seen01027:2544||結局そのまま解散となった。|We ended up calling it quits and heading home from there.
+seen01027:2546|Kotarou|「あーもう、なんか極端に疲れたわ…」|"Ah, geez. I really took a beating today."
+seen01027:2548|Pani|「きちんと黙っててくださいましたのね。感謝しますわ～」|"You kept our secret to the very end. I'm very grateful."
+seen01027:2550|Kotarou|「まあな…」|"I guess so."
+seen01027:2552|Pani|「元気出してくださいな。その事で私たちの信頼は勝ち取ることが出来ましたのよ」|"Cheer up! In exchange, you managed to earn our trust!"
+seen01027:2554|Kotarou|「まあ、それはいいことなんすけどね」|"Yeah, I guess that does sound like a good trade-off."
+seen01027:2556|Gil|「…ふん」|"...Hmph."
+seen01027:2557||部屋を見回していたぎるが息を漏らす。|Gil lets out a sigh as he inspects my room.
+seen01027:2559|Kotarou|「なんだ、不満か？」|"What's up? You don't like my place?"
+seen01027:2561|Gil|「お前のほかにここ、誰もいねえのかよ」|"No one else lives here?"
+seen01027:2563|Kotarou|「まあな…たまにうちの父母が帰ってくる」|"Yeah... Well, I guess my parents come back from time to time."
+seen01027:2565|Gil|「血は吸っていいのか？」|"Can I suck your blood?"
+seen01027:2567|Kotarou|「叩き出すぞ」|"I'm gonna swat you like the little bug you are."
+seen01027:2569|Pani|「大人しくしてなきゃいけないようですわよ。瑚太朗さんに迷惑がかかってしまいますわ」|"We have to keep it down, or we'll be causing trouble for Mr. Kotarou."
+seen01027:2571|Gil|「くそっ、しょうがねえな」|"Shit! Guess I've got no choice!"
+seen01027:2572||まあ態度は悪いが了承してくれたようだ。|I have a complaint or two about his attitude, but he at least seems to understand.
+seen01027:2574|Pani|「じゃあ、どのへんに隠れてればいいんですの？」|"Where would you like us to hide?"
+seen01027:2576|Kotarou|「別にどこだっていいけど」|"You can go wherever as long as it's inside the house."
+seen01027:2578|Gil|「ほほう」|"Oh yeah?"
+seen01027:2579||二匹は辺りを物色し始める。|The two begin looking all over my room.
+seen01027:2581|Gil|「かぁーっ！　なんだこの無駄なスペース！　ねぐらにしちゃ無駄だらけだな！　お前の人生か！」|"Khh! What's with all this useless space?! I can't find a single good hole! This place is empty like your life!"
+seen01027:2583|Kotarou|「あ、投げようと思ってたんだ」|"Right, I was just thinking about throwing you around."
+seen01027:2584||むんず、と頭を鷲掴みにする。|I clasp Gil's head.
+seen01027:2586|Gil|「あ、いや、それなりに控えてください」|"No, uh... I'd like you to refrain from causing any serious harm to me."
+seen01027:2588|Pani|「広いですわねぇ～」|"It really is quite spacious!"
+seen01027:2590|Kotarou|「まあくつろいでくれ」|"Yeah, well, you're free to use whatever space you want."
+seen01027:2592|Gil|「こことったー！！　オレ様のー！！」|"I claim this! This is mine now!"
+seen01027:2594|Gil|「お、そうだ。オレ様の領地とわかりやすいように名前を書いておこう」|"Ah, right! I should write my name all over it so everyone knows!"
+seen01027:2596|Kotarou|「やべ、なんか急にソフトボールの投球練習したくなってきた。ぱに、窓開けて」|"Oh man, I suddenly feel this urge to practice my pitching. Pani, could you open a window for me real quick?"
+seen01027:2598|Pani|「はーい」|"Certainly!"
+seen01027:2599||まだつけっぱなしだった輪ゴムをつかみ、ぐるぐると振り回す。|I seize the rubber band that's still attached to Gil and shake it a few times.
+seen01027:2601|Gil|「ギャーー！！　ごめんなさいごめんなさいっ！！」|"Gyaaa...!! I'm sorry! I'm sorry!!"
+seen01027:2603|Kotarou|「つーわけでお前はとても立場の低い居候の身だ」|"Now, remember that you're at the bottom of the pecking order in this house."
+seen01027:2605|Gil|「は、はい…」|"Y-Yes..."
+seen01027:2607|Pani|「このクローゼットの中を使ってよろしいかしら？」|"Would it be okay if I used the inside of this closet?"
+seen01027:2609|Kotarou|「あ、そうね。人目に付かなくなってちょうどいいかも」|"Ah, sure. It's a good place to hide, too."
+seen01027:2611|Pani|「じゃ、ちょっと寝床を」|"I'll prepare a bed for myself, then."
+seen01027:2613|Kotarou|「その辺にあるもん使っていいよ。クッションとか座布団とか」|"You can use anything you find inside... There should be a few pillows and a futon in there, I think."
+seen01027:2615|Gil|「何だよこの差」|"What's with this difference in treatment?"
+seen01027:2617|Kotarou|「常識力の違い？」|"Try asking your own heart for the answer."
+seen01027:2619|Pani|「ぎるちゃん、手伝ってくださいな」|"Gil, could you please help me?"
+seen01027:2621|Gil|「あー？　めんどくせえがしょうがねえ…」|"Huh? What a pain... Whatever."
+seen01027:2622||二匹がクローゼットをごそごそと改造し出したので、俺は椅子に腰を落ち着けることにした。|As the two begin remodeling my closet, I lean against my chair and try to relax.
+seen01027:2624|Kotarou|「えーと」|"Umm..."
+seen01027:2625||今日のメモを取り出す。|I take out my notebook.
+seen01027:2626||謎の生物捕獲。|I captured two unidentified mysterious animals.
+seen01027:2628|Kotarou|「…ふむ」|"...Hmm."
+seen01027:2629||よく考えるとそれなりに危ない橋だわな…。|I might have gotten in deeper than I'd bargained for.
+seen01027:2631|Gil|「うおーーっ！！　何かに覆い被さられた！！　助けてくれ！！！」|"Uoohh! Something huge fell on me!! Help meee!!"
+seen01027:2633|Pani|「ま、まあっ！！　どうしましょうっ！！」|"O-Oh my! What do I do?!"
+seen01027:2634||二匹は革ジャンと戯れていた。|The two are fighting a leather jacket in my closet.
+seen01027:2636|Kotarou|「ま、安心そうね」|"Well, it doesn't feel too dangerous for now."
+seen01027:2637||ぎるに覆い被さっていた革ジャンをどかしてやる。|I move the leather jacket off Gil's head.
+seen01027:2639|Gil|「ふいぃ…礼は言わねえぜ」|"Phew... I'm not going to thank you."
+seen01027:2641|Kotarou|「やべ、急にムロフシのモノマネしたくなってきた」|"Oh man, I suddenly feel this urge to do a Derek Jeter impression."
+seen01027:2643|Pani|「窓はお開けしますわー」|"I'll open the window for you."
+seen01027:2645|Kotarou|「ふぬぁーっ」|"Fnngh!"
+seen01027:2646||今度は横回転にぐるぐる回す。|I swing him to the sides this time.
+seen01027:2648|Gil|「ごめんなさいごめんなさいごめんなさいー！！」|"I'm sorry! I'm sorry!! I'm sorry!!"
+seen01027:2650|Kotarou|「おっと、遊びはこれくらいにして宿題やらなきゃ」|"Okay, I've had enough games for today. Gotta do my homework."
+seen01027:2652|Gil|「うぼぇー…目が回ったぁ…」|"Uegh... The world is spinning..."
+seen01027:2654|Pani|「宿題？　何ですの？」|"Homework? What's that?"
+seen01027:2656|Kotarou|「学生の身分だから、センセーから家でも勉強してこいといわれるわけよ」|"I'm a student, and our teachers sometimes make us study at home. That's homework."
+seen01027:2658|Gil|「ほー、学校といやあ無能が無闇に無用なことを教える無駄な場所か」|"From school? The useless place where useless people teach useless knowledge to their useless pupils?"
+seen01027:2660|Kotarou|「そうでもないけどな」|"It's not that bad."
+seen01027:2661||そういう見方が出来るのは間違いじゃないが、無駄に出来る人間のほうが世の中には少ない。|I can see someone having that perspective, but if anything, the number of people who put that knowledge to good use probably outweighs the ones who get nothing out of it.
+seen01027:2663|Gil|「よし、じゃあこのオレ様が一肌脱いでやろう」|"Okay! I'm gonna help you out!"
+seen01027:2665|Kotarou|「え、お前英語とかできんの？」|"Huh? You can speak English?"
+seen01027:2667|Gil|「まあ黙って貸してみな！！」|"Heh, just wait and see!"
+seen01027:2668||貸してみた。|I show him my textbook.
+seen01027:2670|Gil|「よーし、待ってな！！　えーと、以下の日本語文を英語文に訳しなさい、か」|"All right! It's gonna take but a moment! Umm... Translate the Japanese sentence below into English."
+seen01027:2672|Kotarou|「簡単なんだけど、書くのがめんどくさいんだよね」|"It's easy, but it's a pain to write it all out."
+seen01027:2674|Gil|「任せな。タバコの一本吸ってる間に終わらせるぜ」|"Leave it to me. I'll be done with it before you can finish one cig."
+seen01027:2676|Kotarou|「タバコは吸わねえけど、ちょっと任せてみるわ」|"I don't smoke, but let's see what you've got."
+seen01027:2678|Gil|「え、えーと…トムとぉ、ジャ…ニー？　はいつでも…」|"U-Umm... Tom... and... Jenny? are always..."
+seen01027:2680|Kotarou|「日本語文ですでに苦戦してるように見えるが」|"You're already struggling with Japanese, dude."
+seen01027:2681||とりあえず任せてトイレに行くことにした。|I decide to take a toilet break while he works on it.
+seen01027:2682||戻ってくると、まだぎるがテキストと格闘しているようだ。|Gil is still fighting with the text when I return.
+seen01027:2684|Kotarou|「で、どうだ。出来た？」|"How's it going? How far did you get?"
+seen01027:2686|Gil|「すまねえ…」|"I'm sorry."
+seen01027:2687||一文しか書けてなかった。|All he seems to have managed is a single sentence.
+seen01027:2689|Kotarou|「まあ予想はしていたが…どれどれ」|"Well, that's about what I expected. Let's see."
+seen01027:2692|Japanese Sentence|『トムとジャニーはいつでも一緒！』|"Tom and Jenny are always together!"
+seen01027:2694|Foreign Sentence||"Tom too Janny are it's death more it's show!"
+seen01027:2696|Kotarou|「お前バカだろ！！！」|"You're actually a complete dumbass, aren't you?!"
+seen01027:2698|Gil|「なにい！？　バカかもしれんが一生懸命一文だけでも解いたオレ様に対して誠意くらい見せろ！！」|"What?! I may not be that smart, but you could at least praise the fact I managed to solve one of your problems!"
+seen01027:2700|Kotarou|「ああ、確かに謎生物が英語の問題一問解答したことは敬意を表するが…」|"All right, I guess that was still quite an achievement for a non-human species."
+seen01027:2702|Kotarou|「でもお前バカだろ！！」|"But that doesn't change the fact you're dumb as hell!"
+seen01027:2704|Gil|「なにがバカなんだよ！！」|"Why do you keep calling me dumb?!"
+seen01027:2706|Kotarou|「読んでみろ」|"Just read it yourself."
+seen01027:2708|Gil|「トムトゥジャニーアーイッツデモイッツショウ！！」|"Tom too Janny are it's death more it's show!"
+seen01027:2710|Gil|「完璧だろ」|"It's perfect."
+seen01027:2712|Kotarou|「イッツ・デス・モアだろ！　なんて訳せばいいんだよ！！　その死をもっとショウ！？」|"It's death more? The hell is that supposed to mean?! It's a show about death, and there's more of it?"
+seen01027:2714|Gil|「要するにふたりの死合いをショータイムってことか…？」|"Hmm, I guess it means it's showtime for their battle to the death."
+seen01027:2716|Kotarou|「原文もっとほのぼのしてるだろうが」|"You realize that's not even close to what the original sentence said?"
+seen01027:2717||こいつにゃ任せられん…。|I can't possibly leave this task to him.
+seen01028:3||１０月２８日(木)|Thursday, October 28th
+seen01028:5|Kotarou|「さーて！　今日のオカ研活動はー？」|"Alrighty! What're we doin' today in the ORS, yo?!"
+seen01028:7|Akane|「………」|"......"
+seen01028:9|Kotarou|「会長…」|"Prez..."
+seen01028:10||解説するのも馬鹿らしいが、ウィー（ＷＥＥ）のスポーツで体を動かしながらゲームをしていた。|I feel kind of silly for even having to describe this, but she's moving around in front of a big screen playing WEE Sports.
+seen01028:12|Kotarou|「多少健康的ですけど…」|"At least it's healthier than her other games."
+seen01028:13||つっこむ気にもなれなかった。|I don't even feel like cracking a joke about it.
+seen01028:15|Sakuya|「今日はメロンパイなどを作ってみました。すぐに果汁でべたべたになってしまいますので、お早めにお召し上がりください」|"I attempted to prepare a melon pie for today's lunch. It might become sticky quite fast, so I would advise you to help yourselves as soon as possible."
+seen01028:17|Kotori|「わーい」|"Yay!"
+seen01028:19|Chihaya|「これすごく美味しいんですよねえー」|"I love this thing!"
+seen01028:21|Sizuru|「もぐもぐ」|"Munch, munch."
+seen01028:23|Sakuya|「此花さんもいかがでしょう」|"Would you like a piece, Ms. Konohana?"
+seen01028:25|Lucia|「あっ、わ、私は…」|"Ah, I-I..."
+seen01028:27|Sakuya|「遠慮なさらず。人数分ご用意してきましたので、余ると勿体無いですから」|"No need to be modest. I have prepared enough for everyone. It would only go to waste otherwise."
+seen01028:29|Lucia|「…そういうことなら…」|"In that case..."
+seen01028:31|Lucia|「あ、フォークは自前のがあるから、大丈夫だ」|"Ah, I carry my own fork, so that's okay."
+seen01028:33|Sakuya|「はい。では、どうぞ」|"Very well. Here you are."
+seen01028:34||とうとう委員長までスウィーツ空間に捕らえられてしまった…。|It looks like even our Class Rep has finally become a prisoner of the club's sweets hour.
+seen01028:36|Kotarou|「ええぇーい！　いい加減にしろお前らぁーーッ！！」|"Aaargh! Snap out of it already, everyone!!"
+seen01028:38|Sakuya|「なんです？　もちろんなめろう君の分などご用意しておりませんが」|"What is the matter? I have nothing for you, Lickarou."
+seen01028:40|Kotarou|「瑚太朗です」|"It's Kotarou."
+seen01028:42|Kotarou|「…そこは織り込み済みだからいい」|"...And I never expected anything, so that's fine."
+seen01028:44|Kotarou|「いいですかみなさん！」|"Listen, everyone!"
+seen01028:46|Kotarou|「現在のところネタ集めで成果が上がってるのは！」|"At the present moment, the only ones that successfully found good leads for the club..."
+seen01028:47||ホワイトボードにメンバーの名前と正の字を書いていく。|I wrote some names on the whiteboard.
+seen01028:49|Kotarou|「ご覧のとおり、ネットからが９割！　残り１割が俺！」|"As you can see, over ninety percent came from the Internet, and I found the rest."
+seen01028:51|Kotarou|「後のみんなは０割０分１厘なんすよ！！」|"The rest of you barely make up 0.01%!"
+seen01028:53|Akane|「これ疲れるわ…」|"This is exhausting."
+seen01028:55|Kotarou|「………」|"......"
+seen01028:56||ＷＥＥを秘書に片付けさせ始める。|Akane makes her secretary put away the WEE game.
+seen01028:57||トップがこのやる気のない有様だし…。|That's what happens when those at the top have no motivation.
+seen01028:58||咳払いを一つし、場を仕切りなおす。|I clear my throat and start again.
+seen01028:60|Kotarou|「部活としてあんまりよくない状況だと思いませんか皆さん！？」|"Don't you feel we're not taking our club seriously enough, everyone?!"
+seen01028:62|Lucia|「そうは言うが、結局のところ天王寺の活動だって、ほとんど成果が上がってないと言うことじゃないか」|"You say that, but it's not like your leads have led to much either."
+seen01028:64|Kotarou|「ぐっ…」|"Ghh..."
+seen01028:66|Kotori|「でも、確かにねえ…」|"He still has a point, though..."
+seen01028:68|Chihaya|「ネタ集めなんて言っても、どうしたらいいかわからないですし…」|"You keep talking about leads, but none of us here even really know how we're supposed to look for them."

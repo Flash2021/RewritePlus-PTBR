@@ -1,0 +1,300 @@
+seen03000:5928|Sakuya|「与太郎君は実にリズム感がないですね」|"You have no sense of rhythm, Yotarou."
+seen03000:5930|Kotarou|「………」|"......"
+seen03000:5931||いかん、あほらしすぎてやる気が出ない…！！|Oh no. This is all so stupid that I can't take it seriously...!
+seen03000:5933|Sakuya|「大切なのは適応力ですよ。はい、ワンツーワンツー」|"You need to adapt to your circumstances. Come on. One-two, one-two."
+seen03000:5935|Kotarou|（ワンツーじゃねえよ！）|(That's not helping!)
+seen03000:5936||無理だこれ！|This is impossible!
+seen03000:5938|Kotarou|「すみません他の修行ないですか」|"I'm sorry, but do you have another training method?"
+seen03000:5940|Sakuya|「他と言うと、地獄のかわち音頭大会ならばすぐにご用意できますが」|"I can arrange a Kawachi Ondo tournament from hell immediately, if you like."
+seen03000:5942|Sakuya|「２３名ほどでやぐらを中心に…」|"We can hold it in Yagura. We just need 23 more people..."
+seen03000:5944|Kotarou|「すみませんこれ頑張ります」|"I take it back. I'll make the best of what I have."
+seen03000:5947|Katou|「ルン・タッタッ！！」|"London Bridge is falling down!"
+seen03000:5949|Murata|「ルン・タッタッ！！」|"London Bridge is falling down!"
+seen03000:5951|Kotarou|「ほっ…」|"Hup..."
+seen03000:5952||コツを掴んだらすぐできるようになった。|It's pretty easy once I get the hang of it.
+seen03000:5954|Kotarou|「でも結構ハードね」|"This is still rough, though."
+seen03000:5956|Chihaya|「傍から見てるとすごく楽しそうですねえ」|"It looks fun from where I'm standing."
+seen03000:5958|Kotarou|「あんまり見ないでつかさい」|"Please don't watch too closely."
+seen03000:5960|Sakuya|「ではスピードアップ」|"Let's speed things up."
+seen03000:5962|Kotarou|「よしゃ」|"Sure."
+seen03000:5964|Katou/Murata|「ルタタルタタルタタルタタルタタルタタッ！！」|"Falling down, falling down!"
+seen03000:5966|Katou/Murata|「タタタタタタタタタタタタタタタタタタタタタタタタタタタッ！！！！」|"Lndnbrdgsfllngdwnmfrld!"
+seen03000:5968|Kotarou|「無理じゃあああーーーーーーーッ！！！」|"You're out of your mind!"
+seen03000:5970|Sakuya|「そうですか？」|"Is there a problem?"
+seen03000:5972|Kotarou|「早すぎてルが全然聞こえねえよ！！」|"He was going so quick I couldn't hear the vowels!"
+seen03000:5974|Kotarou|「てかこの人たち何！？　普通の人！？」|"Are you sure these guys are ordinary humans?!"
+seen03000:5976|Sakuya|「ええ、常人です」|"Yes, I'm quite sure."
+seen03000:5978|Kotarou|「すげえ…修行次第でここまでなるんだ…」|"Wow... Who knew training could accomplish so much..."
+seen03000:5980|Sakuya|「では、仕方ありません。お手本を」|"Oh, very well. I'll provide a demonstration."
+seen03000:5981||咲夜と交代する。|Sakuya tags in.
+seen03000:5983|Katou/Murata|「タタタタタタタタタタタタタタタタタタタタタタタタタタタッ！！！！」|"Lndnbrdgsfllngdwnmfrld!"
+seen03000:5985|Sakuya|「はああああぁぁぁアァァァァァアァァーーーッ！！！」 / 凄まじい速さで咲夜の足が動く。|"Haaaaaaaa!"
+seen03000:5986||^|Sakuya's feet move at an incredible speed.
+seen03000:5988|Kotarou|「すげえ…どっちかって言うと咲夜より加藤さんと村田さんのほうがすげえ…」|"Wow... Katou and Murata might be even more amazing than Sakuya..."
+seen03000:5990|Sakuya|「とまあ、このような感じで」|"And that is how it's done."
+seen03000:5992|Chihaya|「瑚太朗ならこれくらい動けるんじゃないです？」|"You should be able to move like that, Kotarou."
+seen03000:5994|Kotarou|「…そっか」|"...I see."
+seen03000:5995||超人的な力をまずモノにしないと。|I have to use my superhuman abilities.
+seen03000:5997|Katou/Murata|「タタタタタタタタタタタタタタタタタタタタタタタタタタタッ！！！！」 / 「うらああああぁぁぁアァァァァァアァァーーーッ！！！」|"Lndnbrdgsfllngdwnmfrld!"
+seen03000:5999|Kotarou|がっ。|"Raaaaah!"
+seen03000:6000||^|However.
+seen03000:6002|Kotarou|「あう」|"Ow."
+seen03000:6004|Kotarou|「やっぱ無理です」|"Nope, can't do it."
+seen03000:6006|Sakuya|「ふむ」|"Hm."
+seen03000:6008|Sakuya|「続けてください」|"Keep going."
+seen03000:6010|Kotarou|「いや無理だって…」|"Man, there's no way..."
+seen03000:6012|Sakuya|「そういう場合、戦いの最中ならどうしますか」|"And if this were to happen in combat?"
+seen03000:6014|Kotarou|「………」|"......"
+seen03000:6016|Kotarou|「逃げる」|"I'd run."
+seen03000:6018|Sakuya|「逃げられない場合は」|"And if you can't run?"
+seen03000:6020|Kotarou|「何とかするしか…」|"I'll figure something out..."
+seen03000:6022|Sakuya|「では何とかしてください」|"Then figure something out now."
+seen03000:6024|Kotarou|「何とかって…」|"Uhh..."
+seen03000:6025||そうだ。|Right.
+seen03000:6026||何とかできるじゃん、俺。|There IS something I can do.
+seen03000:6028|Kotarou|「…強化か」|"...I can enhance myself."
+seen03000:6030|Sakuya|「足りないようですので」|"Only the parts which are lacking."
+seen03000:6032|Kotarou|「やってみるか…」|"I'll give it a shot..."
+seen03000:6034|Sakuya|「ごく僅かで十分ですよ」|"A little bit goes a long way."
+seen03000:6036|Kotarou|「………」|"......"
+seen03000:6037||集中。|Focus.
+seen03000:6039|Sakuya|「バカ助ですかあなたは」|"Are you being stupid on purpose?"
+seen03000:6041|Kotarou|「え、何で」|"What, what'd I do?"
+seen03000:6043|Sakuya|「続けながらですよ」|"Enhance yourself as you're jumping."
+seen03000:6045|Kotarou|「えー」|"Uhhhh."
+seen03000:6046||動きながら肉体強化なんてしたことない。|I don't think I've ever enhanced my body while moving before.
+seen03000:6047||でも、出来る様になったらそれはものすごく大きな戦力だ。|But it would be really useful if I could master it.
+seen03000:6049|Kotarou|「よし」|"All right."
+seen03000:6051|Katou/Murata|「ルン・タッタ！！」|"London Bridge is falling down!"
+seen03000:6053|Kotarou|「あの、すみません声があると集中できないんですけど」|"Um, excuse me, I can't focus if they're so loud."
+seen03000:6055|Sakuya|「そんな状況もありますから」|"The battlefield is often a noisy place."
+seen03000:6057|Kotarou|「くそ…」|"Dammit..."
+seen03000:6060|Katou/Murata|「ルタタルタタルタタルタタルタタルタタッ！！」|"Falling down, falling down!"
+seen03000:6063|Katou|「ルン・………たった」|"Hickory dickory... dock."
+seen03000:6065|Kotarou|「ぶーーーっ！！！」|"Urgh!"
+seen03000:6067|Kotarou|「なにリズム変えてるんすか！！！」|"You can't just go changing the song!"
+seen03000:6069|Sakuya|「加藤さんはノってくると、アドリブを織り交ぜ情緒感溢れるプレイをする事で有名です」|"Katou is famous for his meandering and emotional ad libs."
+seen03000:6071|Kotarou|「マジで…」|"Are you serious..."
+seen03000:6073|Sakuya|「そして村田さんは加藤さんのエモーショナルなアドリブに、世界で唯一ついていけるプレイヤーです」|"And Murata is the only one who can keep up with Katou's abrupt change of pace."
+seen03000:6075|Kotarou|「すげえ人呼んで来てるんだ…」|"How did you even find these people...?"
+seen03000:6076||もういちいち突っ込むのは無しだ。|I'm getting tired just thinking about it.
+seen03000:6077||とにかく、常に同じリズムでやってても多分特訓になんてならない。|But I guess a constant rhythm wouldn't be enough for training.
+seen03000:6079|Kotarou|「………」|"......"
+seen03000:6081|Katou/Murata|「ルタタルタタルタタルタタルタタルタタタッ！！」|"Falling down, fal-lingdown!"
+seen03000:6083|Kotarou|「ふんっ」|"Hmph."
+seen03000:6084||最後リズム違った！|That rhythm shift at the end!
+seen03000:6086|Kotarou|「よし、上げてくれ」|"All right. Go faster."
+seen03000:6088|Katou/Murata|「タタタタタタタッタタタタタ…タタタタタタ・タタタタタタタタタッ！！！！」|"Lndnbrdgs... fllngdwnmfrld!"
+seen03000:6090|Kotarou|「………」|"......"
+seen03000:6091||鋭く。|Sharpen...
+seen03000:6092||針先を…。|...the point of the needle...
+seen03000:6093||弾く程度でいい…。|...Feel the rhythm...
+seen03000:6095|Kotarou|（…いける…！！）|(I can do this...!)
+seen03000:6097|Kotarou|「うおぉぉぉ……ッ！！」|"Uooooh...!"
+seen03000:6098||ガス！！|Gas!
+seen03000:6100|Kotarou|「いてえっ！！！」|"Ow!"
+seen03000:6101||^|What hit me?!
+seen03000:6102||^|Gah!
+seen03000:6103||なんかに殴られた！？ / がっ！！ / バランス崩して足引っかかった！！|I'm getting tripped up and losing my balance!
+seen03000:6105|Kotarou|「ぎゃぁあぁーーっ！！」|"Gyaaaa!"
+seen03000:6106||そして倒れた。|And then, I fall down.
+seen03000:6108|Kotarou|「………」|"......"
+seen03000:6110|Sakuya|「と言うわけで、上からの攻撃にも注意です」|"And that is why you need to be careful of attacks from above."
+seen03000:6111||咲夜は物干し竿の先にパンチンググローブをつけたものを持ち、俺を見下ろしていた。|Sakuya is looking down at me while holding out a boxing glove on the end of a laundry pole.
+seen03000:6113|Kotarou|「げえ！　伝説の特訓器具！！」|"Oh no! The legendary training equipment!"
+seen03000:6115|Sakuya|「これも避けてくださいね」|"Do your best to dodge this."
+seen03000:6117|Kotarou|「おまえなんか楽しそうなんだけど」|"You look like you're having fun."
+seen03000:6119|Sakuya|「とても楽しいですとも」|"Because I am."
+seen03000:6121|Sakuya|「いえ、一朝一夕でまともに身を守れるようになるには、多少の荒療治でないと」|"Besides, this is a crash course which will enable you to defend yourself overnight."
+seen03000:6123|Kotarou|「くそぉ…」|"Dammit..."
+seen03000:6125|Kotarou|「やったらぁぁぁぁああぁぁーーーっ！！」|"Bring it ooooooon!"
+seen03000:6127|Chihaya|「ふぁいとですー」|"You can do it."
+seen03000:6128||なんだかんだでちはやはずっと見ててくれていた。|Chihaya has been watching the entire farce.
+seen03000:6129||ちょっとやる気。|And it motivates me somewhat.
+seen03000:6131|Kotarou|「うおりやゃぁあやぁぁぁぁややややややぁぁぁーーーっ！！！」|"Oryaaaaaaa!"
+seen03000:6132||一時間経過。|Another hour passes.
+seen03000:6134|Kotarou|「無理です」|"I can't..."
+seen03000:6135||脚がガクガクになった。|My knees are literally knocking into each other.
+seen03000:6137|Sakuya|「そうですか。残念ですが時間ですね」|"I see. I suppose we must call it here today."
+seen03000:6139|Sakuya|「またお願いします、加藤さん、村田さん」|"I'm always sad to see you go, but I hope you'll come again, Katou and Murata."
+seen03000:6142|Katou|「ハイッ！！」|"Yes!"
+seen03000:6144|Murata|「ハイッ！！」|"Yes!"
+seen03000:6145||二人は颯爽と去っていった。|The two bamboo polers speed away.
+seen03000:6149|Sakuya|「ご苦労様です」|"Good work."
+seen03000:6151|Chihaya|「スポーツドリンク持ってきました」|"I got you a sports drink."
+seen03000:6153|Kotarou|「さんきゅ…」|"Thanks..."
+seen03000:6155|Kotarou|「で、多分現状の潜在能力とかも含めて、全部出し切ったと思うんだけど…」|"I think that was the full extent of my current potential..."
+seen03000:6157|Sakuya|「そうですか。問題ですね」|"I see. How unfortunate."
+seen03000:6159|Kotarou|「多分そもそも動きながら強化とか出来ないんだって、多分…」|"I don't think the ability lets me enhance myself while I'm moving..."
+seen03000:6161|Sakuya|「柔軟性の無い能力ですね」|"What an inflexible power."
+seen03000:6163|Kotarou|「…なんか、あんたは簡単にできるから俺にも出来る、って当たり前のように考えないで欲しいんだが」|"I'd appreciate... if you didn't expect that I can do whatever you can do."
+seen03000:6165|Sakuya|「そんなつもりはありませんよ」|"I didn't mean to imply that."
+seen03000:6167|Chihaya|「まあ、瑚太朗は頑張ったんだからいいんじゃないです？」|"Well, at least Kotarou did his best."
+seen03000:6169|Kotarou|「超頑張った…」|"I think I did more than my best..."
+seen03000:6170||一時間ほぼステップしっぱなしだからなあ。|My feet were dancing for like an hour.
+seen03000:6172|Chihaya|「お腹空いてないです？」|"Feeling hungry?"
+seen03000:6174|Kotarou|「かなり」|"Quite."
+seen03000:6176|Chihaya|「夕飯の用意しておきました」|"I've made you dinner."
+seen03000:6177||自信満々に。|She replies confidently.
+seen03000:6179|Kotarou|「…いつの間に」|"When did you...?"
+seen03000:6181|Sakuya|「３０分ほど過ぎたあたりから姿が見えなくなっておりましたが、まさかそのような…」|"So that's where you ran off to for thirty minutes..."
+seen03000:6183|Sakuya|「ちはやさんのお心遣いがそこまでとは…立派に成長されて…」|"You've matured to the point of caring for the downtrodden..."
+seen03000:6185|Kotarou|「いやいやいや」|"Hey."
+seen03000:6187|Chihaya|「そういうわけですから、早速テーブルに来てくださいねー」|"Anyway, dinner is ready, so get your butt to the dining room."
+seen03000:6188||るんるん、と効果音が出そうな勢いで家へ帰っていく。|Chihaya returns to the mansion while humming.
+seen03000:6190|Chihaya|「るんるん♪」|"Hm-hm."
+seen03000:6192|Kotarou|「やっぱり口で言った…」|"Didn't think she'd say it out loud..."
+seen03000:6194|Kotarou|「でさあ、長年お付きの執事殿」|"Anyway, faithful butler."
+seen03000:6196|Sakuya|「はい？　長年お付きの執事殿ですが、なんでしょう」|"Yes? What do you want from this faithful butler?"
+seen03000:6198|Kotarou|「彼女はお料理などをいたすのですか」|"Can she actually cook?"
+seen03000:6200|Sakuya|「ハハハ彼女などという言い方は金輪際コキュートスの底にでも置いてきていただきたい」|"Hahaha, how dare you. I'll send you to the bottom of Cocytus myself."
+seen03000:6202|Kotarou|「そういう意味じゃないけどさ…」|"You know I didn't mean it that way..."
+seen03000:6204|Sakuya|「そうですね、夕飯の支度をするのは初めてです」|"Fair enough. I do think this is the first time she's prepared dinner."
+seen03000:6206|Kotarou|「…ですよね」|"...I figured."
+seen03000:6208|Sakuya|「ですが、以前にはたしなみとして、幾らかの料理の手ほどきはさせていただきました」|"Nevertheless, she has received cooking instructions in the past."
+seen03000:6210|Sakuya|「全く出来ないと言うわけではないかと」|"So it isn't as if she can't cook at all."
+seen03000:6212|Kotarou|「ほほう」|"I see."
+seen03000:6213||なら安心か。|That's a relief.
+seen03000:6215|Kotarou|「じゃあ腹減った腹減ったー！　めしめしー！！」|"Gosh, am I ever famished! Time for some grub!"
+seen03000:6217|Chihaya|「先に手を洗ってきてくださいよー」|"Don't forget to wash your hands."
+seen03000:6219|Kotarou|「じゃあだいどこ貸してー」|"All right, I'll just use the kitchen―"
+seen03000:6221|Sakuya|「………」|"......"
+seen03000:6223|Kotarou|「ん、どしたん」|"What?"
+seen03000:6225|Sakuya|「いえ…」|"Oh, it's nothing."
+seen03000:6227|Sakuya|「ただちょっと、家族が一人増えたような気がしまして…」|"It just felt as if we had a new family member is all..."
+seen03000:6229|Kotarou|「うん？」|"Huh?"
+seen03000:6231|Sakuya|「何でもありません。忘れてください」|"I am rambling. Forget about it."
+seen03000:6233|Sakuya|「私はあなたが嫌いですから」|"I still hate you, you know."
+seen03000:6235|Kotarou|「もう言われんでもわかってるわい」|"You don't have to keep telling me that."
+seen03000:6237|Sakuya|「そうですね」|"Of course."
+seen03000:6238||苦笑する。|Sakuya smirks.
+seen03000:6239||もういちいち、こいつの含みのある言い方になんか付き合ってられない。|His wordiness can be really annoying.
+seen03000:6240||…でも、家族か。|But to think that he considers me family...
+seen03000:6242|Kotarou|（三日やそこらでそんなこと思うのもあれだけどさ…）|(I mean, it's only been three days...)
+seen03000:6243||ちょっとわかる気はするんだ。|But I understand the sentiment.
+seen03000:6244||テーブルに並べられていたのは、サンドイッチと味噌汁。|Sandwiches and miso soup have been set on the table.
+seen03000:6246|Kotarou|「おー」|"Ooooh."
+seen03000:6248|Kotarou|「…ちょっとみすぼらしいわな」|"It looks a little... off."
+seen03000:6249||後、献立がアンバランスだ。|And it's so unbalanced.
+seen03000:6251|Chihaya|「しょ、しょうがないじゃないですか。咲夜みたいにうまくは出来ません」|"Th-This is the best I can do. I can't cook as well as Sakuya."
+seen03000:6253|Chihaya|「それと、ちょっと色々間違えて味噌汁が二人分になっちゃいました」|"And I messed up the miso, so we only have enough for two."
+seen03000:6255|Kotarou|「ふむふむ」|"Uh-huh."
+seen03000:6256||サンドイッチをじっと見てみる。|I look at my sandwich.
+seen03000:6257||みすぼらしいのは、たぶん力加減が上手くないせいだろう。|It's probably misshapen because Chihaya couldn't control her strength.
+seen03000:6258||なんかでこぼこしてるし、具のはさみ方がアンバランスだ。|Some of the filling is spilling out of the side.
+seen03000:6259||中身はハム、トマト、レタス、それにキュウリだろうか。ハムは相当厚く切ってある。|Ham, tomato, lettuce, and cucumber. The ham is on the thicker side.
+seen03000:6260||とりあえずこれの味については心配無さそうだ。よほど変なものでも挟んでいない限り、サンドイッチで壊滅的な味になることは無い。|Anyway, it doesn't look like there's anything to worry about. You can't really mess up a sandwich unless you put something weird inside it.
+seen03000:6262|Kotarou|「ってえと、問題はこっちか」|"Which brings us to the real problem at hand."
+seen03000:6264|Chihaya|「なんです、問題って…」|"Excuse you, it's not a problem..."
+seen03000:6265||味噌汁の見た目は実に一般的だ。|The miso soup looks completely normal.
+seen03000:6266||わかめと豆腐。それにネギが浮いている。|Seaweed, tofu, bits of floating chive.
+seen03000:6267||…大丈夫そう？|Should be okay...?
+seen03000:6268||でもなんか多分、ダシ入れ忘れてるとか変なオチがあるんだろうなあ…。|I bet the punchline's gonna be something like "Oh, I forgot to add the stock"...
+seen03000:6270|Kotarou|「まあいいや、いただきまーす」|"Whatever. Thanks for the food."
+seen03000:6272|Chihaya|「だからまあいいやってなんですかっ」|"Did you really need to say 'whatever'?"
+seen03000:6273||こいつの問題は本人に自覚があまり無いと言うことだと思う。|Her only problem is that she lacks awareness.
+seen03000:6277|Kotarou|「ん、結構いける」|"Yeah, it's pretty good."
+seen03000:6278||サンドイッチを頬張りながら、ちはやに親指を立てる。|I give Chihaya a thumbs up with a mouthful of sandwich.
+seen03000:6280|Kotarou|「ぼーのぼーの」|"Muy bueno."
+seen03000:6282|Chihaya|「そうですかー」|"Really?"
+seen03000:6283||嬉しそうだ。|She looks happy.
+seen03000:6285|Sakuya|「マヨネーズは私のお手製のものを使ったのですね。塗る量と具はとてもいいバランスだと思いますよ」|"I can see you used my homemade mayonnaise. Still, the balance of the filling is excellent."
+seen03000:6287|Chihaya|「えへへー」|"Ehehe."
+seen03000:6288||ほほえましい絵だった。|The whole scene is heartwarming.
+seen03000:6290|Kotarou|（娘が初めてごはん作ったとか、こんな感じかもなあ）|(This must be what it feels like when your daughter cooks for you for the first time.)
+seen03000:6291||味噌汁を手に取りながら、思わず俺までにこやかになる。|I can't help smiling as I reach for the miso soup.
+seen03000:6293|Kotarou|（まあ、ちはやの手料理だからな）|(Well, it's Chihaya's cooking.)
+seen03000:6294||そういう嬉しさもあるだろうな、と思いながら味噌汁を口に含む。|I bring the bowl to my lips and take a big sip.
+seen03000:6297|Kotarou|「ぶふぅーっ！！！」|"Pfffft!"
+seen03000:6298||盛大に吹いた！|And I spit it back out!
+seen03000:6299||苦い！！|It's bitter!
+seen03000:6300||味噌汁が苦い！！！|Why is it so bitter?!
+seen03000:6302|Kotarou|「！！！？？？？」|"...?!?!"
+seen03000:6303||意味がわからない！！|I don't understand!
+seen03000:6304||味噌汁って苦くなるのか！？|Is miso supposed to be bitter?
+seen03000:6306|Kotarou|「ぐ、ぐおおっ」|"Hurrrk..."
+seen03000:6307||後味も最悪だった。|And the aftertaste is even worse.
+seen03000:6308||思わず立ち上がり、喉を押さえて変な踊りを踊ってしまう。|I get up, grasp my throat, and do a weird little dance.
+seen03000:6310|Chihaya|「ど、どうしたんです！？」|"Wh-What's wrong?!"
+seen03000:6312|Kotarou|「まずいわ！！！！」|"It's so bad!"
+seen03000:6314|Kotarou|「いかん！！　うえっ、これポイズンブレスをラーニングしかねん勢いだッ」|"Oh no! Hurk... I might end up learning Poison Breath."
+seen03000:6315||水を一気に口に流し込む。|I quickly glug some water.
+seen03000:6317|Kotarou|「不味い！！　二口すすれば死ぬほど不味い！！！　三口すすれば地獄が見える！！　俺はこれを地獄味噌汁と名付けるだろう！！」|"It's bad! Two mouthfuls and you die! Three mouthfuls and you get a vision of hell! I pronounce this dish the Miso Soup from Hell!"
+seen03000:6319|Chihaya|「なんですそれ！」|"How rude!"
+seen03000:6321|Sakuya|「瑚太朗君、いくらなうぇっんでもその反応はちはやさんに、失礼ではあっりませんか」|"Kotarou, I understand how you feel, but you're being very inconsiderate to Lady Chihaya."
+seen03000:6323|Kotarou|「二回ほどえずいてはいるが、その態度はさすがだと感心しているよ…」|"I can't believe you're going back for more..."
+seen03000:6325|Chihaya|「だって咲夜はちゃんと飲んでるじゃないですか」|"See? Sakuya doesn't have a problem with it."
+seen03000:6327|Sakuya|「…普通に飲んでいますとも」|"...It's going down just fine."
+seen03000:6328||こいつの精神力には恐れ入る…。|His mind is more powerful than his body...
+seen03000:6330|Kotarou|「おまえ味見したのかよ！！」|"Did you not taste as you went along?!"
+seen03000:6332|Chihaya|「い、いえー、お湯がなんか無くなっちゃったので」|"N-No, I ran out of hot water halfway."
+seen03000:6334|Sakuya|「…！！！」|"...!"
+seen03000:6335||がたっ、がたーんっ！！！|*CRASH*
+seen03000:6337|Kotarou|「ど、どうしたっ」|"Wh-What's the matter?"
+seen03000:6339|Sakuya|「は、蜂蜜と…キャベジンと唐辛子とセンブリを合わせた食べ物を食べたことがありますか…」|"Have you ever had honey... mixed with cabbage... mixed with pepper... mixed with senburi...?"
+seen03000:6341|Kotarou|「いや、ないが…」|"Can't say I have..."
+seen03000:6343|Sakuya|「この豆腐がそれ位の破壊力でした」|"That's what the tofu tastes like."
+seen03000:6345|Kotarou|「甘い！？　苦甘かったのか！？」|"It's sweet?! How is it sweet when the rest of it is bitter?!"
+seen03000:6346||がく。|*clunk*
+seen03000:6348|Kotarou|「さッ、咲夜ぁーーーッ！！」|"S-Sakuyaaaaaaaa!"
+seen03000:6350|Chihaya|「もーっ、そんなにまずいなら無理して食べなければ良かったじゃないですかーっ！！」|"You don't have to force yourself to eat it if it's that bad!"
+seen03000:6351||結局、地獄味噌汁はそのまま廃棄処分される運びとなった。|And so, the Miso Soup from Hell is sent back to where it came from.
+seen03000:6353|Kotarou|「ごちそう様」|"Thanks for the food."
+seen03000:6354||サンドイッチは普通に食えた。|I finish eating my sandwich.
+seen03000:6356|Chihaya|「そんなに味噌汁ダメでしたか…」|"Was the soup really that bad...?"
+seen03000:6358|Kotarou|「お前はまず、余計なもの入れようとする癖を何とかしたほうがいい」|"First, you need to stop improvising your ingredients."
+seen03000:6360|Kotarou|「隠し味と称して、何でもぶち込んでいいのはカレーだけだ」|"Curry's about the only dish that lets you get away with it."
+seen03000:6362|Chihaya|「カレーはいいんです？」|"I can throw anything I want in curry?"
+seen03000:6364|Kotarou|「カレーとは大いなる海のようなものだ。全てを受け入れる母の愛を持つ」|"Curry's as vast as the ocean. It accepts everything like a loving mother."
+seen03000:6365||それでも限度はあるが。|Within reason, of course.
+seen03000:6367|Sakuya|「さて、今日は少々早い夕食になってしまいましたね」|"Well, that was a fairly quick dinner."
+seen03000:6369|Kotarou|「…んじゃちょっと仮眠とってきていい？　眠くなってきた」|"Mind if I take a nap? I'm really tired..."
+seen03000:6370||疲れたし。|So exhausted.
+seen03000:6372|Chihaya|「夜も調査に学校行くんですよね？　早めに起きてくださいよ」|"You have to be quick about it. You're going back to school at night, aren't you?"
+seen03000:6374|Kotarou|「ん、だいじょぶ。二時間くらい」|"Yep. I just need two hours."
+seen03000:6375||言い残して自室へ。|And so, I retire to my room.
+seen03000:6377|Kotarou|「………」|"......"
+seen03000:6379|Gil|「るんたったーるんたったー」|"London Bridge is falling down."
+seen03000:6381|Pani|「疲れてきましたわ～」|"I'm so tired."
+seen03000:6382||二匹がなんか割り箸でバンブーダンスをやっていた。|These two are bamboo dancing, too.
+seen03000:6384|Kotarou|「何してんの」|"What are you doing?"
+seen03000:6386|Gil|「おう！　オレもお前に合わせて特訓してみることにしたんだ！！」|"Oh, we just thought we'd start training like you."
+seen03000:6388|Pani|「でも二人じゃどうにもなりませんわ～」|"But we can't really do much with just the two of us."
+seen03000:6390|Kotarou|「………」|"......"
+seen03000:6391||うわあ、客観的に自分を見てる気分。|Ew, I feel like I'm getting a third-person view of myself.
+seen03000:6392||実にアホくさい。|It really does look stupid.
+seen03000:6394|Kotarou|「でも、ねみいから今度な…」|"Maybe later. I'm dead tired..."
+seen03000:6396|Gil|「マジかよ！　くっそー、テメエだけ強くなる気だなー！！」|"What?! Oh, I get it. You just want to get stronger on your own!"
+seen03000:6398|Pani|「じゃあ仕方ありませんわねえ」|"I suppose it can't be helped."
+seen03000:6400|Kotarou|「てか、お前ら自分の部屋は？」|"By the way, what happened to your room?"
+seen03000:6402|Pani|「だってー、こっちのほうが落ち着くんですものー」|"We feel so much safer in this room."
+seen03000:6404|Kotarou|「あそ…まあいいけど…」|"Oh... All right, that's fine I guess..."
+seen03000:6405||二匹をどかしてベッドにもぐりこむ。|I slide into my bed.
+seen03000:6406||話し声が聞こえたが、それすら気にならずに眠りに入ってしまった。|I think I hear some people talking, but sleep soon overtakes me.
+seen03000:6411|Voice|「起きてくださいー」|"Wake up."
+seen03000:6413|Voice|「もう二時間経ちましたよー」|"It's been two hours."
+seen03000:6414||うっすらと意識が覚醒していく。|My consciousness slowly returns.
+seen03000:6415||…ちはやの声だ。|...It's Chihaya.
+seen03000:6416||起こしに来てくれたのか。|She's here to wake me up.
+seen03000:6417||なんか嬉しい。|That makes me feel happy.
+seen03000:6418||意地悪も兼ねてもう少しこの状況を楽しもう…。|I should enjoy this situation and tease her a bit...
+seen03000:6420|Chihaya|「もー、なんで起きないんですかーっ」|"Come on, just wake up already."
+seen03000:6421||ゆさゆさ。|*shuffle* *rustle*
+seen03000:6422||耳に息が当たる距離で揺さぶられている。|I can hear her breath in my ears as she shakes me awake.
+seen03000:6424|Voice|「ちはやさん、ここは私が」|"Lady Chihaya, allow me."
+seen03000:6426|Chihaya|「あ、はい」|"Oh, thank you."
+seen03000:6428||………。 / ん？|Huh?
+seen03000:6430|Sakuya|「天王寺瑚太朗君、直ちに眼を覚まし私たちの呼びかけに応じなさい」|"Tennouji Kotarou, heed our call and awaken."
+seen03000:6432|Kotarou|「やかましいわっ！！」|"Shut up!"
+seen03000:6434|Chihaya|「あ、起きました」|"Now he's up."
+seen03000:6436|Sakuya|「おはようございます」|"Good morning."
+seen03000:6437||…にこやかに挨拶をされる。|Well, they seem cheerful...
+seen03000:6439|Kotarou|「くそ…こんなことなら、ちはやにゆさゆさされてる段階で起きればよかった…」|"Dammit... I should've gotten up when Chihaya was shaking me..."
+seen03000:6441|Chihaya|「起きれるんなら起きてくださいよ」|"How about you get up as soon as you're awake?"
+seen03000:6443|Kotarou|「ふあぁ…」|"Fuaaah..."
+seen03000:6444||…ん。|Hm...
+seen03000:6445||頭がちょっとまだぼけーっとしてるけど、身体のほうは割と回復。|My head's still a bit fuzzy, but my body's well rested.
+seen03000:6446||その辺も強化のお陰だろうか。体力チャージが早くなった気がする。|My enhancements must be helping my body to recover faster.
+seen03000:6448|Kotarou|「じゃあぼちぼち行くかぁ…」|"I'll be on my way... slowly."
+seen03000:6450|Sakuya|「そういえば、学校のセキュリティ等はどうされるおつもりです？　騒がしいことになれば調査どころではないと思いますが」|"Speaking of, what will you do about the school's security? You can't investigate if the facilities are on full alert."
+seen03000:6452|Kotarou|「その辺は抜かりない。部室から侵入できる」|"I'll sneak into one of the rooms and try not to trip the alarm."

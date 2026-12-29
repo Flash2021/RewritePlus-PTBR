@@ -1,0 +1,300 @@
+seen01014:346|Kotori|「ネットの問題はネットで解決しようよ」|"Internet problems should be solved over the Internet."
+seen01014:348|Kotarou|「…俺の味方は俺だけか」|"...Et tu, Kotori?"
+seen01014:350|Kotori|「さっさと謝って、とっとと終わらせた方がいいと思うんだ」|"You should apologize and put all of it behind you. Right now."
+seen01014:352|Kotarou|「………」|"......"
+seen01014:354|Kotarou|「…うん、でもさ」|"Yeah, but..."
+seen01014:356|Kotarou|「リアルなら、負けないと思うし」|"I don't think I'd lose to him in the real world."
+seen01014:358|Kotori|「何する気？」|"Now what are you planning?"
+seen01014:360|Kotarou|「もちろん暴力なんて振るわないさ」|"I don't mean anything violent!"
+seen01014:362|Kotarou|「ただ吉野さんはどうかわからないけどな」|"At least, I'm not going to do anything. I can't speak for Yoshino, though."
+seen01014:364|Kotori|「吉野君を連れて行く腹づもりなんだ」|"So you're planning to bring him with you."
+seen01014:366|Kotori|「無理じゃないかな…」|"I don't think it'll go as well as you think..."
+seen01014:368|Kotarou|「いや、できる」|"No, I can do it."
+seen01014:370|Kotori|「でも、ここで頭下げないと、学校中から総スカンくらうかもだよ」|"But you might end up being hated by the entire school if you don't apologize on here."
+seen01014:372|Kotarou|「下げただけで解決するかね、これ？」|"You really think me apologizing will make this any better?"
+seen01014:374|Kotori|「キチンと謝れば、きっと通じるよ」|"I'm sure they'll understand, as long as you apologize honestly."
+seen01014:376|Kotarou|「…わかった。身内にも影響あることだし、今回は誠意見せてもいい」|"Well, fine. I don't want to cause trouble to you or anyone else, so I'll try."
+seen01014:378|Kotori|「えらいえらい」|"Good boy!"
+seen01014:379||『風祭学院の皆さん、こんにちは。オカルト研究会です！』|"Good afternoon, everyone from Kazamatsuri Academy. This is the Occult Research Society!"
+seen01014:380||『当会は明るく楽しく身近なオカルトをモットーとし、皆さんとのグッドリンクを目指して、清く正しく健全な活動を心がけていきたいと思います！』|"Our club is all about having fun as we investigate day-to-day occult occurrences. We are a good-natured and honorable club, and everyone is free to join us to see that for themselves!"
+seen01014:381||『ここでひとつ、お詫びをしたいことがあります』|"However, I would like to use this opportunity to apologize for something."
+seen01014:382||『先日、掲示板にて不適切な発言がありました』|"I made an unfortunate post in the comments section the other day."
+seen01014:383||『勢いに任せた発言ではありましたが、公式の場で許されるはずもない内容です』|"I said those words on the spur of the moment, but they certainly did not belong on a public forum."
+seen01014:384||『課外活動を行う者としての心構えが不十分であったと真摯に受け止め、今後二度と再発のないよう努力致します』|"I did not have enough self-awareness as a public spokesman and let my emotions get the better of me. I swear I will not repeat the same mistake again."
+seen01014:385||『この度のこと、誠に申し訳ございませんでした！』|"I am truly sorry for what I said!"
+seen01014:386||謝罪コメントをアップ完了。|I upload my apology to the forum.
+seen01014:388|Kotarou|「ふう…疲れた」|"Phew... That was exhausting."
+seen01014:390|Kotarou|「文章問題ないかなぁ？」|"Think it was okay?"
+seen01014:392|Kotori|「うん、これなら誠意も伝わるよ」|"Well, I can definitely tell you're being honest."
+seen01014:394|Akane|「だといいわね」|"I doubt it'll be that easy."
+seen01014:395||いちいち他人事だ、あの人は…|She acts like it has nothing to do with her.
+seen01014:396||しかしブログを更新しただけなのに、一仕事終えた気分だ。|All I did was update the blog, but I feel like I just worked a full shift.
+seen01014:397||会社のクレーム処理って大変なんだろうな。|I definitely never want to work in customer support.
+seen01014:399|Kotarou|「さて、気を取り直して今日の活動、略してキョーカツだ」|"Anyway, let's pull ourselves together and move on to today's tasks. Or in short, tosks."
+seen01014:401|Kotori|「恐喝…」|"Tusks..."
+seen01014:403|Kotarou|「キョーカツするぞ」|"Tosks!"
+seen01014:405|Kotori|「だから恐喝…」|"Tusks...!"
+seen01014:407|Akane|「天王寺ー、天王寺ー」|"Tennouji! Tennouji!"
+seen01014:409|Kotarou|「はい？」|"Yes?"
+seen01014:411|Akane|「書き込みアリ」|"You have received a reply."
+seen01014:413|Kotarou|「え、もう？」|"Huh? Already?"
+seen01014:414||なんでみんな、こんな一瞬で反応するんだ？|How do they consistently respond so fast?
+seen01014:416|Kotarou|「みんな早すぎる…」|"That was... quick."
+seen01014:418|Akane|「試験も終わったばかりで退屈なのでしょうね」|"I imagine everyone is bored after exams."
+seen01014:420|Akane|「うちの子たちのお祭り騒ぎ好き、相当なものよ」|"And besides, the students of our school love these kind of festivities."
+seen01014:422|Kotarou|「お祭り騒ぎじゃないんですけどね、こっちは…」|"I'm not sure if I'd describe this as a 'festivity'..."
+seen01014:423||さっそく表示を更新してみる。|I refresh the page.
+seen01014:424||投稿者『俺様（喧嘩三十段）／一年ひみつ組』|ID: "Me (Black Belt) / Secret Class, 1st Year" 
+seen01014:425||タイトル『やっと詫びたのかよ』|Title: "took u a while"
+seen01014:426||俺だけど（笑）|hey, it's me, lol. 
+seen01014:427||まあようやく詫びたかって感じだな（笑）|so u finally apologize, lmao.
+seen01014:428||誠意はあるみてーだけど、まだ調子こいてる文だな（笑）|u seem serious about this, but I still feel the arrogance in ur text, lol. 
+seen01014:429||ソッコー直しとけよ（笑）|fix it before I get angry, lmao.
+seen01014:430||俺に恐怖したんなら、ちゃんとそれなりの態度でいろよ（笑）|if u got scared of me, then make sure I can see it in ur writing, lololol. 
+seen01014:431||俺は屈伏するヤツには礼儀求めるからよ（笑）|I demand politeness from all that submit to me, lmao.
+seen01014:433|Kotarou|「………」|"......"
+seen01014:435|Kotori|「こ、瑚太朗君…」|"K-Kotarou..."
+seen01014:437|Kotarou|「…ヨッシーノ」|"...Yoshiiino!"
+seen01014:439|Kotori|「え？」|"Huh?"
+seen01014:441|Kotarou|「…我に…闇の力を与えたまえ…」|"Bequeath upon me... the power of darkness."
+seen01014:443|Kotarou|「冥界の門を開けよ、あなたがたの名と名誉にかけて。来たりし万軍の悪霊の力を我に授けよ…」|"Pry open the gates of the underworld, for I swear upon thy name. The evil spirits shall have a feast today, the likes of which they have never known."
+seen01014:445|Kotarou|「出でよ、叛逆せる闇の皇子、ヨッシーノ！　おおヨッシーノ！」|"I call thy name, the prince of darkness and vengeance, Yoshiino! O Yoshiino!!"
+seen01014:447|Kotori|「いけない、邪悪なものを召喚しようとしてる」|"Oh no, he's trying to summon something wicked!"
+seen01014:449|Kotori|「ギャルぱんちっ」|"Girl punch!"
+seen01014:451|Kotarou|「癒され体質っ」|"Ohh, I feel so soothed."
+seen01014:453|Kotarou|「…はっ？」|"...Huh?!"
+seen01014:455|Kotarou|「俺、いったい…？」|"What happened to me?"
+seen01014:457|Kotori|「怒りで我を忘れていたみたい」|"You lost yourself in anger again."
+seen01014:459|Kotori|「もう大丈夫だよ」|"But you're okay now."
+seen01014:461|Kotarou|「そうなのか、よくわからないけどありがとう」|"I'm not sure what's going on, but thanks, I guess?"
+seen01014:462||知らないうちに救われすぎている。|Just how many times has she saved me already?
+seen01014:464|Kotarou|「…しかしひどいやつだ、こいつ」|"...That said, what the hell is up with that guy?!"
+seen01014:466|Kotarou|「先輩に対する態度じゃないぞ」|"That's not how you talk to your seniors!"
+seen01014:468|Kotori|「そうだね。ついでに初対面に対する態度でもないね」|"That's not how you talk to someone you've just met, either."
+seen01014:470|Kotori|「きっと、可哀想なんだよ」|"He must have it tough in real life."
+seen01014:472|Kotori|「だから許してあげなよ」|"So find it in yourself to forgive him, okay?"
+seen01014:474|Kotarou|「うん…けどなぁ…向こうがこれで飽きてくれればいいけど」|"Yeah, but... I wonder if he'll stop after this."
+seen01014:476|Akane|「書き込みよ、天王寺」|"You've received another reply, Tennouji."
+seen01014:478|Kotarou|「だーっ」|"Not again."
+seen01014:479||投稿者『俺様（喧嘩三十段）／一年ひみつ組』|ID: "Me (Black Belt) / Secret Class, 1st Year" 
+seen01014:480||タイトル『はい時間切れ』|Title: "ur out of time"
+seen01014:481||おいおい、駄目だろ雑魚虫君（笑）|hey, u little chickenshit, lol. 
+seen01014:482||すぐに直せっつったろ？（笑）|I told u to fix the post asap, lmao.
+seen01014:483||とりあえずもうタイムオーバーなんで、クソ研究会の雑魚虫同士で１０発ずつ殴り合えや（笑）|ur out of time, so I'm ordering you losers in your dumb society to punch each other ten times each, lolol.
+seen01014:484||終わったら報告しろよ？そしたら次の指令出すからよ（笑）|b sure to report when ur done. I'll give u ur next orders then, lmao.
+seen01014:486|Akane|「粘着する気のようね、この一年」|"It doesn't look like he's planning to give up anytime soon."
+seen01014:488|Kotarou|「悪質だな…」|"Just what is his problem...?"
+seen01014:490|Kotori|「でも会長さん、あたし不思議です」|"Prez, I'm a little confused."
+seen01014:492|Kotori|「どうして他のコメントつけた人達は、この一年生のことを叱らないんですか？」|"Why doesn't anyone else on the board complain about him?"
+seen01014:494|Akane|「よくいる輩だからでしょう」|"They're all used to these kinds of people by now."
+seen01014:496|Akane|「いちいち相手をしても仕方がない…それに部活をしている公的な立場と、ただの書き込みとでは、適用する倫理の重みに差が出るのは仕方がないこと」|"It'd be a waste of time to treat them seriously. Not to mention the positions of an official club administrator and a random anonymous commenter stand on completely different paradigms of responsibility."
+seen01014:498|Kotori|「…そうですよね」|"...I guess that makes sense."
+seen01014:500|Kotarou|「会ったら大人しいかもって小鳥は言ってたけど、あれ本気でそう思う？」|"You said he might be a nice guy in the real world. You still think so?"
+seen01014:502|Kotori|「うーん、実際はここまで好戦的じゃないはずだよ」|"Well, I don't think he'd be as aggressive, at least."
+seen01014:504|Kotori|「だって私生活でもこんなだったら、とっくに有名になってる」|"I mean, if he was like this in real life, he'd be famous by now."
+seen01014:506|Akane|「そうね。今年の一年生で、そんな素行の悪い者がいるとは聞いていないもの」|"Indeed. I can't remember hearing rumors of anyone that bad among this year's new students."
+seen01014:508|Akane|「ネット弁慶、ネットヘラクレスの類と見て間違いはないでしょう」|"I think he's just the usual Internet tough guy. A keyboard Hercules, if you will."
+seen01014:510|Kotarou|「ネックレスか…」|"Keycules..."
+seen01014:512|Akane|「勝手に略さないで」|"Please don't abbreviate my statements like that."
+seen01014:514|Kotori|「まさか、会う気？」|"Don't tell me you're really going to go talk to him."
+seen01014:516|Kotarou|「いや、ケンカとかしないよ。俺の頭も冷えた」|"Don't worry, I don't want to fight him or anything. I've cooled off already."
+seen01014:518|Kotarou|「バトルするだけ」|"I'm just gonna... battle him, yeah."
+seen01014:520|Kotori|「それケンカっていう♪」|"That's what a fight is♪"
+seen01014:522|Kotarou|「…けど粘着されるのもマズいだろ」|"...I mean, what else can we do? He won't go away."
+seen01014:524|Kotarou|「雰囲気が悪いと、真面目な投書が来なくなっちまうし」|"No one's gonna take our posts seriously while he's around."
+seen01014:526|Kotori|「だけど暴力を振るったら…」|"But if you do something violent..."
+seen01014:528|Kotarou|「それは、しない」|"I'm not going to do that."
+seen01014:529||真面目な顔で告げる。|I say that with a straight face.
+seen01014:531|Kotarou|「自分で思い知ってる。そんな馬鹿なことはしないさ」|"I'm well aware of the possible repercussions. I won't do anything stupid, so don't worry."
+seen01014:533|Kotarou|「暴力は最低だ。どんな理由があろうとも…人はわかりあえるはずなんだ」|"There's nothing worse than violence. People can always find common ground without it."
+seen01014:535|Kotarou|「話し合うべきなんだ、お互いが納得するまで」|"We just need to talk until we're both satisfied."
+seen01014:537|Kotori|「瑚太朗君…それは良き言葉」|"Kotarou... Those are such wise words."
+seen01014:539|Kotarou|「俺、きれいな俺になれたかな？」|"Have I redeemed myself in your eyes, Kotori?"
+seen01014:541|Kotori|「うん、きれいだと思う」|"Yeah, of course."
+seen01014:543|Kotori|「会長もそう思いますよね？」|"Don't you think so, Prez?"
+seen01014:545|Akane|「ええ」|"Certainly."
+seen01014:547|Akane|「とても綺麗事だと思うわ」|"It's been a while since I've heard so many platitudes at once."
+seen01014:549|Kotarou|「…褒め言葉、か？」|"...You're praising me, right?"
+seen01014:551|Kotarou|「というわけで、冷静に話し合いをしてみようかなと思うんだ」|"Anyway, I think I'll go have a civilized conversation with the guy."
+seen01014:553|Kotori|「…そう。でも心配」|"Yeah, but... I'm still worried."
+seen01014:555|Kotori|「瑚太朗君、たまに理性を手放すことがあるから」|"You tend to lose it sometimes, so..."
+seen01014:557|Kotarou|「…直そうと努力はしているのですが」|"...I'm trying my best to fix that."
+seen01014:559|Kotori|「理性とゴミのポイ捨ては良くないことだよ」|"It's not okay to litter, whether it's reason or trash you're throwing away."
+seen01014:561|Kotarou|「じゃ小鳥がついてきてよ」|"Then come with me."
+seen01014:563|Kotarou|「オカ研の一員として」|"As a member of this club."
+seen01014:565|Kotori|「えっ、こわい…」|"Huh? No, I'm scared."
+seen01014:567|Kotori|「こんな痛いこと書く人だもの」|"I mean, just look at how he writes."
+seen01014:568||小鳥を連れて行くのは無理か。|It doesn't look like I'll be able to convince her to come along.
+seen01014:570|Kotarou|「じゃあ、俺一人でも絶対に大丈夫。ひどいことはしないよ。約束する」|"Well, in that case, I'll be fine on my own. I swear I won't do anything dumb."
+seen01014:572|Kotori|「…むふう」|"Mmm..."
+seen01014:574|Kotori|「そこまで言うのなら」|"Just promise not to get yourself in trouble."
+seen01014:575||よし、許可が出た。|All right, I've got permission.
+seen01014:577|Kotarou|「決まりだな。あの、会長。これ書いた一年生って誰かわかります？」|"Then it's settled. Um, Prez, would you perchance happen to know the identity of this freshman?"
+seen01014:579|Akane|「特定しろと言うの？」|"You want me to identify him for you?"
+seen01014:581|Kotarou|「はあ、無理っすかね」|"Is that not something you can do?"
+seen01014:583|Akane|「…できないこともない」|"It's possible..."
+seen01014:585|Akane|「が、あまり便利に使われるのは好まないわ」|"However, I do not fancy being exploited for your whims."
+seen01014:587|Kotarou|「じゃ今回だけ、今回だけにしますからっ」|"Just one time! I won't ask for anything like this again!"
+seen01014:588||手を合わせる。|I press my palms together and beg.
+seen01014:590|Akane|「…どうだか」|"...I'm not sure I believe you."
+seen01014:591||会長はどこぞに電話をかけた。|Akane pulls out her phone and dials a number.
+seen01014:592||数分後、折り返し電話が返ってきた。|After a minute or two, she stuffs the phone back into her pocket.
+seen01014:594|Akane|「わかったわ、一年Ｃ組の…」|"Very well. He's from class C. His name is―"
+seen01014:596|Kotarou|「すぐでしたね」|"That didn't take long."
+seen01014:598|Akane|「うちのネットワーク管理は教員でね」|"A teacher is responsible for managing this network, so..."
+seen01014:600|Kotori|「す、すごか権力たい…」|"Wh-What influence..."
+seen01014:602|Kotarou|「暗黒魔法だ。回復や補助は苦手だが人を貶める術が多いんだ」|"It's black magic. You can't trust her on healing and support, but she excels at curses and crowd control."
+seen01014:604|Kotori|「敵に回さないようにしなきゃ」|"I'd better be careful not to get on her bad side."
+seen01014:605||聞いた名前をメモして、さっそく出かけることにした。|I record the guy's name and swiftly leave the room.
+seen01014:607|Kotarou|「吉野、勝負だ」|"Yoshino, I challenge you."
+seen01014:608||放課後ではあったが、吉野はどっしりと自席に座したままだった。|Although classes are long over, I find Yoshino still sitting at his desk.
+seen01014:609||こいつはＨＲが終わったからといって、途端に席を立ったりはしない。|He's not the kind of guy who dashes out of school right after the bell.
+seen01014:610||硬派はあくせくすることを嫌がる。|You can't be cool and in a rush at the same time, apparently.
+seen01014:611||他のクラスメイトたちが散り、帰宅ムードがおさまってからおもむろに動き出すのだ。|He usually only begins moving once most of the class has already left.
+seen01014:612||硬派の美学がそうさせているらしい。|I've always thought it was a waste of time, but who am I to complain about his style?
+seen01014:614|Yoshino|「…もう一度言ってくれ」|"...Say that again."
+seen01014:616|Kotarou|「ああ、いいぜ…」|"Very well..."
+seen01014:618|Kotarou|「吉野、運命の決死圏から今、雌雄を決する刻の天使が舞い降りたのさ」|"Yoshino, the angel of battle has descended upon us."
+seen01014:619||吉野節っぽく言ってみた。|I try saying it in the way he usually talks.
+seen01014:620||やつの眉がぴくんと動く。良い反応。|His eyebrows twitch. Promising.
+seen01014:622|Yoshino|「………フ、上等だ」|"...Hah. I've been waiting for this day."
+seen01014:624|Yoshino|「いい加減、テメェとの馴れ合いにも飽き飽きしていたところだ」|"I've grown very tired of you pestering me all the time."
+seen01014:626|Kotarou|「決着を、つけたいと思っている」|"I think it's time for us to settle this once and for all."
+seen01014:628|Yoshino|「同感だな。いいぜ、受けてやる」|"Agreed. I'll take you on."
+seen01014:630|Yoshino|「場所と刻限は？　どこで散りたい？　申し込んだ側が決めていいぜ」|"Where and when? What soil do you want to fertilize? As the challenger, you may choose."
+seen01014:632|Kotarou|「場所は変える。時間は…」|"I'd like to do it somewhere else, but as for the time..."
+seen01014:634|Kotarou|「これからすぐ」|"Right now!"
+seen01014:636|Yoshino|「！！！」|"...!!!"
+seen01014:638|Yoshino|「…嬉しいぜ天王寺」|"...I'm glad, Tennouji."
+seen01014:640|Yoshino|「こいつぁ、なかなかの申し出だ。こいつぁ、ヘヴンだ！」|"This is quite the proposal! No, this is heaven!"
+seen01014:642|Kotarou|「受けるか、吉野」|"Will you take me on, Yoshino?"
+seen01014:644|Yoshino|「当然だ。断る理由がねぇ」|"Of course I will. I have no reason to refuse."
+seen01014:646|Yoshino|「さあ、どこへなりと連れていきな。そしてオレの闘争本能を、戦いの熱波で焼き付かせてみろ！」|"Now, show me the way to our arena, and soothe my lust for carnage with the seething heat of war!"
+seen01014:648|Kotarou|「ならこっちだ…」|"Then follow me."
+seen01014:649||ふたりで廊下に出る。|We exit into the corridor.
+seen01014:651|Kotarou|「…」|"......"
+seen01014:653|Yoshino|「…」|"......"
+seen01014:654||ふたりとも無言だ。|We walk in complete silence.
+seen01014:655||決意を固めた男同士、言葉は必要ない。|True men have no need to exchange words.
+seen01014:656||さあ、行こう…あの場所に…|(Let us go... to the promised place...)
+seen01014:658|Kotarou|「…ついたぜ」|"...We're here."
+seen01014:660|Yoshino|「何？」|"What?"
+seen01014:661||周囲を見回す。|He looks around.
+seen01014:663|Yoshino|「ここは…一年どもの階じゃねぇか」|"This is... the first-year floor."
+seen01014:665|Yoshino|「こんなとこでおっぱじめようってのか？」|"You want to do it here?"
+seen01014:667|Kotarou|「ああ」|"Yeah."
+seen01014:669|Kotarou|「臆したか？　人に見られてちゃ、本気は出せないのかい？」|"Lost your nerve? Don't tell me you can't give your all in front of other people."
+seen01014:671|Yoshino|「…んなこたぁねぇが」|"That's not it, but..."
+seen01014:673|Yoshino|「一年なんざどうでもいいが、教師どもが来たらウゼェぞ？」|"I don't care about the freshmen, but it'd suck if we got interrupted by the teachers."
+seen01014:675|Kotarou|「ならば、その前に決着をつければ済むこと」|"Well, then we just have to end it before that happens."
+seen01014:676||ニヒルな笑みを向けてみる（だから口調がニクイあんちくしょう風）。|I face him with a nihilistic grin.
+seen01014:678|Kotarou|「違うかい？　ミスター・ソニックブーム」|"Isn't that so? Mr. Sonic Boom."
+seen01014:680|Yoshino|「…へっ、そいつぁ確かだな」|"Heh. That's true."
+seen01014:682|Yoshino|「まさかテメェに硬派を説かれるとは思わなかったぜ」|"I didn't expect to get lectured on style by you of all people."
+seen01014:684|Kotarou|「じゃ、行くぜ…」|"Well then, it's about time we got started."
+seen01014:685||吉野がファイティングポーズを取る。|Yoshino takes a fighting stance.
+seen01014:686||ボクシングっぽいスタイル。|It reminds me of a boxer.
+seen01014:687||やはりな、という感である。|I figured that'd be his thing.
+seen01014:689|Kotarou|「おーい、二年のモンだけど」|"Hey, we're second-years!"
+seen01014:690||そんな吉野をスルーして、一年Ｃ組に声をかける。|I ignore him and turn to class C.
+seen01014:692|Kotarou|「江頭ってヤツいるかな？」|"Is Egashira in?"
+seen01014:694|Yoshino|「…あ？」|"...Huh?"
+seen01014:696|Male Freshman|「あ、はい、江頭ですか？」|"Oh? You're looking for Egashira?"
+seen01014:697||近くにいた男子が対応に出てくる。|The boy nearest me answers.
+seen01014:699|Kotarou|「そうだ、たぶん金とアッシュに染めたツンツン頭で、鋲打ちレザーを着て、日頃からナイフ舐めてるようなヤツだと思うが」|"Yeah. He should have spiky hair dyed in patches of blond and gray, wearing black leather clothes with chains, and have the habit of licking the edge of his knife on a daily basis. You know him?"
+seen01014:701|Male Freshman|「いや、そんな高校一年生は漫画でしか見たことないです…」|"Uh, I've never seen that kind of high school student outside of manga."
+seen01014:703|Male Freshman|「呼んできます」|"I'll get him for you."
+seen01014:705|Kotarou|「頼むぜ」|"Thanks."
+seen01014:707|Egashira|「…あの…えっ江頭………で…」|"Um... I'm... Egashira..."
+seen01014:708||気弱そうな小僧がやってきた。|A timid-looking kid approaches me.
+seen01014:709||線が細く色も白い、いかにも運動とは無縁なタイプだ。|He's thin as a stick with deathly pale skin. The guy probably never worked out in his life, much less ever saw a fight.
+seen01014:711|Kotarou|（こいつが？）|(Is this him?)
+seen01014:712||書き込みの口調からすると、キンキンのヤンキーが出てきそうなものだが。|From the way those posts were written, I was expecting a rough-looking punk type.
+seen01014:714|Kotarou|「おまえが江頭ってヤツかよ」|"Are you the Egashira I've been hearing about?"
+seen01014:716|Egashira|「は、はい…」|"Y-Yes?"
+seen01014:717||ビクついている。 / 本当にあの書き込み主なのだろうか。|He looks scared of me.
+seen01014:718||いまいち確証が持てなかった。|I have a hard time picturing him writing those posts.
+seen01014:719||^|Hmm...
+seen01014:721|Yoshino|「…おい天王寺」|"Hey, Tennouji..."
+seen01014:723|Kotarou|「ん？」|"Hm?"
+seen01014:725|Yoshino|「こりゃどういうことだ…」|"What's going on here?"
+seen01014:727|Kotarou|「言ったはずだ。勝負だってな」|"I told you. A fight."
+seen01014:729|Kotarou|「今日は潰すつもりだ」|"You're gonna get thrashed."
+seen01014:731|Yoshino|「そいつはいい…」|"That's all well and good..."
+seen01014:733|Yoshino|「だがこの一年はどうしたことだ？　勝負にどう関係する？」|"...but what's up with this freshman? How is he involved?"
+seen01014:735|Kotarou|「…それは」|"Well..."
+seen01014:736||もちろん吉野は適当に連れてきただけの威圧要員です。|Of course, I brought Yoshino only to intimidate the guy.
+seen01014:737||毒には毒を、強面には強面を。|Fight fire with fire; delinquent with delinquent.
+seen01014:738||なし崩しに吉野ＶＳ掲示板荒らしの構図に持ち込む。|Yoshino the Demolisher vs the Bulletin Board Saboteur.
+seen01014:739||それが俺の作戦だった。|That was my initial plan, at least.
+seen01014:741|Kotarou|「この一年が、おまえのこと潰すってんでよぉ」|"This freshman said he'd mess you up."
+seen01014:743|Yoshino|「あ？」|"Huh?"
+seen01014:744||吉野が一年を睨む。|Yoshino glares at the first-year.
+seen01014:746|Egashira|「ひいいっ」|"Eek!"
+seen01014:748|Yoshino|「こいつが？」|"This guy?"
+seen01014:750|Egashira|「な、な、なんの話ですかぁ…？」|"Wh-What are you two talking about...?"
+seen01014:752|Kotarou|「それで俺はわざわざ斡旋してやったってわけだ」|"I figured I could go out of my way to mediate the fight for you, for a change."
+seen01014:754|Yoshino|「………」|"......"
+seen01014:755||じっと一年の目を見つめる吉野。|Yoshino gives the first-year a long, hard look.
+seen01014:757|Yoshino|「…ねぇな」|"...No."
+seen01014:759|Kotarou|「あれ」|"Huh."
+seen01014:761|Yoshino|「こいつはそういうヤツじゃねぇだろ。見ればわかる」|"He's not that kind of guy. I can tell."
+seen01014:763|Yoshino|「血に飢えた狼の気配はわかるもんだ。こいつは…平和な世界で、自分らしく生きりゃいいタイプだ」|"I can sense the aura of those blood-starved wolves. This guy... is the type that should continue living a happy life in his peaceful little world."
+seen01014:765|Kotarou|「オッオー…」|"O-Oh..."
+seen01014:767|Yoshino|「説明しろ、天王寺」|"Explain yourself, Tennouji."
+seen01014:769|Yoshino|「事と次第によっちゃあ…マジで弾くことになるぜ？」|"Depending on your answer... I might really hurt you."
+seen01014:771|Kotarou|「えっとだな…」|"Uh, so, yeah..."
+seen01014:772||くそ、もう駄目だ！|(Aw crap, I'm in too deep.)
+seen01014:774|Kotarou|「全部嘘だ」|"It was all a joke!"
+seen01014:776|Kotarou|「ぐふぅ…」|"Gbwh!"
+seen01014:777||吉野のマッハ拳が俺の腹部にぶちこまれた。|Yoshino's Mach Fist slams into my stomach.
+seen01014:779|Yoshino|「…無関係なやつ巻きこんでんじゃねぇぞコラ」|"...Don't involve people who've got nothing to do with us!"
+seen01014:781|Kotarou|「お、俺には関係者だ…」|"H-He's got something to do with me..."
+seen01014:783|Yoshino|「オレには関係ねぇはずだ」|"But not with me!"
+seen01014:785|Kotarou|「いや、だからさ」|"No, uh..."
+seen01014:786||吉野×瑚太朗＝深い因縁|Yoshino + Kotarou = deeply involved.
+seen01014:787||瑚太朗×江頭＝無視できない因縁|Kotarou + Egashira = kind of involved.
+seen01014:788||浅からぬ因縁＝吉野×江頭|↓↓↓
+seen01014:789||^|Yoshino + Egashira = indirectly involved.
+seen01014:791|Kotarou|「…というわけですな。よろしいかな？　ユーアンダスタン？」|"...And that's how the math works out. You get it now?"
+seen01014:793|Yoshino|「なんだその意味不明な式モドキはっ！」|"The hell kind of formula is that?!"
+seen01014:795|Kotarou|「…ゴフッ………ナイスマッハ」|"Khohh... Nice... Mach..."
+seen01014:797|Egashira|「ひいぃぃっ、ひぃぃぃっ！」|"Eeeeek! Aaaaah!!"
+seen01014:798||一年は突然繰り広げられた上級生の暴行劇に震え上がっていた。|The first year trembles in fear after being exposed to the sudden battle between his seniors.
+seen01014:800|Yoshino|「おい一年！」|"Hey you, freshman!"
+seen01014:802|Egashira|「は、はひいぃぃぃっ」|"Y-Yeeeek?!"
+seen01014:804|Yoshino|「てめぇ、オレが憎いのか？」|"Do you hate me?"
+seen01014:806|Egashira|「い、いいえぇぇぇぇぇっ」|"N-Noo...!"
+seen01014:808|Yoshino|「だろうな」|"Thought so."
+seen01014:810|Yoshino|「…チッ、また時間を無駄にさせられたぜ、クソッ」|"...Tch. You wasted my time again! Goddammit!"
+seen01014:811||倒れた俺に一蹴りを入れ、怒り肩で去っていく。|He kicks me once (while I'm still on the ground) and leaves, his shoulders twitching.
+seen01014:813|Egashira|「はわわわっ」|"Awawawa."
+seen01014:815|Kotarou|「ふう…まったくクレイジーな野郎だぜ」|"Phew... That guy's one tough customer."
+seen01014:816||何事もなかったように身を起こす。|I stand up like nothing happened.
+seen01014:818|Kotarou|「ウルフ・ザ・マッドドッグの異名は伊達じゃないな…」|"No wonder they call him Wolf, the Mad Dog."
+seen01014:820|Egashira|「ウ、ウルフ…？」|"W-Wolf?"
+seen01014:822|Kotarou|「そう、ヤツの通り名さ」|"Yep, that's his name."
+seen01014:824|Kotarou|「拳の先端が光速に達していると言われる回避不可能の絶技、音速マッハ拳の使い手」|"His fists move at a speed faster than light. His Mach Fist travels at the speed of sound and is nigh-impossible to evade."
+seen01014:826|Egashira|「そ、それはもう光速拳なんじゃ…？」|"W-Wouldn't his punch move faster than light, too...?"
+seen01014:828|Kotarou|「あ、何か言ったかテメ？」|"Hrm? Did you say something, punk?!"
+seen01014:830|Egashira|「い、いえ…」|"N-No..."
+seen01014:832|Kotarou|「あれもヤツなりの挨拶さ。本気を出してたら、廊下ごとドップラー効果で消滅させられかねないからな」|"That back there was just him saying hello. If he went all out, this whole corridor would have been destroyed through the Doppler effect."
+seen01014:834|Kotarou|「俺もこの歳で、赤方偏移は見たかねぇのさ」|"And I'd rather not see a redshift at my age."
+seen01014:836|Egashira|「ドップラー効果ってそんなでしたっけ？」|"I'm not sure that's how the Doppler effect works..."
+seen01014:838|Kotarou|「ああっ？」|"Hrm?!"
+seen01014:840|Egashira|「…すいません」|"...I'm sorry."
+seen01014:842|Kotarou|「とはいえ、今のパンチだってヘヴィ級ボクサーの３倍くらいの破壊力はあるんだぜ？」|"That said, even his normal punches hit three times harder than a heavyweight boxer's."
+seen01014:844|Egashira|「そこまでには見えなかったですけど…」|"They didn't look quite that bad to me..."
+seen01014:846|Kotarou|「あるんだよ。あいつなりの挨拶ってわけだ」|"But they are. And that's just how he greets people."
+seen01014:848|Kotarou|「ま、ヤツの仲間である俺だからこそ、この程度のダメージで済んでいる」|"Well, I got away with only a scratch because I'm of the same stock."
+seen01014:850|Egashira|「はあ…」|"......"
+seen01014:852|Egashira|「あの…どういうご用件でしょうか…？」|"So, uh... What did you want me for...?"
+seen01014:854|Kotarou|「声が小さい。聞こえないぞ？」|"I can't hear you! Speak up!"
+seen01014:856|Egashira|「あ、あのっ、ご用件…ご用…っ」|"U-Um, wh-what did you... want from..."
+seen01014:858|Kotarou|「用件か。決まってる」|"What did I want? Ain't that a question."
+seen01014:859||一年をよく観察する。|I look him up and down.
+seen01014:860||よし、予定は狂ったが十分にビビッている。行けるはずだ。|Well, it didn't go according to plan, but he still seems quite scared of me. This should work.
+seen01014:862|Kotarou|「どうも、雑魚虫です」|"Hello. I'm the loser."
+seen01014:864|Egashira|「………え？」|"...Huh?"
+seen01014:866|Kotarou|「だから、雑魚虫だよ。おまえにつけていただいたあだ名だろ？」|"I'm the dumb loser. Didn't you call me something like that?"
+seen01014:867||そいつの顔に、みるみるうちに理解が満ちる。|I can see the realization slowly dawning on his face.

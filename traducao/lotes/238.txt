@@ -1,0 +1,300 @@
+seen05000:3682|Sizuru|「あの時はてっきりコタローも同じ委員会だと…」|"I assumed that you were also part of the committee..."
+seen05000:3684|Kotarou|「………」|"......"
+seen05000:3685||思えば、静流とはそれからの付き合いか。|Thinking back on it, that's how long I've known Sizuru.
+seen05000:3686||長いような、短いような。|It feels like a long time, but still short when I think about it.
+seen05000:3687||…ふと思った。|...Suddenly, I remember.
+seen05000:3689|Kotarou|「で、何でそっから俺なんかにかまってくるようになったんだ？」|"So, what made you decide to waste your time on someone like me after that?"
+seen05000:3691|Sizuru|「コタローは甘いから」|"Because you're soft."
+seen05000:3693|Kotarou|「…自分に甘いってことか？　それとも人生観が甘いか」|"...You mean like as a person? Or my outlook on life in general?"
+seen05000:3695|Sizuru|「うむ…自分に甘い」|"Yes, soft as a person."
+seen05000:3696||厳しいお言葉です。|Quite the scathing remark...
+seen05000:3698|Sizuru|「でも、他人にも甘い」|"But you're also soft to others."
+seen05000:3700|Kotarou|「む…」|"Hmph..."
+seen05000:3702|Sizuru|「その少し後、学食で食券を譲ってもらった」|"A little while after, you handed over your food ticket in the cafeteria."
+seen05000:3704|Kotarou|「…あぁ」|"...Aaah."
+seen05000:3705||あんときゃ購買に品物が届かなくて、やたら混雑してたからだ。|That was because the school store had a late shipment, so it was crowded.
+seen05000:3706||購買のパンを主食としていた連中まで学食に集中して、大混乱だった。|It was chaotic, since the people who always buy the store's bread for lunch were all clustered in the cafeteria.
+seen05000:3707||そんな中で、小さい静流が人波に揉まれてるのを見て、哀れに思って…。|I saw little Sizuru getting tossed around in the mess of people, felt sorry for her, and I...
+seen05000:3709|Kotarou|「そんで昼休み丸々潰れて、ラスト５分で飯食いきらなきゃいけなかったんだったなぁ…」|"And that's how I ended up wasting almost my entire lunch period and only had the last five minutes to eat my food..."
+seen05000:3710||懐かしい。もう半年かそこら前だ。|That takes me back, actually. That was about half a year ago.
+seen05000:3712|Kotarou|「そうか…そんなになるんだな」|"I see... It's already been that long, huh?"
+seen05000:3713||昨日の事すら遠い昔に思えてくる。|Things from only yesterday are starting to feel like the distant past.
+seen05000:3715|Sizuru|「………」|"......"
+seen05000:3717|Sizuru|「学年、同じだったらよかった」|"I wish we were in the same grade."
+seen05000:3719|Kotarou|「…そうだな」|"...Yeah."
+seen05000:3720||半年。|Half a year.
+seen05000:3721||思えば遠く、短い時間だった。|Thinking back, that feels both long and short at the same time.
+seen05000:3722||その中でも、静流と過ごした学校生活はごくわずかだ。|And within that time, I've only spent a short fraction of my school life with Sizuru.
+seen05000:3723||…ごく、わずかで…。|...A short fraction.
+seen05000:3725||………。|Hmm.
+seen05000:3726||あれ…。 / これから過ごせると思ってた、オカ研の日々は…もうないんだ。|I thought we'd be able to spend more of our days in the Occult Research Society, but... that's over now.
+seen05000:3727||メンバーは散り散りで、ガイアとガーディアンに分かれて、その組織は戦って…。|The members are all scattered, split up into Gaia and Guardian, with both factions fighting one another...
+seen05000:3728||もう、あの面子で集まることも、騒がしく活動することも、部室でだらだらすることも…。|Gone are the meetings between those members, gone are the rambunctious activities, gone is idling away in the club room...
+seen05000:3730|Sizuru|「？」|"...?"
+seen05000:3732|Kotarou|「いや…」|"Oh, no..."
+seen05000:3734|Kotarou|「…オカ研さ、楽しかったか」|"...The Occult Research Society. Was it fun?"
+seen05000:3736|Sizuru|「…楽しかった」|"...It was."
+seen05000:3738|Sizuru|「みんなは…ふつーの人たちは、ああいう生活を送ってるんだと」|"It made me realize that everyone... Normal people―they get to live that kind of life."
+seen05000:3740|Sizuru|「羨ましくもなった」|"It even made me envious."
+seen05000:3741||やっぱり、そう思ってくれていた。|I knew that she would feel that way.
+seen05000:3742||けど、それは…。|But that means...
+seen05000:3744|Kotarou|「俺、余計なことしなきゃ良かったんだ」|"I shouldn't have butted in after all."
+seen05000:3745||性急過ぎた。|I had been too hasty.
+seen05000:3747|Kotarou|「井上のことでも…俺ひとりで行けば良かったんだ」|"Even with what happened with Inoue... I should have gone by myself."
+seen05000:3749|Kotarou|「静流がそう思ってくれてるんだったら、二人だったら…また集め直すことだって出来たかもしれないのに」|"If that's the way you feel, the two of us... might have been able to get everyone back together again."
+seen05000:3750||…活動休止なんて食らっても、ほとぼり冷めたらまた始めるとか。|...Even if we had to put activities on hold, we could've started it back up once the heat died down.
+seen05000:3751||ぜんぜん違う部を始めるとか。|We could've started a totally different club.
+seen05000:3752||ただの仲良しグループを作るとか。|We could have just hung out as friends.
+seen05000:3753||いろんな方法はあったに違いないんだ。|I'm certain there were plenty of better ways to handle things.
+seen05000:3754||あの時は、一度でも離れ離れになってしまうのが怖かった。|I was so afraid of everyone getting split up back then.
+seen05000:3755||けど、それが結局…。|But in the end...
+seen05000:3757|Sizuru|「コタロー」|"Kotarou."
+seen05000:3759|Sizuru|「人は未来を見ることなんて出来ないんだ」|"People can't see into the future."
+seen05000:3761|Sizuru|「…見通しが甘いのは、誰だって一緒だ」|"...No one has perfect foresight."
+seen05000:3763|Sizuru|「それに、楽しい時間は確かにあったのに、何をそんなに悔やむことがあるんだ」|"Plus, we had fun back then, so why are you lamenting?"
+seen05000:3765|Kotarou|「………」|"......"
+seen05000:3766||ね、と笑顔を向ける。|She smiles at me reassuringly.
+seen05000:3768|Kotarou|「………」|"......"
+seen05000:3769||自然と俺の口も歪んだ。|My lips naturally curl into a smile as well.
+seen05000:3770||そうなんだ。|That's right.
+seen05000:3771||俺はすぐに悔やむ。|I'm quick to lament.
+seen05000:3772||静流はどこまでも前向きで…。|Sizuru is always so positive...
+seen05000:3773||俺は泣き言を言う甘ちゃんだった。|And I'm a whiny pushover.
+seen05000:3774||静流はひたすらに前を向いていた。|Sizuru has always kept a forward-facing outlook.
+seen05000:3775||だからこそ。|That's exactly why, though.
+seen05000:3776||…俺は、その向きが変わってしまったらどうなるんだろう、と不安になるんだ。|...That's why I'm afraid of what would happen if that outlook were to ever change.
+seen05000:3777||それが西九条先生の言う、不安定さだった。|That's the fragility that Ms. Nishikujou talked about.
+seen05000:3779|Kotarou|「………」|"......"
+seen05000:3780||至極健全な夜が明けた。|A very wholesome night passes into the morning.
+seen05000:3782|Kotarou|「ぐっすり眠れた…」|"I slept like a log..."
+seen05000:3783||同じ部屋で誰かが寝ているって言うのは、なんと言うか…。|Having someone else sleep in the same room as me is kinda, well...
+seen05000:3785|Kotarou|（すさまじい安心感だ…）|(It's incredibly comforting...)
+seen05000:3786||色々と怪奇現象なんかがあったせいで、ここ最近の寝つきは悪かった。|Because of all the supernatural phenomena happening, I haven't been able to sleep well lately.
+seen05000:3788|Sizuru|「ぐー」|"Zzz..."
+seen05000:3789||こっちはまだ寝てるが。|She's still asleep, though.
+seen05000:3791|Kotarou|「………」|"......"
+seen05000:3792||しばし寝顔を眺めた。|I gaze at her sleeping face for a bit.
+seen05000:3793||あぁ…。|Aah...
+seen05000:3794||静流と一つ屋根の下…。|Under the same roof as Sizuru...
+seen05000:3795||なんとなくですが、僕幸せです！|It's hard to explain, but I'm happy with this!
+seen05000:3796||すがすがしい喜びを感じた。|The joy I feel is refreshing.
+seen05000:3798|Kotarou|（ま、それはおいといて…）|(Okay, putting that aside...)
+seen05000:3799||色々あったし、静流も昨日は色々動いていたようだ。疲れてたんだろう。|A lot happened, and Sizuru was doing a lot yesterday too, so I'm sure she's tired.
+seen05000:3800||起こさないように部屋を出ることにした。|I step out of the room, careful not to wake her up.
+seen05000:3801||…そして一時間後。|And one hour later...
+seen05000:3803|Sizuru|「ぐー」|"Zzz..."
+seen05000:3804||全く起きる気配がない…。|She doesn't show any signs of waking up...
+seen05000:3806|Kotarou|「学校あったらとっくに遅刻だぞ…」|"If we had school, we'd be way late by now."
+seen05000:3807||二時間。|Two hours.
+seen05000:3809|Sizuru|「ぐー」|"Zzz..."
+seen05000:3810||全く起きねえ！|She's not waking up at all!
+seen05000:3811||と、家のチャイムがなる。|Suddenly, the doorbell rings.
+seen05000:3813|Kotarou|「ん…」|"Hm?"
+seen05000:3814||なんだ？|What's this?
+seen05000:3815||警戒しつつ玄関の覗き穴から外を伺う。|I carefully check the peephole on the door.
+seen05000:3816||見慣れた顔が覗き穴越しに手を振っていた。|I spot a familiar face waving.
+seen05000:3819|Nishikujou|「おはよう、天王寺君」|"Good morning, Tennouji."
+seen05000:3821|Kotarou|「あ、ども」|"Oh, hello."
+seen05000:3823|Nishikujou|「静流ちゃん、まだ寝てるのね」|"Is Sizuru still sleeping?"
+seen05000:3825|Kotarou|「寝てますねえ」|"She sure is..."
+seen05000:3827|Nishikujou|「ここしばらく忙しかったからかしらね」|"I'd guess it's because she's been quite busy as of late."
+seen05000:3829|Kotarou|「いつもこうなんですか？」|"Is this usual for her?"
+seen05000:3831|Nishikujou|「静流ちゃん、人より睡眠時間を長く取らないといけないの」|"Sizuru needs more sleep than normal people."
+seen05000:3833|Kotarou|「ただのねぼすけなわけじゃないんですか？」|"You mean she's not just oversleeping, then?"
+seen05000:3835|Nishikujou|「それは元からのもあるかもしれないけれど…」|"Well, that might be natural for her as well, but..."
+seen05000:3837|Nishikujou|「人と違う身体を持ってるから、って言うのはあるかも知れないわね」|"It might be because she has a body unlike other people."
+seen05000:3839|Kotarou|「はあ」|"Right, I see..."
+seen05000:3840||そういや、学校でもよく昼寝してる姿を見かけた。|I do remember seeing her napping pretty often at school.
+seen05000:3842|Nishikujou|「そうそう、あんまり長話してる時間はないの。私、ちょっとこれから忙しいから」|"Oh, back on topic. I'm going to be a tad busy, so I don't have much time to sit and chat."
+seen05000:3844|Nishikujou|「はいこれ」|"Here you go."
+seen05000:3845||ビニール袋いっぱいのものを渡される。|She hands me a load of plastic bags.
+seen05000:3846||ずっしり重い。|And they're really heavy.
+seen05000:3848|Kotarou|「………」|"......"
+seen05000:3849||さんま缶だった。|They're filled with cans of saury.
+seen05000:3851|Nishikujou|「必要だと思うの～」|"You'll be needing these～"
+seen05000:3853|Kotarou|「そりゃ、静流は喜ぶと思いますが…」|"Well, yeah, I'm sure Sizuru will be happy, but..."
+seen05000:3855|Nishikujou|「それとね、ゲンナジーさんのお店は知ってるわよね」|"Also, you're already familiar with Mr. Gennady's shop, correct?"
+seen05000:3857|Kotarou|「ええ」|"Correct."
+seen05000:3859|Nishikujou|「話は通してあるわ。今日、公園でお店やってると思うから、夜に静流ちゃんと二人で行ってみてちょうだい」|"I've explained things to him. I believe he'll be running his cart in the park, so the both of you should pay him a visit tonight."
+seen05000:3861|Kotarou|「？　なんでまた」|"...? Why is that, ma'am?"
+seen05000:3863|Nishikujou|「会わせたい人がいるの」|"There's a person I want you to meet."
+seen05000:3865|Kotarou|「はぁ…どなたでしょう」|"Sure... And who might that be?"
+seen05000:3867|Nishikujou|「秘密よ」|"That's a secret."
+seen05000:3869|Kotarou|「えー」|"Aww, what?"
+seen05000:3871|Nishikujou|「じゃ、そろそろ行かないと」|"Well, it's time for me to go."
+seen05000:3873|Kotarou|「いいですけどね…具体的な時間とかは？」|"Okay, sure... Around what time should I be there, exactly?"
+seen05000:3875|Nishikujou|「適当でいいわよ～」|"Any time you'd like～"
+seen05000:3876||じゃあねー、と停めてあったミニクーパーに乗り込み、そそくさと走り去っていく。|She gives me a quick goodbye, hops into her parked Mini Cooper, and speeds off.
+seen05000:3878|Kotarou|「…いい加減だなぁ」|"...Yeesh, talk about vague."
+seen05000:3879||黒メガネがウキウキし始める時間になっても静流は起きなかった。|It's now late enough that the daytime TV schedule has started, but Sizuru still hasn't woken up.
+seen05000:3881|Pani|「よっぽど疲れてるんですわねえ～」|"She must be awfully tired～"
+seen05000:3882||テレビを眺めていたぱにが呟く。|Pani turns from watching the TV and murmurs.
+seen05000:3884|Kotarou|「とりあえず昼飯でも用意するか…」|"I should probably get lunch ready in the meantime..."
+seen05000:3886|Gil|「肉か！？　肉だな！？」|"Is it meat?! It's meat, ain't it?!"
+seen05000:3888|Kotarou|「残念ながらこれからは毎日魚だな」|"Sorry to burst your bubble, but it's fish every day from now on."
+seen05000:3889||主にさんまを。|Mainly saury.
+seen05000:3891|Gil|「…楽しくねえ食生活だなおい」|"...Ugh, what a bland diet."
+seen05000:3893|Kotarou|「元々食いもしねえのに文句ばっかつけんなよ」|"You didn't even eat before this, so quit your complaining."
+seen05000:3894||冷蔵庫を見ると、かつてないほど食材がきっちりと詰まっていた。|I look in the fridge, finding it packed with more food than ever before.
+seen05000:3895||これはきっと静流の手による物だろう。|I'm sure this was Sizuru's doing.
+seen05000:3896||日持ちするものを中心にしている。外にあまり出なくても済むようにだろう。|It's mostly stuff that will keep for a long while. Probably so I don't have to go outside much.
+seen05000:3898|Kotarou|「…でもタンパク源の８割はさんまなのな…」|"...But 80% of my protein is gonna be saury, huh?"
+seen05000:3899||真空パックの干物を焼くことにする。|I decide to heat up dried fish from a vacuum pack.
+seen05000:3900||出来上がったらこれで釣ってみるか…。|Once it's done, maybe I'll try luring her out with it...
+seen05000:3902|Sizuru|「………」|"......"
+seen05000:3904|Kotarou|「やあおはよう」|"Hey, 'morning."
+seen05000:3905||見事に反応して起きた。|She reacts and wakes up in a grand fashion.
+seen05000:3907|Sizuru|「朝からなんと芳しい匂いを漂わせているのか…」|"It's so early, but there's such a delectable smell wafting in the air..."
+seen05000:3909|Kotarou|「もう昼だけどな」|"Well, it's actually noon."
+seen05000:3910||幸せそうな静流を眺めながらの昼食となった。|We have lunch, and I spend the whole time gazing at Sizuru as she eats happily.
+seen05000:3912|Kotarou|「うまいか…」|"Is it good?"
+seen05000:3914|Sizuru|「とってもおいしい」|"Very good."
+seen05000:3916|Sizuru|「ごはんも進む」|"The rice is good, too."
+seen05000:3918|Kotarou|「で、なぜ俺達はここで食事をしているわけだね」|"Wanna explain why we're eating here again?"
+seen05000:3920|Sizuru|「コタローが持ってきたから」|"Because you brought it here."
+seen05000:3922|Kotarou|「そうだけどさー」|"Okay, yeah, I did... But still."
+seen05000:3924|Sizuru|「…この部屋が一番安全だと思う。必要が無いなら出来るだけここにいたほうがいい」|"...I think that this room is the safest. You should stay in here as much as possible, if you can help it."
+seen05000:3926|Kotarou|「何でまた」|"Why's that?"
+seen05000:3928|Sizuru|「罠」|"The traps."
+seen05000:3930|Kotarou|「………」|"......"
+seen05000:3931||思わず部屋中を見回す。|I scan around my room.
+seen05000:3932||なんか物騒なもんでも仕掛けられてんのか…？|Does she have the house rigged with something dangerous...?
+seen05000:3934|Sizuru|「多分見えないと思う」|"You probably can't see them."
+seen05000:3936|Kotarou|「どんなもんがあるんだ…」|"What do you have set up...?"
+seen05000:3938|Sizuru|「おんじい特製の対魔物作動装置」|"Uncle's special anti-familiar devices."
+seen05000:3940|Sizuru|「コタローなら害はないはず」|"They should be harmless to you, Kotarou."
+seen05000:3942|Kotarou|「……落ちつかねえなあ」|"...That doesn't help calm my nerves."
+seen05000:3944|Sizuru|「おんじいの腕は確かだ。心配しなくていい」|"Uncle's skills are legit. You don't need to worry."
+seen05000:3946|Kotarou|「ところでおんじいってのは？　あの屋台で集まってたメンバー？」|"Uh, by the way, who's your 'Uncle'? Is he part of the gang that hangs out at that cart?"
+seen05000:3948|Sizuru|「………」|"......"
+seen05000:3949||紹介してなかったっけ？　と思考を巡らせているようだ。|Her gears seem to be turning, trying to remember if she ever introduced me.
+seen05000:3951|Kotarou|「紹介はされてないぞ」|"I was never introduced."
+seen05000:3953|Sizuru|「………」|"......"
+seen05000:3954||あっちゃー、いっけねえ！　としくじった表情をする。|"Crap, I messed up!"... says her face as she silently beats herself up.
+seen05000:3956|Sizuru|「…今日の夜、来る？」|"...Want to go tonight?"
+seen05000:3958|Kotarou|「屋台か」|"To the cart?"
+seen05000:3960|Sizuru|「うむ」|"Yeah."
+seen05000:3962|Kotarou|「西九条先生に俺行くように言われてるよ」|"Ms. Nishikujou told me to go there anyway."
+seen05000:3964|Sizuru|「…そうか」|"...Oh, okay."
+seen05000:3966|Sizuru|「そのときに紹介し直そう」|"I'll reintroduce you then."
+seen05000:3968|Kotarou|「ああ、そうしてもらえると助かる」|"Yeah, I'd appreciate it if you did."
+seen05000:3970|Sizuru|「これからきっとお世話になる。この町ではあの人たちといれば安心なはず」|"I'm sure that they'll take care of you. If you're in this city with them, you should be safe."
+seen05000:3972|Kotarou|「あー…」|"You don't say..."
+seen05000:3973||ゲンさんとかむちゃくちゃ強かったもんなあ…。|Mr. Gen was crazy strong, so I believe her...
+seen05000:3975|Sizuru|「そうか…」|"Right..."
+seen05000:3977|Sizuru|「………」|"......"
+seen05000:3979|Kotarou|「なに？　なんかあった？」|"What? Something up?"
+seen05000:3981|Sizuru|「いや…」|"No..."
+seen05000:3983|Sizuru|「こ、こぼねが」|"J-Just a fish bone."
+seen05000:3985|Kotarou|「……あ、そう」|"...Oh, okay."
+seen05000:3987|Sizuru|「………」|"......"
+seen05000:3988||その静流の目は『なんか言いかけたし小骨なんかぜんぜん平気だけどごまかす為にとりあえず言ってみました』と語っていた。|Her face tells a different story: "I was about to say something, and it wasn't a complaint about the fish, but I'll just use it as a way to gloss over the subject."
+seen05000:3989||この子隠し事できないよ。|This girl is bad at keeping things secret.
+seen05000:3991|Kotarou|（まあ、追求しないでやるか）|(Well, I guess I won't pry for her sake, then.)
+seen05000:3992||と、閃く。|Oh, an idea.
+seen05000:3994|Kotarou|「じゃあ俺が小骨とってやるよ」|"Okay, I'll take out the bones for you, then."
+seen05000:3996|Sizuru|「？」|"...?"
+seen05000:3998|Kotarou|「ほれ、皿寄こしてみなさい」|"Here, give me your plate."
+seen05000:4000|Sizuru|「………」|"......"
+seen05000:4002|Kotarou|「ついでに身取って食わしてあげよう」|"Maybe I ought to feed you the meat while I'm at it."
+seen05000:4004|Sizuru|「………！」|"......"
+seen05000:4006|Sizuru|「い、いい…大丈夫、小骨ごとき気にしない…」|"N-No, I'll be fine. A few bones aren't enough to bother me..."
+seen05000:4008|Kotarou|「さっき気になると言っていたのは静流さんですよ」|"But you just said that they did, Ms. Sizuru."
+seen05000:4010|Sizuru|「………」|"......"
+seen05000:4011||非常に困っていた。|She's extremely flustered.
+seen05000:4012||その隙に皿を奪い取る。|I use the chance to steal her plate.
+seen05000:4014|Sizuru|「…いいのに」|"...I'm fine, though."
+seen05000:4016|Kotarou|「なに、気にすんな」|"Oh, come on. Don't sweat it."
+seen05000:4017||きれいに身を外していく。|I separate a clean chunk.
+seen05000:4019|Kotarou|「じゃ、はいあーん」|"Okay, open and say 'aaah'."
+seen05000:4020||身を静流に差し出す。|I present the fish to Sizuru.
+seen05000:4021||要はこれがやりたかっただけです。|To be honest, I'm just doing this because I feel like it.
+seen05000:4023|Sizuru|「………」|"......"
+seen05000:4025|Sizuru|「…………」|"........."
+seen05000:4026||どうしたら…どうしたらいい！？　オラもう何がなんだかわがんねだ！　とさんまと俺の顔を交互に見る。|"What to do? What should I do?! My young mind can't process what's going on!"... says her flustered face as she frantically glances between the saury and my face.
+seen05000:4028|Kotarou|「うむ…」|"Mm-hmm..."
+seen05000:4029||微笑ましい。|It brings a smile to my heart.
+seen05000:4030||大満足の反応だった。|This is the best possible reaction.
+seen05000:4032|Sizuru|「………」|"......"
+seen05000:4033||ようやく箸に食いついた。|She finally takes a bite.
+seen05000:4035|Sizuru|「………」|"......"
+seen05000:4037|Sizuru|「…………」|"........."
+seen05000:4038||味わうといつもの表情になった。|After a taste, her face is back to usual.
+seen05000:4039||本人には失礼な話だが…かわいい小動物に餌をやったときってこんな気持ちになる。|It might be a tad disrespectful to say this, but... it sort of feels like I'm feeding a small, cute animal.
+seen05000:4041|Kotarou|「おいしいかい」|"Ya like it?"
+seen05000:4043|Sizuru|「うむ…」|"Mm-hmm..."
+seen05000:4045|Kotarou|「幸せかい」|"Ya happy?"
+seen05000:4047|Sizuru|「うむ…」|"Mm-hmm..."
+seen05000:4049|Sizuru|「人は…さんまを食べたときに時空を凌駕する恍惚の空間を脳内に形成するのだろう…」|"When people eat saury, it must form a dimension of ecstasy that transcends time and space in one's brain..."
+seen05000:4050||江坂さんみたいな語り口になる。|She's starting to sound like Mr. Esaka now.
+seen05000:4052|Sizuru|「………」|"......"
+seen05000:4054|Kotarou|「次か」|"Next bite?"
+seen05000:4055||一回やったら恥ずかしいこともなくなったらしい。|Looks like doing it once got rid of her embarrassment.
+seen05000:4056||はい、と差し出してやる。|I present her another piece.
+seen05000:4058|Sizuru|「………」|"......"
+seen05000:4060|Kotarou|（ああ、とても和む…）|(Oh, yeah. This is super comforting...)
+seen05000:4061||俺の脳内にも時空を凌駕する恍惚空間が形成されていた。|A dimension of ecstasy that transcends time and space has formed in my brain, as well.
+seen05000:4062||今度は俺のほうに静流が箸で摘んだ身を差し出す。|This time, Sizuru grabs some fish with her chopsticks and presents it to me.
+seen05000:4064|Kotarou|「ん、俺か」|"Hm? Me?"
+seen05000:4066|Kotarou|「あーん」|"Aaaah."
+seen05000:4067||ぱく。|Omf.
+seen05000:4069|Kotarou|「うむ、美味い」|"Mm-hmm, it's good."
+seen05000:4070||そんな俺を見て静流も和んでいた。|Sizuru contently gazes at me, as well.
+seen05000:4071||幸福極まりない情景だった。|It's an extremely delightful sight to behold.
+seen05000:4073|Sizuru|「ごちそうさまでした」|"Thank you very much for the meal."
+seen05000:4075|Kotarou|「おそまつさまでした」|"You're very much welcome."
+seen05000:4076||さんまはきれいに骨だけになった。|The saury is picked clean, leaving only the bones.
+seen05000:4078|Sizuru|「………」|"......"
+seen05000:4080|Kotarou|「ん、どした」|"Mm? What's wrong?"
+seen05000:4082|Sizuru|「とてもおいしかった」|"It was very good."
+seen05000:4084|Kotarou|「そーか」|"Oh, I see."
+seen05000:4085||まあさんまは焼いただけなんですけどね。|I mean, I only heated it up.
+seen05000:4087|Sizuru|「コタローとの食事はいつもおいしく感じる」|"I feel that meals with you always taste good."
+seen05000:4089|Kotarou|「料理は愛情だからな。美味いものに愛情が加わればもう無敵だ」|"Love is the best spice, after all. Once you add love to something tasty, it can't be beat."
+seen05000:4090||皿を集めて重ねる。|I stack the plates together.
+seen05000:4092|Sizuru|「………」|"......"
+seen05000:4094|Sizuru|「そうか…」|"I see..."
+seen05000:4095||俺が立ち上がったところで静流が呟く。|Sizuru murmurs as I stand up.
+seen05000:4097|Kotarou|「………」|"......"
+seen05000:4098||…なんかまずいこと言ったか？|...Did I say something bad?
+seen05000:4100|Kotarou|「なんだ…愛情不足だったか」|"What? Did you have a love deficiency?"
+seen05000:4102|Sizuru|「そんなことはない」|"That's not it."
+seen05000:4104|Sizuru|「ただ、納得した」|"I just agree."
+seen05000:4106|Kotarou|「ふむ？」|"Hm?"
+seen05000:4108|Sizuru|「一番おいしいと思ったさんまは、おとーさんが焼いてくれたのだったから」|"The saury I liked the most was the one that my father used to make."
+seen05000:4110|Kotarou|「………」|"......"
+seen05000:4112|Kotarou|「どんな親父さんだったんだ」|"What was your dad like?"
+seen05000:4113||再び腰を落ち着けた。|I sit back down.
+seen05000:4115|Sizuru|「…コタローはさんま、外で焼いたことある？」|"...Kotarou, have you ever grilled saury outside?"
+seen05000:4117|Kotarou|「いや、ないな」|"No, can't say I have."
+seen05000:4119|Sizuru|「おとーさんは七輪でさんま焼いてくれた」|"Father would grill saury on a shichirin grill."
+seen05000:4121|Kotarou|「そりゃまた本格的だな」|"That's pretty legit."
+seen05000:4123|Sizuru|「………」|"......"
+seen05000:4124||静流の思い出話。|Sizuru starts to reminisce.
+seen05000:4125||ガーディアンだとか、魔物だとか、そんなのと無縁だった、平和な中津家の肖像。|She paints a portrait of the peaceful Nakatsu family―no Guardian, no familiars.
+seen05000:4128|Sizuru|「さんま、七輪で焼くといろんな音がする」|"When you grill saury on a shichirin, it makes all sorts of sounds."
+seen05000:4130|Sizuru|「ぱちぱち言う」|"It goes, 'Pop, pop'."
+seen05000:4132|Sizuru|「じゅーじゅー音がする」|"And it goes, 'Sizzle, sizzle'."
+seen05000:4134|Sizuru|「ちっちゃい頃、おとーさんの隣で、それをすごく楽しみに聞いてた覚えがある」|"I remember really enjoying those sounds while sitting next to my father when I was small."
+seen05000:4136|Sizuru|「煙がいっぱい出て…」|"It made a lot of smoke..."
+seen05000:4138|Sizuru|「洗濯物干したままだったときに、それで服に匂いがついちゃって大変だったときもあった」|"There would be times that the laundry was hung up, and the smell would get into the clothes, too."
+seen05000:4140|Sizuru|「…でも、わがまま言ってたまにやってもらってた」|"...But I would beg, and sometimes he would still grill it for me."
+seen05000:4142|Kotarou|「こだわりのある親父さんだったのか」|"Was your dad picky about his cooking methods?"
+seen05000:4144|Sizuru|「…コンロが使えなかったときに代用でやってもらったのが最初だったと思う」|"I think he first used it as a stand-in when the stove stopped working."
+seen05000:4146|Kotarou|「ガス止められてたんか」|"Was your gas shut off?"
+seen05000:4148|Sizuru|「ちがう…そこまで貧乏じゃない」|"No. We weren't that poor."
+seen05000:4150|Sizuru|「コンロが壊れただけ」|"Our stove just broke."
+seen05000:4152|Sizuru|「…そのときに、さんま買って来ちゃってた」|"...We had already bought some saury when it first happened."
+seen05000:4154|Sizuru|「すぐ駄目になっちゃうから、どうしようって話をしてた」|"Since it wouldn't be long before it spoiled, we started wondering what we could do."
+seen05000:4156|Kotarou|「そうか…」|"I see..."
+seen05000:4157||静流のさんま好きはもっと前からだったもんな。|Sizuru's love of saury goes back even further than I thought.
+seen05000:4159|Sizuru|「でも、おとーさん、そんなこと言ってた気がする」|"But I think that's when Father offered these words."
+seen05000:4161|Sizuru|「色々困ったら、こうやってごはん作って生きてこうとか」|"'When things are rough, you make food and live on'."
+seen05000:4163|Kotarou|「楽しい親父さんだったんだな」|"Your dad sounds like he was a lot of fun."
+seen05000:4164||ちょっぴり羨ましい。|I feel a little envious.
+seen05000:4165||思い返して微笑むことのできるエピソードなんて、俺の親父には一つもない。|I don't have a single anecdote with my dad I can think back fondly on.
+seen05000:4166||そんな家族だったからこそ、静流は今も思い続けているんだろう。|Sizuru having that sort of family must be exactly why she continues to think about them even to this day.
+seen05000:4168|Sizuru|「…それが一番おいしかった」|"...It was the most delicious."
+seen05000:4170|Sizuru|「コタローの言うとおりなのかもしれない」|"So, what you say might be true."
+seen05000:4172|Kotarou|「そうだな…」|"Yeah, I see..."
+seen05000:4173||そもそもおいしいものに、愛情。|Adding love to something that's good in the first place.

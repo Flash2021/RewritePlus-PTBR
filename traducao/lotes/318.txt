@@ -1,0 +1,300 @@
+seen08001:350|Kagari|「残された時は…」|"The time remaining..."
+seen08001:352|Kotarou|「時間がないのはわかってる。けど、具体的にどのくらいの時が残されているんだ？」|"I know there's no time, but exactly how much are we working with here?"
+seen08001:354|Kagari|「…いえ。この篝にさえ、正確な時間はわかりかねます」|"I can't say. Even I do not know the precise amount of time."
+seen08001:356|Kotarou|「だったら、下手に焦って自滅するのは得策じゃない」|"Then it isn't a good idea to go rushing in blindly and getting yourself killed."
+seen08001:358|Kotarou|「着実に地固めしないと達成できない目的なんだ、これは」|"You won't accomplish what you want unless you lay a solid framework."
+seen08001:360|Kagari|「…っ」|"......"
+seen08001:361||苛立たしげに唇を噛む。|She bites her lip, irritated.
+seen08001:363|Kagari|「なぜ思い通りにならないのです」|"Why won't it go the way I want?"
+seen08001:365|Kotarou|「それが世界というものだからだ」|"Because that's how the world works."
+seen08001:367|Kotarou|「みんなそれで苦しい思いをしてる」|"That's why everyone suffers."
+seen08001:369|Kotarou|「俺だってそうだ」|"Including me."
+seen08001:371|Kotarou|「…ワガママばかり言わないで、わかってくれよ」|"Try to understand that, and don't just make selfish demands."
+seen08001:373|Kagari|「………そんな」|"No, that can't be..."
+seen08001:374||篝は呆然と立ち尽くす。|She freezes, utterly taken aback.
+seen08001:375||そうじゃないかとは感じていたが、やはりそうだ。|I had a sneaking suspicion, but now I know I'm right.
+seen08001:376||篝は神に近い存在に思えて、その実、まったくもって世間知らずのお姫様なんだ。|While Kagari seems like some sort of god, she's actually a spoiled little girl who knows nothing of the world.
+seen08001:377||自分で言うとおり、人をまるで理解していない。|As she said herself, she doesn't understand humans at all.
+seen08001:378||人の世界のこと、政治のことも。|The same goes for the human world and for politics.
+seen08001:380|Kotarou|「不可能とは言わない。困難なことだけど…」|"I'm not saying it's impossible. It's just going to be difficult."
+seen08001:382|Kotarou|「でもそれには、必要なだけの時間がかかるんだ」|"And it'll take as much time as it needs."
+seen08001:384|Kotarou|「俺を信じてくれ。俺はあんたを裏切らない」|"Put your trust in me. I won't betray you."
+seen08001:386|Kagari|「当たり前です」|"Of course you won't."
+seen08001:388|Kagari|「裏切りなど、あってはならないことです」|"Betrayal is absolutely forbidden."
+seen08001:390|Kotarou|「…はは」|"...Haha."
+seen08001:391||どうやら計画が達成されたとしても、篝から感謝の言葉はもらえなさそうだな。|Doesn't sound like she's going to thank me even if the plan does succeed.
+seen08001:392||…まあ、いいが。|I guess it's fine, though.
+seen08001:393||その時、視界のはしに気になるものが落ちていた。|Then, out of the corner of my eye, I spot something lying on the ground.
+seen08001:394||拾ってみる。|I pick it up.
+seen08001:396|Kotarou|「篝…これ、どうした…？」|"Kagari... What happened to this?"
+seen08001:398|Kagari|「これらが処分したものです」|"I used these to get rid of that."
+seen08001:399||これとはリボンのことだ。|By "these", she means her ribbons.
+seen08001:400||彼女の手であると同時に、防衛本能が実体化したような代物だ。|She uses them like hands. They're like a materialization of her defensive instincts.
+seen08001:401||虫型は昆虫の死骸をベースにすることが多い。|Insect familiars are often created using dead insect bodies as a base.
+seen08001:402||歪なカブトムシの甲羅。|It's a warped rhinoceros beetle shell.
+seen08001:403||それは虫型の魔物の破片だ。|Part of an insect familiar.
+seen08001:404||何日か前、いなくなったとか騒いでいた。|Several days ago, there was a big fuss over its loss.
+seen08001:405||まだ新鮮な素材を用いた魔物は、死んでも塵にならず、部分を残すことがある。|A familiar made from a freshly dead body may leave a part of itself behind after death instead of turning entirely to dust.
+seen08001:407|Kotarou|「…一応、質問させてもらうけど」|"Let me just ask you a question."
+seen08001:409|Kotarou|「こういうことは、はじめてなんだろうな？」|"Is this the first time you've done this?"
+seen08001:411|Kagari|「接近する異物を処分した回数は、履歴には７５４８度と記録されています」|"According to my personal records, I have disposed of foreign objects that came close to me 7,548 times."
+seen08001:413|Kotarou|「バカか！」|"Are you insane?!"
+seen08001:414||篝がびくっと肩を震わせた。|She's startled.
+seen08001:416|Kagari|「どうしました。問題でも？」|"What? Was there some sort of problem with that?"
+seen08001:418|Kotarou|「大問題だよ！」|"Yes! A huge problem!"
+seen08001:420|Kotarou|「あんた、さっき自分の足を引っぱるなとか言ったよな？」|"Didn't you just tell me not to hold you back?"
+seen08001:422|Kotarou|「そのあんた自身が、足を引っぱってるじゃないか！」|"And yet, here you are holding yourself back!"
+seen08001:424|Kagari|「…どういう意味なのです？」|"What... What do you mean?"
+seen08001:426|Kotarou|「ガイアの魔物を無作為に殺すな！　ここに何かが潜んでいるとバレる！」|"Don't just kill Gaia's familiars all willy-nilly! They'll find out there's something hiding out here!"
+seen08001:428|Kagari|「問題ありません。篝の姿は隠されています。また篝には身を守る力も備わっている」|"That's no problem. I am hidden, and I also have the power to protect myself."
+seen08001:430|Kotarou|「鍵がいると判断されたが最後、ガイアはもちろんガーディアンも特殊作戦を発動する。あんたを以前助けた時みたいにな！」|"As soon as they decide the Key is here, Gaia will launch specialized operations. Guardian as well, just like when I saved you before!"
+seen08001:432|Kotarou|「その場合、どちらも大戦力を投入してくる。そうなったら一瞬で終わりだ！」|"When that happens, they'll both bring in huge forces. It'll all be over in an instant!"
+seen08001:434|Kagari|「ヒトはそこまで瞬時に連携するのですか？」|"Are humans capable of coming together that quickly?"
+seen08001:436|Kotarou|「当たり前だろ！　素人じゃないんだぞ」|"Of course! They're not amateurs!"
+seen08001:438|Kotarou|「歴史の中で、何度も鍵を殺してきているんだ。ノウハウがある！」|"Throughout history, they've killed the Key time and time again. They know how to do it!"
+seen08001:440|Kotarou|「人間の異物を見つけ、狩り立てる力を見くびるな！」|"Don't underestimate humans' ability to identify something foreign and stamp it out!"
+seen08001:442|Kagari|「………」|"......"
+seen08001:444|Kagari|「…では、どうしろと？」|"Then what do you want me to do?"
+seen08001:446|Kotarou|「近づく者にむやみに手を出すな。どうしても排除しなければならない時だけ、慎重に判断して可能な限り痕跡を残さず情報も与えず仕留めてくれ」|"Don't just mess with anything that comes near you. Decide carefully what to do, and only take action when it's absolutely necessary. If you must, kill it in a way that leaves no trace and no trail."
+seen08001:448|Kagari|「不可能です。そのための判断基準が篝の理解にはありません」|"That's not possible. I lack the ability to understand how to evaluate something like that."
+seen08001:450|Kotarou|「…だよな」|"Yeah, I guess you would."
+seen08001:451||冷静に考える。|I think about things calmly and objectively.
+seen08001:452||七千回の全てが魔物だとは限らない。|She couldn't have shot down familiars in all of those 7,000 instances.
+seen08001:453||むしろ魔物はごく一部。|Familiars would only make up a small part of it.
+seen08001:454||飛んできた空き缶だとかゴミが大半だと考えるのが妥当だ。|I can reasonably assume that most of it was empty cans and garbage.
+seen08001:456|Kotarou|「…人間を殺したりしてないよな？」|"You didn't kill any humans... right?"
+seen08001:458|Kagari|「篝はホモ・サピエンスをみだりに殺害しません」|"I do not murder humans indiscriminately."
+seen08001:460|Kagari|「明確な攻撃を受けた時のみ、これらがおのずと敵を排します」|"Only when I am under clear attack will these automatically eliminate enemies."
+seen08001:461||とリボンを指に絡める。|She intertwines her fingers with her ribbons as she speaks.
+seen08001:463|Kotarou|「いいか。偵察型の魔物には、操る魔物使いと感覚をリンクさせてる個体もあるんだ」|"Listen. Some familiars sent out on reconnaissance will be linked to their summoners' senses."
+seen08001:465|Kotarou|「だからそういうものは攻撃せず、素早く身を隠す方がいい」|"So don't attack those ones. Hide yourself as quick as you can."
+seen08001:467|Kotarou|「できるか？」|"Can you do that?"
+seen08001:469|Kagari|「見つからぬ場所とやらを、あなたが指示してくれるなら」|"If you can point me to places where I won't be discovered."
+seen08001:471|Kotarou|「…わかった。早急に調べておくよ」|"Fine. I'll research that ASAP."
+seen08001:472||お姫様を守るって、大変なことだ…|Protecting a spoiled little girl is hard work.
+seen08001:474|Kotarou|「できたら、あんたに人間世界を理解してもらうのがてっとりばやいけど」|"The fastest way would be if I could get you to understand the human world, though."
+seen08001:476|Kagari|「では今すぐ諸国漫遊の旅を」|"Then I'll set off on a tour of Japan."
+seen08001:478|Kagari|「群れに接することで篝は学びます」|"I'll live among the herd and learn that way."
+seen08001:480|Kotarou|「…それもあまりうまくないな」|"I somehow don't think that would work, either."
+seen08001:481||今や俺は多忙を極める身だ。|I've never been as busy as I am now.
+seen08001:482||ガイア主義者とガーディアンの狩猟者、両方の立場がある。|I'm juggling being a Gaian as well as a Guardian hunter.
+seen08001:483||睡眠時間を削ってこうして篝と逢い引きもしてる。|And I'm losing sleep to sneak out and meet Kagari like this.
+seen08001:484||今の俺なら３時間も寝れば体力は完全回復するが、それでも遊んでいる暇などない。|Right now, all my body needs is three hours of sleep a night to recharge completely, but that leaves me with no free time.
+seen08001:486|Kotarou|「護衛ができない。あんたのひとり旅は、かなり危ういよ」|"I can't be your bodyguard. It'd be pretty dangerous for you to travel alone."
+seen08001:488|Kagari|「…」|"......"
+seen08001:490|Kagari|「篝にはわかりません」|"I don't understand."
+seen08001:492|Kagari|「なぜヒトはそこまでの感受性を持ちながら、こうも停滞してしまっているのでしょう？」|"Why are humans stuck in their ways despite being aware of what's going on?"
+seen08001:494|Kagari|「これだけの知性で、良い記憶が残せぬはずはないというのに」|"You should be smart enough to leave behind good memories."
+seen08001:496|Kotarou|「…人間はどうしても争っちまうからな」|"I guess... because humans always end up fighting."
+seen08001:498|Kotarou|「それは、ほんと、どうしてだろうな…俺にもわからないよ」|"But yeah, why is that? I don't understand it myself."
+seen08001:500|Kotarou|「破滅するってわかってても、目先のことで動いたりするもんな…」|"We end up taking action based on our immediate interests, even though we know it leads to destruction."
+seen08001:501||環境破壊とかまさにそうだ。|How we're destroying the planet is one great example.
+seen08001:502||将来、地球をダメにするってわかってても、森を伐採するし石油だって使い続ける。|We know that we will destroy the earth if things keep going like this, but we continue cutting down trees and using gas.
+seen08001:503||エコロジーなんて言ったって、経済利用することしか考えない。|Even if we throw around the word "ecology", we're only thinking about its economic use.
+seen08001:505|Kagari|「ヒトは賢くも、愚かしい。まるで壊れてしまっているかのようです」|"Humans are smart, and yet so foolish. It's like you're all broken."
+seen08001:507|Kagari|「…篝にはわかりません」|"I really just do not understand."
+seen08001:508||ガーディアンの地下施設が拡張されていた。|Guardian's underground facilities have expanded.
+seen08001:509||当初はビルの下に広大な地下空間が建設されているものと思っていたが、実際はそうではない。|Originally, I thought there was a vast underground space constructed below the building, but that's not what it is.
+seen08001:510||空間を圧縮し、そこを隠れ家としているらしい。|Space has been compressed to create a hideaway.
+seen08001:511||…そんな技術があるなら、世間に公表すれば土地問題なんて一瞬で解決するだろうに。|If that sort of technology were made publicly available, it would resolve all housing and land issues in a snap.
+seen08001:513|Kotarou|「新作戦本部…もう用意するんですか」|"New Operation Headquarters... You're getting it set up already?"
+seen08001:515|Esaka|「…ガイア側に不穏な動きがあるということでな」|"Well, we've heard some unsettling rumors about what's going on over at Gaia."
+seen08001:517|Esaka|「早めに手を打つことにした」|"So we moved fast."
+seen08001:518||不穏な動き、なるものに心当たりがなかった。|I don't know what "unsettling things going on at Gaia" could refer to.
+seen08001:519||まだ下っ端の魔物使いである俺には、伝えられない情報も多い。|I'm still a lowly summoner who isn't privy to most information.
+seen08001:521|Esaka|「午後から機材の搬入があるから、手伝ってやってくれ」|"We're going to be bringing in some equipment in the afternoon, so help out with that."
+seen08001:523|Kotarou|「はい」|"Understood."
+seen08001:525|Esaka|「それと / モニター / 監視要員 / を増強することになった」|"And we're going to increase our monitoring staff."
+seen08001:527|Esaka|「天王寺にも参加してもらう。担当者と話をしておけ」|"I want you to become a monitor, too. Talk to the person in charge of that."
+seen08001:529|Kotarou|「了解です」|"Yes. I understand."
+seen08001:530||江坂さんは、意味深な笑みを浮かべた。|Esaka flashes me a smile that's loaded with significance.
+seen08001:531||昼過ぎ、その担当者がやってきた。|In the afternoon, the person in charge shows up.
+seen08001:533|Imamiya|「マジ…？」|"Seriously?"
+seen08001:535|Nishikujou|「あら」|"Oh my."
+seen08001:537|Kotarou|「…そういうことか」|"...I see what's going on now."
+seen08001:539|Imamiya|「天王寺…だよな？」|"Tennouji, right?"
+seen08001:541|Kotarou|「他にどう見える」|"Who else do I look like?"
+seen08001:543|Imamiya|「アシスタントっておめーかよ…」|"So you're gonna be my assistant..."
+seen08001:545|Imamiya|「いつ戻った？」|"When did you get back?"
+seen08001:547|Kotarou|「先々月だ」|"The month before last."
+seen08001:549|Nishikujou|「雰囲気、変わったわね」|"You seem a little different."
+seen08001:551|Kotarou|「そっちもな」|"So do you."
+seen08001:553|Kotarou|「特に西九条…」|"Especially you, Nishikujou..."
+seen08001:554||西九条はもう別人みたいだった。|Nishikujou is like a whole different person.
+seen08001:555||カラッと明るい印象で、ずいぶんと華やいだ感じになった。|She's all bright and cheery now.
+seen08001:557|Nishikujou|「そりゃね…いつまでも沈んではいられないし」|"Ah, well... I couldn't just stay depressed forever."
+seen08001:559|Imamiya|「こいつ、もう後進の指導にあたってんだよ」|"She's even coaching the new additions."
+seen08001:561|Kotarou|「え？」|"What?"
+seen08001:563|Nishikujou|「いろいろあったのよ」|"A lot has happened."
+seen08001:565|Kotarou|「それだけの時間が経ったってことだな」|"I guess that's how long I've been gone."
+seen08001:567|Imamiya|「まあな。今じゃ、俺も市内のモニター要員のリーダーだし」|"Guess so. I'm now the leader of the city monitors, as well."
+seen08001:568||ふたりとも、だいぶ迷いを吹っ切った感じがする。|They both seem so much more confident and assured.
+seen08001:569||強くなってもいるはずだ。|I bet they've gotten stronger, too.
+seen08001:571|Kotarou|「俺も江坂さんの補佐の合間に、監視班に入ることになった」|"I'm going to be joining the monitors too, as well as assisting Mr. Esaka."
+seen08001:573|Kotarou|「今宮の下につけばいいんだな？」|"So I'll be below you, Imamiya?"
+seen08001:575|Imamiya|「ああ、まあそうだけどよ…」|"Yeah, I suppose you will."
+seen08001:577|Imamiya|「外国行ってたんすよねぇ？」|"You were out of the country, right?"
+seen08001:579|Kotarou|「ああ」|"Yep."
+seen08001:581|Imamiya|「実戦を経験したわけだ」|"Got some combat experience then, huh."
+seen08001:583|Kotarou|「そりゃそうだろう」|"Yep, I did."
+seen08001:585|Kotarou|「毎日実戦だったよ」|"Every day I was there."
+seen08001:586||ふたりはなんとなく及び腰だ。|Both of them seem hesitant.
+seen08001:588|Imamiya|「ふぅん…」|"Huh..."
+seen08001:590|Nishikujou|「整形でもしたのかと思って驚いた」|"You surprised me. I thought you'd gotten plastic surgery or something."
+seen08001:592|Kotarou|「なんで？」|"Why?"
+seen08001:593||今は顔は変えていないはずだが…|My face shouldn't look any different now.
+seen08001:595|Imamiya|「…まあ、いろいろだよ。ひとまわりデカくなってるしよ」|"Well, just little things. You've gone up a size."
+seen08001:597|Kotarou|「ああ…」|"Oh..."
+seen08001:598||そうか、ずっと日本にいた連中からすると、俺の経歴の方が異質なんだな。|Right. From the perspective of everyone who's been in Japan the whole time, my background is different.
+seen08001:600|Imamiya|「見かけ倒しじゃ意味ねーぞ、大丈夫か」|"That better not all be for show. You gonna be okay?"
+seen08001:602|Nishikujou|「今宮、そういうのもうやめようよ」|"Imamiya, don't start."
+seen08001:604|Imamiya|「いや、絡んでんじゃねーって」|"I'm not trying to pick a fight."
+seen08001:606|Imamiya|「直接監視要員の仕事って、町に溶けこむことなんよ」|"A monitor's job involves blending into the city."
+seen08001:608|Imamiya|「浮いちまうヤツとは組めねー」|"We can't have anyone who sticks out like a sore thumb."
+seen08001:610|Imamiya|「わかんだろ？　昔みたいにどうでもいい地区を受け持ってるわけじゃねぇの」|"You get it, right? We're not in charge of some nothing sector like we used to be."
+seen08001:612|Imamiya|「神殿のそばだって監視対象なんだよ」|"We're even in charge of monitoring the area around the temple."
+seen08001:614|Kotarou|「神殿？」|"Temple?"
+seen08001:616|Nishikujou|「文化ホールって知ってる？　あなたが向こう行ってからできたんだけど」|"Do you know of the Culture Hall? They built it after you left the country."
+seen08001:618|Kotarou|（あなた…ね）|(She's speaking to me like we're equals.)
+seen08001:620|Nishikujou|「なに？　いきなり笑って…」|"Why did you start smiling?"
+seen08001:622|Kotarou|「いや。見たさ。あの仰々しい建物か」|"No reason. Yeah, I saw it. That big showy building, right?"
+seen08001:624|Imamiya|「日本マーテルの総本山な」|"That's the Japanese Martel Group Headquarters."
+seen08001:626|Imamiya|「そんなガイア連中が大勢いる中で、俺ら見張りしてんだ」|"It's crawling with Gaians, and we've got eyes on the inside there."
+seen08001:628|Kotarou|「そんなワルガキみたいな格好してて、平気なのか？」|"But you look like a punk kid. Are you gonna be okay?"
+seen08001:630|Imamiya|「むしろこういうのでねーと、目立ってしょうがねーのよ」|"I'll actually stand out more if I don't dress like this."
+seen08001:632|Imamiya|「今時、二十歳過ぎてぶらぶらしてるヤツなんざ珍しくねーべ？」|"It's totally common nowadays to see people in their 20s hanging around there."
+seen08001:634|Nishikujou|「今宮はそろそろ顔も老けてきて、キツくなってきてると思うけど…」|"I think you're starting to age and get a bit hardened around the face, though..."
+seen08001:636|Imamiya|「ンなこたねぇ！　まだ行ける！　まだ俺はヤング・アウトローっしょ！」|"Like hell I am! I've still got it! I'm still a young outlaw!"
+seen08001:638|Imamiya|「まだ…行ける…はず…」|"I've still... got it... I think."
+seen08001:639||自分の若さに自信を失いかけていた。|He's starting to lose confidence in his youth.
+seen08001:641|Kotarou|「俺も不良みたいな格好すればいいのか？」|"Should I dress like a delinquent then, too?"
+seen08001:643|Imamiya|「いや…ぜってー似合わねーって」|"No, there's no way it'd look good on you."
+seen08001:645|Imamiya|「普段から着てねーヤツがいきなりそんなナリしても浮くだけだわ」|"Someone who's never dressed like that before suddenly changing his look? You'd just attract attention."
+seen08001:647|Imamiya|「…どうしたもんかな。私情抜きにしても正直、悩むわ」|"...What should I do with you? Setting my own personal feelings aside, to be completely honest, I'm worried."
+seen08001:649|Imamiya|「そりゃ腕は上がってんだろうけどさぁ」|"I mean, you've probably gotten stronger and all, but..."
+seen08001:651|Nishikujou|「しばらくは単独でやってもらったらどう？」|"Should we have him work independently for a while?"
+seen08001:653|Imamiya|「今はどこも埋まってんのよ…」|"Everywhere's full right now."
+seen08001:655|Kotarou|「つまり、溶けこむことが苦手なやつは使いにくいか」|"So basically, it's hard to use someone who can't blend in."
+seen08001:657|Imamiya|「…ま、そう考えてくれりゃあこっちも助かるわ」|"Well, it'd really help me out if you could think of it that way."
+seen08001:659|Imamiya|「西、そっちで使うか？」|"Nishi, could you use him on your team?"
+seen08001:661|Nishikujou|「うちはそういうのじゃないから…ごめんなさい」|"He wouldn't be a good fit for us... I'm sorry."
+seen08001:663|Kotarou|「いいさ」|"That's fine."
+seen08001:664||むしろ、その方がいい。|It's actually better this way.
+seen08001:665||いずれ裏切らねばならない仲間の数は、少ない方がいい。|Fewer teammates I'll have to betray in the end.
+seen08001:667|Kotarou|「いったんモニター要員の仕事について教えてくれるか」|"For now, could you just explain to me what monitors do?"
+seen08001:669|Kotarou|「何か提案ができるかも知れない」|"I might be able to make some suggestions."
+seen08001:671|Imamiya|「いいけど…」|"Fine, I guess..."
+seen08001:672||今宮が地図を広げる。|Imamiya spreads out a map.
+seen08001:674|Imamiya|「いいか、俺らの仕事は監視…つまりガイア連中の初動を押さえるのが役目だ」|"Listen up. Our job is surveillance and monitoring. In other words, staying on top of what those Gaians are doing."
+seen08001:676|Imamiya|「いわば風祭市におけるガーディアンの目だな」|"We're the eyes of the Kazamatsuri Guardians, so to speak."
+seen08001:678|Imamiya|「おめー向こうでＵＡＶって見たか？　無人偵察機な。超小型のやつもあって、そういうものも使えるんだけどよ、小型偵察機ってんなら連中の魔物の方が性能良いんだ」|"Did you see any UAVs while you were over there? Unmanned spy planes. There's real tiny ones that they can use, but their familiars are the best at doing recon work for them."
+seen08001:680|Imamiya|「特にこのあたりの防諜網がひでぇ」|"Their counterintelligence network is especially tight right around here."
+seen08001:681||神殿周辺をつつく。|He taps the area around the temple.
+seen08001:683|Imamiya|「けど魔物なら、虫っぽくても見てわかる。なんか違うべ」|"But even if those familiars look like bugs, you can tell at a glance that there's something off about them."
+seen08001:685|Imamiya|「そういうのがわかるヤツ、『目』のセンスがあるやつがじかに監視する。こいつが一番だ」|"I've got someone with a real good eye for that monitoring them directly. Our number one spy."
+seen08001:687|Imamiya|「重要監視エリアは駅前と市外に抜ける主要道路、あとは神殿周辺のルートだな」|"The major surveillance zones are the train station complex and the main highway that leads outside the city. Oh, and the patrol route of the area around the temple."
+seen08001:689|Imamiya|「監視対象はいろいろだ。上のオーダー次第だが…ま、特定の要人だったり関係者が多い」|"We monitor all kinds of people. It depends on the orders we get from the top, but usually, it'll be some Gaian VIP or a higher-up."
+seen08001:691|Imamiya|「対象確保の時にも俺たちがきっちりガイドする」|"We even guide people right to their targets."
+seen08001:693|Imamiya|「よほどのことがなけりゃあ、そこまでが俺らの仕事だ」|"Unless something goes wrong, that's where our job ends."
+seen08001:695|Imamiya|「通常時、街中に溶けこむのは通称立ち班…俺らのことだな。それに勤め人やバイトとして何年も地元に馴染んでる連中もいる」|"Normally, there's a plainclothes squad that blends into the city. That'd be us. And we've got people on the ground who've been there for years as office workers or part-time staff."
+seen08001:697|Imamiya|「何年も、そのときに備えて普通に暮らす。できるだけ、見晴らしの良い立場でな」|"They just wait down there, ready for when the time comes, positioned somewhere they can see as much as possible."
+seen08001:699|Imamiya|「敵地だかんな。奴らに面が割れでもしたら、すげ替えにゃなんねい」|"It's enemy territory, after all. If their cover gets blown or something, we have to replace them."
+seen08001:701|Imamiya|「俺らが一番、街中での行動に気をつけねーといけない立場だ」|"It's our unit that has to pay close attention to how we act out on the streets, more than any other."
+seen08001:703|Imamiya|「おまえが使いにくい理由、わかんだろ？」|"You get why it'd be hard for us to use you, right?"
+seen08001:705|Kotarou|「ああ、よく理解できた」|"Yeah, it's crystal clear."
+seen08001:706||重要情報の数々。|So much crucial info.
+seen08001:707||このタイミングでこいつと話せてマジで良かった。|I'm seriously glad I talked to him now and not later.
+seen08001:709|Kotarou|「…このあたり、バツがついてるとこは？」|"What do the X's marked around these spots mean?"
+seen08001:711|Imamiya|「平時はあんま重要じゃねーとされているエリア」|"Those are the areas that aren't as important during normal times."
+seen08001:713|Imamiya|「森の中もな、連中が魔物移動させてたりしてんだが」|"Including the forest. We know they're making familiars go into it."
+seen08001:715|Imamiya|「トカゲの尻尾切り同然、そんなもんいくら仕留めてもなんもなんねーしな」|"But no matter how many of those we take down, it doesn't do all that much. It's like grabbing a lizard's tail while it escapes."
+seen08001:717|Imamiya|「あ、悪い。おまえそういうことやってたっけ」|"Oh, sorry. You did some of that, didn't you?"
+seen08001:719|Kotarou|「いや、いい」|"Don't worry about it."
+seen08001:721|Imamiya|「鍵絡みでもなけりゃ、そうそう監視してられねーってのが正直なとこだな」|"As long as no Key is involved, we honestly don't need to monitor it."
+seen08001:723|Kotarou|「不可視の鍵をどうやって見つけてる？」|"How do you find an invisible Key?"
+seen08001:725|Kotarou|「鍵が見えるヤツ、みたいのがいるって話だけど」|"I heard about someone who can see Keys, so I guess it's something like that."
+seen08001:727|Imamiya|「あいつだよ。ほら、三国班だった…大西」|"Oh, him. The one in Mikuni's group... Ohnishi."
+seen08001:729|Kotarou|「へえ、あいつそうなんだ」|"Oh yeah? I didn't know that about him."
+seen08001:731|Imamiya|「あと何人かはいるけどな。それだけやってるわけにもいかねぇ立場の人ばっかだ」|"A bunch of others can do it, too. They're all in positions with other responsibilities, though."
+seen08001:733|Imamiya|「だもんでよ、鍵を自力で発見するのは難度が高いわけだ」|"Which tells you that it's pretty difficult to uncover the Key with your own abilities."
+seen08001:735|Imamiya|「それでガイアが最初に見つけて、うちが情報を盗むってパターンが多いな」|"And that's why we often end up stealing info after Gaia finds it first."
+seen08001:737|Kotarou|「よく見つけられるもんだ」|"I'm amazed you can detect that."
+seen08001:739|Imamiya|「鍵が出ると連中の動きが活発化する。街中でガイアの上級幹部連中の動きを監視してれば、だいたいのことはパターンにはまってくるもんだ」|"When a Key shows up, there's a marked increase in their activity. All we have to do is monitor Gaian top brass out in town and identify the pattern."
+seen08001:741|Kotarou|「………」|"......"
+seen08001:742||いくつかのピースが繋がる。|Several pieces are fitting together.
+seen08001:744|Kotarou|「なあ、今宮」|"Hey, Imamiya."
+seen08001:746|Kotarou|「俺がこのたいして重要でないエリアを受け持つってのはどうだ」|"What do you think about me taking charge of this really insignificant area?"
+seen08001:747||森の一角を指さす。|I point to a corner of the forest.
+seen08001:749|Imamiya|「ああ、そのあたりなら問題ない。それにおまえ向きかもな」|"Sure, that area would be fine. It might actually suit you nicely."
+seen08001:751|Imamiya|「けど、魔物狩りとかするんじゃねーんだぞ？」|"But no hunting down familiars, got it?"
+seen08001:753|Kotarou|「わかってるよ。もう子供じゃない」|"I know. I'm not a kid."
+seen08001:755|Kotarou|「監視に徹しろってんだろ。地味な仕事なら任せろ。得意なんだ」|"Focus on surveillance, right? Let me handle the unglamorous work. I'm good at it."
+seen08001:757|Imamiya|「…おめーもおめーなりに成長してんだな」|"Huh. Guess you've grown up, in your own way."
+seen08001:759|Imamiya|「よし。ならこの地区を任せっから。色気は出さねーで、とにかく異変を見逃すな」|"All right then, you've got this zone. Don't get fancy, and just make sure you catch anything unusual."
+seen08001:761|Suzaki|「君、鈴木君だろう？」|"Are you Suzuki?"
+seen08001:763|Kotarou|「はい、鈴木と申します」|"Yes, that's me."
+seen08001:764||神殿の庭先で腕立て伏せをしていると、年配の男性に声をかけられた。|An older man addresses me while I'm doing push-ups in the garden next to the temple.
+seen08001:765||細身だが、鍛えられた精悍な人物だ。|He's a slender, but well-built, masculine-looking man.
+seen08001:767|Suzaki|「筋トレかね。なかなかいい体を作ってるな」|"Working out, eh? You've got some pretty defined muscles there."
+seen08001:769|Kotarou|「どうも」|"Thank you."
+seen08001:771|Suzaki|「私は洲崎という。学部長と理事長を兼任している者だ」|"I'm Suzaki. I'm both the dean and the board chairman."
+seen08001:773|Suzaki|「聞いてるよ。なかなか有望だという話じゃないか」|"I've heard about you. People say you're mighty promising."
+seen08001:775|Kotarou|「いえ、まだ右も左もわからない有様で」|"Oh no, I'm still utterly lost here."
+seen08001:777|Suzaki|「慣れないこともあるだろうが、君に期待する者も多い。私もそのひとりだよ」|"I'm sure you have much to learn, but many people have high hopes for you, and I'm one of them."
+seen08001:779|Suzaki|「是非がんばってほしい」|"I want you to do your very best here."
+seen08001:781|Kotarou|「はい、ありがとうございます」|"Thank you. I appreciate that."
+seen08001:783|Suzaki|「困ったことがあれば相談に乗ろう。いつでも訪ねてきなさい」|"Do consult me if you run into any trouble at all. Come talk to me anytime."
+seen08001:784||洲崎周一郎。５２歳。|Suzaki Shuichirou, age 52.
+seen08001:785||元陸上自衛隊一等陸佐という肩書きを持つこの人物は、日本マーテル重鎮のひとりだ。|Former colonel in the Japan Ground Self-Defense Force, and one of the leaders of the Japan Martel Group.
+seen08001:786||調べによれば、実務の一切を統括する立場にいる。|According to my investigation, he's at the head of anything related to field work.
+seen08001:787||…俺がもっとも接触したかったひとり。|He's the person I wanted to make contact with the most.
+seen08001:788||象徴的な立場にいる加島桜とは、車の両輪のような関係。|He's the other half to Kashima, the figurehead.
+seen08001:789||…と見せかけて、日本マーテルという組織は洲崎のコントロール下にある。|They supposedly share power, but the Japanese Martel Group is actually all under Suzaki's control.
+seen08001:790||逆に加島には昔ほどの権力はない。|Kashima holds nowhere near as much power as she used to.
+seen08001:791||マーテルの科学団体路線、普及科学路線への転向は、洲崎の力量によるものだ。|Suzaki's capabilities brought about the shift in the Japanese Martel Group that made it more of a popular science and environmental organization.
+seen08001:792||かつては聖女として崇められた加島桜から、実権を奪い取った。|He stole the power from Kashima, once revered as the Holy Woman.
+seen08001:793||その結果、今のマーテルがある。|And as a result, we have the Martel Group of today.
+seen08001:794||加島派と洲崎派。|The Kashima faction and the Suzaki faction.
+seen08001:795||より利害に敏感なのは後者だ。|The latter is much more aware of their advantages and disadvantages.
+seen08001:796||歩み寄りも容易かった。|Approaching him was easy.
+seen08001:797||俺が試作した、不要な性能を削りその分燃費を改良した魔物を、洲崎はいたく気に入った。|I made a prototype familiar with improved fuel efficiency due to removing unnecessary performance abilities, which Suzaki was very pleased with.
+seen08001:798||食事会に呼ばれ、そこで洲崎派の人々とも面識をもった。|I was invited to a dinner where I met members of Suzaki's faction.
+seen08001:799||マーテルに似つかわしくない精力的な人々…|Very energetic people who did not seem to fit with the Martel image...
+seen08001:800||彼に、俺は友好の意志を示した。|I expressed a desire to be friends with him.
+seen08001:801||中には生理的に好みではない人物もいたが、我慢した。|I had a visceral gut reaction of dislike towards some of these people, but I held it back.
+seen08001:802||大きな仕事を前に、好き嫌いなんて言ってられない。|I can't be choosy when I'm doing a very important job.
+seen08001:803||苦手な演技も、年配の人々には有効だった。|My bad acting worked on these older people.
+seen08001:804||俺は見所があるルーキー、という認識を抱かせた。|They walked away thinking of me as a capable young rookie.
+seen08001:805||あとは敷かれたレールだ。|Then, I just had to follow the path they made for me.
+seen08001:806||洲崎の執務室に呼ばれ、彼の好みそうな話をすることもできた。|Which led me to a summons to Suzaki's office, where I'm now discussing a topic I thought he might like.
+seen08001:807||確かに生きることに疲れてここに来たが、力を得て、また違う考えも出てきた。|Yes, I was tired of living, but coming here has given me strength and a new way of thinking.
+seen08001:808||そういう意志を伝えた。|I say all that to him.
+seen08001:809||洲崎は身を乗り出すように、こんな話をしてきた。|Leaning forward eagerly, Suzaki responds.
+seen08001:811|Suzaki|「ここに入る際、魔物とは理不尽を改革したいという欲求のあらわれだ、と説明を受けたはずだ」|"I'm sure they explained to you when you joined that familiars are the manifestation of the desire to reform all that is unreasonable."
+seen08001:813|Suzaki|「私はこの言葉を方便とは思っていないよ」|"Those are not just empty words to me."
+seen08001:815|Suzaki|「事実、魔物というものは年々進化を果たしている。人の手によってね」|"The truth is that familiars evolve every year at our hands."
+seen08001:817|Suzaki|「我々が古代の魔物を保持していることは聞いたことがあるかな」|"I wonder if you've heard that we have some ancient familiars in storage."
+seen08001:819|Suzaki|「私は見たことがあるが、ひどいものだ。図体ばかり大きくて、強力なのだろうがとても使い物にはならん」|"I've seen them, and they are in poor shape. They're very large and presumably strong, but utterly unusable."
+seen08001:821|Suzaki|「今の我々にもっとも利益をもたらしているのは、どの魔物だと思う？」|"Which familiar do you think will be the most advantageous to us now?"
+seen08001:823|Suzaki|「正解はこれだよ」|"It's this one."
+seen08001:824||卓上に飾ってある、雀の置物を示した。鳥型の魔物。|He points to an ornament of a sparrow decorating his desk. A bird familiar.
+seen08001:826|Suzaki|「我々はこのようなものを使い、知りたいことを知ることができる。優れた使い手なら、くちばしひとつでちょっとした工作をこなす」|"We can use this type of familiar to learn what we want to know. Expert summoners can make something out of just one beak."
+seen08001:828|Suzaki|「君の魔物にも、これと似た実用の思想を感じたよ」|"I sensed that same underlying philosophy of practical use in your familiar."
+seen08001:830|Suzaki|「君は自分など早く消えてしまいたい、と願っているクチだろうか？」|"Do you wish you could disappear, as if you never existed?"
+seen08001:831||^|No.
+seen08001:832||否だった。 / 少なくとも、今答える分には。|At least, that's the only answer I can give now.
+seen08001:834|Suzaki|「そう…自殺はいかん」|"Indeed... Suicide is not the way."
+seen08001:836|Suzaki|「私も一時、静かに人生を終えられるならと考えたこともあるが、性急な考えだと思うよ」|"Once, I also considered the idea of quietly ending my life, but it was a rash thought."
+seen08001:838|Kotarou|「…せっかく」|"It would be..."
+seen08001:840|Suzaki|「うん？」|"Yes?"
+seen08001:842|Kotarou|「せっかく力があるんですから、何かお役に立てることがあると思ってます」|"It would be a waste for me not to use the power I have if it can be of use."
+seen08001:844|Kotarou|「どうせ一度は捨てた人生ですから、失うことも怖くはありませんが」|"Although I once threw away my life anyway, so I'm not afraid of losing it."
+seen08001:845||洲崎の内で、俺は一度は人生に絶望したが、再び野心を取り戻した人間に見えているはずだ。|To Suzaki, that should make me look like someone who gave up on life for a time before regaining his ambition once more.
+seen08001:846||自分の体験にも重ねて…|Just as he did...
+seen08001:848|Suzaki|「上を目指したい気持ちを持ってくれるかな？」|"Do you have any ambitions to rise higher here?"
+seen08001:850|Kotarou|「…はい」|"...Yes."
+seen08001:852|Suzaki|「そこまで言ってくれるか」|"Oh, you do."
+seen08001:854|Suzaki|「ならひとつ、君に依頼したい件がある」|"In that case, I have something I'd like to ask you."
+seen08001:856|Kotarou|「なんなりと」|"What about...?"
+seen08001:858|Suzaki|「狩猟者あるいは守護者と呼ばれる者たちのことは？」|"What do you think of the people they call hunters and guardians?"
+seen08001:860|Kotarou|「そういう人々が、我々を目の敵にしているとだけ」|"All of them hate us on sight."

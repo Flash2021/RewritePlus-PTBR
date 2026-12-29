@@ -1,0 +1,350 @@
+{
+ "original": "backup/omv_original/ed00_kfx.omv",
+ "fades": "videos/letras/ed00_kfx_fades.npy",
+ "linha_cor": 600,
+ "linha_mascara": 840,
+ "fonte": "videos/fontes_licenciadas_NAO_PUBLICAR/Museo500-Regular.otf",
+ "tamanho": 31.75,
+ "espaco": 0,
+ "borda": 2.0,
+ "base": 80,
+ "bases2": [
+  61,
+  99
+ ],
+ "centro": 639.5,
+ "modelo": "reto",
+ "fps": "30000/1001",
+ "linhas": [
+  {
+   "pt": "\"O que existe além da ilha?\", se perguntavam o garoto e as garotas",
+   "en": "\"What lies beyond the island?\" the boy and the girls wondered",
+   "jp": "島の外には何があるのか? 少年と少女たちは",
+   "preench": [
+    255,
+    255,
+    255
+   ],
+   "contorno": [
+    95,
+    70,
+    0
+   ]
+  },
+  {
+   "pt": "Com as árvores da floresta, eles começaram a erguer",
+   "en": "Taking the trees from the forest, they started to build",
+   "jp": "森の木を使って海の向こうに広がる",
+   "preench": [
+    255,
+    255,
+    255
+   ],
+   "contorno": [
+    96,
+    72,
+    0
+   ]
+  },
+  {
+   "pt": "uma torre tão alta que dela se veria / o horizonte que se estende além do mar",
+   "en": "A tower so tall you would have seen beyond the horizon / on the far end of the seas if you had stood upon it",
+   "jp": "水平線を見渡せるほど高い櫓を建て始めた",
+   "preench": [
+    255,
+    255,
+    255
+   ],
+   "contorno": [
+    97,
+    72,
+    0
+   ]
+  },
+  {
+   "pt": "Atrás de um sonho sem fim, eles enfim conseguiram",
+   "en": "Chasing after that dream without end, they at last succeeded",
+   "jp": "果てなき夢を目指し彼らはやり遂げた",
+   "preench": [
+    255,
+    255,
+    255
+   ],
+   "contorno": [
+    96,
+    72,
+    0
+   ]
+  },
+  {
+   "pt": "O chão balança sob os pés. Será que a coragem aguenta?",
+   "en": "The ground shook beneath their feet; have you gathered your strength?",
+   "jp": "ぐらつく足下 度胸は大丈夫か",
+   "preench": [
+    255,
+    255,
+    255
+   ],
+   "contorno": [
+    95,
+    73,
+    0
+   ]
+  },
+  {
+   "pt": "Agora, de pé lá no topo",
+   "en": "Standing atop the peak",
+   "jp": "その頂きに今立つ",
+   "preench": [
+    255,
+    255,
+    255
+   ],
+   "contorno": [
+    98,
+    72,
+    0
+   ]
+  },
+  {
+   "pt": "olham longe, bem longe, aquele mar",
+   "en": "Looking beyond the far, distant seas",
+   "jp": "あの海を遠く遠く見渡す",
+   "preench": [
+    255,
+    255,
+    255
+   ],
+   "contorno": [
+    96,
+    72,
+    0
+   ]
+  },
+  {
+   "pt": "Além dele, viram um mundo novo, como uma ilusão",
+   "en": "They spotted a new world, much like an illusion",
+   "jp": "その向こうに新しい世界が見えた 幻想のように",
+   "preench": [
+    255,
+    255,
+    255
+   ],
+   "contorno": [
+    95,
+    72,
+    0
+   ]
+  },
+  {
+   "pt": "O que fazer para chegar até lá?",
+   "en": "What must we do to reach that place?",
+   "jp": "その場所にはどうすればいけるのか",
+   "preench": [
+    255,
+    255,
+    255
+   ],
+   "contorno": [
+    96,
+    71,
+    0
+   ]
+  },
+  {
+   "pt": "O garoto decidiu: \"Vamos construir um barco e atravessar nele\"",
+   "en": "The boy decided, \"We will build a boat and travel upon it\"",
+   "jp": "少年は決めた 船を造ろうと それで渡ろう",
+   "preench": [
+    255,
+    255,
+    255
+   ],
+   "contorno": [
+    95,
+    71,
+    0
+   ]
+  },
+  {
+   "pt": "Para isso, precisavam de muito mais árvores, e não pararam de derrubar",
+   "en": "To achieve that, they needed many more trees and started chopping away",
+   "jp": "それにはもっとたくさんの木が必要で切り倒し続け",
+   "preench": [
+    255,
+    255,
+    255
+   ],
+   "contorno": [
+    95,
+    72,
+    0
+   ]
+  },
+  {
+   "pt": "Até que todas as árvores da ilha viraram tocos",
+   "en": "Before long, all the trees on the island had been reduced to stumps",
+   "jp": "とうとう島の木をすべて切り株に変えてしまった",
+   "preench": [
+    255,
+    255,
+    255
+   ],
+   "contorno": [
+    95,
+    71,
+    0
+   ]
+  },
+  {
+   "pt": "Mas ainda faltava uma coisa",
+   "en": "Yet there was one thing they still needed",
+   "jp": "でもまだ足りないものがある",
+   "preench": [
+    255,
+    255,
+    255
+   ],
+   "contorno": [
+    0,
+    0,
+    80
+   ]
+  },
+  {
+   "pt": "O mastro da vela que pega o vento",
+   "en": "A pillar to hold up the sail",
+   "jp": "風を受ける帆の柱",
+   "preench": [
+    255,
+    255,
+    255
+   ],
+   "contorno": [
+    0,
+    0,
+    80
+   ]
+  },
+  {
+   "pt": "Só restava uma vida, aquela que chamavam de árvore-mãe",
+   "en": "There was but one living being left, that which they called the mother tree",
+   "jp": "ただひとつ残された母樹と呼ばれる命",
+   "preench": [
+    255,
+    255,
+    255
+   ],
+   "contorno": [
+    96,
+    73,
+    0
+   ]
+  },
+  {
+   "pt": "Também a derrubaram, e partiram em viagem",
+   "en": "Having struck her down, they departed on their journey",
+   "jp": "それにも手をかけ彼らは旅へ",
+   "preench": [
+    255,
+    255,
+    255
+   ],
+   "contorno": [
+    96,
+    72,
+    0
+   ]
+  },
+  {
+   "pt": "Ao olhar para trás, a ilha, como algo devorado, vai ficando pequena",
+   "en": "Turning around, the barren landscape of the island grows smaller and smaller",
+   "jp": "振りかえると島は何かに食い荒らされた跡のような姿で小さくなってく",
+   "preench": [
+    255,
+    255,
+    255
+   ],
+   "contorno": [
+    97,
+    72,
+    0
+   ]
+  },
+  {
+   "pt": "Fomos nós e mais ninguém: nós, que nascemos, / nós, que queremos seguir vivendo",
+   "en": "A plight caused entirely by us, who were born there, and longed to live on",
+   "jp": "それは他でもない僕らで 生まれてしまった僕らで 生きていこうとする僕らで",
+   "preench": [
+    255,
+    255,
+    255
+   ],
+   "contorno": [
+    94,
+    71,
+    0
+   ]
+  },
+  {
+   "pt": "Atravesse este mar, para longe, bem longe",
+   "en": "We will now cross these seas to a far-off, distant place",
+   "jp": "この海を遠く遠く越えていけ",
+   "preench": [
+    255,
+    255,
+    255
+   ],
+   "contorno": [
+    0,
+    0,
+    80
+   ]
+  },
+  {
+   "pt": "Com o vento enchendo a grande vela, siga rumo ao novo mundo",
+   "en": "With the winds blowing upon this huge sail, we aim for that new world",
+   "jp": "大きな帆で風をいっぱい受け止め新世界を目指せ",
+   "preench": [
+    255,
+    255,
+    255
+   ],
+   "contorno": [
+    0,
+    0,
+    80
+   ]
+  },
+  {
+   "pt": "Mesmo que o fim chegue outra vez, quero que isto chegue até você",
+   "en": "Should the end arrive once again, I wish that this will reach you",
+   "jp": "もしまた終わりが訪れたとしてもきみに届けたい",
+   "preench": [
+    255,
+    255,
+    255
+   ],
+   "contorno": [
+    0,
+    0,
+    80
+   ]
+  },
+  {
+   "pt": "O sentido desta longa, longa viagem, para manter viva a esperança",
+   "en": "The meaning of this long, long journey, so that one day we shall find hope",
+   "jp": "この長い長い旅のその意味を 希望を繋ぐため",
+   "preench": [
+    255,
+    255,
+    255
+   ],
+   "contorno": [
+    0,
+    0,
+    78
+   ]
+  }
+ ]
+}

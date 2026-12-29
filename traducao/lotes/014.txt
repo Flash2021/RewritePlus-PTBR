@@ -1,0 +1,300 @@
+seen01006:1268|Kotarou|「オカルト関係な知り合い、ねえ…」|"A friend in the Occult Research Society, huh..."
+seen01006:1269||孤立街道まっしぐらな気がするな…。|At this rate, she'll end up more and more isolated from the rest of the class...
+seen01006:1271|Kotarou|（ま、いいか…）|(Well, whatever...)
+seen01006:1272||本人がそれを望むなら、俺には何も言うことはない。|I don't really have a say, if that's what she wants.
+seen01006:1274|Kotarou|「………」|"......"
+seen01006:1276|Kotarou|「友達いないって、寂しいけどな」|"It gets pretty lonely when you don't have friends, though."
+seen01006:1277||転校の経験なんてないけど、もし俺が小鳥も吉野もいない学校に通うことになったら。|I never had to transfer schools, but if I didn't have Kotori and Yoshino to rely on...
+seen01006:1279|Kotarou|（友達つくろーって思うんじゃないかな）|(I'd think of making at least one friend, if at all possible.)
+seen01006:1280||一人は寂しい。|It's lonely on your own.
+seen01006:1281||誰だって、そう言うと思うんだけど…。|I don't think anyone would disagree with that.
+seen01006:1283||こんこん。|*knock* *knock*
+seen01006:1284||ドアをノックする。|I knock on the door.
+seen01006:1286|Ohtori|「しつれいしまーす」|"Excuse me!"
+seen01006:1288|Voice|「…あら」|"...Oh?"
+seen01006:1290|Ohtori|「お久しぶりです」|"It's been a while."
+seen01006:1292|Voice|「迷わずによく来られたわね」|"I'm impressed that you found your way here without getting lost."
+seen01006:1294|Ohtori|「い、いえー、もちろんです」|"O-Of course I did!"
+seen01006:1296|Voice|「ま、大事なのはこれからなんだから…あまり目立たないようにね」|"Well, it's what comes next that's going to be important. Try not to stand out too much if you can."
+seen01006:1298|Ohtori|「はい…」|"Okay..."
+seen01006:1299||事務的な言葉。なんだかあまり関心がないような、そっけない言葉。|Her blunt tone of voice makes it sound like she doesn't care too much for me.
+seen01006:1300||いつだってそういうものだ。|She's always been like that.
+seen01006:1301||『この件に関しては誰とでも親しく話す気にはならない』。そういうものなのだ。|True to her word, she's unable to discuss business in a friendly manner.
+seen01006:1303|Voice|「ま、いいわ」|"Well, it's fine."
+seen01006:1304||一息つく。『この件』の話はおしまいみたいだ。|She slowly exhales. Looks like that discussion is over, at least.
+seen01006:1306|Voice|「ところで」|"By the way..."
+seen01006:1308|Ohtori|「あ、はい？」|"Ah, yes?"
+seen01006:1310|Voice|「友達は出来そうかしら？」 / 他愛もない言葉を口にする。|"How are things in class? Have you made any friends?"
+seen01006:1311||そういう時だって必要だ。|Small talk.
+seen01006:1312||^|Everyone needs that from time to time, I guess.
+seen01006:1314|Ohtori|「ともだちですか？」|"Friends?"
+seen01006:1315||とぼけた声を上げる。|I raise my voice, acting as though I don't understand what she means.
+seen01006:1317|Ohtori|「………」|"......"
+seen01006:1318||心当たりでもあるのか、ちょっと口を濁してしまう。|I hesitate to answer, wondering if she has anyone in mind.
+seen01006:1319||…そんなの、今までできたことがない。ふたりともそれは知っている。|...I've never had a friend. And she knows it all too well.
+seen01006:1320||訊くほうも訊くほうだし、訊かれる方だって心外だ。|It's an uncomfortable question for the both of us.
+seen01006:1321||でも、心当たりがあるから。| But if she actually has someone in mind...
+seen01006:1323|Ohtori|「…作っていいんでしょうか」|"...Is it okay if I make some?"
+seen01006:1324||そう応えてしまう。|In the end, that's how I choose to answer.
+seen01006:1326|Voice|「いいんじゃない、別に」|"Why not? It won't affect anything."
+seen01006:1328|Ohtori|「そうですかー」|"I see."
+seen01006:1329||きっと、ふたりとも本当の意味でその言葉を知ることはないんだと思う。|I'm willing to bet that neither of us really knows what friendship means.
+seen01006:1330||知るとしたら、これから。|And if we ever learned, it would be sometime far in the future.
+seen01006:1332|Ohtori|「なるようになると思います」|"I'll just be myself and see what happens."
+seen01006:1334|Voice|「そうね」|"I suppose that's one way to go about it."
+seen01006:1335||そういうものだから。|That's just how it's going to be.
+seen01006:1337|Kotarou|「………」|"......"
+seen01006:1338||ごろごろごろごろっ！　びたーんっ！！|*TUMBLE* *TUMBLE* *TUMBLE*... *BAM!*
+seen01006:1339||即座に転げ落ちてくる転校生が一人。|I watch as our transfer student rolls down the stairs.
+seen01006:1341|Kotarou|「本当にいいんですかー、俺助けなくてー」|"You sure you don't need help?"
+seen01006:1343|Ohtori|「平気ったら平気なんですっ！！　構わないでくださいっ！！！」|"I said I'm fine!! Just leave me alone!!!"
+seen01006:1344||…まあ、実際大丈夫そうなんだけどさ…。|...Well, it does seem like she's fine... in some sense of the word.
+seen01006:1347|Kotarou|「…っ」|"...!"
+seen01006:1349|Kotarou|「風が出てきたな」|"The wind's gotten worse lately."
+seen01006:1350||森に囲まれた風祭は、たまに空から落ちてくる風にかき乱される。|The wind gets pretty strong in Kazamatsuri, probably because of the mountains surrounding the town.
+seen01006:1351||今日はそんな日のようだ。|And today seems like one of those days.
+seen01006:1352||風がますます強まっていた。|The wind gets even stronger as I continue down the road.
+seen01006:1353||ちょっとした台風のレベルだ。|It's almost nearing the level of a typhoon.
+seen01006:1354||歩いていたＯＬが、スカートのはしを押さえていた。|The office ladies in front of me are holding down their skirts.
+seen01006:1356|Kotarou|「…おっと、こりゃ」|"...Oh, damn."
+seen01006:1357||かなり強い。 / 体が押される感じがある。|The wind is getting a little too strong, even for me.
+seen01006:1358||建築途中のビルを覆うシートが一部はがれ、不安になるほどはためく。|I'm starting to have trouble walking.
+seen01006:1359||^|The sheets covering up a bunch of construction come loose, fluttering in the wind in the most discouraging of displays.
+seen01006:1360||誰かが叫んだ。|Suddenly, someone screams.
+seen01006:1361||それはほんの少しだけ、異質な響きをともなう。|It... sounds slightly strange, for some reason.
+seen01006:1362||それで俺も見た。|And then I see it.
+seen01006:1363||ビルの高層から、何かが落ちてきていた。|An object falling off a building.
+seen01006:1364||^|Several objects, actually.
+seen01006:1365||複数。 / まず一つ目が地面にぶち当たる。|The first one slams into the ground.
+seen01006:1366||俺の数メートル先だ。|Just a few meters away from me.
+seen01006:1367||聞き慣れない音を立てて、それは砕けた。|It shatters to pieces, unleashing a foreign sound.
+seen01006:1368||左目の前に、手をかざす。|I extend a hand to protect my left eye.
+seen01006:1369||直後、てのひらに小さな苦痛が発生した。|In the next moment, I feel a prickling pain in my palm.
+seen01006:1370||小石のようなものが高速で命中したらしい。|It's like a small rock struck me while traveling at incredible speeds.
+seen01006:1371||植木鉢の破片だ。|Or, not a rock, but a piece of a flower pot.
+seen01006:1372||それが高層から落下した。|It fell from somewhere high up.
+seen01006:1373||地面には土が飛散して、熟した果実を叩きつけたみたいになっていた。|The soil is strewn across the pavement like the juice of a crushed fruit.
+seen01006:1374||強風に煽られた植木鉢が、さらに立て続けに落下してくる。|I watch as another set of flower pots is carried by the wind.
+seen01006:1375||数は七つ。|Seven in total.
+seen01006:1376||ひとつが脳天直撃コース。|One, in fact, seems to be heading straight for my head.
+seen01006:1378|Kotarou|「………」|"......"
+seen01006:1379||とっさのことで、体が固まって動けない。|I freeze. My body refuses to move.
+seen01006:1380||落ち着いて体を操れば避けられる。|Dodging it would be simple, if I could only remain calm.
+seen01006:1381||でもその落ち着く時間がない。|But I don't have the time to achieve something like that.
+seen01006:1382||だから…|So...
+seen01006:1383||本当はやりたくなかったけど。|I really don't want to do it, but...
+seen01006:1384||絶対にもう、使いたくなかったけど。|The very idea of using it again repulses me, but...
+seen01006:1385||やむを得ないことと思うしかなかった。|I have absolutely no choice.
+seen01006:1386||心の奥で意識する。|I focus my thoughts.
+seen01006:1387||体と意識に、輝く液体を注ぐ。|A luminescent fluid fills my body and mind.
+seen01006:1388||機械に油をさすように。|Like oil for a machine.
+seen01006:1389||それで俺の心身は変革する。|And with that, I change.
+seen01006:1390||たったの一滴。でもそれで、充分だった。|I only use one drop, but it's enough.
+seen01006:1391||一気に視野が拡大した。|My field of vision widens instantly.
+seen01006:1392||普通人間は、集中すればするほど視野が狭まる。|One's field of vision normally narrows the more they concentrate.
+seen01006:1393||そのルールが強制的に破棄される。|But rules like that don't have to apply to me.
+seen01006:1394||集中力と視野拡大を同時に処理できるように変革される。|I force my concentration and peripheral vision to work together.
+seen01006:1395||入ってくる情報の密度が、桁違いに増えた。|And so, the density of information filtering into my brain increases tenfold.
+seen01006:1396||世界が透けて見えた。|It's almost like I can see everything at once.
+seen01006:1397||解像度が跳ね上がるみたいに。|Like the resolution of the world has increased.
+seen01006:1398||すべてがスローがかって見えた。|Everything around me moves in slow motion.
+seen01006:1399||俺は動いた。|My body lurches forward.
+seen01006:1400||三つ目の植木鉢が、通りがかった小学生のつま先を潰すであろうことは予測できた。|A grade schooler passed by me earlier, and I can predict that the third flowerpot is about to land on his toes, crushing them.
+seen01006:1401||小学生は頭上を見上げて硬直していた。|He's looking straight up, frozen in place like I was just moments ago.
+seen01006:1402||誰だってそうなる。|That's the most natural reaction a person can have in this kind of situation.
+seen01006:1403||俺はそのショックを、一滴の油で打ち消したんだ。|But I extinguish that shock using a drop of my oil.
+seen01006:1404||棒立ちの少年を抱え、危険域の外に抜けた。|I grab the immobile boy and move him to safety.
+seen01006:1406|Elementary Student|「あ、ありがとうございます…？」|"Th-Thank you very much...?"
+seen01006:1408|Kotarou|「いやいや」|"You're welcome."
+seen01006:1409||いまいち理解の追いついていない小学生を残し、急いでその場を離れる。|I leave the still-somewhat-confused grade schooler behind, fleeing the area as quickly as possible.
+seen01006:1410||誰かが呼んだのか、パトカーが入れ違いにやってきた。|A police car passes me on the way.
+seen01006:1411||^|It would've been a pain if they ended up wanting to question me.
+seen01006:1412||…事情を訊かれるのは面倒だ。|It's best that I disappear.
+seen01006:1413||ドロン。 / 路地裏に逃げ込んだ。|I rush into a dark alleyway.
+seen01006:1415|Kotarou|「この辺から逃げていくか」|"I should be able to escape through here."
+seen01006:1416||家路を急ぐ。|I hurry in the general direction of my house.
+seen01006:1417||もう現場からはだいぶ離れた。|I've already gotten pretty far from the scene.
+seen01006:1418||だがうちの制服は目立つ。|Unfortunately, our school's uniform tends to stand out a lot.
+seen01006:1419||油断はできない。|I can't let my guard down just yet.
+seen01006:1421|Kotarou|「ん…」|"Hm..."
+seen01006:1422||五感が強まりすぎてまだ違和感がある。|I'm still not used to my senses being so acute.
+seen01006:1423||あの一瞬で出来る事はあれだけだった。|But then again, that flower pot might have killed me if I hadn't done this.
+seen01006:1424||薄闇で読書していて、いきなり電気をつけられたみたいな気分で目が痺れる。|It feels akin to having a fluorescent lamp suddenly turned on while you're reading a book by candlelight.
+seen01006:1425||こればかりは慣れるしかない。|But I'll get used to it eventually.
+seen01006:1426||スーパーメンみたいになるにゃ、時間も掛かるし…|It took time for Clark Kent to become Superman, after all.
+seen01006:1428|Kotarou|（なんせ後戻りはできんからなぁ…）|(And I can't turn back anymore, anyway.)
+seen01006:1430|Kotarou|「…あれ？」|"Huh?"
+seen01006:1431||見知らぬ場所が続く。|Suddenly, I notice that I've found myself on an unfamiliar street.
+seen01006:1432||電信柱を見た。これに住所なんかが書いてあるはず。|Spotting a telephone pole, I check the address board attached to it.
+seen01006:1434|Kotarou|「…竜里町」|"...Ryuusato."
+seen01006:1435||普段だったら、全然こない辺りの地名。|That's... not even close to my house.
+seen01006:1436||いつのまにか迷ってしまったみたいだ。|I must have taken a wrong turn somewhere.
+seen01006:1438|Kotarou|「…ん？」|"Hm?"
+seen01006:1439||人が少なかった。|I didn't meet a single person on the way.
+seen01006:1440||通りにいるのは俺ひとりだけだ。|And I'm all alone on this street.
+seen01006:1441||路地に入るまでは大勢歩いていたはずだ。|However, I definitely saw some people walking around before I went into the alleyway.
+seen01006:1442||適当に角を曲がってみた。|I try taking a random turn.
+seen01006:1443||やはり人影はない。|Not a single soul about.
+seen01006:1444||おかしい気がした。|This can't be right.
+seen01006:1445||人がいないだけなのに。|The street looks perfectly normal. It's just devoid of people.
+seen01006:1446||どこか異質な…|But there's definitely something off about it.
+seen01006:1448|Suspicious-looking Person|「…」|"......"
+seen01006:1449||何度目かの曲がり角で、不審人物と出くわした。|After a few more turns, I suddenly run into a suspicious-looking person.
+seen01006:1451|Kotarou|「どおお…」|"Nguoh?!"
+seen01006:1452||いかん、変な声が出る。|Aw crap, I let out a goofy yell.
+seen01006:1454|Suspicious-looking Person|「…」|"......"
+seen01006:1455||すれ違う。|They pass right by me.
+seen01006:1456||フードを目深にかぶっていて、男か女かもわからない。|A hood is covering their face, so I can't even tell if they're a man or a woman.
+seen01006:1457||フードといってもパーカーじゃない。|It's not like the hood of a parka or anything normal, either.
+seen01006:1459|Kotarou|（ローブっつうの？）|(Is that person wearing a... robe?)
+seen01006:1460||ファンタジー世界の魔法使いがよく着てるやつだった。|Like the wizards in video games usually do.
+seen01006:1461||^|Cosplay?
+seen01006:1462||コスプレだろうか。 / 狐につままれたような気分。|For a second, I doubt what my eyes are seeing.
+seen01006:1464|Kotarou|（…収穫祭のイベント用コスチュームか？）|(Maybe that's a costume for the Harvest Festival?)
+seen01006:1465||ならあり得る話だ。|I finally come up with a sensible explanation.
+seen01006:1466||町をあげての収穫祭では、ハロウィンもかくやというほどの仮装行列が練り歩く。|Our festival never loses to Halloween when it comes to costumes.
+seen01006:1467||今の奴もきっとそのクチで……と振り返った時。|That person is probably just one of the participants. I turn around.
+seen01006:1469|Suspicious-looking Person|「………」|"......"
+seen01006:1470||離れた位置で立ち止まって、そいつは俺をじっと見つめていた。|They've stopped a bit further away and are now silently staring at me.
+seen01006:1472|Kotarou|「…！」|"...!"
+seen01006:1473||いやなものを感じて、足早に曲がり角の向こうに逃げた。|Unsettled, I hurriedly turn a corner.
+seen01006:1475|Kotarou|（超能力は実在する）|(Superpowers exist.)
+seen01006:1477|Kotarou|（なら幽霊や呪いや宇宙人やＵＭＡだっているかも知れない…）|(Which means that the possibility of ghosts, curses, aliens, and other supernatural things existing is just as likely.)
+seen01006:1478||超自然現象など一切ないと断定できたらどんなにいいか。|I truly wish I could confidently deny the existence of the supernatural.
+seen01006:1479||幽霊や呪いなど怖くもなんともなくなるだろう。|That by itself would liberate me from half my fears.
+seen01006:1480||どれかひとつでも実在しているなら。|But it only takes the existence of one...
+seen01006:1481||その他のおそろしげな項目についても、保証がなくなる。|...to shatter one's confidence in disbelieving the others.
+seen01006:1482||だから俺は、それらに興味がある。|As such, I can't help but be curious.
+seen01006:1483||確かめなければ。|I have to confirm whether they exist or not.
+seen01006:1484||ひとつひとつ、確かめていかねば。|I have to test all of them, one by one.
+seen01006:1485||夢中で足を動かす。|My legs carry me almost unconsciously.
+seen01006:1486||ほとんど小走りになっていた。|I've started running before I even realize it.
+seen01006:1487||気がつけばメインストリート。|I emerge onto the main street.
+seen01006:1488||人は…いない。|There's... not a single person here, either.
+seen01006:1490|Kotarou|「…ちっ」|"...Geez."
+seen01006:1491||誰もいない。|Not a soul in sight.
+seen01006:1492||車一台通ってない。|Not a single moving car.
+seen01006:1493||時間帯を考えるとおかしい。|That makes no sense, especially given the time of day.
+seen01006:1494||天を見上げる。|I look up at the sky.
+seen01006:1495||薄ぼんやりとした光を投げおろす灰色の空。|Dim light barely filters through the thick gray canopy.
+seen01006:1496||そこに太陽も雲も存在しないのは、常識では説明できない。|I can't even see the sun or the clouds up there.
+seen01006:1498|Kotarou|「…たまたまだ」|"...This is all a coincidence, haha."
+seen01006:1499||たまたま車も人も通らない、そんな希有なタイミングに出くわした。|There's probably a few minutes each year, no matter where you are in the world, where everything aligns in such a way that there isn't a single person in the middle of town in the middle of the day.
+seen01006:1500||車の一台でも走ってくれば解決だ。|If I can spot at least one car on the road...
+seen01006:1501||その時、目端に黒い影が姿を見せた。|Instead, I suddenly feel like I glimpse a dark shadow in the corner of my eye.
+seen01006:1503|Kotarou|「…ん」|"Hm?"
+seen01006:1504||足を止める。|I stop.
+seen01006:1505||それは一匹の黒い犬。|A black dog is staring back at me.
+seen01006:1506||人でも車でもないにしろ、生物と出会えた。|It's neither a person nor a car, but it is alive.
+seen01006:1507||安堵しかかって、そしてすぐにまた不安の暗幕が心を覆う。|However, my momentary relief soon turns into an even stronger anxiety.
+seen01006:1508||…奇妙な犬だった。|...There's something off about that dog.
+seen01006:1509||吠えることも走ることもなく、じっと俺を見ている。|It's neither barking nor moving around. It's simply watching me.
+seen01006:1510||３０メートルほどの距離。|At a distance of about thirty meters.
+seen01006:1512|Kotarou|（…でかいな）|(...It's pretty big.)
+seen01006:1513||中型犬…いや、大型犬の範疇か。|It's at least medium-sized... You'd probably call it more of a large-sized dog.
+seen01006:1514||それ自体は別に珍しいものじゃないさ。|That by itself isn't too unusual.
+seen01006:1515||ただそいつが鎖で繋がれていないだけで、こんなにも異質だ。|But... it doesn't have a leash or collar.
+seen01006:1517|Kotarou|（保健所が黙ってないだろ、こういうの…）|(Someone would call a dogcatcher if this thing was running around in the middle of town.)
+seen01006:1518||犬から離れる。|I begin creeping away from the dog.
+seen01006:1519||走ると襲いかかってきそうな気がして、できるだけゆっくり歩いたつもりが、知らず小走りになった。|I'm scared it might attack me if I move too fast, but before I know it, I've already broken into a light jog.
+seen01006:1520||しばらく移動して振り返って、ぎょっとする。|After running for a while, I stop, check behind me, and freeze.
+seen01006:1521||２０メートルほど後ろを、犬がつけてきていた。|The dog is standing about twenty meters away.
+seen01006:1523|Kotarou|「ざけんなよ…」|"Are you kidding me?"
+seen01006:1524||またしばらくたって後方確認してみる。|I walk for a while and then glance back again.
+seen01006:1525||犬は１０メートルほどの距離にいた。|The dog is now only ten meters away.
+seen01006:1526||うなじのあたりがかすかに痺れてきた。|The nape of my neck grows numb.
+seen01006:1527||感情の宿らない目で、俺を見つめる犬。|The dog regards me with emotionless eyes.
+seen01006:1528||犬って、あんな無表情だったろうか。|Do dogs normally look so... cold?
+seen01006:1529||目に感情が宿っていない。|There's not even a hint of life in its eyes.
+seen01006:1530||仮に敵意があるのなら、吠えるなり唸るなりするはずだ。|If it meant me harm, I would've expected it to at least bark or growl.
+seen01006:1531||無言でついてくるなんて。|But it's just following me in utter silence instead.
+seen01006:1533|Kotarou|（…撒く）|(...I've got to lose it somehow.)
+seen01006:1534||角を曲がった瞬間、ダッシュをかける。|I turn another corner and break into a dash.
+seen01006:1535||本気で走る。|I run as fast as I can.
+seen01006:1536||すぐに次の角に飛び込む。|I turn another corner.
+seen01006:1537||スピードを一切落とさず、さらに次の分岐路に。|And another, and another, all without slowing down at all.
+seen01006:1538||そうやってどんどん道を曲がり、姿をくらます。|I continue turning corners, hoping to shake it off my tail.
+seen01006:1540|Kotarou|（どうだ！？）|(What about now?!)
+seen01006:1541||黒犬は、俺の５メートル背後に立ち止まっていた。|The black dog stands about five meters behind me.
+seen01006:1542||息一つ乱さず。|Its breathing remains steady, as though it hadn't even considered this exercise.
+seen01006:1544|Kotarou|「な…」|"Wha..."
+seen01006:1545||５メートル。感覚的にはすぐ目の前だ。|Five meters. It's basically on top of me.
+seen01006:1546||四足の肉食獣なら、ひとっ飛びで襲いかかれる距離。|I'm within the killing range of a four-legged predator.
+seen01006:1548|Kotarou|（…マジかよ）|(...This can't be happening.)
+seen01006:1549||襲いかかられたら…どうなるだろう。|What can I do if it jumps on me?
+seen01006:1550||取っ組み合いになって、はねのけられるだろうか。|It'll probably knock me down like a ragdoll.
+seen01006:1551||犬の体重は５０～６０キロはありそうだ。|That thing probably weighs over fifty kilograms, at least.
+seen01006:1552||同じ重さなら、人より獣の方がはるかに強いはずだ。|And animals are typically way stronger than humans of the same weight.
+seen01006:1554|Kotarou|（…今の俺じゃ、勝てないだろうな）|(...I'll have no chance as I am now.)
+seen01006:1555||昔だったら無茶もしたろうが、今はできない。|I might have risked this once, but... not anymore.
+seen01006:1557|Kotarou|（しかし逃げるといっても…）|(That said, I don't see how I can escape...)
+seen01006:1558||相手は動物。|An animal is standing before me.
+seen01006:1559||どう考えても人間より足が速い。|There's no way in hell I can outrun it.
+seen01006:1560||広い視界内に足がかりをさがす。|I glance around the street, looking for something that might help.
+seen01006:1562|Kotarou|（どこだ…）|(Where to go...?)
+seen01006:1563||自分を落ち着ける…。|I calm myself down...
+seen01006:1565|Kotarou|（…よし、あれでいい）|(...Okay, that'll work.)
+seen01006:1566||目星をつける。|There's something after all.
+seen01006:1567||犬を刺激しないよう、ゆっくりと右手に横移動する。|I slowly move to the right, careful not to upset the dog.
+seen01006:1568||すると犬が、一歩前に進んだ。|It takes a step forward.
+seen01006:1569||やはり狙ってくる。|I can no longer deny that it's targeting me.
+seen01006:1570||ダッシュをかける。すぐ地を蹴る。|I break into another dash and jump...
+seen01006:1571||道ばたに設置されていた金属製の業務用ダストボックスに飛び乗る。|...landing on a metal dumpster by the side of the road.
+seen01006:1572||ダストボックスをさらに踏み台にして…さらにジャンプ！|As soon as my feet touch the surface, I jump again.
+seen01006:1573||塀に…|On...
+seen01006:1574||飛び…| the...
+seen01006:1575||乗る！| fence...!
+seen01006:1576||乗った！　成功！|Yes! Success!
+seen01006:1577||その塀の上で数歩助走し、さらに雑居ビルの二階窓に飛びつく！|I take a few steps along the top of the fence and jump toward the neighboring building's second floor window.
+seen01006:1579|Kotarou|「どわっ」|"Whoa!"
+seen01006:1580||滑りかけて焦ったが、かろうじて窓枠につま先をかけられた。|My foot slips, but I manage to fit my toes on the windowsill at the very last second.
+seen01006:1582|Kotarou|（危ねぇ！　…踏み外したら落ちてた！）|(Crap! If I'd miscalculated that even a little bit, I would've fallen straight into the jaws of death!)
+seen01006:1583||ビルの窓はあいたままだった。|Thankfully, the window is wide open.
+seen01006:1584||向こう側に転がり込む。|I roll inside the building.
+seen01006:1586|Kotarou|「ふう…どうよ」|"Phew. How'd ya like that?!"
+seen01006:1587||路地を見下ろす。|I look down on the road below me.
+seen01006:1588||黒犬は路地裏から恨めしそうに俺を見上げていたが、やがてどこかに行ってしまった。|The black dog stares back at me with an indignant glare in its eyes for a few moments before giving up and walking away.
+seen01006:1590|Kotarou|「何なんだよ…あの狂犬は」|"What was up with that crazy dog?"
+seen01006:1591||とにかく助かった。|In any case, I managed to get out of that perilous situation unscathed.
+seen01006:1592||落ち着くと、体調の変化に気付く。|As I calm down, I realize there's something off about me.
+seen01006:1593||太もものあたりがやたらに熱い。|The area surrounding my thighs feels oddly hot.
+seen01006:1594||内側に熱源を内蔵したみたいな、不自然な発熱。|As though there was a heater in there or something.
+seen01006:1596|Kotarou|（…スイッチＯＮになっちまったか）|(...I ended up flipping the switch again, huh?)
+seen01006:1597||植木鉢の時と合わせると、結構な使い方になってしまった。|That's the second time I used it in a day.
+seen01006:1598||走り回っているうちに、無意識にやってしまったらしい。|I probably did it unconsciously while I was running around.
+seen01006:1599||迂闊だった。|That was quite careless of me.
+seen01006:1600||焦って我を忘れると、こうだ。|That's what happens when I forget to keep my cool.
+seen01006:1602|Kotarou|（でもその数％がなかったら、飛び移れなかったかも知れないんだ…）|(But then again, maybe I wouldn't have made that jump without it.)
+seen01006:1603||ビルを出ると、面した通りには車と人が行き交っていた。|I find people walking on the sidewalk and cars running through the streets as I exit the building.
+seen01006:1605|Kotarou|「…わけわかんねぇし」|"...What the hell is going on?"
+seen01006:1606||今までのことは夢か幻か錯覚か。|It almost feels like what I'd witnessed earlier was a dream or an illusion.
+seen01006:1607||とにかく戻ってこれた。元の世界に。|In any case, I managed to make it back to the normal world.
+seen01006:1608||ため息をつく。|I let out a sigh of relief.
+seen01006:1609||帰宅する頃には暗くなっていた。|It's dark by the time I make it home.
+seen01006:1610||テーブルにメモが置いてある。|I find a note on the table.
+seen01006:1611||日中、親が戻ってきていたらしい。|My parents must have come home.
+seen01006:1612||そしてメモを残してまた出て行ったようだ。|And promptly left again, leaving only a note behind.
+seen01006:1613||『瑚太朗へ。しばらく実験のため家には戻れません。家のことはよろしく。父母』|"To Kotarou. We are going to be busy with an experiment and will not be able to come back home for a while. We are leaving the house in your hands. Mom and Dad."
+seen01006:1615|Kotarou|「お疲れ」 / いつものことである。|"I guess they're hard at work."
+seen01006:1616||ふたりが過酷な職場で働いてくれているおかげでいい暮らしができている。|Like always.
+seen01006:1617||^|Those jobs are supporting my relatively affluent lifestyle, though.
+seen01006:1618||文句はない。|I don't really have anything to complain about.
+seen01006:1620|Kotarou|（これで小遣いだけ渋いのがなけりゃ…）|(If only they weren't so stingy with my allowance...)
+seen01006:1621||冷蔵庫に朝はなかった惣菜類を見つけ、それで晩飯をすませた。|I find some pre-cooked convenience store dishes in the fridge and use them to make myself dinner.
+seen01006:1622||…そして、ついに就眠の時が来てしまった。|And with that, the time for sleep has finally come.
+seen01006:1623||別の部屋で寝ようとも思ったが、親の寝室はちょっとアレだし、広々としたリビングも四方八方から霊撃されそうで不安が残る。|I consider sleeping somewhere else, but using my parents' bedroom doesn't feel right, and the living room is too spacious for me to feel safe.
+seen01006:1624||使い慣れた布団にくるまるのが、一番安心できそうだった。|In the end, the bed I'm used to is still the most secure.
+seen01006:1625||また霊的防御力という面でも、マイ布団の方が高い気がした。|My own mattress is probably better at repelling evil spirits than an unfamiliar one would be.
+seen01006:1626||電気とテレビをつけたまま、寝ることにした。|I decide to try and sleep with the lights and TV on this time.
+seen01006:1627||唯一の抵抗…。|That's literally all I can do...
+seen01006:1628||予想するに、奴らはたぶん明るい雰囲気を苦手とするはずだ。|I'm guessing these things don't like bright lights or a cheerful atmosphere.
+seen01006:1629||闇は危険だ。|It's too dangerous to remain in the dark.
+seen01006:1630||闇の力は、奴らを活性化するに違いない（ゲームとかだとそうだ）。|Without a doubt, it supplies them with extra power or something (that's how it usually works in video games, at least).
+seen01006:1631||明るい場所で寝るのは不慣れだが、もはやそうも言ってられない。|I'm not used to sleeping with lights on, but this has gone way too far for me to care about that.
+seen01006:1633|Kotarou|「よーし、寝ちゃうぞォ…ははっ…」|"Okay! I'm totally gonna sleep like a baby tonight... Haha..."
+seen01006:1635|Kotarou|「俺ってば楽しい夢、見ちゃうぜぇ…」|"I'll have an awesome dream..."
+seen01006:1636||なるべく陽気に（なりきれていないが）床につく。|I try to go to bed as cheerfully as I can.
+seen01006:1638|Kotarou|「………」|"......"
+seen01006:1639||電気とテレビがプッツリ消える。|The lights and the TV suddenly shut off.
+seen01006:1641|Kotarou|「ひぃっ！？」|"Eek?!"
+seen01006:1642||飛び起きて壁にへばりつき、スイッチを連打した。つかない。|I jump to my feet and press myself against the wall. I flip the light switch multiple times, but it doesn't react.

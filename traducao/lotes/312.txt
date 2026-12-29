@@ -1,0 +1,300 @@
+seen08000:5603||青春ってやつに、ひとつ本気で取り組んでやろうじゃないかってな。|It's time I get serious about this whole "youth" thing.
+seen08000:5604||…排除なんてできない。|...I can't dispose of her.
+seen08000:5605||してはいけない。|I mustn't.
+seen08000:5606||これは不可侵なものだ。|That much is non-negotiable.
+seen08000:5607||人の手が触れてはいけないもの。|She's something that mustn't be sullied by human hands.
+seen08000:5609|Kotarou|「…」|"......"
+seen08000:5610||眩しい。目が痛い。|She's so dazzling. My eyes hurt.
+seen08000:5612|Key Girl|「………」|"......"
+seen08000:5613||まばたきすることのない瞳には、知性らしきものは見いだせない。 / だから神々しい。|In her eyes that remain unblinking, I can't seem to sense any sentience.
+seen08000:5614||知性とは不純物だということを実感した。|But that's exactly what makes her look so divine.
+seen08000:5615||人は日数を重ねるごとに、不完全に近づいていく。|I realize that intelligence is an impurity.
+seen08000:5616||そして神性とは、無垢だ。|As humans grow older, they acquire more imperfections.
+seen08000:5617||手を伸ばす。|Divinity is naivete.
+seen08000:5618||触れたら死ぬかも知れないのに。|I reach out to her.
+seen08000:5619||命がほどけて、消滅してしまうかも知れないのに。|Even though I could die just by touching her.
+seen08000:5620||　だけど伸ばした。|My life could unfurl and be extinguished.
+seen08000:5621||　とても大切なものがそこにあるとわかっていたから。|　
+seen08000:5622||^|But still, I reach out.
+seen08000:5623|||　
+seen08000:5624|||Because I know that before my eyes is something truly precious.
+seen08000:5629|Esaka|「…事情はよくわかった」|"...I understand the situation."
+seen08000:5630||江坂さんや清水教官らが揃う卓の前で、直立不動のまま報告を終えた。|I finish my report while standing at attention before Esaka, Shimizu, and the others gathered around the table.
+seen08000:5632|Esaka|「…三国の遺体は回収されている。報告とも一致するようだ」|"Mikuni's remains have been recovered. They seem to match the reports."
+seen08000:5634|Shimizu|「いいものは持っていたが…思いのほか、だったな」|"He was a promising boy, but I suppose he wasn't up to expectations."
+seen08000:5636|Intelligence Officer|「“地竜”はやはり温存されていたんですな」|"It looks like they really are keeping an earth dragon."
+seen08000:5638|Esaka|「ガイア主義者どもも馬鹿ではなくなりつつあるようだ」|"Seems like those Gaia fanatics aren't quite the fools that we take them for."
+seen08000:5640|Shimizu|「伝説の守り神様に徘徊されると、来年からつらくなりますな」|"Next year is going to be rough if the legendary guardian deity is roaming the forests."
+seen08000:5642|Esaka|「戦闘を避ければ問題はないはずだがね…」|"It shouldn't be a problem if we avoid combat..."
+seen08000:5644|Intelligence Officer|「連中、若ければ若いほど交戦規定を無視する傾向ですからね」|"The younger they are, the more likely it is that they'll ignore the rules of engagement."
+seen08000:5646|Intelligence Officer|「戦うべきではない、と警告すれば群がるみたいな、ハハハ。で、死体の山と」|"It's like if you warn them NOT to fight, they'll gather like moths to a flame, haha! Then you're left with a mountain of corpses."
+seen08000:5648|Shimizu|「笑い事じゃないぞ。俺の責任になりかねん」|"This is no laughing matter. The responsibility might fall to me."
+seen08000:5650|Intelligence Officer|「仕方なかったとはいえ、実戦経験もないうちから野放しにしましたからね」|"Even though we had no choice, we were the ones who let them loose without any real combat experience."
+seen08000:5652|Shimizu|「…収穫祭は仕方ない。いろいろな善し悪しが重なってしまう時期だ」|"It's inevitable, with the Harvest Festival. We've got the good and bad all coming together here."
+seen08000:5654|Shimizu|「俺だって実戦経験をたっぷり積ませてから前に出してやりたいが、実戦の方がないときた」|"Much as I'd love to let them get some experience under their belts, they had to get deployed without any."
+seen08000:5656|Intelligence Officer|「海外研修はやってるんでしょう？」|"Haven't they been training overseas, though?"
+seen08000:5658|Esaka|「志願制なのだよ、あれは。日本人は国を出たがらん。紛争のひとつも体験せず、甘さはぬぐえんというのだが」|"That's all voluntary. Japanese don't want to leave their country, yet they say they want to get rid of their naivete without even experiencing a single conflict?"
+seen08000:5660|Shimizu|「いやぁ江坂さん、そりゃねぇ、今の若い奴らはああいうのに耐えられないですから」|"Hey now, Esaka. You know the kids today, they can't even stand that sort of stuff."
+seen08000:5662|Kotarou|「あの、俺…もういいですか？」|"Umm... Can I go now?"
+seen08000:5664|Esaka|「ああ、ご苦労だった。下がってよい…いや、待て」|"Ahh, yes. Good job there, dismissed... Wait, just one more thing."
+seen08000:5666|Kotarou|「はい」|"Sir?"
+seen08000:5668|Esaka|「貴様が目撃した大型魔物の付近で、不審な点は見受けられなかったかね？」|"Did you take notice of anything suspicious in the vicinity of the large familiar that you saw?"
+seen08000:5670|Kotarou|「どのような？」|"Such as?"
+seen08000:5672|Esaka|「たとえばやけに魔物の数が多い、魔物使いの姿を見た、植物の異常成長が確認された、などだ」|"For example, an unusually large number of familiars, perhaps summoners in the area, or abnormally dense plant growth."
+seen08000:5674|Kotarou|「報告通り、ねじまき鳥とハウンドとは接触しましたけど…」|"As reported, I encountered the wind-up bird and the hound..."
+seen08000:5676|Esaka|「それ以外にはないかね？」|"And you didn't see anything else?"
+seen08000:5678|Kotarou|「はい。特には」|"That's right, nothing else in particular."
+seen08000:5680|Esaka|「そうか。わかった。下がっていい」|"All right, very well. Dismissed."
+seen08000:5682|Kotarou|「失礼します！」|"Yes, sir!"
+seen08000:5684|Shimizu|「ところでねじまき鳥なんちゃらって本、昔なかったか？」|"By the way, wasn't there some book about a wind-up bird or whatever a long time ago?"
+seen08000:5686|Intelligence Officer|「ありましたねぇ…」|"There was, wasn't there...?"
+seen08000:5689||組織についたふたつの嘘。|I withheld two pieces of information from the orgnization.
+seen08000:5690||朱音のこと。そして彼女のこと。|The first is about Akane. The second, about her.
+seen08000:5691||…この小さな裏切りが、心のくさびとならなければ良い。|Hopefully, this small betrayal of trust doesn't drive a deeper wedge in my heart.
+seen08000:5692||都合良くも、そんなことを考えていた。|Or so I think, expecting things to go my way.
+seen08000:5694|Imamiya|「すんげぇ叱られた…」|"Damn, they really put me through the wringer..."
+seen08000:5696|Nishikujou|「…教官に張られた…ほっぺた」|"The instructor... yanked my cheeks so hard..."
+seen08000:5697||待ち合わせの喫茶店に行くと、ふたりがどんより沈んでいた。|When I head into our usual meetup cafe, I find the two of them down in the dumps.
+seen08000:5698||持ち場を離れた件で、しっかり罰を受けたらしい。|Seems like they got a fitting punishment for having abandoned their post.
+seen08000:5700|Imamiya|「そっちは？」|"How'd it go for you?"
+seen08000:5702|Kotarou|「あ…ああ…。な、殴られた。江坂さんたちに」|"Ah, yeah... I got decked pretty hard by Esaka and the others."
+seen08000:5704|Nishikujou|「それもきついね…」|"That's rough..."
+seen08000:5705||また嘘をついてしまった。|Yet another lie.
+seen08000:5706||殴られてなどいない。俺だけおとがめなしだった。|I didn't get punched at all. I'm the only one who got off scot-free.
+seen08000:5708|Imamiya|「まさか天王寺が２キルだとはなぁ…」|"I can't believe you of all people managed to rack up two kills, though."
+seen08000:5710|Kotarou|「そっちは魔物とは遭遇しなかったのか？」|"You didn't bump into any familiars?"
+seen08000:5712|Nishikujou|「偵察用の鳥は見つけて落としたけど…仕損じて逃げられた」|"I found one of their reconnaissance birds and downed it... but I messed up, and it got away."
+seen08000:5714|Imamiya|「三国っちも死んじまうとはなぁ…はぁ」|"Damn, I can't believe Mikuni actually died. Man..."
+seen08000:5716|Kotarou|「…」|"......"
+seen08000:5718|Imamiya|「あんな強くても死んじまうんだなぁ。ムジョーすぎんだろ…」|"He was THAT strong, and he still died. Too cruel..."
+seen08000:5719||今宮はかなりショックを受けているようだ。|It looks like Imamiya is still reeling in shock.
+seen08000:5721|Employee|「こちらバジルたっぷりジェノバ風ラザニア大盛りにてお待たせいたしました」|"Your order, sir. Lasagne alla Genovese with extra basil."
+seen08000:5723|Imamiya|「来た来たっ」|"All right, here we go!"
+seen08000:5725|Imamiya|「かーっ、ニヤニヤしちゃうぜ」|"Boy does this ever put a smile on my face!"
+seen08000:5726||むさぼり食い始める。|Imamiya eagerly scarfs down his lasagna.
+seen08000:5727||どこがショックなんだ…|What happened to being shocked...?
+seen08000:5728||俺は店員にドリンクバーを注文し、アイスコーヒーを注いで戻ってくる。|I order an unlimited drink option from the menu, grab some iced coffee, and head back to the table.
+seen08000:5730|Nishikujou|「ねえ、あんたハウンド倒したってマジ？」|"Hey, did you really manage to take down a hound?"
+seen08000:5732|Kotarou|「ああ…なんとか」|"Yeah... I managed somehow."
+seen08000:5734|Nishikujou|「どうやって？」|"How'd you do it?"
+seen08000:5736|Kotarou|「もみあいになって…首ひねって」|"We started grappling, and then I twisted its neck."
+seen08000:5738|Imamiya|「プロレスで？」|"Like in wrestling?"
+seen08000:5739||俺はうなずく。|I nod.
+seen08000:5741|Kotarou|「裸絞め」|"A sleeper choke hold, basically."
+seen08000:5743|Imamiya|「バトルってよりくびり殺したって感じじゃん」|"That's not even a battle, is it? You just went and snapped its neck."
+seen08000:5745|Kotarou|「命がけでそんな余裕あるか」|"You think I can afford to romanticize it when my life is on the line?"
+seen08000:5747|Nishikujou|「意外と、それが本質なのかもね」|"Maybe that's what the real thing is all about."
+seen08000:5749|Kotarou|「江坂さんだったら、きれいに片づけると思うけど」|"If it were Mr. Esaka, he'd probably deal with it in a snap, though."
+seen08000:5751|Imamiya|「そりゃそうだろ」|"Well yeah, duh."
+seen08000:5753|Imamiya|「平均的な超人は、犬に勝てるんだってよ」|"Any average superhuman can win against a dog."
+seen08000:5755|Nishikujou|「ぐ…」|"Guh..."
+seen08000:5756||西九条が自分の手を見つめる。|Nishikujou stares at her hands.
+seen08000:5758|Nishikujou|「当てることはできるんだけど…それで無力化できないから…」|"I can hit them, but I'm lacking in stopping power..."
+seen08000:5760|Imamiya|「だから手裏剣とか投げろよ。カッチョいいべ」|"Then throw some shuriken or something. Them ninja stars are hella cool."
+seen08000:5762|Nishikujou|「軽い刃が刺さったくらいじゃ魔物は止められない」|"If only stabbing familiars with a small blade were enough to stop them."
+seen08000:5764|Nishikujou|「まだまだ全然ダメなんだ…」|"I'm still no good..."
+seen08000:5766|Imamiya|「結局、鍵って見つかったわけ？」|"Did they ever find the Key?"
+seen08000:5768|Nishikujou|「ダメだったって」|"Nope, it was a bust."
+seen08000:5770|Imamiya|「祭りが終わったら、もう作戦は終わりか」|"Once the Festival's over, so's the operation."
+seen08000:5772|Kotarou|「今動くと目立つから、経験者しか動かさないってさ」|"We're going to stand out if we make a move, so only those with experience can be active."
+seen08000:5774|Imamiya|「…そもそも鍵ってのが何かさえ、俺らわかってないけどね」|"I mean, we don't even know what the heck this Key is anyway."
+seen08000:5776|Kotarou|「………」|"......"
+seen08000:5778|Nishikujou|「このままじゃ天王寺がリーダーに変更ってことも…」|"At this rate, Tennouji might end up becoming the leader instead..."
+seen08000:5780|Imamiya|「オー、天王寺っち！　仲良くすっか今からでも？　さっそくパン買ってきてくれよボス」|"Yo, Tennouji, my man! We're friends, right? C'mon, get me a sandwich here, boss?"
+seen08000:5782|Kotarou|「あのな…」|"C'mon..."
+seen08000:5783||なんだかんだいって作戦終了後の解放感があるのか。|All things said and done, it does feel pretty liberating once an operation ends.
+seen08000:5784||ふたりともかなりハシャいでいるようだ。|The two of them look to be quite excited.
+seen08000:5786|Kotarou|（試験で赤点とったって騒いでるヤツみてぇだな）|(They look like people who're celebrating even after they bombed the test.)
+seen08000:5788|Nishikujou|「来年も、収穫祭が来れば使ってもらえるだろうけど…」|"They might use us again come next year's Harvest Festival..."
+seen08000:5790|Nishikujou|「こんなんで、出世できるのかな…」|"But can I even climb the ranks at this rate?"
+seen08000:5792|Imamiya|「経験値ためねーと」|"We gotta grind for that EXP."
+seen08000:5794|Nishikujou|「天王寺はどうするの？」|"What will you do, Tennouji?"
+seen08000:5796|Kotarou|「このチームで動くんじゃないのか？」|"I mean, I guess I'll keep working with this team?"
+seen08000:5798|Imamiya|「三人とも素人じゃん。機能しねーよ」|"All three of us are rookies. It ain't gonna work out."
+seen08000:5800|Imamiya|「今回みたいのは特別だべ」|"This time was just an exception."
+seen08000:5802|Nishikujou|「それぞれ別の土地で仕事することになるんじゃないかな」|"I think we'll end up being assigned to different areas with our own work."
+seen08000:5804|Imamiya|「俺らが江坂さんたちみてーに経験積みゃあ、別だろうけどな」|"If we manage to get enough experience under our belt like Mr. Esaka and the others, things would be a different story, though."
+seen08000:5806|Imamiya|「ま、当面は研修だろ。俺はそれでいいっす」|"Well, we'll probably be in training for a while. I'm good with that."
+seen08000:5808|Kotarou|「俺は…どうするかな」|"Hmm... What'll I do?"
+seen08000:5809||ふたりのように組織で身を立てることを、無邪気には考えられなかった。|I just can't see myself earnestly making my way up the ranks in the organization like these two.
+seen08000:5810||むしろずっとヒラのままでもいいくらいだ。|Heck, I could stay low-ranking the entire time.
+seen08000:5811||なぜ、そう思うのか？|Why do I think that?
+seen08000:5813|Kotarou|（罪悪感だろ…）|(Maybe it's a sense of guilt...)
+seen08000:5814||自分に罰を与えたい気持ち。|It's from a desire to punish myself.
+seen08000:5816|Kotarou|「悪い、俺、ちょっと用事」|"Sorry, guys, I gotta go take care of something."
+seen08000:5817||金を置いて席を立つ。|I leave my payment and get up from my seat.
+seen08000:5819|Nishikujou|「一杯しか飲んでないじゃない」|"You just had one glass."
+seen08000:5821|Imamiya|「ドリンクバーの意味がねぇ」|"Do you even know what 'unlimited drinks' is?"
+seen08000:5823|Imamiya|「どこ行くんだよ。反省会だぞ、一応」|"Where're you going? We're going over what happened in the operation, you know."
+seen08000:5825|Kotarou|「…修行」|"...Training."
+seen08000:5827|Imamiya|「かっこえぇぇぇ…さすが勇者…は言っちゃダメなんだっけか」|"Wow, so coool. You're such a hero! Oh wait, I'm not supposed to say that, right?"
+seen08000:5829|Imamiya|「さすがブレイバー」|"You're such a braver!"
+seen08000:5831|Kotarou|「おまえ英語できなさそうだな…」|"Man, that isn't even real English..."
+seen08000:5832||ふたりに別れを告げて、森に向かう。|After I bid goodbye to the two of them, I head for the forest.
+seen08000:5833||岩と木々がかたまって、天然の秘密基地になっている場所がある。|There's a place where rocks and trees clump together, forming a natural secret hideout.
+seen08000:5834||子供の頃、よく利用していた。|I used that place pretty often as a kid.
+seen08000:5835||地球救済ハンターの秘密基地として。|It was the secret base of the Earth Rescue Hunter.
+seen08000:5836||そこをのぞいてみる。|I sneak a peek inside.
+seen08000:5838|Kotarou|「…さすがに、いないか」|"...Yeah, of course she's not here."
+seen08000:5839||かくまったはずの鍵の姿は、影も形もなくなっていた。|There isn't even a trace of the Key that I'd hidden here.
+seen08000:5840||特に惜しいとも思わない。|I don't find it unfortunate at all.
+seen08000:5841||俺には彼女を、どうすることもできない。|I can't do anything about her.
+seen08000:5842||いなくなってくれて、むしろ助かったくらいだ。|Actually, I'm glad she just disappeared on her own.
+seen08000:5844|Kotarou|（なら、どうして助けたんだ？）|(Wait, why did I even help her out in the first place?)
+seen08000:5845||明確な理由はない。|I don't have a clear reason.
+seen08000:5846||ただ、そうすべきことをした。そう思っている。|Just... It's like I had to... is what I thought.
+seen08000:5847||遺伝子にあらかじめ刻み込まれていたみたいに、体が動いた。|My body moved, as if the impulse was imprinted into my very genes.
+seen08000:5848||自信を持って行動できる。|To take action with conviction.
+seen08000:5849||そんなこと、俺の人生にはそう多くないから、後悔はしていない。|It's not often that I can do that, so I don't regret it.
+seen08000:5850||いないが、その確信に至った理由がちょっと気になる。|She's not here, but I'm still curious as to why I was so convinced to help her.
+seen08000:5851||何だろう、女の子の姿をしていたから無条件で助けた、とかか？|What, did I do it without question because she looked like a girl?
+seen08000:5852||俺がそんなヒロイックな人間だったとは…|Was I really someone as heroic as that...?
+seen08000:5853||そもそも鍵には言葉も通じなかったし、意志もないように思えた。|In the first place, the Key couldn't understand what I said, and it doesn't look like she has a will of her own.
+seen08000:5854||生まれたての子鹿のように無力だった。|She was as powerless as a newborn fawn.
+seen08000:5855||あんな弱々しいものが伝説の魔物で、滅びを引き起こすなんて考えられない。|I can't imagine someone as weak and powerless as her to be the legendary familiar, prophesied to bring ruin to the earth.
+seen08000:5856||…そう自分を欺くことにした。今だけは。|Or so I try to convince myself, at least for now.
+seen08000:5858|Kotarou|（いなくなったのなら、もう会うこともないだろう）|(If she's gone, then I guess we're never seeing each other again.)
+seen08000:5859||朱音も施設に戻した。|I brought Akane back to the orphanage, too.
+seen08000:5860||命令無視の証拠もない。|There was no proof that I disobeyed orders, either.
+seen08000:5861||あとはもう組織の仕事に集中するだけだった。|All that's left is to devote myself to working in the organization.
+seen08000:5863|Esaka|「銃の扱いを知りたい？」|"You want to know how to handle a gun?"
+seen08000:5865|Kotarou|「はい」|"Yes, sir."
+seen08000:5866||撤収準備中の本部で、江坂さんをつかまえた。|I catch Esaka at field headquarters while everyone's in the midst of preparations to pull out.
+seen08000:5868|Kotarou|「俺は火力がないので、銃を使えた方が役立てると思うんです」|"I don't have enough offensive power, so I think I can be more useful if I can use a gun."
+seen08000:5870|Kotarou|「それにああいうものは、俺に向いている気が」|"Plus, I think firearms would be a good match for me."
+seen08000:5872|Esaka|「自分でそう直感したのか？」|"Is that what your instinct tells you?"
+seen08000:5874|Kotarou|「はい」|"Yes."
+seen08000:5876|Esaka|「…我々の表向きの顔のひとつに、民間警備会社というものもある。知っているな」|"One of our public fronts is that of a private military company. I believe you know this, correct?"
+seen08000:5878|Kotarou|「はい、知っています」|"Yes, sir. I do."
+seen08000:5879||俺の提案が、どういう結論を招くかはすでに予測していた。|I already predicted what conclusion my proposal would lead to.
+seen08000:5881|Esaka|「…天王寺。それは本当の“仕事”をしてもらうことになるが」|"Tennouji, this means you're going to have to do some real work..."
+seen08000:5883|Kotarou|「そういうきつい仕事がしたいです」|"I want to have a tough job like that."
+seen08000:5885|Kotarou|「命掛けでも構わないです」|"I don't mind if my life is on the line."
+seen08000:5887|Esaka|「…何か悔やんでいることでもあるのか」|"Do you have some kind of lingering regret?"
+seen08000:5889|Kotarou|「え？」|"Huh?"
+seen08000:5891|Esaka|「自分を罰したがっている者の顔だ」|"You're looking to punish yourself. It's written all over your face."
+seen08000:5893|Kotarou|「…それは…わかりませんけど」|"I... I don't know."
+seen08000:5895|Esaka|「私も若い頃、戦火で自分を鍛えたことがある」|"When I was young, I was forged in the flames of war."
+seen08000:5897|Esaka|「貴様にも、一皮むけるための荒療治がいるのかも知れんが…若すぎるようにも思える」|"You also look like you need a bit of rough and tumble to polish out your edges... but you look far too young for it."
+seen08000:5899|Kotarou|「…是非」|"...I'd love to, sir."
+seen08000:5900||頭を下げる。|I bow.
+seen08000:5902|Esaka|「いいか天王寺」|"Listen here, Tennouji."
+seen08000:5904|Esaka|「超人というのは我が強いものだ」|"Superhumans are supposed to be strong-willed. Egoistic."
+seen08000:5906|Esaka|「プライドで力を支えているからだ」|"They support their power with pride."
+seen08000:5908|Esaka|「以前はそれで良かった。神話の時代は」|"Back during the Age of Legends, that was fine."
+seen08000:5910|Esaka|「だが現代は、英雄が好き勝手に暴れるには狭すぎるのだよ」|"But in this day and age, the modern world is far too small, too cramped for a hero to run as wild as he pleases."
+seen08000:5912|Esaka|「そしてプライドを砕いたことのない者は、一度の挫折にも弱い」|"And those whose pride has never been shattered are quick to succumb to failure."
+seen08000:5914|Esaka|「長居は、能力を失ったのだよ」|"Nagai... She lost her abilities."
+seen08000:5916|Kotarou|「…失った？」|"Lost...?"
+seen08000:5918|Esaka|「そういうこともある。時に超人も精神を病む…ＰＴＳＤに陥ることがあるが、やはり力は弱体化することが多い」|"It can happen. Sometimes superhumans suffer from mental illness, too. Even PTSD. Those who do often have their powers weakened."
+seen08000:5920|Esaka|「我々の力は、心のコンディションとリンクしているということだ」|"It means that our powers are linked to our own mental condition."
+seen08000:5922|Kotarou|「自信がないと…強くなれない…？」|"So if you don't have confidence, you can't get stronger...?"
+seen08000:5924|Esaka|「ありすぎても問題だ。三国がどうなったか忘れてはいまい」|"But too much is also a bad thing. I hope you don't forget what happened to Mikuni."
+seen08000:5926|Esaka|「私は英雄志願を何人も見てきた。彼らが身勝手に突出して失敗した作戦の数々を…」|"I've seen a great many try to be heroes, and a great many times where they acted on their own and caused the operation to fail."
+seen08000:5928|Esaka|「必要な力をつけにいくことが目的で、英雄になりたいわけではないのだな？」|"So you want to gain the power that you need, but not to become a hero. Is that right?"
+seen08000:5930|Kotarou|「はい」|"Yes, sir."
+seen08000:5932|Esaka|「生きて戻ったなら、私の良い兵士になってくれるかね」|"If you come back alive, will you work under me as a great soldier?"
+seen08000:5934|Kotarou|「…必ず」|"Absolutely."
+seen08000:5936|Esaka|「よし」|"Very well."
+seen08000:5937||肩に手を置かれた。|Esaka rests his hand on my shoulder.
+seen08000:5938||久しぶりの、優しい江坂さん。|It's been a while since I've seen his kind side.
+seen08000:5940|Esaka|「悲劇を見てこい」|"Go and experience some tragedies out there."
+seen08000:5941||深い色の瞳に見つめられると、様々な思いが去来した。|As his dark-colored eyes stare at me, various thoughts go through my mind.
+seen08000:5942||今までの人生が、次々と脳裏をよぎって去る。|Memories of my life up until now flash by one after another.
+seen08000:5943||閉塞した、目的のない人生…|My stagnant, ambitionless life.
+seen08000:5944||その連鎖を断ちきる何かを、俺は探し続けていた。|I've always been looking for something to sever that cycle.
+seen08000:5945||ずっと…|All this time...
+seen08000:5946||教室にはなかった。|I couldn't find it in the classroom.
+seen08000:5947||家にもなかった。|I couldn't find it at home.
+seen08000:5948||マーテルにもなかった。|I couldn't find it in Martel.
+seen08000:5949||ガーディアンにさえ見つけられなかった。|I haven't even found it in Guardian.
+seen08000:5950||挙げ句、組織を裏切ってまで鍵を見逃してしまった。|To top things off, I even betrayed the organizaton by letting the Key escape.
+seen08000:5951||俺が鍵に感じたのは…ほとんど救いのようなものだった。|What I felt from the Key... It was akin to salvation.
+seen08000:5952||…だから、もう日本では働けない。|That's why I can't work in Japan anymore.
+seen08000:5953||世界に逃げるのだ俺は、|I have to escape,
+seen08000:5954||きっと。| into the wider world.
+seen08000:5956||…長い追憶から目覚めた気がした。|...It feels like I've woken up from a long reminiscence.
+seen08000:5957||途端にむせるような熱さを喉の奥に感じた。|Instantly, I feel a stifling heat in the back of my throat.
+seen08000:5958||少し前の日々を、もう十年も昔のことのように夢見ていた。|I dreamt of what my life was like up until recently, as if it were all events from over a decade ago.
+seen08000:5959||実際は半年も経ってない。|Truth is, it hasn't even been six months.
+seen08000:5960||はじめて尽くしの、濃密な、十年を圧縮したような半年だ。|But it has been a very packed six months. Almost a decade worth of experiences have been crammed in.
+seen08000:5961||あれからすぐ激動の日々に放り込まれた。|After those events, I was immediately thrown into a real storm.
+seen08000:5962||最初の数ヶ月は、基礎教練に明け暮れた。|The first few months, I did nothing but rigorous basic training.
+seen08000:5963||ここでのシゴキに比べたら、日本での訓練など準備運動のようなものだと思った。|Compared to the grueling hell that I was put through here, the training in Japan just felt like a warmup.
+seen08000:5964||超人向けのメニューは殺人的な体力を要求した。|The training regimen for superhumans demands a murderous amount of stamina.
+seen08000:5965||ついていくのがやっとの日々は、幸か不幸か俺から悩みさえ奪った。|Back then, it took everything I had just to keep up. Fortunately or otherwise, it left me no room to worry about anything.
+seen08000:5966||多くの初体験を一度にすませた。|I experienced a whole lot of firsts.
+seen08000:5967||はじめて異国の土を踏んだ。|The first time stepping on foreign soil.
+seen08000:5968||はじめて銃を撃った。|The first time shooting a gun.
+seen08000:5969||はじめて本当の貧困を見た。|The first time seeing what true poverty looks like.
+seen08000:5970||はじめて武装勢力から襲撃を受けた。|The first time being attacked by armed insurgents.
+seen08000:5971||そして今日、はじめて人間を殺した。|And today, it's the first time I've killed someone.
+seen08000:5972||この体験をうまく説明できない。|I can't really explain the experience well.
+seen08000:5973||ただようやく、かわりの罰を得ることができた、とは思った。|It's just that... it feels like I finally have a new punishment, or something like that.
+seen08000:5974||実際は二重に罪深くなっただけということはわかっていた。|In truth, I already know that I've only added another sin to my list.
+seen08000:5975||とにもかくにも一区切りとなった。|In any case, it served to create a clear distinction. Breaking from the past.
+seen08000:5976||兵隊のルールを体得しつつあったし、戻れない一線も越えた。|As I learned the rules of being a soldier, I crossed the line of no return.
+seen08000:5977||なら回顧すべきことはもうあまりない。|Well then, there isn't anything I ought to look back on anymore, is there?
+seen08000:5978||異国の土は赤い。 / 異国の血も赤い。|The soil of this foreign land is red.
+seen08000:5979||言うべきことはそのくらいだった。|The blood of its inhabitants is also red.
+seen08000:5980||車がキャンプに戻る。|That's all I can say, really.
+seen08000:5981||チャンバー / 薬室|The car returns to camp.
+seen08000:5982||に装填していた弾丸を取り出し、セーフティーをかけた。|After unchambering the round, I flip the gun's safety on.
+seen08000:5983||ようやく一息つく。|At last, a breather.
+seen08000:5984||気を緩めていいのはここだけだ。|This is the only place where I can let my guard down.
+seen08000:5985||機材の運び出しを手伝うと、宿舎となっている格納庫に戻る。|After I help lug some equipment around, I head back to the hangar that we're using as a barracks.
+seen08000:5986||^|It's as messy as always.
+seen08000:5987||^|Boxes filled with guns, ammunition, and equipment; people, soldiers, and the smell of gunpowder.
+seen08000:5988||相変わらずそこは雑然としていた。|The area around the bunk bed that I'm using is my territory.
+seen08000:5989||銃、弾薬、装備の詰まった箱、人種、兵隊たち、火薬のにおい。|One of the companies that Guardian operates provides private security detail to areas that are in a state of conflict.
+seen08000:5990||^|This is what TP Corp does.
+seen08000:5991||使っている二段ベッドの周辺が俺の領土だ。|Most of its clients are governments and companies from developed countries.
+seen08000:5992||ガーディアンが有する企業のひとつに、紛争地帯などでの警備を請け負う会社がある。|Protecting VIPs, engagements, logistics... Our work covers all aspects of military affairs.
+seen08000:5993||この / サードパーソン|In this age, even actual militaries outsource various military tasks.
+seen08000:5994||社がそうだ。 / 主な取引先は先進国政府やその進出企業など。 / 要人警護、戦闘、|But our work is even more specialized than that.
+seen08000:5995||へいたん / 兵站 / 。仕事内容は軍事全般にわたる。 / 今や正規軍も、軍事に関わる様々なことを外注企業に出している時代だという。|TP Corp's selling point is that everyone is actually a superhuman soldier.
+seen08000:5996||わけても俺たちの立場は、特殊なものだ。 / ＴＰ社のウリは、全員が超人兵士であることだ。|We can accomplish even the most daunting and demanding missions.
+seen08000:5997||極端に困難な任務でも、完遂できる。|After putting my gun away, I take off my gear.
+seen08000:5998||銃を置き、装備を外す。|I lie down on the bed.
+seen08000:5999||ベッドに横たわった。 / 目を閉じると、雑談の声量がひときわ際立つ。|When I close my eyes, the sound of people talking particularly stands out to my ears.
+seen08000:6000||よほど簡単な会話以外、俺にはまだ英語がほとんど理解できない。|Apart from the simplest of conversations, I can barely comprehend English.
+seen08000:6001||努力はしているが…|I'm trying, though...
+seen08000:6002||そのせいもあり、仲間うちでも完全にお荷物にされていた。|But thanks to that, my squadmates pretty much consider me dead weight.
+seen08000:6003||命令を理解できないと、殴る蹴るは当たり前。|It's standard to get kicked or punched if you don't understand orders.
+seen08000:6004||多少は聞き取れるようになった今でも、邪魔者扱いは続いている。|Even though I more or less understand, I'm still being treated like a nuisance.
+seen08000:6005||俺には腕もない。|I don't have the skills, either.
+seen08000:6006||陽気な超人ほど、実は閉鎖的であることが多い。|In fact, the more outgoing a superhuman is, the more closed-minded they are.
+seen08000:6007||彼らは基本的に似たもの同士で集まるし、たいていは人一倍差別的だ。|They congregate with others like them, and most are far more discriminatory and bigoted than a typical person.
+seen08000:6008||能力の高い者同士でサロンを作り、能力の劣る者を見下す。|Those with strong abilities form cliques and look down on those who have weaker abilities.
+seen08000:6009||俺は見下される側だ。日本にいた頃と同じに。|I'm of the latter. Pretty much the same as when I was in Japan.
+seen08000:6010||…少しだけ寝入っていた。|...I nodded off for a bit there.
+seen08000:6011||目を開くと、さっきまで無人だった上段から、ルイスの長く黒い腕が死体のように突き出ていた。|When I open my eyes, I see Luis's long, dark-skinned arms hanging off the bed above me, like some kind of corpse.
+seen08000:6012||いびきが聞こえる。|I can hear him snoring.
+seen08000:6013||数少ない友人だ。|Luis is one of the few friends I have.
+seen08000:6014||彼がいてくれたから、かろうじて仕事についていけている。|Thanks to him, I can just barely keep up with work.
+seen08000:6015||ありがたく、得難い存在だ。|He's a real rarity, and I'm thankful to have him.
+seen08000:6016||ルイスとは同時期に現地入りした。歳は違うが同期のようなものだ。|Luis and I arrived here at the same time. Though there's an age difference, we're pretty much batchmates.
+seen08000:6017||ラテン系のルイスも英会話が苦手で、すぐに打ち解けた。|Given that Luis is Latino and isn't great with speaking in English himself, the two of us immediately got along.
+seen08000:6018||言葉が通じないことは、まるで問題とはならなかった。|The fact that neither of us could understand what the other was saying didn't even pose a problem.
+seen08000:6019||むしろ楽なくらいだ。|Heck, it made things easier.
+seen08000:6020||一回り年上なのに、あまりそれを感じさせない無邪気さがルイスにはある。|He's a dozen years older than I am, but his innocence doesn't make it apparent in any way.
+seen08000:6021||その技量は…俺よりはましといった程度で、やはり軽んじられていた。|His skills are... Well, better than mine to say the least, but he's also taken lightly.
+seen08000:6023|Luis|「本当は、僕は投げ槍が得意さ」|"You know, I'm actually good at throwing spears."
+seen08000:6024||隠すこともなくそう言った。|He tells me this, without any intent to hide it.
+seen08000:6025||現場では一般人軍との共同作戦もある以上、おおっぴらに能力を使うことはできない。|We can't use our abilities in the open as long as we have joint operations with normal military personnel.
+seen08000:6026||それでもベッドの下には、いざという時のために特注の合金製投げ槍を保持していた。|Regardless, he keeps a spear made of a custom alloy under the bed, just as a contingency.
+seen08000:6027||三国の使っていたブーメランを思い出す。|I recall the boomerang that Mikuni used.
+seen08000:6028||手に持ってみるとズッシリ重く、まともに投げられるものとも思えなかった。|Holding it in my hand, it is ridiculously heavy. I can't even imagine possibly being able to throw this properly.
+seen08000:6029||休暇はよくルイスと町に行った。|On our days off, Luis and I often go into town.
+seen08000:6030||この町は長く無政府状態が続き、治安が悪化した。|The town itself has long been in a state of anarchy, with public order constantly deteriorating.
+seen08000:6031||今は国連の平和維持軍が駐留しているが、町には少なくとも三つの武装勢力が存在し、血の抗争を繰り広げている。|UN peacekeepers are stationed here now, but there are at least three armed groups in this town waging a bloody war against each other.
+seen08000:6032||理由は複雑だ。俺も漠然としか理解できない。|The reason's complicated. I only have the vaguest understanding.
+seen08000:6033||ルイスが言うには、大きな利権の奪い合いに民族対立の皮をかぶせているだけとのことだった。|Luis told me that it's really just a struggle over the rights to something big, but it's veiled under the guise of a civil conflict.
+seen08000:6034||だけどこの広いだけで寂れた町のどこに利権があるのか、俺にはさっぱりわからない。|I haven't the slightest clue what rights they'd even be fighting over in this big, desolate town, though.
+seen08000:6035||軍が駐留していても、安全な場所ではない。|Even with the military stationed here, it still isn't safe.
+seen08000:6036||通りでいきなり即席爆弾が爆発する、なんてことも茶飯事だ。|It's not uncommon for an improvised explosive device to suddenly go off in the streets.
+seen08000:6037||狙われるのは敵対部族や平和維持軍が主だが、どちらの場合でも市民に被害者が出る。|Generally, the targets are either members of an opposing side or the peacekeeping forces themselves, but civilians end up falling victim to them, as well.
+seen08000:6038||一日のうち何度かは、銃声や爆発音が散発的に響く。|Throughout the day, you'll hear the sporadic echoes of gunfire and explosions.
+seen08000:6039||そういう場所だ。|That's just the kind of place this is.
+seen08000:6040||だけど人々は生きている。逃げることなく。|Despite all that, the people here continue to live. They don't run away.
+seen08000:6041||町ではキャンプより多少、うまいものが食える。|The food in town is a bit better than the stuff in camp.

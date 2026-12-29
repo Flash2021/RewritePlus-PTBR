@@ -1,0 +1,300 @@
+seen03000:7900||俺じゃ倒せない。|There's no way I can beat this thing.
+seen03000:7902|Tenma|「フハハハ、いい表情だ。人は皆、絶対的な死を前にした瞬間、その表情をする」|"Mwahaha. That's a good look on your face. Everyone who's ever come face to face with death has had that look."
+seen03000:7904|Tenma|「私はその瞬間、なんとも恍惚とした気分になる…私は見下す側になったのだ、とな」|"I always feel elated when it happens... because I usually see it on someone else's face."
+seen03000:7906|Tenma|「だが、その屈辱と恐怖を私は知っている。苦しまぬよう、一瞬で叩き潰してくれよう」|"But I know that horror and humiliation personally. I'll crush you in an instant and put you out of your misery."
+seen03000:7908|Kotarou|「………」|"......"
+seen03000:7910|Kotarou|「…てめえ」|"...Dude."
+seen03000:7912|Kotarou|「マンガかラノベの読み過ぎじゃねえか」|"You really need to cut back on the manga and light novels."
+seen03000:7914|Tenma|「何？」|"What?"
+seen03000:7915||剣…。|I still...
+seen03000:7916||まだ、出る…。|Have my sword...
+seen03000:7918|Tenma|「………」|"......"
+seen03000:7920|Tenma|「クリボイログ」|"Krivoy Rog."
+seen03000:7922|Kotarou|「！！」|"...!"
+seen03000:7924|Kotarou|「ぐああぁっ」|"Guaaah!"
+seen03000:7925||弾き飛ばされる。|I'm blown away.
+seen03000:7927|Tenma|「救い難い」|"You're hopeless."
+seen03000:7929|Tenma|「貴様、死や恐怖が物語の中だけのものだとでも？」|"Did you think fear and death only exist in stories?"
+seen03000:7931|Tenma|「私はそういう国で過ごしてきた。目の前で殺され、殺す国だ」|"I lived in a country where death and murder were the norm."
+seen03000:7933|Tenma|「死は日常だった」|"Death was a routine."
+seen03000:7935|Tenma|「そして、今も死が日常として目の前にある」|"Even now, it's the same."
+seen03000:7937|Tenma|「貴様のように、のうのうと平和ボケして生きてきた人間とは違うのだ」|"I am not like you, who grew up in a dull and peaceful country."
+seen03000:7939|Tenma|「機関銃を突きつけられたことがあるか？　同じほどの子供が血まみれで殺されている隣で、だ」|"Have you ever been shot by a machine gun? Ever see a child riddled with bullets right next to you?"
+seen03000:7941|Tenma|「あの世で英霊様方に聞くがいい。修羅場というのがどういう意味かをな」|"When you die and pass into the next world, go ask the spirits there what real carnage means."
+seen03000:7942||魔物の触手の先が俺を掴む。|The tip of the familiar's tentacle grabs me.
+seen03000:7944|Kotarou|「うあぁっ」|"Aaargh!"
+seen03000:7945||カギ爪のようなものが腕に食い込んだ。|I feel something like claws digging into my arms.
+seen03000:7947|Tenma|「叩きつけろ」|"Crush."
+seen03000:7948||体ごと振り上げられ…。|It's squeezing me to death...
+seen03000:7950|Kotarou|「………！！！」|"...!"
+seen03000:7951||体がバラバラになりそうな衝撃だった。|It feels like every vein in my body is about to pop.
+seen03000:7953|Kotarou|「う…ぐ…」|"Urgh..."
+seen03000:7954||全身が痛みで痺れて動けない。|Pain courses through me, but I can't move.
+seen03000:7956|Tenma|「…さすがにそろそろ抵抗も出来んか」|"...It's about time you gave up."
+seen03000:7958|Kotarou|「………」|"......"
+seen03000:7959||それでも身体に鞭打って、這いずるように魔物に向き直る。|The familiar whips my body to the ground, but I crawl back towards it.
+seen03000:7960||…背中向けてちゃ、反撃も出来ない。|...I can't attack that thing if I crawl away.
+seen03000:7961||何か、閃け…。|I need something...
+seen03000:7962||閃け、閃け…！！|Something. Anything...!
+seen03000:7964|Tenma|「…貴様、自分が死なないとでも思っているのか？」|"...Did you think you were immune to death?"
+seen03000:7966|Tenma|「何故向き直る？　何故クリボイログを睨む？　何故諦めん」|"Why are you still fighting back? Why do you still glare at Krivoy Rog? Why won't you give up?"
+seen03000:7968|Kotarou|「…さあね」|"...Beats me."
+seen03000:7970|Tenma|「まあいい…どの道、これで最後だ」|"Hmph... It matters not. This is the end for you."
+seen03000:7972|Tenma|「その程度で我々の世界に踏み込んだことを、あの世で後悔するがいい…！」|"You'll have an eternity to regret your decision of interfering in our world...!"
+seen03000:7974|Tenma|「やれ、クリボイログ！！」|"Kill him, Krivoy Rog!"
+seen03000:7975||持ち上げられた触手の先端が、俺を捉えた。|The tip of the tentacle bears down on me.
+seen03000:7976||…あれが突っ込んできたら、俺は死ぬだろう。|...I'm dead. That thing's going to shoot right through me.
+seen03000:7977||ちはや、ごめん。|Sorry, Chihaya.
+seen03000:7978||俺、お前が折角手に入れた日常、取り戻してやれなかった。|I couldn't give you back the ordinary life you finally had.
+seen03000:7979||覚悟を決めた…。|This is the end...
+seen03000:7981|Kotarou|「………」|"......"
+seen03000:7982||瞬間。|But then.
+seen03000:7983||閃いた。|I see it.
+seen03000:7984||触手の先端だ。|The tip of the tentacle.
+seen03000:7985||他の場所の関節が、堅い甲殻で覆われているということは、やはりそれが弱点だということ。|Everything else is armor-plated, but this one spot is supple.
+seen03000:7986||ここは、むき出しだ。|A weak spot.
+seen03000:7987||ついでに、これからその弱点が、自分目掛けて高速で突っ込んでくる。|I lock on and charge into it at great speed.
+seen03000:7989|Kotarou|「！！」|"...!"
+seen03000:7990||頭脳回路にそう走った瞬間、体が反射的に動いた。|My body reflexively moves once my brain circuits set the target.
+seen03000:7991||その弱点に向かい、渾身の力を込めて…。|I use all my strength to rush at the weak point...
+seen03000:7992||右の剣を、|I take out the sword in my right hand
+seen03000:7993||突き刺す！！| and stab!
+seen03000:7995|Kotarou|「へ、へへ…」|"Heh. Heheh..."
+seen03000:7996||右腕から包帯の残骸がこぼれる。|Whatever's left of the bandage on my right arm falls away.
+seen03000:7997||衝撃を肩代わりしてくれたのかもしれない。|It probably absorbed most of the shock.
+seen03000:7998||剣は触手に深く突き刺さっていた。|But my sword has pierced deep into the tentacle.
+seen03000:8000|Tenma|「な…」|"What...?!"
+seen03000:8001||あとは、やることは一つ。|Only one thing left to do.
+seen03000:8002||暴発させる…！！|Blow it up...!
+seen03000:8004|Kotarou|「ひらめけぇぇええぇぇぇぇえぇぇーーーーーッ！！！」|"Awaken!"
+seen03000:8006||視界が真っ白になる。|A flood of white washes over my eyes.
+seen03000:8007||俺の残りの力、全てを込めた最後の攻撃だった。|That was my last attack. I put everything into it.
+seen03000:8008||けど…。|But...
+seen03000:8010|Tenma|「やってくれたな…」|"That was quite something..."
+seen03000:8011||片腕を失った魔物がそこにはいた。|The familiar remains, despite having lost a limb.
+seen03000:8013|Kotarou|（倒しきれなかった…！）|(I couldn't beat it...!)
+seen03000:8014||魔物は一切動じた様子も無く、俺に無言で近寄ってくる。|It doesn't seem affected, and it's still approaching me silently.
+seen03000:8015||不気味だった。|Very unsettling.
+seen03000:8017|Tenma|「今のが貴様の最後の手か？」|"Was that your final attack?"
+seen03000:8019|Kotarou|「………」|"......"
+seen03000:8020||そうだ。|It was.
+seen03000:8021||もう、オーロラも出せない。|I can't use the Aurora anymore.
+seen03000:8022||何も残っちゃいない。|I don't have anything left.
+seen03000:8023||立っているだけで精一杯だった。|I can barely stand on my own two feet.
+seen03000:8024||終わった。|It's over.
+seen03000:8025||何もかも終わった。|It's all over.
+seen03000:8026||ＨＰが１だけ残ったボス戦だ。|It's like starting a boss fight with 1 HP.
+seen03000:8027||次のターン、確実にゲームオーバー。|One more turn, and it's game over.
+seen03000:8029|Kotarou|「………」|"......"
+seen03000:8031|Kotarou|「いいのか、不用意に近づいて…」|"Are you sure you have nothing left to worry about...?"
+seen03000:8033|Kotarou|「おれ、まだなんかやるかもしんねえぞ…」|"I might have another trick up my sleeve..."
+seen03000:8035|Tenma|「フン、まだ手を残しているとすればそれは驚きだが…」|"I'd be surprised if you did..."
+seen03000:8037|Tenma|「貴様は今の一手が万に一つ手に入れた、最大の勝機だったはず。その一撃で勝負を決することが出来なかった。わかるか？」|"But that last move of yours was the biggest chance you had of defeating me. It failed. Do I need to spell it out for you?"
+seen03000:8039|Tenma|「何千、何万分に一つの勝機を逃したのだ。それがもう一度やってくることはない」|"You've wasted your one-in-a-million chance. You'll never get it again."
+seen03000:8041|Tenma|「つまり、チェックメイトだということだ」|"Which means one thing. Checkmate."
+seen03000:8043|Kotarou|「………」|"......"
+seen03000:8044||その通りだった。|He's right.
+seen03000:8045||俺が生きてきて死を感じたこと、三回目。|I've cheated death three times so far.
+seen03000:8046||全てを出し尽くした。|But I'm spent.
+seen03000:8047||もう何も手はない。|I'm out of tricks.
+seen03000:8048||何も思いつかない。|I can't think of anything.
+seen03000:8049||考える気力さえもが、ない。|I don't have the energy to think.
+seen03000:8050||空っぽだった。|I'm drawing a blank.
+seen03000:8051||思考さえも空虚だった。|My mind is empty.
+seen03000:8053|Kotarou|（月…）|(The moon...)
+seen03000:8055|Kotarou|（月とか、出てないかな…）|(I wonder if I can still see it tonight...)
+seen03000:8056||何故そんなことを想うのかは解らない。|I don't know why I'm thinking about the moon.
+seen03000:8057||…最後に、美しいものを眼に焼き付けておこう。そんな思考だったのかもしれない。|...Maybe I just want to look at something beautiful before I kick the bucket.
+seen03000:8058||ただ俺は、月へと眼を向けた。|In any case, I turn to the moon.
+seen03000:8059||…不意に。|Suddenly...
+seen03000:8060||朧な月光に、影が躍った。|A shadow leaps from the hazy moonlight.
+seen03000:8061||一人の男。|A man.
+seen03000:8062||黒から紫にうつろう装束。|Wearing a black suit with shades of purple.
+seen03000:8063||風に靡く一端の白布。|Strands of white bandages blowing about in the wind.
+seen03000:8064||青い月光の元、男はこちらを見下ろしていた。|The man looks down at us from the blue moonlight.
+seen03000:8065||…咲夜…！？|Sakuya...?!
+seen03000:8067|Tenma|「あれは…！！」|"That's...!"
+seen03000:8069|Tenma|「クリボイログ！　避けろ！！」|"Avoid it, Krivoy Rog!"
+seen03000:8070||そして…。|And then...
+seen03000:8071||影が、舞う。|The shadow dances.
+seen03000:8073|Tenma|「間に合わん、防げッ！！」|"Argh, never mind! Just block it!"
+seen03000:8074||…鋭い音だった。|...A sharp ringing.
+seen03000:8075||よく時代劇であるだろう。抜刀をした際の、高くシャープな効果音。|The sound of clashing blades. You hear it a lot in period dramas.
+seen03000:8076||そんな音が俺の耳に届く。|I can hear it clear as day.
+seen03000:8078|Tenma|「…バカな」|"...Impossible."
+seen03000:8080|Man|「………」|"......"
+seen03000:8081||男は影に溶けるように消えていく。|The man melts into the shadows and disappears.
+seen03000:8082||…なんだ？|...What?
+seen03000:8083||なんだったんだ？|What was that?
+seen03000:8084||…幻だろうか。|A hallucination?
+seen03000:8085||だが、目の前で、対峙していた魔物は崩れ去っていく。|But the familiar I was confronting has collapsed.
+seen03000:8087|Tenma|「おのれ…最強の魔物…これほどとは…」|"I didn't think... the most powerful familiar... would be so strong..."
+seen03000:8089|Tenma|「………！！」|"...!"
+seen03000:8090||テンマの足元の魔法陣が、急速に縮んでいく。|The magic circle at Tenma's feet is shrinking rapidly.
+seen03000:8091||それは、光の煙がその魔法陣に吸い込まれていくようだった。|It's like a glowing haze is being sucked into the circle.
+seen03000:8093|Tenma|「ぐああぁっ！！」|"Guaaah!"
+seen03000:8094||苦しむテンマ。|Tenma is in pain.
+seen03000:8095||なんだ…？　何が起こってるんだ？|But why...? What is going on?
+seen03000:8097|Voice|「…テンマ！！」|"...Tenma!"
+seen03000:8098||再び声。|Another scream.
+seen03000:8099||…あの赤いフードの男、ミドウだった。|...Another man in a red hood. Midow.
+seen03000:8101|Tenma|「ミドウ…」|"Midow..."
+seen03000:8103|Midow|「…やられたか」|"...They got you."
+seen03000:8105|Tenma|「………」|"......"
+seen03000:8106||魔法陣が消え去る。|The magic circle disappears.
+seen03000:8108|Tenma|「何故だ…」|"Why...?"
+seen03000:8110|Midow|「クリボイログはまだ生きている。傷を癒すために、お前の命を吸い尽くしたんだろうよ」|"Krivoy Rog is still alive. It's probably sucking your life force to heal itself."
+seen03000:8112|Tenma|「………」|"......"
+seen03000:8114|Tenma|「フフフ、そういうことか…」|"Heheh. So that's what it is..."
+seen03000:8115||テンマのフードから、ばさりと白い糸の束が落ちる。|White threads fall from underneath Tenma's hood.
+seen03000:8116||髪だ。|Hair.
+seen03000:8117||真っ白になって、それはばさばさと抜け落ちていく。|His hair is turning white and falling like snow.
+seen03000:8119|Midow|「馬鹿が…常日頃無茶ばかりしていたせいだ…」|"You idiot... This is what you get for being so reckless..."
+seen03000:8120||ちはやの話を思い出す。|I remember what Chihaya told me.
+seen03000:8121||魔物は、使い手の命を使って使役されるもの。|About how familiars use their summoner's life force to survive.
+seen03000:8122||テンマは、それを使い果たしたのだろう。|Tenma is all used up.
+seen03000:8124|Tenma|「ミドウ…」|"Midow..."
+seen03000:8126|Midow|「………」|"......"
+seen03000:8128|Tenma|「受け取れ…」|"Take it..."
+seen03000:8129||テンマの足元が僅かに発光し、手のひらほどの鳥のようなものが姿を現す。|Tenma's feet glow faintly, and a palm-sized bird appears.
+seen03000:8131|Midow|「てめえ…」|"You bastard..."
+seen03000:8132||そしてそれは、ミドウの手に。|He puts it in Midow's hand.
+seen03000:8134|Midow|「受け取った、お前の記憶」|"Fine. I'll take your memories."
+seen03000:8136|Tenma|「あぁ…」|"Thanks..."
+seen03000:8138|Tenma|「………」|"......"
+seen03000:8140|Tenma|「どうした、何故眼を伏せる」|"What's wrong? Why do you look away?"
+seen03000:8142|Midow|「見ちゃいらんねえからだよ…テメエのボロクズになった姿」|"Because I can't stand seeing you... You look like a wretched mess."
+seen03000:8144|Tenma|「ハハハ、そうか…貴様でも憐憫の情があったか」|"Hahaha, I see... I didn't expect you to have pity."
+seen03000:8146|Midow|「本能だ」|"It's instinct."
+seen03000:8148|Midow|「人が長年見てきたものを哀れむのは、本能だろうよ」|"People feel sorry for those close to them out of instinct."
+seen03000:8150|Tenma|「…長年か…」|"We've known each other for a long time..."
+seen03000:8152|Tenma|「お前がそんな情を持つようになったのはいつだ。市街戦の砲撃を受けたときか」|"But when did you develop this 'instinct'? Was it back when we were being bombarded in the city?"
+seen03000:8154|Midow|「有ったな…てめえは俺を身を挺して守ってくれた」|"Maybe... You risked your life to protect me back then."
+seen03000:8156|Midow|「…あのクリボイログのお陰だとは後で知ったがな」|"...I only found out later that you used Krivoy Rog."
+seen03000:8158|Midow|「だが、そうじゃねえ」|"But that's not it."
+seen03000:8160|Midow|「…初めてこの国に来たとき、お前が鼻炎薬を持ってきてくれたときさ」|"...It was back when you brought me medicine for my clogged nose when we first got to this country."
+seen03000:8162|Midow|「花粉症ってヤツか？　あの時、死ぬほど辛かった。それがあれで治ったんだ」|"Pollen allergies, was it? I felt like death at the time. But you made me feel better."
+seen03000:8164|Midow|「心底、ありがたいと思った」|"I've been grateful to you ever since."
+seen03000:8166|Tenma|「…フ…」|"Hmph..."
+seen03000:8168|Tenma|「フハハハハ、やはりお前はぶっ壊れてるよ」|"Hahaha! You really are crazy."
+seen03000:8170|Midow|「今更だ」|"Tell me something I don't know."
+seen03000:8172|Midow|「ハハハ…」|"Hahaha..."
+seen03000:8173||笑い合う。|They laugh together.
+seen03000:8174||長年の戦友同士の会話だったんだろう。|The two long-time war buddies share one last conversation.
+seen03000:8175||静かになった夜に、その声は澄んで響いて聞こえた。|And their laughter echoes in the quiet night.
+seen03000:8177|Tenma|「…さて」|"It's time..."
+seen03000:8179|Midow|「ああ」|"I know."
+seen03000:8181|Midow|「お別れだ」|"This is goodbye."
+seen03000:8183|Tenma|「うむ…」|"Indeed..."
+seen03000:8185|Midow|「あばよ」|"So long."
+seen03000:8187|Tenma|「ああ、さらばだ」|"Yes... So long."
+seen03000:8188||………！？|...?!
+seen03000:8189||なんだ？|What?
+seen03000:8190||何が起こったんだ？|What just happened?
+seen03000:8192|Midow|「フ…」|"Heh..."
+seen03000:8194|Midow|「ヒャハハハハハハッ！！」|"Hyahahaha!"
+seen03000:8195||ミドウの哄笑が響く。|Midow's cackle echoes through the night...
+seen03000:8196||テンマの身体を炎が包み込む。|...as Tenma's body is consumed by flames.
+seen03000:8197||その様を見てミドウが笑う。|He looks at the burning body and laughs...
+seen03000:8198||…笑う…。|And laughs...
+seen03000:8199||理解できない光景。|I don't understand.
+seen03000:8200||…仲間、だったはずだろう。|I thought they were friends...
+seen03000:8201||ミドウが燃やしているのか？|So why did he burn him?
+seen03000:8202||…その仲間を？|...His friend?
+seen03000:8203||炎は柱のように燃え上がり…。|The flames shoot up like a pillar...
+seen03000:8204||やがて、それは粘質の液体のように固まっていく。|Eventually, it hardens enough to turn into a viscous fluid.
+seen03000:8205||赤く、黄色に光る液体。|An orange, glowing fluid.
+seen03000:8206||見たことがある。溶岩だ。|A fluid known as lava.
+seen03000:8207||溶岩は自在に形を変え、うねる様に炎を収めていく。|The lava shifts and coils around the flames.
+seen03000:8208||そして、地面に溶けるように消えていく。|And then, it melts into the ground.
+seen03000:8209||跡には、黒ずんだ地面だけが残った。|Leaving only burnt rubble in its tracks.
+seen03000:8211|Midow|「…やってくれたな小僧…」|"You really did it this time, kid..."
+seen03000:8213|Midow|「いや、クリボイログをやったのは…最強の魔物様か」|"No... I guess the strongest familiar got Krivoy Rog tonight."
+seen03000:8215|Kotarou|「………」|"......"
+seen03000:8216||さっきの影。|That shadow earlier.
+seen03000:8217||あれは、咲夜だった。|That was Sakuya.
+seen03000:8219|Midow|「どうした？　何を呆けていやがる」|"What's the matter? You look shocked."
+seen03000:8221|Midow|「…テンマのことか？」|"...Is it about Tenma?"
+seen03000:8223|Kotarou|「なんで…」|"Why did you..."
+seen03000:8225|Midow|「………」|"......"
+seen03000:8227|Midow|「この国では火葬が一般的かと思ったが…テメエはそうじゃねえのか」|"I thought cremation was the custom in this country... but you act like you've never seen one before."
+seen03000:8229|Kotarou|「違う…仲間だろ…」|"That's not it... He was your friend..."
+seen03000:8231|Midow|「仲間？」|"My friend?"
+seen03000:8233|Midow|「フハハッッ、確かにこいつは仲間だった。幾度の死線を共に越えてきた仲だ」|"Hahaha. I guess you can say that. He's a friend who I've had the pleasure of dancing on the edge of death with multiple times."
+seen03000:8235|Midow|「だからなんだ？」|"But what of it?"
+seen03000:8237|Kotarou|「………」|"......"
+seen03000:8238||理解できない。|I don't understand.
+seen03000:8240|Midow|「平和な世界から一転…修羅場に踏み込んだってところか」|"You've lived in a world of peace all your life... and tonight, you had a close encounter with real carnage."
+seen03000:8242|Midow|「覚悟しておきな。テメエはこれからこんな光景を見る」|"I hope you're ready, because you'll be seeing more of it in the near future."
+seen03000:8244|Midow|「幾度もだ」|"I can promise you that much."
+seen03000:8246|Midow|「…俺とテメエが敵同士になったってことは、そういうことさ」|"...That's what happens to everyone who crosses me."
+seen03000:8248|Kotarou|「………」|"......"
+seen03000:8249||一つ理解したことがある。|I only know one thing.
+seen03000:8250||こいつ、何の躊躇いもなく人を殺す。|This man can kill without hesitation.
+seen03000:8251||尊厳や情の念といったものの欠落、倫理が圧倒的に俺と異なっている。|His sense of ethics is nothing like mine, and he lacks even basic empathy. Nothing is sacred for him.
+seen03000:8253|Midow|「フン…いいだろう。今は引こうじゃねえか」|"Hmph... All right. I'll retreat for now."
+seen03000:8255|Midow|「…野良猫。テメエは俺が個人的にも…」|"As for you, stray cat..."
+seen03000:8257|Midow|「殺す」|"I'll personally kill you."
+seen03000:8259|Midow|「街中でも気をつけな…俺は単細胞で気が短いからな」|"Look over your shoulder when you're walking around town... I've got a one-track mind, you see."
+seen03000:8261|Midow|「せいぜい、そのボロクズみたいな身体を治しておくこった…」|"For now, go home and lick your wounds. Heal yourself, you know?"
+seen03000:8263|Midow|「フ…フフフ」|"Heh... Heheh."
+seen03000:8265|Midow|「…ヒャハハハハハッ！！」|"...Hyahahaha!"
+seen03000:8267||………。|Is he gone...?
+seen03000:8268||行った…？|Crap...
+seen03000:8269||やばい…。 / 足が崩れた。|My legs fold underneath me.
+seen03000:8271|Voice|「………！！」|"...!"
+seen03000:8273|Voice|「………！！」|"...!"
+seen03000:8274||遠く彼方に声が響いた。|I hear voices ringing in the distance.
+seen03000:8275||そして、そのまま俺の意識は、さらに遠くへ飛んでいった…。|And my consciousness fades away...
+seen03000:8280||………。|A sound...
+seen03000:8281||…………。 / 音…。|I can hear something...
+seen03000:8282||聞こえる…。 / 焼ける音…。|A burning sound...
+seen03000:8283||あれは…。|It's...
+seen03000:8284||テンマのときの…。|Tenma...
+seen03000:8286|Midow|『フ…』|"Heh..."
+seen03000:8288|Midow|『ヒャハハハハハハッ！！』|"Hyahahahaha!"
+seen03000:8289||ミドウの声が聞こえた。|I hear Midow's voice.
+seen03000:8290||…止めろ…。|Stop it...
+seen03000:8291||お前、仲間なんだろ…。|He's your friend...
+seen03000:8292||……！！|...!
+seen03000:8293||俺の足元にも、火が…。|There's fire beneath my feet...
+seen03000:8294||熱い…！！|It burns...!
+seen03000:8295||足が、腰が、手が…髪の毛が…。|It's burning my legs, hips, arms... Even hair...
+seen03000:8296||全身が炎に包まれていく…。|My whole body is covered in flames...
+seen03000:8297||いたい…！！|It hurts...!
+seen03000:8298||針を刺す様に、痛い…！！ / 『ヒャハハハハハハッ！！』|Like a million needles stabbing me...!
+seen03000:8300|Midow|こ / 　ろ / 　さ / 　れ|"Hyahahaha!"
+seen03000:8301||　る / 　・ / 　・ / 　・。|He's... killing... me...
+seen03000:8303|Kotarou|「……！！」|"...!"
+seen03000:8304||目が開く。|I open my eyes.
+seen03000:8306|Kotarou|「………」|"......"
+seen03000:8307||寝ていた。|I was asleep.
+seen03000:8308||ベッドで。|I'm in bed.
+seen03000:8310|Chihaya|「あ！！」|"Ah!"
+seen03000:8312|Chihaya|「咲夜ー！　瑚太朗が起きましたー！！」|"Sakuya, Kotarou's up!"
+seen03000:8314|Kotarou|「………？」|"...?"
+seen03000:8315||頭が働かない。|I can't move my head.
+seen03000:8317|Pani|「瑚太朗さん！　目が覚めましたの！？」|"Kotarou, can you hear me?!"
+seen03000:8319|Kotarou|「あ、あぁ…」|"Y-Yeah..."
+seen03000:8320||思い出す。|I try and remember.
+seen03000:8321||クリボイログとの対峙。ミドウの行動。|I was fighting Krivoy Rog. And then Midow...
+seen03000:8322||…その後、俺は…。|And then... I...
+seen03000:8324|Kotarou|「倒れてたんか…」|"I must have fainted..."
+seen03000:8326|Pani|「ええ、まる一日ですわ」|"You did. For a whole day, too."
+seen03000:8328|Kotarou|「………」|"......"
+seen03000:8329||窓の外を見る。今は夜だ。|I glance out the window. It's night outside.
+seen03000:8330||…あれから、ほとんど時間が経っていないように思えた。|...It doesn't feel like any time has passed since then.
+seen03000:8332|Kotarou|「………」|"......"
+seen03000:8333||腹がちくちくした。|My stomach is tingly.
+seen03000:8335|Gil|「んごー」|"Zzz..."
+seen03000:8336||こいつの羽根の棘が当たっていたようだ。|Because this guy's wings are sticking into me.
+seen03000:8338|Gil|「んぐぅ…」|"Urgh..."
+seen03000:8339||ごろごろ転がる。|He's just rolling around.
+seen03000:8340||全身がちくちくした。|Pricking me with his entire body.
+seen03000:8342|Kotarou|「こいつも起きないの？」|"He hasn't woken up, either?"
+seen03000:8344|Pani|「ぎるちゃんは瑚太朗さんの近くでのびてましたけど、すぐにおきましたわー」|"We found him lying next to you, but he's already woken up once."
+seen03000:8346|Kotarou|「あ、そ」|"Oh."
+seen03000:8347||むんず、とぎるを掴む。|I grab Gil.
+seen03000:8349|Kotarou|「てめえのせいで悪夢見ただろうがぁーーッ！！！」|"I got nightmares because of you!"
+seen03000:8351|Gil|「ぎゃあぁあぁーーっ！？」|"Gyaaaa!"
+seen03000:8352||二回ほど振り回した後、ぽーいとブン投げる。|I spin him twice and fling him away.

@@ -1,0 +1,300 @@
+seen01302:989||そうだ、世代的にドンピシャな知り合いが一人いた。|Oh, right. I actually know someone perfect for the job.
+seen01302:990||早速連絡をとってみることにする。|I contact them immediately.
+seen01302:992|Phone Call|『もしもし』|"Hello."
+seen01302:994|Kotarou|「こんばんは、ソロール・ソーラン。今宵はエーテルに満ちた瞬く星が魔学的に美しい夜ですね」|"Good evening, Soroll Soran. The ether-filled stars blinking in the night sky are positively bewitching tonight, wouldn't you agree?"
+seen01302:996|Former President|『…お前か…』|"...It's you."
+seen01302:997||呪詛に満ちた黒い声を向けられる。|The strained reply feels like it's cursing my very existence.
+seen01302:999|Former President|『…本気で止めて。今なんか胃のあたりがきゅってなった』|"...Seriously, quit it. Hearing that made my stomach churn."
+seen01302:1001|Kotarou|「あ、これは失敬」|"Ah, pardon my lack of tact."
+seen01302:1003|Former President|『あれからちょっと食欲が失せてね…少々体重が落ちたの』|"My appetite has been ruined ever since you called, so I actually lost a bit of weight."
+seen01302:1005|Former President|『あんたのおかげよ愛してる』|"It's all thanks to you, my love."
+seen01302:1007|Kotarou|「は…怨嗟に満ちた愛の言葉をありがとうございます」|"Uh... I appreciate your resentment-filled words of love."
+seen01302:1009|Former President|『まあ、それはいい…魔女って見つかった？』|"Well, that doesn't matter. Did you find your witch?"
+seen01302:1011|Kotarou|「ええ、無事に」|"Yes, very successfully."
+seen01302:1013|Former President|『そ、よかったね。それと、例のものは焼き払ってくれた？』|"I see. Good for you. And... did you burn the thing as I asked?"
+seen01302:1015|Kotarou|「最近の学校は焼却炉も使われてなくて、なかなかそういう機会が」|"The incinerator in the school has been out of order for a while, so I haven't had the opportunity yet."
+seen01302:1017|Former President|『…処分してくれればどっちだっていいんだけど』|"...I don't mind how, as long as you dispose of it."
+seen01302:1019|Kotarou|「はい、そう思って地中深く埋める事に」|"That's what I thought, so I buried it underground."
+seen01302:1021|Former President|『ふうん？』|"Hmm?"
+seen01302:1023|Kotarou|「ペットボトルに詰めて、桜の木の下へ…」|"I stuck it in a plastic bottle and buried it under the cherry blosso―"
+seen01302:1025|Former President|『掘り返して、今すぐ焼けぇええぇぇーーっ！！』|"Dig it up and burn it right away!!"
+seen01302:1027|Kotarou|「え、なぜ？　絶対人目につかないですよ」|"Huh? Why? No one will find it there."
+seen01302:1029|Former President|『ペットボトルは分解されない！　タイムカプセルにするなぁーっ！』|"Plastic bottles don't decompose! You turned it into a time capsule!"
+seen01302:1031|Former President|『数千年後に発掘されて読まれたら、あたしの恥さらしが未来の歴史に刻まれるでしょうがっ！』|"My shame will be embedded into history forever if they dig it up in a few thousand years!"
+seen01302:1033|Kotarou|「いいじゃないですか。当時の女子高生はみなこうやって成人への通過儀礼を…」|"Oh, what's so bad about that? Let the people of the future know how our period's schoolgirls traversed the path to adulthood."
+seen01302:1035|Former President|『天王寺君』|"Tennouji."
+seen01302:1037|Kotarou|「は、はい」|"Y-Yes?"
+seen01302:1039|Former President|『あんまり調子ぶっこいてるとＫＯ・ＲＯ・ＳＵ☆』|"Don't go there. I'll murder your ass if you keep this up for any longer."
+seen01302:1040||まだ見ぬ元会長の笑顔と底知れぬ殺意と９０年代初頭のセンスを感じた。|I feel limitless killing intent alongside an undeniable flash of the nineties within those words.
+seen01302:1042|Kotarou|「…冗談です。普通にゴミ捨て場にポイしてきました」|"...I'm just kidding. I threw it in the garbage a while ago."
+seen01302:1044|Former President|『よかろう』|"Good."
+seen01302:1046|Kotarou|「まあ、それは置いておきまして」|"Anyway, that aside..."
+seen01302:1048|Former President|『なに？　また昔の事？』|"What? Do you want to know something else about the past again?"
+seen01302:1050|Kotarou|「実は…」|"To tell you the truth..."
+seen01302:1051||事情を話した。|I tell her about my situation.
+seen01302:1053|Former President|『昔の男子の連絡先ね…』|"You want to contact other male graduates from your school...?"
+seen01302:1055|Kotarou|「はい、世代的にちょうどいいと思うんです」|"Yeah. I thought your acquaintances would be just right, generation-wise."
+seen01302:1057|Former President|『またハードル高い依頼だね。今更小学校の頃の、特に親しくもない男に突然連絡なんてしてもね…』|"Well, that's not exactly an easy request. I don't even know how I'd start reaching out to people I only barely knew in elementary school."
+seen01302:1059|Kotarou|「そこはほら、同窓会と思って」|"Just think of like a class reunion!"
+seen01302:1061|Former President|『…先日そういった会が開かれたの』|"...I actually participated in one of those just the other day."
+seen01302:1063|Kotarou|「ありゃ、じゃあちょうどいいじゃないですか」|"Oh? That's perfect, then!"
+seen01302:1065|Former President|『当時のあたしを殺してやりたくなったわ、色々とね。ふふ…』|"I wanted to kill my old self so much. Heh..."
+seen01302:1067|Kotarou|「………」|"......"
+seen01302:1069|Former President|『というわけで、ちょっとその辺はパスかな…』|"As such, I don't think I'll be able to help you."
+seen01302:1071|Kotarou|「えー、たのんますよ」|"Ehh? Seriously? I'm really counting on you here!"
+seen01302:1073|Former President|『うーん…』|"Hmm..."
+seen01302:1075|Former President|『あ、そうだ。会社の後輩に風祭出身の男子がいたかな』|"Ah, right. One of my juniors in the company actually comes from Kazamatsuri."
+seen01302:1077|Former President|『その子にちょっと話してみるくらいならできるかも』|"I can try talking to him, I suppose."
+seen01302:1079|Kotarou|「お、ぜひお願いします」|"Thank you very much!"
+seen01302:1081|Former President|『それっぽい子に連絡回してってもらえばいいんだよね？　それくらいだったら、まあ』|"Those are the kinds of guys you want to get into contact with, right? I'll... see if I can find any others, at least."
+seen01302:1083|Kotarou|「そりゃ助かります」|"That'd be a great help."
+seen01302:1085|Former President|『じゃ、それはやっとくわ』|"Okay, I'll try then."
+seen01302:1087|Kotarou|「よろしくお願いします」|"Thank you very much."
+seen01302:1089|Former President|『代わりに、当時の会報は全部確実に処分しておくように』|"In exchange, make sure that all of my journals are properly disposed of."
+seen01302:1091|Kotarou|「は…仰せつかりました」|"Your word is my command!"
+seen01302:1093|Former President|『しかし君、いろいろよくわからないことやってるねえ』|"That said, you sure are into all sorts of weird things."
+seen01302:1095|Former President|『魔女探しだの、人集めだの』|"Looking for witches, trying to gather people from other generations..."
+seen01302:1097|Kotarou|「自分でも最近かなりアクティブかなーと」|"I was thinking that I've been living pretty actively lately, too."
+seen01302:1099|Kotarou|「人生にはそういう時期も必要なんじゃないでしょうかね」|"Everyone should probably go through a period like that, though."
+seen01302:1101|Former President|『そ、ちょっと君に会ってみたいな。どーいう人間なのかさ』|"Hm. I'm kind of curious just what kind of person you really are, honestly. I almost want to meet you."
+seen01302:1103|Kotarou|「いやいや…ネット越しの出会いは絶対リアルにあったらがっかりしますってば」|"Haha, naw. All Internet meetups just end up in disappointment."
+seen01302:1105|Former President|『そういうもんかね…うん、でも君、面白いよ』|"You think so? You sound pretty interesting, though."
+seen01302:1107|Kotarou|「そりゃどうも」|"Thanks."
+seen01302:1109|Former President|『１０年早く出会ってればなあ…大体ね、こっち方面に冗談でも理解のある人間ってさ、当時にも…』|"If only I had met you ten years ago... To be honest, there weren't many people who could relate to what I was doing back then, even as a joke."
+seen01302:1111|Kotarou|「いやいや…」|"You flatter me."
+seen01302:1112||…その後、ちょっとの間元会長の愚痴に付き合うことになった。|...I end up listening to her complaints about life for a while.
+seen01302:1113||社会人ってのも大変だ。|It's not easy being a member of modern society.
+seen01302:1114||つっても知り合いなんかいねえや…。|That said, I don't really know anyone else who can help me with this.
+seen01302:1116|Kotarou|（現在の先輩からあたってみるか…）|(Maybe I should start by approaching my seniors at school?)
+seen01302:1117||とはいえ、上級生の連絡先なんてのもない。|Though... I don't have contact information for any of them, either.
+seen01302:1118||クラスメイトから当たってみることにした。|In the end, I decide to start with my classmates.
+seen01302:1119||地道な作業だった。|It's turned into a pretty tedious operation.
+seen01302:1120||何軒かは無下に断られた。|Most of the houses are turning me down without hearing me out.
+seen01302:1121||話は聞いてくれても、連絡先を教えてくれない、なんてことも間々あった。|Others listen, but still refuse to share their contact information.
+seen01302:1123|Kotarou|「ふう…」|"Phew..."
+seen01302:1124||すっかり熱くなった携帯を充電器に掛ける。|I stick the charging cord into my overheating phone.
+seen01302:1125||…人事は尽くした。後は天命を待つだけだ。|...I did all I could. The rest depends on fate.
+seen01302:1127|Kotarou|「よっし、寝るかあ」|"All right. Time to sleep."
+seen01302:1128||明日も頑張ろう。|I'll do my best tomorrow.
+seen01303:1|Kotarou|「木人伝説か…」|"The legend of a wooden man..."
+seen01303:2||風祭にはＵＭＡ目撃情報が非常に多い。|Kazamatsuri has many more cryptid sightings than your average town.
+seen01303:3||これもその一つではあるが、怪物的なものや古代生物なんかとは違う雰囲気が気に入った。|You could say this is one of them, but it's neither a monster nor an ancient creature, which in turn makes it interesting.
+seen01303:5|Kotarou|「よし、決まりだ！」|"I made my decision!"
+seen01303:7|Kotarou|「全員揃ったな」|"I see everyone's here."
+seen01303:9|Kotori|「今日は大きい調査なんだよね」|"We're investigating something big today, right?"
+seen01303:11|Kotarou|「ああ、今日のお題はこれだ！」|"Yeah, and it's this!"
+seen01303:12||ホワイトボードに『木人伝説を追う！』と書き殴る。|I write "Wooden Man Legend!" on the whiteboard.
+seen01303:14|Chihaya|「なんですこれ？」|"What's this?"
+seen01303:16|Kotarou|「実際のところ、俺にもよく分からないが…木が人の形をしている、もしくは木のようになった人が森で目撃されたようだ」|"I don't know myself, but it either sounds like a tree that looks like a person, or a person that looks like a tree has been spotted in the forest."
+seen01303:18|Kotori|「…うーん」|"...Hmm."
+seen01303:20|Akane|「………」|"......"
+seen01303:22|Kotarou|「なんだね、二人とも難しい顔して…」|"What's with those sour looks, you two?"
+seen01303:24|Akane|「………」|"......"
+seen01303:26|Kotarou|「…会長、ひょっとして森って所に引っかかってるんでしょうか」|"Is the word 'forest' bothering you, Prez?"
+seen01303:27||よく考えてみたら、ここで引きこもってる人が森なんかにハイキングに行くこともないだろう。|Now that I think about it, a person who spends all of her time cooped up in this room isn't exactly the type to go out hiking in the woods.
+seen01303:29|Kotarou|「やっぱ嫌ですか？」|"You're really not a fan?"
+seen01303:31|Akane|「………」|"......"
+seen01303:33|Kotarou|「いくら嫌でも自分の口で反応くらいしてください…」|"Hey, I get it, but you can at least talk to me."
+seen01303:34||会長のＰＣから声が響いていた。|A voice answers me from Akane's computer.
+seen01303:36|Lucia|「なるほど、しかし午後だけで森をくまなく調査するなんて不可能だぞ」|"I see. However, I don't think one afternoon is enough time to investigate the forest."
+seen01303:38|Kotarou|「そうだな…でも、出来る限りのことはしたいところだ」|"I agree... but we don't need to turn the whole thing upside down. Let's just check what we can."
+seen01303:40|Sizuru|「ハイキングか…」|"Hiking..."
+seen01303:42|Kotarou|「まあ、そういうレベルかも知れないが」|"Yeah, I suppose that's about right."
+seen01303:44|Kotarou|「というわけだ。早速森に向かおう！」|"As such, let's head to the forest right away!"
+seen01303:46|Akane|「………」|"......"
+seen01303:48|Kotarou|「嫌そうな声とか適当に探さんでください」|"Are you looking up sound effects for discontent over there?"
+seen01303:49||もうちょっといいのなかったんかい。|And is that the best she can find?
+seen01303:51|Chihaya|「準備とか要りそうですねえ」|"It sounds like we need to prepare for this, though."
+seen01303:53|Kotarou|「そうだな、最低限のものは持っていくべきだ」|"Yeah, we need to bring the necessities with us, at least."
+seen01303:55|Sizuru|「………」|"......"
+seen01303:56||静流はてきぱきとテントセットを準備し始めていた。|Sizuru promptly begins packing up a tent set.
+seen01303:58|Kotarou|「静流、準備がいいのは結構だが、基本日帰りだ…」|"Sizuru, I appreciate your dedication, but the plan is to get home before nightfall."
+seen01303:60|Sizuru|「むう」|"Mm..."
+seen01303:62|Kotori|「本当に森の浅いところだけ回るんだよね？」|"We're not going too deep, right?"
+seen01303:64|Lucia|「というか、それ以外はできそうにもないぞ」|"I don't think we have the option with our current level of preparation."
+seen01303:66|Lucia|「広い森をただうろうろするだけになりそうだしな」|"Otherwise, we'll just end up blindly wandering the woods."
+seen01303:68|Kotarou|「…そうだけどさあ」|"...Yeah."
+seen01303:69||確かに、風祭の周辺の森は広く、深い。|The woods surrounding Kazamatsuri are wide and deep.
+seen01303:70||本来なら丸一日かけて、さらに言えばそれこそテントでも持ち込んで探したいくらいだ。|Under other circumstances, I'd love to spend days looking for that tree man, tents and all, but...
+seen01303:71||でも、それはこの娘さんがたには少々辛いものになるのは、想像に難くない。|It's not hard to imagine that the girls wouldn't be too thrilled about the idea.
+seen01303:72||せめて前日から準備を伝えておくべきだったか…。|(I should've at least warned them a day before...)
+seen01303:74|Kotarou|「でも、やっぱできるだけ奥にいきたいよ。すぐ行けるとこなんかに謎の生物がいるわけもないし」|"Well, I'd like to go as far as possible. No way we'll find any mysterious animals on the outskirts where anyone can hang out."
+seen01303:75||いるならもっと早く見つかって大騒ぎだ。|Or it would have already been discovered ten times over.
+seen01303:77|Lucia|「迷ったりしたら大変だぞ」|"It won't be funny if we get lost."
+seen01303:79|Kotarou|「…まあ」|"...Yeah."
+seen01303:81|Akane|「………」|"......"
+seen01303:83|Kotarou|「………」|"......"
+seen01303:84||ＤＥＡＤ　ＥＮＤと言いたいのでしょうか。|I suppose she's trying to imply that we're heading for a DEAD END.
+seen01303:86|Sakuya|「ご心配には及びません」|"You need not worry."
+seen01303:88|Kotarou|「うおっ、またどっから出やがった！？」|"Whoa! Where'd you come from again?!"
+seen01303:89||部屋にはいなかったしドアが開いた気配もなかったぞ！？|He wasn't in the room earlier, and the doors didn't even creak!
+seen01303:91|Chihaya|「何か持ってきたんです？」|"You brought something?"
+seen01303:93|Sakuya|「今回に相応しいルートをあらかじめ調べておきました。無知なオタ朗君でも簡単にルートが解る様にしてありますよ」|"I took the liberty of investigating a route that would suit your adventure. It is so easy to follow that even the clueless Nerdrou shouldn't get lost."
+seen01303:95|Kotarou|「オタじゃねえし…」|"I'm not a nerd..."
+seen01303:96||相変わらず俺のことなどは微塵も気にせず、てきぱきと地図を広げる。|He spreads a map on the table, paying no attention to me as usual.
+seen01303:98|Kotarou|「…しかしまあ、確かに現実的なルートだな」|"...It does look like a very realistic route."
+seen01303:99||街中からバスで山道を進み、途中で降りてスタート。|We'll use a bus to get to the outskirts of the town and then continue on foot.
+seen01303:100||その後、森の中を街の逆側へ向けて進むルートだ。|The route starts from one edge of the town and emerges on the other.
+seen01303:101||浅い部分だけにはなってしまうが、範囲で言えば結構なものになる。|We won't venture too deep like this, but we'll cover quite a wide area instead.
+seen01303:103|Kotarou|「…じゃ、仕方ない…これで行ってみよう」|"...I guess we've got no choice. Let's use this."
+seen01303:105|Kotarou|「大きな調査にはならないだろうけど、各自必要と思うものを用意して、３０分後バス停前に集合だ」|"I don't think we can hope to find anything huge, but, uh... prepare whatever you need, and let's meet at the bus stop in thirty minutes."
+seen01303:107|Akane|「………」|"......"
+seen01303:109|Kotarou|「会長はなんかしゃべってくださいよ」|"Say something at least, Prez."
+seen01303:111|Akane|「………」|"......"
+seen01303:113|Kotarou|「感情がわからんです…」|"I can't tell how you feel from that."
+seen01303:114||…いや、来てくれるだけありがたいと思おう…。|...Well, I'm grateful that she's coming at all.
+seen01303:115||一度自宅へ戻り、両手が空くようにリュックを引っ張り出してきた。|I get back to my room and pull a backpack out of the closet.
+seen01303:117|Kotarou|「ライトとか、携帯食料は要りそうだな…」|"We'll need flashlights and some food, for sure..."
+seen01303:118||その他、多機能ナイフやコンパス、予備用電池なんかを詰め込んだ。|I also pack a multi-purpose knife, a compass, and some extra batteries.
+seen01303:119||日帰りの森ならこの程度で大丈夫だろう。|That should be enough if we're planning to be back before sunset.
+seen01303:121|Kotarou|「…で、まあ君ら…」|"You guys..."
+seen01303:123|Kotori|「飴ちゃんとぽてち持ってきた」|"I brought candy and potato chips."
+seen01303:125|Sizuru|「さんま缶は必須だ」|"You can't go far without a can of saury."
+seen01303:127|Chihaya|「咲夜が紅茶とスコーン用意してくれました。おやつに食べましょうー」|"Sakuya prepared some black tea and scones. Let's all have some later!"
+seen01303:129|Kotori|「わーい」|"Yay!"
+seen01303:131|Kotarou|「………」|"......"
+seen01303:132||ピクニック気分だ…。|We're not going on a picnic...
+seen01303:134|Kotarou|「会長にいたっては完全に手ぶらですしね…」|"And Prez didn't bring anything at all, I see."
+seen01303:136|Akane|「………」|"......"
+seen01303:137||会長はタブレットＰＣを構えていた。|If you don't count the tablet PC, anyway.
+seen01303:139|Kotarou|「いい加減にしゃべれや！」|"This is starting to get infuriating! Speak to us like a normal person already!"
+seen01303:141|Akane|「めんどくさいのよ」|"It's too much trouble."
+seen01303:143|Kotarou|「そのうちどっかの学者が予想した未来人みたいになりますよ…手と目しかないっていう」|"You'll turn into one of those future people from science fiction stories that only has functional hands and eyes one day."
+seen01303:145|Akane|「合理的で素晴らしいことじゃない。そうなるよう科学はより進歩して行くといいわね」|"The efficiency sounds wonderful. I'd love for science to advance to that point within my lifetime."
+seen01303:147|Kotarou|「漂流してる教室の未来の人類みたいになっちゃえ、あんた」|"Fine. Turn into one of those future people from The Drifting Classroom. See if I care."
+seen01303:149|Lucia|「急ごう。日が落ちたら森の中は闇も同然だぞ」|"Let's press on. It'll be bad if the sun sets while we're still in the forest."
+seen01303:151|Kotarou|「ああ、そうだな…委員長が一番頼りになるな」|"Yeah, that's right. You're the only one I can truly count on, Class Rep."
+seen01303:153|Lucia|「なっ…私はただ、みんなの安全が第一なだけだっ」|"Wh... I just hold everyone's safety as our number one priority!"
+seen01303:155|Kotarou|「つーわけで行くぞー」|"So without further ado, let's get a move on."
+seen01303:156||みんなでバスに乗り込んだ。|Everyone boards the bus.
+seen01303:157||バスを降り、森の中へ入る。|We exit the bus and enter the forest.
+seen01303:158||まだまだ森も浅く、木漏れ日がちょうど道を照らしていた。|It's still a shallow area, with sunlight filtering through the gaps of the foliage illuminating our path.
+seen01303:159||執事謹製の地図を広げ、歩き出す。|I open the butler-made map and continue onward.
+seen01303:161|Kotori|「この辺は意外とちゃんと道っぽくなってるんだね」|"I didn't expect it to feel like a proper road all the way out here."
+seen01303:162||このあたりは小鳥の行動範囲外のようだ。|It seems like this area is beyond her usual scope of outdoor activities.
+seen01303:164|Sizuru|「これなら歩きやすい」|"It's easy to walk on."
+seen01303:166|Kotarou|「そうだな…歩きやすくておかしなくらいだ」|"...Almost suspiciously so."
+seen01303:167||こんなところにそもそも道なんてなかったと思うんだが。|I'm quite sure there wasn't a road here before.
+seen01303:169|Kotarou|「………」|"......"
+seen01303:170||藪に新しい切り口を発見した。|I find a fresh-looking cut on one of the wooden posts.
+seen01303:171||まさか、咲夜が道作ってたってことはねえだろうな…。|I really don't want to imagine it, but... is it possible that Sakuya actually made this road just for us?
+seen01303:172||３０分ほど進む。|We walk for about thirty minutes.
+seen01303:173||後ろの娘っ子達は相変わらずかしましく会話を続けているが…。|The girls continue to chat about frivolous things behind me.
+seen01303:175|Kotarou|（緊張感がねえ…）|(There's no tension at all...)
+seen01303:176||確かに安全な道だが、こんなところでＵＭＡと出くわすなんてことがありうるだろうか。|Can we really expect to run into a cryptid on a safe road like this?
+seen01303:177||…この道が何よりも悪い気がする。|...I'd better try to shake things up a little.
+seen01303:178||少し奥まったほうへ向かって見るか…。|I try heading a bit deeper into the forest.
+seen01303:179||３分後。|Three minutes later.
+seen01303:181|Chihaya|「瑚太朗、道外れたらしいですよー」|"Kotarou, it seems we're off course."
+seen01303:183|Kotarou|「げっ、なんでわかるんだ」|"Grh. How did you know that?"
+seen01303:185|Chihaya|「咲夜からメールきました」|"I got an email from Sakuya."
+seen01303:187|Kotarou|「ＧＰＳか…」|"It must be the GPS..."
+seen01303:188||この調子だと、あいつ普通にどっかからか、すっ飛んできそうだ…。|The guy would probably appear out of nowhere and pull us back if I tried to stray from the path any further.
+seen01303:189||真面目にルートに沿って進むしかない。|It seems like I have no choice but to follow his route.
+seen01303:191|Kotarou|「あれ…」|"Huh?"
+seen01303:192||倒木だ。いくつか折り重なって、道を塞いでいる。|A bunch of fallen trees are lying across the road, blocking our path.
+seen01303:194|Kotarou|「仕方ない、回り道するか…藪を抜けていくしかないな」|"We've got no choice but to circle around this. Gonna go a bit off course."
+seen01303:196|Chihaya|「こっちです？」|"Over here, you mean?"
+seen01303:197||ちはやが藪の中へ向かうと。|Chihaya prances to the bushes at the side of the road.
+seen01303:199|Sizuru|「ちー、そっちは危ない！」|"Chii, don't go in there!"
+seen01303:201|Chihaya|「はい？」|"What?"
+seen01303:203|Chihaya|「あ」|"Ah."
+seen01303:204||ずる。|*slip*
+seen01303:206|Chihaya|「わぁーーっ！」|"Waaaaahh!"
+seen01303:207||落ちた！？|She fell?!
+seen01303:209|Kotarou|「おい、ちはや！？」|"Chihaya?!"
+seen01303:211|Sizuru|「そこは崖になっているんだ！」|"It's a cliff!"
+seen01303:212||急いで駆けつける。|I rush to the edge.
+seen01303:214|Chihaya|「あうぅ…何でこんなことに…」|"Agggh... How did this happen...?"
+seen01303:215||藪の根に捕まっていたらしい。|Chihaya is hanging from some roots emerging from the side of the cliff.
+seen01303:216||高さは２メートルほどの断崖だが、落ちたらこいつじゃ上がれそうにない。|The fall itself looks about two meters high, but with how steep it is, it's unlikely a person could climb back up by themselves.
+seen01303:218|Kotarou|「引っ張りあげてやる、掴まれっ」|"I'll pull you up. Hold my hand."
+seen01303:220|Chihaya|「はいぃ～」|"Okaaay..."
+seen01303:222|Kotarou|「よし、静流は俺を引っ張ってくれ」|"Good. Sizuru, pull me back."
+seen01303:224|Sizuru|「………」|"......"
+seen01303:225||黙ってうなずく。|Sizuru silently nods.
+seen01303:226||ルチアも黙って手を貸してくれた。|Lucia walks over to lend a quiet hand, as well.
+seen01303:228|Kotarou|「よし、せーのっ」|"One... Two..."
+seen01303:230|Akane|「………」|"......"
+seen01303:232|Kotarou|「力抜けるわ！」|"This is making me lose focus!"
+seen01303:234|Sizuru|「おーえす、おーえす」|"Oh, yes! Oh, yes!"
+seen01303:237|Chihaya|「助かりました～」|"Thaaanks..."
+seen01303:239|Lucia|「全く、足元くらい注意して歩かないと危ないぞ」|"Geez. Look where you walk."
+seen01303:241|Chihaya|「しょ、しょうがないじゃないですか！　葉っぱが邪魔で見えなかったんです！」|"I-I couldn't see it because of the leaves!"
+seen01303:243|Kotori|「まーまー無事だったんだから」|"Well, all's well that ends well, right?"
+seen01303:245|Chihaya|「大体、こんなのどかして進めばいいんですよ」|"We should've just moved these stupid trees out of the way."
+seen01303:246||言いながら、倒木に手を掛ける。|Chihaya presses her hand against the trunk of one of the fallen trees.
+seen01303:247||ず…。|*DRR*...
+seen01303:248||ずずずず…。|*DRRRRRRR*
+seen01303:250|Kotarou|「…すげ」|"...Wow."
+seen01303:252|Akane|「………」|"......"
+seen01303:254|Chihaya|「これで進めますね」|"Now we can just stick to the route."
+seen01303:256|Akane|「ご苦労様。進むわよ」|"Much appreciated. Let's keep moving."
+seen01303:258|Kotarou|「応援すら自分の口でしてない人がなぜ先導を…」|"I'm not sure how to feel about someone who doesn't even speak in her own words leading the way."
+seen01303:259||少し広い場所に出た。|We emerge into a clearing.
+seen01303:261|Kotarou|「ここで休憩らしいが…」|"This looks like our designated rest area."
+seen01303:263|Kotori|「わ、こっちリンドウがいっぱい咲いてる」|"Ah, look! Lots of gentians are blooming here!"
+seen01303:265|Chihaya|「綺麗ですねえ～」|"It's beautiful!"
+seen01303:267|Sizuru|「リンドウは根っこがお薬になる」|"You can use gentian roots as medicine."
+seen01303:269|Lucia|「こっちにシートを用意したぞ。みんなでおやつでも食べよう」|"I'll spread a sheet over here. Let's have some snacks together."
+seen01303:271|Kotori|「わーい」|"Yay!"
+seen01303:273|Chihaya|「なんかもうここでおやつ食べたら満足ですねえ」|"I feel like we can call it a day after we finish our snacks."
+seen01303:275|Sizuru|「うむ…今日の目標は達成した気分だ」|"Yes... We had a truly fulfilling excursion."
+seen01303:276||瞬時にいつものだらけムードｉｎ森状態になる。|All it takes is a second for everyone to return to their usual lazy shenanigans... just in a forest this time.
+seen01303:278|Kotarou|「まだなんも見つけちゃいないんすけどね…」|"Uh, guys... We haven't even found anything yet..."
+seen01303:279||今のところ、木人とやらの痕跡は何一つ見当たらない。|There hasn't even been a sign of the so-called wooden man so far.
+seen01303:281|Akane|「楽しいピクニック会ね」|"A cheerful picnic is all this is."
+seen01303:283|Kotarou|「くそう…こんなはずじゃ…」|"Damn... This isn't going like I planned..."
+seen01303:284||とはいえ、現実的に考えたら、現状のルートが準備無しで進むギリギリのラインに思える。|That said, realistically speaking, this is about as much as we can do with no preparation.
+seen01303:285||これ以上の深さになったら、それなりの装備と準備は必要だろう。|We'll need better equipment if we want to explore any deeper routes.
+seen01303:287|Kotarou|（だったら…）|(In that case...)
+seen01303:288||カバンから双眼鏡を取り出す。|I take a pair of binoculars from my bag.
+seen01303:289||それを首に下げ、手ごろな木に登り始めた。|Hanging them around my neck, I begin climbing a nearby tree.
+seen01303:291|Chihaya|「どうしたんです？」|"What are you doing?"
+seen01303:293|Kotarou|「ちょっとでも捜索範囲を広げようと思って…それに、俺らの気配を感じて逃げてしまっているかもしれない」|"I wanted to scout ahead a little. This wooden man might be keeping his distance from us."
+seen01303:295|Kotarou|「だったら遠くから、と思ってさ」|"But I might catch him off-guard from further away, right?"
+seen01303:297|Sizuru|「代わる？」|"Want me to do it?"
+seen01303:299|Kotarou|「いや、大丈夫…よっ」|"No, I'll be... huff... fine."
+seen01303:300||するすると登っていき、ある程度の高さで枝に腰を落ち着ける。|I make my way up the tree and sit on one of the sturdier-looking branches.
+seen01303:302|Kotarou|「………」|"......"
+seen01303:303||開けたところを重点的に探してみるが…。|I try focusing on the areas that aren't covered by too many trees, but...
+seen01303:305|Kotarou|（だめだ、葉っぱだらけで全然下の様子がわからん…）|(No good. I can't see anything through the leaves.)
+seen01303:307|Kotori|「瑚太朗君、ちーちゃんのお菓子なくなっちゃうよー」|"Kotarou! Chii's snacks are going to run out soon!"
+seen01303:309|Kotarou|「いや、俺はいいからー…」|"I'm good. You can eat my share."
+seen01303:310||あぁ…下の娘っ子どもは楽しそうだ…。|They seem to be having the time of their life down there.
+seen01303:312|Kotarou|「くそ…俺だけでも真面目に探索するんだ…」|"Tch... If I don't treat this seriously, then no one will..."
+seen01303:313||再び双眼鏡を目に当てる。|I give the area another look through the binoculars.
+seen01303:315|Kotarou|「………」|"......"
+seen01303:316||しかし、本当に動物も何もいない…。|This forest really doesn't have any animals at all.
+seen01303:317||こういうところって、鳥とか飛んでたりするもんじゃないのか？|Shouldn't birds be flying and chirping all over an area like this?
+seen01303:318||緑という生命に溢れている中で、動物の類がほとんど姿を現さない。|Not a single animal in all of this lush, lively greenery.
+seen01303:319||…考えてみれば、歪過ぎる環境だ…。|...That doesn't make much sense, now that I think about it.
+seen01303:321|Kotarou|「………」|"......"
+seen01303:322||遠くばかりに目を配っていたので、すぐ下辺りに視線を落としてみる。|I've only been looking at faraway areas, so I try glancing directly below.
+seen01303:324|Kotarou|「ん！？」|"Nghm?!"
+seen01303:325||人影…？|A silhouette...?
+seen01303:326||動いていないが、確かに人の形をした何かが見える。|It isn't moving, but it looks like a silhouette of a person.
+seen01303:327||目を擦り、もう一度双眼鏡を覗き込む。|I rub my eyes and check the binoculars again.
+seen01303:329|Kotarou|「そうだ、ズームズーム…」|"Right... I can zoom in..."
+seen01303:330||つまみをいじり、拡大する。|I fiddle with the little switch and magnify the view.
+seen01303:332|Kotarou|「……」|"......"
+seen01303:334|Kotarou|「い…」|"It's..."
+seen01303:336|Kotarou|「いたぁあぁーーーっ！！！」|"IT'S THERE!!!!!!!"
+seen01303:338||ばさささ|*RUSTLE* *RUSTLE* *BAM*
+seen01303:339||ずどんっ！！|I climb down the tree, letting myself fall most of the way.
+seen01303:341|Kotori|「うわ、瑚太朗君大丈夫…？」|"Uwah?! Are you okay, Kotarou...?"
+seen01303:343|Kotarou|「いたんだよ、木人！」|"I saw the wooden man!"
+seen01303:345|Lucia|「それは今のおまえが葉っぱや枝だらけで木の人みたいに見えるというオチか？」|"You wouldn't be trying to pass yourself off as one with all those sticks and leaves peeking out of your clothes, right?"
+seen01303:347|Kotarou|「ちがわい！　ちゃんと見たんだ！」|"No! I really saw it!"
+seen01303:349|Kotarou|「集落みたいにいっぱいいた！　こっちこっち！」|"There's a whole village of them down there!"
+seen01303:351|Chihaya|「えぇ、全然片付けもしてないんですけど…」|"Eh? We haven't cleaned anything up yet, though..."
+seen01303:353|Kotarou|「ちゃっちゃとまとめて追ってきてくれ！」|"Just take care of it and catch up with us later!"
+seen01303:355|Sizuru|「………」|"......"
+seen01303:356||静流がてきぱきと動き、ちはやのカバンに食器を詰めていく。|Sizuru begins swiftly stuffing the tableware back into Chihaya's bag.
+seen01303:358|Kotarou|「おし、行くぞ！」|"GOOO!"
+seen01303:360|Akane|「…バカな」|"...Impossible."
+seen01303:361||びしぃっ…。|*creak*
+seen01303:362||ばきぃっ…。|*crack*
+seen01303:364|Kotarou|「なんだ…？」|"What is that...?"
+seen01303:365||木々が触れ合うだけじゃない、乾いた音が響いてきた。|I can make out dry, wooden sounds that aren't coming from the trees rustling in the wind.
+seen01303:367|Lucia|「人か？」|"Is there someone there?"

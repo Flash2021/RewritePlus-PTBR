@@ -1,0 +1,300 @@
+seen01020:480|Kotarou|「はあ」|"Huh."
+seen01020:482|Sizuru|「……？」|"...?"
+seen01020:484|Nishikujou|「時間は大切よ」|"Time's important."
+seen01020:486|Kotarou|「そりゃ、大事ですけど」|"Well, sure. I agree with that, but..."
+seen01020:488|Nishikujou|「うふふ、天王寺君は青春中ね」|"Haha, I see you're in the heyday of youth right now."
+seen01020:490|Kotarou|「な、なんすかそれ」|"Wh-What's that supposed to mean?"
+seen01020:492|Sizuru|「コタローは時間を大事にしてないのか？」|"You don't think time is important?"
+seen01020:494|Kotarou|「…俺なりにはしてる、と思う」|"...I do, I think."
+seen01020:495||だからこそ今、色々と動いているわけだし。|That's why I'm doing everything I am, after all.
+seen01020:497|Nishikujou|「今はそれでいいんじゃないかしら」|"I think that's quite enough for now."
+seen01020:499|Sizuru|「よくわからん」|"I don't understand."
+seen01020:501|Nishikujou|「わからないなら、考えましょ」|"If you don't, then think some more about it."
+seen01020:503|Kotarou|「教師は教えるのが仕事なんじゃないですか」|"Isn't it your job to teach us?"
+seen01020:505|Nishikujou|「うふふ、教えるのは担当教科だけよ。あとはただのサービス」|"Hee hee, my job is to teach my subject. The rest is extra."
+seen01020:507|Kotarou|「はあ」|"I see."
+seen01020:509|Sizuru|「………」|"......"
+seen01020:511|Nishikujou|「きゃー☆　悩んでる静流ちゃんも可愛いわ～♪」|"Kyah! Sizuru is so cute when she's thinking!"
+seen01020:512||静流を後ろから抱きかかえる。|Ms. Nishikujou hugs Sizuru from behind.
+seen01020:514|Sizuru|「………」|"......"
+seen01020:515||考え事してたのに、全くもう…といった感じで渋々それに付き合っていた。|Sizuru unwillingly goes along with her antics, making an "I was thinking, geez" face the whole time.
+seen01020:517|Nishikujou|「天王寺君」|"Tennouji."
+seen01020:519|Kotarou|「なんすか」|"What?"
+seen01020:521|Nishikujou|「うらやましい？」|"Jealous?"
+seen01020:523|Kotarou|「いや…特には」|"Not really."
+seen01020:525|Nishikujou|「天王寺君もする？」|"Wanna join me?"
+seen01020:527|Kotarou|「俺がやると色々問題アリです」|"I think it'd be a problem if I did."
+seen01020:529|Sizuru|「………」|"......"
+seen01020:531|Nishikujou|「ラブラブ？」|"As in, you wouldn't be able to contain your love?"
+seen01020:533|Kotarou|「まあ、そっち方面の意味で」|"Well, that's a guess in the right direction, at least."
+seen01020:535|Sizuru|「………」|"......"
+seen01020:537|Nishikujou|「当に寸陰を惜しむべし、ねえ」|"You don't let your time go to waste, indeed."
+seen01020:539|Kotarou|「ちなみに担当は国語じゃないっすよね」|"You're not teaching classical Japanese, are you?"
+seen01020:541|Nishikujou|「うふふ、違うわよ」|"Hee hee, nope."
+seen01020:542||きーんこーん。|*ding dong*
+seen01020:544|Nishikujou|「あら、鳴っちゃった」|"Ah, there it goes."
+seen01020:546|Sizuru|「………」|"......"
+seen01020:548|Kotarou|「…ゆっくりしてないで行きましょう」|"...We should hurry along."
+seen01020:550|Nishikujou|「そんなに急いでもしょうがないわよ」|"There's no point in hurrying."
+seen01020:552|Kotarou|「当に寸陰を惜しむべし、じゃないんすか」|"I thought lost time was never found again."
+seen01020:554|Nishikujou|「そうなんだけど～、そうじゃない時もあると思うの～」|"That's right, but you also need to know when to relax."
+seen01020:556|Kotarou|「はあ」|"......"
+seen01020:558|Nishikujou|「うふふ、急がば回れって言葉もあるのよ～」|"Hee hee, they also say that of hasty counsel take good heed, for haste is very rarely speed."
+seen01020:560|Kotarou|「なんでことさらにゆっくり…」|"Why are you slowing down even further now?"
+seen01020:561||そんなとぼけたノリで美術準備室まで歩いていくのだった。|It takes us forever to snail our way to the art room.
+seen01020:564|Yoshino|「よく逃げずに現れたものだな。その度胸だけは褒めてやるぜ」|"I'm impressed you came. I commend your courage, if nothing else."
+seen01020:566|Kotarou|「そいつはこっちの台詞だぜ。ようやく決着をつける時が来たようだな」|"That's my line. It seems like it's finally time to put an end to everything."
+seen01020:567||乾いた風が、対峙する俺たちの間を吹きぬける。|A dry wind blows a cloud of dust between us.
+seen01020:568||男と男には、いつかケリをつけなきゃならない時がやって来る…。|It's always only a matter of time before true men of opposing ideals clash.
+seen01020:570|Yoshino|「オレとオマエには、それが今日だったってことさ」|"For us, it just happened to be today."
+seen01020:572|Kotarou|「俺はいつでもＯＫだったぜ。今さら祈る神もねぇだろうが、あるなら祈っときな」|"I'd have been fine anytime. I know you no longer have a god to pray to, but you better say your prayers while you've still got the chance."
+seen01020:574|Yoshino|「オマエこそ請うんだな。今日までの生き様の許しを神によ」|"It's you who should beg your god for forgiveness... for your entire deplorable life."
+seen01020:576|Kotarou|「抜きな」|"Draw."
+seen01020:578|Yoshino|「テメェが先でいいんだぜ」|"You can go first."
+seen01020:580|Kotarou|「…………」|"......"
+seen01020:582|Yoshino|「…………」|"......"
+seen01020:583||校舎裏という学校の死角は、まさに男たちの墓場。|Behind the school building, far away from prying eyes, there is a graveyard of men.
+seen01020:584||今日ここに、二人の命知らずが激突し、決着をつける。|Yet again, two daredevils are challenging each other.
+seen01020:585||二人の命知らず。火薬の咆哮が唸りを上げれば、それは一人の命知らずと、一人の命失いに変わる…。|A single explosion, a cloud of smoke, and only one will be left standing.
+seen01020:587|Kotarou|「…………」|"......"
+seen01020:589|Yoshino|「どうした、撃たねぇのか…？」|"What's wrong? Ain't you gonna shoot?"
+seen01020:591|Kotarou|「粋がるなよ。指が震えてるぜ？」|"Stop trying to fool yourself. I can see your fingers shaking."
+seen01020:593|Yoshino|「撃てよ、臆病者」|"Shoot, you coward."
+seen01020:594||じりじり…。|*rustle* *rustle*
+seen01020:595||校舎裏という荒野で対峙する二人の男は、慎重に間合いを測り合う。|The two men facing each other in the wasteland behind the school building slowly close the distance between each other.
+seen01020:596||もう決闘は始まっている。どちらが先に撃ってもいい。|Their deathmatch has already begun, and either of them could pull the trigger at any moment.
+seen01020:597||唐突に引き金が引かれ、唐突に決着がついたとしても。互いに恨みっこはなしだ。|And it'll only take a split second for the bullet to signal the end of the duel.
+seen01020:598||そんな緊張感の中にある二人だからこそ、二人は同時に動く！|Within this maelstrom of tension, the two move at the same moment.
+seen01020:600|Kotarou|「これでお別れだ、吉野ぉおおおおおおお！」|"This is the end, YOSHINOOOOOOOOO!!"
+seen01020:602|Yoshino|「あばよ、天王寺、アディオォオオオオス！！」|"Farewell, Tennouji! ADIOOOOOS!"
+seen01020:603||バッ、ババッ！　男たちは一斉に得物を抜き、撃ち放つ！|Bang! Bang! The two men draw and shoot at the same time!
+seen01020:604||互いに外した！？|What?! Both bullets missed?!
+seen01020:605||二人の弾丸は、それぞれが鋭い金属音を放ち、彼らの後にあった空き缶を弾き飛ばした。|Both of their bullets hit the empty cans located behind their backs with ear-piercing metallic sounds.
+seen01020:607|Yoshino|「…やるじゃねぇか」|"...You're better than I thought."
+seen01020:609|Kotarou|「まだ初弾だ。もうまどろっこしい真似は終わりだぜ」|"That was just the first bullet. The second one will be serious."
+seen01020:611|Yoshino|「おぅ、上等だ。お遊びはこれでおしまいだぜ」|"I was waiting for that! The time for games is over!"
+seen01020:613|Kotarou|「オマエとの腐れ縁もこれまでだ！　死ねぇ吉野ぉおおおおおお！！」|"This puts an end to everything! Die, YOSHINOOOOOO!!"
+seen01020:614||二人は同時に地べたに這いつくばり、地面を掻き毟る…！|Both men duck, sweeping the ground with their quick fingers.
+seen01020:615||それぞれに小石を拾い、銃弾のつもりで投げつける、もとい、撃ち放つっ！|They each clasp a stone and launch it at each other, imagining it to be a bullet... I mean, they open fire at one another.
+seen01020:617|Yoshino|「うおりゃああああああ、ぬおりゃああああああああ！！」|"Uoooooooohh! Nghhuooooohh!!"
+seen01020:619|Kotarou|「遅い遅い遅い！　俺の早撃ちを見ろぉおおおおお！！」|"You're too slow! Marvel at my machine gun technique, you fool!"
+seen01020:620||俺らの周囲には、ゴミ捨て場から持ってきた空き缶が、それぞれ１０本ほど立てられていた。|There's ten empty drink cans arranged all around our surroundings.
+seen01020:621||それがお互いのライフポイントだ。|They serve as our life points.
+seen01020:622||それらの空き缶はぐるりと大きな円に囲まれている。|A wide radius separates one from their opponent's cans.
+seen01020:623||その円の中に相手は入れない。その外から石を投げて、相手の空き缶を狙うのだ！|You can't cross that radius, but you can throw your stones from outside of it.
+seen01020:624||パカーン！|*CLANG!*
+seen01020:625||ポカーン！| *CLANG!*
+seen01020:626||カランカラーンッ！！| *CLANG* *CLANG!*
+seen01020:627||賑やかな金属音が次々に響き渡る。|Sharp metallic sounds fill the air.
+seen01020:628||当初の緊張感溢れるガンマンごっこは、今や雪に興奮する小学生の雪合戦状態となっていた。|The tense gunman's duel soon gives way to a grade schooler-like snowball fight.
+seen01020:630|Kotarou|「あとはその空き缶で終わりだぜ！」|"That's your last can!"
+seen01020:632|Yoshino|「テメェこそ！　オマエの命綱はその空き缶一本だけってわけだ」|"Same for you! That single can is all that holds your life together!"
+seen01020:634|Kotarou|「お互い、自分の体を楯に、最後の一本を守り合ってる。ってことは、膠着したわけだな」|"We're both protecting them with our own bodies. It seems we're in a deadlock."
+seen01020:636|Yoshino|「…そうなるな。面白ぇ、この緊張感が堪らねぇぜ」|"Indeed. This feeling... It's wonderful!"
+seen01020:638|Kotarou|「まぁしかし。お互いにリアル投石合戦になると怪我をするからな。ここはお互い、ガードなしということで行こう」|"That said, I don't think either of us want a trip to the hospital. I propose we agree not to guard the cans."
+seen01020:640|Yoshino|「こんな下らねぇ遊びで怪我なんて、馬鹿馬鹿しいからな」|"Indeed. It'd be foolish to get hurt in a stupid game like this."
+seen01020:641||荒野の男たちは、意外にも安全には気を遣うようだ。|The men of the wasteland are surprisingly conscious of their safety.
+seen01020:642||小石とはいえ、顔に当たるとなかなか痛いので、二人はあっさりルール変更で手打ちにする。|Their weapons may just be small pebbles, but it'll still hurt if you get hit in the face, so the two swiftly agree to change the rules.
+seen01020:644|Kotarou|「イチニのサンで、互いに横に飛び退いて撃ち合う」|"Jump to the side on the count of three."
+seen01020:646|Yoshino|「いいぜ。今度こそ決着をつけようぜ…」|"All right! This'll mark the end!"
+seen01020:648|Kotarou|「イチ、ニの、……サンっ！！」|"One, two... three!"
+seen01020:649||ぐ……。|"Gh..."
+seen01020:650||それは、どちらかの男の苦悶の声。即ち、確かな決着の証。|That's the groan of one man, signaling the end of the battle.
+seen01020:651||そして…、ゆっくりと膝を、どさり、どさりと地につき、……倒れる。|He falls to his knees, slowly crumpling to the ground.
+seen01020:653|Kotarou|「ぐ、………はぁ…！！」|"Gh... Haah...!!"
+seen01020:654||ドサァ！　俺は大の字になって倒れる。|I fall to the ground with all of my weight.
+seen01020:655||別に、吉野に負けたから、撃たれたフリをして倒れたわけじゃない。|I'm not just play-acting because I lost to Yoshino.
+seen01020:656||極めて物理的かつ暴力的に、本当に俺が倒されたからだ。…頭頂部にでっかいタンコブをこさえて。|I've truly been defeated... by a rock that crashed into the back of my head.
+seen01020:658|Kotarou|「よ、吉野、卑怯だぞ…！　故意のガンマン狙いは反則だぞ、反則！」|"Y-Yoshino, you goddamn cheater! It's against the rules to aim at the gunman!"
+seen01020:660|Yoshino|「黙れ…よく考えてみりゃ、何でオレがこんなアホくせえことに付き合ってんだ…」|"Shut up! Now that I think about it, how the hell did I end up playing this dumb game with you anyway?!"
+seen01020:662|Kotarou|「なんだよ、ノリノリでついてきたのはお前だろ」|"Huhh? You were totally into it!"
+seen01020:664|Yoshino|「テメエの口車に乗ってやってきたに過ぎねえ」|"I just went along with you!"
+seen01020:666|Kotarou|「でも楽しかったろ」|"But it was fun, right?"
+seen01020:668|Yoshino|「うぜえ…黙れってんだよ」|"Shut it. Don't say anything else."
+seen01020:669||否定はしないあたりが吉野君のいいところだ。|I really like how he doesn't deny it.
+seen01020:671|Kotarou|「だが一度受けた勝負は逃げねえのが狼のルールだろ？」|"It's against the wolf's creed to run from battle, isn't it?"
+seen01020:673|Yoshino|「どっかで聞いたようなことを…」|"I've heard that somewhere before..."
+seen01020:675|Kotarou|「そして狼にもガンマンにも、ルールってやつはどいつもこいつも平等だぜ」|"And rules are equal: both for the wolves and the gunmen."
+seen01020:676||俺たちは荒野のガンマンだが、ガンマン狙いは反則だ。…だって痛いもんな。|We're gunmen of the wasteland, but it's against the rules to aim at another gunman... It really hurt!
+seen01020:677||しかし、俺の抗議に対し、吉野は一切言い訳をしない。|However, Yoshino won't apologize in response to my objection.
+seen01020:678||変わりに背中を見せ、脱兎の如く逃げ出した…。|Instead, he turns his back to me and runs away like a scared rabbit.
+seen01020:680|Kotarou|「…おいッ、待てよ吉野！　クソ、何だよアイツ！　勝ち逃げのつもりか！？」|"...Hey! Wait up, Yoshino! What the hell?! Is he trying to run away with victory?!"
+seen01020:682|Lucia|「実に冷静な戦術的撤退だと思うぞ。安心しろ、後で逃亡罪を加算の上、厳重に制裁する！」|"Well, that was a very well-calculated tactical retreat, but don't worry. I'll make sure to punish him later for his desertion."
+seen01020:684|Kotarou|「い、委員長…！？　じゃあ、俺の頭をブン殴ったのは…」|"C-Class Rep...?! Then... the one who hit my head..."
+seen01020:686|Lucia|「天王寺瑚太朗ぉおおおおおおおお！　この散らかした空き缶は何事か！　お前らの馬鹿な遊びのためだけに、わざわざ持ち出してバラまいたとでも言うのか！」|"TENNOUJI KOTAROUUU! What is the meaning of these empty cans all over the place?! Are you saying you littered all over school property just for your stupid games?!"
+seen01020:688|Kotarou|「男には、馬鹿な遊びのために命を賭けることさえあるのさ」|"There are things men have to stake their lives upon."
+seen01020:690|Lucia|「ほほぅ、ならばこの狼藉の償い、命で支払う覚悟はあるのだな」|"Is that so? I take it you're prepared to atone for this transgression with your life, then?"
+seen01020:692|Kotarou|「いいえウソです、ありません。まだガンマンごっこの延長で調子乗ってました、スンマセン」|"No, I was just kidding. Haha. I was still in my gunman character back there. Pardon me."
+seen01020:693||委員長が両拳の骨をボリボリと鳴らすのを聞いていたら、もりもりと素直な気持ちになれるから実に不思議だ。|It's weird how the sound of Class Rep's cracking knuckles instantly pulls me back to reality.
+seen01020:694||荒野の男は、お小言をみっちりともらいながら、後片付けを始めるのだった…。とほほ。|And so, the man of the wasteland, with a couple of complaints on his lips, has no choice but to begin tidying the place up.
+seen01020:696|Kotarou|「ほいっと。これで全部集めたぜ」|"Here. I got them all."
+seen01020:698|Lucia|「て、天王寺瑚太朗ぉおおおおお…。何だ、これは。アルミ缶もスチール缶もごちゃごちゃじゃないか！　きっちり分別しろ！」|"T-TENNOUJI KOTAROUU! What on earth is this?! The aluminum cans and steel cans are all in one bag! You have to separate them!"
+seen01020:700|Kotarou|「いやその、俺たちが持ってきた時点で、最初からごちゃ混ぜだったし」|"Uh, but they were already all in one place when we found them."
+seen01020:702|Lucia|「お前たちがそれで遊んだ時点で、お前たちに分別する責任があるっ」|"It's your responsibility to separate them now that you've been playing with them!"
+seen01020:703||これ以上、口答えすると、また鉄拳で制裁されそうだ。|I would normally protest further, but I don't want to get punched again.
+seen01020:704||ぶちぶち文句を言いながらも、分別することにする。|I begin separating the cans, mumbling complaints under my breath.
+seen01020:706|Kotarou|「はいよ、分けたぜー」|"Here, I separated them."
+seen01020:708|Lucia|「缶の中身は水でちゃんと洗ったか？」|"Did you make sure they're clean inside?"
+seen01020:710|Kotarou|「えー、そこまでするのかよ、面倒臭ぇよー。…あ、いえいえ、ウソです。バリバリ水洗いさせていただきます」|"Huh?! Just how far do you want me to go? That's ridiculous...! Ah, I mean, just give me a moment and I'll go wash them real quick."
+seen01020:711||委員長が再び拳の骨をボリボリと鳴らす。下手に逆らえば新しいタンコブが増えるだけだ。|Class Rep cracks her knuckles again. It sounds like I'll be getting a second lump if I talk back any further.
+seen01020:712||ゴミを持ち出して、散らかして遊んでたのは事実だし…。諦めて、資源ゴミの回収に協力しよう。|After all, it's true that we were playing with trash, so I have no choice but to give up and contribute to the recycling business.
+seen01020:713||ゴミ小屋の前の水場で空き缶の中身を洗う。じゃぶじゃぶ。|I wash the cans in the sink in front of the garbage shed.
+seen01020:714||そしてゴミ小屋の中の分別ボックスに、それぞれを放り込む…。|I then place them in their designated receptacles.
+seen01020:716|Lucia|「待て待て待て。そのまま放り込んだらかさ張るだろうがっ。缶はちゃんと潰すのだ」|"Wait! What a waste of space! You have to crush the cans before throwing them away!"
+seen01020:718|Kotarou|「ハイハイ、潰します潰します。潰さないと俺の頭が潰されます」|"Whatever you say. I'd rather crush them than have my head crushed instead."
+seen01020:720|Lucia|「缶を潰すのに便利な道具があってな。こっちだ」|"There's a useful tool for that. Follow me."
+seen01020:722|Kotarou|「缶くらい、道具なんかなくったって潰せるぜ。てりゃ！」|"I don't need tools to crush a can. Hargh!"
+seen01020:723||アルミ缶を立てて、上から思い切り踏みつける。ぐしゃりっ！|I place an aluminum can on the ground and jump on it.
+seen01020:724||おお、会心の一撃。これはなかなか面白いな。|Whoa, that's actually surprisingly fun.
+seen01020:726|Lucia|「そのやり方は、踏み損なった時に飛ばしてしまって、回りに迷惑を掛けるぞ。ちゃんと缶潰し機を使った方がいい」|"If you do it like that, it's possible it could slip away and cause trouble for others. You should use the device designed for it."
+seen01020:728|Kotarou|「缶潰し機？　へー、空き缶ひとつ潰すのに、ずいぶんとご大層な機械があるもんだな」|"A... device? I didn't know they had devices for that."
+seen01020:729||委員長がゴミ小屋の中にある、その変な機械を教えてくれた。|Class Rep shows me a weird machine inside the garbage shed.
+seen01020:730||それは、変わったゴミ箱みたいな形をしている。|It looks like another trash container, except...
+seen01020:731||上から空き缶を入れ、ペダルを踏むと、ベタン！っとプレスされて、手を汚さずに潰すことが出来る。|...it has a hole you can insert a can into, and then you step on a pedal that'll make the machine crush the thing without dirtying your hands.
+seen01020:733|Lucia|「そしてこのペダルを踏む。これで綺麗に潰せて、出来上がりだ」|"You step on this, and the machine will crush it for you."
+seen01020:735|Kotarou|「へー！　こりゃ面白いな！　空き缶を入れて、ペダルをベタン！　おぉ、面白ぇ！」|"Wow! This is actually pretty cool! Put a can in, step on the pedal, and crunch! Hahaha!"
+seen01020:737|Lucia|「てこの原理で、子供でも簡単に扱える。スチール缶だって潰せるぞ」|"Even children can use it. It works on steel cans, as well."
+seen01020:739|Kotarou|「うおっ、本当だ！　足じゃびくともしないスチール缶がこんなに簡単に！　これは面白いな…！　ヤバイぜ、面白くなってきた」|"Whoa! That's true! Not even my weight was enough to crush steel, but they're nothing for this machine! Awesome! Man, I'm getting real fired up!!"
+seen01020:741|Lucia|「ほら、潰してしまえば、たったこれだけの大きさになる。これで、かさばらないわけだ」|"See how small they become after you crush them? Just think about how much space you've just saved."
+seen01020:743|Lucia|「そして、アルミとスチールのそれぞれの回収ボックスに入れる」|"Now, make sure to put the aluminum and steel cans into their designated containers."
+seen01020:745|Kotarou|「分別とかって面倒臭いって思ってたけど、こいつは案外、面白いぜ」|"I thought all this garbage separating stuff was a pain in the neck, but this thing's actually pretty fun."
+seen01020:747|Kotarou|「この缶潰し機がなかなか面白いな。こんなのがゴミ箱と一緒に置いてあったら、面白がってみんなやると思うぜ」|"This crushing device is awesome. I bet everyone would use it if they kept it next to the actual trash bins."
+seen01020:749|Lucia|「私もそう思う。生徒会を通じて学校に訴えているが、予算の都合でなかなか簡単にはいかないらしい」|"I agree. I've already submitted a similar request to the student council, but apparently it's not possible with our current budget."
+seen01020:751|Lucia|「こういう機材がもっと身近にあれば、みんなももっと関心を持ってくれると、私も信じている」|"I believe that everyone would be more motivated if they saw that machines like this existed."
+seen01020:753|Kotarou|「最近はリサイクルブームだが、俺たち若者には、まだまだ浸透はしてねぇだろうな。俺も、あまり意識してなかったし」|"Everyone's crazy about recycling these days, but it's not something that comes naturally to us young folks. Even I thought it was a pain until just a few moments ago."
+seen01020:754||缶を分類しないくらいで地球が滅ぶわけじゃない。|It's not like the world will come to an end if you don't separate your cans, after all.
+seen01020:755||自分がやらなくても、きっと誰かがやってくれる。だから面倒臭くて。|Even if I don't do it, someone else will do it for me, so why bother?
+seen01020:756||それに、ゴミである空き缶を洗ったり潰したり分けたりなんて、何だか汚くて嫌な感じもしていた。|Besides, washing and crushing trash feels kinda disgusting, so...
+seen01020:757||…そういえば委員長って、潔癖症なんじゃなかったっけ？|...Wait, isn't Class Rep supposed to be a clean freak?
+seen01020:758||そうだそうだ。直接触れるのが嫌で、毎日手袋を欠かさないような根っからの潔癖症のはず。|I mean, that's why she wears those gloves, isn't it?
+seen01020:759||そういう人だったら、ちょっとニオイ的にきついゴミ小屋に自ら足を踏み入れたりはしないだろう。|It doesn't make sense that a person like that would just stroll into a garbage shed that stinks like an unwashed toilet.
+seen01020:760||リサイクルに関心を持っていて、率先してゴミの分別を行なうなんて。|And this whole business about recycling and separating trash...
+seen01020:761||潔癖症というよりは、普通の綺麗好きという感じだ。|That sounds more like the kind of normal person who enjoys keeping things clean rather than an actual mysophobe.
+seen01020:763|Kotarou|「こうして分類した空き缶が、また生まれ変わるというわけか」|"And then one day, those cans will be reborn as something else."
+seen01020:765|Lucia|「地球資源は有限だ。それらは個人の規模から見れば無限にも見えるだろうが、地球人類の規模から見れば、いつか必ず枯渇する」|"Our planet's resources are finite. On an individual level, they might look limitless, but if you consider all of mankind, you'll soon realize it's only a matter of time before they run out."
+seen01020:767|Lucia|「個人個人の無責任の莫大な累積が、今や地球全体を食い尽くそうとしているわけだ」|"The irresponsible actions of many individuals pile upon each other and are now devouring our planet from the inside."
+seen01020:769|Kotarou|「個人のささやかな無責任も、人類全員に及べば地球規模の環境破壊だもんな」|"A little transgression multiplied by seven billion can be bad enough to destroy the planet, huh."
+seen01020:771|Lucia|「しかし、遅まきながら人類は気がついた。このままではいけないと。だから私は、風祭市全体の取り組みは、とても素晴らしいものだと思っている」|"But as late as we are, mankind has realized its mistakes! That's why I think that what this town is doing is absolutely wonderful!"
+seen01020:772||風祭市は、次世代環境都市のモデルケースだ。|Kazamatsuri is the model for how next-generation environmental cities will have to be.
+seen01020:773||自然との調和と、環境やリサイクルの各問題について高いレベルでの啓発と設備が充実している。|It has the most advanced recycling and environmental preservation facilities in the world.
+seen01020:774||…にもかかわらず、全然、関心を持ってませんでした。すみません。|...But I never paid too much attention to that.
+seen01020:776|Kotarou|「こうして俺が潰して分類したアルミ缶が、また新しいジュースの缶になって」|"If this aluminum can I just crushed will eventually turn into a new can..."
+seen01020:778|Kotarou|「それを、また俺が買って飲むなんてことがあったら。何か、すげぇ壮大な気持ちになるよな」|"...and I end up buying and drinking from it again... that'd be pretty incredible."
+seen01020:780|Lucia|「今、天王寺がしたささやかな努力が、必ず環境の役に立つ」|"As small as it was, what you just did today will benefit the environment in the long run."
+seen01020:782|Lucia|「ひとりでは微力でも、みんなで力を合わせればきっと、地球の寿命をもっともっと延ばせるはずだ」|"It might be impossible for one person, but if we all unite, we might still be able to extend the life of our planet many times over."
+seen01020:783||地球の寿命を延ばす、とは…、何とも雄大かつ壮大な話だ。|Extend the life of our planet? She sure has big thoughts in that head of hers.
+seen01020:784||そんな話を大真面目に語り出すヤツなんて、夜にやってるドキュメンタリー番組のナレーターくらいだと思っていた。|I've always thought that only documentary narrators ever talk about these things seriously.
+seen01020:785||もしも小鳥や吉野がこんなことを言い出したなら。小鳥なら風邪薬を、吉野なら斜め４５度の角度からチョップを入れてるところだ。|If Kotori or Yoshino said anything like that, I would've bought cold medicine for Kotori, and given Yoshino a friendly chop to the face.
+seen01020:786||しかし、委員長はそれを臆面もなく、……いや、とても真面目に堂々と語る。|But with Class Rep... It really sounds like she means it.
+seen01020:787||あまりに上機嫌に話し続けるので、俺は話の内容も上の空に、いつまでも相槌を打ち続けるのだった。|She seems so enthusiastic about it that I just end up nodding and agreeing as I barely listen to half of what she's saying.
+seen01020:788||……まぁしかし、何事も限度がある。|...That said, everything has its limits.
+seen01020:789||委員長は遠大な話を、いつまでもいつまでも飽きることなく続けているのだ。|Class Rep continues talking on and on and on.
+seen01020:790||あの、これ、いつ終わるんすか？　…そろそろ、入学式の来賓挨拶級の長さになってきたんですけど。|Uh... She isn't planning to quit anytime soon, is she? This is starting to remind me of our principal's speeches.
+seen01020:792|Lucia|「即ち、我々のツケを未来の子孫に押し付けてはならないわけだ」|"In other words, we cannot push all responsibility and hard work onto future generations!"
+seen01020:794|Lucia|「私たち人間のひとりひとりが、巨大な生物の一細胞であることを自覚し、自分の寿命をはるかに超えた未来のことを見据えて行動しなければならない！」|"We humans should realize that we are just single cells of a giant organism and act in accordance with the future that transcends our puny lifespans!"
+seen01020:796|Lucia|「私はクラスという狭い世界の委員長ではなく、むしろ地球の委員長として、……ん、いや、オホン」|"Rather than just being the representative for our class, I'd like to lead the entire world to... Ah, um... Ahem."
+seen01020:797||俺がよっぽどきょとんとした顔をしていたに違いない。|I must be making quite the face.
+seen01020:798||委員長は、いつもの悪い癖が出たとでも言うような表情で舌を出し、真っ赤になる。|Class Rep flushes beet red, sticking out her tongue as though blaming herself for letting her bad habit take the better of her.
+seen01020:800|Lucia|「……す、すまない。いつもこの手の話はその、語り出すと冗長になってしまう。…恥ずかしいことを色々と言ったろうがその、…忘れてくれ」|"..I-I'm sorry. I get very excited when I talk about this... Uh, I think I said an embarrassing thing or two there, so I'd appreciate if you forgot everything."
+seen01020:801||勢いでかなり壮大な、ちょっと恥ずかしいことを言った自覚はあるらしい。委員長は赤面しながらぺこぺこと謝る。|It looks like she's at least aware of the magnitude of the things she talked about.
+seen01020:803|Kotarou|「いや、俺もありがたい話を聞けたぜ。これからはちゃんと空き缶は洗って潰して、分類してから捨てるよ」|"No, uh... It was interesting. I'll be separating and crushing cans from now on, that's for sure."
+seen01020:805|Kotarou|「人類の未来を考える、地球委員長のご指導なんだからな」|"It's an order from our future Earth Representative, after all."
+seen01020:807|Lucia|「う～～、それ恥ずかしいからやめてくれ…。つい勢いで言っちゃったんだ～」|"Ugghh! Please don't call me that! I said it on the spur of the moment!"
+seen01020:809|Kotarou|「地球委員長。……ぷ。…確かにすごい響きだ」|"Earth Representative... Pssh... That does sound pretty incredible."
+seen01020:811|Lucia|「それ以上言うなー、恥ずかしいー！」|"I told you not to call me that again! It's embarrassing!"
+seen01020:812||自分で言い出しておいて、顔を真っ赤にしてブンブン首を振りながら否定している。|She shakes her head in denial, despite having said it herself.
+seen01020:813||あまりにも面白いから、教室の後に掲示してあるクラス委員一覧のところに、あとで“地球委員長”ってラクガキしておこう。|It all seems pretty hilarious to me, so I guess I can promote her to "Earth Representative" from "Class Representative" on the list on the bulletin board in the back of the classroom, but...
+seen01020:815|Lucia|「それやったら殴る」|"I'll punch you if you do that."
+seen01020:817|Kotarou|「超殴る？」|"How hard?"
+seen01020:819|Lucia|「激殴る」|"Pretty hard."
+seen01020:821|Kotarou|「何度も？」|"How many times?"
+seen01020:823|Lucia|「何度も何度も。痙攣しなくなるまで」|"As many times as it takes for you to stop moving."
+seen01020:825|Kotarou|「…ゴメンナサイ。地球と天王寺瑚太朗にやさしくお願いします」|"...I'm sorry. Please be gentle to both the Earth and Tennouji Kotarou."
+seen01020:826||我々のツケを未来の子孫に押し付けてはならない、か。|We shouldn't push all the hard work onto future generations, huh?
+seen01020:827||…自分が生きているうちの、例えば５０年後くらいの未来の話だったら、熱心にもなれる。|...I can see myself becoming passionate about a future where I'm still alive, like say fifty years from now.
+seen01020:828||しかし地球委員長殿が言っている未来は、数世紀、もしくは千年より遠いかもしれない未来の話だ。|But Earth Rep is talking about a future that's hundreds if not thousands of years away.
+seen01020:829||そんな、誰も見ることの出来ない未来のことについて、真剣に悩む。|She's genuinely worried about the future beyond either of our lifetimes.
+seen01020:830||なるほどな。此花ルチアって委員長は、そういうことを大真面目に考えるヤツなんだな。|Class Rep... Konohana Lucia... is the kind of diligent person who harbors those kind of big thoughts in her mind.
+seen01020:831||本当にご立派なヤツだ。|I think that's actually... worthy of respect.
+seen01020:833|Kotarou|「やはり後で、地球委員長とラクガキしておこう」|"I'll see her promoted to Earth Representative if it's the last thing I do."
+seen01020:835|Kotarou|「あ、ヤバ。口に出しちゃった」|"Ah, crap. I said it out loud."
+seen01020:837|Lucia|「…て、…天王寺瑚太朗ぉおおおおおおおおおおおおおおおおおおお」|"Kh...! TENNOUJI KOTAROUUUUUUUUUUUUUUUUU!!!"
+seen01020:839|Kotarou|「今日はふたりだけですか」|"Huh? It's only us today?"
+seen01020:841|Akane|「そのようね」|"It appears so."
+seen01020:842||会長は優雅にネイルケアをしていた。|Our club president is elegantly doing her nails.
+seen01020:844|Kotarou|「これじゃあ部活は無理かな…」|"I guess no activities today either, then."
+seen01020:846|Akane|「そのようね」|"It appears so."
+seen01020:848|Kotarou|「やる気ねぇなぁもう」|"C'mon, brighten up a little!"
+seen01020:850|Kotarou|「暇そうだし、どっか行きません？」|"How about we go somewhere if you've got nothing to do?"
+seen01020:852|Akane|「いやよ。面倒」|"No thanks. That sounds like a pain."
+seen01020:854|Kotarou|「街の超常現象が待ってますよ。取材しましょう」|"Supernatural phenomena might be waiting for us right around the corner. Let's go interview people around town."
+seen01020:856|Akane|「超常現象は全部プラズマよ」|"All of those phenomena are just plasma anyway."
+seen01020:858|Kotarou|「乱暴すぎるだろ！」|"That's just your assumption!!"
+seen01020:860|Kotarou|「検証もせずに…」|"We have to investigate to learn the truth."
+seen01020:862|Akane|「ここを動かず、ドリンクでも飲みながらできる部活ならつきあってあげてもよくってよ」|"I'll go along with your little club activity as long I don't need to leave my desk or my drink."
+seen01020:864|Kotarou|「ただの観客じゃないですか」|"What can you do from here besides watch?"
+seen01020:866|Kotarou|「ここに超能力者でも呼びつけろってんですか！」|"So what, you want me to bring someone with superpowers to this room?"
+seen01020:868|Akane|「それ、いいのじゃない？　ここに自称超能力者や霊能力者を呼ぶのよ」|"Oh, brilliant. You can call all self-proclaimed superhumans and mediums here."
+seen01020:870|Akane|「彼らに技を披露してもらい、判定を私たちで行う。いかが？」|"We'll have them show what they can do, and I'll judge them."
+seen01020:872|Kotarou|「…まあ、実際てっとりばやいかもですね」|"...That does sound like the fastest and most convenient approach."
+seen01020:873||投書やネタの中に、そういう連中がいたような気もする。|I'm pretty sure I have a few clues along those lines already.
+seen01020:875|Kotarou|「呼んでみるか…」|"Guess I can try inviting them here."
+seen01020:876||『僕は超能力者です』という、ストレートなネタがあった。|Let's see, I found a clue where a guy literally said he had superpowers.
+seen01020:877||これだ。|Yep. That one.
+seen01020:878||連絡を取ると、すぐに部室に来てくれるとのことだ。|I contact them, and they reply that they'll come to the club room right away.
+seen01020:880|Kotarou|「…こいつなら、やってくれる！」|"...He's on his way!"
+seen01020:882|Kotarou|「お待たせしました。では登場してもらいます」|"Thanks for waiting. I'll have him come in now."
+seen01020:884|Kotarou|「１－Ｂ所属、超能力者の…緑橋君です」|"This is... Midoribashi from class 1B."
+seen01020:886|Akane|「期待しているわ」|"I'm looking forward to seeing what you can do."
+seen01020:888|Midoribashi|「僕の超能力はメタモルフォーゼと言います」|"My superpower is called metamorphosis."
+seen01020:890|Midoribashi|「どんな物質にも変身できる可能性を秘めていますが、今はまだ覚醒前で限定されています」|"It has the potential to allow me to transform into any sort of material, but it hasn't been fully awakened yet."
+seen01020:892|Akane|「やってみてくださる？」|"Could you show me how it works?"
+seen01020:894|Midoribashi|「では失礼します」|"Please give me a moment."
+seen01020:895||少年は小さめのボストンバッグを取り出した。|The guy produces a small duffel bag.
+seen01020:897|Midoribashi|「メタモルフォーゼ！」|"Metamorphosis!"
+seen01020:898||なんと緑橋君はボストンバッグの中に入り、内側からチャックをしめた。|He slips into the bag and zips it up from the inside...
+seen01020:899||鞄から頭だけ出した状態で、決め台詞を口にする。|...saying his line with only his head peeking out of it.
+seen01020:901|Midoribashi|「ハイ～」|"Here you go."
+seen01020:903|Kotarou|「信じられない！　こんな小さな鞄に、人が入るだなんて！」|"I can't believe this! How could a whole person fit into such a small bag?!"
+seen01020:905|Kotarou|「これはもう間違いなく――！」|"There's no doubt, this is...!"
+seen01020:907|Akane|「高能力」|"That's an impressive skill."
+seen01020:909|Kotarou|「…っすね」|"...Right."
+seen01020:911|Akane|「芸人として高い能力を秘めてはいるけれど…超能力ではないわね」|"It's impressive enough to entertain a crowd, but it's not a superpower."
+seen01020:913|Kotarou|（全然興味を持っていただけない…）|(Doesn't look like he piqued her interest in the slightest.)
+seen01020:915|Kotarou|「お疲れ様でした」|"W-Well, it was still a pretty cool thing to see."
+seen01020:917|Akane|「おまえもお疲れ様ね」|"Thank you, both of you."
+seen01020:919|Kotarou|「…暗に出て行けということですか」|"...You're telling us to pack it up, huh?"
+seen01020:921|Akane|「くだらないネタであればあるほど私の態度は硬化していくわ」|"The more idiotic the thing I'm exposed to is, the stricter I'll become."
+seen01020:922||しっしっ、と追いやる手の仕草をされる。|She shoos the guy away like some kind of stray animal.
+seen01020:924|Kotarou|「………」|"......"
+seen01020:925||いや、逆に言えば、面白いネタを持ってくれば…。|Wait... That means if I bring in something interesting...
+seen01020:926||態度は軟化…。|Her attitude will grow more lenient.
+seen01020:927||柔らかく…。|And softer.
+seen01020:928||おっぱい。|...Soft like breasts.
+seen01020:930|Kotarou|（俺、やるぞ…！）|(I can do this!)
+seen01020:932|Akane|「…なぜ突然やる気に…」|"...What's made you so motivated all of a sudden?"
+seen01020:935||会長に追い出されてしまったので、久々に目的もなくぶらぶらと街を歩くことにした。|And thus, Prez forced me out, so I ended up wandering around town with no clear objective in mind.
+seen01020:937|Kotarou|「やべー、予定外の出費…」|"Oh no, I spent more money than I thought."
+seen01020:938||本屋に寄ったら、つい新刊の漫画を買ってしまった。|I ended up buying the newest volumes of some manga at the bookstore.
+seen01020:939||ワイド版で二冊。二千円近い。|Two collections in total. It ran me almost 2000 yen.
+seen01020:941|Kotarou|「一冊５００円以下にして欲しいよなぁ…」|"It'd be nice if they sold them for under 500."
+seen01020:942||まあその辺は出版業界的な裏事情が色々あるんだろう。|Though it probably wouldn't cover the publishing costs, if they did.
+seen01020:944|Kotarou|「ん」|"Hm?"
+seen01020:945||なんか学生服のガラの悪い集団がタバコの自販機前にたむろっていた…。|A bunch of shady-looking guys in school uniforms are surrounding a tobacco vending machine.
+seen01020:946||と思ったら違う。コート姿の男が絡まれてる…。|Ah, wait... They're actually surrounding a man in a coat.
+seen01020:948|Kotarou|（ケンカ…？）|(A fight...?)
+seen01020:950|Man|「………」|"......"
+seen01020:952|Student A|「あぎあっ！？　い、いてぇっ！！」|"Aghh! O-Ouch!!"
+seen01020:954|Student B|「て、てめえっ」|"Y-You bastard!"
+seen01020:956|Student C|「おい、よせよ…なんかやべえぞこいつ」|"Hey, quit it! There's something wrong with this guy!"
+seen01020:957||なんかやってる間に、コートの男はタバコを一箱買い、その場を離れる。|Meanwhile, the man in the coat buys a box of cigarettes and begins walking away.
+seen01020:959|Student B|「調子こいてんじゃねえぞてめえ…」|"Just who do you think you are?!"
+seen01020:960||学生の一人がポケットに手を突っ込む。|One of the uniformed guys sticks a hand in his pocket.
+seen01020:961||…ヒカリもんか？|A butterfly knife?
+seen01020:962||さすがに刃傷沙汰になるようだったらまずい。警察にすぐ連絡入れないと。|I really don't want to see this turn into a stabbing incident. I'd better call the police.
+seen01020:964|Man|「フン」|"Hah."
+seen01020:965||男が振り返った瞬間。|The moment the man turns around...
+seen01020:967|Student A|「あッ！？」|"Huh?!"
+seen01020:968||破裂音とともに、倒れこんだ学生の胸元から火が上がった。|Flames rocket out from the chest of the guy who was knocked down earlier.
+seen01020:970|Student A|「あちっ！！　あちいっ！！」|"Ack!! I'm on fire!!"
+seen01020:972|Student B|「なにやってんだ！　消せ消せ！　コーヒー掛けろっ！！」|"The hell're you doin'?! Put it out! Use the coffee!"

@@ -1,0 +1,300 @@
+seen08000:2662||少し勇気がいったが、思い切って挙手してみた。|It takes quite a bit of courage, but I boldly raise my hand.
+seen08000:2663||俺はたぶん、他の者より手持ちの情報が少ない。|I probably have much less information than the others.
+seen08000:2665|Shimizu|「…天王寺だな。何だ、言ってみろ」|"Tennouji, was it? Go on, ask."
+seen08000:2667|Kotarou|「俺たちの仕事って何ですか？」|"What is our job, exactly?"
+seen08000:2669|Shimizu|「江坂さんから聞かされていないのか」|"What, did Esaka not tell you anything?"
+seen08000:2671|Kotarou|「はい」|"No, sir."
+seen08000:2672||江坂さんの名前に、場内が少しざわついた。|At Esaka's name, the crowd stirs.
+seen08000:2673||まとわりつくような視線が俺に集まる。|I can feel piercing gazes digging into me.
+seen08000:2675|Kotarou|（なんだ、この感じ…？）|(What the heck is this feeling...?)
+seen08000:2677|Shimizu|「いくつかある」|"There are several."
+seen08000:2679|Shimizu|「もっともわかりやすいものは、魔物の存在を世間から隠蔽し、駆除することだ」|"The simplest one is to hide the existence of familiars from the world at large and exterminate them."
+seen08000:2681|Shimizu|「こちらの調査によると、おまえは私的に魔物狩りをしていたそうだが」|"According to our research, you've been hunting those familiars―those monsters―in your private time, yes?"
+seen08000:2683|Kotarou|「え？　あ、はい…」|"Huh? Ahh, I have..."
+seen08000:2684||やはり調査されていたか…|So they WERE looking into me...
+seen08000:2686|Shimizu|「原則、そのようなものと考えて良い。これ以上は話さん」|"For the most part, you can just consider that as your mission. Any further details are classified."
+seen08000:2688|Shimizu|「他に質問がなければ、今後の具体的な予定について説明する」|"If there are no other questions, I'll move on to the details of the training plan."
+seen08000:2691||訓練がはじまった。|Our training begins.
+seen08000:2692||数週間の基礎訓練。|First, we had several weeks of basic training.
+seen08000:2693||肉体的なトレーニング、実技、それに座学も行う。|Stuff like physical training, practical skills, and lessons to go with it.
+seen08000:2694||起床は朝五時。就寝は夜九時。|We got up at five in the morning, and went to bed at nine in the evening.
+seen08000:2695||最初の二週間は行軍訓練に明け暮れた。|The first two weeks, we did nothing but march.
+seen08000:2696||重量物を背負い、山林を朝から晩まで歩き回るのだ。|Carrying rucksacks filled with weights, we would march through mountains and forests from morning to evening.
+seen08000:2697||背負うベルゲンの重さは１５キロからスタートし、一日５キロずつ増やされた。|We started out with 15 kilograms of weights. Every day, they would add 5 more kilos.
+seen08000:2698||重装備を背負って長距離移動する訓練だという。|They said traveling long distances with heavy equipment is a form of training.
+seen08000:2699||６０キロの距離を８０キロの荷物を背負い１２時間以内で走破。|We would have to cover 60 kilometers with 80 kilos of weight strapped on, all within 12 hours.
+seen08000:2700||驚いたことにこれが最低基準だと聞かされた。|What really shocked me was that this much was considered the bare minimum.
+seen08000:2701||毎回吐き戻してしまうほどきつい訓練だった。|The training was so rough that I was pretty much throwing up every time.
+seen08000:2702||平行して、地図判読やナビゲーション技術も学んだ。|Along with that, we had to learn map reading and navigation skills.
+seen08000:2703||とりあえずは、これで命令通りに移動できるようになるわけだ。|That much would let us go wherever orders would take us, at the very least.
+seen08000:2704||次は戦闘についての訓練だった。|Next, we learned about combat.
+seen08000:2705||素手・日常道具・バトルツール（消火斧、さすまた）などを利用した、基礎的な近接戦闘訓練を受けた。|We received close quarters combat training with bare hands, everyday items, and tools like fire axes and long poles.
+seen08000:2706||ナイフテクニックや、本格的な刃物についても扱いを教わったが、副次的なものにとどまった。|We also learned knife techniques and how to handle actual combat knives, but only as an aside.
+seen08000:2707||銃器については触れることもなかった。|Guns weren't even part of the curriculum.
+seen08000:2708||日本には銃刀法があり、武器の携帯は困難だからだ。 / 敵。|It's because Japan's gun control laws make it difficult to carry a firearm.
+seen08000:2709||その言葉には魔物と人間、両方が含まれている。|As for our enemies...
+seen08000:2710||^|The term pertains to both familiars and humans.
+seen08000:2711||魔物を倒すより、魔物を使役する魔物使いを見つけて対処する方が楽なことも多い。|Rather than killing familiars, finding and taking down the summoners who control them would be much easier.
+seen08000:2712||…訓練を通じて、いずれは人を殺める可能性があることを意識した。|Through the training, I became aware of the possibility that I might eventually have to kill someone.
+seen08000:2713||座学では、魔物についてのレクチャーが興味深かった。|The lectures we were given on the familiars were especially interesting.
+seen08000:2714||魔物には必ず対になる魔物使いが存在することを学んだ。|We learned that for every familiar, there is a corresponding user.
+seen08000:2715||今まで倒してきた魔物にも、操っていた者がいたのだ。|That means that every one of the familiars that I killed had someone controlling it.
+seen08000:2716||彼らは魔物使いと呼ばれる。|Those users are called "summoners".
+seen08000:2717||魔物を生み出し、操る者たち…|They create and control those familiars.
+seen08000:2718||彼らは象徴的にガイアと呼ばれるそうだ。|That group of people is symbolized by the name "Gaia".
+seen08000:2719||ガーディアンとガイアは敵対している。|Guardian and Gaia are at odds with each other.
+seen08000:2720||魔物を使えば、暗殺だろうが革命だろうが自由自在だ。|Using these familiars, they can conduct assassinations and even cause revolutions.
+seen08000:2721||そういう脅威に対する抑止力として、ガーディアンが存在しているという。|Guardian exists as a deterrent to such a threat.
+seen08000:2722||神話の時代から、魔物を倒すのは英雄と相場が決まっている。|Since the age of legends, it has always been the heroes' duty to defeat the demons.
+seen08000:2723||…今でもそうらしい。|The same applies even now.
+seen08000:2724||ただそれらは、誰の目にもつかずに秘密裏に行われるようになった。|They just now do it under the veil of secrecy, unseen by others.
+seen08000:2725||魔物にしろ超人にしろ、おいそれと公表できるものではない。|Monsters and superhumans... These are things that shouldn't be public knowledge.
+seen08000:2726||魔物を狩るということ…|Hunting familiars...
+seen08000:2727||それは、背後に蠢く連中の意志と対立することでもある。|It is also a confrontation against the will of those lurking behind them.
+seen08000:2728||人対人なのだ。|It is a fight of man versus man.
+seen08000:2729||国家同士ではなく、思想と思想の闘争だ。|It is a conflict, not of nation against nation, but ideology against ideology.
+seen08000:2731|Kotarou|（思ったほど、単純なことじゃないぞ…）|(This goes a lot deeper than I thought it did...)
+seen08000:2732||覚悟はある。|I've prepared myself.
+seen08000:2733||ただ少しだけ、心は震えた。|Still, my heart is wavering, just a little bit.
+seen08000:2735|Imamiya|「よう、勇者先生」|"Yo, Mister Hero."
+seen08000:2737|Kotarou|「今宮…」|"Imamiya..."
+seen08000:2738||訓練中の休憩、今宮が親しげに話しかけてきた。|During a break in traning, Imamiya speaks to me all friendly-like.
+seen08000:2739||俺が相手に気付いたように、向こうも俺に見覚えがあったらしい。|Just as I recognized him, it seems he's also recognized me.
+seen08000:2740||まったく親しくはなかったが、今はやけにフレンドリーに話しかけてくる。|Neither of us are even remotely close, but now he's talking to me like we're close friends.
+seen08000:2741||だがその笑顔は、どこか作り物っぽい。|But his smile... It looks fabricated.
+seen08000:2742||何日かつきあった今でも馴染まなかった。|Even a few days in, I still can't get used to it.
+seen08000:2744|Kotarou|「…その勇者ってのやめてくれよ」|"Quit it with that hero stuff."
+seen08000:2746|Imamiya|「だって実戦経験者なわけじゃん？　リスペクトするしかねぇ」|"But you've got real combat experience, right? Nothing but respect, man."
+seen08000:2748|Imamiya|「人知れず魔物狩りしてたって、正直少しヒクけどね、はは」|"Gotta say though, hunting familiars in secret? Kiiinda creepy there, haha!"
+seen08000:2750|Kotarou|「…」|"......"
+seen08000:2752|Imamiya|「まあ事情あったんだろ？　深入りしねーし安心してくれ」|"Well, I'm sure you had your reasons, right? I won't pry, relax."
+seen08000:2754|Imamiya|「ちなみに俺と天王寺君は仮チームメイトね」|"By the way, you and I are temp teammates."
+seen08000:2756|Kotarou|「そうなったか…」|"Well, that explains it..."
+seen08000:2758|Imamiya|「マジで期待させてもらうわ。正直、三国みてーなバケモノと張れる気しねーからな」|"I'm counting on you, man. Real talk, I don't see myself even close to competing with some monster like Mikuni."
+seen08000:2759||三国…|Mikuni...
+seen08000:2760||同期のひとりだ。|He's another one in our group.
+seen08000:2761||俺にあいつと張れと言うのか…|Wait, is this a competition now?
+seen08000:2762||通常、ガーディアンはチームで動く。|Normally, Guardian operates in teams.
+seen08000:2763||よほどの例外をのぞいて、単独活動することはない。|Apart from some very specific circumstances, you don't work solo.
+seen08000:2764||チームメイトとの体力差は少ない方が良い。|It would be best to have teammates with similar levels of endurance.
+seen08000:2765||だから似たレベルの者で班は作られる。|That's why those of similar levels tend to get grouped together.
+seen08000:2766||正直、俺には三国と組む自信がない。|Honestly, I don't feel confident working together with Mikuni.
+seen08000:2767||今宮もそうなのだろう。|Imamiya probably feels the same.
+seen08000:2769|Imamiya|「でもそこは、天王寺君がうまくやってくれればさ、なあ？」|"But y'know, if you could figure something out, then it'd work itself out or something, right?"
+seen08000:2771|Imamiya|「一応、上も相性ってもんも見てはくれるはずだし、正式編制でも同じチームなりたいよねぇ」|"I'm sure the top brass is looking at squad compatibilities, too. It'd be great if we could be on the same team officially, as well."
+seen08000:2772||そうか…|I see...
+seen08000:2773||こいつ、俺が三国に対抗できるベテランだと勘違いしている。|This guy thinks I'm some kind of veteran who can actually go toe to toe with Mikuni.
+seen08000:2775|Kotarou|「…俺はそこまで強くないって」|"Look, I'm not THAT strong, okay?"
+seen08000:2777|Imamiya|「またまたご謙遜を。みんな噂してるし。あの三国だって警戒してるっぽい」|"Enough with the modesty, all right? Everyone's talking about you. Even Mikuni's keeping an eye out."
+seen08000:2778||いやなプレッシャーだ。|Definitely some unsolicited pressure right there.
+seen08000:2779||ハードルを高くされて、いいことなんてひとつもない。|Nothing good comes from having the bar raised higher.
+seen08000:2781|Kotarou|「それ、そんな噂になるようなことか？」|"Is it really the sort of thing that gets everyone talking?"
+seen08000:2783|Imamiya|「組織でもおまえのことはずっとマークしてたってよ」|"They said the organization's had its eye on you for a while now."
+seen08000:2785|Kotarou|「…そういうことか」|"...So that's how it is."
+seen08000:2786||それであの時、俺は助けられたのか。|That's why they saved me at the time.
+seen08000:2787||マーテルでも加島桜から探りを入れられた。|And even Kashima Sakura over at Martel started probing me, too.
+seen08000:2788||俺は両組織からマークされていたことになる。|Both groups already had me marked.
+seen08000:2789||おそろしく危ない橋に棒立ちだったんだ。|I'm standing in the middle of a really dangerous bridge right now.
+seen08000:2791|Imamiya|「なあ、個人的なギモンなんだけどさ、どうして個人で魔物狩りなんてやってたんだ？」|"Hey. Personal question, but why'd you get into the whole solo familiar hunting thing anyway?"
+seen08000:2793|Imamiya|「あれか？　昔、カノジョでも殺されたとか？」|"What, did they kill your girlfriend back then or something?"
+seen08000:2795|Kotarou|「いや、そんなんじゃ…」|"No, it's not that."
+seen08000:2797|Kotarou|「うまく説明できない」|"It's hard to explain."
+seen08000:2798||それどころか俺は今、恥ずかしささえ覚えていた。|Honestly, I'm still embarrassed at myself even now.
+seen08000:2800|Imamiya|「なあ、天王寺君って能力の目覚めいつだった？」|"So like, when'd you awaken to your powers?"
+seen08000:2802|Kotarou|「…そっちは？」|"What about you?"
+seen08000:2804|Imamiya|「俺は進学してからすぐのスポーツテストで、ヤバい数字が出て」|"When I moved up to high school, I got some super crazy numbers in the sports test."
+seen08000:2806|Imamiya|「やけに調子いいなって思ってたら、パワーもスピードもセンスも倍加してて」|"I thought I was doing super well, but then my power, speed, and my instincts practically doubled."
+seen08000:2808|Imamiya|「調子ノリそうになってたところで、家に黒服が来てジエンド」|"Just as I was really getting into it, some dudes in suits came over, and that was the end of that."
+seen08000:2810|Kotarou|「黒服？　ＭＩＢ？」|"Dudes in suits? You mean the MIB?"
+seen08000:2812|Imamiya|「なにＭＩＢって」|"MIB? Whazzat?"
+seen08000:2814|Kotarou|「メンインブラックつって…いや、悪い…続けてくれ」|"Men In Black. They're... Never mind. Keep going."
+seen08000:2816|Imamiya|「そいつらが…親のこととかこれからのこととか、全部ダンドっててさ」|"So these guys, they were talking about how they'd arrange things with my parents and so on."
+seen08000:2818|Imamiya|「親はスポーツ特待生で遠くの学校に通ってるって思いこんでるよ」|"So my folks think that I have a special scholarship in some super faraway school."
+seen08000:2820|Kotarou|「へえ、そういうので子ども持って行くんだな」|"Huh, so that's how they pull kids out."
+seen08000:2822|Imamiya|「ま、大学まで続けて結局実らず現地就職ってシナリオだけどな。途中で死んだら事故死。そういう手続きになってる」|"Well, the cover story is something like I'd move into college but it doesn't work out, so I end up getting a job then and there. If I die, they call it an accident. That's how it's been set up."
+seen08000:2824|Kotarou|「すごいんだな」|"Dang, that's wild."
+seen08000:2826|Imamiya|「みんな似たようなもんでしょ。天王寺君は違うかもしれんけど」|"Same probably goes for everyone else, right? Maybe not for you, though."
+seen08000:2828|Imamiya|「本当は江坂さんのこととか聞きたいけど、どうせ話しちゃいけないんでしょ？」|"I'd love to hear about Mr. Esaka, but I bet you can't talk about him anyway, can you?"
+seen08000:2830|Kotarou|「いや、俺マジでそのあたり知らなくて…」|"No, seriously, I have no idea what's up with him."
+seen08000:2832|Imamiya|「いいよいいよ。一応、グンタイだもんなここ」|"It's fine, forget it. This place is sorta like the military, right?"
+seen08000:2833||軍隊…|The military...
+seen08000:2834||俺の想像していた魔物狩り稼業とは、だいぶ違う。|This is awfully different from the familiar hunting that I'd imagined.
+seen08000:2835||本当にこの決断で正しかったのかどうか。|I'm second-guessing myself, wondering if I really made the right choice.
+seen08000:2836||俺に軍隊的な生き方なんてできるんだろうか…|Can I really adapt to a military lifestyle...?
+seen08000:2838|Imamiya|「んで、そっちのカクセーはいつ？　これは機密じゃねーはず」|"Anyway. When'd your powers awaken? Pretty sure that's not something we need to keep secret."
+seen08000:2840|Kotarou|「俺は…たぶん子どもの頃」|"For me... Probably when I was a little kid."
+seen08000:2842|Imamiya|「カーッ、ジュニア時代からのジーニアスっぷり！　神の子かオメーは！」|"Whaaat?! So you were a genius since you were a li'l junior?! You like, god's kid or something?!"
+seen08000:2844|Kotarou|「…わ、悪い。自慢のつもりじゃ」|"Sorry, I didn't mean to brag."
+seen08000:2846|Imamiya|「いや、マジで怒ってるわけじゃないって。俺基本フザケるんで、いちいち本気で取らないで」|"Just kidding man, I ain't mad. I'm just screwing around all the time, so don't take me seriously."
+seen08000:2848|Imamiya|「ただマジでスゲーよ、それは」|"For real though, that's crazy."
+seen08000:2850|Imamiya|「俺なんか、部活でうまくいかなくてイライラして覚醒だからな…かっこつかねぇ」|"I just got pissed because I couldn't do good in club, and then I awakened to my powers from that. Nothing cool about that."
+seen08000:2852|Kotarou|「そういうきっかけがいるんだ？」|"So you need some kind of trigger like that?"
+seen08000:2854|Imamiya|「それが一番多いパターンよ。ま、俺もまだ詳しかないけどね」|"It's the most common pattern. Not that I know for sure or anything, though."
+seen08000:2856|Imamiya|「抑圧を受けていることがきっかけになるって」|"They say that being oppressed is another trigger."
+seen08000:2858|Kotarou|「…」|"......"
+seen08000:2859||人は資質を生まれ持つ。|People are born with certain temperaments.
+seen08000:2860||超人にしろ魔物使いにしろ、そうなのだと言う。|I suppose being a superhuman or a summoner is part of that.
+seen08000:2862|Imamiya|「まあ、天王寺君が外向きの性格だってわかって安心したよ」|"Anyway, kind of a relief to know that you've got a more outgoing personality."
+seen08000:2864|Imamiya|「そんならゼッテー気も合ったはずだし、もっと前から声かけときゃ良かったよ」|"If I knew that, I would've talked to you way back then. I'm sure we would've hit it off."
+seen08000:2866|Imamiya|「…つか、どうして学校でひとりでいたわけ？」|"Actually, why were you always a loner at school?"
+seen08000:2868|Kotarou|「え？　どうしてって…自然にだけど」|"Huh? Why? That's just how things happened."
+seen08000:2870|Kotarou|「俺が外向きの性格って？　悪い…今ちょっと話ついていけなかった」|"And, wait... Me, outgoing? Sorry, I'm not sure I follow here."
+seen08000:2872|Kotarou|「どうしてそう思った？」|"What makes you think that?"
+seen08000:2874|Imamiya|「えっとな…」|"Well..."
+seen08000:2876|Imamiya|「超人って基本、性格出んのよ」|"For superhumans, their personality generally comes through."
+seen08000:2878|Imamiya|「ゴーマンになるっていうか、自信ありげっていうか」|"Like being arrogant... or I guess overconfident."
+seen08000:2880|Imamiya|「態度に出ないでプライド高いやつも中にはいるけど」|"Though there are people out there who're really proud, but it doesn't show outwardly."
+seen08000:2882|Imamiya|「もともとそういうタイプだから、試練が起きても自力でどうにかできるって思いがこうじて、でスーパーパワー覚醒！」|"I've always been that kind of guy, so whenever some kind of trouble happens, I figure I'll be able to handle it on my own, and that's when my superpowers kick in!"
+seen08000:2884|Kotarou|「………」|"......"
+seen08000:2885||言われてみると、施設にいる連中は皆どこか自信ありげだ。|Now that I think about it, everyone in this training facility seems to have some level of confidence.
+seen08000:2886||どんな環境でも自力で中心に行ける。そういうオーラを放っている。|They exude this aura of being able to stay centered, regardless of the environment.
+seen08000:2887||けど俺は…|But I...
+seen08000:2889|Imamiya|「わかった。クールだけど、内心アツいパターンでしょ？　いいと思うよ、そういうの。カッケーし。俺、思わずジュースとか買いに行こうか？」|"Oh, I get it. You're the kind that plays it cool, but you're actually burning hot inside, right? That's great, too. Awesome. Makes me wanna buy you some juice."
+seen08000:2891|Kotarou|「買いに行くなよ…」|"Don't bother..."
+seen08000:2892||俺が自分を改革したがっていた？|Did I want to change myself?
+seen08000:2893||間違いじゃないが…|I mean, that's technically not wrong...
+seen08000:2894||ピンと来ない。|But it doesn't feel quite right.
+seen08000:2895||ずっと現状に甘んじていた。|I've always been content with the status quo.
+seen08000:2896||なぜ俺に、狩猟者としての力が発現したのだろう。|So why did these hunter's powers suddenly manifest in me?
+seen08000:2898|Imamiya|「まー、とにかく頑張ろうぜ。俺たち、ここでやってくしかねぇんだから」|"Anyway, let's keep at it, yeah? Only choice we got here is to give it a shot."
+seen08000:2900|Kotarou|「そうだな…それは…」|"Yeah, that's―"
+seen08000:2901||陽気な今宮が、不意に暗い顔をする。|Imamiya's cheery expression suddenly turns grim.
+seen08000:2903|Imamiya|「…俺ら、もう運動選手にもなれねーし、部活にも本気出せねーんだからさ」|"'Cause we can't become athletes, or use everything we've got in club."
+seen08000:2904||勇者とまで言われた俺の株は、体力測定でいきなり地に落ちた。|My rankings―which had reached hero levels―suddenly fell after the physical fitness exam.
+seen08000:2905||俺の順位は、訓練生４２人中４２位。|Out of 42 people... I placed 42nd.
+seen08000:2906||申し分のないザコっぷり。|The absolute bottom of the barrel.
+seen08000:2908|Imamiya|「…ど、どうしちゃったの？　やたら低いんすけど？」|"Uhh, what the heck? Isn't this kinda low?"
+seen08000:2909||今宮が下から六番目だから、こいつにも劣る。|Imamiya's 6th from the bottom, making him pretty low in the rankings, as well.
+seen08000:2910||結局、俺と今宮は同じチームに編制された。|In the end, he and I are placed on the same team.
+seen08000:2911||落ちこぼれグループといっても差し支えない。|I think it's pretty safe to say that it's just a group of rejects.
+seen08000:2912||メッキはいきなりはがれてしまった。|Like our gold plating has suddenly peeled off.
+seen08000:2914|Imamiya|「…うわぁぁ…信じられんねぇ」|"Geez... For real?"
+seen08000:2916|Imamiya|「ザコいんなら鳴り物入りで登場すんなよなぁ！」|"Losers can't show off to anyone, right?"
+seen08000:2918|Imamiya|「くっそ…別ののしあがり方、考えねーと…」|"Shit... Now I gotta come up with another way to brag."
+seen08000:2919||勝手に期待を寄せた今宮は、勝手に失望して離れていった。|Imamiya showed up with baseless high hopes, got disappointed from his baseless assumption, and then left.
+seen08000:2920||まあ、それだけの話だ。|Well, that's the end of that, I suppose.
+seen08000:2922|Imamiya|「嘘つきの人、俺のダミーナイフどこ？」|"Hey liar, where's my dummy knife?"
+seen08000:2924|Kotarou|「…自分で取ってこい」|"Go get it yourself."
+seen08000:2926|Imamiya|「はあ？　頼んどいたじゃん」|"Huh? Why do you think I'm asking?"
+seen08000:2928|Kotarou|「ああいうのは一方的に要求したって言うんだよ」|"That's called making a one-sided demand."
+seen08000:2930|Imamiya|「おいおい、なにホザいてんの？　使えなさすぎんだけど？　能力ねーんだから他のことで貢献しようとか思わねぇの？」|"The hell was that? You really that useless? You don't have any power, so why don't you make yourself useful to me instead?"
+seen08000:2931||無視した。|Ignored.
+seen08000:2932||仮に今宮の顔色をうかがってもどうにもならない。|There's nothing to gain by even looking at Imamiya.
+seen08000:2933||そのことを俺はよく知っている。|I know that very well.
+seen08000:2935|Imamiya|「おーい、聞こえてっかぁ？」|"Hey, you hear me?"
+seen08000:2936||訓練所の隅に座って装備を整えていると、軍用ブーツで後頭部を蹴飛ばされた。|While I'm organizing the equipment in the training room, a military boot flies against the back of my head.
+seen08000:2938|Kotarou|「…聞こえてるけど、聞くつもりがない」|"I can hear you, but I'm not listening."
+seen08000:2940|Imamiya|「あ？　何言ってんの。無視すんなよ」|"Huh? The hell? Don't you snub me."
+seen08000:2942|Kotarou|「自分で行け、自分の装備だろ」|"Get it yourself. That's your gear."
+seen08000:2944|Imamiya|「人並みに意見してんなよバーカ」|"Quit with the common sense BS, you dick."
+seen08000:2946|Imamiya|「一番成績低いやつが労働に励めよ…って痛っ！」|"The lowest-ranked garbage should be working harder than anyone― Oww!"
+seen08000:2947||今宮の側頭部に、何かが回転しながらぶちあたった。|Something swung around and smacked Imamiya on the back of his head.
+seen08000:2949|Imamiya|「…いってーよ西九条」|"Damn, that hurt, Nishikujou."
+seen08000:2950||ダミーナイフ。ナイフ訓練に用いるゴム製ナイフだ。|It's a dummy knife―the hard rubber knife that we use when training.
+seen08000:2951||それが今宮の頭に当たった。|That dummy knife is what struck him on the head.
+seen08000:2953|Nishikujou|「自分だってたいした成績じゃないでしょ」|"Your rank isn't that much better."
+seen08000:2954||投げたのは西九条灯花。チームメイトのひとりだ。|The one who threw it is Nishikujou Touka, another of my teammates.
+seen08000:2956|Imamiya|「一応、このチームじゃ一番なんだけどね」|"Yeah, but I'm the highest ranked one on this team."
+seen08000:2958|Nishikujou|「ワーストチームのね。自分の装備は自分で面倒みる決まりじゃなかった？」|"The best of the worst team, you mean. You look after your own gear; that's the rule here."
+seen08000:2960|Imamiya|「ナイフ取ってもらうくれーいいじゃん」|"What's grabbing a knife or two?"
+seen08000:2962|Nishikujou|「実際に魔物と戦う時でも、天王寺に武器を取ってきてもらうの？」|"What, you're gonna have Tennouji grab your weapons when you fight against familiars, too?"
+seen08000:2964|Imamiya|「…」|"......"
+seen08000:2965||西九条は普段は無口な女だ。|Nishikujou is usually pretty taciturn.
+seen08000:2966||けど言うべきことはズケズケと言う。|When she does talk, though, she's brutally honest.
+seen08000:2967||これが超人的な資質というものなのか。|I guess this is just what superhuman personalities are like.
+seen08000:2969|Imamiya|「別に西九条には言ってないんだけどなぁ。俺が文句言いたいのは、こいつだけだし」|"Look, Nishikujou, I wasn't talking to you, okay? I only got beef with this guy."
+seen08000:2971|Nishikujou|「だったらちゃんと文句を言えば。建設的な文句を」|"Then why don't you let him hear it? What's your constructive criticism?"
+seen08000:2973|Imamiya|「…」|"......"
+seen08000:2975|Nishikujou|「聞いてたらただのパシリじゃない。学生気分引っぱりすぎ」|"All it sounds like to me is you're treating him like some errand boy. You think we're still in school?"
+seen08000:2977|Nishikujou|「無意味な波風立てないでほしいんだけど」|"Quit stirring the pot when there's nothing to gain from it anyway."
+seen08000:2979|Imamiya|「…はいはい。そこまで庇われたら、なんも言えんわな」|"Yeah, yeah... If you're gonna stick up for him that much, what am I supposed to do?"
+seen08000:2981|Nishikujou|「庇ってないわよ。スキルアップしてこんなチームさっさと抜けたい」|"I'm not sticking up for him. I want to improve my skills so I can leave this team as soon as I can."
+seen08000:2983|Nishikujou|「けどチームワークがズタズタだと、こっちの評価も下がるじゃない」|"But if our teamwork is in shambles, then that's going to drag me down in the evaluation."
+seen08000:2985|Nishikujou|「上に行かなきゃ、人生捨ててまでここに来た意味ない。そうじゃないの？」|"I need to get to the top. There's no point in throwing my whole life away only to end up here. Isn't that right?"
+seen08000:2987|Imamiya|「俺は…」|"I..."
+seen08000:2989|Nishikujou|「行こ、長居」|"Let's go, Nagai."
+seen08000:2991|Nagai|「…う、うん」|"Y-Yeah..."
+seen08000:2992||もうひとりのチームメイトを連れ、西九条はその場を離れる。|Taking our fourth teammate with her, Nishikujou leaves us.
+seen08000:2993||あいつの言葉は本心だろうと思えた。|What she said seems to be how she really feels.
+seen08000:2994||西九条らと俺は、ほとんど口をきかない。|Nishikujou and the others barely speak with me.
+seen08000:2995||いや、俺たちチームは互いに世間話というものをしない。|Rather, our team never makes small talk with each other.
+seen08000:2996||心に余裕がないからだ。|We don't have the emotional capacity for it.
+seen08000:2997||付近の別チームが引き起こした破壊の音。|I hear sounds of destruction caused by another team in the vicinity.
+seen08000:2999|Mikuni|「あー、すいませーん、やっちゃいましたー」|"Ahh, sorry about that. Accidentally smashed it!"
+seen08000:3000||陽気な大声が、高所から響き渡る。|A loud, lively voice echoes from above us.
+seen08000:3001||訓練用ビルの壁に、大穴があいていた。|They blew a huge hole in the wall of the training building.
+seen08000:3002||超人は、普通の人間より強い。|Superhumans are stronger than regular humans.
+seen08000:3003||人より素早く、人より打たれ強く、人より感覚が鋭い。|They're faster, hit harder, and have sharper senses.
+seen08000:3004||…だが同じ超人でも、出来不出来がある。|However, they have their own limitations, too.
+seen08000:3005||ビル四階にあいた大穴は、そのことを如実に表現していた。|The large hole in the wall of the building's fourth floor is a clear representation of that.
+seen08000:3007|Imamiya|「くそ、素手であれかよ」|"Damn, he did that barehanded, too."
+seen08000:3008||今宮が舌打ちした。|Imamiya clicks his tongue.
+seen08000:3009||立ち止まった西九条は無言だったが、指が白くなるほど拳を握っていた。|Nishikujou―who's frozen in place―is silent, but she's clenching her fists so tightly that her fingers are turning white.
+seen08000:3010||俺はというと…動揺ひとつない。|As for me, I'm not even the slightest bit surprised.
+seen08000:3011||どうせ届かない高みだ。|It's a height I know I'll never reach.
+seen08000:3012||いつも落ちこぼれていた俺だけが、そのことに慣れていた。|Unlike the others, I've already grown used to our status as hopeless failures.
+seen08000:3013||ある日、三国が話しかけてきた。|One day, Mikuni spoke to me.
+seen08000:3015|Mikuni|「君、天王寺君だよね」|"Hey you, you're Tennouji, right?"
+seen08000:3017|Kotarou|「ああ…そうだけど」|"Yeah, that's right."
+seen08000:3019|Mikuni|「話すのはじめてだったよね」|"I guess this is the first time we're talking."
+seen08000:3021|Kotarou|「…ああ」|"...Yeah."
+seen08000:3023|Mikuni|「江坂さんに引っ張られてきたんだって？」|"I heard Mr. Esaka's the one who brought you here?"
+seen08000:3025|Kotarou|「そうだけど」|"Yeah, he did."
+seen08000:3027|Mikuni|「へえ、本当なんだ…」|"Huh, so it IS true..."
+seen08000:3029|Mikuni|「江坂さんって、君をスカウトする時どんなこと話したの？」|"When he scouted you out, what'd he tell you?"
+seen08000:3031|Kotarou|「別に。普通だったけど」|"Nothing. Just the usual."
+seen08000:3033|Mikuni|「普通か。んー」|"The usual, eh? Hmm..."
+seen08000:3034||三国は困ったような顔をした。|Mikuni looks perplexed.
+seen08000:3036|Mikuni|「江坂さんって凄い人じゃない？」|"Isn't Mr. Esaka like, a really big deal?"
+seen08000:3038|Kotarou|「そうなんだ」|"I guess so."
+seen08000:3040|Mikuni|「経歴凄いよ。外国で民間警備を経験してるし、歴戦の勇士だよ」|"He's got a crazy track record. Even did some private security work overseas and stuff... A real veteran soldier."
+seen08000:3042|Kotarou|「へえ」|"Really..."
+seen08000:3044|Mikuni|「この世界であの人を知らない人はいないよ。伐採系超人では最強ランクじゃないかな」|"There isn't anyone on this side of the world who doesn't know him. Among the superhumans, he's a cutter at the very top of the ranks."
+seen08000:3046|Mikuni|「あの人が新人をスカウトするってあまりないんだよ。どうして君は誘われたのだと思う？」|"It's pretty rare for him to scout someone out himself. Why do you think he went out of his way to recruit you?"
+seen08000:3048|Kotarou|「さあ、見当もつかないけど」|"Dunno. I honestly have no idea either."
+seen08000:3050|Kotarou|「本人に訊くしかないんじゃない？」|"Wouldn't it be better to ask him instead?"
+seen08000:3052|Mikuni|「そうしたいのは山々なんだけどね」|"I mean, I'd love to if I could."
+seen08000:3054|Mikuni|「君の成績見せてもらってさ、こう言っちゃなんだけど、ちょっとわからなかったんだよね」|"I checked your record out and everything, and I just had to wonder why. No offense, though."
+seen08000:3056|Mikuni|「特別な理由でもあったんじゃないかと思って」|"I was thinking maybe there might be some special reason. That's all."
+seen08000:3057||俺は決めた。|I've decided.
+seen08000:3058||こいつは“気にくわないこと”にする。|This guy's going on my shit list.
+seen08000:3060|Kotarou|「仮に理由があったとして…それがおまえに関係あるのかな？」|"Even if there was a special reason... what's it got to do with you?"
+seen08000:3062|Mikuni|「ああ、そうね。そりゃそうだ」|"Yeah, you're right. I suppose."
+seen08000:3064|Kotarou|「ザコが一丁前にって思ってる？」|"You think I'm some nobody trying to look big?"
+seen08000:3066|Mikuni|「いや、思ってないよ」|"No way, man. I don't."
+seen08000:3068|Kotarou|「ザコはザコなりに警戒するもんだ。だから理由は言わない」|"You better watch out for us little guys, too. We have our ways. I'm not telling you why."
+seen08000:3070|Mikuni|「あ、言わない宣言ってことはさー、言うに値する理由はあったって暗に語ってない？」|"Oh, but if you're going out of your way to say all that, doesn't that imply that you actually have a reason worth justifying?"
+seen08000:3072|Kotarou|「それも言わない。少し人の言葉を読もうとしすぎだな」|"I'm not answering that, either. You're reading in between the lines too much."
+seen08000:3074|Mikuni|「………」|"......"
+seen08000:3075||今の切り返しは、三国をそれなりに不快にさせたようだ。|That little retort of mine seems to have pissed off Mikuni.
+seen08000:3077|Kotarou|「あとさ、上から目線、板につきすぎ」|"Oh, and you need to cut down on the condescension."
+seen08000:3079|Kotarou|「それじゃ本音垂れ流しだ。腹の読みあいとか向いてないんじゃないの？」|"It makes your intentions a bit too obvious. Maybe you just suck at mind games, eh?"
+seen08000:3080||言うだけ言って、その場を離れた。|I say my piece and leave.
+seen08000:3082|Mikuni|「…雑兵だよ、君は」|"...You're nothing but a pawn, kid."
+seen08000:3083||雑兵。|A pawn.
+seen08000:3084||反論の言葉もない。|I can't fire back.
+seen08000:3085||それは事実だった。|Because it's true.
+seen08000:3086||格闘戦の練習で、俺は女の子にも勝てないのだ。|I can't even win against a girl in the sparring matches.
+seen08000:3088|Nagai|「…」|"......"
+seen08000:3090|Kotarou|「…」|"......"
+seen08000:3091||真正面からの対峙。|The two of us are facing against each other.
+seen08000:3092||お互いナイフを手に持つ。|The other's got a knife in hand.
+seen08000:3093||長居は、うちのチームメイトだ。|Nagai is one of my teammates.
+seen08000:3094||今宮、天王寺、西九条、長居の四人。|Imamiya, Tennouji, Nishikujou, and Nagai. The four of us.
+seen08000:3095||ドベ四人とほぼ同義。|We're synonymous with the bottom four.
+seen08000:3096||長居は地味な女の子だ。|Nagai is a pretty plain-looking girl.
+seen08000:3097||図書室にいつもいるみたいな…|She looks like she spends all her time in the library.
+seen08000:3098||実際能力面でも精彩を欠く。|Even her actual ability is pretty boring.
+seen08000:3099||基礎体力測定では俺のひとつ上。ブービー賞だ。|She placed just above me in the physical fitness test. The booby prize, as they say.
+seen08000:3100||ナイフには刃部分に赤い塗料を塗布してある。|The knife has some red paint applied to the blade.
+seen08000:3101||切られればすぐわかる。これで腕を競う。|That way, it's easy to tell who gets cut where. This is how we test our abilities.
+seen08000:3102||訓練キャンプ生活での、数少ない娯楽のひとつでもある。|It's also one of the few ways for us to pass the time in this training camp.
+seen08000:3103||俺たちは一日に何度でもこのゲームをやる。対戦感覚で。|We play this little game countless times a day, like some kind of competition.
+seen08000:3104||長居が踏み込む。|Nagai steps forward.
+seen08000:3105||切りつけ。|A slash.
+seen08000:3106||ナイフを閃かせて、相手の手足に失血を強いる。|With the flash of the knife, she tries to cut her opponent's limbs.
+seen08000:3107||切り傷は致命傷にはならない。|Where she cuts won't be a fatal wound.
+seen08000:3108||ナイフ戦を想定するなら、多少の怪我は覚悟するのが正解だ。|Given that it's a knife fight, it's only normal to expect some injuries.
+seen08000:3109||だが超人はプライドが高い。|However, we superhumans are a proud kind of people.
+seen08000:3110||赤い線をつけたくないと思うなら、きれいに勝ちたいなら、下がらざるを得ないわけだ。|If you want to win cleanly without any red lines on you, then you have to force them to give up.
+seen08000:3111||下がる|Back down

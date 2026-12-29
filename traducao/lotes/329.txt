@@ -1,0 +1,300 @@
+seen08001:5129|Nishikujou|「でもこの道に可能性がないわけじゃないって、そう思えるようになった」|"But now it seems like my path in life may have potential after all."
+seen08001:5131|Nishikujou|「だからこの子にも、同じ喜びを味わわせてあげたいの。つらい人生を強いる分、楽しいこともあるって知って欲しい」|"And I want Sizuru here to experience that same joy. I want her to know that for all the hardships in life, there's just as much fun to discover."
+seen08001:5133|Nishikujou|「ふたりにも、私がこういうことを考えてるって了承してほしいの」|"I want both of you to understand my intent."
+seen08001:5135|Imamiya|「そりゃいーけどさ。こっちは仕事さえしてくれりゃあ」|"That's all well and good, but it kinda feels like they're just putting us to work."
+seen08001:5137|Imamiya|「ま、協力すりゃそっちも協力してくれんだろうし、悪い取引じゃねーわな」|"But I guess if we cooperate, they'll help us out in return, so it's not a bad deal."
+seen08001:5139|Kotarou|「…俺も構わないぞ」|"...I don't mind, either."
+seen08001:5141|Nishikujou|「ありがと、これで少し安心」|"Thanks. That gives me a bit of relief."
+seen08001:5143|Imamiya|「…」|"......"
+seen08001:5145|Imamiya|「…ま、じゃあ便乗なんだけどな」|"...Well, not to steal your thunder or anything, but..."
+seen08001:5146||今宮が声を潜める。|Imamiya lowers his voice.
+seen08001:5147||周囲に聞き耳を立てている客はいない。|Around us, none of the other patrons are listening in.
+seen08001:5149|Imamiya|「…近々、デカめの作戦が走る」|"Very soon, a huge operation is going to kick off."
+seen08001:5151|Nishikujou|「鍵絡み？」|"Related to the Key?"
+seen08001:5153|Imamiya|「いや、マーテルの要人を拉致するって計画」|"No, this has to do with kidnapping a Martel Group higher-up."
+seen08001:5155|Kotarou|「本当か？」|"Seriously?"
+seen08001:5157|Imamiya|「うちでターゲットの調査を進めてるとこ」|"We're in the midst of investigating the target."
+seen08001:5159|Kotarou|「ちょっと今までなかったパターンだな」|"This is kind of a new pattern."
+seen08001:5161|Imamiya|「国内だとリスキーすぎるからな。でも、なりふり構ってられなくなった」|"Because it's too risky to do in Japan, but now we don't care about keeping up appearances."
+seen08001:5163|Nishikujou|「鍵の行方がわからなくて焦ってるわけね」|"Everyone's panicking over not knowing where the Key is, after all."
+seen08001:5165|Imamiya|「ああ。かなりヤバい」|"Yep. It's getting pretty serious."
+seen08001:5167|Kotarou|「鍵の暴発を恐れてるんだな」|"They're afraid of the Key spontaneously discharging."
+seen08001:5169|Imamiya|「おまえ、江坂さんからそのあたり聞かされてるか？」|"Did you hear that from Mr. Esaka?"
+seen08001:5171|Kotarou|「いや、あの人も全ては話してくれない。機密だし」|"No, he doesn't tell me everything. Classified info and all."
+seen08001:5173|Kotarou|「ただその話からすると、鍵はマーテル側に捕まった可能性を考えてるんだな」|"But going off what you're saying, I'm thinking it's possible that the Martel Group has captured the Key."
+seen08001:5175|Nishikujou|「…危ない橋渡るなぁ」|"You're treading on dangerous ground."
+seen08001:5177|Imamiya|「清水さんは止めたらしいけどな、情報部からの突き上げがな」|"Apparently Shimizu stopped it, but there was some pressure from the intelligence department."
+seen08001:5179|Kotarou|「要人って誰だ？」|"Who's the higher-up?"
+seen08001:5181|Imamiya|「…あー、そりゃ勘弁してくれ。近いうちに話はあると思う」|"...Ah, that I can't say. I think word will be out soon."
+seen08001:5183|Imamiya|「そういう話があるってことだけ、覚悟しといてくれよ」|"Just be prepared for the topic to come up."
+seen08001:5185|Nishikujou|「いいの、私たちに話しちゃって？」|"Aww, can't you tell us?"
+seen08001:5187|Imamiya|「現場で連携してーんだろ？　昔の江坂さんたちみてーに」|"You want us to form bonds in the field, right? Like Mr. Esaka and his team back then."
+seen08001:5189|Nishikujou|「そうなんだけど…」|"Yeah, but..."
+seen08001:5191|Kotarou|「え、俺もその連携ってやつの数に入るのか？」|"Huh? I'm included in that?"
+seen08001:5193|Imamiya|「入るだろ、そりゃ」|"I mean, yeah."
+seen08001:5195|Kotarou|「だけどおまえ…」|"But you..."
+seen08001:5197|Imamiya|「おめーの言いたいことはわかるよ。だからまあ…アレだよ。悪かったよ」|"I know what you wanna say. So well, about that... I'm sorry."
+seen08001:5198||耳を疑った。|I can't believe my ears.
+seen08001:5200|Kotarou|「…ん？」|"...Huh?"
+seen08001:5202|Imamiya|「だから、悪かったよ。馬鹿にしたりとかしてよ」|"I said I'm sorry. Go on, roast me or something."
+seen08001:5204|Imamiya|「もうおめーの実力とか、疑ってねーから」|"I won't doubt your abilities anymore."
+seen08001:5206|Kotarou|「いきなり、どうしたんだ…」|"What's gotten into you?"
+seen08001:5207||自分でも不思議なくらいうろたえていた。|I'm floored. Even I find my reaction strange.
+seen08001:5209|Kotarou|「わかんないことを言うなよ。今まで通りでいい」|"Don't bring up stuff I can't make sense of. Just treat me normally."
+seen08001:5211|Kotarou|「腕が悪けりゃ、バカにしてくれていいんだ俺は」|"I don't care if you make fun of me for my crappy skills."
+seen08001:5213|Imamiya|「…そういうの、身内同士でもうやめねーか？」|"...Will you knock that off? We belong to the same organization."
+seen08001:5215|Imamiya|「これから、どんどんヤバい作戦が回ってくる」|"From here on out, we're gonna get assigned to riskier and riskier missions."
+seen08001:5217|Imamiya|「互いに便宜をはかっていかねーと、マジで死んじまうだろ」|"If we don't look out for each other, we're seriously gonna die out there."
+seen08001:5219|Nishikujou|「本当そうよね」|"That's true."
+seen08001:5221|Imamiya|「あんだよ、ダメなのかよ」|"You sayin' you don't want to?"
+seen08001:5223|Kotarou|「つうか、いきなりすぎるだろ…」|"I mean, it's just all too sudden..."
+seen08001:5225|Imamiya|「そろそろ歩み寄るべきだろ」|"We've gotta work things out between us sooner or later."
+seen08001:5226||殊勝な顔をして、ストローでグラスの氷をつつく今宮。|A self-satisfied look on his face, Imamiya pokes at the ice in his glass with his straw.
+seen08001:5228|Kotarou|「ああ、俺に心を開けとか、そういうことか」|"Oh, so you're telling me to open up to you."
+seen08001:5229||だとしたら、勝手なことを言ってくれる。|In that case, he's got some nerve.
+seen08001:5231|Kotarou|「素っ気ない態度とってる俺が悪いから、俺に折れろと？」|"Like if I said it was my fault for acting so cold and to meet me halfway?"
+seen08001:5233|Imamiya|「俺も折れる」|"I'd meet you halfway."
+seen08001:5235|Kotarou|「…」|"......"
+seen08001:5237|Imamiya|「半分ずつだ」|"One half for each."
+seen08001:5239|Nishikujou|「男同士の友情ね」|"Ah, male bonding."
+seen08001:5241|Imamiya|「茶化すなよ、おめーもだ老け顔」|"Don't you laugh at us. You're part of this too, old lady face."
+seen08001:5243|Nishikujou|「っ！？」|"What?!"
+seen08001:5245|Imamiya|「天王寺も、それでいいだろ？」|"You're good with that too, right, Tennouji?"
+seen08001:5247|Kotarou|「…あ、ああ」|"Uh, sure."
+seen08001:5249|Kotarou|「いいよ、それで」|"That's fine."
+seen08001:5251|Imamiya|「じゃあ改めてよろしくだぜ、ファッキンてめーら」|"Then I look forward to working with y'all again, you friggin' weirdos."
+seen08001:5252||今宮が手をかざす。|Imamiya holds out his hand.
+seen08001:5253||意味がわからず、皆でその手の甲をのぞきこむ。|Uncomprehending, we all stare at the back of it.
+seen08001:5255|Imamiya|「手を重ねろって話ですよねっ」|"Doesn't this feel like a time when we should put our hands on top of one another's?"
+seen08001:5257|Imamiya|「わかれよっ、戦友の証だろ！」|"Read the mood! It's proof that we're comrades in arms!"
+seen08001:5259|Nishikujou|「ああ、そういう意味…ほほほ」|"Oh, that's what you meant... Ohoho."
+seen08001:5260||西九条が手を上に重ねた。|Nishikujou lays her hand on top of his.
+seen08001:5262|Nishikujou|「ほら、天王寺も」|"C'mon, Tennouji."
+seen08001:5264|Kotarou|「…」|"......"
+seen08001:5265||心がねじられる感覚だ。|It feels like my heart's being squeezed in a vise.
+seen08001:5266||この嘘は、つきたくない。|This is one lie I don't want to tell.
+seen08001:5267||だけど…|But...
+seen08001:5269|Kotarou|「左手でいいか？」|"Can I use my left hand?"
+seen08001:5271|Imamiya|「まだその手、治らねーのな。いいぜ」|"Your right still hasn't healed? Sure, go for it."
+seen08001:5273|Kotarou|「…よろしく頼む」|"...Thanks. Let's do our best as a team."
+seen08001:5274||笑顔を作って、まだ健全な形を保っている左手を重ねた。|Pasting on a smile, I lay my still perfectly fine left hand on top.
+seen08001:5275||俺の上に、静流とかいう女の子が小さな手を置いた。|Sizuru, the little girl, places her tiny hand on top of mine.
+seen08001:5277|Sizuru|「…」|"......"
+seen08001:5279|Imamiya|「お、いーね。チームワークってもんをわかってんな、パンクガール」|"Oh, that's good. So you do know what teamwork is, punk girl."
+seen08001:5281|Nishikujou|「…こういう変わった子なの。ほんと、よろしくね」|"...Yep, she's an odd one. Let's work hard."
+seen08001:5283|Imamiya|「ＯＫよ。じゃおまえも今から今宮組の仲間っしょ！」|"Okay. Then starting now, you're a member of Team Imamiya!"
+seen08001:5285|Nishikujou|「極道じゃあるまいし、そんなチーム名いや」|"What's with that name? We're not some group of villains."
+seen08001:5287|Nishikujou|「もっとかわいいのにしましょう」|"Make it sound cuter."
+seen08001:5289|Imamiya|「どんなの」|"Like what?"
+seen08001:5291|Nishikujou|「んー、ピンクエレファンツ」|"Hmm, like... Pink Elephants."
+seen08001:5293|Imamiya|「可愛くねぇよデケェよ。しかもピンクだとキメェよ象は」|"That's the furthest thing from cute I've ever heard. A pink elephant just sounds creepy."
+seen08001:5295|Kotarou|「…」|"......"
+seen08001:5296||うまく言葉が挟めなくてまいった。|I wasn't able to get a word in edgewise.
+seen08001:5297||心がグチャっとしていた。|My heart's been crushed to bits.
+seen08001:5298||どうして今になって、こんなことになった。|Why did it turn out like this now?
+seen08001:5299||どうして裏切ってしまってから、信頼を得た。|Why did I gain their trust after betraying them?
+seen08001:5300||どうして絶対にわかりあえないと思ってたヤツが、歩み寄ってきた…|Why did someone I never thought I'd see eye to eye with meet me halfway?
+seen08001:5301||偽りの笑顔を作るしかなかった。|All I can do is manufacture a fake smile.
+seen08001:5302||偽りの誓いをした。|And make a fake promise.
+seen08001:5303||偽りの冗談を口にして、合わせるべきだった。|I should have cracked a fake joke to go along with them.
+seen08001:5304||けどそれだけが、どうしてもできなかった。|But for some reason, that was the one thing I couldn't do.
+seen08001:5305||…左手だけでは、やはりどうも打ちにくい。|...It's hard to type with just one hand.
+seen08001:5306||包帯を取って、右手も使って打ち込む。|I take off the bandage and use my right hand to type, too.
+seen08001:5307||多少ぎこちなかったが、じきに慣れた。|It's pretty awkward, but I get used to it before long.
+seen08001:5308||軽快に指を走らせる。|My fingers fly nimbly across the keyboard.
+seen08001:5309||篝は今日も窓にへばりついていた。|Kagari is glued to the window again today.
+seen08001:5310||外に行きたがるそぶりは見せるが、強引に出て行こうとはしない。|She's acting like she wants to go outside, but she won't break out by force.
+seen08001:5311||その気になれば、壁くらい切り刻めるし、ドアを開けるくらいできるはずなのに。|But if she wanted to, she could chop the wall to pieces and make her own door.
+seen08001:5312||まるで移動する性質が失われてしまったかのように、ただ一途に、雨の日の猫のように、窓越しの風景を注視するばかりだった。|As if she's lost her ability to move, she simply gazes earnestly out the window like a cat on a rainy day.
+seen08001:5314|Kagari|「…」|"......"
+seen08001:5316|Kotarou|「…」|"......"
+seen08001:5317||口数も日に日に減っている。|Every day, we have a little less time left.
+seen08001:5318||篝は食事もしないし、トイレも風呂も無縁の存在だ。|Kagari doesn't eat, and she has no need to bathe or use the toilet either.
+seen08001:5319||ふとした一瞬、篝をオブジェか観葉植物のように感じつつある自分を発見して、罪悪感に襲われる。|I catch myself inadvertently touching Kagari like she's a sculpture or a houseplant, but then I feel guilty.
+seen08001:5320||…かく乱されている。|...It's getting me all mixed up.
+seen08001:5321||目には見えるが、認識できない。|Visible, but incomprehensible.
+seen08001:5322||それに近い状態になっている。|She's approaching that kind of state.
+seen08001:5324|Kotarou|「なあ、見ろよ」|"Hey, look at this."
+seen08001:5325||しいたけ栽培キットを指さす。|I point to a shiitake growing kit.
+seen08001:5326||市販品だ。|I bought it at a store.
+seen08001:5327||ほだ木には、すでに大量のしいたけが生えている。|Tons of shiitake mushrooms are already growing on the bed log.
+seen08001:5329|Kagari|「…しいたけ」|"...Shiitake."
+seen08001:5331|Kotarou|「ああ、しいたけだ」|"Yup, shiitake."
+seen08001:5333|Kotarou|「地球緑化、大成功だぜ」|"Greening the planet was a huge success."
+seen08001:5335|Kagari|「…」|"......"
+seen08001:5336||目が興味ねぇよと語っていた。|Her eyes say she's really not interested.
+seen08001:5338|Kotarou|「やっぱこの路線じゃないな」|"I guess this really isn't the path to take."
+seen08001:5339||しいたけをむしって口に放り込んだ。|I pull off a mushroom and pop it in my mouth.
+seen08001:5340||エコや緑化という方面に、篝の求める“良い記憶”はない。|The good memories that Kagari wants have nothing to do with eco-friendliness or planting trees.
+seen08001:5341||規模が小さすぎる。そして歩みが遅すぎる。|The scope is too small, and it's coming too late.
+seen08001:5342||もっと目に見えて効果のあることでなければ、篝の気は引けまい。|If it's not something with more visible results, I doubt I'll get her attention.
+seen08001:5344|Kotarou|（ガイアとガーディアンの闘争を抑止する…それしかない）|(Stopping the war between Gaia and Guardian... That's all I have.)
+seen08001:5345||作業中のノートパソコンを閉じ、テレビをつけた。|I close the laptop I was doing work on and turn on the TV.
+seen08001:5346||宇宙のニュースが報じられている。|The news is reporting on space.
+seen08001:5347||地球から１８光年の距離に、地球と同じ水と大気がある惑星を発見――|An Earthlike planet with water and oxygen has been discovered 18 light years away...
+seen08001:5348||１８光年。|18 light years.
+seen08001:5349||光の速さで１８年の距離。|A distance of 18 years at the speed of light.
+seen08001:5350||俺の心は一時、ＭＴＧに通っていた頃の童心に舞い戻る。|For a moment, my heart fills with the childlike innocence I had back when I attended those meetings.
+seen08001:5352|Kagari|「…星」|"...Planet."
+seen08001:5353||そのニュースに、篝が反応を示した。|Kagari reacts to that news item.
+seen08001:5354||窓際を離れ、テレビに向き直る。|She leaves the window and turns to face the TV.
+seen08001:5356|Kotarou|「なんだ、星のニュースが好きなのか」|"What? You like hearing news about astronomy and stuff?"
+seen08001:5358|Kagari|「…星…水…」|"Planet... Water..."
+seen08001:5360|Kotarou|「地球型惑星ってんだ。最近、よく見つかってる」|"They've been discovering lots of terrestrial planets lately."
+seen08001:5362|Kotarou|「しかもけっこう近い。２０光年とか３０光年の世界だ」|"And they're pretty close, 20 to 30 light years away."
+seen08001:5364|Kagari|「お行きなさい」|"Go."
+seen08001:5366|Kotarou|「行けないさ…ロケットもないし」|"I can't... I don't have a space shuttle."
+seen08001:5368|Kagari|「近い…」|"So close..."
+seen08001:5370|Kotarou|「ＳＦレベルでは近いって意味だよ」|"I guess it's close in a sci-fi sense."
+seen08001:5372|Kotarou|「人類はまだ光速で宇宙旅行はできないし…核融合だってまだゲットしてないんだ」|"Humans can't travel through space at the speed of light yet... We don't even have fusion rockets."
+seen08001:5374|Kotarou|「もし核融合があっても光速は出せないけどな」|"Although even if we did, they couldn't go at the speed of light."
+seen08001:5376|Kagari|「購入…お買いなさい…ホモ・コムニカンス（交易するヒト）」|"Buy... Buy it... You Homo communicans."
+seen08001:5378|Kotarou|「買えるかっ」|"You think I can buy it?"
+seen08001:5380|Kagari|「ネット通販…」|"Online..."
+seen08001:5382|Kotarou|「ネットでも買えない」|"You can't buy it online."
+seen08001:5383||そもそも売ってない。|For one, it isn't for sale.
+seen08001:5385|Kotarou|「そういや、太陽光を受けて燃料なしで加速できるってのがあったな」|"Oh, but it could be possible to make rockets that accelerate without fuel using sunlight."
+seen08001:5387|Kotarou|「あれなら今まさに研究されてんのか？」|"I think they're researching that right now."
+seen08001:5389|Kotarou|「でも人が乗れるほどの推力かって言ったら…いや、そこはハイブリッドでいけるか？」|"But in terms of whether they have enough driving force to carry humans on board... No, maybe a hybrid with a regular rocket would work for that part."
+seen08001:5391|Kagari|「光…？」|"Light...?"
+seen08001:5393|Kotarou|「将来、光を受けて宇宙を飛ぶ帆船みたいなものができれば、行けるかもな」|"If there's some sort of ship in the future that can fly through space using light, that might work."
+seen08001:5395|Kotarou|「移民船だな。２０光年を小刻みに往還ミッションなんてかなり無理がある」|"A ship of emigrants, that is. It'd be pretty impossible to make trips back and forth across 20 light years."
+seen08001:5397|Kotarou|「もう人工生態系ごとのんびり移動して、惑星についたらテラフォーミングしながら資源を吸い上げて、数世代後に星がこなれたら移住。これだ」|"Create a self-contained ecosystem and take our time moving it to a new planet, suck up that planet's resources upon arrival while terraforming it, and move on in a few generations once the planet is developed. That's it."
+seen08001:5399|Kotarou|「あ、テラフォーミングってのは、惑星改造のことな」|"Oh, terraforming is when you remodel a planet."
+seen08001:5401|Kagari|「………」|"......"
+seen08001:5402||篝がじっと俺を見つめていた。|She stares at me.
+seen08001:5404|Kotarou|「な、なんだよ…」|"Wh-What..."
+seen08001:5406|Kagari|「続けてください」|"Go on."
+seen08001:5408|Kotarou|「続けるったって…こんなところだけど」|"Go on? But... that's about it."
+seen08001:5410|Kotarou|「あ、ちなみにテラフォーミングってのも、かなり時間がかかるんだよ」|"Oh, I forgot to mention that terraforming takes a pretty long time."
+seen08001:5412|Kotarou|「どんなに技術が進んでも、最低千年単位でかかるだろうさ」|"No matter how much progress technology makes, we're still talking in units of thousands of years at minimum."
+seen08001:5414|Kotarou|「ひとつの星を地球みたいにしないといけないからな、大事だぜ」|"We've gotta make a planet look like Earth, after all. It's serious."
+seen08001:5416|Kotarou|「だから惑星移住のためには、生態系の技術を完全に会得しなけりゃいけない」|"So we'd need to have a complete grasp of ecosystem engineering for all the new settlers."
+seen08001:5417||懐かしくも思い出す。|That really takes me back.
+seen08001:5418||子供の頃、ＭＴＧで教わったり、本を読んだりして得た知識だった。|This is all stuff I was taught at meetings or read in books when I was a kid.
+seen08001:5420|Kotarou|「人工生態系って、あれも大変なんだぞ」|"Plus, it's hard to make an artificial ecosystem."
+seen08001:5422|Kotarou|「密閉された環境に生態系を再現して、どれだけ生活していけるかって実験があって」|"They've done experiments replicating an ecosystem in a hermetically sealed environment and seeing how far life can go."
+seen08001:5424|Kotarou|「確か、二年で限界になっちまったのかな？」|"I think none lasted longer than... two years, was it?"
+seen08001:5426|Kotarou|「酸素や二酸化炭素のバランスが狂ったり、食糧が採れなくなったりして」|"If the balance of oxygen and carbon dioxide gets disrupted, food sources dry up."
+seen08001:5428|Kotarou|「ま、それは生態系をじかに再現しようとしたせいもあるけどな」|"Well, that's partly because of trying to directly replicate the ecosystem."
+seen08001:5430|Kotarou|「割り切って機械を導入しまくれば、またずっと時間は延びる」|"If we're prepared for that and bring in machines, the ecosystem might last indefinitely."
+seen08001:5432|Kagari|「それで、旅ができますか？」|"And then we could go on a trip?"
+seen08001:5434|Kotarou|「いいや、問題はまだまだある」|"No, there's still plenty of problems."
+seen08001:5436|Kotarou|「移住先の星に行って、すぐに無駄なく作業に着手しないといけないだろ？」|"We have to go to the new planet and start work without delay, right?"
+seen08001:5438|Kotarou|「余計な物資は持って行けないし、失敗も許されない」|"We can't take anything extraneous, and there's no room for failure."
+seen08001:5440|Kotarou|「入念に計画するためには、あらかじめ惑星の状態を把握できてなきゃダメだ」|"In order to plan carefully, we must first have a firm grasp on the planet's state."
+seen08001:5442|Kotarou|「さしあたっては、今以上の観測技術が必要だな」|"At present, we need more enhanced measurement technology."
+seen08001:5444|Kotarou|「惑星を直接観察して、状態を分析しておくんだ」|"Then, we'll analyze the planet's state by observing it directly."
+seen08001:5446|Kotarou|「現地調達できる資源と、こちら側から持ち込まないといけない資源が、それでわかる」|"That will tell us which resources can be procured locally and which we'll need to bring over."
+seen08001:5448|Kotarou|「物資と人材、移民船はどう考えても巨大なものになるな」|"With both supplies and people, the transport ship is going to be huge no matter how you slice it."
+seen08001:5450|Kotarou|「そういうものをどうやって建造するか…うーん、いろいろ考えないと」|"How would you even build such a thing...? Hmm, lots to think about."
+seen08001:5452|Kagari|「急がないと…」|"You must hurry..."
+seen08001:5454|Kotarou|「なんだよ、こういうのは良い記憶なのか？」|"What? Did that count as a good memory for you?"
+seen08001:5456|Kagari|「広がって、地に満ちよ…広がって、地に満ちよ」|"Spreading out, filling the land... Spreading out, filling the land..."
+seen08001:5458|Kotarou|「ああ、なるほど」|"Oh, I see."
+seen08001:5460|Kotarou|「確かに星に移住するのは、良い記憶かもな」|"True, migrating to another planet might be a good memory."
+seen08001:5461||開拓精神は、篝にとって良い記憶のようだ。|That frontier spirit might be one of Kagari's good memories, it looks like.
+seen08001:5462||しかし今の地球に、開拓できる場所はほとんどない。|But there's nowhere on Earth left for us to explore anymore.
+seen08001:5463||海底にでも住むか？|Could we live at the bottom of the ocean?
+seen08001:5465|Kotarou|「どっちにしろハードル高いな」|"Either way, it's pretty daunting."
+seen08001:5467|Kotarou|「あと千年もあれば、なんとかなるかもだけど…」|"We might be able to figure something out if we had another thousand years or something..."
+seen08001:5469|Kagari|「間に合わない…間に合わない…」|"Won't make it... Won't make it..."
+seen08001:5471|Kagari|「お急ぎください」|"Hurry."
+seen08001:5473|Kotarou|「無理だよ。それに他の良い記憶を、今準備してるところだろ」|"It's impossible. Anyway, I'm in the process of getting another good memory ready for you."
+seen08001:5475|Kagari|「ああ…」|"Okay..."
+seen08001:5476||涙を流す。|Tears slide down her cheeks.
+seen08001:5477||最近、篝はよく泣く。|She cries pretty often recently.
+seen08001:5478||自分が間違っているのではないかと思わされて、心細くなる。|It's making me feel lost, like I've maybe made a mistake.
+seen08001:5480|Kotarou|（ここまでやってしまったんだ…もう他の道には行けない）|(I've come this far... I have no other options left to take.)
+seen08001:5482|Kotarou|（それに…これでいいような…妙な確信もあるんだ…）|(And also... I have this strange confidence that this is the right way to go.)
+seen08001:5483||洲崎も幹部である以上、外回りは避けられない。|Because Suzaki's a top executive, he can't avoid doing business outside headquarters.
+seen08001:5484||そんな時は、当然現地のシティホテルを利用するのが常だ。|When he does, he naturally stays in a downtown hotel nearby, usually.
+seen08001:5485||マーテルも馬鹿ではないから、両隣の部屋をボディガードで固めるくらいの警備態勢はとる。|The Martel Group aren't idiots, so the rooms on either side of him contain bodyguards for extra security.
+seen08001:5486||宿泊階も３０階以上のエグゼクティブフロアであり、外部からの進入はおろか、狙撃も困難な部屋が厳選されている。|His room is on an executive level higher than the 30th floor, carefully screened to be difficult for a sniper to see from outside, let alone to actually enter.
+seen08001:5487||廊下側にも警備の者は立ち、フロアへの出入りも制限される。|Security guards are posted in the hallway, and entry to the floor is restricted.
+seen08001:5488||就寝中の深夜でも、警備スタッフ間では３０分ごとの安全確認という徹底ぶりだ。|Even in the middle of the night when he's asleep, security staff check every 30 minutes to make sure he's safe.
+seen08001:5489||警備態勢に穴はない。常識的には。|The security measures are bulletproof and sensible.
+seen08001:5490||以下の手順で、作戦は実施された。|A mission is carried out utilizing the following procedure.
+seen08001:5491||洲崎の宿泊する部屋にガス注入。|Gas the room he's staying in.
+seen08001:5492||事前工作により巧妙に設置された進入口より実行班４名突入。|Four members of the task force break in via an entry point that was cleverly installed in advance.
+seen08001:5493||ガスによって昏睡した、側近を含めた対象二名を確保。|Capture two unconscious targets, Suzaki and his close aide.
+seen08001:5494||室内の施錠を解除するなど、各種偽装工作を行う。|Perform various diversionary tactics, such as unlocking the room.
+seen08001:5495||後、進入口より脱出。|Then, escape via the entry point.
+seen08001:5496||実行班は全員、成人男性ひとり分の重量を背負った上で、ザイルを用いることなく壁面を移動する運動能力を持つ。|All task force members are physically capable of carrying an adult man on their back and scaling a wall without the use of a climbing rope.
+seen08001:5497||洲崎が側近とともに失踪したことが判明したのは２０分後。|20 minutes later, it's discovered that Suzaki and his close aide have disappeared.
+seen08001:5498||だがその時、すでに洲崎らの身柄は車内に押し込まれ、幹線道路を時速６０キロで西進していた。|But by that time, Suzaki and the aide have already been loaded into a car and are traveling westward on the main road at 60 kilometers per hour.
+seen08001:5499||次に洲崎が目覚めたのは、どこともわからぬ薄暗い地下の一室だった。|When Suzaki awakens next, he's in a dim, unfamiliar underground room.
+seen08001:5500||居合わせた男たちが顔を隠していないことから、洲崎は自身の死を予感せざるを得なかったろう。|The men present have not hidden their faces, leading Suzaki to feel his own death is imminent.
+seen08001:5502|Esaka|「…では」|"...Now then."
+seen08001:5503||男たちにも、もちろん事をのどかに済ませるつもりはなかった。|The men, of course, have no intention of letting him die peacefully.
+seen08001:5504||…全てが終わった時、洲崎にはわずかな時間しか残されていなかった。|...Once it's all over, Suzaki is hanging on by a thread.
+seen08001:5506|Suzaki|「…強引な真似をしたものだ」|"...You've overplayed your hand."
+seen08001:5508|Suzaki|「警告しておこう。私という枷がなくなれば、マーテルは暴走する」|"Allow me to warn you that once the restraints―me―come off the Martel Group, all hell will break loose."
+seen08001:5510|Suzaki|「おまえたちが、あの怪物を解き放ったのだ…」|"You are the ones who have released that monster..."
+seen08001:5511||最後の言葉を吐き出すと同時に、洲崎は事切れた。|And with that, Suzaki breathes his last.
+seen08001:5513|Esaka|「…すぐに情報部に報告書を回してくれ」|"...Send a written report to the intelligence department immediately."
+seen08001:5515|Kotarou|「はい」|"Yes, sir."
+seen08001:5516||居合わせた俺が鈴木凡人だとは、洲崎も最期まで気付かなかった。|I was in the room too, but the entire time, Suzaki never recognized me as Suzuki Bond.
+seen08001:5518|Kotarou|（…むごいもんだ）|(...Such cruelty.)
+seen08001:5519||おかげで重要情報のお相伴に与れた。|Thanks to that, I'm able to partake of some major information.
+seen08001:5520||部屋を退出し、扉の外で聞き耳を立てる。|I exit the room and listen at the door.
+seen08001:5522|Esaka|「連中も鍵を手に入れていないというのは、誤算だったな」|"What a miscalculation that they haven't managed to obtain the Key, either."
+seen08001:5524|Intelligence Officer|「本当でしょうか」|"Do you think that's really true?"
+seen08001:5526|Esaka|「事実だろうな」|"It has to be."
+seen08001:5528|Intelligence Officer|「なら鍵を手に入れてしまえば、こちらのチェックメイトになりますね」|"That means if we can get the Key, we'll have them checkmated."
+seen08001:5530|Intelligence Officer|「“目”が必要ですが」|"Although we need an Eye."
+seen08001:5532|Esaka|「打診はしたが、情報部は鍵を生きたまま捕獲することが条件だと圧力をかけてきている」|"I found out the intelligence department is applying pressure to capture the Key alive."
+seen08001:5534|Esaka|「応じなければ、独自の動きを見せる気配だ」|"They seem prepared to take certain measures if we don't comply with that."
+seen08001:5536|Intelligence Officer|「独自って」|"What measures?"
+seen08001:5538|Esaka|「介入実績を作るつもりなのだろうな。我々は結果を出せていない」|"Intervene and get results, probably. We haven't achieved any."
+seen08001:5540|Intelligence Officer|「部外者に引っかき回されるのはごめんですよ」|"We don't want any meddling from outsiders."
+seen08001:5542|Esaka|「鍵を捕獲するなど認められん。見逃せば、全てが終わってしまうものだ。そのことを連中は理解していない」|"Detaining the Key is unacceptable. If the Key gets away, it'll all be over. That's what they don't understand."
+seen08001:5544|Esaka|「…こちらの判断でやるしかなかろう。部外者の乱入は、なんとかこちらで阻止してみよう」|"...We can only proceed the way we've decided to. We'll prevent any outside meddling."
+seen08001:5546|Intelligence Officer|「厳しいですね」|"That's strict."
+seen08001:5548|Esaka|「内通者もいるようだからな」|"Because we very likely have a mole."
+seen08001:5549||呻きそうになった。|I almost groan.
+seen08001:5551|Intelligence Officer|「今宮から報告のあった、盗聴機器の件ですか」|"Do you mean the wiretap issue Imamiya mentioned in his report?"
+seen08001:5553|Intelligence Officer|「“会議”のスパイでしょうか？」|"A Congress spy?"
+seen08001:5555|Esaka|「そう考えるのが妥当だ。ガイア主義者の感じはしない」|"You're on the right track. It doesn't seem like a Gaian."
+seen08001:5557|Esaka|「貴様と清水にだけ伝えておくが、“目”については“教区”から回してもらうことになった」|"I'm only telling you and Shimizu about this, but the Dioceses are going to send an Eye."
+seen08001:5559|Intelligence Officer|「根回しの甲斐がありましたね」|"So laying the groundwork paid off."
+seen08001:5561|Esaka|「外国人だ。目立つぞ。収穫祭合わせの来日になる。任せて良いか」|"A foreigner. They'll stand out. Their arrival will coincide with the Harvest Festival. Can I leave their handling to you?"
+seen08001:5563|Intelligence Officer|「了解です。今回はヘリ班に回しますよ」|"Understood. I'll let the helicopter crew know."
+seen08001:5564||俺の知らない情報が、次々と出てくる。|More and more info I didn't know pops up.
+seen08001:5566|Esaka|「指揮所の方は？」|"What's the command post doing?"
+seen08001:5568|Intelligence Officer|「盗聴器を撤去せず、そのままダミー情報を放流しています」|"Leaking fake info without removing the bug."
+seen08001:5570|Intelligence Officer|「我々は何も発見しておらず、ほとんど静観しているということになっています」|"We're basically just keeping a close eye out right now. We haven't uncovered anything."
+seen08001:5572|Intelligence Officer|「どうも変ですよ。これ、ガイアってことはないんですかね」|"It's just very strange. This isn't Gaia's style, is it?"
+seen08001:5574|Esaka|「考えにくいが、仮にそうだったとして、主義者側の動きもない」|"Doubtful, but even if it were, there hasn't been any movement on the Gaian side."
+seen08001:5576|Intelligence Officer|「ふむ。何か見落としがありますかね」|"Hmm. We may be overlooking something."
+seen08001:5578|Esaka|「かもしれん。が、内部から分断されても最低限機能するよう、保険をかけておけ」|"Indeed. However, play it safe by dividing up department tasks as much as possible amongst the team."
+seen08001:5580|Intelligence Officer|「…げ。まいったな…」|"...Ugh. We're really in it..."
+seen08001:5582|Esaka|「足の引っ張り合いは我々にとって潜在的宿命だ。あきらめたまえ」|"It's our underlying destiny to hold each other back. Resign yourself to that."
+seen08001:5584|Esaka|「たとえ街を焼き払ってでも、鍵を仕留めることになるだろう」|"We'll take down the Key even if we have to burn this city to the ground."
+seen08001:5586|Esaka|「…今回は、得体の知れない流れが入り交じっている。侮れんよ」|"...And now, something unknown has entered the mix. Don't take it lightly."
+seen08001:5587||…闘争がはじまる。|...A war is brewing.
+seen08001:5588||たぶん、最後の。|Probably the final one.
+seen08001:5589||静かにその場を離れた。|I quietly leave.
+seen08001:5591|Woman|「ねえ、何か聞こえない？」|"Hey, do you hear something?"
+seen08001:5593|Man|「え、何かって？」|"Hear what?"
+seen08001:5595|Woman|「…なんだろう…お祈り…歌？」|"...I'm not sure... A prayer... Singing?"
+seen08001:5597|Man|「さあ、俺には聞こえないな…」|"Hmm, I don't hear anything..."
+seen08001:5599|Student|「なあ、これって風か？」|"Hey, is that the wind?"
+seen08001:5601|Student|「にしては甲高くないか？」|"Isn't it too high-pitched for that?"
+seen08001:5603|Student|「いや、そんな音、聞こえねーぞ」|"No, I don't hear anything like that."
+seen08001:5605|Worker|「ん…耳が痛いな…なんだこりゃ…」|"Mmm... My ears hurt... What is this...?"
+seen08001:5607|Girl|「なにこれ…いろんなものが震えてるみたい…気持ち悪い」|"What's going on...? It's like everything's shaking... I feel sick."
+seen08001:5608||風祭市で奇妙な噂が流れ始めた。|Strange rumors are circulating in Kazamatsuri.
+seen08001:5609||歌が聞こえる。|People are hearing a song.
+seen08001:5610||この世のものではない歌が。|A song not of this world.
+seen08001:5611||耳にできる者と、そうでない者がいることが、噂をあやふやなものにした。|Some people can hear it and some can't, which makes the rumors even more ambiguous.
+seen08001:5612||歌は切々と流れ続けた。|The song goes on fervently.
+seen08001:5613||止まることなく、終わることなく。|Without pausing or ending.
+seen08001:5614||まるで人以外の者たちが、唱和しているかのように。|As if some inhuman beings are singing it in unison.
+seen08001:5615||どのようなニュースでも取り上げられることはなかった。|No news programs report on it.
+seen08001:5616||ただオカルト現象を扱う個人サイトのいくつかが、一部のマニアたちに向けてこの現象を報じた。|It's only mentioned as a phenomenon on several personal websites about occult phenomena that cater to some of those occultists.
+seen08001:5617||篝は停止しつつある。|Kagari is coming to a halt.
+seen08001:5618||窓によりかかるようにして、ずっと同じ姿勢でいる。|She remains in the same position, glued to the window.
+seen08001:5619||いくら話しかけてもほとんど反応することはなくなった。|No matter what I say to her, she hardly reacts at all anymore.
+seen08001:5620||俺は焦っていた。|I'm panicked.
+seen08001:5621||キーボードに指を走らせる。|My fingers fly across the keyboard.

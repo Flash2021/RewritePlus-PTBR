@@ -1,0 +1,300 @@
+seen01023:2030|Chihaya|「…………。…そ、そうなりますね。私、恨まれるの嫌ですよっ」|"I... suppose so. I don't want anyone to hold a grudge against me!"
+seen01023:2032|Kotarou|「委員長は恨んでなんかいないぞ。さっきも言った通り、それどころか、今この瞬間も黙々とひとり、パフェを食べ続けている。…見てみろ！」|"Class Rep isn't holding anything against you. Like you said, she's quietly eating the parfait just fine even now! See?"
+seen01023:2033||観葉植物の陰から委員長の姿を見るよう、指差す。|While we hide behind a potted plant, I point at Class Rep, telling her to see for herself.
+seen01023:2035|Chihaya|「……た、食べてる。…信じられない。あんなに辛いのに、どうして黙々と…」|"She's... She's eating it. I can't believe it. It's so spicy. How can she eat it so calmly?"
+seen01023:2037|Kotarou|「委員長はお前よりはもう少し冷静だった。味付けがおかしいことは、厨房のミスによるものだと、すぐに理解したんだ」|"That's because she's more composed than you are. She immediately realized the kitchen messed up the flavor of the parfait."
+seen01023:2039|Chihaya|「お店に文句言って、換えてもらえばいいのに、どうしてあんなのを…」|"She could just complain to the store and have them change it out. Why do this...?"
+seen01023:2041|Kotarou|「厨房のミスであろうとも、委員長にとってあのパフェはお前が仲直りのために用意してくれたものに他ならないからだっ！」|"That's because even though she knows it was the kitchen's mistake, to her, you had that parfait made specifically for the two of you to reconcile with each other!"
+seen01023:2043|Chihaya|「…え、よく意味がわからないんですけど…」|"Eh...? I don't get it..."
+seen01023:2045|Kotarou|「委員長はな、お前が用意してくれたパフェにケチを付けたくないんだよ。なぜかわかるか？」|"Class Rep doesn't want to complain about the parfait that you had made. Do you want to know why?"
+seen01023:2047|Kotarou|「委員長もお前も、素直じゃないが、仲直りしたい気持ちは同じなんだ。そうだろ！？」|"Neither you nor Class Rep are forthright with your feelings, but the two of you both want to make up. Isn't that right?!"
+seen01023:2049|Chihaya|「それはまぁ、そうですけど…」|"I mean, well... I suppose so..."
+seen01023:2051|Kotarou|「だから委員長はな、むしろあの地獄のような激辛を、試練として受け容れることにしたんだッ！」|"That's why Class Rep thinks that parfait from hell is a trial that she has to overcome!"
+seen01023:2053|Chihaya|「し、……試練ッ！？」|"A... A trial?!"
+seen01023:2055|Kotarou|「そうさ、試練さ！」|"Yeah! A trial!"
+seen01023:2057|Kotarou|「あの特盛りの激辛巨大パフェこそは、互いに素直になれず仲直りも満足に出来ない二人へ、天が与えた試練なんだ。委員長はそう考えたっ！」|"That extra huge, extra spicy parfait is a trial sent from heaven for two people who can't mend their relationship because they can't be honest with each other! That's what Class Rep believes!"
+seen01023:2059|Kotarou|「そうさ、まさにあのパフェはお前ら二人のわだかまりそのものっ！　それを二人で力を合わせて平らげることによって、全てを水に流そうと！」|"Yes, that parfait is the very embodiment of the animosity that stands between the two of you! By working together to defeat it, you can put all of that behind you!"
+seen01023:2061|Kotarou|「委員長はそう信じて、願ってッ！　激辛に耐えて、ただただ黙々と食べ続けてるんだよっ！！」|"That's exactly what Class Rep believes and hopes for! That's why she's enduring the absurd spiciness and continues to eat spoon after spoon!!"
+seen01023:2063|Chihaya|「そ、そんな……」|"H-How could that..."
+seen01023:2065|Kotarou|「お前だけじゃないんだッ、委員長だって辛くて泣きそうなんだよッ！」|"You're not the only one suffering here! Even Class Rep is having such a hard time with the spice that she wants to cry!"
+seen01023:2067|Kotarou|「でもそれをわずかほども気取らせることなく、美味しそうに食べてる！　なぜかわかるか！？」|"But she's pretending to enjoy eating every bite, making sure that none of that shows through! Do you know why?!"
+seen01023:2069|Kotarou|「他ならぬお前が、仲直りのために用意してくれたパフェだからなんだよッ！！」|"It's because that is the parfait that you, and only you, had prepared so that the two of you can finally reconcile!!"
+seen01023:2071|Chihaya|「ガ、ガーーーンっ！！」|"Wha... Whaaaaa?!"
+seen01023:2072||…う、…うまく行ったかな…？|Did... Did that work out...?
+seen01023:2073||い、行ってる行ってる…。綺麗に誤解してくれて、猛烈に感動してくれてるっ。|By golly, it's working... She's clearly got the wrong idea, and now she's super touched!
+seen01023:2075|Chihaya|「私だって、…仲直りしたい気持ちは同じなんです…」|"Even I... I want to be friends with her again, too..."
+seen01023:2077|Chihaya|「なのに泣き言を言って、お手洗いに逃げ込んでる」|"But all I did was whine and run away to the bathroom."
+seen01023:2079|Chihaya|「……その間にも彼女はひとり、黙々とあの激辛パフェと戦い続けてる…」|"Meanwhile, she's just eating, fighting against that super spicy parfait in total silence."
+seen01023:2081|Kotarou|「ちはや。……これが委員長の、お前と仲直りしたいという気持ちの強さなんだ！」|"Chihaya... That is just how strongly Class Rep feels about wanting to be friends with you again!"
+seen01023:2083|Kotarou|「彼女もお前と同じで言葉は下手だし素直にもなれない！　こんな形でしか示せない彼女の決意を、どうか汲み取ってやってくれ…！」|"She's just as bad with expressing herself in words as you are! This is the only way she can express her determination. I hope you can understand her feelings...!"
+seen01023:2085|Chihaya|「…す、素直じゃないのは私も同じです。ならっ。私も同じ形で、心の強さを示そうと思いますっ」|"I-I really am bad at expressing myself honestly. I'll show how I feel towards her in the same way, with the same determination as her!"
+seen01023:2087|Chihaya|「あのパフェの半分は私のノルマです。彼女に全てを預けるわけには行きませんっ」|"I will clear through half of that parfait. I can't possibly leave everything to her!"
+seen01023:2089|Kotarou|「そうだ、その意気だっ。お前たち二人なら、必ず乗り越えられるっ！」|"Yeah, that's the spirit! This is something the two of you can achieve, I just know it!"
+seen01023:2091|Chihaya|「いよぉし、やってやりますっ！！」|"All right! Let's do this thing!!"
+seen01023:2092||自らの顔を威勢よく叩くと、決意の眼差しでちはやは駆け出していく。|Chihaya gives herself a couple slaps on the face and steps forth, determination brimming from her eyes.
+seen01023:2093||我ながらすげぇな…。よくもまぁ、アドリブでこれだけのことが言えるものだ。|Not to give myself a pat on the back or anything, but daaaang, I'm surprised at how well I can adlib.
+seen01023:2094||ちょっとクサ過ぎたかなと思ったが、むしろこれくらいの方が良かったみたいだな…。|Honestly, even I thought it was too much, but I guess you need to go with that level of BS-ing...
+seen01023:2097|Lucia|「わ、…私の顔に何か付いているか…」|"Is... Is there something on my face...?"
+seen01023:2099|Chihaya|（す、すごいです、此花さんっ）|(K-Konohana is amazing...)
+seen01023:2101|Chihaya|（…こんな激辛パフェを…、私がいない間にももくもくとひとりで…！　私と仲直りするためにっ！）|(She's been eating this super spicy parfait even without me here, without a single complaint... all by herself! Just so we can mend our relationship!)
+seen01023:2102||うるうるとした瞳で、感動の眼差しを向けるちはやに委員長は面食らっているようだった。|Her eyes glistening from tears, Chihaya looks on toward Class Rep, filled with emotion. Class Rep, meanwhile, is bewildered.
+seen01023:2103||仏頂面でお手洗いに駆けて行き、帰ってきたらこれなのだから、何が何だかわからないに違いない…。|She rushed off to the bathroom with such a dour look on her face, and then she comes back here looking like this. Of course she'd be totally confused.
+seen01023:2105|Lucia|「…だ、大丈夫か？　お腹の具合でも悪いのか？」|"A-Are you all right? Do you have an upset stomach?"
+seen01023:2107|Chihaya|「えぇ、大丈夫ですっ。見事にこのパフェを二人で打ち倒しっ！　私たちの禊ぎに決着をつけましょう！」|"Yes, I'm just fine! Let's finish this parfait together! We shall complete this ceremony!"
+seen01023:2109|Lucia|「み、禊ぎ…？　大袈裟だな…」|"C-Ceremony...? That's quite the exaggeration."
+seen01023:2111|Chihaya|「いいえ、大袈裟なんかじゃありませんっ。そうです、この巨大なパフェは素直になれない私たち二人への試練です！」|"Exaggeration? Absolutely not! Indeed, for the two of us who cannot be honest with ourselves, this giant parfait is the ordeal that has been bestowed upon us!"
+seen01023:2113|Chihaya|「私たちは乗り越えますよ、二人で！　こんなの４５分以内で食べ切って、仲直りしてみせちゃいましょう！　私たちなら出来ますっ！」|"We WILL overcome it, the two of us! Let's finish it within 45 minutes and reconcile with each other! I just know that the two of us can pull it off!"
+seen01023:2115|Lucia|「う、……うむ…」|"V-Very well..."
+seen01023:2116||何でちはやが青春全開で燃え上がってるのか、さっぱり理解できない委員長。|Class Rep is baffled as to why Chihaya is suddenly brimming with the vigor of youth.
+seen01023:2117||しかし、仲直りがしたいというストレートな言葉に、驚きながらも噛み締めるような表情を見せる。|Though Class Rep is surprised after hearing such sincere words of conciliation, her expression shows that she's reflecting on them as well.
+seen01023:2119|Lucia|「…そ、…そうだな。……二人で４５分以内に決着をつけて、わだかまりを水に流そうではないか」|"O-Of course... We shall settle this battle within these 45 minutes and let it all be water under the bridge."
+seen01023:2121|Chihaya|「えぇ、私たちになら出来ます！　遅れを取り戻しますよ！？」|"Yes, I know we can do this! I'll make up for being late, too!!"
+seen01023:2124|Chihaya|「ふがふが、もぐもぐ、もきゅもきゅッ！　うぐぐ、げほげほがはッ！！　ふひぃいい！　まだまだぁ！　がぶがぶがつがつ！！」|"Khaghh! Om, nom, nom! Urghhh! Khohh, khahh! Hieehhh! I'm not... done yet! Aghh, hamnhhh, amghhh!!"
+seen01023:2126|Lucia|「あ、焦るな、落ち着け。また咽こむぞ…」|"R-Relax, don't rush it. You'll choke on it again."
+seen01023:2128|Chihaya|「心配無用です。辛いのはお互い同じですっ。えぇい、これくらいで参るもんですか…！」|"Worry not! We're both suffering just as much! Arghh! I won't surrender from just this!"
+seen01023:2130|Chihaya|「ガツガツ、もりゅもりゅ！　ふひぃいいいいいいい！　へこたれるもんですかー！」|"Hamnhh, om, nom, nom! Hiieeehhh! This isn't going to stop meee!"
+seen01023:2131||唇と目許を真っ赤にしながら、がむしゃらにパフェを次々、口に掻き込むちはや。|The areas around her lips and eyes are burning red, but Chihaya is still frantically shoveling spoonful after spoonful of parfait into her mouth.
+seen01023:2132||時に激辛に咽びながらも、それでもスプーンを進める手を休めはしない。|Even though she sometimes chokes from how spicy it is, her spoon is unceasing.
+seen01023:2133||その鬼気迫る食べっぷりに気圧されながらも、それは次第に委員長にも移り始める…。|Though initially taken aback by Chihaya's voracious parfait eating, Class Rep slowly begins to do the same.
+seen01023:2135|Lucia|「私もぼんやりしていられんな。加勢するぞ…！」|"I can't just sit back here, either. I will join the fight...!"
+seen01023:2137|Chihaya|「ふがふが！　ふひぃーー！！」|"Ahhmngh! Hiiehhh!!"
+seen01023:2139|Sizuru|「戻って来てからのちーは、まるで別人だ」|"Chii looked like a completely different person after she got back."
+seen01023:2141|Kotori|「瑚太朗君、すごいね…。一体、ちーちゃんに何を吹き込んできたの？」|"That's amazing, Kotarou... What'd you say to her?"
+seen01023:2143|Kotarou|「き、企業秘密だ。とにかく、歩み寄る切っ掛けが出来て、良かった良かった…」|"I-It's a trade secret. Anyway, it's a good thing I could get them to work together. Thank goodness..."
+seen01023:2144||ただ、全てが終わった後に、色々と辻褄を合わせなくちゃならないから、小鳥たちにも協力してもらわないとならないだろう。|Just... after everything's over, there'll be a ton of inconsistencies and loose ends to explain. I'll have to count on Kotori and Sizuru for that.
+seen01023:2145||厨房を見ると、店員たちが恐る恐るこっちをうがかっていた。|Glancing at the kitchen, I can see the employees anxiously looking our way.
+seen01023:2147|Employee|「あ、あいつら、物ともせずに食ってますぜ！？」|"What the hell?! Those two are actually eating it!!"
+seen01023:2149|Manager|「何てこった…。今の時代、この程度の辛さは女子高生でも食えちまうってのか…」|"What in the... Do you mean that level of spice is something even high school girls eat these days...?"
+seen01023:2151|Manager|「お、俺たちの極めてきた辛さとは一体何だったんだ…。もう頭を丸めて、出家するほかねぇ…！」|"J-Just what was all our effort to hone our ultimate spice skills even for...? I might as well shave my head and be a monk!"
+seen01023:2153|Employee|「アニキぃいいいい！！　どこまでもお供しますぜっ！　うおおおおおん…！」|"Booooosss!! I'll be with ya anywhere you go! Uoooooghhhh!"
+seen01023:2154||…強面の二人が抱き合いながら涙を零している。|Those two tough-looking guys are hugging each other and crying.
+seen01023:2155||連中のお陰で、仲直りの切っ掛けが出来たのだから、良しとするか…。|Well, it's thanks to them that I found a way for Class Rep and Chihaya to make up, so I guess it's fine...
+seen01023:2156||しかし、それにしても恐るべきは委員長だな…。|Seriously though, Class Rep is freakin' scary.
+seen01023:2157||連中が作ったパフェなんだから、きっと地獄のような辛さだろう。|Those guys made the parfait. It must feel like an inferno in your mouth.
+seen01023:2158||無理をして食べてるちはやはともかく、汗一つかかず、実に美味しそうにぱくぱく食べているのだから恐れ入る。|Chihaya's totally forcing herself to eat it. Class Rep isn't breaking a sweat... Heck, she actually makes it look delicious, and that's what's truly terrifying.
+seen01023:2161|Sizuru|「もうすぐ４５分。…本当に食べきれそうだ」|"It's almost 45 minutes... They might actually finish it."
+seen01023:2163|Kotori|「すごいねすごいねぇ…！　がんばれぇ～！」|"Wow, wow, wooow! You can do it, you two～!"
+seen01023:2165|Lucia|「これで、……おしまいだッ！」|"This... is the last bite!"
+seen01023:2166||委員長が最後のバナナを口に放り込む！|Class Rep eats the final chunk of banana!
+seen01023:2167||そのバナナは、最後のフィナーレを飾るためにと二人が暗黙の了解で取って置いたものだった。|That banana is something that the two of them silently agreed to save to mark the finale of the challenge.
+seen01023:2168||そして、そのバナナをごくりと飲み込み、……見事、二人はパフェの山脈に打ち勝つッ！|Finally, Class Rep gulps the banana down... They've consumed everything, winning against the veritable mountain range of a parfait!
+seen01023:2170|Chihaya|「ふ、ふおおおおおお……ふぉおおおおおおお…！」|"Phew... Woo... Woooo-hoooooo!"
+seen01023:2171||ちはやのそれは、歓喜の声なのか、これまで押し殺していた辛さの悲鳴なのかさっぱりだ。|I can't tell whether Chihaya's yelp is a cry of victory, or the scream of pain that she's been repressing the entire time.
+seen01023:2172||でも、涙と鼻水をぼろぼろ零しながら、感涙を零すその表情には、確かに達成感が浮かんでいた…。|However, through the tears and snot dripping down her face, her expression makes her sense of accomplishment clear.
+seen01023:2173||そこへ、店長が滑り込んできて床に土下座する。|Suddenly, the café's manager slides over and genuflects on the floor.
+seen01023:2175|Manager|「…お、御見それしましたー！！　よもや本当に完食するとは思いませんでしたッ！」|"W-We truly underestimated you!! We didn't think you could actually finish it!!"
+seen01023:2177|Lucia|「どうだ、見たか！　私たち二人で見事に食べきったぞ。４５分以内だな？　これでタダなのだな！？」|"Hah, how do you like that! We cleaned the bowl. That was within 45 minutes, yes? This is free, right?!"
+seen01023:2179|Manager|「もっ、もちろんでございます！　本当に御見それいたしました…。次のご来店の際には本当に美味しいちゃんとしたパフェを…、」|"O-Of course! We truly underestimated you... The next time you visit, we will make sure to give you a parfait that actually tastes good..."
+seen01023:2181|Lucia|「いいや、このパフェで充分に美味しかった！　このパフェを、またぜひ食べたいと思っている」|"No, this parfait was delectable enough! I would love to eat this again sometime."
+seen01023:2183|Chihaya|「ふげぇッ！？　ふぐぐぐぐぐぐ……」|"Gweehhh?! Urghfghhh..."
+seen01023:2184||どさり！　この地獄パフェをもう一度食べたいとのたまわる委員長に、目を白黒させながら、ちはやはとうとう泡を吹いて突っ伏してしまう。|After hearing Class Rep say that she wants to eat another infernal parfait, Chihaya completely loses it, foaming at the mouth and falling to the floor with a loud THUD.
+seen01023:2186|Lucia|「だっ、大丈夫か！？　これはどうしたことだ！？　しっかり！」|"A-Are you all right?! What happened?! Get a hold of yourself!"
+seen01023:2188|Kotarou|「……いいんだ、委員長。静かに休ませてやってくれ…」|"Leave her be, Class Rep. Let her rest."
+seen01023:2190|Kotarou|「…実はちはや、最初にお手洗いに行っただろ？　…今日は昼から腹の具合が悪かったんだ」|"You saw she went to the bathroom at the start, right? Truth is, she's been having a stomachache since noon today."
+seen01023:2192|Lucia|「何だと…！　そんな体調で、こんな無謀な催しを行なったというのか！？」|"What in the―?! Do you mean to say she came to this reckless event in that condition?!"
+seen01023:2194|Kotarou|「お前を誘った後に体調が悪くなったんだよ」|"She suddenly felt bad after inviting you."
+seen01023:2196|Kotarou|「でも、お前と仲直りしたい一心で、不調に耐えて最後まで頑張ったんだっ。その気持ちを、どうか汲み取ってやってくれ…！」|"But she so earnestly wanted to make peace with you that she withstood how bad she felt and did her absolute best till the end. I hope you understand how she feels!"
+seen01023:2198|Lucia|「そ、そうだったのか…！　どうも様子がおかしいとは思っていたが、そうだったのか…！」|"I-Is that so...! No wonder she seemed rather strange the entire time. So that explains it!"
+seen01023:2200|Lucia|「鳳ちはやっ、お前のその気合と根性、この此花ルチア、深く感銘を受けたぞ…！」|"Ohtori Chihaya... I, Konohana Lucia, have been truly moved by your spirit and willpower...!"
+seen01023:2201||委員長は、すでに泡を吹いて意識を失っているちはやの腕を取りながら、感動をしている。|Chihaya's already out cold and foaming at the mouth, but Class Rep takes her hand and expresses her feelings.
+seen01023:2202||きっと、天からスポットライトのように光が差し、天使が花をまいて祝福しているような光景に見えているに違いない…。|I can totally see a spotlight from heaven shining down on them, with angels throwing flower petals and raining their blessings.
+seen01023:2204|Sizuru|「ルチアはわりと単純だから、きっとこれでいいだろう」|"Lucia can be quite the simple person. It's best to leave it at this."
+seen01023:2206|Kotori|「瑚太朗君、すごいねぇ…。舌が２枚生えてやしないか、私ゃ心配だよ」|"Wow, Kotarou... I'm kind of worried you might choke on that silver tongue of yours."
+seen01023:2208|Kotarou|「こんなおかしな嘘、二度と吐かねぇよ…」|"I'm never telling lies as weird as this again, I swear..."
+seen01023:2210|Kotarou|「みんなも内緒な。綺麗な話のまま、そっとしておいてやってくれ」|"Keep this a secret, got it? All's well that ends well, and it's better to leave it that way."
+seen01023:2212|Kotori|「へい、合点だ」|"Aye sir, understood."
+seen01023:2214|Sizuru|「ルチア、おめでとう。これで仲直り完了だ」|"Congratulations, Lucia. Now the two of you have successfully made up."
+seen01023:2216|Lucia|「ありがとう。…私たちの、…いや、私が頑固なせいで、みんなを巻き込んで迷惑を掛けた。本当に申し訳ない…」|"Thank you... It's all because we... No... I was stubborn. I dragged you all into this and caused you so much trouble. I do apologize."
+seen01023:2218|Kotarou|「気にすんな。ご町内のこととご近所付き合いを放っておけないのが、俺の性分だからな」|"Don't worry about it. I just can't help but meddle with my neighbors' affairs. That's just who I am."
+seen01023:2220|Kotori|「ちーちゃん、大丈夫かな…」|"Is Chii gonna be okay...?"
+seen01023:2222|Lucia|「相当、具合が悪いのを無理したんだろうか…。すっかり意識を失ってしまっている」|"She must have felt terrible, and then she pushed herself on top of that. She has completely lost consciousness."
+seen01023:2224|Chihaya|「……ふぎぎぎぎぎぎ…。マスタードと唐辛子が襲ってくるぅぅ…」|"Fhghwhghwghwh...! The mustard and chilis are attackiiiiing..."
+seen01023:2225||夢の中でまで、激辛から解放されないとは不憫なヤツ…。|Now I feel bad for her. She can't escape the spice even in her dreams...
+seen01023:2226||しかし、意識を失うほどの激辛って、どんなパフェだろうな…。同情するぜ。|Man, how bad must the parfait have been for her to actually lose consciousness...? My sympathies to her.
+seen01023:2227||その、意識を失ったちはやの手を、握手するように委員長は握る。|Meanwhile, Class Rep holds Chihaya's hand tightly, despite the latter being out cold.
+seen01023:2228||彼女が自らの意思で示した、仲直りの印だった。俺たちは確かにそれを見届ける。|It's her own way of expressing her will to reconcile with Chihaya. We bear witness to it.
+seen01023:2230|Kotori|「…その手袋、…取れそう？」|"...Will you be taking those gloves off?"
+seen01023:2231||ちはやの手を取る委員長の手には、まだ白い手袋がある。|Class Rep still has her white gloves on as she holds Chihaya's hand.
+seen01023:2232||その手袋を取って、握手が出来る日は、いつかは訪れるのだろうか…。|Perhaps the day will come when she can remove those gloves and shake someone's hand.
+seen01023:2233||委員長も手袋越しでしか、未だに友人と手を取り合えないことに俯く。|Class Rep looks downcast, seeing that she still can't hold hands with her friends except through the glove.
+seen01023:2235|Sizuru|「……無理強いはいけない」|"Let's not force her."
+seen01023:2237|Kotori|「そ、そうだね…。ごめん…」|"Y-You're right... Sorry."
+seen01023:2239|Lucia|「いや、……私こそ申し訳ない。この手袋を、…いつか取れたら、と思う」|"No, I should be the one who is sorry. I would like to take these gloves off too... someday."
+seen01023:2240||そう言いながら、ちはやの手を握る白い手袋に目を落とす。|As she tells us that, she looks down at the white glove gripping Chihaya's hand.
+seen01023:2242|Lucia|「いつかきっと、……この手袋を取れる日が来ると思うから」|"I'm sure the day will come... when I can finally take these gloves off."
+seen01023:2244|Lucia|「そしたら。…鳳ちはや。その時こそ、ちゃんと握手をしよう。…約束する」|"When that day comes... Ohtori Chihaya, I will properly shake your hand. I swear it."
+seen01023:2245||その言葉は残念ながら、意識を失っているちはやの耳には届いていない。|Unfortunately, those words don't reach the unconscious Chihaya.
+seen01023:2246||しかし、俺は必ずそれをちはやに伝えるだろう。|I'll make sure to pass them on to her, though.
+seen01023:2248|Lucia|「ありがとう、天王寺瑚太朗」|"Thank you, Tennouji Kotarou."
+seen01023:2250|Kotarou|「俺は何もしてねーぜ」|"Hey, I didn't do anything."
+seen01023:2252|Lucia|「すまん。天王寺がお膳立てをしてくれたことは知ってた」|"Apologies. I know that you were the one who set this all up."
+seen01023:2254|Kotarou|「何っ、そうなのか！？　どこでバレたんだ！？」|"Wha―?! Really?! How'd you know?!"
+seen01023:2256|Sizuru|「すまん。うっかり私が言ってしまった」|"Sorry, it was a slip of the tongue."
+seen01023:2257||すぐ言い直したから大丈夫と思った、と言いながら、さして申し訳なさそうな表情で頭をぽりぽりと掻く。|She says she corrected herself right after she let it slip, with a not-very-apologetic expression on her face as she scratches her head.
+seen01023:2259|Kotori|「別に、それを知っていてもいいんじゃないかねぇ。仲直りがしたいから、騙されたフリをしてくれたんでしょ？」|"Isn't it fine even if she does know? She wanted to make up with Chihaya, so she pretended to be tricked, right?"
+seen01023:2261|Lucia|「ん……、む…」|"Hmm... Mmm..."
+seen01023:2263|Kotarou|「そうだな。騙されたと知ってても、委員長は来てくれたわけだろ」|"You're right. Class Rep already knew she was being lied to, but she still came."
+seen01023:2265|Sizuru|「なお偉い」|"Impressive all the more."
+seen01023:2267|Lucia|「べ、別に偉くない…」|"Th-That isn't impressive at all..."
+seen01023:2268||委員長はそう言いながら、真っ赤になって俯く。|Class Rep looks down at the floor while telling us that.
+seen01023:2269||それにしても、委員長の手前、もはやパフェの器を舐めることも出来ないが…。|Dang, I can't lick the parfait bowl, though. Not with Class Rep right there.
+seen01023:2270||一体、このパフェ、どのくらい辛かったんだろうな…。|Just how insanely spicy was that parfait, even?
+seen01023:2271||よく食べ切ったとはいえ、常人のちはやが泡を吹いて倒れるほどなのだから、その辛さ、想像したくもない。|Even though she finished the parfait, as a normal person, Chihaya foamed at the mouth and keeled over. I don't want to even imagine how spicy that was.
+seen01023:2273|Kotarou|「なぁ、……このパフェ、本当にこれで美味しかったのか…？」|"By the way, was the parfait actually tasty?"
+seen01023:2275|Lucia|「充分、美味しかったぞ。鳳さんとの仲直りの一杯だからな、不味かろうわけもない」|"Quite delectable. And besides, it's the parfait Ohtori and I mended our relationship over. It couldn't possibly have tasted bad."
+seen01023:2277|Kotarou|「あ、いやその、そういう意味じゃなくて。…本当にその、もう一度食べたいような味か…？」|"Uhh no, that's not what I meant... Like, do you legit wanna eat this again...?"
+seen01023:2279|Lucia|「くどいぞ。私はとても美味しかった。この店のパフェはとても気に入ったぞ。こんな美味しいパフェは食べたことがない！」|"Must I repeat myself? I said it was delicious. I like the parfaits in this store. I've never had a parfait this tasty in my entire life!"
+seen01023:2280||ほ、本気で言ってるなら大したもんだ…。|If she's this serious about it, then it must be the real deal.
+seen01023:2281||仰天する、元暗黒極辛会の店員たち。これからは改心して、本当に美味しいパフェを提供してくれるだろう。|The former members of the Black Spice Company were so shocked at Lucia and Chihaya's feat. Will they really mend their ways and actually serve good parfaits?
+seen01023:2282||…ところが後日、激辛パフェシリーズが何品もラインナップに並び、新しく挑戦者を募ることになろうとは、この時の俺たちには与り知るわけもなかった…。|Little did we know that the café would later add a new series of super spicy parfaits to their menu, inviting challengers to test their mettle...
+seen01023:2283||俺は絶対にそんなのは食わんけどなっ。|Not that I'm ever eating any of that stuff!
+seen01023:2284||委員長の白い手袋は、相変わらず彼女のトレードマークであり続けている。|Class Rep's white gloves continue to be her trademark identifier.
+seen01023:2285||その白さは、彼女の心の傷が未だに癒えてないことを示す。|Their pure whiteness is a sign that her heart's wounds have yet to heal.
+seen01023:2286||しかし、彼女はいつかそれを取るために、今日もわずかずつ、自らに向かい合っている。|However, she has taken a small step today to face herself so that, one day, she can take them off.
+seen01023:2287||そして、その日を共に迎えようと理解してくれた友人たちがいる。|And when that day comes, she'll have friends who understand her by her side.
+seen01023:2288||もう此花ルチアは、孤独な委員長じゃない。|Konohana Lucia is the lonely Class Rep no longer.
+seen01023:2289||俺や小鳥、そしてちはやも。もうクラスメイトというだけの希薄な関係じゃない。|Me, Kotori, and Chihaya... Our relationship with her is now beyond being just classmates.
+seen01023:2293||１０月２７日(水)|Wednesday, October 27th
+seen01023:2296|Kotori|「こういうの、雨降って地面が何とかって言うんだよねぇ」|"You know what they say. What doesn't kill you makes you... something... Er..."
+seen01023:2298|Kotarou|「素直になれねぇ二人の仲直りってのは、本当に迷惑だぜ。これからはお互い、素直にお願いしたいもんさ」|"It's such a pain when neither of you can just be sincere. Like for real, could you two be a little more honest?"
+seen01023:2300|Chihaya|「う、うるさいですっ。女同士の友情は複雑なんですっ」|"O-Oh, shut it! Girls' friendships are complicated!"
+seen01023:2302|Kotarou|「ま。これで教室も、ようやく居眠りできる雰囲気に戻ったな。平和な教室は、こうでなくちゃいけねぇ」|"Well, at least I can finally sleep in peace now that the classroom's former aura has been restored. This is how it's gotta be: nice and peaceful."
+seen01023:2303||ガラリと教室の戸が開いて、委員長が戻ってくる。|The classroom's door rattles open, and Class Rep returns.
+seen01023:2304||…どうやら、先生はまた用事で遅くなって引き続き自習って感じだな。|Apparently, the teacher will be late because they have some business to take care of, so it'll be self-study until then.
+seen01023:2306|Lucia|「先生はもう少し遅れるそうだっ。みんな引き続き自習を！」|"The teacher will be a little late for this class! Study on your own for now, everyone!"
+seen01023:2308|Lucia|「こらッ、天王寺瑚太朗、席へ戻れ！　今が授業中であることを鉄拳で知らされたいかッ！」|"Hey, Tennouji Kotarou! Back to your seat! We're still in class! Do you want me to beat that into you?!"
+seen01023:2310|Chihaya|「ほらっ、席に戻った戻った。委員長が自習だって言ってますっ。男子は席に戻ってー！　こら、吉野っ」|"You heard her, get back to your seat! Go on, scram! Hey guys, all of you go back! Hey, Yoshino!"
+seen01023:2312|Yoshino|「へいへい、戻るぜ。委員長が二人に増えたみてぇだ」|"Yeah, yeah, I'm going back already. Damn, it's like we got TWO Class Reps now."
+seen01023:2314|Kotarou|「結果オーライだろ？」|"Well, that worked out fine, didn't it?"
+seen01023:2316|Yoshino|「女子も委員長も、黄色い声がうるせえくらいがちょうどいいぜ」|"The girls and the Class Rep are all squealing and shit. Sounds about right."
+seen01023:2318|Kotarou|「どうだ、俺だってやる時はやるだろ？」|"What'd I tell you? I'm a man who gets things done."
+seen01023:2320|Yoshino|「へっ。オレが助言しなきゃどうなってたやらな」|"Heh. And how would that have turned out if I didn't give you advice?"
+seen01023:2321||吉野は相変わらず口が悪いが、二人がすっかり仲直りしたことに、内心は満足しているようだった。|Yoshino's rude as always, but he seems to be pretty happy inside that the two of them have become friends again.
+seen01023:2322||…確かにこいつの言うとおりだ。あの時、例の喫茶店のことを教えてくれなかったら、今も教室はギスギスした空気のままだったろう。|He's exactly right, though. If he hadn't taught me about the café the other day, the classroom would probably still be rife with tension.
+seen01023:2324|Kotarou|「今回は借りにしてやらぁ。…オメェ、男とパフェを突付く趣味はまだあるか」|"Just put it on my tab... You still into sharing a parfait with another dude?"
+seen01023:2326|Yoshino|「どうしてもって、床に額を擦り付けて頼むなら考えてやるぜ」|"If you insist... and rub your forehead against the floor... I'll think about it."
+seen01023:2328|Kotarou|「まぁまぁ。すっげぇ旨いパフェだったんだよ。おごってやるから今度行こう。ぜひ行こう」|"Hey now, it's a seriously good parfait. Let's go next chance we get, my treat."
+seen01023:2329||こっそり、こいつのパフェだけは激辛仕込みにしてもらうけどなー。|I'm gonna have those guys secretly make just his parfait super spicy, though.
+seen01023:2330||と、ほくそえんでいると、小鳥にじーっと無表情に睨まれる。|As I cackle to myself over my nefarious scheme, Kotori stares at me blankly.
+seen01023:2332|Kotori|「何か悪巧みをしてる顔だねぇ」|"You look like you're up to no good."
+seen01023:2334|Kotarou|「失礼な。陰謀どころか、俺の頭の中は毎日、平和だぜ？」|"Excuse you? There's nothing going on here. My mind is always at peace, every day."
+seen01023:2336|Kotori|「平和かねぇ？」|"Peace, now?"
+seen01023:2338|Kotarou|「平和だねぇ」|"Peace indeed."
+seen01023:2340|Kotori|「…うん。そうだねぇ」|"...Yeah, you're right."
+seen01023:2341||たまには、こういう騒ぎがあってもいいって思えるのは、青春のなせるワザか。|I guess it's okay to have this sort of ruckus once in a while. It's like a real sign of youth.
+seen01023:2342||我がクラスと我らの委員長は今日も平常運行。|Both the class and Class Rep are running just fine today.
+seen01023:2343||女心と秋の空か。|Ahh, a woman's heart can be as fickle as the weather.
+seen01023:2344||しかし、秋空ってのは最後に晴れるって決まってるもんさ。|But as they say, sunshine always comes after the rain.
+seen01023:2345||窓から空を見上げる。|I look out the window to the sky.
+seen01023:2346||秋の空はさらに高く、夏の終わりを惜しむ暑さの中に、次の季節の涼風を運んでいた…。|While the summer's end still has some remnants of heat, the autumn sky is higher up in the firmament, bringing with it the cool breeze of the coming season.
+seen01023:2348||静流からメールの着信があった。|I notice I have an unread message from Sizuru.
+seen01023:2349||『今日はちーとルチアとで話し合いの場を設けたいと思う。今日の部活は不参加です。』|"Chii, Lucia, and I will have a discussion today. We will not be able to make it to the club."
+seen01023:2351|Kotarou|（…あいつら、なんか問題でもあったのか？）|(...Did something happen between them?)
+seen01023:2352||明日にでも話を聞いておきたいところだ。|I make a mental note to ask them about it tomorrow if I get the chance.
+seen01023:2353||ホームルームが終わるとすぐ、ちはやとルチアはそれぞれ別のドアから出て行った。|As soon as homeroom ends, Chihaya and Lucia leave the classroom through different doors.
+seen01023:2355|Kotori|「…なんでしょ、この状況」|"...What was that all about?"
+seen01023:2357|Kotarou|「さあ…とりあえず、今日の部活はなしだな」|"I dunno... It doesn't sound like we'll be having club today, though."
+seen01023:2359|Kotori|「そっか」|"I see."
+seen01023:2361|Kotori|「なんか、行こうと思ってたときにないとさ、持て余しちゃうね」|"Mm... It feels empty when something you were planning to go to suddenly isn't happening anymore."
+seen01023:2363|Kotarou|「そうだな…」|"Yeah..."
+seen01023:2364||ああ、小鳥も行こうと思ってくれるようになっている。|The thought that Kotori is starting to become more proactive genuinely makes me happy.
+seen01023:2365||悪しき帰宅部魂が浄化されていくのを感じた。|It seems like her penchant for rushing home as soon as classes ended is being purified little by little.
+seen01023:2367|Kotarou|「とりあえず、たまにはスウィーツ的ななにかでも買い食いするとかどうだね」|"Anyway... How about we go get something sweet for a change?"
+seen01023:2369|Kotori|「それは魅力的だよ、瑚太朗君」|"That sounds very enticing, Kotarou!"
+seen01023:2371|Kotori|「けどごめん、今日はこれから委員会のお仕事」|"But I'm sorry, I have committee duties to attend to today."
+seen01023:2373|Kotarou|「緑を増やそう委員会って…うちの学校で一番忙しい組織なんじゃないの？」|"Right. Isn't the Spread the Green Committee the busiest organization in our school?"
+seen01023:2375|Kotori|「そかも…」|"It might be."
+seen01023:2377|Kotori|「だってもともとはお外のボランティア団体なんだもの」|"I mean, it was originally an independent volunteer organization."
+seen01023:2379|Kotori|「校内にあるのは支部ってことだし」|"Our school's students make up just a small branch of it."
+seen01023:2381|Kotarou|「あんないい加減に放り込まれたのに、真面目すぎる」|"You got into it by chance, but you're working so hard."
+seen01023:2383|Kotori|「小鳥さん地道な努力大好き」|"Your Kotori loves straightforward effort."
+seen01023:2385|Kotori|「そんなわけでじゃーねー」|"And on that note, I've got to hurry along."
+seen01023:2386||ヒラヒラと手を振って、小鳥は行ってしまった。|Kotori waves goodbye and leaves.
+seen01023:2388|Kotarou|「くそ…」|"Damn..."
+seen01023:2389||追いかける|Follow her
+seen01023:2390||見送る|Let her go
+seen01023:2391||追いかけることにした。|I decide to follow her.
+seen01023:2392||いや、止めておこう…。|Nah, it's fine.
+seen01023:2393||静流からメールの着信があった。|I notice I have an unread message from Sizuru.
+seen01023:2394||『今日はちーとルチアとで話し合いの場を設けたいと思う。今日の部活は不参加です。』|"Chii, Lucia, and I will have a discussion today. We will not be able to make it to the club."
+seen01023:2396|Kotarou|「静流…がんばれよ」|"Good luck, Sizuru."
+seen01023:2397||励ましのメールを送っておいた。|I send her an encouraging email.
+seen01023:2398||その後は遊ぶ気にもならなかったので、まっすぐ家へ帰った。|I don't feel like fooling around afterwards, so I head straight home.
+seen01023:2399||小鳥にも部活中止のメールは出しておいた。|I send an email to Kotori, informing her that club activities are suspended for today.
+seen01023:2401|Kotarou|「………」|"......"
+seen01023:2402||夜になって、ようやく静流から連絡が来た。|I finally receive an email from Sizuru later that night.
+seen01023:2403||『解決』|"It's all resolved."
+seen01023:2404||安堵する二文字。|A brief but relieving message.
+seen01023:2405||どういう感じになった？　と返信する。|"How'd it go down?" I write back.
+seen01023:2406||『最終的にちーはチャウチャウが好きだという結論に落ち着いた』|"In the end, we all agreed that Chii likes chow-chows."
+seen01023:2407||どういう解決が行われたのか非常に興味深い結だった。|Now I'm really curious as to the details of their discussion.
+seen01023:2408||夜に静流からメールがあった。|I receive a message from Sizuru that evening.
+seen01023:2409||『二人がケンカしたけどとりあえずおさまった』|"The two had a fight, but it's okay now."
+seen01023:2410||二人っていうのは、今日静流と一緒に欠席だった、ちはやとルチアだろう。|She obviously means Chihaya and Lucia, who'd also been absent today.
+seen01023:2412|Kotarou|「…んなことあったんか」|"...I wonder what happened."
+seen01023:2413||確かにあの二人はあんまり相性良くなさそうだったからなあ…。|Those two definitely don't seem very compatible.
+seen01023:2414||下手したら、いつでも口論始まりそうな雰囲気はある。|I wouldn't be surprised to see them arguing at any point.
+seen01023:2415||とりあえずおさまったのならいいか。|That said, if Sizuru says it's okay, then it probably is.
+seen01023:2416||ご苦労様、と静流にメールを返信した。|I send her a "Good job".
+seen01024:3||１０月２４日(日)|Sunday, October 24th
+seen01024:4||昼過ぎ、小鳥が訪ねてきた。|Kotori visits in the afternoon.
+seen01024:5||ペットを連れて。|Together with her pet.
+seen01024:7|Kotarou|「…これ、パンダか？」|"...Is this a panda?"
+seen01024:9|Kotori|「あに言うのさ」|"What do you mean?"
+seen01024:11|Kotori|「見ての通り、犬だけど」|"As you can see, it's my dog."
+seen01024:12||小鳥が犬と称するものを連れてきた。|Kotori has an animal that she's insisting is a dog.
+seen01024:13||それはむくむくとしていて、丸かった。|It has a round body covered in soft, thick fur.
+seen01024:15|Kotarou|「犬か…こいつが」|"You sure it's a dog?"
+seen01024:17|Dog|「ぶっ」|"Booh!"
+seen01024:18||長毛で口が隠れているので、表情も読めない。|I can't see its expression through all the fur on its face.
+seen01024:19||いや、そもそも犬かどうかさえ疑わしいのだ。|I'm... still not convinced it's a dog.
+seen01024:20||印象は毛玉の妖怪でしかない。|It looks like a furry youkai or something like that.
+seen01024:22|Kotarou|「犬種は？」|"What breed is it?"
+seen01024:24|Kotori|「わかんない。森でひろった」|"I dunno. I found him in the forest."
+seen01024:25||なぜそれで犬と断じられる…|How does she know it's a dog, then?
+seen01024:27|Kotarou|「セーターとかにつく毛玉が進化したらこんな感じの生き物になりそうだな」|"If sweater furballs evolved, I bet they'd turn out like this."
+seen01024:29|Kotori|「犬だってば」|"I'm saying it's a dog!"
+seen01024:31|Kotarou|「見えない…」|"Well, it doesn't look like one."
+seen01024:32||犬と言い切られれば犬にも見えてくるが…|To be honest, it's starting to look like a dog... but that might just be because she keeps saying it over and over.
+seen01024:33||部活が本格化するのと同時に女子率も高まり（俺はハーレム率と内心呼んでいる）、危険な場所に行くことも増えることが予想された。|The ratio of our female members increased drastically (I'm personally calling it a harem) over the past few weeks, and I'm predicting we'll be venturing into more dangerous areas as our club activities get more serious.
+seen01024:34||するとある時小鳥が言った。|Hearing that, Kotori said...
+seen01024:36|Kotori|『ボディーガードがいるね』|"We'll need a bodyguard."
+seen01024:37||男手が俺ひとりというのは、確かに不安材料だろう。|Indeed, one man is hardly enough to protect a group this large.
+seen01024:38||吉野が加わってくれればいいのだが、ヤツにその意思がないことは明らかだ。|We'd be fine if Yoshino joined us, but he obviously has no interest.
+seen01024:39||護衛問題は長らく棚上げされてきた。|And so we postponed the security issues for a while.
+seen01024:40||そのアンサーが、こいつらしい。|Then, Kotori brought this... thing.
+seen01024:42|Kotarou|「名前は？」|"What's his name?"
+seen01024:44|Kotori|「ちびもす」|"Chibimoth."
+seen01024:46|Kotarou|「…変な名前だ」|"...That's weird."
+seen01024:48|Kotarou|「ボディーガードってことは強いの？」|"Is he strong?"
+seen01024:50|Kotori|「うん、さいきょう」|"Yeah! He's the strongest!"
+seen01024:52|Kotarou|「本当っすかね…」|"I'm not so sure..."
+seen01024:54|Kotarou|「最強っていうのもまたずさんな表現だな」|"Besides, calling something 'the strongest' kind of cheapens it. It sounds kind of fishy."
+seen01024:56|Kotori|「すくなくとも吉野君よりかは強いよ」|"Well, I can guarantee he's stronger than Yoshino, at the very least."
+seen01024:57||哀れ吉野…|Sorry, Yoshino.
+seen01024:59|Kotarou|「吉野はさ、あれはあれでけっこう強いんだ」|"Hey, he's actually pretty tough, believe it or not."
+seen01024:61|Kotori|「この子、３ヨシノくらいの強さ」|"I'd say my little doggie's worth at least three Yoshinos."
+seen01024:63|Kotarou|「３倍ってことか？　それはさすがにないわ」|"You mean he's got three times the power? I'm not buying it."
+seen01024:65|Kotori|「試してみる？」|"Wanna see for yourself?"
+seen01024:67|Kotori|「パンチとかしてもいいよ」|"Try punching him."
+seen01024:69|Kotarou|「いや、あんま動物とか殴ったりしたくないし…」|"I don't like hurting animals."
+seen01024:71|Kotarou|「だいたい、犬かどうかはともかく愛玩動物じゃん、見た目」|"Besides, dog or not, it's your pet."
+seen01024:73|Kotori|「ちびもす、ちょっぴりがんばる」|"Chibimoth, show him what you've got. Just a bit."
+seen01024:75|Chibimoth|「ぶっ」|"Booh!"
+seen01024:76||ぎゅるるるるるるっ|*ROLL* *ROLL* *ROLL*
+seen01024:77||無言無表情のまま、俺は宙を舞った。|I launch into the sky.
+seen01024:79|Kotarou|「………………」|"......"
+seen01024:80||「ぎゃー」とか「ぐわぁ」とか、ギャグっぽい悲鳴をあげる余裕もない。|There's not even enough time to let out a silly scream.
+seen01024:81||ビル破壊に使う巨大鉄球を腹に叩き込まれたら、きっと誰でもこうなる。|This must be how it feels to be hit in the stomach by a wrecking ball.
+seen01024:83|Kotarou|「………………」|"......"
+seen01024:84||地面に伏して、全身をピクつかせた。|I'm lying on the ground.
+seen01024:86|Kotori|「３ヨシノ」|"Three Yoshinos."
+seen01024:87||俺を冷たい目で見下ろしながら、小鳥が傲然と繰り返した。|Kotori looks down on me with cold eyes.
+seen01024:89|Kotarou|「１０ヨシノくらいあったわ！」|"That was more like ten!"
+seen01024:90||飛び起きて詰め寄る。|I jump to my feet.
+seen01024:92|Kotori|「あ、よかった生きてて」|"Oh, I'm glad you're alive."
+seen01024:94|Kotarou|「死ぬかと思ったよ！　ていうか、頑丈な俺じゃなかったら本当に死んでた！」|"I almost died! You're lucky I'm as tough as I am, or you'd be going to prison right now!"
+seen01024:96|Kotori|「ごめんよ」|"Sorry."
+seen01024:98|Kotarou|「クソ、めちゃくちゃ強いな、こいつ」|"Goddammit. That thing is as strong as an ox."
+seen01024:100|Chibimoth|「ぶっ」|"Booh!"
+seen01024:102|Kotarou|「…」|"......"

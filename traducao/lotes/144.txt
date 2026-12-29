@@ -1,0 +1,300 @@
+seen02000:6303|Kotori|「あのパワースポットがいるけど」|"You need a power spot, though."
+seen02000:6305|Kotarou|「オーロラ池な。あれ…柵で囲った方がいいと思うぞ」|"Ah, you mean the Aurora spring. I think you should build a fence around that."
+seen02000:6307|Kotori|「地球の命のエネルギーが噴き出てるんだよ」|"It's like a geyser of the planet's life energy."
+seen02000:6309|Kotarou|「そんな感じだな…」|"That's how it feels, yeah..."
+seen02000:6310||俺のオーロラも、つまり命が噴き出ているってことになるが。|In other words, my Aurora is probably made from life energy, too.
+seen02000:6311||命。|Life...
+seen02000:6312||命の力か。|Life energy...
+seen02000:6314|Kotori|「パワースポットは、〈鍵〉が現れる時に通ってくる穴」|"A power spot is basically a tunnel that the 'Key' travels through to reach the planet's surface."
+seen02000:6316|Kotori|「あたしの知る限りだと、そこにあるひとつだけ」|"For all I know, this one is the only one that's active in the entire world."
+seen02000:6318|Kotori|「ドルイドの力の源でもある」|"It's the source of all druidic powers."
+seen02000:6320|Kotori|「ガイアの魔物使いは自分の寿命をエネルギーにして魔物を使役するから、そこが一番の違いだね」|"Gaia's summoners use their own life energy to control their familiars, so that's the biggest difference between us."
+seen02000:6322|Kotarou|「〈鍵〉って、どんなヤツだ」|"What kind of being is this Key?"
+seen02000:6324|Kotori|「わかんない…」|"I don't know..."
+seen02000:6326|Kotori|「地球の内側からやってくる存在で…救済者になるかも知れない存在だって」|"It's a being that comes to the surface from the center of the earth and has the potential to become the planet's messiah and grant us Salvation."
+seen02000:6328|Kotori|「あたしが宿り木に触れてドルイドの知識を得た時、〈鍵〉を守れって要求された」|"The knowledge sealed in the epiphyte I touched told me to protect it with my life."
+seen02000:6330|Kotarou|「聞くだに途轍もない存在だな、その〈鍵〉って」|"It sounds like a pretty grand being."
+seen02000:6332|Kotori|「その子だけど」|"It's her."
+seen02000:6334|?|「………」|"......"
+seen02000:6336|Kotarou|「ぎゃっ」|"Gyah!"
+seen02000:6337||俺はひっくり返った。|I collapse.
+seen02000:6339|Kotarou|「こいつが！？」|"This girl?!"
+seen02000:6341|Kotori|「〈鍵〉の人です」|"That's the Key."
+seen02000:6343|Kotarou|「…さっき緑竜と戦ってたよな？」|"...You were fighting the green dragon earlier, weren't you?"
+seen02000:6345|?|「………」|"......"
+seen02000:6347|Kotarou|「よく無傷でいられたな…」|"I'm impressed you didn't get hurt."
+seen02000:6349|Kotori|「地球が作った魔物みたいなものだから、人間の魔物には負けないよ」|"It's a familiar made by the planet itself. I doubt it could possibly lose against human creations."
+seen02000:6351|Kotori|「女の子に見えて、込められたエネルギーが段違いだもの」|"It may look like a girl, but the power it contains is on a whole other level."
+seen02000:6353|Kotori|「そもそも、〈鍵〉を見ることのできる人が滅多にいないんだから」|"Besides, most people can't even perceive it."
+seen02000:6355|Kotarou|「俺見えるけどね。あ、最初は見えなかったか」|"I sure can. Ah, but maybe I couldn't at the start."
+seen02000:6356||五感を強化した影響なんだろうか。|Is it because of my enhanced senses?
+seen02000:6357||〈鍵〉の少女はしばらく俺をガン見していたが、ふらりとどっかに行ってしまう。|The Key girl stares at me for a while, but she soon loses interest and wanders off somewhere.
+seen02000:6359|Kotarou|「あいつを守ってんのか、小鳥…」|"And you're protecting her here, Kotori?"
+seen02000:6361|Kotori|「そういうこと」|"Yep."
+seen02000:6363|Kotarou|「整理させてくれ」|"Okay, let me put all the pieces together."
+seen02000:6365|Kotarou|「魔物とそれを操る魔物使いの一団、ガイアが存在するわけだな」|"There exists this summoner group called Gaia. They control monsters, beasts, familiars, or whatever you call them."
+seen02000:6367|Kotarou|「魔物使いは風祭市が本拠地で、地球を保護するために活動してる」|"Their main base is Kazamatsuri, and they're acting to preserve the environment at all costs."
+seen02000:6369|Kotarou|「で、ガイアとは別に、ドルイドのおまえがひとりだけいるんだな？」|"And apart from them, there are also druids, like you... but you're all on your own, right?"
+seen02000:6371|Kotori|「うん、あってる」|"Yes, that's right."
+seen02000:6373|Kotarou|「ドルイドは〈鍵〉を守る役目を持ってる、と」|"Druids are supposed to protect the Key."
+seen02000:6375|Kotori|「そう。魔物使いにもいろいろ派閥があるんだと」|"That's right. Summoners have many factions, but..."
+seen02000:6377|Kotori|「でも今はほとんどガイアに吸収されちゃってるけど」|"...most of them have been absorbed into Gaia by now."
+seen02000:6379|Kotarou|「…魔物使いねぇ」|"Summoners..."
+seen02000:6381|Kotori|「なんか質問ある？」|"Any questions?"
+seen02000:6383|Kotarou|「そうだな…じゃ、ひとついい？」|"Yeah... Is one okay?"
+seen02000:6385|Kotori|「いいよ」|"Go ahead."
+seen02000:6387|Kotarou|「小鳥は俺のこと、どう思ってるの？」|"How do you feel about me?"
+seen02000:6389|Kotori|「………あうち」|"...Ouch."
+seen02000:6391|Kotarou|「是非教えてくれたまえよ」|"I'd really like to know."
+seen02000:6393|Kotori|「うーんと…」|"Uh..."
+seen02000:6395|Kotori|「ライフライン、オーディエンスで」|"Lifeline. Audience."
+seen02000:6397|Kotarou|「観客に聞くなよ！」|"This isn't something you can phone a friend about!"
+seen02000:6399|Kotarou|「あんたの意見でいいのよ」|"I want to know your opinion."
+seen02000:6401|Kotori|「…嫌いじゃなかった」|"...I didn't hate you."
+seen02000:6403|Kotarou|「微妙に…過去形」|"Why in the past tense...?"
+seen02000:6405|Kotarou|「…現在進行形だと？」|"What about the present?"
+seen02000:6407|Kotori|「大事ング」|"Importante?"
+seen02000:6409|Kotarou|「おい」|"Come on."
+seen02000:6410||徹底的にはぐらかす構えだ。|She's totally trying to play this off as a joke.
+seen02000:6411||テンションがどっと下がる。|I'm starting to feel depressed.
+seen02000:6413|Kotarou|「…もしかして小鳥ってさー」|"Uh, Kotori..."
+seen02000:6415|Kotori|「うん？」|"Hm?"
+seen02000:6417|Kotarou|「吉野が好きなの？」|"You wouldn't happen to be in love with Yoshino or something, right?"
+seen02000:6419|Kotori|「え？　違うよ」|"What? No."
+seen02000:6421|Kotori|「吉野君は…ただの吉野君です」|"Yoshino... is just Yoshino."
+seen02000:6423|Kotarou|「良かったぁ…」|"Oh, thank god."
+seen02000:6424||今の質問、俺の負担もかなり大きかった。|That was a really scary question to ask.
+seen02000:6426|Kotori|「さ、お昼の準備しなきゃ」|"Anyway, I've got to prepare lunch."
+seen02000:6428|Kotarou|「あ、逃げるの？」|"Ah, you're gonna run away just like that?"
+seen02000:6430|Kotori|「いそがしいいそがしいっ」|"I'm so busy! Busy! Busy!"
+seen02000:6432|Kotarou|「ちょっと、ずるい！」|"Hey, that's unfair!"
+seen02000:6434|Kotori|「瑚太朗君は適当しといて～」|"Make yourself at home, Kotarou!"
+seen02000:6435||…行っちまった。|...And she's gone.
+seen02000:6437|Kotarou|「はあ…」|"Haah..."
+seen02000:6440||なんか気が抜けてしまった。|My spirits sink.
+seen02000:6441||魔物だの鍵だのドルイドだの、実際に突きつけられると、うまく呑み込めなくて半笑いになってしまう。|I still haven't processed this whole business about summoners, keys, and druids. It sounds like some weird joke.
+seen02000:6442||でも、ここまで踏み込んだ。|But I've made it this far.
+seen02000:6443||小鳥の秘密に迫った。|I've learned Kotori's secret.
+seen02000:6444||もう少しくらい、行けるだろう。|I thought that'd prove to be the last push we needed.
+seen02000:6445||楽観的に考えようと思った。|But it seems like I gave myself too much credit.
+seen02000:6447|Kotarou|「しかし、適当しといてって…どうすんだ」|"She told me to make myself at home, but what am I supposed to do here?"
+seen02000:6448||知らない場所にひとり放り出されてしまった。|I'm all alone in an unknown place.
+seen02000:6449||うろついてみるか？|Can I just walk around?
+seen02000:6450||けっこう広い。|It's pretty big.
+seen02000:6451||森のかなり部分を改良（？）してるみたいだった。|Kotori seems to have reworked quite a large area of the forest.
+seen02000:6452||これも小鳥の仕業なら、この空間自体がひとつの魔物ってことになる。|Does this mean that the area itself is kind of like Kotori's familiar?
+seen02000:6453||…凄いもんだな、魔物使いってのは。|...Summoners are quite something, damn.
+seen02000:6454||モンスター～インマイポケット～どころの騒ぎじゃないな。|This surpasses the "monster in my pocket" image I got from the name by quite a bit.
+seen02000:6455||パワースポット。|The power spot.
+seen02000:6456||力の源泉。|A spring of life energy.
+seen02000:6457||呼び名の通り、エネルギーが液状化している。|True to its name, it oozes pure energy in gel form.
+seen02000:6458||パワースポットは寿命の代わりに使われる、と小鳥は言っていた。|Kotori says she's using that thing in place of her own life.
+seen02000:6459||俺のオーロラと同種の感じがする。|It feels very similar to my Aurora.
+seen02000:6460||情報を総合すると、どうも俺は寿命を武器に変化させてるってことになるな。|With that info in mind, it sounds like I'm using my own life energy as a weapon.
+seen02000:6461||使用時の疲労ってそういうことなのか。|Maybe that's why it exhausts me so much.
+seen02000:6463|Kotarou|「うーん」|"Hmm..."
+seen02000:6464||落ちたら大変らしい。|Kotori said that falling into that would be bad news.
+seen02000:6465||あまり近寄らないようにしておこう。|It's probably better not to get too close.
+seen02000:6466||葉が広がってテントみたいになっている。|Leaves are spread all over, almost looking like a tent.
+seen02000:6467||と思ったら本当にテントだ。|Oh. It actually IS a tent.
+seen02000:6468||中が寝泊まりできるスペースになっていた。|I find something like a bedroom inside.
+seen02000:6469||食べられそうな実がたくさんなっている。|There's lots of fruit inside, too.
+seen02000:6470||なるほど、食糧も自給自足できるわけだ。|Hm, so it seems she produces her own food.
+seen02000:6471||魔物使いの技術って、世の中に公開したら大騒ぎになりそうだな。|I bet the world would be quite shaken if the abilities of summoners were introduced into our society.
+seen02000:6472||実をひとつもぎとってみる。|I grab one of the fruits.
+seen02000:6473||リンゴくらいの大きさ。|It's about the size of an apple.
+seen02000:6474||かじってみた。|I take a bite.
+seen02000:6475||フルーツかと思ったら、存外もちもちした食感だ。|I'm met with a surprising chewiness that I don't normally associate with fruit.
+seen02000:6476||パンとモチをあわせたみたいな…。|Almost like the texture of bread or a rice cake.
+seen02000:6477||ほんのり甘い。|It's slightly sweet.
+seen02000:6478||主食にするには良さそうだ。|It feels like a food that could become a staple in your diet.
+seen02000:6479||一画に現実世界と変わりのない小さなハーブ園がある。|I find a herb garden that actually looks like something from the real world.
+seen02000:6481|Kotori|「それ薬品になるやつね。食べない方がいいよ」|"These are medicinal plants. I probably wouldn't eat them."
+seen02000:6482||通りすがりの小鳥は、木箱を抱えていた。|Kotori passes by with a large box in her arms.
+seen02000:6484|Kotarou|「手伝おうか？」|"Need help?"
+seen02000:6486|Kotori|「ううん、休んでて」|"Nah, you can take it easy for now."
+seen02000:6487||行ってしまった。|And she's gone again.
+seen02000:6488||手持ち無沙汰なんだよな…。|I have nothing to do...
+seen02000:6489||ひときわ大きなテントだ。|I find another large tent.
+seen02000:6490||中をのぞいてみる。|I check inside.
+seen02000:6492|Chibimoth|「ぱおっ」|"Paoh!"
+seen02000:6494|Kotarou|「おお、おまえか」|"Ohh, it's you."
+seen02000:6496|Kotarou|「…いっぱいいんなー」|"...And a whole lot of your friends, I see."
+seen02000:6497||魔物たちの住処のようだ。|It looks like the local kennel.
+seen02000:6498||ちびもすの他にも、同じ大きさの魔物たちが身を休めている。|Several other beasts of a similar size to Chibimoth are resting here.
+seen02000:6499||身動きひとつしない。|They're not moving at all.
+seen02000:6500||スイッチが切れているみたいに停止している。|As though they're dead.
+seen02000:6501||ちびもすだけが、自分の意思で動き回れるみたいだ。|It seems like only Chibimoth has a will of its own.
+seen02000:6503|Kotarou|「おまえ、ペロがまじってるんだってな」|"I heard you were part Pero."
+seen02000:6505|Chibimoth|「もす」|"Moth."
+seen02000:6507|Kotarou|「なるほど性格は一緒だな」|"I see. You're just like him."
+seen02000:6509|Kotarou|「ペロもなつっこいやつだったよ」|"He was pretty clingy, too."
+seen02000:6511|Chibimoth|「もす」|"Moth."
+seen02000:6512||でもペロは死んだ。|But Pero died.
+seen02000:6513||ならこいつは、蘇生したペロってことだろうか。|Which makes him his... zombie or something.
+seen02000:6514||それとも、まったく違う人格なのか。|Or is he a completely different being already?
+seen02000:6515||魔物使いというのは、死者を蘇生させる力があるのか？|Do summoners actually possess the power to resurrect the dead?
+seen02000:6516||だとするなら、それは死生観を大きく覆す技術だ。|That'd surely change our view of life and death quite a bit.
+seen02000:6518|Kotarou|（だから隠されているのかもな…）|(Maybe that's why they're hiding...)
+seen02000:6519||他の停止している魔物とやらにも興味はあったが、恐怖も感じる。|I'm curious about the unmoving beasts, but I'm also a bit scared.
+seen02000:6520||だって俺は、アノ手のものに何度か殺されかけてる。|I mean, I've almost been killed by things like these before.
+seen02000:6521||触らぬ神に祟りなし。|Let sleeping dogs lie, as they say... almost literally in this case.
+seen02000:6522||触らぬ女子校生に痴漢扱いされることもなし。|You'll never be treated as a pervert if you don't touch any schoolgirls.
+seen02000:6524|Kotarou|「いや、けっこうあるぞ…」|"No, wait... That still happens."
+seen02000:6525||ちびもすの頭を撫でて、厩舎を出た。|I pet Chibimoth's head and leave the kennel.
+seen02000:6526||俺の荷物が回収されていた。|My bag seems to have been retrieved, too.
+seen02000:6528|Kotarou|「こりゃあ気が利いてる…」|"That's very considerate of them."
+seen02000:6529||中身をチェックしておこう。|I check the insides.
+seen02000:6530||緊急時用の現金、食糧、着替え、医薬品…。|Emergency funds, food, a change of clothes, medicine...
+seen02000:6531||大半は食糧などの消えものだ。|Most of it is food, actually.
+seen02000:6532||懐中電灯やナイトスコープみたいな装備は、今の俺には必要ない。|I don't need tools like flashlights or night scopes anymore.
+seen02000:6533||強化された目があり、五感がある。|I have my enhanced eyes and other senses.
+seen02000:6534||たいそう便利ではあるが、一生この性質を抱えて生きていかねばならない。|They're pretty useful at the moment, but I'll also have to live the rest of my life like this.
+seen02000:6535||お化け屋敷や肝試しは無意味だし、料理の味付けだって雑味を無視できなくなる。|Haunted houses will do nothing for me going forward, and I won't be able to ignore faint off-flavors in my food anymore.
+seen02000:6536||臭覚なんかも強まっているから、実は最初はちょっときつかった。|Getting used to my enhanced sense of smell has actually been pretty hard.
+seen02000:6537||つまりは、そういうことだ。|Anyway, that's just how it goes.
+seen02000:6538||諸能力を上書きするということは、それだけリスクが大きい。|Rewriting my abilities always comes with a risk.
+seen02000:6539||身体能力だってバランスを欠いたまま強化してしまえば、取り返しがつかないのだ。|I might completely mess up my body if I improve my physical abilities in an imbalanced way.
+seen02000:6540||だからこそ慎重にこの超能力とはつきあってきたんだ。|That's why I've been so careful about using my powers up until now.
+seen02000:6541||俺は一度ミスっている。|I already messed up once.
+seen02000:6542||まだチビッコの時だ。|When I was still a kid.
+seen02000:6543||その頃には、自分に上書き能力があることはわかっていた。|At that point, I already knew I had powers.
+seen02000:6544||スポーツテストでクラスメイトに馬鹿にされたことがある。|A certain classmate made fun of me during a sports test.
+seen02000:6545||そいつは運動能力が抜群に高く、将来は有望なスポーツ選手になるだろうと噂されていた。|He had an unusual physical aptitude, and everyone was talking about how he might become a sportsman in the future.
+seen02000:6546||自覚もあったのか、とにかく人を小馬鹿にするようなヤツだった。|And he was well aware of that fact, which is probably why he made fun of people he deemed inferior.
+seen02000:6547||運動のできない者を見つけると、徹底的に馬鹿にして、見下した。|He looked down on everyone that wasn't good at sports.
+seen02000:6548||そいつを見返してやろうと身体能力を一気に高めた。|And so, I enhanced my physical abilities to get back at him just once.
+seen02000:6549||その時点で、俺の能力は高校生男子程度にまで上昇した。|I boosted them up to the level of a high schooler.
+seen02000:6550||小学校低学年の子供が、高校生並の運動能力を発揮する。|A grade schooler with the strength of someone in high school.
+seen02000:6551||それがどれほど大事になるか、考えることもできなかった。|I didn't consider how serious that could be.
+seen02000:6552||自慢はできた。|I got my chance to show off.
+seen02000:6553||見返すことも。|And I got back at the bastard.
+seen02000:6554||誰もが俺を羨望の目で見た。ヒーローだった。|Everyone looked at me with jealous eyes. I momentarily became a hero.
+seen02000:6555||当然、事はそれだけでは終わらなかった。|But it didn't end there.
+seen02000:6556||教師が騒ぎ出し、噂を聞きつけたスポーツ関係者が何人かやってくる事態となった。|The teachers went wild over me, attracting the attention of actual sporting organizations.
+seen02000:6557||さすがにヤバいと感じた俺は、小学生並みに力をセーブすることを試みた。|Realizing I went overboard, I decided to hold myself back to the level of a grade schooler again.
+seen02000:6558||難しかった。|It was difficult.
+seen02000:6559||日によって、超俊足になったり不自然な鈍足になったりした。|Depending on the day, I swung between worse or better than everyone else.
+seen02000:6560||高跳びで新記録を出してしまったり、逆に幅跳びで２メートルも飛べなかったりして、単に不真面目にやっているだけだと疑われた。|I'd set a new record at the high jump, but then I'd only jump two meters forward in the long jump... Everyone began suspecting that I was messing around.
+seen02000:6561||テストは形を変えてしばらく続いた。|The tests continued for a while, constantly trying to trip me up.
+seen02000:6562||やっとでただの小学生扱いに戻れた時、心底ほっとしたものだ。|I was relieved from the bottom of my heart when everyone finally started treating me like just another grade schooler.
+seen02000:6563||それから俺は、能力の濫用を戒めた。|After that, I swore not to abuse my powers anymore.
+seen02000:6564||ズルなんてするものじゃない。|Cheating never pays off.
+seen02000:6565||中学の頃に運動部に入ったことがある。|I tried joining a sports club during middle school.
+seen02000:6566||ちっとも楽しくなかった。|It wasn't fun at all.
+seen02000:6567||どんなスポーツをやっても、心の底から充実することはなかった。|I didn't feel fulfilled no matter what kind of sport I tried.
+seen02000:6568||そりゃそうだ。|And, of course...
+seen02000:6569||鍛錬しないでも、誰よりも速く走れるんだから。|I didn't need to train to run faster than everyone else.
+seen02000:6570||俺のこの超能力は、俺から青春を奪ったんだ。|My power took my youth away from me.
+seen02000:6571||リュックからは式神が出てきた。|Oh, hey, there's still a shikigami in my bag.
+seen02000:6573|Kotarou|（楽しかったな、オカ研…）|(At least the ORS was fun...)
+seen02000:6574||体を使わない充実しか、俺には残されていないのだ。|I can only feel fulfillment from things that don't require physical prowess...
+seen02000:6577|Kotori|「それ、力ある道具だね」|"Those are pretty powerful."
+seen02000:6579|Kotarou|「小鳥、用事はもういいのか？」|"Have you finished your business already, Kotori?"
+seen02000:6581|Kotori|「ううん、まだ」|"No, not really."
+seen02000:6583|Kotori|「通りかかっただけ」|"I was just passing by."
+seen02000:6585|Kotarou|「これ、会長にもらったやつ。悪霊退散してくれるんだ。本物」|"I got these from Prez. They repelled evil spirits from my house. They're definitely the real thing."
+seen02000:6587|Kotori|「本物というか、その紙きれ自体が一種の魔物だね」|"Uh, it's more like... that piece of paper is actually a kind of familiar."
+seen02000:6589|Kotarou|「嘘！」|"No way!"
+seen02000:6591|Kotori|「地球ではよくあること」|"There are lots of things like that in the world."
+seen02000:6593|Kotori|「魔物は契約者が必須だから野良ってのはいないけど、こういう道具みたいな動かなくてちょっとの力しかないものは、わりと流出してるんだ」|"There aren't exactly stray beasts since all of them need a contractor, but there are quite a lot of these kinds of items that have some powers instilled in them even if they're immobile."
+seen02000:6595|Kotori|「だから、たまに質屋さんとかでへろってマジックアイテムが並んでたりするの。おもしろいでしょ」|"You can actually find magic items in pawnshops sometimes. Pretty cool, isn't it?"
+seen02000:6597|Kotarou|「ええ、すごく」|"Yeah... It really is."
+seen02000:6599|Kotarou|「ゲームみてぇ…なんだか、いい」|"It's like a video game... I like it."
+seen02000:6601|Kotarou|「生きる希望が湧いてくるよ」|"I'm starting to feel alive again."
+seen02000:6603|Kotori|「ゲーム感覚で生きてるなぁ…」|"Don't live your life like a video game."
+seen02000:6605|Kotori|「調べてみないとわかんないけど、エネルギー自体は使用者から徴収してるんだね。だから契約者がいらない」|"I can't tell for sure unless I examine it closely, but I think those ones utilize the life energy of the user, so they can function without a contractor."
+seen02000:6607|Kotori|「こういうの、作るの難しいんだよ」|"It's pretty hard to make them like that."
+seen02000:6609|Kotarou|「魔物使いごとに得手不得手みたいのがあんのかね」|"Are there summoners that specialize in certain things?"
+seen02000:6611|Kotori|「ねえそれ、ちょっと調べてみたいから、借りていい？」|"Hey, uh... I'd like to examine this for a bit. Could you lend it to me?"
+seen02000:6613|Kotarou|「ああ、いいともよ」|"Yeah, of course."
+seen02000:6614||式神を小鳥に渡す。|I hand the shikigami to Kotori.
+seen02000:6616|Kotori|「あんがと」|"Mad propz."
+seen02000:6618|Kotori|「じゃ仕事に戻るね」|"I'll be off working, then."
+seen02000:6619||胸に抱えてぴゅーっと去った。|She grabs the shikigami and whisks away.
+seen02000:6620||…なんだ、あんなに焦って。|...Why is she in such a hurry?
+seen02000:6621||リボンが突っ立っている。|I find a ribbon standing perpendicular to the ground.
+seen02000:6622||この少女は〈鍵〉らしい。|That girl is the Key, apparently.
+seen02000:6624|Kotarou|「…なあ」|"...Hey."
+seen02000:6626|?|「………」|"......"
+seen02000:6627||無反応。|No reaction.
+seen02000:6629|Kotarou|「最近の人類、どう？　だいぶエコ頑張ってるけど」|"How're humans lately? They're working pretty hard on eco stuff these days."
+seen02000:6631|?|「………え」|"...Huh."
+seen02000:6632||…喋った。|...It talked.
+seen02000:6634|Kotarou|「エコだエコ」|"Eco! Ecology, I mean."
+seen02000:6636|?|「うぇ、こ」|"Ueh...ko."
+seen02000:6638|Kotarou|「ウェコじゃない。エコ」|"It's not ueko. It's eco."
+seen02000:6640|?|「うん…こ」|"E...xcrement."
+seen02000:6642|Kotarou|「おい！」|"Hey!"
+seen02000:6644|?|「…えこ」|"...Eco."
+seen02000:6646|Kotarou|「正解」|"That's right."
+seen02000:6648|?|「えここここっ」|"Ecocococo!"
+seen02000:6649||突然、俺の右腕に噛みついてきた。|The Key suddenly bites into my right arm.
+seen02000:6651|Kotarou|「痛いっ！　ちょ、こらっ」|"Ouch! Wh-What the heck?!"
+seen02000:6653|?|「………」|"......"
+seen02000:6654||きょとんとしてるな。|She looks confused.
+seen02000:6655||どうも俺のオーロラに反応してるみたいなんだけど。|It seems like the Key is reacting to my Aurora.
+seen02000:6657|Kotori|「いじめちゃだめだよー、その人、超ＶＩＰだよー」|"Hey, don't pick on her. She's our super VIP here."
+seen02000:6658||遠くから声だけが飛んできた。|I hear a voice from far away.
+seen02000:6659||意思疎通は無理か…。|It doesn't seem like we can communicate.
+seen02000:6660||少女をほっといてその場を離れた。|I leave the girl alone and walk elsewhere.
+seen02000:6661||小鳥は忙しそうに作業している。|Kotori is busily working on something.
+seen02000:6662||傍らに様々な工具が並んでいた。|I can see all sorts of tools near her.
+seen02000:6663||ノミ、のこぎり、千枚通し、金槌、手術用のメス、ハサミ、木工用ボンド…。|Chisel, saw, awl, hammer, scalpel, scissors, and wood glue.
+seen02000:6664||一貫性はまるでない。|They're totally inconsistent.
+seen02000:6665||手元をのぞきこむと、カラスの腹を割いて内臓を取り出している最中だった。|I glance over her shoulder and find her removing the internal organs from a crow's body.
+seen02000:6667|Kotarou|「ぷおっ！？」|"Puoh?!"
+seen02000:6668||目を背ける。|I quickly look away.
+seen02000:6669||…視界に焼き付いてしまった。|...But the sight is burned into my memory.
+seen02000:6671|Kotarou|「モザイク入れてモザイク！」|"Where're the mosaics when you need them?!"
+seen02000:6674|Kotori|「魔物作ってるの」|"I'm making a familiar."
+seen02000:6675||マスクを外して小鳥は平然と言う。|Kotori pulls down her mask and describes her work, as though it's nothing unusual.
+seen02000:6677|Kotori|「わりとグロ画像なことがあるから、見ない方がいいよ」|"It can get pretty grotesque, so I wouldn't recommend watching."
+seen02000:6679|Kotarou|「最初に言って欲しかった」|"I wish you warned me before I did."
+seen02000:6681|Kotarou|「ていうか魔物って、呪文唱えてソク召喚ってもんじゃないのね」|"So, uh... You don't actually just say a bunch of magic words and summon these beasts or whatever, right?"
+seen02000:6683|Kotori|「そりゃまず作らないと駄目さ」|"You've got to make them first."
+seen02000:6685|Kotarou|「外科手術的に作るんだなぁ…」|"It looks like a surgery."
+seen02000:6687|Kotori|「これは形や機能を整えてるだけだけどね」|"You do this mainly for shape and function."
+seen02000:6689|Kotori|「実在する動物をモデルに魔物を作る時には、いらない臓器なんかを取り除いた方が効率がいいんだ」|"When you're making a familiar that looks like an existing animal, it's best if you remove the unneeded organs and so on."
+seen02000:6691|Kotori|「大枠が決まったら、あとは契約をするの」|"Then, once you're satisfied with how they look, you make a contract with them."
+seen02000:6693|Kotori|「契約ってのが、有機物を魔物化する作業だね。これは呪文唱えてソクって感じに近いよ」|"The contract is basically the process of turning organic manner into a familiar. That's the closest part to what you're imagining."
+seen02000:6695|Kotarou|「やっぱそういう要素あるんだ」|"Ah, so it's kind of similar, then."
+seen02000:6697|Kotori|「デザインが悪いとうまい魔物にならない…って金枝（きんし）の教え」|"You can't make a proper familiar if your design sucks... That's what the Mistletoe taught me, anyway."
+seen02000:6699|Kotori|「金枝は、さっき話した教育効果のある宿り木のことね」|"Oh, the Mistletoe is the epiphyte with teaching capabilities that I mentioned."
+seen02000:6701|Kotarou|「それも一種の魔物だ」|"It's a kind of familiar too, isn't it?"
+seen02000:6703|Kotori|「うん」|"Yep."
+seen02000:6705|Kotarou|「でもすげーよな。ここの施設。全部魔物なんだろ？」|"It's amazing, though. This facility too, and all the beasts you've got here."
+seen02000:6707|Kotori|「ぜんぶ金枝にレシピ載ってたやつ。そのまんま」|"I made them all according to the Mistletoe's recipes."
+seen02000:6709|Kotori|「あたしがやったのは素材集めと加工だけだから」|"All I did was gather the materials and put them together."
+seen02000:6711|Kotarou|「ふーん…でも時間はかかってんだろ？」|"Hmm... It must have taken quite a bit of time, though."
+seen02000:6713|Kotori|「…１０年近く」|"...About ten years."
+seen02000:6715|Kotarou|「半生！」|"That's half of your life!"
+seen02000:6717|Kotarou|「…小鳥…おまえはグレートだよ…そんな見返りもなく…」|"You're... amazing, Kotori. You did all that even for no personal gain."
+seen02000:6719|Kotori|「見返りはあった…あったんだけどね…」|"There was something I thought I'd gain from this... I did, but..."
+seen02000:6720||一瞬だけ小鳥は泣きそうな顔をした。|For a moment, Kotori looks like she's about to cry.
+seen02000:6722|Kotarou|「ど、どうしたっ、俺がついてるぞ！」|"Wh-What's wrong? I'm here for you!"
+seen02000:6724|Kotori|「ううん、ホコリが入っただけ…」|"No, uh... I just got something in my eye."
+seen02000:6725||目元をぬぐって、小鳥は笑う。|Kotori rubs her eyes and smiles.
+seen02000:6727|Kotori|「ちなみに」|"By the way..."
+seen02000:6729|Kotori|「パワースポットから無尽蔵にエネルギー供給を受けられるから、ひとりでもいっぱい魔物が使えるんだ」|"I'm getting limitless energy from the power spot, so I can make tons of familiars by myself."
+seen02000:6731|Kotarou|「他の魔物使いは？」|"What about other summoners?"
+seen02000:6733|Kotori|「あまり詳しくないけど…普通は寿命を削って使役してるはずで、だからひとり一匹がせいぜいじゃないかな」|"I'm not too familiar with them, but since controlling a beast consumes your life, I doubt anyone uses more than one."
+seen02000:6735|Kotori|「大型の魔物は、それだけ燃費も悪くなるし」|"The bigger they are, the more fuel they need."
+seen02000:6737|Kotarou|「モンスターインマイポケット路線も、実現しようとすればいろいろと制限あるんだな…」|"Hm, so there are all sorts of conditions to making this 'monster in my pocket' business work."
+seen02000:6739|Kotori|「男の子ってこういう話、好きでしょ？」|"Boys like that kind of stuff, right?"
+seen02000:6741|Kotarou|「おお、好き好き」|"Yeah, of course."
+seen02000:6743|Kotarou|「ちびもすってどんくらいのランクなの？」|"How highly ranked is Chibimoth, then?"
+seen02000:6745|Kotori|「あれは…あたしの手持ちで一番よくできてる」|"That's... the strongest one I have."
+seen02000:6747|Kotarou|「ナリは小さいが、力は強いよな」|"He's small, but he's strong like a beast."
+seen02000:6749|Kotori|「同じ性能のものを普通に魔物化したら、軽自動車くらいのサイズになっちゃう」|"If you tried putting a similar amount of power into a familiar, it'd normally end up around the size of a car."
+seen02000:6751|Kotarou|「へぇ」|"Oh..."
+seen02000:6753|Kotarou|「緑竜は？　えらい強いんだけど…」|"What about the green dragon? That one was tough as hell..."
+seen02000:6755|Kotori|「既存の動物を利用するんじゃなくて、最初から戦闘用にデザインされてるんだと思う」|"I think that it's a custom design made for warfare instead of being modeled after a real animal."
+seen02000:6757|Kotori|「戦闘能力は高いと思うよ」|"They're pretty strong."
+seen02000:6759|Kotori|「でも昔、神話の時代なんかには、もっと強いのもいたっていうし」|"But in the past, during the age of myth and legend, there were way stronger ones, from what I know."
+seen02000:6761|Kotori|「全体で見ると、中くらい？　中の下ランクかも」|"I'd say they're around mid-tier. Maybe a bit below average."
+seen02000:6763|Kotarou|「…はい？」|"...Say what?"
+seen02000:6764||あの化け物が？|That monster?
+seen02000:6765||あれで？|That?
+seen02000:6766||中くらい？|That was below average?
+seen02000:6768|Kotarou|「中ボスってこと？」|"Like a mid-boss?"

@@ -1,0 +1,300 @@
+seen04000:434||もともと謎の多い連中だった。|They've been wrapped up in it all since the start.
+seen04000:435||けど小鳥は違ったはずだ。|But Kotori isn't like that.
+seen04000:436||ずっと昔から一緒だった。|She's been by my side since I was a kid.
+seen04000:437||未知の背景なんてあるはずがない。|There's no way she has some sort of secret background like the rest.
+seen04000:438||そう信じてドアを叩き続けるが、そのうち無駄であることを理解する。|I continue banging on the door while those thoughts swirl through my head, but I eventually admit that there's no use.
+seen04000:439||こんなコンディションじゃとても帰れない。|Still, I can't go back to my house right now.
+seen04000:440||見張られている家になんて…|I can't take being watched anymore.
+seen04000:441||こうなったら…|As such...
+seen04000:442||決意も強く、塀の上に立って屋根に飛びつく。|I resolve myself before kicking off the fence and hopping towards Kotori's roof, latching on to its edge.
+seen04000:443||懸垂の要領で身を屋根に持ち上げ、バルコニーに飛び移れば、小鳥の部屋を確認できる。|I can travel along it until I reach Kotori's balcony and then get a better look at her room.
+seen04000:444||宙ぶらりんになっていた足首を、誰かがつかんだ。|Something grabs my leg.
+seen04000:445||ぎょっとして見下ろすと、黒い服を着た男が俺を見上げていた。|I look down to find the eyes of a man in a black suit.
+seen04000:447|Man in Black|「…キサマ、ナニモノダ」|"...What are you?"
+seen04000:448||野太い、人ではないもののような濁った声が言った。|A thick, almost inhumanly rough voice.
+seen04000:449||動転のあまり声が出ない。|This sudden turn of events has rendered me completely speechless.
+seen04000:450||男が足首を引っぱる。|The man tugs on my leg.
+seen04000:452|Man in Black|「オリテコイ…」|"Get down..."
+seen04000:453||ぶらさがったままでは力がうまく出せず、手が振り切れない。|Without any good leverage, I can't shake his hand off.
+seen04000:454||両脚をばたつかせるうち、顔面に足の裏が入る。|My free foot connects with the man's face as I struggle in the air.
+seen04000:456|Man in Black|「グオオッ」|"Guohh!"
+seen04000:457||手が滑って、俺は道路に落下した。|My hand slips, sending me crashing to the ground.
+seen04000:458||おかげで足首も自由になる。|At least that helped free my leg.
+seen04000:459||男を振り返りもせず、一目散に逃げ出した。|I dash into the darkness without looking back.
+seen04000:461|Man in Black|「オノレ…ニガサヌ…」|"Insolent brat... I won't let you escape..."
+seen04000:462||黒い服の男…ついに出てしまった。|The men in black have suddenly appeared.
+seen04000:463||『俺、政府に狙われてます』|"The government's after me!"
+seen04000:464||そういうメールを朱音に叩き送った。|I hurriedly send an email to Akane.
+seen04000:465||こんなことから助けてくれそうなのは、あの人しかいないと思えた。|She's probably the only one who could save me at a time like this.
+seen04000:466||無視されるのだろうか…|Will she ignore me again?
+seen04000:467||これを無視されたら打つ手がなくなる。|If I don't get a reply this time, I'll be done for real.
+seen04000:468||ああ、困る…|Shit, shit, shit...
+seen04000:469||と思っていたら、数秒後に電話がかかってきた。朱音から。|But a few seconds later, my phone lights up with Akane's name on the display.
+seen04000:471|Akane|『窓を開けなさい』|"Open the window."
+seen04000:472||出るなりそう言う。|Those are her first words.
+seen04000:473||ほっとする反面、腹も立った。|I'm simultaneously relieved and pissed.
+seen04000:475|Kotarou|「朱音、何やってるんだよアンタ！」|"Just what the hell are you doing, Akane?!"
+seen04000:477|Akane|『呼び捨て…貴様…』|"How dare you talk to me with that tone..."
+seen04000:478||…ここ最近、内心で呼び捨てにしていたのが定着していた。|...I forgot that I've been using a different manner of speech with her in my thoughts.
+seen04000:480|Kotarou|「す、すみませんっ！」|"S-Sorry!"
+seen04000:482|Akane|『すみませんは多義語だから、最上級の謝罪とはならない』|"Sorry is a polysemic word, so it doesn't function as a superlative apology."
+seen04000:484|Akane|『人は本当に申し訳ないと思った時、自然と土下座の形になるものよ』|"When people truly feel sorry, they are inclined to prostrate themselves."
+seen04000:485||懐かしい、朱音の調子。|I can feel a nostalgic vibe returning with her every word.
+seen04000:487|Akane|『って、そんなことどうでもいいのよ…。とにかく窓を開けなさい』|"But that doesn't matter now... Just open the window immediately."
+seen04000:489|Kotarou|「その前に大事な話がいろいろと…」|"I have so many important things to tell you...!"
+seen04000:491|Akane|『早く窓を開けてちょうだい。電話では伝えられない』|"Just open the window. I can't discuss anything on the phone."
+seen04000:493|Kotarou|「それでどうして窓を？」|"What will opening the window do?"
+seen04000:495|Akane|『ハイテク盗聴のおそれがあるのよ』|"There is a possibility that your room is bugged."
+seen04000:497|Kotarou|「………」|"......"
+seen04000:498||窓を開く。|I open the window.
+seen04000:499||しかし家の前の通りに、朱音の姿はない。|But Akane isn't waiting for me outside.
+seen04000:501|Kotarou|「いないじゃないですかぁ」|"You're not there!"
+seen04000:503|Akane|『しばらくそのまま開けておきなさい』|"Just keep it open for a while."
+seen04000:505|Kotarou|「ちょっと！」|"Hey!"
+seen04000:507|Kotarou|「なんなんだよもうっ」|"What the hell?!"
+seen04000:508||電話は切れていた。|She hangs up on me.
+seen04000:509||窓を開けたまま待機？|What on earth am I supposed to do with an open window?
+seen04000:510||まさか生身で飛び込んできたりして？|She can't just sprout wings and fly inside my room, right?
+seen04000:511||本当に飛び込んできた！|Wah, she actually did!
+seen04000:512||思わずビクッとしてしまうほどだったが、よく見ると朱音ではなく鳥だ。|I'm startled, but after getting a better look, I realize it's just some bird.
+seen04000:513||見たことのない種類の鳥が、優雅に卓上に仁王立ちをしている。|I've never seen this species before. It elegantly lands on my desk and draws itself to its full height.
+seen04000:514||…偉そうだ。|...It looks pretty pompous for a bird.
+seen04000:515||「ん」とどこか横柄さを思わせる態度で、鳥が片脚を持ちあげる。|"Hmph", says its demeanor as it imperiously raises one of its legs.
+seen04000:516||筒がくくりつけられていた。|There's a capsule attached to it.
+seen04000:518|Kotarou|（時代劇でよく見る、こういうの）|(I saw this in a historical movie before...)
+seen04000:519||「いいからさっさととれ」と鳥が脚を再度突き出す。|"Take it and begone!" says its demeanor as it sticks its leg out to me again.
+seen04000:520||筒のキャップを外すと、予想通りの紙片がくるくる巻きで入っていた。|I pop the cap off and find a piece of paper inside.
+seen04000:521||気になる内容は…|And written on that...
+seen04000:522||『ジプシーの迷う場所』|"The place where travelers wander to."
+seen04000:523||そう、短く書かれていた。|That's all it says.
+seen04000:524||…そんな意味深な場所は、一カ所しかない。|...There's only one place that could mean.
+seen04000:525||朱音と出会った場所、部室だ。|The place where Akane and I met, the club room.
+seen04000:526||部室には鍵がかけられていて入れなかった。|The room is locked, though, so I can't get in.
+seen04000:527||前の廊下でうんこ座りをして待つこと１０分。|I spend about ten minutes sitting dejectedly on the floor, when...
+seen04000:528||ひとりでに鍵が開いた。|The lock suddenly cracks open by itself.
+seen04000:529||おそるおそる中に入る。|I fearfully peek inside the room.
+seen04000:531|Akane|「…うつけもの」|"...You buffoon."
+seen04000:533|Kotarou|「…ごはん何杯でも食べられる、そんなうつけものに俺はなりたい」|"Someday I'd love to fly around the world in a balloon."
+seen04000:534||おつけものだ。|That's an odd thing to call a person, though.
+seen04000:536|Akane|「何が政府よ。見当違いも甚だしい」|"Government? You must be kidding me."
+seen04000:538|Kotarou|「メールの話ですね」|"You're talking about my email."
+seen04000:540|Kotarou|「ＭＩＢと来たらシャドウガバメントと相場が決まっていて…」|"What could it be besides a shadow government when MIBs start showing up?"
+seen04000:542|Akane|「調べさせてみたら、ただの警官だったわよ」|"I had my people look into it, and it turned out to just be a patrolling police officer."
+seen04000:544|Kotarou|「マジで？」|"Seriously?"
+seen04000:546|Akane|「おまえは家屋に侵入しようとしている不審な少年、ということになっていたわよ」|"You were filed as a suspicious young man trying to break into a house."
+seen04000:548|Akane|「…うれしはずかし下着泥棒枠でね」|"...Under the header of underwear thieves, no less."
+seen04000:550|Kotarou|「あれ警官だったのか」|"That was a policeman?"
+seen04000:551||警官の制服が黒服に見えてしまったなんて…|Did I mistake his uniform for a black suit?
+seen04000:552||鋭い視力だって持ってるのに、俺はスカイフィッシュを笑えない。|And I even possess enhanced eyesight and everything...
+seen04000:554|Kotarou|「…っていうか、久しぶりじゃないですか」|"...Anyway, long time no see."
+seen04000:556|Akane|「ああ、会う必要はなかった…かつがれたわ」|"Yes, and this meeting had no reason to happen... You completely misled me."
+seen04000:557||これみよがしに嘆く。|Akane lets out a sigh.
+seen04000:559|Kotarou|「どうして、みんないきなりいなくなってんですか」|"Why did everyone suddenly disappear?"
+seen04000:560||朱音は答えなかった。|Akane doesn't answer.
+seen04000:562|Kotarou|「あの日の出来事が引き金なんですよね？」|"The events from that day ended up upsetting everything, right?"
+seen04000:564|Kotarou|「あれで、引き返せなくなったんだ、みんな」|"It was the point of no return for everyone."
+seen04000:565||やはり朱音は答えなかった。|But Akane remains silent.
+seen04000:567|Kotarou|「俺だって当事者なんだから…教えてくれてもいいと思うなぁ」|"Hey, I saw everything with my own eyes, so I think you could at least tell me something."
+seen04000:569|Kotarou|「オカ研の身内なんだし…」|"We're like family in the ORS, aren't we?"
+seen04000:571|Akane|「馬鹿ね」|"Fool."
+seen04000:573|Kotarou|「え？」|"Huh?"
+seen04000:575|Akane|「…本当に馬鹿」|"...You're the dumbest person I've ever met."
+seen04000:577|Akane|「特別に教えてあげるわ」|"I'll make an exception and tell you something."
+seen04000:579|Akane|「この件については何も教えられないの。だから説明しないで消えたの。少なくとも私は」|"I cannot tell you anything about that business the other day, and that's why I suddenly disappeared with no explanation."
+seen04000:581|Akane|「会えば、そうやって根掘り葉掘り質問攻めにされるってわかりきっていたもの」|"I knew you'd assault me with endless questions like this if I showed myself in front of you again."
+seen04000:583|Kotarou|「そりゃ当然…」|"I think that's a natural reaction after what happened..."
+seen04000:585|Akane|「答えられないわよ」|"I cannot answer."
+seen04000:586||ぴしゃりと言われた。|There's finality in her voice.
+seen04000:587||目つきからして本音だった。|I can tell she means it from the look in her eyes.
+seen04000:589|Akane|「この世には、人々の知らない秘密がいくつもあるの」|"There are many secrets in this world that people are not supposed to know."
+seen04000:591|Akane|「おまえ、こういうの好きだものね」|"And I know how much you like those things."
+seen04000:593|Kotarou|「それって…」|"Does that mean..."
+seen04000:595|Akane|「それって禁止」|"It doesn't mean anything."
+seen04000:597|Akane|「おまえはそれってを使いすぎるわ…だからもう禁止よ」|"You've been using that 'does that mean' expression too much. It's forbidden from now on."
+seen04000:599|Kotarou|「えー？　質問ダメっすか…うーん」|"What? I'm not allowed to ask any questions? Ngh..."
+seen04000:601|Kotarou|「じゃあ個人的な範囲で、会長は超常現象否定派だって言ってましたよね」|"Okay, then just a little personal question... You said you didn't believe in the supernatural, right?"
+seen04000:603|Akane|「言っていたわ」|"I did say that."
+seen04000:605|Akane|「…そう否定しておいた方が後々、穏便に済むと考えたからよ」|"...I thought it'd make things easier if I denied it outright."
+seen04000:607|Akane|「この世の中には、好奇心旺盛なお猿さんがたくさんいるんだから」|"This world is full of monkeys that can't contain their curiosity, after all."
+seen04000:608||と俺をジト目で見た。|Akane gives me a demeaning look.
+seen04000:610|Kotarou|「う…もし調査で信憑性の高いものがあったらどうするつもりだったんですか」|"Ugh... What would you have done if one of our leads turned out to be close to the truth?"
+seen04000:612|Kotarou|「まさか権力で潰すつもりだったとか？」|"You weren't planning to simply erase it with your influence, were you?"
+seen04000:614|Akane|「おまえのリサーチなど９９％ガセネタ！　…という前提だったけれど」|"I was thinking that your research was based on 99% false information, but..."
+seen04000:616|Akane|「万が一を考えれば、手元に置いて調査内容を全て把握しておいた方が安全だったもの」|"I figured it would be safer to keep you where I could observe you. Just in case."
+seen04000:618|Kotarou|「ず、ずるい…」|"Th-That's not fair..."
+seen04000:620|Kotarou|「おっぱいで俺をたぶらかしたんですか！」|"You used your boobs to beguile me into your plot!"
+seen04000:622|Akane|「人のおっぱいを魔性の乳みたいに言わないでちょうだい」|"D-Don't make it sound like a person's breasts are some cursed item, okay?"
+seen04000:624|Akane|「普通の、罪のない素朴なおっぱいなのよ…」|"They are normal, plain, and completely blameless breasts."
+seen04000:626|Akane|「ああ、それにしてもこんなことになるだなんて」|"Haah, I never expected all of it to end like this, though."
+seen04000:627||俺の嘆きを無視して、朱音はこめかみをおさえた。|Ignoring my complaint, Akane massages her temples.
+seen04000:629|Kotarou|「これから俺たち、どうなるんです？」|"What are we gonna do from here?"
+seen04000:631|Akane|「おまえはまあ、日常に戻れるのではなくて？」|"I imagine you will be returning to your normal life."
+seen04000:633|Kotarou|「他のみんなは？」|"What about the others?"
+seen04000:635|Akane|「…皆のことはよくわからないわ」|"...I don't really know what's going on with them."
+seen04000:637|Akane|「仮に知っていたとしても、言えないけれど」|"And even if I knew, I wouldn't be able to tell you."
+seen04000:639|Kotarou|「…」|"......"
+seen04000:641|Akane|「そういうわけだから、おまえは元の暮らしに戻りなさい」|"As such, you should forget all about this and go back to your normal life."
+seen04000:643|Akane|「そして平凡な女と結婚して、平凡な仕事について、平凡な子供をはぐくんでいきなさい」|"Marry an ordinary woman, find an ordinary job, and rear ordinary children."
+seen04000:645|Akane|「平凡。実はそれこそがおまえに与えられた、たったひとつの答えなのよ」|"Ordinary. That's the sole answer that has been bestowed upon you."
+seen04000:647|Akane|「平凡な暮らしでも、自分なりに再発見することで、彩り豊かなものに変えていくことができる…」|"You can rediscover yourself even in an ordinary life, and you can turn it into something full of color."
+seen04000:649|Akane|「そのときおまえは、はじめて本当の幸福というものを――」|"And then you will finally experience true bli―"
+seen04000:651|Kotarou|「いや、そういうヌルい感じの人生訓はいらんのですよ」|"Nah, I'm not interested in boring stuff like that."
+seen04000:653|Kotarou|「それより今後のことを相談しないと」|"I'd rather discuss what we should do from now on."
+seen04000:655|Akane|「今後なんてないのよ」|"What do you mean, from now on?"
+seen04000:657|Kotarou|「いや、オカ研をそのままには…」|"We can't possibly leave the Occult Research Society in this state."
+seen04000:659|Akane|「まだそんなことを言っているの？」|"You're still saying that?"
+seen04000:661|Akane|「夢は終わったの。現実に帰る時間が来てしまったの。体験版は終わったのよ」|"The dream is over. It's time to return to reality. That's it for the trial version."
+seen04000:663|Kotarou|「製品版は？」|"Where do I get the full version?"
+seen04000:665|Akane|「発売中止よ。ゴア表現、いわゆる残酷な表現が日本で規制対象となったの」|"It's been canceled after depictions of explicit gore have become subject to regulation under Japanese law."
+seen04000:667|Kotarou|「クソッ！　そんなことってあるのかよ！」|"Damn! That's bullshit!"
+seen04000:669|Akane|「真面目な話」|"I'm being serious."
+seen04000:670||いきなり空気を引き締めた。|The air suddenly changes.
+seen04000:672|Akane|「遊び半分で関わられても迷惑」|"You will only bring me trouble if you treat this like a game."
+seen04000:673||遊び…|A game...
+seen04000:674||確かにそういう面はあった。|It's true that that's how it started, but...
+seen04000:675||けど今となっては、遊びだけが理由じゃない。|Before I knew it, playing around and having fun was no longer my goal.
+seen04000:676||みんながいなくなっているんだ。|Everyone has disappeared.
+seen04000:677||ヘタしたら俺の責任だし、小鳥まで消えてしまっている。|And, in a sense, it was my fault... not to mention that even Kotori is nowhere to be found.
+seen04000:678||楽しかった部活もなくなるし、心がざわついたままひとりでずっと生きていく。|The club I loved will disappear, and then I'll have to spend the rest of my life with this sense of guilt and a lack of closure plaguing my mind.
+seen04000:679||そりゃ日常に帰って、いつかは回復するんだろうが…|I might eventually get over it after returning to an ordinary life, but...
+seen04000:680||するんだろうが…|Even if that happens...
+seen04000:681||頭の中がいっぺんにごちゃっとする。|Before I know it, my mind has turned into a swamp of conflicting thoughts.
+seen04000:682||その上、朱音にまで拒絶されて…|And now, even Akane has rejected me...
+seen04000:684|Akane|「ちょっと…ど、どうして泣いてるのよっ」|"Hey... Wh-Why are you crying?"
+seen04000:686|Kotarou|「え？　泣いてないですよ？」|"Huh? What?"
+seen04000:687||目元をぬぐってみると、涙が出ていた。|I rub my eyes and find tears.
+seen04000:689|Kotarou|「あ、本当だ…おかしいな」|"Ah, I actually am... That's odd."
+seen04000:690||熱くこみあげるものがない、冷たい涙だった。|These aren't hot tears welling up from deep within, but something cold I can't quite explain.
+seen04000:691||きっと本当に悲しい時の涙だと思った。|They're probably the kind you shed when you've gone beyond simple sadness.
+seen04000:693|Akane|「泣くほどのことだったの？　このサークル活動が？」|"Was this club really something to cry over?"
+seen04000:695|Kotarou|「短い時間ですけど、今までしてたことに意味がなかったってのが、悲しいです」|"We weren't together for long, but it's still sad to learn there was no meaning in all of our work."
+seen04000:697|Akane|「人生のほとんどのことに意味なんてないじゃない」|"There's no meaning to most things in life."
+seen04000:699|Kotarou|「そんな考え方、したことないです…」|"I've never thought like that..."
+seen04000:701|Kotarou|「俺はただ、頑張って生きてこうって思って…前向きに」|"I decided to do my best to live a more meaningful life. To look at everything in a positive light."
+seen04000:703|Kotarou|「なんだって良かったけど、俺は運動部とかできないから、文化系でって…」|"It didn't really matter what kind of thing I did, but since I couldn't join any sports clubs, the Occult Research Society was perfect for me."
+seen04000:705|Kotarou|「珍しく小鳥も手伝ってくれたし」|"And as unusual as that was, even Kotori decided to join me this time."
+seen04000:707|Kotarou|「遊び半分だったけど、本気だった…」|"It's true that my goal was to play and have fun, but I was serious about it."
+seen04000:709|Kotarou|「なんかそういうのが、全部リセットされちゃったみたいで、しかもみんないなくなって俺だけ残って…」|"But now it's like all of that has been reset, and all of you have disappeared on me, leaving me all on my own again."
+seen04000:710||最後はほとんど言葉にならず、声だけが震えた。|My voice is shaking so badly that I can barely make out my own words.
+seen04000:712|Akane|「鼻水、鼻水たれてる」|"Your nose is running. You're splashing your mucus all over the room."
+seen04000:713||おろおろと腰を浮かせて、箱ティッシュを突きつけてきた。|Akane reaches out for a tissue box and awkwardly hands it to me, completely at a loss.
+seen04000:714||腕は鈍鉛みたいに重くて動かない。|My arms feel like they're made of lead. I can't move.
+seen04000:716|Akane|「しょうがないわね…」|"Good grief."
+seen04000:717||呆れながらティッシュを抜き、俺の鼻をぬぐってくれる。|Akane pulls a few tissues from the box and presses them against my nose.
+seen04000:718||朱音でもこんなに気遣うことがあるのだ。|I've never seen her act considerate like this before.
+seen04000:719||完全な拒絶じゃない。|It looks like she hasn't rejected me completely yet.
+seen04000:720||俺は完全に拒まれてはいない。|I haven't been denied everything.
+seen04000:721||そう思ったら、自然と膝は折れた。|As soon as the thought crosses my mind, my back bends almost by itself.
+seen04000:722||両手で朱音の手を握りしめる。|I clasp Akane's hands in both of mine.
+seen04000:723||しっとりと冷たくて、雪女の指みたいだった。|Her fingers are icy cold, like those of a snow queen.
+seen04000:724||でも肌の冷たい人間は心は温かいと言うから、雪女はきっとすごく情が深いのかも知れない。|But they say that people with cold skin are warm on the inside, so perhaps she's a genuinely kind person deep within.
+seen04000:726|Akane|「な、なに、いきなり…」|"Wh-What?"
+seen04000:728|Kotarou|「監視されてる…俺…」|"I'm being watched..."
+seen04000:730|Akane|「だから、それは警官だって」|"I already explained it was just a policeman."
+seen04000:732|Kotarou|「それとは別に、見張られてます」|"There's someone else following me."
+seen04000:734|Akane|「…本当なのそれは？」|"...Are you sure?"
+seen04000:735||肯く。|I nod.
+seen04000:737|Akane|「根拠はあるの？」|"Do you have proof?"
+seen04000:739|Kotarou|「ないですけど…」|"No..."
+seen04000:740||いつもだったら出てくる否定の言葉が、今日は思いつかない。|I can't think of anything to convince her, so I just tell her how I'm feeling.
+seen04000:741||ただその態度が、かえって信憑性を高めたようだ。|But that actually seems to make her take my words more seriously.
+seen04000:742||朱音が身をかがめて、顔をのぞき込んできた。|Akane stoops her head and peers deep into my eyes.
+seen04000:744|Akane|「…監視されているとして、心当たりはある？」|"...Do you have any reason to suspect it?"
+seen04000:746|Kotarou|「こないだ、怪物を見たから？」|"Maybe it's because I saw those monsters the other day."
+seen04000:748|Kotarou|「秘密を見た者は消されるとか…」|"Like how you get erased when you learn too much or something."
+seen04000:750|Akane|「他にはないの？」|"Is there anything else?"
+seen04000:752|Kotarou|「他…」|"......"
+seen04000:753||監視される原因。|Another reason for someone to watch me.
+seen04000:754||俺個人に関わることで、ひとつある。|Something that pertains to me and me alone.
+seen04000:756|Kotarou|「…超能力」|"...I can use a strange power."
+seen04000:758|Akane|「どのような？」|"What kind?"
+seen04000:759||右手首を上向きにして、ふたりの顔の間に掲げる。|I raise my right hand with my wrist facing her.
+seen04000:760||治っていたはずの傷口が、ぱっくりと開いた。|The wound that healed long ago suddenly opens.
+seen04000:761||血は流れず、かわりに発光する液体が這い出てきた。|But instead of blood, a fluorescent liquid swells out instead.
+seen04000:762||朱音が息を呑む。|Akane gasps.
+seen04000:763||発光液はワカメのように何本にも枝分かれして、宙を漂う。|The glowing liquid collects, forming jelly that then splits apart into multiple bundles, drifting like seaweed in the air.
+seen04000:765|Akane|「………」|"......"
+seen04000:766||今度は形の定まらない獣となり、腕の上を行き来する。|It then loses its shape and begins traveling up and down my arm.
+seen04000:767||放っておくとこうなる。|That's what happens when I lose focus.
+seen04000:768||俺の気持ちや意志を受け、不安定に移ろうのだ。|It moves in response to my will.
+seen04000:769||そして気を張ると…液体は指先に鋭く伸びてビシッと固まった。|And when I will it, the liquid collects around my fingers and congeals, extending like claws from my hand.
+seen04000:771|Akane|「…よくわかったわ」|"...I understand now."
+seen04000:772||気を抜いた途端、刃は結晶となって砕け散った。|The moment I lose focus, the blade turns brittle and shatters into a thousand tiny crystals.
+seen04000:774|Akane|「その力は、ずっと以前からあったもの？」|"Have you been able to use that for a while now?"
+seen04000:776|Kotarou|「こうやって操作ができるようになったのは…最近です」|"I became able to control it like this just recently."
+seen04000:778|Kotarou|「あと、いくらでも早く走ったり、強い力を出したり…その、普通の人にはできないくらいの」|"Outside of that, I can run faster and make myself stronger than average people."
+seen04000:780|Akane|「…なるほどね」|"...I see."
+seen04000:782|Akane|「わかってきた…いろいろなことが繋がってきたわ」|"Now I understand. It all makes sense now."
+seen04000:784|Kotarou|「俺、ヤバいですかね…」|"Am I in danger?"
+seen04000:785||朱音が手を伸ばし、髪の毛をくしゃっとかき乱した。|Akane extends her hand and ruffles my hair.
+seen04000:786||優しかった。|Her fingers gently play with my scalp.
+seen04000:787||ああ俺はこういうのに弱いんだな、と不意に確信した。|Ah, guess I'm actually pretty weak to this sort of things.
+seen04000:788||朱音の胸元に頭を預けた。|I press my head against her chest.
+seen04000:790|Akane|「あぁ…もう…」|"Ah, good grief..."
+seen04000:791||少し引かれてしまったようだが、優しく頭を抱きしめてくれた。|It feels like she leaned back a little, but she embraces my head in the end anyway.
+seen04000:793|Akane|「私のそばにいても何にもならないけど…それでいいのね？」|"Nothing good will come out from being with me, but that's still what you want?"
+seen04000:794||俺は夢中で首を振る。|I nod in her arms.
+seen04000:796|Akane|「…そう、なら好きにするといいわ」|"...I see. Then you're free to do what you wish."
+seen04000:798|Akane|「でも覚悟しておいて。平凡な人生では、いられなくなるわよ…」|"But I hope you're prepared to lose your chance at that ordinary life I mentioned."
+seen04000:799||構わないと思った。|I don't care.
+seen04000:800||大切なものがひとつだけあれば。|As long as I can retain one person that's precious to me.
+seen04000:801||またこの夢を見る。|I have the same dream again.
+seen04000:802||今ならわかる。|And this time, I understand it.
+seen04000:804|Akane|「…」|"......"
+seen04000:805||思い出していた。|I remember.
+seen04000:806||昔のことだ。|It was an episode from my past.
+seen04000:807||ひどく昔…|A past long, long ago.
+seen04000:808||これは、いつだろう？|When did it happen exactly?
+seen04000:809||時間も場所もわからない。|I can remember neither the time nor the place.
+seen04000:810||そのことを俺は失っている。|That information isn't available to me.
+seen04000:811||完全に喪失している。取り戻せはしない。|I've completely and utterly lost it, with no hope for recovery.
+seen04000:812||一度、無に帰しているから。|I've already returned to nothingness once.
+seen04000:813||それは事実上の死と同じだ。|And that's in no way different from death.
+seen04000:814||だから俺はもしかすると俺じゃない。|As such, it's possible I'm not even really myself anymore.
+seen04000:815||記憶の断片だけが、なぜか散らばっている。|Only the residue of broken memories floats there in the back of my consciousness.
+seen04000:816||でも本当にそれは破片に過ぎなくて…|Only bits and pieces with no real coherence.
+seen04000:817||少女は話すことはない。|The girl would not speak.
+seen04000:818||こちらに目を向けて、何を語るでもなく立っている。|Her eyes fixed on me, she stood still, saying nothing.
+seen04000:819||彼女は自分のルールで生きていた。|She lived according to her own rules.
+seen04000:820||誰にもなつかず、誰にも話さず、誰にも通じなかった。|She refused to get attached to anyone and talked to no one, her real feelings never penetrating to the outside.
+seen04000:821||寂しい身の上？ / 一般論ではそうだろう。|Was that because she had never had anyone close to her in her life?
+seen04000:822||不幸な女の子？|That's the simple answer.
+seen04000:823||本人には意味のない同情だ。|Was all this misfortune brought upon her by a fickle fate?
+seen04000:824||人と異なるルールで生きるとは、そういうことだ。|Such pity meant nothing to her.
+seen04000:825||^|That was just the natural result of living according to rules different from others.
+seen04000:826||痛みや苦しみがない限り、泣き叫ぶことはなかったはず。|She had no reason to cry or scream as long as there was no pain and suffering directly inflicted upon her.
+seen04000:827||だから、それは穏やかな…幸せだったということだろう。|As such, in a sense, one could say she was in a state of peaceful, self-sufficient happiness.
+seen04000:828||千里朱音。|Senri Akane.
+seen04000:829||この子は幸せであるはずだと思ったのだ。|I thought she lived in bliss.
+seen04000:830||それだけ、妙に憶えている。|That was the one thing I could coherently remember.
+seen04000:833|Akane|「…ええ、そう。手元に置くことにしたの。彼、どうやら途中、能力を取り戻したことを隠していたらしいの。それでいろいろ説明がつくのよ」|"...Yes, that's right. I decided to keep him close. Apparently, he was hiding the fact he regained his powers. That explains a lot, now that I think about it."
+seen04000:835|Akane|「組織との接触は見られないけど、念のため、もう一度身辺調査をかけてみて。いいえ、記憶は戻っていないみたいよ」|"I haven't seen any signs of him coming into contact with the organization, but be sure to perform another thorough background check on him just in case. No, it doesn't look like his memories returned."
+seen04000:837|Akane|「洲崎が何か言うようだったら、私の方から説明しておくわ」|"I'll explain it to him personally if Suzaki has a problem with it."
+seen04000:839|Akane|「…アキレス腱になりかねないことはわかっているわ。力は隠させる。ただ、向こう側に知られている可能性は…」|"...I'm aware he might become our Achilles' heel. His powers are easy to conceal, but it's possible the other side already knows about them."
+seen04000:840||耳に柔らかい声が、睡魔の深みから俺を引っ張り上げる。|A soft voice drags me out of my deep slumber.
+seen04000:841||電話を…している？|Is Akane on the phone with someone...?
+seen04000:843|Kotarou|「ん…」|"Ngh..."
+seen04000:844||眠ってしまっていたらしい。|It seems like I fell asleep before I knew it.
+seen04000:845||うっすらと夢を見ていた。|I feel like I had a dream.
+seen04000:846||部室だった。|I'm in the club room.
+seen04000:847||朱音が電話を切る。|Akane hangs up the phone.
+seen04000:849|Akane|「起きたのね」|"You're awake, I see."
+seen04000:851|Kotarou|「…俺、寝ちゃってたの気付かなかったです」|"...I don't even know when I fell asleep."
+seen04000:853|Akane|「張りつめていたものがゆるんだせいでしょうね」|"It's probably because you let all of the things that had piled up out at once."
+seen04000:854||言われた通り、胸のつかえが取れていた。|Just like she says, my chest is feeling a lot lighter than before.
+seen04000:855||こんな体験は滅多にしない。|That's not the kind of experience I have every day.
+seen04000:857|Kotarou|（救われたっていうのかな、こういうの）|(I wonder if this is how having your soul saved feels.)
+seen04000:858||朱音がそばにいると、少しだけ気が楽になる。|Akane simply being by my side makes a world of difference.
+seen04000:860|Kotarou|（好きになるって、こういうことなんだろうか…）|(Could this feeling be love...?)
+seen04000:861||問題なんて実質ほとんど解決していないのに、妙に浮かれてしまう。|None of my problems are really solved, but I'm already feeling excited and happy again.
+seen04000:862||いかんいかん、と自らを抑える。|But I'm getting foolish. I have to get a grip on myself.
+seen04000:863||これからが肝心なんだ。|Now's the important part. When it really counts.
+seen04000:865|Akane|「なぁに？　楽しそうにして」|"What is it? You look like you're enjoying yourself over there."
+seen04000:867|Kotarou|「いえ…」|"No, uh..."
+seen04000:869|Akane|「はぁ、平和ぼけした頭ね」|"Haah, you're as empty-headed as usual."
+seen04000:871|Akane|「命がけになるのよ。理解していて？」|"You'll be risking your life from now on. Can you comprehend that?"
+seen04000:873|Kotarou|「命がけ？」|"Wait, what?"
+seen04000:875|Akane|「いい、おまえは無所属の超人なのよ」|"You are an unaffiliated superhuman."
+seen04000:877|Kotarou|「…超人？」|"...Did you just call me Superman?"
+seen04000:879|Akane|「そんなことまで見失っているのね…」|"I see you missed even that..."
+seen04000:881|Akane|「超人、狩猟者、狩人、超越者」|"Superhumans. Hunters. Transcenders."

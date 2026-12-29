@@ -1,0 +1,300 @@
+sys40_mp50_01021_m00:150|||Passerby
+sys40_mp50_01021_m00:152|||Passerby
+sys40_mp50_01021_m00:154|||Passerby
+sys40_mp50_01021_m00:156|||Passerby
+sys40_mp50_01021_m00:158|||Passerby
+sys40_mp50_01021_m00:160|||Passerby
+sys40_mp50_01021_m00:162|||Passerby
+sys40_mp50_01021_m00:164|||Passerby
+sys40_mp50_01021_m00:166|||Passerby
+sys40_mp50_01021_m00:168|||Passerby
+sys40_mp50_01021_m00:170||建物|Building
+sys40_mp50_01021_m00:172||建物|Building
+sys40_mp50_01021_m00:174||建物|Building
+sys40_mp50_01021_m00:176||建物|Building
+sys40_mp50_01021_m00:178||建物の隙間|Inbetween Buildings
+sys40_mp50_01021_m00:180||建物の隙間|Inbetween Buildings
+sys40_mp50_01021_m00:182||建物の隙間|Inbetween Buildings
+sys40_mp50_01021_m00:184||建物の隙間|Inbetween Buildings
+sys40_mp50_01024_m00:25||先へ進む|Proceed onward
+sys40_mp50_01024_m00:27||先へ進む|Proceed onward
+sys40_mp50_01024_m00:29||先へ進む|Proceed onward
+sys40_mp50_01024_m00:31||先へ進む|Proceed onward
+sys40_mp50_01024_m00:58||先へ進む|Proceed onward
+sys40_mp50_01024_m00:60||先へ進む|Proceed onward
+sys40_mp50_01024_m00:62||先へ進む|Proceed onward
+sys40_mp50_01024_m00:64||先へ進む|Proceed onward
+sys40_mp50_01024_m00:79|||???
+sys40_mp50_01024_m00:81|||???
+sys40_mp50_01024_m00:83|||???
+sys40_mp50_01024_m00:85|||???
+sys40_mp50_01024_m00:137||建物|Building
+sys40_mp50_01024_m00:139||建物|Building
+sys40_mp50_01024_m00:141||建物|Building
+sys40_mp50_01024_m00:143||建物|Building
+sys40_mp50_01024_m00:145||建物|Building
+sys40_mp50_01024_m00:147||建物|Building
+sys40_mp50_01024_m00:149||建物|Building
+sys40_mp50_01024_m00:151||建物|Building
+sys40_mp50_01024_m00:153||路地|Alley
+sys40_mp50_01024_m00:155||路地|Alley
+sys40_mp50_01024_m00:157||路地|Alley
+sys40_mp50_01024_m00:159||路地|Alley
+sys40_mp50_01024_m00:161||先へ進む|Proceed onward
+sys40_mp50_01024_m00:163||先へ進む|Proceed onward
+sys40_mp50_01024_m00:165||先へ進む|Proceed onward
+sys40_mp50_01024_m00:167||先へ進む|Proceed onward
+sys40_mp50_01024_m00:177||路地|Alley
+sys40_mp50_01024_m00:179||路地|Alley
+sys40_mp50_01024_m00:181||路地|Alley
+sys40_mp50_01024_m00:183||路地|Alley
+sys40_mp50_01024_m00:185|||???
+sys40_mp50_01024_m00:187|||???
+sys40_mp50_01024_m00:189|||???
+sys40_mp50_01024_m00:191|||???
+sys40_mp50_01024_m00:193||先へ進む|Proceed onward
+sys40_mp50_01024_m00:195||先へ進む|Proceed onward
+sys40_mp50_01024_m00:197||先へ進む|Proceed onward
+sys40_mp50_01024_m00:199||先へ進む|Proceed onward
+sys40_mp50_01024_m00:201||路地|Alley
+sys40_mp50_01024_m00:203||路地|Alley
+sys40_mp50_01024_m00:205||路地|Alley
+sys40_mp50_01024_m00:207||路地|Alley
+sys40_mp50_01025_m00:16||小鳥のアテ|Kotori's Conifer
+sys40_mp50_01025_m00:18||小鳥のアテ|Kotori's Conifer
+sys40_mp50_01025_m00:20||小鳥のアテ|Kotori's Conifer
+sys40_mp50_01025_m00:22||小鳥のアテ|Kotori's Conifer
+sys40_mp50_01025_m00:24||道路|Road
+sys40_mp50_01025_m00:26||道路|Road
+sys40_mp50_01025_m00:28||道路|Road
+sys40_mp50_01025_m00:30||道路|Road
+sys40_mp50_01025_m00:32||道路|Road
+sys40_mp50_01025_m00:34||道路|Road
+sys40_mp50_01025_m00:36||道路|Road
+sys40_mp50_01025_m00:38||道路|Road
+sys40_mp50_01025_m00:40||道路|Road
+sys40_mp50_01025_m00:42||道路|Road
+sys40_mp50_01025_m00:44||道路|Road
+sys40_mp50_01025_m00:46||道路|Road
+sys40_mp50_01025_m00:48||道路|Road
+sys40_mp50_01025_m00:50||道路|Road
+sys40_mp50_01025_m00:52||道路|Road
+sys40_mp50_01025_m00:54||道路|Road
+sys40_mp50_01025_m00:56||路地裏|Back Alley
+sys40_mp50_01025_m00:58||路地裏|Back Alley
+sys40_mp50_01025_m00:60||路地裏|Back Alley
+sys40_mp50_01025_m00:62||路地裏|Back Alley
+sys40_mp50_01025_m00:64||道路|Road
+sys40_mp50_01025_m00:66||道路|Road
+sys40_mp50_01025_m00:68||道路|Road
+sys40_mp50_01025_m00:70||道路|Road
+sys40_mp50_01025_m00:72||空き地|Empty Lot
+sys40_mp50_01025_m00:74||空き地|Empty Lot
+sys40_mp50_01025_m00:76||空き地|Empty Lot
+sys40_mp50_01025_m00:78||空き地|Empty Lot
+sys40_mp50_01025_m00:80||大通り|Main Street
+sys40_mp50_01025_m00:82||大通り|Main Street
+sys40_mp50_01025_m00:84||大通り|Main Street
+sys40_mp50_01025_m00:86||大通り|Main Street
+sys40_mp50_01025_m00:88||大通り|Main Street
+sys40_mp50_01025_m00:90||大通り|Main Street
+sys40_mp50_01025_m00:92||大通り|Main Street
+sys40_mp50_01025_m00:94||大通り|Main Street
+sys40_mp50_01025_m00:96||路地裏|Back Alley
+sys40_mp50_01025_m00:98||路地裏|Back Alley
+sys40_mp50_01025_m00:100||路地裏|Back Alley
+sys40_mp50_01025_m00:102||路地裏|Back Alley
+sys40_mp50_01025_m00:104||空き地|Empty Lot
+sys40_mp50_01025_m00:106||空き地|Empty Lot
+sys40_mp50_01025_m00:108||空き地|Empty Lot
+sys40_mp50_01025_m00:110||空き地|Empty Lot
+sys40_mp50_01025_m00:112||道路|Road
+sys40_mp50_01025_m00:114||道路|Road
+sys40_mp50_01025_m00:116||道路|Road
+sys40_mp50_01025_m00:118||道路|Road
+sys40_mp50_01025_m00:120||道路|Road
+sys40_mp50_01025_m00:122||道路|Road
+sys40_mp50_01025_m00:124||道路|Road
+sys40_mp50_01025_m00:126||道路|Road
+sys40_mp50_01025_m00:128||道路|Road
+sys40_mp50_01025_m00:130||道路|Road
+sys40_mp50_01025_m00:132||道路|Road
+sys40_mp50_01025_m00:134||道路|Road
+sys40_mp50_01025_m00:136||道路|Road
+sys40_mp50_01025_m00:138||道路|Road
+sys40_mp50_01025_m00:140||道路|Road
+sys40_mp50_01025_m00:142||道路|Road
+sys40_mp50_01025_m00:144||ゴミ捨て場|Trash Disposal
+sys40_mp50_01025_m00:146||ゴミ捨て場|Trash Disposal
+sys40_mp50_01025_m00:148||ゴミ捨て場|Trash Disposal
+sys40_mp50_01025_m00:150||ゴミ捨て場|Trash Disposal
+sys40_mp50_01030_m00:13||部屋|Room
+sys40_mp50_01030_m00:15||部屋|Room
+sys40_mp50_01030_m00:17||部屋|Room
+sys40_mp50_01030_m00:19||部屋|Room
+sys40_mp50_01030_m00:34||部屋|Room
+sys40_mp50_01030_m00:36||部屋|Room
+sys40_mp50_01030_m00:38||部屋|Room
+sys40_mp50_01030_m00:40||部屋|Room
+sys40_mp50_01030_m00:42||部屋|Room
+sys40_mp50_01030_m00:44||部屋|Room
+sys40_mp50_01030_m00:46||部屋|Room
+sys40_mp50_01030_m00:48||部屋|Room
+sys40_mp50_01030_m00:50||トイレ|Toilet
+sys40_mp50_01030_m00:52||トイレ|Toilet
+sys40_mp50_01030_m00:54||トイレ|Toilet
+sys40_mp50_01030_m00:56||トイレ|Toilet
+sys40_mp50_01030_m00:58|||???
+sys40_mp50_01030_m00:60||階段|???
+sys40_mp50_01030_m00:62||階段|???
+sys40_mp50_01030_m00:64||階段|???
+sys40_mp50_01030_m00:66||階段|???
+sys40_mp50_01030_m00:68||部屋|???
+sys40_mp50_01030_m00:70||部屋|???
+sys40_mp50_01030_m00:72||部屋|???
+sys40_mp50_01030_m00:74||部屋|???
+sys40_mp50_01030_m00:76||部屋|???
+sys40_mp50_01030_m00:78||部屋|???
+sys40_mp50_01030_m00:80||部屋|???
+sys40_mp50_01030_m00:82||部屋|Stairs
+sys40_mp50_01030_m00:84||廊下|Stairs
+sys40_mp50_01030_m00:86||廊下|Stairs
+sys40_mp50_01030_m00:88||廊下|Stairs
+sys40_mp50_01030_m00:90||廊下|Room
+sys40_mp50_01030_m00:92||廊下|Room
+sys40_mp50_01030_m00:94||廊下|Room
+sys40_mp50_01030_m00:96||廊下|Room
+sys40_mp50_01030_m00:98||廊下|Room
+sys40_mp50_01030_m00:100|||Room
+sys40_mp50_01030_m00:102|||Room
+sys40_mp50_01030_m00:104|||Room
+sys40_mp50_01030_m00:106|||Hallway
+sys40_mp50_01030_m00:108|||Hallway
+sys40_mp50_01030_m00:110|||Hallway
+sys40_mp50_01030_m00:112|||Hallway
+sys40_mp50_01030_m00:114|||Hallway
+sys40_mp50_01030_m00:116|||Hallway
+sys40_mp50_01030_m00:118|||Hallway
+sys40_mp50_01030_m00:120|||Hallway
+sys40_mp50_01030_m00:122|||???
+sys40_mp50_01030_m00:124|||???
+sys40_mp50_01030_m00:126|||???
+sys40_mp50_01030_m00:128|||???
+sys40_mp50_01030_m00:130|||???
+sys40_mp50_01030_m00:132|||???
+sys40_mp50_01030_m00:134|||???
+sys40_mp50_01030_m00:136|||???
+sys40_mp50_01030_m00:138|||???
+sys40_mp50_01030_m00:140|||???
+sys40_mp50_01030_m00:142|||???
+sys40_mp50_01030_m00:144|||???
+sys40_mp50_01106_m00:25||森の中|Forest
+sys40_mp50_01106_m00:27||森の中|Forest
+sys40_mp50_01106_m00:29||森の中|Forest
+sys40_mp50_01106_m00:31||森の中|Forest
+sys40_mp50_01106_m00:33||森の中|Forest
+sys40_mp50_01106_m00:35||森の中|Forest
+sys40_mp50_01106_m00:37||森の中|Forest
+sys40_mp50_01106_m00:39||森の中|Forest
+sys40_mp50_01106_m00:41||森の中|Forest
+sys40_mp50_01106_m00:43||森の中|Forest
+sys40_mp50_01106_m00:45||森の中|Forest
+sys40_mp50_01106_m00:47||森の中|Forest
+sys40_mp50_01106_m00:49||森の中|Forest
+sys40_mp50_01106_m00:51||森の中|Forest
+sys40_mp50_01106_m00:53||森の中|Forest
+sys40_mp50_01106_m00:55||森の中|Forest
+sys40_mp50_01106_m00:57||森の中|Forest
+sys40_mp50_01106_m00:59||森の中|Forest
+sys40_mp50_01106_m00:61||森の中|Forest
+sys40_mp50_01106_m00:63||森の中|Forest
+sys40_mp50_01106_m00:65||茂み|Shrubs
+sys40_mp50_01106_m00:67||茂み|Shrubs
+sys40_mp50_01106_m00:69||茂み|Shrubs
+sys40_mp50_01106_m00:71||茂み|Shrubs
+sys40_mp50_01106_m00:73||森の木|Forest Trees
+sys40_mp50_01106_m00:75||森の木|Forest Trees
+sys40_mp50_01106_m00:77||森の木|Forest Trees
+sys40_mp50_01106_m00:79||森の木|Forest Trees
+sys40_mp50_01106_m00:81||森の木|Forest Trees
+sys40_mp50_01106_m00:83||森の木|Forest Trees
+sys40_mp50_01106_m00:85||森の木|Forest Trees
+sys40_mp50_01106_m00:87||森の木|Forest Trees
+sys40_mp50_01106_m00:89||茂み|Shrubs
+sys40_mp50_01106_m00:91||茂み|Shrubs
+sys40_mp50_01106_m00:93||茂み|Shrubs
+sys40_mp50_01106_m00:95||茂み|Shrubs
+sys40_mp50_01106_m00:97||茂み|Shrubs
+sys40_mp50_01106_m00:99||茂み|Shrubs
+sys40_mp50_01106_m00:101||茂み|Shrubs
+sys40_mp50_01106_m00:103||茂み|Shrubs
+sys40_mp50_01106_m00:105||森の木|Forest Trees
+sys40_mp50_01106_m00:107||森の木|Forest Trees
+sys40_mp50_01106_m00:109||森の木|Forest Trees
+sys40_mp50_01106_m00:111||森の木|Forest Trees
+sys40_mp50_01106_m00:113||茂み|Shrubs
+sys40_mp50_01106_m00:115||茂み|Shrubs
+sys40_mp50_01106_m00:117||茂み|Shrubs
+sys40_mp50_01106_m00:119||茂み|Shrubs
+sys40_mp50_01106_m00:121||森の木|Forest Trees
+sys40_mp50_01106_m00:123||森の木|Forest Trees
+sys40_mp50_01106_m00:125||森の木|Forest Trees
+sys40_mp50_01106_m00:127||森の木|Forest Trees
+sys40_mp50_01106_m00:129||茂み|Shrubs
+sys40_mp50_01106_m00:131||茂み|Shrubs
+sys40_mp50_01106_m00:133||茂み|Shrubs
+sys40_mp50_01106_m00:135||茂み|Shrubs
+sys40_mp50_01106_m00:137||茂み|Shrubs
+sys40_mp50_01106_m00:139||茂み|Shrubs
+sys40_mp50_01106_m00:141||茂み|Shrubs
+sys40_mp50_01106_m00:143||茂み|Shrubs
+sys40_mp50_01106_m00:145||森の中|Forest
+sys40_mp50_01106_m00:147||森の中|Forest
+sys40_mp50_01106_m00:149||森の中|Forest
+sys40_mp50_01106_m00:151||森の中|Forest
+sys40_mp50_01106_m00:153||森の中|Forest
+sys40_mp50_01106_m00:155||森の中|Forest
+sys40_mp50_01106_m00:157||森の中|Forest
+sys40_mp50_01106_m00:159||森の中|Forest
+sys40_mp50_01106_m00:161||森の中|Forest
+sys40_mp50_01106_m00:163||森の中|Forest
+sys40_mp50_01106_m00:165||森の中|Forest
+sys40_mp50_01106_m00:167||森の中|Forest
+sys40_mp50_01106_m00:169||森の中|Forest
+sys40_mp50_01106_m00:171||森の中|Forest
+sys40_mp50_01106_m00:173||森の中|Forest
+sys40_mp50_01106_m00:175||森の中|Forest
+sys40_mp50_01106_m00:177||森の中|Forest
+sys40_mp50_01106_m00:179||森の中|Forest
+sys40_mp50_01106_m00:181||森の中|Forest
+sys40_mp50_01106_m00:183||森の中|Forest
+sys50_ef00_ak10:1|Kotarou|「なんて…気持ちがいいんだ…」|"This feels... so nice..."
+sys50_ef00_ak10:3|Kotarou|「こんなのは、夢みたいだな」|"It's almost like I'm in a dream."
+sys50_ef00_ak10:4||ピックが動いた。|All of a sudden, the planchette moves.
+sys50_ef00_ak10:6|Kotarou|「…ん？」|"Hm...?"
+sys50_ef00_ak11:7|Kagari|「崩壊ーーーーーー！」|"Destructioooooon!!"
+sys50_ef00_ak11:9|Kotarou|「ぐわぁっ！　このままでは世界が崩壊してしまうぞ！？」|"Gwah! At this rate, the world's gonna be destroyed!"
+sys50_ef00_ak11:10||超ハイスピードだ！|It's at super high speeds!
+sys50_ef00_ak11:12|Kotarou|「しかし負けるもんか…」|"But I won't be beat!"
+sys50_ef00_ak11:14|Kotarou|「うおおおおおおおおおおおおおおおおおおおおおおおおっぱいは世界を救うんだぁぁぁーーっ！！」|"Gaaaaaaaaaaaaaaaaaaaaaah, boobs will save the world!!"
+sys50_ef00_ak11:16|Kagari|「なに…どこにこんな恐るべき力が！？」|"What? Where did you get this awesome power?!"
+sys50_ef00_ak11:18|Kotarou|「心の中で唱えるのさ…」|"I'm reciting it in my mind..."
+sys50_ef00_ak11:20|Kotarou|「おっぱい！　おっぱい！　おっぱい！」|"Boobs! Boobs! Boobs!"
+sys50_ef00_ak11:22|Kagari|「そんなコンシューマ版では削除されてしまいそうな呪文を連呼するとは…！」|"How dare you repeatedly utter that mantra that would get deleted in the retail version!"
+sys50_ef00_ak11:24|Kotarou|「俺は負けねえ…いや！」|"I'm not gonna lose! No!"
+sys50_ef00_ak11:26|Kotarou|「おっぱいは負けない！」|"Boobs aren't gonna lose!"
+sys50_ef00_ak11:28|Kotarou|「おっぱいは正義だ！」|"Boobs are justice!"
+sys50_ef00_ak11:30|Kotarou|「おっぱいは地球を救う！」|"Boobs will save Earth!"
+sys50_ef00_ak11:32|Kotarou|「おっぱいは最高なんだぁああああああああああああああああああああああああぁぁぁーーっ！！」|"Boobs are the friggin' beeeeeeeeeeeeeeeeeeeeeeeeeest!!"
+sys50_ef00_ak11:34||瞬間…。|There in that moment...
+sys50_ef00_ak11:35||おっぱいを愛するものたちのエネルギーが俺を包んだ。|The energy of the boob-lovers wraps around me.
+sys50_ef00_ak11:44||「おっぱいを愛する心…失うわけには行かない！」|Man
+sys50_ef00_ak11:45||^|"We cannot afford to lose... the hearts of boob-lovers!"
+sys50_ef00_ak11:47|Kotarou|「だれ！？」|"Who are you?!"
+sys50_ef00_ak11:48||知らない男だった。|It's some man I've never seen before.
+sys50_ef00_ak11:49||「俺の力を貸すぜ！」|Man
+sys50_ef00_ak11:50||^|"I'm lending you my power!"
+sys50_ef00_ak11:52|Kotarou|「ありがとう…知らないおっぱい愛好者！」|"Thank you, strange boob enthusiast!"
+sys50_ef00_ak11:55||「間に合ったようだな！　俺の力も使ってくれ…！」|Youth
+sys50_ef00_ak11:56||^|"Looks like I made it in time! Use my power too!"
+sys50_ef00_ak11:58|Kotarou|「これは…知らない若者！」|"And this... is some young stranger!"

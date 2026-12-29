@@ -1,0 +1,300 @@
+seen06002:1495||だから、それに巻き込まれて殺されたのではないかとみんな囁いていた。|Everyone had been whispering amongst themselves that she might've been caught up in that incident and killed.
+seen06002:1496||しかし、死んでいたなら、いつまでも欠席扱いにはしないはずだ。|Of course, if she really were dead, then she wouldn't have kept being marked absent.
+seen06002:1497||だから多分、生きてるのだろう。サボリか病気か。いずれにせよ、生きてるなら問題ないだろう……。|That being the case, then she's still alive, either skipping school or out sick. Either way, as long as she's alive, then there are no problems.
+seen06002:1498||そんな論法で、少しずつみんな、ルチアのことを心配するのをやめていった。|With that sort of logic, bit by bit, everyone stopped worrying about Lucia.
+seen06002:1499||元々、ルチアには仲間も味方もいなかった。|To begin with, she never had any friends or allies anyway.
+seen06002:1500||……ルチアの席が空席であることに誰もが馴染み始め、とうとう、誰も話題にしなくなった…。|Eventually, they had gotten used to Lucia's seat being empty, and the topic just disappeared from their minds all together.
+seen06002:1501||小鳥も最初はルチアのことを心配していたが、……心配し過ぎて、自分まで落ち込んでしまったのだろうか。|Kotori was anxious about Lucia at first, too... but maybe she's gotten so worried that even she's gotten depressed?
+seen06002:1502||最近はいつも疲れきったように俯いていて、深く溜息を漏らしている。|These days, she looks absolutely exhausted, staring at the floor and letting out long, deep sighs.
+seen06002:1503||……何だか話し掛けられる雰囲気ではなくなっていた。|...She doesn't look like she's willing to talk about it, either.
+seen06002:1504||そんな中、一番ルチアのことを心配してくれていたのが、……ちはやだった。|In the midst of all that, the one who is most worried about Lucia... is Chihaya.
+seen06002:1506|Chihaya|「あなた、ご町内のお節介焼きじゃなかったでしたっけ…？」|"Weren't you a neighborhood busybody...?"
+seen06002:1508|Kotarou|「そんなキャッチコピーの時もあったっけ…」|"Did I ever have a tagline like that...?"
+seen06002:1510|Kotarou|「今じゃ、委員長がいないのをいいことに、ルール破りまくりのただの困ったちゃんだぜ…」|"Nowadays, I'm just a troublemaker taking advantage of Class Rep's absence to break all the rules."
+seen06002:1512|Chihaya|「……あなたは、彼女の欠席の事情を知ってそうな気がしまして」|"...It just looked like you had an idea about why she's been absent is all."
+seen06002:1514|Kotarou|「どうしてそう思う？」|"What makes you say that?"
+seen06002:1516|Chihaya|「これまでのあなたなら、私を誘って、お見舞いに行こうとか、また騒ぎ出すところです」|"Knowing you, you would have invited me to come with you to visit her and made a big fuss over it."
+seen06002:1518|Chihaya|「……でも、あなたが騒ぎ出さないということは、実は、休みの理由を知っていて」|"But... you've been oddly quiet. That means that you actually know why she isn't coming to school."
+seen06002:1520|Chihaya|「さらに、それがどうしようもないとわかってるから、そんな風にぼんやりと、諦めたような表情を浮かべてるんじゃないかと思いまして」|"Plus, you KNOW there's nothing you can do about it, so you've had a blank stare of resignation on your face... At least, that's what it looks like to me."
+seen06002:1522|Kotarou|「……それはある意味、正解だな」|"...You'd be right, in a way."
+seen06002:1524|Kotarou|「俺にどうか出来ることなら、どうにかしてる」|"If there was something I COULD do, I'd already be doing it."
+seen06002:1526|Kotarou|「どうにも出来ないから、……こうしてぼんやりしているしかない」|"It's because I CAN'T do anything about it... that I'm just zoning out here."
+seen06002:1528|Chihaya|「私、行って来たんです。此花さんの家」|"I went over there. To Konohana's place."
+seen06002:1530|Kotarou|「…………」|"......"
+seen06002:1532|Chihaya|「窓ガラスが割れたままで、新聞紙か何かが貼ってありました」|"The windows were all broken and covered with newspaper or something."
+seen06002:1534|Chihaya|「玄関のドアには、警察の貼り紙まで。…行方不明だって書いてありました」|"The door even had a note from the police on it. It said she was a missing person."
+seen06002:1536|Kotarou|「……みんなが知ったら、また面白がって大騒ぎするな」|"...If everyone found out, it'd be the new topic for gossip."
+seen06002:1538|Chihaya|「そういうの不愉快なんで、言いません」|"I'd hate for that to happen, so I won't tell anyone."
+seen06002:1539||ちはやのきっぱりとした言い方が、少しだけ心地良かった。|Hearing Chihaya say that so firmly feels a little nice.
+seen06002:1541|Kotarou|「ならきっと、怪我でもして病院にいるんだろうよ」|"Well, she probably just got hurt and had to recuperate in a hospital."
+seen06002:1543|Chihaya|「病院に、いるんですね？」|"So she's still in the hospital, then?"
+seen06002:1545|Kotarou|「……かもな」|"...Maybe."
+seen06002:1547|Chihaya|「面会に行っても、謝絶された…？」|"Were you turned away when you tried to see her...?"
+seen06002:1549|Kotarou|「……お前、いちいち鋭いのな」|"...Damn, you're really sharp, you know that?"
+seen06002:1551|Kotarou|「何も話してねぇのに勝手に会話が進みやがる」|"I haven't even said anything, and you just keep going."
+seen06002:1553|Chihaya|「彼女は無事なんです？　それだけは間違いない？」|"So you mean to say she's okay? Is that true, at least?"
+seen06002:1555|Kotarou|「………あぁ」|"...Yeah."
+seen06002:1557|Kotarou|「入院は長引くだろうが、きっと帰ってくるぜ」|"Seems like she'll be in the hospital for a while, but she'll be back for sure."
+seen06002:1559|Chihaya|「そう。……なら良かった」|"I see... Well, that's good."
+seen06002:1561|Kotarou|「入院したのにか？」|"Even if she's in the hospital?"
+seen06002:1563|Chihaya|「えぇ。命に別状がなくて、そして遠方の病院で長期入院なら、私はそれが一番ベストだと思います」|"Yes. If there's no threat to her life, and she's staying in a hospital far away from here for a long time, then that would be for the best."
+seen06002:1565|Kotarou|「……おかしなこと言うヤツだな。意味がわかんねぇ」|"...You sure say some weird things. I don't get it."
+seen06002:1567|Chihaya|「わかんなくていいです。女同士の事情だと思ってくれれば」|"You don't have to. Just think of it as a girl-to-girl thing."
+seen06002:1569|Kotarou|「…………」|"......"
+seen06002:1571|Chihaya|「もうすぐ収穫祭ですね。瑚太朗はどう過ごすんですか？」|"It's almost the Harvest Festival. How will you spend it, Kotarou?"
+seen06002:1573|Kotarou|「……取って置きのオカルトネタを追ってたんだがな」|"...I was chasing after a pretty juicy scoop about the supernatural."
+seen06002:1575|Kotarou|「ヤベェとこまで行き着いちまってさ。取材放棄だよ」|"I made a lot of headway into it and all, but I totally dropped it at the interview stage."
+seen06002:1577|Chihaya|「何それ、滅茶苦茶面白そうなんですけどっ」|"What the heck, that sounds super neat!"
+seen06002:1579|Kotarou|「もー全部、闇に放っちまった」|"I basically just threw everything out the window."
+seen06002:1581|Kotarou|「だから収穫祭中はぼんやりと登校して、クソつまらねぇ課題でもやってるとするぜ」|"So during the Harvest Festival, I'll probably just go to school half out of it and come up with some lame-ass topic or whatever."
+seen06002:1583|Kotarou|「そういうのもいいんじゃね？　馬鹿みたい混んでる祭りより、逆にがらがらの学校の方が、何だかマシな気がするぜ」|"Isn't that fine, too? Instead of mingling in some cramped festival, going to an empty school sounds way more enticing."
+seen06002:1585|Chihaya|「おぉ、それいいですね。うん、そうした方がいいと思います」|"Ooh, that sounds nice. Yeah, maybe you should do that instead."
+seen06002:1586||てっきり、無気力だと馬鹿にされるかと思ってたので拍子抜けだ。|Well, that's a letdown. I thought she would lambaste me for being so apathetic.
+seen06002:1588|Kotarou|「ちはやはどーすんだよ」|"What about you, Chihaya?"
+seen06002:1590|Chihaya|「私は、仲間とフィールドワークがありますので」|"I have some field work with some of the others I work with."
+seen06002:1592|Kotarou|「オカ研の連中と？」|"With the ORS?"
+seen06002:1594|Chihaya|「いいえ。それとは別の関係の、仲間です」|"No. It's some others I work with. No relation to them."
+seen06002:1596|Kotarou|「……そうか。良かったな。お前、いつの間にか、仲間なんて呼べるグループに加われたんだな」|"That so? Isn't that great? You managed to join a group of others that you can consider your friends and all, and so soon, too."
+seen06002:1598|Chihaya|「まぁ、私にも色々ありまして。……私も此花さんと同じで、友人作るの、得意な方じゃないんです」|"Well, I have some other reasons... I'm kind of bad at making friends, just like Konohana."
+seen06002:1600|Kotarou|「……似た者同士じゃねぇか。もっとルチアと仲良くすりゃ良かったのに」|"Two birds of a feather then. Would've been better if you made friends with her."
+seen06002:1602|Chihaya|「そうですね。……その機会が、またあるといいんですがね」|"Yes, well... I hope the chance presents itself again."
+seen06002:1604|Teacher|「こらー、いつまで突っ立ってんだ！　着席しろー！　副委員長、号令ー！」|"Hey! Just how long are y'all gonna stand there! Sit down! Vice Rep, get to it!"
+seen06002:1605||ルチアのいないクラスでは統制も何もない。|Without Lucia in class, there is no order.
+seen06002:1606||先生が怒鳴りつけない限り、俺たちはまともに着席しようともしないのだった。|Nobody even bothered to go back to their seats until the teacher shouted at the class.
+seen06002:1607||携帯を見る。|I check my phone.
+seen06002:1608||……電話もメール着信も、何もない。|There's no notifications for calls or messages. Nothing.
+seen06002:1609||ルチア…。お前がアダプタも一緒に持って消えたのは知ってるんだ。|Lucia... I know you took your phone and charger with you when you disappeared.
+seen06002:1610||どうして電源を切ってるんだよ……？|Why have you left your phone off...?
+seen06002:1611||お前が掛けてもいいし、俺が掛けてもいい。|You could call me, or I could call you.
+seen06002:1612||とにかく、……せめて電源を入れてくれ。|Just... please, turn your phone on.
+seen06002:1613||……ルチア………。|Lucia...
+seen06002:1615|Newsreader|『こんにちは、お昼のニュースです』|"Here's the afternoon news."
+seen06002:1617|Newsreader|『最初のニュースは、いよいよ明日より始まります風祭市収穫祭からです。現地の小野田レポーターがお送りします』|"Our first report: Kazamatsuri's Harvest Festival is starting tomorrow. Our reporter Onoda is on the scene."
+seen06002:1619|Reporter|『はい、今日は風祭市に来ております！　ご覧下さい、今年も前夜祭から大いに盛り上がっております！』|"That's right, I'm here in Kazamatsuri! As you can see, it's only the day before, but the festivities are already ramping up!"
+seen06002:1621|Reporter|『風祭市収穫祭の最大のポイントは、エコロジーであること！』|"The biggest draw of Kazamatsuri's Harvest Festival is its focus on the environment!"
+seen06002:1623|Reporter|『会場のあちらこちらに、そのための様々な工夫を見ることが出来ます！』|"You can see all sorts of decorations to emphasize the theme everywhere here!"
+seen06002:1624||町は瑚太朗の無関心を他所に、いつの間にか収穫祭の準備を終えていた。|Despite Kotarou's indifference, the city has already finished preparations for the Harvest Festival.
+seen06002:1625||環境問題への関心を喚起とか、最先端エコロジー技術の発表とか、もっともらしい能書きはいくつもある。|There are a variety of relevant infographics posted to raise awareness on ecological issues, as well as announcements on cutting edge environmental technologies.
+seen06002:1626||しかし、大勢の市民にとっては、年に一度、そして最大の楽しいお祭りであることが重要だった。|However, for most of Kazamatsuri's citizenry, what is most important is that this is the biggest festival of the year that they can enjoy themselves in.
+seen06002:1627||町全体が活気付き、賑やかさを増していた…。|The whole city is abuzz, growing more and more lively.
+seen06002:1629||親愛なるミス西九条へ。|To my dearest Ms. Nishikujou,
+seen06002:1630||結論から言おう。君の勝ちだ。|Let me get straight to the point: you win.
+seen06002:1631||トップのカボチャ頭どもは、未だに自分たちがガイアの手の平で踊らされたことを認めようとしていない。|Those pumpkin-heads at the very top still refuse to admit that they've been dancing to Gaia's tune this entire time.
+seen06002:1632||ＤＩＡの友人から最新の情報が入った。このメールに添付する。|My good friend at the DIA has just sent me his newest intel. It's attached to this email.
+seen06002:1633||無理に読む必要はない。|You don't have to force yourself to read it.
+seen06002:1634||君の資料と推測が全て正しかったことを、わざわざ何十ページもかけて認めているだけだ。|It's just several dozens of pages proving that your documents and guesses were right on the money.
+seen06002:1635||ガイアのＸディは、君の読み通り、風祭市収穫祭だ。|Gaia's X-Day is, as you guessed, Kazamatsuri's Harvest Festival.
+seen06002:1636||恐らく、最大の盛り上がりとなる最終日に、ヤツらお得意のバケモノで大きなパニックを引き起こすだろう。|It's likely that on the last day, when the festival reaches its climax, they'll use their favorite monsters to start a huge panic.
+seen06002:1637||ＤＩＡは、風祭市にすでに１００人を超える魔物使いが潜伏していると見てる。|The DIA has already counted over 100 summoners hiding in Kazamatsuri.
+seen06002:1638||その１００を超えるクリーチャーどもが、町を、空を覆うんだ。まさにこの世の終わりだな。|Over 100 of those creatures are going to swarm the streets and cover the skies. Pretty much the end of the world.
+seen06002:1639||どうやら、今年の収穫祭はガイア式のフィナーレになりそうだ。|It looks like Gaia wants to turn this year's Harvest Festival into their own kind of finale.
+seen06002:1640||混乱の規模は想像もつかない。公的機関は全て麻痺し、ガーディアンジャパンの対応も他教区の応援も、全てが手遅れになる。|I can't even imagine the scope of chaos it's going to cause. All public services are going to be paralyzed. It'll be far too late for Guardian Japan to respond, or all the other Dioceses to send in support.
+seen06002:1641||世界中の間抜けどもが最初から君が正しかったことを認める頃には、“鍵”はガイアの連中のところで、寿司バーの歓待を受けているだろうな。|By the time all those dunderheads admit that you were right all along, the Key will already be in Gaia's hands, having a sushi bar party or something.
+seen06002:1642||何の力にもなれない。申し訳なく思う。|I'm really sorry that I can't be of any help.
+seen06002:1643||もしも日本を訪れる機会があったら、ぜひ君の自慢のあの店へ連れて行ってくれ。|If I ever get the chance to visit Japan, do take me to that place that you keep telling me about.
+seen06002:1644||――ジェームス・オットー|-James Otto
+seen06002:1645||電子メールを読み終え、西九条は苦笑する。|After reading the email in its entirety, Nishikujou grimaces.
+seen06002:1646||何が、日本を訪れる機会だ。この世界が滅ぶか否かの瀬戸際に。|"If I ever get the chance to visit Japan"? Hah. The world is on the brink of destruction here.
+seen06002:1647||もう収穫祭は明日だ。|The Harvest Festival is tomorrow.
+seen06002:1648||ガーディアンジャパンには何の戦力もない。|Guardian Japan has absolutely zero fighting capability.
+seen06002:1649||他国へ応援要請を続けているが、まったく駄目なようだった。|I'm continuing to request support from the other countries, but it looks hopeless.
+seen06002:1650||荒事はいつも外国任せ。カネだけで済まそうとする我が国のツケを、我々は払うことになる。|We always leave the rough stuff to the other countries and keep trying to settle everything with money. But now, we're the ones who have to pay our country's tab.
+seen06002:1651||掻き集められるだけの戦力を再編成はした。|I've scrounged up and regrouped with as much of our capable fighting force as possible.
+seen06002:1652||ガイアの攻撃で失った、信頼できる部下たちの穴埋めは、傭兵崩ればかり。|I lost a lot of trustworthy subordinates in Gaia's attack. The only ones who can fill in that gaping hole are a bunch of ragged mercenaries.
+seen06002:1653||もし許されるなら、今日を一日飲んだくれて過ごしたい。|I swear, if I could, I'd just drown my sorrows in alcohol all day today.
+seen06002:1654||……そして、酔っ払っている間に、世界の命運が勝手に決まっててほしい…。|...The fate of the world can just sort itself out while I get plastered.
+seen06002:1656|Nishikujou|「………そういうわけにも行かないわね…」|"...But that isn't going to fly, now is it...?"
+seen06002:1657||それでも、楯になり、槍にならなければならない。それがガーディアンの誓いだ。|Despite all odds, we have to become the earth's shield and spear... That's our pledge as members of Guardian.
+seen06002:1658||西九条は投げ遣りに、今のメールの添付ファイルを確認する。|Nishikujou thoughtlessly opens the files attached to the email.
+seen06002:1659||……７つもの添付ファイルの内、最後の１つだけは文字化けしたようなおかしな暗号圧縮ファイルだった。|Of the seven attached files, only the last one is compressed with a strange encryption, resulting in garbled gibberish.
+seen06002:1660||圧縮形式は１級機密クラス。……添付が許されるようなファイル形式じゃない。|The compression is first grade, top secret... The sort of file that would never just get attached to emails.
+seen06002:1661||開こうとしてもパスワードを求められる。|Even trying to open it requires a password.
+seen06002:1663|Nishikujou|「……日本を訪れる機会があったら、……ぜひ君の自慢のあの店へ…」|"If I get the chance to visit Japan... take me to that place you keep telling me about..."
+seen06002:1664||西九条は、以前、彼に語ったかもしれない寿司屋の名前を打ち込む。|Nishikujou types out the name of the sushi bar that she'd told him about some time ago.
+seen06002:1665||ローマ字の書き方によって考えられる数通りを試し、パスワードが合致する。|She keys in all sorts of romaji equivalents for the store's name, cracking the password.
+seen06002:1666||ファイル名は、“ｒｕｎ”|The file name reads: "run".
+seen06002:1667||意味不明だ。|Cryptic.
+seen06002:1668||ＲＵＮと言えば普通はプログラムの起動を意味する。|"Run" would normally refer to executing a computer program.
+seen06002:1669||しかし、これはただのテキストファイルで、実行すべきプログラムは何もない。|But this is a plain text file. There are no programs to run on it.
+seen06002:1670||本文テキストには、さらに意味不明な短い英数字が書かれていた。|In the text file is an even more cryptic short sequence of letters and numbers.
+seen06002:1671|||"WAL304"
+seen06002:1673|Nishikujou|「……暗号ごっこ？」|"...What is this, an ARG?"
+seen06002:1675|Nishikujou|「ジェームスめ、緑茶に砂糖入れたの、まだ恨んでるのねぇ。子供なんだから」|"Dammit, James, are you still pissed about that time I put sugar in your green tea? What a kid."
+seen06002:1676||ＷＡＬって？　３０４……？|What is "WAL"? And "304"...?
+seen06002:1677||……ワールドエアライン？　ワールド航空３０４便？|...World Air Lines? So World Airlines flight 304?
+seen06002:1678||ネットで叩くと、深夜に成田に到着するニューヨークからの便であることがわかる。|After looking it up on the internet, it looks to be a New York to Narita flight arriving at midnight.
+seen06002:1679||ニューヨークからの飛行機でガーディアンと縁のある人物……。|Someone related to Guardian, on a flight from New York...?
+seen06002:1680||明日、西九条は総本部から来客を迎えることになっていた。|The next day, Nishikujou receives communication from Headquarters that she will have a guest coming.
+seen06002:1681||ガーディアンに籍を持つ枢機卿が、収穫祭本部より来賓として招かれているためだ。|A Cardinal registered with Guardian was invited to the Harvest Festival as a guest of honor by its coordinators.
+seen06002:1682||総本部は近年、環境問題に強い関心を持っており、エコロジーを掲げる国際規模のイベントには恒例的にゲストを派遣している。|Headquarters has taken a strong interest in environmental issues lately; it's become customary for them to send guests to international events having to do with the environment.
+seen06002:1683||よって、この訪問は西九条たちの任務とは直接関係ない。|Therefore, this visit is not directly related to the mission of Nishikujou and the others.
+seen06002:1684||訪れる枢機卿も、ガーディアン暗部とは無関係で西九条の任務を把握していない。|The visiting Cardinal also has no connection with Guardian's darker side and is unaware of Nishikujou's mission.
+seen06002:1685||ここへもただの激励にほんの数分立ち寄るだけだ。|His visit is only to give a rousing speech for a few minutes.
+seen06002:1686||しかし、ひょっとすると総本部は事態を把握していて、暗部を理解している使者を派遣してくるのではないかと期待もしていた…。|But what if... What if Headquarters is actually aware of the situation, and it's sent over an envoy who knows of the group's dark side? Part of Nishikujou hopes that is the case.
+seen06002:1687||西九条は凄まじい速度でキーボードを叩き検索する。|She types away at her keyboard at a frightening pace, searching all over.
+seen06002:1688||やはり間違いない。ベルトリーニ枢機卿はワールド航空３０４便で成田に今夜遅くに到着する。|There's no doubting it now. Cardinal Bertolini is arriving at Narita on World Airlines flight 304 late tonight.
+seen06002:1689||飛行時間は１２時間以上。すでに乗機は太平洋上空だろう。|The flight is over twelve hours long. He's probably already on board, above the Pacific Ocean.
+seen06002:1690||その瞬間、何かが閃く。……それは最悪の想像だった。|For just a moment, something flashes in her mind... The worst-case scenario.
+seen06002:1691||それを確かめるべく、東京司令部に電話を掛ける。|To confirm her suspicions, she makes a call to the Tokyo Command Center.
+seen06002:1693|Nishikujou|「西九条です。風祭市収穫祭へ参加されるベルトリーニ卿について何か情報は？」|"This is Nishikujou. Do we have any info on Cardinal Bertolini's participation in the Harvest Festival tomorrow?"
+seen06002:1695|Phone Call|『ご登壇は予定通りです』|"He will be giving a speech on stage, as scheduled."
+seen06002:1697|Phone Call|『明日の収穫祭のワールドエコロジーフェスタ式典に登壇され、その後すぐに帰国されます』|"After giving a speech at the opening rites of the World Ecology Fair in the Harvest Festival, he will return home immediately after."
+seen06002:1699|Phone Call|『枢機卿の登壇は１６時の予定です。警護は問題ありません』|"The Cardinal's appearance is scheduled for 4 o'clock in the afternoon. No problems with security."
+seen06002:1701|Nishikujou|「明日の予定はそうでしょうね。今日の予定は？」|"I suppose that'd be it for tomorrow. What about today?"
+seen06002:1703|Phone Call|『若干の変更が』|"There is a small change."
+seen06002:1705|Phone Call|『先方のミスがあり、予定されていた便をキャンセルされたようです』|"It seems like there was a mistake on their part, and they had to cancel the originally scheduled flight."
+seen06002:1707|Phone Call|『現在、新しい便が手配済みで、成田到着は明日の昼頃になる予定です。それに伴い要人との会見がいくつかキャンセルになり…、』|"They've already scheduled a new flight, which is set to land in Narita tomorrow at noon. Because of that, some of his meetings with dignitaries have been canceled..."
+seen06002:1709|Nishikujou|「３０４便に乗らなかった！？」|"He's NOT on flight 304?!"
+seen06002:1711|Phone Call|『は、はい。ガーディアンＵＳＡ側の手配ミスと聞いておりますが…』|"Y-Yes, apparently Guardian USA made a mistake..."
+seen06002:1712||その瞬間、西九条は全てのメッセージを理解した。|Suddenly, Nishikujou understands everything from the messages.
+seen06002:1713||枢機卿が、ミスで、予定されていた便を、キャンセル。|The Cardinal's flight was canceled due to a mistake...
+seen06002:1715|Nishikujou|「……“ｒｕｎ”。……走れ、じゃないわ。……“逃げろ”、ね……」|"So he didn't mean for me to 'run' some program... He's telling me to get out of here..."
+seen06002:1717|Phone Call|『はい？』|"Come again?"
+seen06002:1719|Nishikujou|「枢機卿秘書官か反町司教補佐を呼び出して！！　優先度最上、親の葬式でも呼び戻してっ！」|"Call the Cardinal's secretary, or even Auxiliary Bishop Sakamachi!! This is top priority! Get them on the line even if they're at their parents' funeral!"
+seen06002:1721|Phone Call|『さ、優先度最上、了解っ。呼び出します…！』|"T-Top priority! Understood! I'll get them on the line...!"
+seen06002:1723|Nishikujou|「ベルトリーニ卿は多分、突然の健康上の理由で次の便もキャンセルするでしょうね、間違いないわ！」|"I'm betting Cardinal Bertolini will probably cancel his next flight too, due to sudden health reasons!"
+seen06002:1725|Nishikujou|「総本部は裏で何かを手配してる！　方法は不明！　“鍵”とガイアをまとめて始末する何かだわ！！　風祭市ごと吹き飛ばすつもりよッ！！」|"Headquarters is plotting something behind the scenes! I don't know what, but they plan on taking out Gaia and the Key in one fell swoop... and all of Kazamatsuri with them!!"
+seen06002:1727|Phone Call|『あっ、司教補佐がお越しになりましたっ、代わります！』|"Ah, the Auxiliary Bishop is here! Switching over now!"
+seen06002:1729|Auxiliary Bishop|『久しぶりだな、西九条っ、今、メモを読んでる。クソッタレな話だな。情報源は誰だ』|"It's been a while, Nishikujou. I'm reading the memo now... This is screwed up. Where'd you get this?"
+seen06002:1731|Nishikujou|「ＣＩＡ、ジェームス・オットー」|"The CIA. James Otto."
+seen06002:1733|Auxiliary Bishop|『実は俺のところにもさっき、ＳＩＳの友人から“ここだけの話”ってヤツが来た』|"I just got a message from a friend at the SIS too, just letting me in on a secret."
+seen06002:1735|Auxiliary Bishop|『米軍の戦略原潜の１隻が、実戦体制移行で２４時間待機を発令されたらしい』|"One of the USA's strategic nuclear submarines just received orders to go on 24-hour combat-ready standby."
+seen06002:1737|Auxiliary Bishop|『今から１２時間前の話だ。目標は不明。そもそもこの情報のリークの意味も不明だったが、お前さんの情報でピースが合わさった』|"And that was twelve hours ago. We don't know what their objective is... and I didn't know why he even leaked this intel to me. But your info is the last piece I needed for the puzzle."
+seen06002:1739|Nishikujou|「聞きたくないけど、搭載弾頭は？」|"Much as I'd hate to ask, but... what's its ordnance?"
+seen06002:1741|Auxiliary Bishop|『ＳＬＢＭセプテントリオンＣ２』|"SLBM Septentrion C2s."
+seen06002:1743|Auxiliary Bishop|『今流行りのクラスター核弾頭ってヤツだ。環境汚染を最小限に抑えつつ、広範囲を攻撃する』|"It's those cluster nuclear warheads that are all the rage these days. Takes out a wide area, while keeping contamination to a minimum."
+seen06002:1745|Auxiliary Bishop|『どうやら米軍は風祭の収穫祭で、そいつをエコロジー軍事部門で出展したいらしいな』|"Apparently, the US military wants to display that in the military section of the environmental exhibit."
+seen06002:1747|Nishikujou|「何てこと…。米軍は核で風祭市ごと“鍵”を！？」|"My God... The US military plans on wiping out Kazamatsuri, along with the Key?!"
+seen06002:1749|Auxiliary Bishop|『我々が“鍵”を抑えられなきゃそうなるってことだろうな』|"I guess that's what'll happen if we don't manage to get ahold of the Key."
+seen06002:1751|Auxiliary Bishop|『ガイアはインターネット上の非公式サイトで、数日以内に全世界の同志に重大な発表をすると予告している』|"Gaia's unofficial website said that they would make a big announcement to all their comrades around the world."
+seen06002:1753|Auxiliary Bishop|『連中にはったりはない。“鍵”の確保はもはや秒読み段階と見て間違いないだろうな』|"Those madmen don't bluff. I bet they've already started a countdown to when they can secure the Key."
+seen06002:1755|Nishikujou|「その原潜の２４時間待機というのは２４時間後に発射するという意味？」|"The nuclear sub was on standby for 24 hours... Does that mean it'll launch after 24 hours?"
+seen06002:1757|Auxiliary Bishop|『即応体勢の意味だろう。いくら米軍でも、核弾頭を同盟国に口実なく撃ち込めない』|"I suppose they mean combat readiness. Even the US military wouldn't fire a nuclear warhead at an ally without any pretext."
+seen06002:1759|Nishikujou|「口実待ちということね」|"So you mean they're just waiting for an excuse, then."
+seen06002:1761|Auxiliary Bishop|『もしガイアが風祭で大規模行動に出たら、それを口実にするつもりだろう』|"If Gaia moves into Kazamatsuri in force, then they may use that as their excuse."
+seen06002:1763|Nishikujou|「風祭の戦力ではそれを未然に防ぐのは不可能よ！」|"With our forces in Kazamatsuri, there's no way we can prevent them from invading!"
+seen06002:1765|Nishikujou|「その増援を、私は数ヶ月前から要望してるわ！　世界中の教区に！！」|"I've been asking for reinforcements from Dioceses all over the world for months for exactly this reason!!"
+seen06002:1767|Auxiliary Bishop|『それについては朗報がある』|"Well, I've got some good news on that."
+seen06002:1769|Auxiliary Bishop|『枢機卿団に話が通り、豪州教区が特殊部隊を派遣してくれることに決まった』|"I finally got through to the College of Cardinals and managed to get the Australian Diocese to dispatch one of their special forces units."
+seen06002:1771|Auxiliary Bishop|『２４時間後に、特１との交戦経験も持つ精鋭の一個中隊が君の指揮下に入るだろう。７２時間後にはガーディアンＪＳＤＦの出動も可能になる予定だ！』|"In 24 hours, a company of elites with combat experience against Special-1s will be under your command. And in 72 hours, we can mobilize Guardian JSDF."
+seen06002:1773|Auxiliary Bishop|『だが、ガイアの耳にもそれは入っているだろう。２４時間以内にアクションを起こし先手を打ってくる可能性が高い』|"I'm sure Gaia's already heard, though. There's a good chance that they'll spring into action in the next 24 hours to make the first move."
+seen06002:1775|Nishikujou|「核弾頭の件をガイアにリーク可能？」|"Any chance we can leak the info about the nukes to Gaia?"
+seen06002:1777|Auxiliary Bishop|『非公式チャンネルを通じて可能だ』|"Through unofficial channels, it's possible."
+seen06002:1779|Auxiliary Bishop|『揺さぶりを掛ければ、ひょっとするとヤツらも派手な行動を躊躇するかもしれん。……やってみよう！』|"If we rock the boat a little, they might hesitate to make any big moves... It's worth a shot!"
+seen06002:1780||ガイアの教義によると、“鍵”は“滅びの詩”を歌うことで世界を再生することになっている。|According to Gaia's scriptures, the Key is supposed to restore the world by singing the "Song of Destruction".
+seen06002:1781||つまり、“鍵”と接触後、ある程度の期間を必要としていると思われる。|In other words, even after making contact with the Key, they still need a period of time.
+seen06002:1782||それが台無しとなることは、彼らも避けたいはずだ。|They would want to avoid anything that could ruin their plans.
+seen06002:1783||ならば、表向きの派手な行動を自粛し、水面下で“鍵”を確保、接触する方針へ転向するかもしれない。|That means they could hold back from a big, flashy operation in the open and shift directions to securing the Key behind the scenes.
+seen06002:1784||そうすれば、核使用の口実にはならず、応援戦力の到着も待てる。|If they do that, then there won't be any excuses to bring out the nukes, and we can buy time for the reinforcements to arrive.
+seen06002:1785||その後、戦いは水面下での暗闘となるだろうが、それは元より望むところだ。|After that, we'll have to conduct our combat operations in secret, but that's exactly what we wanted in the first place anyway.
+seen06002:1787|Nishikujou|「行けるわね。撃ちさえしなければ、米軍万歳だわ」|"This could work. God bless America... as long as they don't fire a nuke our way."
+seen06002:1789|Auxiliary Bishop|『一つだけ気掛かりがある。例のブレンダ・マクファーデンの件だ』|"There's just one thing I'm worried about. Brenda McFarden."
+seen06002:1791|Auxiliary Bishop|『ブレンダはプロジェクトの残党を集め、風祭近郊に潜伏しているのは間違いない』|"Brenda put together the remnants of her old project, hiding in the outskirts of Kazamatsuri. I'm sure of it."
+seen06002:1793|Auxiliary Bishop|『プロジェクトを生き残った例の少女、ルチアの誘拐を初めから画策していたのだろう』|"After kidnapping the survivor from the project, Lucia, she's definitely plotting something."
+seen06002:1795|Auxiliary Bishop|『彼らはガーディアンの暗部だ。……すでに除籍されているが、それは我々の内部の話だ』|"Those bastards are the dregs of Guardian. We've already scrubbed their names from our records, but I suppose that only matters to us."
+seen06002:1797|Nishikujou|「ガイアから見れば、プロジェクトの連中も私たちも、同じガーディアンでしかない」|"The way Gaia sees it, those lunatics from that project and us... we're all Guardian, so we're all the same."
+seen06002:1799|Auxiliary Bishop|『そういうことだ。しかしブレンダたちは、我々のコントロール下にない』|"Exactly. And Brenda and her group aren't under our control."
+seen06002:1801|Auxiliary Bishop|『……彼らという不確定要素が、ガイアと何らかの化学反応を起こし、予期せぬ事態を引き起こすかもしれないことを一番危惧している』|"They're unpredictable variables in the situation. Put them together with Gaia and who knows what kind of reaction you'll see... That's what I'm most worried about."
+seen06002:1803|Nishikujou|「ブレンダが余計なことをして、それをガイアが挑発と受け取れば、彼らはリークをはったりだと思うでしょうね」|"Brenda might do something stupid, and Gaia takes that as some kind of provocation, ruining our whole bluff with the leaked intel."
+seen06002:1805|Nishikujou|「そうすれば全面戦争勃発だわ」|"If that happens, it'll be all-out war."
+seen06002:1807|Auxiliary Bishop|『そういうことだ。バケモノの群が世界中のテレビに流れるだろう』|"That's right. Those monsters of theirs will be broadcast on the news all over the world."
+seen06002:1809|Auxiliary Bishop|『その上、セプテントリオンは最新のステルス巡航ミサイルだ。世界は米軍の核攻撃にさえ気付かないだろう』|"To top it all off, the Septentrions are their latest stealth-equipped cruise missiles. The rest of the world won't even know that it was the US that nuked us."
+seen06002:1811|Auxiliary Bishop|『恐らく、ガイアの核テロというカバーストーリーで国際世論を誘導できるつもりに違いない』|"They'll come up with some cover story about how Gaia is a bunch of nuclear terrorists and manipulate public opinion internationally."
+seen06002:1813|Nishikujou|「……素敵すぎて涙が出るわ」|"...It all works out so well, I could just cry."
+seen06002:1815|Nishikujou|「こっちでもブレンダの行方は追ってる。でも風祭近郊以上は絞り込めなくて…！」|"I've been tracking Brenda's whereabouts here too, but I haven't managed to narrow down her location past the city's outskirts!"
+seen06002:1817|Auxiliary Bishop|『十数人からの外国人グループだ。それだけの人間が目立たずに滞在できる場所は多くないはずだ』|"It's over a dozen foreigners... There aren't that many places where a group like that can stay without sticking out."
+seen06002:1819|Auxiliary Bishop|『そして、彼らの機材を置ける充分なスペースと電力の確保が出来る場所だ』|"Besides, they'd need a place with enough space and power for all their equipment."
+seen06002:1821|Auxiliary Bishop|『……にもかかわらず、我々が知りかねていて、にもかかわらず、ブレンダは知っている…』|"...How do WE not know that, but Brenda does...?"
+seen06002:1823|Nishikujou|「……………ありがとう、今、心当たりが浮かんだわ。すぐに調べてみる」|"...Thanks, I think I've got a hunch. I'll look into it ASAP."
+seen06002:1825|Nishikujou|「我ら、この身を捨て、楯となり槍とならん」|"We give our lives to become shields, to become spears."
+seen06002:1827|Auxiliary Bishop|『楯となり槍とならん』|"To become shields, to become spears."
+seen06002:1828||電話を切り、西九条はふぅっと深い溜息を吐いてから、椅子に反り返って天井を仰ぐ。|Nishikujou hangs up the phone and breathes a long, deep sigh. She leans back against the chair and stares up at the ceiling.
+seen06002:1830|Nishikujou|「……“鍵”にガイアに、プロジェクトに核弾頭に。……今年の収穫祭は、なかなか豊作じゃない」|"The Key, Gaia, that project, and nukes... One hell of a harvest for this year's Festival, all right."
+seen06002:1831||こんな状況で降臨した“鍵”は、人類にどんな審判を与えるっての？|With the Key descending upon us now, what kind of judgment will it render on humanity?
+seen06002:1833||……………………。 / 西九条は体をがばっと起こし、内線電話をダイヤルする。|Nishikujou jolts upwards and makes a call on her extension landline.
+seen06002:1835|Nishikujou|「私よ！　７０年代の例の計画、箱舟計画を調べてっ」|"It's me! I need you to look into that project from the 70s, the Ark Project!"
+seen06002:1837|Nishikujou|「莫大な予算を浪費して世界中に核シェルターという名の大穴を掘っただけに終わった、非難轟々の黒歴史をね」|"That project everyone criticized after they blew truckloads of money to build nuclear shelters all over the world... and all we got was a bunch of big holes. That sure was a stain on our record."
+seen06002:1838||ガーディアンは、常に終末幻想に怯え、それに対抗するために右往左往してきた。|Guardian has always been worried about the end of the world, and it frantically does everything it can to resist it.
+seen06002:1839||７０年代には核戦争に怯え、極秘に、世界中に核シェルターを作った。|With the scare of thermonuclear war in the 70s, the organization created nuclear bunkers in absolute secret.
+seen06002:1840||そして今度は千年後の環境崩壊を恐れ、極秘に、ルチアという未来の人類を作った。|And now, with the fear of environmental collapse, it created this future being, called Lucia.
+seen06002:1841||今も昔も変わらない。ガーディアンは、何も…！|Nothing has changed with Guardian since then...!
+seen06002:1842||対抗すべきは、地球と人類を滅ぼす要因の方ではないのか…？|Shouldn't we be dealing with the real reasons for the earth and humanity's collapse...?
+seen06002:1843||滅ぶことを前提に、いつも間違った方向に右往左往する…！|This organization is always panicking, going the wrong way, assuming that the earth really will come to an end!
+seen06002:1845|Nishikujou|「あぁ、本当に私は馬鹿だわ、呆れるわ…！　こんなの簡単に推理できたじゃない！」|"Argh, I'm such an idiot, I swear! I could have figured this out so easily!"
+seen06002:1846||次世代人類プロジェクトにとって、ルチアという完成品を眠らせて千年後に送るには、千年間、安全に保存しておける場所が不可欠ではないか。|The Next Generation Humanity Project planned to put their finished project, Lucia, to sleep for a thousand years to send her into the future... but that means they need a place to keep her safe for those thousand years.
+seen06002:1847||彼らはその場所を選定するために、箱庭計画で作られた極秘シェルターの情報にアクセスしていたのだ。|They formed Project Terrarium to choose a place for that. They had access to information on secret shelters.
+seen06002:1848||彼らは知っているのだ。風祭市の近くに、秘密のシェルターがあることを！|They already know about the secret shelter located near Kazamatsuri!
+seen06002:1850|Nishikujou|「えぇそれよ。箱舟計画！　風祭の近郊に、その計画があった可能性は！？」|"Yes, that's right, the Ark Project! Is there any chance that the plan was anywhere near Kazamatsuri's outskirts?!"
+seen06002:1852|Nishikujou|「近郊に放置された核シェルターがあったりするんじゃない！？　大至急よ、文書庫制圧と金庫破壊を許可するわ、調べて！！」|"Maybe there's an abandoned nuclear shelter just outside the city?! This is urgent, so you have full authority over all of the archives; you can smash open any safes with information. Just look for the info!"
+seen06002:1854|Nishikujou|「ブレンダ・マクファーデンとその一味は、そこに潜伏しているッ！！」|"Brenda McFarden and her cohorts are holed up in there!!"
+seen06002:1855||人類と神の御使いのナーバスな時期に、マッドサイエンティストどもが、おかしなことを始めてくれちゃって。|When nerves are at an all-time high with having humanity and God's Messenger at odds with each other, a bunch of mad scientists are up to no good.
+seen06002:1856||そこでルチアちゃんを氷漬けにする計画を黙々と…？|Are they secretly trying to put Lucia to sleep in ice...?
+seen06002:1857||もうこれ以上ね、ウチの娘をあんたたちの玩具にさせるわけには行かないのよ…！！|I'm not going to let any of you lunatics treat her like a plaything any more than you already have...!!
+seen06002:1859||明日から収穫祭だ。|The Harvest Festival is tomorrow.
+seen06002:1860||今日はその前夜祭だということで、実質、今日から収穫祭は始まっていると言っていい。|It's the eve of the event, so technically, the festivities have already gotten started.
+seen06002:1861||教室の雰囲気はまるで、夏休み前日みたいな浮かれた感じだった。|The classroom's lively mood is reminiscent of the last day of classes before summer vacation.
+seen06002:1862||しかし、俺はあの日以来、気が抜けたままだ…。|I've been completely out of it since that day, though...
+seen06002:1863||最近、俯いてばかりいた小鳥は、今日、その姿がない。欠席だった。|Kotori hasn't looked away from the floor for the past few days... and now she isn't even here today. She's absent.
+seen06002:1864||そしてちはやもまた、欠席だった。|Chihaya's absent, too.
+seen06002:1865||小鳥は最近、体調が悪そうだったから、休んだのも頷けるが、……ちはやが休む心当たりはなかった。|Kotori hasn't looked well lately, so I can understand if she decided to rest... but I can't imagine why Chihaya would skip school, too.
+seen06002:1866||久しぶりに、ぼんやりとオカ研の部室にも顔を出す。|I head into the ORS club room, my head still in the clouds.
+seen06002:1867||……この妖怪ポストの投函から、全ては始まったんだっけ…。|...Everything began from that one submission in this post box...
+seen06002:1869|Kotarou|「会長殿は、……珍しいな。いねぇ」|"Well, that's strange. She isn't here."
+seen06002:1870||朱音も欠席だということに気付くのに、そう時間は掛からなかった。|It only takes me a moment to realize that Akane is also absent today.
+seen06002:1871||そしてずっと前から、……静流もルチアも欠席している。|And both Sizuru and Lucia have been absent this whole time.
+seen06002:1872||誰も、いなかった。|There isn't anyone left at this point.
+seen06002:1873||馬鹿騒ぎがしたくて、おかしな仲間が集まったはずだった。|I wanted to put together a crazy group of friends so we could all mess around and have fun.
+seen06002:1874||なのに、………まるで、水面の泡が散って消えていくように、……儚くて、何も残らない。|But now... it's all gone. Everything's disappeared, like foam on the water's surface... Fleeting, leaving no trace.
+seen06002:1875||何が、天王寺瑚太朗は此花ルチアを孤独にしない、だ。|Tennouji Kotarou will never let Konohana Lucia be alone? Don't kid yourself.
+seen06002:1876||正反対だ。|It's the exact opposite.
+seen06002:1877||……孤独なのは、むしろ俺の方じゃねぇか。|Now I'm the one who's alone.
+seen06002:1878||思えば、俺って、……孤独であることに、気付くのが嫌で、…いつも空騒ぎをしてたんじゃないだろうか。|Thinking back on it... maybe I always kept making a ruckus because I didn't want to realize how alone I was.
+seen06002:1879||ルチアは今どうしてるんだ…。|I wonder how Lucia's doing now...?
+seen06002:1880||俺は今日も、何かの吉報を信じて、静流の病院へ見舞いに行く。|Today, I'll be paying a visit to Sizuru in the hospital, still holding on to hope that we'll get some good news today.
+seen06002:1881||以前は見舞い先で西九条先生にもよく会えたが、最近は忙しいらしく、まったく会えない。|I used to bump into Ms. Nishikujou often during my visits. She's apparently been busy lately, so I haven't met her in awhile.
+seen06002:1882||ルチアを連れ去ったとかいう連中の行方も、その捜査も、どうなってるのかさっぱりだった…。|I'm also completely in the dark on the whereabouts of those who kidnapped Lucia, and the progress on their investigation about them...
+seen06002:1883||昼過ぎにＨＲが終わり、下校となる。|Homeroom finishes a little past noon, and it's time for us to go home.
+seen06002:1884||クラスメートはみんな、これから始まる収穫祭ウィークに浮かれている。|All my classmates are ecstatic, with Harvest Festival week right around the corner.
+seen06002:1885||俺だけが、その雰囲気から取り残されている…。|I'm the only one left out of all the excitement.
+seen06002:1887|Kotarou|「……はぁっ」|"...Haahh."
+seen06002:1888||深い溜息をつきながら校門を出る。|Breathing a deep sigh, I step out of the school gates.
+seen06002:1889||さっそく祭りの会場を回ろうと意気込み、駆けて行く生徒たち、あるいはどこかへ遊びに行こうと約束している生徒たちが、賑やかに俺の両脇を駆け抜けていく。|Students dash past me on either side with smiles on their faces, eager to get a glimpse of the festival grounds... or perhaps they have plans to hang out elsewhere.
+seen06002:1890||まるで、俺だけを置いて、……みんなだけしか知らないどこかへ行ってしまうような気持ちだった。|It feels as if everyone's leaving me in the dust, like they're all going someplace that I don't know about.
+seen06002:1891||みんな、どこへ行っちまうんだよ…。|Where are you guys going...?
+seen06002:1892||みんな、どこへ行っちまったんだよ…。|Where did you guys go...?
+seen06002:1893||誰か、立ち止まって振り返ってくれ。|Could someone please stop and look over here?
+seen06002:1894||そして、俺に一緒に行こうって、……声を掛けてくれ……。|Tell me... Tell me that we can go together...
+seen06002:1895||その時。|Suddenly...
+seen06002:1896||……校門の向こうの光の彼方へ、どんどんと消えていく生徒たちの群に逆らって。|Against the flow of students, disappearing into the light that lies beyond the school gates...
+seen06002:1897||俺が来るのを、待っていてくれる人影が見えた…。|I see the silhouette of someone waiting for me.
+seen06002:1899|Kotarou|「…………っ」|"...!"
+seen06002:1901|Lucia|「………瑚太朗」|"...Kotarou."
+seen06002:1902||……古典的な常套句、「夢なら覚めないでくれ」。|As cliched as the phrase is... "if this is a dream, don't wake me up."
+seen06002:1903||でも、他に何と例えたらいい…？　それが率直で、他の何にも例えようのない、偽らざる気持ちだった。|Well then, what other analogies can I draw? There's nothing else for me to compare it to. That's just how I feel, pure and simple.
+seen06002:1905|Kotarou|「ル、………ルチアッ！！」|"Lu... Lucia...!!"
+seen06002:1907|Lucia|「……瑚太朗の、…その声が聞けて、嬉しい」|"I'm so happy... to hear your voice."
+seen06002:1908||彼女が幻だったら、俺の言葉に返事をしてはくれない。|If she really was just an illusion, she wouldn't have replied to me.
+seen06002:1909||だから、彼女のその言葉が、ただそれだけで、涙を滲ませる。|That's why those words of hers alone are enough to make me cry.
+seen06002:1911|Lucia|「瑚太朗……？　わっ…、」|"Kotarou...? Wha―!"
+seen06002:1913|Kotarou|「何で電話に出なかった！！　いや、そんなのはどうでもいいッ！」|"Why didn't you pick up?! You know what, forget it, I don't care!"
+seen06002:1915|Kotarou|「……よく……帰ってきたな……、帰ってきたな……」|"Thank God... You're back... You're finally back..."
+seen06002:1916||大勢の下校する生徒たちの中で、……俺は涙も隠さず、ルチアを抱き締める。|Despite the throngs of students leaving school, I make no effort to hide my tears as I embrace Lucia.
+seen06002:1917||人目がどうのこうのとか、そんなのはまったく考えなかった。|Who cares if someone sees me? The thought doesn't even cross my mind.
+seen06002:1918||今すぐ抱き締めないと、彼女が霧になって消えてしまいそうで…。|If I don't hug her now, it feels like she'll fade away into mist...
+seen06002:1919||……二度と、絶対に逃がしたくなくて、抱き締めてしまったのだ…。|I embrace her to show that I'll never let her go again.
+seen06002:1921|Lucia|「こ、…こら、……瑚太朗…」|"H-Hey now... Kotarou..."
+seen06002:1923|Lucia|「……こんなとこで、……恥ずかしい……」|"Doing this here is... embarrassing..."
+seen06002:1925|Kotarou|「俺は恥ずかしくねぇぞっ」|"Well, I'm not embarrassed one bit."
+seen06002:1927|Lucia|「……じゃあ、……私も、……恥ずかしく……ないな」|"...Then I... won't be... embarrassed either."
+seen06002:1928||今の感情を、言葉なんて回りくどいものにすることの方が、よっぽど恥ずかしいことだ。|Expressing how I feel right now through something as indirect as words is even more embarrassing.
+seen06002:1929||だから俺は感情の限りを、抱き締める強さで全て語ってから解放した。|Instead, I convey the strength of my emotions with how tightly I embrace her before letting go.
+seen06002:1931|Kotarou|「ルチア、……お前、手袋……」|"Lucia... Your gloves..."
+seen06002:1933|Lucia|「もう、必要なくなった」|"I... don't need them anymore."
+seen06002:1935|Lucia|「新しい薬のお陰で、こうして往来を普通に歩くことが出来る」|"Thanks to the new medicine, I can walk out and about like this like normal."
+seen06002:1937|Kotarou|「そ、そうか…、新しい抑制剤が出来たのか…！」|"R-Really... So they managed to make new suppressants!"
+seen06002:1939|Kotarou|「というかルチア、確か、おかしな連中にさらわれたんじゃなかったっけ…！？　今までどこに！」|"Actually, wait, weren't you abducted by a bunch of crazies?! Where are they?!"
+seen06002:1941|Lucia|「より高度な研究機関に移って、新しい抑制剤を調整してもらっていた」|"They brought me to an even more advanced lab, and they created new suppressants for me."
+seen06002:1943|Lucia|「薬はすぐに効いたのだが、その効果を確かめるための観察期間が長く掛かってしまった…」|"They took effect immediately, but they wanted to be sure that they were working, so they had a long observation period..."
+seen06002:1945|Lucia|「新しい薬はすごいぞ。……もう私は、手袋などに縛られたりはしない」|"This new medicine is amazing... I won't be tied down by these gloves anymore."
+seen06002:1947|Kotarou|「そ、……そうだったか…。…そうならそうと、なぜ一言、言ってくれなかったんだよっ」|"I... I see... If that's the case, then why didn't you tell me anything?"
+seen06002:1949|Kotarou|「俺も静流も西九条先生もみんなみんな心配したんだぞっ」|"Me, Sizuru, and Ms. Nishikujou... We were all worried sick!"

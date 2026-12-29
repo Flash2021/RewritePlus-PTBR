@@ -1,0 +1,300 @@
+seen01304:110|Lucia|「村人か」|"A villager."
+seen01304:112|Chihaya|「村人ですね」|"Sounds like a villager."
+seen01304:114|Kotarou|「………」|"......"
+seen01304:116|Kotarou|「静流…お前だけが頼りだ」|"Sizuru, you're the only one I can trust."
+seen01304:118|Sizuru|「………」|"......"
+seen01304:120|Sizuru|「………」|"......"
+seen01304:122|Sizuru|「お…おはなやさん」|"A... florist...?"
+seen01304:123||つまるところ村人だった。|In short, a villager.
+seen01304:125|Kotarou|「で、ここか」|"It should be somewhere near here."
+seen01304:126||住宅街にまぎれるように存在する林。|We're in the woods in the middle of the residential district.
+seen01304:127||風祭じゃ珍しくない光景だ。放置されている土地は例外なく林になる。|That's not so rare in Kazamatsuri; any land left untended would soon turn into thick woods here.
+seen01304:129|Kotarou|「………」|"......"
+seen01304:130||メンバーの足取りは重い。|I sense hesitation in the girls' steps.
+seen01304:131||正直、俺にしたってそうだ。長年放置されてるといっても、通報されたりする可能性だってある。|To be honest, I feel the same way. It may be an abandoned building, but we can't rule out the possibility of getting reported to police for trespassing.
+seen01304:132||会長の謎の権力も、管理者へはともかく国家権力まで影響を及ぼすものなのかどうか…。|Akane may be able to do something with whoever's managing this place, but I have to wonder if even her influence can extend to the actual government.
+seen01304:134|Kotarou|（しゃーない…ここは一つ何かで活気付けるか…）|(I need to say something to cheer everyone up before things start turning sour!)
+seen01304:136|Kotarou|「小鳥」|"Kotori."
+seen01304:138|Kotori|「うん？」|"Hm?"
+seen01304:140|Kotarou|「なんかこう、一発で場が和むネタでも一つ頼む。みな恐怖に怯えているようだ」|"Can you say something that would brighten the atmosphere a little? It looks like everyone's out of it from foreboding terror."
+seen01304:142|Kotori|「それは瑚太朗君の仕事じゃ…」|"Isn't that your job?"
+seen01304:144|Kotarou|「小鳥ギャグのほうが相応しいだろ…癒し的な意味で」|"I think a gag of yours would work better in this case, as mine don't carry as much healing power."
+seen01304:146|Kotori|「あたしが本気出したら腹抱えちまって行軍不能だ」|"If I went all serious, you'd be unable to continue from the pain in your stomachs."
+seen01304:148|Kotarou|「ああ、うん…その感じで頼む（生返事）」|"Yeah, something like that would do."
+seen01304:150|Kotori|「じゃあ…」|"In that case..."
+seen01304:152|Kotori|「小学校の頃の体育教師の鷲塚先生が組体操のときに掛ける号令の真似」|"I'll do an impression of our elementary school's PE teacher, Mr. Washizuka."
+seen01304:154|Kotori|「赤塚基準…|"Assemble...
+seen01304:155||組体操の隊形に…| in group gymnastics formation...
+seen01304:156||開け！（擦れ声）」| Initiate! (raspy voice)"
+seen01304:158|Lucia|「…なんだそれは」|"...What's that?"
+seen01304:160|Sizuru|「………」|"......"
+seen01304:162|Kotarou|「ああ、うん…昔懐かしいな…」|"Ah, yeah... that brings back memories..."
+seen01304:163||ローカルネタ過ぎた。|That was a bit too much of an inside joke.
+seen01304:165|Kotori|「あは、超似てた」|"Ahah, I captured his voice perfectly."
+seen01304:167|Kotarou|「ああ、再現度は高かったが…」|"Yeah, that was pretty impressive."
+seen01304:168||鷲塚先生はもうちょっと若々しかった気もするが…。|I'm pretty sure he didn't sound THAT old, though.
+seen01304:170|Kotori|「小学校の頃の最高の持ちネタだ」|"That's my best joke from elementary school."
+seen01304:172|Kotarou|「そうね…」|"Yeah..."
+seen01304:173||残念だが失敗に終わったようだ。|It seems that I've made a fatal tactical error in assigning personnel.
+seen01304:175|Chihaya|「あはははなんですそれっ」|"Ahahaha! What was that?!"
+seen01304:176||沸点の低い人には大受けだったようだ。|Though it still seems to have worked on a few easily amused members.
+seen01304:178|Kotori|「さすがー、ちーちゃんは違いのわかる女だねっ」|"As expected of Chii! I always knew she was a woman with a good sense of humor!"
+seen01304:180|Kotarou|「ああ、うん…」|"Ah, yeah..."
+seen01304:181||しばらく進むと、建物が見えてきた。|After a while, we reach something that looks like a building.
+seen01304:183|Kotarou|「ここだな…」|"This is it."
+seen01304:184||森に埋もれてしまって、外観はよくわからない。元々あった建物にプレハブで増築している感じの作りだが…。|I can barely make out the structure through all the trees growing around it. It looks like a prefab house built on top of an even older building.
+seen01304:186|Lucia|「む…見ろ」|"Mh... Look."
+seen01304:188|Kotarou|「ん？」|"Hm?"
+seen01304:190|Lucia|「入り口に板が打ち付けてあるようだ。中に入れないぞ」|"The entrance is boarded up. We can't enter like this."
+seen01304:192|Kotarou|「なるほど、まずあれ開けなきゃな」|"I see. We've got to open it up somehow."
+seen01304:194|Kotori|「開け！（擦れ声）」|"Open! (raspy voice)"
+seen01304:196|Kotarou|「鷲塚はもういい」|"I've heard enough of Washizuka for today."
+seen01304:198|Chihaya|「あはははは」|"Ahahahaha!"
+seen01304:200|Kotori|「えへ」|"Heh!"
+seen01304:202|Kotarou|「しゃーない、ひっぺがすか」|"I guess we've got no choice but to pull those planks away."
+seen01304:204|Lucia|「いいのか？　そんなことして…」|"What? Are you sure that's okay...?"
+seen01304:206|Kotarou|「後で戻せば平気…よっ」|"We just have to return it to how it was later."
+seen01304:207||ぐい、と板を引っ張る。|I start pulling on a plank.
+seen01304:209|Kotarou|「くっ…」|"Kh..."
+seen01304:211|Kotarou|「んっがーーーー！！！」|"Nghaaah!!"
+seen01304:213|Kotarou|「はがれねえ！」|"Okay, that's not working."
+seen01304:215|Lucia|「そりゃあ、そう簡単にはがれるようじゃ、バリケードの意味もないだろう」|"There'd be little meaning in barricades if they came off that easily."
+seen01304:217|Kotarou|「よし、じゃあちはやキャノンでドアごと吹き飛ばしてくれ」|"Fine, let's use the Chihaya Cannon to blow through this obnoxious door."
+seen01304:219|Chihaya|「いや出ませんて」|"I can't do that stuff."
+seen01304:221|Lucia|「ちはやキャノンもないとなると、どうしたものか」|"There's very little we can do about this if the Chihaya Cannon is not an option."
+seen01304:223|Chihaya|「別に普通に引っぺがせばいいじゃないですか」|"We can just pull those planks away like normal people."
+seen01304:225|Kotarou|「いや…お前がやったら壁ごと崩壊させそうな気がする…」|"I feel you'd pull the whole wall away if I let you do that."
+seen01304:227|Chihaya|「そんなことないです、やってみます」|"That won't happen. Look."
+seen01304:228||が、と板に手を掛ける。|She places her hand on one of the planks.
+seen01304:230|Chihaya|「むっ」|"Mph."
+seen01304:231||ぐ、と力をこめると。|She puts some strength into it.
+seen01304:233|Kotarou|「………」|"......"
+seen01304:234||ぱら、と板の隙間から砂がこぼれた。|Sand begins trickling from underneath the plank.
+seen01304:236|Sizuru|「やめるんだちー！　このままでは本当に崩壊してしまう！」|"Stop it, Chii! You're going to collapse the house on yourself!"
+seen01304:238|Kotarou|「柱にぶっとい釘かなんかで打ちつけてあんだろうな、こりゃ…」|"They must have hammered those with extra thick nails into the main pillar or something."
+seen01304:240|Kotori|「参ったねこりゃ」|"Well, that's a pickle."
+seen01304:242|Kotarou|「それにしても…コンクリって常人に破壊できるもんだっけか…」|"I didn't know a normal person could crack concrete with their bare hands."
+seen01304:244|Sizuru|「………」|"......"
+seen01304:245||ちょいちょい、と人差し指で裏手を指差す。|Sizuru gestures at the rear of the building.
+seen01304:247|Kotarou|「なに？　こっちの壁にちはやドリルで風穴開けろ？」|"What is it? You want to use the Chihaya Drill to open holes at that wall?"
+seen01304:249|Sizuru|「………」|"......"
+seen01304:251|Chihaya|「いやドリルも出ませんけど」|"I don't have a drill either, okay?"
+seen01304:253|Lucia|「ちはやドリルでは無理だが、裏手に別の入り口があるかもしれないな」|"The Chihaya Drill might not be the best option, but there might be another entrance on the opposite side."
+seen01304:255|Kotarou|「行ってみよう」|"Let's check."
+seen01304:256||裏手に回る。|We circle around the building.
+seen01304:258|Kotarou|「あ、ここか」|"Ah, there's something."
+seen01304:259||勝手口と思われるところが少し開いた状態になっていた。|It looks like there's a back entrance that's been left half open.
+seen01304:260||ドアノブには錆がスプレーで吹いたように浮き上がっているし、ドアの端々は朽ちてボロボロになっている。|Rust covers the doorknob, while the sides of the door are rotting away.
+seen01304:261||隙間から中を覗くが、そこは完全なる闇だ。足元に光が線のように延びているが、そこ以外は何も見えなかった。|I peek through the gap, but it's too dark to see inside. Light stretches across the floor for a few steps, but it fails to illuminate anything on the sides of the room.
+seen01304:263|Kotarou|「……怖くね？」|"Uh, I'm having second thoughts about this."
+seen01304:265|Lucia|「ここまで来て何を言っている…調査だろう」|"What are you saying after we came so far? We are here to investigate!"
+seen01304:267|Kotarou|「だってぇ…」|"But..."
+seen01304:269|Chihaya|「つべこべ言わずにとりあえず入ってみたらいいじゃないですかー」|"Just stop complaining and go see how it looks inside."
+seen01304:271|Kotarou|「馬鹿！　いきなり血まみれ仮面に取り殺されたらどうする！」|"Stupid! What if I get killed by someone wearing a bloody mask the moment I get in?!"
+seen01304:273|Chihaya|「ば、ばかってなんです！？　そんなことを怖がってる瑚太朗のほうがよっぽど馬鹿です！」|"Wh-Why are you calling me stupid?! I think being scared of things like that is much more stupid!!"
+seen01304:275|Sizuru|「………」|"......"
+seen01304:276||無言でドアノブに手を掛ける。|Sizuru silently places her hand on the doorknob.
+seen01304:278|Kotarou|「あ、おい」|"H-Hey..."
+seen01304:280|Lucia|「静流、気をつけろ」|"Be careful, Sizuru."
+seen01304:282|Sizuru|「………」|"......"
+seen01304:283||頷く。|Sizuru nods.
+seen01304:285|Kotarou|「いや待てっ、それなら俺が行く」|"Hey, wait. If we're going, then I might as well be in the front."
+seen01304:286||静流を一歩引かせ、中に入る。|I make Sizuru step away as I walk inside.
+seen01304:288|Kotarou|「…暗いな」|"...I can't see anything."
+seen01304:289||持ってきたペンライトで正面の壁を照らしてみる。|I turn on the flashlight I brought and shine some light on the wall in front of me.
+seen01304:290||瞬間、目に映る赤い線（一部なんか垂れてる感じ）の人面と思しき奇妙な顔…。|I can make out crimson lines painting a picture of a deformed face staring back at me.
+seen01304:292|Kotarou|「………」|"......"
+seen01304:294|Kotarou|「き……」|"K..."
+seen01304:296|Kotarou|「きゃあぁーーーーっ！！」|"Kyaaaaaaa...!!"
+seen01304:298|Chihaya|「何女の子みたいな悲鳴上げてるんです」|"Why are you screaming like a little girl?"
+seen01304:300|Kotarou|「だってこれっ！？　こわっ！！　なにこれ！！」|"L-Look! Oh my god!! What is this?!"
+seen01304:302|Kotori|「うわー、誰かのいたずらかねえ」|"Wow... I wonder if it's someone's prank..."
+seen01304:304|Kotarou|「なんかサイコ的な人が血で描いた何か…」|"It looks like something a lunatic would draw with blood on the wall."
+seen01304:306|Kotarou|「ぎゃーー！　こっち同じ感じで助けてとか書いてある！」|"Gyaaa...! There's 'help me' written on that wall!"
+seen01304:308|Kotori|「落ち着きなさいな」|"Calm down already."
+seen01304:310|Kotarou|「だって怖い！　なんかやばい！！」|"I'm scared! Shit just got real!"
+seen01304:312|Lucia|「全く、言いだしっぺのお前がそんなんでどうするんだ…」|"Good grief. We're not going to get far with you acting like this."
+seen01304:314|Kotarou|「委員長頼んだ！　ボク怖い！」|"You can take the lead, Class Rep! I'm too scared!"
+seen01304:316|Lucia|「…私はただの手伝いだ」|"...I'm just a helping hand."
+seen01304:318|Kotarou|「じゃあ静流！」|"Then you can go ahead, Sizuru!"
+seen01304:320|Sizuru|「………」|"......"
+seen01304:321||拙者その器ではござらん、一介の流浪人で十分でござるよ、と遠慮してくる。|"I would not dare to assume the position of leadership, my lord. The straggler's way is carved too deep in my flesh and bones"... I imagine her saying.
+seen01304:323|Kotarou|「小鳥…」|"Kotori..."
+seen01304:325|Kotori|「あたしゃモブキャラで十分」|"I'm fine being just a face in the crowd."
+seen01304:327|Kotarou|「………」|"......"
+seen01304:329|Chihaya|「はい？」|"What?"
+seen01304:331|Kotarou|「やっぱ委員長～！」|"Class Rep!"
+seen01304:333|Chihaya|「何で私だけ無視するんですかっ！」|"Why didn't you ask me?!"
+seen01304:335|Kotarou|「いや、パニック状態でもちはやに任せるくらいなら…と」|"No, uh... I may be panicked, but I'm not so far gone that I'd think putting you in the lead is a good idea."
+seen01304:337|Chihaya|「別にいいですけどなんか腹立ちますね…」|"It's not like I want to, but the way you put it is quite irritating."
+seen01304:339|Kotori|「瑚太朗君がしゃんとしてくれなきゃ、調査進まないよ」|"We're not going to get anywhere if you don't get a grip on yourself, Kotarou."
+seen01304:341|Kotarou|「ボク怖いの…」|"I'm scared..."
+seen01304:343|Kotori|「そう言ってもねえ…」|"But we've got no one else who wants to take the lead."
+seen01304:345|Kotarou|「じゃあ、小鳥…せめてなんか場を和ませるネタを…」|"Then at least tell one of your jokes to brighten the mood, Kotori!"
+seen01304:347|Kotori|「笑いで吹き飛ばせと申すか」|"The young master wishes me to blow his fear away with humor?"
+seen01304:348||どちらかというと癒し効果で。|More like the healing effect that comes after, but I don't want to shatter her confidence.
+seen01304:350|Kotori|「じゃあ…十八番の物まねシリーズで」|"Then... I'll do one of my many impressions."
+seen01304:352|Kotori|「ネタ振りよろ」|"Throw something at me and I'll roll with it."
+seen01304:354|Kotarou|「和むようなの…」|"Something to soothe my soul..."
+seen01304:355||百個物語を語る人みたいに|Do it like a horror story narrator
+seen01304:356||ほのぼの旅行記みたいに|Do it like that travel show guy
+seen01304:357||熱い人みたいに|Do it with passion
+seen01304:359|Kotarou|「百個物語を語るイナガワさんみたいに」|"Do it like Mr. Inagawa from the horror channel."
+seen01304:361|Kotori|「おーけー」|"Roger."
+seen01304:363|Kotori|「これは知人から聞いた話なんですけどね」|"This is something I've heard from an acquaintance."
+seen01304:365|Kotori|「ある山間の村の奥に、一軒の廃屋があったんですよ」|"There was an abandoned building in a certain mountain village."
+seen01304:367|Kotori|「男はいつも肝っ玉を自慢するような性質の人間でね、肝試しに行こうって話になったんです」|"The men in the village were the rowdy sort that liked to brag about their bravery, and so one time they decided to test their courage by going to that house."
+seen01304:369|Kotori|「ところが当日、先に一人で様子を見に行くといっていた男が、いつまで経っても来ない」|"However, the man who went ahead to investigate the building before the others wouldn't return, no matter how much time passed."
+seen01304:371|Kotori|「おかしいな、変だな、と思って、集まったみんなでその廃屋に向かったんです」|"Peculiar. Strange. Thinking that, everyone went to that abandoned building."
+seen01304:373|Kotori|「するとその廃屋の窓からすぅっと光が動くんですね…」|"And when they did, they suddenly saw a moving light in the window."
+seen01304:375|Kotarou|「こわいわ！　後ジュンジの話、半分以上は誰か失踪する！！！」|"I can't listen to this anymore! Also, Inagawa's stories almost always end with everyone disappearing!"
+seen01304:376||チョイスミスだった。|I made the wrong choice.
+seen01304:378|Kotarou|「ほのぼの旅行記みたいに頼む」|"Do it like that travel show guy."
+seen01304:380|Kotori|「おーけー」|"Roger."
+seen01304:382|Kotori|「オカルト研究会の…リーダーがー」|"The leader... of the Occult Research Society..."
+seen01304:384|Kotori|「廃屋の闇の中でー」|"...in the darkness of an abandoned building..."
+seen01304:386|Kotori|「世にも恐ろしい心霊現象にー」|"...full of terrifying supernatural phenomena..."
+seen01304:388|Kotori|「出会った～」|"...has had a fateful encounter!"
+seen01304:390|Kotarou|「出会ってない！　何その予告！？」|"That hasn't happened yet! Is this supposed to be a prophecy?!"
+seen01304:392|Kotarou|「熱い人みたいに」|"Do it with passion."
+seen01304:394|Kotori|「おーけー」|"Roger."
+seen01304:396|Kotori|「怖いってなんですか。言い訳してるんじゃないですか！」|"What do you mean scared?! Isn't this just an excuse?!"
+seen01304:398|Kotori|「どうしてそこで諦めんの！　諦めんな！」|"Why're you giving up there?! Don't give up!"
+seen01304:400|Kotori|「出来る！　出来る出来る出来る！　オカムラさんやれば出来る！！」|"You can do it! Yes, you can! Do it! Do it! Just do it, Mr. Okamura!"
+seen01304:402|Kotori|「富士山は汗をかかない！　でも俺たちはかく！！」|"Mt. Fuji might not sweat, but we do!"
+seen01304:404|Kotarou|「いや俺オカムラさんじゃないし…最後意味わかんねえんだけど…」|"My name's not Okamura, and I didn't even get that last line."
+seen01304:405||ともあれ小鳥エナジーで和んだ。|But I got soothed by Kotori's energy nonetheless.
+seen01304:407|Chihaya|「よくわからないですけどー」|"I don't understand."
+seen01304:408||ずかずかと絵に近づいていく。|Chihaya trots over to the bloody picture on the wall.
+seen01304:410|Kotarou|「あっ！　止めろ！　呪いが発現したらどうする！！」|"Ah! STOP! You're going to activate the curse!!"
+seen01304:412|Chihaya|「これスプレーで書いただけみたいですよ」|"It looks like spray paint."
+seen01304:414|Kotarou|「なに…犠牲者の血が自動書記したものではないというのか」|"What? Are you implying those aren't records of murder written in the blood of the victims?"
+seen01304:416|Chihaya|「なんなんですかその発想の飛躍っぷり」|"Just where do you get those ideas?"
+seen01304:418|Kotori|「瑚太朗君のはいつもの事だ」|"Kotarou is always like that."
+seen01304:420|Chihaya|「そうですけどねえ…」|"I suppose that's right..."
+seen01304:422|Sizuru|「………」|"......"
+seen01304:423||静流も近づき、じっと見つめていた。|Sizuru, too, approaches the wall and gives it a long look.
+seen01304:425|Kotarou|「なんだ？　ちはやバンカーでこの壁を破壊しろ？」|"What is it? You want to destroy this wall with your Chihaya Bunker?"
+seen01304:427|Chihaya|「人をロボ扱いしないでください」|"Stop treating me like a robot!"
+seen01304:429|Sizuru|「………」|"......"
+seen01304:431|Sizuru|「………うむ」|".........Yes."
+seen01304:433|Sizuru|「恐怖君と名づけよう」|"Your name shall be Mr. Terror."
+seen01304:435|Kotarou|「子供泣くからな」|"Any child would cry if they were named like that."
+seen01304:437|Sizuru|「むう」|"Mh."
+seen01304:439|Lucia|「しかし荒れ放題だな。どうやら他にも侵入していた人がいるようだ」|"It doesn't seem like anyone's paying too much attention to this place if other people can come here as they please."
+seen01304:441|Sizuru|「ルチア」|"Lucia."
+seen01304:443|Lucia|「ん、なんだ？　何か見つかったのか？」|"Hm? What? Did you find something?"
+seen01304:445|Sizuru|「どう思うこの恐怖君」|"What do you think about Mr. Terror?"
+seen01304:447|Lucia|「いや、別にどうとも…」|"Uh? I... don't have an opinion in particular."
+seen01304:449|Chihaya|「結構新しい絵みたいですねー」|"It looks pretty new."
+seen01304:451|Sizuru|「ちーは…」|"Chii. What―"
+seen01304:453|Chihaya|「いや、私にもよくわかりません」|"I don't have a strong opinion either."
+seen01304:455|Sizuru|「むう…理解されぬ…」|"Mh... no one understands me..."
+seen01304:457|Kotarou|「ん？　てかここ、封印されてたんじゃないの？」|"Hm? Wait, wasn't this place sealed and stuff?"
+seen01304:459|Lucia|「そんなことはないようだ。まだ新しい缶やペットボトルなんかも落ちている」|"That doesn't seem to be the case. There are relatively new-looking cans and plastic bottles lying on the floor."
+seen01304:461|Kotarou|「ここに住んでる人とかに遭遇したら、それはそれで怖いな…」|"Running into someone actually living here would be a whole different kind of scary..."
+seen01304:463|Kotori|「出会った～」|"A fateful encounter...!"
+seen01304:465|Kotarou|「いや…絶対そんなほのぼの出会わないから…」|"One thing I know is that it's not gonna be like a travel show."
+seen01304:467|Kotori|「とりあえず、いろいろ探ってみる？」|"Let's look around and see what we can find."
+seen01304:469|Kotarou|「そうしよう。脱出不能になったらゾンビはショットガンで吹き飛ばすように！　木片は暖炉で焼けば謎を解く鍵が出てくるはずだ！」|"Yeah. If you find yourself unable to escape, remember to use the shotgun against zombies, everyone! And take care not to end up as a researcher sandwich!"
+seen01304:471|Kotori|「生物的危険要因」|"I detect a biohazard."
+seen01304:472||というわけで、探索開始だ。|And so we begin the investigation.
+seen01304:473||探索は大体終了。|The investigation has reached its end, more or less.
+seen01304:475|Kotarou|「結構ホラーな写真は撮れたな…」|"I managed to take quite a few scary-looking pictures."
+seen01304:476||薄暗い瓦礫の中に散らばる人形とマネキン。|Dolls and mannequins lying scattered among the dimly lit rubble.
+seen01304:477||元は事務所であったであろうオフィス。|This must have been an office building or something.
+seen01304:478||生活観のあるものが朽ち果てている光景は、なかなか見ごたえがある。|The sight of a once-inhabited place rotting away into nothingness had quite an impact.
+seen01304:480|Kotori|「でも、オカルトになるようなのは何にもなかったね」|"But we didn't find anything occult."
+seen01304:482|Lucia|「早々起こるものじゃないだろう、そういうのは。写真が撮れたなら帰ろう」|"It's not something that can happen all the time. If you've got your pictures, then let's pack up and leave."
+seen01304:484|Kotarou|「なんだい、怖いのかい」|"Oh? Is the lady perhaps scared?"
+seen01304:486|Sizuru|「怖いのかい」|"Scared?"
+seen01304:488|Lucia|「こ、怖くはないが…あんまりこんなところに長居したくない」|"I-I'm not scared, but I don't want to spend too much time in a place like this."
+seen01304:489||ルチアの手には、汚れて交換したと思われる手袋が数枚握られていた。|Lucia is carrying a few pairs of dirty gloves she'd changed out of over the course of our excursion.
+seen01304:490||まあ、汚いとこだしなあ…。|Well, the place was pretty dirty after all.
+seen01304:492|Kotarou|「じゃ、出るか」|"'Kay, let's leave."
+seen01304:494|Kotori|「はーい」|"Roger."
+seen01304:495||外に出ると、薄暗い中にずっといたせいか、木漏れ日ですら眩しく思う。|The light outside is dazzling even in the shade of the trees.
+seen01304:497|Akane|「ご苦労様」|"Welcome back."
+seen01304:499|Kotarou|「あれ、会長」|"Huh? Prez?"
+seen01304:500||秘書を後ろに控えさせた会長が出迎えてくれる。|Akane stands in front of the entrance with her secretary behind her back.
+seen01304:502|Chihaya|「来てたなら中入ってきてくださいよー」|"You could have gone inside and found us."
+seen01304:504|Akane|「嫌だからこうしているんじゃない」|"I was waiting here because that was precisely what I didn't want to do."
+seen01304:506|Akane|「でも、少し中を見てみたくはあるわね」|"Although I must say I am a bit curious about how it looks inside."
+seen01304:507||秘書のほうに手をやると、なにやら書類の束みたいなものを受け取る。|Akane gestures to her secretary, and the latter hands her a stack of papers.
+seen01304:509|Akane|「この建物、確かにいわくつきのものよ。５０年以上も前からここにあるようね」|"This building has quite a history. It's been here for over fifty years."
+seen01304:511|Kotarou|「あ、調べてくれたんすか」|"Ah, so you looked it up for us."
+seen01304:513|Akane|「元々は製紙出版関係の工場だったようね。立地条件は最悪、また創業十年もせずに親会社の経営が破綻」|"It used to be a factory belonging to a printing company, but due to its terrible geographical location it ended up being closed by its parent company within ten years."
+seen01304:515|Akane|「また同時にこの工場の劣悪な労働環境が問題になり、それが元で経営していた一家は心中…」|"At the same time, all sorts of rumors about terrible working conditions in it came to light, and the family that ran it ended up committing suicide as a result."
+seen01304:517|Kotori|「れ、劣悪な労働環境って？」|"Wh-What kind of rumors?"
+seen01304:519|Akane|「裁断機の事故が多発していたようね」|"They had a lot of incidents with... their cutting machines."
+seen01304:521|Kotarou|「切断…」|"Splatter..."
+seen01304:523|Akane|「今では考えられないでしょうけど、昔はそういう品質の悪い機械っていうのは、平気で存在していたのよ」|"It'd be unthinkable nowadays, but in the past, a lot of poorly made equipment circulated in the market."
+seen01304:525|Akane|「で、後に別の企業が土地を買い取り、その後は倉庫として扱われていたようね」|"Another company ended up buying the building later and used it as a warehouse."
+seen01304:527|Akane|「それも潰れて工場は解体、今に至ると」|"Eventually, that company also went bankrupt, and the factory was dismantled."
+seen01304:529|Akane|「今残っているこれは、事務所扱いのプレハブね。解体する費用すらなく現在も残っているのでしょうけれど」|"The building that's currently still standing here used to be a prefab office that oversaw the factory. They probably didn't have enough money to dismantle it."
+seen01304:531|Akane|「ここの森一帯を調べれば、工場の痕跡なんかも見つかるのではないかしら」|"You could probably find traces of the factory if you investigate these woods."
+seen01304:533|Kotarou|「ふへー…」|"I see..."
+seen01304:535|Chihaya|「本当に廃墟なんですねえ」|"So it really was abandoned."
+seen01304:537|Akane|「解体もされずに残っている建築物なんて、どこの山にもあるものよ」|"Any mountain has one or two abandoned buildings that never got dismantled."
+seen01304:539|Kotarou|「この辺すぐに植物育っちゃうしなあ」|"And it doesn't take long for greenery to overgrow them in these parts."
+seen01304:540||森に埋もれてしまったら、もう解体どころじゃない。|The demolition crew couldn't do much when the building got swallowed by the forest.
+seen01304:541||現にここに来るまでも、大型重機が通れるような道は舗装されていなかった。|There are no roads that could transport large-scale equipment leading here.
+seen01304:543|Akane|「で、幽霊騒ぎだけれど…原因と思われる事柄も、ここには確かに存在していたのだわ」|"As for all the ghost stories... There's a good explanation for that too."
+seen01304:545|Kotarou|「え、なんすか？」|"Huh? What is it?"
+seen01304:547|Akane|「ここではね、玩具関係の在庫などが山積みになっていたらしいの。中にそれらしいものはなかったかしら？」|"The warehouse here used to store toys. I imagine you must have found at least something hinting at that inside."
+seen01304:549|Lucia|「確かに、人形なんかが転がっていたが」|"True. There were quite a few dolls lying on the floor."
+seen01304:551|Akane|「笑い袋ってご存知？」|"Do you know what a laughing bag is?"
+seen01304:553|Sizuru|「………」|"......"
+seen01304:554||首を横に振る。|Sizuru shakes her head.
+seen01304:556|Kotarou|「なんですそりゃ」|"What's that?"
+seen01304:558|Akane|「袋の中のボタンを押すと、笑い声がするジョークグッズよ」|"It's a joke item that lets out a shrill laugh when you push a button."
+seen01304:560|Akane|「それを動物の人形に応用したものの製造を主力としていたのが、ここの最後の持ち主ね」|"And the last owner of this place used to manufacture animals with these things installed in them."
+seen01304:562|Kotarou|「わかった気がするぞ…」|"Ah, I'm starting to see the picture..."
+seen01304:564|Chihaya|「なんです？」|"What picture?"
+seen01304:566|Kotarou|「中を色々見てきたけどさ、ここって色々怪しいもんが置いてあったじゃん」|"I mean, we've found lots of weird things inside, right?"
+seen01304:568|Kotarou|「原因はそこにあんじゃないかって話さ」|"And Prez's basically saying they were the cause of the ghost stories."
+seen01304:570|Kotarou|「で、その笑い袋とやらって寿命は？」|"How long can these laughing bags function?"
+seen01304:572|Akane|「さあ。まあ電池式だったらしばらくは持つでしょうね」|"I don't know. But they are powered by batteries, so they probably hold up for a while if you don't use them."
+seen01304:574|Kotarou|「昔さ、振ると鳴き声がするぬいぐるみってあったんだよ」|"There used to be plushies that'd laugh or cry when you shook them."
+seen01304:576|Kotarou|「ここってそういうのが置いてあったんじゃないか？」|"And I imagine that was exactly what this place was filled with."
+seen01304:578|Lucia|「なるほどな、それが何らかの原因で作動して、奇妙な声を上げる…」|"I see. And if they got activated by something, the people around would hear odd voices coming from the building."
+seen01304:580|Kotarou|「動物が大分入り込んでたみたいだし、箱とかを壊して中身が飛び出るとか、結構あると思うんよ」|"We saw traces of animals inside, so I wouldn't be surprised if some bit through the packaging and got the toys out."
+seen01304:582|Chihaya|「猫だったら、じゃれたりするかもですね」|"I can totally imagine a cat playing with one."
+seen01304:584|Kotarou|「今はもうぶっ壊れてて声もしなかったけどな」|"They were too trashed to let out any voices now, though."
+seen01304:586|Kotarou|「で、それが謎の声として噂になり、幽霊廃墟の完成だ」|"Anyway, those inexplicable voices became a rumor, and we ended up with a ghost location on our hands."
+seen01304:588|Akane|「そんなところでしょうね」|"I imagine that's how it happened."
+seen01304:590|Kotarou|「…うへえ、簡単に真相が解明しちまったぞこれ…」|"...Ueh. We solved this in a single afternoon."
+seen01304:591||オカルト要素も全くないじゃないか…。|There was not a sliver of the occult in any of this.
+seen01304:593|Kotori|「んでも記事にしたら面白いんじゃない？　写真もいっぱい撮ったし」|"But you can make an interesting article out of this, I think. You got lots of nice pictures too."
+seen01304:595|Kotarou|「ん、まあな」|"Yeah, I guess so..."
+seen01304:596||ひとまず引き上げることにした。|For now, we decide to leave.
+seen01304:597||どういう記事にするかは改めて考えよう…。|I'll think about the article once I get back.
+seen01304:599|Kotarou|「…でもですね、会長」|"...But Prez."
+seen01304:600||帰り道に話しかける。|I address Akane on our way back.
+seen01304:602|Akane|「何？」|"What?"
+seen01304:604|Kotarou|「なんだってまた、あんなとこに工場なんてあったんでしょうね？」|"Why would someone build a factory in the middle of nowhere like that?"
+seen01304:606|Kotarou|「緑化都市なんていわれる前の昔の風祭って、田舎もいいとこだったでしょ？　工場の立地にしては不自然な気がする」|"Kazamatsuri was a small village before this whole greenery business started, right? It doesn't make sense to build a factory so far from civilization."
+seen01304:608|Kotarou|「倉庫だってそうだ。なんだってこんな交通の便の悪いとこに」|"And the same applies to a warehouse. They must've paid a fortune just for the shipping costs."
+seen01304:610|Kotori|「おかしいな、変だな」|"This is strange. Most odd."
+seen01304:612|Kotarou|「ジュンジはもういい」|"You can stop your impersonation already."
+seen01304:614|Akane|「さあね。そんなことまではわからないわ」|"I don't know. My investigation didn't reach that far."
+seen01304:616|Akane|「…そんなことにも頭が行かない経営陣だったから、潰れてなくなっているのではなくて？」|"Maybe they went bankrupt because whoever ran the business didn't have the brains to even figure that out."
+seen01304:618|Kotarou|「まあそうなんですけどね…」|"I guess that would explain it..."
+seen01304:619||なにか別の問題がある気がする。|I still feel like there's more to it.
+seen01304:620||気がするが…。|But it's just a feeling.
+seen01304:622|Kotarou|（オカ研らしい記事にはなりそうもないか…）|(I won't be able to turn this into an occult article at this rate...)
+seen01304:623||疑問として記事に織り込むくらいならいいか。謎っぽいのがあったほうがそれらしいし。|Well, I could weave my suspicion into the text; it may have more of an effect if I leave it a little bit open-ended.
+seen01305:1|Kotarou|「これだ…」|"This is it...!"
+seen01305:2||今回の分では一番自信がある。|I'm most confident about this one.
+seen01305:3||人類が生きていた時代に、恐竜が生き残っていたかもしれない、なんていう話だ。|A dinosaur might have survived into the era of mankind. How awesome is that?
+seen01305:4||ワクワクするじゃないか。|It fills my soul with excitement.
+seen01305:5||ロマンがある。|It's like I'm a little boy again.
+seen01305:7|Kotarou|「よーし、気合入れて探索に出るぞー！」|"All right! I'm gonna investigate the hell out of this!!"
+seen01305:10|Akane|「恐竜は氷河期に絶滅。以上」|"Dinosaurs went extinct during the ice age. The end."
+seen01305:12|Kotarou|「ロマンがねぇー」|"You have no imagination!"
+seen01305:13||なぜこの人は必ず最初にぶった切るんだ…。|Why does she always have to crush my dreams right off the bat...
+seen01305:15|Kotarou|「んなこたー小学生でも知ってるんすよ。それがここに例外があったかもしれない、って話ですよ」|"Even grade schoolers know that! I'm saying that there might have been an exception!"
+seen01305:17|Kotori|「…私もちょっと信じられないな」|"...I have trouble believing that, too."
+seen01305:19|Lucia|「この辺りで化石が見つかったなんて話も聞いたことがないしな」|"I haven't even heard of anyone discovering dinosaur bones in this area."
+seen01305:21|Kotarou|「そりゃ、どこだって初めて見つかるまでは『聞いたことのない』話だろうさ」|"Well, someone has to be the first!"
+seen01305:23|Kotarou|「でもさ、ちょっと見てくれ」|"Anyway, seriously, take a look at this."

@@ -1,0 +1,300 @@
+seen01025:229|Sizuru|「あの子とは違う」|"No."
+seen01025:231|Kotarou|「状況がよくわからん」|"I don't think I follow."
+seen01025:233|Sizuru|「本来の担当が帰ったからさっきの子が手伝ってくれると」|"The one actually on cleaning duty left, so the girl earlier said she would help me in her place."
+seen01025:235|Kotarou|「あー」|"Ah."
+seen01025:236||把握。|Now I understand.
+seen01025:238|Kotarou|「なんで帰しちゃったんだ？　手伝ってもらえばよかったのに」|"Why'd you let her go? You would've finished faster if she helped."
+seen01025:240|Sizuru|「私が言われた仕事だ」|"It's a job I was told to do."
+seen01025:242|Kotarou|「…まあ俺は手伝うが」|"...I can help."
+seen01025:244|Sizuru|「…いい、だいじょぶ」|"No, I'm okay."
+seen01025:246|Kotarou|「あのな。手伝ってくれるって言ってくるようなやつはさ」|"Look, when someone's offering you help..."
+seen01025:248|Kotarou|「遠慮なく手伝ってくれって言われたほうが嬉しいもんなんだぞ」|"It'd actually make them way more happy if you said yes and thanked them instead."
+seen01025:249||世話焼きの法則。頼られると嬉しい。|It feels good to have someone rely on you, especially if you're a busybody like me.
+seen01025:251|Sizuru|「…むう」|"Mh..."
+seen01025:253|Sizuru|「だが私が担当した仕事だから…」|"But it's a job assigned to me..."
+seen01025:255|Kotarou|「もう一人の担当したやつ、帰っちゃったんだろ？」|"The one who was supposed to help you left, didn't she?"
+seen01025:257|Sizuru|「用事なら仕方ない」|"She had business. Nothing could be done."
+seen01025:259|Kotarou|「まあ、確かにしょうがない」|"Well, I guess so."
+seen01025:261|Sizuru|「コタローも用事がある」|"You have business, too."
+seen01025:263|Kotarou|「お前にもあるだろ」|"The same could be said for you."
+seen01025:265|Sizuru|「…むう」|"Mh..."
+seen01025:267|Kotarou|「まあ、用事に向けてちゃちゃっと片付けちまうのがベストだ」|"As such, ending this as swiftly as possible is the best course of action right now."
+seen01025:269|Kotarou|「じゃ、終わらせようぜ」|"Let's do this."
+seen01025:271|Sizuru|「…手伝い？」|"...You'll help?"
+seen01025:273|Kotarou|「そ、手伝い」|"Yep."
+seen01025:275|Sizuru|「………」|"......"
+seen01025:276||静流はなにやら複雑そうな顔をしているが、とりあえず黒板をきれいにすることにした。|Sizuru still seems to have mixed feelings about this, but nonetheless, she moves to clean the blackboard.
+seen01025:278|Kotarou|「これ知ってるか。黒板消しクリーナー、ラーフルクリーナーって言うらしいぞ」|"Did you know that Chalkboard Eraser Cleaners are also called Blackboard Duster Cleaners?"
+seen01025:280|Sizuru|「ほー…」|"Wow..."
+seen01025:281||感心しているらしい。|Sizuru seems impressed by my knowledge.
+seen01025:283|Kotarou|「ついでにラーフルってのは、どっかの地方で黒板消しを指しているらしい」|"Some people call erasers 'dusters'."
+seen01025:285|Sizuru|「ほ～…」|"Wow..."
+seen01025:286||さらに感心していた。|Sizuru is even more impressed.
+seen01025:288|Sizuru|「コタローは物知りだ」|"You know many things, Kotarou."
+seen01025:290|Kotarou|「任せろ」|"You got it."
+seen01025:291||さっき物知り吉野君から聞きかじった話だが。|I just heard it from Yoshino today, though.
+seen01025:292||掃除も無事終了。|And so, we finish cleaning the classroom.
+seen01025:294|Kotarou|「部活、どうする？」|"What are you gonna do about the club?"
+seen01025:296|Sizuru|「残念だが今日はいけない…」|"It's unfortunate, but I can't go today."
+seen01025:298|Kotarou|「ありゃ、そうか」|"Oh."
+seen01025:300|Sizuru|「なにか必要なら呼んで欲しい」|"Call me if there's anything you need."
+seen01025:302|Kotarou|「いや、別に特別なことはないな…」|"I... don't think we're doing anything that would require your services specifically."
+seen01025:304|Sizuru|「むう」|"Mh..."
+seen01025:305||掃除用具を片付け、教室を出ることにした。|We tidy up the cleaning equipment and leave the classroom.
+seen01025:307|Kotarou|「じゃ、またな」|"Catch you later, then."
+seen01025:309|Sizuru|「………」|"......"
+seen01025:310||何度も頷く。|Sizuru nods a few times.
+seen01025:312|Sizuru|「………」|"......"
+seen01025:313||ばいばい、と手を振る。|And waves me goodbye, too.
+seen01025:315|Kotarou|「おう、じゃなー」|"Yeah, see ya round."
+seen01025:316||…なぜだかとても気分がいい別れ際だった。|...No idea why, but this farewell feels unusually pleasant.
+seen01025:318|Kotarou|「もういないとか…」|"And no one's here anymore..."
+seen01025:319||ちはやと小鳥は部活来てる筈だったのに。|Chihaya and Kotori were supposed to be participating in the club today.
+seen01025:321|Akane|「二人ならネタ探しといって出て行ったわよ」|"Both of them left to look for clues."
+seen01025:323|Kotarou|「マジですか？」|"Seriously?"
+seen01025:324||なんだ、やる気出してくれたのか？|Well, that's a happy surprise. Our members showed a definite lack of motivation up until today.
+seen01025:326|Kotarou|「じゃあ、俺も行かないとな…」|"I guess I should go then, too."
+seen01025:328|Akane|「ええ、頑張って」|"Yeah. Good luck."
+seen01025:330|Kotarou|「会長もやる気出していきましょうよ」|"I'd love you to show some motivation for a change, too."
+seen01025:332|Akane|「後輩の女の子にかまって、こちらの活動がおろそかになっているような輩に言われたくないわ」|"Says the man who missed our meeting because he was too busy frolicking with a younger girl."
+seen01025:334|Kotarou|「ぐぬ…」|"Gngh..."
+seen01025:335||反論できねえ…。|I can't argue with that.
+seen01025:336||仕方ない、一人で行こう。|Having no choice in the matter, I leave by myself.
+seen01025:337||まっすぐ部活へ向かうことにした。|I head straight to the club.
+seen01025:339|Kotarou|「さって、今日はどうするか」|"Well then, what should we do today?"
+seen01025:340||現在集まっているのは固定の会長、鳳家のふたりに、ここが巣になりつつある小鳥の４人。|The members currently present are Prez, the Ohtori siblings, and Kotori.
+seen01025:341||シズルチアの二人はヘルパーなので、平日は気が向いた時に来てくれればいいかと思っている。|Sizuru and Lucia haven't officially joined the club, so I'm happy enough to see them show up when they have time.
+seen01025:342||その辺は緩いほうが続くだろうと思うし。|Things with those two will most likely remain lax for the foreseeable future.
+seen01025:343||まあ大体、やることといえば…。|Anyway, as for what our members are busy with today...
+seen01025:345|Sakuya|「ちはやさん、お茶が入りました」|"Lady Chihaya, I made some tea."
+seen01025:347|Chihaya|「ありがとうございますー」|"Thank you very much."
+seen01025:349|Kotori|「わーい」|"Yay."
+seen01025:351|Akane|「………」|"......"
+seen01025:352||優雅にティータイムを楽しむお嬢様二人に、憎々しげにキーボードを叩く会長。|Two ladies are enjoying tea, while Prez is beating her fingers on the keyboard with an annoyed look on her face.
+seen01025:354|Kotarou|「うわ、ダメダメだぁ」|"Ugh, this is terrible."
+seen01025:356|Chihaya|「何ですいきなり」|"What's with you all of a sudden?"
+seen01025:358|Kotarou|「いや…まあそういうもんなんだろうけどさ」|"Well... Honestly, I expected it to be like this, but..."
+seen01025:359||まずい、俺が何か指針を与えてやらんと、この子らレミングスと同じくらい何もしようとしない。|This isn't good. If I don't give these people some sort of goal, they're as useless as lemmings.
+seen01025:360||このまま時間という道をただ歩き続け、最終的に化け物の口の中まで行軍していくのだ。|They'd just haplessly stroll down the path of time straight into the jaws of the beast.
+seen01025:362|Kotarou|（なんかいいネタはないかな…）|(Maybe we have some new submissions that would interest them...)
+seen01025:363||ノートＰＣでブログを確認する。|I use the laptop to check our blog.
+seen01025:364||特に増えていない。|Doesn't seem like we received any useful contributions since last time.
+seen01025:366|Kotarou|「むーん…」|"Nmgh..."
+seen01025:367||やはりまずは浸透させることを目的に、ライトで面白い記事をもっと用意せねば…。|It's probably wise to focus on a bunch of light, interesting articles to break the ice between us and the audience.
+seen01025:368||いや、そのためにはやはり部員の協力が不可欠だ。|To do that, I need cooperation from the other members.
+seen01025:369||だが現状部員はみんなレミングス…。|But now they've all turned into lemmings.
+seen01025:371|Kotarou|「永劫螺旋階段（エンドレス・スパイラルステアー）…」|"Endless spiral stairs..."
+seen01025:372||断ち切らねば…この俺の手で…。|I have to sever this spiral of misery... with my own two hands.
+seen01025:374|Kotarou|「よし」|"Okay."
+seen01025:375||立ち上がる。|I stand up.
+seen01025:377|Kotarou|「みんな！」|"Everyone!"
+seen01025:378||俺の声に視線が３名分集まる。|My voice attracts three pairs of eyes.
+seen01025:379||…一名はヘッドフォンをしたままＰＣに向かいっぱだが、とりあえずそこは保留とする。|One pair is completely captivated with their computer screen while wearing headphones, but I'll deal with that later.
+seen01025:381|Kotarou|「今日はこれから週末のクエストに向けて、ネタ集めを行いたいと思う！」|"I'd like to begin seriously searching for clues for the weekend quest starting now!"
+seen01025:383|Chihaya|「えー」|"Eghh?"
+seen01025:385|Kotori|「これ食べてからじゃダメ？」|"Can we do that after we eat?"
+seen01025:387|Akane|「頑張ってらっしゃい」|"Good luck."
+seen01025:389|Sakuya|「寝太郎君…寝言・戯れ言・世迷言の類はもう少し静かにお願いします」|"Insipidrou, I would appreciate if you could carry out your asinine, inane, and worthless ramblings in a more silent voice."
+seen01025:391|Kotarou|「とりあえず部外者のあんたの言葉が一番むかつく」|"You're not even part of this club, so why do you have to piss me off the most?"
+seen01025:392||話を始められる状況でもないので、みんなが食べ終わるのを待った。|Looked like I picked a bad time, so I wait until everyone finishes eating.
+seen01025:394|Kotarou|「じゃあ、まずは聞き込みだな」|"All right, let's start with interviewing people."
+seen01025:396|Akane|「………」|"......"
+seen01025:398|Kotarou|「露骨に嫌そうな顔せんでください…」|"Don't look so disappointed."
+seen01025:400|Kotarou|「会長はいつものように電脳空間の調査で良いですから」|"You can do your investigations in cyberspace, as usual."
+seen01025:402|Akane|「そ」|"Very well."
+seen01025:404|Chihaya|「って言っても、朱音さんから何かネタ出してもらったことない気がするんですけどー」|"That said, I don't remember Akane finding any leads so far."
+seen01025:406|Akane|「だってくだらない話ばかりなんですもの」|"What can I do? It's all nonsense."
+seen01025:408|Akane|「…一応、情報源になりそうなものの、アドレスとテキストはコピペしておいてあるわ」|"I did bookmark some things that sounded somewhat promising, at least."
+seen01025:410|Kotarou|「見せてもらっていいです？」|"Can I see them?"
+seen01025:412|Akane|「仕方ないわね」|"As if I have a choice."
+seen01025:413||会長のノートＰＣを貸してもらう。|I borrow Akane's laptop.
+seen01025:415|Kotarou|「どれどれ…」|"Let's see..."
+seen01025:416||テキストファイルのアドレスをクリック。 / 大型掲示板のスレッドが開いた。|I click on the URL in the text file.
+seen01025:417||　　　　■■■風祭心霊スポットスレ|A thread on some large forum opens on the screen.
+seen01025:418||^|　　　　
+seen01025:419|||Kazamatsuri Haunted Areas Thread #51
+seen01025:421|Kotarou|「すげえ進んでる！？」|"Just how long has this been going on?!"
+seen01025:423|Akane|「この町はそういう話の宝庫だもの。大半は森の話ばかりだけど」|"This town is a treasure trove for these kind of stories. Most of them take place in the forest, though."
+seen01025:425|Kotarou|「あの森か…」|"The forest..."
+seen01025:426||確かに、いくらでも話を広げられる素材ではある。|Yeah, I can definitely see it becoming the center of countless rumors.
+seen01025:428|Kotarou|「ＵＭＡの目撃情報が多いな」|"Lots of cryptid sightings, from the looks of it."
+seen01025:430|Kotori|「なんか延々ループしてるっぽいけど…」|"It looks like they're repeating the same stories over and over, though."
+seen01025:432|Kotarou|「ふむ…」|"Hmm."
+seen01025:433||やはり、あの森の調査はいずれ行わないといけない。オカ研としては避けて通れそうもない道みたいだ。|I feel like we have to take a look at the forest sooner or later. It's a path that the Occult Research Society can't avoid.
+seen01025:435|Sakuya|「なるほど。その他廃墟などの情報もありますね」|"I see. There's also some information on local ruins."
+seen01025:437|Akane|「どこの町にもある話ね」|"All towns have stories like that."
+seen01025:439|Akane|「ご存知？　郊外のアスレチック公園」|"Did you know about the Athletics Park in the suburbs?"
+seen01025:441|Kotarou|「え？　ええ、あそこ、ガキの頃はチャリで遊び行ったりもしましたけど」|"Huh? Yeah, I used to cycle around that area a lot when I was a kid."
+seen01025:443|Chihaya|「どういうところなんです？」|"What kind of place is it?"
+seen01025:445|Kotori|「広い広場があったりとか、休日は子供連れがいっぱいだね。桜並木もあるから、お花見にも持って来い」|"It has lots of space, so it's full of families on holidays. Lots of cherry blossoms grow there, so it's a perfect place for flower viewing, too."
+seen01025:447|Akane|「あそこ、自殺者が何人も出てる怪奇スポットって言われてるわよ」|"Apparently, a lot of people have committed suicide there."
+seen01025:449|Kotarou|「………」|"......"
+seen01025:451|Kotori|「………」|"......"
+seen01025:453|Kotarou/Kotori|「えーーーー！」|"WHAAAAT?!"
+seen01025:455|Kotarou|「ぜ、ぜんぜん知らんかった！」|"I-I didn't know that at all!"
+seen01025:457|Akane|「８年ほど前にもあったそうだけど…あなた方、ちょうど遊びに行ってた時期じゃない？」|"That was eight years ago. Wouldn't that make it exactly when you were playing around there?"
+seen01025:459|Kotori|「聞いたことないです…」|"I hadn't even heard."
+seen01025:461|Kotarou|「ほんとだ…ネット検索したらそんな話も出た」|"It's true. I just searched for it."
+seen01025:463|Akane|「意外と本当に直近の地元の人間にしか知れ渡っていない話ってあるものよ」|"Surprisingly, there's some stories that only the closest locals know."
+seen01025:465|Kotarou|「ネットすげえ…」|"The Internet is amazing!"
+seen01025:467|Akane|「ま、ガセだろうけど」|"It's probably all fake, though."
+seen01025:469|Kotarou|「…はい？」|"...Excuse me?"
+seen01025:471|Akane|「ソースになる記事や証拠のデータが存在しないから」|"There's no legit articles or information proving it really happened."
+seen01025:473|Kotarou|「あれま…」|"Oh..."
+seen01025:475|Sakuya|「確かに…軽く検索しただけですが、地元のニュースなども引っかからないようです」|"Indeed. I attempted to look it up, but it seems to have never made it to any local news."
+seen01025:477|Sakuya|「新聞社のデータバンクなどへアクセスを掛ければあるかもしれませんが」|"Perhaps you could find something if you directly accessed the newspaper data archive, though."
+seen01025:479|Kotori|「そんなの出来るの？」|"You can do that?"
+seen01025:481|Sakuya|「非公開のとある会員制度を使えば可能ですよ」|"It's possible if I use a certain private membership account."
+seen01025:483|Sakuya|「某社の創立当時からの全紙面データ程度でしたら、検索も瞬時に行えます」|"It would take but a few seconds to search through every paper since the company's inception."
+seen01025:485|Kotarou|「あんた…そんなのにまで…」|"Is there anything you can't do?"
+seen01025:486||こいつ、底が知れぬ…。|I make a mental note to never underestimate this guy.
+seen01025:488|Akane|「そうね、そこの真実を探る調査とかいいんじゃない？」|"Hmm... We could turn investigating whether it's true or not into our quest, as you call it."
+seen01025:490|Akane|「ほぼお前にとっては不本意な結果になるでしょうけど」|"Still, the results are most likely going to disappoint you."
+seen01025:492|Kotarou|「どうせなら可能性のある事件を追いたいなあ…」|"I'd rather investigate something that at least has a possibility of not being a dud."
+seen01025:494|Chihaya|「でも、朱音さんちゃんとその辺まで調べてあるんですねえ」|"I'm surprised you've done so much investigating by yourself though, Akane."
+seen01025:496|Akane|「…は？」|"...Huh?"
+seen01025:498|Kotori|「そういやそうだ」|"Indeed."
+seen01025:500|Kotarou|「会長、調査と情報提供ありがとうございまっす」|"Prez. Thank you for your report."
+seen01025:502|Akane|「…たまたま見つけただけよ。他意も何もありはしない」|"...I just stumbled on it. Don't get the wrong idea."
+seen01025:504|Akane|「とにかく、これで私は外に出なくていいわね」|"Anyway, I assume this means I don't need to go outside with you."
+seen01025:506|Sakuya|「お嬢様も一寸違えばもう少々可愛げが増すと思うのですが」|"I think you could be very charming if you expressed yourself better, Milady."
+seen01025:508|Akane|「…ムカつくわ」|"...What an irritating man."
+seen01025:509||同意せざるを得なかった。|I have to agree with that.
+seen01025:511|Kotarou|「じゃ、会長は置いとくとして、どうすっかな…」|"Anyway, with Prez staying behind, what do we do...?"
+seen01025:513|Chihaya|「手分けしたほうがいいんじゃないです？」|"Don't you think it would be best if we split up?"
+seen01025:515|Kotarou|「ま、そうなんだがね」|"Well yeah, but..."
+seen01025:517|Chihaya|「じゃあ行ってきます」|"I'll be going ahead then."
+seen01025:519|Kotarou|「たいそう心配なんだが…」|"I'm kind of worried about that..."
+seen01025:521|Chihaya|「べ、別に一人でも大丈夫ですから」|"I-I can handle myself just fine!"
+seen01025:523|Chihaya|「一回りしたら戻ってきます」|"I'll be right back."
+seen01025:525|Kotarou|「………」|"......"
+seen01025:527|Sakuya|「では、私はこれで」|"I shall excuse myself."
+seen01025:528||咲夜は窓から出て行った。|Sakuya leaves through the window.
+seen01025:530|Kotarou|「お庭番…」|"Secret agent..."
+seen01025:531||ちはやの言うとおり、バラバラに行くか、小鳥と行くか…。|I can either go on my own like Chihaya, or I can team up with Kotori...
+seen01025:533|Kotori|「私はアテがあるから、一人でも大丈夫だ」|"I already have a lead, so I'll be okay on my own."
+seen01025:534||先んじて予防線を張られた気がする。|Feels like she's preemptively rejected me.
+seen01025:535||てか、お付きがいるとはいえ、あの男も非常識なところがあるし、ソロ活動のついでにちはやを探したほうがいいかもしれない。|Now that I think about it, although he's her guardian, that ninja dude is a bit weird in the head, too. It might be a good idea to look for Chihaya and make sure she doesn't get herself killed.
+seen01025:536||ちはやを追いつつソロ活動|Look out for Chihaya on my own
+seen01025:537||ここに残る|Stay behind
+seen01025:539|Kotori|「あたしはどうするかねぇ。アテはあるけど」|"Hmm, what should I do? I do have a lead, though."
+seen01025:541|Kotarou|「ふむ」|"Hmm."
+seen01025:542||ちはやを追いつつソロ活動|Look out for Chihaya on my own
+seen01025:543||ここに残る|Stay behind
+seen01025:544||小鳥についてく|Follow Kotori
+seen01025:546|Kotarou|「俺もソロで行ってくる」|"I'll go on my own, too."
+seen01025:548|Kotori|「社会に揉まれて一回り成長してくるのだよ」|"Go taste the harshness of the real world and come back all grown up."
+seen01025:550|Kotarou|「うん、頑張る」|"...I'll try."
+seen01025:551||結局、一人ではいいネタも見つからなかった。|In the end, I can't find anything on my own.
+seen01025:553|Kotarou|「すっかり遅くなっちまったな…」|"It's already pretty late."
+seen01025:554||人通りの全く無い廊下を歩く。|I walk down the empty corridor.
+seen01025:556|Kotarou|「………」|"......"
+seen01025:557||夕焼けに染まる廊下の静寂は、暗闇のそれとは異質の恐怖を感じる。|The silence of an orange-lit corridor has a totally different flavor of creepiness compared to a dark one.
+seen01025:559|Kotarou|（一人ってやつは…）|(Being alone is...)
+seen01025:560||神経が全方向に向く。|My senses scan all directions.
+seen01025:561||隣に誰かいるときには思いもしないものに気づいてしまう。|I'll notice things I'd never even think of if I was with someone else.
+seen01025:562||そもそも、俺が廊下に恐怖を覚えるきっかけは、先日の吉野との件。|I know full well that my earlier experience with Yoshino instilled a fear of empty corridors in me.
+seen01025:563||あの状態に一人で陥ったとしたらどうなるだろう？|What would happen if I ended up in the same kind of place again, but by myself this time?
+seen01025:564||たぶん俺はパニックに陥る。|I'd probably panic.
+seen01025:565||一人に慣れているっていっても、そんなものだ。 / 部室まで後数歩。|I'm used to being alone, but that alternate world is a bit much even for me.
+seen01025:566||ドアを開ければたぶん会長がいる。|Only a couple of steps separate me from the club room.
+seen01025:567||一歩ごとにカウントダウンをする。|Once I open those doors, I'll probably see Akane sitting at her computer.
+seen01025:568||１０…。|I count every step.
+seen01025:569||９…。|Ten...
+seen01025:570||８…７…６…５…。|Nine...
+seen01025:571||^|Eight... Seven... Six... Five...
+seen01025:573|Female Student|「あのっ」|"Excuse me."
+seen01025:574||４で足を止められた。|I'm stopped at step four.
+seen01025:575||振り返ると、見ず知らずの一年女子が立っていた。|I turn around and find an unfamiliar freshman girl.
+seen01025:577|Kotarou|「…俺？」|"...You talking to me?"
+seen01025:579|Female Student|「あっ、は、はい…」|"Ah, y-yes."
+seen01025:580||ちょっと考えてみるが、一年女子が俺に声を掛けてくる理由が見当たらない。|I can't think of a reason for an underclassman to address me.
+seen01025:582|Kotarou|「あ」|"Ah."
+seen01025:583||ここは部室前だった。|I'm standing in front of the club room.
+seen01025:585|Kotarou|「まさかオカ研の入部希望者！？」|"Could it be you want to join the ORS?!"
+seen01025:587|Female Student|「え？　いえ、そういうわけじゃ…」|"Huh? No, uh..."
+seen01025:588||違った。|I'm wrong.
+seen01025:590|Female Student|「ちょっと、迷っちゃってて」|"I think I'm kind of lost."
+seen01025:592|Kotarou|「はあ…まあ、広いからなここ」|"Huh... Well, I guess this is a big place."
+seen01025:594|Female Student|「そ、そうですよね…」|"Y-Yeah..."
+seen01025:596|Female Student|「何階上ったか分からなくなっちゃって…」|"I'm not even sure which floor I'm on..."
+seen01025:598|Kotarou|「………」|"......"
+seen01025:600|Kotarou|「…一年女子、お名前は？」|"...What's your name, first year?"
+seen01025:602|Female Student|「は、はい？　西成ですけど…」|"H-Huh? It's Nishinari...?"
+seen01025:604|Kotarou|「どこまでも続く廊下とか見なかった？」|"Have you seen any endless corridors?"
+seen01025:606|Nishinari|「あっ、そうです！　階段も何階上っても上につかなくて…！」|"Ah! That's exactly it! No matter how many stairs I climb, I can't reach the top!"
+seen01025:608|Kotarou|「そうか…」|"I see..."
+seen01025:610|Kotarou|「それな」|"That's..."
+seen01025:612|Nishinari|「はい」|"Yes?"
+seen01025:614|Kotarou|「疲れてるんだ」|"You're just tired."
+seen01025:616|Nishinari|「………」|"......"
+seen01025:618|Kotarou|「最近学生に増えているんだ。無限回廊症候群…コリドール症というんだ」|"It's been happening to students a lot lately. Endless circuit syndrome... Endcuit syndrome, in short."
+seen01025:620|Kotarou|「君はずっと前に進み続けていたように感じているが、実際はほとんど進んでない」|"You think you're walking in one direction for a long time, but in truth, you've barely moved from your spot."
+seen01025:622|Kotarou|「そういうノイローゼが起こす幻覚の一種だ」|"It causes some kind of hallucination."
+seen01025:623||我ながら大嘘がすらすらと飛び出してくる。|I'm surprised by how much crap I can make up on the spot.
+seen01025:625|Nishinari|「そ、そんなやばい病気だったんですか私！？」|"A-Am I seriously ill?!"
+seen01025:627|Kotarou|「別にやばくはないよ。ゆっくり休んでストレス取ればもう気にしないでいい」|"It's not that serious. It passes as soon as you get some rest."
+seen01025:629|Kotarou|「テスト勉強で根でも詰めすぎたんじゃない？」|"You were feeling stressed out about the exams lately, right?"
+seen01025:631|Nishinari|「………」|"......"
+seen01025:633|Kotarou|「分かったら早く帰ってお風呂入って寝てください」|"If that's the case, then hurry on home, take a warm bath, and go to sleep early today."
+seen01025:635|Nishinari|「…はい…」|"...Okay."
+seen01025:637|Kotarou|「あぁ、帰っても症候群の事検索したりしないように」|"Ah, don't try to look into your symptoms or anything."
+seen01025:639|Kotarou|「最近発見された新しい症例だから、どこ探しても無駄だし」|"It's a recently discovered illness, so there still isn't any information available online."
+seen01025:641|Nishinari|「そ、そうなんですか」|"I-I see."
+seen01025:642||ぺこりと頭を下げて、西成さんは小走りで去っていった。|Nishinari bows and and scurries away.
+seen01025:644|Kotarou|「…本当のこと話したって混乱するだけだろうしな」|"...I'd only confuse her if I told her the truth."
+seen01025:645||俺も大概、後輩思いの先輩だねえ。|I'm looking out for my underclassmen like a true senior.
+seen01025:647|Kotarou|「要調査、だな」|"Gotta investigate this, though."
+seen01025:652|Kotori|「おかえりー」|"Welcome back."
+seen01025:654|Chihaya|「おかえりですー」|"Welcome back!"
+seen01025:655||戻ると優秀な調査員二人が出迎えてくれた。|Two capable investigators greet me as I enter the room.
+seen01025:657|Kotarou|「どうだったかね、成果は」|"How'd it go? Did you find anything?"
+seen01025:659|Kotori|「堪能した」|"I had a great time."
+seen01025:661|Kotarou|「ほう？」|"Oh?"
+seen01025:663|Kotori|「いやー、途中でちーちゃんと咲夜さんと合流してね」|"Well, I met Chii and Sakuya on the way, and..."
+seen01025:665|Kotori|「久々にスーパーでお買い物したよー」|"It's been a long time since I shopped in a supermarket."
+seen01025:667|Kotarou|「………」|"......"
+seen01025:668||テーブルの上では、スーパーのビニール袋にお菓子が詰め込まれていた。|There's a plastic bag filled with snacks on the table.
+seen01025:670|Kotarou|「そら何よりだ…」|"Good for you."
+seen01025:671||成果は０と見てよかった。|I can safely assume they both found nothing.
+seen01025:672||とりあえず俺もハッピーターンをむさぼる事にした。|With no choice left, I bury my anguish in potato chips.
+seen01025:673||ちなみに、ちはやの前には見事な包装紙の山が出来上がっていた…。|Speaking of which, there's already a mountain of empty bags lying in front of Chihaya.
+seen01025:675|Kotori|「そうそう、今度の水曜日に咲夜さんがお弁当作ってきてくれるって」|"Oh, right. Sakuya told me he'd bring us boxed lunches next Wednesday."
+seen01025:677|Kotarou|「あらそう…」|"Is that so?"
+seen01025:678||あの男とランチタイムか…。|Lunch with that guy?
+seen01025:680|Kotarou|（なんかまた不愉快な思いをしそうではあるが…）|(Sounds like an invitation for me to be his verbal punching bag, but...)
+seen01025:682|Kotarou|「…みんなで飯食うのは良さそうだな」|"...Having lunch with everyone sounds fun."
+seen01025:684|Chihaya|「ですよー」|"Of course!"
+seen01025:685||まあ、そういうのも部活らしくて悪くないか。|Doing things like this with the club isn't too bad from time to time.
+seen01025:686||しかし…。|However...
+seen01025:688|Kotarou|（この調子で本当に記事らしい記事なんかできるんだろうか…）|(I wonder if I'll ever write that article if we continue like this.)
+seen01025:689||いや、もう次の機会に頑張ろう…。|Well, I suppose I just have to try harder next time.
+seen01025:691|Akane|「邪魔だからどっか行ってちょうだい」|"You're bothering me, so can you go somewhere else?"
+seen01025:693|Kotarou|「つ、つめてー！？」|"Th-That's cold!"
+seen01025:695|Akane|「私などにかまうより、もっとおまえにとって有用なことがあるでしょうに」|"I'm sure you have more worthwhile things to do than stare at me."
+seen01025:696||ダメだこりゃ…。|This isn't going well...
+seen01025:698|Kotarou|（おっぱいはもうあきらめたほうがいい…）|(I suppose I might as well give up on the boobs at this point.)
+seen01025:700|Akane|「…そういうよこしまなことを考えるなら、もう少し努力というものをしてみたらよかったのではなくて？」|"...You could at least put some effort in to fulfill your obscene fantasies."
+seen01025:702|Kotarou|「考え読まれてる！？」|"She read my mind?!"
+seen01025:704|Kotarou|「いや、まあもうそれはいいんすけど」|"Well, that doesn't really matter."
+seen01025:705||仕方ない、どうするか…。|I have no choice. I need to do something.
+seen01025:706||小鳥についてく|Follow Kotori
+seen01025:707||ちはやを追ってソロ活動|Act on my own as I follow Chihaya
+seen01025:709|Kotarou|「やっぱり小鳥、ついていかせてくれ…」|"Kotori! Let me go with you, please!"
+seen01025:710||ソロで行くしかないな…|I guess I have no choice but to go on my own...
+seen01025:711||ソロで行くしかないな…|I guess I have no choice but to go on my own...
+seen01025:712||皆が出て行っても、部室にとどまった。|I linger around the club even after everyone goes their own separate ways.
+seen01025:714|Akane|「おまえは行かないの？」|"Aren't you going?"
+seen01025:716|Kotarou|「会長にも働いてもらおうかなと思って」|"I felt like I needed to make you contribute this time, too."
+seen01025:718|Akane|「働いたじゃない」|"I already did, though."
+seen01025:720|Kotarou|「体を張った調査のことですよ」|"I'm talking about going out on an investigation. Physically."
+seen01025:722|Kotarou|「会長はもうちょっと外に出た方がいいと思いますよ」|"I think you could use some fresh air once in a while."
+seen01025:724|Akane|「殺す気？」|"Are you telling me to die?"
+seen01025:725||そこまで言ってないはずだ。|I'm pretty sure that I'm not.
+seen01025:727|Akane|「私は安楽椅子探偵みたいな位置だからいいのよ」|"I'm an armchair detective. It's the best role for me."
+seen01025:729|Kotarou|「推理してないっすよ。ネット見るばかりで」|"Detectives come up with theories. You just browse the net."
+seen01025:731|Akane|「…面白そうな事件でもあればね。殺人事件とか」|"...I'd come up with something if there was anything worth the effort. Like a murder."
+seen01025:733|Kotarou|「それは部活の範囲を超えてる」|"I think that's a bit outside this club's comfort zone."
+seen01025:735|Akane|「ではどうすれば、嫌いな人ごみに近づかないように外に出ることができるというの？」|"Well, do you have any ideas on how can I go outside without getting too close to the rabble that I so detest?"
+seen01025:737|Kotarou|「カウンセリング受けるしかないですよね」|"I think we'll need to visit the school's counselor on our way."
+seen01025:739|Akane|「カウンセラーにも握らせてるから、私に都合の良いことしか言わないでしょうね」|"Hah, they're in the palm of my hand already. They wouldn't dare say anything that would upset me."

@@ -1,0 +1,300 @@
+seen02000:9586||移動速度を落とす。|I slow down.
+seen02000:9587||慎重に接近していった。|Approaching the area carefully.
+seen02000:9589|Kotarou|「てっ…」|"Ouch...!"
+seen02000:9590||額に何か当たった。|I hit my forehead against something.
+seen02000:9591||見上げると、靴の踵だった。|I look up to see the heel of a shoe.
+seen02000:9592||大木の折れた枝に、人が突き刺さって絶命していたのだった。|There's a person impaled on a branch above me.
+seen02000:9594|Kotarou|「…！」|"...!"
+seen02000:9595||必死で声を殺した。|I desperately suppress my voice.
+seen02000:9596||串刺し状態の死体からは、大量の血液が流れ出ていた。|Blood is dripping down from the body.
+seen02000:9597||新しい死体だ。血液が固まっていない。|It's fresh. The blood hasn't even begun to congeal.
+seen02000:9598||その男には見覚えがある。|The man looks familiar.
+seen02000:9599||緑竜のことを狩った三人組のひとりだ。|I'm pretty sure he was one of the three that hunted down the leaf dragon.
+seen02000:9600||リーダー格・ベテラン風・若者。そのうちの誰かはわからない。|I can't tell which one, though.
+seen02000:9601||頭部が上半分からごっそりなくなっていたからだ。|Since the upper half of his head is missing.
+seen02000:9603|Kotarou|（食いちぎられたようなあとだ…）|(It looks like it was bitten off...)
+seen02000:9604||正視できたものじゃない。|It's not something I can look at directly for long.
+seen02000:9605||足がすくむ出来事だが、意思を振り絞って前進する。|It terrifies me to the bone, but I muster all I have and advance further.
+seen02000:9606||俺の直感では、〈鍵〉はこの先にいる。|My intuition is telling me that the Key is further ahead.
+seen02000:9607||それはちびもすも同様のようだ。|And Chibimoth seems to agree.
+seen02000:9608||数分もしないうちに、闘争の物音が響いてきた。|After a few more minutes of walking, I start hearing the sounds of fighting.
+seen02000:9609||かなり大がかりなものが暴れている。|Something very large is moving around.
+seen02000:9610||人の声が、ときおり混ざる。|And I can hear occasional cries that clearly belong to humans, too.
+seen02000:9611||誰かが魔物と戦っていた。おそらく、三人組の残りだろう。|Someone is fighting a large beast. Most likely the remaining two of that trio.
+seen02000:9613|Veteran Operative|「ぐわあっ、ああぁぁ…ぐぁぁっ」|"Guah, ahh... Ghhh...!"
+seen02000:9614||悲痛な悲鳴が聞こえてきた。|I hear a painful cry.
+seen02000:9615||演劇的なわかりやすい悲鳴じゃない。|It's not a tragic high-pitched scream like you hear in the movies.
+seen02000:9616||体が引き裂かれる苦痛に満ちた、肺腑をねじ切るような絶叫だった。|It contains genuine pain; the kind of muffled cry you let out if your lungs are crushed.
+seen02000:9617||俺は身を低くして草むらに隠れた。|I crouch, hiding in the tall grass.
+seen02000:9619|Chibimoth|「…」|"......"
+seen02000:9620||くい、と相棒が俺をつつく。|My partner pokes me.
+seen02000:9621||長い鼻の示す先に、無防備に〈鍵〉が立っているのを見た。|Its long trunk points to the Key, standing defenselessly in the middle of the field.
+seen02000:9623|Kotarou|（棒立ちかよ！） / 〈鍵〉は森に立っていた。|(Come on! Don't just stand in the middle of the battlefield!)
+seen02000:9624||感情を持たないがゆえの濁りなき視線を、前方の一点に向けている。|The Key is standing in the forest.
+seen02000:9625||^|Her clean, emotionless eyes are fixed on a single point.
+seen02000:9626||真に驚くべきは視線の先にある光景だった。|But that point renders me speechless.
+seen02000:9628|Kotarou|（…なんだありゃ）|(What the hell... is that...?)
+seen02000:9629||冗談のような場面だ。|It looks like some sort of joke.
+seen02000:9630||映画の特撮かと疑うようなシーンだ。|Like a scene from a movie.
+seen02000:9631||スクリーンの中で見たのなら、ほうと感嘆のため息もつけそうなディテール。|Anyone would gasp in awe at seeing this kind of detail on the big screen.
+seen02000:9632||当然だ。|It's only natural.
+seen02000:9633||それは本物以上に、圧倒的な存在感を持っている。|Somehow its presence feels even more overwhelming than if it were the real thing.
+seen02000:9634||ティラノサウルスレックス――|Tyrannosaurus rex.
+seen02000:9635||白亜紀の暴君をベースにした…魔物だろう。|It's probably a familiar based on that emperor of terror from a lost age.
+seen02000:9636||体長１５メートルはある。|It looks about fifteen meters in length.
+seen02000:9637||見上げるほどの体格は、呆気に取られるほどの精神的ショックを見る者に与える。|Its sheer size has enough of an impact to shock you out of your wits.
+seen02000:9638||足が地面に縫われ、内臓がよじれるような震えに見舞われる。|I shiver so hard that my internal organs almost spill from my mouth.
+seen02000:9639||…これが魔物か。|...Is this really a familiar?
+seen02000:9640||改めて俺は畏怖する。|I feel like I'm seeing the full range of their terror for the first time.
+seen02000:9641||今まで見たものなど小物に過ぎなかった。|The familiars I've previously seen were nothing but small fry.
+seen02000:9642||これこそ本当の魔物。|This one... is the real thing.
+seen02000:9643||魔物使いという神通力の極限に生まれた、暴力の理想型に他ならない。|The ultimate form of violence designed and given life by the best summoners.
+seen02000:9645|Chibimoth|「………」|"......"
+seen02000:9646||ちびもすが震えている。|Chibimoth is trembling.
+seen02000:9647||残った本能で、恐怖を感じているのか。|The remnants of his old instincts must be instilling him with terror, too.
+seen02000:9648||小鳥はちびもすは優秀な魔物だと自慢した。|Kotori bragged that Chibimoth was a top-level familiar.
+seen02000:9649||が、それはあくまで総合性能としての評価だ。|But that's merely an evaluation of his overall performance.
+seen02000:9650||体格から見た戦力評定としては、良いというレベルに過ぎない。|He's strong for his size and intelligent, but that's all.
+seen02000:9651||レックスの体格は、明らかに街中を闊歩させるという状況を潰している。|You surely wouldn't be able to bring Mr. Rex with you on a stroll to town.
+seen02000:9652||古代社会ならあれ一体で国威をほしいままにできたろう。|In ancient times, you could probably have subjugated an entire country with that thing.
+seen02000:9653||ところが現代では、目立つということはそれだけで失点だ。|But... standing out so much is a detriment in the present age.
+seen02000:9654||あれでは運用する局面は極端に限定されてしまう。|There'd probably be very few opportunities to use it to its full capacity.
+seen02000:9655||目撃されただけで組織として命取り。|The very sight of it has the potential to undo your organization.
+seen02000:9656||大衆は騒ぎ立て、マスコミは踊り、全てを白日のもとに晒そうとするだろう。|The masses would go mad, and newspaper editors would dance in elation. The entire world would know about it within a week.
+seen02000:9657||暗殺はおろか威嚇にさえ使えない。|You couldn't even use it for threats, much less assassinations.
+seen02000:9658||…このような人目につかない場所以外では。|...It could only work in a place like this... away from human eyes.
+seen02000:9659||戦闘能力なら明らかにちびもすを凌駕する。|It obviously dwarfs Chibimoth in fighting power.
+seen02000:9660||緑竜さえも上回るかも知れない。|It probably even surpasses the leaf dragon.
+seen02000:9661||俺の自己強化者としてのカンは、そう告げている。|My intuition tells me as much, as someone who dabbled in redesigning my own fighting techniques.
+seen02000:9662||挑むのは…ふたり。|There's two men facing it.
+seen02000:9663||緑竜を駆りたてた、所属不明の男たちだ。|Two of the mysterious trio that hunted down the leaf dragon.
+seen02000:9664||だが――|But...
+seen02000:9666|Veteran Operative|「…くそ、なんてぇ化け物だぁ！」|"...Damn! Just what kind of monster is this?!"
+seen02000:9667||巌のような体躯が、レックスの横手から出てきた。|A massive muscular body appears beside the dinosaur.
+seen02000:9668||ぎょっとする。男はすでに肩の辺りから右腕を失っていた。|I freeze. The man is already missing his right arm, all the way to the shoulder.
+seen02000:9669||そこから溢れるているものが血液なのか肉なのか内臓なのか、俺にはわからない。|I can't tell whether it's blood, meat, or internal organs splattering from it at this point.
+seen02000:9670||立って歩けているだけで驚きだ。|There's no way I could even stand with that kind of wound.
+seen02000:9671||だが男はあまつさえ、駆けた。|Yet, the man is actually running.
+seen02000:9673|Veteran Operative|「ふんっ！」|"Hah!"
+seen02000:9674||左肩から振りかぶって投じられたのは、先端にウェイトをつけたテグスだ。|He launches what looks like a fishing line with a weight on its end from his left hand.
+seen02000:9675||普通、そんなものを投げたところで、キツネ一匹殺せない。|Normally, you wouldn't be able to kill a single fox with that kind of thing.
+seen02000:9676||だが男の投げたテグスは、振り下ろした鉈のように樹冠の枝を切断しながら、レックスの脳天に迫った。|But the thread the man threw soars right toward the top of Rex's head, severing all the tree branches in its way like they were made from butter.
+seen02000:9677||特殊な力が、そこに働いているのは明らかだ。|It's obvious that there's some extraordinary force at work here.
+seen02000:9679|Kotarou|（あの力って…！？）|(What kind of power is that...?!)
+seen02000:9680||特殊能力者。|A superpower.
+seen02000:9681||きょうび珍しくもない設定だ。|Those aren't that unusual.
+seen02000:9682||ただしコミックや小説の中に限るが。|In comic books and movies, anyway.
+seen02000:9683||男は振り回したテグスに特異な切断力を付与することができるらしい。|It looks like the thread the man is using possesses some sort of insane cutting power.
+seen02000:9684||まともな技ではない。|That's not something you could simply learn.
+seen02000:9685||人の首くらい簡単にはねそうだ。|You could easily decapitate a person with that.
+seen02000:9686||とはいえ、ずいぶんと応用範囲の狭い能力だ。|That said, it feels severely limited.
+seen02000:9687||おもりで投じている以上、テグスの操作性は極めて低い。|You could probably hardly control the thread with that weight on its end.
+seen02000:9688||縦横の限定された軌道は、いわば長大な刃物を振り回す程度の殺傷力でしかない。|With its trajectory limited to straight lines, it's no different from swinging a giant sword.
+seen02000:9689||飛び道具としては銃の方がよほど優秀だ。|A gun would be a much better projectile weapon.
+seen02000:9690||目標に着弾するまでの時間ひとつ取ってみても、優劣は明らかだ。|Especially if you consider the time it takes for the attack to reach its target.
+seen02000:9691||テグスでは狙撃もままならない。|You can't snipe anyone with a thread.
+seen02000:9692||樹木という障害物が多い森では、今の男がしたように縦方向、大上段からの一振りしか選択肢がない。|And with lots of obstacles like in the forest, the man is mainly limited to vertical swings.
+seen02000:9693||きついな、と感じた。|I... can't see him winning.
+seen02000:9694||有利な点は、それでも皆無とは言えない。|Not like there aren't any advantages to his method of fighting, though.
+seen02000:9695||銃刀法に縛られた国内では、限定的な戦力たりえるのも確かだ。|For starters, it's probably a pretty convenient weapon in a country that bans swords and firearms.
+seen02000:9696||そして当たれば斬れるという特性。素手の人間にとって、殴打以上の殺傷能力があるのは大きな強みになる。|And there's the fact that it severs anything it comes in contact with, too. It's definitely way more dangerous than a blunt attack.
+seen02000:9698|Kotarou|（で、どうだ？）|(How will it go?)
+seen02000:9699||たちまち男に同化した俺は、レックスの運命を見守る。|Synchronizing with the man, I observe the fate of the Tyrannosaurus rex.
+seen02000:9700||頭部に命中したテグスが、どこまで切断力を発揮するか。気になるのはそこだ。|It's a test of whether his thread is sharp enough to actually cut through the dinosaur's skin.
+seen02000:9701||信じがたいことが起きた。|But what follows leaves me speechless.
+seen02000:9702||恐竜型魔物が避けた。|The monster actually dodges the attack.
+seen02000:9703||身を斜め前方に投じる跳躍で、木々の合間に飛び込む。|It jumps diagonally, gracefully moving between the trees.
+seen02000:9704||両棲の動物が陸地から水面に滑り入るような、滑らかな動作だった。|A smooth movement, like an amphibian transitioning from land to water.
+seen02000:9705||迅速な回避は、巨体を薄闇に霧散させたような錯覚を生んだ。|It moved so fast that it looked as if its body dissolved into the darkness.
+seen02000:9706||避けられたばかりか側面に位置取られた男にとって、現実感の喪失そのものの出来事であったろう。|It must have shattered the man's sense of reality.
+seen02000:9707||^|I don't know whether the ancient dinosaurs roared.
+seen02000:9708||太古の恐竜は吠えたのだろうか。俺は知らない。|But this familiar doesn't let out a single unnecessary sound.
+seen02000:9709||だが魔物であるレックスは、一言も余計な噪音を立てたりはしなかった。 / 最小最速の動作。闇を選別する眼力。実行する体術。|Its movements are as fast and efficient as possible, and it possesses eyes that see in the dark... as well as the ability to pull off feats like I just saw.
+seen02000:9710||結果、テグスが虚しく地面を打った時、男は巨竜の居場所を見失っていた。|As a result, the man completely loses sight of the beast as his thread hits the ground.
+seen02000:9712|Veteran Operative|「…あぁ、どこ…った？」|"Ah? Where...?"
+seen02000:9713||一瞬とはいえ、目を離すべきではなかった。|It may have only been for a moment, but he shouldn't have let it out of his sight.
+seen02000:9714||どれほど己の攻撃力に自信があろうとも、決して敵から目を外してはならなかった。|No matter how confident you are in your attack, you can never lose sight of your opponent.
+seen02000:9715||闇から突きのように伸びた尻尾の一撃が、人としては巨躯に属する男を、一突きにした。|The Rex's tail launches out of the darkness, impaling the giant man like paper.
+seen02000:9716||回避同様、ソフトな一撃だ。|It flew through the air with absolute precision, like the dinosaur's previous dodge.
+seen02000:9717||軽くつついたほどの、渾身の気迫を感じさせない攻撃。|An attack that doesn't even allow you to feel the insane weight behind it.
+seen02000:9718||認識から外された攻撃。|An attack that surpasses our very senses.
+seen02000:9719||しかし男は痙攣し、倒れた。|The man twitches and falls to the ground.
+seen02000:9720||尻尾といっても恐竜のそれは杭よりも太い。男の心臓は一撃で砕け散ってしまった。|The tail of a dinosaur is thicker than any stake. It must have obliterated his heart in an instant.
+seen02000:9721||必要なだけの力で、巨竜はそれを成し遂げた。|The Tyrannosaurus rex applied exactly the right amount of force to achieve its goal.
+seen02000:9723|Kotarou|（逆だろ…普通…）|(Shouldn't it be... the other way around...?)
+seen02000:9724||小さい方が相手の油断を突くものだ。|The little ones are supposed to outsmart and outmaneuver large monsters.
+seen02000:9725||全く正反対の闘争を見た気がする。|But I just witnessed a complete reversal.
+seen02000:9727|Operative|「焼けちまえっ！」|"Burn!"
+seen02000:9728||奥から冷静さを失った叫びが聞こえた。|A panicked scream rings out from further away.
+seen02000:9729||生き残ってた三人組のリーダー格だ。|It sounds like the leader of the trio.
+seen02000:9730||姿は見えない。|I can't see him.
+seen02000:9731||奥で戦っている。|He must be fighting further away.
+seen02000:9732||数秒後、悲鳴が聞こえた。|A few seconds later, I hear a cry.
+seen02000:9733||…やられた、のか？|...Did he get killed?
+seen02000:9734||ほぼ無傷で緑竜を仕留めた三人が…。|The trio that defeated a leaf dragon with minimal injuries.
+seen02000:9736|Kotarou|（…ここにいたらヤバいぞ）|(...Staying here would be bad.)
+seen02000:9737||〈鍵〉のもとに近づく。|I approach the Key.
+seen02000:9738||手を掴み、引っ張る。|I grab her hand and pull her to myself.
+seen02000:9740|Key|「………」|"......"
+seen02000:9741||あとはもう、夢中で逃げた。|After that, I run.
+seen02000:9742||だいぶ離れることができた。|I manage to make it pretty far away.
+seen02000:9744|Kotarou|「…よし、ここまで来れば」|"...Okay, I think we should be all right here."
+seen02000:9745||〈鍵〉の回収成功だ。|I've succeeded at retrieving the Key.
+seen02000:9747|Key|「………」|"......"
+seen02000:9748||こちらの焦りとは裏腹に、来た方角をじっと注視している。|Ignoring my tension, the Key stares in the direction we came from.
+seen02000:9749||先の戦いがよほどお気に召したのか。|Did it enjoy the fight that much?
+seen02000:9750||自分の危機かも知れないというのに。|Its life is in severe danger, and yet...
+seen02000:9752|Kotarou|「…おまえは頭の軽い観光客か」|"...Are you like one of those idiot tourists with a death wish?"
+seen02000:9753||闘争も人類の一部には違いない。|Warfare is part of human nature.
+seen02000:9754||〈鍵〉はそんなものを目に焼き付けて、どうしようというのだろう。|Is the Key trying to learn something?
+seen02000:9756|Chibimoth|「………！」|"...!"
+seen02000:9757||突然ちびもすの全身に、警戒がみなぎる。|Chibimoth suddenly tenses up.
+seen02000:9759|Kotarou|「…魔物か？」|"...Is it a beast?"
+seen02000:9760||俺も意識を巡らせてみる。だがわからない。|I focus my senses, but I can't feel anything.
+seen02000:9761||強化したとはいえ、ちびもすほど敏感にはなれない。|I may have enhanced everything about myself, but I can't quite match Chibimoth's animal sensitivity.
+seen02000:9763|Kotarou|「ちび、一番安全そうな方向ってどっちだ」|"Chibi, what's the safest direction?"
+seen02000:9765|Chibimoth|「もすっ」|"Moth!"
+seen02000:9766||鈍い分は判断力でカバーだな。|I have to cover for my faults with brains.
+seen02000:9767||〈鍵〉の腕を引いたまま、歩くちびもすについていく。|I follow Chibimoth, pulling the Key's hand.
+seen02000:9768||目の前に、何かが飛び上がった。|Something flies right in front of me.
+seen02000:9770|Kotarou|「……え？」|"...Eh?"
+seen02000:9771||それはちびもすだった。|It's Chibimoth.
+seen02000:9772||前を歩いていたはずの小さな体は、ぽてっと力を失って足下に落ちた。|The small frame that was supposed to be walking in front of me collapses limply at my feet.
+seen02000:9774|Kotarou|「…え？」|"...Huh?"
+seen02000:9775||ちびもすの脇腹を貫通した太い枝に、意識まで縫い取られて。|A thick branch is sticking out from Chibimoth's side.
+seen02000:9777|Kotarou|「おい…なんだよ…」|"Huh? What...?"
+seen02000:9779|Kotarou|「大丈夫…か？」|"Hey, are you okay...?"
+seen02000:9780||その場にしゃがんで容体を確かめようとした俺の首筋に、冷たいものが添えられた。|Something cold touches my neck as I kneel to confirm Chibimoth's condition.
+seen02000:9783|??|「はいお疲れさーん」|"And that's that. Thanks for your hard work."
+seen02000:9785|Kotarou|「…あ？」|"...Ah?"
+seen02000:9787|??|「オレオレー、今宮。忘れちゃったぁ？」|"It's me. Imamiya. Don't you remember me?"
+seen02000:9789|Kotarou|「今宮さん…？」|"Mr. Imamiya...?"
+seen02000:9790||前にデジカメを買った時に出会った人だ。|It's the person I met while I was buying my camera.
+seen02000:9791||名前を聞いた覚えはなかったが…|I don't think he introduced himself back then, though.
+seen02000:9792||どうしてこんな場所に？|What is he doing here?
+seen02000:9794|Kotarou|「あの、すいません…ペットが怪我したみたいで…」|"Um, I'm sorry... It looks my pet was injured."
+seen02000:9796|Imamiya|「あーそれペットだったの？　ごめんね～、害獣かと思ったんで～」|"Ah, was that your pet? My bad, I thought it was a wild animal."
+seen02000:9797||謝罪を口にしても、首筋にあたるものはどかなかった。|He apologizes, but the cold object remains pressed against my neck.
+seen02000:9798||…刃物か、これ？|...Is that a knife?
+seen02000:9800|Kotarou|「ちょっと、なんで…？」|"Uh... Why...?"
+seen02000:9802|Imamiya|「天王寺君さぁ…なぁーにしてんのかなぁ、こんなとこで？」|"Tennouji, my boy... Just what are you doing in a place like this?"
+seen02000:9804|Kotarou|「何って…」|"What...?"
+seen02000:9805||うかつに口を滑らせそうになり、己を戒める。|I almost end up blurting out the truth.
+seen02000:9806||雑談の空気に流されて喋ったが最後、取り返しのつかないことになると感じた。|It'll obviously be the end of me if I end up fooled and give in to this laid-back attitude.
+seen02000:9807||言葉を選ばなければならない。|I have to choose my words carefully.
+seen02000:9808||力任せに押さえつけてくる筋力。|He's holding me at an angle that makes it really hard to move.
+seen02000:9809||明らかに瞬発力を発揮させないようにしている。|His intent is obviously to stop me from making any sudden movements.
+seen02000:9810||今宮さんは、俺がアクションを起こすことを想定している。|Mr. Imamiya is acting under the assumption that I'm going to do something.
+seen02000:9811||つまり？|In short...
+seen02000:9813|Kotarou|（この人…何だ？）|(Who is he?)
+seen02000:9814||ただの遊び人が森に入るだろうか。|Would anyone enter the forest for fun in its current condition?
+seen02000:9815||入るかも知れない。面白半分で。なにしろ宴もたけなわ。|It's not impossible. After all, it's the last day of the Harvest Festival.
+seen02000:9816||でも――|But...
+seen02000:9818|Kotarou|「今宮さんこそ、何してんすか？」|"Actually, I'd like to know what you're doing here, Mr. Imamiya."
+seen02000:9820|Imamiya|「いや、バイトっすよバイト」|"Ah, I'm just doing my part-time job."
+seen02000:9822|Imamiya|「危険な動物がいるってんで、安全確保のため、パトロールちゅ」|"The city received reports of dangerous animals, and they hired me to patrol and ensure the safety of this area."
+seen02000:9823||そういう話はある。|That's possible.
+seen02000:9824||けどなぜその対処を街の遊び人が請け負う？|But why would the city hire some random punk?
+seen02000:9825||今はそんな思考はいい。|Ah, who cares about that?
+seen02000:9826||ちびもすが心配だ。|I'm more worried about Chibimoth.
+seen02000:9827||…ひどい、串刺しだ。ひくひくと四肢を蠢かせている。|...It looks bad. The branch has pierced straight through him, and his four legs are twitching.
+seen02000:9829|Kotarou|「あの、ちょっと離してくれますっ？」|"Um, could you let me go?"
+seen02000:9831|Imamiya|「何してたの？」|"What are you doing here?"
+seen02000:9832||声が冷気を宿す。|His voice grows cold.
+seen02000:9833||俺は苛立たしさを隠さず応える。|Unable to suppress my irritation at this point, I answer his question.
+seen02000:9835|Kotarou|「…ＵＭＡ探しっすよ、部活の！」|"...I was looking for cryptids! For my club!"
+seen02000:9837|Imamiya|「ふーん」|"Hmm..."
+seen02000:9839|Imamiya|「でも君のオカルト研究会って、活動休止でしょ？」|"I thought your Occult Research Society closed up shop, though."
+seen02000:9840||部外者が知っている驚きと、ズバリ指摘された焦りが重なり、言葉が詰まった。|For a moment, I'm speechless; I'm both surprised that he would know such a thing, and startled by having my lie seen through so quickly.
+seen02000:9841||無言でいると、さらに質問が重ねられる。|He asks another question during my silence.
+seen02000:9843|Imamiya|「それって何、犬？」|"What is that? A dog?"
+seen02000:9845|Kotarou|「…ペットの犬ですよ。見ての通り」|"...It's my dog, as you can see."
+seen02000:9847|Kotarou|「今宮さん、こいつ手当してやんないと…すいません、放してもらえます？」|"Um, Mr. Imamiya... I have to treat him. I'm sorry, but could you let me go?"
+seen02000:9849|Imamiya|「ああ、平気平気。もうそいつ致命傷だし。助かんねーよ」|"Ah, don't worry about it. That's a lethal wound. The li'l guy won't survive."
+seen02000:9850||口調が変わっていた。|His tone has changed again.
+seen02000:9851||親しみなどもう微塵もない。|There's no goodwill left in it whatsoever.
+seen02000:9853|Kotarou|「…マジでたのんますよ。医者に連れて行かなきゃ」|"...I'm seriously freaking out here. I need to take him to the vet."
+seen02000:9855|Imamiya|「犬かねぇ、それ。犬っぽいけどさ」|"Is that really a dog? It looks like one, but..."
+seen02000:9857|Imamiya|「おい、誰かいねぇ？」|"Hey, is anyone nearby?"
+seen02000:9859|Youth|「ウス」|"Me."
+seen02000:9860||森の陰りから、若い遊んでいる風の男が歩み出た。|Another delinquent-looking young man appears from the shadows.
+seen02000:9861||何時の間に？|Since when was he there?
+seen02000:9862||ぎょっとする俺を尻目に、ふたりは言葉をかわす。|The two begin talking as I freeze in trepidation.
+seen02000:9864|Imamiya|「どう、そいつ。おまえの“目”で」|"How does it look to you?"
+seen02000:9866|Youth|「…や、普通に犬じゃないすよ、それ。つうかＭっす」|"...No way. That's no dog, man. That's an obvious case of monstritis."
+seen02000:9868|Imamiya|「だしょ？　そう思ったわ。怪しいし」|"Right? I knew it. It totally looked weird."
+seen02000:9870|Imamiya|「何？」|"What is it?"
+seen02000:9872|Youth|「マンモスってやつかな。小せぇすけど。はじめて見るタイプで」|"I think it's a mammoth, though it's really small for one. I've never seen one like this before."
+seen02000:9873||あ、こいつ見えてるなと悟った時、ある種の覚悟もできた。|I make up my mind the moment I realize he can actually see through Chibimoth's disguise.
+seen02000:9874||…なんとしても逃げなければならない。|...I have to escape no matter what.
+seen02000:9875||〈鍵〉の位置を確認する。|I reconfirm the Key's location.
+seen02000:9876||幸か不幸かすぐそばだ。|Luckily, it's standing nearby.
+seen02000:9877||幹の一本に半身を隠すようにして、こちらを伺っている。|It's observing us from the dark shadow of the trees.
+seen02000:9878||…笑み。|...A smile.
+seen02000:9879||こんな時に、あいつはまた笑っていて、苛立ちを覚えもした。|What kind of being could smile at a time like this?
+seen02000:9880||〈鍵〉とちびもすを連れて、このふたりを撒く…できるか？|Can I fend off these two while also protecting Chibimoth and the Key?
+seen02000:9881||今宮たちが一般人だったなら、可能なことだろう。|It'll be possible if they're normal people.
+seen02000:9882||腕ずく…のせばいいのだ。|I can just overpower them.
+seen02000:9883||でももし、そうでないのなら…。|But... if they aren't...
+seen02000:9884||俺を固定する膂力。尋常なものではない。|The force holding me down isn't normal.
+seen02000:9885||常人の数倍か、それ以上…。|It feels like it has the strength of several people behind it, if not more...
+seen02000:9887|Kotarou|（…まさか、俺と同類なんてことは）|(...They can't be the same as me, right?)
+seen02000:9888||そこまで考えた時、〈鍵〉が木陰から歩み出た。|But while I'm desperately thinking of a way to escape, the Key steps out from the shadows.
+seen02000:9889||バカ、来るな！|Idiot! What the hell are you doing?!
+seen02000:9891|Kotarou|「…！」|"...!"
+seen02000:9893|Imamiya|「暴れるなっての。状態わかってねーの？　首切れっぞ」|"Chill out! Don't you understand your position? I'll chop your head off if you give me trouble. Got that?"
+seen02000:9895|Imamiya|「あとさ、他になんかいねぇ？　この近く」|"Is there anything else around us? Like, nearby..."
+seen02000:9897|Youth|「他っすか？」|"Anything else?"
+seen02000:9899|Imamiya|「こいつと、そいつと」|"This... and this..."
+seen02000:9900||俺とちびもすを示した。|He points at me and Chibimoth.
+seen02000:9902|Imamiya|「あとひとつ。デケー気みてーの感じるんだけど」|"And then... I think I also feel the presence of something real big, but..."
+seen02000:9904|Youth|「さあ…特に見えないっすよ？」|"I dunno... I'm not seeing anything."
+seen02000:9905||そいつが周囲に巡らせた目線は、見事に〈鍵〉を素通りした。|The man looks around, but his eyes pass over the Key as though it isn't even there.
+seen02000:9906||全身から力が抜ける。|I relax.
+seen02000:9908|Kotarou|（…見えてない）|(...He can't see it.)
+seen02000:9909||〈鍵〉の認識攪乱は、小鳥の説明からかなり強力と考えられる。|The Key's camouflage is pretty strong, according to Kotori.
+seen02000:9910||俺が見えているのはレアケースで、そう簡単には目視できないというわけだ。|I'm a pretty rare case for being able to see it, but apparently, it's not an easy feat.
+seen02000:9911||…チャンスはある。|...This is our chance.
+seen02000:9913|Kotarou|「あのー？」|"Um..."
+seen02000:9915|Imamiya|「はーい聞いてるよー」|"Yeah, I'm listening."
+seen02000:9917|Kotarou|「もしかして…今宮さんって…政府の人？」|"Um... You wouldn't happen to work for the government, would you?"
+seen02000:9919|Imamiya|「は？　何言ってんの？」|"Huh? The heck you talking about?"
+seen02000:9921|Kotarou|「いや、政府の人間がＵＭＡ狩りしてんのかなって」|"No, uh... I was thinking that the government might be hunting cryptids or something."
+seen02000:9923|Imamiya|「………」|"......"
+seen02000:9925|Imamiya|「…とぼけちゃってまた」|"...C'mon, stop playing dumb already."
+seen02000:9927|Kotarou|「は？」|"Huh?"
+seen02000:9929|Imamiya|「政府だぁ？　そんなんで誤魔化せるかっての」|"Government? You think you're gonna fool me like that?"
+seen02000:9931|Imamiya|「…バカだよ、おまえ」|"...You're a goddamn moron."
+seen02000:9933|Imamiya|「あいつらに加担しちまうなんてよ」|"Why would you join those idiots?"
+seen02000:9935|Kotarou|「あいつら？」|"What? What idiots?"
+seen02000:9937|Imamiya|「仮にそうでなくても、この状況自体がアウトなんだよ」|"And even if you haven't, this situation right here means you're done."
+seen02000:9939|Imamiya|「学校で習っただろ？　人質もテロリスト扱いしろって」|"Didn't you learn that at school? The guidelines say to treat hostages as terrorists."
+seen02000:9941|Imamiya|「なんだかんだ言って、俺はおまえを評価してたんだぜ？」|"Despite everything, I actually kind of respected you."
+seen02000:9943|Kotarou|「そりゃどーも…」|"Uh, thanks...?"
+seen02000:9945|Imamiya|「…どんな理由かは知らねーが、トチ狂いやがって」|"...I seriously have no idea what fried your brain to this extent."
+seen02000:9947|Imamiya|「ああ、いやだいやだ。こんなことしたくねーのによ」|"Ahh, I hate this. I didn't sign up for this crap."
+seen02000:9948||刃物が首筋に食い込む。|The knife digs into my neck.
+seen02000:9950|Kotarou|「冗談…」|"You've gotta be kidding..."
+seen02000:9952|Imamiya|「冗談ねぇ。だったら良かったのにな」|"Yeah... I wish."
+seen02000:9954|Imamiya|「………バカだよ、おまえ」|"...You really are a world-class idiot. Goddammit."
+seen02000:9956|Imamiya|「…はぁ、まじ最悪」|"Haah... This is seriously the worst day ever."
+seen02000:9957||交渉する余地もなく、今宮は刃先をスライドさせた。|Imamiya drives his blade in without even giving me time to negotiate.
+seen02000:9958||痛みなどない。切られたかどうかもわからない。|I can't feel a thing. I don't even know if he cut me or not.
+seen02000:9959||だが切れている。|But he must have.
+seen02000:9960||それが刃を首に埋められた体験…感想だった。|This is... how it feels to have a knife in your neck.
+seen02000:9961||あと数ミリ刃先が滑れば自分は死ぬ。|I'll die if the blade digs a few millimeters deeper.
+seen02000:9962||これが決意だけの凡夫の末路か。|It seems like this is as far as my determination will get me.
+seen02000:9963||チャンスなど見出すこともなく、自分が死ぬ理由もわからないまま、果てるのか。|I'll meet my end without getting a single chance to counterattack; without even knowing the reason why I'm being killed.
+seen02000:9964||ピンチは冗談めいていて、無念の域にさえ届いていない。|It's almost funny, to the point I can barely take it seriously.
+seen02000:9965||そのことが恥ずかしかった。|I'm just embarrassed.
+seen02000:9967|Kotarou|（…そうか、認識の甘さって、恥ずかしいのか…）|(...Ah, I'm ashamed by my own naivety.)
+seen02000:9968||プロが跋扈（ばっこ）する特異な戦場で、自分だけが素人だった。|I thought that a complete amateur like myself could do something in this battlefield of professionals.
+seen02000:9969||まったく俺はどうしようもない、と。|It's so pathetic.
+seen02000:9970||死ぬ寸前に自嘲できたことだけは幸いか。|But at least I got the chance to realize my stupidity before death.
+seen02000:9971||ちびもすが動いたのはその時だ。|At that moment, Chibimoth moves.
+seen02000:9972||地面に横たわっていた死に体の獣が、ほとんどノーモーションといっていい俊敏さで跳ね、その身を槌にして今宮に叩きつけた。|Like a zombie coming back to life, he leaps upwards with brutal efficiency and slams straight into Imamiya.
+seen02000:9974|Imamiya|「ッ！」|"...!"
+seen02000:9975||異様な武術か、あるいは超常の技か。|Does he know some kind of secret martial art, or does he have actual superpowers?
+seen02000:9976||常人なら内臓破裂もかくやという衝撃を、今宮は数歩の後退と調息で吸収する。|Imamiya took an attack that would have destroyed a normal person's insides and only staggered a few steps back.
+seen02000:9977||上体に加えられた膨大な運動エネルギーを、両脚から地面に逃がす様が見えるような、見事な体捌きだった。|It looks like he managed to deflect most of the impact's kinetic energy into the ground with a formidable stance in the fashion of the greatest martial arts masters.
+seen02000:9978||とはいえ隙はゼロにはならない。|That said, even he can't avoid leaving openings in his defenses after something like that.

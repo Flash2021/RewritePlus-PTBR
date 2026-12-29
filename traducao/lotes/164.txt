@@ -1,0 +1,300 @@
+seen03000:2871|Akane|「嫌なら世界を変えなさい」|"If you hate this so much, go and change the world."
+seen03000:2873|Akane|「…その『嫌だ』って気持ちを変えないまま、生きていきたかったらね」|"...I wish I could reject the inevitable as firmly as you."
+seen03000:2875|Kotarou|「変えない」|"I can't change the world."
+seen03000:2877|Kotarou|「絶対変えない」|"There's no way."
+seen03000:2879|Kotarou|「…協力、する」|"...I'll cooperate."
+seen03000:2881|Akane|「…そ」|"...I see."
+seen03000:2883|Kotarou|「でも、お前らの考えになんて同意できない」|"But I can't agree with your ideals."
+seen03000:2885|Kotarou|「それでもいいのか」|"You okay with that?"
+seen03000:2887|Akane|「全く問題なし」|"It won't be a problem."
+seen03000:2889|Akane|「後、聞きたいことはあるかしら」|"Anything else you'd like to ask?"
+seen03000:2890||淡白だった。|How frank.
+seen03000:2892|Kotarou|「じゃあ、一つ質問」|"One question."
+seen03000:2894|Akane|「何？」|"Yes?"
+seen03000:2896|Kotarou|「ガイアなんて辞めちゃって、争い止めるのとか無理？」|"Any chance you could just quit Gaia and stop fighting?"
+seen03000:2898|Akane|「馬鹿なの？」|"Are you an idiot?"
+seen03000:2900|Kotarou|「馬鹿かなぁ」|"Maybe I am."
+seen03000:2902|Kotarou|「ちはやもどうよ」|"How about it, Chihaya?"
+seen03000:2904|Chihaya|「は、はい？」|"Wh-What?"
+seen03000:2906|Akane|「無理よ。その子はずっとガイアとして生きてきたの」|"Save your breath. That girl has been part of Gaia all her life."
+seen03000:2908|Akane|「今更何を…」|"It's far too late to leave..."
+seen03000:2910|Chihaya|「…よ、よくわかりませんが…」|"I... I don't know..."
+seen03000:2912|Chihaya|「私はガイアで、それ以外にどうすれば…」|"Where else would I be if not Gaia...?"
+seen03000:2914|Akane|「そういうことよ。私達は生まれたころからそう決められてきたの」|"Exactly. Our fates were decided for us at the moment of our birth."
+seen03000:2916|Kotarou|「だって、会長だってさ」|"Come on, Prez."
+seen03000:2918|Kotarou|「…静流とルチアと敵同士なんて、本当は嫌だろ」|"...I know you don't actually want to fight Sizuru and Lucia."
+seen03000:2920|Akane|「どうしようもないのよ」|"Nothing can be done about it."
+seen03000:2922|Akane|「…どうしようもね」|"...Nothing at all."
+seen03000:2924|Akane|「それをどうこう嘆いたって仕方の無いこと」|"Therefore, there's no use bemoaning it now."
+seen03000:2926|Kotarou|「ってことは嫌なんだ」|"Which means you don't want to fight them."
+seen03000:2928|Akane|「…うるさい。他に無ければ私は戻る」|"...Shut up. If there's nothing else, I have to get going."
+seen03000:2930|Kotarou|「待て待て、協力って俺はどう動けばいいの」|"Wait, hang on. What do you want me to do for this cooperation thing?"
+seen03000:2932|Akane|「どう動きたいの？」|"Well, what do you want to do?"
+seen03000:2934|Kotarou|「…暴れてりゃ向こうから寄ってくるかなーって」|"...I thought I'd make a lot of noise to get their attention."
+seen03000:2936|Akane|「それでいい」|"Good enough."
+seen03000:2938|Kotarou|「いいのか」|"You sure?"
+seen03000:2940|Akane|「べつに、いつも通りでいいの」|"Really, you're free to go about your usual routine."
+seen03000:2942|Kotarou|「いつも通りって…」|"My usual routine..."
+seen03000:2944|Kotarou|「学校とか？」|"You mean school and stuff?"
+seen03000:2946|Akane|「そうね。いいかもしれない」|"Yes. That might be good for you."
+seen03000:2948|Kotarou|「いいのか…」|"Really..."
+seen03000:2950|Akane|「あと、デートなら公園もお勧め」|"I recommend the park if you're going on a date."
+seen03000:2952|Chihaya|「デ、デートって誰とです！？」|"A-A date? With who?!"
+seen03000:2954|Akane|「あなたでしょ」|"You, of course."
+seen03000:2956|Chihaya|「そんなあっさり言われるとー」|"When you put it so bluntly..."
+seen03000:2958|Akane|「真っ先に反応しておいて、否定も何もあったもんじゃないわね」|"You reacted so quickly that you gave yourself no room for denial."
+seen03000:2960|Kotarou|「なんで公園？」|"Why the park?"
+seen03000:2962|Akane|「怪死事件」|"Because of the unexplained death."
+seen03000:2964|Kotarou|「怪死？　また何かあったんですか？」|"Unexplained death? What happened this time?"
+seen03000:2966|Akane|「…いえ、これは失踪事件ね。最後の目撃情報が公園なの」|"Rather... I suppose it's a missing persons case. They were last sighted at the park."
+seen03000:2968|Kotarou|「………」|"......"
+seen03000:2969||嫌な言い方だった。|I don't like the way she put that.
+seen03000:2970||世間ではただの失踪事件といわれていても、朱音からしたら、それは既に『怪死事件』だということだ。|Akane labeled what is still a missing persons case to the rest of society as an unexplained death.
+seen03000:2971||朱音の把握している事象…魔物が関わっており、失踪した誰かは、それに…。|Considering what she knows... Familiars are probably involved, and the missing person...
+seen03000:2972||オカ研で動いてた頃、破棄した怪死事件のことを思い出す。|...is probably in the same state as those mysterious deaths the ORS investigated.
+seen03000:2973||そうなのだ。|That's it.
+seen03000:2974||俺たちの常識から照らし合わせたとき、怪死などするわけがなかったのだ。|After pooling our resources together, we found no rational explanation for their death.
+seen03000:2975||つまりあれは、そういうことなんだろう…。|Which means... the park is our next lead.
+seen03000:2977|Akane|「ただし、狩猟者に出会ったら即逃げることをお勧めするわ」|"But I do recommend fleeing in the event you run into hunters."
+seen03000:2978||狩猟者…俺のような能力者。敵の事か。|Hunters... People who can use superpowers like me. The enemy.
+seen03000:2980|Kotarou|「静流やルチアも？」|"And that includes Sizuru and Lucia?"
+seen03000:2982|Akane|「…好きになさい」|"...I leave them to your discretion."
+seen03000:2984|Kotarou|「あ、そ…」|"Right..."
+seen03000:2986|Akane|「………」|"......"
+seen03000:2987||ずい、と前に出てきて正面に立たれる。|Akane stands, approaching me.
+seen03000:2989|Kotarou|「な、なに」|"Wh-What?"
+seen03000:2991|Akane|「…『鍵』は任せたわ」|"...I leave the Key in your hands."
+seen03000:2992||耳元で囁かれる。|She whispers into my ear.
+seen03000:2994|Kotarou|「へ」|"Huh?"
+seen03000:2996|Akane|「…もうおまえの手の中にある」|"...In fact, it has been in your hands all along."
+seen03000:2998|Kotarou|「…はあ」|"Uh-huh..."
+seen03000:3000|Akane|「………」|"......"
+seen03000:3001||会長はちらり、と咲夜のほうに目をやる。|Prez glances at Sakuya.
+seen03000:3003|Sakuya|「？」|"...?"
+seen03000:3005|Akane|「じゃあね」|"I'll be seeing you."
+seen03000:3006||そのまま歩いていった。|She continues walking.
+seen03000:3008|Kotarou|「………」|"......"
+seen03000:3009||手の中？|In my hands?
+seen03000:3011|Kotarou|「うーん…」|"Hmmm..."
+seen03000:3012||手のひらを見てみた。|I look at my palm.
+seen03000:3013||にぎにぎしてみる。|Squeeze it a couple of times.
+seen03000:3014||太陽に透かしてみる。|Maybe I should hold it in front of the sun or something.
+seen03000:3016|Kotarou|「真っ赤に流れてるな…俺の血潮…」|"Well, my blood's still flowing... and it's red..."
+seen03000:3018|Chihaya|「なにしてるんです？」|"What are you doing?"
+seen03000:3020|Kotarou|「俺の手の中に鍵はもうあるから任せたと」|"She said the Key is already in my hands, so she left me to it."
+seen03000:3022|Sakuya|「………」|"......"
+seen03000:3024|Chihaya|「あるんです？」|"Well, do you have it?"
+seen03000:3026|Kotarou|「見た感じ、ないよな」|"Doesn't look like it."
+seen03000:3028|Sakuya|「…そういえば、左手の強化がまだでしたね」|"...By the way, you have yet to strengthen your left hand."
+seen03000:3030|Sakuya|「帰りましょうか」|"Let's get going, then."
+seen03000:3032|Kotarou|「え、なんで」|"Huh, why?"
+seen03000:3034|Sakuya|「さすがにここであなたの能力をお披露目するわけにも行きません」|"You can't go showing off your powers in a place like this."
+seen03000:3036|Sakuya|「まずは自宅で練習ですね」|"First, you require practice. At home."
+seen03000:3038|Kotarou|「はぁ」|"Right."
+seen03000:3040|Sakuya|「ちなみに朱音さんはあなたを割と荒っぽく使うことに決めたようです」|"By the way, it seems Lady Akane has decided to use you in a violent manner."
+seen03000:3042|Sakuya|「…戦う気にならなければ、本当に死にますよ」|"If you don't take fighting seriously... you will surely die."
+seen03000:3044|Chihaya|「いつもいつも私達がフォローできるわけじゃないですしねえ…」|"We can't keep protecting you, after all..."
+seen03000:3046|Kotarou|「………」|"......"
+seen03000:3048|Sakuya|「これからは、自分の身程度は守れるようになっていただきます」|"You must figure out a way to defend yourself."
+seen03000:3050|Kotarou|「ってことは？　つまり？」|"Meaning... what?"
+seen03000:3052|Sakuya|「特訓ですね」|"Training."
+seen03000:3054|Kotarou|「げえっ！　いまどき流行らない展開！！」|"Ew! I can't believe you're actually suggesting that!"
+seen03000:3056|Chihaya|「いいじゃないです？　楽しいかもしれませんよ」|"Why not give it a try? Maybe you'll have some fun."
+seen03000:3058|Kotarou|「だって今まで能力使ってたらなんでも出来たし！　努力とかしたことないし！！」|"I can use my powers just fine! I don't even need to try that hard!"
+seen03000:3060|Chihaya|「…お気楽ですねえ」|"...How easygoing of you."
+seen03000:3062|Kotarou|「お前に言われたくねぇー！！」|"I don't wanna hear that from you!"
+seen03000:3064|Sakuya|「さて、帰りましょうか」|"Anyhow, let's get going."
+seen03000:3066|Kotarou|「お前なんだそのＳっ気たっぷりな笑みは！！」|"Why do you have a sadistic smile on your face? I don't like it!"
+seen03000:3068|Sakuya|「いいえ」|"Oh, no reason."
+seen03000:3070|Sakuya|「…あなたには生き残ってもらいますよ」|"...My intention is to ensure your survival."
+seen03000:3072|Kotarou|「………」|"......"
+seen03000:3073||ちょっと、引き締まった。|I feel myself tensing up.
+seen03000:3074||給食当番だの、あげパンだのと茶化した話だったけど。|Despite all the nonsense about fried dough and lunch officers...
+seen03000:3076|Kotarou|（とんでもないことに巻き込まれてるってのは、間違いねえ…）|(I've definitely gotten myself involved in something terrible...)
+seen03000:3077||俺だって生き残りたい。|I mean, I would love to survive.
+seen03000:3078||だったら、多少サドっ気のある特訓でも望むところだ。|I'd even go through some slightly sadistic training in order to make that happen.
+seen03000:3080|Kotarou|「よーし、やってやらあ」|"All right, sure. I'll do it."
+seen03000:3082|Sakuya|「そう来てくれると、私もやり甲斐がありますね」|"Excellent. It won't be a complete waste of time, now."
+seen03000:3083||なにやらされんだろ…。|What does he have planned for me...?
+seen03000:3086|Akane|「………」|"......"
+seen03000:3088|Female Voice|「失礼いたします」|"Excuse me."
+seen03000:3090|Akane|「何？」|"What?"
+seen03000:3092|Female Voice|「………」|"......"
+seen03000:3094|Akane|「…そう」|"...I see."
+seen03000:3096|Female Voice|「ガイア内部の勢力が大きく変化するでしょう」|"A dramatic power shift within Gaia is taking place."
+seen03000:3098|Female Voice|「私達はどう動くべきでしょうか」|"How shall we act?"
+seen03000:3100|Akane|「………」|"......"
+seen03000:3102|Female Voice|「どうされました？」|"Madam?"
+seen03000:3104|Akane|「いえ…」|"Nothing..."
+seen03000:3106|Akane|「ほんの少しね、嫌になったの」|"I was just filled with a sudden hatred of all of this."
+seen03000:3108|Female Voice|「………」|"......"
+seen03000:3110|Akane|「大丈夫よ。ほんの少しだわ」|"Don't worry. It only lasted for an instant."
+seen03000:3112|Akane|「馬鹿な男だったわ」|"Foolish man."
+seen03000:3114|Akane|「去っていくものへ、こういう言葉を吐くのは嫌な人間ね」|"And awful, as well. Leaving a lady to ruminate on such things."
+seen03000:3116|Akane|「でも、本当に…馬鹿な男だった」|"Really... What a fool he is."
+seen03000:3118|Female Voice|「…お察しいたします」|"...I understand."
+seen03000:3120|Akane|「ええ」|"Good."
+seen03000:3122|Akane|「…でも、好都合ね」|"Still... He is convenient."
+seen03000:3124|Akane|「引っ掻き回す人間が一人いる。とてもいいカードだわ」|"Someone who could throw a wrench into the works. A very good card to have."
+seen03000:3126|Akane|「これまでどおり進めてちょうだい」|"Carry on as we planned."
+seen03000:3128|Female Voice|「はい」|"Yes, Madam."
+seen03000:3130|Akane|「じゃ、任せたわ」|"See that it is done."
+seen03000:3132|Female Voice|「…よいのですか？」|"...Are you sure?"
+seen03000:3134|Akane|「いいの。今はそれだけ」|"Yes. That will be all for now."
+seen03000:3136|Female Voice|「わかりました」|"Very well."
+seen03000:3138|Akane|「おかしな展開ね…」|"What a maddening turn of events..."
+seen03000:3140|Akane|「いえ、おかしいのは私かもしれない」|"Or perhaps I am the one going mad."
+seen03000:3142|Akane|「…つまらないわね、人生って」|"...Life is so dull."
+seen03000:3145|Sakuya|「はい、では４枚場に出してください」|"I want you to lay four cards on the table."
+seen03000:3147|Sakuya|「それではちはやさん」|"Lady Chihaya, if you please."
+seen03000:3149|Chihaya|「れでぃー」|"Ready―"
+seen03000:3151|Kotarou|「待て」|"Wait."
+seen03000:3153|Sakuya|「はい？」|"Yes?"
+seen03000:3155|Kotarou|「なんだこれは」|"What is this?"
+seen03000:3157|Sakuya|「トランプのスピードというゲームですが、与太郎君はそんなものも知りませんでしたか。これは失敬」|"This is a card game called Speed. I thought you would know, but I suppose I overestimated you, Yotarou."
+seen03000:3159|Kotarou|「そのセリフが主に失敬なわけだが…」|"My sarcasm detector's working just fine, thanks."
+seen03000:3161|Sakuya|「まあ、まずは私と一戦やってみてください」|"Now, now. Just play a round with me."
+seen03000:3163|Kotarou|「…いいけどよぉ…」|"Sure..."
+seen03000:3165|Chihaya|「じゃあ、れでぃー」|"Okay. Ready―"
+seen03000:3167|Chihaya|「ごー」|"Go."
+seen03000:3169|Sakuya|「む、止まりましたね」|"Hm. I'm out of moves."
+seen03000:3171|Kotarou|「えーと…」|"Uhhh..."
+seen03000:3172||俺が１枚出す間に４～５枚咲夜の手札が減っていた。|Sakuya got rid of four or five cards in the time it took me to process one.
+seen03000:3174|Sakuya|「どうぞ」|"Go on."
+seen03000:3176|Kotarou|「………」|"......"
+seen03000:3177||そー、と次のカードを山に出し…。|I put the next card on the pile...
+seen03000:3178||終了。|And it's over.
+seen03000:3180|Kotarou|「勝てるわけねぇーーー！！！！」|"How am I supposed to win?!"
+seen03000:3182|Chihaya|「面白いくらい惨敗ですねえ」|"That was a hilarious loss."
+seen03000:3184|Sakuya|「まあ、予想通りと言えばそうですが」|"Although very much within my expectations."
+seen03000:3186|Sakuya|「与太郎君は右手しか動いていませんよ」|"You only used your right hand, Yotarou."
+seen03000:3188|Kotarou|「へ？　俺？」|"Huh? I did?"
+seen03000:3190|Sakuya|「左手でカードを押さえているにも関わらず、右手でばかり出そうとする」|"I know you're using your left hand to hold your cards, but you insist on only using your right hand."
+seen03000:3192|Sakuya|「両手が使えれば効率は２倍になるはずですが」|"Using both hands would double your speed."
+seen03000:3194|Kotarou|「あ、あーーー」|"O-Oh..."
+seen03000:3195||納得。|That's fair.
+seen03000:3197|Chihaya|「右手怪我したら不便ですしねえ」|"It'd be inconvenient if your right hand got injured."
+seen03000:3199|Kotarou|「そーいうことなんだな」|"I guess it would be."
+seen03000:3201|Sakuya|「両手を同時に強化するということは、そういう利点ができるというわけですよ」|"And so now you see the advantage of strengthening both your arms."
+seen03000:3203|Sakuya|「ここから先、あなたに利き腕という概念は不要です。差が付かぬように両方同時に強化していくべきですね」|"From now on, you must abandon the concept of having a dominant hand. You must be able to use both at their full potential."
+seen03000:3205|Kotarou|「………」|"......"
+seen03000:3206||思い返してみる。|I think back to the black dog encounter.
+seen03000:3207||…俺、黒犬ん時も攻撃は右手しか使ってないや。|...I only used my right hand to attack then, too.
+seen03000:3209|Kotarou|「じゃ、やってみるか…」|"I guess I'll give it a shot..."
+seen03000:3211|Sakuya|「昨日言った事は覚えていますか」|"Do you remember what I said yesterday?"
+seen03000:3213|Kotarou|「わかってるよ。簡単に強化はすんなってことだろ」|"I know. Don't go strengthening body parts all willy-nilly."
+seen03000:3215|Sakuya|「するなと言っているわけではありませんが」|"I don't think I placed a blanket ban on the act."
+seen03000:3217|Kotarou|「…一々そういうところ聞かなきゃいけない、自分の無知さに腹が立ってくるんだが…」|"It sure as hell sounded like it to me... The way you act all coy is so annoying..."
+seen03000:3219|Sakuya|「そういうものです。聞かずに取り返しの付かないことになるなら、聞いて知ったほうがまだいいでしょう」|"Good. At least you remembered my warning instead of forgetting about it completely."
+seen03000:3220||まあそうだ。|Point taken.
+seen03000:3222|Sakuya|「それと、決して一気に大幅な強化などは行わないでください」|"Also, do not strengthen yourself by too much at once."
+seen03000:3223||…確かに、調整が効かないと、また片手だけが大きくなりかねない。|...True. Without proper balance, I might run into another situation like my lopsided arm.
+seen03000:3225|Sakuya|「それに、今のあなたには負担が大きすぎる」|"Also, you are far too much of a dead weight right now."
+seen03000:3227|Kotarou|「じゃあ、どうするのさ」|"What do you want me to do about it?"
+seen03000:3229|Chihaya|「大幅がダメなら小幅にすればいいんじゃないです？」|"If you can't do it all at once, maybe strengthen yourself gradually?"
+seen03000:3231|Sakuya|「そうですね。そういうことです」|"Yes. That is precisely it."
+seen03000:3233|Kotarou|「そういうことでいいの？」|"That's all I have to do?"
+seen03000:3235|Sakuya|「１００ｋｇｗの衝撃があるとします。これを一挙に受けるのと、１ｋｇｗを１００回受けるとではどちらがダメージを負うでしょうか」|"Consider an impact of 100 kg force. Which would do more damage, taking the impact all at once, or 1 kg one hundred times?"
+seen03000:3237|Kotarou|「なるほど」|"I see."
+seen03000:3238||殴られるのと指先で百回突かれるんじゃ、多分後者のほうがダメージは少ない。|Getting poked a hundred times with my fingertips would probably do less damage than getting punched once.
+seen03000:3240|Sakuya|「…そういうことです。心を鋭く、針のように」|"...So there you go. You must make your mind as sharp as a needle."
+seen03000:3242|Sakuya|「そのどこまでも細い針の先で、線を上書く様に」|"Then draw a vertical line with that infinitely thin needle. Bottom to top."
+seen03000:3243||要するに、いつもと同じようにやったんじゃダメだってことだ。|Which means I can't just keep doing what I've been doing.
+seen03000:3244||イメージする。|I visualize it.
+seen03000:3246|Kotarou|「………」|"......"
+seen03000:3247||針で上書く様に。|A vertical line with the needle.
+seen03000:3249|Kotarou|「………」|"......"
+seen03000:3251|Kotarou|「…………」|"........."
+seen03000:3253|Kotarou|（…イメージ、湧かないんすけど…）|(...I can't quite picture it...)
+seen03000:3254||明鏡止水だ、心を細くだ、静かな怒りだと色々あるが、落ち着きのない現代人にこういうのは、ぱっとやって身に付くものじゃないと思うんです。|There's been a lot of talk about visualization, mindfulness, and quiet rage, but these are all difficult concepts for the short attention spans of modern people.
+seen03000:3255||…咲夜の言う感じじゃだめなんだろうか。|...Do I have to do it Sakuya's way?
+seen03000:3256||大体こういうのって、人によって集中の方法違うよな。|Different people have different ways of focusing.
+seen03000:3257||俺はなんだろう。|What about me?
+seen03000:3258||いつもはアクセルを踏む、と表現していた。|I've always thought of it as stepping on the gas.
+seen03000:3259||でもそれじゃダメだ。エンジンは一気にかかる。|But that's not enough. The engine would stall.
+seen03000:3260||もっと繊細な…。|I have to be more precise...
+seen03000:3261||針…。|Like a needle...
+seen03000:3263|Kotarou|「………」|"......"
+seen03000:3265||…時計。 / 時間を…。|Time...
+seen03000:3267|Kotarou|（そうじゃん…）|(That's it...)
+seen03000:3268||アクセルを踏んだときにイメージしていたもの。|I imagine myself stepping on the gas.
+seen03000:3269||針がぶれる。|The needle shakes.
+seen03000:3270||それはスピードメーターじゃない。|But it isn't the needle of a speedometer.
+seen03000:3271||時計だ。|It's a clock.
+seen03000:3272||見えた気がした。|I can see it now.
+seen03000:3273||時針しかない時計。|A clock with nothing but an hour hand.
+seen03000:3274||細く…。|Thin...
+seen03000:3276||………。 / 分針が現れる。|The minute hand shows up.
+seen03000:3277||さらに細く…。|Thinner...
+seen03000:3278||…秒針だ。|...Second hand.
+seen03000:3280|Kotarou|「………」|"......"
+seen03000:3282|Kotarou|「出来た…？」|"Did it work...?"
+seen03000:3284|Chihaya|「左手、膨らみましたね」|"Your left hand got bigger."
+seen03000:3286|Kotarou|「マジで！」|"Seriously?!"
+seen03000:3287||手を合わせてみる。|I compare my hands.
+seen03000:3288||皺が合った。|The creases perfectly match now.
+seen03000:3290|Kotarou|「やったよちはや！　しあわせが戻ってきた！！」|"Yes! I did it, Chihaya! Joy has returned to my life!"
+seen03000:3292|Chihaya|「それは良かったですねえ」|"That's wonderful."
+seen03000:3294|Sakuya|「大体良いでしょう。その感覚を忘れないでください」|"That will do. Never forget that feeling."
+seen03000:3296|Kotarou|「へいへい」|"Yeah, all right."
+seen03000:3297||…ふと気付く。|...Now that I have a moment to think...
+seen03000:3299|Kotarou|「咲夜って、なんでこんなことに詳しいんだ」|"Why do you know so much about this, Sakuya?"
+seen03000:3301|Sakuya|「さあ？　それは秘密です」|"Why, indeed. That is for me to know and for you to never find out."
+seen03000:3303|Kotarou|「じゃあこっちのうっかり口滑らせそうなほうに訊こう」|"Then I'll ask the one who's liable to inadvertently tell me."
+seen03000:3305|Chihaya|「わ、私は知りません」|"I-I don't know anything about that."
+seen03000:3307|Kotarou|「そうなの？」|"Are you sure?"
+seen03000:3309|Chihaya|「…いや、そりゃ多少は知ってますけど」|"Well... Maybe a little."
+seen03000:3311|Kotarou|「嘘吐かれた」|"I can't believe you lied to me."
+seen03000:3313|Chihaya|「そんな子供みたいなこと言われてもー」|"You can pout all you want, but it's not gonna work."
+seen03000:3314||まあ、ちょっとは想像が付く。|Though, I can guess the reason at this point.
+seen03000:3316|Kotarou|「あんた、能力者か」|"You have superpowers, too."
+seen03000:3318|Sakuya|「…そうですね。それはある意味正解です」|"Yes... That is correct, in a sense."
+seen03000:3320|Sakuya|「ただし半分ですね」|"But you would only be half right."
+seen03000:3322|Kotarou|「なんだそれ」|"What's that supposed to mean?"
+seen03000:3324|Sakuya|「真実は自分で探してください」|"Figure out the truth for yourself."
+seen03000:3326|Kotarou|「そんなの、お前の中にしかないだろ」|"But you're the only one who knows."
+seen03000:3328|Sakuya|「まあ、瑣末なことですね」|"It's no big deal, and I hate to brag."
+seen03000:3330|Kotarou|「…隠し事されて一緒になんかするのとか、気分悪いんだけどー」|"...I don't like having secrets between us if we're going to be doing stuff together from now on."
+seen03000:3332|Sakuya|「あなたも同じだったでしょう」|"But you do the same thing."
+seen03000:3334|Kotarou|「………」|"......"
+seen03000:3335||そうだった。|Got me there.
+seen03000:3337|Sakuya|「さて、それよりまずは特訓です」|"In any case. Training."
+seen03000:3339|Kotarou|「え、またカード？」|"We're doing cards again?"
+seen03000:3341|Sakuya|「楽しいでしょう？」|"Fun, isn't it?"
+seen03000:3342||華麗な手つきでシャッフルしながら笑みを浮かべる。|He grins while dexterously shuffling the deck.
+seen03000:3344|Chihaya|「じゃあ私が今度はやりますー」|"Oh, I'll have a go."
+seen03000:3346|Kotarou|「いいや、これは俺とこいつの勝負だ…」|"Oh no. This battle is between me and him..."
+seen03000:3348|Chihaya|「意地になってるじゃないですか」|"You need to learn how to give someone else a turn."
+seen03000:3350|Kotarou|「いいえ特訓です」|"Unfortunately, this is all part of training."
+seen03000:3352|Chihaya|「まあ、見てても楽しいから良いですけどー」|"Fine. I have fun watching you guys, anyway."
+seen03000:3354|Sakuya|「では、始めましょうか」|"Shall we begin?"
+seen03000:3356|Kotarou|「うらあぁぁぁーーっ！！」|"Hiyaaaaa!"
+seen03000:3358|Sakuya|「フン、その程度ではまだまだですね」|"Hmph. You've got a long way to go."
+seen03000:3360|Kotarou|「くそー！！　もう一回！！！」|"Dammit! Again!"
+seen03000:3362|Chihaya|「瑚太朗、まだ右手に頼ってますよー」|"You're still too reliant on your right hand, Kotarou."
+seen03000:3364|Kotarou|「マジかよ！！　くっそー！！」|"Really?! No!"
+seen03000:3366|Sakuya|「ではハンデをあげましょう。１０秒開始から待って上げます」|"I'll give you a handicap. You have ten seconds before I make my first move."
+seen03000:3368|Kotarou|「後悔するんじゃねえぞ…」|"No takebacks..."
+seen03000:3370|Kotarou|「うおりゃあぁぁあーーっ！！」|"Yaaaaar!"
+seen03000:3372|Kotarou|「げえ！　８がない！！」|"Agh! There's no eights!"
+seen03000:3374|Sakuya|「１０秒です」|"That's ten seconds."
+seen03000:3376|Kotarou|「こなくそっ！！」|"Crap!"
+seen03000:3378|Chihaya|「二人とも頑張ってくださいー」|"Go for it, you two."
+seen03000:3380|Kotarou|「うおおおおおーーーっ！！」|"Ooooh!"
+seen03000:3382|Sakuya|「フフフフ」|"Heheheh."
+seen03000:3384|Chihaya|「あ、瑚太朗それ数字違います」|"Kotarou, that's the wrong number."
+seen03000:3386|Kotarou|「げ、まちがえた」|"Ah, crap."
+seen03000:3388|Chihaya|「眼はいいほうですからー」|"I've got good vision."
+seen03000:3390|Sakuya|「まだまだですね」|"Such a long way to go."
+seen03000:3392|Chihaya|「ずるして勝ってもしょうがないですよ」|"It's not really winning if you have to cheat."
+seen03000:3394|Kotarou|「間違えただけだってば」|"I wasn't cheating, I just messed up."
+seen03000:3396|Sakuya|「判断力が甘い。考えてから動かなければ正常な動作は出来ませんが、体の反射も鋭くなければ」|"Your decisions are too slow. You need to think before acting, but your reflexes have to run at the speed of thought."
+seen03000:3398|Kotarou|「そりゃ特訓の意味か」|"So that's why we're training."
+seen03000:3400|Sakuya|「まあ、楽しいでしょう？」|"Good bit of fun, isn't it?"
+seen03000:3402|Kotarou|「腕めっちゃ疲れるんですけどね」|"My arms are getting really tired."
+seen03000:3404|Chihaya|「じゃあもう一回ですー」|"One more round."
+seen03000:3406|Chihaya|「ごー！！」|"Go!"
+seen03000:3408|Kotarou|「うおりゃああぁぁーーっ！！」|"Yahaaaaaargh!"
+seen03000:3410|Sakuya|「ほほう。これはハンデを５秒にしてもいいかもしれませんね」|"Oh. I might have to reduce your handicap to five seconds."
+seen03000:3412|Kotarou|「よっしゃあ！！　初勝利…」|"Yes! My first win..."
+seen03000:3414|Sakuya|「フン、甘い」|"Don't count your chickens just yet."

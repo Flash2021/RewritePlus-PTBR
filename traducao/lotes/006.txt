@@ -1,0 +1,300 @@
+seen01004_m00:430||道に悩んでいるうちの生徒がいた。|I spot a student in our school's uniform standing deep in thought on the road.
+seen01004_m00:431||俺ときたらトラブルが好き。|This has the smell of trouble surrounding it. The kind of smell I like.
+seen01004_m00:432||声をかける。|I try calling out to him.
+seen01004_m00:434|Kotarou|「悩み事か」|"Is there something on your mind?"
+seen01004_m00:437|Second-Year Student|「ああ、そうなんだ…まだ青春も序盤だってのに、俺ときたらひどく困ってる」|"Yeah... My youth has only just begun, but I'm already in trouble."
+seen01004_m00:439|Kotarou|「その悩み、俺に話しちゃみないか？」|"Why don't you share your problems with me?"
+seen01004_m00:442|Second-Year Student|「聞いてくれるのか…なんて優しさだ…」|"You'll really hear me out? Wow, you're so nice!"
+seen01004_m00:444|Second-Year Student|「俺のクラスは、みんなあだ名で呼び合う、いいクラスなんだ」|"You see, I'm in a friendly class where everyone calls each other by a nickname."
+seen01004_m00:446|Kotarou|「女子もか？」|"The girls, too?"
+seen01004_m00:449|Second-Year Student|「そうなんだよ」|"Yeah!"
+seen01004_m00:451|Kotarou|「そういうのいいよな」|"That does sound pretty friendly."
+seen01004_m00:454|Second-Year Student|「…だけど、俺だけはあだ名がないんだ」|"...But I'm the only one without a nickname of my own."
+seen01004_m00:456|Second-Year Student|「一年の序盤に、みんなすぐにあだ名が決まったのに、俺だけ決まらなかった」|"Everyone else decided on each other's nicknames right away, but I alone ended up without one."
+seen01004_m00:458|Second-Year Student|「こういうのは、序盤に決まらなかったらずっとそのままだったりするからな」|"With nicknames, if you don't decide on one right away, you never end up getting one."
+seen01004_m00:460|Kotarou|「確かにな。名字で呼び慣れたら、いきなりあだ名にはならないよな」|"I get it, yeah. It'd be weird to suddenly switch to a nickname if you're already used to calling someone by their last name."
+seen01004_m00:463|Second-Year Student|「そうなんだよ。けど、俺もあだ名が欲しいんだよ」|"Exactly my point. I want a nickname too, though."
+seen01004_m00:465|Kotarou|「あだ名ってのは、普通、キャラから名付けられるものだろ」|"Well, you'd normally name your buddies after some special characteristic of theirs, right?"
+seen01004_m00:468|Second-Year Student|「そうだな。けど俺はキャラがいまいち薄いんだ…」|"Yeah, but there's nothing special about me at all."
+seen01004_m00:470|Kotarou|「そいつは大変だな。キャラ薄だと、まずあだ名はつかないだろ」|"That sounds serious. It won't be easy to get a nickname if you're like that."
+seen01004_m00:473|Second-Year Student|「だから悩んでる。俺にぴったりのあだ名はないものか…」|"That's why I'm wracking my brain trying to think of a nickname that would suit me."
+seen01004_m00:475|Kotarou|「そうだな…」|"I see..."
+seen01004_m00:478|Second-Year Student|「失敗した。もっと序盤に友達作りを頑張っておくんだった」|"I screwed up. I should've tried harder to make friends right away, like everyone else."
+seen01004_m00:480|Second-Year Student|「俺は本名まで小林だから、ありきたりで、いまだに名字さえ忘れ去られるんだ…」|"My last name's super generic, too. Kobayashi, by the way. Some of my classmates still forget it even now."
+seen01004_m00:482|Second-Year Student|「俺の人生、序盤から呪われすぎだぜ！」|"My life was doomed from the moment I was born!"
+seen01004_m00:483||こいつは、なんだか他人の気がしない。|I can't think of him as just another face in the crowd anymore.
+seen01004_m00:484||知恵を貸してやりたいと思った。|As such, I should provide him with my wisdom and wit.
+seen01004_m00:486|Kotarou|「…おい」|"...Hey."
+seen01004_m00:489|Second-Year Student|「もう、ほっといてくれ…」|"Just leave me alone with my misery already!"
+seen01004_m00:491|Kotarou|「ジョバンニ」|"Mr. Right-away."
+seen01004_m00:494|Second-Year Student|「！？」|"...?!"
+seen01004_m00:495||そいつは弾かれるように顔を上げた。|His expression looks as though he's been zapped by a bolt of electricity.
+seen01004_m00:497|Kotarou|「おまえはさっきから、序盤という単語を連発してる…ウザイくらいにな」|"You keep saying how you should have done stuff right away, or how you were doomed right away, over and over, and it's honestly annoying as all hell."
+seen01004_m00:499|Kotarou|「ゆえにジョバンニが、おまえのあだ名だ」|"As such, I name you Mr. Right-away."
+seen01004_m00:502|Second-Year Student|「お…おおっ」|"Oh... Ohh..."
+seen01004_m00:504|Mr. Right-away|「おおおっ！」|"Ohhhh!"
+seen01004_m00:506|Kotarou|「そのあだ名、持ってかえんな」|"You may carry this proud nickname with you from now on."
+seen01004_m00:509|Mr. Right-away|「ありがてぇ！　これこそ俺の求めていたセンスだ！」|"Thank you! That's exactly what I wished for!"
+seen01004_m00:511|Mr. Right-away|「マジでサンキュウだぜ！　今度、ボウリング奢るぜ！」|"You have my deepest thanks! Let me treat you to some bowling right away!"
+seen01004_m00:513|Kotarou|「ああ、そうさせてもらうさ。けど今は早く学校に行きな」|"That sounds cool, but we should hurry to school while the gates are still open."
+seen01004_m00:516|Mr. Right-away|「ヒャッフー！　俺は序盤に、が口癖だからジョバンニなんだ！　序盤に、ジョバンニ！　序盤に、ジョバンニ！」|"Hooray! I'm gonna tell my classmates to call me Mr. Right-away right away!"
+seen01004_m00:517||そいつははしゃぎながら、通学路を走っていった。|He trots off down the road to school.
+seen01004_m00:519|Kotarou|「…ちょっと寒かったかな」|"That was pretty terrible, though... if I do say so myself."
+seen01004_m00:521||ジョバンニと友達になった！|You've made friends with Mr. Right-away!
+seen01004_m00:525|Kotarou|「アッミーゴ！」|"My amigo!"
+seen01004_m00:528||■マッピー／既読■　ID:| (Z
+seen01004_m01:1|Kotarou|「駅前に向かうバスだ。風祭はバスが多い」|"This bus runs to the station. We've got lots of buses in this town."
+seen01004_m01:3|Kotarou|「いつか俺もここから巣立つのかな」|"There might come a day that I'll leave in one of those."
+seen01004_m01:6||■マッピー／既読■　ID:| (Z
+seen01004_m01:10|Kotarou|「いろんな店があるもんだな」|"Lots of shops around here."
+seen01004_m01:12|Kotarou|「まだ半分も入ってない…コンプリートは遠いな」|"I haven't even been to half of them yet. I've still got a long road to completion."
+seen01004_m01:15||■マッピー／既読■　ID:| (Z
+seen01004_m01:19|Kotarou|「道路の真ん中の、あの島になってる部分に、人が住んでたことあったな」|"People used to live where these roads were built."
+seen01004_m01:21|Kotarou|「でも市の人に追い出されたんだよな…」|"But they were run out of their homes due to urbanization."
+seen01004_m01:23|Kotarou|「現代は狩猟採集生活をするには厳しいってことか…」|"Few can survive on hunting and gathering these days."
+seen01004_m01:26||■マッピー／既読■　ID:| (Z
+seen01004_m01:30|Kotarou|「オフィス街だ…」|"This is a business district."
+seen01004_m01:32|Kotarou|「俺も将来は、リーマンかなぁ」|"I wonder if I'll end up working here in the future, too."
+seen01004_m01:35|Kotarou|「公務員もいいなぁ」|"Being a civil servant wouldn't be too bad."
+seen01004_m01:37|Kotarou|「それか芸能人のどっちかだな」|"Or a TV star."
+seen01004_m01:40|Kotarou|「でけービル」|"That building's huge."
+seen01004_m01:42|Kotarou|「窓ふきも大変そうだな」|"It must suck to clean all those windows."
+seen01004_m01:45||■マッピー／既読■　ID:| (Z
+seen01004_m01:49|Kotarou|「バンドがゲリラライブやってるぞ」|"Some dudes are performing in a street band here."
+seen01004_m01:51|Kotarou|「ああやってみんなのし上がっていくんだな」|"That's where you have to start before becoming popular."
+seen01004_m01:53|Kotarou|「俺ものしあがりてぇな…」|"I wish I was popular, too..."
+seen01004_m01:56||■マッピー／既読■　ID:| (Z
+seen01004_m01:60|Kotarou|「またゲリラライブだ。マジでこの辺りは多いな」|"Another street band. They're everywhere these days."
+seen01004_m01:62|Kotarou|「…と思ったら、ボーカル吉野だぞアレ」|"...Wait, is that Yoshino doing the vocals?"
+seen01004_m01:65||■マッピー／既読■　ID:| (Z
+seen01004_m01:69|Kotarou|「何の変哲もない自販機がある」|"There's a perfectly normal vending machine here."
+seen01004_m01:71|Kotarou|「つり銭の取り忘れは…ないか」|"It... doesn't look like anyone has forgotten to take their change."
+seen01004_m01:74|Kotarou|「なんか飲んでいくか」|"Might as well get something to drink."
+seen01004_m01:76|Kotarou|「………」|"......"
+seen01004_m01:78|Kotarou|「久々にカロリーオフじゃないコーラを飲むと、異様に美味く感じるな」|"Non-diet cola feels damn fine after not having it for a while."
+seen01004_m01:81|Kotarou|「まだ飲むのか…」|"You want me to drink more?"
+seen01004_m01:83|Kotarou|「………」|"......"
+seen01004_m01:85|Kotarou|「甘ったるいコーヒーも、これはこれで味わい深い」|"Sugary coffee is pretty good from a can."
+seen01004_m01:88|Kotarou|「え、まだ飲むんすか…」|"You want me to drink even more?!"
+seen01004_m01:90|Kotarou|「………」|"......"
+seen01004_m01:92|Kotarou|「実際黄金うめえ！」|"There's nothing like molten gold to soothe a man's thirst!"
+seen01004_m01:95|Kotarou|「何でそこまで自販機に執着するんだ…」|"Why are you so obsessed with this vending machine?"
+seen01004_m01:97|Kotarou|「やることといったらジュース飲むしかないぞ」|"I can keep drinking this crap all day, or we can go do something that's actually interesting."
+seen01004_m01:99|Kotarou|「………」|"......"
+seen01004_m01:101|Kotarou|「のどがしゅわっとして美味しい！」|"Phew, this one's pretty nice, too."
+seen01004_m01:103|Kotarou|「ゲフー（ゲップ）」|"Burp..."
+seen01004_m01:106|Kotarou|「うは…それでも行くかよ…」|"You just won't quit, will you?"
+seen01004_m01:108|Kotarou|「うっぷ…」|"Ugh..."
+seen01004_m01:110|Kotarou|「………」|"......"
+seen01004_m01:112|Kotarou|「もう味とか感じてる余裕ねえっす」|"I can't even taste it anymore."
+seen01004_m01:115|Kotarou|「薄々感じてるかもしれないが、もう完全に限界には到達している」|"You may not have noticed, but I'm reaching my limit here."
+seen01004_m01:117|Kotarou|「………」|"......"
+seen01004_m01:119|Kotarou|「バフシューーーーッ！！」|"Pwhwhwhwh!!"
+seen01004_m01:121|Kotarou|「げふっ…リ、リバースした！！！」|"Burp... Ugh... I vomited it all up..."
+seen01004_m01:124|Kotarou|「マジもうカンベンしてつかさい」|"Are you trying to kill me?!"
+seen01004_m01:127||■マッピー／既読■　ID:| (Z
+seen01004_m01:131|Kotarou|「犬がいるな」|"There's a dog here."
+seen01004_m01:133||アドレス帳に登録された！|I log it into my phone contacts.
+seen01004_m01:135|Kotarou|「アッミーゴ！」|"My amigo!"
+seen01004_m01:137|Kotarou|「仲間になる犬だった」|"We're friends now!"
+seen01004_m01:139|Kotarou|「いや、そこまで俺は落ちぶれちゃいないから！！！」|"Hey, don't look at me with pity in your eyes!!"
+seen01004_m01:142||■マッピー／既読■　ID:| (Z
+seen01004_m01:146|Kotarou|「猫がいるな」|"There's a cat here."
+seen01004_m01:148||アドレス帳に登録された！|I log it into my phone contacts.
+seen01004_m01:150|Kotarou|「アッミーゴ！」|"My amigo!"
+seen01004_m01:152|Kotarou|「仲間になる猫だった」|"We're friends now!"
+seen01004_m01:154|Kotarou|「いや、そこまで俺は落ちぶれちゃいないから！！！」|"Hey, don't look at me with pity in your eyes!!"
+seen01004_m01:157||■マッピー／既読■　ID:| (Z
+seen01004_m01:161|Kotarou|「カラスがいるな」|"There's a crow here."
+seen01004_m01:163||アドレス帳に登録された！|I log it into my phone contacts.
+seen01004_m01:165|Kotarou|「アッミーゴ！」|"My amigo!"
+seen01004_m01:167|Kotarou|「仲間になるカラスだった」|"We're friends now!"
+seen01004_m01:169|Kotarou|「いや、そこまで俺は落ちぶれちゃいないから！　せめて人間がいいよ！！」|"Hey, don't look at me with pity in your eyes!! I'd prefer a human friend, too!"
+seen01004_m01:172||■マッピー／既読■　ID:| (Z
+seen01004_m01:176|Kotarou|「…なんだろう…いのしし？　みたいのがいるな」|"What the hell is this? A boar?"
+seen01004_m01:178||アドレス帳に登録された！|I log it into my phone contacts.
+seen01004_m01:180|Kotarou|「アッミーゴ！」|"My amigo!"
+seen01004_m01:182|Kotarou|「仲間になるいのしし？　みたいのだった」|"I'm now friends with... this thing..."
+seen01004_m01:184|Kotarou|「いや、そこまで俺は落ちぶれちゃいないから！　せめてなんだかわかるのがいいけど、やっぱり人がいい！！」|"Hey, don't look at me with pity in your eyes!! I'd prefer someone whose species I could identify, too! Particularly a human!"
+seen01004_m01:187||■マッピー／既読■　ID:| (Z
+seen01004_m01:191|Kotarou|「オークだ！　ファンタジー世界のスーパーモンスター、オークがいる！」|"Oh my god! There's an orc here! An orc, a monster from that one fantasy world!"
+seen01004_m01:193|Kotarou|「…と思ったら太ったヒューマンだった」|"...Ah wait, it's just a fat dude."
+seen01004_m01:195||アドレス帳に登録された！|I log him into my phone contacts.
+seen01004_m01:197|Kotarou|「アッミーゴ！」|"My amigo!"
+seen01004_m01:199|Kotarou|「仲間になるオーク風ヒューマンだった」|"This orcish human and I are friends now!"
+seen01004_m01:201|Kotarou|「人だけど…話をする前に行ってしまった…」|"...But they walked away before I could strike up a conversation."
+seen01004_m01:203|Kotarou|「いきなり勇者一人旅縛りプレイは寂しいが、まだまだ俺の人生はこれからだ」|"It's a bit lonely to set out on my quest alone, but my life has still only just begun."
+seen01004_m01:206||■マッピー／既読■　ID:| (Z
+seen01005:3||１０月５日(火)|Tuesday, October 5th
+seen01005:4||目覚ましの音が鳴る。|I hear the ringing of my alarm clock.
+seen01005:5||寝ぼけながらその発生源に一撃を加え、音を止めた。|Still half-asleep, I punch in the general direction of the perpetrator of this auditory nightmare, quickly silencing the noise.
+seen01005:7|Kotarou|「………」|"......"
+seen01005:8||目が覚めた。|I'm up.
+seen01005:10|Kotarou|「……ぐう」|"...Zzz."
+seen01005:11||寝た。|I fall back asleep.
+seen01005:15|Kotarou|「………」|"......"
+seen01005:17|Kotarou|「というわけで今日は危うく遅刻しかけた」|"And that's why I was almost late today."
+seen01005:19|Kotori|「へー」|"Hmm..."
+seen01005:20||そういうこともあるのだ。|It could have happened to anyone, really.
+seen01005:22|Kotori|「じゃあこれ寝癖？　新しいヘアスタイルかと思った」|"So is your hair standing up like that because you didn't have time to brush it? When I first saw it, I thought you'd changed your hairstyle."
+seen01005:24|Kotarou|「ん…」|"Hm?"
+seen01005:25||手鏡で見せてもらう。|I give myself a look in a hand mirror.
+seen01005:27|Kotarou|「うへ…寝癖直してる時間とか全カットだったかんねえ…」|"Ugh... I didn't have time to fix it up, yeah."
+seen01005:28||後でトイレにでも行って直してこよう。|I need to head to the bathroom as soon as I can.
+seen01005:30|Yoshino|「………」|"......"
+seen01005:31||ふと、腕を組んで椅子にふんぞり返っている吉野の視線に気づく。|Yoshino is staring at me from his seat.
+seen01005:33|Kotarou|「なんだ、楽しげな朝の会話には入ってこないのか」|"Why don't you join in our cheerful morning conversation, Yoshino?"
+seen01005:35|Yoshino|「うるせぇ」|"Shut up."
+seen01005:36||相変わらずの反応。|Typical reaction.
+seen01005:37||とりあえず吉野との親しげな会話は諦めよう。|I probably have to give up having a cheerful morning conversation with Yoshino for today.
+seen01005:39|Kotori|「なんか、吉野君、サムライっぽい」|"Doesn't Yoshino remind you of a samurai?"
+seen01005:41|Kotarou|「そうか？」|"Is that how you see him?"
+seen01005:43|Yoshino|「………」|"......"
+seen01005:44||吉野は露骨に目を伏せ、無関心の態度をとっていた。|Yoshino looks away, pretending as though he isn't interested in our conversation in the slightest.
+seen01005:46|Kotori|「赤ジャケットの人の仲間っぽい」|"He's like... the sidekick of that one guy with the red jacket."
+seen01005:48|Kotarou|「あー、なんとなくわかる。鉄斬る人な」|"Ah, yeah... The dude who can cut through steel."
+seen01005:50|Yoshino|「………」|"......"
+seen01005:52|Kotarou|「ちょっと口元緩んでね？　嬉しいんじゃね？」|"Look, his lips twitched. I bet that made him real happy."
+seen01005:54|Yoshino|「うぜえ。黙れ」|"Shut the hell up."
+seen01005:55||チャイムの直後に担任が教室に入ってきたが、他の生徒も席に戻ることはなく、雑談を続けていた。|Our homeroom teacher enters the classroom when the bell rings, but everyone remains locked in conversation, not even glancing at their seats.
+seen01005:56||皆の話題は一点。|All of this discussion has converged on one subject.
+seen01005:57||昨日来るはずだった、『転校生』だ。|The transfer student, who was supposed to show up yesterday.
+seen01005:58||昨日の時点で机と椅子は用意されていたものの、角に置かれたままで、まだその席に主はいない。|We had already assigned a desk and a chair for her, but they spent the entire day in the corner of the classroom, bereft of their owner.
+seen01005:59||担任もそれについての話題だと解っているのか、注意もしなかった。|Our homeroom teacher seems to realize that's the subject of discussion, so they decide not to interrupt.
+seen01005:61|Kotori|「転校生さん、今日も来てないのかな？」|"I wonder if the transfer student is going to be absent today, too."
+seen01005:63|Kotarou|「センセーなりの演出じゃないかな」|"Nah, I'm pretty sure Teach is just building up the suspense."
+seen01005:65|Kotori|「えー、気になるなぁ」|"Huh... I'm starting to get really curious now."
+seen01005:66||期待を高めたところで登場、という担任の思惑に見事にハマっている小鳥だった。|Kotori is reacting in the exact way Teach had planned.
+seen01005:68|Kotarou|「まあ、俺は昨日会ってるけどさ」|"Well, I already met her yesterday, though."
+seen01005:70|Kotori|「え、そうなの？」|"Huh? Really?"
+seen01005:72|Kotarou|「会ったっつっても坂で会って職員室まで連れて…」|"I ran into her on the slope leading to school and showed her the way to the staff room."
+seen01005:73||あ、連れて行ってないや。|Wait, I didn't exactly show her there, now that I think about it.
+seen01005:75|Kotarou|「まだ職員室で会っただけだな」|"Yeah. I just met her again at the staff room, actually."
+seen01005:77|Kotori|「おー、じゃあ転校生エスコート第一号は瑚太朗さんだねえ」|"Oh? So you were the first one to make friends with her."
+seen01005:79|Kotarou|「はっはっは」|"Hah hah hah."
+seen01005:80||ごめん、エスコートはしてない。|Sorry, but it didn't actually work out that well.
+seen01005:81||むしろ僅か数十分で盛大に嫌われたし。|If anything, I managed to get her to hate me in record time.
+seen01005:83|Homeroom Teacher|「はいみなさーん。席に着いてくださーい。始めますよー」|"Good morning, everyone. Please return to your seats. I'd like to start homeroom."
+seen01005:84||機は熟した、とばかりに一同を見渡す担任。|Teach glances around the room, the glint in her eyes wordlessly saying "the time is nigh".
+seen01005:86|Kotori|「はーい」|"Okay!"
+seen01005:87||隣の吉野は興味なさそうに突っ伏してるし。|Yoshino throws his upper body across his desk, clearly showing no interest.
+seen01005:89|Kotarou|「ねえよっしー、転校生の話聞きたい？」|"Hey, Yoshi! Don't you want to hear about the transfer student?"
+seen01005:91|Yoshino|「気安く話しかけんな。全く興味ねえ」|"Don't talk to me. I'm not interested."
+seen01005:93|Yoshino|「後もう一度その呼び名使ったらオンザベッド・イン・ホスピタルを覚悟しな」|"And you'd better book a bed in the hospital before you try calling me that again."
+seen01005:94||ベッド・インとかえろくね？　と突っ込みたかったがスルーする。話題を反らし過ぎるのもよくない。|He wants me to book a bed? That sounds kind of lewd to my ears... but I decide to ignore that for the moment since I don't want to stray too far from my main point.
+seen01005:96|Kotarou|「そんなこと言って、ほんとは少し聞きたいだろ？　わかってるって」|"You may say that, but I know you're curious. At least a little, right?"
+seen01005:98|Yoshino|「何一つわかっちゃいねえ」|"You don't know anything about me."
+seen01005:100|Kotarou|「でもちょっとは聞きたいんじゃない？」|"But you ARE curious, aren't you?"
+seen01005:102|Yoshino|「ねえっつったら、ねえ」|"I already told you, I'm not!"
+seen01005:104|Kotarou|「サムライって言われたときどう思った？」|"How did you feel when Kotori called you a samurai?"
+seen01005:106|Yoshino|「…どうとも思わねぇ。テメェと一緒にするな」|"...Nothing. I'm not like you."
+seen01005:107||あ、本気で怒ってる。|Ah, that's genuine anger.
+seen01005:109|Kotarou|「や、メンゴメンゴ～」|"Oh, my bad, my bad. Didn't mean to offend ya."
+seen01005:111|Yoshino|「馬鹿にしてやがるな…いちいち頭にくる野郎だ…」|"You're mocking me again... Every single word that comes out of your stupid mouth pisses me off so, so much..."
+seen01005:113|Yoshino|「情けねえほどボコボコにして、テメエ自身を転校生にしてやろうか？」|"Do you want me to beat you up so bad that you'll become the next transfer student?"
+seen01005:115|Homeroom Teacher|「吉野くーん、ちょーと静かにしてねー。ホームルームを始めまーす」|"Yoshino, could you keep it down? I'd like to start homeroom."
+seen01005:117|Yoshino|「ちッ、邪魔が入りやがる…」|"Tch! Everyone keeps getting in the way."
+seen01005:118||いつものように号令、出席確認に入るが、雰囲気はどことなく落ち着かない。|The teacher begins taking attendance like usual, but no one is listening at this point.
+seen01005:119||転校生の話題で皆浮き足立っていた。|They're all too curious about the transfer student.
+seen01005:121|Homeroom Teacher|「じゃあ、ここで転校生を紹介しまーす。昨日一日期待させちゃいましたかー？」|"Well, I believe it's time to introduce a new student to our class. I know you've all been looking forward to this since yesterday."
+seen01005:123|Homeroom Teacher|「ではみんな、拍手で盛大にお迎えくださいね」|"Please welcome her with a round of applause, everyone."
+seen01005:124||おおぉ…と教室がどよめく。|A slight commotion spreads through the classroom.
+seen01005:125||無視を決め込んでいた吉野も、この時ばかりは教室のドアに注目していた。|Even Yoshino directs his eyes to the door.
+seen01005:127|Homeroom Teacher|「じゃあ、転校生さん、どうぞー！！」|"Well then, please enter, Ms. Transfer Student!"
+seen01005:128||どよどよどよ、とさらに色めく教室内。|The clamor in the classroom grows even louder.
+seen01005:129||そんな中、静々と入ってきた転校生の鳳さん。|And in complete contrast to that wave of excitement, Ohtori silently enters the room.
+seen01005:130||あー、なんか顔知っちゃってると新鮮味がない。|Ah, having spoiled myself on her identity yesterday totally ruined the moment for me.
+seen01005:131||隣を見ると、顔を見て満足したのか吉野は再び突っ伏していた。|I glance to my side to see Yoshino already lying draped across the desk again.
+seen01005:133|Kotarou|「見ろ吉野、転校生の鳳さんだぞ」|"Look, Yoshino! It's Ohtori the Transfer Student!"
+seen01005:135|Yoshino|「あ？」|"Huh?"
+seen01005:137|Homeroom Teacher|「天王寺くーん、ネタばれ厳禁ねー」|"Tennouji, no spoilers please."
+seen01005:139|Kotarou|「あ、すいやせん」|"Ah, sorry."
+seen01005:140||おっと、周囲にまで空気読まないやつ扱いされるところだった…。|Whew, I almost committed a cardinal sin.
+seen01005:141||で、鳳さんはというと。|As for Ohtori...
+seen01005:143|Ohtori|「…天王寺？」|"...Tennouji?"
+seen01005:145|Ohtori|「………」|"......"
+seen01005:146||口には出さないが、『げ』という顔をしていた。|She didn't say anything this time, but the look on her face totally spells out her disgust.
+seen01005:148|Ohtori|「………」|"......"
+seen01005:149||そして微妙に睨まれている。|She's glaring right at me.
+seen01005:151|Homeroom Teacher|「じゃあ、元気よく自己紹介をみんなにね」|"Well then, please cheerfully introduce yourself to everyone."
+seen01005:153|Ohtori|「て、転校生の鳳ちはやです…よろしく…」|"I-I'm Ohtori Chihaya, a transfer student. Nice to meet you."
+seen01005:154||微妙にたどたどしい。|She sounds oddly reserved.
+seen01005:155||…なんか嫌悪感っぽいんですけど。|...Almost like she doesn't want to be here.
+seen01005:157|Boy Student|「よっろしくー！」|"Nice to meet you!"
+seen01005:158||なんかそれが『緊張してる』とか、いい様に解釈されてるようで、男子生徒はノリノリだ。|But the guys decide to interpret it as mere nervousness and answer her with excited smiles.
+seen01005:159||正直、鳳の容姿は一般的な女子と比較しても、かなり可愛いと言える方だ。|To be honest, Ohtori is pretty good-looking compared to the average girl, for sure.
+seen01005:160||フツーはきっと（９９％無駄なものだが）、転校生ということで何か期待するものだろう。|And besides, most people have inflated expectations (that prove to be wrong 99% of the time) for transfer students.
+seen01005:162|Yoshino|「………」|"......"
+seen01005:163||しかし興味ゼロのアウトローが隣に。|The outlaw next to me looks like he isn't interested at all, though.
+seen01005:165|Kotarou|「おい、吉野。転校生の鳳さんは割と可愛い子だぞ」|"Hey, Yoshino! Look! Ohtori the Transfer Student is pretty cute!"
+seen01005:167|Yoshino|「興味ねえ」|"I'm not interested."
+seen01005:169|Kotarou|「ありゃ、淡白」|"Geez, you're so cold."
+seen01005:171|Yoshino|「周りのくだらねえ連中みてえに騒ぐ気はねえんだよ。どんなやつであろうとな」|"I'm not like that pack of impressionable idiots. She could be Santa Claus for all I care."
+seen01005:173|Kotarou|「ブス専だもんな」|"You really do prefer them ugly, huh?"
+seen01005:175|Yoshino|「ちげえよ！」|"I never said that!"
+seen01005:177|Kotarou|「え、じゃあホモ？」|"Huh? So you were gay this whole time?"
+seen01005:179|Yoshino|「誰がホモだテメェ！」|"What did you just call me?!"
+seen01005:180||周囲から『え、吉野君ホモ…？』という転校生フィーバーとは違ったざわめきが生まれていた。|Some of the girls nearby start whispering about Yoshino's sexual orientation, adding a different kind of clamor to the talk of the transfer student filling the room.
+seen01005:181||一部女子からの不思議な視線が俺らふたりに向けられる。|They glance at us with suspicious eyes.
+seen01005:182||…ふたり？|...Wait, us?
+seen01005:184|Kotarou|「やべえ！　そうなったらお相手俺しかいないじゃん！」|"Oh shit, of course I'd be the one!"
+seen01005:186|Yoshino|「くっ…てめえ、吉野×天王寺なんつーカップリングが定説化したら、生かしちゃおかねえ…覚悟しとけ…」|"Kh... If they start spreading rumors, I definitely won't let you live to see your next birthday. Better write your will while you still can."
+seen01005:188|Kotarou|「吉野君、微妙に詳しいな」|"I didn't expect you of all people to care about rumors."
+seen01005:190|Yoshino|「うぜえ、もう近よんな」|"Shut up. Don't come near me ever again."
+seen01005:191||げしっ。|*thwack*
+seen01005:192||蹴られた。|He kicks me in the leg.
+seen01005:194|Kotarou|「いたっ、ごめんなさいごめんなさい」|"Ouch, I'm sorry! I'm sorry!"
+seen01005:196|Homeroom Teacher|「ちなみに制服については事情があって、しばらくこのままだそうでーす。あまり深く詮索しないであげてね」|"By the way, due to special circumstances, she'll continue to wear her old uniform for a while, so try not to bother her with too many personal questions, okay?"
+seen01005:198|Homeroom Teacher|「じゃ、席は…とりあえず、次の席替えまでは定番の一番後ろかしら」|"As for your seat... I suppose you can have the usual one at the very back until we change seats."
+seen01005:200|Ohtori|「あ、はいです」|"Ah, okay."
+seen01005:201||一番後ろといいますと。|The one at the very back?
+seen01005:203|Kotarou|「え、俺らの後ろじゃね？」|"Huh? Doesn't that mean right behind us?"
+seen01005:205|Yoshino|「じゃ、テメエの後ろだ」|"Behind you."
+seen01005:207|Kotarou|「え、いいじゃん後ろについてもらって色々教えてやれよ」|"Hey, it's the perfect chance for you to make a new friend."
+seen01005:208||俺、嫌われてるし。|She already despises me anyway.
+seen01005:210|Yoshino|「…テメエの知り合いだろ？　オレは群れるのが嫌いだ」|"...You know her already, don't you? I don't like associating with people."
+seen01005:212|Kotarou|「うーん」|"Hmm..."
+seen01005:214|Ohtori|「………」|"......"
+seen01005:215||こちらを一瞥する。|She gives me a careful look.
+seen01005:216||と、その視線を廊下側へ向ける。|Then, her eyes wander to the door.
+seen01005:217||そっちのほうに席を置くつもりらしい。|She must have been planning to place her seat there instead.
+seen01005:219|Homeroom Teacher|「じゃー、正面のほうが見やすいわね。えーと、天王寺君の後ろでいいかなー？」|"It's easier to see the blackboard from the middle, so... I think sitting behind Tennouji would be best."
+seen01005:221|Ohtori|「えぇっ」|"Egh?!"
+seen01005:222||わたわたと慌てる鳳。|Ohtori begins panicking.
+seen01005:223||正直、参った。|I don't even know what to do myself.
+seen01005:224||向こうはこっちの事を盛大に嫌ってるはずだし、席が近いことは余りいい気分ではないだろう。|Sitting behind someone she hates won't be a pleasant experience for her. I don't want to ruin her school life.
+seen01005:225||こちらとしても、転校生フィーバー＆殺伐とした空気に巻き込まれるのはあんまり得策とは言えない。|Besides, I don't want to get involved in the whole transfer student fever, either.
+seen01005:226||お互いのため、ここは鳳に助け舟を出してやるべきか…。|I have to help her out here, for both of our sakes.
+seen01005:227||成り行きに任せよう|Leave it to fate
+seen01005:228||やっぱり助ける|Help her out
+seen01005:229||でも、やっぱり余計に口出しして、さらにまずいことになったら目も当てられない。|But then again, I'll probably attract even more unwarranted attention if I open my mouth.
+seen01005:230||成り行きに任せよう。|I decide to leave it to fate.
+seen01005:232|Ohtori|「あの、実は私、眼が…」|"Um... To tell the truth... my eyesight..."
+seen01005:233||お、抵抗を始めた。|Oh, she seems to have come up with an idea.
+seen01005:234||目が悪いことにすれば、一番後ろの席は避けられるはずだ。|Indeed, no one would force her to sit in the back if she has bad eyesight.
+seen01005:236|Homeroom Teacher|「うん、健康診断書は読みました。視力は２．０でしたね」|"Yes, I've seen your health certificate. 20/10 vision is quite impressive in this day and age."
+seen01005:237||いつも生徒に目を向けている教師だから、と胸を張る担任。|Teach puffs out her chest, proud of how much attention she pays to her students.
+seen01005:239|Homeroom Teacher|「あ、２．０になってますが実はもっと見えるって特技を披露しちゃうの？」|"Oh, are you saying that you can actually see even better than that?"
+seen01005:241|Ohtori|「あ、いえ、そういうわけじゃないです…」|"Ah, no... I... Never mind..."
+seen01005:242||はあ、とため息を吐いてこっちに歩いてくる。諦めたようだ。|Ohtori lets out a sigh and walks towards me. She must have given up.
+seen01005:243||教室の角に置いてあった机と椅子を俺の後ろの席まで運んでくる。|She picks up the desk from the corner of the room and carries it behind me.
+seen01005:244||よし、助けよう。|Oh, there's an idea.
+seen01005:245||俺は席を後ろに少しずつ移動させる。|I push my seat back a little.
+seen01005:246||名付けて『あれ？　よく見たら天王寺の後ろって狭くね？　別のところにしよう』作戦だ。|The plan is to make it look like there isn't enough space to fit her desk behind mine. Heh heh heh.
+seen01005:247||そこで鳳が『廊下側がいいです！』などと提案してくれれば問題解決。|Now she'll only have to say that she prefers the area over by the door.
+seen01005:249|Homeroom Teacher|「あら…よく見たら天王寺君の後ろって、スペースの空きが少ないのかしら？」|"Oh... now that I look at it, it seems like there's not enough space behind Tennouji."
+seen01005:250||成功です、サー。|Success.
+seen01005:252|Homeroom Teacher|「じゃあ、吉野くん…」|"Then... behind Yoshino."
+seen01005:253||突っ伏したままの体勢で、すぅー、とごく自然に後ろに移動する吉野。|Yoshino pushes his seat back without even rising up from his desk.
+seen01005:255|Homeroom Teacher|「あらら…？」|"Oh?"
+seen01005:257|Homeroom Teacher|「しょうがないわねえ」|"That's too bad."
+seen01005:258||ダブルで成功したようです、サー。|We're lucky our teacher has poor eyesight.
+seen01005:260|Homeroom Teacher|「天王寺君の隣にしましょ。もう顔見知りみたいだし、色々世話してあげてね」|"Let's sit you next to Tennouji, then. You two already know each other, if I recall, so I'm sure he can help you out until you get used to things."
+seen01005:262|Kotarou/Ohtori|「ストーーップ！！！」|"No way!!"
+seen01005:263||やばい、意地でも俺周辺にする気だ！！|Damn. Teach wants to place her somewhere around me no matter what.
+seen01005:265|Homeroom Teacher|「な、なあに？　いきなり息ぴったりね…」|"O-Oh? You two are already quite in sync, aren't you?"
+seen01005:267|Kotarou|「いや、後ろ空けますから…」|"No, uh, I can make more space behind me, it's fine..."
+seen01005:268||席を戻す。|I return my seat to its usual position.
+seen01005:270|Ohtori|「………」|"......"
+seen01005:271||はあ、とため息を吐いてこっちに歩いてくる。諦めたようだ。|Ohtori lets out a sigh and walks toward me. She must have given up.
+seen01005:272||教室の角に置いてあった机と椅子を俺の後ろの席まで運んでくる。|She picks up the desk from the corner of the room and carries it behind me.

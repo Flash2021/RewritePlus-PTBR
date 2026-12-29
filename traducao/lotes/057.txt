@@ -1,0 +1,300 @@
+seen01021:142||シャーシャーッ！|Hiss! Hiss!
+seen01021:143||にゃーにゃーっ、にゃー！！|Meow! Meow! Meow!!
+seen01021:144||人間からエサなどもらえるか、俺は誇り高く生きる！|I won't accept a pittance from humans!
+seen01021:145||何、バカなこと言ってんのよ。あんた、もう何日エサを食べてないのよ！|What are you saying?! Just how many days has it been since you last ate?!
+seen01021:146||^|*GROWL*
+seen01021:147||ぐぎゅるるるる～～…。 / ほら、お腹が空いてるじゃない。私のを分けてあげるから食べなさいよ！|Look, even your stomach agrees with me! I'll give you my share, so eat already!
+seen01021:148||俺は、狩るか盗むかした獲物しか口にしない！　人間に恵まれたエサなどごめんだ！　…ぐぎゅるるるるる～～…。|I'll only eat what I hunt for myself! I'd rather die than put anything given to me in my mouth!
+seen01021:150|Kotarou|「と、こんなところか。…こういう手合いには口で言ってもわからんもんだ」|"I'm pretty sure that's the gist of it. You'll never get through to these kind of characters with words alone."
+seen01021:152|Hissy Cat|「フギャッ！？」|"Fugyah?!"
+seen01021:153||シャー猫をわしっと掴み上げる。|I clasp the grumpy cat and lift it up.
+seen01021:155|Kotori|「わわ、その子、どうするの？」|"Ah! What are you planning to do with it?"
+seen01021:157|Kotarou|「憎まれ役を買えと電波が来た。素直になれんヤツには力尽くあるのみ」|"The voice in my head told me to become the villain and force those that can't be honest with themselves onto the right path."
+seen01021:159|Kotarou|「小鳥、ちはや、床のウィンナーのかけらを拾ってくれ。無理やり捻じ込む！」|"Kotori, Chihaya, gather the wiener crumbs from the floor. We'll stuff the rebel with them, even if it requires drastic measures."
+seen01021:161|Chihaya|「あ、なるほど。はい、これ。おいしいから食べて…」|"Ah, I see. Hey, look. This is delicious, so eat some..."
+seen01021:163|Kotori|「賞味期限ぎりぎりのウィンナーだけど、おいしいんだよぉ～」|"That one's almost expired, but it's still tasty."
+seen01021:165|Hissy Cat|「シャーシャー！」|"Hisss! Hiss!"
+seen01021:167|Kotarou|「痛ててててっ、抵抗するな！　黙ってこいつを飲み込んどけ！」|"Ouch! Stop resisting! Shut up and eat it!"
+seen01021:169|Hissy Cat|「シャーシャーッ！」|"Hisssss! Hissss!"
+seen01021:171|Cat|「にゃ～～！　にゃ～にゃ～！」|"Meow! Meow, meow!"
+seen01021:172||シャー！　ふざけるな、そんな怪しい物、食えるか！|Hissssss! Let me go! I refuse to put any of your suspicious feed into my mouth!
+seen01021:173||にゃ～！　いいから食べて！　あんた、いつまで手間を掛けさせるつもりなの！？|Meow! Just eat it already! How long are you planning to cause trouble for everyone?!
+seen01021:174||ウィンナーのかけらを無理やり口に押し込む。|I force a piece of wiener into its mouth.
+seen01021:175||さぁどうだ！　いい加減に素直になって、こいつを食え！|Well?! Admit your mistake and eat!
+seen01021:177|Chihaya|「ど、どうです…？」|"H-How did it go...?"
+seen01021:179|Kotarou|「…おう。こいつ、やっと食いやがったぜ」|"...It seems to be eating."
+seen01021:181|Kotori|「あははは、やったね」|"Ahahaha, hurray!"
+seen01021:182||さっきまでの激しい抵抗はすっかり収まる。まるで観念したみたいだ。|Its violent resistance ceases completely.
+seen01021:183||別のおかずを口元に持っていくと、仕方がないから食ってやるぜっ、みたいな態度で引っ手繰るように口に入れる。|When I try feeding it again, it only feigns reluctance as it takes another bite.
+seen01021:184||それを見て、足元の猫はようやくほっとしたような仕草を見せるのだった。|Witnessing that, the other cat finally calms down, too.
+seen01021:185||相当、腹が減っていたらしい。次から次へともしゃもしゃ頬張る。|It must've been quite hungry. It wolfs down everything I hand it.
+seen01021:186||シャーシャー言わなければ、こいつもなかなか可愛げはあるのだ。|This bastard actually looks pretty cute once it stops its hissing.
+seen01021:188|Kotarou|「ったく、手間取らせやがって。小鳥、後は譲るぜ。当分、食い溜めできるくらいにたらふく食わせてやれ」|"Hmph, you little troublemaker. Kotori, I'll leave this one to you. Feed it so it stays full for a while."
+seen01021:190|Kotori|「うん。私のお弁当、みんな食べちゃってもいいからねぇ～」|"Okay. There's a lot more where that came from, you two."
+seen01021:191||クラスメイトは今やみんな猫に群がっている。|The other classmates surround the cats.
+seen01021:192||もう１匹の猫も抱きかかえられ、みんな代わる代わるに抱いては、自分の弁当のおかずを分け与えていた。|They all take turns holding the grumpy cat in their hands and feeding it the contents of their lunchboxes.
+seen01021:193||動物をいたわる、やさしい心が育まれる、本当に素晴らしい授業だ。|Endearing animals nurture loving hearts. This really is a fantastic class.
+seen01021:194||本来、この時間に習うはずだった三角関数云々に比べたら、よっぽど価値があるに違いない。許せ、数学…。|This feels a lot more valuable than the trigonometric functions we had to study earlier.
+seen01021:196|Kotori|「本当に可愛いねぇ。ほら、ちーちゃんも抱いてみて？　柔らかくて温かくて可愛いよ～」|"They're so cute. Chii, try holding them. They're so soft and warm～"
+seen01021:198|Chihaya|「わ、私は別にいいです。別に抱きたくなんかっ、…わわ」|"I-I'm okay. I don't really... W-Wah..."
+seen01021:199||猫に心を許すのが急に恥ずかしいことに思えたのか、ちはやは即席なツンデレでそれを固辞する。|The image of conceding to the cuteness must have triggered her tsundere instincts.
+seen01021:200||でも、本当は抱きたいと顔にありありと書いてあったので、小鳥はシャー猫を無理やり押し付けた。|However, her earnest wish to hold one is written on her face, which leads Kotori to forcefully push the hissing cat into her hands.
+seen01021:201||胸元に押し付けられてしまえば、もうあとはその柔らかさの虜だ。|And once that softness presses against your chest, it's too late to fight back.
+seen01021:203|Chihaya|「…ふわ～～。…や、柔らかい。かわいいい……」|"Phwahh... I-It's so soft..."
+seen01021:205|Hissy Cat|「………」|"......"
+seen01021:206||素直でない者同士、仲良くやれているようだな。|The dishonest pair seems to hit it off right away.
+seen01021:207||ちはやもシャー猫も、これを機にぜひ、素直さを学んでほしいものだ。|It'd be nice if Chihaya learned something from the grumpy cat's example.
+seen01021:209|Chihaya|「ほーらごろごろごろ」|"Here. Snuggle, snuggle..."
+seen01021:211|Hissy Cat|「………」|"......"
+seen01021:212||馴染みまくってる！？|Wait, just how far has their friendship advanced in this short period of time?!
+seen01021:214|Kotarou|「あの凶暴なシャー猫を手なずけるとは…」|"You tamed that violent cat in a matter of seconds..."
+seen01021:216|Kotori|「ちーちゃん才能ある？」|"Are you good with animals, Chii?"
+seen01021:218|Chihaya|「いえ、別に普通にやってるだけですけど」|"I don't know. I'm just acting like I usually do."
+seen01021:220|Lucia|「うわ、これは何事だ…！？　こら、授業時間中に何の騒ぎなのか！」|"Huh?! What is going on here?! Have you all forgotten we're in the middle of class?!"
+seen01021:222|Kotarou|「委員長か、大変な騒ぎだぞ。ネコ科の猛獣が２匹も紛れ込んで、教室中が大パニックだ」|"Class Rep, it's terrible. Two beasts have breached the perimeter, and everyone's in a panic!"
+seen01021:224|Lucia|「も、猛獣とな！？」|"B-Beasts, you said?!"
+seen01021:226|Kotarou|「あぁ、腹を空かせた貪欲な猛獣だ。すでに何人もが食い散らかされた」|"Yeah, and they're ravenous. Look, they've already devoured..."
+seen01021:227||何人もの弁当が、だが。|...our lunchboxes.
+seen01021:228||委員長は目を白黒させたが、すぐに事態を把握し、俺の頭を小突く。|Class Rep's face contorts in terror for a split second, but she quickly catches on and delivers a thump to my head.
+seen01021:230|Lucia|「悪質な冗談は止めろ。ちょっと信じたぞ」|"Don't joke like that. I almost believed you."
+seen01021:232|Kotarou|「事実だったら、その純白の拳で立ち向かうつもりだったのかよ…」|"Would you have fought them with your white fists of justice if it were true?"
+seen01021:234|Lucia|「それがクラス委員長の務めだっ」|"That, too, is part of the class representative's duties."
+seen01021:236|Kotarou|「…麻酔銃がない限り、避難誘導程度に留めることをお奨めします」|"...I'd recommend focusing on evacuation efforts, unless you carry a tranquilizer gun around."
+seen01021:238|Kotori|「おや、委員長。それで、先生はどうしたのかねぇ？」|"Oh, Class Rep. Have you learned what's become of our dear teacher?"
+seen01021:240|Lucia|「先生は所用でもう少し遅れるそうだ。それまで自習しているようにとのことっ」|"She'll be late due to a personal matter. Until then, we were ordered to focus on self-study."
+seen01021:242|Lucia|「ほら、みんなも席へ戻って教科書を開け！　休み時間じゃないんだぞ…！」|"Therefore, everyone return to your seats and open your textbooks! We're in the middle of class!"
+seen01021:244|Chihaya|「えー…こんなに可愛いし、もうちょっといいじゃないですかー」|"Huh? But just look at how cute they are! You can give us some time to play with them!"
+seen01021:246|Lucia|「可愛くても可愛くなくても学校では駄目だ！　鳳さんと神戸さんはその猫たちを昇降口で放してくるようにっ」|"Cute or not, they're not allowed in school! Ohtori, Kanbe, please release those cats at the door."
+seen01021:248|Chihaya|「じゃあもうちょっとだけでもー」|"Just a little bit more!"
+seen01021:250|Lucia|「私が来るまでの間、たっぷり遊んでいたのだろうがっ」|"You already played with them the entire time I was away!"
+seen01021:252|Chihaya|「私はついさっき抱かせてもらったばかりなんですよー」|"I just got to hold it now, though!"
+seen01021:253||ちはやは別に抱きたくないとか言ってたくせに、一度抱いたら離さないつもりらしいな。|Chihaya didn't want to at first, but it doesn't seem like she's planning on releasing it now.
+seen01021:255|Kotarou|「委員長もちょっと抱いてみろよ。猫にしかない癒し成分があるそうだぜ」|"You should try holding it too, Class Rep. Cats apparently provide you with unique nutrients you can't get anywhere else."
+seen01021:257|Lucia|「そんな成分、聞いたこともないっ」|"That's the first time I'm hearing that."
+seen01021:259|Kotarou|「委員長みたいな、ちょっとゆとりのない人間には欠乏がちな大切な成分だ。騙されたと思って抱いてみろよ」|"I think they'd be particularly beneficial to a tense person like yourself, Class Rep. Just take my word and give it a chance."
+seen01021:261|Lucia|「いい、いいっ。動物は嫌いなんだ、遠慮する…！」|"I-I'm fine! I don't like animals! Keep them away from me...!"
+seen01021:263|Kotori|「あれ、委員長って猫は嫌いなの？」|"Huh? You don't like cats?"
+seen01021:265|Lucia|「猫に限らず、動物全般は苦手だっ。不潔だ！」|"Not just cats. I'm just not good with animals. They're all dirty."
+seen01021:267|Chihaya|「むっ…不潔って、それはあんまりじゃないですっ？　こんなに可愛いのにひどいじゃないですかっ」|"Mh... Dirty? Isn't that going a little bit too far? How can you call something this cute dirty?!"
+seen01021:269|Kotarou|「やれやれ。委員長も自分に素直になれないタイプみたいだな」|"Heh, it seems that our Class Rep is another one of those that aren't honest with themselves."
+seen01021:271|Kotarou|「抱けばわかるぜ、抱けば～。体に教えてやるぜ、ぐっへっへー」|"You'll understand once you give it a shot. Your body won't be able to resist once I'm through with you, heh heh heh."
+seen01021:272||こいつもちはやと同じだ。口では嫌がっていても、抱けばコロリとその虜！|This girl is just the same as Chihaya. Her mouth says one thing, but on the inside...!
+seen01021:273||さぁ、委員長、お前も猫パワーで癒し殺されるがいい！|Class Rep, prepare to be purified to death with the power of cats!
+seen01021:275|Chihaya|「ほらほらっ、抱けばわかりますって」|"Here, you'll understand once you hold it yourself."
+seen01021:277|Chihaya|「小ちゃくてふわふわしてて、柔らかくてほわ～っと温かいんですよ」|"It's small and fluffy, but also soft and warm..."
+seen01021:279|Hissy Cat|「……シャー」|"...Hisssss."
+seen01021:280||媚びない猫と、動物嫌いと主張する委員長。素直でない者同士が接近する。|The grumpy cat and the self-proclaimed animal hater ― the dishonest pair comes into close proximity.
+seen01021:281||ちはやはシャー猫をゆっくりと委員長の胸元に近付けていく。|Chihaya slowly extends the cat toward Class Rep's chest.
+seen01021:282||猫って、ああいう風に持ち上げると、本当にビローンって伸びるよな。|Huh, cats really do stretch like rubber bands when you hold them like that.
+seen01021:283||その間抜けな格好に、猫本人も、本当の俺様はこんなに滑稽ぢゃねぇ…と、悪態を吐いているような表情に見える。|Forced into an awkward position, the sour cat's expression seems to say that this isn't its true form.
+seen01021:284||猫も案外、表情は多彩なもんだ。|I never knew they could even make facial expressions.
+seen01021:286|Hissy Cat|「シャー」|"Hisssss..."
+seen01021:288|Lucia|「うぅ、……ぅぅ」|"Uh... Wah..."
+seen01021:289||委員長もまんざらでもないらしい。その愛くるしさに、指先がぷるぷる震えているぞ。|It seems like Class Rep is slowly being entranced by the spell. Her fingertips are shaking.
+seen01021:290||確かに猫には、彼らにだけ含有される癒し成分が存在するのかもしれん。|Perhaps cats really do possess something that no other being has.
+seen01021:291||そいつを絞って抽出して、全世界を癒して、戦争や争いがなくせないものか。|Maybe we could stop all of the fighting in the world if we managed to extract and commercialize it.
+seen01021:292||その時。|But at that moment...
+seen01021:294|Hissy Cat|「シャギャーッ！」|"Hiiissssghghhhh!"
+seen01021:296|Kotori|「あっ」|"Ah!"
+seen01021:297||突然のことで、何が起こったかわからなかった。|It's so sudden that I don't even catch what happens.
+seen01021:298||シャー猫は弾丸のような勢いで教室を飛び出していく。相方の猫もそれを追い掛けて消えた。|The grumpy cat darts out of the classroom like a bullet, its partner chasing after it.
+seen01021:299||後には、何が起こったのか理解できなくて言葉を失ってしまったクラスメイトたちの人垣と。|Only my speechless classmates remain.
+seen01021:300||…委員長に激しく突き飛ばされて、床に尻餅をついて呆然としている、ちはやの姿が残されているだけだった…。|And Chihaya, lying on the ground on her behind after Class Rep shoved her away.
+seen01021:302|Lucia|「…………」|"......"
+seen01021:304|Chihaya|「…ちょっと。……何すんですか突然っ！」|"...Huh? ...What's gotten into you all of a sudden?!"
+seen01021:306|Kotori|「ち、ちーちゃん、大丈夫…？」|"Ch-Chii! Are you okay?"
+seen01021:308|Chihaya|「私は大丈夫でも、猫が可哀想です！　急に叩かれてっ！　せっかく懐いたのにっ、逃げちゃった！　どうしてそんなことするんです！？」|"I'm okay, but what about the cat?! She hit it! It finally got attached to us, and now it's scared again! What was that about?!"
+seen01021:309||クラスメイトたちも、ちはやに同調する。|The rest of the classmates quickly take Chihaya's side.
+seen01021:310||委員長の動物嫌いは、体面的なものではなく、本当だったわけだが…。でも、それの表現としても、ちょっとやりすぎかとは俺も感じた。|It seems like Class Rep isn't just feigning her dislike of animals. Her behavior still kind of crossed the line, though.
+seen01021:311||委員長に、すぐに腕力を振りかざす傾向があるのは知っているが、それらはいずれもユーモラスなものだ。時と場所をわきまえて空気を読んでる。|I know how quick she comes to blows with others more than anyone, but it usually ends with a comedic punchline. She knows the right place and time for it.
+seen01021:312||…でも、今のは、明らかに過剰な暴力だった。|However, it's quite clear she overreacted this time.
+seen01021:313||２匹の猫で和気藹々とした空気が完全に霧散してしまって、…乾ききってしまった。|The relaxed atmosphere created by the cats has totally dissipated.
+seen01021:315|Chihaya|「嫌なら嫌って口で言えばいいんです。突き飛ばすなんてひどいです、乱暴ですっ」|"If you were that against it, you should've said so! You didn't need to push me! That's too rough!"
+seen01021:317|Lucia|「私は嫌だと最初から言っていた！　それを無理やり押し付けてきたのはそっちだっ！」|"I told you I didn't want to from the start! You're the one who tried to force it into my hands!"
+seen01021:319|Chihaya|「だからって、猫ごと突き飛ばすことないじゃないですかっ」|"You still didn't need to push us!"
+seen01021:321|Chihaya|「せっかくあの子、人間に心を許してくれたのに！　交流できたと思ったのに！」|"We only just managed to get through to it! I thought we finally became friends!"
+seen01021:323|Chihaya|「あんなに乱暴にしたら、もう人間には懐かないですよっ。あなたのせいで、人間怖いって思ってますよきっと！」|"It won't trust humans after what you've done to it! I'm sure it'll live the rest of its life in fear because of you!"
+seen01021:325|Kotori|「それは言い過ぎじゃない…？　確かに委員長は動物が嫌いだってちゃんと言ってたもん…」|"I think you're going a bit too far, Chii... Class Rep did say she didn't like animals."
+seen01021:327|Kotori|「なのに、私たちの価値観を無理やり押し付けようとしちゃ悪いよ…」|"We still tried to force it on her, though. I think we're at fault here."
+seen01021:329|Kotarou|「…ま、まぁそうだよな。猫を可愛く感じるのは個々人の自由で、別に強制じゃない」|"...Yeah, everyone's free to like cats or not. It's a matter of opinion."
+seen01021:331|Kotarou|「たまたま委員長が、猫が嫌いな人間だったってだけの話さ。なぁ、委員長？」|"It just so happened that Class Rep isn't a fan. That's all. Right, Class Rep?"
+seen01021:333|Lucia|「…………」|"......"
+seen01021:334||委員長は表情を真っ赤にしながら俯いている。|Class Rep is staring at the ground, her face beet red.
+seen01021:335||下唇を噛み、何かの激情に耐えているその表情を見る限り、…なぜ自分が責められなければならないのか、その理不尽に必死に耐えているように見えた。|Judging by how she's biting her lip, she's fighting something inside of herself. It's like she's enduring being put into an unfair position.
+seen01021:336||…気持ちはわかる。だって、本当に動物嫌いだったのだ。それが無理やり押し付けられそうになった。|...I understand how she feels. She can't stand animals, but we tried forcing one on her anyway.
+seen01021:337||だから耐えられなくて、彼女はそれを払いのけただけ。|Unable to handle it, she simply forced it away from herself.
+seen01021:338||それが力の加減がちょっとおかしくなって、ちはやを猫ごと転げさせてしまった。その拍子に猫は逃げてしまい、何だか痛々しい空気になった。|However, she miscalculated her strength and sent Chihaya to the floor, which resulted in the cat running away. That, and this awkward atmosphere.
+seen01021:339||…彼女に言わせれば、嫌いなものを無理やり押し付けてきたちはやが悪いのだ。|From her perspective, we're the ones at fault.
+seen01021:340||その事で、どうしてクラス中から、責めるような目で見られなければならないのか、理解できないのは当然のこと…。|Given those circumstances, I can't blame her for having trouble accepting the entire class suddenly turning on her.
+seen01021:342|Kotori|「…委員長って、本当に動物は苦手なんだね。どうして嫌いなの…？　あんなに可愛いのに」|"You really don't like animals, do you, Class Rep? But why...? They're so cute."
+seen01021:344|Lucia|「不潔だからだっ。だから触りたくないっ！」|"They're dirty! I don't want to touch them!"
+seen01021:346|Chihaya|「さっきから不潔不潔ってなんです！？　どう汚いんですっ」|"You keep repeating that over and over! How exactly are they dirty?!"
+seen01021:348|Chihaya|「そんなこと言ったら、人間の方がよっぽど不潔じゃないですか！」|"Humans are just as dirty as them!"
+seen01021:350|Lucia|「人間だって動物だって、みんな同じだっ！　だから私に触れさせるなっ！！」|"I don't care if it's humans or animals! You're all the same! I don't want to touch either!"
+seen01021:351||……おいおいおいおい。|...Hey now.
+seen01021:352||きっと、頭に血が上ってたんだろうとは思う。…しかし、そりゃあちょいと言い過ぎじゃないのか。|Her emotions are probably running wild, but that's definitely going a bit too far.
+seen01021:353||ざわざわざわざわ。ひそひそひそひそ。|*whisper* *whisper* *whisper*
+seen01021:354||温かな陽だまりのような時間が嘘のよう。|The warm and relaxed atmosphere of a bit ago is now a distant memory.
+seen01021:355||みんなはぼそぼそと何かを囁き合っている。|Everyone's whispering.
+seen01021:356||……委員長って、ほら、潔癖症で…。|"...Right. Class Rep's a clean freak, isn't she?"
+seen01021:357||いくらなんでも、不潔ってちょっと言い過ぎじゃない？|"But calling all of us dirty is going a bit too far, right?"
+seen01021:358||入学してきた時からそうらしくて。…何だか色々あったらしーよー…。|"She's been like that since she enrolled. I heard this happened before."
+seen01021:359||ひそひそ、ぼそぼそぼそぼそ…。|*whisper* *whisper* *whisper*
+seen01021:361|Teacher|「こらっ、何の騒ぎだ！？　自習してろと言ったはずだぞ！　席に戻れ、着席着席！」|"Hey! What's going on here?! I told everyone to study by themselves! Return to your seats at once!"
+seen01021:362||その気まずい空気を、ようやくやってきた教師が割ってくれる。|After all that, the teacher ends up being the one to tear through the awkward atmosphere.
+seen01021:363||みんな席に戻り、何事もなかったかのように委員長が起立の号令をかけた。|Everyone returns to their seats and continues class as usual.
+seen01021:365|Yoshino|「けっ。余計なお節介をするからだぜ。委員長は端から動物を嫌いだと言っている」|"Hmph. It's because you stick your nose in other people's business. Class Rep said she hated animals from the start."
+seen01021:367|Kotarou|「それは確かに…そうだが」|"That's true, but..."
+seen01021:369|Yoshino|「猫が好きだろうが嫌いだろうが、動物が不潔だろうが人間が不潔だろうが、それは個人の生き方だぜ」|"You're free to like or hate cats, just as you're free to think humans are dirty if that floats your boat."
+seen01021:371|Yoshino|「それを指してとやかく言うのはお門違いってもんさ」|"It's not your place to tell other people what to do or what to think."
+seen01021:373|Kotarou|「……まぁ、な」|"...I guess so."
+seen01021:374||吉野の言い分が多分、正しい。|Yoshino is probably right.
+seen01021:375||遠慮すると言って固辞した委員長に、猫を押し付けようとした俺やちはやの方が、多分悪い。|Chihaya and I were probably in the wrong for trying to force Class Rep to do something she didn't want.
+seen01021:376||なのに、教室の雰囲気は、猫を受け容れられなかった委員長の方が悪いみたいな感じだ。|However, almost everyone in the class seemed to blame Class Rep for being unable to accept the cat anyway.
+seen01021:378|Kotarou|「…俺、悪いことしたかな」|"...I wonder if I did something bad."
+seen01021:380|Yoshino|「わかってるじゃねぇか。お節介の代償は高くついたな」|"You finally understand. That's what you get for being a busybody."
+seen01021:381||吉野は素っ気無い。|Yoshino doesn't seem to care much one way or the other.
+seen01021:382||気付けば、教室中も、猫の一件など初めからなかったかのように、いつもの授業風景に戻っている。|And before I realize it, the classroom has returned to normal. It's like the cat incident never happened.
+seen01021:383||……虫の居所がたまたまいくつか噛み合わなかっただけさ。|...Maybe I was worried for nothing. It was just a little disagreement of aesthetic sensibilities, after all.
+seen01021:384||頭を軽く振って、考えても仕方がないことを追い払い、俺もノートを取る真似事を始めるのだった…。|I shake my head, casting away my silly thoughts and instead focusing on pretending like I'm taking notes, as usual.
+seen01021:386|Woman's Voice|「エカテリィーナ！」|"Ekaterina!"
+seen01021:388|Kotarou|「ん」|"Hm?"
+seen01021:389||廊下から声が。|I hear a voice from the corridor.
+seen01021:390||見れば、貴婦人のような豪奢な格好をしたマダムが入ってきたところだった。|A regal-looking woman dressed like an aristocrat appears in the doorway.
+seen01021:392|Lady|「ああ…！　探したのよエカテリィーナ！」|"Ah...! I was looking for you, Ekaterina!"
+seen01021:393||貴婦人は一匹の猫に駆け寄り、それを抱きしめた。|The woman rushes to the cat and scoops it into her arms.
+seen01021:395|Kotori|「………」|"......"
+seen01021:397|Kotarou|「………」|"......"
+seen01021:398||感動の再会シーンのようだが、唐突にここだけ見せられてもぽかーん、とする以外になかった。|It's probably a pretty touching reunion, but the suddenness of it all has left us totally speechless.
+seen01021:399||他の猫はそのまま廊下に逃げてしまった…。|Meanwhile, the other cat flees into the corridor.
+seen01021:401|Chihaya|「……なんなんです、これは」|"...What was that?"
+seen01021:403|Sakuya|「皆様、お騒がせして申し訳ございません」|"You all have my sincerest apologies for causing a scene."
+seen01021:404||窓からにゅ、と顔を出す。|A man's face peeks through the window.
+seen01021:406|Kotarou|「げ、出た」|"Ugh, it's him."
+seen01021:408|Chihaya|「咲夜がこの人連れて来たんです？」|"Did you bring that woman here, Sakuya?"
+seen01021:410|Sakuya|「はい、道で困っていらっしゃったので、事情をお聞きしまして」|"Yes. I found her wandering around town, so I asked what the problem was."
+seen01021:412|Sakuya|「そのまま総力を挙げて捜索をしましたところ、ここの教室に迷い込んだとの情報が」|"After going through my contacts, I learned that a group of cats was spotted heading in the direction of your classroom."
+seen01021:414|Kotarou|「まて、どんな情報網だそれは」|"Wait. What kind of contacts do you have?"
+seen01021:415||学校の敷地内に迷い込んできた猫すら探知できるのか…。|Who'd even know that a bunch of cats was wandering into our school?
+seen01021:417|Lady|「エカテリィーナがお世話になりました。このお礼はきっとさせていただきますわ」|"Thank you for taking care of Ekaterina for me. I won't forget your kindness."
+seen01021:419|Sakuya|「いえ、お気になさらず。当然のことをしたまでですよ」|"You're welcome. It was the least I could do."
+seen01021:421|Kotori|「紳士がおる…」|"I can feel the presence of a gentleman in the vicinity."
+seen01021:423|Sakuya|「では、魔太郎君」|"Well then, Matarou."
+seen01021:425|Kotarou|「こたろうです」|"It's Kotarou."
+seen01021:427|Sakuya|「申し訳ございませんが、この方を外までご案内していただけますか？」|"I apologize for inconveniencing you, but could you please show this person to the exit?"
+seen01021:429|Kotarou|「えー、あんた行けばいいじゃん…」|"Huh? Why can't you do it?"
+seen01021:431|Chihaya|「廊下はまだ猫がうろついてるかもですしねえ」|"There might still be cats in the corridor."
+seen01021:433|Lady|「あら、お気になさらなくても…一人で大丈夫ですわ」|"Oh, you don't need to go through all that trouble. I can manage on my own."
+seen01021:435|Sakuya|「そうですか。ではお気をつけて」|"I see. In that case, take care."
+seen01021:437|Lady|「ええ、では」|"Thank you again."
+seen01021:438||貴婦人は去っていった。|The regal-looking lady leaves.
+seen01021:440|Kotarou|「………」|"......"
+seen01021:442|Kotori|「ドラマ展開を見た」|"That was like a scene from a movie."
+seen01021:444|Lucia|「な、何の騒ぎだこれはっ」|"Wh-What is going on here?!"
+seen01021:445||委員長が戻ってきた。|Class Rep finally returns.
+seen01021:447|Chihaya|「咲夜、なんか騒ぎになってますのでちゃちゃっとどっか行ってください」|"Sakuya, it seems you're attracting attention. Please go elsewhere."
+seen01021:449|Sakuya|「おっと、これは失礼いたしました。つい目の前の事に囚われてしまい…悪い癖ですね。自戒しましょう」|"Oh, my apologies. I completely lost track of myself. A bad of habit of mine. I'll make sure not to repeat this mistake."
+seen01021:451|Lucia|「あなたは？」|"Who are you?"
+seen01021:453|Sakuya|「そちらはちはやさんのご学友ですね。私はちはやさんの兄です」|"Ah, you must be Lady Chihaya's classmate. I am her brother."
+seen01021:455|Lucia|「それは…鳳さんに上級生の兄がいたとは聞いてなかった」|"Oh... I didn't know Ohtori had an older brother."
+seen01021:457|Sakuya|「猫を探しておられる方がいまして、その方をここにお連れしてきたのです」|"I found a person looking for a cat and brought her here."
+seen01021:459|Lucia|「そうでしたか、それはご苦労様です」|"I see. That must have been quite an adventure."
+seen01021:461|Lucia|「ですが、今は授業中です。騒がしくするのは好ましくないのですが」|"However, we're in the middle of class right now. I would appreciate if you could refrain from encouraging a commotion."
+seen01021:463|Sakuya|「…申し訳ございません、本当に皆様をお騒がせしてしまったようですね」|"...My sinceret apologies. It looks I truly ended up being a bother.
+seen01021:465|Sakuya|「では、私も失礼します」|"I will show myself out immediately."
+seen01021:466||窓から去っていった。|He leaves through the window.
+seen01021:468|Lucia|「…なんなんだ、あの人は…」|"...Just who is that man?"
+seen01021:470|Kotarou|「周辺のキャラでたぶん最も謎が多い人物じゃないか」|"I'd say he's the most mysterious member of our cast so far."
+seen01021:472|Chihaya|「別に普通ですって」|"He's nothing special!"
+seen01021:474|Lucia|「鳳さん…兄とはいえ、授業中にこういうことは控えて欲しい。常識を疑われるぞ」|"Ohtori. I understand he's your brother, but you shouldn't invite him here during class. I have to question your common sense."
+seen01021:476|Chihaya|「むっ…仕方ないじゃないですか、事情があったんですから」|"Huh? How is that my fault? He had a good reason for coming here!"
+seen01021:478|Kotarou|「はーい、まあその辺にしとこうや」|"Okay, I think that's enough, you two."
+seen01021:480|Lucia|「………」|"......"
+seen01021:482|Chihaya|「………」|"......"
+seen01021:483||微妙に険悪だった。|The two glare at each other.
+seen01021:484||昼休み、会長が暇をもてあましていた。|Akane looks like she has nothing to do during lunch break.
+seen01021:486|Akane|「天王寺」|"Tennouji."
+seen01021:488|Kotarou|「はい」|"Yes."
+seen01021:490|Akane|「退屈よ。芸人を呼んでちょうだい」|"I'm bored. Bring me a jester."
+seen01021:492|Kotarou|「…」|"......"
+seen01021:493||この仕打ちをやめさせるには、結果を出すしかない…|The only way to stop her insults is to produce results.
+seen01021:495|Kotarou|「頼むぞ…来てくれ、真の能力者！」|"Please... Let there be something real this time!"
+seen01021:496||帰宅後、夕方はネタ探しを兼ねて、街に出てみた。|I head into town to look for more leads after school.
+seen01021:498|Kotarou|（どっかに落ちてないだろうか…）|(It'd be nice if I could find one or two lying on the side of the road.)
+seen01021:499||考えているうちに、変なところに入り込んできてしまった。|I end up wandering into an unfamiliar place while lost in thought.
+seen01021:500||道端には屋台や露店がちらほらと見える。|Food stands line the streets.
+seen01021:502|Kotarou|（あ、そういやあのラーメン屋はないかな…）|(Ah, maybe that ramen place operates around this area, too.)
+seen01021:503||移動できるわけだし、この辺に出店しててもおかしくはなさそうだが…。|The stand has wheels, so it should be possible to move it around town.
+seen01021:504||見渡してみるが、こないだのオッサンたちの屋台はなさそうだ。|I check around, but it doesn't seem to be in the area today.
+seen01021:505||…妙な人達だった。 / ネタにならないだろうか。|Now that I think about it, the customers back then were a pretty odd bunch.
+seen01021:506||確か、妙なことを口にしていたはずだ。|It might be possible to turn them into a scoop.
+seen01021:507||未確認生物がいるとかいないとか。|They said some odd stuff.
+seen01021:508||^|Like how cryptids existed and whatnot.
+seen01021:509||妙な雰囲気だったから印象に残っている。|They suddenly got really intense, so they left quite the impression.
+seen01021:510||少し突っ込んだ話を聞けないだろうか。|Maybe I could get more information out of them.
+seen01021:511||そう思っても連絡先がわからない。|That said, I have no way to contact them.
+seen01021:513|Kotarou|（どうやって探すか…）|(How can I find those guys...)
+seen01021:514||足で捜すしかない。|I suppose I have no choice but to wander around and hope I run into them.
+seen01021:516|Kotarou|「ここか…」|"Is this it...?"
+seen01021:517||一軒の洒落た店に辿り着いた。|I find a fancy building on the corner of the street.
+seen01021:518||景観を壊さない程度に異国情緒を漂わせるその店は、アンティークショップだ。|An antique shop built in a European style, but modest enough not to clash with the overall architecture of the area.
+seen01021:519||入ってみることにした。|I step inside.
+seen01021:521|Kotarou|「…」|"......"
+seen01021:522||いきなりのセレブ臭に気圧される。|The exquisite interior overwhelms me for a moment.
+seen01021:523||店内はさすが美術を扱う店だけあり、独特の雰囲気があった。|The atmosphere is certainly fitting for a place that deals in antiques.
+seen01021:524||古い映画に出てくるような書斎を、そのまま広くしたみたいな印象だ。|It looks like a rich person's study from an old movie... just ten times bigger.
+seen01021:525||玄関に敷かれた分厚い絨毯はいかにも高級品で、土足で歩いていいのか不安になる。|The thick, expensive-looking carpet by the entrance is throwing me for a loop, too. Walking on it with my dirty shoes doesn't really feel right.
+seen01021:526||陳列はゆったりとしていて、商品数は少ない。|Due to the small amount of merchandise, the interior manages to not feel crowded.
+seen01021:527||ガッツリ売るという感じはない。|They probably focus on quality over quantity.
+seen01021:528||入れ違いに熟年カップルが出て行った。|An old couple passes me as they leave the store.
+seen01021:529||明らかに高校生が入るような店ではない。|This definitely isn't a place for a high schooler.
+seen01021:531|Esaka|「いらっしゃいませ」|"Welcome."
+seen01021:533|Kotarou|「あ」|"Ah."
+seen01021:535|Esaka|「ほう、君は」|"Oh... I remember you."
+seen01021:537|Kotarou|「…どうも」|"...Hello."
+seen01021:539|Esaka|「………」|"......"
+seen01021:540||探るような視線を向けてくる。|He gives me a scrutinizing look.
+seen01021:541||それもしばしの間だった。|We fall silent for a few moments.
+seen01021:543|Esaka|「…ふむ」|"...Hm."
+seen01021:545|Esaka|「偶然の再会、というやつかな」|"Should I assume this is a coincidence?"
+seen01021:547|Kotarou|「いや、捜しました」|"No, I was looking for you."
+seen01021:549|Esaka|「名刺は渡していなかったはずだ」|"I don't remember giving you my card."
+seen01021:551|Kotarou|「人脈と聞き込みを駆使しまして」|"I used my connections and charisma to find you."
+seen01021:553|Esaka|「そうか」|"I see."
+seen01021:554||目元の厳しさがふっと晴れる。|He seems to relax a little.
+seen01021:556|Esaka|「若い客は嬉しいものだ」|"I'm glad to have a young guest."
+seen01021:558|Esaka|「改めて、フォレストにようこそ」|"Welcome to the Forest, young one."
+seen01021:560|Kotarou|「どうも」|"I'm glad to be here."
+seen01021:562|Esaka|「江坂という。この店のオーナーだ」|"I'm Esaka, the owner of this modest establishment."
+seen01021:563||握手を求められた。|He extends his hand.
+seen01021:564||その手を握りしめる。|I take it.
+seen01021:566|Kotarou|（う…いやな感じ…）|(Uh... I don't feel very comfortable here...)
+seen01021:567||締め付けられてはいない。|He isn't crushing my hand or anything, but...
+seen01021:568||けど直感的に、相手がかなりの握力であることはわかった。|...I can tell he has a monstrous grip.
+seen01021:569||万力と握手してるみたいな不安感がある。|It feels like I'm shaking hands with a car crusher.
+seen01021:570||俺はそんな弱くはないはずだけど、まるで勝てる気がしない。|I'm not that weak myself, but I can't hold a candle to this guy.
+seen01021:572|Kotarou|「天王寺瑚太朗といいます。風祭学院高校二年生です」|"I'm Tennouji Kotarou, second year at Kazamatsuri Academy."
+seen01021:574|Esaka|「おお、あの学校か」|"Oh... That school..."
+seen01021:576|Kotarou|「知っているんですか？」|"You know it?"
+seen01021:578|Esaka|「かくいう私も風祭学院の現役学生でね。一年生だから君の後輩になるが」|"To tell the truth, I attend there as well. I'm a freshman, though, so that would make me your underclassman."
+seen01021:580|Kotarou|「………は？」|"...Excuse me?"
+seen01021:581||耳を疑った。|I must have misheard him.
+seen01021:582||冗談…とも思えない口調だったからだ。|His tone didn't sound like a joke, though.
+seen01021:583||というか、冗談を口にするタイミングでもない、そもそも。|Not to mention telling a joke now doesn't really make sense.
+seen01021:584||戸惑っていると、江坂さんは突然、鬼神のような顔で叫んだ。|As I blankly stare at him, Esaka's features suddenly contort into those of a demon.
+seen01021:586|Esaka|「何故だぁぁぁぁぁっ！！」|"WHYYYYYYYYYY?!"
+seen01021:587||俺はビクッとなって、うしろの壁に張り付いた。|I recoil, crashing into the wall behind me.
+seen01021:588||殺意を感じるほどの迫力だった。|For a moment, the pressure is so intense that I feel like he's about to kill me.
+seen01021:589||しかし江坂さんは、何事もなかったかのように俺に声をかけてきた。|But Esaka continues as though nothing had happened.
+seen01021:591|Esaka|「今日は買い物かな？」|"Are you looking to buy something?"
+seen01021:593|Kotarou|「い、いえ、取材です」|"N-No... I'm just... investigating..."
+seen01021:595|Esaka|「ほう」|"I see."
+seen01021:597|Esaka|「急ぎでないならこちらに来たまえ。茶でも飲みながら話を聞こう」|"Step on in, if you're not in a hurry. We can talk over a cup of tea."
+seen01021:598||紳士は俺を高級そうなテーブルに招く。|The gentleman guides me to an expensive-looking table.
+seen01021:600|Kotarou|（だ、大丈夫なのか？）|(A-Am I safe?)
+seen01021:601||商品だろうか。高そうな机だ。|Is that thing for sale? It looks like I'd have to save up for a lifetime to afford it.
+seen01021:602||おっかなびっくりついていき、向かいあって座る。|I timidly lower myself onto the chair and face Mr. Esaka.
+seen01021:604|Esaka|「紅茶はいける方かね？」|"Do you drink black tea?"
+seen01021:606|Kotarou|「目の前に出されたものは文句ひとつ言わず自動的に飲み食いする方です」|"I'm not too picky when it comes to whatever is put in front of me."
+seen01021:608|Esaka|「結構。良い兵隊は食える時に食っておくものだ」|"That's quite nice. A good soldier always makes sure to fill his stomach whenever he has the chance."
+seen01021:610|Esaka|「おい、いつものやつを頼む」|"Hey there, make the usual."

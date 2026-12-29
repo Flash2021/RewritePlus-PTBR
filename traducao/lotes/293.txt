@@ -1,0 +1,300 @@
+seen07002:138||篝が外れた場所から、不安そうに俺を見つめていた。|Kagari watches me anxiously from a slight distance away.
+seen07002:139||…怯えているな。|She's scared.
+seen07002:141|Kotarou|「心配しないでいい」|"Don't worry."
+seen07002:143|Kotarou|「オカ研が、あんたを守るよ」|"The Occult Research Society will protect you."
+seen07002:154||【オカ研】|The Occult Research Society
+seen07002:156|Kotarou|「俺たちの役目は、襲いくる魔物から、こちらのプリンセスをお守りすることだ」|"Our job is to protect the princess from the monsters that are trying to kill her."
+seen07002:158|Sizuru|「いつまで守る？」|"And how long do we have to do that for?"
+seen07002:160|Kotarou|「彼女の理論が完成するまで」|"Until her Theory is complete."
+seen07002:162|Akane|「その理論というのはいつ完成するのかしら？」|"And when will her Theory be complete?"
+seen07002:164|Kotarou|「完成した時」|"When it's complete."
+seen07002:166|Kotori|「…おっちゃん。それきつい」|"That's not an answer, old man."
+seen07002:168|Kotarou|「誰がおっちゃんだ」|"Who're you calling an old man?"
+seen07002:170|Chihaya|「ひとりだけ成長してますから」|"You. You've outgrown us all."
+seen07002:172|Kotarou|「え、俺っていくつくらいに見えるの？」|"What? How old do I look?"
+seen07002:174|Chihaya|「２０歳くらいに」|"About twenty."
+seen07002:176|Kotarou|「そうなのか…」|"Really?"
+seen07002:178|Kotori|「起こしに行ってあたしもべっくらこいた」|"I nearly had a heart attack when I went to wake you."
+seen07002:180|Kotori|「ひとりだけ大人になるなんて、インチキ」|"That's a real cheap trick you pulled, growing up without us."
+seen07002:182|Kotarou|「人をインチキおじさん呼ばわりするな」|"I'm not tricking anyone."
+seen07002:184|Kotarou|「…朱音さんのとこにいた時あたりの影響かな？」|"Maybe it's because of the time I spent with Akane?"
+seen07002:186|Kotarou|「まあ気にしないでもらいたい」|"Well, anyway, try not to let it bother you."
+seen07002:188|Lucia|「守りを固めるのはいいとして、打開策はあるのか？」|"Helping protect her is all well and good, but do you have a way out of this stalemate?"
+seen07002:190|Lucia|「ただ籠城するだけというのはナンセンスだぞ」|"If all we do is hold our ground like we're under siege, we'll accomplish nothing."
+seen07002:192|Kotarou|「理論の完成まで持ちこたえれば勝ちなんだ」|"If we can hold out until the Theory's complete, then we win."
+seen07002:194|Kotarou|「だから救援の来ない籠城ではあるが、実行する意味はある」|"There's no other aid coming, so in this case, it makes sense to dig in for a siege."
+seen07002:196|Kotori|「ねえ、そもそも理論って何？」|"What is this Theory anyway?"
+seen07002:198|Kotarou|「地球を救う手だてだ」|"A way to save the Earth."
+seen07002:200|Chihaya|「鍵の救済のことですか？」|"Are you talking about the Key's Salvation?"
+seen07002:202|Kotarou|「違う。再進化…といってもわからんか」|"No. Re-evolution... But you wouldn't understand."
+seen07002:204|Kotarou|「実は、救済ももう手遅れだったんだ」|"Truth is, Earth is already beyond salvation."
+seen07002:206|Kotarou|「だから別の手段が必要になった。その理論だ」|"So we need another way; that's what the Theory is."
+seen07002:208|Akane|「敵は何者？」|"Who's the enemy?"
+seen07002:210|Kotarou|「…加島桜」|"...Kashima Sakura."
+seen07002:212|Akane|「…！」|"...!"
+seen07002:214|Kotarou|「きつけりゃ後方に行ってもらっても構わんですよ？」|"If that bothers you, you can stay at the back."
+seen07002:216|Akane|「構わないわ」|"No."
+seen07002:218|Akane|「こんな所でまでしがらみを引きずるつもりはないわ」|"I'm not going to hold onto those obligations all the way out here."
+seen07002:220|Kotarou|「それは…助かる」|"Good... We need you."
+seen07002:222|Kotarou|「向こうが送りこんでくる魔物は強力だし、複数同時に現れることもある」|"The familiars she's sending are strong, and several can appear simultaneously."
+seen07002:224|Kotarou|「陽動や自爆にも注意する必要がある」|"They can utilize diversionary tactics and self-destruct, so be careful."
+seen07002:226|Kotarou|「相手は手段を選んではくれないと思ってくれ」|"Don't expect her to play fair."
+seen07002:228|Akane|「まさしく加島桜のやり方だわ」|"That sounds like Kashima Sakura."
+seen07002:230|Kotarou|「で、常に篝のそばに誰かいるようにしたい」|"Someone should remain with Kagari at all times."
+seen07002:231||ルチアが笑う。|Lucia smiles.
+seen07002:233|Lucia|「ガイアとガーディアンが手を取り合って、鍵を守るんだな」|"So Gaia and Guardian are joining together to protect the Key."
+seen07002:235|Chihaya|「それも、星を救うためにです」|"And save the world!"
+seen07002:237|Kotarou|「そういうことだな」|"Exactly."
+seen07002:239|Lucia|「それは痛快でいいな」|"How exciting."
+seen07002:241|Lucia|「気楽なのもいい。そんなのが良かった」|"And much less stressful. I'm glad we're doing it this way."
+seen07002:243|Kotarou|「ルチアの特質もオンオフで調整できるようにしといたから」|"I made it so you can turn your abilities on and off at will."
+seen07002:245|Lucia|「…え？」|"...Huh?"
+seen07002:247|Kotarou|「せいぜいスキンシップを楽しんでくれ」|"Go ahead and enjoy some physical contact."
+seen07002:249|Lucia|「………」|"......"
+seen07002:250||ルチアは手袋を外して、自分の両手を信じられないような顔で見つめていた。|Lucia takes off her gloves and stares down at her hands in disbelief.
+seen07002:252|Chihaya|「よかったですね」|"Isn't that wonderful?"
+seen07002:254|Lucia|「………」|"......"
+seen07002:256|Lucia|「………」|"......"
+seen07002:258|Lucia|「…うん」|"...Yes."
+seen07002:259||ちはやとルチアはぱん、と手を合わせた。|Chihaya and Lucia high-five.
+seen07002:261|Kotarou|「この理論は、ガイアの救済とも、ガーディアンのその場しのぎとも違う」|"This Theory is different from Gaia's Salvation and Guardian's stopgap measures."
+seen07002:263|Kotarou|「最良の可能性なんだ」|"It's the ultimate possibility."
+seen07002:265|Kotarou|「オカ研復活の初仕事としては悪くないだろ？」|"Perfect for our first club meeting back after the break, right?"
+seen07002:266||少女たちは顔を見合わせる。|The girls exchange looks.
+seen07002:267||鏡像にも心はあるのだ。|Even mirror images have feelings.
+seen07002:269|Akane|「…根掘り葉掘り聞きたい気持ちはあるけど、どうせ理解できないのでしょうし」|"While I'd dearly love to hear more, I don't suppose I'd understand."
+seen07002:271|Lucia|「最初の仕事も入ったようだからな」|"Looks like we already have our first assignment."
+seen07002:273|Kotarou|「さすが、よく気付いたな」|"Well spotted."
+seen07002:274||魔の気配が、いくつか現れはじめていた。|Several malicious entities are starting to appear.
+seen07002:276|Sizuru|「こんなの気付くも気付かないもない」|"We could hardly fail to notice."
+seen07002:278|Sizuru|「みえみえだ」|"They're as obvious as can be."
+seen07002:280|Kotori|「えっと…もしかして、魔物が来たの？」|"Umm... Are you saying there are familiars here?"
+seen07002:282|Chihaya|「そうみたいですね」|"It seems so."
+seen07002:284|Sizuru|「まだ遠い…町の方」|"They're still far off, though. Out in the town."
+seen07002:286|Kotarou|「…このように出現までにはタイムラグがある」|"There's a time lag before they fully appear."
+seen07002:288|Kotarou|「向こうもそれを知ってて、実体化直後を叩かれないよう距離をあけて現れる」|"Kashima Sakura is aware of this, so she sends them at a distance so I can't beat them back right as they materialize."
+seen07002:290|Chihaya|「あの、咲夜って呼べないですかね？」|"Erm, can you not summon Sakuya here?"
+seen07002:292|Kotarou|「…あいつスペシャルすぎてさ。俺の付け焼き刃の応用理論じゃ、どうにもならなかった」|"He's too exceptional. I can't do it with my half-baked theories."
+seen07002:294|Kotarou|「でもそれじゃ、ちはやがやりにくいだろうから、代理は用意した」|"But since I figured you'd have trouble without him, I created a substitute."
+seen07002:296|Kotarou|「カモン！」|"Come on out!"
+seen07002:297||指を鳴らすと、咲夜に体重を８０キロくらい上乗せしたような巨漢がぬろっと木々の合間から現れる。|I snap my fingers, and a giant shape, at least 80 kilos heavier than Sakuya, lumbers from between the trees.
+seen07002:298||その挙動は、デフォルトで不審だ。|It moves strangely.
+seen07002:300|Kotarou|「…咲夜ヘヴィボディ」|"Introducing... Heavyweight Sakuya!"
+seen07002:302|Kotarou|「こいつで戦ってくれ」|"You can fight with him."
+seen07002:304|Heavyweight Sakuya|「ぶう」|"Bwuh."
+seen07002:306|Chihaya|「いやぁぁっ！　何ですかこれはぁぁっ！？」|"Noooo! What IS that?!"
+seen07002:308|Chihaya|「ちょっと瑚太朗！　なんでこんな別人みたいになっちゃってるんですかっ！？」|"What did you do, Kotarou?! It doesn't look anything like him!"
+seen07002:310|Kotarou|「いや、わざとじゃないんだ。理由がある」|"There's an explanation, I promise."
+seen07002:312|Kotarou|「同程度のスペックを目指すとこんくらいかさばるんだよ」|"I didn't mean for him to turn out like this, but this is what happened when I aimed for the same specs."
+seen07002:314|Kotarou|「これ以上軽量化も小型化もできなかった」|"I couldn't get him any smaller or lighter."
+seen07002:316|Kotarou|「咲夜ってすげーな」|"Just goes to show how impressive Sakuya is."
+seen07002:318|Heavyweight Sakuya|「ぶう！」|"Bwuh!"
+seen07002:320|Chihaya|「こ、この人は断じて咲夜じゃないですっ！」|"Th-This is NOT Sakuya!"
+seen07002:322|Kotarou|「人の苦労を踏みにじる発言サンクス」|"Wow, thanks for raining all over my parade."
+seen07002:324|Kotarou|「強いんだぞＨＢ。なあ小鳥さんよ？　そうだろ？」|"He's super strong! Don't you think, Kotori?"
+seen07002:326|Kotori|「…うん、強いことは強いと思うよ」|"...Mm. He does appear to be."
+seen07002:328|Kotarou|「さすがにオリジナルよりは見劣りするけど、そのかわり…」|"Sure, I couldn't get him to look exactly like the original, but what I DID manage was..."
+seen07002:330|Chihaya|「そのかわり？」|"...What?"
+seen07002:332|Heavyweight Sakuya|「…ぶう」|"...Bwuh."
+seen07002:333||だん、と乱暴な手つきで茶を出す咲夜ＨＢ。|With a violent thrust of his hand, Heavyweight Sakuya offers her a cup of tea.
+seen07002:335|Kotarou|「お付きとしてのもてなし能力は、オリジナルと互角だ」|"His butlering skills are definitely on par with the original."
+seen07002:337|Chihaya|「指入ってる！　湯飲みに指入っちゃってます！　ぶっといのが！」|"He's stuck his big fat finger right in the cup!"
+seen07002:339|Kotori|「このスモウレスラーみたいな人は同じことしか言わないの？」|"Does he only know the one word?"
+seen07002:341|Kotarou|「コストカットのため、言語機能オミットしてあるから」|"I left out the language faculties. Cost cutting. You know how it is."
+seen07002:343|Akane|「よろしくね、咲夜」|"Welcome to the team, Sakuya."
+seen07002:345|Lucia|「なかなかどうして強そうだ」|"He DOES look strong."
+seen07002:347|Sizuru|「………」|"......"
+seen07002:348||期待しているぜ相棒、とがっしり腕を合わせる。|She folds her arms, her expression saying she's expecting big things from the big guy.
+seen07002:350|Heavyweight Sakuya|「ぶふ」|"Bwuh."
+seen07002:352|Chihaya|「ちょっと、受け入れないでくださいよっ！」|"Hey, don't bring him onto the team!"
+seen07002:354|Kotarou|「まあデザインが気にくわないなら、なるべく視界に入れないようにして使ってくれ」|"I mean, if you don't like the design, you can just try and keep him out of your line of vision."
+seen07002:356|Chihaya|「…きつい…」|"...This sucks."
+seen07002:360|Lucia|「とかやってるうちに来たようだが」|"Looks like the familiars have been on the move while we've been standing around talking."
+seen07002:361||携帯が鳴る。|My cell phone rings.
+seen07002:363|Yoshino|『…すまねぇ。さっそく四匹、そっちに行った』|"Sorry, man. You've got four of 'em heading your way."
+seen07002:365|Kotarou|「おう、サンキュ」|"Thanks for the heads up."
+seen07002:367|Yoshino|『手も足も出なかった…人の力じゃどうしようもねぇ。三人殺られた』|"We were no match for 'em. Killed three of my guys."
+seen07002:369|Yoshino|『次からは、見張り役に徹する』|"We'll stick to lookout duty from here on."
+seen07002:371|Kotarou|「…いや、助かる」|"Thanks, man."
+seen07002:372||携帯を切ると、全員もう戦闘モードに切り替わっていた。|By the time I've hung up the call, everyone is in battle mode.
+seen07002:374|Kotarou|「…そういうことらしい。頼む」|"Well, you heard him. It's up to us now."
+seen07002:376|Kotarou|「そうだな、小鳥は篝を守ってくれ。たぶんそれが一番能力が補正される」|"Kotori, you guard Kagari. That's probably the best match for your abilities."
+seen07002:378|Kotori|「うん」|"Okay."
+seen07002:380|Kotarou|「ペロなんだけど…うまく再現できなかった。これも代理を用意した」|"I wasn't able to properly reproduce Pero, so you'll have to make do with a substitute, too."
+seen07002:382|Kotarou|「ちびもすほど完璧なものではないが…カモン」|"They're not as good as Chibimoth, but... Come on out!"
+seen07002:383||隙のない足取りで出てきたのは、二頭の小型マンモスだ。|Two mini mammoths trot out.
+seen07002:385|Kotori|「わお」|"Wow."
+seen07002:386||小鳥は魔物に手を触れる。|Kotori reaches out to touch the creatures.
+seen07002:387||契約しながら情報をさっと引き出す。|She quickly draws information from them as she contracts with them.
+seen07002:388||鮮やかな手並み。|Her skills are a sight to behold.
+seen07002:390|Kotori|「そう。ディーマと、リューバっていうんだね」|"I see. Your names are Dima and Ruba."
+seen07002:392|Kotarou|「使えそうか？」|"Think you can use them?"
+seen07002:394|Kotori|「うん。大丈夫」|"Yep, no problem."
+seen07002:395||戦力面では、二匹あわせてもちびもす一頭に満たないだろう。|In terms of fighting ability, even these two together probably won't be equal to one Chibimoth.
+seen07002:396||守りに徹してもらうことにした。|I decide to have them focus on Kagari's protection.
+seen07002:398|Kotarou|「朱音さんには物見鳥がそのまま再現できたよ」|"Akane, I was able to recreate your scout bird."
+seen07002:399||艶やかな配色のリーフバードが、朱音の肩に降り立つ。|The vibrantly colored leaf bird lands on Akane's shoulder.
+seen07002:401|Akane|「使わせてもらうわ」|"Thanks. I'll put it to good use."
+seen07002:402||ちなみに俺も、この物見鳥の視覚（ビジョン）は参照できるように契約してある。|I'm also contracted with the scout bird so I can access its vision.
+seen07002:403||力は大きくないが、連絡や監視カメラには十分使えるはずだ。|It's not hugely powerful, but it should serve well as a mode of communication and observation.
+seen07002:405|Kotarou|「ルチアと静流は、武器はこれ使ってくれ」|"Lucia, Sizuru, here are your weapons."
+seen07002:406||俺が用意したのは、命で薄くコーティングしたナイフや槍だ。|I hand them a knife and a spear, both thinly coated with life force.
+seen07002:407||魔物に対しては効果が上がる。|This will increase their effectiveness against familiars.
+seen07002:409|Lucia|「出来たら、得物は刀がいいな」|"I'd prefer a sword, if possible."
+seen07002:411|Kotarou|「わかった。それならすぐ作れる」|"Sure, I can whip one up for you."
+seen07002:413|Kotarou|「銃みたいな複雑なものは用意できなかった…悪いがこれでやってくれ」|"I can't create anything as complex as a gun, though, so I'm afraid you'll have to make do."
+seen07002:415|Lucia|「問題ない。体が資本だ」|"That's fine. My body is my greatest weapon, after all."
+seen07002:417|Sizuru|「へーき」|"All good."
+seen07002:419|Kotarou|「朱音さん、司令塔頼む。俺とルチアと静流は前衛（フォワード）。接近してきた敵を叩く。網を漏れたものはバックスの小鳥とちはやがカバーしてくれ」|"Akane, you take point. Lucia, Sizuru, and I will be the vanguard. Beat back any enemy that approaches; any that slip through the cracks will be for Kotori and Chihaya to deal with at the back."
+seen07002:420||物見鳥が飛び立つ。|The scout bird takes flight.
+seen07002:421||それに続くように前衛の二人がわきまえた動きで、素早く他方に散った。|Lucia and Sizuru quickly scatter in opposite directions, moving with practiced ease.
+seen07002:423|Chihaya|「私たちはここでいいんですか？」|"Should we stay here?"
+seen07002:425|Kotarou|「ああ、篝を守ってくれ」|"Yeah. Keep Kagari safe."
+seen07002:427|Kotori|「あの、力の密集してるあたりだね」|"Um, their power seems to be concentrating."
+seen07002:428||敵の接近が感じられた。|I can feel the enemy approaching.
+seen07002:429||しかしこの魔物は前回の…|But compared to last time, these familiars are really something else.
+seen07002:431|Kotarou|（…ひとりふたり、死ぬかもな）|(One or two of us might die.)
+seen07002:432||移動速度がバイク並の魔物部隊。|The pack of familiars move toward us at the speed of a motorbike.
+seen07002:433||あの恐竜型だと思われた。|They seem to be the same dinosaur type as before.
+seen07002:434||…だが臆するな。|There's no time to freak out.
+seen07002:435||念じながら、神秘の力を引き抜いた。|Sending up a silent prayer, I draw out my power.
+seen07002:437|Kotarou|「…く」|"...Ngh."
+seen07002:438||倒した…|One down.
+seen07002:439||デイノニクス型を一頭。|I slay one Deinonychus.
+seen07002:440||真正面からやりあうと、全力をもってかろうじて倒せるほどの強さだった。|Facing it head-on and using every ounce of my power, I was just barely able to take it down.
+seen07002:442|Kotarou|「…きっつ。死ぬかと思った」|"Shit. Thought I was a goner there."
+seen07002:443||気が疲れる。|I'm exhausted.
+seen07002:444||ここは現世ではないから、回復は見かけだけのものだ。|Here in this world, recovery is only skin deep.
+seen07002:445||傷はふさがるが、失われた生命力は戻らない。|While wounds may heal, any depleted life force won't return.
+seen07002:446||出血死などの現実的なダメージはあまり気にしないでいいが、活力はきっちり失われる。|I don't need to worry about physical damage such as losing blood, but losing life force is another matter.
+seen07002:447||すべてを失うと消えることになる。|Lose it all, and I'll be gone for good.
+seen07002:449|Akane|『全ての魔物の消滅を確認したわ』|"I can confirm that all familiars have been exterminated."
+seen07002:450||朱音の声が物見鳥を通じて響く。|Kotone's voice resounds from the scout bird.
+seen07002:451||俺が一頭。|I took down one.
+seen07002:452||静流とルチアもそれぞれ一頭ずつ担当していたはず。|Sizuru and Lucia probably also defeated one each.
+seen07002:454|Kotarou|「会長、最後の一頭は誰のところに？」|"Who dealt with the fourth one, Prez?"
+seen07002:456|Akane|『静流が二頭を片づけたわ』|"Sizuru wiped up two on her own."
+seen07002:458|Kotarou|「…マジで？」|"You're kidding?!"
+seen07002:459||男前すぎるなあいつ。|She's beyond impressive.
+seen07002:460||丘に戻る。|I set off back to the hill.
+seen07002:462|Kotori|「暇だったよ」|"I was twiddling my thumbs."
+seen07002:464|Chihaya|「一匹も来ませんでした」|"Not a single one came my way."
+seen07002:466|Kotarou|「超強かったんだぞ」|"They were strong as hell."
+seen07002:468|Sizuru|「片づいた」|"We dealt with ours."
+seen07002:469||けろりとした顔で、静流たちが戻ってきた。|Sizuru and Lucia look nonchalant.
+seen07002:471|Kotarou|「おまえ、すごいなやっぱり」|"You're really something."
+seen07002:473|Sizuru|「なんだか、この戦いは気分が良い…」|"That fight really got my blood pumping."
+seen07002:475|Lucia|「絶好調だったな」|"It went perfectly."
+seen07002:477|Sizuru|「うむ」|"Sure did."
+seen07002:478||バリバリだぜ、と腕を振るう。|She swings her arms, miming mowing down her enemies.
+seen07002:480|Sizuru|「なぜだろう…」|"I wonder why..."
+seen07002:482|Lucia|「なんだ静流。わからないのか」|"You don't know?"
+seen07002:484|Lucia|「仲間のための戦いだからだろう」|"It's because you were fighting for your friends."
+seen07002:486|Sizuru|「なるほど…」|"I see..."
+seen07002:488|Sizuru|「………」|"......"
+seen07002:489||うむうむ、と何度も頷く。|She nods comprehendingly.
+seen07002:490||静流の戦いはいつも何か、影を背負ったものだった。|The battles Sizuru has fought have always been veiled in shadow.
+seen07002:491||純粋に相手に対し、力を存分に振るうこと。|She simply wielded her power against those who opposed her.
+seen07002:492||そしてそれが他の誰かのためになる戦いは、おそらく初めてだろう。|This is probably the first time she's ever fought for another person.
+seen07002:494|Akane|「ご苦労だったわ、皆」|"Great job, everyone."
+seen07002:495||朱音も無事、戻ってくる。|Akane also returns unharmed.
+seen07002:497|Akane|「ごめんなさい。支援しようとしたけど、付け入る隙がなくて」|"I'm sorry. I wanted to assist you all, but there never seemed to be an opportunity."
+seen07002:499|Kotarou|「戦闘はこちらに任せてくれればいいすよ」|"You can leave the fighting to us."
+seen07002:501|Kotarou|「…強かったな。みんな無事で何よりだ」|"But man, they were strong. I'm really glad you're all okay."
+seen07002:503|Lucia|「しかし、そうそうお目にかかることのないレベルの魔物だった」|"Indeed, they were unlike anything I've faced before."
+seen07002:505|Akane|「加島桜は、大量の化石標本を買い集めていたから…それを利用してるのね」|"Kashima Sakura was buying up all kinds of fossil specimens; she must be using those."
+seen07002:507|Kotarou|「金かかってそう…」|"Bet that cost her a pretty penny."
+seen07002:509|Kotori|「そんなのがぞろぞろ出てくるの？」|"Will they keep coming?"
+seen07002:511|Sizuru|「やれる」|"We can take them."
+seen07002:513|Chihaya|「すごい自信ですねえ」|"You're awfully confident."
+seen07002:515|Sizuru|「…これが本物だったらもっといけるはず」|"I'd be even more confident if this guy were the real deal."
+seen07002:516||咲夜ＨＢの肩を叩く。|She claps Heavyweight Sakuya on the shoulder.
+seen07002:517||大分頑張ったつもりだが、実際にやりあった人間から言わせると、評価は低いようだ。|I really did my best, but after testing him out in a real fight, it seems they're not impressed with my handiwork.
+seen07002:519|Kotarou|「敵さんも、まさか百匹単位で操れるなんてことはないはずだが…」|"She shouldn't be able to control familiars in the hundreds, but..."
+seen07002:520||保証の限りではない。|We can't be certain.
+seen07002:522|Akane|「拠点を変えるわけにはいかないの？」|"Can we change location?"
+seen07002:524|Kotarou|「うーん、篝が動かないから…無理っす」|"Hmm. Kagari has to stay here, so no can do."
+seen07002:526|Kotori|「どこに逃げても一緒かも、ここじゃ」|"It'll be the same wherever we go, so here's as good as anywhere."
+seen07002:528|Akane|「…そうね」|"You're probably right."
+seen07002:530|Kotarou|「さ、いったんお茶にしないか」|"Now, how about some tea?"
+seen07002:532|Chihaya|「ええと…咲夜…じゃないけど、咲夜…？」|"Umm, Sakuya... I mean, Not-Sakuya...?"
+seen07002:534|Heavyweight Sakuya|「ぶう」|"Bwuh."
+seen07002:535||恭しく頭を垂れ、咲夜が（体重０．１ｔオーバーにしては）機敏な動作で、お茶の準備をはじめた。|With movements nimble for his burly frame, Sakuya politely bows his head before setting about making tea.
+seen07002:537|Akane|「茶器はおあり？」|"Do we have the utensils?"
+seen07002:538||咲夜は両手をひらひらと掲げ、それを交差させるように脇の下に入れた。|Sakuya flaps his hands before crossing his arms over his chest and sticking his hands under his armpits.
+seen07002:539||魔法のようにふたつのカップが取り出された。|Then, as if by magic, he produces two teacups.
+seen07002:541|Chihaya|「どこから出しましたか今！？　ねえっ！？」|"Where the heck did you pull those out of?!"
+seen07002:543|Akane|「見事ね」|"Impressive."
+seen07002:545|Lucia|「ああ、洗練されたマジックのテクニックだ」|"Indeed, that is a rather sophisticated magic trick."
+seen07002:547|Sizuru|「ココアがいい」|"I want hot chocolate."
+seen07002:549|Kotori|「おコーヒーくだちい」|"Coffee for meee!"
+seen07002:550||六人分の飲み物が用意された。|Sakuya prepares drinks for six.
+seen07002:552|Chihaya|「………だから、お茶に指入ってるんですけど…」|"...He's sticking his fingers in the cups again."
+seen07002:554|Chihaya|「というか何故！？　なぜ誰も気にしないんです！？」|"What's wrong with you guys?! Why does no one else care?!"
+seen07002:556|Kotarou|「せっかくだから、新生オカ研の初勝利を祝うか」|"Let's make a toast. To the New Occult Research Society's first victory!"
+seen07002:558|Kotarou|「あ、篝の分ない。ちはや、用意してやってくれる？」|"Oh, hang on, Kagari doesn't have anything. Chihaya, could you make something for her?"
+seen07002:560|Chihaya|「六人分ちゃんとありますよ？」|"But we have six drinks?"
+seen07002:562|Kotarou|「篝の分が足りない。七人分用意してくれる？」|"That's not enough. We need seven."
+seen07002:563||皆が気まずそうに顔を合わせた。|Everyone exchanges awkward glances.
+seen07002:565|Lucia|「単刀直入に言うが、見えないんだ」|"I'll just get straight to the point: we can't see her."
+seen07002:567|Kotarou|「え…？」|"What?"
+seen07002:569|Kotori|「大きな力がわだかまっているのは感じるけど、姿は見えないんだよ」|"I can sense a great power, but I can't see anything."
+seen07002:571|Akane|「瑚太朗が何者かと繋がっていることもわかるけど、姿は見えない」|"Yes. While I can tell that you're connected to something, it's invisible to me."
+seen07002:572||そうか、篝は不可視だった。|Huh. So Kagari's invisible.
+seen07002:573||こちらでも同じ関係性が投じられているのか。|Is her relationship to humans the same here too, then?
+seen07002:575|Kagari|「…」|"......"
+seen07002:577|Kotarou|「…」|"......"
+seen07002:578||篝は、ここでも孤独でいる。|Even here, Kagari is isolated.
+seen07002:579||本質が孤独だったからだ。|Solitude is in her essence.
+seen07002:580||…俺は軽率だな。|...I'm so thoughtless.
+seen07002:582|Chihaya|「ご用意しますね」|"I'll make something."
+seen07002:584|Kotarou|「…ああ、頼むよ」|"Thanks."
+seen07002:585||浮かれすぎていたのかも知れない。|Perhaps I was enjoying myself too much.
+seen07002:586||【間奏】|Interlude
+seen07002:587||襲撃、幾度か。|How many times have we been attacked?
+seen07002:588||全て撃退に成功。|We successfully repel each attempt.
+seen07002:589||組織的抵抗は、さすがの加島桜も想定してなかったらしい。|Even Kashima Sakura didn't expect an organized resistance.
+seen07002:590||さほど苦労することなく対応できた。|We're able to fight against them with far less effort than before.
+seen07002:591||犠牲はわずか。|Our side doesn't take many losses.
+seen07002:592||吉野組で数名。|Just a few of Yoshino's gang.
+seen07002:593||俺たちはもともと幻のようなもので、悲観することもないのだが…|We're all illusions anyway, so there's no cause to mourn.
+seen07002:594||今後は、向こうも俺たちの布陣を前提に攻めてくるだろう。|But the enemy must know our formation and strategy by now.
+seen07002:595||大変なのはここからだ。|Things are only going to get harder.
+seen07002:596||ここに来て、篝に疲弊も目立ってきた。|Kagari's exhaustion is plain to see.
+seen07002:597||研究が大詰めに入っているのだ。|She's reached the final stage of her research.
+seen07002:598||篝の指先が、枝世界の先端を小刻みにいじっていく。|Her fingers flutter over the tips of the branches, tinkering with them.
+seen07002:599||途絶した可能性のどれかひとつでも、未来に繋がらないものかと。|She's checking to see whether even a single one of these aborted possibilities connects to the future.
+seen07002:600||短い枝は無視され続けていた。|She continues on, ignoring the short branches.
+seen07002:601||その短い枝を辿るには、それと縁の深いものから、分岐をさらに手繰り直さねばならない。|To pursue those shorter branches would require her to retrace them to some crucial point and redo them from there.
+seen07002:602||つまりその枝は…。|In other words, those branches are...
+seen07002:604|Kotarou|（滅びが起きた世界、か）|(Worlds that fell to ruin...)
+seen07002:605||緩やかに終末を迎えた世界などよりは、圧倒的に短い枝だった。|These branches are far more truncated than the worlds that slowly taper to an end.
+seen07002:606||…江坂さん、西九条先生、しまこ…。|Mr. Esaka, Ms. Nishikujou, Shimako...
+seen07002:607||縁が深いはずなのに、彼らを呼べないのは、そのためか。|Maybe that's why I couldn't summon them here, despite our strong connection.
+seen07002:609|Akane|「興味深い理論ね、これは」|"It's a fascinating theory."
+seen07002:610||朱音が木々の奥から歩いてきた。|Akane walks out from between the trees.
+seen07002:612|Akane|「私には鍵は見えないけど…ここに組み上がっているものはわかるわ」|"I can't see the Key, but I do know what she's composing here."
+seen07002:614|Kotarou|「それだけでもたいしたもんです」|"That's impressive in itself."
+seen07002:615||ガイアの長としてのアドバンテージだろうか。|Perhaps she has an advantage as the leader of Gaia.
+seen07002:616||朱音は理論のある場所に、正確に手を差し入れた。|Akane reaches out, her hand hovering exactly over where the Theory rests.
+seen07002:618|Akane|「これは、命と世界のたどった道筋ね…」|"The route that the world, and life itself, follows."
+seen07002:620|Akane|「力強い流れ…でも最後には、弱々しく砕けている…」|"A powerful current... But at the end, it weakens and cracks."
+seen07002:621||俺には樹木に見えるそれが、彼女には漠然とした力の流れとして捉えられているらしい。|While I see the Theory as a tree, Akane seems to perceive it as a vague flow of energy.
+seen07002:623|Kotarou|「読んでて、頭痛とかしないですか？」|"Doesn't it hurt your head to try and read it?"
+seen07002:625|Kotarou|「それで消えられても、蘇生はできないですよ」|"If it wipes you out, you won't regenerate."
+seen07002:627|Akane|「こういうことには慣れているつもりよ」|"I'm accustomed to it."
+seen07002:629|Akane|「魔を生み出す技に似ているのね…」|"It's similar to the technique used to create familiars."
+seen07002:631|Akane|「こちらの方が、ずっと高度だけれど」|"Although this is far more sophisticated."
+seen07002:632||しばらく調べて、朱音はかぶりを振る。|After studying it for a while, she shakes her head.
+seen07002:634|Akane|「…だめ。とても理解できそうにないわ」|"It's no good. I'm never going to understand it."
+seen07002:636|Akane|「これを見る限り、滅びは不可避に思えるわね」|"As far as I can tell, destruction seems inevitable."
+seen07002:638|Kotarou|「星もそれは望んでない。けど、手だてが見つからないんです」|"That's not what the planet wants, but she can't find a way to save it."
+seen07002:640|Akane|「万能の力にも限度はあるのね」|"Even an omnipotent power has its limits."
+seen07002:641||そう、アウロラも全能ではない。|The Aurora isn't all-powerful.
+seen07002:642||地球は本来、生命が住むには適さない過酷な星だ。|The Earth is a harsh planet, unsuited for hosting life.
+seen07002:643||万能の力が環境を整えたから、かろうじて生命は生きていける。|Life can just barely survive due to the omnipotent power adjusting the environment.
+seen07002:644||そこまでで精一杯なのだ。奇跡の力をもってしても。|Even with the help of such a miracle, survival is all it can manage.
+seen07002:646|Akane|「このあたりはどういう記述なのかしら？」|"What is this part about?"
+seen07002:648|Kotarou|「そこはっすね…」|"That's..."
+seen07002:649||わかる範囲だったので説明した。|It's an area I'm familiar with, so I'm able to explain.
+seen07002:651|Akane|「…資源がなくなるから、こういうことが起こると」|"So this is what will happen when resources run out?"

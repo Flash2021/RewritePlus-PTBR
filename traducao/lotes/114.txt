@@ -1,0 +1,300 @@
+seen01112:932|Chihaya|「はーい」|"Okay."
+seen01112:933||咲夜は去っていった。|Sakuya leaves.
+seen01112:935|Kotarou|「…いつもながら何なんだ」|"...Just what is up with this guy today?"
+seen01112:937|Chihaya|「なんなんだはこっちのセリフですっ！　この薄情者ーっ！！」|"I'd rather know what's up with you!! You heartless bastard!!"
+seen01112:939|Kotarou|「心配すんな。ガチでヤバイ時は命賭けてやる」|"Don't worry, I'll risk my life for you when you're in real danger."
+seen01112:941|Chihaya|「十分危なかったですっ！」|"I think I was in enough danger!"
+seen01112:943|Kotarou|「…いや」|"Nah..."
+seen01112:944||なんか、何とかなりそうな気がしたんよね。|I mean, I had the feeling she'd be totally fine.
+seen01112:946|Sakuya|「完全に見込み違いでした」|"I have overestimated you."
+seen01112:948|Kotarou|「………」|"......"
+seen01112:950|Sakuya|「時間の無駄ですね。行きましょうちはやさん」|"We have wasted our time. Let's head on, Lady Chihaya."
+seen01112:952|Chihaya|「あ、はい？」|"Huh? What?"
+seen01112:953||そのままちはやは咲夜に連れて行かれていく。|Sakuya pulls Chihaya out of the room.
+seen01112:955|Kotarou|「………」|"......"
+seen01112:956||何とかなる気がしてた。|I felt like it'd be fine whether I tried or not.
+seen01112:957||咲夜が助けてくれるとか、そもそもちはやが無傷だとか。|That either Sakuya would save her, or she'd end up unhurt anyway.
+seen01112:958||でも…。|But...
+seen01112:960|Kotarou|「…俺、なんかを裏切った」|"...Did I betray something?"
+seen01112:961||それは決定的な何かだった気がする。|I feel like it was something critical and irrevocable.
+seen01112:962||その日の夜。|That night...
+seen01112:963||ちはやから不参加の通知が来た。|Chihaya notifies me that she won't be participating.
+seen01112:964||後は一瞬だった。|And once that happens...
+seen01112:965||小鳥から連鎖的に不参加のメールが届く。|I receive a similar message from Kotori.
+seen01112:966||ルチアからもだ。|And Lucia.
+seen01112:967||静流からは町のおっさんたちと探しにいく、とメールが来た。|Sizuru tells me that she'll be joining the official search team instead.
+seen01112:968||…会長からは反応無し。|...Akane doesn't even contact me.
+seen01112:969||二人で行くのは無謀すぎる。|But it would be crazy to try to go into the forest with just the two of us, even if she was still okay with it.
+seen01112:970||計画は、頓挫した。|The plan has fallen apart.
+seen01112:971||結局俺には、何も出来なかったのだ。|In the end, I couldn't do anything.
+seen01113:3||１１月１３日(土)|Saturday, November 13th
+seen01113:4||早朝、授業には出ず、直接部室に集まった。|We gather in the club room early in the morning, skipping our classes.
+seen01113:5||悠長なことを言っていたら、時間は確実に足りなくなる。|Every second counts right now.
+seen01113:6||サボる形にはなるが、この事態だ。委員長も渋々ながら納得してくれた。|Class Rep wasn't too thrilled about skipping school, but she ended up agreeing that circumstances were grave enough to warrant it.
+seen01113:8|Kotarou|「計画、立ててきました」|"Here's the plan."
+seen01113:9||会長のデスクトップマシンのモニターに、準備してきたノーパソのデータを表示する。|I open the files I sent to Akane's desktop on her large monitor.
+seen01113:10||付近の原生林地帯の地図だ。|It's a map of the forest adjacent to our town.
+seen01113:12|Kotarou|「じゃ説明するな」|"I'll begin, then."
+seen01113:14|Kotarou|「今回は行方不明の井上を探す」|"Our main objective is to find the missing person by the name of Inoue."
+seen01113:16|Kotarou|「あいつが危険な取材に出たのは、俺との絡みが原因と言えなくもないし……」|"You can say I was partly to blame for her decision to investigate this area..."
+seen01113:18|Kotarou|「そういうことで、正式な活動じゃないけど、皆の力も借りたい」|"As such, this is not an officially sanctioned activity of our club, but I'd appreciate everyone's help nonetheless."
+seen01113:19||集まった全員が、反対の声をあげなかった。|Everyone remains silent.
+seen01113:20||むしろ、俺でさえ違和感を覚えるほどに平然としている。|I'm feeling oddly calm, for some reason.
+seen01113:21||まるで、こんなことは慣れっこだといわんばかりに…|Almost as though I'm already used to things like this.
+seen01113:23|Kotarou|「探索範囲だけど、捜索隊とは異なったエリアを当たる」|"We will be checking the areas that the search party most likely missed."
+seen01113:25|Kotarou|「俺たちしか知らない情報もあるし、そのあたりを勘案して移動コースを決めてみた」|"Having been to the forest already, we might know routes that others don't, and as such, I relied on that information to chart our course."
+seen01113:26||マップ上に赤線を表示する。|A red line appears on the map.
+seen01113:27||井上の行動を予測した上で、可能な限り安全なコースがこれだ。|I had tried to come up with the safest route possible that coincided with my predictions of where Inoue would've gone.
+seen01113:29|Kotarou|「天候も崩れる気配はないし、コースを外れたり、谷や高地には入らないようにする」|"There's no danger of rain according to the forecast, and we'll avoid straying from the path and wandering into valleys or areas of higher elevation."
+seen01113:30||全部が全部ハイキングコースとは行かないが、一応俺たちは皆地図が読める。|Our path isn't limited to just existing trails, but we can all understand the map nonetheless.
+seen01113:31||エスケープルートも複数検討してある。|I also came up with multiple emergency escape routes.
+seen01113:33|Kotarou|「セオリーから外れなければ、大きな危険はないはずだ」|"It shouldn't be dangerous as long as we stick to our original route."
+seen01113:34||いざとなれば、どうとでもできる。|And if worst comes to worst, I can handle it.
+seen01113:36|Kotori|「冷静に考えると、かなりだいそれたことだよね、これ」|"This is pretty crazy when you stop and think about it, though."
+seen01113:38|Lucia|「素人集団で森を捜索か、確かに」|"An amateur party searching an uncharted forest? I can see your point."
+seen01113:40|Kotarou|「そうだな…」|"Yeah..."
+seen01113:42|Kotarou|「けど井上はそんな森にたったひとり入っちまった。それも、かなり深くまで」|"But Inoue went to this forest all on her own, and I predict she went pretty deep, as well."
+seen01113:44|Chihaya|「ちょっと無謀でしたね」|"That was a bit reckless."
+seen01113:46|Akane|「過信と焦りがあったのでしょうね」|"I imagine it was the result of a mix of overconfidence and impatience."
+seen01113:48|Sizuru|「………」|"......"
+seen01113:49||静流は心配そうだ。|Sizuru looks worried.
+seen01113:51|Lucia|「…５日だし、冬山というわけでもないなら、命を繋ぐことは可能だろうな」|"...It has been five days, but it's neither winter nor too high in the mountains. It's not impossible to survive for that long."
+seen01113:53|Lucia|「滑落したり、水に濡れたり、獣にやられていなければ」|"As long as she didn't suffer any injuries, get soaking wet, or run into any wild beasts, anyway."
+seen01113:55|Kotarou|「でも捜索が打ち切られたら、マジでおしまいになる」|"But her fate will be sealed the moment they cancel the search."
+seen01113:56||皆の顔を見渡す。|I look at everyone.
+seen01113:58|Kotarou|「…今回は自由参加で行こう」|"...I'm not going to force anyone to participate this time."
+seen01113:60|Kotarou|「都合が悪い人は、パスしてくれ」|"You are free to pass if you don't think you can handle it."
+seen01113:61||しばらく待ったが、特に離脱者は出なかった。|I wait for a few moments, but no one voices any intent to drop out.
+seen01113:63|Kotarou|「ええと、みんないいのか？」|"Umm... Can I assume everyone's fine with this?"
+seen01113:65|Kotori|「会長さん、もし井上さん見つけたら、部活は続けられるの？」|"Prez. Will our club be able to continue if we find Inoue?"
+seen01113:67|Akane|「そうね。それは手柄になるから」|"I imagine so. The credit would go to us."
+seen01113:69|Lucia|「なら一石二鳥だな。人助けができて、会も存続」|"That'd be two birds with one stone. We'd save both a person and our club."
+seen01113:71|Chihaya|「お手伝いします」|"I'll help."
+seen01113:72||皆の危機感のなさが気になる。|I'm a bit worried by how carefree they sound.
+seen01113:73||今回のこれは遊びじゃない。|It's not a game this time.
+seen01113:74||大人たちが中断したことを、俺たちで勝手に引き継ぐってことだ。|We're taking over the work that the adults have given up on, and without anyone's permission, to boot.
+seen01113:75||だけど、不思議と不安は感じない。|Regardless, I don't feel anxious about it for some reason.
+seen01113:76||見えない力に守られているような、安心感がある。|It's like I'm being protected by some invisible force.
+seen01113:77||このメンバーが揃っていれば安心だと思える。|I feel safe with all of us together.
+seen01113:78||それは…俺の慢心のようなものなんだろうか…|That might merely be my conceit talking, but...
+seen01113:80|Kotarou|「…サンキュ」|"...Thanks."
+seen01113:82|Kotarou|「それで会長に、力を借りたいと思うんですけど…」|"And I'd also like your help with something, Prez."
+seen01113:84|Akane|「どのような？」|"On what, exactly?"
+seen01113:86|Kotarou|「ヘリとか、手配できないですかね」|"Could you prepare us a helicopter?"
+seen01113:87||会長が両手でバッテンを作る。|Akane raises her hands.
+seen01113:89|Akane|「できないこともなかった…」|"I might have been able to..."
+seen01113:91|Kotarou|「過去形？」|"Past tense?"
+seen01113:93|Akane|「そう、過去形」|"Yes, past tense."
+seen01113:95|Akane|「クーポン券がなくなってしまったのよ」|"I'm out of coupons."
+seen01113:97|Kotarou|「…は？」|"...Huh?"
+seen01113:99|Akane|「私の権力もまだ完璧なものではないの」|"My influence isn't as absolute as you think."
+seen01113:101|Akane|「実は、もみ消し回数は限定されていたのよ」|"I'm only allowed to erase a certain number of incidents."
+seen01113:102||朱音は懐から、クーポンの束をのぞかせた。|Akane removes a bundle of coupons from her breast pocket.
+seen01113:104|Kotarou|「それって？」|"What's that?"
+seen01113:106|Akane|「毎年一冊、これが当局から渡される取り決めなの」|"I get one stack per year from the authorities."
+seen01113:108|Akane|「一枚で一件のもみ消しができる。クーポンのランクによってもみ消せる事件の規模も変わってくるというシステムね」|"One coupon is good enough to erase one incident, and there are different types depending on the scale of the problem."
+seen01113:110|Akane|「スペシャルクーポンなら学校の一部を破壊しても、もみ消しが可能…だけど、これは数が少ない」|"With a special coupon, I could even get away with destroying part of the school, but I can't get my hands on many of those."
+seen01113:112|Akane|「ベーシッククーポンは数が多いかわりに、教師ひとりに軽度の口封じを強要する程度のことしかできない」|"The basic coupons I have a lot of are only good enough to silence a teacher over a minor offense."
+seen01113:114|Kotarou|「最近は汚職もレジャー感覚なんすね」|"That's very, uh... systematic for criminal business."
+seen01113:116|Kotarou|「で、そのスペシャルなやつはもうなくなったと」|"So you're saying you're out of the special ones?"
+seen01113:118|Akane|「あなたがたと関わってから、急激に使用頻度が高まったわ」|"I've had to use a lot of them ever since I got involved with you."
+seen01113:120|Akane|「そういうわけで、実のところもうたいした権力はないのよ。事によっては庇いきれなくなることもある…よく憶えておきなさいね」|"As such, I don't have as much influence as I used to right now. I might not be able to protect you depending on the circumstances. Keep that in mind."
+seen01113:122|Sizuru|「もし今…事件を起こしたら」|"If we cause an incident right now..."
+seen01113:124|Akane|「厳重処分が下るわね」|"We'll be punished like everyone else."
+seen01113:126|Kotarou|「…うーん。仕方ない」|"...Hmm. Well, nothing we can do about it now."
+seen01113:127||結局、体を張るしかないのだ。|We have no choice but to put our safety on the line in more ways than one this time.
+seen01113:128||それから手分けして、持って行く荷物をまとめた。|After that, we split into groups and prepare the equipment we'll be bringing with us.
+seen01113:129||森に入るなら早い方がいい。|The earlier we get to the forest, the better.
+seen01113:130||そして暗くなる前には戻らないと、さすがに危険だ。|If at all possible, I hope we can finish the task before nightfall.
+seen01113:131||だから捜索できるのは、片道数時間で行けるくらいの範囲でしかない。|As such, we can only cover a few hours' distance in a single direction.
+seen01113:132||だから俺たちにできることは、実はそんなに多くない。|There isn't that much we can do.
+seen01113:134|Kotarou|（気休めなのかな）|(I wonder if I'm just fooling myself.)
+seen01113:135||なんとなく井上の件に罪悪感があり、その罪滅ぼし。|I feel guilty about Inoue, and I'm doing this to repent.
+seen01113:136||だったら誰も巻き込んじゃいけないはずなのに、こうして皆に声をかけている。|But if that's all, I have no business dragging everyone else with me, yet...
+seen01113:138|Kotarou|（いざとなれば…俺には切り札がある）|(If worst comes to worst, I've got my trump card.)
+seen01113:139||それがあるから、多少の無茶でもやってこれた。|I can take more risks than normal with that up my sleeve.
+seen01113:140||今までも、そしてこれからも。|It's helped me before, and it can help me now.
+seen01113:142|Kotarou|「…荷物はこんなところか。あとは、リスト作っておいたから各自用意してきてくれるか？」|"...I guess that's all for me. I also made a list of necessities, so make sure to stock up on them before we set out."
+seen01113:144|Kotori|「リストにないものは持って行っちゃだめなの？」|"Can we also take things not on the list?"
+seen01113:146|Kotarou|「いや、必要なものがあったら持ってきてくれ」|"You can take anything as long as you think you'll need it."
+seen01113:148|Kotarou|「いったん解散して、で１０時に森の入り口…ここに集合。ＯＫ？」|"We'll split now and meet up again at 10 a.m. in front of the entrance to the forest... In short, right outside here. Okay?"
+seen01113:149||全員が肯いた。|Everyone nods.
+seen01113:150||クエスト『井上を捜せ』のはじまりだ。|Quest "Search for Inoue" has started.
+seen01113:151||一度解散し、準備を整えて、俺たちは森の入り口に集まった。|We split up, secure the necessary supplies, and reconvene at the entrance to the forest.
+seen01113:153|Kotarou|「装備は万全かな？」|"Did everyone grab everything?"
+seen01113:155|Kotori|「それと、全員分のおべんと作ってきた」|"Yep, and I also made lunch for everyone."
+seen01113:157|Kotarou|「そりゃありがたい」|"Oh, I appreciate that."
+seen01113:159|Akane|「私も気を利かせてトランプと将棋盤を持ってきてあげたわ」|"I was also considerate today and brought playing cards and a shogi board."
+seen01113:161|Kotarou|「置いていってくれ」|"You can leave them here."
+seen01113:162||遊びじゃないんだ…|We're not going out to play...
+seen01113:164|Lucia|「ピッケル・アイゼン・テント・ファーストエイドキット」|"Pickaxe. Crampons. Tent. First aid kit."
+seen01113:166|Kotarou|「重装備すぎる」|"That's a bit too hardcore."
+seen01113:168|Sizuru|「ボディアーマー・ヘルメット・金属バット・メリケンサック」|"Body armor. Helmet. Metal bat. Brass knuckles."
+seen01113:170|Kotarou|「戦いの備えはいらない」|"We're not going out on a raid, okay?"
+seen01113:172|Chihaya|「私は…」|"I..."
+seen01113:174|Kotarou|「おやつありがとうな」|"Thanks for the snacks."
+seen01113:176|Chihaya|「な、何でわかるんです！？」|"H-How did you know?!"
+seen01113:177||大体わかる。|That was easy.
+seen01113:178||食い尽くしさえしなければ、緊急時にカロリーの高いお菓子の類は助かるだろう。|Snacks could prove useful in an emergency as long as we don't consume them too early.
+seen01113:180|Kotarou|「使えそうなものだけ持って行くとして、あとはここに置いてくから」|"We're leaving everything that we don't need here."
+seen01113:181||皆はぶーぶー言ったが、無視した。|Everyone starts booing me, but I ignore them.
+seen01113:183|Kotori|「瑚太朗君だけすごい荷物背負っちゃって」|"Why is your bag so huge, Kotarou?"
+seen01113:185|Kotarou|「いざという時を考えての物資だ」|"I brought everything I figured we might need."
+seen01113:187|Lucia|「かなり重いだろう。かえって危険なんじゃないか？」|"It looks pretty heavy. Are you sure you're not putting yourself in danger?"
+seen01113:189|Kotarou|「いや、このくらいは平気だ」|"Nah, this much is nothing to me."
+seen01113:191|Kotarou|「見た目ほど重くないし、必要なものばかりだ」|"It's not as heavy as it looks, and I only packed the necessities."
+seen01113:192||本当は、大人でもうずくまってしまいそうなくらいの重さがある。|To tell the truth, it's heavy enough to crush the back of an average adult.
+seen01113:194|Akane|「…まあ、言い出しっぺなのだし、好きにすればいいけど」|"...Well, he came up with the idea, so I suppose he's free to do as he pleases."
+seen01113:196|Chihaya|「じゃあ、少し分担しましょう」|"Let's share it so you don't have to carry everything."
+seen01113:198|Kotarou|「そうだな、まあおまえなら平気か…」|"Yeah... I imagine you could handle it..."
+seen01113:199||コンパクトにまとまる食器セット、水のペットボトルなんかをちはやに渡した。|I hand Chihaya the travel tableware kit and the water I brought.
+seen01113:200||これだけでだいぶ楽になる。|It instantly makes my load lighter.
+seen01113:202|Kotarou|「１５時まで捜索して、そこで引き返す」|"We'll continue our search until 3 p.m. and turn back right after."
+seen01113:203||それなら暗くなる前に市内に戻って来ることができる。|We'll be back in town before nightfall that way.
+seen01113:204||俺ひとりなら、夜中でもへっちゃらだが…|I would've stayed the night if I was on my own, but...
+seen01113:206|Kotarou|「じゃさっそく出発するか」|"Let's go."
+seen01113:209|Chihaya|「意外とあったかいんですねえ」|"It's warmer here than I thought."
+seen01113:211|Kotori|「このあたりはね。でも奥に行くと一気に寒くなるよ」|"That's true for this area, but the temperature will quickly drop when we get a little bit further."
+seen01113:213|Kotarou|「夜になるとさらに冷え込むし」|"And it gets even colder at night."
+seen01113:215|Lucia|「近くに自然があるのはいいことなんだろうが、子どもが迷い込みそうで危ないな」|"It's a good thing to have nature so nearby, but it would be dangerous if a child happened to wander in here."
+seen01113:217|Kotori|「そういうこともたまにあったよ」|"Stuff like that isn't unheard of."
+seen01113:219|Kotarou|「なんだかんだいって毎回見つかりはするんだけど」|"But they were always found."
+seen01113:221|Akane|「コースはこれで正しいの？」|"Are we on the right course?"
+seen01113:223|Kotarou|「ええ、井上もここ通ったらしいです」|"Yeah, I'm pretty sure Inoue passed by this road."
+seen01113:224||捜索隊が市民から集めた目撃情報で、井上の足取りは途中まではわかっている。|We know Inoue's initial route thanks to information that the search party gathered from locals that spotted her entering the forest.
+seen01113:225||途中まではそれをたどるつもりだった。|I'm planning to follow that for the first half of our trek.
+seen01113:227|Kotarou|「皆の衆、何か手がかりを見つけたら報告してくれ」|"Make sure to report anything you spot that might prove to be a clue."
+seen01113:229|Kotori|「あいよ」|"Sure."
+seen01113:231|Kotarou|「まあそうすぐには見つからないと思う。なにしろプロでも白旗をあげたくらいで…」|"Well, I doubt it'll be that easy, though. I mean, even pros are on the verge of giving up."
+seen01113:233|Sizuru|「コタロー、井上さんっぽい足跡があった」|"Kotarou, I found footprints that look like Inoue's."
+seen01113:235|Kotarou|「早いよ」|"Just how fast are you..."
+seen01113:236||しかし静流の示す先に、確かに俺たちのものではない足跡がある。|That said, there's definitely a footprint that doesn't belong to us ahead of her pointed finger.
+seen01113:238|Kotarou|「それ、本当に井上のものか？」|"You really think it's Inoue's?"
+seen01113:239||他にも足跡らしきものはいくつかある。|There's more footprints in the area.
+seen01113:240||捜索隊のものだろう。|They probably belong to the search team.
+seen01113:242|Lucia|「よく見てみろ。一番小さな足跡だ」|"Look closely. It's the smallest footprint of them all."
+seen01113:244|Lucia|「女の子のものだろうな」|"It does look like it should belong to a girl."
+seen01113:246|Kotarou|「本当だな…」|"Yeah..."
+seen01113:247||自分の靴と比べてみても一目瞭然だ。|It's pretty obvious if I compare it to my own shoe.
+seen01113:248||捜索隊の足跡は、どれも大きなものばかり。|All of the search team's footprints are bigger than mine, but...
+seen01113:250|Kotarou|「これスニーカーだよな」|"It looks like it belongs to a sneaker."
+seen01113:252|Sizuru|「底が浅い。総重量６０キロもないと思われる」|"It's shallow. I predict whoever it belongs to weighs below sixty kilograms."
+seen01113:254|Kotarou|「けっこうデブいぞ？」|"That's not that light for a girl."
+seen01113:256|Kotori|「荷物でしょ。カメラとかの」|"She must've been carrying a bag with her cameras and such."
+seen01113:258|Kotarou|「あ、そうか」|"Ah, that's right."
+seen01113:260|Lucia|「それも消えかかってる。やや古い足跡だな」|"It's pretty faint as well, so I imagine it's older than the others."
+seen01113:262|Kotarou|「確かに井上のものでもおかしくない条件だな」|"That does sound like it might belong to her, with all of that in mind."
+seen01113:264|Kotori|「すごーい…」|"Incredible..."
+seen01113:266|Akane|「よくわかるわね」|"I'm impressed you could tell from that little."
+seen01113:268|Kotarou|（…わかりすぎなくらいだ）|(...No kidding.)
+seen01113:269||舌を巻く、というよりか、ちょっと引いてしまうほどだ。|I'm starting to get a bit creeped out by those two.
+seen01113:271|Chihaya|「ふたりとも探偵みたいですねえ」|"You two are like detectives."
+seen01113:273|Lucia|「いや、今適当に思いついただけで…ごほん」|"The thought just randomly crossed my mind. I'm nothing like that... Ahem."
+seen01113:274||地図と見比べてみる。|I compare it to the map.
+seen01113:275||足跡の方向は、想定した捜索コースとも一致している。|The direction of the footprint coincides with Inoue's predicted route.
+seen01113:277|Kotarou|「よし、これを追ってみよう」|"Okay, let's try to trace them."
+seen01113:279|Kotarou|「…！」|"...!"
+seen01113:280||振り返る。|I turn around.
+seen01113:282|Chihaya|「な、なんですか、いきなり」|"Wh-What?!"
+seen01113:284|Kotarou|「今、誰か尾けてきてなかったか？」|"I felt like someone was following us."
+seen01113:285||静流が後ろを振り返る。|Sizuru turns around as well.
+seen01113:287|Sizuru|「いや、誰もつけてきていない」|"No, there's no one."
+seen01113:289|Kotarou|「…なんか、懐かしいくらいに不気味な感じがしたんだけどな」|"...I had this sudden creepy, almost nostalgic feeling."
+seen01113:291|Kotori|「懐かしい？」|"Nostalgic?"
+seen01113:293|Kotarou|「なんだろこの感じ…説明しにくいんだけど、すっげぇ不安にさせられる…」|"I don't know how to explain it, but it, uh... really made me anxious."
+seen01113:295|Lucia|「気のせいじゃないのか？」|"You sure you didn't just imagine it?"
+seen01113:297|Kotarou|「うーん…」|"Hmm..."
+seen01113:298||背後を見通すが、暗闇に何者かの気配を見つけることはできない。|I check the path behind us, but I can't make anything out in the dim light.
+seen01113:300|Kotarou|「いや悪い…捜索を続けよう…」|"I'm sorry. Let's get back to the search."
+seen01113:302|Kotarou|「…このペース、みんな平気か？」|"I'm not going too fast, am I?"
+seen01113:303||女子中心とはいえ、時間のこともあるし、それなりの速度で歩いていた。|I know most of our members are girls, but with how pressed we are for time, I've been keeping a pretty rigorous pace.
+seen01113:304||皆の様子は…|Checking them over...
+seen01113:306|Lucia|「ああ、問題ない。もっとペースアップしてもいける」|"Not at all, on my end. I wouldn't mind going faster."
+seen01113:308|Sizuru|「へーき」|"I'm fine."
+seen01113:309||へっちゃら組。|The power team.
+seen01113:311|Chihaya|「まだ行けますけど…」|"I can manage."
+seen01113:313|Kotori|「ちょっと疲れたかも」|"I'm a bit tired."
+seen01113:314||多少疲れてはいるが健康組。|The normal team.
+seen01113:316|Akane|「ぜはー、ぜはー、ぜはー…」|"Haahh... Haahh... Hahhh..."
+seen01113:317||…だめ組。|...The hopeless team.
+seen01113:319|Akane|「三時間休憩を…提案するわ…」|"I propose... a three-hour... break..."
+seen01113:321|Kotarou|「１０分休み」|"Let's rest for ten minutes."
+seen01113:323|Kotarou|「あんた体力なさすぎですよ」|"I'm starting to seriously get worried about your health."
+seen01113:325|Akane|「魔法使いというクラスをかんがみて欲しいわね。知性が高い分、体力は低いのが定番でしょ」|"I would like you to keep in mind the attributes of a typical magic user. We possess higher intelligence at the cost of stamina. That's nothing new."
+seen01113:327|Kotarou|「それはただの不健康です…」|"It's also called being unhealthy."
+seen01113:329|Kotarou|「お部屋にばっかりいるからでしょ」|"That's what happens when you never leave your room."
+seen01113:331|Akane|「ぐぬぅ…」|"Gngh..."
+seen01113:332||一時間に一度、休憩は必要なのかも知れない。|It looks like we need at least a one-hour break, at this rate.
+seen01113:334|Chihaya|「お茶です」|"Here, have some tea."
+seen01113:336|Kotarou|「サンキュ」|"Thanks."
+seen01113:337||魔法瓶に熱い紅茶を詰めて持ってきたのはちはやだ。|Chihaya brought some hot tea in a vacuum flask.
+seen01113:338||甘い紅茶が適度に疲れた体にありがたい。|The sweet, black liquid is great for when you're tired.
+seen01113:340|Kotarou|「さ、ロードだロード。冒険の再開」|"Well, time to load the game and continue the adventure."
+seen01113:341||そしてまた、歩み始める。|We resume walking.
+seen01113:342||足跡がいきなり途切れた。|The footprint trail suddenly ends.
+seen01113:343||捜索隊の足跡は、そのまま残っているにもかかわらずだ。|Even though those of the search team continue on.
+seen01113:345|Kotori|「隊長、これでは追跡不可能です」|"We lost the trail, Captain."
+seen01113:347|Kotarou|「慌てるな。必ず糸口はある」|"Don't panic. She couldn't have vanished without a trace."
+seen01113:349|Kotarou|「たとえ何日かかっても、それを突き止めるんだ」|"We'll find out what happened, no matter how long it takes."
+seen01113:351|Sizuru|「井上さん、葉っぱか何かを靴に巻いて、わざと足跡を消してるっぽい…」|"It appears that Inoue wrapped leaves or something of that nature around her shoes to hide her footprints deliberately."
+seen01113:352||一瞬で突き止めていた。|It barely took a second.
+seen01113:354|Kotarou|「おまえは元探検家か何かなのか」|"Are you actually an ex-detective or something?"
+seen01113:356|Sizuru|「ものをおっかけるのは得意」|"I'm good at tracking."
+seen01113:357||ああ、なんとなく納得してしまう…|I don't doubt her.
+seen01113:359|Akane|「どうしてわざわざそんなことを」|"But why would she do that?"
+seen01113:361|Kotarou|「俺、なんとなくわかる。たぶん追手を警戒してんだ」|"I think she was probably trying to avoid being followed."
+seen01113:363|Kotarou|「陰謀とかが気になってくると、そういうことをしはじめるんです」|"Well, that's what happens when you start digging into conspiracies and such."
+seen01113:365|Kotori|「…病んでるね」|"...She must have had problems."
+seen01113:367|Kotarou|「それだけでかいネタを掴んだってことかもな」|"Or maybe that's just how big this scoop was."
+seen01113:369|Chihaya|「追跡隊の足跡もここで乱れてますね」|"It looks like the footprints of the search team begin to scatter at this point, too."
+seen01113:371|Lucia|「彼らも足跡を追っていたんだな。それが途切れた、と」|"They were probably following her footprints as well, but they lost them here like us."
+seen01113:372||辺り一帯に、重装備の大人たちが歩き回ったあとがスタンプされていた。|Heavy adult footprints scatter in all directions across the entire area.
+seen01113:373||やがて彼らは、特定の方向に進む…|But after making a few circles, they focus towards one direction again.
+seen01113:375|Kotarou|「あの方角に井上は行ったと判断したわけだ」|"They decided that she went that way."
+seen01113:376||その方向を、静流が調べて戻ってきた。|Sizuru returns from that direction.
+seen01113:378|Sizuru|「井上さんもこっちに行ってた。薄れてたけど、少しあとが残ってた」|"Inoue went that way, as well. It was very faint, but I found another one of her footprints."
+seen01113:380|Kotarou|「じゃあ俺らも捜索隊の足跡を追っていけばいいな」|"I guess that means we've got to follow the search team for a bit longer."
+seen01113:381||しばらくはそれでも良かった。|That was fine at first.
+seen01113:382||だがもう少し進むと、井上の移動ルートは完全に消えてしまった。|But after a little while longer, Inoue's trail vanished completely.
+seen01113:383||捜索隊も同様に迷っていたらしく、一度足を止めていた。|It seemed to puzzle the search team as well, as there were signs of them stopping here for a while.
+seen01113:384||そして、証拠はないが今までの進行方向のまま前進を続けたようだ。|But eventually, they decided to continue in the same direction.
+seen01113:387|Lucia|「ここは土が硬い。岩も多く、痕跡を残さずルートを変更するにはうってつけだ」|"The ground is hard here. It's the best area to change routes if you didn't want to be followed."
+seen01113:389|Kotarou|「井上の警戒心が、かえって捜索隊を迷わせるなんてな…」|"Inoue's cautiousness may have been her own undoing."
+seen01113:390||あほなやつだ。|That's the dumbest thing ever.
+seen01113:391||もし見つけたら、馬鹿にしてやろうと思った。|I'll be sure to make fun of her for that if I find her.
+seen01113:393|Kotarou|「でもまったく手がかりがないってことはないよな。今度は俺が見つけてやる」|"But there still has to be some hint indicating where she went. I'll find it this time."
+seen01113:395|Kotori|「じゃ、あたしはトイレ」|"I'll use the chance for a bathroom break, then."
+seen01113:397|Lucia|「付き合おう」|"I'll go with you."
+seen01113:399|Chihaya|「私も」|"Me, too."
+seen01113:401|Akane|「仕方ないわね」|"I suppose I have no choice."
+seen01113:403|Sizuru|「……」|"......"
+seen01113:404||連れだって行ってしまった。|They've all partnered up.
+seen01113:405||どうして女子ってトイレ連鎖するんだろう…|Why do girls always go to the bathroom in groups?
+seen01113:406||俺は地べたに這いつくばって、井上っぽいものを探した。|I crawl on the ground, looking for anything that could indicate where Inoue might have gone.
+seen01113:407||すでにかなり深い森だ。|We're already pretty deep in.
+seen01113:408||地元の人間でも滅多に来ない。|An area not even the locals normally visit.
+seen01113:409||森で一番怖いのは、方向が判別しにくいことだ。|The scariest part of the forest is the difficulty in finding your bearings.
+seen01113:410||ここには道路標識もなければ、目立つ建物もない。|It has no roads or memorable buildings to use as landmarks.
+seen01113:411||よくひとりで、こんなところに来たものだと思う。|Inoue was out of her mind to go to a place like this all on her own.
+seen01113:412||生身の女の子が、たったひとりで。|A girl with no special training all alone in a deadly forest.
+seen01113:414|Kotarou|（よほどのことがなければ、来ないよな…）|(It must have been pretty big to push her that far.)
+seen01113:415||よほどのこと。|Something big.
+seen01113:416||よほどのネタ。|A huge lead for her.
+seen01113:417||それは何だろう？|What could it have been?
+seen01113:418||井上はＵＭＡや超能力は信じていない。|Inoue doesn't believe in cryptids or superpowers.
+seen01113:419||リアリストだ。|She's a realist.
+seen01113:420||だからあいつにとっての特ダネというのは、人間世界の大きな陰謀であると考えられる。|As such, she must be concentrating on conspiracies in the human world.
+seen01113:422|Kotarou|（…こんな森でか？）|(...But how does the forest come into play in this?)
+seen01113:423||不審な点が多い。|A lot of things don't add up.
+seen01113:425|Kotarou|「………にしても、遅い」|"...They're pretty late."
+seen01113:426||いい加減、どうかと思うくらいの時間が過ぎた。|I'm starting to get worried.
+seen01113:427||様子見に行こうか迷う。|I wonder if I should check on them.
+seen01113:429|Kotarou|（いかんせん、女子のトイレだ）|(But then again, they left to go do their thing...)
+seen01113:430||下手をしたら大変なことになってしまう。|(It might turn into something regrettable if I'm not careful.)
+seen01113:431||携帯で経過時間を確認する。|I check the time on my phone.
+seen01113:433|Kotarou|「３０分！？」 / そんなに経っているのか？|"It's been thirty minutes already?!"
+seen01113:434||いくら何でも遅すぎる。|Seriously?
+seen01113:435||^|There's no way a bathroom break takes that long.
+seen01113:437|Kotarou|「おーい皆さん、そろそろ冒険を再開しませんかー？」|"Hey, everyone! I'd really appreciate if we could continue our adventure sometime soon!"
+seen01113:438||シーン…|*silence*
+seen01113:439||返事がない。|I receive no reply.

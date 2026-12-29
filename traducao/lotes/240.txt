@@ -1,0 +1,300 @@
+seen05000:4715|Kotarou|「そりゃあお前、静流がいたから」|"I mean, you should know. Because Sizuru was around."
+seen05000:4717|Sizuru|「………」|"......"
+seen05000:4719|Lucia|「…お前の能天気さには呆れるな」|"Your easygoing attitude never fails to surprise me."
+seen05000:4721|Kotarou|「わりと長所と思っております」|"It's a rather positive quality, in my humble opinion."
+seen05000:4723|Sizuru|「うむ」|"Mm-hmm."
+seen05000:4725|Lucia|「………」|"......"
+seen05000:4727|Lucia|「静流は天王寺と出会えてよかったんだな」|"You must be glad you had the chance to meet Tennouji, Sizuru."
+seen05000:4729|Sizuru|「………」|"......"
+seen05000:4731|Lucia|「今の静流は前の何倍も可愛いよ」|"You're several times cuter now than ever before."
+seen05000:4733|Sizuru|「………」|"......"
+seen05000:4734||よせやい、と照れる。|The compliments are making her blush.
+seen05000:4736|Kotarou|「そうだ、今行ったら会長とかいないかね」|"Oh yeah. I wonder if Prez is around now?"
+seen05000:4738|Lucia|「会うわけには行かないだろう。それに、千里朱音はもうこの学園にはいない」|"You know that you can't see her anyway. Besides, Senri Akane isn't at this school any longer."
+seen05000:4740|Kotarou|「そっか。そりゃそうだな」|"I see. Yeah, that makes sense."
+seen05000:4742|Sizuru|「ちーも現状、所在不明だ」|"Chii's whereabouts are also unknown."
+seen05000:4744|Lucia|「鳳さんか…」|"Ohtori, huh?"
+seen05000:4746|Lucia|「今思えば、もう少しちゃんと話をしておきたかったな」|"In retrospect, I wish I got to talk to her a little more."
+seen05000:4748|Lucia|「色々謝りたいこともある」|"There's a lot I want to apologize for."
+seen05000:4750|Sizuru|「ちーはいいやつだった」|"Chii was a good person."
+seen05000:4752|Lucia|「そうだな。ガイアの側とは言え、思えば憎みきれない人だった」|"She was. Despite working with Gaia, she wasn't someone that I could totally hate."
+seen05000:4754|Kotarou|「確かに、そういうやつだったな」|"Yeah, she really was that type, huh?"
+seen05000:4755||あいつには、多分俺ももう会うことは出来ない。|I probably won't be able to meet her again.
+seen05000:4756||会長だって同じだ。俺がガーディアンの側にいる以上、敵組織の人間なわけだから。|Same with Prez. Now that I'm siding with Guardian, they're members of an enemy organization.
+seen05000:4758|Kotarou|（あいつらとこの二人、もう敵同士なんだな…）|(Now both pairs are enemies on opposing sides...)
+seen05000:4759||嫌な響きだ。|I hate the way that sounds.
+seen05000:4760||…二人も同じことを思ったのか、会話が止まる。|It seems both of them are thinking the same thing; our conversation has totally dried up.
+seen05000:4762|Kotarou|「あ、そういえば委員長」|"Oh, by the way, Class Rep."
+seen05000:4764|Lucia|「なんだ？」|"What is it?"
+seen05000:4766|Kotarou|「この街出てった後って、またどっかの学校に通うのか？」|"After you leave town, are you going to go to another school?"
+seen05000:4768|Lucia|「いや…もう一般の学校に通うことはないだろう」|"No, I can't attend an ordinary school anymore."
+seen05000:4770|Kotarou|「そうなのか…」|"Oh, is that so?"
+seen05000:4772|Sizuru|「元々、そういうものだから」|"That's how it was to begin with."
+seen05000:4774|Lucia|「そうだな。もう二度と普通の学校生活なんて送る事はないと思っていた」|"Yeah. I thought that I would never live my life as a normal student ever again."
+seen05000:4776|Lucia|「そういう意味では、私たちはすごく恵まれていたのかもしれないな」|"So, in that sense, we might have been extremely blessed."
+seen05000:4778|Sizuru|「………」|"......"
+seen05000:4780|Kotarou|「じゃ、今日が俺たちの卒業になるわけか」|"I guess that means today is our graduation, huh?"
+seen05000:4782|Lucia|「卒業…中退じゃないか？」|"Graduation? It's more like dropping out, isn't it?"
+seen05000:4784|Kotarou|「いいじゃん。卒業のほうが響きがいい」|"Semantics. Graduation has a better ring to it."
+seen05000:4786|Sizuru|「うん、卒業だ」|"Yeah, graduation."
+seen05000:4788|Lucia|「…と言ってもな」|"...Semantics, indeed."
+seen05000:4790|Lucia|「私は一度もちゃんと卒業したことがないんだ」|"I've never had a proper graduation in my life."
+seen05000:4792|Kotarou|「そうなのか？」|"Really?"
+seen05000:4794|Lucia|「ああ…小学校の頃から、一度もない」|"Yes. Never. Not since elementary school."
+seen05000:4796|Sizuru|「…私もだ」|"...Neither have I."
+seen05000:4798|Lucia|「話に聞いたことがあるくらいだ」|"I've only heard people talk about them, but that's it."
+seen05000:4800|Kotarou|「そっか…」|"Oh..."
+seen05000:4802|Lucia|「…普通の人たちも、卒業の時はこんな気分になるものだろうか」|"...Do normal people feel this way when they're graduating?"
+seen05000:4804|Sizuru|「どんな気分？」|"Feel like what?"
+seen05000:4806|Lucia|「なんだろうな…もう戻ってこれないんだ、と言うか…」|"It's hard to describe. It feels like I'll never be able to come back, I guess?"
+seen05000:4808|Lucia|「今まで過ごしてきた居場所がなくなってしまうんだ」|"It's like the place I've spent all this time is gone."
+seen05000:4810|Lucia|「…学校はまだここにあるのにな。もう戻れないんだって」|"...Even though the school is still right here. I can't go back to it."
+seen05000:4812|Lucia|「変だな。感傷的になり過ぎてる」|"It's odd. I'm getting too emotional over this."
+seen05000:4814|Lucia|「不思議な言葉だな、卒業っていうのは」|"'Graduation' is such a mysterious word."
+seen05000:4816|Kotarou|「そうだな…」|"Yeah, it can be..."
+seen05000:4818|Kotarou|「そだ、卒業式ってわけじゃねえけど」|"Oh, right. This isn't a graduation ceremony, but..."
+seen05000:4819||携帯を取り出す。|I pull out my phone.
+seen05000:4821|Sizuru|「なんだ？」|"What?"
+seen05000:4823|Kotarou|「おもーえばーいとーとしーってね」|"'We part today to meet, perchance～' You know."
+seen05000:4825|Lucia|「…歌か？」|"...A song?"
+seen05000:4827|Sizuru|「すまないがよく分からない」|"Sorry, I don't follow."
+seen05000:4829|Kotarou|「…そう言われると思って今ダウンロードしたんだよ」|"...I figured you'd say that, so I just downloaded it."
+seen05000:4831|Lucia|「この曲は？」|"What is this song?"
+seen05000:4833|Kotarou|「仰げば尊し」|"Aogeba Totoshi―Song for the Close of School."
+seen05000:4835|Kotarou|「ほれ、歌詞も流れる」|"Look, the lyrics are playing, too."
+seen05000:4837|Sizuru|「………」|"......"
+seen05000:4839|Lucia|「………」|"......"
+seen05000:4841|Kotarou|「卒業式の定番さ」|"It's a graduation ceremony staple."
+seen05000:4843|Lucia|「…そうか、そういえば聞いたことがある」|"...You know, I have heard this before, come to think of it."
+seen05000:4845|Sizuru|「………」|"......"
+seen05000:4846||携帯から流れる、仰げば尊し。|Aogeba Totoshi plays from my phone.
+seen05000:4847||俺たち三人は、ただ黙ってそれを聞いていた。|The three of us listen to it in silence.
+seen05000:4848||…演出も何もない、つまらない、卒業式。|...It's a trite graduation ceremony with no frills.
+seen05000:4849||そこには、歌声も…。|There's no one singing...
+seen05000:4850||祝福も…。|No celebration...
+seen05000:4851||涙も、何もなくて…。|No tears... Nothing.
+seen05000:4852||ただ、粗末なスピーカーからの音だけが響いていた。|Just the sounds coming from my phone's crummy speaker.
+seen05000:4853||今思えば、もっと気の利いたことはいくらでもしてやれただろう。|In retrospect, I probably could've done something more clever for them.
+seen05000:4854||この中では、唯一俺だけが卒業式を経験していたわけだから。|After all, I'm the only one in this group that's ever experienced a graduation ceremony.
+seen05000:4855||なんだか、みじめったらしい。|This is pretty pathetic, to be honest.
+seen05000:4856||けど…。|But...
+seen05000:4857||…この曲を聞いていると、なぜか学生時代のことを思い出してしまう。|...As I listen to the song, I can't help but remember my days as a student for some reason.
+seen05000:4858||そんな『当たり前』だけでも、この二人には知って欲しかった。|I want to teach these two what I consider the "norm".
+seen05000:4860|Lucia|「…そうか」|"...I see."
+seen05000:4862|Lucia|「思えば、いととし、この年月…」|"Farewell to thee we loved so well. Farewell our schoolmates dear..."
+seen05000:4864|Lucia|「こんな気持ちに、なるんだな」|"Yeah, this. This is how I feel."
+seen05000:4866|Sizuru|「…なんとなく、胸が詰まるような、ぽっかりと穴が開いたような、変な気がする」|"...It's weird. I sort of feel like I have a lump in my throat and a hole in my chest at the same time."
+seen05000:4868|Kotarou|「感傷的っつうんだよ、そういうの」|"That's what they call a 'sentimental moment'."
+seen05000:4870|Sizuru|「感傷か」|"It's sentimental, huh?"
+seen05000:4871||もう戻ることのない場所。|There's a place we can never return to.
+seen05000:4872||おそらく、俺たち三人は、もう二度とここでの平穏な生活に戻ることは出来ない。|And the three of us will probably never be able to live a peaceful life here ever again.
+seen05000:4873||二人はたぶん、本来の生き方に回帰するだけだ。|These two will likely just return to their regular way of life.
+seen05000:4874||俺は…。|As for me...
+seen05000:4876|Kotarou|（…俺こそ、卒業か）|(...I suppose I'm the one actually graduating.)
+seen05000:4877||モラトリアムは過ぎ去る。|My age of youthful irresponsibility has come and passed.
+seen05000:4878||…元来、俺は能力者として、本来進むべき道に向かおうとしている。|...I'm about to embark down the path that I should've been on as an ability user all along.
+seen05000:4879||まだ漠然としているが…少なくとも、その先はこうした今まで『当たり前』だった場所じゃない。|Everything's still vague, but I know that I'm not heading for any place that fits the "norm" I've been living up until now, at the very least.
+seen05000:4881|Kotarou|（ガーディアン、か）|(Guardian, eh?)
+seen05000:4882||思うたび、ただひどく頼りない…不安が広がっていった。|Whenever I think about it, I feel some sort of vague anxiety.
+seen05000:4883||俺にはまだ、覚悟なんか出来てやしない。|I'm still nowhere close to being ready yet.
+seen05000:4884||と、車のライトがこちらを照らす。|Just then, a car's headlights flash on us.
+seen05000:4886|Lucia|「迎えだな」|"That's my ride."
+seen05000:4888|Lucia|「名残惜しいが、そろそろ時間だ」|"As much as I hate to go, my time is up."
+seen05000:4890|Kotarou|「そっか…」|"I see..."
+seen05000:4892|Sizuru|「………」|"......"
+seen05000:4893||車が俺たちの傍らに止まると、助手席から一人の男が顔を出す。|The car parks beside us, and a man steps out of the passenger side.
+seen05000:4895|Fashionable Man|「よ、お別れ会は終わったかい」|"Yo, all done with your goodbye party?"
+seen05000:4897|Kotarou|「あれ、あんた…」|"Huh? Aren't you..."
+seen05000:4899|Fashionable Man|「久しぶり」|"Good to see you around."
+seen05000:4901|Lucia|「なんだ？　今宮さんと知り合いなのか？」|"What? You're acquainted with Mr. Imamiya?" 
+seen05000:4903|Kotarou|「知り合いって言うか…」|"Well, acquainted is one way to put it..."
+seen05000:4904||前に路地裏の露店でデジカメのアドバイスをくれた人だ。|He's the person who gave me advice on digital cameras at that stall in the back alley a while ago.
+seen05000:4906|Imamiya|「ま、知り合いだな」|"Yeah, we're acquainted."
+seen05000:4908|Kotarou|「あんたもガーディアンだったのか」|"So you were part of Guardian all along, too?"
+seen05000:4910|Imamiya|「そ、色んなとこでうろついてんのさ」|"Yup, I've been prowling all over the place."
+seen05000:4912|Imamiya|「そんだけ、今この町がやんべーってこと」|"This town is in that bad of a shape right now."
+seen05000:4914|Imamiya|「…ま、天下無敵の中津様とセットとくりゃ、何が来たってこわかねえだろうがよ」|"But, then again, if you're set up with the invincible Lady Nakatsu, then nothing that comes your way is much of a threat anyway."
+seen05000:4916|Sizuru|「………」|"......"
+seen05000:4918|Lucia|「じゃあ、私はここまでだな」|"All right, I must take my leave."
+seen05000:4920|Imamiya|「ああ。おい、俺はちっとこの辺りうろついてくから、出しちまってくれや」|"Yeah. Hey, I'll be hangin' around these parts for a bit, so get her where she needs t'be."
+seen05000:4921||助手席の窓越しに、運転手へ話しかける。|He speaks to the driver through the passenger seat window.
+seen05000:4922||今宮さんが後部座席のドアを開き、委員長はそこに乗り込んだ。|Mr. Imamiya opens a rear door, and the Class Rep climbs into the car.
+seen05000:4923||…いや、もう委員長じゃない。俺の友達の、ルチアだ。|...No, she's not "Class Rep" anymore. She's my friend―Lucia.
+seen05000:4925|Lucia|「天王寺、静流」|"Tennouji, Sizuru."
+seen05000:4927|Lucia|「月並みだが…また会おう」|"It's a hackneyed line, but... let's meet again someday."
+seen05000:4929|Kotarou|「ああ」|"Yeah, let's."
+seen05000:4931|Sizuru|「うん」|"Yeah."
+seen05000:4933|Lucia|「変なものだな。いざこういう場面になってみると、本当にそんな言葉しか出てこない」|"It's odd. Now that the time is finally here, those are the only words that I can muster."
+seen05000:4935|Lucia|「…じゃあ、さようならだ」|"...Well, farewell."
+seen05000:4937|Kotarou|「元気でやれよ」|"Take care of yourself."
+seen05000:4939|Sizuru|「…さようなら」|"...Goodbye."
+seen05000:4940||ばたん、とドアが閉まる。|The door slams shut.
+seen05000:4941||静流が手を振る。|Sizuru waves her hand.
+seen05000:4942||ルチアはガラス越しにそれに応え…。|Lucia returns the wave from behind the windshield.
+seen05000:4943||車は、坂道を下っていった。|Then, the car drives down the slope.
+seen05000:4945|Imamiya|「また、ね…」|"Yeah, 'someday'..."
+seen05000:4947|Sizuru|「？」|"...?"
+seen05000:4949|Imamiya|「さて、どうなりますことやらね」|"Well, I have to wonder if that'll come to be."
+seen05000:4951|Kotarou|「…なんすか、その言い方」|"...What's with the ominous phrasing?"
+seen05000:4953|Imamiya|「この町での平穏な生活はもう終わりってこと」|"I mean, your peaceful life in this city is long over."
+seen05000:4955|Imamiya|「中津静流、部隊の移動命令が出てる」|"Nakatsu Sizuru, your unit has orders to move."
+seen05000:4957|Sizuru|「………」|"......"
+seen05000:4959|Kotarou|「え、静流までこの町出て行くのか！？」|"Huh? Wait, Sizuru's leaving the city, too?!"
+seen05000:4961|Imamiya|「違うよ。この嬢ちゃんは貴重な戦力だ。もうちょっと働いてもらうだけさ」|"Nah. The li'l lady is a valuable part of our force. We're just having her work a little more."
+seen05000:4963|Sizuru|「…了解した」|"...Affirmative."
+seen05000:4965|Imamiya|「あ、そこの候補生さんの庇護は継続していいとさ」|"Oh, and they said you could keep watching over the cadet there."
+seen05000:4967|Kotarou|「え、俺？」|"Huh? Me?"
+seen05000:4968||候補生？|Cadet?
+seen05000:4970|Imamiya|「そ、あんたもいつまでも一般人お客様扱いは出来ねーの」|"Yup. Can't keep giving a civilian the guest treatment forever."
+seen05000:4972|Imamiya|「江坂さんの管理下に入るわけだ。あの人、後進の育成もやってるから」|"Basically, you're under Mr. Esaka's supervision. He helps train the younger members, too."
+seen05000:4974|Imamiya|「身の振り方、考えときなよ？」|"You better plan your course from now on."
+seen05000:4976|Kotarou|「………」|"......"
+seen05000:4977||身の振り方…。|My course from here on out...
+seen05000:4979|Imamiya|「ま、そんなとこ」|"Welp, that's all I've got to say."
+seen05000:4981|Imamiya|「俺ぁぶらっとその辺り散歩してくから、自由解散」|"I'm gonna be moseying around these parts, so you're dismissed."
+seen05000:4983|Sizuru|「……了解」|"...Roger."
+seen05000:4985|Sizuru|「コタロー、帰ろう」|"Kotarou, let's go home."
+seen05000:4987|Kotarou|「ああ」|"Sure."
+seen05000:4988||静流に袖を引っ張られ、歩き出す。|Sizuru pulls on my sleeve, and we start walking.
+seen05000:4990|Imamiya|「あ、そーそー、コタロー君」|"Oh, right, right. Kotarou?"
+seen05000:4992|Kotarou|「はい、なんすか」|"Yes? What is it?"
+seen05000:4994|Imamiya|「あんた、戦士を目指すのはよしといたほうがいい」|"I'd suggest you not try out to be a soldier."
+seen05000:4996|Imamiya|「たぶん、向いてないよ」|"You're probably not cut out for it."
+seen05000:4998|Kotarou|「…重々承知っすよ」|"...Very much aware, sir."
+seen05000:5000|Imamiya|「あら、そ。賢明だね」|"Oh, y'don't say? Wise decision."
+seen05000:5002|Imamiya|「いまさら、たぶん追いつくことも出来ないだろうしさ」|"It's probably too late for you to be able to play catch-up anyway."
+seen05000:5004|Kotarou|「…失礼します」|"...If you'll excuse us, sir."
+seen05000:5006|Imamiya|「気ぃ悪くすんなよ。あんたのためだ」|"Don't take it personally, kid. It's for your own good."
+seen05000:5008|Kotarou|「そっすね…」|"Yes, good point..."
+seen05000:5009||自分でも考えてたことだ。|That's something that I already considered on my own.
+seen05000:5010||歩き出す。|We start walking.
+seen05000:5012|Sizuru|「………」|"......"
+seen05000:5014|Kotarou|「ん？」|"Hmm?"
+seen05000:5016|Sizuru|「コタローは、たぶん本当に戦いには向いていないな」|"You're probably actually not cut out for fighting."
+seen05000:5018|Kotarou|「だろうな」|"Yeah, probably not."
+seen05000:5020|Kotarou|「…一般人で過ごしてきちまったしな」|"I have spent most of my time trying to be a normal person."
+seen05000:5021||俺はヒーローじゃない。|I'm no hero.
+seen05000:5022||ヒーローは、どっちかって言うと…。|If anyone's a hero here, it's...
+seen05000:5024|Sizuru|「………」|"......"
+seen05000:5025||こっちだ。|Her.
+seen05000:5028|Imamiya|「よ、お疲れさん」|"Hey, how's it hanging?"
+seen05000:5030|Nishikujou|「………」|"......"
+seen05000:5032|Imamiya|「……おたく、涙もろかったっけ」|"...Were you always this quick to cry?"
+seen05000:5034|Nishikujou|「いいじゃない。こういうときくらいは」|"I don't see the harm, given the situation."
+seen05000:5036|Nishikujou|「静流ちゃんたち、本当にバラバラにさせちゃった」|"I've really gone and split up Sizuru and the others."
+seen05000:5038|Nishikujou|「…初めから持っていないことと、後からそれを奪うことは、どっちが残酷なのかしら」|"I don't know which is crueler. Never having something from the start, or having things taken away from you later."
+seen05000:5040|Nishikujou|「私…余計なことしてるのかしら？」|"I have to wonder if I've gone too far."
+seen05000:5042|Imamiya|「おっと、俺相手に湿っぽい話、ＮＧ」|"Whoa, don't come up to me with that gloom and doom."
+seen05000:5044|Imamiya|「ピュアいのは俺には理解不能」|"All that pure stuff is beyond my comprehension."
+seen05000:5046|Imamiya|「それに、そーいうの一切抜きで生き残るって決めてんのよ、俺は」|"Also, I decided long ago that I'd survive without a single lick of that kinda stuff."
+seen05000:5048|Imamiya|「鍵の反応が出てんだ。共鳴も近い」|"We've got a signal from the Key. It's resonating nearby, too."
+seen05000:5050|Imamiya|「収穫祭にかこつけて、鍵の確保に動いてるみたいよ、あちらさん」|"Seems they've been moving to secure the Key, using the Harvest Festival as a front."
+seen05000:5052|Nishikujou|「………」|"......"
+seen05000:5054|Imamiya|「だからよ」|"Come on, what'd I just say?"
+seen05000:5056|Imamiya|「全部終わらせてから考えようや」|"Save the thinking until after everything's through."
+seen05000:5058|Nishikujou|「…そうね」|"...You're right."
+seen05000:5060|Nishikujou|「やりたいこと出来ちゃったものね」|"I've got a new goal for myself, after all."
+seen05000:5062|Imamiya|「あぁ…」|"Right..."
+seen05000:5064|Nishikujou|「私ね、本当に先生やるの」|"I'm going to be an actual teacher."
+seen05000:5066|Imamiya|「…頑張んなさいよ」|"...Good luck with that."
+seen05000:5068|Nishikujou|「ええ」|"Yes."
+seen05000:5070|Nishikujou|「きっと、そういう未来だってあるはずだもの」|"I'm sure that will be possible in the future."
+seen05000:5073|Sizuru|「行ってくる」|"I'll be going, then."
+seen05000:5075|Kotarou|「いってらっさい」|"Yeah, see you later."
+seen05000:5076||静流を見送る。|I see Sizuru off.
+seen05000:5077||何日目かの朝。|Another morning. Not sure how many it's been so far.
+seen05000:5079|Pani|「瑚太朗さんはいいだんな様になりますわねぇ～」|"Mr. Kotarou, you sure do make a good husband～"
+seen05000:5081|Kotarou|「そうだな…家事とか、結構性に合ってるかも」|"Yeah. Maybe housework and stuff is in my nature."
+seen05000:5082||他愛もない話をしてると、静流が走って戻ってきた。|As we share in some banter, Sizuru comes rushing back.
+seen05000:5084|Sizuru|「………！」|"...!"
+seen05000:5086|Kotarou|「どした、忘れもんか」|"What's up? Forget something?"
+seen05000:5088|Sizuru|「………」|"......"
+seen05000:5089||いっけねえ！　やっちまったあ！　と肩をすくませると、家の中へ駆け込んでいく。|She puts her hands to her face like she's made a huge mistake and runs inside of the house.
+seen05000:5091|Kotarou|「……なんでしょ」|"...What could it be?"
+seen05000:5093|Pani|「さぁ～」|"No clue～"
+seen05000:5094||出てきた。|She comes out.
+seen05000:5096|Sizuru|「これを忘れるとは…」|"I can't believe I forgot this..."
+seen05000:5097||アイポットだった。|It's her iPot.
+seen05000:5099|Kotarou|「あー、充電してたやつか」|"Aah, you had it charging."
+seen05000:5101|Sizuru|「………」|"......"
+seen05000:5103|Kotarou|「そっか、ずっと使ってくれてんだな」|"I see. You've been using it this entire time, huh?"
+seen05000:5105|Sizuru|「うむ…」|"Yeah..."
+seen05000:5107|Sizuru|「これがないと移動や暇なときが辛い…」|"Moving around and moments of downtime would be rough without this..."
+seen05000:5109|Sizuru|「すっかり手放せなくなってしまった」|"I can't be without it anymore."
+seen05000:5111|Kotarou|「そうかそうか」|"Right, right."
+seen05000:5112||元々音楽好きの素質があったんだろう。|I suppose she always had the makings of a music lover.
+seen05000:5113||かつての負のアイテムはすっかり浄化されていた。|That once-negative item has been completely purified.
+seen05000:5115|Kotarou|「…プレゼントとか、使ってくれてると嬉しいもんだな」|"Sure is nice to see someone use a present I gave them."
+seen05000:5117|Sizuru|「うん、とてもいいプレゼントだ」|"Yeah, it's a great present."
+seen05000:5118||浄化どころか、二人をつなぐ聖なるアイテムにまで昇華されたかのように見えた。|Forget purified, it almost looks like it's been converted into a sacred item that binds the two of us.
+seen05000:5120|Sizuru|「じゃあ、今度こそ行ってくる」|"Okay, I'm off for real this time."
+seen05000:5122|Kotarou|「あいよ」|"Right-o."
+seen05000:5123||じゃ、と手で挨拶をし、また走っていった。|She waves goodbye and runs off yet again.
+seen05000:5125|Kotarou|「さて、洗濯機でも回しとくか」|"Now then, I guess I should run the washer."
+seen05000:5126||家に居る分、俺が動いておかないといけない。|I need to keep myself active if I'm going to be staying at home.
+seen05000:5128|Pani|「ファイトですわ～」|"Fight on～"
+seen05000:5129||洗面所に置かれている服を、片っ端から洗濯機に放り込んでいく。|I take the clothes left in the washroom and throw all of them into the washer.
+seen05000:5131|Kotarou|「静流…おんなじような服ばっかりだなぁ…」|"Sizuru pretty much only wears the same outfit, huh?"
+seen05000:5132||もっと色々バリエーションがあってもいいだろうに。|It wouldn't kill her if her wardrobe had some more variation.
+seen05000:5133||だが俺も人のことは言えない。|Though, I'm not really one to talk.
+seen05000:5135|Kotarou|「…ふむ」|"...Hmm."
+seen05000:5136||このような場合、新妻様はだんな様のシャツの匂いなどを嗅いでキャー☆　とかなったりするものらしい。|I've heard newlywed wives would sniff their husband's shirt and scream in girlish delight in these situations.
+seen05000:5137||微笑ましい情景だ。|That would be a pleasant sight to behold.
+seen05000:5139|Kotarou|「………」|"......"
+seen05000:5140||だがしかし、俺がやったらうへへへ的空間が形成されてしまうのでそれは出来ない。|However, if it were me, I'd end up chuckling in perverted glee, so I can't do that.
+seen05000:5142|Kotarou|「まあ、別に嗅いでもな…」|"Well, I guess a sniff wouldn't hurt..."
+seen05000:5143||あんまり匂いに執着は無い。|I don't have much attachment to smells.
+seen05000:5145|Kotarou|「靴下…」|"Her socks..."
+seen05000:5146||小さいなあ。|They're so small.
+seen05000:5147||静流の身長だと小学生向けのとかで十分使えるんじゃないだろうか。|Given Sizuru's height, I imagine she'd be just fine with ones meant for grade schoolers.
+seen05000:5149|Kotarou|「…むっ」|"...Mm?"
+seen05000:5150||ブラ…だと…。|Her... bra?
+seen05000:5151||予想通りというか他にありえんだろうというかそういうこと本人に言ったら悲しむだろうがきっとこれを使うしかないのだろう。|Dunno if I should say it's what I expected or if I couldn't expect anything else, but if I were to say either of those to Sizuru, it'd probably make her sad. Still, this is pretty much all she could use.
+seen05000:5152||スポブラだ。|It's a sports bra.
+seen05000:5154|Kotarou|「…大丈夫だ、きっとまだ大きくなる…」|"...It's fine. I'm sure she still has growing to do."
+seen05000:5155||…しかし何故俺は静流の衣服一つ一つに感想を述べながら洗濯機に放り込んでいるのだろう。|Still, why am I commenting on every article of Sizuru's clothing as I toss them into the wash?
+seen05000:5156||すでに怪しいひとだ。|It's making me look skeevy.
+seen05000:5157||少年漫画的同居物（微えろ要素あり）の主人公気分だ。|I feel like the protag in some (slightly perverted) shonen manga that lives with a girl.
+seen05000:5158||とすると…。|But this means...
+seen05000:5160|Kotarou|「……！」|"...!"
+seen05000:5161||息を呑む。|I gasp in shock.
+seen05000:5162||こればかりは…なんというか、桁が違う。|This is... how do I put it? In another league.
+seen05000:5163||ぱ…。|Pa...
+seen05000:5165|Kotarou|「ぱぱパＰＡ…ＰＡ－Ｎ－ＴＳＵ…」|"P-P-Pa-Pa... Panties..."
+seen05000:5166||残念ながら日本の男子の大半は、なぜかぱんつに異常な反応を示すように教育され続けているのだ。|Unfortunately, the majority of Japanese men continue to be raised to have abnormal reactions to panties for some reason.
+seen05000:5168|Kotarou|「しかし…」|"But they seem..."
+seen05000:5169||なんと申しますか。|How do I put this in words?
+seen05000:5170||…安そう。|...Cheap?
+seen05000:5171||勝負ぱんつとかそういった類のものでは全くなく…。|They're not a pair of special underwear that you'd set aside for a hot date at all...
+seen05000:5173|Kotarou|「ひまむら三枚９８０円コース…」|"They're the discount brand three-for-980-yen special..."
+seen05000:5174||幻滅する類のネタではあるが…。|This is a letdown in many respects, but...
+seen05000:5176|Kotarou|「静流らしい…」|"This makes sense, coming from Sizuru..."
+seen05000:5177||静流の…|Sizuru's...
+seen05000:5178||ぱんつ。| panties.
+seen05000:5180|Kotarou|「………」|"......"
+seen05000:5181||煩悩という名の悪鬼が俺の心を侵略し始める。|The demon of worldly desires is creeping into my mind.
+seen05000:5182||止めろ…俺の中の悪鬼…！|Stop this, demon that dwells within me...!
+seen05000:5183||ぱんつをくんかくんかしろとでも言うのか！|Are you trying to tell me to take a whiff of her panties?!
+seen05000:5185|Kotarou|「………」|"......"
+seen05000:5187|Kotarou|「むおおおぉおぉおおぉーっ！！」|"Garrrrrrghhhh!!"
+seen05000:5188||ぱんつをその他の衣服で丸め込み、洗濯機の中にダンクシュートのごとく叩き込むと、即座にスイッチを押し洗面所を飛び出した。|I bundle the panties up in the rest of her clothes, slam dunk them into the washer, immediately flip the switch, and bolt out of the washroom.
+seen05000:5190|Kotarou|「どわああぁぁぁああぁぁーっ！！！」|"Dwaaaaaaaaaaah!!"
+seen05000:5191||階段を駆け上がる。|I bolt up the stairs.
+seen05000:5193|Gil|「んだ？　うっせーな…」|"The heck? Man, you're being noisy..."
+seen05000:5195|Kotarou|「覇威也ーーッ！！！」|"Embrace death!!"
+seen05000:5196||しゅばしゅばしゅば、と空中で三回くらい回転脚を繰り出した。|I deliver a spinning kick attack, twirling my body at least three times in the air like a hurricane.
+seen05000:5198|Gil|「むおおっ！？　なんだと！？」|"Gaaaah?! What did you say?!"
+seen05000:5199||最後の一発をガードで受け止める。|He blocks the final hit.
+seen05000:5201|Gil|「朝から特訓か！？　よーし付き合ってやるぜ！！」|"Early morning training?! All right, then! I'll spar with ya!!"
+seen05000:5203|Kotarou|「煩悩退散ーッ！！」|"Worldly desires, begone!!"
+seen05000:5204||二人で朝からどたばたと古流拳法の特訓をした。|We engage in a boisterous, early morning ancient martial arts training session.
+seen05000:5205||だがしかし…。|However...
+seen05000:5207|Kotarou|「覇威也ーーッ！！！」|"Embrace death!!"
+seen05000:5208||干すときに再び古流拳法を繰り出すことになった。|When I go to dry the clothes, I end up engaging in mortal combat yet again.
+seen05000:5209||このあたりに慣れるまではまだ掛かりそうだ。|Seems like it'll be a while until I'm adjusted to this way of life.
+seen05000:5211|Kotarou|「…こんちは」|"...Afternoon."
+seen05000:5213|Employee|「天王寺君。早いわね」|"Oh, Tennouji? You're early."
+seen05000:5215|Kotarou|「ええ」|"Yes."
+seen05000:5216||俺は江坂さんの店に通うようになっていた。|I've started frequenting Mr. Esaka's shop.
+seen05000:5217||バイトみたいなものだ。力仕事はお手の物だし、他にも色々と江坂さんについて回った。|Call it a part-time job. Heavy lifting is my forte, and I follow Mr. Esaka around doing various other things.
+seen05000:5218||基本的には店番やら掃除やらがメインだったけど、一度だけ、古物の鑑定をさせてもらった。|I mainly help tend to the shop or clean up, but I also appraised an antique once.

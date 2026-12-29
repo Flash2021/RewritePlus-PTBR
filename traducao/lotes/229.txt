@@ -1,0 +1,300 @@
+seen04002:5130|Yoshino|「ショボいコスプレまで完成してやがった。危なかった」|"He even made himself a cheap-looking cosplay of you. It was close, to be honest."
+seen04002:5132|Kotarou|「…自分で持ち込んだ物資を、自分で浪費するのは自由だけどな…もったいねー」|"...You're free to use your resources as you see fit, but that's such a damn waste."
+seen04002:5134|Kotarou|「つうか、そいつ連れてきてくれる？　俺から話す」|"You can bring him here if you want. I'll explain everything to him."
+seen04002:5136|Yoshino|「いや、当分帰ってこれねぇ」|"That won't be necessary. He won't be home for a while."
+seen04002:5138|Yoshino|「罰としてきつめの仕事にヤツの名で応募しといてやったんだが、無面接で採用されちまって、今は下水に泊まり込みで仕事中だ」|"I volunteered him for a difficult job as punishment, and he was hired instantly even without an interview, so he'll be spending the following few weeks working and living in the sewers."
+seen04002:5140|Kotarou|「大切な仕事だな。いいことだ」|"That's an important job. Good."
+seen04002:5142|Yoshino|「ああ、いいことだぜ」|"Yep, definitely."
+seen04002:5144|Kotarou|「感心な青年だ。素晴らしい若者だ。ナイス野郎だ」|"I'm sure he'll return as an admirable young man."
+seen04002:5146|Yoshino|「ああ、更正の日も間近だろうさ」|"Yeah. I can't wait."
+seen04002:5148|Yoshino|「…なぁ、天王寺」|"Tennouji..."
+seen04002:5150|Kotarou|「うん？」|"Hm?"
+seen04002:5152|Yoshino|「…何かトラブルでもあんのか」|"...Are you in trouble or something?"
+seen04002:5154|Kotarou|「どうしてそう思うんだ？」|"Why would you think so?"
+seen04002:5156|Yoshino|「カンだな」|"Just a feeling."
+seen04002:5158|Kotarou|「…おまえのカンって本物だな」|"...I see your intuition is the real deal."
+seen04002:5160|Kotarou|「トラブル…とは俺は思ってない。それをするために、ここに来たようなもんだと考えてるからな」|"I wouldn't say I'm in trouble. It's the reason I came to this world to begin with."
+seen04002:5162|Yoshino|「悟ったようなツラしてっからな、今のテメェは」|"You look like an old man who's made peace with his life."
+seen04002:5164|Yoshino|「で、オレらはどうすんだ」|"What do you want us to do?"
+seen04002:5166|Kotarou|「あ？」|"Huh?"
+seen04002:5168|Yoshino|「何かやる必要あんのか。１０人くらいなら動員かけられるぞ。その員数にゃウチの愚弟も混じるがよ…」|"You need something done? I can mobilize at least ten people right away. The slum-loving idiot would be one of them, though."
+seen04002:5170|Kotarou|「そういう意味か。悪いな。今回のは俺ひとりの仕事だ」|"Ah, so that's what you meant. I'm sorry, but this is something I've got to do myself."
+seen04002:5172|Kotarou|「ただまあ…見守っていてくれりゃあいい」|"But I guess I'd appreciate if you watched me when the time came."
+seen04002:5174|Yoshino|「…上等。見守ってやるよ。何があろうとも」|"...Bring it on. We'll be sure to watch you, no matter what happens."
+seen04002:5176|Kotarou|「ああ…悪ぃ」|"Thanks."
+seen04002:5178|Yoshino|「ふん、今更だな」|"Hmph. You're welcome."
+seen04002:5179||穀倉地帯に新たな設備群が作られている。|New facilities have started to be erected around the granary.
+seen04002:5180||倉や脱穀場、畜舎など。|A warehouse. A threshing floor. A barn.
+seen04002:5181||建材は日干し煉瓦を用いる。|We're using sun-dried bricks to build them.
+seen04002:5182||日干しといっても、発光雲だ。|Not that we have a real sun here, but the same logic still applies.
+seen04002:5183||このために半日ほど、日照を強めてもらって作った。|We just have to intensify the sunshine for about half a day for it to work.
+seen04002:5184||集まった職人たちが、レンガを積んでいる。|The craftsmen place one brick upon another.
+seen04002:5185||レンガ造りの建物ができあがる様は、なんだか見ていて嬉しい。|I don't know why, but watching a building slowly appear out of a mountain of bricks fills me with an odd sense of joy.
+seen04002:5187|Kotarou|「なかなか文化的じゃないか」|"I can feel civilization in this."
+seen04002:5189|Yoshino|「ああ、文化だぜこりゃあ」|"Yeah, this is civilization in its rawest form for ya."
+seen04002:5190||どうして人は、もっとうまくやれなかったんだろう。|Why couldn't humans handle it all better in the previous world?
+seen04002:5191||こんなにいいものを作れるというのに。|They were able to build such wonders, and yet...
+seen04002:5193|Winter Fang|「文化もいいが…ロックは？」|"Civilization's all well and good, but what about rock & roll?!"
+seen04002:5194||ねぇよ。|Shut up.
+seen04002:5195||俺と吉野、ふたりの声が重なった。|Me and Yoshino's voices overlap.
+seen04002:5196||講演会をいくつか。|I make a few more public speeches.
+seen04002:5197||テラの取材をいくつか。|I give Terra a few more interviews.
+seen04002:5198||各サロン巡業。 / 演奏会や演劇へのゲスト参加。|I make the rounds through all the pleasure salons in town.
+seen04002:5199||挨拶回り等々。|I participate as a special guest in concerts and plays.
+seen04002:5200||テレビもネットもない世界でのメディア展開といえば、そのくらいだ。|I show myself in all public spaces, greeting as many people as I can.
+seen04002:5201||ありがたいことにポイントもずいぶん貯まった。|That's about the extent of what one can do to put themselves out there in the world without TV and Internet.
+seen04002:5202||俺自身のポイント稼ぎも十分だろう。|As a convenient extra, my work also nets me a bunch of points.
+seen04002:5203||もうこのくらいでいいだろう。|Those will last me a while.
+seen04002:5204||^|I figure it's about time.
+seen04002:5205||いよいよ、はじめる時だった。|Time to put the plan into action.
+seen04002:5206||俺が決めた、はじまりの日。|And so, once I decide...
+seen04002:5207||週刊テラが日刊になったその記念すべき第一号。|The very same day that the weekly magazine Terra finally turns into a daily newspaper...
+seen04002:5208||衝撃の告発記事が掲載された。|It publishes a most shocking article.
+seen04002:5209||俺がマーテル聖女会の重要人物であること。|About me being a person of importance in the Martel Group's Disciples.
+seen04002:5210||世界滅亡を引き起こした超巨大災害は、人為的なものである可能性が高いこと。|About the possibility of the calamities that destroyed the world being caused by artificial means.
+seen04002:5211||天王寺瑚太朗こそが、一連の出来事に極めて深く関わる唯一の立場であるということ。|About the fact that I could be tied to everything that had happened.
+seen04002:5212||簡単にまとめると、そんなところだ。|To sum it up, this is basically what the public learned:
+seen04002:5213||俺は聖女会の重要人物で、若く能力があり、関係者としては数少ない生存者である。|I am one of the survivors from the Disciples, where I held a position of influence despite my young age.
+seen04002:5214||閉じた世界で英雄として祭り上げられ、事実上、今回のことで得をしたただひとりの人物。|Being lauded as a hero in this closed-off world, I am actually the very person who benefited the most from the calamity.
+seen04002:5215||初回記事では疑惑。|The first article accused me.
+seen04002:5216||続く記事ではさらに物的証拠。|The second provided proof.
+seen04002:5217||三日目の刊では関係者証言。|The third had testimonies of related parties.
+seen04002:5218||とんでもない騒ぎになった。|It caused an unprecedented commotion in the new world.
+seen04002:5219||むべなるかな。移民後、初の大事件だ。|The first worldwide scandal since the evacuation.
+seen04002:5220||騒動を予期し、食料品を確保して引き籠もっていた俺の心境は、穏やかだった。|Since I predicted this outcome and have already secured enough food to last me through it, I'm actually relieved that I can finally go into hiding.
+seen04002:5223|Akane|「瑚太朗…これはどういうことなの？」|"Kotarou, what is the meaning of this?"
+seen04002:5224||朱音は記事を目にした途端、元気になった。|Akane's energy returns as soon as she sees the article.
+seen04002:5225||…というのは大げさだが。|...Well, that might be a bit of an overstatement.
+seen04002:5227|Kotarou|「…悪いことバレちゃった、ということでしょうね」|"...I guess they found out my history."
+seen04002:5229|Kotarou|「まあ仕方ないでしょう。最近、目立ちすぎてたし」|"Nothing can be done about that. I attracted too much attention lately."
+seen04002:5231|Akane|「私の名前が出ていない…これはおかしい話よ」|"My name isn't in it. It doesn't make sense."
+seen04002:5233|Kotarou|「…朱音さん、そんな有名じゃないし」|"...You never were that famous, really."
+seen04002:5235|Akane|「調べれば出てくるはずよ！」|"My name should be the first thing that pops up if you investigate even a little bit!"
+seen04002:5237|Akane|「…警察に行って問いつめれば！」|"...I'm going to the police to demand answers!"
+seen04002:5239|Kotarou|「待った」|"Wait."
+seen04002:5240||腕を掴んで止める。|I catch her arm.
+seen04002:5241||本気で出て行きかねない勢いだった。|She was seriously about to leave the house.
+seen04002:5243|Kotarou|「周辺、野次馬いっぱいいますから…出ない方がいいです」|"There are some dangerous characters stalking the house right now."
+seen04002:5245|Kotarou|「そのうち警察が対応してくれるので、しばらくは籠もっていましょう」|"I'm sure the police will take care of them soon, but it'd be wise to stay cooped up for now."
+seen04002:5247|Kotarou|「食べ物はあるので」|"There's enough food to last us both for a while."
+seen04002:5249|Akane|「…どうして…そんなに落ち着いているの？」|"...How can you be so calm?"
+seen04002:5251|Kotarou|「慌ててもしょうがない」|"Nothing good will come out of panicking."
+seen04002:5252||朱音がじっと俺の目を見通す。|Akane stares me straight in the eyes for a long moment.
+seen04002:5254|Akane|「…嘘ね」|"...You're lying."
+seen04002:5256|Kotarou|「え？　どこが嘘？」|"Huh? About what?"
+seen04002:5258|Akane|「おまえ、自白したのね…」|"You confessed..."
+seen04002:5260|Kotarou|「してないですよ」|"I haven't done anything of the sort."
+seen04002:5261||告発記事にも、真っ赤な嘘というのはない。|There were no obvious lies in the article.
+seen04002:5262||殺人をきっかけにマーテルに参加。|Tennouji Kotarou joined the Martel Group after murders began in town.
+seen04002:5263||聖女会の護衛業に励み、鍵の確保に尽力したこと。|He worked as security in the Disciples, distinguishing himself in the operation of securing the Key.
+seen04002:5264||洲崎と懇意にし、当時の秘書であった高砂とも軋轢があったこと。|He had connections with Suzaki and was witnessed together with Takasago, who worked as his secretary at the time.
+seen04002:5265||これらの事実を、ほんの少し印象操作してやるだけで良かった。|All you have to do is convey that information in a certain way, and...
+seen04002:5266||それだけで俺は、叩けば埃の出る怪人物になれた。|I became a monster in everyone's eyes, shedding dark truths like a dog sheds hairs.
+seen04002:5267||さも、すべてを背後で操っているようにも。|You can even infer I actually manipulated everything behind everyone's backs.
+seen04002:5269|Akane|「馬鹿げてる…こんなことをして私が喜ぶとでも思ったの？」|"This is insane! Don't tell me you thought this would make me happy!"
+seen04002:5271|Kotarou|「怒る元気が出て良かった」|"Well, I'm really glad you got well enough to get angry."
+seen04002:5273|Akane|「茶化さないで…！」|"Don't make light of this!"
+seen04002:5275|Kotarou|「………」|"......"
+seen04002:5277|Kotarou|「…そう焦ることじゃないですよ」|"...There's no need to panic."
+seen04002:5279|Akane|「こんなことを書かれたら、おまえは破滅じゃない」|"There's nothing waiting for you but ruin after an article like that."
+seen04002:5281|Kotarou|「いや、そうでもない」|"Nope, that's not entirely true."
+seen04002:5283|Kotarou|「なんだかんだ言って俺が、大勢の人を助けたのは事実だしね」|"I'm still the guy who saved a shitload of people during the evacuation."
+seen04002:5285|Kotarou|「世論も揺れてる」|"The public's confused."
+seen04002:5287|Akane|「事実？　事実を問うなら、記事自体をまず撤回させるべきよ！」|"You speak about truth! If you want truth, the first thing you should do is make them retract this article!"
+seen04002:5289|Akane|「おまえは関係ない…！」|"You weren't a part of anything!"
+seen04002:5291|Kotarou|「関係あるでしょ」|"Of course I was."
+seen04002:5293|Akane|「…だって」|"But..."
+seen04002:5295|Kotarou|「俺が狙ってるのは、相殺なんだ、朱音さん」|"What I'm looking for is for those two to cancel each other out."
+seen04002:5297|Akane|「…罪悪を功績で打ち消そうということ？」|"You want to snuff out the crime with achievement?"
+seen04002:5299|Kotarou|「そういうことで」|"Yep."
+seen04002:5301|Akane|「甘いわ。どう考えても、罪の方が重くなる」|"That's naive! No matter how you think about this, the crime far exceeds whatever you did!"
+seen04002:5303|Kotarou|「でしょうね」|"I guess so."
+seen04002:5305|Akane|「良くて無期懲役。悪ければ…」|"At best, you'll be imprisoned for life. At worst..."
+seen04002:5307|Kotarou|「死刑を導入したくないって一派がいるんですよ」|"There's a movement that's very vocal about their opposition to capital punishment."
+seen04002:5309|Kotarou|「うまく持っていけば、それはなくなる」|"If all goes well, it won't be something for us to worry about."
+seen04002:5311|Akane|「だとしても…まったくお咎めなしというわけには…」|"Regardless, there is no way they'll just let you go..."
+seen04002:5313|Kotarou|「朱音さんさぁ」|"Akane..."
+seen04002:5315|Kotarou|「俺が加担したのは事実なんだよ」|"There's no lie in the fact that I have contributed to your cause."
+seen04002:5317|Akane|「…」|"......"
+seen04002:5319|Kotarou|「これは、ただの後始末なんだ」|"And this is the resolution of all that."
+seen04002:5321|Kotarou|「いずれ問われることだったんだよ」|"It was just a matter of time before people found out."
+seen04002:5323|Akane|「なら…私は？」|"Then what about me?"
+seen04002:5325|Kotarou|「…警察が認めないと思うよ」|"I don't think the police will look into you."
+seen04002:5327|Akane|「なぜ？」|"Why?"
+seen04002:5329|Kotarou|「死刑制度に反対する動きがあるんだ」|"There's a movement that's trying to oppose capital punishment."
+seen04002:5330||朱音が息を呑む。|Akane gasps.
+seen04002:5331||聡明な彼女は、瞬く間に推理を積み上げただろう。|Her sharp mind doesn't seem to have deteriorated with her health. She quickly puts two and two together.
+seen04002:5333|Kotarou|「…戦犯がいるのだとしても、マイルドに扱う必要があった」|"...It was necessary to soften the treatment of even war criminals to maintain the order of this society."
+seen04002:5335|Kotarou|「世論が死刑制度を求めてしまうからね」|"Any sort of shocking confession would have made the public sway towards capital punishment."
+seen04002:5337|Akane|「…それで、英雄のそしりを受けたの」|"And that's why you figured you could soften the blow by becoming a hero first?"
+seen04002:5339|Akane|「協力者がいるのね。警察や、司法の側に」|"You've got a conspirator in the police... or the justice system."
+seen04002:5341|Kotarou|「ご明察」|"Exactly."
+seen04002:5343|Kotarou|「協議して決めたんだ。いわば協力者だよ」|"That's the conclusion we came to after discussing everything."
+seen04002:5345|Akane|「それは本当の贖罪ではないわね」|"That's not true atonement..."
+seen04002:5347|Kotarou|「…後ろめたさは自力で処理する世界なんだよ、ここは」|"Unfortunately, you've got to take care of your sense of guilt by yourself in this world."
+seen04002:5349|Akane|「私はどうすれば…」|"But what should I do..."
+seen04002:5351|Kotarou|「付き合ってはもらいたいかな。あなた、一人じゃ生きて行けなさそうだし」|"You'll have to come with me. You don't seem like you could survive on your own."
+seen04002:5353|Akane|「付き合う…？」|"Huh? Go where?"
+seen04002:5355|Kotarou|「あとはマスコミさんや警察さんがうまくやってくれると思うんだけど」|"I think the media and the police will sort out the rest."
+seen04002:5356||朱音は力を失い、その場にベタッと座りこんだ。|Akane slumps to the floor, all of her power lost.
+seen04002:5358|Kotarou|「この罪の書き換えには、もうひとつ理由もあるんだ」|"There's another reason why I've modified our scenario a little."
+seen04002:5360|Akane|「…まだ何か？」|"...There's still more?"
+seen04002:5362|Akane|「これ以上、どんな冒涜的な理由が？」|"Just what else have you profaned?"
+seen04002:5364|Kotarou|「植物が虫や風によって受粉するように、聖女によって人にネガティブが植え付けられるものなら」|"You once said that negativity spreads from the Holy Woman like pollen from plants."
+seen04002:5366|Kotarou|「…聖女は途切れさせてはならない。人間性が破綻してしまう」|"We can't let the Holy Woman cease to exist, or humanity will go out of control."
+seen04002:5368|Akane|「そんなことはないわ。本来の人間性に立ち返るだけよ」|"That's not true. They'll just return to how they used to be."
+seen04002:5370|Akane|「…もっとも、個々人の中にある聖女のカケラが相互に伝搬しあう限り、完全な回復とはならないはずだけれど」|"...Although I suppose they wouldn't completely, given how many people here already have pieces of the Holy Woman blended with their brain."
+seen04002:5372|Kotarou|「いや、回復したらまずいんです」|"No, uh... Having humanity reset is the one thing I want to avoid."
+seen04002:5374|Kotarou|「超人性が回復して、克己の心や明日より今日が大事の精神が昂揚してしまったら…」|"If superhumans return, bringing back the sentiment that today is more important than tomorrow..."
+seen04002:5376|Kotarou|「この閉じた世界を、むしろ蝕むのでは？」|"They'll end up quickly devouring this closed-off world, don't you think?"
+seen04002:5378|Akane|「………」|"......"
+seen04002:5380|Kotarou|「克己心あっても、絶対出られないんだから」|"They can deny reality as much as they want, but there's no way for anyone to leave this place at this point."
+seen04002:5381||俺たちはいずれ、千年か二千年かの後、静かに終焉を迎える。|We'll eventually meet our silent end. It might take a thousand years, or it might even take two thousand.
+seen04002:5382||その時まで、おとなしく暮らさなくてはならない。|But we have to live in peace until then.
+seen04002:5383||静かな暮らしの中に、ささやかな喜びを見出して生きていかねばならない。|We have to find transient joy in our modest lives.
+seen04002:5384||聖女は必要だ。|Our world needs the Holy Woman.
+seen04002:5385||閉鎖環境を消費し尽くしてでも脱出をはかる、向こう見ずな全人的人間性を抑圧するために。|To repress the short-sighted human impulse to suck this closed-off system dry.
+seen04002:5387|Akane|「ああ…なんてこと…」|"Ah... What have you...!"
+seen04002:5388||朱音は今、縛り付けられた。|Akane is bound now.
+seen04002:5389||二度と離れることのできない責務に。|To a duty she can never abandon.
+seen04002:5391|Kotarou|「これがあんたの償いだ」|"That'll be your atonement."
+seen04002:5393|Kotarou|「責任もってこの世界に、天寿を全うさせる義務がある」|"It's going to be your responsibility to make this world last."
+seen04002:5395|Kotarou|「だから朱音さん」|"In other words, Akane."
+seen04002:5397|Kotarou|「…生きろ」|"You'll have to live."
+seen04002:5399|Akane|「瑚太朗…瑚太朗…！」|"Kotarou... Kotarou...!"
+seen04002:5400||俺の胸板に顔を押しつけて、わぁわぁと泣き出した。|Akane buries her face in my chest, sobbing like a child.
+seen04002:5401||そしてそれからは、耐えしのぶ日々。|After that, we persevere.
+seen04002:5402||家に投石があったり、怪文書が届けられたり、罵られたり…そういうこともあった。|We have stones thrown at our house, receive countless threatening letters, and are cursed if we dare to show ourselves outside.
+seen04002:5403||かと思えば、励ましの手紙が来ることもあった。|But then, contrary to my predictions, we also receive letters of support that try to cheer us up, as well.
+seen04002:5404||俺たちのしたことに対し、人々は感情を持てあましていることがよくわかった。|All I can tell is that our actions have stimulated the emotions of the entire world.
+seen04002:5405||罪深い。|Sinful beyond contempt,
+seen04002:5406||が、恩義もある。| yet also a great benefactor at the same time.
+seen04002:5407||その狭間で、彼らはやがてどうしていいかわからなくなったようだ。|People have found themselves unable to decide how to treat me.
+seen04002:5408||世論は市を動かすのに、さほどの時間はかからなかった。|It doesn't take long for the pressure to force the government to move.
+seen04002:5409||そして――|And...
+seen04002:5410||裁判の開廷。|The trial begins.
+seen04002:5411||被告人…|The accused...
+seen04002:5412||日本マーテル会、聖女会所属、天王寺瑚太朗。|Member of the Japanese Martel Group's Disciples, Tennouji Kotarou.
+seen04002:5413||ならびに聖女会所属、天王寺茜。|Member of the Disciples, Tennouji Akane.
+seen04002:5414||捜査能力の低下、ならびに現場検証が不可能などの総合的事由により、ふたり同時に行われる。|Due to the lowered standards of investigative capability, and the fact that most of the evidence has been destroyed together with the old world, both trials are held at the same time.
+seen04002:5415||検察官が起訴状を読み上げ、俺たちは一切を認めた。|The prosecutor reads our charges aloud, and we acknowledge them all.
+seen04002:5416||検察官と俺との長いやりとり。|A long discussion between me and the prosecutor.
+seen04002:5417||たまに朱音に質問が行くこともあった。|He also asks Akane a few questions.
+seen04002:5418||言い含めてある通りに、受け答えしてくれた。|Thankfully, she answers just like we rehearsed.
+seen04002:5419||証拠品が提出される。|Evidence is provided.
+seen04002:5420||心当たりがあるものも、ないものもあった。|Some I recognize. Some makes no sense to me.
+seen04002:5421||全て認めた。|I acknowledge everything.
+seen04002:5422||証人が何人か出てきた。|Witnesses step forward.
+seen04002:5423||質問が繰り返された。|The questions are repeated.
+seen04002:5424||被害者の何人かが、家族を失った状況や悲しみを陳述した。|Some of the witnesses detail the deaths of their families, breaking down in tears.
+seen04002:5425||対して“市選”弁護人は、俺たちが残酷な意図のもとで災害を引き起こしたのではない、と主張。|On the other end, our assigned public defender is arguing that we didn't cause the calamity out of cruelty or for personal gain.
+seen04002:5426||悩みながらも地球のためならと涙を呑んで…|We had to steel our hearts and swallow our tears, sacrificing ourselves and others for the planet Earth...
+seen04002:5427||えらい裁判だな、こいつは。| I've never seen a trial like this before.
+seen04002:5428||そして証拠として例の英雄譚、高砂の一件を取りあげた。|And as proof, my earlier heroic achievements ― the fight against Takasago ― are provided.
+seen04002:5429||検察側は俺と高砂との間に、私的な怨恨があったと述べた。|The prosecutor argues that there was a personal grudge between Takasago and myself.
+seen04002:5430||人助けではなく、単なる私闘であると。|That I wasn't trying to save anyone and just fought for my own gain.
+seen04002:5431||証人として先生が出てきた。|Teach steps forward as a witness.
+seen04002:5432||私闘ではなく、明確な人命救助の意思があったと裁判官に訴えてくれた。|She argues that in my actions, there was an obvious intent to save the victims; that it couldn't have been just my attempt to settle the score with an old enemy.
+seen04002:5433||尋問・質問・陳述…|Further interrogation, questions, and statements...
+seen04002:5434||ねばつく濃密な空気。 / 論告・求刑。|The air inside feels thick and heavy.
+seen04002:5435||人類全体に壊滅的な被害をもたらすことを知りつつ、惨たらしくも破滅の引き金を引いたことは心ない残虐極まりない犯行。|Finally, it comes the time for the prosecutor's closing argument and demand for penalty.
+seen04002:5436||^|We had willingly and most inhumanly pulled the lever on the world's destruction, despite knowing full well it would lead to the extinction of mankind.
+seen04002:5437||被告らにはもはや人間性というものは存在していない。|The prosecutor argues that we can't even be considered humans anymore.
+seen04002:5438||人間社会、ひいては人類に対する明確な反逆。|That our act not only transgresses against the laws and rules of society, but the human race as a whole.
+seen04002:5439||歴史上最大の虐殺であり、なんとしても死刑を適用すべき、と求刑した。|It was the biggest massacre, the most atrocious and savage act, in the history of our race, and as such, deserves the death penalty.
+seen04002:5440||傍聴人がどよめく。|The public spectators begin whispering.
+seen04002:5441||弁護人がなにやら発言する。|The lawyers continue talking.
+seen04002:5442||俺にはもうすべてが、絵物語の中のように感じられた。|To me, it looks like something from a picture book.
+seen04002:5443||責めを負うことはつらいものだ。|It's difficult to take on the concentrated blame of the masses.
+seen04002:5444||あらゆる言葉が断片化して、宙を飛びかう。|The words around me have lost their meaning, drifting in the air like a disjointed orchestra.
+seen04002:5445||俺はただ項垂れ、幕切れを待つ。|I'm just standing, waiting for an end.
+seen04002:5446||隣で朱音も必死で身を立てていた。|Akane is standing next to me, desperately trying to pull herself together as well.
+seen04002:5447||木槌の鋭い音が、俺を現実に引き戻した。|The sharp sound of the gavel brings me back to reality.
+seen04002:5448||裁判長が俺を見ていた。|The judge is looking at me.
+seen04002:5449||その視線がちらりと傍聴席に飛ぶ。|His gaze darts to the spectator seats for a split second.
+seen04002:5450||刑事さんがいて、両者の目線は意味ありげに一瞬交錯した。|The detective is sitting there, and their eyes instantly exchange everything that needs to be said.
+seen04002:5451||裁判長は厳かに判決を下す。|The judge announces the sentence with a solemn voice.
+seen04002:5452||そして、刑の執行当日。|And on the day of our punishment.
+seen04002:5454|Teacher|「忘れ物はありませんか？」|"Are you sure you packed everything?"
+seen04002:5456|Kotarou|「はい先生。貴重な医薬品、ありがとうございました」|"Yes. Thank you for all the medical supplies. We really appreciate it."
+seen04002:5457||二人分の大きな荷物を、俺は背中にかつぐ。|I'm shouldering two people's worth of bags.
+seen04002:5458||力がある頃はなんてことのない重さが、今ではずっしりと堪えた。|It'd be nothing for me back when I still had powers, but now I can feel the load crushing me down.
+seen04002:5460|Male Member|「当面の食糧は持ったかい？」|"Have you brought the necessary amount of food?"
+seen04002:5462|Kotarou|「ええ。バッチリ」|"Yeah, I made sure to."
+seen04002:5464|Male Member|「渡した地図には森小屋の箇所を記してある。どうしても必要な時は、そこの備蓄分を使用するんだよ」|"The lodge is marked on the map I handed you. In the worst-case scenario, you can have the resources stored there."
+seen04002:5466|Kotarou|「はい。ありがとうございます」|"Understood. Thank you very much."
+seen04002:5468|Kotarou|「なるべく自給自足を目指します」|"We'll do our best to supply ourselves."
+seen04002:5470|Female Member|「…サバイバル・マニュアルは持った？」|"...Did you bring the survival manual?"
+seen04002:5472|Kotarou|「ええ、入れてあります」|"Yes. It's packed inside."
+seen04002:5473||鞄を叩く。|I tap the bags.
+seen04002:5474||荒野で生きる知恵、医療処置、食用植物や薬草などについて書かれた、追放者必携のレポートである。|It's a handbook with tips on how to survive in the wilderness, emergency medical procedures, and local edible plants and herbs. A book that no exile can go without.
+seen04002:5475||出産の知識も掲載されていて、もしかすると有りがたい。|It even has an entry on delivering babies. That... might prove useful eventually.
+seen04002:5476||なにしろこれからは、すべてふたりでやっていくのだから。|After all, we'll have to take care of everything by ourselves from now on.
+seen04002:5478|Female Member|「…残念なことになっちゃったけど、元気でね」|"...It's unfortunate it all ended like this, but be strong."
+seen04002:5480|Kotarou|「はい。皆さんも頑張ってください」|"Thanks. Good luck to all of you, too."
+seen04002:5481||黙ってやりとりを見ていた刑事さんが、口を開く。|The detective that's been keeping silent finally speaks up.
+seen04002:5483|Detective|「…すまないな。これが限度だった」|"...I'm sorry. This was the extent of what I could do."
+seen04002:5485|Detective|「君たちの良心によって提供されたこの町から、君たちを追放せねばならんとは…」|"I can't believe we have to exile you from the city that you yourselves have given us."
+seen04002:5487|Kotarou|「いいんです」|"That's fine."
+seen04002:5488||俺たちに科せられた刑は、永久追放だった。|Our punishment is a life of exile.
+seen04002:5489||町を離れ、山を越え、未踏査地域が俺たちに与えられた土地だ。|We received a patch of uncharted land far from the town, beyond the mountains.
+seen04002:5491|Detective|「本当に森小屋でなくても構わないのか？」|"Are you sure you don't need the lodge?"
+seen04002:5493|Detective|「いちおう、追放地域には入るから、問題はないはずだ」|"It's still within the area of your exile, so it shouldn't be a problem if you used it."
+seen04002:5495|Kotarou|「彼女とも話し合って決めたんです。ね？」|"We talked that through together already. Right?"
+seen04002:5497|Akane|「ええ」|"Yes."
+seen04002:5498||朱音の表情は晴れやかだ。|Akane is wearing a lively expression.
+seen04002:5500|Akane|「危険な土地の測量と調査を、私たちで行います」|"We'll investigate the dangerous areas."
+seen04002:5502|Kotarou|「結果はいつかそちらに届くようにします。役立ててください」|"We'll make sure to send the results later. Hopefully, they'll prove useful."
+seen04002:5504|Kotarou|「今後、まったく町から出ないというわけにもいかないでしょうから」|"It's not like you can afford to stay cooped up in the city forever, either."
+seen04002:5506|Teacher|「…そうさせてもらいます」|"...We will make sure to put your information to good use."
+seen04002:5507||この世界だって、ほんの少しは発展があるはずだから。|This world will still probably develop in the future, albeit not as fast as our previous one.
+seen04002:5509|Detective|「当面の見込みはあるのかね？」|"Do you have a concrete destination in mind?"
+seen04002:5511|Kotarou|「実は、こういうことは結構慣れてまして」|"To tell you the truth, I'm fairly used to this kind of thing."
+seen04002:5513|Akane|「あら、ごっこ遊びだったでしょう？」|"Oh? I thought we were just playing around back then."
+seen04002:5515|Kotarou|「いやぁ、結構本格的だったと自負してるよ」|"Hey, I'll have you know that I was pretty serious."
+seen04002:5517|Akane|「どうだか」|"I really wonder about that..."
+seen04002:5518||俺たちのやりとりに、皆が微笑む。|Everyone smiles at our exchange.
+seen04002:5519||次に見知らぬ女性が前に出る。|Next, a woman I don't know steps forward.
+seen04002:5520||市民代表の方で、高砂の襲撃の際に助けた人のひとりと聞く。|She's representing the city, and she's one of the people I saved during Takasago's raid, apparently.
+seen04002:5522|Civilian|「これ、助けていただいた皆で作った衣服です」|"These are the clothes everyone you saved made for you."
+seen04002:5524|Kotarou|「ああ、どうも…これはすごい…」|"Ah, thanks... This is pretty amazing..."
+seen04002:5526|Civilian|「丈夫に作ってあります。奥様の分も」|"We made them to last. Here, we have some for your wife, too."
+seen04002:5528|Akane|「ありがとう。大事に使います」|"Thank you. I will put them to good use."
+seen04002:5529||衣服の替えは有り難すぎる。|Clothes are a great treasure in this day and age.
+seen04002:5530||罪人な俺たちには、過ぎた厚遇だ。|This is definitely too kind of a present for two convicted criminals.
+seen04002:5531||頭を下げた。|I bow.
+seen04002:5533|Civilian|「どうか、ご無事で…」|"Please remain safe..."
+seen04002:5535|Anzai|「…心苦しいよ。あんな記事を書いてしまったこと」|"...I still feel sick from writing that article."
+seen04002:5537|Kotarou|「安西さん…」|"Mr. Anzai..."
+seen04002:5539|Kotarou|「気にしないでください。こっちからお願いしたことですから」|"Please don't blame yourself for it. I asked you to write it."
+seen04002:5541|Kotarou|「触れずに放置される方が、自分たちにはつらかったんです」|"We actually felt much worse when we tried to keep everything to ourselves."
+seen04002:5543|Anzai|「いずれにしても君の名前は教科書にも残るだろう」|"In any case, I'm sure your name will live on in our history books."
+seen04002:5545|Anzai|「せめて、それが不当なものとならないよう、尽力させてもらうよ」|"I'll do everything within my power to make sure you're represented in a positive light."
+seen04002:5547|Anzai|「このくらいしかできないからね…ブン屋には」|"That's the extent of what a mere newspaper man can do."
+seen04002:5549|Kotarou|「世紀の大悪党ってのも悪くないですけどね」|"It doesn't sound too bad to become famous as the biggest villain in the world's history, though."
+seen04002:5551|Yoshino|「…そんな大それた評価、テメェにゃ勿体ねぇ」|"...That kind of a grand name would be wasted on an idiot like you."
+seen04002:5553|Kotarou|「お、来たか」|"Ah, so you came."
+seen04002:5554||若い連中をぞろぞろと引きつれて、吉野がやってきた。|Yoshino appears with a group of youngsters behind him.
+seen04002:5556|Kotarou|「…吉野団？」|"Is that the Yoshino Crew?"
+seen04002:5558|Yoshino|「団じゃねぇさ」|"It's not a crew."
+seen04002:5560|Yoshino|「勝手についてきやがった、こいつら」|"These fools just followed me."
+seen04002:5562|Yoshino|「多人数での見送りは自粛とは聞いていたが、いいかい刑事さん？」|"I've heard there were rules against bringing crowds here, but... Is it okay if they stay, Mr. Detective?"
+seen04002:5564|Detective|「…ああ、好きにしたまえ」|"...Yeah, it's fine."
+seen04002:5566|Winter Fang|「…あんたが行っちまうだなんて残念でならねぇよ」|"...I can't believe you've got to go."
+seen04002:5568|Kotarou|「おー、元気でな…ええと…夏鼻だっけか？」|"Oh, I'm glad to see you're doing well... Summer Nose, was it?"
+seen04002:5570|Winter Fang|「冬牙ね。冬の牙。ウィンターファング」|"It's Winter Fang! The Fang of Winter, man!"
+seen04002:5572|Ex-Delinquent|「天王寺さんお世話になりチッス！」|"Mr. Tennouji! Thank you for everything!"
+seen04002:5574|Ex-Delinquent|「天王寺さんどうかお元気チッス！」|"Be strong, Mr. Tennouji!"
+seen04002:5576|Ex-Delinquent|「天王寺さん虫歯には気をつけチッス！」|"Mr. Tennouji, be careful of cavities!"
+seen04002:5578|Kotarou|「…誰ら？」|"...Who are these people?"
+seen04002:5580|Yoshino|「なんか、あったんじゃないのか？　オレは知らねぇが…」|"Um... I thought you met them. At least that's what they told me."
+seen04002:5582|Kotarou|「記憶にあるようなないような」|"I might be able to vaguely remember them... Maybe...?"
+seen04002:5584|Kotarou|「…あんま顔近づけないでくれる？　ヤンキー顔、恐いんで…」|"Um... Could you guys not lean too close to me... Your faces are kinda scaring me..."
+seen04002:5586|Ex-Delinquent|「マジ天王寺さんには影響受けまくりッシュ！」|"You're our idol, Mr. Tennouji!"
+seen04002:5588|Kotarou|「なんだこいつらは！」|"What the hell is up with these guys?!"
+seen04002:5590|Winter Fang|「みんなアンタのこと慕ってたんだ」|"They respect you from the bottom of their hearts."
+seen04002:5592|Ex-Delinquent|「天王寺さんへのリスペクトで集まった元スラムのチームッス！」|"We're the old slum's team that reassembled out of respect for you, Mr. Tennouji!"
+seen04002:5594|Kotarou|「記憶にねぇんだけど…」|"I don't remember you..."
+seen04002:5596|Akane|「いい加減に生きてるからよ」|"That's because you never treated anything seriously back then."
+seen04002:5598|Yoshino|「先輩さん、力になれねぇで申し訳ねぇ」|"I'm sorry for being no help."
+seen04002:5600|Yoshino|「証言にも出ようと思ったんだが、先生の方が適任だったんでよ」|"I wanted to come as a witness, but Teach was the better choice."

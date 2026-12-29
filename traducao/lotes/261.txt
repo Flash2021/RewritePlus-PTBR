@@ -1,0 +1,300 @@
+seen06000:2356|Kotarou|「まぁ…、そんなとこです。実は俺、オカルト研究会の人間でして…」|"Well... I suppose so. I'm actually part of the Occult Research Society."
+seen06000:2358|Employee|「ならなおのこと、やめた方がいい」|"All the more reason to stop."
+seen06000:2360|Kotarou|「…………」|"......"
+seen06000:2361||不思議な論法だった。オカルトが苦手なら手を引いた方がいい、そういう論法ならわかる。|Well, that's a strange jump in logic. I ought to stop if I'm NOT good with the supernatural... Isn't that how it'd normally go?
+seen06000:2362||しかし、オカルトマニアならば、むしろやめた方がいいとは、どういう意味なのか…。|But to tell me to stop precisely BECAUSE I'm obsessed with the supernatural? What does he mean by that...?
+seen06000:2364|Employee|「オカルトマニアって、結局のところ、オカルトを信じてない人間のことだったんすよね」|"Being obsessed with the supernatural means that, at the end of the day, you don't actually BELIEVE in it."
+seen06000:2366|Kotarou|「原木先輩の、中学の時のコラムを読みました。オカルトを愛するマニアだったはずでは…」|"I read your column from middle school. Weren't you also obsessed with the supernatural...?"
+seen06000:2368|Employee|「…オカルトマニアってのはね、物騒で薄気味悪い怪談や都市伝説が大好きです」|"Being obsessed with the supernatural means that you're into dangerous and creepy ghost stories and urban legends."
+seen06000:2370|Employee|「でもそれは、絶対に存在するわけがないというセーフティーがあるから楽しめてるわけっすよ」|"But y'see, there's sort of a built-in safety net, because you KNOW they don't exist. That's why you can enjoy them."
+seen06000:2372|Kotarou|「…………」|"......"
+seen06000:2374|Employee|「こんなことがあったら嫌だね、怖いね、呪いだね祟りだねっていう、スリルっつうかサスペンスっつうか…」|"There's sort of a suspense; a thrill that you can experience because you're imagining how terrible it'd be if something scary happened, or if you got hit by some curse."
+seen06000:2376|Employee|「…そういうのが楽しみたいだけなんすよ。だから、」|"That's how you find fun in that stuff. But..."
+seen06000:2378|Kotarou|「アサヒハルカの話は、セーフティーがない。…だからまずいと？」|"This deal with Asahi Haruka doesn't have that safety net... That's why it's dangerous?"
+seen06000:2380|Employee|「…………」|"......"
+seen06000:2382|Kotarou|「そういう話だからこそ、真実はどうなのかを調べるのが本当のオカ研なんですよ」|"But that's exactly why I have to get to the bottom of this. We're not just playing pretend as the Occult Research Society."
+seen06000:2384|Kotarou|「だから聞かせて下さい。…アサヒハルカのことで知ってることは何でも」|"Could you please tell me anything... Anything at all that you know about Asahi Haruka?"
+seen06000:2386|Kotarou|「そして、７年前に岸田隆吾に何があったのか。４年前の４年１組同窓会で何があったのか。教えて下さい」|"And what happened to Kishida Ryuugo, seven years ago? What happened at that class reunion with class 4-1 four years ago?"
+seen06000:2388|Employee|「……うーん」|"Hmmm..."
+seen06000:2389||原木先輩は腕組みをしながら、そわそわと唸る…。|Baraki crosses his arms and groans in thought.
+seen06000:2390||きっと吉野と同じ胸中なのだろう。|He probably feels the same as Yoshino.
+seen06000:2391||怯えた当時を恥じているが、…しかしそれでも、恐ろしい記憶が鮮烈に残っている…。|He's ashamed of being so terrified... Despite that, his trauma is still fresh in his mind.
+seen06000:2393|Manager|「原木ッ。極辛会で辛さの地獄を巡った男が、何を女々しいっ」|"Baraki! You're a proud member of the Black Spice Company! Man up, why don't you?!"
+seen06000:2395|Employee|「…ア、アニキ」|"B-Boss..."
+seen06000:2397|Manager|「面白そうな話じゃねぇか。俺も聞いててやるから、サクサク話してみろっ」|"That sounds mighty interestin'. Lemme in on it, too. Come on."
+seen06000:2398||厨房で耳を傾けていた店長も、埒が明かないと思ったのか助け舟を出してくれた。|Seems like the boss of the place was listening in on us. Because I wasn't making any progress, he threw me a lifeline.
+seen06000:2399||兄貴分の店長に背中を押され、原木先輩はようやく口を開く…。|With a push on the back from his senior, Baraki finally speaks up.
+seen06000:2401|Employee|「……後輩からアサヒハルカの怪談を教えてもらった俺は、新しい怪談を自分の手で発表したくて、調査しようと決めたんす」|"When someone from the lower years told me the story of Asahi Haruka, I investigated it, wanting to reveal the whole story myself."
+seen06000:2402||そして、第七小学校の４年１組で、その怪談が生まれたらしいことを突き止めた。|Soon, he found out that the story came from class 4-1 of 7th Elementary.
+seen06000:2403||ここまでは俺とまったく同じだ。|The story so far is exactly the same as what I've gathered.
+seen06000:2404||そんな時。偶然にも、４年１組のクラス同窓会が行なわれることがわかった…。|At around the same time, he also found out that the members of class 4-1 were holding a get-together.
+seen06000:2406|Manager|「あー、七小は卒業の一年後に再会してクラス会をやる伝統があるんです。かくいう私も七小ですわ。なーつかしーなぁ！」|"Ahhh, 7th Elem has a bit of a tradition where everyone in the class gets together for a reunion after a year. By the way, I'm 7th Elem too. Man, those were the days!"
+seen06000:2407||店長が言うには、日曜日にかつての教室に集まり、ジュースと駄菓子で盛り上がるという微笑ましい行事らしい。|The boss said that they'd get together in the classroom on a Sunday and celebrate with juice and snacks and such.
+seen06000:2408||原木先輩は、そこに突撃取材をかけたというわけだ…。|But then, Baraki basically crashed the party.
+seen06000:2409||吉野の話によるならば、少なくともこの日以前までは、アサヒハルカや岸田隆吾の話は、不謹慎な話程度の認識で、今日のような禁忌とされるほどのものではなかった。|From what Yoshino told me, up until that day, none of them avoided talking about Asahi Haruka or Kishida Ryuugo. They weren't taboo topics or anything like they are today.
+seen06000:2410||この日を境に、その認識が変わることになる…。|But after that day, everything changed...
+seen06000:2412|Employee|「あの日も、今日みたいにしっかり雨の降ってる日だったっす」|"It was raining that day, just like today."
+seen06000:2414|Employee|「…持って行ったのは取材用の筆記用具とノートとボイスレコーダーでした」|"I brought my pens, notepad, and a voice recorder for the interviews."
+seen06000:2415||原木先輩としては、アサヒハルカの怪談を巡り、あった話なかった話が適当に出てきて、同窓会を盛り上げるネタの一つくらいになれば…。という認識だった。|The way Baraki saw it, they could talk about the ghost story, about things that did or didn't happen. Maybe it could make for an interesting topic at the party. That's what he thought, at least.
+seen06000:2416||彼が教室に入った時は、すでに宴もたけなわの頃だった…。|When he went into the classroom, the party was already well underway.
+seen06000:2417||「こんにちは。新聞部の者っす。アサヒハルカの怪談を調べてます。知ってる話を聞かせてくれませんか」|"Hey guys, I'm from the Newspaper Club. I'm looking into the story about Asahi Haruka. Is there anyone who doesn't mind talking about it?"
+seen06000:2418||そう切り出すと、みんなは面白がって話を聞かせてくれたが、不謹慎に思って遠ざかる者もいた。|After he told them that, they were more than happy to share. However, there were guys who didn't want anything to do with it, as well.
+seen06000:2420|Employee|「アサヒハルカの怪談ってのは、とどのつまり、岸田隆吾の死に様についてを勝手に装飾した話っすからね」|"Basically, the whole thing about Asahi Haruka was really just something tacked on to the story of how Kishida Ryuugo died."
+seen06000:2422|Employee|「死んだクラスメイトのことをとやかく言いたくないヤツは、係わり合いになりたくないって感じでしたよ」|"There were people who didn't want to use a dead classmate as some kind of material for entertainment."
+seen06000:2423||その辺の話は吉野の話とも一致する。|That matches up with what Yoshino said, too.
+seen06000:2425|Kotarou|「それで、どんな話が聞けたんですか」|"So what kind of stories did they tell you?"
+seen06000:2427|Employee|「まず、死んだ岸田隆吾について」|"First, about the way Kishida Ryuugo died."
+seen06000:2429|Employee|「…転校してきてほんの１～２週間くらいでもう来なくなり、その後に病死したという話でした」|"About one or two weeks after he transferred in, he stopped coming to school, and then they were told that he died of sickness."
+seen06000:2430||転校してきてすぐとはいえ、クラスメイトが死ぬという経験は、小学生時代にはショッキングなものだろう。|Even though he didn't pass away instantly, having a classmate go like that must have been quite a shock. Especially for elementary school kids.
+seen06000:2431||…確かに怪談のタネとなってもおかしくはない。|It also makes sense that it'd be the basis for some kind of ghost story.
+seen06000:2433|Employee|「怪談では、原因不明の奇病で死んだとか、全身に不気味な痣が浮き出して死んだとか、色々言われてるっす」|"They said he died from some mystery sickness, or that his entire body had all these weird bruises when he died... There's a lot of stories."
+seen06000:2435|Kotarou|「それを実際に見たクラスメイトは？」|"Were there any classmates that actually saw those?"
+seen06000:2437|Employee|「いや。直接確認したクラスメイトはいなかったっす」|"Nope. No one saw him in person."
+seen06000:2439|Employee|「そもそも、入院してた病院を誰も知らなかったので、誰もお見舞いに行かなかった」|"Heck, no one even knew what hospital he was admitted to, so no one ever got to visit him."
+seen06000:2441|Manager|「それで勝手に奇病で死んだとか言われちゃ、かなわねぇなぁ。怪談なんてそんなもんさ。へへっ」|"At some point, they just twisted the story into him dying from some mysterious disease. Crazy, huh? Guess that's just how ghost stories are, heh."
+seen06000:2442||病死したクラスメイトを、勝手に呪われて死んだと面白おかしく怪談にした。|Kishida Ryuugo, their classmate who died from sickness, was turned into some ghost story where he died thanks to a curse. All for their entertainment.
+seen06000:2443||…岸田隆吾には気の毒だが、理解できる話だ。|I feel bad for him, but sometimes these things just happen.
+seen06000:2445|Kotarou|「そして、岸田隆吾は在校当時、…アサヒハルカの話を？」|"So then, when Kishida Ryuugo was still in school, what about the story of Asahi Haruka?"
+seen06000:2447|Employee|「そうっす。転校生って言やぁ、どこから来たのか、何をしてたのか質問攻めだ」|"Oh, right. Well, with him being a transfer student, of course he'd get bombarded by people asking where he's from, what he's been up to, stuff like that."
+seen06000:2449|Employee|「…そしたら岸田は、孤児院の出身で、そこでアサヒハルカという不気味な少女に出会った…、みたいな話を始めたそうで」|"That's when he started talking... about how he came from an orphanage, and how he met this weird girl there... Asahi Haruka."
+seen06000:2451|Kotarou|「ということは、アサヒハルカという少女の名は、岸田隆吾が口にしただけ？」|"So you mean to say that Kishida Ryuugo was the one who mentioned the name 'Asahi Haruka'?"
+seen06000:2453|Employee|「そうっす。それも、口でアサヒハルカと聞かされただけだから、どういう漢字で書く名前なのかもわからないんす」|"Yep. And he only ever spoke her name, 'Asahi Haruka', so we didn't know what kanji were used to write it."
+seen06000:2455|Kotarou|「つまり、アサヒハルカという少女が実在したかどうかについては、誰も確認が出来てない？」|"You mean to say that no one actually checked whether she really existed or not?"
+seen06000:2457|Manager|「何だ、ずいぶん胡散臭ぇ話だなぁ」|"Seriously? That sounds pretty fishy."
+seen06000:2458||店長は小馬鹿にしたように笑いながら溜息を漏らす。|The store owner chuckles dismissively and sighs.
+seen06000:2459||しかし、…アサヒハルカが実在するかどうかは、この怪談において、実は重要ではないかもしれない。|Anyway, whether Asahi Haruka actually exists or not might not be important... At least in the scope of this ghost story, anyway.
+seen06000:2460||“アサヒハルカのことを暴こうとすると、呪いがある”|"If you try to reveal Asahi Haruka's identity, you'll get cursed."
+seen06000:2461||その一点が成立している限り、実はアサヒハルカが実在するかどうかは、特別重要ではないのだ。|As long as that provision is in effect, whether Asahi Haruka truly exists or not is of no consequence.
+seen06000:2462||…しかし、だからこその疑問。|...Still, all the more reason to be suspicious.
+seen06000:2463||実在するかどうかさえ怪しい謎の少女のことを調べようとすると、なぜ、次々に怪現象が起こるのか。|If you try to look into whether this mysterious girl even exists, strange paranormal incidents will happen to you, one after another.
+seen06000:2464||そこに、単なる怪談と、そうでないものの一線がある…。|There's a certain line connecting a mere ghost story, and something more than that here...
+seen06000:2466|Employee|「まぁ、内心、俺も胡散臭い話だなとは思ってたっす」|"Honestly, I thought it was pretty shady myself."
+seen06000:2468|Employee|「でも、その胡散臭いところもまた、都市伝説の醍醐味みたいなもんでして…」|"But it's exactly the suspicious-sounding bits that really make for a good urban legend, you know?"
+seen06000:2470|Kotarou|「それで、……何かが起こったんですか」|"So... What happened?"
+seen06000:2471||そこで原木先輩は一度俯く……。|Baraki casts his head down for a moment...
+seen06000:2473|Employee|「取材は好調だったんす…。結構、色々なことが聞けたはずでした…」|"The interviews went really well. I managed to get a lot of info from 'em."
+seen06000:2474||それを記事にまとめ、風祭市に新しい怪談が誕生するはずだった…。|He planned on compiling it into an article and revealing his findings as a new ghost story in Kazamatsuri...
+seen06000:2475||ここからは、…原木先輩の感情的な部分を極力排除して、整理して書き連ねる。…その方が、俺も冷静に分析できると思うから。|From here, Baraki leaves out his emotional responses and lays down the facts in order. That way, it'll be easier for me to dissect everything logically.
+seen06000:2476||…賑やかに盛り上がる教室で、それは起こった。|In the classroom filled with excitement, something happens.
+seen06000:2477||午後３時５５分。|It's 3:55 in the afternoon.
+seen06000:2478||教室の時計が落下。破損。|The classroom's clock falls and shatters into bits.
+seen06000:2479||ちょうどアサヒハルカの呪いで盛り上がっている最中だったので、これがまさに呪いではないかと賑やかになった。|It's just around the time where they're getting all fired up about the curse of Asahi Haruka, so someone jokes that maybe it's the curse's doing.
+seen06000:2480||もっとも、この時点では、呪いだ呪いだと騒ぐ男子が中心で、ふざけて騒ぐような印象が強い。|Of course, it's the guys who make the most fuss, going on about curse this, curse that.
+seen06000:2481||教室の時計が壊れたため、これ以降の時刻表記は原木先輩がその都度、自身の時計で確認したものである…。|Since the classroom's clock is broken, the rest of the times he gives me are whenever he checked the time on his watch.
+seen06000:2482||午後３時５７分。|3:57 p.m.
+seen06000:2483||窓ガラス１枚にひび。横一文字に一本。|A crack forms in the window; a straight line across.
+seen06000:2484||元４年１組の教諭は、掃き集めた時計の破片の処理と、窓ガラスに貼るガムテープを取ってくると教室を退出。|After 4-1's former homeroom teacher cleans up the broken pieces of the clock, he leaves the classroom to get packing tape for mending the window.
+seen06000:2485||校庭から誰かが石をぶつけたのではないかと訝しがるが、雨天でもあり、校庭に人影は見つけられなかった。|Though they think someone from the courtyard threw a rock, they don't see many people outside because of the rainy weather.
+seen06000:2486||午後３時５８分。|3:58 p.m.
+seen06000:2487||再びガラス１枚にひび。|Another window cracks.
+seen06000:2488||当日の荒天とも相まって、教室内の雰囲気が変わり始める。|Combined with the gloomy weather, the atmosphere in the classroom takes a turn.
+seen06000:2489||女子は沈黙し、薄気味悪そうにしている。|The girls go quiet; there is an eerie silence in the air.
+seen06000:2490||男子も大部分は沈黙しているが、数人が呪いだ呪いだと騒ぎ続けている。|Most of the guys go quiet too, but some of them still make noise about the curse.
+seen06000:2491||消沈した雰囲気を盛り上げるために騒いでいるのかもしれない。|With the mood having taken a nosedive, perhaps they did so to bring some life back into the room.
+seen06000:2492||しかし皮肉にも、この一連の現象が本当に呪いなのではないかと、思考誘導する役目を果たしてしまっている…。|Ironically, though, the commotion only serves to reinforce the idea that perhaps it truly is the curse.
+seen06000:2493||午後４時００分。|4:00 p.m.
+seen06000:2494||蛍光灯２本が割れる。|Two of the room's fluorescent bulbs shatter.
+seen06000:2495||一部生徒に割れた破片が降り注ぎ、怪我こそないものの大騒ぎとなる。|Some of the shards of glass fall onto some students, causing a ruckus over whether anyone got hurt.
+seen06000:2496||女子たちは激しく怯えるようになり、先生を呼んでくると廊下に飛び出す子も。|The girls are terrified by now. Some race out into the corridor to call the teacher.
+seen06000:2497||何人かが自発的に片付けを始める。|Some of the others start cleaning up the fragments.
+seen06000:2498||ほとんどの生徒は言葉を発さないが、一部生徒だけが興奮気味に奇声を発している。|Though most of them remain dead silent, others start whispering among themselves, agitated from what just happened.
+seen06000:2499||風雨の音だけで沈黙した教室に、まるで落雷にはしゃぐかのような奇声が時折。|The sound of the storm silences the classroom. Panicked voices come and go, like lightning strikes.
+seen06000:2500||午後４時０１分。|4:01 p.m.
+seen06000:2501||教諭が戻ってきて状況を確認。|The teacher returns and assesses the situation.
+seen06000:2502||その時、さらにガラス３枚？ほどにひび。内１枚は蜘蛛の巣状の激しいもの。|After that, another three or so windows crack. One of them sustains a network of cracks, like a spiderweb.
+seen06000:2503||割れたガラスを薄気味悪がって、全員が窓から離れていたので、誰の仕業でもないことは教諭も確認している。|The windows look particularly dangerous, so everyone else distances themselves from them. The teacher checks to make sure it wasn't anyone's doing.
+seen06000:2504||これにより教室内はさらに騒然。泣き出す子も。|After this, the classroom descends into further chaos. Some start crying.
+seen06000:2505||教諭が窓ガラスと外を確認するために近付いたところ、教室内のほとんど全ての蛍光灯が破裂。教室内にその破片が降り注ぐ。|Just as the teacher approaches the window to check outside, all the other light bulbs in the room shatter, showering the room in glass shards.
+seen06000:2506||教室内から一斉に悲鳴。|Everyone shrieks from the sudden burst.
+seen06000:2507||教諭は、教室内に危険な“何か”があると判断し、生徒全員に教室から出るように指示。|The teacher determines that "something" dangerous is in the classroom and orders everyone to get out.
+seen06000:2508||ただし、生徒はこの破裂騒ぎと同時にパニックに陥り、教諭の指示と無関係に教室から逃げ出そうと出入り口に殺到した。|Regardless of what the teacher told them, they're already rushing to escape the room on their own, thanks to the panic from the sudden explosion of light bulbs.
+seen06000:2509||この際、転倒や将棋倒しが起こり、さらに混乱を極める。|People start tripping and falling over, only adding to the chaos.
+seen06000:2510||生徒たちは口々に、アサヒハルカの呪いだと口にし、青ざめて震えた…。|The students are pale and hysterical, rambling about the curse of Asahi Haruka.
+seen06000:2512|Kotarou|「…それら全部が、ほんの５分足らずの間に起こったってんですか」|"So all that happened in the span of just five minutes?"
+seen06000:2514|Employee|「…………」|"......"
+seen06000:2515||これほどの怪現象が、…わずか５分の間に立て続けに。|That many supernatural phenomena occurred one after another... in just five minutes.
+seen06000:2516||楽しかった同窓会がどんな騒ぎになったのか、想像に難くない…。|I can't even imagine the sheer pandemonium coming from their fun little reunion.
+seen06000:2517||原木先輩は、その怪現象が４年１組の教室だけで起こり、他の教室では一切異常はなかったことをさらに付け加えた。|Baraki adds that all those phenomena occurred solely in 4-1's classroom, and nowhere else.
+seen06000:2519|Manager|「そりゃ本当かよ。ウソ臭ぇな…！」|"Did that really happen? That sounds fishy as hell!"
+seen06000:2521|Employee|「本当ですって！　マジ洒落ンなんなかったっすよ、ハンパねっすよッ！？」|"It did, I swear! I ain't making things up. It was so screwed up!"
+seen06000:2523|Kotarou|「それで、その後は…？」|"Well, what happened after that...?"
+seen06000:2525|Employee|「そ、その後はもう、あわあわしたまま自然解散って感じで…」|"A-After that, none of us had any idea what just happened, and we all just kind of split up..."
+seen06000:2527|Employee|「いや、他の教室に集まって、一応シメをやったんすかね…？　俺は先生に捕まって、しつこく疑われたっす」|"Wait, maybe we got together in a classroom and tried to find some closure...? The teacher pulled me aside; he was really suspicious of me."
+seen06000:2528||悪ふざけのために呪われた少女の話を持ち出して、あたかもその呪いであるかのように悪戯をした。…原木先輩はそう疑われたらしい。|Apparently, the teacher thought that Baraki came in and brought up the story about the cursed girl and then rigged everything that happened as part of a prank to try and scare everyone.
+seen06000:2529||しかし、その身の潔白は余りに容易だ。|It was far too easy for him to prove his innocence, though.
+seen06000:2530||何しろ、２０人からの生徒が一緒にいて、彼らは誰も、悪戯の首謀者を目撃できなかったのだから。|In a classroom with twenty-something other students, not a single one could pinpoint any mastermind behind what had happened.
+seen06000:2531||同窓会は解散し、その後に原木先輩も解放されたという。だから彼は、それ以上の取材が出来なかった…。|The reunion was called off, and Baraki left on his own... which is why he couldn't get any more interviews from people.
+seen06000:2532||しとしとと雨が降り続ける中を、原木先輩はとぼとぼと帰る。|In the middle of the drizzling rain, Baraki trudged back home.
+seen06000:2533||賑やかで楽しかった同窓会は、不気味な“何か”のせいで、ガラスが割れてしまうかのように、まさに文字通りそのまま、砕けて散って終わった…。|Just as "something" had shattered the glass in the room, it had also shattered the fun and happiness of the reunion.
+seen06000:2534||とてつもなく恐ろしいことに触れてしまったのではないかという恐怖感と焦燥感。|He was jumpy and afraid at perhaps having gotten wrapped up in something truly fearful.
+seen06000:2535||そしてそれを理解できない不安感。わけのわからない疲労感などのたくさんの感情が入り混じり、つい先ほどあったはずのことさえ、彼は思い返すことが出来なかった…。|Unable to comprehend the earlier events, he felt uneasy. Because of some strange sense of fatigue and his confusion, he couldn't even process what just happened.
+seen06000:2537||――私を、起こさないで。|―Do not wake me up.
+seen06000:2538||…え？|...Huh?
+seen06000:2539||突然、そう言葉を掛けられた。こんな雨の、人通りもない場所でどうして…？|I suddenly hear those words. But how? There's no one else around in the middle of this rain.
+seen06000:2540||……気のせい…？|Was I just hearing things...?
+seen06000:2541||しかし、突然に後ろから腕を引かれ、それが断じて気のせいではないことを乱暴に教えてくれる。|Suddenly, something yanks my arm from behind me. That CAN'T just be my imagination.
+seen06000:2542||振り返れば、……そこには一人の少女がいた。|Behind me... is a little girl.
+seen06000:2543||まるで、彼を逃がすまいとするかのように、その腕を掴んでいた…。|Her grip on my arm is strong, like she absolutely won't let me escape.
+seen06000:2545|Baraki|「あの、……誰…？」|"Umm, who are you...?"
+seen06000:2547|Young Girl|「……私を、起こさないで」|"...Do not wake me up."
+seen06000:2548||その古風なおかっぱ頭をした少女は、一見したら、さっきの同窓会の誰かかもしれないと思えた。|Her hair is done in an old-fashioned bowl cut. At a glance, she could be someone I saw at the reunion.
+seen06000:2549||…しかし彼は、同窓会の女子の中にこんな少女はいなかったことを知っている。|―But Baraki knew that there was no such girl at the reunion earlier.
+seen06000:2551|Baraki|「は？　な、何の話をしてるんだかわからないよ…」|"Huh? I don't know what you're talking about..."
+seen06000:2553|Young Girl|「……私を、起こさないで」|"...Do not wake me up."
+seen06000:2555|Baraki|「わ、…私って、…誰を……」|"Wake...? Who are you...?"
+seen06000:2556||彼の中の、ある認めがたい想像は、彼女が誰で、誰を起こすなと言っているのかを、おぼろげに理解させていた。|―As much as he didn't want to admit it, he already had an inkling of who this girl was, and who not to wake up. This only served to strengthen his suspicions.
+seen06000:2557||少女は断じて彼を逃すつもりはないのだろうか。未だ、腕を掴んだまま、離そうとしない…。|She refuses to let him escape. Even now, she still has a solid grip on his arm, with no intention of letting go.
+seen06000:2559|Young Girl|「……私を、起こさないで。さもなきゃ、あなたが」|"Do not wake me up, otherwise you will..."
+seen06000:2561|Baraki|「さ、さもなきゃ、…俺が何だってんだ…？」|"Otherwise I'll... Otherwise I'll what...?"
+seen06000:2562||腕を掴む手を通じて、何か形容し難い悪寒が走った気がした。|Just from her grip on my arm, an inexplicable sense of dread fills me.
+seen06000:2563||気のせい、…じゃない。|This... isn't just my imagination.
+seen06000:2564||一見何の変化もないが、まるで霜焼けでかじかんだ時のように、…腕が麻痺して、膨れ上がったような鈍痛を覚えた…。|Although it doesn't look like anything's happening, I feel a dull, numbing pain creeping up my arm, as if it's suffering from frostbite.
+seen06000:2566|Baraki|「は、…離せよッ…！」|"L-Let me go...!"
+seen06000:2567||乱暴に腕を振り払う。それと同時に。|Just as I forcefully jerk my arm back―
+seen06000:2568||いくつもの破砕音が鳴り響き、ガラスの破片がアスファルトに降り注ぐ音を聞いた。|I hear a cacophony of noises; a shower of glass rains upon the asphalt.
+seen06000:2569||薄暗いから、少し早い時間ではあっても、もう街灯がついていた。|Thanks to the gloomy weather, the street lamps had turned on a little earlier than usual.
+seen06000:2570||その灯りが、音の数だけ消えて薄暗くなったのを敏感に感じる。|Except... I can count as many bulbs shattered as there are lamps. It only serves to highlight just how dim it has gotten.
+seen06000:2571||それを見上げ、認識した時、さらに大きな異変に気がついた。|When I look up to see why, I notice another big anomaly.
+seen06000:2572||すぐそこの雑貨店の軒上に掛けられている大きな看板が、…それほどの強い風を受けているはずもないのに、大きく揺らめいたのだ。|The big billboard on the edge of the roof of the general store right beside me begins shaking violently, even though the wind is barely picking up.
+seen06000:2573||あんな大きくて、しっかり固定されているだろう看板が揺らめくわけがない…。目の錯覚…。|But there's no way that huge billboard should be shaking, when it's bolted so firmly in place... I must be seeing things.
+seen06000:2574||そう否定したくて凝視していたからこそ、…彼は今日、ここにこうしていられる。|―He refused to believe it, which is why...
+seen06000:2575||その看板は大きく倒れてきて、張り出した軒の上にばたんと倒れる。|The signboard collapses and falls down onto the edge of the roof.
+seen06000:2576||…軒に溜まった雨水があたりに飛沫を散らした。|The water that had accumulated on the billboard sprays into the air.
+seen06000:2577||それを見た彼は一瞬その光景を、綺麗だな、…と考えた。|―When he sees the spectacle, the first thing he thinks is, "It's so pretty."
+seen06000:2578||後から考えれば悠長な話だ。|It's a rather leisurely thought, considering his predicament.
+seen06000:2579||何かがわずかにでも狂えば、その看板は彼に直撃していたのだから。|If anything, what is absurd is that the billboard crashes right into him.
+seen06000:2580||軒先を滑り台のようにし、その看板は彼の足元に鋭く落下した。|The billboard slides down the eaves of the roof and lands squarely by his feet.
+seen06000:2581||そして跳ねて、その重い角を彼の頭にぶつける。|It then bounces, and a corner smashes against his head.
+seen06000:2582||…それでも彼は幸運だったのだ。|...Still, he was lucky.
+seen06000:2583||もし、もっと鋭くぶつかっていたなら、頭の皮が裂けていたかもしれないし、……もっと運がなかったなら、頭蓋骨がどうにかなっていたかもしれない。|Had the billboard come down upon him with more force, it certainly would have pierced all the way through his flesh. If he were not so lucky... who knows what could have happened to his skull?
+seen06000:2584||彼に昏倒した記憶はないが、…我に返った時、もう不気味な少女の姿はなかった。|He doesn't even have any memory of losing consciousness, but by the time he comes to, the strange girl is already gone.
+seen06000:2585||後にはただ、最初から何事も変わらぬかのように振り続ける雨と、それを断固として否定する横たわった看板。|All that is left is the unceasing rain, and a fallen billboard testifying to what just happened.
+seen06000:2586||…そして額から一筋ほとばしる熱さの、血だった…。|...And the stream of blood trailing down his brow.
+seen06000:2589|Employee|「…んで、その後に悲鳴が聞こえて。通行人に額から血が出てるって教えてもらったんすよ」|"All right, so after that, I heard someone screaming, and someone told me that I was bleeding from my head."
+seen06000:2591|Employee|「お店の人が出てきてペコペコ謝るわ、ケンカか何かと間違えられて通行人は立ち止まるわ、さんざんっしたよ…」|"Someone from the store ran outside and started bowing and apologizing, and then a bunch of other people passing by thought there was some kinda fight. It was pretty messed up."
+seen06000:2592||…その立ち止まった通行人たちの中に恐らく、友人の家か何かに寄ってから帰宅途中の４年１組ＯＢがいたのだろう。|Among the people who witnessed it was probably an alumnus from class 4-1, or maybe one of their friends.
+seen06000:2593||そして、看板が落ちてきて怪我をして、という顛末を聞き、怪談のオチに加えたというわけだ…。|That only added to the ghost story... That a billboard fell and hurt someone.
+seen06000:2595|Kotarou|「…それで、終わりですか」|"Is that all?"
+seen06000:2597|Employee|「はい、終わりっす…」|"Yep, that's everything."
+seen06000:2599|Employee|「取材はそれで、終わりにしました」|"I never asked about it after that."
+seen06000:2601|Employee|「このアサヒハルカの怪談ってヤツは、遊び半分で触れちゃいけない、本当にヤバイ話だとわかったっすから…」|"That's where I learned that this story about Asahi Haruka ain't something you look into for kicks. This here's some real scary stuff."
+seen06000:2603|Manager|「情けねぇなぁっ。雨が降ってたんだろ？　雷の一つや二つもあっただろ」|"Damn, you a baby or something? It was rainin'. Maybe there was a bolt of lightning or two."
+seen06000:2605|Manager|「きっとその影響で、その、何だ？　蛍光灯とかガラスが割れたんだろ」|"I bet that's what caused the, uhh... The what? The fluorescent bulbs and the glass to break."
+seen06000:2607|Manager|「あるいはその、突風の仕業とかな！　ほら、昔から言うだろっ、かまいたちとか、エルニーニョとかハラペーニョとかっ」|"Or, hey! Maybe it was the wind! You know, maybe the wind blew something, or it was that El Nino, jalapeno whatchamacallit."
+seen06000:2608||三つ目は意味不明だが、…店長の言いたい意味もわかる。|Not sure what a chili pepper has to do with it, but I can see what he's getting at.
+seen06000:2609||いくらそれが短時間の間に集中して起ころうとも、個別の偶然が集合しただけのものかもしれない。|Even though they happened one after another in short succession, who's to say that it wasn't just a series of unfortunate events?
+seen06000:2610||……そう言い切る限り、どんな怪現象すらも偶然の一言で片付けられるのだ。|Until we have definitive proof, any supposedly paranormal phenomenon can easily be explained away as a coincidence.
+seen06000:2611||しかし、原木先輩はその乱暴な励ましにも、表情を明るくすることはなかった。|Still, the store owner's crude consolation does nothing to lift Baraki's spirits.
+seen06000:2613|Employee|「あの少女はきっと、……怪談のヌシだったんすよ…」|"That girl... She's got to be the heart of the story..."
+seen06000:2615|Kotarou|「ヌシ…？　……ということは、…その少女が、彼女だったと言いたいんですか」|"The heart...? Do you mean to say... that girl is the girl that the story's talking about?"
+seen06000:2617|Employee|「……はい。俺はそうだと信じてるっす…」|"...Yeah. That's what I believe."
+seen06000:2619|Manager|「その怪談の、アサヒ何とかって女だってのか？　はッ、そんな馬鹿な！」|"You mean she's the Asahi something-or-other from the story? Heh, don't make me laugh!"
+seen06000:2621|Employee|「アサヒハルカは、花に触れれば枯れさせて、生き物に触れれば殺してしまい、そして人に触れれば不気味な奇病にかからせて殺してしまうという話だった」|"Asahi Haruka's touch will cause flowers to wilt and even kill living things. If she touches a person, they get sick and die of a mysterious illness. That's what they say."
+seen06000:2623|Kotarou|「怪談では、そういうことになってますね」|"That's how the story goes, all right."
+seen06000:2625|Employee|「……俺、……それをその、……見せられちまいましたから」|"I... I saw it and all..."
+seen06000:2627|Manager|「見せられたなんて、まどろっこしい言い方やめろい。つまり何だってんだ…」|"You 'saw' it? Saw what? Quit beating around the bush. Just tell us already!"
+seen06000:2629|Employee|「……見せられたんす…」|"I saw it..."
+seen06000:2631|Employee|「……い、…いえ、…正確な言い方じゃない。……見せ付けられ、……　今　も　見　る　こ　と　が　出　来　る　んす…」|"N-No... That's not quite right... It was shown to me, and even now, I can still see it...
+seen06000:2633|Kotarou|「え……？」|"Huh...?"
+seen06000:2634||今も見ることが、……何だって…？|See it? See what...?
+seen06000:2635||その言葉の意味がとっさに理解できなくて。…俺と店長は目を丸くする。|Neither I nor the store owner get what he means, so we stand there wide-eyed for a while.
+seen06000:2636||原木先輩は、こんな時に不自然な仕草……腕まくりを始める。|All of a sudden, Baraki starts rolling up one of his sleeves.
+seen06000:2637||そして、どちらかといえば細く青白い二の腕を剥き出しにして見せた。|He exposes his slim upper arm to the two of us.
+seen06000:2638||その腕が、……何だと言うのか……。|What exactly does he plan on doing by showing it to us?
+seen06000:2640|Employee|「…ほら。……よく見てもらえるっすか…」|"Here... Get a real good look."
+seen06000:2642|Employee|「……だいぶ薄くなったんですけど、…まだ残ってるっす」|"It's pretty faded already, but it's still there."
+seen06000:2644|Kotarou|「……残ってるって…？」|"What's still there...?"
+seen06000:2646|Manager|「貧弱な腕してやがんなぁ。この青っちょろい腕が何だってんだ」|"Damn, you got slim arms. So what's up with this thin veiny thing?"
+seen06000:2648|Employee|「ほら、……ここ。…わかりますか」|"Look, here... Can you see it?"
+seen06000:2650|Kotarou|「………っ」|"...!"
+seen06000:2651||^|I gasp.
+seen06000:2652||思わず息を飲む…。 / そんな、……ま、間違いなく、…それは、……印…。|Right there, on his arm... It's unmistakable.
+seen06000:2654|Employee|「…ア、…アサヒハルカが俺の腕を掴んだ時の、……痕っす…」|"It's the scar from when... A-Asahi Haruka grabbed my arm."
+seen06000:2655||そこには紛れもなく、…その部分を少女が握り締めた時に残したであろう、薄紫色の五指の痣が残されていた…。|On his arm is a distinct pale purple mark... It's around the size and shape of a little girl's hand, gripping the arm.
+seen06000:2657|Manager|「ば、…馬鹿力で握られて、痣になったのと違うのか…」|"Y-You sure it's not just an aftermark 'cause she squeezed you there real hard...?"
+seen06000:2659|Employee|「確かにちょっと強い力では握られましたけど、……痣になるほどじゃなかったっす」|"She did grip me pretty tight... but not strong enough to leave a scar."
+seen06000:2661|Employee|「…あれで痣になってたら、アニキに小突かれてるだけで痣だらけになってるっすよ」|"If that was enough to leave a mark, then I'd already be covered in 'em with how rough you can get with me, Boss."
+seen06000:2662||万力のような力で締め付けて痣になったとしても、…そんなのは４年を経るうちに消えるはずだ。|No matter how hard someone grabs you, any mark they leave shouldn't last for a whole four years.
+seen06000:2663||しかし、……これは今も鮮明に残っている…。|Despite that, the mark is still pretty clear...
+seen06000:2664||しかも、手形に見えるような痣、じゃない。|It's not just a vaguely shaped scar, either.
+seen06000:2665||明白にくっきりと、手形がそのまま痣になったと理解できるほどに鮮明な、痕跡。|The traces of the scar are distinct, with the shape of each finger visibly defined.
+seen06000:2666||これこそが、…アサヒハルカが、自らを起こすなと警告し、その証に残した刻印なのだ…。|This is what remains of the proof; a sign from Asahi Haruka herself, warning us not to wake her up...
+seen06000:2667||店長は強がりのように、それでもなお、偶然だ呪いなどあるものかと捲くし立てる。|The store owner digs his heels in, insisting that this is nothing but coincidence, and that there's no such things as curses.
+seen06000:2668||でも、そうすればそうするほどに…、呪いの存在を認めざるを得ないように追い詰められていく気がした…。|But I feel like the more we insist on it, the more evidence shows up to force us to admit that it's a curse.
+seen06000:2669||個々の現象に説明を求めなくとも。…もはや、アサヒハルカについて探ろうとすると、何らかの妨害行為があるという因果関係は、立証されていると言えるだろう。|Even if we can explain every single occurrence, the mere existence of the causality between the search for Asahi Haruka's identity and these paranormal events that constantly get in our way might be the proof in itself.
+seen06000:2670||今の話から純粋に判断するなら、…その痣を残した手形のヌシこそが、……アサヒハルカ。|Judging purely from his story, you can say that the scar on his arm was left by the heart of this story... Asahi Haruka.
+seen06000:2671||つまり、アサヒハルカという少女は実在していて、自分の話を嗅ぎ回る人間が現れる度に、それを妨害している、…と受け取れるだろう。|In other words, Asahi Haruka does exist. Whenever someone tries to discover her identity, she interferes with the investigation... That'd be the takeaway here, at least.
+seen06000:2672||４年前の同窓会では、この原木先輩がそれに触れようとして、怪現象が起こった。|Four years ago at the reunion, when Baraki tried to look into it, paranormal phenomena occurred.
+seen06000:2673||それまでは、ＯＢたちの思い出話や、ちょっとした怪談に過ぎなかったこの話を、記事としてまとめ、広く大勢に発表しようとした。|He tried to publish an article to spread the story, which up until then had been just a memory to reminisce and joke about for the graduates of 4-1.
+seen06000:2674||それを、アサヒハルカは聞きつけ、妨害した…？|So then Asahi Haruka heard about what he was doing and got in his way...?
+seen06000:2675||そして、同窓会の怪現象はちょっとした怪談を、禁忌にまで祭り上げ、…誰もが口を閉ざす忘れられた話になるはずだった。実際、そうなっていた。|Thanks to the events of the reunion, what had originally been a mere ghost story was made taboo... No one spoke of it again, and it was to be forgotten. In fact, that's pretty much what happened.
+seen06000:2676||それを俺が、オカ研の投書によって興味を持ち、…再び蒸し返そうとした。|And then, I show up. I bring up the story again after the letter for the ORS catches my interest.
+seen06000:2677||その結果、４年１組ＯＢ全員が再び怪現象に見舞われ、同窓会の恐怖の記憶を鮮明にした。|Because of that, the graduates of class 4-1 once again experience the same paranormal phenomena, resurrecting their past trauma of the reunion.
+seen06000:2678||あの吉野ですら、震え上がるほどに。|It's bad enough that even Yoshino is shaking in fear.
+seen06000:2679||……ならば。そろそろ現れても、おかしくない。|...That means she should be showing up sooner or later.
+seen06000:2680||当時、嗅ぎ回った原木先輩のところには謎の少女が直接現れた。|There was a mysterious girl that appeared before Baraki when he was poking around.
+seen06000:2681||私を起こさないでと直接伝え、手形の痕を残し警告したのだ。|She told him directly not to wake her up, and warned him with that hand-shaped scar on his arm.
+seen06000:2682||なら。もう。|Well then.
+seen06000:2683||俺のところに、いつ現れても、おかしくはない…。|I wouldn't be surprised if she shows up for me anytime now...
+seen06000:2684||その時、唐突に乾いた破裂音が聞こえた。|Suddenly, I hear a dry popping sound.
+seen06000:2685||すぐにパリパリジャラジャラとその破片が降り注ぐ音が店内に響き渡る。|The sound of glass fragments falling and shattering on the floor echoes throughout the room.
+seen06000:2686||たった今の今まで、呪いはあるないと唾を飛ばし合いながら激論していた店長たちは、電気が切れたかのように沈黙する。|Even though the store owner and us two have been arguing about the curse's existence, the turn of events causes him to go entirely silent, as if the power had just gone out.
+seen06000:2687||いや、本当に電気が切れたかのように感じた。|Well, it really did seem like the power went out.
+seen06000:2688||だって、……破裂音と同時に、店内の灯りが一つ、消えたから。|As for why... It's because one of the lights in the store went out, along with the sound from earlier.
+seen06000:2690|Manager|「な、…何だよ、畜生…、何だ何だ…」|"Wh-What the hell? Dammit, what now..."
+seen06000:2692|Employee|「アニキ、……あ、…あれ…」|"Boss... L-Look..."
+seen06000:2693||落ち着きなく天井を見渡す二人。…原木先輩がそれに気付き、指を差す。|Their gazes dart about the ceiling. Baraki notices something and points.
+seen06000:2694||あぁ、わかってるさ、…わかってる……。|Ahh yes, I know, I know...
+seen06000:2695||……そこには、シャンデリア風の照明があったのだが…。|He's pointing to a chandelier-like lamp, but...
+seen06000:2696||……その電球の一つが、…割れていた…。|...One of the light bulbs has shattered.
+seen06000:2698|Kotarou|「今、……あれが割れました…？」|"Did it... blow, just now?"
+seen06000:2700|Employee|「わ、割れたっす…」|"I-It sure did..."
+seen06000:2702|Manager|「…ば、…バッキャロぅ。偶然だ偶然ッ」|"Oh fer god's sake... It's just a coincidence!"
+seen06000:2704|Manager|「……うわ！？」|"Whoa?!"
+seen06000:2705||なおも認めない店長に見せ付けるかのように。|Even still, the store owner refuses to admit the situation.
+seen06000:2706||いや、俺たち三人が注目したからこそなのか…。|No. Maybe it's because the three of us are so focused on it.
+seen06000:2707||シャンデリアに付いている他の電球も、乾いた音を立てて次々に割れていく。|The other bulbs in the chandelier start hissing and burst one after the other.
+seen06000:2708||呆然としている間に、その破裂は店内中に広がり、一斉に店内の蛍光灯が砕け散った。|As we stare blankly, the other fluorescent bulbs in the store explode all at once.
+seen06000:2710|Employee|「うわあッ！！」|"Whoa!!"
+seen06000:2712|Manager|「危ねえ危ねぇ！！　うおおおおおッ…！！」|"Holy crap!! Whooaaaa...!!"
+seen06000:2713||その破片が俺たちに降り注ぐ。|The fragments of the bulbs fall on us.
+seen06000:2714||一同は咄嗟に頭を抱え、破片の雨を全身に浴びた…。|We shield our heads as the shards shower us like rain.
+seen06000:2715||それはまるで、空が砕け散って、降り注いでくるかのよう。|It's as if the very sky has shattered and is falling on us.
+seen06000:2716||……その瞬間。俺たちにはまるで、世界が終焉したようにさえ、感じられただろう。|It feels like the world itself is coming to an end.
+seen06000:2717||気付けば、……静寂。|Eventually, we realize that everything is dead silent.
+seen06000:2718||店内は薄暗くなり、それが、ほとんどの灯りが砕け散ったことを教えている。|The café is now dark, only serving as a reminder that just about all the lights inside have blown.
+seen06000:2719||うろたえる店長と、…４年１組ＯＢたちがそうだったように、怯えながらか細い悲鳴をあげ続けている原木先輩の気の毒な姿があるだけだ…。|All that's left is the owner, clearly bewildered by what just happened, and Baraki. He shrieks in abject terror, just like all the other graduates from class 4-1.
+seen06000:2721|Employee|「やっぱ駄目なんすよ…！！　アサヒハルカの話は駄目なんだ…！　もう勘弁してください！　勘弁してくださいよぉおおおおッ！」|"I frickin' TOLD you...!! We shouldn't ever talk about Asahi Haruka...! Don't bring her up again, please, I don't want any more of thiiis!"
+seen06000:2723|Manager|「原木、落ち着けボケ！　箒とちりとり持ってこい！」|"Baraki, calm the hell down and get the broom!"
+seen06000:2725|Manager|「お客さん、すみませんね、後片付けしなくちゃならねぇっ。今日はこれまでで、日を改めてもらえませんかねぇ…！？」|"Sorry, sir, but we need to clean up. Could you leave it at that and come back another day?"
+seen06000:2726||店長は呪いを認めたわけじゃない。|The owner still isn't admitting the curse is real.
+seen06000:2727||しかし、俺がアサヒハルカの話を持ち込んだために、店内の灯りが割れたのだと、その因果関係を半ば認めている。|Still, he more or less recognizes that his store's lights all broke because I started talking about Asahi Haruka.
+seen06000:2728||だからこそ、この話を中断して、俺を追い出したがるのだ…。|That's why he's telling me to cut the conversation short and leave...
+seen06000:2729||それは無理もないことだった。|I can totally see where he's coming from.
+seen06000:2730||だから俺も、申し訳なさそうに立ち上がり、すみませんでしたと謝り、店を出るしかなかった…。|I stand up and apologize for causing them trouble and take my leave... I have no other choice.
+seen06000:2731||外は風こそないものの、まだ本格的に雨が降り続けている。|Outside, the rain is pouring down, with nary a gust of wind.
+seen06000:2732||傘を開き、もう一度、店を見る。…いや、看板を見上げる。|I open my umbrella and then look back at the store... or rather, its billboard.
+seen06000:2733||まさかそれが、俺の方に倒れてくるんじゃないかと思って…。|I sure hope that isn't going to fall on top of me or something...
+seen06000:2734||しかし、俺は一つ失念していた。|Suddenly, I realize I forgot something.
+seen06000:2735||原木先輩の時も、いきなり看板が倒れてきたわけじゃない。|The billboard didn't hit Baraki out of the blue.
+seen06000:2736||…その前に、……少女が現れて、彼の腕を取った…。|Before that happened... the girl appeared and grabbed his arm...
+seen06000:2737||私|―
+seen06000:2738||を / 起|Don't 
+seen06000:2739||こ / さ|wake 
+seen06000:2740||な|me 
+seen06000:2741||い|up.
+seen06000:2742||で / その言葉と共に、俺の傘を持つ腕が、突然後ろから握られる。|Just as I hear those words, something from behind me suddenly grabs my arm holding the umbrella.
+seen06000:2743||その腕は冷え切っていて、それを意識した途端にちりりと痛む。…ドライアイスに触れた時のそれに似ていた。|The hand that grips me is freezing cold. Once I realize it, I feel a tingling pain... It's a similar sensation to touching dry ice.
+seen06000:2744||その冷たい手を咄嗟に振り払い、…振り返る。|I immediately shake the cold hand off and turn around.
+seen06000:2745||そして……。|There...
+seen06000:2746||そこには、……少女がいた。|There stands... a girl.
+seen06000:2747||おかっぱ頭の古風な少女…？　中学生くらいの…？|A girl around middle-school age...? With her hair in an old-fashioned bowl cut?
+seen06000:2748||違う。あれから４年が経っている。だから高校生くらいの、……少女だった。|No. It's already been four years. This girl should already be... in high school.
+seen06000:2749||そしてそれは、……黒髪に、後で束ねたポニーテールで……。|And her black hair... is tied up into a ponytail...
+seen06000:2751|Kotarou|「…い、………委員長……、」|"Cl... Class Rep..."
+seen06000:2753|Lucia|「…………」|"......"
+seen06000:2754||それは、容姿的には委員長に見えた…。|Just from her appearance alone, she looks like Class Rep.
+seen06000:2755||学校の制服を着ていたし、傘も差さず雨でずぶ濡れだったけれど、…確かに委員長だった。|She's wearing her school uniform. She didn't use an umbrella, so she's soaking wet, but she's definitely Class Rep.
+seen06000:2756||しかし、…瞳に宿す色が違った。|But the light in her eyes is completely different.
+seen06000:2757||外見は委員長だけど、……委員長じゃない誰かだと、…すぐに理解できた。|Though she looks like Class Rep on the outside, she's definitely not the same person. That much I can tell in an instant.
+seen06000:2758||そして、委員長だとは思えない一番の違和感の正体に気付く。|Finally, I spot the biggest difference from Class Rep.

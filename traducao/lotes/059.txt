@@ -1,0 +1,300 @@
+seen01021_m00:145||ごろごろごろーっ|*ROLL* *ROLL* *ROLL*
+seen01021_m00:146||ガンマンみたいに転がった後、拳法みたいな構えを取る。|After rolling across the ground like a seasoned gunman, he springs to his feet in a boxing stance.
+seen01021_m00:148|Yoshino|「貴様、天王寺！」|"Tennouji! What are you doing here?!"
+seen01021_m00:150|Kotarou|「いいことしたじゃん」|"Hey, you did something good."
+seen01021_m00:152|Yoshino|「…見たのか」|"...You saw?"
+seen01021_m00:154|Yoshino|「いいや、見ていないはずだ。そうだな？」|"No, you didn't! Admit it!"
+seen01021_m00:155||ギラッとした目で俺を射ぬく。|He fixes me with a piercing glare.
+seen01021_m00:156||暗に何かを伝えているようだったが、よくわからなかった。|It looks like he wants to tell me something, but I'm not sure what.
+seen01021_m00:158|Kotarou|「何を言うんだ、見ていたさ」|"What are you talking about? I saw everything clear as day."
+seen01021_m00:160|Kotarou|「ぐふふ婆さん、オレの背にしがみつきな」|"Guhuhu... Old lady, hold onto my back."
+seen01021_m00:161||吉野の真似をしてみせた。|I do my best impression.
+seen01021_m00:163|Yoshino|「目だ！」|"Eyes!"
+seen01021_m00:164||目を狙われた。|He goes after my eyes.
+seen01021_m00:166|Kotarou|「危ねぇ！　何すんだよ！」|"Whoa! Are you insane?!"
+seen01021_m00:168|Yoshino|「少なくとも、そんな暑苦しい笑い方はしてねぇ！」|"I didn't laugh like that!"
+seen01021_m00:170|Kotarou|「笑ったのは俺自身のほほえみで演技には含まれてない！」|"Ah, the laugh was mine. It wasn't part of the act."
+seen01021_m00:172|Yoshino|「なめてんのかっ」|"Don't mock me!"
+seen01021_m00:174|Kotarou|「そう謙遜するなよ、善行だろ？」|"Don't be so modest. You did a good thing."
+seen01021_m00:176|Yoshino|「謙遜って言葉の意味、理解（わか）ってるのか？」|"Do you even know what the word modest means?"
+seen01021_m00:178|Kotarou|「普段はワルぶっていても、実はいいヤツだったんだな、吉野！」|"You act like an unruly badass, but it turns out you're actually a good guy, Yoshino!"
+seen01021_m00:180|Yoshino|「…ぐぅぅっ」|"...Ghh!"
+seen01021_m00:181||胸のあたりを押さえて苦しみだした。|He clutches his chest, seemingly in pain.
+seen01021_m00:183|Kotarou|「どうした、病気か？」|"What's wrong? Are you ill?"
+seen01021_m00:185|Yoshino|「やるな天王寺…精神に…これほど強いダメージを与えてくるとは…」|"You're good, Tennouji... I never expected you to go for a psychological attack..."
+seen01021_m00:187|Kotarou|「精神の病なのか？」|"You mean this is a symptom of your mental disorder?"
+seen01021_m00:189|Yoshino|「違うっ！」|"No!!"
+seen01021_m00:191|Yoshino|「…テメェとは…温度差が違うんだ…」|"We live... in different worlds!"
+seen01021_m00:193|Kotarou|「そうか、温度差が違う…のか…」|"Hmm... Different worlds, you say..."
+seen01021_m00:195|Yoshino|「いいか。オレは…善人なんかじゃねぇ！」|"Listen. I'm not... a good person, okay?!"
+seen01021_m00:196||魂の叫びっぽかった。|It feels like he's screaming from the bottom of his soul.
+seen01021_m00:198|Kotarou|「人を捜してて、こんな素敵な吉野劇場に立ち会えるとはな」|"I never would've expected that wandering around and looking for people would lead me to witness you doing such a good deed."
+seen01021_m00:200|Yoshino|「クソが一丁前に人捜しか」|"So you actually have a reason to be here?"
+seen01021_m00:202|Kotarou|「ああ、おまえ知ってるか？」|"Yeah. Think you might know them?"
+seen01021_m00:204|Yoshino|「たとえ知っていても知らねぇな」|"No. Even if I did, I wouldn't tell you."
+seen01021_m00:206|Kotarou|「よくここらで酒盛りしてる中年集団を捜してんだ」|"I'm looking for a bunch of guys that drink around these parts."
+seen01021_m00:208|Yoshino|「…なんだそりゃ。どういう話だ？」|"...Huh? What are you even talking about?"
+seen01021_m00:210|Kotarou|「働き盛りにして早くもドロップアウトしましたみたいな、オモローなオッサンたちだ」|"I'm talking about a bunch of unemployed adults in their prime that know how to throw a party."
+seen01021_m00:212|Yoshino|「アウトローだな」|"They sound like outlaws."
+seen01021_m00:214|Yoshino|「どんな革ジャンだった？」|"What kind of leather jackets did they wear?"
+seen01021_m00:216|Kotarou|「…何を言ってるんだおまえは」|"...What do you mean?"
+seen01021_m00:217||アウトローは全員革ジャンを着てるんだぜ、みたいな物言いをしやがった。|He's talking like all outlaws wear leather jackets or something.
+seen01021_m00:219|Yoshino|「知らねぇのか？」|"You didn't know?"
+seen01021_m00:221|Yoshino|「アウトローは全員革ジャンを着てるんだぜ」|"All outlaws wear leather jackets."
+seen01021_m00:223|Kotarou|「………」|"......"
+seen01021_m00:225|Yoshino|「人生を外れた男は、もうスーツを着ることはできねぇからな」|"After all, you can't wear a suit once you stray from the path of mundanity."
+seen01021_m00:227|Yoshino|「いや、許されなくなると言っても過言ではないだろう」|"That's the law of the street!"
+seen01021_m00:229|Yoshino|「自分はもうホワイトカラーではない。いや、あってはならない」|"You're no longer capable of being white collared... You're supposed to shun that color forever!"
+seen01021_m00:231|Yoshino|「二度と引き返せねぇ荒野を進む男は、だから革ジャンを着るしかねぇのさ」|"The true men of the wilderness can never turn back, which is why they've got no choice but to stick to their leather jackets!"
+seen01021_m00:233|Yoshino|「革ジャンは高ぇ。かくいうオレも、まだ兄貴のお下がりを着てる段階だ」|"And they're damn expensive! Even I still wear my brother's old one!"
+seen01021_m00:235|Kotarou|「兄貴いたんだ」|"I didn't know you had a brother."
+seen01021_m00:237|Yoshino|「…ヤツは牙を失った羊だ」|"He's a sheep that has long lost its fangs."
+seen01021_m00:238||唾棄するような勢い。|He practically spits out his response.
+seen01021_m00:240|Kotarou|「いや、羊にはもともと牙はないだろ。牙を失った狼でいいじゃん」|"Uh, I don't think sheep have fangs to begin with. You should go with a wolf that has lost its fangs or something."
+seen01021_m00:242|Yoshino|「………」|"......"
+seen01021_m00:244|Yoshino|「…とにかく、牙なしだ」|"...Anyway, the point is that he doesn't have fangs anymore."
+seen01021_m00:246|Kotarou|「でもおまえは牙ナシの革ジャンを着てるんだろ？」|"So you're wearing a leather jacket from someone with no fangs?"
+seen01021_m00:248|Yoshino|「昔は、ヤツにも牙があった」|"He had fangs in the past."
+seen01021_m00:250|Kotarou|「どんな」|"What'd they look like?"
+seen01021_m00:252|Yoshino|「兄貴は…いつだって体制と闘ってた」|"Bro spent his entire youth fighting the system."
+seen01021_m00:254|Kotarou|「いちいち質問して悪いが、体制って具体的には何だ？」|"Um, sorry about all the questions, but what do you mean by the 'system'?"
+seen01021_m00:256|Yoshino|「学校だな」|"School."
+seen01021_m00:258|Kotarou|「………」|"......"
+seen01021_m00:260|Yoshino|「あとは生徒指導の教師だ」|"And teachers."
+seen01021_m00:262|Kotarou|「…ただのヤンキーだったんじゃ」|"You sure he wasn't just an average delinquent?"
+seen01021_m00:264|Yoshino|「ああっ？」|"What?!"
+seen01021_m00:265||凄まれた。|Another piercing glare.
+seen01021_m00:267|Kotarou|「…続けてください」|"...Please go on."
+seen01021_m00:269|Yoshino|「ヤツは高校二年までは狼だった」|"He was a wolf up until his second year of high school."
+seen01021_m00:271|Yoshino|「それだけはオレが保証するさ。人と人の繋がりが冷え切った氷河時代（アイスエイジ）に対して、確かにヤツは叛逆の狼煙を上げ続けていたのさ…」|"I can guarantee that myself. He fought against the ice age that had frozen everyone's hearts."
+seen01021_m00:273|Yoshino|「ところが三年になって、ヤツは変わっちまった…」|"But he changed once he advanced to his third year."
+seen01021_m00:275|Yoshino|「ヤツは…受験勉強をはじめやがったんだ！　畜生っ！」|"...He began studying for exams! Goddammit!"
+seen01021_m00:277|Kotarou|「尊敬しろよ。アホかおまえ」|"That's a respectable decision! Just how much of a dumbass are you?"
+seen01021_m00:279|Yoshino|「テメェにアホ呼ばわりされる筋合いはねぇ！」|"I'm not gonna stand and listen to you calling me names!"
+seen01021_m00:281|Kotarou|「で、どうなったんだ兄貴は？」|"So what became of your brother in the end?"
+seen01021_m00:283|Yoshino|「浪人して、大学に合格した」|"He had to study an extra year, but he got into a university."
+seen01021_m00:285|Yoshino|「そしてチャラついた格好をするようになり、飲食店研究サークルに入り、女のケツを追いかけ回すようになった」|"Then he began dressing like these fools you see on the street, joined a restaurant research club, and began chasing after women!"
+seen01021_m00:287|Yoshino|「二年目にしてようやくスケが出来るやいなや、今度は就職活動をはじめやがったんだ…」|"And ultimately... when graduation grew near, he started looking for a job!"
+seen01021_m00:289|Yoshino|「そして…誇り高き水銀の血は濁り、ヤツは魂の堕落へと至ったわけだ…」|"He tarnished his proud silver blood and let his soul sink into the humdrum of uniformity."
+seen01021_m00:291|Kotarou|「最後がまったく意味わからん。もっとわかりやすく翻訳しろ」|"I didn't get that last part. Could you translate it into proper human speech?"
+seen01021_m00:293|Yoshino|「…サラリーマンになって結婚してガキができた」|"...He found a job, married, and had a kid."
+seen01021_m00:295|Kotarou|「素敵じゃねーか」|"That sounds awesome."
+seen01021_m00:297|Kotarou|「そういう平凡な幸せってのが、実は一番いいものなんだぞ？」|"That kind of ordinary happiness might be best, you know."
+seen01021_m00:299|Yoshino|「…ふん、オレの流儀じゃねぇんでな」|"...Hmph. It's not my style."
+seen01021_m00:301|Yoshino|「行くぜ」|"I'm off."
+seen01021_m00:302||立ち去る吉野に、一声かけた。|I call out to Yoshino one more time before he can walk off.
+seen01021_m00:304|Kotarou|「おい、俺の人捜し、手伝わないか？」|"Hey! Aren't you gonna help me look for those people?"
+seen01021_m00:306|Kotarou|「ジュースくらい奢るぞ」|"I'll buy a you a drink if you do."
+seen01021_m00:308|Yoshino|「断る。馴れ合いはしねぇ」|"I refuse. I don't want anything to do with you or anyone else."
+seen01021_m00:310|Yoshino|「それにどんな革ジャンかもわからねぇなら、捜しようがない」|"Besides, there's no way to look for them if you don't even know what kind of leather jackets they wear."
+seen01021_m00:312|Kotarou|「革ジャンなんて誰も着てなかったって」|"I'm pretty sure not a single one of them wore a jacket like that..."
+seen01021_m00:314|Yoshino|「あん？　ならそいつらはアウトローじゃねぇだろ」|"Huh? Then they aren't outlaws!"
+seen01021_m00:316|Yoshino|「革ジャンも着てねぇ分際で、いい歳こいて酒盛りに興じることができる人種なんざ…この無情の娑婆（しゃば）世界には一種類しかいねぇ」|"There's only one kind of person that spends every day drinking without wearing a leather jacket, and that's..."
+seen01021_m00:318|Yoshino|「ＶＩＰだ」|"A VIP."
+seen01021_m00:320|Kotarou|「吉野理論ってある意味最強だな」|"You impress me sometimes. I'm not even kidding."
+seen01021_m00:322|Yoshino|「…褒めても付き合うつもりはねぇ」|"...Flatter me all you want, but I still won't help you."
+seen01021_m00:324|Yoshino|「だが今日のところは見逃してやるさ」|"That said, I'll let you off easy for today."
+seen01021_m00:325||ヤツは颯爽と立ち去った。|He walks away with confident steps.
+seen01021_m00:326||吉野のせいで、今後革ジャンを着てるヤツを見たら笑ってしまいそうだ。|Now I'll never be able to hold back my laughter when I see anyone wearing a leather jacket, thanks to him.
+seen01021_m00:328||■マッピー／既読■　ID:| (Z
+seen01021_m00:331||■マッピー／コンプリート■|I see a guy in a leather jacket.
+seen01021_m00:332||革ジャン着てるヤツがいた。 / 口髭を生やした、２０代半ば～後半くらいチョヤジ（チョイオヤジ）だ。|Light stubble covering his chin, he looks like he's in his late twenties. A novice old man, in short.
+seen01021_m00:334|Kotarou|「ぶっ」|"Pfft!"
+seen01021_m00:335||やばい、吹いてしまった。|Crap. I couldn't hold it back.
+seen01021_m00:336||しかも目があってしまった。|Our eyes meet.
+seen01021_m00:337||革ジャンがこっちにやってきた。|The novice old man in a leather jacket draws near.
+seen01021_m00:338||胸ぐらを掴まれた。|...And seizes me by the collar.
+seen01021_m00:340|Leather Guy|「おい、笑ったろ今？」|"Did you just laugh at me?"
+seen01021_m00:342|Kotarou|「すいません、違うんです」|"I'm sorry, but you misunderstood."
+seen01021_m00:344|Leather Guy|「なめてんのか？　あ？」|"You mocking me? Huh?!"
+seen01021_m00:346|Kotarou|「なめてないです。思い出し笑いです」|"I'm not. I just remembered something funny."
+seen01021_m00:348|Leather Guy|「嘘つくなテメー」|"Don't lie, you little shit!"
+seen01021_m00:350|Leather Guy|「じゃどんなこと思い出してたんだぁ」|"What did you remember?"
+seen01021_m00:351||正直に話す|Tell the truth
+seen01021_m00:352||嘘をつく|Lie
+seen01021_m00:354|Kotarou|「友達の吉野ってやつがいて、そいつのことで笑いました」|"I've got this friend, Yoshino. I just remembered something funny he said."
+seen01021_m00:356|Leather Guy|「吉野だと？」|"You said Yoshino?"
+seen01021_m00:358|Leather Guy|「テメエ、どこコーだ？」|"What school are you from, kid?"
+seen01021_m00:360|Kotarou|「いえ、カザコーっすけど」|"Huh? Kazamatsuri."
+seen01021_m00:362|Leather Guy|「風祭…！　吉野って、吉野晴彦のことか？」|"Kazamatsuri?! You wouldn't be talking about Yoshino Haruhiko, would you?!"
+seen01021_m00:364|Kotarou|「え、なんであいつのこと知って？」|"Huh? You know him?"
+seen01021_m00:366|Leather Guy|「バカ、吉野さんだろ。キングの」|"Idiot! You're talking about the King! That's Mr. Yoshino to us!"
+seen01021_m00:368|Kotarou|「…キング？」|"...The King?"
+seen01021_m00:370|Leather Guy|「スラムキングなんだよ、あの人は」|"The ruler of these parts."
+seen01021_m00:372|Leather Guy|「無法と力のスラムに、力の十戒を定めた偉大なアウトローだぜ」|"He's the legendary outlaw that brought the ten commandments of power to this lawless slum."
+seen01021_m00:374|Kotarou|「どこがスラムだって？」|"Hold on. What part of this area is a slum?"
+seen01021_m00:376|Leather Guy|「ここらの路地裏は夜になるとスラム化して、イキがるコゾーどものパラダイスになる。そんなことも知らねぇのか」|"This place turns into a slum at nightfall. It's a paradise for kids looking for real action. You didn't know that?"
+seen01021_m00:377||………ホントかよ。|...Seriously? I don't buy it.
+seen01021_m00:379|Kotarou|「おぼっちゃまなもんで」|"Well, I'm just a good kid passing by."
+seen01021_m00:381|Leather Guy|「吉野さんはなぁ…ドラッグと暴力が支配する腐りきった犬臭ぇスラムを、拳ひとつで狼の街に変ぼうさせたお人なんだよ」|"Mr. Yoshino descended on this area back when it was ruled solely by illegal drugs and violence, and he turned it into a kennel for his wolves with the power of his fists alone."
+seen01021_m00:383|Leather Guy|「吉野さんは１０チームもの腐りきった犬臭ぇゲスどもを粛清してよ、そいつらがそれぞれクスリやダマシやセットーって具合で、違うイキがり方してたもんでよ」|"He subjugated ten groups that used to lord over this area with their scummy tricks and scams."
+seen01021_m00:385|Leather Guy|「吉野さんが潰した悪徳を、俺らフォロワーは力の十戒って呼んで避けてんだよ」|"This is where the ten commandments of power started. The crooks that Mr. Yoshino crushed came to be known as that."
+seen01021_m00:387|Kotarou|「………マジすか？」|"...Seriously?"
+seen01021_m00:389|Leather Guy|「たりめーだろ。キングのことで嘘はつかねぇ」|"Of course, you idiot! As if I would ever lie about the King!"
+seen01021_m00:390||吉野節は知らぬ間に感染拡大していた。|Just when did Yoshino have time for all of this stuff?
+seen01021_m00:392|Leather Guy|「けどよ、それだけのことをしておきながら、あの人は手下を引きつれることもねぇ。いつも一人なんだ」|"That said, despite all of his achievements, I've never seen him with anyone else. He's always alone."
+seen01021_m00:394|Leather Guy|「なぜかわかるか？　それが狼ってもんだからだ。超リスペクトだぜ」|"Do you know why? That's just how wolves are! How awesome is that?!"
+seen01021_m00:396|Kotarou|「子供のヤンキーごっこ…」|"You sure you guys aren't just playacting delinquents here?"
+seen01021_m00:398|Leather Guy|「バッテメッ（バカてめえ）、なんてこと言いやがる！」|"Wh...?! What'd you just say, you fool?!"
+seen01021_m00:400|Leather Guy|「そもそもおめーは吉野さんの何なんだ？　舎弟か？」|"Who are you to Mr. Yoshino anyway?! His flunky?!"
+seen01021_m00:402|Kotarou|「舎弟って…タメっすよ」|"What? I'm not clunky."
+seen01021_m00:404|Leather Guy|「歳の話じゃねぇ。どういう関係かって訊いてんだ」|"I said flunky! I was asking about your relationship with him!"
+seen01021_m00:406|Kotarou|「いや、そういうんじゃなくて…吉野はただのダチなんで、上も下もないってんですよ」|"No, uh... We're just buddies. There's nothing else between us."
+seen01021_m00:408|Leather Guy|「…あ？」|"Huh?"
+seen01021_m00:410|Kotarou|「たまに喧嘩もするけど、でもそれは本当に信頼しあってるからで」|"We fight sometimes, but that's just because we know we can trust each other to always have our backs."
+seen01021_m00:412|Leather Guy|「なんてこった！　キングのダチ…？」|"No way! You're the King's... friend?!"
+seen01021_m00:414|Leather Guy|「平日だってのにこいつはとんだグッドトリップだぜ！」|"Whew... It's a weekday, but I feel like I'm trippin' already."
+seen01021_m00:416|Kotarou|「あの…」|"Um..."
+seen01021_m00:418|Leather Guy|「失礼クールボーイ」|"Forgive my manners, cool boy."
+seen01021_m00:419||突然、革ジャンは恭しい態度になった。|He suddenly changes his attitude completely.
+seen01021_m00:421|Leather Guy|「お胸を掴んじまってソーリー。ついカッとしちまってよ」|"I apologize for touching your collar. I lost myself in the moment."
+seen01021_m00:423|Leather Guy|「オー、ガッド！　おシャツにおシワの野郎がつきやがった！」|"Oh shit! I wrinkled your shirt!!"
+seen01021_m00:425|Kotarou|「いいっすよそんなの…それより、なんで突然そんな態度に」|"That's okay... I'm more curious about your change in attitude."
+seen01021_m00:427|Leather Guy|「キングのダチならあんたも狼。それかＭＡＸクールなシャバ僧様だ」|"If you're a friend of the King, you're one of the wolves! You're the coolest dweeb to pass through these parts!"
+seen01021_m00:429|Kotarou|「シャバ僧て」|"D-Dweeb?"
+seen01021_m00:431|Leather Guy|「どっちだろうが、俺らはもてなす。そんだけさ」|"We'll make sure you feel comfortable here."
+seen01021_m00:432||吉野の威光、どうでもいいところで輝きまくりだな…|Yoshino seems to have made a name for himself in the weirdest of places.
+seen01021_m00:434|Kotarou|「でもあいつ、意外とショボいとこあるっすよ？」|"He can be pretty lame at times, you know."
+seen01021_m00:436|Leather Guy|「ヒュウ…言うねぇクールシャバボーイ」|"Whew... You sure have a lot of guts, dweeb boy."
+seen01021_m00:438|Leather Guy|「同じことをそこらの犬臭ぇ坊やが言ったなら、殴り飛ばしてるところだ」|"If some average mutt so much as tried to mutter that, I'd be breaking their skull right about now."
+seen01021_m00:440|Kotarou|「その犬臭いってスラム表現もさぁ…いや、この際そこはいいや…」|"Mutt? What's with you guys and your love for canines? Well, whatever..."
+seen01021_m00:441||あちこちツッコミすぎても疲れるだけだ。|I'm sick of pointing out things that don't make sense.
+seen01021_m00:443|Leather Guy|「あんたなら、俺ら狼はみんな力貸すからよ」|"You can always trust us wolves to help you when in need."
+seen01021_m00:445|Kotarou|「え、マジで？」|"Huh? For real?"
+seen01021_m00:447|Leather Guy|「マジだよ。俺等の上下関係は、魂で決まる」|"You've got my word. Our hierarchy is decided by the soul!"
+seen01021_m00:449|Leather Guy|「キングのダチだってんなら、自分のプライドだってへし折るぜ」|"Our pride matters little in front of a companion of the King!"
+seen01021_m00:450||信じがたい展開になってきた。|I can barely believe this development, but I'm not gonna complain.
+seen01021_m00:451||もしかすると、人捜しを頼めるのでは？|Maybe I can ask them to help with my search?
+seen01021_m00:453|Kotarou|「人を捜してます」|"I'm looking for someone."
+seen01021_m00:455|Leather Guy|「ＯＫだ、そいつはどんなイカれた野郎だ？　それともイカしたレディかい？」|"All right! What kind of suicidal sucker is he? Or she?"
+seen01021_m00:457|Kotarou|「いや、オッサンなんすけどね」|"No, uh... I'm looking for an old man, actually."
+seen01021_m00:458||知りうる限りの情報を伝えた。|I tell him all I know.
+seen01021_m00:460|Leather Guy|「なるほどね、漠然とした話だな」|"I see. That's pretty vague."
+seen01021_m00:462|Leather Guy|「こいつは、ウルフパック（群狼）の出番ってわけだ」|"I believe this calls for the wolf pack."
+seen01021_m00:464|Kotarou|「芋づる式に…」|"You guys are working as a team, then."
+seen01021_m00:466|Leather Guy|「狼はつるむことはねぇが連携はする。見てな。そいつらが例えケツの穴に隠れてたって捜し出してみせるぜ」|"Wolves don't flock together, but we cooperate in times of need. Just you wait. I'll find your guy, even if he's hiding in someone's asshole."
+seen01021_m00:467||革ジャンは携帯で連絡を回した。|The leather-jacket-wearing novice old man makes a few calls.
+seen01021_m00:469|Leather Guy|「…これでいい。あとは待ってりゃ済む話さ」|"...That should be enough. Now it's just a matter of time."
+seen01021_m00:471|Kotarou|「悪いっすね、俺みてーなガキのことでわざわざ」|"Thanks for going out of your way for a kid like me."
+seen01021_m00:473|Leather Guy|「気にすることじゃねぇよ。第一、俺よりは年上だしよ」|"No sweat, man. Besides, you're older than me."
+seen01021_m00:475|Kotarou|「…なに？」|"...What?"
+seen01021_m00:477|Leather Guy|「俺は高一なんで、あんたがキングとタメってんなら一つ下だな」|"I'm a freshman in high school, so if you're the same age as the King, I should be a year younger than you."
+seen01021_m00:479|Kotarou|「…ああっ？」|"Huh?!"
+seen01021_m00:480||こいつ年下か…！|He's younger than me?!
+seen01021_m00:481||今日一番の驚きだぞ。|That's the biggest surprise I've had all day.
+seen01021_m00:482||くそ、ヘコヘコして損した気分だ！|Damn, and I was cowering like some kind of idiot, too!
+seen01021_m00:484|Leather Guy|「どうした兄弟…こえぇツラしてよ…」|"What's wrong, Brother? What's with the scary face?"
+seen01021_m00:486|Kotarou|「いつ頃見つかりそうだ？　そう待ってはいられんぞ」|"How long do you think it'll take? I don't have all day."
+seen01021_m00:488|Leather Guy|「…急に態度変わってねぇ？」|"...Your attitude kinda changed just now."
+seen01021_m00:490|Kotarou|「俺は完全年功序列制を採用していてな」|"I'm a firm believer in the old-fashioned age hierarchy."
+seen01021_m00:492|Leather Guy|「うん？」|"Huh?"
+seen01021_m00:494|Kotarou|「年下には何をやっても言ってもいいって思ってる」|"I'm of the belief that I can say and do anything to those younger than myself."
+seen01021_m00:496|Leather Guy|「…そりゃまた結構なロックマインドで」|"...That's, uh, pretty wild in itself."
+seen01021_m00:498|Kotarou|「今の時代、逆に新しいだろ」|"It feels almost new in this modern age, don't you agree?"
+seen01021_m00:500|Kotarou|「で、いつだ」|"So how long will it take?"
+seen01021_m00:502|Leather Guy|「いや、そりゃ見つかってみねーことには…」|"I mean, I'm not really sure."
+seen01021_m00:504|Kotarou|「そうか。なら俺は引き続き自力で捜してみる。何かあったら連絡くれよ」|"All right. I'll continue looking around on my own for the time being. Contact me if you find him."
+seen01021_m00:506|Leather Guy|「あ、じゃこれ俺の番号なんで」|"Ah, here... This is my phone number."
+seen01021_m00:507||携帯番号を交換した。|We exchange phone numbers.
+seen01021_m00:509|Kotarou|「俺は天王寺っていう。常識を司る男だ」|"The name's Tennouji, Monarch of Common Sense."
+seen01021_m00:511|Leather Guy|「冬牙って呼んでくれ」|"You can call me Winter Fang!"
+seen01021_m00:513|Kotarou|「１００％偽名ってわかるけど、いいわそれで…」|"I'm 100% certain that's not your real name, but I'm too tired to ask."
+seen01021_m00:516||^|You've become friends with Winter Fang!
+seen01021_m00:517||冬牙と友達になった！ / アドレスに１人追加された！ / ■マッピー／既読■　ID:|You've added one person to your email address list.
+seen01021_m00:519||| (Z
+seen01021_m00:523|Kotarou|「いや、お笑い思い出して」|"No, uh... I just remembered this stand-up comedy routine..."
+seen01021_m00:525|Leather Guy|「お笑いだあ？」|"Is that right?"
+seen01021_m00:527|Leather Guy|「お笑いは俺も好きだぜ、シャバ僧」|"I'm a big fan of stand-up comedy too, kid."
+seen01021_m00:529|Leather Guy|「けど人見て笑ったら、誤解されるぜ。特にこのあたりじゃな。気をつけな」|"But you should be careful about laughing in someone's face. It's easy to misunderstand... especially in a place like this."
+seen01021_m00:531|Kotarou|「はい、すいませんでした」|"I've learned my lesson. I'm truly sorry."
+seen01021_m00:532||うまく誤魔化すことが出来た。|I manage to somehow fool him.
+seen01021_m00:534|Leather Guy|「で、そんなシティボーイがこんなスラムに何の用だい」|"So what's your business in our slum, city boy?"
+seen01021_m00:536|Kotarou|「スラム…？　いや、人探してまして…」|"Slum...? No, uh... I'm looking for someone."
+seen01021_m00:537||特徴を話した。|I give him the details.
+seen01021_m00:539|Leather Guy|「酔っ払いねぇ。このあたりにゃごまんといるからな…」|"A drunk? There's hundreds of them around here."
+seen01021_m00:541|Leather Guy|「ま、この辺りの平和そうなとこから探してみな」|"Well, I guess you should start with the more peaceful areas."
+seen01021_m00:542||居そうな場所を教えてもらった。|He tells me a few places that I'd likely find him.
+seen01021_m00:544||■マッピー／既読■　ID:| (Z
+seen01021_m00:547||■マッピー／コンプリート■ / 携帯が鳴った。|My phone rings.
+seen01021_m00:549|Kotarou|「俺だ」|"Hello."
+seen01021_m00:551|Winter Fang|『冬牙だ』|"It's me, Winter Fang."
+seen01021_m00:553|Kotarou|「誰だ。何やつ？」|"Who? Do I know you?"
+seen01021_m00:555|Winter Fang|『自己紹介したんだけどな…革ジャンっていったらわかってくれるか』|"I'm pretty sure I introduced myself... Um, the guy in the leather jacket? Ring any bells?"
+seen01021_m00:557|Kotarou|「ああ、おまえか」|"Ah, it's you."
+seen01021_m00:559|Winter Fang|『あんたの捜してるヨッパな、仲間うちで手分けして調べてみたぜ』|"I had my comrades look for your drunk."
+seen01021_m00:561|Kotarou|「へー、すげぇんだな、キュウリパックってのも」|"Wow, your elf pack sounds pretty convenient."
+seen01021_m00:563|Winter Fang|『うん、ウルフパックだな…狼の群って意味で…』|"Yeah, it sure is... It's wolf pack, though. It's like, you know, when wolves hunt..."
+seen01021_m00:565|Winter Fang|『で、候補者と思われるヨッパが…１２４人だそうだ』|"Anyway, we found 124 people that matched your description."
+seen01021_m00:567|Kotarou|「多すぎるっつうの」|"Are you kidding me?"
+seen01021_m00:569|Kotarou|「にしてもその数を調べるのは本気ですごいな、うふふパック」|"That said, it's incredible you went through that many at such short notice. I guess this golf pack of yours is no joke."
+seen01021_m00:571|Winter Fang|『ＯＫクールシャバボーイ。馬鹿にしてくれて結構だから、ウルフパックでプリーズだ』|"All right, cool dweeb boy. You can make fun of us all you want, but please use the correct name when you do it, at least. It's wolf pack."
+seen01021_m00:573|Winter Fang|『こういうのは得意でな。狼は鼻が効くのさ』|"This is our forte. Wolves have a good sense of smell."
+seen01021_m00:575|Winter Fang|『で、多すぎるってのはわかってたんで、有力候補グループとして５人選別してある』|"Anyway, I realized that was too many people, so I narrowed it down to five."
+seen01021_m00:577|Winter Fang|『ここから当たってみれば、あんたの出会ったヨッパに当たるかもな』|"Perhaps your drunk is one of them."
+seen01021_m00:579|Kotarou|「そりゃゴキゲンだな…」|"That sounds good."
+seen01021_m00:581|Kotarou|「よくやったラッパー。助かった」|"You did well, PaRappa. I appreciate your efforts."
+seen01021_m00:583|Winter Fang|『ラッパーじゃねぇから…』|"My name's not PaRappa..."
+seen01021_m00:585|Winter Fang|『ダメだったら、また連絡してくんな』|"Anyway, contact us again if it turns out to be a dud."
+seen01021_m00:587|Kotarou|「サンキュー」|"Thanks."
+seen01021_m00:588||冬牙からメールデータが送信されてきた。|I receive an email from Winter Fang with the details of his investigation.
+seen01021_m00:589||行ってみよう。|(Let's move on.)
+seen01021_m00:591||■マッピー／既読■　ID:| (Z
+seen01021_m00:594||■マッピー／コンプリート■|The leather-jacket-wearing novice old man told me to go here.
+seen01021_m00:596||教えてもらったのはこっちのほうだっけな…。| (Z
+seen01021_m00:600|Kotarou|「すいません、ちょっといいですか」|"Excuse me, can I have a moment of your time?"
+seen01021_m00:603|Passerby|「ダメだ」|"No."
+seen01021_m00:604||通行人は去っていった。|The passerby walks off.
+seen01021_m00:606|Kotarou|「は…？」|"Huh?"
+seen01021_m00:608||つれないっていうレベルじゃなかった。|That wasn't very friendly.
+seen01021_m00:610|Kotarou|「…つ、つめてー！」|"...How mean!"
+seen01021_m00:612||人の心が失われた時代なのか。|People just aren't what they used to be in this town anymore.
+seen01021_m00:614||■マッピー／既読■　ID:| (Z
+seen01021_m00:618|Kotarou|「すいません、このあたりで酔っぱらいを捜しているんですけど…」|"Excuse me, I'm looking for a bunch of drunks in the area."
+seen01021_m00:621|Passerby|「ごめん、他あたってくれる？　忙しいんだ」|"I'm sorry, but can you ask someone else? I'm busy right now."
+seen01021_m00:622||地図や書類を大量に抱えて、地形を調べているようだ。|He's investigating the area with a bunch of maps and other papers in his hands.
+seen01021_m00:624|Passerby|「収穫祭の準備でね。悪いけど」|"I've got to prepare this place for the Harvest Festival. I'm sorry."
+seen01021_m00:626|Kotarou|「いえ、お邪魔してすいませんでした」|"It's okay. I'm sorry for bothering you at a bad time."
+seen01021_m00:628||収穫祭が近づくと、街全体が慌ただしくなる。|Everyone in town gets busy when the Harvest Festival is approaching.
+seen01021_m00:630||■マッピー／既読■　ID:| (Z
+seen01021_m00:634|Kotarou|「すいません、ひとつ質問してもよろしいでしょうか？」|"Excuse me. Can I ask a question?"
+seen01021_m00:637|Passerby|「うむ、何でも聞きなさい」|"Certainly. Ask whatever you wish."
+seen01021_m00:638||知的な紳士に当たった。|I run into an intelligent-looking gentleman.
+seen01021_m00:640|Kotarou|「このあたりで酔っぱらいを見かけませんでしたか？　あなたのような紳士なんですが」|"Have you seen any drunks around here? One of them is a gentleman just like yourself."
+seen01021_m00:643|Passerby|「…見かけてはいない」|"...I have not."
+seen01021_m00:645|Passerby|「だが知ってはいる」|"But I know of him."
+seen01021_m00:647|Kotarou|「本当ですか？　それは誰なんですか？」|"Really? Who is he?"
+seen01021_m00:650|Passerby|「うむ。それは…私だ」|"Well, it's... me."
+seen01021_m00:652|Kotarou|「え…」|"......"
+seen01021_m00:654|Kotarou|「大変冷静そうな…素面に見えますけど？」|"You don't look drunk to me."
+seen01021_m00:657|Passerby|「ところが酔っている」|"I may not look like it, but I am."
+seen01021_m00:659|Kotarou|「赤面もしてないのに」|"Your face isn't flushed at all."
+seen01021_m00:662|Passerby|「赤面もしないし言動もまともだが、しこたま飲んでいる」|"My face doesn't change, and neither does my attitude, but I drink every day."
+seen01021_m00:664|Kotarou|「紳士は酔っても紳士なんですか」|"I guess a gentleman is a gentleman even if he's drunk."
+seen01021_m00:667|Passerby|「うむ。私は市内の大学に勤める教授だ」|"Indeed. I'm a professor at a university here in town."
+seen01021_m00:669|Kotarou|「知の権威じゃないですか」|"You do have the presence of one."
+seen01021_m00:672|Passerby|「そう、紳士は数学の難問を解くようにアルコール成分をも分解するものだ」|"True gentlemen break down their alcohol the same way they solve mathematical equations."
+seen01021_m00:674|Kotarou|「すっげー」|"Awesome."
+seen01021_m00:677|Passerby|「だが酔ってはいるのだ」|"That said, I'm still drunk."
+seen01021_m00:679|Passerby|「…だからこそ、脱げる」|"...Which is why I shall take my clothes off now."
+seen01021_m00:681|Kotarou|「はい？」|"Excuse me?"
+seen01021_m00:683||紳士はいきなり脱ぎはじめた。|The gentleman begins undressing.
+seen01021_m00:685|Kotarou|「やめてください！」|"Please stop!"
+seen01021_m00:688|Passerby|「人は裸になってはじめて人だ」|"It's only when you undress that you become truly human."
+seen01021_m00:690|Kotarou|「着てても人っしょ！」|"I think humans are human enough with their clothes on!!"
+seen01021_m00:692||脱衣が止まらない。|He won't stop.
+seen01021_m00:694|Passerby|「裸になったとしても人の知的価値は損なわれない。であるならば、裸で良いと思わんか？」|"It is not like wearing clothes has any effect on your intelligence. In which case, what is the point of clothes, anyway?"
+seen01021_m00:696|Kotarou|「思わないです！　脱ぐなぁ！」|"I think there's a very good point! Stop it!"
+seen01021_m00:699|Passerby|「なんだ君は、私の全裸になる権利を侵害するつもりか？」|"What is it now? Are you denying my right to exist in my most natural state?"
+seen01021_m00:701|Passerby|「これは我が文化的行動に対する明確な妨害だぞ！」|"This is a grave offense to my civilized behavior!"
+seen01021_m00:703|Kotarou|「だ、誰かっ、誰かーっ！」|"S-Someone...! Help me!"
+seen01021_m00:705||大騒ぎになってしまった。|It turns into a big incident.
+seen01021_m00:706||警察とかも来て大変だった。|The police show up and ask me questions.
+seen01021_m00:708|Kotarou|「…疲れた」|"...I'm so tired."
+seen01021_m00:711||■マッピー／既読■　ID:| (Z
+seen01021_m00:715|Punk A|「どもー、ヤンキーでーす！　おっとぉ、カザコーのおぼっちゃま君はっけ～ん」|"Hello, there! I'm a punk! I take you for a rich boy from Kazamatsuri!"
+seen01021_m00:717|Punk B|「あっれ～？　本当だ～？　こーんなところで何してんのー？」|"Huhh? For real?! What are ya doing there, boy?"
+seen01021_m00:718||ヤンキーたちに絡まれてしまった。|I'm surrounded by a group of punks.
+seen01021_m00:719||もちろん初対面だ。|Of course, it's my first time seeing them.
+seen01021_m00:721|Kotarou|「…人捜し」|"...I'm looking for someone."
+seen01021_m00:724|Punk A|「ギャハハ、だってよー」|"Gyahaha. Ya heard that?"
+seen01021_m00:726|Punk B|「は？　は？　なん？　なん？」|"Huh? Huh? Whatcha say?!"

@@ -1,0 +1,300 @@
+seen01009:637|Kotori|「瑚太朗さん、その体でどこに？　保健室？　一緒に行こうか？」|"Kotarou... What happened? Do you want me to bring you to the nurse's office?"
+seen01009:639|Kotarou|「トイレ…」|"I need to get to the bathroom..."
+seen01009:641|Kotarou|「行かないと、五限で漏れちゃう…」|"If I don't get there now, I won't be able to hold it in until the end of the fifth period."
+seen01009:643|Kotori|「頑丈だねえ」|"You're tougher than you look."
+seen01009:645|Kotarou|「どっかでのんびり食うかあ…」|"Guess there are better places to relax."
+seen01009:646||なんとなく一人で食べに出たい気分だった。|I felt like eating alone.
+seen01009:647||弁当をのんびりと中庭で食べる。|So I've found myself a nice quiet place in the courtyard.
+seen01009:648||こういうのもたまにはいいもんだ。|It's nice to relax all by yourself once in a while.
+seen01009:650|Kotarou|「…ん？」|"Hm?"
+seen01009:651||中庭を横切る人影。|I spot someone crossing the courtyard.
+seen01009:653|Nishikujou|「ふんふんふ～ん♪」|"Lalalala♪"
+seen01009:654||西九条先生がやたら軽やかに校舎裏へ向かっていた。|Ms. Nishikujou strides toward the rear of the school building with a cheerful song on her lips.
+seen01009:656|Kotarou|「何してんだろ…」|"What's she doing over there?"
+seen01009:657||追いかけてみることにする。|I decide to follow her.
+seen01009:660|Nishikujou|「ふふっ…うふふふ…」|"Haha... Uhahaha..."
+seen01009:661||…なんかの小屋の前でしゃがみこみ、小さく笑っている。|I find her crouching in front of an alcove and laughing to herself.
+seen01009:663|Kotarou|「……？」|"...?"
+seen01009:664||近づいてみよう。|I draw closer.
+seen01009:666|Nishikujou|「？」|"...?"
+seen01009:667||すぐに気付いたのか、振り返る。|Noticing my presence, she turns around.
+seen01009:669|Nishikujou|「あ、あらららら」|"O-Oh my."
+seen01009:671|Kotarou|「せんせ、何やってんすか」|"What're you doing, Ms. Nishikujou?"
+seen01009:673|Nishikujou|「誰にも言わないで～」|"Don't tell anyone!"
+seen01009:674||いきなり泣きつかれた。|She starts tearing up out of nowhere.
+seen01009:676|Kotarou|「…ああ」|"...Okay?"
+seen01009:677||小屋の中にはダンボールのベッドに入った子犬がいた。|I steal a glance into the alcove and find a little puppy resting in a cardboard box.
+seen01009:678||これ隠してたのか…。|(Is that what she's hiding?)
+seen01009:680|Kotarou|「なんでまたこんな小学生みたいなことを…」|"Aren't you a bit too old to be doing something like this?"
+seen01009:682|Nishikujou|「だってうちじゃ飼えないんですもの…」|"I can't keep him at home. I've got no choice."
+seen01009:684|Nishikujou|「何とか今日中に飼い主見つけるから、黙ってて～」|"I'll find someone who'll take him in soon, so keep it a secret for now, okay?"
+seen01009:686|Kotarou|「いいですけど…」|"That's fine, but..."
+seen01009:687||どうにも色々とゆるい人だった…。|I have some concerns about her dependability as a human being.
+seen01009:688||休み時間、携帯に電話がかかってきた。|During one of our breaks, my phone rings.
+seen01009:690|Kotarou|「はい、天王寺です」|"Hello? This is Tennouji."
+seen01009:692|Editorial|『あなたと地域を繋ぐ旬のライフマガジン、月刊テラ編集部の安西です』|"Hello. I'm Anzai from the editorial department of Terra, the lifestyle magazine that connects you to your surroundings."
+seen01009:694|Kotarou|「あ、バイトの…どうも」|"Ah, about the part-time job... Hello."
+seen01009:696|Anzai|『今、平気ですか？』|"Is now a good time?"
+seen01009:698|Kotarou|「はい、どうぞ」|"Yeah, sure. Go ahead."
+seen01009:700|Anzai|『アルバイトの件なんですが』|"It's in regards to your application."
+seen01009:702|Kotarou|「は、はい」|"Y-Yes?"
+seen01009:703||自然と背筋が伸びた。|I instinctively straighten my back.
+seen01009:705|Anzai|『結果の方ですが…採用ということで決まりました』|"We've decided to hire you."
+seen01009:707|Kotarou|「そうですか、ありがとうございます！」|"I see! Thank you very much!"
+seen01009:709|Anzai|『天王寺君は編集部で時給のお仕事よりも、記者の方でいいんでしたね？』|"You wanted to be a reporter instead of working in the office, correct?"
+seen01009:711|Kotarou|「はい」|"Yes."
+seen01009:713|Anzai|『わかりました。そちらの方が、若い方には面白いと思いますよ』|"All right. I think that's the more interesting choice, too. At least while you're young, anyway."
+seen01009:715|Anzai|『基本的な記事作成の流れは研修で教えます。必要な機材もお貸しします、私物を使っていただいても結構です』|"I'll teach you about how we'd like you to write during training. We can lend you anything you might need for your investigations, but of course, you can use your own things if you want."
+seen01009:717|Kotarou|「了解しました」|"Gotcha."
+seen01009:719|Anzai|『研修といっても個人的にレクチャーするようなものだから、いつでも構いませんよ』|"Training, by the way, is basically just me explaining a few things to you in person, so we can do it any time you're free."
+seen01009:721|Kotarou|「わかりました」|"Okay."
+seen01009:723|Kotarou|「どうもありがとうございました。よろしくお願いします」|"Thank you very much. I look forward to working with you."
+seen01009:724||バイトに採用された。|I've been hired.
+seen01009:725||これで俺も新米フリーライターってやつか。|Now I can officially call myself a freelance writer.
+seen01009:728||電話を終えて教室に戻ろうとすると、声をかけられた。|Someone calls out to me as I'm about to return to the classroom after my phone call.
+seen01009:730|Inoue|「ハイ、天王寺君」|"Hi, Tennouji."
+seen01009:732|Kotarou|「井上か…」|"Inoue..."
+seen01009:734|Inoue|「今、暇？」|"Are you free right now?"
+seen01009:736|Kotarou|「見ての通り」|"As you can see."
+seen01009:738|Inoue|「ちょっと確認させて」|"Let me ask you just one thing, then."
+seen01009:740|Inoue|「天王寺君ってわりと誰とでも話せる人だけど」|"You're on speaking terms with pretty much everyone in your class, but..."
+seen01009:742|Inoue|「本当に親しいお友達って神戸小鳥さんしかいなくて、そのことをコンプレックスに思ってクラスメイトの吉野君などに声かけてるけど嫌われちゃってるのよね」|"Kanbe Kotori is your only close friend, and you don't even feel confident about that, so you've tried to become friends with Yoshino Haruhiko, but he ended up hating you instead."
+seen01009:743||歩き飲みしていたパックジュースを吹いた。|I spit out the juice I'm drinking.
+seen01009:745|Inoue|「わっ、メモが濡れるっ！？」|"Wah, you're gonna ruin my notes!"
+seen01009:747|Kotarou|「そんなひどいことを勝手に調べるな！」|"The hell are you investigating now?!"
+seen01009:749|Inoue|「無理。気がつくと調べてる。無意識に」|"I can't help it. I start looking into things before I realize I'm doing it."
+seen01009:751|Kotarou|「悪魔かおまえは…」|"Maybe you should get that looked at."
+seen01009:752||こういうのが未成年殺人犯の本名をフライング報道したりするんだろうか。|She's probably the kind of person who starts reporting the names of murder suspects before the murder even occurs.
+seen01009:754|Inoue|「でも…足りない…」|"But... it's not enough..."
+seen01009:755||いきなり目が据わった。|Inoue's eyes bulge as she stares at me.
+seen01009:756||無感情な顔になった井上は、機械出力したみたいな猟奇的な声で言う。|Her tone of voice turns mechanical as all emotion drains from her face.
+seen01009:758|Inoue|「…もっと調べられる…本気を出せば…あたしは…」|"I can find out more... if I only give it my all..."
+seen01009:760|Inoue|「いつになったら…あたしは本気を出せる…？」|"When will I... be able... to give it my all...?"
+seen01009:761||猟奇的な仕草で、首をカクンとかしげた。|She jerks her head to the side as if possessed.
+seen01009:763|Kotarou|「こわいこわい！」|"You're scaring me!"
+seen01009:765|Kotarou|「覚醒しないでいいよ」|"You don't need to awaken your dormant powers for this, okay?"
+seen01009:767|Inoue|「裏口…」|"Illegal..."
+seen01009:769|Kotarou|「してないって」|"Look, I got into this school fair and square."
+seen01009:771|Kotarou|「もう言うなよそれ。噂になったらどうすんだよ」|"Stop bringing it up already. What will you do if people start spreading rumors?"
+seen01009:773|Kotarou|「用事は終わりね？　俺もう行くよ？」|"Is that all you wanted from me? I'll be going now, okay?"
+seen01009:775|Inoue|「あ、待って」|"Ah, wait!"
+seen01009:777|Inoue|「オカルト研究会に入ったって？」|"I've heard you joined the Occult Research Society."
+seen01009:779|Kotarou|「ほんっっっとに耳早いわ、自分…」|"Information sure reaches you fast, huh?"
+seen01009:781|Inoue|「いくらだって調べられる…調べるものさえあれば…」|"I can find out everything... as long as there's anything to find out..."
+seen01009:783|Kotarou|「その目やめて。人の感情が抜け落ちてるように見えるから」|"Stop making that face. You look like a zombie."
+seen01009:785|Inoue|「たとえ神だって調べてみせる…」|"If on my journey I encounter God, God's secrets will be revealed."
+seen01009:787|Kotarou|「似たようなセリフを聞いたな」|"I think I've heard that line somewhere before."
+seen01009:789|Kotarou|「…悪質な情報収集とかはすんなよ」|"...Just make sure not to break any laws while you're at it."
+seen01009:791|Inoue|「そ、そんなことしない…盗聴機器なんて使ってないから絶対！」|"I-I wouldn't do that! I'd never even consider using a wiretap! I swear!"
+seen01009:793|Kotarou|「………」|"......"
+seen01009:795|Inoue|「ほんとほんと…」|"I swear."
+seen01009:797|Kotarou|「…そう」|"...Okay."
+seen01009:799|Inoue|「うん、そう！」|"Yep, okay!"
+seen01009:801|Kotarou|（あとで身の回りとか調べないとだめだな…）|(I'd better check my clothes later.)
+seen01009:803|Inoue|「ねえ、オカルト研究会って変転の激しい部よね？」|"I've heard that the Occult Research Society is a very volatile club."
+seen01009:805|Kotarou|「そうらしいね」|"I guess so."
+seen01009:807|Kotarou|「詳しくは知らないけど」|"Though I don't know much about it myself."
+seen01009:809|Inoue|「学園の魔女、会ったんでしょ？」|"You met the Witch of the Academy, didn't you?"
+seen01009:811|Kotarou|「ああ、けど口止めされてるからあの人のことは話せないぞ」|"Yeah, but she made me promise not to tell anyone about her."
+seen01009:813|Inoue|「そうみたいね」|"I see."
+seen01009:814||すんなりと引き下がる。|I didn't expect her to give up that easily.
+seen01009:816|Inoue|「学園の魔女…準備なしで挑むには危険すぎるもの」|"It'd be way too dangerous to face the Witch of the Academy without the proper preparations."
+seen01009:818|Inoue|「向こうだって天王寺君風情に、自分の情報なんて与えないだろうし」|"And I doubt she'd feed someone like you any important information anyway."
+seen01009:820|Kotarou|「俺のプライオリティ舐めんなよ！」|"Hey, don't underestimate me!"
+seen01009:822|Inoue|「どんくらいなのよ？」|"What's your position in the club, then?"
+seen01009:824|Kotarou|「へっ、聞いて驚け。俺は…|"Listen and don't let your jaw hit the floor. I'm actually...
+seen01009:825||観察対象様だ」| her guinea pig."
+seen01009:827|Inoue|「…ペット以下、と」|"...So you're not even a pet."
+seen01009:828||メモしていた。|She writes that down in her memo pad.
+seen01009:830|Kotarou|「ちくしょおぉぉぉぉぉぉっ！」|"Dammiiiiiiiittt!!"
+seen01009:832|Inoue|「ま、そんなところよね」|"Well, that's about what I expected."
+seen01009:834|Kotarou|「用件がそれだけなら行くぞ」|"If that's all, I'm going, okay?"
+seen01009:836|Inoue|「最後にひとつだけ」|"Just one more question."
+seen01009:838|Kotarou|「あんだよ」|"What?!"
+seen01009:840|Inoue|「…ライバル」|"...You're my rival."
+seen01009:842|Kotarou|「なん…？」|"Excuse me?"
+seen01009:844|Inoue|「風祭の謎に迫るんでしょ？」|"You're set on the path to uncovering Kazamatsuri's secrets too, aren't you?"
+seen01009:846|Kotarou|「謎というか…怪奇現象についてちょっと」|"I'm not sure if you'd call them secrets, but I have run into a few strange phenomena I'd like to investigate."
+seen01009:848|Inoue|「ならこっちとネタもかぶるってことだから」|"It sounds like we might have a conflict of interests there."
+seen01009:850|Inoue|「調査する者同士、正々堂々と相手をだしぬいていきましょう！」|"May the better investigator prove to be victorious in the end."
+seen01009:851||腰に手を当てて、にっこりと笑った。|She places a palm on her hip and smiles.
+seen01009:853|Kotarou|「なんだいそれ…」|"What's that supposed to mean?"
+seen01009:855|Inoue|「新生オカ研さんの活躍、楽しみにしてるってことで」|"I'll be looking forward to hearing what you get up to as the newest member of the Occult Research Society."
+seen01009:857|Inoue|「じゃあね」|"See you later."
+seen01009:859|Kotarou|「くそ、変なのに目をつけられた…」|"Damn, some weirdo's glued herself to me..."
+seen01009:861|Kotarou|「なあ、今日の予定は？　デートしようぜ」|"Hey, what're your plans for today? Let's go on a date."
+seen01009:863|Kotori|「ＮＯ」|"No thanks."
+seen01009:865|Kotori|「サイン会やるの」|"I'll be busy handing out signatures to my fans tonight."
+seen01009:866||小鳥ギャグだ。|One of Kotori's usual jokes.
+seen01009:867||基本あまり面白くない。|They're usually not very funny.
+seen01009:869|Kotori|「ファンが武道館で待ってるの」|"Everyone's waiting for me at the gym."
+seen01009:871|Kotarou|「それ中止」|"Cancel that."
+seen01009:873|Kotori|「…ファンのことは裏切れない」|"...I can't betray my fans."
+seen01009:875|Kotori|「まだ売れてない時期から支えてくれたの」|"They've been supporting me since before I sold any albums."
+seen01009:877|Kotarou|「今も売れてないのになぁ…」|"I haven't seen a single one yet."
+seen01009:878||あまり押しすぎると本気で逃げられる。|She always runs away if I push her too hard.
+seen01009:879||この辺にしておこうか。|That's probably as far as I can go today.
+seen01009:881|Kotori|「幽霊騒ぎはどうなったの？」|"So what happened to that ghost you mentioned earlier?"
+seen01009:883|Kotarou|「…さぶろうが命を賭けて守ってくれたよ」|"...Saburou sacrificed his life to protect me."
+seen01009:885|Kotori|「さぶろう？」|"Who?"
+seen01009:887|Kotarou|「俺想いのいいやつだった…」|"A dear friend of mine."
+seen01009:888||く、と目頭を押さえる。|I press my fingers against my eyelids.
+seen01009:889||涙じゃない。|Those aren't tears I'm shedding.
+seen01009:890||目から尿が出ているだけなんだ。|I'm just excreting waste from my eyes.
+seen01009:894|Kotarou|「そうだ。部活行かねーと」|"Right. I've got to get to the club room already."
+seen01009:896|Kotori|「…」|"......"
+seen01009:897||きょとん、と。|For a moment, it looks like she's been rendered speechless.
+seen01009:899|Kotori|「瑚太朗君、部活してんの！？」|"You're in a club, Kotarou?!"
+seen01009:901|Kotarou|「ああ…オカ研に入ることになった」|"Yeah, I ended up joining the Occult Research Society."
+seen01009:903|Kotarou|「向こうが正式な部じゃないから、学校に届けとかは出してないけど」|"It's not an official club, though, so I didn't submit any papers to the school or anything."
+seen01009:905|Kotori|「ぶっとび」|"I can't believe this."
+seen01009:907|Kotarou|「魔女とも会った」|"I also met the Witch."
+seen01009:909|Kotori|「おおお…！」|"Ohh!"
+seen01009:911|Kotori|「どんな人だった？」|"What kind of person was she?"
+seen01009:913|Kotarou|「…何やらおかしい人だった」|"...A bizarre one, that's for sure."
+seen01009:915|Kotori|「えっ？」|"Huh?"
+seen01009:917|Kotarou|「会ってみる？」|"Wanna meet her?"
+seen01009:919|Kotori|「ほぉぉ？」|"Hohh?!"
+seen01009:920||小鳥をつれて部室に行った。|I relocate to the club room with Kotori.
+seen01009:922|Kotori|「………」|"......"
+seen01009:924|Akane|「…誰？」|"...Who's this?"
+seen01009:926|Kotarou|「小鳥です」|"Kotori."
+seen01009:928|Kotarou|「小型で高性能」|"Small in size, but very efficient."
+seen01009:930|Akane|「交際相手なの？」|"Is she your girlfriend?"
+seen01009:933|Kotarou|「そうです」|"That's right."
+seen01009:935|Kotori|「違います」|"No."
+seen01009:937|Akane|「…意見の相違があるようね」|"...It doesn't look like you two are quite on the same page."
+seen01009:939|Akane|「なら付き合ってはいないということね？」|"So I can assume you aren't dating, then?"
+seen01009:942|Kotarou|「違います」|"No."
+seen01009:944|Kotori|「そうです」|"That's right."
+seen01009:946|Akane|「見事に反対ね」|"You two are... quite something."
+seen01009:948|Akane|「つまりお友達なのかしら」|"I'll assume you're friends."
+seen01009:950|Kotarou|「はい。同じクラスで昔なじみの」|"Yes. We're in the same class, but we knew each other before that."
+seen01009:952|Kotori|「神戸小鳥です。はじめましてこんにちは」|"I'm Kanbe Kotori. Hello."
+seen01009:954|Akane|「…千里朱音よ」|"...I'm Senri Akane."
+seen01009:956|Kotori|「よろしくお願いします」|"Pleasure to meet you."
+seen01009:958|Akane|「…天王寺、知人とはいえ部外者を連れてきた理由を聞かせてもらおうかしら」|"Tennouji... I understand that she is an acquaintance of yours, but I would still very much like to know the reason why you would bring an outsider here."
+seen01009:960|Kotarou|「例の証明の件に絡むんですけど」|"It's 'cause of our bet."
+seen01009:962|Kotarou|「小鳥にも手伝ってもらっていいですか？」|"Can I have her help me?"
+seen01009:964|Akane|「困ったことを言い出したわね」|"Well, this is certainly not what I was expecting."
+seen01009:966|Kotori|「どゆこと？」|"What's going on?"
+seen01009:967||ひとり首をかしげている。|Kotori cocks her head.
+seen01009:969|Kotarou|「俺のトラブルを解決してもらうかわりに、オカ研に入ることになったんだ」|"I joined the Occult Research Society in exchange for her solving my problem."
+seen01009:971|Kotori|「そうなの？　どうして？」|"Is that so? Why?"
+seen01009:973|Kotarou|「どうしてって？」|"What do you mean, 'why'?"
+seen01009:975|Kotori|「瑚太朗君がどうしてオカ研に入る必要があるの？」|"Why was it necessary for you to join the club?"
+seen01009:977|Kotarou|「興味深いサンプルなんだって」|"She said I was an interesting research sample or whatever."
+seen01009:979|Kotarou|「よくあるだろ？　悪い科学者が、主人公を興味深いサンプルとして目をかけるみたいなことが」|"I mean, it happens all the time, right? An evil scientist decides the protagonist would make a good test subject and grows obsessed with them... and stuff."
+seen01009:981|Kotori|「よくあるんか」|"That happens all the time?"
+seen01009:983|Kotarou|「で、俺はここでいろいろな超常現象について調べてみようと思うんだ」|"And I thought to use this opportunity to investigate a few supernatural phenomena I've encountered."
+seen01009:985|Kotori|「部活として？」|"As a club activity?"
+seen01009:987|Kotarou|「そう！　まさにそれだ」|"Exactly!"
+seen01009:989|Kotarou|「部活だ、これは」|"It's all just a club activity!"
+seen01009:991|Akane|「私の胸をさわる話は説明しないの？」|"When are you going to mention the part about getting to touch my chest?"
+seen01009:993|Kotarou|「…うっ」|"...Uh."
+seen01009:995|Kotori|「胸？」|"Chest?"
+seen01009:997|Kotarou|「いや、その…な」|"No, that's, uh..."
+seen01009:999|Kotori|「胸…を…さわる…の？」|"You're... going to touch... her breasts?"
+seen01009:1001|Kotarou|「胸といっても真ん中のへこんでるとこだ。だからえろくない」|"You have it all wrong. We're actually talking about the part of her chest between the actual breasts, so there's nothing indecent about that."
+seen01009:1003|Akane|「そうだったの？　そんなのでいいの？」|"Really? Are you sure that will be enough for you?"
+seen01009:1005|Kotarou|「そんなわけはない！」|"Are you kidding me?! Of course not!"
+seen01009:1007|Kotori|「どっち」|"Which is it?"
+seen01009:1009|Kotarou|「ふぐっ」|"Ugh..."
+seen01009:1011|Kotarou|「ふひ…」|"Fuhi..."
+seen01009:1013|Kotarou|「ふひひひっ！？」|"Fuhihihi?!"
+seen01009:1015|Kotori|「瑚太朗君が壊れたっ！」|"Kotarou's broken!"
+seen01009:1017|Akane|「都合が悪すぎたのね」|"I suppose his mind couldn't handle the stress."
+seen01009:1018||結局、事情を説明する羽目になった。|I ended up having to explain everything.
+seen01009:1020|Kotori|「…そんなえろい約束を」|"How could you make a bet like that...?"
+seen01009:1021||わなわなと震える。|Her whole body trembles in silent anger.
+seen01009:1023|Kotori|「………」|"......"
+seen01009:1025|Kotarou|「いや、あのな、あくまでノリというか、冗談というか？」|"No, I mean, it was just one of those go-with-the-flow sorta things, you know? It was mostly a joke... kinda."
+seen01009:1027|Akane|「証明できたらつきあう、とも言ってなかった？」|"What about the part where we'd have to start dating if you found proof?"
+seen01009:1029|Kotarou|「うひひひっ」|"Uhihihi!"
+seen01009:1030||いやな汗が出てきた。|Sweat breaks out on my forehead.
+seen01009:1032|Kotarou|「ああああれはだから、ひゆ的な…その、俺はそんな、ほんと純愛派だから、唯一無二の愛」|"Th-That was like a figure of speech, you know? I mean, I'm more of a pure-hearted romantic kinda dude, and when I fall in love, it's for life, s-so..."
+seen01009:1033||小鳥を会長から離し、弁解する。|I pull Kotori further away from Akane, still making excuses.
+seen01009:1035|Kotori|「………」|"......"
+seen01009:1037|Kotarou|「要するに一種のジョークであってだな…手当たり次第コナかけてるわけじゃなくて」|"It's basically kind of a light joke we've got going here. Don't get the idea that I'm running around chasing skirts all the time, okay?"
+seen01009:1038||思案していた小鳥が顔を上げた。|After a few moments of silence, Kotori raises her head.
+seen01009:1040|Kotori|「…なんで幽霊退治をお願いしに行って、そういうことになってるのかねぇ」|"...How did this happen when you only went to ask her for help exterminating a ghost?"
+seen01009:1042|Kotarou|「俺が入らないと助けてくれないみたいなこと言うから…」|"Well, she said she wouldn't help if I didn't join her club."
+seen01009:1044|Kotori|「その場合でも、実際に部活するメリットはないんでしょ？」|"That said, there's no point in actually participating, right?"
+seen01009:1046|Kotarou|「この千里朱音って人、見たところ金も権力も持ってる」|"Listen. From what I've extrapolated so far, that woman has both a lot of money and a lot of influence."
+seen01009:1048|Kotarou|「こういう山吹色に輝いている人とつるむべきなんだよ」|"It's just smart to hang around with someone like that, right?"
+seen01009:1050|Kotarou|「一緒に活動できれば、繋がりができるかも」|"And hey, I might grow closer to her if we spend more time together."
+seen01009:1052|Kotori|「くろーい」|"That's so... calculated."
+seen01009:1054|Kotori|「人を利用しようというその魂胆…」|"That total lack of restraint towards the idea of using someone..."
+seen01009:1056|Kotori|「ワルよの」|"You're a villain, aren't you?"
+seen01009:1058|Kotarou|「この拠点も自由に使っていいんだと」|"Besides, she's allowed me to use this room as I see fit."
+seen01009:1059||小鳥の尻付近で、見えない尻尾がぴょんと跳ねた。|If Kotori had a tail, it would probably be standing straight right now.
+seen01009:1061|Kotori|「それはなかなかに魅力的な提案だよ」|"Well now. What a charming proposition."
+seen01009:1063|Kotarou|「だろ？」|"Right?"
+seen01009:1064||教室に居場所がない人には特にな…|Especially for those that lack a place in their own classroom.
+seen01009:1066|Kotori|「あの会長さんって本当にどういう人？」|"What kind of person is she, anyway?"
+seen01009:1068|Kotarou|「…性格は悪いけど、悪い人ではないっぽい」|"...She's got a nasty personality, but she's not really bad or anything, I think."
+seen01009:1070|Kotori|「どないや」|"Thanks for making it easy to understand..."
+seen01009:1072|Kotori|「でも、いいんじゃない？」|"But, well... That's fine, I guess."
+seen01009:1074|Kotarou|「そう思う？」|"You think so?"
+seen01009:1076|Kotori|「他のしゃんとした部活より、瑚太朗君にはあってると思う」|"I think this suits you better than a real club."
+seen01009:1078|Akane|「少なくとも体育会系ではないわね」|"I definitely cannot see him in a sports club, at least."
+seen01009:1080|Kotarou|「そうだな…拘束きつい部活は無理だよな…」|"Yeah... No way I could handle a place with strict rules and stuff."
+seen01009:1082|Kotori|「いいよ、手伝っても」|"I'm fine with it. Helping you, I mean."
+seen01009:1084|Kotarou|「助かる」|"Thanks."
+seen01009:1086|Kotarou|「ってことなんですけど？」|"You heard her."
+seen01009:1087||朱音を見やる。|I glance at Akane.
+seen01009:1089|Akane|「その子が、ここで得た情報を外部に漏らさないとも限らないわね」|"There are no guarantees she won't leak any information she hears in this room."
+seen01009:1091|Kotarou|「守秘義務ってやつですね」|"I see you want all of this to remain strictly confidential, huh."
+seen01009:1093|Kotarou|「それは平気だと思います」|"Well, I don't think you've got anything to worry about with her."
+seen01009:1094||この人、他に友達いないんです。|She has no other friends anyway.
+seen01009:1096|Kotarou|「人手がいるんです。お願いします」|"I need help. I'm begging you."
+seen01009:1098|Akane|「…むう」|"...Hmm."
+seen01009:1099||額を指で支えるようにしばし悩んだ。|Akane presses a finger against her forehead and falls silent.
+seen01009:1101|Akane|「好きになさいな」|"Fine. Do whatever you wish."
+seen01009:1103|Kotarou|「やった」|"Yay."
+seen01009:1104||小鳥と拳を合わせる。|I give Kotori a fist bump.
+seen01009:1106|Kotori|「会長さん、よろしくおねがいします」|"Thank you, Prez."
+seen01009:1107||小鳥がオカルト研究会に所属した。|Kotori joined the Occult Research Society.
+seen01009:1110|Kotori|「お茶はいったよ」|"Tea's done."
+seen01009:1111||紙コップの緑茶が出てきた。|She hands me a paper cup with green tea in it.
+seen01009:1113|Kotarou|「ありがとうよ」|"Thanks."
+seen01009:1115|Kotori|「会長さんもどーぞ」|"Thank you, Prez."
+seen01009:1117|Akane|「…ええ」|"...Thank you."
+seen01009:1119|Kotori|「………」|"......"
+seen01009:1120||お茶を渡したあとも、その場にとどまって朱音の横顔を見つめていた。|Kotori hands Akane the cup, but instead of stepping back, she stops and stares at our president's profile for a long moment.
+seen01009:1122|Akane|「…どうしたの？」|"...Is something the matter?"
+seen01009:1124|Kotori|「あの、お茶…どうでしょう？」|"Um... How do you like the tea?"
+seen01009:1125||カップに口をつける。|Akane takes a little sip.
+seen01009:1127|Akane|「結構よ」|"It's fine."
+seen01009:1129|Kotori|「そうですか。よかったです」|"I see. I'm glad."
+seen01009:1131|Kotarou|（ぎこちないのは当然か…）|(That was... pretty awkward, but I guess that's to be expected.)
+seen01009:1132||ぎこちないのは時間が解決してくれるはずだ。|But time will surely solve that eventually.
+seen01009:1133||小鳥が俺の目の前に座る。|Kotori sits in front of me.
+seen01009:1135|Kotori|「で、調べるっていうのは、どんなことするの？」|"So... What exactly are we going to do?"
+seen01009:1137|Kotori|「そもそも、超常現象ってどんなもの？」|"What supernatural phenomena did you have in mind?"
+seen01009:1139|Kotarou|「そりゃ超能力だろ。あと魔術、それにＵＦＯや宇宙人、あと未確認生物もあるな」|"Well, superpowers. Or magic. UFOs and aliens would do, too. Ah, and stuff like Bigfoot could work."
+seen01009:1141|Kotarou|「古代超文明、幽霊、呪い、おまじない、あとそういうものに絡む政府の陰謀も忘れちゃいけない」|"Ancient technology. Ghosts. Curses. Charms. And, of course, all the government conspiracies that relate to those things."
+seen01009:1143|Kotori|「けっこう節操がないものなんだね」|"That feels a bit all over the place."
+seen01009:1145|Kotarou|「ここって変な都市伝説は多いんだよ」|"Well, Kazamatsuri is full of urban legends."
+seen01009:1147|Kotarou|「調べ甲斐があると思うぞ」|"I think they're worth looking into."
+seen01009:1149|Kotori|「そうかもね」|"I suppose so."
+seen01009:1151|Kotarou|「会長、ここって昔活動していた時期の資料とか、残ってないんですか？」|"Prez, did the previous members leave behind records anywhere in this room?"
+seen01009:1153|Akane|「あるわよ」|"Yes, they did."
+seen01009:1155|Akane|「すみに寄せてあるダンボール、全部当時の資料だわ」|"All the boxes over there in that corner are full of records."
+seen01009:1157|Akane|「あと本棚にあるのも、旧オカ研の書物ね」|"Most of those books on the shelves are their old records, too."
+seen01009:1159|Kotarou|「手始めにそれ、調べてみてもいいですか？」|"Is it okay if we start by investigating those?"
+seen01009:1161|Akane|「構わないわ」|"Help yourselves."
+seen01009:1163|Kotarou|「よし、元祖オカ研の仕事を確認してみよう」|"All right. Let's see what the old occult society was up to."
+seen01009:1165|Akane|「…あまり散らかさないように」|"...Just don't create a mess in my room."
+seen01009:1166||で。|And so...
+seen01009:1168|Kotarou|「…」|"......"
+seen01009:1170|Kotarou|「………」|"......"
+seen01009:1172|Kotarou|「だーっ！」|"Ghahh!"
+seen01009:1173||長時間、延々とダンボール箱をあけてホコリまみれの書類と格闘…|After spending hours fighting with the dust-covered papers...
+seen01009:1174||めぼしい情報は何もない。|I failed to discover any useful information.
+seen01009:1175||すぐに限界が来てしまった。|It doesn't take long for the discouragement to set in.
+seen01009:1177|Kotori|「休憩する？」|"Wanna take a break?"
+seen01009:1179|Kotarou|「したい…疲れた…」|"Yeah... I'm done."
+seen01009:1180||小鳥がまたお茶を持ってきてくれた。|Kotori brings me some more tea.
+seen01009:1182|Kotarou|「サンクス…」|"Thanks..."
+seen01009:1184|Kotarou|「疲れたよな？」|"You're tired too, right?"

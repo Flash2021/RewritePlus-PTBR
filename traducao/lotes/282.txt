@@ -1,0 +1,300 @@
+seen06003:1464|Chihaya|「く、……ぅううう、……こんのぉおおおお………」|"Kuhh... Urrghhh... Come ooonnnn...!"
+seen06003:1465||重量挙げのように、ちはやは少しずつシャンデリアに抗い始める…。|Like a weightlifter, she slowly strains against the load of the chandelier bearing down on her.
+seen06003:1467|Kotarou|「お前の馬鹿力は知ってたけど、……ここまでとはな」|"Man, I knew you were insanely strong, but... Seriously?"
+seen06003:1469|Chihaya|「咲夜の衝撃緩衝がなかったら、私だって潰れてますっ！」|"If Sakuya hadn't cushioned the impact, even I would've been squashed!"
+seen06003:1471|Chihaya|「くそ、……重いぃいいいい……！」|"Dammit... So heaaavyyyyyy...!"
+seen06003:1472||静流は、とりあえず俺たちが無事であることを見届け、階上のルチアを見上げる。|After making sure that we're safe for now, Sizuru looks up toward Lucia.
+seen06003:1474|Sizuru|「……ルチア。……少しやり過ぎだ」|"Lucia... That was a little too much."
+seen06003:1476|Sizuru|「申し訳ないが、説得を断念する」|"Unfortunately, we'll have to give up on convincing you."
+seen06003:1479|Lucia|「ならばどうする？」|"What will you do, then?"
+seen06003:1481||静流は、ゆっくりと、……黒い刀身を持つ炭素鋼製軍用ナイフを抜く。|Sizuru slowly pulls out a military knife. The blade is black, made of high carbon steel.
+seen06003:1483|Sizuru|「時間がない。そしてルチアにも会話の意志がない」|"There's no time left, and you have no intention of talking with us."
+seen06003:1486|Lucia|「会話が駄目なら？」|"So what if I won't talk?"
+seen06003:1489|Sizuru|「実力行使で、お前をシェルターに連行する」|"Then we'll have to drag you to the shelter by force."
+seen06003:1492|Lucia|「……ふ。それがいいだろう」|"...Heh. Very well, then."
+seen06003:1494|Lucia|「…私も、静流たちを言葉で追い返せる気がしなくなっていたところだ」|"I was just starting to feel like I couldn't convince you or the others to leave."
+seen06003:1497|Sizuru|「ルチアの気持ちはわかるし理解できる。しかし今は時間がない」|"I can understand how you feel, Lucia, but we don't have the time right now."
+seen06003:1499|Kotarou|「し、静流…、そうするしかないのか……」|"S-Sizuru... Is there really no other way...?"
+seen06003:1501|Sizuru|「説得はシェルターでした方が効率的だ」|"It will be more efficient to convince her at the shelter."
+seen06003:1504|Chihaya|「……あなたが説得にドジるからでしょうが！」|"...That's because you screwed up negotiations!"
+seen06003:1506|Kotarou|「ドジるも何も、向こうが一方的に…！」|"I didn't screw up, all right?! She wouldn't hear my side of it...!"
+seen06003:1508|Lucia|「………いいだろう」|"...Fine, then."
+seen06003:1510|Lucia|「……静流との組み手は久しぶりだ。……今日は木刀ではないぞ？」|"It's been a while since you and I sparred... I'm not using a wooden sword this time."
+seen06003:1513|Sizuru|「こちらもだ」|"Neither am I."
+seen06003:1516|Lucia|「頭を冷やしてシェルターへ行け。シェルターでは、斬られた腕は縫合できないぞ」|"Just cool your head and go to the shelter. You aren't going to be able to stitch up a severed arm in there."
+seen06003:1519|Sizuru|「ルチアこそ。腕の一本くらい切断してでも、シェルターへ引き摺ってく」|"Right back at you. I'm going to drag you to the shelter, even if I have to cut off your arm."
+seen06003:1522|Kotarou|「よせよ二人とも！！　こんな時に喧嘩してどうするよ！！」|"Quit it, you two! What's the point of fighting at a time like this?!"
+seen06003:1524|Chihaya|「女は引っ叩かなきゃわかんない時ってありますからっ」|"Sometimes you just got to slap some sense into a girl!"
+seen06003:1526|Chihaya|「…ふぐぐぐぐぐ！　このシャンデリア、何ｋｇあんのよ……！！」|"Pffugghhhh! How many freakin' kilos is this chandelier...?!"
+seen06003:1527||静流とルチアは対峙する。|Sizuru and Lucia face off.
+seen06003:1528||……エントランスの１階と３階であるにもかかわらず、…まるで切っ先を突き付け合うくらいの間合いであるかのように、緊迫する。|Even though the two of them are on the first and third floors, they're so tense that they could cross swords at any moment now.
+seen06003:1530|Lucia|「馬鹿静流。後悔の代償は自分で決めろ」|"Sizuru, you fool. If this is the price you've chosen to pay for your regrets, so be it."
+seen06003:1533|Sizuru|「……行くぞ」|"...Let's go."
+seen06003:1534||言った刹那、静流の姿が掻き消える。|Right as Sizuru finishes her sentence, she disappears.
+seen06003:1535||俊敏な静流にとって、１階と３階の間合いなどゼロ距離に等しい。|For someone as agile as her, the distance between the first and third floors is as good as zero.
+seen06003:1536||２階エスカレーターを蹴ったと思った時にはその姿も消え、３階のルチアの暗闇に火花が飛び散っていた。|Just as I think she's kicked off the second floor's escalator, she's already disappeared onto the third floor; sparks fly between her and Lucia.
+seen06003:1537||静流の雷撃のような切っ先をルチアがその刀で弾く。|Lucia parries Sizuru's lightning-fast blade with her own.
+seen06003:1538||しかしルチアの返す刀は空を切る。……その瞬間には静流は４階の鏡の壁面を蹴っていた。|However, when Lucia's counterattack cuts through the air... Sizuru has already leapt off the wall of mirrors on the fourth floor.
+seen06003:1539||全ての間合いは静流にとってゼロ距離に等しく、それを相手する者にとって、その間合いは遠大過ぎる。|For Sizuru, any distance is as good as zero; to her opponents, any distance is much too far.
+seen06003:1540||跳ぶ、弾く。４階壁面を蹴る、５階壁面、跳んで襲う切っ先の閃きは雷撃の如く。|Soaring and getting parried, from the fourth floor, and then the fifth... Her leaping attacks are like strikes of lightning.
+seen06003:1541||弾く、跳ぶ、弾く弾く弾く。エントランスを蹴る、エスカレーターを蹴る、３階壁面を駆け上がって跳んで、切る切る切る、弾く弾く弾く。|Parry, jump, parry, parry, parry. She kicks off from the entrance, off the escalators. Dashing up the wall of the third floor, she leaps, then slashes again, and again as each strike is parried.
+seen06003:1542||散らばる火花は白く華やかで、……命のやり取りの当事者でさえなければ、それはあまりに美しく見えた。|The sparks that scatter about are white and brilliant... If it weren't these two fighting with their lives on the line, it would be a spectacle to behold.
+seen06003:1543||接触のタイミングも間合いも、全て静流が支配する。静流が望む時、間合いに入る。静流が望まない時、間合いには影さえ入れない。|Sizuru controls the timing of their contact and their space of engagement. Whenever she wishes, she gets within striking distance; whenever she doesn't, not even her shadow enters.
+seen06003:1544||広大な、天まで続く鏡張りのエントランスでの戦いは、もはや重力の束縛から解き放たれた空中戦のようでさえあった。|In this vast, mirrored entryway that stretches to the heavens, their fight is like an aerial battle, unshackled from the confines of gravity.
+seen06003:1546|Lucia|「さすが静流、すばっしこいッ」|"Light on your feet as always, Sizuru!"
+seen06003:1549|Sizuru|「いい加減に目を覚ませ、馬鹿ルチアっ」|"Open your eyes already, stupid Lucia!"
+seen06003:1552|Lucia|「うるさい、馬鹿静流っ」|"Shut up, stupid Sizuru!"
+seen06003:1554||静流が消える、２階壁面を蹴る、３階壁面、４階エスカレーターを蹴って、火花火花火花。|Sizuru disappears. She kicks off the second floor wall, the third floor, and then the fourth's escalator. Sparks fly in every direction.
+seen06003:1555||閃く雷光の瞬間にだけ、回廊の暗闇が一瞬晴れる。だからこれほどの超高速の戦いなのに、それは不思議なストップモーションに見えた。|Only in those brief flashes are the hallways lit up. Even though their fight is happening at a blazingly fast speed, it looks like a strange stop-motion sequence.
+seen06003:1556||静流が消える、今度はどこの壁面へ飛んだ？|Sizuru disappears again. Where is she going to bound off of next?
+seen06003:1557||ルチアの意識が上方へ飛んだ刹那、雷光が足元から閃く。|The instant Lucia focuses above her, a lightning strike swipes by her feet.
+seen06003:1558||フェイク。一撃離脱から電撃戦に切り替わる。その瞬時の戦術変化にルチアは対応を間違う。|It's a feint. Sizuru's switched from pinpoint strikes to an all-out blitz of attacks. Lucia makes a mistake in responding to the instantaneous switch in tactics.
+seen06003:1559||それまでのストップモーションの戦いは、瞬きの間さえ許さずに機関銃のような閃きの戦いに変貌する。|Within the blink of an eye, what had initially been a stop-motion scene transforms into a flurry of strikes faster than the muzzle flashes of a machine gun.
+seen06003:1560||刺突刺突刺突、弾く弾く弾く。脛蹴り、下腹掌打、手刀からナイフ、突く突く蹴る弾く、詰める打つ叩く斬る斬る突く突く。|Slash, slash, slash. Parry, parry, parry. At the lower legs, the abdomen, the sword arm. They stab, kick, deflect, approach, strike, slice, cut, stab, jab.
+seen06003:1561||それが全て３秒間で行なわれる。|All of that happens in a mere three seconds.
+seen06003:1562||斬る蹴る打つ打つ突く蹴る、弾く詰める叩く突く、逃がさない刺突刺突刺突。|Slash, kick, swipe, stab... Parry, dash, strike, thrust... Chase, jab, jab, jab.
+seen06003:1563||静流のゼロ距離戦闘術は、理屈ではなく反射神経だけで行なう。|Sizuru's zero-distance combat relies solely on reflexes instead of logic.
+seen06003:1564||型や駆け引きなどを全て無視した高速戦闘を支配する静流は、そのまま戦いの流れの支配者となる。|Her dominance in high-speed combat that ignores all notions of form or tactics lets her control the flow of the fight.
+seen06003:1565||ルチアはその中から、もっとも攻撃力の高いナイフの攻撃だけに専念して弾くのがやっとだ。|Against a knife with heightened combat strength, Lucia is just barely holding up. It takes all of her focus just to parry her attacks.
+seen06003:1566||ランダムかつ圧倒的な打撃乱打をも防ぐ術は存在しない。|There's no possible way to completely defend against such an overwhelming, rapid series of random strikes.
+seen06003:1567||それら全て捌くことを語るのは、傘を持たずに雨の中に飛び出し、全ての雨粒を手で払おうと言い出す無謀に等しい。|Guarding against all those attacks would be akin to recklessly jumping in the rain without an umbrella and brushing off every single raindrop with your hands.
+seen06003:1568||後退るルチアが一歩、足を踏み外す。下りのエスカレーターに綺麗に追い込まれていたのだ。|As Lucia backs away, she makes a misstep; she's been cleverly pushed back to a downward escalator.
+seen06003:1570|Lucia|「………ッ！！！」|"...!!!"
+seen06003:1571||ルチアの体が下りエスカレーターにゆっくりと舞い落ちる。同じ瞬間、静流はナイフを手放す。|She slips off the edge of the step in slow motion. At the same time, Sizuru lets go of her knife.
+seen06003:1572||それがゆっくりと落下する中、床に辿り着くより早く静流は二丁拳銃を引き抜く。|As it slowly falls through the air, Sizuru pulls out two handguns before it even hits the floor.
+seen06003:1573||少し古風に見えるショートバレルのダブルアクションリボルバーは、静流が手にした時にのみ意味を変える。|The short-barreled double-action revolvers may look somewhat old-fashioned, but they transform once in Sizuru's hands.
+seen06003:1574||彼女の壮絶な連射力と安定性と動体視力は、オートマチックの全性能を凌駕するからだ。|That's because her rapid fire, recoil control, and kinetic vision far surpass the performance of any automatic firearm.
+seen06003:1575||装填弾種は４１０ゲージショットシェル。接近戦で凶悪な制圧力を誇る散弾拳銃だ。|They're loaded with .410 gauge shotgun shells. Buckshot that possesses terrifying power up close.
+seen06003:1576||両腕を交差、安定させて全弾、数百発の鉛の散弾を未だ宙のルチアに撃ち放つ。|Sizuru crosses her arms, steadying her aim, and fires all her shots, unleashing a volley of hundreds of lead pellets against Lucia, still in mid-air.
+seen06003:1577||……恐ろしいことに未だナイフは宙を落ちている最中で、床を叩けてさえいない。|...The scary thing is that her knife is still falling. It hasn't even hit the ground yet.
+seen06003:1578||この常人相手なら肉片に変えかねない壮絶な鉛の暴風も、ガーディアンの戦闘能力者である二人には、打撃の延長でしかないのだ。|That fierce storm of lead would turn any normal person into mincemeat, but in a battle between two of Guardian's talented combatants, it serves as nothing more than a lull in their engagement.
+seen06003:1579||だからこんな射撃、二の矢でしかない。|It is nothing more than a follow-up attack.
+seen06003:1580||ようやくナイフが床を打ち、ルチアがエスカレーターに叩き付けられて、下の階まで転げ落ちる。|Finally, the knife clatters against the floor. Lucia slams against the escalator, tumbling to the floor below.
+seen06003:1582|Sizuru|「約束通りッ、腕一本もらう！！」|"I'll be taking that arm, just like I promised!"
+seen06003:1585|Lucia|「仕留め損ねたなッ、静流っ！！　ッ死ねぇえええええええええええ！！」|"You should've gone for the head, Sizuru!! Diiieeeee!!"
+seen06003:1587||ルチアが下段からうねる大蛇のように刀を一閃して振り上げる。|From below, Lucia slashes her sword upwards in a serpent-like spiral motion.
+seen06003:1588||その剣圧はエスカレーターを切断しながら上る。それはまるで、竜が這い上がるかのようだった。|The sheer pressure from her sword slices through the escalators that she passes by, like a dragon rising into the air.
+seen06003:1589||同じ瞬間、二丁拳銃を手放した静流の手は、二丁の短機関銃が引き抜き終わっていた。|At the exact same moment, Sizuru's hands have already released the revolvers, pulling out two submachine guns.
+seen06003:1590||発射速度は１分間で９００発。|They fire at a rate of 900 rounds per minute.
+seen06003:1591||二丁のそれが奏でる咆哮は双頭の鉛の竜となって、１８００発／分のファイアレートとなる。|The twin guns are like a twin-headed lead dragon, roaring at a blistering 1,800 rounds per minute.
+seen06003:1592||にもかかわらず超精密な命中率を併せ持つドイツ製短機関銃は、静流の天才的火器管制能力によって、有効射程２００ｍの電動ノコギリと化す。|Despite the overwhelming rate of fire, the German-made submachine guns' high precision, combined with Sizuru's prodigious fire control ability, turns the firearms into an electric saw with an effective range of 200 meters.
+seen06003:1593||その２００ｍの電動ノコギリは、刀を振り上げるルチアの右腕を超精密に撃ち抜いた。|With absolute precision, the 200 meter electric saw shoots at Lucia's right arm as she raises her sword.
+seen06003:1594||鉛のノコギリに弾かれたルチアの刀は、振り上げた勢いでそのまま真上へ、天へ吹っ飛ぶ。|The stream of lead collides with Lucia's sword, sending it flying the moment she raises it into the air.
+seen06003:1595||同じ瞬間、静流は秒を待たず弾切れとなった短機関銃を手放し、両袖の内側の予備ナイフに持ち変える。|At the same time, without even letting a second pass, Sizuru drops the submachine guns, drawing out spare knives hidden within her sleeves.
+seen06003:1596||さらに同じ瞬間、ルチアは天を目指して跳んだ。唯一の武器を失うわけにはいかないのだ。|As that happens, Lucia leaps further into the air. She can't afford to lose her one and only weapon.
+seen06003:1597||それを追い、静流も跳ぶ。各階の鏡張りの壁面を蹴り蹴り蹴り、跳んで跳んで跳んで、二人は共に天を目指す。|Following her, Sizuru also jumps. The two of them leap and bound off the mirrored walls, moving further and further into the sky.
+seen06003:1598||二人にとって、戦いはすでに空中戦。凡人の動体視力では、それをまともに捉えることさえ出来やしない…。|It's now turned into an aerial battle between the two. Any normal person couldn't even hope to catch up with their regular kinetic vision.
+seen06003:1600|Kotarou|「あ、あいつら、バケモノか…」|"Those two are genuine monsters in their own right..."
+seen06003:1602|Chihaya|「どっちも、ガーディアンのびっくり超人ですからっ！」|"They're both super strong fighters in Guardian, you know!"
+seen06003:1604|Chihaya|「とにかく、このままじゃまずい。早く加勢しないと静流が…。……ふんぬぬぬぬぬぬ！！」|"Anyway, this is looking bad. We need to help Sizuru out, or else... Hnnnggnnhhhhh!!"
+seen06003:1606|Kotarou|「静流有利じゃないのか、あれ！？」|"But doesn't Sizuru have the upper hand here?"
+seen06003:1608|Chihaya|「静流は全力出し切ってますけど、此花さんは出してない！！　早く加勢しなきゃ競り負ける！　見てわかりません！？」|"Sizuru's already going all out, but Konohana isn't!! We need to help her out, or she'll just barely lose! Can't you tell?!"
+seen06003:1610|Kotarou|「わかるかよッ！！」|"Like hell I can!!"
+seen06003:1612|Chihaya|「ふんぐぐぐぐ…、うぅおおおおおおおおお…！」|"Pffnghhh... Uoooghhh...!"
+seen06003:1613||ようやくちはやは、俺たちに圧し掛かっていた巨大なシャンデリアを押しのける。|Finally, Chihaya manages to jostle the giant chandelier off of us.
+seen06003:1614||そうしている間にも、ルチアたちの戦いは遥か天空へ登って行く…。|While that was happening, though, Lucia and Sizuru's battle escalated ever further upward.
+seen06003:1616|Chihaya|「早く！！　追っ掛けますよ！！」|"C'mon!! We're going after them!"
+seen06003:1618|Chihaya|「ったく、あなたが説得をドジるからです！」|"I swear, this is because you screwed up trying to convince her!"
+seen06003:1620|Kotarou|「俺が何をドジった！？　一方的にルチアに煙に撒かれただけだっ」|"Where'd I screw up?! Lucia just kept talking over me!"
+seen06003:1622|Chihaya|「わかってませんねッ！」|"You just don't get it!"
+seen06003:1624|Chihaya|「あなたってば、二言目には毒だの薬だの！！」|"All you keep talking about is poison this, medicine that!"
+seen06003:1626|Chihaya|「あなたは学者ですか、違うでしょ！？　それはあなたにどうにか出来る話じゃないでしょ！！」|"Are you a scientist? No, you're not! That isn't something you can do anything about!!"
+seen06003:1628|Kotarou|「じゃあ何の話をすればよかったんだよ！？」|"Then what the hell am I even supposed to talk about?!"
+seen06003:1630|Chihaya|「あなたに出来て、あなたにしか出来ない話に決まってんじゃない！！」|"Something that you, and ONLY you, can do! Isn't that obvious?!"
+seen06003:1631||俺たちはエスカレーターを駆け上がり、アトリウムの２０階の天井にさえ届きかねないルチアたちの戦いを追う。|We dash up the escalators, chasing after Lucia and Sizuru. Their fight might even reach the 20th floor of the atrium.
+seen06003:1632||静流は強靭な脚力で、弾丸のように駆け上がって行く。|With her powerful leg strength, Sizuru dashes upwards like a bullet.
+seen06003:1633||俺は無様に引き離されながら、それを追い掛けている。|Meanwhile, I bumble about while giving chase.
+seen06003:1634||そして自問する。ちはやの言葉の意味を。|I try asking myself. What did Chihaya mean by what she said?
+seen06003:1635||確かにそうだ。毒だの薬だの、それはルチアやプロジェクトの連中の話であって、俺がどうこうという話じゃない…。|She is right. Poison or medicine... That's in the realm of Lucia and the others in the Project. I've got nothing to do with it...
+seen06003:1636||じゃあ俺は、何て言えば良かったんだ！？　ルチアは何を欲してたんだ！？|So then, what should I have said? What does Lucia want from me?!
+seen06003:1637||ルチアは、あれだけ忌み嫌っていたアサヒハルカに、一体、どんな意味を求めてるってんだ！？|Just what meaning is Lucia looking for in Asahi Haruka, when she hated her so much?!
+seen06003:1638||その答えを俺に求めてる！　畜生ッ、なのに俺はどうしてそれがわからないんだッ！！|She's looking to me for the answer! Dammit! Why can't I figure it out?!
+seen06003:1639||その頃にはルチアと静流の二人の戦いは、遥か天空、多分、１０階以上にまで届いていた。|Lucia and Sizuru's battle has reached far into the sky, probably past the tenth floor.
+seen06003:1640||１１階壁面、１２階壁面、蹴って１３階エスカレーター、１４階バルコニー。|Bounding against the walls of the 11th, 12th... An escalator on the 13th, then a balcony on the 14th...
+seen06003:1641||それと同時にアトリウムの天窓が砕け散ってガラスの飛沫による美しい雨を降らせた。|As that's happening, the skylight at the very top of the atrium shatters, creating a beautiful shower of glass shards.
+seen06003:1642||ルチアの刀が、天窓を割って漆黒の空に飛び出したからだ。その刀を求めて、天を目指すルチア。追う静流。|Lucia's blade smashed right through the skylight, flying out towards the jet-black sky. Lucia continues to leap up after it, while Sizuru is giving chase.
+seen06003:1644|Sizuru|「コタローは迎えに来た！　これ以上何を望むっ！？」|"Kotarou came for you! What else do you even want?!"
+seen06003:1646|Lucia|「ルチアを迎えに来た！　ハルカではないッ！！」|"He came for Lucia! Not for Haruka!!"
+seen06003:1648|Sizuru|「コタローは両者を区別しない！！」|"Kotarou doesn't even discriminate between the two of you!"
+seen06003:1650|Lucia|「区別してる、明白に！！」|"He does! So very clearly!!"
+seen06003:1652|Sizuru|「コタローはハルカも拒絶しない！！」|"Kotarou wouldn't reject Haruka!!"
+seen06003:1654|Lucia|「同情はいらないッ！！　私は意味を求める！」|"I don't need his pity! I want meaning!"
+seen06003:1656|Sizuru|「ややこしいことを言うなッ！！」|"Quit being so fussy!!"
+seen06003:1658||右腕を撃ち抜かれたルチアは全身のバランスがわずかに取り難い。|After having her right arm shot, Lucia is finding it slightly difficult to maintain her balance.
+seen06003:1659||逆に全身の力全てで宙を駆ける静流は掠るように追い上げる。|On the other side Sizuru slips through the air with all of her body's strength.
+seen06003:1660||１７階壁面、蹴って１８階壁面、１９階バルコニーを二人はさらに蹴って。|The two kick off the walls of the 17th floor, the 18th, and then a balcony on the 19th.
+seen06003:1661||……天への塔のアトリウムの最上層で、二人はついに交差する。|They cross paths at the very summit of the atrium of the Tower of Heaven.
+seen06003:1662||静流の両手には双頭のナイフ。ルチアは刀を失っている。|Sizuru is grasping a knife in each hand; Lucia has lost her weapon.
+seen06003:1664|Sizuru|「コタローがどれだけ心配してるかも解らないのかッ！！」|"Don't you know just how worried Kotarou was about you?!"
+seen06003:1666|Lucia|「同情ならいらんと言っている！！」|"I just said I don't need pity!!"
+seen06003:1667||静流にだって、私が本当に求めてることなんて、わかるものかッ！！|Even Sizuru wouldn't know what I'm truly looking for!
+seen06003:1669|Sizuru|「ならこれで終わりだッ、コタローに看病されてろッ！！」|"This is the end of the line! Now let Kotarou look after you!!"
+seen06003:1672|Lucia|「うおぉおおおおおおおおおおおおおおおおおおおおおおおおおお！！」|"Uuooooooohhhhhhhh!!"
+seen06003:1674||静流の両手の刃が、正確に人体の急所に狙いを定める。|The blades in Sizuru's hands aim precisely at the human body's vital spots.
+seen06003:1675||ルチアに出血多量を強いて、血圧低下、行動停止を狙う。|Her goal is to force Lucia to bleed heavily, lowering her blood pressure and rendering her unable to move.
+seen06003:1676||常人ならば命に関わるだろうが、彼女らにとってそれは大怪我というよりは一時停止というレベルだ。|That would be fatal for any normal person, but for the girls, it would do nothing more than create a pause in hostilities without causing any real injuries.
+seen06003:1677||その時、漆黒の夜空より、閃きが鋭く落下してくる。|Suddenly, a sharp flash of light descends from the inky-black night sky.
+seen06003:1678||ルチアの刀だった。はるか天空へ打ち上げられた刀が、自由落下で再び戻ってきたのだ。|It's Lucia's sword. After reaching the apex of its flight, it freefalls downwards.
+seen06003:1679||右腕で空を掴むルチア。その右腕の銃創は、瞬時に白磁の肌へと変貌する。|Lucia catches it in midair with her right arm. In the blink of an eye, the bullet wounds on her arm transform into porcelain white skin.
+seen06003:1680||瘴気の中で最高のスペックとなるように設計されたルチアは、静流のそれさえ凌駕する人体再生力を発揮している。|She was designed to have the highest specs when it came to existing within the miasma. Her regenerative abilities surpass even Sizuru's.
+seen06003:1681||肉ごと抉られたはずの腕が、瞬き一つで、神経系を再生する。|Instantaneously, what should have been avulsed flesh has completely regenerated, nerves and all.
+seen06003:1683|Lucia|「焼き過ぎた節介の代償を知れッ！！！」|"You need to learn what happens when you stick your nose too far into other people's business!!!"
+seen06003:1685|Sizuru|「馬鹿ルチアぁあああああああああああああああ！！」|"Stupid Luciaaaaaaaaaa!!"
+seen06003:1686||アトリウム最上層のシャンデリアの上で両者は激突。ルチアの切っ先が天を割る。|Sizuru and Lucia clash atop the chandelier suspended from the highest level of the atrium. Lucia's blade rends the sky in two.
+seen06003:1687||静流はそれを交差した炭素鋼ナイフで受ける。真っ白な火花が飛び散り、最上空の戦いはついに鍔迫り合いとなった。|Sizuru receives the blow with her carbon steel knife, sending white sparks flying. Their aerial battle finally turns into a duel of blades.
+seen06003:1689|Sizuru|「コタローはハルカも受け入れる！」|"Kotarou will accept Haruka!"
+seen06003:1691|Lucia|「どうしてそんなことがわかるッ！！」|"What makes you say that?!"
+seen06003:1693|Sizuru|「コタローはハルカを受け入れるために自ら望んで、毒に耐える体を手に入れた！」|"He changed his body into one that could withstand the poison, all so he could accept Haruka!"
+seen06003:1695|Lucia|「違うッ、あの体は何億人に一人の偶然の体で、」|"No! His consitution just happens to be one in hundreds of millions! It's nothing but a coincidence...!"
+seen06003:1697|Sizuru|「コタローはお前を孤独にしないために、あの体を自ら得たんだッ！！」|"He chose to have that body himself so that you wouldn't be left alone anymore!!"
+seen06003:1699|Sizuru|「本気で偶然だと思ってるのか、いい加減にしろッ！！　コタローを煙に撒くなッ！！」|"Stop pretending that it was nothing but chance!! Quit shutting Kotarou out!!"
+seen06003:1700||二人の刃が火花を散らし続ける。|Sparks continue to fly between the two of them.
+seen06003:1701||その白い火花に、次第にオレンジ色の激しい火花が混じり始める…。|Gradually, more intense orange sparks mix in with the white.
+seen06003:1702||甲高い音は、二人の刃の悲鳴。どちらかが、折れる。|There is a shrill ringing; the howls of their blades clashing. Which one will yield?
+seen06003:1705|Lucia|「瑚太朗の同情はもういらないッ！　私をむしろ苦しめるだけだ！！」|"I don't need Kotarou's pity anymore! All it does is make me suffer even more!"
+seen06003:1707|Sizuru|「その誤解は解ける！　コタローは二度と誤らないッ！」|"He understands now! Kotarou won't make that mistake again!"
+seen06003:1709|Lucia|「やめろやめろやめろ！！」|"Enough, enough, enough!!"
+seen06003:1711|Lucia|「瑚太朗が私を理解できるかのような幻想を抱かせるなぁあああああああああああああッ！！」|"Don't give me the illusion that Kotarou can truly understand meee!!"
+seen06003:1713|Sizuru|「馬鹿ルチアぁあああああああああああああああああああ！！」|"Stupid Luciaaaaa!!!"
+seen06003:1714||ルチアの超振動が彼女の刃に宿り、グラインダーかチェーンソーで削り取るような音を立て始める。|Lucia's blade emits her hyper vibrations, sounding like a grinder or a chainsaw shaving away at something.
+seen06003:1715||……ルチアの刃が少しずつ、オレンジ色の火花と共に静流の刃を削り、侵食している。|Orange fireworks fly as the blade slowly eats into Sizuru's knife.
+seen06003:1717|Lucia|「これで終わりだッ、静流ぅううううううううううううううう！！」|"This is the end, Sizuru!!"
+seen06003:1719|Sizuru|「この分からず屋ぁああああああああああああああああああ！！」|"You stubborn blockheeaaad!!"
+seen06003:1720||炭素鋼の刃が、真っ白に爆ぜて千切れ飛ぶ。|With a white-hot burst, the carbon steel knife shatters into pieces.
+seen06003:1721||そして、ルチアの刀の切っ先はそのまま斜めに、静流の左肩から、右脇の下へ掛けて体内を、まるで熱したナイフでバターを切るみたいに。|Lucia's blade continues on its path, slicing cleanly through Sizuru's left shoulder to her right flank like a hot knife through butter.
+seen06003:1722||……あっさりと、……あまりにすんなりと、……抜けていく。|It cuts all the way through... without any pause, any hesitation.
+seen06003:1723||ルチアの表情が歪んだ。……そこまで深く斬るつもりは、なかったのだ。|Lucia's expression twists... She didn't intend to cut so deeply.
+seen06003:1724||しかし両者の拮抗していたエネルギーが決壊して生み出された切れ味は、もう少し深ければ両断していてもおかしくないものだった。|With the burst of slashing energy as they crossed swords, a little deeper and Lucia more than likely would have sliced her in two.
+seen06003:1726|Lucia|「……静流…………」|"Sizuru..."
+seen06003:1729|Sizuru|「………………」|"......"
+seen06003:1731||二人の、……苦々しい瞳が交差する。|They lock eyes, their gazes filled with pain.
+seen06003:1732||最上層のシャンデリア上での最後の一撃が爆ぜ、二人はその勢いのまま、そこから転落していく。|With the final blow struck atop the atrium's chandelier, they both fall from the inertia of the battle.
+seen06003:1733||眼下へ、２０階の高みから。翼を失ったイカロスが転落するように。|From the very top towards the very bottom 20 stories below, they plunge like Icarus, who's lost his wings.
+seen06003:1734||二人は静かに目を閉じ、……転落という名の羽根布団に身を任せた。|They quietly close their eyes, entrusting themselves to the bed of feathers known as a free-fall.
+seen06003:1737|Chihaya|「あなたはそっちを！！」|"You catch her!!"
+seen06003:1739|Kotarou|「うぉおおおおおおおおおおおおおおおお！！」|"Uoooooohhh!!"
+seen06003:1740||俺は途中のフロアのバルコニーから飛び出し、天から落下してきた静流の体をぎりぎりで抱き締め、そのままエスカレーターに転がり落ちる。|I jump straight off a balcony from one of the lower floors, cradling Sizuru's body falling in midair just in time and tumbling down one of the escalators.
+seen06003:1741||ぎりぎりの間一髪！|That was way too close!
+seen06003:1742||ここで受け止めなかったら、静流は１階エントランスに叩き付けられて、体が真っ二つに千切れていたかもしれない…！|If I didn't catch her, she would've slammed right into the first floor's entryway and might've been split right in two...!
+seen06003:1743||同じくちはやも、転落するルチアの腕をぎりぎりのところで掴む！|Likewise, Chihaya manages to grab onto Lucia's arm just moments before impact!
+seen06003:1745|Kotarou|「静流ッ、大丈夫か！！」|"Sizuru! Are you okay?!"
+seen06003:1746||体がばっくりと斜めに切り開かれている。静流は傷口が開かないように、自らの体を強く抱いてうずくまった。|Her body was carved into diagonally. I hug her tightly in a crouch to try and keep the wound from opening up any deeper.
+seen06003:1748|Sizuru|「……大丈夫。これくらい大人しくしてれば治る…」|"...I'm okay. I'll be fine after I get some rest..."
+seen06003:1750|Kotarou|「本当にか！？　本当だな！？」|"Really?! You're sure?!"
+seen06003:1752|Sizuru|「く、………ぐぐぐぐ………」|"Kuh... Urghh..."
+seen06003:1753||静流の逸脱した治癒能力は、時間さえあればこれほどの傷であっても完治できる。|Sizuru's ridiculous healing ability can let her completely recover even from wounds like this.
+seen06003:1754||しかし、痛みを隠すのは難しい。硬く目を閉じて歯を食いしばり、脳内麻酔の分泌に全精力を注ぐ…。|However, it is difficult for her to hide the pain. She squeezes her eyes shut and grits her teeth, focusing all that she has into synthesizing anesthesia within her.
+seen06003:1756|Sizuru|「……コタロー。ルチアを、……頼む……」|"Kotarou... Lucia's... all yours..."
+seen06003:1758|Kotarou|「教えてくれ！　静流は知ってるんだろ！？」|"Tell me! You know, don't you?!"
+seen06003:1760|Kotarou|「ルチアは何を求めてるんだ！？　それを、どうすれば俺は与えてやれるんだ！？」|"What does Lucia want?! What should I do so I can give it to her?!"
+seen06003:1762|Sizuru|「………頼む…、……ルチアを……」|"Please... Lucia..."
+seen06003:1764|Kotarou|「静流ッ、おい静流ッ！！」|"Sizuru! Hey, Sizuru!!"
+seen06003:1765||静流は治癒能力を最大に上げるために意識も切断する。|Sizuru severs her consciousness to place full priority on her recovery.
+seen06003:1766||静流を床に横たえ、俺はルチアたちの姿を探す。ずっと上の階のバルコニーに姿があった。|I lay Sizuru on the floor and look for Lucia and Chihaya. They're on a balcony high above me.
+seen06003:1767||ちはやは身を乗り出して、あわやのところでルチアの左腕を掴んでいる…。|Chihaya's leaning over the balcony, just barely gripping onto Lucia's left arm...
+seen06003:1770|Lucia|「……どうして、助けた……」|"Why did you... save me...?"
+seen06003:1772|Chihaya|「あなたと私、お友達ってことになってませんでした！？」|"Weren't you and I friends?!"
+seen06003:1774|Lucia|「忘れていた」|"I don't recall."
+seen06003:1775||ちはやは柵から身を乗り出し過ぎていて、バランスを崩し掛けていた。|She's leaning so far over the railing that's she's close to losing her balance.
+seen06003:1776||彼女の腕力はルチアを片手で掴むことに何の問題もないが、彼女の重さに引っぱられ、うまく柵に留まれない。|Her arm strength has no problem gripping Lucia with just one hand, but the weight is pulling her over the railing, as well.
+seen06003:1777||完全にちはやの足は浮いてしまっていた。|Chihaya's legs aren't even touching the floor anymore.
+seen06003:1778||助力しようと俺はエスカレーターを駆け上がるが、何階上なんだよ！？　急がなきゃ二人とも転落しちまう！|I dash up the escalators to try and help them, but just how many more floors up are they?! I need to hurry up, or they'll fall!
+seen06003:1780|Chihaya|「あなたとは仲直りしたり喧嘩したり、本当に目まぐるしいですよね」|"Making up with you, and fighting again... My head is already spinning from how hectic it's been."
+seen06003:1782|Chihaya|「……私、わかったんです。あなたと私って、同じタイプなんですよね」|"But I knew... You and I... We're the same type of person."
+seen06003:1784|Lucia|「同じ……？」|"The same...?"
+seen06003:1786|Chihaya|「私たち、お互い。……自分のこと、世界で一番不幸だと思ってますよね？」|"Both of us... We both think that we're the unluckiest person in the world, don't we?"
+seen06003:1788|Lucia|「……何を言い出すかと思えば…」|"...And here I wondered what you were going to say..."
+seen06003:1790|Chihaya|「ですよね」|"Of course."
+seen06003:1792|Lucia|「……………」|"......"
+seen06003:1794|Chihaya|「此花さんは、こんな酷い体にされて、さぞや世界で一番不幸だと思ってるに違いありません」|"Konohana, after having those terrible changes forced onto your body, surely you think you're the most unfortunate person in the world."
+seen06003:1796|Chihaya|「お気の毒とは、私も一定は思います」|"Of course, even I feel sorry for you."
+seen06003:1798|Lucia|「お前に、……この世界に存在する意味さえない私の気持ちなど、理解できるものか…」|"As if... you could ever understand my feelings about not having any reason to exist in this world..."
+seen06003:1800|Chihaya|「えぇ、わかりません。理解できません」|"Well yes, I don't. I can't."
+seen06003:1802|Chihaya|「でも、此花さんだって私の気持ちなんて理解できないはずです」|"But Konohana, you couldn't possibly understand how I feel, either."
+seen06003:1804|Chihaya|「私、あなたと似てるところがあるのに、なぜか受け入れられない気持ちの正体が今わかった」|"I've figured out why I just can't seem to accept you, even though we're alike in some ways."
+seen06003:1806|Chihaya|「……これはきっと、同族嫌悪」|"...I probably dislike people who are too similar to me."
+seen06003:1808|Chihaya|「私たちは自分が、世界で一番不幸だと思い込んでる。それがお互いを鏡にするから、一層自分が情けなくなる！」|"The two of us are convinced that we're the most unfortunate people in the world. Faced with a reflection of ourselves, we feel even more pathetic!"
+seen06003:1810|Lucia|「……私より、お前の方が不幸だと言うのかっ」|"...You mean to say that you're more unfortunate than I am?!"
+seen06003:1812|Chihaya|「えぇ、そうです、すみませんっ。私から見ればあなたなんて全然恵まれてます！！」|"Well, excuse me! Of course! The way I see it, you're absolutely blessed!!"
+seen06003:1814|Chihaya|「みんながあなたを理解し、受け入れようとしてくれる！」|"Everyone understands you and tries to accept you!"
+seen06003:1816|Chihaya|「あなたを孤独にしないと瑚太朗に誓ってもらって、さらにこの上、何をねだってるんです！？」|"Kotarou promised that he wouldn't ever let you be alone! And you still want more?!"
+seen06003:1818|Chihaya|「甘えてんですよあなたはッ！！」|"How self-indulgent can you get?!"
+seen06003:1820|Lucia|「私がいつ甘えたッ！？」|"I'm self-indulgent?!"
+seen06003:1822|Chihaya|「みんなあなたを心配してここまで来てくれた！！」|"Everyone's THIS worried about you! That's why they all came here!!"
+seen06003:1824|Chihaya|「本当にあなたの存在に意味がなかったら、誰もわざわざこんなとこ来ないッ！！」|"If your existence truly had no meaning, no one would go out of their way for you like this!!"
+seen06003:1826|Chihaya|「あなたが勝手に核弾頭で吹っ飛ばされてハイお終い！！　でも私たちは来た！！　どうしてかわかるッ！？」|"We could have just left you to get vaporized by the nuke, and that would have been the end of that!! But no, we're here!! Do you know why?!"
+seen06003:1828|Lucia|「わ、わかるものか…。私を生かせばそれだけ世界が、」|"H-How could I...? If you leave me alive, then the world will..."
+seen06003:1830|Chihaya|「あぁ、もう面倒くさいぃいいいいいいいい！！」|"Aarghhh, you're such a pain in the butt!!"
+seen06003:1831||最後のギリギリの瞬間で、ようやくちはやの体が安定する。|At the very last moment, Chihaya finally regains her footing.
+seen06003:1832||そして渾身の力でルチアを引き上げ、……いや、引き上げるどころか、振り上げるように、……そのままブンッと洋服店のショーウィンドゥに投げ込む。|With all her might, she pulls Lucia up... Rather, she swings her up... and flings her straight into the clothing store's display window.
+seen06003:1834|Chihaya|「あなたが友達だからでしょうが！！」|"Because you're my friend!!"
+seen06003:1836|Chihaya|「それで意味が足らないってんなら、本気で引っ叩きますッ。パーじゃなくてグーでね！！」|"If that isn't reason enough, then I am going to smack you! Not even a slap, but a knuckle sandwich!!"
+seen06003:1838|Lucia|「の、……望むところだ、鳳ちはや…！！」|"B... Bring it on, Ohtori Chihaya...!!"
+seen06003:1840|Chihaya|「………………ぐ……、」|"...Guh."
+seen06003:1841||ガラス片をガシャガシャと落としながら立ち上がり、刀を構え直すルチアに対し、ちはやも身構える。|Lucia stands up, shards of glass falling from her, and gets into a stance with her sword. In response, Chihaya changes her stance as well.
+seen06003:1842||が、……ちはやのその表情が苦しげに歪む。|But... Chihaya's expression twists in pain.
+seen06003:1844|Lucia|「……どうした……？」|"...What's wrong...?"
+seen06003:1845||あ、……と、ルチアは、…息を呑む。|Lucia gasps.
+seen06003:1847|Chihaya|「口で……、言ってもわかんない子には、……おしおきが、……が……」|"Little girls... who can't listen... need to get... punished..."
+seen06003:1849|Lucia|「お、鳳……ちはや……、」|"O-Ohtori Chihaya..."
+seen06003:1850||ちはやの、その手が、……紫色に、……染まっている…。|Chihaya's hand is... dyed a deep purple.
+seen06003:1851||彼女も特別な力で毒を防いでる。だからこの瘴気の中で平気でいられる。|Her special ability is protecting her from the poison, which is why she can survive in this miasma.
+seen06003:1852||しかし、瑚太朗やルチアのように、素の体で平気なわけではない。|However, unlike Kotarou and Lucia, she can't hold out against it with her bare body.
+seen06003:1853||その防ぐ力は、ルチアとの直接の接触までは、耐えられなかった…。|Her protection wasn't able to withstand direct contact with Lucia...
+seen06003:1855|Chihaya|「…………ぅ………ぅ…」|"...Urgh."
+seen06003:1856||彼女の顔がみるみる蒼白になっていく。|Her face rapidly grows pale.
+seen06003:1857||……目の焦点は合わなくなり、平衡感覚も失われつつあった。|Her eyes lose focus; she seems to be losing her sense of balance.
+seen06003:1858||ちはやはふらりとよろめく。でも、本人は気丈に立ちはだかっているつもりなのだ。|Chihaya staggers, but she tries to tough it out so she can remain standing.
+seen06003:1859||奈落まで落ちるルチアを、間一髪で掴んでくれたその手は、いよいよに毒々しく染まる…。|The hand that grabbed Lucia in the nick of time as she fell into the abyss is finally tainted with poison.
+seen06003:1861|Chihaya|「…あ、……あなたを掴んだ時、…柵で、……お腹、打っちゃったみたいです…。……う……ぐぐ……」|"Wh-When I grabbed you... I think I... hit my stomach... against the railing... Urgh, guh..."
+seen06003:1862||ちはやも、自分が何に蝕まれているか理解しているはず。……なのに、それを、認めない。 / どうして？|Surely, even Chihaya knows what's eating away at her... But for some reason, she refuses to acknowledge it.
+seen06003:1863||……それを認めたら、友達である彼女を、傷つけるから。|Why?
+seen06003:1864||^|Because if she does, then she would hurt her... Her friend.
+seen06003:1865||だから、それを絶対に認めない。たとえ、倒れるとしても。|So she doesn't. She will not. Even if she collapses.
+seen06003:1866||どさり、……どさり。|Chihaya falls to the floor with a thud.
+seen06003:1867||…それはちはやが、片膝ずつを床に落とす音だ。|First one knee, and then the next... before collapsing.
+seen06003:1869|Lucia|「ぁ、……ぁ、……ぁあああああああああああああああ！！」|"A-Ahhh... Aaaahhhhhhh!!"
+seen06003:1870||転落から、救ってくれたのに……。友達と、呼んでくれたのに……。|Even though she saved her from falling... Even though she called her a friend...
+seen06003:1871||その友達の手を、…また、……紫色の痣で染めてしまって……。|She stained that friend's hand with a sickly purple...
+seen06003:1872||ちはやは床に爪を立て、それでも最後の一秒まで、……立ち上がろうと足掻いた。|Up until the very last second, she claws at the floor, struggling to get up.
+seen06003:1873||でも、……駄目で……。|To no avail, though.
+seen06003:1874||……口から、…泡のような涎を零して、……動かなくなる。|She drools, foaming at the mouth... and stops moving.
+seen06003:1875||本当ならば、瞬時に悶死だった。|Normally, it would have been instant death for her.
+seen06003:1876||しかし、ちはやの体を守る力は、彼女を守りたい一心で、最後のぎりぎりで毒の侵入を防いでいた。|However, the power protecting Chihaya's body was so intent on keeping her safe that it kept the poison from entering her body up until the very last moment.
+seen06003:1877||やがてはゆっくりと彼女の意識を取り戻させるだろうが、……今のルチアにはそれは、……明確な、友達の死に見えた。|She should eventually regain her consciousness in due time, but right now, to Lucia, it looks as if her friend just died.
+seen06003:1880|Kotarou|「……ルチア！！　ちはやッ！！」|"Lucia!! Chihaya!!"
+seen06003:1882|Lucia|「こ、……瑚太朗……」|"K-Kotarou..."
+seen06003:1884|Lucia|「……鳳さん、……死んじゃった……」|"Ohtori... died..."
+seen06003:1886|Kotarou|「ちはやッ、大丈夫か…！！」|"Chihaya! Are you okay?!"
+seen06003:1888|Chihaya|「…………ぅぅ…」|"...Urgh."
+seen06003:1890|Lucia|「私のこと……、助けてくれたのに……、私が、……殺しちゃった……」|"She saved my life... but I... I killed her..."
+seen06003:1892|Lucia|「また、……友達を、……殺しちゃった…、……ぁ、……ぁああああああああああああああ！！」|"I killed... my friend... again...! Ahh... Aaaaahhhhhhhh!!"
+seen06003:1893||ルチアは、掴んでくれた左手を、……友達に紫の痣を与えてしまった左手を見て、……わなわなと震えている…。|Lucia looks at Chihaya's left hand... the hand that she dyed purple... and trembles.
+seen06003:1895|Lucia|「これでも……“生きろ”…？」|"And you still say I should live...?"
+seen06003:1897|Lucia|「これでも、…“生まれてきた意味は、必ずある”？」|"You still say there is definitely a reason why I was born?"
+seen06003:1899|Kotarou|「ルチア………」|"Lucia..."
+seen06003:1901|Lucia|「……ない……。……私に、…生きてる意味なんて、……何もないッ！！」|"No... There isn't... There isn't a single damn reason why I should be alive!!"
+seen06003:1903|Lucia|「ただ生きてるだけで、…誰かを殺してしまう。…私は毒だから…。……汚れてるからッ！！」|"If I live, someone else will die... I am nothing but poison... I am unclean!!"
+seen06003:1905|Kotarou|「落ち着けッ…！！　きっと新しい抑制剤を何とかしてやるから…！　絶対にお前を見捨てないから！！」|"Calm down!! We'll figure out a new suppressant for you...! We're not going to abandon you!!"
+seen06003:1906||……その言葉がもはや何の慰めにもならないことを知っているのに、俺はまた口にしてしまう。だから、…届かない。|I end up saying those words to her again, even when I know they offer no consolation to her. That's why they won't get through to her.
+seen06003:1907||ルチアは駆け出す。自分を友達と呼んでくれた彼女らから、一歩でも遠退きたかったのかもしれない。|Lucia dashes away, perhaps wanting to get as far as possible from the girl who called her a friend.
+seen06003:1908||エスカレーターを駆け上がり、天へと、どこまでも駆け上がっていく…。|She runs up the escalators, to the heavens themselves; as far as she can go.
+seen06003:1909||……何て、…言葉を掛けりゃいいんだよ。|...What should I even say to her?
+seen06003:1910||ただ居るだけで毒となるアサヒハルカに、どんな言葉を掛けりゃ、救ってやれるんだよ…。|Asahi Haruka's very existence is a source of poison wherever she goes. Just what can I say to save her...?
+seen06003:1913|Chihaya|「この……、馬鹿…」|"You... idiot..."
+seen06003:1915|Chihaya|「あなたは、…何度言葉を間違えれば……」|"Just how many times... are you gonna screw up your lines...?"
+seen06003:1917|Kotarou|「教えてくれッ！　ルチアは何を望んでる！？」|"Tell me! What does Lucia wish for?!"
+seen06003:1919|Kotarou|「俺に望んでるのはわかってるんだ。……なのに、望みがわからない！！」|"I know she wants something from me... but I don't know what that is!!"
+seen06003:1921|Chihaya|「あんだけ、……彼女はヒント出してるでしょ…」|"She's already given you... so many hints..."
+seen06003:1923|Chihaya|「それでわかんなきゃ、……あなたは傷つけるだけッ、彼女を追う資格なんかないッ！！」|"If you STILL don't get it, then all you'll do is hurt her! You don't have any right to chase after her!!"
+seen06003:1925|Kotarou|「追う…、資格が、……ない…」|"No right... to chase her..."
+seen06003:1927|Chihaya|「……それでも今は追って。私もこの程度で死ぬ気ないから…」|"...Just go after her. I don't plan on dying from something like this..."
+seen06003:1929|Kotarou|「で、でも……、」|"B-But..."
+seen06003:1931|Chihaya|「早く行けぇえええええええええええええええ、瑚太朗ぉおおおおおおおおおおおおおおおおお！！」|"Just move it already, Kotarooouuuu!!"
+seen06003:1932||最後の力を振り絞っての叫びに気圧され、……俺はルチアの後を追って駆け出す。|She screams at me with the last ounce of her strength. Overwhelmed by the pressure, I run after Lucia.
+seen06003:1933||ルチアはどこまでも登り続けてる。行き先は、……想像がついていた。|Lucia climbs floor after floor... but I have an idea of where she's going.
+seen06003:1934||……ルチアは荒々しい息とともに、展望台に駆け上がってくる。|Her breathing ragged, Lucia dashes up to the observation deck.
+seen06003:1935||空の色はいつの間にか、夜明け間近を感じさせる、青と紫と橙を混ぜたような、とてもとても不思議な色に変わっていた。|The color of the sky looks to be close to dawn. At some point, it's already turned into an unearthly mix of blue, purple, and orange.
+seen06003:1937|Lucia|「“鍵”になって世界を滅ぼす非情にもなれない」|"I can't even be ruthless enough to become the Key and destroy the world."
+seen06003:1939|Lucia|「そして、アサヒハルカとしてこの世に留まる傲慢にもなれない」|"Nor do I have the arrogance to remain in this world as Asahi Haruka."
+seen06003:1941|Lucia|「なのに、此花ルチアに戻りたいという未練も希望もない…」|"Yet, I have no desire or hope to return to being Konohana Lucia."

@@ -1,0 +1,300 @@
+seen01301:725|Yoshino|「そうだな…他人の尻馬に乗って、トレジャーなんざ探すもんじゃねえ」|"That's right... I guess it was wrong for me to rely on someone else for treasure."
+seen01301:727|Yoshino|「ハンズ・オブ・グローリー…そんなもんはテメエ自身の手で掴むもんさ…」|"Hands of glory. It's something you've got to seize by yourself or it won't mean anything."
+seen01301:729|Kotarou|「そうか…」|"I see..."
+seen01301:730||語りながらぐっと拳を握る吉野は、ちょっと面白かった。|Yoshino looks pretty funny, gesticulating with his fists all over the place.
+seen01301:732|Yoshino|「あばよ。くだらねえ時間だったぜ」|"So long. It seems I wasted my time once again."
+seen01301:734|Kotarou|「もう一度見ていけよ。おまえが片付けたごみの山」|"Hey. Take one more look at the mountain of garbage you cleaned up before you go."
+seen01301:736|Yoshino|「…フッ」|"...Hmph."
+seen01301:737||一瞬笑って去っていった。|He smiles and leaves.
+seen01301:739|Akane|「彼は一生埋蔵金なんてもんがあると信じ続けて生きて行くのかしら…」|"I wonder if he will spend the rest of his life believing in things like buried treasure."
+seen01301:741|Kotarou|「あったほうが楽しいでしょ、そういうのってさ」|"Hey, life would be more fun if it really did exist."
+seen01301:743|Akane|「ふうん？」|"Hmm?"
+seen01301:745|Kotarou|「ロマンっすよ」|"Nobody can resist the smell of adventure!"
+seen01301:747|Akane|「…こういうの探してるのって、まず大抵男なのよね」|"...It's mostly men who get obsessed with that kind of stuff."
+seen01301:749|Kotarou|「そう？」|"You think so?"
+seen01301:751|Akane|「ロマンっていうのは、便利な言葉だわ」|"Adventure is such a convenient word."
+seen01301:753|Kotori|「まあ、あったらラッキーだってことで一つ」|"Well, there's no point in going out of your way to look for treasure, but it'd be nice to find one."
+seen01301:755|Chihaya|「そうですねえ」|"I agree."
+seen01301:757|Sizuru|「………」|"......"
+seen01301:758||頷く。|Sizuru nods.
+seen01301:760|Lucia|「さて、暗くならないうちに帰るか。シャワーも浴びたい」|"Well, I think we should head home before the sun sets. I can't wait to take a shower."
+seen01301:762|Kotarou|「おう、じゃあオカルト研究会、解散！！」|"Right. Okay, that'll be it for today. Thanks for participating, everyone!"
+seen01301:764|Kotori|「お疲れさまー」|"It was fun."
+seen01301:766|Chihaya|「お腹空きましたねぇ」|"I'm hungry."
+seen01301:768|Akane|「何か食べて帰る？」|"Want to eat something on our way back?"
+seen01301:770|Chihaya|「わーい」|"Yay!"
+seen01301:772|Sizuru|「コタロー、ばいばいだ」|"Bye-bye, Kotarou."
+seen01301:774|Lucia|「静流、行くぞ」|"Let's go, Sizuru."
+seen01301:776|Sizuru|「むう」|"Mh..."
+seen01301:778|Chihaya|「じゃあなんか食べましょー」|"Let's go eat something!"
+seen01301:780|Akane|「なんかって何」|"Something, as in what?"
+seen01301:782|Chihaya|「なんかです！」|"As in something!"
+seen01301:784|Kotori|「じゃ、かえろーか」|"Should we be on our way too, Kotarou?"
+seen01301:786|Kotarou|「そうね」|"Yeah."
+seen01301:787||俺と小鳥も並んで家路に着くのだった。|Kotori and I line up next to each other and continue down the road home.
+seen01302:0||決まりだ。後はみんなが集まるのを待とう。|(That's it. Now all that's left is to wait for the others to gather.)
+seen01302:2|Kotarou|「見ろ。うまい棒の中に梅ジャムを入れると、なんとうめえ棒になる」|"Look, if you put plum jam on a salty stick, you end up with a plum stick!"
+seen01302:4|Sizuru|「………！！」|"...!"
+seen01302:6|Chihaya|「いや、不味そうなんですけどそれ…」|"It looks disgusting, though."
+seen01302:8|Kotori|「そう？　結構美味しいよ」|"Really? It's actually pretty good."
+seen01302:10|Lucia|「………」|"......"
+seen01302:12|Kotarou|「何だ、どうした」|"What's wrong?"
+seen01302:14|Lucia|「いや、いい…」|"No, it's nothing."
+seen01302:16|Akane|「まずったわ…今時サウンドボードの相性？　後で検証に回さないと…」|"No way... A compatibility problem with the sound card? I'll have to send this in for testing."
+seen01302:18|Lucia|「おおよその原因はこちらにあると思う」|"I think this is the main cause of all the problems."
+seen01302:20|Akane|「何？」|"What?"
+seen01302:22|Lucia|「…およそ私には理解できないんだが、何なんだ現状のこの部活は」|"...It may go over my head as an outsider, but just what is up with this club?"
+seen01302:24|Akane|「文化系部活のあるべき姿と思うわよ」|"I think it's exactly like how any other arts club is supposed to be."
+seen01302:26|Chihaya|「いいじゃないですか～。のんびりしてて」|"There's nothing wrong with that. We should all relax."
+seen01302:28|Kotarou|「おう、おまえもこっち来てＵＮＯやろうぜ」|"Yep. You should come play cards with us, too."
+seen01302:30|Lucia|「待て。首謀者はおまえだろう」|"Wait, I thought you were the leader."
+seen01302:32|Kotarou|「ん？」|"Hm?"
+seen01302:34|Lucia|「やっぱりこっちに文句を言うことにする」|"Yeah, I should voice all of my complaints to you after all."
+seen01302:36|Kotarou|「俺？」|"Me?"
+seen01302:38|Lucia|「なんなんだ…静流が手伝うというから私も来てやっているというのに、この体たらくはっ」|"Just what is up with this? I went out of my way to come here because Sizuru's helping you, but you're just lazing around!"
+seen01302:40|Sizuru|「りばーす」|"Reverse."
+seen01302:42|Kotarou|「げ、俺の前で」|"Gah, right in front of my eyes!"
+seen01302:44|Lucia|「聞けーーーっ！！！」|"LISTEN TO ME!!"
+seen01302:46|Kotarou|「ああ、聞いてるって…なんだ？」|"I'm listening. What's the problem, again?"
+seen01302:47||…はた、と気付く。|But at that moment, I realize...
+seen01302:49|Kotarou|「クエストだーーーーー！」|"IT'S TIME FOR A QUEST!!!!"
+seen01302:50||忘れてた！|I totally forgot.
+seen01302:52|Sizuru|「うむ」|"Copy."
+seen01302:54|Lucia|「まさかと思うが、静流までこのアホと共謀して動いてるんじゃないだろうな…」|"I'm afraid to even suggest it, but are you sure you're not making fun of me in tandem with this fool, Sizuru?"
+seen01302:56|Sizuru|「そんなことはない」|"No."
+seen01302:58|Kotarou|「というわけで、今回のネタはこれだ！」|"And this is the lead we're going to investigate today!"
+seen01302:59||『敷金礼金なし、幽霊同居物件案内』とホワイトボードに殴り書きする。|I write "Haunted house on lease with no money down" on the whiteboard.
+seen01302:61|Chihaya|「なんだかよくわからないんですけどー」|"It's kind of confusing."
+seen01302:63|Kotarou|「これに関しちゃ確かによくわからんが、似たようなのがブログのほうにも来てたと思うんだ」|"I agree that it sounds kind of weird, but we've got other clues pertaining to this on our blog, as well."
+seen01302:65|Kotori|「じゃ、コメントチェックでもー」|"In that case, let's check the comments."
+seen01302:67|Kotarou|「おう」|"Yep."
+seen01302:69|Kotori|「でんでららららら…」|"Dan dan dan..."
+seen01302:71|Kotori|「じゃん」|"Dan!"
+seen01302:73|Kotarou|「ドラムロールとシンバル音ありがとう」|"Thanks for the drum roll."
+seen01302:75|Kotarou|「どれどれ…」|"Let's see..."
+seen01302:76||『ゆうれいやしき』|"Haunted House."
+seen01302:77||『せんせいあのね』|"Um... Mister..."
+seen01302:79|Kotarou|「………」|"......"
+seen01302:80||激しく萎えた。|My high spirits dissipate.
+seen01302:82|Kotori|「小学生みたいだね」|"It sounds like it's written by an elementary school student."
+seen01302:84|Kotarou|「いや、それを装った悪戯じゃないか？」|"Or a prank from someone acting as one."
+seen01302:85||ネット上ではテキストしか出ないし、偽装は容易だ。|You only have text on the Internet, so it's easy to obfuscate one's identity.
+seen01302:86||てか小学生がなんでわざわざ高校生の部活ブログになんか投稿するんだ、って話になる。|(I mean, why would a damn child submit clues to a high schooler club board?)
+seen01302:87||まあ、見るだけ見てみるか。|In any case, it's at least worth a look.
+seen01302:88||『ちかくにゆうれいやしきあります。』|"There is a haunted house nearby."
+seen01302:90|Kotarou|「不動産屋の売り文句みたいになってないか？」|"It sounds like a complaint to a leasing company."
+seen01302:92|Chihaya|「いいから、続けて読んでみましょうよ」|"Let's just read to the end."
+seen01302:93||『ゆうれいがすんでるとか言われます、こわいでさがして下さい』|"They say ghosts live there. It scary, so please look for them."
+seen01302:95|Kotarou|「なんだ…小Ｙで探して下さい？」|"It... scary...?"
+seen01302:97|Kotori|「怖いので、じゃない？」|"They probably meant, 'it's scary'."
+seen01302:99|Sizuru|「どうやら助けを求めているようだ…」|"It seems they are looking for help."
+seen01302:101|Sizuru|「幽霊か…」|"Ghosts..."
+seen01302:103|Lucia|「廃屋だとしたら、何かが住み着いているのかもしれないな」|"There might be something living there if it's an abandoned building."
+seen01302:105|Sizuru|「何かが…！？」|"What?!"
+seen01302:106||『キョウジン　サンマヘッドが１タイでた！　トクチョウ：アタマだけサンマにすることでリクジョウコキュウをコクフク　たべるとおいしい』|"Monster Sauryman appeared! Specifications: adapted to terrestrial life by keeping only its head as a saury. Tasty when grilled."
+seen01302:108|Sizuru|「とんでもない話じゃないか…！」|"It's big news...!"
+seen01302:110|Kotarou|「よくわからんが、多分地上にいると皮膚が乾いて干物になってしまうから大丈夫だ」|"I'm not sure what you're imagining, but that thing would probably turn into dried fish within its first day above the water."
+seen01302:112|Sizuru|「むう…せっかく酸素を取り込めるようになったというのに…」|"Mm... And he even managed to adapt to breathing oxygen, too."
+seen01302:114|Kotori|「さてどうしよう？　なんか文章の稚拙さとか、本当っぽく見えるけど」|"What should we do? That text does sound a bit childish, to be honest."
+seen01302:116|Kotarou|「ネタ自体は他のとこからもらったもんだしな」|"Well, we got the actual lead from somewhere else originally, so..."
+seen01302:118|Chihaya|「私は朱音さんが行くなら」|"I'm fine as long as Akane goes."
+seen01302:120|Kotarou|「そりゃあもちろん行くっしょ」|"Of course she will."
+seen01302:122|Akane|「………」|"......"
+seen01302:124|Kotarou|『いえ会長殿の手を煩わせる事はこの下僕たる天王寺瑚太朗の沽券に関わる問題でありひいては世界人類の平和に繋がるのですああ光神たる会長にお仕えする事こそ私の|"Nay, it would be loath of a lowly servant like myself to trouble the august president of our club, for the peace of mankind and all that lives is―"
+seen01302:126|Kotarou|「勝手に人のサンプリングボイス作らんでください」|"Don't sample my voice without permission!"
+seen01302:128|Akane|「あなたが一番周りで喋ってるから」|"It's because you talk more than everyone else combined."
+seen01302:130|Kotarou|「データ収集されてた…」|"Part of me has been logged into the computer forever..."
+seen01302:131||てかオリジナルソフト？|Actually, is that her original software?
+seen01302:132||まあ、今の世の中は猫とアヒルが歌ってくれたりするからな…。|Well, we have cats and ducks that can sing in the world, so this is hardly mind-blowing.
+seen01302:134|Kotarou|「で、来ないと」|"So you're saying you won't come, then."
+seen01302:136|Chihaya|「えー」|"Egh?"
+seen01302:138|Akane|「何？　あなた、行きたいなら最初からそう言えばよかったじゃない」|"Hm? If you want to go, then say so from the start."
+seen01302:140|Chihaya|「い、いえ、そういうわけでは」|"N-No, it's not like that..."
+seen01302:142|Lucia|「なんだ、相変わらず主体性が無いな」|"I see you still can't decide anything by yourself."
+seen01302:144|Chihaya|「むっ…い、いいじゃないですか、べつにっ」|"Mh... Th-That's none of your business!"
+seen01302:146|Kotarou|「まあまあお二人さん」|"All right. Calm down, you two."
+seen01302:148|Chihaya|「向こうから突っかかってきたんじゃないですかー」|"She's the one who started it."
+seen01302:150|Lucia|「私はただ感想を口にしただけだ」|"I just made an objective observation."
+seen01302:152|Kotarou|「はいはいはい、で、どうするよ会長」|"Okay, whatever you two say. Anyway, what're you gonna do, Prez?"
+seen01302:154|Akane|「そうね…まずは、情報が足りない」|"Hmm... Well, for starters, we don't have enough information."
+seen01302:156|Akane|「その幽霊屋敷って言うのはどこのこと？　場所も分からず動くことは出来ないわ」|"Where's this haunted house to begin with? We can't do anything unless we know the location."
+seen01302:158|Kotarou|「そりゃ、現地を足で探るしか」|"That means we've got no choice but to use our own two feet to scour the suspicious area."
+seen01302:160|Akane|「そういう原始的な手段は却下」|"I won't participate in anything that primitive."
+seen01302:162|Kotarou|「えー」|"Egh?"
+seen01302:164|Akane|「この町のことでしょう？　普通に校内でも知ってる人を探してみればいいじゃない」|"It's in this town, isn't it? We can look for someone in school that knows about it."
+seen01302:166|Kotarou|「あ、そりゃそうだ」|"Ah, that's true."
+seen01302:168|Kotori|「じゃあ、話は裏が取れてからだね」|"In that case, we can start once we confirm this is all real."
+seen01302:170|Kotarou|「うーむ」|"Hmm..."
+seen01302:172|Kotarou|「とりあえずこの中に、そういう噂を知ってる人は」|"Has anyone else heard about this before?"
+seen01302:174|Lucia|「残念だが、私は知らない」|"Unfortunately, I know nothing."
+seen01302:176|Chihaya|「私は引っ越してきたばっかりですからー」|"I just moved here the other day."
+seen01302:178|Sizuru|「………」|"......"
+seen01302:179||首を横に振る。|Sizuru shakes her head.
+seen01302:181|Kotarou|「ダメか…」|"It was worth a try..."
+seen01302:183|Kotori|「小学生だけで広がってる噂だと、ちょっと厄介だね」|"I hope it's not a rumor that's only spreading among elementary school children."
+seen01302:185|Akane|「…子供の与太話じゃないの？」|"...Are you certain it's not just some child's made-up nonsense?"
+seen01302:187|Kotarou|「いや、往々にして子供の話とは真実を語ることがあるもんですよ」|"Hey, there's always a sliver of truth in this kind of stuff, you know."
+seen01302:189|Kotarou|「…それに同じ眉唾話なら、面白味があるほうがいいってもんだ」|"And a bit of embellishment never hurts these kinds of suspicious stories."
+seen01302:191|Sizuru|「じゃあ、聞き込みか」|"Then it's time to ask others for information."
+seen01302:193|Kotarou|「そうだな…まずはそこからだ」|"Yep, that's where we should start."
+seen01302:195|Kotori|「じゃあ、誰に聞こう？」|"But who should we ask?"
+seen01302:197|Kotarou|「…町の事ならあいつだな」|"...If it's about this town, then there's no one more knowledgeable than him."
+seen01302:199|Sizuru|「タウンページ的存在か…」|"Someone like a walking newspaper...?"
+seen01302:201|Kotarou|「ああ、そんな感じだ」|"Yep, that's about right."
+seen01302:202||こいつだ。|It is, of course, him.
+seen01302:204|Yoshino|「なんだ、テメエ…用事って」|"What business do you want with me?"
+seen01302:206|Sizuru|「タウンページ的存在か…」|"So you are the one like a walking newspaper."
+seen01302:208|Yoshino|「…またよからぬ事を吹いて回ってんじゃねえだろうな…」|"...I really hope you're not making things up about me again."
+seen01302:210|Kotarou|「いや、だっていつも町とかうろついてるからさ、噂とか詳しいんじゃないかと思って」|"No, I mean... I thought you'd be up to date with rumors and stuff since you're always wandering around town."
+seen01302:212|Yoshino|「ウワサだぁ？　くだらねえ」|"Rumors? Ridiculous."
+seen01302:214|Yoshino|「今度は探偵ごっこか？　わりいがテメエらのママゴトに付き合ってる時間はねえ」|"Now you're playing a detective? Sorry, but I've got no time to waste on your pretend games."
+seen01302:216|Kotarou|「なんだよ…いいじゃんか。こんな時間まで学校に残ってるくらいだろ。それくらい時間くれよ」|"Hey, don't be such a wet blanket. What are you doing in school after class, anyway? You can surely spare a few minutes for us."
+seen01302:218|Yoshino|「フン、わりいな。オレが残ってたのはこいつのためさ」|"Hmph. Sorry, but I stayed behind for this."
+seen01302:219||ス、と懐から一冊の本を取り出す。|Yoshino pulls out a book from his inner pocket.
+seen01302:221|Yoshino|「まさかこの本が図書室に置かれるとは夢にも思わなかったぜ…」|"I never thought I would find this book in our school's library."
+seen01302:222||『セガール拳法の全て』。|"Everything about Steven Seagal's martial arts."
+seen01302:223||…伝説ですらある、拳一つで何でも解決するあの拳法の解説書らしい。|...It's a guidebook that teaches you the legendary maneuver of solving all your problems with a single punch.
+seen01302:225|Kotarou|「え…読むの？」|"Uh. You're gonna read that?"
+seen01302:227|Yoshino|「おっと、数々の予約待ちの真っ只中だ。残念だがテメエに先に貸すわけにゃいかねえ」|"Nice try, but no dice. There's a lot of people that have already reserved this. I can't lend it to you."
+seen01302:229|Kotarou|「（これ、人気なんだ…）いや、俺は別にいいけど…」|"(So this kind of thing is actually popular, huh...) No, uh, I don't really want to."
+seen01302:231|Yoshino|「んだと？　ずいぶん遠慮がちなヤツだ…気持ちわりいぜ」|"What? That's quite understanding for you. You creep me out."
+seen01302:233|Kotarou|「（え、セガールファンじゃないと気持ち悪いのか…？）俺、別に好きじゃないし」|"(Huh? Is not being a big Seagal fan that strange...?) I don't really like the guy."
+seen01302:235|Yoshino|「なんだと…！？　て、テメエ、まさかセガールに憧れたことねえのかよ！？」|"What...?! Don't tell me you've never looked up to Seagal!"
+seen01302:237|Kotarou|「（やだこの子、目がマジだわ…！）え、ま、まあ」|"(Oh my, this young man is actually serious...!) Well... Not really."
+seen01302:239|Yoshino|「チッ、まあいい…オレはこれから忙しくなるぜ…残念だがテメエらとかかずりあってる暇はねえ」|"Tch. Well, fine. I'll be pretty busy from now on, so unfortunately, I don't have time to play with you."
+seen01302:241|Kotarou|「（げえ！　帰って早速特訓する気だ！！）そ、そうか…」|"(Ugh! He's actually planning to start training right away!!) I-I see..."
+seen01302:243|Kotori|「じゃあ、ちょっと知ってるかどうか聞くだけだから」|"Then, if you can, just tell us if you've heard of this before or not."
+seen01302:245|Kotori|「それくらいの時間なら無いかな」|"Do you think you would have time for that?"
+seen01302:247|Yoshino|「…なんだ？　何の話だ」|"...All right. What's this all about?"
+seen01302:249|Lucia|「幽霊屋敷。なんでも町の小学生の間で噂になっているらしいが」|"It's about a haunted house. Elementary school children are talking about it, apparently."
+seen01302:251|Yoshino|「…チッ、気にくわねえ…」|"...Tch. I don't like the sound of that."
+seen01302:253|Kotarou|「お、なんだ」|"Oh? Why?"
+seen01302:255|Yoshino|「心当たりがありやがる。話してやらなきゃいけねえじゃねえか」|"I know what you're talking about, so now I've got no choice but to talk."
+seen01302:257|Kotori|「そう？　助かるよー」|"Really? That'd be a big help!"
+seen01302:259|Yoshino|「天王寺。テメエだって知ってる場所のはずだぜ」|"Tennouji. It's a place you probably know, too."
+seen01302:261|Kotarou|「え、俺？　でもそんなの聞いた事ねえけど」|"Huh? Me? I've never heard this story before, though."
+seen01302:263|Yoshino|「そうかよ。おぼっちゃんには関係ねえ場所かもしんねえな」|"Really? I guess it wasn't as relevant to a rich kid like you."
+seen01302:265|Yoshino|「地図はあるか？　場所を教えてやる」|"Do you have a map? I'll show you where it is."
+seen01302:267|Yoshino|「…だがオレが知ってんのは場所だけだ。後はテメエらで何とかしな」|"...But I only know the place. The rest is up to you."
+seen01302:269|Kotarou|「いや、場所だけで助かるわ」|"The location is actually exactly what we want the most right now."
+seen01302:270||というわけで、裏も取れたし場所も判明したので、早速移動することに。|We confirmed the story and learned about the location, so we make our move immediately.
+seen01302:272|Kotarou|「…さて、このあたりか」|"I think it's around here."
+seen01302:273||街中のいたって普通な住宅街。|It's a perfectly normal-looking residential area.
+seen01302:275|Kotarou|「よし…早速ちはやジェットで空から探索を行おう」|"All right, let's use Chihaya's jet to scout from the sky right away."
+seen01302:277|Chihaya|「いやジェットなんてありませんからっ」|"I don't have a jet!"
+seen01302:279|Chihaya|「なんか最近、人をロボか何かと勘違いしてませんかー」|"Um, are you mistaking me for a robot or something?"
+seen01302:281|Lucia|「しかしちはやジェットがないとすると、どう目星をつけたものか」|"But how will we find it if we can't use the jet?"
+seen01302:283|Kotarou|「どうすか会長。なんか呪的なものとか魔学的な気配とか感じませんか」|"What do you think, Prez? Can you feel black magic or curses lingering in the air or something?"
+seen01302:285|Akane|「………」|"......"
+seen01302:286||耳元からツクシャカツクシャカ聞こえる。|I can hear a faint melody playing from somewhere near her ears.
+seen01302:287||髪に隠れて見えないけど、明らかにイヤホンから漏れる音です。|You can't see it through her long hair, but she obviously has earphones on.
+seen01302:289|Akane|「ああ、何？」|"Huh? What?"
+seen01302:291|Kotarou|「………」|"......"
+seen01302:293|Akane|「そうね。宇宙は膨張し続けているのだわ。スローン・ディジタル・スカイサーベイで観測された密度揺らぎが謎を解き明かす鍵に少しでもなればいいわね」|"Oh, yes. The universe is constantly expanding. Hopefully, the density fluctuations observed through the Sloan Digital Sky Survey will help us uncover this mystery."
+seen01302:295|Kotarou|「いや…誰もそんな議論は交わしていないんですが」|"No, uh... No one was even talking about that."
+seen01302:297|Kotarou|「どうすか小鳥センサーのほうは」|"What about your sensor, Kotori?"
+seen01302:299|Kotori|「…小鳥さん？」|"...Ms. Kotori?"
+seen01302:301|Kotarou|「うん、なんかたまに鋭いとこあるじゃん」|"Yep, you do exhibit sharp senses sometimes."
+seen01302:303|Kotori|「小鳥さん、何にも感じない」|"Ms. Kotori feels nothing."
+seen01302:305|Kotarou|「小鳥さん不感症か…」|"I guess Ms. Kotori just isn't sensitive enough..."
+seen01302:307|Kotori|「ふしだらっ！　めっ！！」|"What are you implying?! Bad!!"
+seen01302:309|Chihaya|「でも、そんなの周りからわかったら、もっと話題になってるんじゃないです？」|"But if it was that easy to spot, wouldn't it have become a more popular story?"
+seen01302:311|Kotarou|「馬鹿だな。みんなにわからんから霊能者は商売になるんじゃないか」|"Stupid. Mediums only exist because most people can't sense these kinds of things."
+seen01302:313|Chihaya|「ば、ばかってなんですかっ！　そーいうのはインチキだからそうなるって言ってるんですっ！！」|"S-Stop calling me stupid! I'm saying that these mediums of yours are frauds!"
+seen01302:315|Kotarou|「ちっ、こんな部に所属しておいて夢の無いやつめ…」|"Tch. You're a member of this club, yet you don't have a speck of imagination in you."
+seen01302:317|Chihaya|「夢とか言い切る瑚太朗のほうがよっぽど不謹慎ですっ！」|"I think you sound way more stupid talking about imagination like that!"
+seen01302:319|Akane|「そこの馬鹿二人。往来のど真ん中でのディベートはよろしくなくてよ」|"I would appreciate if both of you fools realized that debating in the middle of the street is in bad taste."
+seen01302:321|Kotarou|「うわ…なんかものすごい非協力的な人に正論だけ言われた…」|"Ugh... I got lectured by the least cooperative person in the group."
+seen01302:323|Chihaya|「朱音さんにまでばかって…ばかっていうほうがばかなんですよぅ…」|"Even you're calling me stupid? Well, it takes one to know one!"
+seen01302:325|Sizuru|「ちー…」|"Chii..."
+seen01302:326||ポン、と肩を叩く。|Sizuru pats Chihaya's shoulder.
+seen01302:328|Sizuru|「それではちーもまた馬鹿と言ってしまっているので馬鹿になってしまう…」|"If that was the case, then you would be stupid too, since you are calling others stupid as well."
+seen01302:330|Sizuru|「相手もまたそうならすべて自分に返ってきてしまう。スパイラル馬鹿に陥る」|"And the same applies to the other person; it always comes back to yourself. It is an eternal spiral of stupidity."
+seen01302:332|Chihaya|「うぅ…どうせ私がばかなんですよぅ…」|"Uhh... I know I'm not that smart..."
+seen01302:334|Kotarou|「さて、じゃあ該当の建物を探すか」|"All right. Let's look for the structure in question."
+seen01302:336|Kotarou|「じゃあ、みんなで手分けしよう。携帯はみんな持ってるよな？　見つけたら全員にメール送信でここに集合な」|"Let's split up. Did everyone bring phones? If you find it, message the others and gather here."
+seen01302:338|Kotori|「はーい」|"Roger."
+seen01302:340|Kotarou|「よし、じゃあ開始！」|"Okay, let's do it!"
+seen01302:342|Akane|「………」|"......"
+seen01302:343||早速会長が手ごろなベンチを発見して腰を落ち着けていた。|The moment I say that, Akane finds a bench nearby and sits down.
+seen01302:345|Chihaya|「あのー、朱音さん…」|"Um... Akane..."
+seen01302:347|Akane|「電脳空間からの調査は任せて頂戴。最近はネットで何でも調べられるものよ」|"You can leave the cyberspace investigation to me. You can find anything on the Internet these days."
+seen01302:349|Chihaya|「そうなんですかー…」|"I see..."
+seen01302:350||騙されるな。ネットで何でも調べがつくもんじゃないぞ。|(Don't be fooled. You can't find everything on the Internet.)
+seen01302:351||さて、どのあたりだろう。|(All right, I wonder where it might be.)
+seen01302:352||五人での捜索だ（一人はすでに頭数には入っていない）。|I have four other investigators on my side... (I already removed one from that count...)
+seen01302:353||言いだしっぺの俺がリーダーシップを発揮しなければならない。|Being the one who came up with the idea, I have the responsibility to take the lead.
+seen01302:354||さて…。|Well then...
+seen01302:355||聞き込み|Ask the locals
+seen01302:356||自力で探す|Search by yourself
+seen01302:357||まずは聞き込みだ。|All right, asking the locals first probably wouldn't hurt.
+seen01302:358||この時間なら公園を探せば、知ってそうな小学生とかがいるかも。|(There might be some elementary school kids up to date with the news around at this hour.)
+seen01302:359||ちょっと歩くと小さな公園を見つけた。|I walk a bit and find a small park.
+seen01302:360||元気な男子小学生がなにやらドッジボール的なものに興じている。|A group of energetic kids are playing something akin to dodgeball.
+seen01302:362|Kotarou|「ちょいと、そこな小学生男子」|"Hey there, young lads."
+seen01302:364|Grade Schoolers|「え、俺ら？」|"Huh? Us?"
+seen01302:366|Grade Schoolers|「なんだ！？」|"What?!"
+seen01302:368|Grade Schoolers|「ひとさらいだ！　ゆうかいはんだ！！」|"A kidnapper! He's trying to kidnap us!"
+seen01302:370|Kotarou|「あら…防犯意識旺盛な子供たちだこと…」|"Oh my... Kids these days sure have grown apprehensive."
+seen01302:371||学校教育の賜物だろうか…。|It must be the result of their education.
+seen01302:372||まあ、こんなことでは腹を立ててはいけない。今の社会が悪いのだ。|But I can't let myself get worked up over something like that. It's the fault of society.
+seen01302:374|Kotarou|「怪しいもんじゃねえよ。ほら、風祭の制服着てるだろ。学生だよ」|"I'm nobody suspicious. Look, I'm wearing Kazamatsuri's uniform. I'm a student."
+seen01302:376|Grade Schoolers|「イェーイ！」|"Eiii!"
+seen01302:377||べしっ。|*THUD*
+seen01302:379|Kotarou|「ぐっ…」|"Gh..."
+seen01302:380||後頭部にボールをぶつけられた。|A ball crashes into the back of my head.
+seen01302:381||ば、馬鹿にされとる…。|These whippersnappers are making fun of me...
+seen01302:382||だが、こんなもんで怒りをぶつけていてはいかん。所詮ガキのやることだ…。|But I can't let myself get worked up over something like that. They're just kids.
+seen01302:384|Kotarou|「き、聞きたい事があんだけど…」|"Th-There's something I'd like to ask..."
+seen01302:386|Grade Schoolers|「おじさんなんか用？」|"What do you want, old man?"
+seen01302:388|Kotarou|「誰がおじさんだこのクソガキ！　俺ぁまだティーンエイジャーだよッ！！」|"Who the hell is an old man, you punk?! I'm still a teenager!!"
+seen01302:390|Grade Schoolers|「うわっ、怒ったぞ！　逃げろ！！」|"Whoa! He's angry! Run!!"
+seen01302:392|Kotarou|「待ちやがれ！」|"Wait!"
+seen01302:393||…無駄にガキどもとの追いかけっこで時間を費やした。|I waste time chasing the brats with little success.
+seen01302:395|Kotarou|「おのれガキども…微妙な年頃のグラスハートを踏みにじりおって…」|"Damn urchins... How dare they trample on the glass heart of my subtle age."
+seen01302:396||将来俺の子供には『学生をおじさんと呼ぶような、人の気持ちのわからない子供になるな』と教え込もうと思う。|I'll teach my future children not to become callous enough to call students old men.
+seen01302:397||ともあれ、捕まえたガキから場所を聞き出すことが出来た。|In any case, I managed to learn the location of the structure in question from one of the kids I caught.
+seen01302:398||よし、歩き回ってみよう。|All right. Let's walk around, then.
+seen01302:400||……。 / …あ、この赤白のマンフクの看板、なんかどこ行っても見かけるよな…。|(Ah, a red and white marufuku sign... I feel like I see one everywhere I go.)
+seen01302:401||修学旅行先とかでも発見して、少し話題になったことがあった。|There was a time when I found one at one of our school trip destinations and everyone started talking about it.
+seen01302:402||おそらく全国各地、どこにでも存在しているのだろう。|They probably exist all over the country.
+seen01302:404|Kotarou|「あれ、こっちにもある…多過ぎじゃね？」|"Huh? There's one here, too. Isn't that a bit too much?"
+seen01302:406|Kotarou|「うおっ、駐車場の片隅に朽ちた看板が…！」|"Ah, a rotten signboard at the corner of the parking lot!"
+seen01302:408|Kotarou|「ふう」|"Phew."
+seen01302:409||なんとこの町内だけで九個もの看板を発見した。|Geez, I actually found nine signboards just in this town.
+seen01302:411|Kotarou|「すげえすげえ。大収穫」|"Incredible. That's quite a find, if I say so myself."
+seen01302:412||写メを眺める。|I regard the pictures I took with my phone.
+seen01302:413||時代によって微妙にバージョン違いがあるようだ。|It seems they differ slightly depending on their age.
+seen01302:414||昭和的な年代感を覚えるものもある。|Some of them remind me of the Showa era.
+seen01302:415||これはひょっとしてネタになるんじゃないだろうか。|Perhaps I could turn this into an article.
+seen01302:416||むしろ残したい原風景として保護していくべきものじゃないだろうか。|I could introduce them as a part of our historical heritage in need of preservation.
+seen01302:417||全国どこへ行ってもこの看板があるのだ。日本の日常風景の象徴といってもいい。|You can find them everywhere in Japan. In a sense, one might say they represent the common scenery of our country.
+seen01302:418||そうだ、これはもう保存会でも結成して保護すべきじゃないか？|(That's right! I should probably establish an organization responsible for preserving them!)
+seen01302:419||よし！　俺、帰ったら早速サイト立ち上げる！！|(All right! I'll make a site for this as soon as I return!!)
+seen01302:421|Kotarou|「俺、やるぞ…！」|"Let's do it...!"
+seen01302:422||やる気になった。 / と、メールが届く。|I've never been this motivated in my life.
+seen01302:423||ルチアからだ。|Suddenly, I get a message.
+seen01302:424||『見つけたぞ』。|From Lucia.
+seen01302:425||^|"Found it."
+seen01302:427|Kotarou|「しまったぁあ！！」|"Oh shit!!"
+seen01302:428||マンフクの看板探しに夢中になりすぎた！|I totally lost myself in the marufuku signboards.
+seen01302:430|Kotarou|「ここだな」|"I guess it's here."
+seen01302:431||こげ茶色の外壁に、半分下りたシャッター。|Weathered dark-brown walls and half-lowered shutters.
+seen01302:432||見た目は昭和の民家といった感じだ。|It looks like a family house from the Showa era.
+seen01302:433||おそらくこのあたりの緑化都市としての整備以前から建っているものだろう。塀の貼り紙なんかにも歴史を感じる。|It was probably built before the greenery project remodeled this city. I can feel a sense of history even from the poster on the fence.
+seen01302:435|Kotarou|「なんだったんだろ、ここ。小鳥知らない？」|"What is this? You don't know this place, Kotori?"
+seen01302:437|Kotori|「このあたりにゃほとんど来た事ないからねえ」|"I don't usually come to this area, so..."
+seen01302:439|Kotarou|「ふーむ」|"Hmm..."
+seen01302:441|Lucia|「いや、どうも普通の民家のようだぞ。裏を見てみたら、新しい洗濯物が干してあった」|"It looks like an average family house. They have fresh laundry hung up in the backyard."
+seen01302:443|Kotarou|「じゃあなんでここが幽霊屋敷なんて…」|"Then why on earth do people say it's haunted?"
+seen01302:444||…いや、なんとなくわかる気がする。|...No, wait. I feel like I know the answer to that question.
+seen01302:445||子供の目には、この古びた建物は異質すぎる。そんな想像力が働いてもおかしくはない。|This old building is too much for the eyes of an imaginative child.
+seen01302:447|Kotarou|「こんだけ探し回ってただの民家でした、か…」|"So after all this work, all we find is just a normal house?"
+seen01302:449|Sizuru|「むう」|"Mm."
+seen01302:451|Chihaya|「せっかくだから家の人に話でも聞いてみます？」|"Do you think it'd be worth hearing the story from the people living here?"
+seen01302:453|Kotarou|「ただのお宅訪問になっちまうぞ…」|"It'll just turn into a normal household visit..."
+seen01302:454||とか言ってると。|But as I say that...
+seen01302:455||がらら。|*rattle* *rattle*
+seen01302:457|Kotarou|「あ」|"Ah."
+seen01302:458||玄関が開いた。|The front doors open.
+seen01302:459||中から割烹着姿のおばあちゃんが出てくる。|An old woman in an apron steps out.

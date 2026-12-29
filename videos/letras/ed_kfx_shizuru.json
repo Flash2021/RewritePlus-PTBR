@@ -1,0 +1,581 @@
+{
+ "original": "backup/omv_original/ed_kfx_shizuru.omv",
+ "fades": "videos/letras/ed_kfx_shizuru_fades.npy",
+ "linha_cor": 600,
+ "linha_mascara": 840,
+ "fonte": "videos/fontes_licenciadas_NAO_PUBLICAR/Calluna-Regular.otf",
+ "tamanho": 31.75,
+ "espaco": 0,
+ "borda": 1.5,
+ "base": 91,
+ "bases2": [
+  72,
+  110
+ ],
+ "centro": 640,
+ "alinha": "dir",
+ "x": 1251.0,
+ "modelo": "reto",
+ "fps": "30",
+ "halo": [
+  8,
+  1.0,
+  [
+   252,
+   252,
+   252
+  ]
+ ],
+ "linhas": [
+  {
+   "pt": "Que eu estou viva aqui e agora",
+   "en": "You taught me",
+   "jp": "今ここで生きてること",
+   "preench": [
+    228,
+    255,
+    181
+   ],
+   "contorno": [
+    134,
+    156,
+    140
+   ],
+   "ini": 877,
+   "fim": 1064,
+   "patamar": [
+    885,
+    1056
+   ],
+   "x": 1252.0
+  },
+  {
+   "pt": "foi você quem me ensinou",
+   "en": "That I'm alive here and now",
+   "jp": "あなたが教えてくれたね",
+   "preench": [
+    229,
+    255,
+    178
+   ],
+   "contorno": [
+    134,
+    154,
+    138
+   ],
+   "ini": 1098,
+   "fim": 1254,
+   "patamar": [
+    1108,
+    1244
+   ],
+   "x": 1252.0
+  },
+  {
+   "pt": "E que, por mais dura que a vida seja,",
+   "en": "And that no matter the cruelty",
+   "jp": "たとえどんな過酷でも",
+   "preench": [
+    230,
+    255,
+    179
+   ],
+   "contorno": [
+    135,
+    154,
+    137
+   ],
+   "ini": 1293,
+   "fim": 1458,
+   "patamar": [
+    1304,
+    1447
+   ],
+   "x": 1252.0
+  },
+  {
+   "pt": "se estivermos juntos, dá para sorrir",
+   "en": "We can smile so long as we're together",
+   "jp": "二人でいれば笑えると",
+   "preench": [
+    228,
+    255,
+    181
+   ],
+   "contorno": [
+    136,
+    156,
+    137
+   ],
+   "ini": 1475,
+   "fim": 1650,
+   "patamar": [
+    1488,
+    1637
+   ],
+   "x": 1253.0
+  },
+  {
+   "pt": "Mesmo que um dia este mundo acabe",
+   "en": "Even if this world shall one day end",
+   "jp": "いつかこの世が終わって",
+   "preench": [
+    229,
+    255,
+    179
+   ],
+   "contorno": [
+    136,
+    155,
+    137
+   ],
+   "ini": 1662,
+   "fim": 1856,
+   "patamar": [
+    1674,
+    1844
+   ],
+   "x": 1253.0
+  },
+  {
+   "pt": "e nós dois tenhamos que nos separar",
+   "en": "And the two of us must part",
+   "jp": "二人別れてしまっても",
+   "preench": [
+    229,
+    255,
+    179
+   ],
+   "contorno": [
+    135,
+    154,
+    135
+   ],
+   "ini": 1879,
+   "fim": 2050,
+   "patamar": [
+    1890,
+    2040
+   ],
+   "x": 1253.0
+  },
+  {
+   "pt": "um dia, com certeza, vamos nos reencontrar",
+   "en": "We will surely meet again",
+   "jp": "いつかきっとまた逢える",
+   "preench": [
+    228,
+    255,
+    180
+   ],
+   "contorno": [
+    146,
+    170,
+    141
+   ],
+   "ini": 2075,
+   "fim": 2242,
+   "patamar": [
+    2085,
+    2231
+   ],
+   "x": 1253.0
+  },
+  {
+   "pt": "Foi o que você me disse",
+   "en": "That is what you told me",
+   "jp": "あなたはそう言った",
+   "preench": [
+    229,
+    255,
+    179
+   ],
+   "contorno": [
+    136,
+    159,
+    138
+   ],
+   "ini": 2260,
+   "fim": 2399,
+   "patamar": [
+    2270,
+    2390
+   ],
+   "x": 1252.0
+  },
+  {
+   "pt": "Neste planeta onde o fim vai chegar",
+   "en": "We search for a blue light",
+   "jp": "終わりが来る星の中で",
+   "preench": [
+    229,
+    255,
+    179
+   ],
+   "contorno": [
+    135,
+    154,
+    135
+   ],
+   "ini": 2455,
+   "fim": 2636,
+   "patamar": [
+    2466,
+    2625
+   ],
+   "x": 1254.0
+  },
+  {
+   "pt": "procuro uma luz azul",
+   "en": "In this world where doom lingers over us",
+   "jp": "青い光探してる",
+   "preench": [
+    228,
+    255,
+    179
+   ],
+   "contorno": [
+    135,
+    157,
+    137
+   ],
+   "ini": 2653,
+   "fim": 2819,
+   "patamar": [
+    2666,
+    2806
+   ],
+   "x": 1252.0
+  },
+  {
+   "pt": "Junto com o meu coração",
+   "en": "I could hear your pulse",
+   "jp": "私の心に重なって",
+   "preench": [
+    229,
+    255,
+    181
+   ],
+   "contorno": [
+    136,
+    158,
+    134
+   ],
+   "ini": 2808,
+   "fim": 3025,
+   "patamar": [
+    2833,
+    3015
+   ],
+   "x": 1252.0
+  },
+  {
+   "pt": "eu ouvi o seu pulsar",
+   "en": "As it overlapped with my heart",
+   "jp": "あなたの鼓動聞こえた",
+   "preench": [
+    228,
+    255,
+    180
+   ],
+   "contorno": [
+    135,
+    153,
+    134
+   ],
+   "ini": 3044,
+   "fim": 3224,
+   "patamar": [
+    3055,
+    3212
+   ],
+   "x": 1253.0
+  },
+  {
+   "pt": "Mesmo que, nas ondas da noite silenciosa,",
+   "en": "Even if the usual morning",
+   "jp": "静かな夜の波濤に",
+   "preench": [
+    230,
+    255,
+    181
+   ],
+   "contorno": [
+    137,
+    157,
+    138
+   ],
+   "ini": 3335,
+   "fim": 3526,
+   "patamar": [
+    3345,
+    3516
+   ],
+   "x": 1253.0
+  },
+  {
+   "pt": "a manhã de sempre desapareça",
+   "en": "Is lost in the rough seas of a silent night",
+   "jp": "いつもの朝が消えても",
+   "preench": [
+    229,
+    255,
+    180
+   ],
+   "contorno": [
+    134,
+    157,
+    138
+   ],
+   "ini": 3534,
+   "fim": 3693,
+   "patamar": [
+    3548,
+    3680
+   ],
+   "x": 1254.0
+  },
+  {
+   "pt": "vou ficar aqui chamando o seu nome para sempre",
+   "en": "I will always be here calling your name",
+   "jp": "ここでいつまでだって 名前呼ぶよ",
+   "preench": [
+    229,
+    255,
+    180
+   ],
+   "contorno": [
+    134,
+    158,
+    136
+   ],
+   "ini": 3700,
+   "fim": 3918,
+   "patamar": [
+    3714,
+    3905
+   ],
+   "x": 1252.0
+  },
+  {
+   "pt": "A ferida que trago no peito",
+   "en": "Despite the pain in my chest",
+   "jp": "胸にひとつある傷も",
+   "preench": [
+    229,
+    255,
+    181
+   ],
+   "contorno": [
+    136,
+    156,
+    135
+   ],
+   "ini": 3910,
+   "fim": 4197,
+   "patamar": [
+    3935,
+    4186
+   ],
+   "x": 1254.0
+  },
+  {
+   "pt": "e as gotas que caem na palma da mão",
+   "en": "The drops that fall into the palms of my hands",
+   "jp": "掌に落ちる雫",
+   "preench": [
+    229,
+    255,
+    181
+   ],
+   "contorno": [
+    136,
+    156,
+    136
+   ],
+   "ini": 4903,
+   "fim": 5084,
+   "patamar": [
+    4918,
+    5070
+   ],
+   "x": 1252.0
+  },
+  {
+   "pt": "com certeza vão escorrer entre os dedos",
+   "en": "Will surely flow between my fingers",
+   "jp": "きっと指から流れる",
+   "preench": [
+    229,
+    255,
+    183
+   ],
+   "contorno": [
+    135,
+    158,
+    136
+   ],
+   "ini": 5100,
+   "fim": 5258,
+   "patamar": [
+    5112,
+    5245
+   ],
+   "x": 1252.0
+  },
+  {
+   "pt": "Até uma tristeza assim eu consigo transformar",
+   "en": "I can even transform such sadness",
+   "jp": "そんな悲しみだって変えていける",
+   "preench": [
+    231,
+    255,
+    179
+   ],
+   "contorno": [
+    136,
+    156,
+    136
+   ],
+   "ini": 5267,
+   "fim": 5485,
+   "patamar": [
+    5280,
+    5472
+   ],
+   "x": 1252.0
+  },
+  {
+   "pt": "quando penso em você",
+   "en": "Whenever I think of you",
+   "jp": "あなたを想うと",
+   "preench": [
+    229,
+    255,
+    182
+   ],
+   "contorno": [
+    135,
+    155,
+    135
+   ],
+   "ini": 5478,
+   "fim": 5677,
+   "patamar": [
+    5503,
+    5667
+   ],
+   "x": 1253.0
+  },
+  {
+   "pt": "Nas canções que ficaram aqui",
+   "en": "I feel that the songs remaining here",
+   "jp": "ここに残る歌の中",
+   "preench": [
+    229,
+    255,
+    179
+   ],
+   "contorno": [
+    135,
+    157,
+    136
+   ],
+   "ini": 5687,
+   "fim": 5871,
+   "patamar": [
+    5700,
+    5859
+   ],
+   "x": 1252.0
+  },
+  {
+   "pt": "senti as lembranças sendo passadas adiante",
+   "en": "Have been conveying the memories within them",
+   "jp": "記憶伝わる気がした",
+   "preench": [
+    228,
+    255,
+    181
+   ],
+   "contorno": [
+    135,
+    152,
+    134
+   ],
+   "ini": 5883,
+   "fim": 6041,
+   "patamar": [
+    5899,
+    6027
+   ],
+   "x": 1253.0
+  },
+  {
+   "pt": "O que eu vou continuar transmitindo para sempre",
+   "en": "And I'll always continue to convey",
+   "jp": "私がずっと伝え続けるのは",
+   "preench": [
+    229,
+    255,
+    181
+   ],
+   "contorno": [
+    144,
+    168,
+    142
+   ],
+   "ini": 6039,
+   "fim": 6271,
+   "patamar": [
+    6064,
+    6259
+   ],
+   "x": 1252.0
+  },
+  {
+   "pt": "leva um único sentimento",
+   "en": "One single feeling",
+   "jp": "ただひとつの想い乗せ",
+   "preench": [
+    230,
+    255,
+    182
+   ],
+   "contorno": [
+    136,
+    157,
+    136
+   ],
+   "ini": 6263,
+   "fim": 6543,
+   "patamar": [
+    6288,
+    6534
+   ],
+   "x": 1253.0
+  },
+  {
+   "pt": "\"Eu te amo\", e só isso",
+   "en": "And that is simply, \"I love you\"",
+   "jp": "「愛してる」それだけです",
+   "preench": [
+    229,
+    255,
+    180
+   ],
+   "contorno": [
+    134,
+    156,
+    133
+   ],
+   "ini": 6571,
+   "fim": 6843,
+   "patamar": [
+    6582,
+    6818
+   ],
+   "x": 1252.0
+  }
+ ]
+}

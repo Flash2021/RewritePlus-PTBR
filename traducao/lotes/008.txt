@@ -1,0 +1,300 @@
+seen01005:753|Kotarou|「ざっくばらんだわ新聞部」|"I see you're gonna go straight for the jugular."
+seen01005:755|Kotarou|「というかもう失礼の領域なんだけど？」|"I, uh, hope you're aware that was a pretty rude question."
+seen01005:757|Inoue|「どうなの？」|"Well, is it true?"
+seen01005:759|Kotarou|「俺はじめて聞いたよ、そんな無茶な噂…」|"That's the first time I've ever heard such a ridiculous rumor..."
+seen01005:761|Kotarou|「だいたい裏口入学なんて実際にあんのかよ」|"How would you even get into a school illicitly?"
+seen01005:762||井上はこれみよがしにメモする。|Inoue jots something down in her memo pad again.
+seen01005:764|Inoue|「…本人かたくなに否定、と」|"...The suspect vigorously denied the accusation."
+seen01005:766|Kotarou|「待てや」|"Wait."
+seen01005:768|Kotarou|「何その悪意ある書き方？」|"The way you just phrased that gives off a sense of ill intent."
+seen01005:770|Inoue|「ブン屋だから信憑性にかかわらず疑ってかかる」|"In my profession, you can't believe everything you hear."
+seen01005:772|Kotarou|「ひでぇな」|"Kinda full of yourself, huh..."
+seen01005:774|Kotarou|「俺は実力入学だよ。調べ直してみろよ」|"Look, I got into this school fair and square. You should do your research."
+seen01005:776|Inoue|「ふーん、隠蔽工作は万全と」|"Hmm... The suspect is confident he left no tracks."
+seen01005:778|Kotarou|「せ、性格悪ぅぅぅ…」|"I-I don't think I like you anymore."
+seen01005:780|Inoue|「これがマスゴミ魂よ」|"This is how you've gotta be when you're a successful reporter!"
+seen01005:782|Kotarou|「もはや痛ましいな」|"I feel you're taking it a bit too far, though."
+seen01005:784|Kotarou|「…その分じゃ、かなりいい加減な新聞なんだろうな」|"...I bet your newspaper is actually some dumb tabloid."
+seen01005:786|Inoue|「はい名刺」|"Here, take my card."
+seen01005:787||薄い緑色のプラスチック名刺を渡された。|She hands me a dark green business card made of plastic.
+seen01005:788||井上の名前が書かれている。|It has the name "Inoue" written on it.
+seen01005:789||読み取り式のコードまで印刷されていて、携帯やパソコンから直接ウェブサイトに飛べるようになっている。|It even has a QR code. You could probably jump straight to her site if you scanned it with your phone.
+seen01005:791|Kotarou|「こんなものまで用意してんだ。学校新聞の分際で」|"You sure are going far for a silly school newspaper."
+seen01005:793|Inoue|「外部取材の時なんかあると便利なの。ま、一度アクセスしてみて」|"It's useful for when I'm doing interviews outside of school. Well, just try accessing my page when you've got time. You'll see."
+seen01005:794||自信ありげ。|She sounds pretty confident.
+seen01005:796|Inoue|「ウチは深く鋭くがウリなの」|"Our motto is to dig as deep and be as direct as possible."
+seen01005:798|Kotarou|「無実なのに深く鋭く疑われちゃたまんねぇんだけど」|"Well, I'd really appreciate if you tried not to dig so deep and be so direct with the accusations next time."
+seen01005:800|Inoue|「あんたの去年までの成績ってひどいんだもん」|"But, I mean... your grades from last year are terrible."
+seen01005:802|Inoue|「どうやってここに入ったのかって誰だって思うわ」|"Anyone would wonder how on earth you managed to get in here."
+seen01005:804|Kotarou|「授業がいきなり難しくなってついていけなくなったんだ」|"Schoolwork suddenly got really difficult and I couldn't keep up, okay?"
+seen01005:806|Kotarou|「受験の時は苦労した覚えはない」|"I didn't have that much trouble during the entrance exams."
+seen01005:808|Inoue|「それも調べればわかることよ。カツ丼食べさせてやる」|"The truth will come out sooner or later. I can be pretty persuasive when I try."
+seen01005:810|Kotarou|「と、取り調べられる…！」|"I-I'm not saying a word...!"
+seen01005:811||俺は震えた。|I shiver in fear.
+seen01005:812||すぐに携帯を取り出す。|Still trembling, I whip out my phone...
+seen01005:813||名刺のコードを、携帯の読み取り部に押し当てた。|...and turn on the QR code reader, pointing it at Inoue's business card.
+seen01005:814||読み取り部には高度な万能センサーが搭載されている。|The scanner on my phone is pretty advanced...
+seen01005:815||読み取りは一秒もかからず終わった。|...so it doesn't even take a second for it to do its job.
+seen01005:816||これでＵＲＬを手打ちせずとも、ウェブサイトにアクセスできるわけだ。|With a code like this, you can access unfamiliar websites without typing out their long URLs.
+seen01005:818|Kotarou|「どれ、拝見してやる」|"Let's see what you're made of."
+seen01005:820|Inoue|「………」|"......"
+seen01005:821||しっかりとした作りのウェブサイトだった。|The website itself doesn't look half bad.
+seen01005:822||デザインもいいし、閲覧もしやすい。|It's pleasing to the eye and easy enough to navigate.
+seen01005:823||校内の空気をよく伝えているし、動画や画像もふんだんに用いられている。|It conveys the atmosphere of our school perfectly, having lots of videos and pictures accompanying the text.
+seen01005:824||うちを受験したいと思ったら、このページはかなり参考になりそうだ。|To be honest, I'd recommend it to anyone who was interested in enrolling at our school.
+seen01005:826|Kotarou|（けっこう参考になるな、ここ）|(Darn, this actually looks pretty good.)
+seen01005:828|Kotarou|（タウン誌のバイト、採用されたらいろいろパクろう…）|(Maybe I could use some of this stuff for my part-time job if I get hired, hehe...)
+seen01005:830|Kotarou|「…とりあえず俺のことは勝手に調べてくんな。このホコリひとつ出ない体をな」|"...In any case, I wouldn't waste your time investigating me any further. I'm as clean as a newborn baby."
+seen01005:832|Inoue|「そうさせてもらうわ」|"I'm afraid that won't happen."
+seen01005:834|Inoue|「近いうちに必ずカツ丼おごってみせるわ」|"We'll soon dig up whatever else you're hiding."
+seen01005:836|Kotarou|「………」|"......"
+seen01005:837||井上と知り合った！|You've become acquaintances with Inoue!
+seen01005:841|Kotarou|（しかし…）|(Still...)
+seen01005:843|Kotarou|（やってるヤツは、ちゃんと部活やってんだねぇ…）|(I guess some people are really serious about their clubs, huh...)
+seen01005:844||少しだけ、うらやましいと思ってしまった。|I feel a bit jealous about that.
+seen01005:846|Kotarou|「部活…バイト…記事作りのバイト…新聞部？」|"A club... A part-time job... Reporting part-time... The Newspaper Club?"
+seen01005:847||何か繋がりかける。|I feel like there's a connection there.
+seen01005:848||閃きが訪れるのを邪魔するように、もらった名刺の裏に張り付いていた紙切れが落ちた。|As though intending to interrupt my thoughts, a piece of paper attached to the other side of the card falls to the floor.
+seen01005:850|Kotarou|（ん、レシートか？）|(Hm? A receipt?)
+seen01005:851||『いのうえ特ダネメモ（人に見られたら国家に口封じされる可能性大！）』|"Inoue's Special Scoop List (revealing this information may lead you to be silenced by the state)"
+seen01005:853|Kotarou|（………）|(......)
+seen01005:854||やばい…電波だ。|Crap... She's actually one of those crazy people...
+seen01005:855||濃密な電波だ。 / 試験放送中だ。|...Emanating their crazy waves from underneath their tinfoil hats or something.
+seen01005:856||宇宙に届く地球の恥さらしだ。|I'd best not involve myself with her.
+seen01005:857||関わり合いにならん方がいい。|Still, I can't resist glancing at the memo.
+seen01005:858||でも好奇心だけはどうしようもない。|"
+seen01005:859||^|-List of Suspicious Persons
+seen01005:860||・校内怪しい奴リスト|Senri Akane, third year (Witch). 
+seen01005:861||三年《魔女》千里朱音 / オカルト研究会会長、単なる生徒の枠を超えた、絶大な権力を持つ|The president of the Occult Research Society. Her influence exceeds that of an average student by far.
+seen01005:862||接触はきわめて危険（入念な計画を！）|Any kind of approach should be deemed mortally dangerous.
+seen01005:863||二年《灰色少年》天王寺瑚太朗|Tennouji Kotarou, second year (Loafer). 
+seen01005:864||経歴に不審な点多し、背後関係はないに等しい？|Suspicious background, almost no friends at school. 
+seen01005:865||直接取材が有効か|Approachable.
+seen01005:866||二年《メシヤ》田沼今日子|Tanuma Kyouko, second year (Messiah). 
+seen01005:867||メシヤ疑惑アリ|Possibly the Messiah. 
+seen01005:868||箝口令が敷かれている？|Looks like most information about her is being suppressed. 
+seen01005:869||医療関係者に取材を検討|Try to interview the medical staff if at all possible.
+seen01005:870||一年《シザーガール》心斎橋ひとみ|Shinsaibashi Hitomi, first year (Scissor Girl). 
+seen01005:871||一年留年の可能性アリ、際だって高い運動能力を持ちながら運動部への誘いを全て辞退|Possibly repeating a year. Despite extraordinary physical abilities, doesn't take part in any sports. 
+seen01005:872||→９／１転校（理由の説明なし）|Changing schools on September 1st (no explanation provided). 
+seen01005:873||^|"
+seen01005:875|Kotarou|（なんで俺の名前が…）|(Why is my name in this...)
+seen01005:876||偏執的なリストだ。 / 何人もリストアップされている。|The list of paranoid delusions is longer than I expected it to be.
+seen01005:877||圧倒されてしまう。|I skim through a bunch of other names.
+seen01005:878||要するにあの井上は、このリストに従って俺に接触してきたわけだ。|Inoue's insanity is rather overwhelming.
+seen01005:879||^|In short, she approached me because of this list of hers.
+seen01005:880||経歴に不審な点があるってのは、裏口入学の話か。|The part about my "suspicious background" is probably referring to the circumstances behind my enrollment.
+seen01005:882|Kotarou|（完全デマだ…）|(And all of that is complete bullcrap, if you're wondering.)
+seen01005:883||リストをポケットに押し込んだ。|I stuff the list into my pocket.
+seen01005:884||俺が拾ったなんて知られたら厄介だ。|It'll be nothing but trouble if she learns that I found it.
+seen01005:885||内々に処分しちまおう。|I'd better destroy it in secret.
+seen01005:887|Kotarou|「いや、待てよ…」|"No, wait..."
+seen01005:888||もう一度メモを開く。|I check the memo again.
+seen01005:889||案の定、何人かの項目に、それらしいコメントを見つけた。|There are comments next to some of the entries.
+seen01005:890||さっきは気づかなかったが…|I didn't notice at first, but...
+seen01005:891||井上はどうも、一線を越えているらしい。|It looks like Inoue has gone a bit too far.
+seen01005:893|Kotarou|「…まじぃな」|"...This is bad."
+seen01005:894||俺のところに特別なコメントがないところからして、バレたわけではないようだ。|Judging from the fact that there is nothing next to my name, it doesn't look like she found anything out yet, but...
+seen01005:895||でも嗅ぎ回られたら危ないかも知れない。|...It's dangerous to let her snoop around unchecked.
+seen01005:897|Kotarou|（…注意深く、俺）|(I better be on my guard.)
+seen01005:898||自分を戒めた。|I make a mental note.
+seen01005:900|Kotarou|「………」|"......"
+seen01005:902|Kotori|「あにそれ？」|"What's that there?"
+seen01005:904|Kotarou|「わわっ」|"Aiiieee!"
+seen01005:905||井上メモを眺めていたら、小鳥にのぞき込まれた。|Kotori stares at Inoue's memo.
+seen01005:907|Kotori|「灰色少年って何？」|"What's this 'Loafer' part mean?"
+seen01005:909|Kotarou|「俺の二つ名…」|"That's my title."
+seen01005:911|Kotori|「二つ名って？」|"What do you mean?"
+seen01005:913|Kotarou|「ニックネームみたいなもんだと思う」|"Like a nickname, I guess."
+seen01005:915|Kotarou|「ゲームとかでよく出てくるだろ。灼熱の小次郎とか、音速のレオンハルトとか」|"I mean, you see it in games all the time. Like Angel of Darkness, or Dark Knight. Something like that."
+seen01005:917|Kotori|「ふーん」|"Hmm..."
+seen01005:919|Kotori|「どうして瑚太朗君の二つ名が灰色なの？」|"So why is your title 'Loafer'?"
+seen01005:921|Kotarou|「俺も知らん…」|"No idea..."
+seen01005:923|Kotori|「よくわかんない」|"I don't get it at all."
+seen01005:925|Kotarou|「いい加減なものなんだろ。理由なんてないさ」|"It's probably just something she came up with at random. Don't think too hard about it."
+seen01005:927|Kotori|「でも、上に書いてある魔女は知ってる」|"I've heard of this 'Witch', though."
+seen01005:929|Kotarou|「魔女って、この千里朱音のことか？」|"Senri Akane, you mean?"
+seen01005:930||三年《魔女》千里朱音|Senri Akane, third year (Witch). 
+seen01005:931||オカルト研究会会長、単なる生徒の枠を超えた、絶大な権力を持つ|The president of the Occult Research Society. Her influence exceeds that of an average student by far.
+seen01005:933|Kotori|「そうだよ」|"Yep."
+seen01005:935|Kotori|「ひそかな有名人だ」|"She's pretty famous."
+seen01005:937|Kotarou|「しらんかった」|"Well, I've never heard of her."
+seen01005:939|Kotarou|「オカルト研究会ってのは？」|"What's this 'Occult Research Society' anyway?"
+seen01005:941|Kotori|「よく知らないけど、あるよね」|"I don't know much about it, but it exists."
+seen01005:943|Kotori|「活動はしてないんじゃないかな。新人も勧誘してなかったし」|"I'm not sure if it's still operating, though. I didn't see anyone recruiting new members this year."
+seen01005:945|Kotarou|「全部が全部いい加減な情報ってわけでもないのか…」|"I guess not everything in here is delusional."
+seen01005:947|Kotarou|（…なら、俺の秘密のことも井上は知っているかもしれないのか？）|(...Then could Inoue possibly know my real secret, too?)
+seen01005:948||不安になる。|I'm growing anxious.
+seen01005:949||最近、やっと忘れることができるようになったのに。|This just had to happen right when I finally managed to forget about it.
+seen01005:950||苦労して、ここまで来たのに。|It took a lot of time and energy for me to get this far.
+seen01005:951||もしあのことがバレて、周囲に騒がれるようなことになったら…|But if everything came out now...
+seen01005:953|Kotarou|「くわばらくわばら…」|"Evan forbid..."
+seen01005:955|Kotori|「くわがた？」|"Who's Evan?"
+seen01005:957|Kotarou|「小鳥って昔、置き去りにしないで、って言うところをざりがににしないで、って叫んでたよな」|"Hey, Kotori, remember that time you tried to say 'Don't leave me behind', but instead you said 'Don't leave my behind'?"
+seen01005:959|Kotori|「…そんなこと言ってたっけぇぇ？」|"...Did I really say that?"
+seen01005:960||顔を赤らめる。|Her cheeks turn red.
+seen01005:962|Kotarou|「言ってた言ってた」|"You sure did."
+seen01005:964|Kotarou|「可愛かったねぇ」|"It was kinda cute."
+seen01005:966|Kotori|「よせやーぃ…」|"Stop it..."
+seen01005:968|Kotori|「うう、アホだなぁ、昔のあたし…」|"I was such a dumb kid back then..."
+seen01005:970|Kotori|「アホーっ」|"So dumb!"
+seen01005:972|Kotarou|「ほほ」|"Hohoho."
+seen01005:973||恥じ入る小鳥を堪能した。|I revel in her embarrassment for a while.
+seen01005:975|Kotarou|「それでこの千里って、どんな人なの？」|"So what kind of person is this Senri Akane, anyway?"
+seen01005:977|Kotori|「有名だけど、表舞台には出てこない人だね」|"She's really famous, but you never see her in public."
+seen01005:979|Kotori|「裏社会のドンとか、学園の魔女だとか、いろいろ言われてる」|"People call her things like 'Queen of the Underworld' or 'The Witch of the Academy'."
+seen01005:981|Kotarou|「魔女って悪口みたいじゃない？」|"'Witch' sounds a bit like an insult."
+seen01005:983|Kotori|「怖がられてるんだよ」|"Well, it's because everyone's scared of her."
+seen01005:985|Kotarou|「それって、不気味がられてるってことだろ？」|"As in, they think she's a creep?"
+seen01005:986||だいぶニュアンスが違う。|The nuance makes a huge difference.
+seen01005:988|Kotori|「ううん。本当に怖がられてる」|"No, they're literally scared."
+seen01005:990|Kotori|「恐怖されてる」|"Chilled to the bone."
+seen01005:992|Kotarou|「絶大な権力を持ってるから？」|"Because of her influence, or what?"
+seen01005:994|Kotori|「その人に逆らうと…」|"If you defy her..."
+seen01005:996|Kotarou|「逆らうと？」|"If you do...?"
+seen01005:998|Kotori|「おそるべき魔法の力で…」|"She uses her terrible magic to..."
+seen01005:999||俺は唾を飲み込む。|I gulp.
+seen01005:1001|Kotarou|「ま、魔法の力で？」|"To...?"
+seen01005:1003|Kotori|「だいじなお札をハトに変えられちゃう。こわいっ」|"To change all your bank notes into pigeons! Scaryyy!"
+seen01005:1005|Kotarou|「手品だ！」|"That's just a trick!"
+seen01005:1007|Kotarou|「しかもそれ、金まきあげられてるだけ！！」|"AND she's stealing your money!!"
+seen01005:1009|Kotori|「あるいは、恐怖の超能力で…」|"Or she uses her mighty superpowers..."
+seen01005:1011|Kotarou|「超能力まで持ち出すか」|"Wait, is that different from magic?"
+seen01005:1013|Kotori|「針を刺しても割れない風船を見せつけられちゃう。どうしたらいいのっ」|"To pull out a balloon that doesn't explode no matter how many times you stab it with a needle! What can you do against that?!"
+seen01005:1015|Kotarou|「セロテープ貼ってんだよ！」|"All you need for that is a single piece of tape!"
+seen01005:1017|Kotarou|「針刺すとこに貼り込んでんだよ！　それで割れなくなるんだ」|"Just put it over the part you're going to stab and the balloon won't explode!"
+seen01005:1019|Kotori|「しまいにゃ、バナナの皮をむかずに中身をバラバラにする、大イリュージョンが炸裂」|"And to finish it off, she slices a banana to pieces without peeling off the skin! An illusion that chills you down to the marrow!"
+seen01005:1021|Kotarou|「糸！　それ糸！」|"A string! You only need a string to do that!"
+seen01005:1023|Kotarou|「糸通して中身だけ切ってんだよ！　そういうやり方があるんだ！！」|"You just can stick it inside the banana and cut it up that way!"
+seen01005:1025|Kotarou|「超能力なめんな！」|"Don't make fun of superpowers, okay?!"
+seen01005:1027|Kotori|「…ま、そういう感じ」|"...Well, that's the gist of it, anyway."
+seen01005:1029|Kotori|「魔法とか超能力とか呪いとか霊とか、いろいろ操れるみたいな」|"She can supposedly use magic, curses, ghosts, superpowers, and anything else of the sort."
+seen01005:1031|Kotarou|「節操ないな…」|"That doesn't sound very consistent."
+seen01005:1033|Kotori|「オカルトだぁね」|"That's the occult for you."
+seen01005:1035|Kotarou|「絶対ニセモノ、そいつ」|"I bet my right hand she's a total fake."
+seen01005:1037|Kotori|「でも皆の恐怖を一身に集めてます」|"Even so, everyone's still scared of her."
+seen01005:1039|Kotarou|「なんか腹立つなぁ…」|"This whole thing is starting to piss me off..."
+seen01005:1041|Kotori|「あ、でもね」|"Ah, but..."
+seen01005:1043|Kotori|「全然授業に出てこないんだって」|"They say she almost never shows up to class."
+seen01005:1045|Kotarou|「キモがられるから出てきたくないだけだろ」|"I'm sure that's just because she's self-conscious of how everyone's creeped out by her."
+seen01005:1047|Kotori|「ううん、たまに出てくる」|"Not really. She sometimes shows up."
+seen01005:1049|Kotarou|「なら出席日数でアウトだ」|"It's only a matter of time before she gets expelled."
+seen01005:1051|Kotori|「アウトにならない。どれだけ休んでも留年もしないで退学にもならない。なぜか」|"Nope. No matter how many classes she misses, they don't do anything. She never even got held back a year, for whatever reason."
+seen01005:1053|Kotori|「ほとんど休んでるのに、ちゃんと進級してるんだって」|"She never attends, but she keeps advancing through school just fine."
+seen01005:1055|Kotarou|「…なるほどな」|"...I see."
+seen01005:1056||権力絶大という噂の出所が、わかった気がする。|That explains where the rumors about her influence came from.
+seen01005:1057||電球がピコンと灯った。|I can almost see the light bulb popping up above my head.
+seen01005:1059|Kotarou|「小鳥だって、本当に魔女だとか思ってるわけじゃないだろ？」|"It's not like you really believe she's a witch either, do you?"
+seen01005:1061|Kotori|「…まあね」|"...Not really."
+seen01005:1063|Kotarou|「なあ、ちょっと確かめてみないか？」|"Hey... Don't you wanna, like... test her?"
+seen01005:1065|Kotori|「え？　どうやって」|"Huh? How would we do that?"
+seen01005:1067|Kotarou|「調べてみるんだよ。写真週刊誌の記者がやるみたいに」|"By investigating. Like magazine reporters."
+seen01005:1069|Kotarou|「いわば取材だな」|"Interviewing the suspects and stuff."
+seen01005:1071|Kotori|「瑚太朗君がそんなこと言うなんて珍しいね」|"It's weird to hear you suggest something like that."
+seen01005:1073|Kotori|「…惚れた？」|"...Did you fall for her?"
+seen01005:1075|Kotarou|「そんないきなり惚れるか」|"I think I'd need a bit more time for that."
+seen01005:1077|Kotarou|「第一おフェイスも知らないのに」|"Besides, I haven't even seen her face yet."
+seen01005:1079|Kotori|「おつきあいしたいの？」|"Do you want to go out with her?"
+seen01005:1081|Kotarou|「しとうない！」|"No!"
+seen01005:1083|Kotarou|「正体を確かめてやりたいんだよ。こういう超能力とかを食い物にしてるやつをさ」|"I just want to investigate her! Scammers who trick people by pretending to have magic powers just rub me the wrong way, all right?!"
+seen01005:1085|Kotori|「つまりこういうことだぁね！」|"I got it! It's something like this, right?"
+seen01005:1087|Kotori|「朱音、俺がすぐそばで、一生かけてあんたの正体をさぐってやるぜー的な？」|"Akane, can I spend my entire life by your side, investigating the truth lying behind your pretty face?"
+seen01005:1088||ハスキーな作り声で言った。|Kotori's voice is husky.
+seen01005:1090|Kotarou|「プロポーズなんぞしない！」|"I'm not planning to propose to her, okay?!"
+seen01005:1092|Kotori|「らぶらぶ」|"Love is in the air."
+seen01005:1094|Kotarou|「黙らっしゃれ」|"Oh, just shut up."
+seen01005:1096|Kotarou|「くそ…馬鹿にして」|"Geez... Why are you messing with me today?"
+seen01005:1098|Kotori|「いいよ」|"Anyway, sure."
+seen01005:1100|Kotarou|「は？」|"Huh?"
+seen01005:1102|Kotori|「してみよ、取材」|"Let's interview her."
+seen01005:1104|Kotarou|「…いいの？」|"...Really?"
+seen01005:1106|Kotori|「うん。いいよ」|"Yep."
+seen01005:1108|Kotori|「瑚太朗君がいいと思うのなら、やればいいと思うの」|"I think we should do it if that's what you want to do."
+seen01005:1110|Kotori|「それに本当にいい出会いになるかもしんないし」|"And maybe, in the end, you really will meet the girl of your dreams."
+seen01005:1112|Kotarou|「………いや、そういうのは」|"...Don't start that again."
+seen01005:1113||記憶の奥にしまった、ザリッとした記憶が一瞬だけよみがえる。|I feel as though a remnant of a memory I had sealed in the depths of my heart flickers for a moment before my eyes.
+seen01005:1115|Kotori|「最近の瑚太朗君、やる気なんだよね」|"You seem pretty motivated lately, after all."
+seen01005:1117|Kotarou|「…まあね」|"...I guess I am."
+seen01005:1119|Kotori|「協力する」|"I'll cooperate, then."
+seen01005:1121|Kotarou|「…サンキュ」|"...Thanks."
+seen01005:1122||整理なんて全然ついてない。|I really haven't gotten over it. Not even close.
+seen01005:1123||けど時間が解決してくれると、信じるしかない。今は。|But I've always believed time would solve it for me. I have no other choice.
+seen01005:1124||そして昼は一緒にランチを食べた。|We eat lunch together.
+seen01005:1125||小鳥は弁当。|Kotori with her boxed lunch.
+seen01005:1126||俺は惣菜パン。|Me with my bread from the cafeteria.
+seen01005:1127||食べながら、千里朱音を捜す方法を話し合った。|We discuss the whereabouts of Senri Akane as we eat.
+seen01005:1129|Kotori|「いかんせん情報がないよね」|"There's not a lot anyone knows about that."
+seen01005:1131|Kotarou|「三年生…だもんなぁ。接点ないわ」|"Besides, she's a third year... Not really someone we could just run into."
+seen01005:1132||俺も小鳥も上級生に知り合いなんていない。|Neither I nor Kotori have any friends among the upperclassmen.
+seen01005:1134|Kotori|「聞き込みかねぇ？」|"I guess we've got no choice but to ask people for information."
+seen01005:1136|Kotarou|「考えてみれば、なかなか勇気のいる選択肢だよな」|"Now that I think about it, that's a choice that requires more than a bit of courage."
+seen01005:1137||三年生の階に行き、居場所も定かではない上級生の詮索をする。|To go to the third-year floor and ask for the whereabouts of another upperclassman...
+seen01005:1138||ＲＰＧさながら三年生に話しかけていく。|...addressing our seniors like NPCs in an RPG.
+seen01005:1139||そうとうな胆力が必要だろう。|One has to be quite bold to manage that.
+seen01005:1141|Kotarou|「千里って人、もしかしていじめられているんじゃないだろうな」|"I hope she's not being bullied or anything."
+seen01005:1143|Kotori|「そういう感じじゃないみたいだけど」|"It didn't sound like that to me."
+seen01005:1145|Kotori|「ただかなり気難しい人かも…」|"I think she might be a bit hard to approach, though."
+seen01005:1147|Kotarou|「そん時は吉野で培ったトーク力を駆使するしかないな…」|"I'll use the vast charisma I've honed on Yoshino over the years."
+seen01005:1149|Kotori|「ナンパだ。ナンパをするんだ」|"I see! You're going to try to pick her up right off the bat!"
+seen01005:1151|Kotori|「瑚太朗君ゴイスー」|"You're so bold, Kotarou!"
+seen01005:1153|Kotarou|「…何をおっしゃいますやら」|"...I'm not even going to dignify that with a reply."
+seen01005:1155|Kotarou|「むしろ自信がない」|"Besides, I'm not as confident as I sound."
+seen01005:1157|Kotarou|「吉野のあの態度を思い出してみろよ」|"I mean, look at how Yoshino's treating me."
+seen01005:1159|Kotori|「暇つぶしと思って、やるだけやればいいさ」|"Relax. Think of it like... you're just killing time."
+seen01005:1161|Kotarou|「…まぁな」|"...I suppose you're right."
+seen01005:1163|Kotori|「ヤキソバちょーだい」|"Also, gimme that yakisoba."
+seen01005:1164||弁当を持参している癖に、人のパンから惣菜部分をかっさらった。|She has a whole lunch box to herself, but she still pillages the yakisoba off my bread as soon as I let my guard down.
+seen01005:1165||八割方持っていった。|About three quarters of it, too.
+seen01005:1167|Kotarou|「焼きそばパンから焼きそば取ったらただのパンじゃねぇか」|"All I've got left is bread now. Thanks."
+seen01005:1169|Kotori|「…ぱさぱさしてる」|"...It tastes kinda dry."
+seen01005:1171|Kotarou|「パンに挟むためにぱさぱさなんだ…」|"It's dry because it needs to be stuffed in bread..."
+seen01005:1173|Kotori|「まずーい」|"It's gross, actually."
+seen01005:1175|Kotarou|「こいつ…」|"You little..."
+seen01005:1177|Kotarou|「おまえにだけは焼きそば食われたくなかった」|"You of all people had no right to eat my yakisoba."
+seen01005:1179|Kotarou|「かわりにその卵焼きをくれ」|"I demand that fried egg in exchange."
+seen01005:1181|Kotori|「だめ。卵焼きが一番だめ」|"No! Fried egg is my favorite!"
+seen01005:1183|Kotarou|「なんかくれよー、ヤキソバのかわり」|"Then give me something else."
+seen01005:1185|Kotori|「…きんぴらならいいよ」|"...You can have this shredded carrot."
+seen01005:1187|Kotarou|「きんぴらっすか…」|"Carrot..."
+seen01005:1188||あまりにも魅力に乏しい。|That doesn't sound too enticing, to be honest.
+seen01005:1190|Kotori|「見た目は似てる。あなうれし」|"It almost looks like yakisoba from the right angle."
+seen01005:1192|Kotarou|「無茶な慰め方するなよ」|"You don't need to force it that hard."
+seen01005:1193||パンのヤキソバ位置にきんぴらがどっさり落とされる。|She moves the shredded carrot to my bread, replacing the yakisoba.
+seen01005:1194||試しにかじってみる。|I take an experimental bite.
+seen01005:1196|Kotarou|「辛いなこれ…こんな辛いもんだっけか？」|"This is pretty spicy. What'd you do to this carrot?"
+seen01005:1198|Kotori|「うちのは唐辛子たっぷり」|"I like to mix it with chili pepper."
+seen01005:1200|Kotarou|「けっこううまいな。ごはんに合いそう」|"This isn't that bad. It'd go perfect with rice."
+seen01005:1202|Kotori|「怪我の功名？」|"So it was a blessing in disguise?"
+seen01005:1204|Kotarou|「…パンとは合わないけどな」|"It doesn't go that well with bread, though..."
+seen01005:1205||食後。|After lunch...
+seen01005:1207|Kotori|「すぐ旅立つ？」|"Are we setting out on a journey already?"
+seen01005:1209|Kotarou|「そうだな…」|"Yeah..."
+seen01005:1211|Kotarou|「いや、ふたりは寂しい」|"No, wait. It'd be boring with just the two of us."
+seen01005:1213|Kotori|「カップルに間違えられるかもだしね」|"People might mistake us for a couple."
+seen01005:1215|Kotarou|「うーん」|"Hmm."
+seen01005:1217|Kotarou|「それはいいんじゃないか？」|"I wouldn't really mind that, actually."
+seen01005:1218||うまい具合に既成事実になってくれるかもしれん。|Might even help my reputation.
+seen01005:1220|Kotori|「ふしだらＮＧ」|"I can't allow it."
+seen01005:1222|Kotarou|「…左様か」|"...Is that so?"
+seen01005:1223||つれねぇ。|I hoped she'd be a bit more willing...
+seen01005:1225|Kotarou|「では誰か傭兵を雇う」|"In that case, let's hire a bodyguard."
+seen01005:1227|Kotori|「傭兵？」|"A bodyguard?"
+seen01005:1229|Kotori|「有望な人材に心当たりでも？」|"Are you thinking of someone in particular?"
+seen01005:1231|Kotarou|「ないこともない」|"I might be."
+seen01005:1232||吉野を誘う|Ask Yoshino
+seen01005:1233||メンバー募集する|Recruit others
+seen01005:1234||吉野は自分の席に座っていた。|Yoshino is sitting at his desk.
+seen01005:1235||やつの机に近寄る。|And so, I walk over to him.
+seen01005:1237|Kotarou|「吉野、夢冒険しようぜ」|"Yoshino, it's time to go on a fantastic adventure."
+seen01005:1239|Yoshino|「…しねぇ」|"...Die."
+seen01005:1241|Kotarou|「人手、足りないんだ」|"You see, we need more people."
+seen01005:1243|Kotarou|「手伝ってくれ」|"Can we count on your help?"
+seen01005:1245|Yoshino|「…構うな」|"...Leave me alone."
+seen01005:1247|Kotarou|「小鳥と俺とで三人パーティー組もうぜ！」|"It'd be a party of three, with Kotori and me."
+seen01005:1249|Yoshino|「…殺すぞ」|"...I'm going to kill you."
+seen01005:1250||小鳥のもとに戻る。|I return to Kotori.
+seen01005:1252|Kotarou|「吉野はココロ参加する」|"Yoshino said he'll join us platonically."
+seen01005:1254|Kotori|「なにそれ？」|"What's that mean?"
+seen01005:1256|Kotarou|「気持ち的には仲間という意味だ」|"He'll become a member of our group strictly on a spiritual level."
+seen01005:1258|Kotori|「すごく仲良いみたいに聞こえる」|"Sounds like you two are really hitting it off."
+seen01005:1260|Kotarou|「ゲーム的に言うなら、吉野のヒットポイントとか表示するワクだけはあるんだけど、スタンとかしてて戦闘には参加してくれないみたいな感じだ」|"To put it in gaming terms, Yoshino has a hit point gauge, but he doesn't participate in any battles."

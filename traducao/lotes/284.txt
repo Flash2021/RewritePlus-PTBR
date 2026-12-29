@@ -1,0 +1,300 @@
+seen06003:2424||ヘリが屋上へ一気に飛来し、引き上げ用のロープを降ろしてくる。|The helicopter quickly ascends to the roof and lowers a rope to pull us up.
+seen06003:2426|Kotarou|「静流とちはやは！？」|"What about Sizuru and Chihaya?!"
+seen06003:2428|Nishikujou|「すでに回収して先にシェルターへ向かわせたわ。静流ちゃんはともかく、あの鳳って子も頑丈ねぇ」|"I've already recovered them and sent them to the shelter ahead of us. I knew Sizuru was tough, but that Ohtori girl sure is something."
+seen06003:2430|Lucia|「私はこれから……、どうなるんですか…」|"What will... happen to me now...?"
+seen06003:2432|Nishikujou|「辛い戦いよ。でも、私が命懸けで守るわ。もちろん彼もね」|"It'll be an uphill battle, but I'm going to put my life on the line to keep you safe. And him too, of course."
+seen06003:2433||俺は力強く頷いて見せる。二度とひとりぼっちにしない。ルチアのためにも、俺のためにもだ。|I nod firmly. I'm never leaving Lucia alone... for her sake, and for mine.
+seen06003:2435|Nishikujou|「この町を滅ぼした連中に、相応の報いと支払いをさせなくちゃならない」|"I need to make those bastards who decimated this town pay for what they did here."
+seen06003:2437|Nishikujou|「あなたは生き証人。これからの戦いの切り札よ。搭乗しなさい、同志、此花ルチアっ」|"You're our live witness; our ace in the hole for the fight ahead. Now get on, comrade Lucia!"
+seen06003:2439|Nishikujou|「ガーディアンフォース憲章第１条！！」|"Guardian Force Charter, Article 1!!"
+seen06003:2441|Lucia|「わ、“我らは民を守る楯であり、悪を討つ槍である”！」|"W-We are the shields to protect our fellow man, and spears to strike evil down!"
+seen06003:2443|Kotarou|「でけぇ悪がいるぜ。槍を収める筋合いはねぇな！」|"And there's some real evil out there. This is no time to put those spears away!"
+seen06003:2445|Lucia|「う、……うむっ」|"I-Indeed!"
+seen06003:2447|Nishikujou|「搭乗急げ、ぐずぐずするなッ！！」|"Quit yapping and get in already!!"
+seen06003:2449|Nishikujou|「シェルターへ避難後は冷凍睡眠装置に一時収容し、核攻撃後、さらに別のシェルターへ移動する」|"After we evacuate to the shelter, we'll house you in the cryogenic sleep chamber temporarily. After the nuclear strike, we'll move to a different shelter."
+seen06003:2451|Nishikujou|「そこで事情聴取と以後の作戦立案！　しばらくは窮屈だが我慢しろ」|"Once we get there, we're doing a debriefing and planning our strategy! It's going to be pretty cramped for a while, so just suck it up."
+seen06003:2453|Nishikujou|「いいか、貴様はガーディアンジャパンに所属する私の部下であり備品だ！　私の許可なくの生き死には一切許さない！」|"Listen here. You're my subordinate as a member of Guardian Japan. You belong to me! You are not allowed to decide whether you live or die without my permission!"
+seen06003:2455|Nishikujou|「いえ、違うわ。そうよね、天王寺君？」|"No, that's not it. Right, Tennouji?"
+seen06003:2457|Kotarou|「あぁ。俺の許可なく、生き死には絶対に許さない！」|"Yeah. You are not allowed to decide whether you live or die without MY permission!"
+seen06003:2459|Kotarou|「俺が生かす。生きろ！！　俺のために！　だから俺もお前のために生きる！！　早く出発しようぜ…！！　日の出を見る時間はなさそうだ！」|"I'm letting you live, so live! Live for my sake! And I'll live for yours!! C'mon, let's go! We don't have the time to watch the sun rise!"
+seen06003:2461|Lucia|「あ、……あぁ…！！」|"Y... Yeah!!"
+seen06003:2462||ルチアは大慌てで、引き上げ用ロープの輪に自分の体を通す。|In a panic, Lucia threads herself through the loop of the rope.
+seen06003:2463||彼女の華奢な体がみるみる、上空のヘリに引き上げられていく…。|Her small frame looks smaller and smaller as it slowly gets pulled into the helicopter above.
+seen06003:2466|Nishikujou|「天王寺君。ガーディアンに入らない？」|"Tennouji, any interest in joining Guardian?"
+seen06003:2468|Nishikujou|「私の直属で彼女の補佐をしてちょうだい」|"You'll be her aide, directly under my supervision."
+seen06003:2470|Kotarou|「給料は出るんでしょうね」|"Do I get paid?"
+seen06003:2472|Nishikujou|「契約金でどう？　１億くらい出しちゃおうっかな」|"How's a down payment of, say, a hundred million sound?"
+seen06003:2474|Kotarou|「マジすかっ」|"For real?"
+seen06003:2476|Nishikujou|「それ以上は出来高払いねぇ」|"Any more will have to be case-by-case, though."
+seen06003:2478|Nishikujou|「……たっぷり搾り取ってやろうじゃない。うちの可愛いルチアちゃんに、これだけのことをさせてくれた連中に、たっぷりと」|"After everything they put my cute, adorable Lucia through, we're going to milk those bastards for everything they've got. Down to every last cent."
+seen06003:2480|Kotarou|「金だけ？」|"Just money, then?"
+seen06003:2482|Nishikujou|「ブン殴る方がいい？」|"Do you want to beat them up instead?"
+seen06003:2484|Kotarou|「なら決まりだな。その両方だっ！」|"Deal. I'll take both!"
+seen06003:2487|Newsreader A|『風祭市核テロ事件一周年の今日、現地には大勢の遺族が訪れています』|"Today marks the first anniversary of the nuclear terrorist attack on Kazamatsuri. Many of the bereaved families are visiting the site."
+seen06003:2489|Newsreader A|『犠牲者を２０万人以上も出した史上最悪のテロ事件であるにもかかわらず、この事件の全容は未だ解明されていません』|"Despite being the worst terrorist attack in history with over 200,000 victims, the full details of what really happened are still unclear."
+seen06003:2491|Newsreader A|『国際テロ組織ガイアは、当事件へのかかわりを否定し続けています』|"The international terrorist organization Gaia continues to deny any involvement in the incident."
+seen06003:2493|Newsreader A|『また、核爆発はテロリストによるスーツケース型核爆弾の一斉爆発ではなく、クラスター核弾頭によるものであるとの指摘する専門家もおり、』|"Experts have determined that the explosions were not caused by a coordinated detonation of several suitcase-sized nuclear bombs from the terrorists, but a cluster nuclear warhead."
+seen06003:2495|Newsreader A|『政府は唯一のクラスター核弾頭保有国であるアメリカに対し、資料の開示を要求していますが、これにアメリカ側が応じる可能性は低いと思われます』|"The government has demanded that the United States, the only country in possession of cluster nuclear warheads, disclose their documents, but it is highly unlikely that they will comply."
+seen06003:2497|Newsreader A|『核爆発の前日に使用された毒ガスについても、未だその正体は不明で、風祭市への立入禁止措置解除は未だ見通しが立っていません』|"The poison gas that was unleashed the day before the nuclear attack has yet to be identified. It has yet to be seen when the ban on entering Kazamatsuri will be lifted."
+seen06003:2499|Newsreader B|『…枢機卿団長引退に伴い、枢機卿団の三分の一に当たる人数が一度に引退することは、極めて珍しいことです』|"It is extremely rare for the dean of the College of Cardinals to retire together with a third of its members."
+seen06003:2501|Newsreader B|『一説には枢機卿団内での熾烈化した権力闘争が背景にあり、痛みを伴う改革に着手したのではないかとする見方もあります』|"Some believe that these are growing pains from the decision to embark on reforms, as a result of a fierce power struggle in the background of the College of Cardinals."
+seen06003:2503|Newsreader B|『フランチェスコ枢機卿団長の引退理由も健康上の理由ということになっていますが、一方で直前まで精力的に世界外交を取り仕切っており、』|"Cardinal Francesco's retirement has also been attributed to health reasons, but he was actively involved with world diplomacy up until his retirement."
+seen06003:2505|Newsreader B|『何らかの政治的な背景があるのではないかと思われるのも、避けにくいようです』|"It will be difficult to avoid suspicions of political motivations behind these developments."
+seen06003:2508|Nishikujou|「いいんじゃない？　健康上の理由」|"Health reasons? Sure, that'll work."
+seen06003:2510|Nishikujou|「表沙汰にしたくない連中と、これを機会に一気に膿み出しをしたい連中の思惑が一致したんでしょう」|"I suppose those who didn't want to fess up in public and the ones who wanted to use this chance to clear out the trash all thought the same thing."
+seen06003:2512|Auxiliary Bishop|『彼らは彼らの時代に、彼らの方法で世界に貢献した』|"They contributed to the world in their era, in their own ways."
+seen06003:2514|Auxiliary Bishop|『なら新陳代謝に従い、新しい時代は新しい人間に、新しい方法で任せるべきだよ』|"We should follow this wave of renewal. Leave it to new people and new approaches for this new era."
+seen06003:2516|Auxiliary Bishop|『彼らは彼らの正義に従ったんだ。温かい拍手をもって引退を祝福すべきだと、そう解釈するのが適当だろうね』|"They pursued their own brand of justice. I think it's only right that we give their retirement our blessings with warm applause."
+seen06003:2518|Nishikujou|「あなた出世するわ」|"You're really climbing that corporate ladder."
+seen06003:2520|Auxiliary Bishop|『言葉通りに受け取るよ』|"I'll take that as a compliment."
+seen06003:2522|Nishikujou|「ルチアちゃんの件まで、まるまる闇に葬ろうって言うわけじゃないといいんだけどね」|"They'd better not completely sweep everything about Lucia's incident under the rug."
+seen06003:2524|Auxiliary Bishop|『此花ルチアが決して事を荒立てないことを条件に、新団長は最大限の保護を約束してくれた』|"The new dean promised that he would confer his utmost protection on the condition that Konohana Lucia does not try to rock the boat."
+seen06003:2526|Nishikujou|「保護という名の監視よねぇ？」|"Protection, i.e. surveillance?"
+seen06003:2528|Auxiliary Bishop|『お互い様だ。君の爆弾は最大限の脅しになってるよ』|"It goes both ways. Your bomb is the biggest possible threat there is."
+seen06003:2530|Nishikujou|「世界中のサーバーに風祭事件の真相を分散してあるわ」|"I've spread the truth about the Kazamatsuri incident to servers all over the world."
+seen06003:2532|Nishikujou|「もし私たちの身に何かあってアクセスが途絶えれば、それは自動的に世界中に配信される」|"If something happens to us and we lose access, that information will automatically spread all over the world."
+seen06003:2534|Nishikujou|「爆弾なんて酷いわね。ルチアちゃんと、その保護者である私たちの、正当な保険じゃない」|"Really, a 'bomb'? How mean. I think it's just the right amount of insurance for Lucia and us as we keep her safe."
+seen06003:2536|Auxiliary Bishop|『君らしい保身術だ。とにかく、枢機卿団は君と事を荒立てるつもりは毛頭ない』|"That manner of self-protection is so like you. In any case, the College of Cardinals has no intention of getting on your bad side."
+seen06003:2538|Auxiliary Bishop|『表沙汰には出来なくても、“鍵”を抹殺するために、彼女が殉教の覚悟を見せてくれたことについて、高く評価しているよ』|"They truly admire her resolute martyrdom for eliminating the Key, even though the truth of her actions will never see the light of day."
+seen06003:2540|Auxiliary Bishop|『そうでなくては、あんな莫大なカネは出てこないね』|"Why else would they have spent so much money?"
+seen06003:2542|Nishikujou|「嫌ぁね。全部必要経費よ」|"Hey now, it's all necessary expenses."
+seen06003:2544|Nishikujou|「ルチアちゃんの生活環境を豊かにして、そして何者かの陰謀に備えるためには、充分な設備投資がなくちゃ。ちゃんと領収書も切ってるはずよ？」|"In order to provide Lucia with an enriching environment and to prepare for any possible schemes against her, we needed some significant capital investment. I gave you a proper receipt, didn't I?"
+seen06003:2546|Auxiliary Bishop|『今度はフロリダにプール付き豪邸買っただろ。バレてるぞ』|"You just bought a mansion with a pool in Florida, didn't you? Getting a little obvious here."
+seen06003:2548|Nishikujou|「セーフハウスに決まってるじゃない。私たち、いつプロジェクトの残党に狙われるかもわからないんだから」|"That's a safe house, of course! Who knows when we could get attacked by the remnants of the Project?"
+seen06003:2550|Nishikujou|「……ブレンダたちの居場所は未だ掴めないの？」|"...You still haven't figured out where Brenda and the others are hiding?"
+seen06003:2552|Auxiliary Bishop|『ワルシャワ以降の足取りは不明だ。もちろん、手は尽くしている』|"Their tracks have gone cold since Warsaw. We've been trying our best, of course."
+seen06003:2554|Auxiliary Bishop|『君の申請が通り、彼らの賞金額はゼロが２つ増えたそうだ。もはや誰であろうと、彼らを匿う価値はないね』|"Your request got approved, by the way... We just added another two zeroes to their bounty. There isn't any worth in harboring them now, no matter who it may be."
+seen06003:2556|Nishikujou|「彼らとその目的を、カネより尊いと誤解する馬鹿が現れない限りね」|"As long as there aren't any idiots out there who consider their goals worth more than the money."
+seen06003:2557||ブレンダたち、プロジェクトの残党は、未だ行方をくらませている。|We still haven't been able to track down the location of Brenda and her cohorts.
+seen06003:2558||彼らは徹底的な合理主義者だから、今や完全にガーディアンに保護されているルチアを、万難を排して再び狙うリスクは犯さないだろう。|Those guys are realists through and through. Now that Lucia is completely under Guardian's protection, they won't take the huge risk of going after her.
+seen06003:2559||それより。|More importantly...
+seen06003:2560||……彼らが狂った妄想を今もどこかで研究し続け、罪もない子供たちを、その生贄にしているかもしれないことを思うと、やりきれない気持ちになる。|When I think about how they could still be continuing their sick experiments somewhere, sacrificing innocent children for their crazy delusions, it feels like a thorn in my side.
+seen06003:2562|Auxiliary Bishop|『国際的賞金稼ぎネットワークが２つ、連携して追っている』|"I've already linked up with two international bounty hunter networks."
+seen06003:2564|Auxiliary Bishop|『あと、小国の情報機関も賞金目当てで追跡してるようだ。それでも発見できない以上、彼らはすでに名を変えて潜伏してしまっているだろうな』|"Also, it seems like the intelligence agencies of smaller countries are also tracking them for the bounty. If we still can't find them, it's likely that they've already changed their names and gone into hiding."
+seen06003:2566|Auxiliary Bishop|『恐らく、彼らの発見は死後のＤＮＡ鑑定になると思われる。研究者の実績は名前と一体だ。すでに社会的抹殺に成功していると思っていいだろうな』|"Perhaps we'll only be able to find them through post-mortem DNA analysis. A researcher's track record is as good as their name. I think it's safe to assume that they're as good as gone from society."
+seen06003:2568|Nishikujou|「連中の手配写真入りトランプが、全部、暖炉にくべられる日まで。私たちの枕は高くなりそうにないわ」|"I don't think I can sleep soundly until I can toss the wanted posters of every single member of theirs into the fireplace."
+seen06003:2570|Auxiliary Bishop|『それでフロリダか？　次はどこだ。内緒にしてやるから今度招待しろ』|"And that explains Florida? What place is next on your list? Look, I'll keep it a secret, so just invite me over next time."
+seen06003:2572|Nishikujou|「無論。ファーストクラスで呼んであげるわよ」|"Of course. I'll fly you over, first class."
+seen06003:2574|Auxiliary Bishop|『彼らはどうしてる？』|"And how are they doing?"
+seen06003:2576|Nishikujou|「元気よ。日本のボロシェルターと違って、欧米各国のシェルターは快適みたい。また今週から別の国の新しいシェルターに移動してもらってるわ」|"Just fine. Unlike those run-down shelters in Japan, the ones in the west are quite pleasant. I'm having them moved to another country's shelter within the week."
+seen06003:2578|Auxiliary Bishop|『彼女が地上に戻れる日は、訪れそうかね？』|"Will a day ever come when she can return to the surface?"
+seen06003:2580|Nishikujou|「………それこそまさに、父以外の誰も知らない、ね」|"...Now that, only the Father almighty knows."
+seen06003:2582||広大な岩砂漠の光景と、外国語の標識は、そこが明らかに日本でないことを教えてくれた。|The sight of the vast, rocky desert and signage in a foreign language tell us that we're clearly not in Japan.
+seen06003:2583||家一軒はおろか、最後に人影を見たのは何時間前かという、こんな無人地帯に、誰が何の為に舗装道路を作ったやら…。その労力は尊敬せざるを得ない。|I haven't seen a single house, or even a single person in the last few hours. For whom were these paved roads even built in this deserted area...? I have to respect their tenacity.
+seen06003:2584||そんな道を砂埃を上げて、車列が走り抜けていく。|The convoy of cars drives down these roads, kicking up clouds of dust.
+seen06003:2585||車列の中央には大型トレーラー。|In the middle of the motorcade is a large trailer.
+seen06003:2586||その前後は、高級民間傭兵会社の武装ジープで護衛されていた。|Bookending it are several armed jeeps of a high-class private military contractor.
+seen06003:2587||彼らは民間傭兵ではあるが、その資本は１００％ガーディアンが握っており、事実上のガーディアンの精兵集団だった。|Though they are a PMC, Guardian controls 100% of their funds. They are effectively one of Guardian's elite corps.
+seen06003:2588||大型トレーラーの荷台には、あまり好んで近寄りたくないことを示す警告マークが記されている。|The trailer's bed is plastered with warning symbols, indicating that it should not be approached without good reason.
+seen06003:2589||そのトレーラーの後部座席に、……瑚太朗と静流の姿があった。|In the trailer's back seat sit Kotarou and Sizuru.
+seen06003:2591|Sizuru|「……コタローには話しておく。良くない知らせだ」|"...I need to tell you something. It's not good news."
+seen06003:2593|Kotarou|「ルチアには話す必要は？」|"Does Lucia need to know?"
+seen06003:2595|Sizuru|「コタローの胸にしまう程度でいい」|"It's best to keep it to yourself."
+seen06003:2597|Kotarou|「あれだろ。新しい抑制剤。やっぱりうまく行かなかったってんだろ…」|"I bet the new suppressant didn't work out. Is that it?"
+seen06003:2599|Sizuru|「……残念だ」|"...Unfortunately."
+seen06003:2601|Kotarou|「俺は気にしてねぇ。一朝一夕に、そううまく行くとは思ってねぇさ」|"Doesn't bother me. I didn't expect things would work out overnight."
+seen06003:2603|Sizuru|「最初の検査結果は間違いだったそうだ。……それでも、ルチアの毒を３割は抑制できる結果が出た」|"Apparently, the initial test results were wrong... Still, we were able to determine that we can suppress her poison by about 30 percent."
+seen06003:2605|Kotarou|「その千分の一の毒で、サンタブローシアの事件が起こった。……まだまだ先は長いな」|"And what happened in Santa Brosia was just from 0.1 percent of her current poison...? Man, we've got a long way to go."
+seen06003:2607|Sizuru|「とーかも、さらに研究予算を割くように指示してくれた。より優秀な研究者を招くそうだ」|"Touka already ordered an increase in the R&D budget. It looks like we can get even better researchers."
+seen06003:2609|Sizuru|「そして何より、コタローの協力に彼らは感謝している」|"We're really grateful for your help, too."
+seen06003:2611|Kotarou|「何でも言ってくれよ。血液採取だろうと粘膜採取だろうと、尿だろうと便だろうと、何でも協力するぜ」|"Just say the word. Blood samples, mucus samples, pee, poop, whatever the heck you need."
+seen06003:2612||いつの日にか、ルチアが再び陽光の下に戻れる希望が、俺の協力でわずかでも繋がるなら。|If my assistance can lead to the hope of letting Lucia live under the sun again...
+seen06003:2613||俺はどんな協力でも厭わないだろう。|I wouldn't turn down any request.
+seen06003:2614||……ルチアには一応、話そうと思う。最初の検査の結果が良好だったと聞いて、期待してしまっていたから。|...I am considering talking to her about it. She did get her hopes up when she heard about how good the initial tests were.
+seen06003:2615||大事なのは新しい抑制剤がうまく行ったかどうかじゃない。|The important thing isn't whether the new suppressant worked out well.
+seen06003:2616||そんなのに関係なく、俺はいつまでもルチアと一緒にいるってことだ。|Regardless of how it turns out, I'm going to be with Lucia forever.
+seen06003:2617||もちろん、もう一度太陽の下を一緒に歩きたいって夢がないわけじゃない。|Of course, it's not like I don't dream of walking together under the sun with her.
+seen06003:2618||しかしそれは、ルチアと一緒に過ごしたいという希望からは、だいぶ順位が落ちる。|But, well, it's pretty far down the list compared to just spending my life with her.
+seen06003:2620|Sizuru|「ネバダのシェルターはどうだった」|"How was the Nevada shelter?"
+seen06003:2622|Kotarou|「快適だったぜ」|"It was pretty nice."
+seen06003:2624|Kotarou|「太陽光マシンにフィットネス施設。プールは拍子抜けだったな。ありゃプールってより銭湯だ」|"There was a sunlight machine and a gym, though the pool was kind of a letdown. It was more like a giant bath than anything."
+seen06003:2626|Kotarou|「あー、ゲーム機の手配、ありがとうよ。ルチア、最近はかなり腕を上げててさ」|"Oh, and thanks for the console. Lucia's gotten really good lately."
+seen06003:2628|Kotarou|「ネット対戦バリバリ。ＧＲＡＺＥＢＬＵＥ・２ｎｄなんか、俺と互角以上だぜ」|"She's been tearing her way through the online rankings. Just as good as me at GrazeBlue 2nd, if not better."
+seen06003:2630|Sizuru|「世界で一番豪勢な引き篭もりだな」|"She must be the most pampered shut-in in the world."
+seen06003:2632|Kotarou|「日本のシェルターが一番ヒデェ。頼むからもうちょいマシに改装してくれ」|"Japan's shelter was the worst. Seriously, could you guys spruce it up a little?"
+seen06003:2633||俺とルチアは今、……前世紀のガーディアンが世界中に作り忘れ去った、核シェルターを転々とする日々を送っている。|Lucia and I have been transferring back and forth between Guardian's old shelters that were built in the last century.
+seen06003:2634||本当は一箇所に留まりたいが、ルチアを何かの陰謀に使おうと目論む連中が現れないとも限らない。|As much as we'd like to just sit still in a single place, who's to say that someone might not be plotting to use Lucia in one of their schemes?
+seen06003:2635||その為、数週間単位で世界各地のシェルターを転々としていた。|For that reason, we've been staying in shelters all over the world for a few weeks at a time.
+seen06003:2636||最初は、こんな生活、長くは持たないと思っていた。|Initially, I thought that we wouldn't last living like this.
+seen06003:2637||……何しろ、風祭市のシェルターがあんなにも無骨で、まるで地下倉庫のようなところだったから。|I mean, Kazamatsuri's shelter was so crude and run-down that it felt like nothing more than some underground storage depot.
+seen06003:2638||しかしあれは、日本人的なセンスの無さがそのまま出たシェルターであったことが、後にわかった。|I only found out later on that the shelter was just a result of the Japanese people's distinct lack of taste.
+seen06003:2639||世界各地のシェルターは、もっともっと、はるかに快適だったのだ。|The other shelters around the world were much, much more pleasant to stay in.
+seen06003:2641|Sizuru|「箱舟計画は、当時の権力者たちが、核戦争後も快適に過ごそうと目論んで作ったものらしい」|"The ones in charge at the time put the Ark Project together with the idea of surviving a possible thermonuclear war with as much comfort as possible."
+seen06003:2643|Kotarou|「だな。シェルターどころか、地下に丸々埋まった三ツ星ホテルみたいなもんさ」|"Looks like it. Those weren't shelters; they were more like underground three-star hotels."
+seen06003:2645|Kotarou|「それを俺とルチアで二人占めなんだから、豪勢な話さ」|"Letting me and Lucia stay in places like that feels like a luxury."
+seen06003:2646||各種設備に、気の利いたアメニティ。西九条先生もその辺はわかってるらしく、実に快適に行く先々のシェルターを改装してくれる。|There are all sorts of facilities and thoughtful amenities. Ms. Nishikujou seems to be pretty aware of what we need and has been working on having the shelters we're going to renovated.
+seen06003:2647||そして、ネット回線は本当に偉大だ。世界中のどこにいても、不自由なく友人たちと会話できる。|The internet connection is amazing, too. We can talk to our friends anywhere in the world without any problems.
+seen06003:2648||ニュースも見られるし、某匿名掲示板だって読み放題の書き放題さ。これのお陰で、閉塞感はまったくない。|I can watch the news as well, and I can post all I want on certain anonymous imageboards. I don't feel particularly isolated or anything.
+seen06003:2649||だから、どこのシェルターにいても、ルチアは相変わらず静流と楽しく会話が出来ている。|That way, Lucia can still enjoy talking with Sizuru no matter what shelter we're in.
+seen06003:2650||何も不自由はない。欲しいものだって、静流を経由して、西九条先生が何でも手配してくれる。|We don't feel inconvenienced. If there's anything we want, we can ask Sizuru to have Ms. Nishikujou prepare it for us.
+seen06003:2651||……聞いた話では、風祭事件の真相をネタに方々を脅し、巨万の富を得たとか。|From what I heard, we made a huge amount of money from threatening people with the truth of the Kazamatsuri incident.
+seen06003:2652||少なくとも、あの事件を主導した黒幕たちは一人の例外もなく、西九条先生の言うところの「正義の鉄槌」が下されたらしい。|And at the very least, every single person who was behind it was, as Ms. Nishikujou said, "smitten with the hammer of justice".
+seen06003:2653||……その辺はまぁ、先生に任せておこう。|Well, I'll leave that part entirely up to her.
+seen06003:2654||俺ならそんな陰謀生活、半年で胃に穴が開いちまいそうだが…。……きっと、あの先生のこと。|I'd probably get an ulcer in half a year if I was the one dealing with all that conspiracy stuff... but this is Ms. Nishikujou.
+seen06003:2655||飄々とやりくりをしてくれるだろう。|She'll probably take care of it without even breaking a sweat.
+seen06003:2656||前方に、有刺鉄線のフェンスが見えてくる。|I can see barbed wire fences ahead of us.
+seen06003:2657||どうやら目的地に到着したようだ。|Looks like we've arrived at our destination.
+seen06003:2658||運転手の傭兵に、静流が流暢なスペイン語で指示を出している。|Sizuru gives directions in fluent Spanish to the military contractor driving for us.
+seen06003:2659||俺たちはトレーラーを下車する。|We get off the trailer.
+seen06003:2660||静流は出迎えた現地ガーディアンの兵士たちに指示し、積荷を搬送させていた。|She instructs the local Guardian staff and has the container transported in.
+seen06003:2661||あの危険物コンテナの中身はルチアが眠る冷凍睡眠装置だ。|Within the biohazard-marked container is Lucia's cryo sleep chamber.
+seen06003:2662||しかし彼らは中身を知らない。|Not that any of them knows, though.
+seen06003:2663||丁重に扱いながらも、もし中身が破損して不気味な廃液が溢れ出したらどうしようと、はらはらしているようだった。|Although they take care in handling it, they're definitely anxious about accidentally damaging it and leaking some hazardous waste.
+seen06003:2665|Kotarou|「今回はとんぼ返りだって？　寂しいな。一日くらい滞在していけばいいのに」|"You're headed back right away? That's too bad. You could at least stay with us for a day."
+seen06003:2667|Sizuru|「次のシェルターではまた私ものんびりする。今回は急な仕事だ」|"I'll take it easy at the next shelter. I've got an urgent mission lined up."
+seen06003:2669|Kotarou|「ガーディアンの？」|"With Guardian?"
+seen06003:2671|Sizuru|「旧風祭市近隣にドルイドが潜伏しているという情報がある」|"We've received reports of some druids sneaking around the vicinity of the old Kazamatsuri."
+seen06003:2673|Kotarou|「ドルイドか…」|"Druids..."
+seen06003:2674||詳しくは知らないが…ガイアの魔物使いと同様の存在らしい。|I'm not that familiar, but apparently they're pretty similar to Gaia's summoners.
+seen06003:2675||ふと、ちはやのことが脳裏を過ぎる。|For a moment, Chihaya flashes by in the back of my mind.
+seen06003:2676||…あいつは、風祭での事件の後、現れた咲夜と共に、どこかへ消えてしまった。|After the Kazamatsuri incident, Sakuya showed up, and she disappeared together with him.
+seen06003:2678|Kotarou|（まさかな…）|(Don't tell me...)
+seen06003:2679||ルチアを助けたときの、ちはやの言葉。あんな言葉を紡ぐ人間が、ガイアの思想なんかに染まっているものだろうか。|What Chihaya said when we rescued Lucia... Would someone tainted by Gaia's ideology say those things?
+seen06003:2680||…少なくとも、敵でなければ、それがいい。そう思う。|...Well, as long as she isn't our enemy, then that's good enough.
+seen06003:2682|Sizuru|「“鍵”の顕現を疑わせる情報も数件。……真偽を確かめる必要がある」|"There are numerous reports of another possible manifestation of the Key... We need to verify whether they're true."
+seen06003:2684|Kotarou|「また“鍵”の噂か。……先日のアフリカの件はシロだったんだろ？」|"More rumors about the Key...? Wasn't it a false alarm in Africa the other day?"
+seen06003:2686|Sizuru|「シロならいい。クロなら、また新しい戦争の始まりだ」|"As long as it's false, then it's fine. If not... it'll be the start of another war."
+seen06003:2688|Kotarou|「“鍵”、か。……一体、何なんだろうな」|"The Key, huh...? What is it really, though?"
+seen06003:2690|Kotarou|「あれだけ何度も話題にしたのに、俺はついに一度も“鍵”なるヤツを拝んじゃいねぇ」|"We've talked about it so many times, but I've never even seen it in person."
+seen06003:2692|Sizuru|「あるいは、コタローたちのすぐ近くにいたかもしれない。……気付かなかっただけで」|"Or maybe it really was right under our noses all this time... and we just never noticed."
+seen06003:2694|Kotarou|「かもな」|"Maybe."
+seen06003:2696|Kotarou|「……せめてあと百年くらいは、地上を騒がせないでくれることを祈るぜ」|"...I'll just pray that we won't have any more trouble for the next hundred years or so."
+seen06003:2698|Kotarou|「……ルチア、起きてるか？」|"...Lucia, you awake?"
+seen06003:2700|Lucia|「さっき意識が戻った。もう窮屈だ。出たい」|"My consciousness just returned. It's cramped in here, so let me out."
+seen06003:2702|Kotarou|「あぁ、今、蓋を開けるぜ」|"Yeah, I'll open it up now."
+seen06003:2703||手馴れた操作で、俺は冷凍睡眠装置のロックを解除する。|I've grown used to opening the lock on this cryo sleep chamber.
+seen06003:2704||ゆっくりと重厚な金属音を立てながら、巨大な黒いベッドは厳重なロックを外していく。|With a deep metallic clunk, the lock on the giant black bed comes undone.
+seen06003:2706|Kotarou|「おはよう、眠り姫」|"Morning, Sleeping Beauty."
+seen06003:2708|Lucia|「おはよう。……眠る度に、いつも不安になる。千年経ってないかなって」|"Morning... I'm anxious every time I go to sleep, wondering if a thousand years will have passed when I wake up."
+seen06003:2710|Kotarou|「安心しろ。千年経ってても、俺はここにいて、お前が蓋を開けて最初に顔を見る男でいてやらぁ」|"Relax. Even after a thousand years, I'll still be here. I'll be the first guy you see when the lid gets opened."
+seen06003:2712|Lucia|「ふふっ、ありがとう」|"Hehe, thanks."
+seen06003:2713||ルチアはゆっくりと起き上がり、うーんと伸びをする。|Lucia slowly gets up and stretches.
+seen06003:2714||俺がうやうやしく手を差し出すと、それを取って、ベッドから降りる。|I offer her a hand. She takes it and gets up from the bed.
+seen06003:2716|Lucia|「ここは初めてのシェルターだな」|"This is our first time at this shelter, isn't it?"
+seen06003:2718|Kotarou|「外は岩砂漠のなかなか雄大な景色だったぜ」|"Excellent desert view outside."
+seen06003:2720|Kotarou|「そうそう、静流は急ぎの仕事で、今回はとんぼ返りだってさ」|"Oh right, Sizuru had an urgent mission, so she had to head straight back."
+seen06003:2722|Kotarou|「次のシェルターでは、のんびり過ごそうと言ってた」|"She said she'd chill with us a bit more at the next shelter, though."
+seen06003:2724|Lucia|「そうか、残念だ…」|"I see. That's too bad..."
+seen06003:2726|Lucia|「……でも、瑚太朗とすぐに二人きりになれるから、…たまにはいいかな」|"But that means the two of us get to be alone right away. It's nice once in a while."
+seen06003:2728|Kotarou|「腹が空っぽだろ。メシを食ったら探検してみようぜ」|"Your stomach's empty, right? Let's have something to eat before checking it out."
+seen06003:2730|Kotarou|「さっき、内装を見てみたが、ここもなかなかのもんだった。静流の話じゃ、ビデオシアターにテニス場まであるらしいぜ」|"I took a look inside, and it looks like a pretty nice place. Sizuru said there's a movie theater and even a tennis court."
+seen06003:2732|Lucia|「そんなものまであるのか…。……やはり前世紀ガーディアンの無駄遣いは、厳しく糾弾されるべきだ…」|"It even has those things...? I suppose they were right to condemn Guardian in the 20th century for being so frivolous with spending."
+seen06003:2734|Kotarou|「そのお陰で、俺たちはいい待遇でいられるわけだけどな」|"It's thanks to them that we get to live in the lap of luxury, though."
+seen06003:2736|Lucia|「確かに。風祭のシェルターにだけは戻りたくない」|"That is true. Kazamatsuri's shelter is the one place I don't want to go back to, though."
+seen06003:2737||俺たちは笑い合いながら、無機質な倉庫室を出る。|As we joke around, we depart from the cold, inorganic storeroom.
+seen06003:2738||一般区画は天井も高く、明るくて快適だ。|The common area has a high ceiling, and everything is nice and brightly lit.
+seen06003:2739||空調もばっちり。外の温度が信じられなくなる。|The air conditioning is perfect, too... You wouldn't even believe that it's a desert outside.
+seen06003:2741|Lucia|「今日は、何日だ……」|"What day is it today...?"
+seen06003:2743|Kotarou|「……ちょうど１年目だよ。慰霊祭をやってるそうだ」|"It's been exactly a year now. They're even holding a memorial ceremony and everything."
+seen06003:2745|Lucia|「…………………」|"......"
+seen06003:2747|Kotarou|「……あとで犠牲者のために祈ろう」|"Let's pray for the victims later."
+seen06003:2749|Lucia|「そうしよう……」|"Let's..."
+seen06003:2750||ルチアは一日たりとも、あの惨劇での犠牲者のことを忘れたことはない。|There hasn't been a single day that Lucia forgot about the victims of that tragedy.
+seen06003:2751||……仮にルチアがブレンダの作戦を拒否していたとしても、非人道的な手術によって、ルチアの意志にかかわらず作戦が決行されていた。|Even if Lucia had refused to participate in Brenda's plan, it would have been carried out regardless of her will after that inhumane surgery.
+seen06003:2752||後に、プロジェクトの研究所から押収された資料で、それが証明された。|Documents that were later confiscated from the Project's laboratories proved this to be the case.
+seen06003:2753||毒性を高める手術を受けさせられた彼女は、その時点でもう、秒読みを開始した爆弾だった。|After being forced to undergo surgery to increase her toxicity, she was already a ticking time bomb at that point.
+seen06003:2754||彼女には、被害を最小限にするあらゆる努力の余地はもう、残されていなかったのだ…。|There was absolutely no possible way to minimize the damage, no matter what measures they could have tried.
+seen06003:2755||だから自分を責めるなと言ったって、……それでルチアから罪の意識が消えることはない。|We've been telling her not to blame herself... but Lucia's guilt has never left her conscience.
+seen06003:2757|Lucia|「例の、先日の新型抑制剤の結果はどうだった？　かなり良い数値が出たと聞いていたのだが」|"How were the results of the new suppressant the other day? I heard that we got some good measurements."
+seen06003:2759|Kotarou|「……まだまだ先は長いらしい。あまり期待するな、だとさ」|"...Looks like we've still got a long way to go. They said not to expect too much."
+seen06003:2761|Lucia|「………………」|"......"
+seen06003:2763|Kotarou|「ってことは。まだまだ当分、俺たちは二人っきりってわけさ」|"Guess that means it'll just be us two for a while longer."
+seen06003:2765|Kotarou|「……のんびり待とうぜ、新しい薬」|"Let's just wait patiently for the new medicine."
+seen06003:2766||ルチアは立ち止まり、薄暗い天井を見上げる。|Lucia stops and looks up at the dim ceiling.
+seen06003:2768|Lucia|「これが恐らく、……私への、罰なのだ」|"This must be... my punishment."
+seen06003:2770|Kotarou|「………………」|"......"
+seen06003:2772|Lucia|「私はあの時、……大勢の犠牲が出ることを厭わなかった」|"At the time... I had no qualms about just how many victims there would be."
+seen06003:2774|Lucia|「これはそれに対する、……罰なのだ」|"This is my punishment for that."
+seen06003:2776|Kotarou|「あの時点ではルチアの意志に関係なく、……そしてもう、何もかもが手遅れだった」|"At that point, it would have happened even if you weren't willing to work with them. It was already too late to do anything."
+seen06003:2778|Kotarou|「仮に、避難勧告が市内に出されたとしても、……犠牲者の数は変わらなかったろうと言ってる」|"They said that even if the city issued an evacuation warning, there wouldn't have been much difference in the number of casualties."
+seen06003:2780|Lucia|「……………」|"......"
+seen06003:2782|Lucia|「……私は、あの日、正義を裏切った罰として」|"As punishment for betraying justice that day..."
+seen06003:2784|Lucia|「生涯、日の光を見ないことを誓おう。……それが、私の名に相応しい罰だ」|"I swear that I will never again see the light of day for as long as I live. Perhaps a fitting penance for my name."
+seen06003:2786|Kotarou|「もうそれ以上はよせ。……今はただ、あの惨劇を二度と誰も繰り返さないよう、祈ろう」|"Hey, enough of that... Look, let's just pray that a tragedy like that never happens again."
+seen06003:2787||ルチアから、罪の意識が消えることは多分、……永遠にない。|I doubt Lucia's feelings of guilt will ever truly go away.
+seen06003:2788||彼女の言葉を借りるなら、……千年の後。|To borrow her words... maybe in a thousand years.
+seen06003:2789||毒と錆に覆われ、人類が滅ぶまで……。|Maybe once the earth is covered in rust and poison, and humanity ceases to exist.
+seen06003:2791|Kotarou|「この向こうがエントランスルームだ。自然光を再現してて、天井も高く、実に快適だ」|"The entrance room is just past this door. There's a really high ceiling with simulated natural sunlight. It's actually pretty nice."
+seen06003:2793|Lucia|「そうなのか。楽しみだ」|"Is there now? How exciting."
+seen06003:2795|Kotarou|「絶対に驚く。だから、ほれほれ」|"You're in for a surprise, I swear. C'mon, let's go!"
+seen06003:2797|Lucia|「お、おい、何の冗談だ？　あはは、ちょっとやめろ…っ」|"H-Hey, is this some kind of a joke? Ahaha, stop it...!"
+seen06003:2798||後からひょいっと、ルチアの両目を塞ぐ。|I sneak up behind Lucia and cover her eyes.
+seen06003:2799||何の冗談かとルチアがくすぐったそうに抵抗する。|Lucia wriggles around, wondering if I'm setting her up for something.
+seen06003:2801|Kotarou|「きっと驚くから。だから黙って目隠しされてろっ」|"Trust me, it'll knock your socks off. Just lemme keep your eyes covered!"
+seen06003:2803|Lucia|「し、仕方ないな。付き合うぞ、茶番に……」|"Oh, all right. I'll play along, then..."
+seen06003:2804||ルチアの両目を塞いだまま、近未来的なドアに近付く。|With Lucia's eyes covered, we approach the futuristic-looking door.
+seen06003:2805||シュルっと心地よい音を立てて、……眩いエントランスの光景が飛び込んできた。|It slides open with a satisfying schwoop, bathing us in the bright light of the entryway.
+seen06003:2806||高いドーム状の天井と自然光、そして空調は、この地下世界であっても、地上に限りなく近い環境を提供してくれていた。|Even though we're underground, the high-domed ceiling, natural-like light, and air conditioning all simulate an environment that is exceedingly close to the surface.
+seen06003:2807||エントランスという名にはなっているが、野球場がまるまる入るくらいの、広大な自然風公園だった。|Although this is the "entrance", it's actually a space big enough to fit a baseball stadium, constructed to look like a natural park.
+seen06003:2808||自然風、というのは、もちろん草木が作り物だからだ。さすがにこの地下世界では、自然の草花の維持は容易ではない。|And I do say it only looks like a natural park, because the trees, grass, and other greenery are all artificial. If it were real, we wouldn't have the leeway to maintain all that underground.
+seen06003:2809||しかし作り物であったとしても、……そこは美しい草木の茂り、噴水がせせらぎを聞こえさせる、素晴らしいエントランスだった。|Even if it is artificial, the view of the beautiful, rich greenery and the sound of flowing streams of water from the fountains come together for a spectacular entryway.
+seen06003:2810||人類は知っているのだ。食糧だけで真っ暗な地下に篭っても生き抜けないことを、とっくに知っていた。|Humanity has been familiar, since days long past, with the knowledge that one cannot live in a dark room on food alone.
+seen06003:2811||でもまだそれを、ルチアには見せてやらない。|I'm still not showing the most impressive part to her yet, though.
+seen06003:2813|Lucia|「水の音に、小鳥の声までする……」|"The sound of water... and even birds chirping..."
+seen06003:2815|Kotarou|「よく出来てるよな。このエントランスは地上を再現してるんだそうだ」|"It's pretty well made, isn't it? They recreated the surface here at this entrance."
+seen06003:2817|Kotarou|「実際の太陽の日照に合わせて、明るくなったり暗くなったり、小鳥の声までサービスしてくれるらしい」|"The lighting's tuned to simulate actual sunlight, turning brighter and darker over time. They even threw in the birds chirping as a freebie."
+seen06003:2819|Lucia|「は、早く見たい。いつまで目隠しが続くんだ…！？」|"I-I want to see! How much longer are you going to cover my eyes...?!"
+seen06003:2821|Kotarou|「もうちょっと待て。中央まで連れてきたら離してやるから」|"Just a little more. I'll let go once we get to the very center."
+seen06003:2822||エントランスを、……いや、この地下の庭園を、ルチアに目隠ししたまま歩く。|I walk Lucia over to the center of the entrance... Rather, the underground garden.
+seen06003:2823||俺も早く、驚かせてやりたい。|I want to hurry up and surprise her, too.
+seen06003:2824||……よし、この辺でいいか。|...All right, this should be good.
+seen06003:2826|Kotarou|「じゃあ、今から手を離すぞ。絶対、驚く」|"All right, I'm gonna let go now. I'm sure you're gonna lose it."
+seen06003:2828|Lucia|「驚かなかったら？」|"And if I don't?"
+seen06003:2830|Kotarou|「いいや驚く。絶対だ」|"No, you will. I swear."
+seen06003:2832|Lucia|「じゃあ驚かなかったら、どうする？」|"Well, then what if I don't? What will you do?"
+seen06003:2834|Kotarou|「何でも言うこと聞いてやるよ」|"I'll do anything you tell me to."
+seen06003:2836|Lucia|「あっはははは、絶対だ、約束だぞ？　さぁいつでもいいぞっ」|"Ahahaha! That's a promise, then? I have your word? Come on, let me at it!"
+seen06003:2838|Kotarou|「ほら」|"Here."
+seen06003:2840|Lucia|「………ぁ……」|"Ah..."
+seen06003:2841||広大な地下庭園は、……背の高いひまわりで埋められていた。|Within the vast underground garden are sunflowers, standing tall and straight.
+seen06003:2842||いきなりその中央で目を開いた彼女には、……きっと自分が、ひまわり畑の中央にいるように錯覚しただろう。|After opening her eyes in the center of the garden, she probably thought she was in the middle of a field of sunflowers.
+seen06003:2843||これは造花のひまわりだが、同時に本物のひまわりでもある。|Though the sunflowers are artificial, they're also real sunflowers.
+seen06003:2844||本物のひまわりを、特別な薬液に漬けて作り出した、本物から作り出した造花だ。|They're created from actual sunflowers by soaking them in a special chemical solution.
+seen06003:2845||だから本物のひまわりなのに、……ルチアの毒で、枯れない。|That's why, even though they're actual sunflowers, they won't wither from Lucia's poison.
+seen06003:2846||足元を見れば、鉢植えがぎっしり並んでいる状態なので、そっちを見るのはＮＧにしてもらいたい。|There's a whole bunch of flower pots all lined up on the ground if you look down, so I'd rather she doesn't glance in that direction.
+seen06003:2847||でも、それさえ見ないでくれれば、これは紛れもなく、ひまわり畑だった……。|As long as she doesn't see it, then this is unquestionably a field of sunflowers.
+seen06003:2849|Kotarou|「ひまわり。本当は好きだって言ってたろ…？」|"You said you loved sunflowers, didn't you?"
+seen06003:2851|Lucia|「…………ぁ……ぁ……」|"Ah... Ahh..."
+seen06003:2852||ルチアは呻くように絶句しながら、膝をつく。|Lucia falls to her knees, at a complete loss for words.
+seen06003:2853||そしてぼろぼろと涙を零しながら、……ゆっくりと、ひまわりの茎に触れる。|Tears streaming down her face, she gingerly touches a sunflower's stem.
+seen06003:2855|Lucia|「……痛い…。ざらざらしてる……」|"Ouch... It's all rough..."
+seen06003:2857|Kotarou|「俺の勝ちか？」|"So that's my win, then?"
+seen06003:2860|Lucia|「こ、……瑚太朗の……勝ちだ…」|"Y-You win this round, Kotarou..."
+seen06003:2862|Lucia|「……は、ははははははははは」|"Haha... Hahahahahaha..."
+seen06003:2863||嬉しさと万感の涙でぐしゃぐしゃの顔で、ルチアは誤魔化すように笑う。|Lucia's face is a mess of tears, from happiness and all sorts of other emotions. She tries to play it off by laughing.
+seen06003:2864||手を差し出すと、それを取り、再び立ち上がる…。|I offer her a hand; she grabs it and gets back up on her feet.
+seen06003:2866|Kotarou|「向こうが大食堂。二人で食うには広過ぎるから、俺たちの食堂は別な場所にしようぜ。ただ、今日のメシはそこな。レンジでチンで申し訳ないが」|"The main cafeteria's just over there. It's kind of big for just us two, so let's find someplace else to eat. That's where the food for today's lunch is, though... Sorry, it's just microwaved stuff."
+seen06003:2868|Lucia|「またレンジか、いい加減、料理くらい覚えろ。とにかく、今夜から私がちゃんと作るから」|"Instant food again? You need to learn how to cook already. Anyway, I'll take care of dinner tonight."
+seen06003:2870|Kotarou|「行こうぜ、大食堂もなかなか圧巻だぜ。ホテルのラウンジみたいだった。ここのシェルターも本当に凝ってるよな」|"C'mon, let's go. The main cafeteria's a real highlight. It looks like some hotel's lounge. Guess this shelter's pretty fancy, too."
+seen06003:2872|Lucia|「特権階級者たちの箱モノ主義の極みだな…。まったく、……けしからん…」|"Truly the ultimate in extravagance by the rich and privileged... I swear, this is outrageous."
+seen06003:2873||素直に嬉しいと言わず、すぐに何かにケチをつけて不機嫌を装う照れ隠しにも、もうとっくに慣れている。|Instead of being honestly happy, she hides her feelings by sulking and complaining... though I've long gotten used to that part of her.
+seen06003:2874||俺に手を引かれながら、ひまわり畑の小道を駆け出す。|With me pulling her along, we run along the trail of sunflowers.
+seen06003:2875||そんな俺たちの姿はすぐに、ぴんと背の高いひまわりたちの向こうに、隠れて見えなくなるのだった……。|Before long, we vanish from view behind the sea of sunflowers standing tall.
+seen07000:0||【月光散歩】|Moonlit Walk
+seen07000:2|Kotarou|…眠れない夜だった。|I can't sleep.
+seen07000:4|Kotarou|眠る必要がない夜だった。|I don't need to sleep.
+seen07000:6|Kotarou|（でも、なぜかおかしいとは感じない…）|(Yet somehow, that feels completely normal.)
+seen07000:8|Kotarou|部屋の空気は化石になってしまったみたいに乾いている。|The air in my room is as dry and harsh as the desert.
+seen07000:10|Kotarou|ここには長くいられない。|I can't stand to be in here a moment longer.
+seen07000:12|Kotarou|外に出てみることにする。|I have to get out.
+seen07000:14|Kotarou|目的地は決まっている気がした。|It feels like my body already has a destination in mind.
+seen07000:16|Kotarou|丘…|The hill...
+seen07000:18|Kotarou|あの、丘に行くべきだ。|I need to go to the hill.
+seen07000:20|Kotarou|うすぼんやりとだが、今の俺にはわかることがいくつかある。|In my hazy mind, it's one of the few things I'm certain of.
+seen07000:22|Kotarou|知識ではなく、なんとなくそうだという判断が頭に浮かぶ。|It's not a conscious thought―the knowledge is just somehow there.
+seen07000:24|Kotarou|まるで起こることを予知しているみたいだ。|Like I already know what's going to happen.
+seen07000:26|Kotarou|未来の出来事を事前に知っている？|Can I predict the future?
+seen07000:28|Kotarou|未来？|The future...?
+seen07000:30|Kotarou|その言い方は正しいのか？|Is that even the right word?
+seen07000:32|Kotarou|過去とか未来とかいう単語が、いまいち馴染まない。|The words "past" and "present" are too clunky.
+seen07000:34|Kotarou|正しくない。ここでは。|They don't fit.
+seen07000:36|Kotarou|気楽な学生にとって、戦争や諜報活動といった単語が、遠い世界の出来事であるのと同じに。|They belong to another world, as distant as wars and intelligence agencies are from a carefree high school student.
+seen07000:38|Kotarou|待て待て、そもそも――|Hang on...
+seen07000:40|Kotarou|今日は、何日なんだろう？|What day is it today?
+seen07000:42|Kotarou|何月何日とか、何時何分とか。|What date? What time?
+seen07000:44|Kotarou|そういったものと、切り離されている気がしてならない。|I feel detached from such things.
+seen07000:46|Kotarou|あらゆる“今”でない時間。|I'm in a time that is not now.
+seen07000:48|Kotarou|あらゆる“此処（ここ）”でない場所。|A place that is not here.
+seen07000:50|Kotarou|それが“今夜”なのだろう。|A time and place that exist only as "tonight".
+seen07000:52|Kotarou|そんなところを俺は歩いている。きっと。|This is where I walk.
+seen07000:54|Kotarou|うまく説明する言葉が他にない。|There are no other words to describe it.

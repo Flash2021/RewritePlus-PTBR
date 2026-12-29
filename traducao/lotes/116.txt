@@ -1,0 +1,300 @@
+seen01113:797||^|I reach my maximum speed in less than a second.
+seen01113:799|Kotarou|（そ、そうだ、俺また限度線を引きあげちまったんだ！）|(R-Right... I raised my limits!)
+seen01113:800||ダッシュスピードはただ事ではない。|My running speed is no joke right now.
+seen01113:801||受ける風が明らかに今までとは違った密度になっている。|The air resistance feels dense in a way I've never experienced before.
+seen01113:802||早回しに景色が後方に流れていった。|The scenery in front of me flickers like a fast-forwarding movie.
+seen01113:804|Kotarou|（最高だ！　でも…）|(This is awesome! But...)
+seen01113:805||もう二度と体育で全力は出せないだろう。|I'll never be able to give my all in PE class again.
+seen01113:806||これはもう、人のはやさではないのだから。|This speed is no longer on the level of human beings.
+seen01113:807||…犬を撒くことができた。|...I managed to shake the dogs off.
+seen01113:808||不気味な気配は、もう感じられなくなっていた。|I can't feel their creepy presence anymore.
+seen01113:809||あの時はかなり接近されているように感覚したが、実際はまだかなりの距離があったようだ。|I felt like they were right on my heels back there, but I probably just heard them from further away with my keener senses.
+seen01113:810||どうも今までより、音を体感する能力も高まっているみたいだ。|It seems like my perception has received a boost as well.
+seen01113:811||そして同じく鋭さを増した嗅覚が、かすかな異臭をとらえた。|I suddenly smell an unusual scent.
+seen01113:813|Kotarou|「こっちか」|"It's coming from over here."
+seen01113:814||下生えをかき分けて進み、苦労もなく出所を発見。|I continue through the shrubbery, easily finding its origin.
+seen01113:815||木々の合間に、白煙を立ち上らせている箇所がある。そこだ。|White smoke rises above the trees from an area further down.
+seen01113:816||地面には灰のような物質が小さな山を作っていた。|I find a small pile of the ash-like substance once I reach it.
+seen01113:817||あの黒犬の末路と似ている。|It's very similar to what was left of the dog I killed.
+seen01113:819|Kotarou|（別の犬がここで死んだみたいだな）|(A different dog might have died here.)
+seen01113:821|Kotarou|（…誰かが倒したのか？）|(...Did someone kill it?)
+seen01113:823|Kotarou|「あっちか…」|"Over there..."
+seen01113:824||今のはかなり近い。|It doesn't seem like whatever caused that sound was far away.
+seen01113:825||行ってみることにした。|I decide to go and check.
+seen01113:827|Sizuru|「コタロー！」|"Kotarou!"
+seen01113:829|Kotarou|「静流、良かった。無事だったか」|"Sizuru! I'm so glad to see you safe!"
+seen01113:831|Lucia|「そっちも無事のようで何より」|"I'd like to extend the same sentiment to you."
+seen01113:833|Kotarou|「他のみんなは？」|"Where's everyone else?"
+seen01113:835|Sizuru|「わからない」|"I don't know."
+seen01113:837|Lucia|「ちょっと目を離した隙に、はぐれてしまったようだな」|"I looked away for just a moment, and they were gone."
+seen01113:839|Kotarou|「まずいな…野犬もいるみたいなのに」|"That's not good... It looks like there are wild dogs in this area."
+seen01113:841|Kotarou|「ふたりとも犬には襲われなかったのか？」|"Did you two run into any?"
+seen01113:842||一瞬、ふたりは意味深長な目配せをした。|The two exchange meaningful glances.
+seen01113:844|Lucia|「野犬がいるとは知らなかった」|"I didn't see any."
+seen01113:846|Kotarou|「いや、でもな。今、そこで…」|"Huh? But just over there, I found..."
+seen01113:847||^|I pause.
+seen01113:848||説明しかけて、とどまる。 / 犬を倒したとなれば、他のことも説明しないといけなくなる。|If they were the ones who killed that dog, that'd lead to a whole bunch of new questions.
+seen01113:850|Sizuru|「なんだか知らないけど、危ないなら出よう」|"I haven't seen any dogs, but if it's dangerous here, we should leave."
+seen01113:852|Kotarou|「そうだな。マジで危ない。みんなを見つけてすぐに撤退だ」|"Yeah, this is no joke. We're leaving as soon as we find the others."
+seen01113:854|Kotarou|「地図を一枚もらっていいか？」|"Can I borrow one of your maps?"
+seen01113:856|Sizuru|「私のをあげる」|"You can have mine."
+seen01113:858|Kotarou|「今いる場所は…」|"Right now, we're at..."
+seen01113:859||木々の切れ目からのぞく稜線ふたつを目印にして、現在位置を割り出す。|Using the two ridgelines peeking through the gap in the trees, I pinpoint our location.
+seen01113:861|Kotarou|「ふたりはじゃあ、ここで待機だ」|"Okay, you two wait here."
+seen01113:863|Lucia|「ああ、そうさせてもらえるなら楽だが。いいのか？」|"I'd appreciate a break, but are you sure?"
+seen01113:865|Kotarou|「もし一時間経っても戻ってこなかったら、ふたりは街に戻っていい」|"If I don't return in an hour, go back to the town by yourselves."
+seen01113:867|Lucia|「わかった。その時は警察だな」|"Got it. We'll go straight to the police."
+seen01113:869|Kotarou|「…ああ、残念だけどそうしてくれるか」|"...Yeah. It's unfortunate, but that would be for the best."
+seen01113:871|Kotarou|「もし危険な獣が出たら、木にのぼるんだ。それで、なるべく高くのぼった方がいい」|"If you run into any wild beasts, climb the trees. The higher, the better."
+seen01113:873|Sizuru|「りょーかいだ」|"Copy."
+seen01113:874||本当にわかってるのかな…？|Do they really comprehend the gravity of the situation?
+seen01113:875||森を進むことしばし。|I walk the forest path for a dozen or so minutes, when...
+seen01113:876||あからさまな物音がした。|A sudden rustling sound reaches my ears.
+seen01113:877||距離は…３０メートルくらいか。|It came from a distance of about thirty meters.
+seen01113:879|Kotarou|（…来るなら来い）|(...Come if you dare.)
+seen01113:880||さっきまでの無力な俺じゃない。|I'm not powerless like before.
+seen01113:881||手頃なひのきの棒を見つけて拾ってある。|I find a large stick and pick it up.
+seen01113:882||攻撃力の向上はかなりのものだと思われた。|(This should cause some damage.)
+seen01113:883||さっきの光る刃はうまく出せなかった。|For some reason, I can't summon the glowing blade.
+seen01113:884||音源が接近してくる。|The source of the noise slowly advances towards me.
+seen01113:885||俺はその場で身を低めて待ちかまえた。|I crouch and wait for my prey to show up.
+seen01113:886||もし黒犬だったら、奇襲をかけて一気に仕留めるつもりだった。|If it's the black dog again, I'll bash its skull in with one surprise blow.
+seen01113:887||来るか！|Now!
+seen01113:889|Kotori|「………」|"......"
+seen01113:891|Kotarou|「こ、小鳥？」|"K-Kotori?"
+seen01113:893|Kotori|「あ、瑚太朗君」|"Ah, Kotarou!"
+seen01113:895|Kotarou|「無事だったかぁぁ」|"You were all right!!"
+seen01113:896||ひとつ、ほっとした。|That's a huge load off my chest.
+seen01113:898|Kotori|「ひとりになった途端、変なわんこに追っかけられて、べっくらこいたさ」|"The moment I ended up alone, a weird doggie appeared out of nowhere and started chasing me. I almost had a heart attack."
+seen01113:900|Kotori|「しかも気がつけばおひとりさまだったし」|"After that, I had no idea where I was."
+seen01113:902|Kotarou|「…よく生きててくれたわ」|"...I'm really glad you didn't die."
+seen01113:903||つうかどうやって逃げた…|How on earth did she manage to outrun that thing, though?
+seen01113:905|Kotarou|「怪我はないよな？」|"Are you hurt?"
+seen01113:907|Kotori|「ぜんぜんだよ」|"No."
+seen01113:909|Kotarou|「まあ良かったよ…ほんと」|"I'm really glad you pulled through okay. I mean it."
+seen01113:911|Kotori|「どーもご心配かけちゃって」|"Sorry for making you worry."
+seen01113:913|Kotori|「というか、そっちボロボロだね」|"That said, you look like you went through a meat grinder."
+seen01113:915|Kotarou|「ヘルハウンドに襲われた」|"A hellhound attacked me."
+seen01113:917|Kotori|「ふお、上位モンスター」|"Whoa! A high-level monster right off the bat!"
+seen01113:919|Kotarou|「正確にはノラドッグくらいかな…」|"Well, it was probably more like a wild dog."
+seen01113:921|Kotori|「ザコ敵だ」|"Now that's a starting-area enemy."
+seen01113:923|Kotarou|「いや、普通の人間より初期ザコ敵の方がはるかに強いことがこのたびわかった。勇者すげえ」|"I just experienced how a starting-area enemy is stronger than an average human. These heroes are out of their minds, I tell you."
+seen01113:925|Kotori|「おいおいセニョール。もしかしてはぐれたあとゲームやってた？　そいつはいただけないね」|"Don't tell me you were playing video games after we got separated, Mister. I'm not letting you off the hook if you were."
+seen01113:927|Kotarou|「モンスターとバトルしてただけだ」|"I just fought monsters."
+seen01113:929|Kotori|「人それをゲームと呼ぶ」|"That's what you do in video games."
+seen01113:931|Kotarou|「ゲームでこんな汚れるかっ」|"What kind of video game makes you look like this?"
+seen01113:933|Kotori|「携帯も繋がらなかったし、心配だったよ」|"My phone had no signal. I was really worried."
+seen01113:934||小鳥を集合場所に連れて行き、静流たちと合流させた。|I bring Kotori back to where I had Sizuru and Lucia stand by.
+seen01113:936|Lucia|「あとふたりだな」|"Two left, then."
+seen01113:937||会長とちはやだ。|Akane and Chihaya.
+seen01113:939|Kotarou|「あのふたり、どのあたりに行ったかわかるか？」|"Do you have any idea where they could be?"
+seen01113:940||三人とも首を振る。知らない、と。|All three shake their heads.
+seen01113:942|Kotori|「どうする？　会長さんとちーちゃん」|"What are we going to do about them?"
+seen01113:944|Kotarou|「そりゃ捜すさ」|"I'll look for them."
+seen01113:946|Sizuru|「どうやって」|"How?"
+seen01113:948|Kotarou|「…うーむ」|"...Hmm."
+seen01113:950|Lucia|「無策か」|"You don't have a plan."
+seen01113:952|Kotarou|「こんな状況で策がある方がおかしいやい」|"What kind of plan can I have in a situation like this?"
+seen01113:954|Lucia|「もう解散しておくか？　それで警察に届け出る」|"We could leave now and go straight to the police."
+seen01113:956|Kotarou|「警察はふたりを見つけてくれるかな」|"What are the odds that the police will find them in time?"
+seen01113:958|Lucia|「数日以内には対策を講じてくれると思うが…」|"I'm sure they'll organize a search party within a day or two."
+seen01113:959||捜索隊は井上を見つけられなかった。|The same kind of party already failed to find Inoue.
+seen01113:960||なら会長とちはやのことだって…|As such, the fate of Akane and Chihaya doesn't look too promising.
+seen01113:962|Kotarou|「みんなはここで解散してくれ」|"You can start heading back right now."
+seen01113:964|Kotori|「瑚太朗君は？」|"What about you?"
+seen01113:966|Kotarou|「俺はひとりでも捜してみる」|"I'll look for them on my own."
+seen01113:968|Kotarou|「なんとなく変な感じもするしな、ここ」|"I've got a weird feeling about this place."
+seen01113:970|Sizuru|「なら手伝う」|"I will help."
+seen01113:972|Kotarou|「いや、でも危ないし…」|"It's dangerous."
+seen01113:974|Lucia|「女三人の帰路だって、同じくらい危ないだろうに」|"Three women walking in the forest at night is hardly any better."
+seen01113:976|Kotarou|「あ…」|"Ah..."
+seen01113:978|Kotori|「決まりだね。ふたりを見つけて、今日はみんなで一緒に帰ろう」|"Looks like it's decided, then. Let's find those two and all go home together."
+seen01113:980|Kotarou|「…多謝」|"...Thanks."
+seen01113:983|Lucia|「………」|"......"
+seen01113:984||森を探索していると、ルチアが足を止めた。|As we're looking for our missing friends, Lucia suddenly stops.
+seen01113:985||しゃがみこんで、地面をさすっている。|She crouches down and brushes the ground.
+seen01113:987|Kotarou|「どうした？」|"What is it?"
+seen01113:989|Lucia|「…見ろ」|"...Look."
+seen01113:990||地面に残されたかすかな痕跡を指先で強調する。|She points at the faint marks on the ground.
+seen01113:992|Kotarou|「また靴跡か…」|"Footprints again..."
+seen01113:994|Lucia|「古いものじゃない。つい最近だな」|"This isn't old. Someone passed by here recently."
+seen01113:996|Lucia|「人数はふたり。どちらも女」|"Two people. Both women."
+seen01113:998|Kotarou|「会長たちかな」|"Think it's Prez and Chihaya?"
+seen01113:1000|Lucia|「可能性は高いだろう」|"Very likely."
+seen01113:1002|Kotarou|「よくわかるな…そういうの、習ったことがあるとか？」|"You sure can tell lots from this stuff... Have you studied this before or something?"
+seen01113:1003||ルチアは立ちあがった。|Lucia stands up.
+seen01113:1005|Lucia|「いや、普通にカンだ」|"No, I just have keen senses."
+seen01113:1007|Kotori|「なるほどね。こうやって、追跡されちゃうんだ」|"I see... So that's how criminals get caught."
+seen01113:1009|Sizuru|「あとを残さずに歩くのは難しいんだ」|"It's hard to move without leaving a trace."
+seen01113:1011|Kotarou|「こいつを追うことにしよう」|"Let's try following this trail for now."
+seen01113:1012||今度の靴跡変化は俺にも読み取れた。|Even I can tell what the footprints mean this time.
+seen01113:1014|Kotarou|「ここで二手に別れているな」|"They separated here."
+seen01113:1015||靴跡は、Ｖ字状に枝分かれしている。|The footprints split off into a V shape.
+seen01113:1016||会長とちはやが、別方向に歩いていったということになる。|For whatever reason, Chihaya and Akane went in different directions.
+seen01113:1018|Kotarou|「そんなことをする意味ある？」|"Why would they do that?"
+seen01113:1020|Kotarou|「どうだ静流、おまえに解けるかこの謎が？」|"Can you solve this riddle, Sizuru?"
+seen01113:1022|Sizuru|「む…？」|"Mhh..."
+seen01113:1024|Sizuru|「とけるだろう」|"I think so."
+seen01113:1025||静流は別れた足跡を眺めた。|Sizuru spends a few more moments looking at the footprints.
+seen01113:1026||不敵な、自信たっぷりの顔で宣言した。|Then, she declares her answer with a confident expression.
+seen01113:1028|Sizuru|「…二人は、ケンカした」|"...The two had a fight."
+seen01113:1030|Kotarou|「てっとりばやい結論だな…」|"That's the first thought that comes to mind, yeah..."
+seen01113:1032|Kotarou|「違うと思うぞ。遭難してるかも知れない危機的状況でケンカ別れなんてしないだろ」|"But I don't think that's what happened. Why would you separate over a fight in a situation where your life might be on the line?"
+seen01113:1034|Sizuru|「今のはウォームアップ」|"I was just warming up."
+seen01113:1036|Sizuru|「………」|"......"
+seen01113:1038|Sizuru|「また明日遊ぶ約束をして家に帰った」|"They promised to play again tomorrow and went home."
+seen01113:1040|Kotarou|「遭難だっちゅーとる」|"We're stranded in the middle of a forest, dude!"
+seen01113:1042|Sizuru|「………」|"......"
+seen01113:1044|Sizuru|「…この事件は迷宮入りだ」|"...This is a most mysterious incident."
+seen01113:1045||だめだこの人。|This girl is hopeless.
+seen01113:1047|Kotori|「ねえねえ、これどっちを追っかけるんさ？」|"Um... Well, which of those are we going to follow now?"
+seen01113:1049|Kotarou|「とりあえず会長っぽい方かな…体力ないから」|"Let's go after the ones that look like Prez's, since she's got no stamina."
+seen01113:1051|Lucia|「さ、さすがにそこまではわからないな…」|"I-I don't know who you think I am, but I can't see that level of detail..."
+seen01113:1053|Kotarou|「会長はずっと学校にいて、ちはやは転校してきたばっかだ」|"Prez was in this school from the start, while Chihaya just transferred a few weeks ago."
+seen01113:1055|Kotarou|「これを踏まえて、調べてくれる？」|"Can you look at the footprints once more with that in mind?"
+seen01113:1057|Lucia|「え…？」|"Eh...?"
+seen01113:1059|Lucia|「ううむ…そんな微妙な…むむ…」|"Um... That's so vague... Mhh..."
+seen01113:1060||ルチア頑張る。|Lucia does her best.
+seen01113:1062|Lucia|「…たぶん左。そっちのが靴底が磨り減ってるというだけだが」|"...I think it's the ones on the left. I'm just guessing since the soles of those seem more worn out."
+seen01113:1064|Kotarou|「まあどっちに行っても誰かとは合流できるし、どっちでもいいんだけどさ」|"Well, we're gonna need to find both of them anyway, so it doesn't really matter that much."
+seen01113:1066|Lucia|「………」|"......"
+seen01113:1068|Kotori|「右がちーちゃんだとしたら、どうして別行動しちゃったのかな」|"If Chii is the one on the right, why do you think they suddenly split up?"
+seen01113:1070|Kotarou|「素ではぐれたんじゃないか？」|"Maybe... she wasn't paying attention and drifted onto a different path?"
+seen01113:1072|Kotori|「うーん…ありそうだけどさ」|"That... sounds likely."
+seen01113:1074|Kotarou|「ひとまず左だ左。追いかけようぜ」|"Okay, let's hurry to the left."
+seen01113:1077|?|「…ぉ…」|"Ooo..."
+seen01113:1079|?|「ぁぉぉ…」|"Aooo..."
+seen01113:1081|?|「あぉぉぉぉ…」|"Aooooo..."
+seen01113:1083|Kotori|「…ねえ瑚太朗君、これ」|"Um, Kotarou...
+seen01113:1085|Kotarou|「…気付いたか」|"...So you've noticed it as well."
+seen01113:1086||さっきからずっと気になってた。|It's been bothering me for a while now.
+seen01113:1088|Kotori|「なんだと思う？」|"What do you think it is?"
+seen01113:1090|Kotarou|「なんか不気味だよな…人の出す声とも思えないし…」|"It's creepy as hell. I don't think a human is making that sound."
+seen01113:1092|Lucia|「天然の洞窟などに風が吹き込んで立てている音かもな」|"It's possible that it's caused by wind blowing through a naturally formed cave."
+seen01113:1094|Kotarou|「それは俺も考えたけどな…でもこれは違うような気がする」|"I considered that... but I don't think that's it."
+seen01113:1096|Lucia|「では何だと？」|"Then what do you think it is?"
+seen01113:1098|Kotarou|「そうだな…」|"Hmm..."
+seen01113:1100|Kotarou|「…おそらくバンシーの泣き声だな」|"The cry of a banshee, perhaps."
+seen01113:1102|Kotarou|「アイルランドの伝承に出てくる女の妖精のことだ」|"A spirit that comes up in Irish legends."
+seen01113:1104|Sizuru|「何の話をしているのかよくわからない」|"I don't understand what you're talking about."
+seen01113:1106|Kotori|「実質何の話もしていないから大丈夫」|"It's okay, I don't think he's making any sense."
+seen01113:1108|?|「………おぁぉぉぉぉ…」|"...Uaoooooooo..."
+seen01113:1110|Kotori|「わーっ、はっきり聞こえた！　近くない？　近くない？」|"Wah! It came from somewhere close! Where is it?! Where is it?!"
+seen01113:1112|Kotarou|「不気味な声だな…」|"Darn, that was spooky..."
+seen01113:1114|Kotarou|「バンシーって何かされるんだっけ？」|"What powers did banshees have, again?"
+seen01113:1116|Lucia|「そもそもバンシーじゃないから何もされないだろう」|"It's not a banshee, so I don't think you need to worry about that."
+seen01113:1118|Kotori|「近づいてきてるみたい…」|"I think it's coming closer..."
+seen01113:1120|Kotarou|「一応、みんな隠れた方がいいな」|"We should probably hide."
+seen01113:1122|Kotarou|「さ、みんなそこらに身を隠してくれ。あれ、静流は？」|"Here, I found a good place... Huh? Where's Sizuru?"
+seen01113:1124|Sizuru|「………」|"......"
+seen01113:1125||そこらに生えてる茎を千切っては吸い、甘い蜜のある当たりを探していた。|She's pulling out some plants further away and tasting the roots, trying to find a sweet one.
+seen01113:1127|Kotarou|「はやく隠れろや！」|"Hide already, you fool!"
+seen01113:1129|Sizuru|「…わかった」|"...Okay."
+seen01113:1130||俺たちはそれぞれ、適当な木陰に身を隠した。|We hide behind the trees.
+seen01113:1132|?|「…おおおおぉぉぉっ」|"...Uoooooooooh!!"
+seen01113:1133||バンシーが正体をあらわした。|The banshee appears.
+seen01113:1135|Chihaya|「うわあぁおぉぉぉぉぉんっ」|"Uaaaaaaaaaaaaaaaahh!!"
+seen01113:1137|Kotarou|「おまえかぁぁぁい！」|"So it was you!!"
+seen01113:1139|Chihaya|「あー、いたぁぁぁっ！」|"Ack! It hurts!"
+seen01113:1141|Kotarou|「全員出てきてよし！」|"You can come out, everyone."
+seen01113:1143|Sizuru|「ちーちゃんか」|"So it was Chii."
+seen01113:1145|Kotori|「あ、泣いてるー」|"Ah, she's crying!"
+seen01113:1147|Chihaya|「オリエンテーリングは苦手で…」|"I'm terrible at orienteering..."
+seen01113:1149|Kotarou|「なあ、会長だけ見つかってないんだけど」|"Hey, we haven't found Prez yet. Do you have any idea where could she be?"
+seen01113:1151|Chihaya|「…え？」|"...Huh?"
+seen01113:1153|Lucia|「途中までは一緒だったんだろう？」|"You were together for a while, right?"
+seen01113:1155|Chihaya|「いいえ」|"No."
+seen01113:1157|Kotori|「どゆこと？」|"What?"
+seen01113:1159|Lucia|「お前は会長と一緒に迷ってたんじゃないのか？」|"Weren't you lost together with Prez?"
+seen01113:1161|Chihaya|「いいえ、最初からひとりっきりでした」|"No, I was all alone from the start."
+seen01113:1163|Chihaya|「休憩した時、全員バラバラにわかれて…えー…そのままはぐれてしまったんです」|"I think I lost my way when we split up during that break."
+seen01113:1165|Kotori|「ふたりの足跡が並んでいたんだよ」|"But your footprints were right next to each other."
+seen01113:1167|Chihaya|「足跡が？　そんなはずは…」|"Huh? That's strange."
+seen01113:1169|Lucia|「わかった。ふたりは時間差で同じコースを歩いていたんだな」|"Got it! The two were walking the same path, but at different times!"
+seen01113:1171|Kotarou|「トリッキーな遭難するなよな…」|"You'd do just about anything to make our work harder..."
+seen01113:1173|Chihaya|「偶然ですからっ」|"I didn't do it on purpose!"
+seen01113:1175|Kotarou|「妙な犬に追いかけられたりしなかったか？」|"You haven't been chased by any dogs, have you?"
+seen01113:1177|Chihaya|「…え？」|"...Huh?"
+seen01113:1179|Kotarou|「黒い、大型犬」|"There's a huge black dog out there."
+seen01113:1181|Chihaya|「いえ…知りませんけど」|"No... I haven't."
+seen01113:1183|Chihaya|「皆さん、追いかけられたんですか？」|"Did it chase you?"
+seen01113:1185|Kotarou|「俺と小鳥は遭遇した」|"Kotori and I ran into it."
+seen01113:1187|Kotarou|「…そんなわけで危ないからな。会長を見つけて、今日は切り上げることにする」|"...With that in mind, it's dangerous out here. We've got to find Prez asap and make our retreat."
+seen01113:1189|Chihaya|「………」|"......"
+seen01113:1191|Lucia|「どうした？」|"What is it?"
+seen01113:1193|Chihaya|「あ、いえ…」|"No, it's nothing..."
+seen01113:1195|Chihaya|「じゃあすぐにでも会長を捜しに行かないとですねっ」|"Let's hurry and look for Prez, then."
+seen01113:1197|Kotarou|「ああ…」|"Yeah..."
+seen01113:1198||会長？　朱音さん、じゃなく？|Prez? I thought she normally called her Akane.
+seen01113:1199||なにか、ちはやは動揺しているように見えた。|Chihaya seems oddly flustered.
+seen01113:1200||倒木の上に、会長は座っていた。|We find Akane sitting on a fallen tree.
+seen01113:1202|Kotarou|「会長こんばんは」|"Fancy meeting you here, Prez."
+seen01113:1204|Akane|「………遅い」|"...You're late."
+seen01113:1206|Kotarou|「すみません」|"I'm sorry."
+seen01113:1208|Kotori|「見つかって良かった」|"I'm so glad we finally found her."
+seen01113:1210|Akane|「実は地図が読めなくてね…往生したわ」|"To confess, I couldn't read the map... I almost resigned myself to my fate here."
+seen01113:1212|Kotarou|「読めるって言ってたのに」|"You said you could do it."
+seen01113:1214|Akane|「まさかはぐれるとは思っていなかったもの」|"I never expected to actually get separated."
+seen01113:1216|Akane|「どうしてそんなボロボロなの？」|"What happened to your clothes?"
+seen01113:1218|Kotarou|「…こっちもいろいろあったんですよ」|"...A lot of stuff happened on our end."
+seen01113:1219||とにかく、これで全員集合。|In any case, the full team is finally back together.
+seen01113:1221|Akane|「ふたりほど見えないようだけど」|"I don't see those two."
+seen01113:1222||静流とルチアがいなくなっていた。|Sizuru and Lucia are out of sight.
+seen01113:1224|Kotarou|「シズルチアならそこらへんにいますよ」|"Team Sizulucia is waiting over there."
+seen01113:1226|Akane|「…そう」|"...I see."
+seen01113:1228|Kotori|「じゃ引きあげとく？」|"Are we going home now?"
+seen01113:1230|Kotarou|「ああ…暗くなっちゃったけど、ひとまず帰ろう」|"Yeah, it's already dark."
+seen01113:1232|Kotarou|「ここおかしいんスよ。犬の怪物みたいのが出るし」|"This place is bad news. There's weird dog monsters prowling around."
+seen01113:1234|Akane|「…そうだったの。それでそんな格好に」|"...I see. So that's how you ended up looking like that, then."
+seen01113:1236|Kotarou|「もーマジで疲れました」|"I'm seriously exhausted."
+seen01113:1238|Akane|「………」|"......"
+seen01113:1240|Kotarou|「険しい顔して…どうしちゃったんです？」|"What's with the stern look?"
+seen01113:1242|Akane|「いいえ。帰りましょう。面倒事になる前に」|"It's nothing. Let's leave before this turns into an incident."
+seen01113:1244|Kotarou|「そうっすね…」|"Yeah..."
+seen01113:1245||井上のことも心配だが、今はそれどころじゃない事態に思えた。|I'm worried about Inoue, but I wasn't expecting monsters roaming about.
+seen01113:1246||俺たち六人まで、二次遭難に陥るわけにはいかない。|All six of us were a step away from sharing her fate.
+seen01113:1247||地図を開く。|I open the map.
+seen01113:1248||二カ所、目印となる地形があれば、あとは地図用コンパスひとつで今いる場所もわかる。|All I need are two landmarks, and I can use the map's compass to pinpoint our location.
+seen01113:1250|Kotarou|「現在位置を求めるか…」|"We should be around..."
+seen01113:1251||もうすっかり地図にも慣れっこである。|I can read it like a book at this point.
+seen01113:1252||実践で鍛えられた。|That's what happens when you're dragged into do-or-die situations repeatedly.
+seen01113:1254|Kotarou|（でも…全員集まれただけで、安全になったわけじゃない）|(I found everyone, but that doesn't mean we're quite safe yet.)
+seen01113:1255||あの黒犬…|Those black dogs...
+seen01113:1256||今襲われたら、全員を守ることはできそうにない。|I'm not sure if I could protect everyone if they attacked us now...
+seen01113:1257||まだまだ気を抜くわけにはいかない。|I can't let my guard down just yet.
+seen01113:1258||地図を眺める。|I check the map.
+seen01113:1259||当然だが、けっこう奥深くまで入りこんでいた。|We've strayed quite deep, as expected.
+seen01113:1261|Kotarou|「じゃ動こう」|"Let's get a move on."
+seen01113:1262||シズルチアの二人と合流しようと、しばらく歩いていると、雰囲気が一変した。|The air around us suddenly shifts as we're making our way to where I left Team Sizulucia.
+seen01113:1263||…まずいものが近くにいる。|...Something bad is close by.
+seen01113:1264||まだじかに物音をとらえたわけではないが、間違いない。|It hasn't made a sound yet, but I can tell.
+seen01113:1265||感覚がすぐに逃げろと訴えている。|All my instincts are telling me to run.
+seen01113:1267|Kotarou|（犬か？）|(A dog again?)
+seen01113:1268||いや違う。|No...
+seen01113:1269||もっと大きくて危険なものだ。|It's something bigger... and more dangerous.
+seen01113:1270||今すぐ、ここを離れなければならない。|I have to get everyone out of here as soon as possible.
+seen01113:1272|Kotarou|「みんな聞いてくれ…」|"Everyone, listen..."
+seen01113:1273||言い終える前に、小鳥が上空を指さす。|But before I can finish, Kotori suddenly points at the sky.
+seen01113:1275|Kotori|「あれなんだろう？」|"What's that?"
+seen01113:1276||全員が空を見上げた。|Everyone looks up.
+seen01113:1277||ああ、そいつは…|Ah, that's...
+seen01113:1278||^|Something...
+seen01113:1279||なんという姿をしているのか。 / 他の、どんな生物とも違っていた。|It doesn't remind me of any animal I've ever seen before.
+seen01113:1280||美しいような気がする。|It almost looks beautiful.
+seen01113:1281||けれど同時にグロテスクでもある。|But at the same time, it's grotesque.
+seen01113:1282||葉緑素に着色された胴体。|Its torso looks like a plant.
+seen01113:1283||左右一対に備わる、多数の蔓草を寄り合わせたような前肢。|Its legs look like they're sewn together from vines.
+seen01113:1284||蔓状の首と尾。 / 翼は揚力を得るための形をしていない。|Actually, even its head and tail look that way. They're just thicker.
+seen01113:1285||気流をすり抜けるみたいにして飛ぶ様は、空気が抜けたバルーンを連想させる。|Its wings obviously aren't designed to fly.
+seen01113:1286||軟らかそうな体を宙に転がし、常に変形を繰り返す。|Instead, it's hovering in the air above us like a deformed balloon...
+seen01113:1287||厳密、飛行じゃない。浮遊だ。|...swaying in the air, unable to maintain a consistent shape.
+seen01113:1288||骨格の存在からして疑わしい。|I can't tell if it even has a skeleton.
+seen01113:1289||そもそもあれは生きているんだろうか？|Is that even an animal? Is it alive?
+seen01113:1290||葉や草のまとまりが、ただ風に流されているだけなのでは？ / いや、違う。|Maybe it's a bunch of leaves flying in the air and my eyes are just playing tricks on me.
+seen01113:1291||無生物であれば、こんなに恐ろしくは感じない。|No...
+seen01113:1292||^|I wouldn't be feeling this instinctive terror if it wasn't alive.
+seen01113:1293||あれは自らの意志で動いている。|It's moving according to its own will.
+seen01113:1294||間違いなく、生き物か、それに類するもの。|It's alive without a doubt, animal or not.
+seen01113:1295||逃げなければならなかった。|I have to make my escape.
+seen01113:1296||なのに体は痺れたように硬直してしまっている。|However, my body is frozen like a statue.
+seen01113:1297||怪物が四肢（？）を四方に広げた。|The monster stretches its four limbs (?) in different directions.

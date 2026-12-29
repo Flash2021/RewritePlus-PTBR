@@ -1,0 +1,300 @@
+seen08000:1790||体ごと引っぱる形になった。|Now it's yanking against my entire body.
+seen08000:1792|Kotori|「やめて！」|"Stop it!"
+seen08000:1794|Kotarou|「離せよこいつ！」|"Let me go, you frickin'―!"
+seen08000:1795||このまま壁に叩きつけてやろうかと本気で思った。|I'm seriously considering just slamming the dog against the wall.
+seen08000:1796||それを小鳥が止めた。|Kotori stops me.
+seen08000:1797||こいつは犬ではなく、俺の方にしがみついてきたのだ。|Rather than clinging onto the dog, Kotori clings onto me.
+seen08000:1799|Kotori|「無茶しないで！　殺さないで！」|"Don't do anything! Don't kill him!"
+seen08000:1801|Kotarou|「俺じゃなくて犬の方をはがせよ！」|"Then quit pulling and yank this damn dog off me!"
+seen08000:1803|Kotori|「ペロお願い、離して！」|"Pero, please! Let go!"
+seen08000:1804||飼い主の小鳥のいうことも、ペロはきかない。|The dog won't even listen to Kotori, its owner.
+seen08000:1805||気が済むまで牙を突き立てて、ようやく犬は離れた。|After giving me a real good bite, the dog finally lets go.
+seen08000:1806||結局、俺が数分も我慢させられただけだ。|I ended up having to bear with that for several minutes.
+seen08000:1808|Kotarou|「ほんと人をなめてるよな、おまえ」|"You seriously have no respect for people, you know that?"
+seen08000:1810|Kotori|「…」|"......"
+seen08000:1812|Kotarou|「狂犬病の予防とかしてんだろうな？」|"It better have had a rabies shot."
+seen08000:1814|Kotori|「…してます…治療費も、出します…」|"It did... and I'll pay for any medical fees."
+seen08000:1816|Kotarou|「いらねーよ」|"I don't need it."
+seen08000:1818|Kotori|「出します。だから保健所には通報しないで」|"I'll pay, so please don't report this to the animal shelter."
+seen08000:1820|Kotarou|「あ？　何？　おまえ、その犬可愛がってるの？　そんなに薄汚くて、凶暴なやつを？」|"Huh? What, you actually like that dog? You care about that mangy, savage thing?"
+seen08000:1822|Kotori|「…ひどい目にあってたから…」|"It had a really hard time before..."
+seen08000:1824|Kotarou|「ふーん。そんな同情とかできるやつだったんだ」|"Huh. Never thought you'd actually be able to sympathise with anything."
+seen08000:1826|Kotarou|「もっと冷たい生き物かと思ってたよ」|"I had you pegged as some cold-hearted little kid."
+seen08000:1828|Kotori|「…」|"......"
+seen08000:1830|Kotarou|「ま、別にいいけどな。たいした怪我じゃないし」|"Well, whatever. This isn't a serious injury anyway."
+seen08000:1832|Kotarou|「ただ人の家の前に居座らせるなよ。迷惑だ」|"But don't just leave it in front of someone's house. It's a pain in the ass."
+seen08000:1834|Kotori|「…はい」|"Yes..."
+seen08000:1835||^|　
+seen08000:1836||　これが、ペロを見た最初の記憶だ。|This is the very first memory I have of seeing Pero.
+seen08000:1837||ペロ。|Pero...
+seen08000:1838||どこかで虐待されていた犬。|The dog was abused somewhere before.
+seen08000:1839||詳しくは知らないが、そう聞いた。|I don't really know the details, but that's what I heard.
+seen08000:1840||神戸家でこの犬を引き取ることになったのだ。|The Kanbe family ended up taking him in.
+seen08000:1841||正直、可愛くない犬だった。|Honestly, he is in no way cute.
+seen08000:1842||毛並みがガサガサで、目つきが卑屈で、耳にハサミで入れたみたいな切れ込みがいくつもあって、暗い感じをまとった犬。|His fur is all rough and spiky, his eyes are menacing, and his ears are all cut up like someone took scissors to them. The dog just looks like the embodiment of depression.
+seen08000:1843||俺みたいな根暗でも、人なつこい犬を見れば心がなごむ。|Even someone as gloomy as me can derive some relief from a dog that's actually friendly.
+seen08000:1844||だけどペロは、撫でたいという気がまるで起こらない犬だ。|Pero, though... I wouldn't even want to pet that thing.
+seen08000:1845||このペロの世話を小鳥がやることになったらしい。|Apparently, Kotori has to look after him now.
+seen08000:1846||…虐待によってすっかり心を閉ざした犬は、決して人に懐こうとはしなかった。|Pero closed his heart off completely because of all the abuse he went through. Now, he refuses to get close with anyone.
+seen08000:1847||散歩にも行きたがらず、小屋に閉じこもったまま。|He doesn't want to go out on walks at all. He just stays cooped up in his kennel.
+seen08000:1848||無理に連れだそうとすれば手を噛むなど当たり前。|If you try to make him come out, he'll just bite your hand.
+seen08000:1849||繋ぐヒモを長くして、自発的な運動に任せるしかなかった。|All you can do is put him on a long leash and hope he'll stretch his legs on his own.
+seen08000:1850||エサをやるのも一仕事。|Feeding him is an entirely different story.
+seen08000:1851||特定のドッグフードを決して食べようとしない。|He refuses to eat the usual sort of dog food.
+seen08000:1852||これはおかしいと圭介さんが調べた。|Mr. Kanbe thought it was strange, so he looked into it.
+seen08000:1853||以前の飼い主によって、エサにタマネギを混ぜられていたことが発覚した。|There, he found out that the previous owner mixed onions into Pero's food.
+seen08000:1854||犬にタマネギを与えると、中毒を引き起こすという。|Onions are poisonous to dogs.
+seen08000:1855||おそらく、虐待の一環として好物に次々とタマネギを混ぜていったのだろう。|They probably mixed onions into its favorite foods, as another kind of mistreatment.
+seen08000:1856||犬が食に楽しみを見出せなくなるように。|That way, Pero couldn't even find joy in eating.
+seen08000:1857||そのせいかペロはドライフードを好んだ。|Because of that, he started favoring dry food.
+seen08000:1858||乾物の方が異物は混入しにくい。|It's difficult to mix anything weird into dry food.
+seen08000:1859||ただそれも、確かめるように少量ずつしか食べなかったし、一口ごとに必ず匂いを嗅いで安全を確かめてからでないと口にしなかった。|Even then, he still only eats in tiny bites, like he's testing the food. He'll take a sniff of every bite he takes, making sure that it's safe, before he eats.
+seen08000:1860||ペロは夜中によく吠えた。|Pero often barks late at night.
+seen08000:1861||それを止めるのは小鳥の役目だった。|The duty of getting him to stop fell on Kotori.
+seen08000:1862||何時間声をかけようとも、ペロは疲れ果てるまで騒いだ。|No matter how much she tries to talk to him, Pero continues making noise until he gets tired.
+seen08000:1863||近所から「吠えなくなるような手術をしろ」と怒鳴り込まれた。|The neighbors have already yelled at them, telling them to put him under the knife so he'll stop barking.
+seen08000:1864||術後、ペロは一時期、小鳥にさえひどく怯えるようになってしまった。|After the surgery, Pero became terribly frightened for a while... Even of Kotori.
+seen08000:1865||近寄るだけで、掠れるような無音の悲鳴をあげた。|Just approaching him caused him to make a hissing squeal.
+seen08000:1866||小鳥は憔悴していく。|Kotori was exhausted.
+seen08000:1867||それでも結論から言えば、よくがんばれていた。|Despite that, she tried her damnedest, to put it simply.
+seen08000:1868||献身的にペロにつきあい、少しずつ散歩などにも連れ出せるようになった。|She was so devoted to taking care of him. Little by little, she was able to take him out for walks.
+seen08000:1869||次第に顔にも余裕が戻り、たまに会えば軽口のひとつも叩いた。|Gradually, his expression slackened. Once in a while, I'd see him and even manage to say hi.
+seen08000:1870||傷だらけの犬は生来の無邪気さを取り戻すことはなかったが、苦痛や怯えに震える日々からは解放されたはずだ。|The scarred pup never regained his natural innocence, but he should have been freed from his days of quaking in fear and suffering.
+seen08000:1871||それでもなお、心の傷というものは深い。|Still, wounds of the heart run deep.
+seen08000:1872||ある日、ペロは脱走してしまった。|One day, Pero ran away.
+seen08000:1873||^|"LOST DOG"
+seen08000:1874||『犬、さがしてます』 / 自宅の塀に、たずね犬のビラを張っていた小鳥に、俺は久しぶりに話しかけた。|I talk to Kotori―something I haven't done in ages―as she's putting up missing dog posters on the walls of her house.
+seen08000:1876|Kotarou|「あの犬、いなくなったんだな。脱走か？」|"That dog isn't around anymore. Did he run away?"
+seen08000:1878|Kotori|「…」|"......"
+seen08000:1879||険しい目を向けてくるのも一瞬、小鳥は俺にビラを差しだす。|She casts me a grim stare before handing me one of the flyers.
+seen08000:1881|Kotori|「もし見かけたら、どうか」|"If you ever see him, please..."
+seen08000:1882||真剣な態度に気圧される。|The gravity of her expression bears down on me.
+seen08000:1883||嫌っていた相手に頼み事。|Someone I don't like is asking me for help.
+seen08000:1884||俺にはできないことだ。|It's something I can't do.
+seen08000:1886|Kotarou|「…いいけど」|"...Fine."
+seen08000:1888|Kotarou|「ふーん、いなくなったのは昨夜か」|"Huh. So he disappeared just last night?"
+seen08000:1890|Kotori|「はい。どこかで見ませんでしたか」|"Yes. Have you seen him anywhere?"
+seen08000:1892|Kotarou|「いや、見てないな」|"Nope, never saw him."
+seen08000:1894|Kotori|「首輪を外してしまったみたいです。かなり無茶に暴れたらしくて、血と毛がついてました」|"It looks like he slipped out of his collar. He must have struggled quite violently, because there was blood and fur all over."
+seen08000:1896|Kotarou|「壮絶な脱走だな」|"The great escape, huh?"
+seen08000:1897||そりゃ最初こそ嫌がっていたが、ペロも神戸家の暮らしに慣れていたはずだ。|He probably didn't like it at first, but Pero should have gotten used to living at the Kanbe household.
+seen08000:1898||脱走しなければならないような、差し迫った理由などない。|There shouldn't have been any reason that would drive him to escape.
+seen08000:1899||それでもペロは逃げた。|Despite that, he still ran away.
+seen08000:1900||動物の心のわからなさだ。|An animal's heart is an enigma.
+seen08000:1902|Kotori|「…ついでで結構ですから、お願いします」|"There's no need to go out of your way. Just if you happen to see him, please."
+seen08000:1904|Kotarou|「いいけど…」|"Yeah..."
+seen08000:1906|Kotarou|「おまえ、あの犬のこと、どう思ってた」|"What did you think of that dog, anyway?"
+seen08000:1908|Kotori|「え？」|"Huh?"
+seen08000:1910|Kotarou|「全然懐かなかったじゃん」|"It never warmed up to you, did it?"
+seen08000:1912|Kotori|「そうですね」|"That's true."
+seen08000:1914|Kotarou|「脱走したってことは、世話してくれなくてもいいって意思表示だろ」|"Maybe him running away is his way of saying that you don't need to take care of him anymore?"
+seen08000:1916|Kotarou|「さがす必要はないんじゃないか？」|"Do you really need to keep looking after him?"
+seen08000:1918|Kotori|「でもペロはエサを自分でとれないです」|"Pero doesn't know how to get food for himself."
+seen08000:1920|Kotori|「ずっと人に飼われてきた犬だから」|"He's always been raised as a house pet, after all."
+seen08000:1922|Kotarou|「…野生に戻る犬だっているだろ。すぐそこは森だし」|"I'm sure there are dogs out there that can return to the wild. There's a forest just nearby, too."
+seen08000:1924|Kotori|「ペロは脚もちょっと不自由だし、野生に戻ることはできないと思います」|"Pero's legs are injured, as well. I highly doubt he can survive in the wild."
+seen08000:1926|Kotarou|「にしてもだよ…本人は、おまえの世話なんていらないって思ったから逃げたんだろ」|"Still, he ran away because he didn't want you taking care of him anymore, right?"
+seen08000:1927||小鳥はぽかんと口を開けた。|Kotori stares back blankly, her mouth agape.
+seen08000:1928||その発想はなかったらしい。|I guess the idea didn't even occur to her.
+seen08000:1929||そしてじわりと、涙を浮かべる。|She starts tearing up.
+seen08000:1931|Kotarou|「…あ、いや、悪い」|"Ah, crap... Sorry."
+seen08000:1932||泣くとは思わなかった。さすがに反省する。|I didn't think she'd actually cry. Even I would feel bad about that.
+seen08000:1934|Kotori|「あの子があたしのこと好きじゃないのなんて知ってた…」|"I already knew that he didn't like me..."
+seen08000:1936|Kotori|「ペロは人間が怖かったから。怖くて怖くてたまらなかったから」|"Pero's afraid of people. So... so very afraid."
+seen08000:1938|Kotori|「…あたしやあなたと一緒ですね」|"The same goes for me, and for you."
+seen08000:1940|Kotarou|「…」|"......"
+seen08000:1942|Kotori|「…マーテルを拒んだから義務なんです、ペロの世話。親との約束で…」|"I didn't want to go to Martel, so it's my job to look after Pero. That's what I agreed to with my parents."
+seen08000:1943||小鳥は頭を下げると、ビラの束を抱えて道を歩いていった。|Her head cast down and flyers still in hand, Kotori and I walk down the street.
+seen08000:1944||街のあちこちで配るのだろう。|She's probably going to hand them out all over the place.
+seen08000:1945||黙って見送りながら、ズキリと走る心の痛みをもてあました。|As I watch her in silence, I fight against the pain that runs through my heart.
+seen08000:1946||神戸家の敷地に入り、首輪を調べた。|I head into the Kanbes' yard and examine the collar.
+seen08000:1947||強引に頭を引き抜いたらしく、毛が不自然なほど大量に付着していた。|It seems like he forcefully pulled his head out of the collar. There's an unnatural amount of hair stuck on it.
+seen08000:1948||血も。|Along with blood.
+seen08000:1949||俺は血の臭いを思い切り嗅ぐ。|I take a good, long whiff of the blood.
+seen08000:1950||翌日。|The next day.
+seen08000:1952|Kotori|「はい？　あ、瑚太朗」|"Yes? Oh. Kotarou."
+seen08000:1953||呼び捨てかよ。|What, not even a greeting?
+seen08000:1955|Kotarou|「回収してきた」|"Got 'im."
+seen08000:1957|Kotori|「えっ？」|"Eh?"
+seen08000:1958||回収したはいいが、あまりに暴れるので洗濯袋につめて持ってきた。|I mean, I did retrieve him, but he kept struggling, so I stuffed him into a laundry bag.
+seen08000:1959||白っぽくてぬたぬたした感触の袋が、もぞもぞと暴れている。|The slick white bag wriggles and thrashes about.
+seen08000:1960||そいつを渡す。|I hand it over to her.
+seen08000:1962|Kotori|「ひえぇぇっ！」|"Eeek!"
+seen08000:1964|Kotarou|「ひえーはねーだろ」|"Not quite the response I was looking for."
+seen08000:1966|Kotori|「エイリアン！」|"It's an alien!"
+seen08000:1968|Kotarou|「いや地球産」|"Uhh, no, that one's made right here on earth."
+seen08000:1969||網目が細かすぎて、内側がよく見えないのだ。|The mesh net is so fine that it's hard to see what's inside.
+seen08000:1970||ぬたぬたした袋がもぞもぞ蠢く様子は、言われてみるとかなりグロテスクだ。|Now that I look at it, a slick white bag squirming about does look kind of grotesque.
+seen08000:1972|Kotori|「あ、洗濯袋…？」|"Oh, is that a laundry bag...?"
+seen08000:1974|Kotori|「わかった！　中身はカブトムシの幼虫特盛りでしょ！　いけず！」|"Oh, I get it! It's full of beetle larvae, isn't it? That's terrible!"
+seen08000:1975||投げ出そうとするのを止める。|She tries to pick it up and throw it away.
+seen08000:1977|Kotarou|「やめろ投げるな！」|"Hey, don't throw it!"
+seen08000:1979|Kotarou|「嫌がらせでそこまでしねーよ…」|"I wouldn't go THAT far just to mess with you..."
+seen08000:1981|Kotori|「どうせあんたみたいな人はカブトの幼虫とエビチリって似てるよねとか言って、エビチリ食べられなくする気なんでしょ！」|"I bet you're going to say that beetle larvae and chili shrimp look similar so I can never eat chili shrimp again! That's just like you!"
+seen08000:1983|Kotarou|「落ち着け…俺がエビチリ食えなくなりそうだ…」|"Calm down, seriously... Now even I'm not sure if I can eat chili shrimp again..."
+seen08000:1985|Kotarou|「おまえの探しもんだよ」|"It's what you've been looking for."
+seen08000:1987|Kotori|「…え」|"Eh...?"
+seen08000:1988||チャックに指をかける。ペロが飛び出してきた。|I yank the zipper down, and Pero jumps right out.
+seen08000:1990|Kotarou|「おっと」|"Whoa there."
+seen08000:1991||また逃げられても面倒だ。|It'll be a pain if he runs off again.
+seen08000:1992||素早くキャッチ。抑え込む。|I quickly catch him and keep him from running off.
+seen08000:1993||あちこち怪我しているから気を遣う。|He's hurt, though, so I'm gentle with him.
+seen08000:1995|Kotori|「…ペロ」|"Pero..."
+seen08000:1997|Kotarou|「はやくロープ持ってこい。こいつ無茶苦茶暴れる」|"Go grab a rope. This thing really puts up a fight."
+seen08000:1999|Kotori|「…」|"......"
+seen08000:2000||動かない。つっ立って、犬を見下ろしている。|She's not moving. She's just standing there, looking down at the dog.
+seen08000:2002|Kotarou|「どうした、ヒモ持ってこいって」|"What's the holdup? I said get a rope."
+seen08000:2004|Kotori|「…どこで見つけたの？」|"...Where did you find him?"
+seen08000:2006|Kotarou|「たまたま森林浴に行ったら、こいつが俺の特等席を占拠してやがったんだよ」|"I just happened to go for a therapeutic walk in the woods, and this thing was sitting right in my spot."
+seen08000:2008|Kotarou|「蹴とばしてやろうかとも思ったが、飼い主にクレームつける方が気分いいからな」|"I considered just kicking him out right then and there, but I figured it'd feel even better if I went to his owner to complain."
+seen08000:2010|Kotori|「………」|"......"
+seen08000:2012|Kotarou|「なあ、とっととロープ」|"Hey. Rope, now."
+seen08000:2014|Kotori|「…なぁんだ、生きてたんだ」|"I can't believe he was still alive..."
+seen08000:2016|Kotarou|「残念だったな」|"Too bad, huh?"
+seen08000:2018|Kotori|「死んでるだろうなって思ってました」|"I just assumed that he was already dead."
+seen08000:2020|Kotarou|「残念だったな」|"Most unfortunate."
+seen08000:2022|Kotori|「…楽になるかなって思ったのに」|"I thought things would finally be easier for me."
+seen08000:2024|Kotarou|「そうかよ。けどこいつはおまえが探してくれって言った…」|"That so? But you're the one who asked me to go look for him."
+seen08000:2025||仰ぎ見た小鳥の顔は、言葉とは裏腹のものだった。|Kotori's expression is the complete opposite of what she says.
+seen08000:2027|Kotori|「…よかっ…た」|"Thank god..."
+seen08000:2028||掠れる涙声。|Her voice is hoarse and tearful.
+seen08000:2029||思わず目を逸らす。|Without thinking, I avert my gaze.
+seen08000:2030||感情の溢れ出る瞬間をもろに見てしまった。|I've seen a clear glimpse of her emotions overflowing.
+seen08000:2031||…しんどいことだ、とても。|What an absolute pain.
+seen08000:2033|Kotarou|「…いいかげんロープいいか」|"Look, just get the freakin' rope already."
+seen08000:2034||鼻をすすって、小鳥は小屋に向かった。|Sniffling, Kotori dashes to the shed.
+seen08000:2035||新しい首輪に繋がれたペロは、じきに大人しくなった。|After putting a new collar on him, Pero immediately becomes docile.
+seen08000:2036||そして恐らく数日ぶりの、エサを口にした。|He partakes of what's probably his first meal in days.
+seen08000:2037||湯でふやかしたドライフードを、ペロは意外なほど無警戒に食べた。|Pero chows down on the dry dog food moistened with some warm water with surprisingly no reservations.
+seen08000:2039|Kotarou|「こいつ、少し湿ったエサの方が好きなのかもな」|"Maybe he likes his food just a little wet."
+seen08000:2041|Kotori|「試したことなかった…」|"I never even tried that..."
+seen08000:2043|Kotarou|「医者には？」|"How 'bout the vet?"
+seen08000:2045|Kotori|「明日連れていく」|"I'll bring him tomorrow."
+seen08000:2047|Kotarou|「そうかい」|"All right."
+seen08000:2048||どうあれ、俺の仕事はここまでだ。|In any case, my job here is done.
+seen08000:2050|Kotori|「…待って」|"Wait."
+seen08000:2052|Kotarou|「なんだよ、金一封でもくれるのか？」|"What, you got a cash reward for me?"
+seen08000:2054|Kotori|「………」|"......"
+seen08000:2056|Kotarou|「冗談だよ。怒んなよ」|"I'm just kidding, sheesh. Relax."
+seen08000:2058|Kotori|「…ありがとう」|"...Thank you."
+seen08000:2059||こちらに顔も向けずに言う。|She remarks curtly, without looking at me.
+seen08000:2061|Kotarou|「は？」|"Huh?"
+seen08000:2063|Kotori|「ありがとうって言ったの」|"I said thank you!"
+seen08000:2065|Kotarou|「…ああ、いいけど」|"Ahh, don't mention it."
+seen08000:2066||人に背中を向けっぱなしという態度はともかく、意外な素直さ。|Putting aside how she isn't even trying to face me, that was actually pretty genuine of her.
+seen08000:2067||これでホイサッサと仲良くなれるほど、俺も素直な人間ではないが、悪い気はしない。|I'm not so easygoing a person that this'll be enough to make the two of us get along, but it doesn't feel all that bad.
+seen08000:2068||ペロはそれから少しだけ生きた。|Pero lived for just a short while after that.
+seen08000:2069||事故でも病気でもない。寿命でもない。|It wasn't an accident, or sickness, or even old age.
+seen08000:2070||生命力を最後まで使い尽くして死んだ。そういうことだと理解している。|He simply used up every bit of life he had left, and then died. At least, that's how I see it.
+seen08000:2071||最後まで懐くことはなかったという。|Up through the end, he never really warmed up to anyone.
+seen08000:2072||この出来事を経ても、俺と小鳥の関係にあまり変化はなかった。|Even after all of that happened, the relationship between Kotori and I didn't change much.
+seen08000:2073||不必要にいがみあうことはなくなったが、それだけ。|The two of us stopped with the pointless squabbles, but that was it.
+seen08000:2074||ただこの一件で、ひとつだけ得たものがある。|There is just one thing that was gained from this incident.
+seen08000:2075||義務でしかなかった犬に情を注ぐようになったあいつを見て、俺は急に焦ったのだ。|After seeing her get so attached to a dog whose care she was merely obligated to provide, I suddenly began to feel anxious.
+seen08000:2076||…自分が、漫然と同じ場所に居続けていることを。|Anxious that I've been aimlessly standing in the same place all this time.
+seen08000:2080|Kotarou|（マーテル、抜けよう）|(I should get out of Martel.)
+seen08000:2081||本能が前進しろと叫んでいた。|My gut is screaming at me to move on already.
+seen08000:2083||それからまた、少しの時が過ぎ去った。|A little while after the incident...
+seen08000:2084||俺を取り巻く環境もだいぶ変わった。|The environment surrounding me had changed drastically.
+seen08000:2085||といっても、進学しただけか…|Which is really just a fancy way of saying I moved up in school.
+seen08000:2086||ＭＴＧをよく休むようにした。|I began skipping out on meetings much more frequently.
+seen08000:2087||特に親のいない時。|Especially whenever my parents weren't around.
+seen08000:2088||ふたりは仕事で、よく自宅を空けた。|The two were often not home because of their work.
+seen08000:2089||そんな時、ひとりでＭＴＧに通っていたのだ。|Whenever they were out, I would go to the meetings by myself.
+seen08000:2090||いきなり脱退というわけにはいかず、少しずつ疎遠になる作戦。|The plan was not to leave at the drop of a hat, but to gradually drift away.
+seen08000:2091||そう、セコい。俺はセコい。|I'm so clever, right?
+seen08000:2092||いずれ親とは大論争になるはずで、心の準備をするためだった。|Eventually, this'll explode into a big argument with my parents, so this is to help prepare myself emotionally.
+seen08000:2093||が、たまに顔を出した時に、博士につかまり呼び出しを受けてしまった。|Except... on the rare occasion that I do show up, the professor calls me over.
+seen08000:2094||指示されるままにゲストルームに行くと、その人物がいた。|I go into the guest room as instructed. Someone is inside.
+seen08000:2096|Old Lady|「天王寺の坊主というのは、おまえね？」|"You're the Tennoujis' boy, yes?"
+seen08000:2097||上品な洋装に身を包んだ、背の高い老女。 / 俺はこの人を知っている。|It's an old lady. She's tall and wears expensive-looking Western-style clothes.
+seen08000:2098||いや、誰でも知っている。|I know her.
+seen08000:2099||^|Well, anyone would really.
+seen08000:2100||マーテルの精神的支柱、加島桜。|She is Martel's spiritual pillar, Kashima Sakura.
+seen08000:2101||熱心な会員たちからは聖女とさえ呼ばれる、会のカリスマだ。|Being a charismatic figure of the group, the more fervent followers even refer to her as the Holy Woman.
+seen08000:2102||もう７０歳は超えているばすだが、精力に満ちあふれている。|She should already be well over 70 years old, but she's still full of life.
+seen08000:2103||机を挟んで、向かい合って座った。|I sit across from her, a desk separating us.
+seen08000:2104||机の上には、こちら向きで書類が散らばっていた。|Atop the desk lie several documents, facing my direction.
+seen08000:2106|Kotarou|（…誰かと打ち合わせでもしてたのか？）|(Was she in a meeting with someone earlier?)
+seen08000:2107||さっと目を走らせたが、興味を引くようなものはない。|I skim through the documents, but nothing particularly grabs my attention.
+seen08000:2108||外国の内戦についてだとか、麻薬取引の摘発についてだとか、そういうものばかりだ。|There are papers about foreign civil wars, drug trafficking busts... Stuff like that.
+seen08000:2109||十数年前の新聞記事の切り抜き、それだけ少し気になった。|The only thing that seems marginally interesting is a newspaper clipping from over a decade ago.
+seen08000:2110||非公式らしいが、１０００メートル競争で世界記録を１分も短縮した走者の記事だった。|Though unofficial, a runner was able to shave off a whole minute from the world-record time for the 1000 meter race... or so the article says.
+seen08000:2111||一笑に付されるレベルの、よた記事だ。|It's nothing but a silly piece of fluff.
+seen08000:2112||実際、切り抜きでもイカサマの疑いが指摘されていた。|In fact, the clipping even pointed out the possibility of cheating.
+seen08000:2113||ひっかかるものを感じる。|Something is nagging at me, though.
+seen08000:2115|Kotarou|（もし俺が…そう強く念じ続けたとしたら？）|(What if I actually wished for that to happen?)
+seen08000:2116||決して不可能ではないと思えたのだ。|It's definitely within the realm of possibility.
+seen08000:2117||面をあげると、加島桜がじっと俺を観察していた。|When I look up, I see Kashima Sakura observing me.
+seen08000:2118||そう、観察。|Observing, being the key word.
+seen08000:2119||まるで俺がどの記事に意識を向けたかをチェックするかのように。|It's as if she was checking which article I directed my attention to.
+seen08000:2121|Sakura|「加島桜という者よ。知っていて？」|"I'm Kashima Sakura. Are you familiar?"
+seen08000:2123|Kotarou|「…はい」|"...Yes."
+seen08000:2125|Sakura|「おまえの両親から、息子と話してくれと頼まれたのよ」|"Your parents asked me to have a talk with you."
+seen08000:2127|Kotarou|「…うちの親から？」|"My parents?"
+seen08000:2129|Sakura|「何度か仕事を任せたことがあるのよ」|"I've tasked them with certain projects countless times."
+seen08000:2131|Sakura|「その頼みとあれば、そう無下にはできないものよ」|"How could I refuse their request after all they've done for me?"
+seen08000:2133|Kotarou|「はあ…」|"Uh-huh..."
+seen08000:2135|Kotarou|「ミーティングを休んでることですか」|"Is it because I've been skipping the meetings?"
+seen08000:2137|Sakura|「それはさほど重要ではないわ」|"That isn't of particular importance."
+seen08000:2139|Sakura|「そうね、学校は楽しい？」|"Yes... How is school going for you?"
+seen08000:2141|Kotarou|「学校、ですか？」|"School?"
+seen08000:2143|Sakura|「友達はいるの？　授業にはついていけて？」|"Have you made friends there? How about your classes?"
+seen08000:2144||加島桜のする話は、当たり障りのない日常のことばかりだった。|All of Kashima Sakura's topics are about harmless everyday things.
+seen08000:2145||戸惑いながらも、適当に話を合わせる。|Though hesitant, I go along with her conversation.
+seen08000:2147|Kotarou|（…なんだ、どういうんだこの人…）|(Huh... What is her deal...?)
+seen08000:2148||他愛のない会話。|Nothing but small talk.
+seen08000:2149||が、時間が経つにつれ、違和感を覚えるようになった。|However, as time passes, I notice something off.
+seen08000:2150||知らぬ間に追いつめられているような気がする…|It feels as if she's driving me into a corner.
+seen08000:2151||加島桜の話には、気になる単語がいくつも出てくる。|There are certain key words in her phrasing that catch my attention.
+seen08000:2152||魔物、狩り、夜、森、人にはない能力……|Monsters, hunting, night, forest, powers no human could possess...
+seen08000:2153||それらは会話の流れに混ざり、たとえや慣用語として出てくる。|The words would get mixed into the conversation or find their way into figures of speech.
+seen08000:2154||最初は聞き流していた。|At first, I waved them off.
+seen08000:2155||だが気がつくと息苦しくなっていた。|But before I know it, I begin feeling suffocated.
+seen08000:2156||暑くもないのに汗ばみ、呼吸がはやくなる。|It's not even hot, but I'm sweating. My breathing grows rapid and shallow.
+seen08000:2157||落ち着こうとした。できなかった。|I try to calm myself down, but I can't.
+seen08000:2158||意識すればするほど、態度は不自然なものになった。|The more I pay attention to it, the more unnatural it seems.
+seen08000:2160|Kotarou|（俺は…探られてるのか？）|(Is she... probing me?)
+seen08000:2161||超人的な、並はずれた力、秘密、人に言えない、超越的な、狩猟本能……|Superhumans, unfathomable powers, secrets, transcendence, hunting instincts...
+seen08000:2162||俺のことを指して言っているわけではない。|She isn't saying those words pertaining to me specifically.
+seen08000:2163||が、偶然とも思えぬ単語ばかりだ。|However, her phrasing is full of words that I can't just write off as coincidence.
+seen08000:2164||森で俺がしていたことを、加島桜は知っているんじゃないのか？|Does Kashima Sakura know about what I was doing in the forest?
+seen08000:2165||そんな風にも危惧した。|I grow apprehensive of that possibility.
+seen08000:2166||森。狩り。魔物。|The forest, hunting, monsters...
+seen08000:2167||俺の顔は引きつらなかったろうか。|Did my face twitch at the mention of those words?
+seen08000:2168||無意識の反応で、相手に情報を与えてしまわなかったろうか。|Did I reveal any information to her through from my subconscious reactions?
+seen08000:2169||秘密は守れただろうか。|Was I able to keep my secrets?
+seen08000:2170||尋問のような１５分が過ぎた。|About 15 minutes have passed since she started giving me the third degree.
+seen08000:2171||加島桜は背もたれによりかかり、リラックスした。|Kashima Sakura leans back, relaxing in her chair.
+seen08000:2173|Sakura|「…だいたいわかったわ」|"...I've got the gist of it now."
+seen08000:2175|Sakura|「悩み多き年頃ね、瑚太朗」|"You're certainly at a troubled age, Kotarou."
+seen08000:2177|Kotarou|「…はあ」|"Uh-huh..."
+seen08000:2179|Sakura|「有用な助言を与えたいとは思うけど、歳の差があるとなかなか難しいものね」|"As much as I'd love to give you advice, it's difficult when there's this much of an age difference."
+seen08000:2181|Sakura|「教えてちょうだい。納得できないことにぶち当たった時、おまえはいつもどうしているの？」|"Tell me: what do you do when you're faced with something that you just cannot agree with?"
+seen08000:2183|Kotarou|「どうとは？」|"What do I do?"
+seen08000:2185|Sakura|「努力して自分を変えるとか、周囲に働きかけて環境を改善するとか、いろいろあるはずよ」|"Do you try to change yourself? Or perhaps try to improve your own environment? There should be many ways to go about it."
+seen08000:2187|Kotarou|「俺は…」|"I..."
+seen08000:2188||答えようとして、気付いた。|I try to answer, but then it hits me.
+seen08000:2189||この質問に、軽い気持ちで答えても良いのだろうか？|Should I take her question lightly?
+seen08000:2190||加島桜の態度につられて、俺も油断してやしないだろうか？|Have I let my guard down from her earlier demeanor? Am I playing right into her hands here?
+seen08000:2191||…よく考えて答えよう。|I need to give this some good thought before I answer.
+seen08000:2192||自分を変えるか、環境を改善するか…。|Do I change myself, or improve my environment...?
+seen08000:2193||わからないと答える|Let's go with "I don't know."
+seen08000:2195|Kotarou|「…さあ、考えたことないです」|"...I'm not sure, I've never really thought about it."
+seen08000:2197|Sakura|「………」|"......"
+seen08000:2198||事実だった。|It is true, though.
+seen08000:2199||自分を変えるか、周囲を変えるか。|Changing either myself or what's around me...
+seen08000:2200||ケースバイケースの問題に思えた。|It's something I'd deal with on a case-to-case basis.
+seen08000:2201||…この時は、まだそう思えた。|At least, that's what I think for now.
+seen08000:2202||だから正直に考えたことがないと答えた。|In that sense, I think it's a pretty honest answer.
+seen08000:2204|Sakura|「………」|"......"
+seen08000:2205||加島桜は目を細める。|Kashima Sakura narrows her eyes.
+seen08000:2207|Sakura|「…おまえはマーテルの活動に、あまり積極的ではないようね」|"You don't seem to be very proactive with Martel's activities."
+seen08000:2209|Kotarou|「さあ…わからないです」|"Well... I don't know."
+seen08000:2211|Kotarou|「親に連れてこられただけなんで」|"My parents just made me come with them."
+seen08000:2213|Sakura|「この会のことをどれだけ理解しているの？」|"And just how much do you understand of this group?"
+seen08000:2215|Kotarou|「…マーテルは科学団体で…」|"...Martel is a scientific group that―"
+seen08000:2217|Sakura|「一般論ではないわ。おまえの感じるところの、マーテルの精髄を語れと言っているの」|"I don't mean what the official stance is. I'm asking you to tell me what you feel is the very essence of Martel."
+seen08000:2219|Kotarou|「せいずい？」|"Essence?"
+seen08000:2221|Sakura|「わからない？」|"You don't know what I mean?"
+seen08000:2223|Kotarou|「さっきから…意味がわかりません」|"I haven't understood what you've meant this entire time."

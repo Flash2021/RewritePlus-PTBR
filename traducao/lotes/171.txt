@@ -1,0 +1,300 @@
+seen03000:6453||あの窓にセンサーはついていなかったので、さりげなく窓の鍵を開けっ放しにしておいたのだ。|The windows don't have sensors on them, which is why I left them unlocked earlier today.
+seen03000:6454||今の俺なら簡単にそこまで登れるし。|I won't have any trouble getting in now.
+seen03000:6456|Sakuya|「ちはやさん、くれぐれもお気をつけて」|"Please be careful, Lady Chihaya."
+seen03000:6458|Chihaya|「大丈夫だと思いますけどねえ」|"I think we'll be all right."
+seen03000:6460|Sakuya|「…まあ、そうだとは思いますが」|"...Let's hope you're right."
+seen03000:6462|Gil|「おい！　オレたちも行くぜ！」|"You know, you should take us with you!"
+seen03000:6464|Pani|「何かのお役に立てるかもしれませんわー」|"We might be able to help!"
+seen03000:6466|Kotarou|「ん…」|"Mm..."
+seen03000:6467||…前回の赤犬のとき、ぎるに助けられたしなぁ。|...Gil did help me in my last encounter with the red dog.
+seen03000:6469|Kotarou|「…んじゃ、かばんに入ってろよ」|"...All right, you can hop in my bag."
+seen03000:6471|Gil|「おう！」|"Yeah!"
+seen03000:6473|Pani|「静かにしてますわー」|"We won't make a sound."
+seen03000:6474||というわけで、探索メンバーは２人と２匹になった。|Our expedition party gains an additional two members.
+seen03000:6475||外に出る。|We leave the mansion.
+seen03000:6477|Kotarou|「…っと」|"...Oh."
+seen03000:6478||そうだ、強化しておこう。|Right, I should enhance myself.
+seen03000:6480|Kotarou|「ちょい待ち、ちはや」|"Hang on, Chihaya."
+seen03000:6482|Chihaya|「なんです？」|"What's the matter?"
+seen03000:6484|Kotarou|「………」|"......"
+seen03000:6486|Kotarou|「…お待たせ」|"...Okay, I'm good."
+seen03000:6488|Chihaya|「能力使ったんですね」|"You used your powers."
+seen03000:6490|Kotarou|「ああ」|"Yeah."
+seen03000:6491||昼間の特訓の埋め合わせ分、足の強化だ。|I enhanced my legs to make the best of the afternoon's training session.
+seen03000:6492||強化自体はコツを掴んできた。短い時間でもいける感じだ。|I can do it a lot faster, too. I'm getting the hang of enhancing myself.
+seen03000:6494|Kotarou|「よし、行こう」|"Let's get going."
+seen03000:6496|Chihaya|「…はい」|"...Sure."
+seen03000:6497||オーロラの鞭を使い、ちはやと一緒に校舎内に侵入。|I use the Aurora whip to sneak inside the school building.
+seen03000:6498||ただの一生徒だった頃に比べたら、本当にあっさりとしたものだった。|This is a lot easier compared to when I was an ordinary student.
+seen03000:6499||…前は会長にいろいろ助けてもらわなきゃいけなかったからなぁ…。|I remember Prez doing most of the heavy lifting last time...
+seen03000:6501|Chihaya|「………」|"......"
+seen03000:6503|Kotarou|「何よ」|"What?"
+seen03000:6505|Chihaya|「い、いや、その…」|"W-Well, it's just..."
+seen03000:6507|Chihaya|「…おっぱい触りませんでしたか」|"...Did you touch my chest just now?"
+seen03000:6509|Kotarou|「うん？」|"Huh?"
+seen03000:6510||さっきの鞭は木に登ったときと同じようにして、ちはやを抱えて登ったんだが。|I was holding Chihaya when I latched onto a tree with the Aurora whip.
+seen03000:6512|Kotarou|「むにょっとしましたね」|"You were very soft."
+seen03000:6514|Chihaya|「や、やっぱりっ！！！」|"I-I knew it!"
+seen03000:6516|Kotarou|「んなこと言ったって、あの状況じゃしっかり密着してないと落ちるじゃん…」|"Look, what do you want me to do? You would've fallen right off if I didn't hold you close..."
+seen03000:6518|Chihaya|「う、うぅ…」|"Urgh..."
+seen03000:6520|Chihaya|「誰にも触られたことなかったのに…」|"No one's ever touched me before..."
+seen03000:6522|Kotarou|「ハハハ」|"Hahaha."
+seen03000:6524|Gil|「おい」|"Hey."
+seen03000:6526|Kotarou|「ん、何だ」|"What's up?"
+seen03000:6528|Gil|「…ここ、気配がする」|"...There's something here."
+seen03000:6530|Pani|「そもそも私たちが迷い込んだのもここでしたわね」|"This is where we wandered in last time."
+seen03000:6532|Gil|「空間があるんだ」|"The other dimension."
+seen03000:6534|Kotarou|「空間？」|"The other dimension?"
+seen03000:6536|Chihaya|「こんなところにまであったんですか」|"It reaches all the way here, too?"
+seen03000:6538|Kotarou|「なにさそれ」|"What is this dimension?"
+seen03000:6540|Chihaya|「ガイアが魔物の牧場にしている空間のことです。魔物を養うエネルギーが豊富で、そこから魔物は呼び出されているんです」|"The other dimension is a space Gaia uses as a ranch for their familiars. It's rich in energy, and it's where familiars come from when they are summoned."
+seen03000:6542|Kotarou|「なんだそりゃ…」|"Uh-huh... What?"
+seen03000:6544|Chihaya|「さ、さぁ…なんか空間の隙間とか何とかで、そこに町を作って住んでいたガイアの人たちもいたって話ですけど」|"I-I'm not so sure myself... It's like a gap in the fabric of space. I hear that Gaia members actually started living there after they built a city inside it."
+seen03000:6546|Kotarou|「ふうん…」|"Right..."
+seen03000:6547||以前町で迷い込んだのも、そういうところだったんだろう。|It must be what I stepped into when I got lost in town that one time.
+seen03000:6549|Chihaya|「在るようで無い空間で、場所も広いんだか狭いんだか解らないのに広いから、それを使った技術とかもあるとか無いとか」|"It's a space that doesn't exist, and yet does. A place that is both cramped and spacious. We don't know of any technology that can interact with it."
+seen03000:6551|Kotarou|「わりい、なんだか全然わかんねえ」|"Sorry, I have no idea what you're talking about."
+seen03000:6553|Chihaya|「なんだかよくわからない空間って事ですよ、たぶん。うん」|"The other dimension is just a mysterious... dimension. Probably. Let's go with that."
+seen03000:6554||納得されても困る…。|That's not really a satisfying explanation...
+seen03000:6556|Kotarou|「とにかく、そっから魔物が出てくるってこったな」|"Anyway, it's the place familiars come from, right?"
+seen03000:6557||黒いローブの男や、黒犬がうろついていたのも頷ける。|That explains the black-robed man and his wandering black dogs.
+seen03000:6559|Kotarou|「そこから呼び出されてくるって事はさ、なんか不思議パワー使って空間飛び越えて現実に現れんの？」|"So do the familiars teleport into reality when they get summoned?"
+seen03000:6561|Chihaya|「違いますよ。空間と同じ場所にしか出てこれません」|"No. They can only appear from the corresponding location in the other dimension."
+seen03000:6563|Chihaya|「空間は裏で、今ここにいるのは表なわけです」|"Think of the other dimension as the rear to reality's front."
+seen03000:6564||手のひらを使って説明される。|Chihaya holds up her hand to illustrate.
+seen03000:6566|Chihaya|「私がこの中指の表にいたら、魔物も中指の裏にいないと呼び出せません」|"Let's say I'm located at this middle finger. The familiar has to be in the same location on the other side for me to summon it."
+seen03000:6568|Kotarou|「…なんだ、めんどくせえな…」|"That's... kind of a pain in the ass..."
+seen03000:6570|Chihaya|「だから、多分こないだの黒犬とかは現地で作ったんでしょうね。あんな数、持ち運び出来るわけないですし」|"That's why I think those black dogs were made on the spot. You can't carry that many with you at once."
+seen03000:6572|Kotarou|「ふうん…魔物も色々あんだな」|"I see... There's a lot to this familiar business."
+seen03000:6574|Chihaya|「でも、その辺無視する人たちもいますよ。この空間は魔物みたいなもので、空間と契約すると自由に使えるようになるんですけど」|"But it doesn't apply to everyone. You see, the other dimension is like a familiar in the sense that you can form a contract with it. Do that, and it lets you use it wherever you want."
+seen03000:6576|Chihaya|「自分で自在に小さい空間を開ける人もいますし、魔物自体も空間を飛び越えて移動できるのもいます」|"People can open small doors to the other dimension or straight up teleport their familiars wherever they want."
+seen03000:6578|Chihaya|「そういうのがあればどこでも呼び出し放題なんですけどね」|"Once you can do all that, the other dimension is really convenient."
+seen03000:6580|Kotarou|「お前、魔物についちゃ詳しいな。さすが魔物使いのプロか」|"You sure know a lot about familiars. I guess you really are a professional summoner."
+seen03000:6582|Chihaya|「…そうですね。私は、ガイアの魔物使いですから」|"I suppose... I am a summoner for Gaia, after all."
+seen03000:6584|Chihaya|「朱音さんよりも色々詳しいこと知ってますし、いろいろ出来ます」|"I know things that even Akane doesn't, and I can do things she can't."
+seen03000:6586|Kotarou|「そうか、そりゃ頼もしい」|"That's good to know."
+seen03000:6588|Gil|「ちなみにオレらは空間移動なんて出来ないぜ」|"By the way, we can't do that teleportation stuff."
+seen03000:6590|Pani|「そういうのはそれに特化して、余程高位のものじゃないと出来ませんからねえ」|"You have to specialize and be really strong to do that."
+seen03000:6592|Kotarou|「位低そうだもんな、お前ら…」|"Wow, you guys are useless..."
+seen03000:6594|Pani|「まあ！　失礼ですわ！！」|"How rude!"
+seen03000:6596|Chihaya|「そうですよ。喋って普通に動けるだけで、ものすごい事ですよ」|"She's right. It's incredible enough for a familiar to move on its own, let alone talk."
+seen03000:6598|Gil|「だろ！？　やっぱちはやんはわかってる！！」|"Right?! I knew you'd understand, Chihayan!"
+seen03000:6600|Chihaya|「ち、ちはやん？」|"C-Chihayan?"
+seen03000:6602|Kotarou|「萌えっぽいあだ名にしたいところだったんだろうが…それなんかぱーやん的だよな」|"What? It's got a cute ring to it... and you're cute."
+seen03000:6603||ひとまず話は切り上げて、先に進むことにした。|I decide to end the discussion and move on.
+seen03000:6605|Gil|「…こっちだ」|"...Over here."
+seen03000:6607|Kotarou|「ん…」|"Mm..."
+seen03000:6608||以前にも迷い込んだ場所。|The place where I got lost last time.
+seen03000:6609||どこまでも続く回廊。|The endless hallway.
+seen03000:6611|Kotarou|「見た目は学校そのものなのにな」|"And yet, it looks exactly like a school."
+seen03000:6613|Chihaya|「同じ場所の裏ですから、同じ感じに作り上げてるんですよ」|"The opposite side of a place is made to be the same as the front."
+seen03000:6615|Chihaya|「誰が作ったのかは知りませんけど」|"Although we have no idea who originally made it."
+seen03000:6617|Kotarou|「…なんか、これも不思議パワーで出来てるんか…」|"Probably some sort of mysterious power again..."
+seen03000:6618||とてもそうは思えない。|That's the only reasonable explanation.
+seen03000:6619||構造やなんやは出来が悪いものの、質感なんかは現実のそれとなんら変わりがない。|The structural quality may be poor, but on the surface it's exactly the same as the real thing.
+seen03000:6621|Gil|「こっちか」|"Over here."
+seen03000:6622||階段を下りていく。|We head down the stairs.
+seen03000:6624|Kotarou|「地下だな…」|"The basement..."
+seen03000:6625||…ひんやりとした空気。|A chill runs through the air...
+seen03000:6626||コンクリートに足音が響く。|Footsteps clack on the concrete.
+seen03000:6628|Chihaya|「未完成ですね、ここ」|"This is unfinished."
+seen03000:6629||広大で異質な場所。裏の世界。|A large space made of strange materials. The world behind the world.
+seen03000:6631|Kotarou|「…魔物とか飛び出してくんのかね」|"...You think familiars are gonna try and jump us?"
+seen03000:6633|Chihaya|「誰にも使われてないところのようですし…」|"It doesn't look like anyone's using it..."
+seen03000:6634||とりあえずエンカウント率は０のようだ。|Which means we have a zero percent encounter rate for the time being.
+seen03000:6636|Pani|「さらに地下がありますわ」|"It still goes deeper."
+seen03000:6638|Kotarou|「行ってみよう」|"Let's check it out."
+seen03000:6639||長い階段を降り、さらに下の階層へ抜けた。|We continue down the long staircase.
+seen03000:6640||…広い。|...This place is huge.
+seen03000:6642|Kotarou|「キリがないな…」|"This thing keeps on going..."
+seen03000:6644|Gil|「てか、手分けでもしたほうがいいんじゃねえか」|"Maybe we should split up."
+seen03000:6646|Kotarou|「そうだな」|"Good idea."
+seen03000:6648|Chihaya|「じゃあ、全員バラバラです？」|"Should we all go our separate ways?"
+seen03000:6650|Kotarou|「…ちはやは俺と一緒でいい？」|"...How about you stay with me, Chihaya?"
+seen03000:6652|Chihaya|「む…また迷子になるとか思ってるんじゃないです？」|"Hrmph... Are you worried I'm going to get lost again?"
+seen03000:6654|Kotarou|「まあ、それもある」|"Kind of, yeah."
+seen03000:6655||…どっちかって言うと、俺自身がやばいからだ。|Besides... I'm still plenty worried about myself, too.
+seen03000:6656||エンカウント率０の部屋はボスモンスターが出現する可能性がある。|We might not run into any minions here, but that just makes this the perfect candidate for a boss room.
+seen03000:6658|Kotarou|「こいつら迷わないと思うけど、俺らがはぐれたら結構やばいと思うんよ」|"I don't think these two will get lost, but it'll be dangerous if we do."
+seen03000:6660|Chihaya|「…まあ、いいですけど…」|"Well, I suppose I don't mind..."
+seen03000:6661||おとなしく引き下がった。|Chihaya meekly agrees.
+seen03000:6662||前の犬のときに置いてかれた事件の反省を生かしているんだろう。|She seems to have learned her lesson from our last encounter with the dogs.
+seen03000:6664|Gil|「じゃあ、行ってくるぜ！　オレはこっち！」|"Let's get going! I'll go this way!"
+seen03000:6666|Kotarou|「あ、気をつけろよ」|"Be careful out there!"
+seen03000:6668|Gil|「心配すんな！　逃げ足だけは自信がある！！」|"No problem! I'm confident in my escape speed, if nothing else!"
+seen03000:6669||確かにこいつの動きは速い。全力で逃げて追いつけるようなやつもそうはいないだろう。|Gil is definitely fast. I don't think anything could keep up with him at full speed.
+seen03000:6671|Pani|「じゃあ、私はこっちですわね」|"Then I'll go this way."
+seen03000:6673|Kotarou|「あ、俺らも動くけど場所把握できんの？」|"Also, will you be able to find us after we split up?"
+seen03000:6675|Chihaya|「あれ、この子達は瑚太朗の使い魔じゃないんです？」|"Wait, I thought these were your familiars."
+seen03000:6677|Kotarou|「いんや、俺そういう力ないし」|"Not really. I don't have that kind of power."
+seen03000:6679|Chihaya|「契約済みなら、なんとなく繋がりで解ると思うんですけど…」|"But you should be connected if you have a contract with them..."
+seen03000:6681|Kotarou|「残念だが、俺の方はそういうのは全く無いな」|"Unfortunately, I don't have the capacity to sense anything like that."
+seen03000:6683|Gil|「でもなんとなく解るから大丈夫だろ」|"You'll be fine. We'll know where you are."
+seen03000:6685|Pani|「そうですわねえ」|"Uh-huh."
+seen03000:6687|Kotarou|「だ、そうだ」|"Seems that's that."
+seen03000:6689|Chihaya|「じゃあいいんじゃないです？」|"I guess we're good to go."
+seen03000:6691|Gil|「よっしゃ！　ＧＯ！！」|"Here we GO!"
+seen03000:6693|Pani|「いってきますわー」|"Let's go!"
+seen03000:6694||二匹が飛んでいった。|The two fly away.
+seen03000:6696|Kotarou|「で、俺らは正面と」|"We'll keep moving forward."
+seen03000:6698|Chihaya|「はい」|"All right."
+seen03000:6699||歩き出す。|We continue walking.
+seen03000:6700||真っ直ぐに進むと、次第に廊下のように左右が狭まってきた。|The hallway gets more narrow with every step we take.
+seen03000:6701||しかし…。|And yet...
+seen03000:6703|Kotarou|「…なんもねえ…」|"There's nothing here..."
+seen03000:6705|Chihaya|「作ったはいいけど、放棄された空間って感じですねぇ…」|"This is definitely artificial, but it feels abandoned..."
+seen03000:6707|Chihaya|「学校もガイアの管理下でしたし、昔はここで何かしようとしてたんでしょうか」|"Gaia must have done something here in the past. The school is under their management."
+seen03000:6709|Kotarou|「え、そうなの？」|"Wait, really?"
+seen03000:6711|Chihaya|「だから朱音さん、色々無茶してたんじゃないですか」|"Why do you think Akane can do all those crazy things?"
+seen03000:6713|Kotarou|「まあそりゃそうか」|"Good point."
+seen03000:6714||会長の権力＝ガイアの権力だったわけだ。|Prez's power = Gaia's power.
+seen03000:6716|Chihaya|「昔からこの街は色々あったみたいですからね」|"A lot of things happened in this city."
+seen03000:6718|Kotarou|「色々って、戦いとか？」|"Like a war?"
+seen03000:6720|Chihaya|「はい。そう聞いてます」|"Yes... or so I've heard."
+seen03000:6722|Chihaya|「風祭には空間が異常なほど多く口を開けてますから」|"Kazamatsuri has an unusually high number of doors to the other dimension."
+seen03000:6724|Kotarou|「だからガイアの都市になったんだな」|"That's why Gaia claimed it for their own."
+seen03000:6726|Kotarou|「…で、それに敵対する組織もここにいたと」|"...And it's also why the enemy organization settled here."
+seen03000:6728|Chihaya|「勢力争いはガイアの勝利だったみたいですけどね」|"Although I think Gaia ended up on top of that power struggle."
+seen03000:6730|Kotarou|「争い、ねぇ…」|"Always with the power struggles..."
+seen03000:6731||それは、それぞれのイデオロギーによるものなんだろう。|They fight a war under the banner of their ideologies.
+seen03000:6732||…俺は、大半の風祭の人間は、そんなことも知らずに日常を過ごしてきた。|...All while ignorant civilians live their lives without ever noticing.
+seen03000:6733||こんなおかしな空間が口を開けているにもかかわらず。|Never noticing these doors to the other dimension.
+seen03000:6734||実際に魔物たちが目撃されているにもかかわらず。|Never noticing the familiars that are out for their blood.
+seen03000:6735||ガイアの理念のため、ガーディアンの理念のため、争いは確かに起こっていた。|The war of ideas between Gaia and Guardian rages on.
+seen03000:6737|Kotarou|「………」|"......"
+seen03000:6739|Chihaya|「どうしました？」|"What's wrong?"
+seen03000:6741|Kotarou|「ちはやはなんで戦うんだ」|"Why do you fight, Chihaya?"
+seen03000:6743|Chihaya|「別にいつも戦ってるわけじゃないですけど」|"I wouldn't say that I'm actively fighting."
+seen03000:6745|Kotarou|「あ、いや…じゃあ、なんでガイアに？」|"Uh, okay... Why are you in Gaia, then?"
+seen03000:6747|Chihaya|「魔物使いだからです」|"Because I'm a summoner."
+seen03000:6749|Kotarou|「…なんで魔物使いだとガイアにいなきゃいけないんだ」|"So... what? Do all summoners have to sign up with Gaia?"
+seen03000:6751|Kotarou|「そもそもさ、ガイアの教えとかに賛同してるからじゃないの？」|"Do you even agree with anything Gaia says?"
+seen03000:6753|Chihaya|「どうなんでしょう…」|"I don't know..."
+seen03000:6755|Kotarou|「へ」|"What?"
+seen03000:6757|Chihaya|「私はあまり良く思ってません」|"I don't think about it that much."
+seen03000:6759|Chihaya|「ただ、ガイアの魔物使いがガイア以外にいたらおかしいと思います」|"But I just think it's weird for summoners to live outside of Gaia."
+seen03000:6761|Chihaya|「…魔物使いは、ガイアにいるしかないんですから」|"...It's the only place where summoners belong."
+seen03000:6763|Kotarou|「…なんでそんな魔物使いにこだわるのさ」|"...Why are you so fixated on this summoner thing?"
+seen03000:6765|Chihaya|「お父さんとお母さんも、小さい頃亡くなりましたが」|"My parents died when I was little."
+seen03000:6767|Chihaya|「…二人とも、魔物使いでした」|"...They were summoners, too."
+seen03000:6769|Chihaya|「私は小さい頃から才能があって、そう育てられてきました」|"I was raised with complete knowledge of my talents as a summoner."
+seen03000:6771|Chihaya|「それ以外の生き方は知りません」|"Now, I just don't know how else to live."
+seen03000:6773|Kotarou|「………」|"......"
+seen03000:6774||楽しくて戸惑うほど、こいつの人生は…。|Chihaya is so laid back that it worries me...
+seen03000:6775||本当にそれだけで構成されていたのだろう。|Is that really all her life has been about?
+seen03000:6777|Chihaya|「実際ほら、私ってすごいんですよ」|"I'm pretty strong, you know."
+seen03000:6779|Chihaya|「ガイアで一番の魔物操ってますし」|"I control the top familiar in Gaia."
+seen03000:6781|Kotarou|「ふうん…」|"Uh-huh..."
+seen03000:6783|Chihaya|「最強の魔物です」|"The strongest familiar of them all."
+seen03000:6785|Kotarou|「最強…」|"Right..."
+seen03000:6786||いつものこいつの余裕は、その切り札があるからか。|I guess this powerful familiar is why she can afford to be so laid back.
+seen03000:6788|Chihaya|「…それだけで、多分ガイアは私を放さないんでしょうね…」|"And... that's probably why Gaia will never let go of me."
+seen03000:6790|Chihaya|「他のどこにも居場所、ありませんし」|"So I don't have anywhere else to go."
+seen03000:6792|Kotarou|「んー…」|"Hmm..."
+seen03000:6794|Kotarou|「あのさ」|"Wanna know what I think?"
+seen03000:6796|Chihaya|「はい？」|"What?"
+seen03000:6798|Kotarou|「別に、お前にだって色々生き方あると思うよ」|"I think there are other ways to live your life."
+seen03000:6800|Chihaya|「はい？」|"Go on."
+seen03000:6802|Kotarou|「例えばさ…」|"Well, for example..."
+seen03000:6803||いろんな未来のこいつの職業をシミュレートしてみる。|I try thinking through other careers she could pursue.
+seen03000:6805|Kotarou|「………」|"......"
+seen03000:6807|Kotarou|「…えーと」|"Uhh..."
+seen03000:6808||いかん…何かこいつに適当な職業が思いつかない…。|Crap... I can't think of a single job she'd be good at...
+seen03000:6810|Kotarou|「お…」|"H-How about..."
+seen03000:6812|Kotarou|「お嫁さんとか…」|"A wife...?"
+seen03000:6814|Chihaya|「はあ」|"Huh."
+seen03000:6816|Kotarou|「いや、別に特に深い意味はなくてだな」|"You don't have to think too deeply about it."
+seen03000:6818|Kotarou|「…その気になったら、普通の職業にだって就けるんじゃない、って事」|"What I'm saying is... you can take on a normal job if you ever want to."
+seen03000:6820|Kotarou|「その最強の魔物とやらも、手放せばいいんじゃないの？」|"Besides, can't you just let go of this powerful familiar of yours?"
+seen03000:6822|Chihaya|「…手放すのは、無理ですけど…」|"...No. I can't."
+seen03000:6824|Kotarou|「そうなんか…」|"I see..."
+seen03000:6826|Chihaya|「あぁ…なんかよくわからなくなってきます…」|"Ugh... This is all so confusing..."
+seen03000:6828|Kotarou|「大いに悩め、若人よ」|"Confusion is part of being young."
+seen03000:6830|Chihaya|「瑚太朗はどうなんです」|"What about you then, Kotarou?"
+seen03000:6832|Kotarou|「俺？」|"Me?"
+seen03000:6834|Chihaya|「瑚太朗だって、今こうしてる理由なんか曖昧じゃないですか」|"You don't exactly have a solid reason for doing any of this."
+seen03000:6836|Kotarou|「…うーん」|"Uhh..."
+seen03000:6838|Kotarou|「あるよ、ちゃんと」|"I have my reasons."
+seen03000:6840|Chihaya|「え、そうなんです？」|"Wait, really?"
+seen03000:6842|Kotarou|「………」|"......"
+seen03000:6843||言っちゃえばそれすなわち。|I mean, if I had to say it.
+seen03000:6844||君のためです。|I do it all for you.
+seen03000:6846|Kotarou|「………」|"......"
+seen03000:6847||告白になるよなぁ。|If that isn't a declaration of love, I don't know what is.
+seen03000:6848||言うべきか…。|But should I say it...
+seen03000:6850|Kotarou|「……………」|"......"
+seen03000:6851||でも、ここで失敗したらどうしよう…。|But what if she rejects me...?
+seen03000:6852||それに、成功したってその後どう動きゃいいんだ、俺は。|Actually, I don't know what I'll do even if she accepts me.
+seen03000:6854|Kotarou|「………………」|"......"
+seen03000:6856|Chihaya|「？」|"...?"
+seen03000:6857||めちゃくちゃ悩む。|This is a major problem.
+seen03000:6858||うわぁ…ちくしょう…。|Aaaah, dammit...
+seen03000:6859||告白して成功した男達って、みんなどうやってきたんだ？|How do all those guys get girls to accept them?
+seen03000:6861|Chihaya|「大丈夫です？」|"Are you all right?"
+seen03000:6863|Kotarou|「………」|"......"
+seen03000:6864||近寄られる。|Chihaya draws closer.
+seen03000:6865||殊更に意識してしまう。|Making me even more conscious of her.
+seen03000:6867|Kotarou|「…お前のため、なんだよなぁ…」|"I'm, like... doing this for you..."
+seen03000:6869|Chihaya|「え？」|"What?"
+seen03000:6870||言ってしまった…。|Wasn't perfect, but I said it...
+seen03000:6872|Kotarou|「いや、だってほら、あれじゃん」|"I mean, you know."
+seen03000:6874|Kotarou|「っても、半分自分で半分そうって感じなんだけど」|"I'm half doing this for myself, and half for you."
+seen03000:6876|Kotarou|「オカ研の時だって色々やってきたけどさ」|"I still think about our time in the ORS."
+seen03000:6878|Kotarou|「…お前と一緒で楽しかったしさ」|"...And I really liked being with you."
+seen03000:6880|Kotarou|「そうしてるのが俺、なんかこう…」|"And I still do, so..."
+seen03000:6882|Kotarou|「つまりそれはあれだよ」|"I mean, you know."
+seen03000:6884|Chihaya|「………」|"......"
+seen03000:6885||口はどんどん回るが、肝心の言葉は出てこない。|My lips keep moving, but nothing makes sense.
+seen03000:6886||普段はなんかチャラい言葉がすらすら出てくるもんだけど、こういうときの経験値は全く足りなかったのだ。|I'm experienced enough to tease her, but not enough to seal the deal.
+seen03000:6888|Kotarou|「その…」|"Uhh..."
+seen03000:6890|Chihaya|「あ、あの、ちょっとよくわからないんですけど…」|"I... I don't really know what you're getting at..."
+seen03000:6892|Chihaya|「とりあえず、手、離して欲しいんですけど…」|"But could you please let go of my hand...?"
+seen03000:6894|Kotarou|「あ」|"Oh."
+seen03000:6895||いつの間にか握ってた。|Apparently I grabbed it at some point.
+seen03000:6897|Kotarou|「………」|"......"
+seen03000:6899|Chihaya|「………」|"......"
+seen03000:6900||赤面して顔も見れない。|I'm blushing so much I can't face her.
+seen03000:6901||…なんだよ、この中学生以下の二人は…。|We're acting like a couple of middle schoolers...
+seen03000:6903|Chihaya|「………？」|"...?"
+seen03000:6905|Chihaya|「なんか聞こえません？」|"Did you hear something?"
+seen03000:6907|Kotarou|「ん」|"Mm."
+seen03000:6909|Kotarou|「なんだ…？」|"What is that...?"
+seen03000:6910||地震？|An earthquake?
+seen03000:6912|Kotarou|「！？」|"...?!"
+seen03000:6913||床のコンクリートに亀裂が。|A fissure opens in the concrete floor.
+seen03000:6915|Kotarou|「何だこれっ」|"What is this?"
+seen03000:6917|Chihaya|「崩れますっ」|"It's breaking down."
+seen03000:6918||地割れは俺の足元へ迫ってくる。|The crack rushes to my feet.
+seen03000:6920|Kotarou|「やべっ…」|"Crap..."
+seen03000:6922|Chihaya|「危ないっ！！」|"Look out!"
+seen03000:6924|Kotarou|「あっ」|"Ah."
+seen03000:6925||突き飛ばされる。|I'm being pushed away.
+seen03000:6926||と、ちはやの足元の床が崩れ…。|And the floor beneath Chihaya's feet crumbles.
+seen03000:6928|Chihaya|「わ、わわっ」|"Wh-Whoa!"
+seen03000:6930|Kotarou|「ちはやっ」|"Chihaya!"
+seen03000:6932|Chihaya|「いいから離れてくださいーっ！！」|"Don't come any closer!"
+seen03000:6933||手を伸ばす。|I reach out my hand.
+seen03000:6934||が…。|But...
+seen03000:6936|Chihaya|「わあぁぁぁーーっ！！」|"Waaaah!"
+seen03000:6937||届くことはなく、ちはやは穴に飲み込まれていった。|Chihaya is swallowed by the hole before I can reach her.
+seen03000:6939|Kotarou|「ちはやーーーっ！！」|"Chihayaaaaaaaaa!"
+seen03000:6940||…地震が止む。|The earthquake stops...
+seen03000:6942|Kotarou|「おい、ちはやっ」|"Chihaya, answer me!"
+seen03000:6943||ぽっかりと開いた穴に声を掛ける。|I shout down the hole in the ground.
+seen03000:6945|Chihaya|「大丈夫ですー」|"I'm fine!"
+seen03000:6947|Kotarou|「………」|"......"
+seen03000:6948||ほっとする。|That's a relief.
+seen03000:6950|Chihaya|「私は大丈夫ですから、気をつけてください！　なんかいます、ここ！！」|"I'm fine, but you need to be careful! There's something here!"
+seen03000:6952|Kotarou|「なんか、って…」|"Something? What..."
+seen03000:6953||辺りを見回す。|I look around.
+seen03000:6955|Kotarou|「………」|"......"
+seen03000:6956||静かだ。|Silence.
+seen03000:6958|Kotarou|「いなさそうだが…」|"Doesn't look like there's anything..."
+seen03000:6960|Kotarou|「とにかく、上がって来られるか？」|"Anyway, can you get up here?"
+seen03000:6962|Chihaya|「無理です、高すぎます」|"No, it's too high up."
+seen03000:6964|Gil|「おーい、なんだよ、どうしたんだー」|"Whoa, what's with all the noise?"
+seen03000:6965||ぎるが飛んでくる。|Gil comes flying in.
+seen03000:6967|Kotarou|「穴にちはやが落ちた」|"Chihaya fell down a hole."
+seen03000:6969|Gil|「げえ！　なんて事してんだよ！　しっかり守れよてめえ！！」|"She what?! Get it together, man! Why didn't you protect her?!"
+seen03000:6971|Kotarou|「無理だったんだよ…」|"There was no time..."
+seen03000:6972||こいつに責められるとは思ってなかった…。|I didn't think Gil of all people would be pressing me on this...

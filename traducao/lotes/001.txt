@@ -1,0 +1,300 @@
+seen01003_m00:31||^|However, Kotori kept going.
+seen01003_m00:32||なかなかいい。|With not even a friend by her side.
+seen01003_m00:33||さて…|All by herself.
+seen01003_m00:34|||The usual things teenagers do, like hanging around town until late at night...
+seen01003_m00:35||■マッピー／既読■　ID:|...are completely alien concepts to her.
+seen01003_m00:36||^|Instead, she spends all of her time in the forest.
+seen01003_m00:37||^|...Kind of a lonely thought.
+seen01003_m00:39||■マッピー／コンプリート■ / 広い森… / 住宅街に近いためか、動物や虫をほとんど見ない。 / 人間を警戒して、奥に逃げてしまっているのか。 / 土地の子供にとっても森は良い遊び場だ。 / そういえば…子供の頃、カブトムシを捕ろうと森に入ったことがある。 / 一匹も見つけることはできなかった。 / だから俺は、本物のカブトムシというものを知らない。 / ■マッピー／既読■　ID: / ■マッピー／コンプリート■ / ちっちゃな頃は、入り浸っていた気がする。 / いつしか、森で遊ぶことはなくなった。 / 気づいたのだ。 / 森には動物もいないし虫もいない。 / まるで空っぽの世界みたいで、退屈に思えた。 / なのに小鳥だけは、未だに足を運んでいるようだ。| (Z
+seen01003_m00:42||遊び友達はいない。 / いつもひとりだ。 / 町ではしゃいだり、夜遊びしたり。 / 小鳥には無縁だ。 / ずっと森遊びだけを続けている。 / …それは少しばかり、寂しいことのように思えた。 / ■マッピー／既読■　ID: / ■マッピー／コンプリート■ / 徒歩３０分くらいだろうか。|I walk for about thirty minutes.
+seen01003_m00:44|Kotarou|「………」|"......"
+seen01003_m00:45||このあたりまで来ると、もはや町の気配は感じない。|All signs of urban life have completely vanished by this point.
+seen01003_m00:46||昼でもなお薄暗い森だ。 / 深い海に潜ったような不安感がある。|The trees are thick here, casting long shadows that would easily coat the area in darkness even during the day.
+seen01003_m00:47||慣れている俺でも、少し落ち着かなくなる。|I feel anxious. It's like I'm diving deep into the ocean.
+seen01003_m00:48||子供の頃だって、ここまでは入らなかった。 / マッピーを確認。|One can't completely banish the uncertainty caused by the darkness of the wild. Not even an experienced forest hiker like myself can.
+seen01003_m00:49||ちゃんとマップ作成してくれていた。|However, I never ventured this far out before, even as a kid.
+seen01003_m00:50||遭難の心配なし。|I check the Mappie app.
+seen01003_m00:51||持参した懐中電灯で、先を照らしてみる。|It seems to be working fine.
+seen01003_m00:52||^|No reason to worry about getting lost, at least.
+seen01003_m00:53||幸い今夜は月光が強い。|I point my flashlight ahead of me.
+seen01003_m00:54||歩くのにそう苦労することはなかった。|Luckily, the moonlight is bright tonight.
+seen01003_m00:55||とても静かだ。|I have no trouble finding a path.
+seen01003_m00:56||虫の鳴き声ひとつしない。|It's eerily silent, though.
+seen01003_m00:57||気温は亜熱帯かと思うほど高いのに。|I can't hear the buzzing of a single insect in the stagnant air.
+seen01003_m00:58||その不自然さは、かえって得体の知れないものを想像させる。|Even though the temperature here rivals that of a tropical forest.
+seen01003_m00:59||^|These unnatural conditions fuel my imagination towards the bizarre.
+seen01003_m00:60||バットとメットで武装してはいるが不安は消えない。|I armed myself with a baseball bat and a helmet, but they do little to alleviate my nagging feelings of suspense.
+seen01003_m00:61||キレイな森はどこか歪に感じられた。|The beautiful forest feels... distorted, somehow.
+seen01003_m00:62||早く帰りたい。|I just want to go back home.
+seen01003_m00:63||そのためには、依頼を完遂する必要があった。|But to do that, I have to finish my mission first.
+seen01003_m00:65|Kotarou|「…おーい」|"H-Hey..."
+seen01003_m00:67|Kotarou|「おーい、小鳥～」|"Hey, Kotori!"
+seen01003_m00:68||返事なし。|No response.
+seen01003_m00:69||もっと奥にいるんじゃなかろうな。|She's probably somewhere even deeper in the forest.
+seen01003_m00:70||危ない遊びをするもんだ…|I wished she'd consider her safety a little before venturing this far out.
+seen01003_m00:72|Kotarou|「…おーい、いないんか～」|"...Hey! Where are you...?"
+seen01003_m00:74|Kotarou|「小鳥さ～ん」|"Kotori!"
+seen01003_m00:76||■マッピー／既読■　ID:| (Z
+seen01003_m00:80|Kotarou|「おうわっ！？」|"Uwaah!!"
+seen01003_m00:83|Cat|「なう～」|"Meow～"
+seen01003_m00:85|Kotarou|「なんだ、ただの猫か…」|"Oh, it's just a cat."
+seen01003_m00:87||驚かしやがって。|That almost gave me a heart attack.
+seen01003_m00:89|Kotarou|「行っちまえ！」|"Go away!"
+seen01003_m00:92|Cat|「サーッ！」|"Hiss...!"
+seen01003_m00:93||捨て台詞がわりの威嚇を残し、ぴゅんと走り去った。|It departs with a threatening noise.
+seen01003_m00:94||ありゃ飼い猫だな。|Must have been a house cat.
+seen01003_m00:96|Kotarou|「まったく…」|"Geez..."
+seen01003_m00:98||どきどきしながらまた歩き出す。|I press onwards, my heart still pounding in my chest.
+seen01003_m00:100||■マッピー／既読■　ID:| (Z
+seen01003_m00:104|Kotarou|「ぎゃっ！？」|"Gyah?!"
+seen01003_m00:107|Boar|「ぶふっ」|"Oink."
+seen01003_m00:109|Kotarou|「なんだ、ただの偶蹄目（ぐうていもく）かよ…」|"Oh, it's just an even-toed ungulate."
+seen01003_m00:111||猪だ。気恥ずかしさのせいか、なぜか博学ぶってしまった。|I mask my embarrassment at having been startled by a boar with a piece of scientific trivia I heard the other day.
+seen01003_m00:112||驚かしやがって。|In truth, it almost gave me a heart attack.
+seen01003_m00:114|Kotarou|「帰りな…十二支の仲間のもとにな」|"Go back to your zodiac comrades."
+seen01003_m00:117|Boar|「ぶっぶっぶっ」|"Oink. Oink. Oink."
+seen01003_m00:118||猪は鼻を鳴らしながらそそくさと立ち去る。|The boar disappears into the forest, snorting its nose as it goes.
+seen01003_m00:120|Kotarou|「レアなのがいたもんだな…」|"Well, you don't run into one of those every day."
+seen01003_m00:122||今さっき生き物がいないと説明した俺の立場がなくなる。|And I just finished saying there were no animals in this forest...
+seen01003_m00:124||■マッピー／既読■　ID:| (Z
+seen01003_m00:128|Kotarou|「おーい、お迎えだぞ～、小鳥～」|"Hey, I've come to get you, Kotori!"
+seen01003_m00:130|Kotarou|「小鳥～？」|"Kotori?"
+seen01003_m00:132|Kotarou|「いないのかー？」|"Are you there?"
+seen01003_m00:134||これ以上奥にいられると少しきつい。|This is starting to get a bit too deep, even for me.
+seen01003_m00:136|Kotarou|「ひいぃっ！？」|"Eek?!"
+seen01003_m00:138||なんか出た！|There's something there!
+seen01003_m00:139||でかい！|Something huge!
+seen01003_m00:141|?|「…もす」|"...Moth."
+seen01003_m00:143|Kotarou|「なんだ、ただの………ただの………」|"Ah, it's just a... Just a..."
+seen01003_m00:145|Kotarou|「…なんだこの生き物は？」|"...What the hell is that?"
+seen01003_m00:147||猫でも猪でもない。|It doesn't really look like a cat or a boar.
+seen01003_m00:148||犬でも狐でもない。|Or a dog... or a fox.
+seen01003_m00:149||見たことのない獣のはずだが…既視感はある。|It's definitely an animal I've never seen before, but at the same time, it feels oddly familiar.
+seen01003_m00:151|Kotarou|「これ…どこかで？」|"Where do I recognize you from...?"
+seen01003_m00:153||どこだったかな。|Where could I have seen it?
+seen01003_m00:155|?|「もすっ、もすっ」|"Moth. Moth."
+seen01003_m00:156||そいつの大きさは大型犬くらい。|It's about the size of a large dog.
+seen01003_m00:157||丸々とした、ド迫力ボディだ。|Its body is plump and round.
+seen01003_m00:158||長い毛…。|Long hair...
+seen01003_m00:159||長い鼻…。|A long snout...
+seen01003_m00:160||長い牙…。|Long tusks...
+seen01003_m00:161||そう、コイツの正体は確か…|Yes, if I remember right, this thing is...
+seen01003_m00:163|Kotarou|「そうだ…ただのマンモスだ…」|"Of course. It's just a mammoth."
+seen01003_m00:165||社会科の教科書とかに載っていた。|I've seen them in textbooks before.
+seen01003_m00:166||昔の人が狩猟してたとか。|Ancient people used to hunt them for food.
+seen01003_m00:168|?|「もっ」|"Mphh."
+seen01003_m00:170|Kotarou|「へー、はじめて見たな…」|"Cool... It's my first time seeing a real one."
+seen01003_m00:172||そいつは俺をじっと見つめていたが、やがて興味を失ったのか視線を外した。|It stares back at me for a bit, but it eventually loses interest and turns away.
+seen01003_m00:174|?|「もす」|"Moth..."
+seen01003_m00:175||悠然と歩み去る。|It disappears into the forest.
+seen01003_m00:176||サイズから考えるとまだ子供だな。|Judging from its size, it's probably still a juvenile.
+seen01003_m00:177||あれが大人になると、小山のようになるわけだ。|From what I read, they grow as large as small mountains.
+seen01003_m00:179|Kotarou|「急ぐか…」|"I should hurry up..."
+seen01003_m00:181||早足で奥に進むことにした。|I continue deeper into the woods at a slightly faster pace.
+seen01003_m00:183||■マッピー／既読■　ID:| (Z
+seen01003_m00:186||■マッピー／コンプリート■ / …俺は足を止めた。|...But I suddenly stop.
+seen01003_m00:188|Kotarou|「ん、あれは…」|"Hm? What's that?"
+seen01003_m00:190|Kotarou|「青少年どきどきの例の本…！？」|"It wouldn't happen to be one of those magazines that make the hearts of healthy young boys run wild, would it?"
+seen01003_m00:192|Kotarou|「無駄に周囲をうかがってしまう」|"Oh, I do hope this isn't some deplorable trap."
+seen01003_m00:194|Kotarou|「よしゃー！　ゲトーー！！！」|"Yes! It's all mine now!!"
+seen01003_m00:196|Kotarou|「ただのパンフかよ！！！　チィッックショウーーーー！！！！」|"Wait, no, this is just a pamphlet! DAAAAAAMN YOUUUU!!"
+seen01003_m00:198|Kotarou|「心の叫びだ！！！　チィッックショウーーーー！！！」|"My heart's crying tears of blood! AAAAAAAAARGH!"
+seen01003_m00:201||■マッピー／既読■　ID:| (Z
+seen01003_m00:205|Kotarou|「…こいつは…」|"This is..."
+seen01003_m00:207|Kotarou|「青少年どきどきの例の本…！？」|"It wouldn't happen to be one of those magazines that make the hearts of healthy young boys run wild, would it?"
+seen01003_m00:209|Kotarou|「思わず辺りに人の気配がないか探ってしまう」|"I need to make sure this isn't some sort of deplorable trap."
+seen01003_m00:211|Kotarou|「へ、へへへ…」|"H-Hehehe..."
+seen01003_m00:213|Kotarou|「むちむち…」|"Let's see..."
+seen01003_m00:215|Kotarou|「………」|"......"
+seen01003_m00:217|Kotarou|「ちげえよ！！　ムキムキの本だよ！！！　チィッックショウーーーー！！！！」|"Wait, no, this is just a book full of buff dudes! DAAAAAAMN YOUUUU!!"
+seen01003_m00:219|Kotarou|「魂の叫びだ！！！　チィッックショウーーーー！！！」|"My heart's crying tears of blood! AAAAAAAAARGH!"
+seen01003_m00:222||■マッピー／既読■　ID:| (Z
+seen01003_m00:226|Kotarou|「鳥の巣だ。雛の姿が見える」|"Looks like a nest. I can see a baby chick inside."
+seen01003_m00:228|Kotarou|「！？　イタチが巣を狙ってる！」|"Huh?! There's a weasel climbing the tree?!"
+seen01003_m00:230|Kotarou|「こらーー！！」|"Hey, you!!"
+seen01003_m00:233|Weasel|「！？」|"...?!"
+seen01003_m00:235|Kotarou|「逃げてった…」|"It ran away."
+seen01003_m00:237|Kotarou|「でもこれが自然の姿だな。イタチだって食わなきゃ生きていけない」|"I guess that's how nature works, though. Weasels have to eat to survive, too."
+seen01003_m00:239|Kotarou|「何が正しいことなのか…人はそれを一生の間考え続けていくのかもしれない…」|"What was the right choice to make? Perhaps mankind will never discover the truth, no matter how long we spend thinking about the topic."
+seen01003_m00:241|Kotarou|「………」|"......"
+seen01003_m00:243|Kotarou|「まあ、そんな難しく考えないほうがいいよな」|"Well, no point in overthinking it, then."
+seen01003_m00:246||■マッピー／既読■　ID:| (Z
+seen01003_m00:250|Kotarou|「木に文字が描いてある」|"There's something written on that tree."
+seen01003_m00:252|Kotarou|「ホラータッチな恐ろしい字だ…」|"Damn, it's written like something straight out of a horror movie."
+seen01003_m00:254|Kotarou|「祝われよ」|"'I cures thee'."
+seen01003_m00:256|Kotarou|「この人はきっとのろわれて欲しかったんじゃないだろうか…」|"Hm? Who were they trying to curse? It doesn't look like it's finished, and whoever wrote it wasn't too good at spelling, haha..."
+seen01003_m00:259||■マッピー／既読■　ID:| (Z
+seen01003_m00:263|Kotarou|「いい感じにしなって垂れた木の枝がある」|"Oh, this branch is hanging down at just the right height."
+seen01003_m00:265|Kotarou|「………」|"......"
+seen01003_m00:267|Kotarou|「しゅッ！　しゅゥッ！」|"Huff! Puff!"
+seen01003_m00:269|Kotarou|「なぜかやってしまう蛍光灯のヒモボクシングと同じ気持ちになった」|"A man just can't resist practicing his boxing when things line up perfectly."
+seen01003_m00:272||■マッピー／既読■　ID:| (Z
+seen01003_m00:276|Kotarou|「ん…」|"Hm?"
+seen01003_m00:278|Kotarou|「こ、これは…」|"Th-This is..."
+seen01003_m00:280|Kotarou|「フンじゃねーか！！」|"...Animal poop!!"
+seen01003_m00:282|Kotarou|「こんなとこになんか迷い込んできてるのか…？」|"Is there something else wandering around here, then?"
+seen01003_m00:285|Kotarou|「動物のフン…」|"Animal poop..."
+seen01003_m00:287|Kotarou|「………」|"......"
+seen01003_m00:289|Kotarou|「うおっぷ！　これはたまらん！」|"Uoh! This is the best thing I've had in ages!"
+seen01003_m00:291|Kotarou|「なぜかこう反応したくなった…」|"I just felt like saying that randomly."
+seen01003_m00:294|Kotarou|「動物のフンだ」|"Animal poop."
+seen01003_m00:296|Kotarou|「木の枝でつついてみよう」|"Let's try poking it with a stick."
+seen01003_m00:298|Kotarou|「つんつくつん」|"Poke, poke."
+seen01003_m00:300|Kotarou|「うっほほーい！！」|"Yaaay!!"
+seen01003_m00:302|Kotarou|「さして楽しくはない」|"That wasn't as fun as I'd hoped."
+seen01003_m00:305||■マッピー／既読■　ID:| (Z
+seen01003_m00:309|Kotarou|「な、なんだこいつ…？」|"Wh-What the hell is this?!"
+seen01003_m00:310||それは異様なものだった。|I've never seen anything like it before.
+seen01003_m00:311||日常にあってはならない存在だった。|A being that shouldn't exist in the real world.
+seen01003_m00:313|Legendary Sukumon|「ガオー」|"Grrr!"
+seen01003_m00:315|Kotarou|「え、なにこれ、ハリボテ？」|"What's this? A toy or something?"
+seen01003_m00:317|Legendary Sukumon|「ガオー」|"Grrr!"
+seen01003_m00:319|Kotarou|「やべえ、生っぽい…」|"Oh crap, it's alive!"
+seen01003_m00:321|Kotarou|「え？　なに？　おまえ、俺についてくるの？　なんで？」|"Huh? What? You're going to join me? Why?"
+seen01003_m00:323|Kotarou|「普段は隠れてるから心配いらない？　まあ、そうまで言うなら…」|"You'll remain hidden until it's your turn, so I've got nothing to worry about? Well, if you say so."
+seen01003_m00:324||しかしそれは一瞬で消えてしまった。|It disappears in the blink of an eye.
+seen01003_m00:326|Kotarou|「…夢でも見てたのかな俺…」|"...Am I dreaming?"
+seen01003_m00:327||伝説のスクモンをゲットした！|You obtained the Legendary Sukumon!
+seen01003_m00:329||■マッピー／既読■　ID:| (Z
+seen01004:3||１０月４日(月)|Monday, October 4th
+seen01004:4||朝。|Morning.
+seen01004:6|Kotarou|（あれ…）|(Huh...?)
+seen01004:7||昨日…夜、何かあったんだっけ…|Did something... happen last night?
+seen01004:9|Kotarou|（…手首…）|(My wrist...)
+seen01004:10||霊…。|A... ghost?
+seen01004:12|Kotarou|（………）|(......)
+seen01004:13||ぞくりとした。|A shiver runs down my spine.
+seen01004:14||見てみるが、俺の手首には何も無い。|My eyes reflexively dart to where I was grabbed... but my wrist looks perfectly fine.
+seen01004:16|Kotarou|（気のせいか…）|(I guess it was all in my head...)
+seen01004:17||都合の悪いことは忘れるに限る。そんなことより現実だ。|It's best to forget bad things and focus on the world at hand, really.
+seen01004:19|Kotarou|（今日は…）|(As for today...)
+seen01004:21|Kotarou|（小鳥が学校に行くって言ってたな…）|(Kotori said she was coming to school...)
+seen01004:22||大事な日だ。|That makes this day an important one.
+seen01004:23||明け方に戻り、数時間に満たない睡眠。|I made it home near daybreak, so I only slept for a few hours.
+seen01004:24||多少眠いが、問題ない。|I still feel a bit sleepy, but it's nothing I can't handle.
+seen01004:25||朝飯を食べ、学校の用意をする。|I eat breakfast and get ready to leave.
+seen01004:26||モーニングコールをかけた。|Not forgetting to make my morning call, of course.
+seen01004:28|Kotarou|「小鳥か？　そろそろ学校に行く時間なんだけど」|"Kotori? It's almost time for school."
+seen01004:30|Kotori|『おわーっ！』|"Uahh!"
+seen01004:31||もうそれだけで把握してしまった。|That tells me everything I need to know.
+seen01004:33|Kotarou|「小鳥、まさかまたッ！？」|"Don't tell me it's happening again!"
+seen01004:35|Kotori|『おわーっ！』|"Uahhh!"
+seen01004:37|Kotarou|「…おい」|"...Hey."
+seen01004:39|Kotori|『おわわーっ！』|"Uahhahh!"
+seen01004:41|Kotarou|「…いや、だから」|"Um... Seriously."
+seen01004:43|Kotori|『おわーっ、おわわーっ』|"Uahh! Uahhahh!"
+seen01004:45|Kotori|『今おきちゃったよ！』|"I just woke up."
+seen01004:47|Kotarou|「やっぱり…」|"I figured as much..."
+seen01004:49|Kotori|『どーしよー！？』|"What do I do?!"
+seen01004:51|Kotarou|「ちゃちゃっと準備して出てこられないか？　５分くらい待つ」|"Can't you just get dressed and head out? I can wait up for five minutes, at least."
+seen01004:53|Kotori|『クオリティ低すぎるから、３０分はかかるよ…』|"I'll need at least thirty to make myself presentable."
+seen01004:55|Kotori|『寝グセもひどいし』|"My hair looks like a mess..."
+seen01004:57|Kotarou|「…うー」|"Ugh..."
+seen01004:58||起きた時に電話するんだったな。|(I should've called her right when I got up.)
+seen01004:59||久しぶりに一緒に通学できるかと思ったら、これだ。|And here I thought we'd be able to go to school together for the first time in ages...
+seen01004:61|Kotarou|「もう出ないと間に合わない。でも待ってようか？」|"I'm not gonna make it in time if I don't go now, but... I can still wait for you, if you want."
+seen01004:63|Kotori|『うう、それは悪いね。いいよ、瑚太朗君は先行ってて』|"Uh, no, I'd feel bad if you missed class. You can go ahead, Kotarou. It's okay."
+seen01004:65|Kotarou|「俺は別に遅刻してもどってことないし」|"I don't really care that much about being late."
+seen01004:67|Kotori|『いやいや、遅刻につきあっちゃいけないよ。それは悪いことだよ』|"No way! I can't make you late on top of everything else. That wouldn't be right."
+seen01004:69|Kotarou|「うーん、でもなあ」|"But..."
+seen01004:71|Kotori|『先に行って行って』|"Just go on ahead of me."
+seen01004:73|Kotarou|「…わかった。じゃ今日は先に行くわ」|"...All right. I'll go on my own today."
+seen01004:75|Kotori|『すまないねぇ』|"Sorry."
+seen01004:77|Kotarou|「…一応確認するけど、実は体調悪いとか？」|"...Just checking, but you're not feeling sick or anything, right?"
+seen01004:79|Kotori|『うんにゃ。気分は悪くないんだけど…爆睡しちまったい』|"Nyah, I feel fine. Just slept for too long."
+seen01004:81|Kotarou|「昨日あんな昼寝しといてなぁ」|"And you spent half of yesterday sleeping, too."
+seen01004:83|Kotori|『面目ない』|"I'm so ashamed."
+seen01004:85|Kotarou|「ん。じゃ、またあとでな」|"Well, see you later then."
+seen01004:86||携帯を切り、ため息をつく。|I hang up and let out a sigh.
+seen01004:87||昔なじみの神戸小鳥。|Kanbe Kotori, my childhood friend.
+seen01004:88||あれでなかなか難しい。|A girl who isn't as easy to deal with as it might initially seem.
+seen01004:89||今朝もまた、俺ひとりで通学だ。|Anyway, it seems like I've got another lonely walk to school ahead of me.
+seen01004:90||さて…行くか。|(Well then... Let's go.)
+seen01004:92|Kotarou|（でかい…）|(It's huge...)
+seen01004:93||毎朝、見上げるたびにそう思う。|I can't help but think that every time I see our school.
+seen01004:94||中身も広すぎるほど広い。|It's as spacious inside as it looks from the outside, too.
+seen01004:95||生徒そんな多くないのに。|Even though we don't even have that many students.
+seen01004:96||これぞ真のゆとり教育。|We're definitely what you'd call an entitled generation.
+seen01004:98|Kotarou|（やっとついた…）|(Finally made it...)
+seen01004:100|Kotarou|（…なんだ？）|(...What's going on?)
+seen01004:101||室内が騒然としている。|There appears to be some kind of commotion in the classroom.
+seen01004:102||全員の目が俺に向いていた。|Everyone turns their eyes towards me the moment I enter.
+seen01004:103||いけないことをした気分になる。|It feels like I've done something horrible.
+seen01004:105|Kotarou|「…おはようさん」|"...Morning, pals."
+seen01004:106||室内の緊張が、ふっとゆるんだ。|The tension in the air dissipates slightly.
+seen01004:108|Boy Student A|「おはよう、天王寺くん」|"Good morning, Tennouji."
+seen01004:110|Male Student A|「どうしたの？　びしょびしょでコケ臭いけど」|"What's with the wet clothes and the... swampy smell?"
+seen01004:112|Kotarou|「気にしないでくれ」|"Ah, don't worry about that."
+seen01004:113||池にダイブしたせいだった。|That's because I dove into the pond earlier.
+seen01004:115|Kotarou|「…何かあった？」|"...Did something happen?"
+seen01004:117|Boy Student B|「転入生が来るんだって」|"Rumor has it that there's gonna be a transfer student starting today."
+seen01004:119|Kotarou|「本当に？」|"Really?"
+seen01004:121|Boy Student A|「まだ誰も顔は見てないんだけどね」|"No one's seen them yet, though."
+seen01004:123|Kotarou|「なるほどね。クラスはその話題で持ちきりか」|"I see. So that's what everyone was talking about."
+seen01004:125|Boy Student A|「そうなんだ。しかも女の子だって」|"Yeah. I hear they're a girl, too!"
+seen01004:127|Kotarou|「ほう…」|"Oh...?"
+seen01004:129|Boy Student C|「かぁーっ！　だめだったぁ！」|"Argh! It was no use!"
+seen01004:130||そいつは教室に飛び込んできた。|A male student dashes into the classroom.
+seen01004:132|Boy Student A|「お、どうだった？」|"How'd it go?"
+seen01004:134|Boy Student C|「職員室まで偵察に行ったけど、転入生チェックはできなかった」|"I went all the way to the staff room, but I didn't see her anywhere."
+seen01004:136|Kotarou|「中学校の教室かここは」|"I feel like I'm surrounded by middle schoolers."
+seen01004:138|Boy Student B|「そんなこと言われても気になるんだ…」|"Hey now. Say what you want, but we can't help being curious..."
+seen01004:140|Girl Student A|「男子バッカみたい。大騒ぎしちゃって」|"Guys are so dumb. It's just a transfer student."
+seen01004:141||女子のひとりが言い放った。|One of the girls overheard our conversation.
+seen01004:143|Boy Student A|「な、なんだよ…いいだろ別にっ。おまえには関係ないだろっ！」|"Wh-What's your problem? It's none of your business, okay? We're free to do whatever we want!"
+seen01004:145|Girl Student B|「そういうところがバカだっていうんでしょ。ムキになっちゃってさ」|"Overreacting to the little things is exactly what makes you look so dumb."
+seen01004:147|Boy Student B|「なんだと！　バカって言うやつがバカだろ！」|"What?! If I'm dumb, then what are you, huh?!"
+seen01004:149|Girl Student C|「なにそれ、ガキみたい！」|"What? Just how old are you again?"
+seen01004:151|Boy Student C|「うるせーよバカ女！」|"Shut up, you idiot!"
+seen01004:152||恒例の男女間戦争が始まった。|And so begins the war between the sexes.
+seen01004:154|Kotarou|（またか…）|(Not this again...)
+seen01004:155||この学校ではよくあること。|It's been like this almost every day lately.
+seen01004:156||俺は温室栽培の植物を連想する。|I instead focus my mind on the image of the plants in the greenhouses.
+seen01004:157||穏やかな環境で、すくすく育つ草花たち。|Colorful flowers, slowly growing in peaceful surroundings...
+seen01004:158||特殊な風祭の土地柄が、人々を健やかにするのだろうか。|Kazamatsuri's unique scenery has the power to soothe one's soul.
+seen01004:159||ただまあ、例外というものはどこにでもいる。|But there are exceptions to everything, of course.
+seen01004:161|Kotarou|「………」|"......"
+seen01004:162||相変わらず、こいつだけは…|That guy is one of them.
+seen01004:163||鋭い眼光が俺をにらんでいた。|He stares at me with a look that can kill.
+seen01004:164||危険な雰囲気を隠す気もない。|He's not even trying to hide the malicious intent seeping from every pore.
+seen01004:165||俺と小鳥、そしてこの吉野は、いわばクラスの異端児だ。|Kotori, Yoshino, and I are the three oddballs in this class.
+seen01004:166||三人ともタイプが違うが…|We aren't similar at all in terms of personality, though...
+seen01004:167||周囲から浮いているところは共通している。|All three of us find it equally hard to fit in with the rest.
+seen01004:168||実際、小鳥と吉野はクラスに友達がいない。|In fact, both Kotori and Yoshino have no friends in the class at all.
+seen01004:169||唯一、俺だけが、皆と会話できている。 / 三人の中で、俺だけが。|I'm the only one of us three able to talk with everyone.
+seen01004:170||そう、だからこそ…|Me alone.
+seen01004:171||^|And so, that's why...
+seen01004:173|Kotarou|（つうか、すげえメンチ切られてる俺…）|(Seriously, though... He looks like he's about to jump me.)
+seen01004:174||こわいので、気付かないフリして目を逸らす。|Unsettled, I look away, hoping he'll think I didn't notice him.
+seen01004:176|Yoshino|「………」|"......"
+seen01004:178|Yoshino|「…ちっ、ぬけぬけと」|"...Tch. No shame at all, huh?"
+seen01004:179||吉野はだいたいいつも攻撃的だが、今日は特にひどい。|Yoshino's aggressive tendencies are nothing new, but he seems particularly out of whack at the moment.
+seen01004:180||…俺、あいつに何かしたか？|...Did I do something to him?
+seen01004:182|Yoshino|「野郎…スルー決めやがって…」|"He's still ignoring me... That bastard!"
+seen01004:184|Yoshino|「…デッドエンド…」|"...This is a dead end for him."
+seen01004:186|Yoshino|「野郎に…オレのデッドエンド・ナックル…必ず…」|"I'm gonna finish him off with my Dead-End Knuckles..."
+seen01004:187||危険なつぶやきが耳に届く。|He's mumbling something disturbing under his breath.
+seen01004:189|Kotarou|（やべぇ…なんか危険なこと言ってるぞ…）|(Damn... This is actually starting to sound dangerous...)
+seen01004:191|Kotarou|（あとでうまくフォローするしかないな…）|(I'll have to figure out a way to calm him down later.)
+seen01004:192||すぐに教師が来るかという時間帯だ。|The teacher will be here shortly.
+seen01004:193||今仕掛けてくることはないはずだ。|Yoshino would never attack me under the gaze of an authority figure.
+seen01004:194||と安心していたら、吉野が身を乗り出してきた。|But when I let out a sigh of relief, he suddenly leans forward.
+seen01004:196|Yoshino|「…おい、クソ野郎」|"...Hey, shithead!"
+seen01004:198|Kotarou|「………」|"......"
+seen01004:199||聞こえないフリをする。|I try to act as though I didn't hear him.
+seen01004:201|Yoshino|「聞こえてんだろ」|"I know you can hear me."
+seen01004:203|Kotarou|「…小鳥おせーなー、心配だなー」|"...Kotori's late. I wonder what's up with her."
+seen01004:204||駄目もとでとぼけてみた。|Nonetheless, I try to play dumb.
+seen01004:206|Yoshino|「…む！」|"...Ngh!"
+seen01004:208|Yoshino|「不登校気味の神戸のことが心配で、オレの言葉さえ届いていないというのか…？」|"He's so worried about his truant friend that my words are failing to reach him?!"
+seen01004:210|Yoshino|「…ちっ」|"...Tch."
+seen01004:211||すげえ、こんな見え見えなのが通じた。|Whoa. I didn't expect that to work.
+seen01004:213|Kotarou|「…セーフ」|"...Nice going, me."
+seen01004:214||しばらくして、チラリと目線を吉野に向けてみた。|After waiting a few more moments, I steal a glance at Yoshino.
+seen01004:216|Kotarou|（やべっ、目があった！）|(Oh shit, our eyes met!)
+seen01004:219|Yoshino|「おい、今見たろ」|"Hey, you just looked at me!"
+seen01004:221|Kotarou|「見てないって」|"No I didn't."
+seen01004:223|Yoshino|「こっちを見やがれ」|"Look at me again!"
+seen01004:225|Kotarou|「見たくない」|"Don't wanna."
+seen01004:227|Yoshino|「何だと…？」|"What...?"
+seen01004:229|Yoshino|「オレの…薄汚ぇツラは見たくねぇってことか…！」|"Are you saying my ugly face is too gross for you to even look at?!"

@@ -1,0 +1,300 @@
+seen07002:1539||樹冠をぼかしていた霧が晴れ、枝が露出する。|The haze obscuring the canopy clears, and the branches are laid bare once again.
+seen07002:1540||全ての枝が枯れかけていた。|Every branch is withered.
+seen07002:1541||命の色に乏しく、くすんでいる。|They're dull and almost lifeless.
+seen07002:1542||ところがそのうちの一本が突然輝き…なんと成長をはじめた。|Suddenly, light shines from one branch among them. It starts to grow.
+seen07002:1543||俺は立ちすくむ。|I stand rooted to the spot.
+seen07002:1544||枝は果てしなく伸びていく。|The branch continues to extend interminably.
+seen07002:1545||信じがたいほどの急成長だ。|It grows at an incredible rate.
+seen07002:1546||たちまち枝は太くなり、新たな幹ほどにも育つ。|All at once, the branch widens until it's almost like a brand new trunk.
+seen07002:1547||いや、そんなものじゃない…|No, more than that...
+seen07002:1548||大木から伸びた枝が、元の数十倍もの太さになった。いや、さらに…！|It becomes tens of times thicker than the original tree it sprouted from. No, even more than that...!
+seen07002:1549||それはもう樹木ではない。|It's no longer a tree.
+seen07002:1550||命の激流…大海のようなものだった。|This is the raging rapids of life, strong and wide as the ocean currents.
+seen07002:1551||幹はさらに果てしなく増殖し、篝の理論でさえも記述できないほど未来側へと伸び去り、不確定の雲間へと消えていく。|The trunk continues to proliferate without end, extending out into a future that even Kagari's Theory can't account for before disappearing into the mists of uncertainty.
+seen07002:1553|Kotarou|「すごい…やった…やったぞ！」|"Whoa... You did it! You really did it!"
+seen07002:1555|Kagari|「………」|"......"
+seen07002:1556||はしゃぐ俺と、篝の顔が向き合った。|As I laugh in wild disbelief, Kagari turns to face me.
+seen07002:1557||少女は泣いていた。決して喜びの涙ではなしに。|She's crying, and I can tell they aren't tears of joy.
+seen07002:1559|Kotarou|「………篝…？」|"...Kagari?"
+seen07002:1561|Kagari|「………」|"......"
+seen07002:1562||哀れむような瞳をしていた。|There's pity in her eyes.
+seen07002:1563||理論図の四隅が持ち上がり、そんな篝を花弁のように包んでいく。|The four corners of her Theory rise up and furl over her, enveloping her like giant petals.
+seen07002:1564||上の隙間が閉じる寸前、リボンが噴出した。|Just before the gap at the top closes up, her ribbons burst forth.
+seen07002:1565||周囲に何重にも巻きつく。|They twine around and around again.
+seen07002:1566||理論と篝は融合し、つぼみとなる。|Kagari and the Theory merge, forming a bud.
+seen07002:1568|Kotarou|「………」|"......"
+seen07002:1569||篝の表情が引っかかる。 / どうしてだ？|I can't stop thinking about the look on her face.
+seen07002:1570||ようやく、これまでの時間が意味を持った瞬間だっていうのに…|Why?
+seen07002:1571||^|This was the moment when all that time spent up until now finally became worth it.
+seen07002:1572||その時、気配を察知した。|That's when I sense a presence.
+seen07002:1573||同時に、携帯が鳴る。|At the same time, my cell phone rings.
+seen07002:1575|Kotarou|「こんな時にか…」|"Really? Now?"
+seen07002:1576||電話の用件はわかっている。|I know what the call will be about.
+seen07002:1577||取るしかない。|I have to answer it.
+seen07002:1579|Yoshino|『おい、襲撃だ！　すげえ数だぞ？　どうなってんだこりゃあ！？』|"We're under attack! There's too many of them! The hell is happening?!"
+seen07002:1581|Akane|「…数え切れないわ」|"There are too many to even count."
+seen07002:1582||物見鳥で偵察を行った朱音が、カウントを断念した。|Akane sent her scout bird out to observe, but gave up on trying to establish an accurate count.
+seen07002:1584|Akane|「３００よりたくさん。戦力差もここまで来ると、笑ってしまいそう」|"Definitely over 300. It's almost funny how outmatched we are."
+seen07002:1585||魔物の軍勢は、街に次々と現れ始めている。|Legions of familiars begin to appear in the town.
+seen07002:1587|Lucia|「一斉に攻め上がってくるつもりらしい」|"Looks like they plan to launch an attack as one combined force."
+seen07002:1589|Chihaya|「まともに対応できる数じゃないですねえ…」|"There's no way we can fight off so many."
+seen07002:1591|Kotori|「どうするの？」|"So what do we do?"
+seen07002:1593|Kotarou|「…実は研究が、完成した」|"...Kagari's finished her research."
+seen07002:1595|Akane|「本当？」|"Really?"
+seen07002:1597|Sizuru|「任務完了？」|"Mission complete?"
+seen07002:1599|Kotarou|「…いや」|"Not quite..."
+seen07002:1601|Kotarou|「篝は…完成した理論を実行するらしい」|"Right now, I think she's in the process of implementing the Theory."
+seen07002:1603|Kotarou|「ただそれには時間がかかるみたいだ」|"But it's gonna take some time."
+seen07002:1605|Chihaya|「その間、守ればいいんです？」|"So we simply need to keep her safe as she does it?"
+seen07002:1607|Kotarou|「ああ」|"Yeah."
+seen07002:1609|Akane|「どのくらいかかるの？」|"How long will it take?"
+seen07002:1611|Kotarou|「わからない。十分で完了するか、百年かかるか」|"I can't say. Could be ten minutes, could be a hundred years."
+seen07002:1613|Sizuru|「確実にあいつらに襲われる…」|"We don't stand a chance..."
+seen07002:1615|Kotarou|「すまないが…そういうことでわりと絶望的なんだが…頼む…」|"I'm sorry. I know it seems futile, but please..."
+seen07002:1617|Kotarou|「…篝を最優先で、頼む」|"We need to protect her, at all costs."
+seen07002:1619|Lucia|「わかっている」|"Understood."
+seen07002:1621|Akane|「無論ね」|"Of course."
+seen07002:1623|Kotori|「そのためにいるんだし」|"That's what we're here for."
+seen07002:1625|Chihaya|「そうですねぇー」|"I suppose you're right about that."
+seen07002:1627|Kotarou|「ルチア、昔頼んであったトラップってできてるか？」|"Lucia, did you set up that trap I asked for ages ago?"
+seen07002:1629|Lucia|「罠を隠すには森の中と言ってな」|"A wise man once said that the best place to hide a trap is in the forest."
+seen07002:1631|Sizuru|「たくさん仕掛けてある」|"She set up lots of them."
+seen07002:1633|Lucia|「ただまあ、すでに罠の数より敵が多いわけだが…」|"But there are already more enemies here than traps."
+seen07002:1635|Kotarou|「いいさ、全滅させる必要はない」|"It's okay, we don't need to eliminate every single one of them."
+seen07002:1637|Kotarou|「今のうちに配置を決めよう」|"Quick, let's decide on our formation."
+seen07002:1638||…わかっている。|...I get it now.
+seen07002:1639||オカルト研究会という安寧…|The peace I found in the Occult Research Society will be no more.
+seen07002:1640||理論が完成した今、それにより生まれた可能性に、安寧はないだろう。|Now that the Theory is complete, there'll be no such tranquility for me in the possibility it births.
+seen07002:1641||それは、空白が生んだものだからだ。|Because it came from that blank spot.
+seen07002:1642||未来には、理論の篝火が灯る。|The path to the future is illuminated by the torch of the Theory.
+seen07002:1643||未知という名の可能性を目指して。|Leading into the possibility of the unknown.
+seen07002:1644||俺は…『天王寺瑚太朗』は、その篝火を追って生きていく。|I, Tennouji Kotarou, will live in pursuit of that flame.
+seen07002:1645||ここで見つけ出した可能性を追う。|I will follow the possibility we discovered here.
+seen07002:1646||眠り呆けていただけの空白を捨てることは、『天王寺瑚太朗』をより過酷な道へ進ませることになるだろう。|Erasing that blank spot when I slept away the years will likely lead Tennouji Kotarou down a crueler path than before.
+seen07002:1647||こいつらと、同い年ではしゃいでいた時間など、おそらく訪れない。|He won't spend his days laughing and messing around with his friends.
+seen07002:1648||皆とは違う時間を生きることになる。|He will live in a different time than them.
+seen07002:1649||けど…。|But...
+seen07002:1651|Kotarou|（見せてやろうじゃねえか…）|(Here at the end, I might as well show them...)
+seen07002:1653|Kotarou|（最後に、その安寧が生んだ力ってやつをさ）|(The power that peace gave rise to.)
+seen07002:1654||たとえこの先の可能性で失うとしても、それはここにあるのだから。|Because it's here with me right now, even if it'll be lost in the possibilities to come.
+seen07002:1655||抗ってやる。どこまでも。|I'll fight to the bitter end.
+seen07002:1656||俺たちは持ち場所を決めた。|We decide where we'll each take up our posts.
+seen07002:1657||送りこまれてくる魔物は、すでに７００を越えていた。|More than 700 familiars have already been sent into this world.
+seen07002:1658||徹底的に潰す気の数だ。|It's clear the intention is to completely annihilate us.
+seen07002:1659||想像を絶する負担を加島桜は背負っているはず。|I can't even imagine the strain this must be placing on Kashima Sakura.
+seen07002:1660||精神を自壊させかねない行いだ。|It could fracture her very mind.
+seen07002:1661||向こうも本気か。|She's pulled out all the stops.
+seen07002:1662||携帯にメールが次々に入る。|Messages pop up on my phone screen.
+seen07002:1663||全員が配置についたようだ。|Looks like everyone is in position.
+seen07002:1664||最後に、仮契約した物見鳥からの映像が脳裏に差し込まれた。|Lastly, images from the scout bird I've temporarily contracted with stream directly into my brain.
+seen07002:1665||これで俺は、戦況を視覚的に把握できる。|This way, I have a live visual of the situation on the battlefield.
+seen07002:1667|Kotarou|「………ＯＫ」|"...Okay."
+seen07002:1669|Kotarou|「篝…がんばれよ」|"Do your thing, Kagari."
+seen07002:1670||背後のつぼみに語りかけた。|I speak to the bud behind me.
+seen07002:1672|Kotarou|「…これは…滅びの詩？」|"Is this... the Song of Destruction?"
+seen07002:1673||声なき詩が、大気を揺さぶっている。|A soundless song shakes the air.
+seen07002:1674||滅びの詩、あるいは再生の詩とも呼ばれていた。|It could be called the Song of Destruction, or the Song of Rebirth.
+seen07002:1675||世界を融解させる予兆だ。|Either way, it heralds the dissolution of the world.
+seen07002:1676||大気と大地の鳴動。|The cadence of the heavens and the Earth.
+seen07002:1677||奇跡が万物で爪弾く、空にあまねく満ちる星々の楽（がく）。|The music of the celestial spheres that stretch across the universe, played by miracles on the strings of all things.
+seen07002:1679|Kotarou|「篝、サンキューな」|"Thanks, Kagari."
+seen07002:1680||わからないことはなお多いが、どうやら俺たちは一度だけやり直すことができるらしい。|There's still so much I don't know, but it at least seems like we might have a chance to redo things, just this once.
+seen07002:1681||理論が作り上げる、これまでとは違う…不確定の可能性を持った世界。|A world different to what came before, constructed by the Theory; a world of undefined possibility.
+seen07002:1682||その世界に生まれる俺は、この俺ではない。|The me who will be born into this world won't be the me I am now.
+seen07002:1683||あんなサインを残しはしたが、もう会う機会はないだろう。|Despite the note I left, we probably won't meet again.
+seen07002:1684||俺の心も記憶も、受け継がれることはない。|The new me won't inherit the current me's mind or memories.
+seen07002:1685||切に願う。|I pray in earnest.
+seen07002:1686||この試みが、篝から世界に対する良き贈答品（ギフト）となってくれれば良い。|I hope with all my heart that this attempt becomes Kagari's gift to the world.
+seen07002:1687||街の一角で壮絶な気配が膨れた。|An overwhelming presence swells into existence in a corner of the town.
+seen07002:1689|Kotarou|「気付いたな…」|"They know where we are..."
+seen07002:1690||消えることはこわくない。|I'm not scared of disappearing.
+seen07002:1691||目的を達成できないことの方が、ずっと恐怖だ。|The prospect of failing to complete my objective is far more terrifying.
+seen07002:1692||地響きが伝わってきた。|I feel the ground rumble beneath my feet.
+seen07002:1693||魔群が移動を開始した。|The horde is on the move.
+seen07002:1694||本能に任せた突撃だ。|The charge is led entirely by instinct.
+seen07002:1695||魔物の移動速度はまちまち。|The familiars all move at different speeds.
+seen07002:1696||足並みが揃わないなら、接近するものから排除していけば良い。|Since they're not arriving as a uniform front, we can pick them off as they arrive.
+seen07002:1697||抜刀する。|I draw my sword.
+seen07002:1698||先陣が丘のふもと、静流・ルチア組の守る地点にさしかかった。|The vanguard reaches the area Sizuru and Lucia are defending at the foot of the hill.
+seen07002:1700|Kotarou|「これで…２３匹目！」|"That makes 23!"
+seen07002:1701||突撃してきた小型恐竜が、タールのようになって融け落ちる。|The little dinosaurs melt into oily, tar-like puddles.
+seen07002:1702||死体から素早く離れる。|I quickly step back from their remains.
+seen07002:1703||この新たな魔物たちは、短時間では塵化しないのだ。|These new familiars don't break down so quickly.
+seen07002:1704||汚染を撒き散らしながら、長く死体を残す。|Their decaying bodies remain behind, releasing pollution into the air.
+seen07002:1705||爆発するもの、飛散するものもいる。|Some explode, while others disperse on the wind.
+seen07002:1706||素材として利用された化学物質が、少しでも篝を損なうように。|This is their attempt to give the chemical substances they're made up of a chance to deal some damage to Kagari.
+seen07002:1707||悪質になった分、個々の性能が落ちているのが救いだ。|The only saving grace for us is that, while these familiars are more vicious, they seem to be less individually effective.
+seen07002:1709|Kotarou|「はぁ、はぁ…」|"Haah, haah..."
+seen07002:1710||ようやく第一弾の襲撃は途切れた。|The first wave of attackers finally tails off.
+seen07002:1711||だが魔物はまだまだ残っている。|But that was only the warm-up.
+seen07002:1712||前哨戦が終わっただけだ。|Hundreds of familiars still remain to be dealt with.
+seen07002:1713||篝の様子を確かめる。|I check up on Kagari.
+seen07002:1714||さなぎの形態は枯れ落ち、そこには一本の優美な木が育っていた。|Her chrysalis has shriveled and fallen apart, and in its place stands a single sapling.
+seen07002:1715||まだ若木だ。|It's still young and green.
+seen07002:1716||もっと育たねば、力を発揮できない。|It won't manifest power until it's had a chance to grow.
+seen07002:1718|Yoshino|「天王寺！　また来た！」|"Tennouji! They're back!"
+seen07002:1719||槍を掲げた吉野が手下とともに姿を見せ、三時方向を示す。|Yoshino appears with a spear in his hand and his underlings in tow. He points toward three o'clock.
+seen07002:1720||数十体の影が接近していた。|A pack of shadows is drawing closer.
+seen07002:1722|Yoshino|「テメェら気合い入れろ！」|"Fight this fight like it's your last, boys!"
+seen07002:1723||吉野組が蛮声を張り上げた。|His gang raise their voices in whooping battle cries.
+seen07002:1724||５０体目くらいからだろうか。|How many have I slain now?
+seen07002:1725||馬鹿らしくなって、カウントはやめた。|I stopped counting at around 50.
+seen07002:1726||魔物は四方から攻めてくる。完全に浸透されている。|The familiars come at us from every point of the compass, breaking on us like waves.
+seen07002:1727||防衛側も散り散りになった。|Our defenses are scattered.
+seen07002:1729|Kotarou|「はぁ、はぁ、はぁ…」|"Haah, haah, haah..."
+seen07002:1731|Akane|『瑚太朗、九時方向に魔物の群れ、中型３小型７！』|"Kotarou! Three medium and seven small at your 9 o'clock!"
+seen07002:1733|Kotarou|「………」|"......"
+seen07002:1735|Akane|『瑚太朗！？』|"Kotarou?!"
+seen07002:1737|Kotarou|「すんま！　ぼっとしてました…」|"Sorry! Just needed a minute..."
+seen07002:1739|Akane|『しゃんとなさい。あなたが落ちたらおしまいなのよ？』|"You have to keep it together. If you go down, it's all over."
+seen07002:1741|Kotarou|「わってます。駅方面…了解。オーダー確かに賜りました！」|"I know that. Over near the station, you said? I'm on it."
+seen07002:1742||吉野の姿が見えない。|I don't see Yoshino anywhere.
+seen07002:1743||転戦してどこかに行ったか、もう消えたか…|I don't know whether he's been carried off somewhere by the flow of battle, or whether he's already gone...
+seen07002:1745|Kotarou|（考えるな――）|(Don't think about it!)
+seen07002:1746||ブレードが欠けて一枚きりになっていた。|Part of my blade has broken off.
+seen07002:1747||こんな綻びにさえ気づけなかった…|I didn't notice it fracturing...
+seen07002:1748||気合いを入れて、展開しなおす。気力がかすかに削れた。|My energy slightly depleted, I launch myself back into the fray.
+seen07002:1750|Kotarou|「…よぉし」|"Here we gooo!"
+seen07002:1751||魔群。正面。|A group of them, straight ahead.
+seen07002:1752||突っ込む。|I charge straight for them.
+seen07002:1753||先手をとり、中型一体を確実に仕留めてやる。|Honing in on the mid-sized creature at the front of the pack, I take it down.
+seen07002:1754||景気づけ。腹の底から叫ぶ。|I let out a primal roar from deep within my belly.
+seen07002:1756|Kotarou|「中３小７、入りまぁぁぁぁぁす！」|"TAKING DOWN THE THREE AND THE SEVEN!"
+seen07002:1757||…戦い続けている。|...The battle rages on.
+seen07002:1758||すでに朱音からの連絡も途切れがちだ。|My communications with Akane are now few and far between.
+seen07002:1759||他のサポートで忙しいに違いない。|She must be busy providing backup to all the others.
+seen07002:1760||携帯も使う暇がない。|There's no time to use our phones.
+seen07002:1761||どこを見ても魔物だらけだ。|Wherever I look, it's a sea of monsters.
+seen07002:1762||目に付いたものから仕留めていく。|I cut through them methodically.
+seen07002:1763||篝にも魔物の攻撃が及ぶようになっていた。|Some of the familiars are managing to reach Kagari.
+seen07002:1764||致命傷は許していない。|So far, she's staved off any fatal wounds.
+seen07002:1765||しかし幹に刻まれる傷は、着実に増えている。|But cuts are building on her trunk.
+seen07002:1766||歌はまだ続いている。|Her song continues.
+seen07002:1767||篝はまだ諦めてない。|She hasn't given up yet.
+seen07002:1769|Kotarou|「…くそっ」|"Dammit!"
+seen07002:1770||オーロラがうまく固まらない。|My Aurora won't fully harden.
+seen07002:1771||疲労による精神集中の途切れが原因だ。|It's because my mental concentration is waning due to fatigue.
+seen07002:1772||形が…刃物にならない…！|It won't form into a blade...!
+seen07002:1773||猟犬が一頭、そんな俺に向かってきた。|A single hound is heading straight for me.
+seen07002:1774||自爆タイプだ！|It's one of the exploding ones!
+seen07002:1776|Kotarou|（…畜生！）|(Shit!)
+seen07002:1777||間に合わない。|I'm not gonna make it.
+seen07002:1778||そう思った時。|Or so I think, but then...
+seen07002:1779||何者かが眼前に飛び込んできた。|Something streaks in front of me.
+seen07002:1780||^|Ruba!
+seen07002:1781||リューバ！ / 小鳥か！|Kotori must have sent it!
+seen07002:1782||リューバは力強く突進。猟犬に激突。|Ruba hurtles ahead and crashes into the hound.
+seen07002:1783||巨大な牙で、魔物を貫く。|Its huge fangs pierce through the familiar.
+seen07002:1784||そして。|And then...
+seen07002:1785||爆発――|BOOM!
+seen07002:1787|Kotarou|「…悪い、小鳥…！」|"Sorry, Kotori!"
+seen07002:1788||貴重な手駒を失わせた…|She's lost her precious pawn.
+seen07002:1789||かなりの数を仕留めている。|I slay beast after beast.
+seen07002:1790||これなら…行けるか？|Am I making a dent...?
+seen07002:1792|Kotarou|「…ちっ」|"Tch."
+seen07002:1793||安堵も束の間。|My hope is fleeting.
+seen07002:1794||また膨大な殺意が注入されてきた。|Another vast, murderous intent starts to coalesce.
+seen07002:1795||敵の第三陣…|A third force of enemies.
+seen07002:1796||市街に魔物たちが実体化していく。|They're materializing in the town again.
+seen07002:1797||１００…２００…|100... 200...
+seen07002:1798||加島桜の波状攻撃。|Kashima Sakura is sending them in waves.
+seen07002:1799||あまりのことに膝が折れそうになる。|It's too much. I feel like my legs are about to give out.
+seen07002:1801|Yoshino|「…だぁっ！　くそ！」|"SCREW THIS ALL TO HELL!"
+seen07002:1802||吉野が折れた槍を手に、森から転がり出てきた。|Yoshino comes tumbling out of the forest, broken lance clutched in his hands.
+seen07002:1804|Yoshino|「天王寺、なんだありゃあ！？」|"The hell is goin' on, Tennouji?!"
+seen07002:1806|Yoshino|「どんだけなんだよ、加島ってヤツは！」|"How freakin' strong is this Kashima Sakura chick?!"
+seen07002:1808|Kotarou|「…オーダー入りまくって大繁盛だろ」|"C'mon, you must be having a great time with this."
+seen07002:1810|Yoshino|「クソが！　テメェにゃ貸し１００だからな！」|"Screw you! You owe me times 100 for this!"
+seen07002:1811||吉野は新たな槍を取り、再び森に消えた。|Yoshino grabs a new lance and then disappears back into the forest.
+seen07002:1812||襲撃は激しさを増していく。|The attacks increase in intensity.
+seen07002:1813||一定時間ごとの襲撃が、こちらの体力以上に、精神力を削り落としていった。|They come in methodical waves, each one depleting a little more of our physical, but mostly our mental, energy.
+seen07002:1814||防備にあいた穴からは、魔物が突っ込んでくる。|The familiars push forward through the gaps in our defenses.
+seen07002:1815||罠があろうがお構いなしだ。|They have no regard for the traps we laid.
+seen07002:1816||効果はあげているのだろうが、実感は薄い。|Maybe they're working, but it doesn't feel like it.
+seen07002:1817||トラップというのは、実のところ牽制の意味が大きい。|Either way, the traps are more a tactic to keep them corralled.
+seen07002:1818||人間の追跡者であれば追撃をためらわせる罠の存在も、魔物相手では意味がない。|If our enemy were human, the traps would give them pause in their pursuit; with familiars, they have no such effect.
+seen07002:1819||抜けてきた魔物は、遊撃の小鳥とちはやが潰してくれている。|Kotori and Chihaya search out and kill the familiars that make it through.
+seen07002:1820||漏れたものを、俺が水際で対応する。|I man the borders to deal with any stragglers.
+seen07002:1821||中型の、それも恐竜タイプは危険なので、なるべく俺が潰すことになっている。|The mid-size familiars in the shape of dinosaurs are the most dangerous, so I focus on those.
+seen07002:1822||そうした取り決めも、いよいよ崩れつつある。|But even this arrangement is starting to crumble.
+seen07002:1824|Akane|『瑚太朗、無事ね？』|"You okay, Kotarou?"
+seen07002:1826|Kotarou|「うい」|"All good."
+seen07002:1828|Akane|『中２小１３の集団がそちらに向かっているわ』|"You've got a group of two mid-sized and 13 small ones heading your way."
+seen07002:1830|Kotarou|「１５匹すか…」|"15 in total, huh?"
+seen07002:1831||個別に対応できる相手でも、集団となるとまったく別物となる。|When they form a group, even the familiars that are easy to pick off when alone become a formidable force.
+seen07002:1832||一匹の相手をしている間に、左右と背後に回り込まれるのは脅威だ。|While you're facing off against a single one, the rest can swarm around you.
+seen07002:1833||奇襲しかない。|I'll have to take them by surprise.
+seen07002:1834||しかし仲間との連携が期待できない以上、集団に食い込んだが最後、離脱タイミングを作ることは難しい。|Now, not only do I not have the others to depend on, but once I've penetrated the pack, creating an opening to withdraw is going to be difficult.
+seen07002:1835||向かってくる１５匹の集団。|The pack of 15 are coming this way.
+seen07002:1836||これは単独で交戦できる一線を越えている。引くべきだ。|It's more than I can handle alone. I should retreat.
+seen07002:1837||だが…|But...
+seen07002:1839|Kotarou|「…了解。対応に入ります」|"Okay. I'm on it."
+seen07002:1840||退けない戦いだ。|There is no fleeing from this fight.
+seen07002:1842|Kotarou|「もし俺が戦闘不能に陥ったら、会長が指揮をとってください」|"Prez, if I'm incapacitated, you're in command."
+seen07002:1844|Akane|『わかったわ…瑚太朗が消えたら、私たちもそう長くはいられないでしょうけど…』|"Understood... Although I doubt we'll last long once you're gone..."
+seen07002:1846|Akane|『この命くらいは賭けてあげるわ』|"Still, I'll put my life on the line for you."
+seen07002:1848|Kotarou|「愛してます。んじゃ交信終了」|"I love you. Over and out."
+seen07002:1849||以後、エネルギー残量は気にしないことにする。|I'm no longer going to worry about my energy reserves.
+seen07002:1850||後先考えず、オーロラを濃縮する。|I concentrate my Aurora without thought for the consequences.
+seen07002:1851||…必殺技は余力あるうちにさっさと使っておく。|I'm gonna use my killer moves while I still can.
+seen07002:1852||木々の合間から、魔物集団がバラバラに飛び出してくる。|The familiars come rushing out from between the trees, but they're scattered rather than bunched together.
+seen07002:1853||圏内に、すべてを入れることは出来ない。|They won't all be within my range.
+seen07002:1854||７匹…８匹…せめてあと２匹。|Seven... Eight... I need at least two more.
+seen07002:1855||９匹………１１匹…よし。|Nine... Eleven... Now!
+seen07002:1857|Kotarou|（…伸びろ！）|(Extend!)
+seen07002:1858||横なぎに投じたオーロラを、空中で硬化させる。|I fling my Aurora out in a sideways sweep, and it hardens in midair.
+seen07002:1859||引き延ばされた鞭状の刃が、複数の魔物を水平に両断した。|The whip-like blade stretches out, cleanly bisecting multiple familiars at once.
+seen07002:1861|Kotarou|「どうよっ！！」|"How'd you like that?!"
+seen07002:1862||刃を即座に放棄する。|I immediately discard the blade.
+seen07002:1863||かなりの気力を失って、立ちくらみがした。|I've lost so much energy that I feel lightheaded.
+seen07002:1864||新しい刃を一振りだけ紡ぎ、木の幹を盾に待ち受ける。|I weave together a new blade and get into position behind a tree.
+seen07002:1865||残り４匹。|Just four left to go.
+seen07002:1866||一頭が幹に噛みつく。|One sinks its teeth into the trunk.
+seen07002:1867||ぞろりとした牙が、幹を横ぐわえにする。|Its fanged maw clamps around the wood like a dog with a bone.
+seen07002:1868||その頭部に、幹の裏側から突きを入れる。|I thrust out from behind the trunk, straight into its cranium.
+seen07002:1869||風船のように魔物が破裂した。|The familiar pops like a balloon.
+seen07002:1870||爆発が幹を黒こげにした。|The explosion singes the bark.
+seen07002:1871||オカ研メンバーでは、ルチアが最初に消滅した。|Lucia is the first of the Occult Research Society members to disappear.
+seen07002:1872||一時的に静流と離れた隙にあらわれた、６０もの集団を相手に…それは凄まじい奮戦だった。|She was taking on a 60-strong group that appeared during a momentary separation from Sizuru. It was a fierce and terrible battle.
+seen07002:1873||今はペアだった静流が、ひとりで受け持ち箇所を支えている。|Sizuru now holds their position alone.
+seen07002:1874||次に小鳥が、役目を終えた。|Next, Kotori bows out.
+seen07002:1875||魔物をすべて失った小鳥は、持ち場を放棄して町に走っていった。|Having lost all her familiars, she abandoned her position and made a run for the town.
+seen07002:1876||おそらく少しでも陽動を務めようとしたに違いなかった。|She was undoubtedly trying to create a diversion.
+seen07002:1877||何匹もの魔物がそのあとを追って…|At least four familiars gave chase...
+seen07002:1878||最期は、朱音も確かめなかった。|Akane wasn't able to confirm her final moments.
+seen07002:1879||メンバーがいなくなることで防備が甘くなる瞬間を、加島桜は読んでいた。|Kashima Sakura intuits the moments when we lose members and our defenses are weakened.
+seen07002:1880||雑多に召喚された魔物の群れだが、乱戦の中、高速で移動できる個体だけが巧妙により分けられていたのだ。|The familiars she's summoned are a huge mix of creatures, but in the midst of the struggle, the ones that can move at high speed splinter off.
+seen07002:1881||そうして編成された奇襲部隊は、伏兵として潜み、防御の隙間に突撃してきた。|These surprise attack units conceal themselves as an ambush, then rush at the chinks in our defenses.
+seen07002:1882||ちはや組が対処にあたった。|Chihaya's team deals with these.
+seen07002:1883||強力な中型魔物の群れを、ほぼ相殺する形で咲夜が消えた。|Sakuya disappears next, trading his life to take out a group of ridiculously powerful mid-sized familiars.
+seen07002:1884||朱音がこの時点から戦線に参加。|This is when Akane joins the front lines.
+seen07002:1885||物見鳥は決して戦闘的な個体ではない。|The scout bird isn't made for combat.
+seen07002:1886||だがそうでもしないことには、敵の流入が怒濤のような勢いを得てしまう。|But we have to use everything we can, lest the influx of enemies gain too much momentum.
+seen07002:1887||低空を飛んでいるだけで、低級の魔物は足を止める。|By flying at a low altitude, it can stop the low-level familiars in their tracks.
+seen07002:1888||朱音の戦闘参加により、相互の連絡は分断されがちとなる。|Once Akane joins the fray, our communication becomes fragmentary.
+seen07002:1889||携帯も鳴らなくなった。|My cell phone stops ringing.
+seen07002:1890||最後の連絡で、吉野組の人員が、三分の一に減損したことを聞かされた。|In our final communication, I hear that Yoshino's lost two thirds of his men.
+seen07002:1891||誰もが、目の前のことで精一杯だった。|Everyone is entirely focused on the fight at hand.
+seen07002:1893|Kotarou|「…はぁっ！」|"Haah!"
+seen07002:1894||最後の一匹を切り伏せ、俺は崩れ落ちる。|After slaying the last one, my knees give way.
+seen07002:1895||…膝が笑っている。|I crumple to the ground.
+seen07002:1896||何時間、動きっぱなしだったのだろう。|How long have I been fighting?
+seen07002:1897||記憶にない傷が、全身にできていた。痛みも感じない。|My body is covered in wounds I don't recall sustaining. I don't feel any pain, though.
+seen07002:1898||…実に危うい。|...I'm in serious trouble.
+seen07002:1899||負傷を冷静に判断できないのは、戦士としては危険な状態だ。|For a warrior, being unable to assess his own injuries is an extremely dangerous state to be in.
+seen07002:1900||その時だった。|Just then...
+seen07002:1901||遠く霞む稜線が、赤と緑に輝きはじめた。|The hazy outline of the hill begins to glow with red and green light.
+seen07002:1903|Kotarou|「…はじまってくれたか」|"...She's started."
+seen07002:1904||かりそめの世界を構成するものが、万能の力へと還元されていく。|Everything that makes up this transient world will return to the omnipotent power.
+seen07002:1905||莫大な情報を宿した力は、世界に新たな希望を照らしだす。|The power, harboring its vast amount of data, illuminates a new hope for the world.
+seen07002:1906||幻想的な光景を背に、第四波の魔物が転移してくる。|With this wondrous scene at my back, the fourth wave of familiars transfers in.
+seen07002:1908|Kotarou|「…ふん」|"Hmph."
+seen07002:1909||映像を拡大したかったが、ビジョンが消えていた。|I wanted to zoom in on the image, but the vision disappears.
+seen07002:1910||精神を集中し、物見鳥との契約線を探る。|Concentrating hard, I feel around for my connection with the scout bird.
+seen07002:1911||…繋がらない。|I can't connect to it.
+seen07002:1913|Kotarou|「ん？　朱音さん？　戦闘中か？」|"Hm? Akane? Are you in a fight?"
+seen07002:1914||朱音の携帯にかけてみる。繋がる。|I call her cell, and it connects.
+seen07002:1916|Kotarou|「もしもし？」|"Hello?"
+seen07002:1918|Yoshino|『…すまねぇ…会長さん、やられちまった…』|"Sorry, man... Prez went down..."
+seen07002:1919||朱音のかわりに出た吉野が、苦しげにそう言った。|Instead of Akane, it's Yoshino who answers the call, his tone anguished.
+seen07002:1921|Kotarou|「そうか…」|"I see..."

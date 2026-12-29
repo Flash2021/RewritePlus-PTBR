@@ -1,0 +1,300 @@
+seen01011_m00:275|Vice-Homeroom Teacher|「存在感が薄すぎて、存在までも消えかかっていたのだろう」|"I possess such a small presence that my very existence was most likely about to vanish."
+seen01011_m00:277|Kotarou|「そんなことないですよね普通」|"That... doesn't really happen in the real world, does it?"
+seen01011_m00:280|Vice-Homeroom Teacher|「誰からも認識されないなら、いないも同然だ…」|"Not being perceived by anyone is little different from not being there to begin with."
+seen01011_m00:282|Kotarou|「先生…気をしっかり持ってください。そして濃いキャラで勝負していってください」|"Please hold on, Mr... Uh... It's never too late to make your personality more memorable!"
+seen01011_m00:285|Vice-Homeroom Teacher|「親からも、おまえって本当にステルス性が高いのね、と言わしめた私に、濃いキャラなど無理さ」|"A memorable personality is a tall order for someone like myself. Even my parents have trouble perceiving me."
+seen01011_m00:287|Kotarou|「そんな寂しすぎる…俺は忘れません」|"That's really sad... You have my promise: I'll never forget you."
+seen01011_m00:290|Vice-Homeroom Teacher|「天王寺…私を気にしてくれるのか…」|"Tennouji... You're actually worried about me...?"
+seen01011_m00:292|Kotarou|「先生からは、たくさんのことを教わりましたから」|"Well, you taught me a lot of things."
+seen01011_m00:294||その場の勢いで出た嘘である。|I made that up on the spot.
+seen01011_m00:296|Vice-Homeroom Teacher|「天王寺…先生、テンションアップの兆しが見えてきたぞ…」|"Tennouji... I feel my strength returning...!"
+seen01011_m00:298|Vice-Homeroom Teacher|「生まれてはじめて、一発ギャグを口にしたいと思うほどにな…」|"I feel so invigorated that I could make a joke for the first time in my life."
+seen01011_m00:300|Kotarou|「行くんですか先生！」|"You're really gonna do it?!"
+seen01011_m00:303|Vice-Homeroom Teacher|「行かせてもらう…」|"I shall!"
+seen01011_m00:304||先生は気をためて、それを一気に解放するみたいなポーズを取った。|The teacher focuses all of his inner energy and takes a stance in which he can unleash it in a single burst.
+seen01011_m00:306|Vice-Homeroom Teacher|「先生だけどぉぉぉぉ、僕ティィィィィ――」|"I may be a teacher, but I'm also a good blea―"
+seen01011_m00:308|Kotarou|「そこまで」|"That's enough."
+seen01011_m00:310||止めた。|I stop him.
+seen01011_m00:312|Vice-Homeroom Teacher|「なぜ止めた？」|"Why did you interrupt me?"
+seen01011_m00:313||俺は無言で頭を振った。|I silently shake my head.
+seen01011_m00:314||今のは、どう考えても滑る流れだった。|In no way could that joke have ended well.
+seen01011_m00:315||滑り芸にさえならない、ブリザードギャグだった。|A gag that lame might have caused a blizzard to descend upon us.
+seen01011_m00:317|Kotarou|「先生が心配で」|"I'm really concerned about you."
+seen01011_m00:319||それだけが精一杯だった。|That's the most I can muster.
+seen01011_m00:321|Vice-Homeroom Teacher|「そこまで私のことを心配してくれるとは…教師になって良かった」|"To have a student who cares about me so much... I've never been this glad to have become a teacher."
+seen01011_m00:323|Vice-Homeroom Teacher|「一発ギャグは不発だったが、私は嬉しい」|"I couldn't see my gag through to the very end, but I'm happy."
+seen01011_m00:325|Kotarou|「先生…」|"Teach..."
+seen01011_m00:327||俺たちは見つめ合った。|We gaze at each other for a few long moments.
+seen01011_m00:328||副担任と友達になった！|You've become friends with the vice-homeroom teacher!
+seen01011_m00:332|Kotarou|「アッミーゴ！」|"My amigo!"
+seen01011_m00:335||■マッピー／既読■　ID:| (Z
+seen01011_m00:338||■マッピー／コンプリート■ / そういえば七不思議系のネタをゲットしていた。|As it happens, I'd discovered a clue earlier for one of the seven wonders in this area.
+seen01011_m00:339||真相を究明すれば、あの井上を唸らせることができるかも知れない。|I can rub it in Inoue's face if I uncover the truth of those.
+seen01011_m00:340||そこらをうろついている吉野の目を盗み、ちょっとだけ見ていくことにした。|I pull the clue out of my pocket and check it one more time when Yoshino isn't looking.
+seen01011_m00:342|Kotarou|（七不思議の５）|(Wonder #5)
+seen01011_m00:344|Kotarou|（夜中になると階段の段数が変わる…？）|(The number of stairs changes at night...?)
+seen01011_m00:346|Kotarou|（そんなことが……本当にあるのか？）|(Could something like that really happen?)
+seen01011_m00:347||試しに階段を昇ってみた。|I try climbing the stairs just to get the feel of them.
+seen01011_m00:348||俺の記憶によれば、うちの階段はどこも１２段のはずだ。|If my memory is correct, all of our staircases consist of just twelve steps.
+seen01011_m00:350|Kotarou|「７…８…」|"Seven... Eight..."
+seen01011_m00:352|Kotarou|「９…１０…」|"Nine... Ten..."
+seen01011_m00:354|Kotarou|「１１…１２…」|"Eleven... Twelve..."
+seen01011_m00:356|Kotarou|「１３」|"Thirteen."
+seen01011_m00:358|Kotarou|「…馬鹿な」|"...Impossible."
+seen01011_m00:359||俺の足は、あるはずのない１３段目を踏みしめていたのだった。|I stand on the thirteenth step, which shouldn't exist.
+seen01011_m00:361|Kotarou|「ひいぃぃぃぃっ」|"Eeeek?!"
+seen01011_m00:362||と思ったら材木だった。|Or so I thought, but it's just a wooden plank lying on top of the stairs.
+seen01011_m00:364|Kotarou|「おかしいだろ、どう考えても！」|"The hell is this?! That makes no sense!"
+seen01011_m00:365||蹴り飛ばす。|I kick it out of the way.
+seen01011_m00:366||材木はさも階段ですと言わんばかりに真横に配置されていた。|It was placed right in front of the stairs...
+seen01011_m00:367||１３段目の段として、踏んでしまう位置だ。|...right where the thirteenth step would have been.
+seen01011_m00:368||どういうことかと階段の壁を調べると、他にも材木が立てかけてあった。|Confused, I investigate the wall by the stairs and find another piece of wood leaning vertically against it.
+seen01011_m00:369||何に使うものかはしらないが、踊り場の壁に放置してある。|I don't know what they're for, but I find a bunch more left leaning against the walls on the landing of the stairs.
+seen01011_m00:370||昼間、誰かが倒れた材木を戻す→|In other words... someone would place them against the wall in the morning
+seen01011_m00:371||夜になって材木が再び倒れる→| > They'd fall by night
+seen01011_m00:372||夜中に学校来たヤツが１３階段を体験をする→| > Whoever's climbing the staircase at night experiences the thirteenth step
+seen01011_m00:373||その繰り返し→| > Rinse and repeat
+seen01011_m00:374||伝説に| > Legend
+seen01011_m00:376|Kotarou|「…強引だよ」|"...That's a bit forced."
+seen01011_m00:377||だが事実なのだった。|Nevertheless, it's the truth.
+seen01011_m00:378||さっそくレポートをまとめた。|I promptly jot down my report.
+seen01011_m00:379||さて、どっちに報告するかな。|To whom should I send this?
+seen01011_m00:380||しばらくして、会長から返事が来た。|Akane 
+seen01011_m00:381||^|Inoue
+seen01011_m00:382||^|I get a response from the president after only a few moments.
+seen01011_m00:384|Akane|『くだらない。そしてとても、超能力を証明するにはほど遠いわね』|"That's the silliest thing I've ever heard in my entire life, and I'm sure you're well aware it's far from anything even remotely close to proof of the supernatural."
+seen01011_m00:386|Kotarou|「…そうか、超能力があるということを納得させないといけないんだった」|"...Right. I have to prove the supernatural, not debunk it."
+seen01011_m00:387||朱音の評価を得ることはできなかった！|You've failed to gain any evaluation points from Akane!
+seen01011_m00:389||■マッピー／既読■　ID:| (Z
+seen01011_m00:392||■マッピー／コンプリート■ / しばらくして、井上から返事が来た。|I get a response from Inoue after only a few moments.
+seen01011_m00:394|Inoue|『そのネタはそこそこかな。オチが弱すぎね』|"I suppose that lead is all right. The punchline's a bit weak, though."
+seen01011_m00:396|Kotarou|「…ちっ」|"...Tch."
+seen01011_m00:397||井上の評価はいまいちだった！|You've received a lukewarm evaluation from Inoue!
+seen01011_m00:399||■マッピー／既読■　ID:| (Z
+seen01011_m00:402||■マッピー／コンプリート■|Yoshino continues down the corridor.
+seen01011_m00:403||吉野がずんずんと先を進む。|I continue to follow after him.
+seen01011_m00:404||俺はそのあとからついていく。 / と、壁際に奇妙な生物を発見した。|But soon I see... a weird lifeform clinging to the wall.
+seen01011_m00:406|Kotarou|（うわっ…）|(Ugh...)
+seen01011_m00:407||それは昆虫のような生物だった。|It looks somewhat like an insect.
+seen01011_m00:408||一瞬巨大なＧかと怯んだが、よく見ればカブトムシに似ていた。|At first I almost scream, thinking it's a giant cockroach, but after looking more closely, I realize it looks more like a rhinoceros beetle.
+seen01011_m00:409||吉野は気づかず通り過ぎた。|Yoshino passes without noticing it.
+seen01011_m00:411|Kotarou|（こんな時期にカブトだと…馬鹿な）|(A rhinoceros beetle? At this time of year? At this time of day? Impossible.)
+seen01011_m00:412||よく見るとカブトムシじゃないようだ。|It looks similar, but it definitely isn't a rhinoceros beetle.
+seen01011_m00:413||フォルムは似ていたが、角の生え方が全然違った。|Horns are growing in all the wrong places.
+seen01011_m00:414||もっと凶悪な感じで、５本も突き出ていた。|With five of them on its head, it looks even more fiendish than usual.
+seen01011_m00:416|Kotarou|「うわ…ヘラクレスよりかっこいいかも…」|"Whoa... This might be even cooler than a Hercules beetle."
+seen01011_m00:417||少年心をくすぐる昆虫。|It stimulates my boyish heart.
+seen01011_m00:418||つい手を伸ばした。|I can't stop myself from reaching out my hand.
+seen01011_m00:419||しかし…|However...
+seen01011_m00:420||シュッ！|*whoosh*
+seen01011_m00:422|Kotarou|「何！？」|"What?!"
+seen01011_m00:423||なんとカブトモドキは残像を残し、一瞬で俺の背後に移動してのけた。|The weird insect moves behind me so quickly that it leaves an afterimage.
+seen01011_m00:425|Kotarou|「馬鹿な、この俺の目でもとらえられないとは…？」|"Impossible. It was too fast even for me to see?!"
+seen01011_m00:426||カブトモドキはあざ笑うように身をゆすっていた。|The insect's body shakes as though it's laughing at me.
+seen01011_m00:428|Kotarou|「隙あり！」 / シュッ！|"You're letting your guard down, beetle!"
+seen01011_m00:429||そいつは俺の指をたやすくすり抜けた。|*WHOOSH*
+seen01011_m00:430||^|It passes through my fingers as I move to grab it.
+seen01011_m00:431||額に強い衝撃を受け、仰け反る。|A strong blow to my forehead makes my head fly back.
+seen01011_m00:433|Kotarou|「ぐわっ…体当たりだと？」|"Guahh! Did it just ram me?!"
+seen01011_m00:434||かなり強い一撃だった。|That was quite a blow.
+seen01011_m00:435||昆虫のものとは思えない。|I can't believe an insect is capable of that.
+seen01011_m00:437|Kotarou|「…あいつ、最強クラスの未発見昆虫かもな」|"...I might have discovered a new species."
+seen01011_m00:438||昆虫はどこかに飛び去った。|It flew somewhere while I was talking to myself.
+seen01011_m00:439||是非捕まえたかったが、とても捕獲できるスピードじゃなかった。|It would have been cool if I could've caught it, but it's way too fast for that.
+seen01011_m00:441|Child|「甘いな兄ちゃん。スクモンは素手じゃ絶対に捕まえられないぜ」|"You're being silly, bro. There's no way a human could catch a Sukumon with their bare hands."
+seen01011_m00:443|Kotarou|「おまえ、あの時の子供…？」|"You... I remember you..."
+seen01011_m00:445|Child|「これをやるよ。これでないとダメさ」|"I'll give you this. You can't catch them without it."
+seen01011_m00:446||子供は俺に拳銃の玩具をよこした。|The kid hands me an automatic pistol... toy.
+seen01011_m00:448|Child|「市販のトリモチガンさ。そいつでゲットして、かごに入れるんだよ」|"It's a Torimochi Gun. Use it to catch one and stick it in the basket."
+seen01011_m00:450|Kotarou|「つかまえてどうするんだ？」|"And what do I do with it once I catch it?"
+seen01011_m00:452|Child|「まだわかってないのかい？　しょうがない兄ちゃんだな。決まってるだろ。バトルするんだよ」|"You still don't understand? You're hopeless, bro. There's but one thing they're good for: battle!"
+seen01011_m00:453||少年はふくらんだポケットをぽんぽんと叩いた。|The kid pats his bulging pocket.
+seen01011_m00:455|Kotarou|「…は？」|"...Excuse me?"
+seen01011_m00:457|Child|「おっと、今夜は伝説のスクモンが出るかもしれない日なんだ。こうしちゃいられない！」|"Oh, right! Tonight is the night a legendary Sukumon might come out of its lair. I can't waste any more time around here!"
+seen01011_m00:458||少年は立ち去った。|The kid leaves.
+seen01011_m00:460|Kotarou|「…この学校、謎が多いよな」|"...This school is full of secrets."
+seen01011_m00:464||■マッピー／既読■　ID:| (Z
+seen01011_m00:468|Yoshino|「…おい、天王寺」|"...Hey, Tennouji."
+seen01011_m00:470|Kotarou|「………」|"......"
+seen01011_m00:472|Yoshino|「あれだけ人にまとわりついておいて、自分の時は無視か」|"You keep pestering me all the goddamn time, but when I actually need something, you ignore me?"
+seen01011_m00:474|Kotarou|「うお、悪いっ」|"Oh, my bad."
+seen01011_m00:476|Kotarou|「考えごとしてた。なんだ？　どんな恋の相談だ？」|"I was lost in thought. What is it? Who broke your heart this time? You always have my shoulder to cry on."
+seen01011_m00:478|Yoshino|「恋の相談じゃねぇよ…」|"That's not what I want..."
+seen01011_m00:480|Yoshino|「ここはどこだ？」|"I just wanted to know... Where are we?"
+seen01011_m00:482|Kotarou|「学校だろ？」|"Uh... School?"
+seen01011_m00:484|Yoshino|「だから、学校のどこだ」|"Where in school?!"
+seen01011_m00:486|Kotarou|「どこって…」|"What do you mean, where...? Um..."
+seen01011_m00:487||変哲もない廊下だ。|It looks like a very generic corridor.
+seen01011_m00:488||さんさんと差し込む陽光が、ゆるやかな空気を温めている。|Sunlight filtering through the window gently warms the air inside.
+seen01011_m00:490|Yoshino|「迷っちまったようだな」|"Feels like we got lost."
+seen01011_m00:492|Kotarou|「広いからな、ここ」|"Well, this is a pretty big building."
+seen01011_m00:494|Kotarou|「適当に階段降りてけば、わかる場所に出るだろ」|"We should find our way back if we go down to the first floor."
+seen01011_m00:496|Yoshino|「さっきから探しちゃいるが、階段をとんと見ねぇ」|"I've been looking for stairs for a while now, but I can't find any."
+seen01011_m00:498|Yoshino|「で、今さっきあんなものを見つけた」|"And this is what I found instead."
+seen01011_m00:499||吉野は廊下の行き当たりにある表示を指さす。|Yoshino points at the sign on the wall of the corridor.
+seen01011_m00:500||『６階』|"6th Floor"
+seen01011_m00:502|Yoshino|「オレたちはいつ四階から六階に移動したんだ？」|"Just when did we move from the 4th floor to the 6th?"
+seen01011_m00:504|Kotarou|「話し込んでいる間に無意識に階段を昇った…っけ？」|"Maybe we unconsciously climbed the stairs while we were talking?"
+seen01011_m00:506|Yoshino|「いや、記憶にゃねぇぞ」|"I don't remember that happening."
+seen01011_m00:508|Yoshino|「ちっ、こんがらがってきやがった…」|"Tch... I'm starting to get confused..."
+seen01011_m00:510|Yoshino|「天王寺、今度はそっちが先に行け。出口まではどんなくだらねぇ話にも付き合ってやるから、とっととオレを帰らせろ」|"You walk in front, Tennouji. I'll humor you with whatever nonsense you want to talk about until we find the exit, so hurry up and show me the way back."
+seen01011_m00:512|Kotarou|「おお、こんな時こそマッピーの出番だろ」|"Aye! I think this calls for Mappie!"
+seen01011_m00:513||こいつがあれば、どんなダンジョンだってチョロい。|It should be easy to escape any dungeon as long as I have that at my disposal.
+seen01011_m00:515|Kotarou|「新宿駅だろうがウメチカだろうが…完全攻略してやんよ」|"Whether it's Shinjuku Station or Whity Umeda ― not even the most labyrinthine of mazes can intimidate me."
+seen01011_m00:516||携帯を操作し、マッピーを起動してみる。|I fiddle with my phone and boot up the Mappie app.
+seen01011_m00:517||使えなかった。|It isn't working.
+seen01011_m00:519|Kotarou|「あれ？」|"Huh?"
+seen01011_m00:521|Yoshino|「どうした」|"What's wrong?"
+seen01011_m00:523|Kotarou|「なんか携帯自体が受信できてねーな」|"My phone's not getting a signal."
+seen01011_m00:525|Yoshino|「…オレのもだ」|"...Same here."
+seen01011_m00:527|Yoshino|「校内で使えないなんて、はじめてだな」|"That's the first time it's ever happened to me inside the school."
+seen01011_m00:529|Kotarou|「まあマッピーは、室内はマッピングしてくれるだけだから関係ねーけど」|"Well, Mappie doesn't really need a signal, so it should be okay."
+seen01011_m00:530||自分で歩いて地図を埋めていかないといけない。|It maps your path automatically as you carry your phone around.
+seen01011_m00:531||単純な構造だから特にどうということはないけどな。|That simplicity might have saved our asses.
+seen01011_m00:532||…そう考えた俺が、スイーツでございました。|Or so I hope, anyway.
+seen01011_m00:533||目的変更『学校を脱出せよ！』|Your objective has changed to "Escape from the School!"
+seen01011_m00:535||■マッピー／既読■　ID:| (Z
+seen01011_m00:539|Yoshino|「おい…」|"Hey..."
+seen01011_m00:541|Kotarou|「ああ、どうした…」|"What is it?"
+seen01011_m00:543|Yoshino|「いつまで歩かせやがる…」|"Just how long are you gonna make me walk?"
+seen01011_m00:545|Kotarou|「もうちょっとだバディ（相棒）」|"We're almost there, buddy."
+seen01011_m00:547|Yoshino|「ノーバディだ」|"You're no buddy in my bosom."
+seen01011_m00:549|Kotarou|「意味違うだろ」|"You might wanna rephrase that."
+seen01011_m00:551|Yoshino|「要はテメェも迷ってるってことだな？」|"You're lost too, aren't you?"
+seen01011_m00:553|Kotarou|「いや、いくら歩いても目的地につかないだけだ」|"No, I just can't reach our destination no matter how far I walk."
+seen01011_m00:555|Yoshino|「迷ってるじゃねえか」|"That's exactly what being lost means!"
+seen01011_m00:557|Kotarou|「なんなんだよ、この校舎は？」|"What's up with this building?"
+seen01011_m00:559|Yoshino|「知らねぇ。こっちが訊きたいもんだ」|"I'd like to know that myself."
+seen01011_m00:561|Yoshino|「でかい建物だってことはわかっちゃいたが、これほどだったか？」|"Sure, it's a big building, but... was it always this big?"
+seen01011_m00:563|Kotarou|「汗ばむほどに歩かされてるな」|"I literally broke out in a sweat as we walked."
+seen01011_m00:565|Kotarou|「小鳥のやつだったら、汗ばむわぁ、ってネタ振りしてくるところだ」|"Kotori would be making jokes about being moist (with sweat) right about now."
+seen01011_m00:567|Yoshino|「そういうことを言いそうな女芸人ならオレも知っているがな…」|"There's an idol on TV who used to say that..."
+seen01011_m00:569|Yoshino|「…そうか、あいつはそういうことを言うタイプか」|"I see. So she's that kind of girl."
+seen01011_m00:571|Kotarou|「なんだよ」|"You got a problem with that?"
+seen01011_m00:573|Yoshino|「なんでもねぇさ」|"No."
+seen01011_m00:575|Yoshino|「それより迷路だ。階段もないと来た。こいつはおかしいぞ」|"Anyway, we're stuck in a labyrinth, and there're no stairs anywhere. This definitely ain't normal."
+seen01011_m00:577|Kotarou|「延々と廊下が続いているよな…」|"This corridor just goes on without end."
+seen01011_m00:579|Kotarou|「つうか、これってあれか…」|"Wait, could this be..."
+seen01011_m00:580||前もこんな感じになったことがある。|This has happened to me before.
+seen01011_m00:581||本当に学校の知らない場所に迷い込んだだけなのか、これは？|Have we truly only wandered into a part of the school building we weren't familiar with?
+seen01011_m00:582||どうもイヤンな感じ。バカンな感じだ。|I've got a bad feeling about this. Real bad.
+seen01011_m00:584|Kotarou|「マッピーも延々と一本道を出力してるな」|"Mappie just says that we've been walking in a straight line."
+seen01011_m00:586|Kotarou|「トンネルか渡り廊下でもなければこんな細長いマップにならんぞ」|"I've never seen a map like this except in tunnels and stuff."
+seen01011_m00:588|Kotarou|「明らかにおかしいわけだ」|"This isn't normal, that's for sure."
+seen01011_m00:590|Yoshino|「教室に入ってみるか」|"Let's try entering a classroom."
+seen01011_m00:592|Kotarou|「そうだな…」|"Yeah..."
+seen01011_m00:594||■マッピー／既読■　ID:| (Z
+seen01011_m00:598|Kotarou|「誰もいるわきゃない、と」|"Not like I expected to find anyone inside."
+seen01011_m00:600|Yoshino|「………」|"......"
+seen01011_m00:601||吉野はまっすぐ窓際に向かう。|Yoshino walks straight over to the window.
+seen01011_m00:602||窓から下界をのぞきこんだ。|And looks out of it.
+seen01011_m00:604|Yoshino|「…見えねぇな」|"I can't see anything."
+seen01011_m00:606|Kotarou|「は？」|"Huh?"
+seen01011_m00:607||自分で見てみろ、とばかりに指先で示す。|He gestures for me to look for myself.
+seen01011_m00:609|Kotarou|「どれ…」|"Let's see..."
+seen01011_m00:611|Kotarou|「ん？　なんだ、白いぞ？」|"Hm? What is this? It's white everywhere out there."
+seen01011_m00:613|Yoshino|「霧のようなものが覆っているな」|"Like a thick layer of mist is surrounding us."
+seen01011_m00:615|Kotarou|「窓開かないぞこれ」|"This window doesn't open."
+seen01011_m00:617|Yoshino|「ああ、はめ殺しってわけでもないのに開かない。なんだこの教室は」|"Yeah, it's not locked or anything, but it doesn't open. What's up with this damn classroom?"
+seen01011_m00:618||窓はあるのに接着したみたいに動かない。|It almost feels like the glass is glued in place.
+seen01011_m00:619||まるで窓の形をした彫刻のようだった。|Or as if the window itself is just painted on the wall.
+seen01011_m00:621|Kotarou|「ガラスも、ガラスって質感じゃないな」|"This glass... doesn't feel much like glass to me."
+seen01011_m00:622||触れてみると、大理石みたいな硬さと冷たさだけが感じられた。|I touch it, but its texture feels more like that of a rock.
+seen01011_m00:624|Kotarou|「割ってみたら外の感じがわかるかも知れない」|"Maybe we can figure out what's going on outside if we break it?"
+seen01011_m00:626|Kotarou|「ガラスを割るとなったらヤンキーの出番だな、吉野」|"I think it's time for our resident hoodlum to take the spotlight, Yoshino."
+seen01011_m00:628|Yoshino|「ヤンキーになったつもりはねぇな」|"I don't remember ever becoming a 'hoodlum'."
+seen01011_m00:630|Yoshino|「それに学校で余計な波風は立てるつもりはねぇよ。やりたきゃ自分でやれ」|"Besides, I don't want to draw attention to myself in school. If you want to break a window so much, do it yourself."
+seen01011_m00:632|Kotarou|「いや、この高さでガラス割ったらそうとうヤバいぞ。下に人とかいたら…」|"I don't think it's a good idea to shatter glass this high up. We could seriously hurt someone if they're walking below us."
+seen01011_m00:634|Kotarou|「専門家のヤンキーでないと退学になる」|"You'd have to be a professional hoodlum not to get expelled for something like that."
+seen01011_m00:636|Yoshino|「ヤンキーがやったって同じだ！」|"A hoodlum would get expelled, too!!"
+seen01011_m00:638|Yoshino|「…ちっと待ってろ」|"...Give me a second."
+seen01011_m00:639||教室を出て行く。|He leaves the classroom.
+seen01011_m00:640||じきにもどってくる。|And then returns.
+seen01011_m00:642|Yoshino|「両隣の教室も同じだった」|"The next classroom over is just like this one."
+seen01011_m00:644|Kotarou|「そうか…どう思う、この状況？」|"I see... What do you think is going on?"
+seen01011_m00:646|Yoshino|「さてな。夢でも見てるのか」|"No idea. Maybe this is all a dream."
+seen01011_m00:648|Yoshino|「あるいは化かされてるのか」|"Or someone's pulling the wool over our eyes."
+seen01011_m00:650|Kotarou|「化かされてるとは、何者からだ？」|"Huh? But who'd do such a thing?"
+seen01011_m00:652|Yoshino|「…見当もつかねぇな。狸か、花子か、あるいは音楽室の目が動くモーツァルトか」|"I don't know. Could be a tanuki, could be Hanako, or it could be the bust of Mozart in the music room whose eyes move at night."
+seen01011_m00:654|Kotarou|「すげ、学校の七不思議だ…」|"Wow, we wandered into a legit urban legend before we realized it."
+seen01011_m00:655||そのうち取材してみてもいいかもな。|(I should write an article about this.)
+seen01011_m00:656||…無事に脱出できたら。|(...If we manage to escape.)
+seen01011_m00:658|Yoshino|「面倒だ。引き返すぞ」|"This is getting ridiculous. Let's head back."
+seen01011_m00:660|Kotarou|「ん、その方が良さそうだな」|"Yeah, that might be a good idea."
+seen01011_m00:662|Yoshino|「気に食わねぇ場所だ。まるで校舎のコピーみてぇな場所だ」|"I hate this place. It's like someone... copy and pasted the school."
+seen01011_m00:664|Yoshino|「どんなもんかわからねぇが、ひとつだけ言える。ニセモンだぜ、こいつはよ」|"I dunno what's going on, but I can tell one thing. Everything here is fake."
+seen01011_m00:666|Kotarou|「…ニセモノか」|"Fake, huh?"
+seen01011_m00:667||俺たちは引き返すことにした。|We turn back.
+seen01011_m00:669||■マッピー／既読■　ID:| (Z
+seen01011_m00:672||■マッピー／コンプリート■|The two of us continue walking in silence.
+seen01011_m00:673||無言で歩き続ける。|Five minutes...
+seen01011_m00:674||５分…|Ten minutes...
+seen01011_m00:675||１０分… / １５分…|Fifteen minutes...
+seen01011_m00:676||来るとき、どのくらい歩いただろうか。|How long did we walk to get here again?
+seen01011_m00:677||同じ距離のはずだが、戻りはやたらと長く感じる。|It should have been the same distance both here and back... but it feels way too long.
+seen01011_m00:678||携帯の時計を見ると、タイムサーバにアクセスできないという警告が出ていた。|I check my phone and see an alert message saying that it can't access the server for displaying the time of day.
+seen01011_m00:679||自動で調整する設定にしてあったが、それができなかったということだろう。|It's supposed to do that automatically.
+seen01011_m00:680||初めてのことだった。|I've never seen that happen before.
+seen01011_m00:682|Kotarou|「吉野、携帯の電話、見てみれ」|"Yoshino, check your phone."
+seen01011_m00:684|Yoshino|「こいつは…電波が途絶してるようだな」|"This is... It looks like the signal's blocked here."
+seen01011_m00:686|Kotarou|「途絶してるのは俺たちの方かもな」|"Or it might be us who's blocked."
+seen01011_m00:688|Yoshino|「どういう意味だ」|"What do you mean?"
+seen01011_m00:690|Kotarou|「よく言うだろ、神隠しって」|"You know, like they say... We may have been spirited away."
+seen01011_m00:692|Kotarou|「ある日忽然と消えてしまって、二度と戻らない…みたいな」|"Like when a person randomly disappears and never comes back."
+seen01011_m00:694|Yoshino|「ざけんな」|"Knock that shit off!"
+seen01011_m00:696|Kotarou|「だったら良かったんだけどな…」|"I wish I was joking."
+seen01011_m00:697||…なにしろ二度目なんだ。|After all, this is the second time for me.
+seen01011_m00:699||■マッピー／既読■　ID:| (Z
+seen01011_m00:703|Yoshino|「…おかしい」|"...This doesn't make sense."
+seen01011_m00:704||足を止めて言った。|Yoshino stops walking.
+seen01011_m00:705||同感だった。|I have to agree with him.
+seen01011_m00:707|Kotarou|「だな。来た以上に戻ってる」|"Yeah... We've been walking back for longer than we walked forward."
+seen01011_m00:708||いくら何でも１時間歩いて、元の場所に戻れないというのはナイ。|Over an hour has passed. We could have walked back several times by now.
+seen01011_m00:709||マッピーを起動してみた。|I boot up the Mappie app again.
+seen01011_m00:710||地図は嘘をつかない。|Maps never lie.
+seen01011_m00:712|Kotarou|「マジかよ！」|"Seriously?!"
+seen01011_m00:713||ぞっとするような表示が出ていた。|The results are disheartening, to say the least.
+seen01011_m00:714||『！！地形情報にエラーが検出されました。地図は正常に出力できません！！』|"Terrain information error. Map cannot be displayed properly."
+seen01011_m00:716|Kotarou|「どういうことだ…」|"What the hell is going on...?"
+seen01011_m00:717||警告ダイアログを消して、エラーを引き起こした地図をスライドしてみる。|I close the error window and check the map that had caused it.
+seen01011_m00:718||俺たちが元来た場所に、異なった地形が重なって仮表示されていた。|It shows that we're heading back the way we came... but through different terrain.
+seen01011_m00:719||つまりこういうことだ。|In other words...
+seen01011_m00:720||さっき通ってきた場所が、今は異なる地形に変わっている、と。|The path we followed to get here has changed into somewhere different.
+seen01011_m00:722|Yoshino|「さっきから見てるそいつは、いったい何だ？」|"What the hell are you looking at there, anyway?"
+seen01011_m00:724|Kotarou|「ああ、マッピーってウォーキングナビゲーションソフトだ」|"Ah, it's Mappie. A navigation app."
+seen01011_m00:726|Kotarou|「歩いた場所を記録してくれる」|"It maps the path you take."
+seen01011_m00:728|Kotarou|「ところがね、マッピー君はさっきまで歩いてきた地形が変わっちゃいましたってエラーを吐いてる」|"But it just bugged out, saying that it's not the same terrain that we're walking back through, even though it's the same place geographically."
+seen01011_m00:730|Kotarou|「現実の地形が瞬時かつ物理的に書き換わった、とでも言おうか」|"Unless this corridor has physically overwritten the previous corridor... somehow."
+seen01011_m00:732|Yoshino|「…奇っ怪な話になってきやがったな」|"...This is starting to sound like a ghost story."
+seen01011_m00:734|Kotarou|「文明の利器も役立たずとはな」|"I can't believe it. Not even technology can save us."
+seen01011_m00:736|Yoshino|「歩くしかねぇか…」|"We've got no choice but to walk."
+seen01011_m00:738|Kotarou|「それが俺たちのマイウェイだな」|"That's our only way."
+seen01011_m00:740|Yoshino|「…どっちかといやぁスピリットアウェイだろうよ」|"Or rather, la seule façon!"
+seen01011_m00:742|Kotarou|「意味は」|"Uh... What's that mean?"
+seen01011_m00:744|Yoshino|「テメェで調べろ」|"Look it up."
+seen01011_m00:746|Kotarou|「あれま」|"Rude."
+seen01011_m00:747||携帯辞書で意味を検索すると、神隠しという意味だった。|I check my phone's dictionary and find it means "a unique manner".
+seen01011_m00:748||気が沈んだ。|I feel kind of let down.
+seen01011_m00:750||■マッピー／既読■　ID:| (Z
+seen01011_m00:754|Kotarou|（廊下だな）|(It's the corridor.)
+seen01011_m00:756|Kotarou|（長く続いている。けど…）|(I remember it being pretty long, but...)
+seen01011_m00:758|Kotarou|（こんなに長かったか、ここ？）|(Was it always this long?)
+seen01011_m00:761||■マッピー／既読■　ID:| (Z
+seen01011_m00:765|Kotarou|（鍵がかかっている…びくともしない）|(It's locked. The door won't even budge.)
+seen01011_m00:767|Kotarou|（なんか不気味だな…）|(That's kinda creepy.)
+seen01011_m00:770||■マッピー／既読■　ID:| (Z
+seen01011_m00:773||■マッピー／コンプリート■|I pause in front of a certain room.
+seen01011_m00:774||とある部屋の前で、俺は足を止めた。 / 扉にはとある貼り紙がしてある。|There's a piece of paper attached to the door.
+seen01011_m00:776|Kotarou|（また来ちまったか…）|(Here again...)
+seen01011_m00:777||残念だが、今の俺にはまだ新ネタが用意できていない。|Unfortunately, I have yet to prepare a new joke.
+seen01011_m00:778||ふと、隣にいる男の事を思い出した。|I turn to the man walking beside me.
+seen01011_m00:780|Kotarou|「ふむ吉野、こいつを見ろ」|"Yoshino, look at this."
+seen01011_m00:782|Yoshino|「…なんだ」|"...What is it?"
+seen01011_m00:783||心底面倒そうにやつは目を向ける。|He glances at the door. The irritation in his voice is obvious.
+seen01011_m00:784||ヤツが見やすいように、貼り紙に人差し指を押し当てる。|I press my finger against the line I want him to see.
+seen01011_m00:786|Yoshino|「ギグ練習場…だと？」|"Gig training grounds...?"
+seen01011_m00:787||ギグ。|A gig.
+seen01011_m00:788||小規模なライブみたいな意味があると聞く。|A low-scale live concert.
+seen01011_m00:789||過激で先鋭的なイメージがある。|The word has a passionate, radical ring to it.
+seen01011_m00:790||ニワトリの首をステージで切り落とすみたいな。|Like "decapitating a rooster on stage" kind of radical.
+seen01011_m00:791||いかにもハードな音楽が好きそうな吉野のことだ。|Yoshino looks like the type who enjoys hard music like that.

@@ -1,0 +1,300 @@
+seen02000:3039|Kotarou|「だーっ！」|"Gah!"
+seen02000:3040||こうして、床トラップに強制的にはまることになった。|And so, I'm forced to step on the floor trap.
+seen02000:3042|Kotarou|「くそ…」|"Dammit..."
+seen02000:3043||どこかには飛び込まないといけない。|I have to jump into one of those streams.
+seen02000:3044||流動している流れのひとつに飛び込んだ。|And so, I do.
+seen02000:3046|Kotarou|「う|"U
+seen02000:3057||わ / あ / あ|!"
+seen02000:3058||あ / ぁ / ぁ / ぁ|I'm carried away, just as I expected.
+seen02000:3059||ぁ / っ / … / ！」 / 予想通り連れ去られた。 / そして…|And...
+seen02000:3061|Kotarou|「…元の場所っすか」|"...I'm back where I started."
+seen02000:3062||長大な移動ルートを巡って、元の場所に叩き戻されてしまった。|After circling around a long path, I end up forced into the same area again.
+seen02000:3063||…床トラップむかつく。|...These floor traps are annoying.
+seen02000:3064||変な場所にもってかれる。|They never get you where you want to go.
+seen02000:3066|Kotarou|「途中そんな人いなかったろ！　どうしてこんな僻地までワープしてんだよ！」|"There weren't that many people! How did I warp into this remote spot?!"
+seen02000:3067||そうして俺は、ようやくまともに賑わっている場所にやって来た。|And so, I finally manage to reach one of the proper bustling areas.
+seen02000:3068||まともというのは、程々に人がいて通行が成立する場所という意味だ。|By proper, I mean that there's still enough space for a person to actually walk despite it being busy.
+seen02000:3069||公園だった。|It's the park.
+seen02000:3070||広大さを利用して多数のイベントが予定されているそうだが、今は目立った動きはない。|It'll probably be used for a bunch of events later given its size, but it's relatively calm for the moment.
+seen02000:3071||開幕セレモニーが行われていたはずだが、もう終わったようだ。|The opening ceremony was probably held here, but it's already over.
+seen02000:3072||ステージ上では次の準備か、スタッフが慌ただしく動き回っていた。|Some of the staff seem to be busily moving about the stage, probably preparing for the next event.
+seen02000:3073||露店は点々と商っている。|There are stalls everywhere, too.
+seen02000:3074||ほとんどの屋台は準備中。|Though most of them are still in the middle of preparing to open.
+seen02000:3075||次のステージイベントにあわせて開店するのだろう。|They're probably waiting for the next event to start.
+seen02000:3076||客を引きつけるものなどないはずだが、休憩場として機能しているようだ。|There's nothing to attract people here at the moment, but it's a great place to catch your breath.
+seen02000:3077||人々の歩みものんびりとしたものだった。|Everyone is walking at a leisurely pace.
+seen02000:3078||そしてそこに、井上がいた。|And... I suddenly spot Inoue here.
+seen02000:3080|Kotarou|「…マジ？」|"...Seriously?"
+seen02000:3082|Inoue|「………」|"......"
+seen02000:3083||生気のない目が、俺をぼんやりと捉える。|Her lifeless eyes fixate on me.
+seen02000:3084||別人のような瞳。|They don't look like they belong to the Inoue I knew.
+seen02000:3086|Kotarou|「井上、だろ？」|"It's you, Inoue, right?"
+seen02000:3088|Inoue|「…え？」|"...Huh?"
+seen02000:3090|Kotarou|「井上、じゃん。新聞部の」|"It's you, Inoue. From the Newspaper Club."
+seen02000:3092|Inoue|「…はあ」|"...Huh."
+seen02000:3093||反応が鈍い。|Her reactions are sluggish.
+seen02000:3095|Kotarou|「おい、どうしたんだよ、いつもの調子は」|"Hey, what's up with you? Where's your usual attitude gone?"
+seen02000:3097|Kotarou|「井上っていったら、普通バーンでドーンでガーンって感じじゃん？」|"I mean, you're normally all this and that, right?"
+seen02000:3099|Inoue|「…グラマー？」|"...As in, I'm glamorous?"
+seen02000:3101|Kotarou|「それはボンキュボーンだ。古いなおまえも…」|"That's called bodacious these days. You're behind times."
+seen02000:3103|Inoue|「…あなた、誰だっけ？」|"...Who were you, again?"
+seen02000:3105|Kotarou|「何を申すか。人を呼ぶぞ」|"What are you saying? Want me to call an ambulance?"
+seen02000:3107|Inoue|「私…どうしてここにいるの？」|"Why... am I here?"
+seen02000:3109|Kotarou|「………んん？」|"...Hm?"
+seen02000:3110||これは、もしかして…。|Could it be...
+seen02000:3112|Kotarou|「そういやおまえ、転院したって聞いたけど…」|"Right, I heard you were transferred between a couple of different hospitals."
+seen02000:3114|Kotarou|「記憶を喪失したとか、そういうこと？」|"Do you actually have amnesia or something?"
+seen02000:3116|Inoue|「…うん…こないだまで病院にいたけど」|"Yeah... I was in a hospital until just the other day..."
+seen02000:3118|Inoue|「どうして知ってるの？」|"But why do you know that?"
+seen02000:3119||記憶喪失ビンゴ。|It seems I guessed right.
+seen02000:3121|Kotarou|「どうしてって聞かれても困っちゃうけどな」|"It's... a long story."
+seen02000:3123|Kotarou|「…俺、おまえとライバルだったらしいんだわ」|"...We used to be rivals, I guess."
+seen02000:3125|Inoue|「…ライバル？」|"...Rivals?"
+seen02000:3127|Inoue|「変なの」|"Weird."
+seen02000:3129|Kotarou|「ああ、変だな」|"Yeah, it sure was."
+seen02000:3130||おまえが勝手に言い出したことだけどな、とは言わないでおく。|She was the one telling everyone that, though.
+seen02000:3132|Kotarou|「おまえ今、どこにいるんだ？　あ、いや…言わないでいい」|"Where do you live right now? Ah, no... You don't need to tell me."
+seen02000:3134|Kotarou|「知ったり知らせたり、しない方がいいな…」|"Maybe it's better to keep that information to yourself."
+seen02000:3135||会長が安全のために井上の身柄を遠方に移したというなら、記憶喪失についても考慮してないはずがない。|Akane transferred her to a safe place, so she surely took her amnesia into account, as well.
+seen02000:3136||余計なことは教えない方がいいはずだ。|It's probably for the best not to tell her anything that she doesn't need to know.
+seen02000:3137||…そう、もはや部外者という安全圏に逃れた井上には。|...Inoue managed to escape to the safe space of a complete outsider.
+seen02000:3139|Kotarou|「というわけで、俺は通りすがりの鈴木凡人って平凡なモンだ」|"Anyway, I'm just a random passerby. Suzuki Bond, the most unexceptional person in the universe."
+seen02000:3141|Inoue|「特徴的なんだか平凡なんだか…」|"You don't sound that unexceptional..."
+seen02000:3143|Kotarou|「モブなモブ。モブキャラ」|"I'm a total extra in the production that is life."
+seen02000:3145|Inoue|「よくわからない…」|"I don't think I understand..."
+seen02000:3147|Kotarou|「それでいい」|"That's fine."
+seen02000:3149|Inoue|「鈴木君…私、どうしてここにいるのかな？」|"Suzuki... Do you know why I am here?"
+seen02000:3151|Kotarou|「さあね。今日はお祭りだから、誰がここに来てもおかしかぁないんだ」|"No idea. It's a festival, so it's not that strange to see anyone here today."
+seen02000:3153|Inoue|「…これ、なんてお祭り？」|"...What kind of festival is this?"
+seen02000:3155|Kotarou|「んなことも知らないで来たのか？」|"You forgot that, too?"
+seen02000:3157|Inoue|「気がついたら…電車に乗ってて…」|"I was in a train when I came to..."
+seen02000:3159|Inoue|「今朝起きてカレンダー見てたら行かないとって思ったの」|"I had this weird feeling that I had to go when I checked the calendar this morning..."
+seen02000:3161|Inoue|「何かしなくちゃいけないって…でも、何をしたいのか自分でもわからないの」|"That I had something important to do... but I don't know what myself."
+seen02000:3163|Kotarou|「ああ、そりゃ…」|"Ah... That's..."
+seen02000:3164||記憶を失っても、癖は抜けてないんだな。|Her memories might have disappeared, but her habits still remain.
+seen02000:3165||取材魂のカケラが、井上を突き動かしたんだ。|The soul of a reporter is moving her forward.
+seen02000:3166||…ほとんど無意識に、電車を乗り継がせて。|...It even made her board a train semi-unconsciously.
+seen02000:3167||人体ってファンタスティックだ。|The human body can be quite amazing.
+seen02000:3169|Inoue|「そりゃ？」|"That's...?"
+seen02000:3171|Kotarou|「…うんにゃ。何でもねぇだ」|"...Nah, it's nothing."
+seen02000:3173|Kotarou|「ここはかざまつりのまちです。きょうはおまつりなんですよ」|"This is Kazamatsuri, and today is the day of a festival."
+seen02000:3175|Inoue|「どうしてひらがなで話すの？」|"Why are you articulating it like you are talking to a child?"
+seen02000:3177|Kotarou|「や、そういうもんなので…」|"No, uh..."
+seen02000:3179|Inoue|「面白い人だね、鈴木君」|"You're funny, Suzuki."
+seen02000:3180||井上はやんわりと笑った。|Inoue smiles.
+seen02000:3182|Kotarou|「…本当、別の人みたいね」|"...It's like she became a totally different person."
+seen02000:3183||悲しくなる。|I suddenly feel sad.
+seen02000:3184||記憶失うって、悲しいんだな。|Losing memories is a sad thing.
+seen02000:3185||あの井上が…こんなになるなんて…。|I can't believe that Inoue ended up like this...
+seen02000:3186||でも、何も知らないで帰る方がいい。|But it's probably for the best to not know anything.
+seen02000:3187||記憶を取り戻したら、会長の計らいが無駄になる。|Akane's plans would most likely be ruined if she regained her memories.
+seen02000:3188||秘密を知った井上は、誰かに狙われたっておかしくはない。|Knowledge of secrets beyond her station would most likely make Inoue into a target for many.
+seen02000:3190|Kotarou|「駅まで案内するよ」|"I'll show you the way to the station."
+seen02000:3192|Kotarou|「病み上がりには収穫祭はきついと思うよ？」|"I think the Harvest Festival is a bit too much for someone just out of the hospital."
+seen02000:3194|Inoue|「それ、カメラ？」|"Is that a camera?"
+seen02000:3196|Kotarou|「え、ああ…デジカメ。借り物」|"Huh? Yeah... A digital camera... I borrowed it from someone."
+seen02000:3198|Kotarou|「こんな本格的な一眼レフでもデジカメなんだと。凄いよな」|"Even a real-deal single-lens reflex camera like this is digital now... Kinda hard to get used to, huh?"
+seen02000:3200|Kotarou|「俺が子供の頃って、こういうのはフィルムだったと思うんだけど」|"I'm pretty sure they were using film when I was a kid."
+seen02000:3202|Inoue|「…撮らないの？　いい画だと思うけど」|"...You're not going to take a picture? I think the view here is pretty nice."
+seen02000:3203||公園全体を指さして、訝しげに首を傾げる。|Inoue points at the park and cocks her head.
+seen02000:3204||そう言われると、閑散とした公園の風景も妙味あるものに見えた。|Now that she mentions it, I can agree that the image of the leisurely park emanates quite an indescribable beauty.
+seen02000:3205||いい画、という判断自体、かつての井上の眼力の名残なんだろうな。|The fact she can make that call probably means some of the old Inoue's skills still remain in her.
+seen02000:3207|Kotarou|「ああ…まだちょっと使い方がよくわかってないんだ、絞りとかいろいろあって」|"Yeah... I still haven't figured out how to use it well... There are so many functions and options..."
+seen02000:3209|Kotarou|「練習も兼ねて、今日一日いろいろ撮ってみるつもりだ」|"I was planning to take pictures all over to practice today."
+seen02000:3211|Inoue|「貸して」|"Can I see?"
+seen02000:3213|Kotarou|「あ、おい…」|"Ah, sure..."
+seen02000:3214||井上はたおやかな態度とは裏腹に、強引にカメラを奪った。|In contrast with her meek attitude, Inoue pretty much wrestles the camera out of my hands.
+seen02000:3216|Inoue|「Ｆ値は５．６、シャッタースピードは１／５１２。これで撮ってみて」|"You should set the F value to 5.6, and fix the shutter speed on 1/512. Try taking a picture with these settings."
+seen02000:3218|Kotarou|「あ、ああ…」|"O-Okay..."
+seen02000:3219||言われるままに撮影を行う。|I do what she says.
+seen02000:3220||デジカメだから仕上がりはその場で確認できる。|It's a digital camera, so I can confirm the quality of my pictures immediately.
+seen02000:3221||また印刷する時にいろいろあるが…データは見られるのだ。|There's more options when it comes to printing them out, but I can check the raw data, at least.
+seen02000:3223|Kotarou|「ああ、いい感じだな。ふわっとしているようで、見やすさもあって」|"Ah, it looks good ― the colors appear kind of gentler, and it's easier on the eye."
+seen02000:3225|Inoue|「手前の被写体を背景から強調したい時はＦ値をもっと開ければいいし、逆に全体をクッキリ撮りたいならＦ値は１１まで絞ってもいいと思う」|"When you want to emphasize whatever is in the center, you can lower the F value even further, and when you want to take the whole scene with equal emphasis, you should crank it up to 11."
+seen02000:3227|Inoue|「この構図なら、見せたいものが狭いゾーンに集まっているから、距離や光量とかの兼ね合いでこのくらいになるのね」|"From this angle, everything you want to show in the picture is cramped into one narrow zone, so, considering the distance and the lighting conditions, these values should work the best."
+seen02000:3229|Inoue|「あとは経験ね」|"The rest is experience."
+seen02000:3231|Kotarou|「あ、ちょっと井上っぽかった今…」|"Ah, you were acting just like Inoue there for a second."
+seen02000:3233|Inoue|「私、井上です」|"I am Inoue."
+seen02000:3235|Kotarou|「…そうだったな」|"...Right."
+seen02000:3237|Inoue|「どんな文字より画の方が説得力があるから、いい記事を…」|"A picture is worth a thousand words, so any good article..."
+seen02000:3238||井上が口を押さえた。|Inoue suddenly covers her mouth.
+seen02000:3240|Kotarou|「…おい、どうした？」|"...Huh? What's wrong?"
+seen02000:3242|Inoue|「………」|"......"
+seen02000:3243||青ざめた顔で、固まっていた。|She freezes, growing pale.
+seen02000:3245|Kotarou|「気分悪いのか？　そこらのベンチで休むか？」|"Do you feel sick? Want to sit down on that bench?"
+seen02000:3247|Inoue|「う…」|"Ugh..."
+seen02000:3248||そして井上は吐いた。|Inoue begins puking.
+seen02000:3249||胃袋はからっぽに近かった。|Her stomach seems to have been close to empty.
+seen02000:3250||目立つ汚れはほとんどなかった。|I can barely see any of the usual nasty stuff you find in vomit.
+seen02000:3251||近くのベンチに寝かせて、濡らしたハンカチを渡す。|I make her lie down on the nearby bench and hand her a wet handkerchief.
+seen02000:3253|Inoue|「ごめんなさい…突然、気分が悪くなって…」|"I'm sorry... I suddenly felt sick."
+seen02000:3255|Kotarou|「ほんと突然だったな」|"That really came out of nowhere."
+seen02000:3257|Kotarou|「せっかくの可愛い服も汚れなくて良かったじゃん」|"I'm glad we managed to avoid getting your cute new outfit dirty."
+seen02000:3259|Kotarou|「でも体調、回復してないんじゃないか？」|"You haven't fully recovered yet, have you?"
+seen02000:3261|Inoue|「退院したばかりだけど…そこまで弱っていたつもりは…」|"I just got released from the hospital the other day, but I didn't feel this weak..."
+seen02000:3263|Inoue|「なんだろう…何か思い出しかけた気がする…でも、そうしたらいきなり頭が締めつけられたみたいになって」|"What was that...? I felt like I almost remembered something, but then it was like my head was being crushed in a vise..."
+seen02000:3265|Inoue|「…思い出しかけたこと、全部飛び散っちゃった」|"...And then everything scattered."
+seen02000:3267|Kotarou|「記憶喪失のショックみたいなものなのかな」|"I wonder if it's some sort of amnesiac shock."
+seen02000:3269|Inoue|「わからない…お医者様って何も教えてくれないの。親も」|"I don't know... The doctors didn't tell me anything."
+seen02000:3271|Kotarou|「………」|"......"
+seen02000:3273|Inoue|「実はね…何度もこうやって吐いちゃうの」|"To tell you the truth... this wasn't the first time."
+seen02000:3275|Inoue|「思い出そうとするたび、ゲーって」|"I always start vomiting when I try to remember."
+seen02000:3277|Inoue|「胃液で歯がボロボロになったらイヤだな」|"I hope the stomach acid doesn't ruin my teeth."
+seen02000:3279|Kotarou|「そっか…」|"I see..."
+seen02000:3281|Inoue|「あの…私、あなたと知り合いだったの？」|"Um... Did we know each other?"
+seen02000:3283|Kotarou|「…いんにゃ、俺通行人」|"...Nah, I'm just a random passerby."
+seen02000:3285|Inoue|「私ね、何かしにここに来たんだと思う」|"I think I came here for a reason."
+seen02000:3287|Inoue|「記憶は戻らないけど、それだけは確かなんだ」|"I can't remember anything, but that's one thing I'm sure of."
+seen02000:3289|Kotarou|「…無理に戻すことないだろ」|"...I don't think you need to go out of your way to remember."
+seen02000:3291|Kotarou|「よく言うじゃん。過去よりも未来だって」|"I mean, it's like they say ― the future is more important than the past, right?"
+seen02000:3293|Kotarou|「今日や明日を生きることに、もっと全力になれよ」|"You should focus on living today and tomorrow."
+seen02000:3295|Inoue|「…小骨がひっかかったみたいなんだけどなぁ」|"...I feel like there's a fish bone stuck in my throat."
+seen02000:3297|Inoue|「でも思い出そうとするたびゲーゲーやってたんじゃ、大変だものね」|"But puking every time I try to remember doesn't exactly sound like fun, either."
+seen02000:3299|Kotarou|「ああ、変なあだ名をつけられるぞ」|"Yeah, you're gonna get a weird nickname if you keep doing that."
+seen02000:3301|Inoue|「ゲロ女とか？」|"Like... puke woman, or something?"
+seen02000:3303|Kotarou|「ポロロッカとかな」|"What about Pororoca?"
+seen02000:3305|Inoue|「ちょっと」|"Hey..."
+seen02000:3306||井上は顔をそむけて肩を震わせた。|Inoue averts her eyes and shrugs.
+seen02000:3307||…ウケたようだ。|...It looks like she got it.
+seen02000:3309|Inoue|「鈴木君さあ」|"Suzuki..."
+seen02000:3311|Kotarou|「………」|"......"
+seen02000:3313|Inoue|「鈴木君？」|"Suzuki?"
+seen02000:3315|Kotarou|「ふぁーあ…」|"Haah..."
+seen02000:3317|Inoue|「あの、無視しないで…悲しくなる…」|"Um, don't ignore me... You're making me sad..."
+seen02000:3319|Kotarou|「あ、悪い悪い！　ぼっとしてた」|"Ah, I'm sorry! I was spacing out."
+seen02000:3320||鈴木って俺だったな…。|Right, I'm Suzuki...
+seen02000:3322|Inoue|「最初に吐いた時…だと思うんだけど…」|"When I puked for the first time..."
+seen02000:3323||井上はおしゃまなポシェットから、小さなキーホルダーみたいなものを取り出す。|Inoue takes something like a small key holder from her bag.
+seen02000:3325|Inoue|「吐いたものの中に、これがあったの」|"I found this in my vomit."
+seen02000:3327|Kotarou|「…メモリーカードだな」|"...That looks like a memory card."
+seen02000:3328||ＰＣ用の記憶媒体だ。|A storage medium for computers.
+seen02000:3329||最近は小型化と大容量化と低価格化が著しい。|They're getting smaller, more spacious, and cheaper every day.
+seen02000:3330||これひとつで、ちょっと昔のＨＤＤ以上の容量があったりする。|This thing contains more space than an old HDD.
+seen02000:3332|Kotarou|「胃袋の中に？」|"It was in your stomach?"
+seen02000:3334|Inoue|「病院で…吐いた時だったかな」|"It happened when I puked in the hospital."
+seen02000:3336|Inoue|「見つけてすぐに隠したんだけど…うち、親の方針でパソコンってないらしくて」|"I hid it right away, but then it turned out my parents didn't have a computer at home, so..."
+seen02000:3338|Kotarou|「それって…」|"Then..."
+seen02000:3339||井上はその手のデバイスを大量に所持していたはずだ。|Inoue must have brought a bunch of these devices with her.
+seen02000:3340||あの日の取材には、厳選したツールを持参していたはず。|She couldn't have possibly gone on that kind of investigation unprepared.
+seen02000:3341||井上が救出された時、衣類も荷物も全て没収されていたらしい。|But everything was confiscated when she was found.
+seen02000:3342||本来なら、荷物には小型パソコンなどもあったんじゃないだろうか？|It's likely she had a small laptop amongst her things.
+seen02000:3343||胃袋にあったメモリー。|And then she found a memory card inside her stomach.
+seen02000:3344||どういうことだろう。|What could that mean?
+seen02000:3345||腹が減って食べたとかじゃないことは間違いない。|I doubt she ate it because she was hungry.
+seen02000:3346||まさか…！|Could it be...!
+seen02000:3348|Kotarou|「…おまえ、それ…」|"Did you..."
+seen02000:3349||隠した、のか？|Hide it on purpose?
+seen02000:3350||あの極限の状況で？|In that desperate situation?
+seen02000:3351||全てを取りあげられることを悟って？|She figured that all of her things would be confiscated?
+seen02000:3352||真実を奪い取られないよう…。|And to protect the truth...
+seen02000:3353||絶対に見つからない場所に。|...she concealed it in one place that no one could find.
+seen02000:3355|Kotarou|「…すげぇことすんなぁ…」|"...You're pretty hardcore."
+seen02000:3357|Inoue|「これ…あなたに渡さないといけない気がする」|"I feel like I'm supposed to give it to you."
+seen02000:3359|Kotarou|「う、受け取れないんだけど…」|"I-I can't take it."
+seen02000:3361|Inoue|「どうして？　何か知ってるんじゃないの？」|"Why? You know something, don't you?"
+seen02000:3363|Kotarou|「だってそれ…おまえの手柄…」|"I mean... That's your achievement..."
+seen02000:3365|Inoue|「無理なの」|"It's no good."
+seen02000:3367|Inoue|「外のパソコンとかで中身を閲覧しようとしたことはあるんだけど…」|"I tried checking it on a different computer, but..."
+seen02000:3369|Inoue|「やっぱり今みたいに気分が悪くなっちゃって」|"...just opening the folder made me sick like earlier."
+seen02000:3371|Inoue|「私、その手のことってもう拒否反応が出るみたいなの」|"It looks like my body can't handle anything related to this."
+seen02000:3373|Inoue|「自分では調べられないってことなのかな…」|"I can't do anything with it."
+seen02000:3375|Kotarou|「そんなことって…」|"That's..."
+seen02000:3376||かつて井上の全てだった真相究明の意思が、二度と触れることのできないものとなっているだなんて。|Despite being right in front of her face, the truth that Inoue had been so obsessed with is now impossible for her to grasp.
+seen02000:3377||…残酷すぎる話だ。|...That's such a cruel outcome.
+seen02000:3379|Kotarou|「いやいや、井上さんよ…俺も今はちょっと状況が変わって…」|"No, uh... Ms. Inoue, my situation has kind of changed, too."
+seen02000:3380||オカ研崩壊のこと。|The Occult Research Society has fallen apart.
+seen02000:3381||小鳥との約束のこと。|The promise I made to Kotori.
+seen02000:3382||…風祭未知生物群のこと。|...The unidentified animals in Kazumatsuri.
+seen02000:3384|Kotarou|「…ッ！」|"...!"
+seen02000:3386|Inoue|「…たぶん、これであってるんだと思う。ほっとしてるから私」|"...I think I'm right. I actually feel relieved."
+seen02000:3388|Inoue|「君に渡しに来たんだと思う、これ」|"I came here to hand this to you."
+seen02000:3390|Kotarou|「渡されても…どんな凄い内容があったとしても…中身を公表なんてできないぞ？」|"I... won't be able to make any of this public, no matter how amazing the contents are."
+seen02000:3392|Kotarou|「無駄に死蔵するしかない！」|"You'll have protected it with your life for nothing!"
+seen02000:3394|Inoue|「いいの…」|"It's fine..."
+seen02000:3396|Kotarou|「いいって…」|"What...?"
+seen02000:3398|Inoue|「自慢したかったのかも。それが誰かひとりでもいい」|"I think I just wanted to brag in front of at least a single person."
+seen02000:3400|Inoue|「…君ひとりでもいい」|"...You're enough for me."
+seen02000:3402|Kotarou|「井上…」|"Inoue..."
+seen02000:3403||泣きそうになった。|I feel tears welling up.
+seen02000:3404||なんだよそれ…|What the hell is this...?
+seen02000:3405||命がけで取ってきたスクープを…俺に託すなんて。|She's entrusting me with a scoop that she risked her life to get her hands on.
+seen02000:3406||しかも無償で。|And for nothing.
+seen02000:3407||あの井上がだぞ？|Inoue, of all people...
+seen02000:3408||それじゃまるで…まるで…|It's like... like...
+seen02000:3410|Kotarou|「はは…」|"Haha..."
+seen02000:3412|Kotarou|「それじゃまるで…俺おまえのライバルみたいじゃんか…」|"It's like I'm your rival or something..."
+seen02000:3414|Inoue|「きっとね」|"I'm sure you were."
+seen02000:3416|Inoue|「どんな情報があったのかな。私にはもう思い出せないけど」|"I wonder what it contains. I can't remember anything anymore."
+seen02000:3418|Inoue|「君が、かわりに見てやって」|"Please check it in my place."
+seen02000:3420|Kotarou|「………」|"......"
+seen02000:3421||拒否はできなかった。|I can't refuse.
+seen02000:3422||メモリーを受け取る。うちのパソコンで閲覧できるだろう。|I take the memory card. I can probably read it on my home computer.
+seen02000:3424|Inoue|「ああ、スッキリした」|"Ah, I feel like a weight has been lifted off my shoulders."
+seen02000:3425||身を起こす。|Inoue sits up.
+seen02000:3426||顔色はもう回復していた。|Color has returned to her face.
+seen02000:3428|Kotarou|「平気か？」|"You okay?"
+seen02000:3430|Inoue|「うん。嘘みたいに体が軽いの」|"Yeah, my body suddenly feels really light."
+seen02000:3432|Inoue|「やり遂げた感じがする」|"I feel accomplished."
+seen02000:3434|Kotarou|「…そうか」|"...I see."
+seen02000:3436|Inoue|「今日や明日のこと、これで考えられそう」|"I think I'll be able to focus on the present and the future now."
+seen02000:3438|Kotarou|「そりゃ…何よりだ…」|"That's... good to hear."
+seen02000:3439||小さなメモリーカード。|A small memory card.
+seen02000:3440||だけど今の俺には、ズッシリとした重みが感じられた。|Yet, it feels like it's made of lead in my hand.
+seen02000:3442|Inoue|「じゃあ私、帰る。黙って出てきたから、今頃大騒ぎになってると思うの」|"I'll be going, then. I left without telling anybody, so I'm sure everyone's in a panic there by now."
+seen02000:3444|Kotarou|「そうか…」|"I see..."
+seen02000:3446|Kotarou|「駅まで送るよ」|"I'll walk you to the station."
+seen02000:3448|Inoue|「大丈夫。もう一緒に行動しない方がいい気がする」|"It's all right. I feel like it'd be better if we avoided being seen together."
+seen02000:3450|Inoue|「今は誰の注意も引いてないみたいだけど…」|"It doesn't look like anyone's watching us here, but..."
+seen02000:3451||井上の鋭さがそう知らせているのだろうか。|That's probably what Inoue's sharp instincts are telling her.
+seen02000:3452||そう、もし組織の誰かが俺たちの姿を見たら、事態はややこしくなるだろう。|Yes, the situation could get complicated if someone from the organization saw us together.
+seen02000:3453||井上の記憶が戻ったのかと勘ぐられるし、情報の引き渡しも考慮されるはずだ。|They might assume Inoue's memories had returned and interrogate her for information.
+seen02000:3454||…小鳥との約束だって守れなくなる。|...And that'd also make it impossible for me to keep my promise to Kotori.
+seen02000:3455||すぐに別行動をするべきなのだ。|It makes sense to split as soon as possible.
+seen02000:3456||井上は記憶もないのに、本能で正解を選んでいる。|Inoue has no memories, but she still managed to pick the right course of action instinctively.
+seen02000:3457||敏腕高校生記者としての残り火を懸命に焚いて。|Burning the last embers of her identity as our school's best journalist.
+seen02000:3459|Inoue|「じゃあね、鈴木…瑚太朗君…だっけ？」|"So long then, Suzuki... Kotarou, was it?"
+seen02000:3461|Kotarou|「…！」|"...!"
+seen02000:3462||呪縛から解き放たれたような笑顔で、井上は歩いていった。|Inoue smiles as if liberated from heavy chains and walks off.
+seen02000:3464|Kotarou|「くっ…！」|"Khh...!"
+seen02000:3465||笑顔を作ろうとして、見送ろうとして…果たして成功できていたのかどうか。|I tried to see her off with a smile, but... I'm not sure if I succeeded.
+seen02000:3466||井上が小さな点になって消えた時、俺はついに溢れ出るものを我慢できなくなり、俯いてしまった。|As she becomes a dot in the distance, I finally find myself unable to hold back my tears and cast my face down.
+seen02000:3468|Kotarou|「…俺だって無力なのに！」|"...I'm just as powerless as you!"
+seen02000:3469||こんなものを押しつけられて、どうしろってんだ。|What am I supposed to do with this?
+seen02000:3470||見るだけ見よう。|I can look at it, sure.
+seen02000:3471||約束破りになるだろうが…。|Would that be breaking my promise?
+seen02000:3472||見届けて、それで終わりにしよう。|I'll just look, and that's it.
+seen02000:3473||オカルト遊びも、それで卒業だ。|It'll mark my graduation from the occult.
+seen02000:3474||もう取材どころじゃなかった。|There's no way I can continue looking for things for my article today.
+seen02000:3475||立ち上がり、帰路を急いだ。|I stand up and hurry home.
+seen02000:3476||家に戻って、すぐにメモリーの中身を調べた。|I check the memory card immediately after stepping through the door.
+seen02000:3477||メモ書きのリッチテキスト、それに画像データ多数。|It has a bunch of text files and pictures.
+seen02000:3478||雑然と、片っ端から放り込んである感じだった。|They look disorganized, all piled in the same folder.
+seen02000:3479||写真は、撮影に失敗したものが多い。|A lot of pictures are failures.
+seen02000:3480||ただ大木を写しているだけのもの。|Some only have trees.
+seen02000:3481||夜空を写しただけのもの。|Others are just the night sky.
+seen02000:3482||転倒でもしたのか、地面のアップ。|Then, a close-up of the ground, from when she probably fell.
+seen02000:3483||ブレがひどいもの。|None of them are even properly focused.
+seen02000:3484||調整にミスったか、真っ白になってしまっているもの。|A couple are just white with nothing in them.
+seen02000:3485||…魔物が映っているもの。|...And then there are some that have monsters in them.
+seen02000:3487|Kotarou|「………」|"......"
+seen02000:3488||何度か遭遇した、黒犬タイプ。|The black hounds I ran into multiple times.
+seen02000:3489||かなりの遠距離撮影だ。|She took those pictures from quite far away.
+seen02000:3490||そうでなければ、犬に発見されてしまうのだろう。|Naturally. Otherwise, the hounds would have spotted her.
+seen02000:3492|Kotarou|「…すげえな、さすがと言うか」|"...This is amazing. I should have expected nothing less."
+seen02000:3493||井上は魔物をはじめて見たのだろうか？|Was this the first time Inoue saw monsters?
+seen02000:3494||よく恐怖で逃げ帰らなかったもんだ。|I'm impressed she didn't just run away in terror.
+seen02000:3495||女の子が単身、森の中でものにした写真とは思えない。|It's hard to believe these pictures were taken by a lone girl in a dangerous forest.
+seen02000:3496||そして魔物の写った写真は、それ一枚だけではなかった。|And it's not just one picture that contains monsters.
+seen02000:3498|Kotarou|「これも…こっちもそうか…」|"This one... and this one..."
+seen02000:3499||日本にはいるはずないサイズの大蛇…。|An enormous snake that couldn't possibly exist in Japan.
+seen02000:3500||既存の生物とは明らかに違うシルエットの生物らしき影…。|A shadow of an animal that's obviously different from anything naturally living in our forests.
+seen02000:3501||巨大な虫。|Giant insects.
+seen02000:3502||空を飛ぶ細長い影。|A slender silhouette gliding across the sky.
+seen02000:3503||俺が見たこともないような魔物たちが、そこに記録されていた。|There are loads of monsters I haven't seen before.
+seen02000:3504||なんという数だろう。|Just how many of them are there?
+seen02000:3505||ごく短時間、限定された範囲で、これだけ魔物が徘徊している。|And all of these passed a relatively tiny area in a relatively short amount of time.
+seen02000:3506||まるで百鬼夜行だった。|It's almost like the Parade of One Hundred Demons.
+seen02000:3507||撮影した井上の手腕と度胸には、舌を巻くしかない。|I can't help but be astonished by Inoue's guts and her photography skills.
+seen02000:3508||よく俺なんかをライバル認定しようなんて思ったものだ。|Why did she even consider someone like me her rival?
+seen02000:3509||メモを開く。|I open the text file.
+seen02000:3510||失踪期間中の朝夕の記録。|It's a record of the time she'd been missing.

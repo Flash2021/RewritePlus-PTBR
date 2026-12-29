@@ -1,0 +1,300 @@
+seen03000:10929|Chihaya|「瑚太朗はあなたなんかとは全然違います！！」|"Kotarou is nothing like you!"
+seen03000:10931|Chihaya|「瑚太朗はあなたみたいに、生きることに絶望したりしない！！」|"Kotarou hasn't given up on life like you have!"
+seen03000:10933|Chihaya|「悩んだり、迷ったりしますけど…」|"He still gets worried and confused..."
+seen03000:10935|Chihaya|「それでも、瑚太朗は諦めないんです！！　私だったら、とっくに諦めてることでも、瑚太朗は違う！！」|"But he never gives up! I would've given up a long time ago, but he won't!"
+seen03000:10937|Chihaya|「私はそう信じてますっ！！」|"I know that to be true!"
+seen03000:10939|Midow|「だからなんだ小娘がぁーーッ！！」|"What of it, you little bitch?!"
+seen03000:10941|Kotarou|「………！！」|"...!"
+seen03000:10943|Chihaya|「…あっ…！！」|"Ah...!"
+seen03000:10944||ちはやの足元から炎が。|Flames sprout under Chihaya's feet.
+seen03000:10946|Kotarou|「あぶねえっ…」|"That was close..."
+seen03000:10947||とっさにかばいに入る。|I barely pulled her away in time.
+seen03000:10948||…やばい。|...This is bad.
+seen03000:10949||これ、二人とも…！！|If this keeps up, the both of us will...!
+seen03000:10951|Midow|「馬鹿が！　これまで見逃してやってたものを！！」|"Idiots! I let you live for long enough!"
+seen03000:10953|Midow|「気に入らねえならどいつもこいつも黒焦げだ…！！」|"I'll burn everyone I hate to cinders, and now...!"
+seen03000:10955|Midow|「なんだ…？　これは…？」|"What...? What is this...?"
+seen03000:10957|Kotarou|（………）|(......)
+seen03000:10958||強化…。|I made it...
+seen03000:10959||間に合った。|I enhanced myself in time.
+seen03000:10961|Kotarou|「やっぱり、俺はお前と全然違う…」|"We really are nothing alike."
+seen03000:10963|Kotarou|「俺は守るために変えるんだ」|"I can change for the sake of protecting someone."
+seen03000:10965|Midow|「戯言だ…テメエは何を守る？　あの世でテメエの守るもんを俺が焼き崩す様を拝ませてやるよ…！」|"Quit lying to yourself... You want to protect someone? I'll send you to the next life so you can ask God to save the world I'm about to burn down. That's the best you can do."
+seen03000:10967|Kotarou|「………」|"......"
+seen03000:10969|Kotarou|「てめえ、戦争孤児か？」|"You a war orphan?"
+seen03000:10971|Midow|「………」|"......"
+seen03000:10973|Kotarou|「確かにな…俺だって馬鹿じゃねえ。この国でだって戦場がどういうもんか知る機会はあるもんだ」|"I knew it... I'm stupid, but I'm not ignorant. This country was a battlefield in the past."
+seen03000:10975|Kotarou|「理不尽な力で理不尽な被害を被るやつは、理不尽な怒りを他者にぶつけるようになるってのもわかる」|"I know that people who suffer unreasonable pain would want to lash out at others in unreasonable anger."
+seen03000:10976||俺がそうだ。|I'm the same.
+seen03000:10977||ただ、やり場を見つけられなかっただけ。|I just never found an outlet.
+seen03000:10978||格は違う。けれどそれは同じだ。|He's on a different level, but we essentially agree.
+seen03000:10980|Kotarou|「同情できるよ…そうなる気分だってわかるよ…」|"So I sympathize... I know what it feels like..."
+seen03000:10982|Kotarou|「だからって」|"But even so."
+seen03000:10984|Kotarou|「それを踏まえた上でも、てめえはブッ倒してやらなきゃ気がすまねえ…！！」|"I won't be satisfied until I punch you right in the face...!"
+seen03000:10986|Kotarou|「てめえなんぞに道はゆずらねえッ！！」|"I won't let you burn down my path!"
+seen03000:10988|Kotarou|「俺は…」|"I..."
+seen03000:10990|Kotarou|「俺は、俺の思う様、俺の道で戦う…！！」|"I will fight in my own way as I walk my own path...!"
+seen03000:10992|Kotarou|「お前とは絶対に違う道…俺はそれに命を懸ける…！！」|"A path different from yours... A path I'm willing to bet my life on...!"
+seen03000:10994|Midow|「…命賭けだと？　だからなんだ…」|"So what if you're willing to bet your life on it...?"
+seen03000:10996|Midow|「それで何が変わるという！？　命の価値なんざ捨てるためだけのもの！！」|"What difference does it make?! It doesn't change the fact that life is meant to be thrown away!"
+seen03000:10998|Midow|「戦場で家族を思う兵士はどれだけいるかッ！！　命を賭けて戦う戦士がどれだけいたかッ！！」|"How many soldiers think about their families on the battlefield?! How many soldiers put their lives on the line?!"
+seen03000:11000|Midow|「だがそのほとんどは野の露と消えるッ！！　命を賭ける強さなど所詮その程度！！」|"All of them fade away like the morning mist! That's what betting your life gets you!"
+seen03000:11002|Midow|「そんなもんよおおぉぉぉおぉオォーーーッ！！」|"That's all it can do!"
+seen03000:11004|Kotarou|「ちはや！　俺のオーロラに防御の包帯を！！」|"Chihaya, wrap my Aurora with your bandage!"
+seen03000:11006|Chihaya|「え！？　でも、それじゃ炎が…」|"What?! But then the flames..."
+seen03000:11008|Kotarou|「大丈夫、やってやる…！！」|"Don't worry. I've got this...!"
+seen03000:11010|Chihaya|「………」|"......"
+seen03000:11012|Chihaya|「はいっ！！」|"All right!"
+seen03000:11015|Yoshino|「オラオラどきやがれーーッ！！」|"All right, out of the way!"
+seen03000:11017|Teacher|「よ、吉野！？」|"Y-Yoshino?!"
+seen03000:11019|Yoshino|「今からこいつでドアをぶち破るんだよッ！！　すっこんでろッ！！」|"I'll break through this damn door right now! Back off!"
+seen03000:11021|Yoshino|「うらあぁぁーーーッ！！」|"Raaaagh!"
+seen03000:11023|Yoshino|「………くッ………」|"Urgh..."
+seen03000:11025|Yoshino|「ダメだ…ぶち破れねえ…」|"No... That barely scratched it..."
+seen03000:11027|Sizuru|「………」|"......"
+seen03000:11029|Yoshino|「んだ…いつかの嬢ちゃんか、どいてなッ」|"Oh, it's you... Get out of the way."
+seen03000:11031|Sizuru|「ばっくばっく」|"Back, back."
+seen03000:11033|Yoshino|「あぁ？」|"What?"
+seen03000:11035|Sizuru|「ばっくえんどごー」|"Back, aaand go."
+seen03000:11037|Yoshino|「加速付けて突っ込めってか！？」|"You want me to get a running start?!"
+seen03000:11039|Sizuru|「バックドラフトが起こる、窓は閉める」|"There's going to be a backdraft, so close the windows."
+seen03000:11041|Sizuru|「……一応」|"...Just in case."
+seen03000:11043|Yoshino|「上等だ…」|"All right then..."
+seen03000:11045|Yoshino|「ベタ踏みでやってやらぁあああぁーーーッ！！！」|"Let's put the pedal to the metal!"
+seen03000:11047|Yoshino|「うおらああぁぁぁぁーーーッ！！！！！」|"Raaaaah!"
+seen03000:11050|Gil|「うわああああああぁぁーーっ！！」|"Waaaah!"
+seen03000:11052|Sakuya|「このままでは埒が明きませんね…」|"We are not making much progress..."
+seen03000:11054|Pani|「あなた、腕…」|"Your arm..."
+seen03000:11056|Sakuya|「何、問題はありません。まだ左腕があります」|"Won't be a problem. I still have my left arm."
+seen03000:11058|Sakuya|「視界が晴れました。森で埋もれて空がよく見えませんでしたが…」|"I have better visibility now. I couldn't see the sky with all those trees overhead..."
+seen03000:11060|Pani|「何をするつもりですの！？　相手は上空ですわよ！！」|"But the enemy's in the sky! What are we going to do now?!"
+seen03000:11062|Sakuya|「跳びます」|"Jump."
+seen03000:11064|Pani|「え、えぇ！？」|"Wh-What?!"
+seen03000:11066|Gil|「理解したぜ…だったらよ、囮がいりゃ完璧だな」|"I get it... Your plan will be perfect with a distraction."
+seen03000:11068|Gil|「お前、あれ直撃食らったらやばいだろ」|"Even you can't take a direct hit from that thing."
+seen03000:11070|Sakuya|「…ほう、自信満々ですね」|"Oh my... You sound confident."
+seen03000:11072|Pani|「だ、大丈夫ですのぎるちゃん？」|"A-Are you sure, Gil?"
+seen03000:11074|Gil|「ったりめぇよ…誰かの役に立つなら、そいつがオレの生きる道だぜ」|"Of course... My way of living is to help others."
+seen03000:11076|Gil|「いくぜっ！！」|"Let's go!"
+seen03000:11078|Gil|「うらららららーーーーーッ！！　こっちだぁぁぁーーーッ！！！」|"Yooohoooooo! Over here!"
+seen03000:11080|Pani|「ぎるちゃんに攻撃が向いてますわ！」|"It's coming to attack you, Gil!"
+seen03000:11082|Sakuya|「…では」|"...Well then."
+seen03000:11084||行くぜ…。|Let's begin...
+seen03000:11085||最後の賭けだ……ッ！！|My final gamble...!
+seen03000:11087|Kotarou|「俺が炭クズになるか、お前の盾を砕くのが先かッ！！」|"Either I get burnt to ashes, or your shield gets broken to pieces!"
+seen03000:11089|Midow|「てめえの道と俺の道はすでにぶつかり合っている！　ならばどちらかが消える宿命ッ！！」|"Our paths are already clashing! It's only a matter of seeing which one survives!"
+seen03000:11091|Midow|「てめえの甘っちょろい道なんざドス黒く焼き尽くしてやるよォォォオォォーーッ！！」|"I'll burn your naive wonderland into cinders!"
+seen03000:11093|Midow|「そしててめえも火焙りだぁああぁァァーーーッ！！」|"And then I'll burn the rest of you, too!"
+seen03000:11095|Kotarou|「決めてやるーーーッ！！！」|"This is the end!"
+seen03000:11097|Midow|「ヒャハハハハ！！　何かと思えば玉砕覚悟の特攻か！！！」|"Hyahaha! So you really are ready to go out fighting!"
+seen03000:11099|Midow|「そんなもの！！　三秒で丸焦げにしてやるッ！！！」|"But your resolve will burn away in three seconds!"
+seen03000:11101|Midow|「骨はおろか体組織全てをケシズミにしてやるぁぁぁーーーーッ！！」|"I'll burn your skin, organs, and bones into a black blot!"
+seen03000:11103|Kotarou|「………！！！」|"...!"
+seen03000:11105|Midow|「くだらん命だったな！　てめえはそこで燃え尽きろッ！！！」|"Your foolish life comes to an end here!"
+seen03000:11107|Midow|「クククククハハハハハハハヒャヒャヒャヒャッ！！！」|"Heheheh! Hyahahahahaha!"
+seen03000:11109|Midow|「ヒャ…」|"Hya..."
+seen03000:11111|Midow|「……！？」|"...?!"
+seen03000:11113|Kotarou|「うおおおぉぉおぉぉぉーっ！！！」|"Uooooh!"
+seen03000:11114||^|I pierce through the flames.
+seen03000:11115||炎を突き破る。 / 最後の強化…皮膚の再生能力向上。|Increased skin regeneration... That is my final enhancement.
+seen03000:11116||焼かれてもすぐに治るなら、数秒は耐えられる…！！|I can last a few more seconds as long as it heals itself...!
+seen03000:11118|Midow|「だが…！！」|"Nice try...!"
+seen03000:11120|Midow|「弾きかえしゃここでてめえは終わりだぁぁぁーーッ！！」|"If it gets deflected now, you're dead!"
+seen03000:11122|Kotarou|「……！！」|"...!"
+seen03000:11123||元々、オーロラの強度や威力は十分だったんだ。|The Aurora is actually quite resilient and sharp to begin with.
+seen03000:11124||クリボイログの触手はこれよりも硬かった。それを砕いているんだから。|Krivoy Rog's tentacle was tougher than this, and it managed to break through it.
+seen03000:11125||足りないのは、俺自身の腕…。|My arm is the weak link...
+seen03000:11126||反発をちはやの力で抑えれば…！！|I just need to resist the recoil...!
+seen03000:11128|Kotarou|「砕けろおぉぉぉぉぉぉーーーーーッ！！！」|"Break!"
+seen03000:11130|Midow|「何！？」|"What?!"
+seen03000:11132|Midow|「バ…バカな……」|"I-Impossible..."
+seen03000:11133||やった…！！|I did it...!
+seen03000:11134||即座にオーロラを棍に。|I immediately turn the Aurora into a club.
+seen03000:11135||横に、薙ぐッ！！！|And swing to the side!
+seen03000:11137|Midow|「が…！！」|"Gah...!"
+seen03000:11139|Kotarou|「もう一撃…」|"One more attack...!"
+seen03000:11141|Kotarou|「これで俺の勝ちだろおおぉおぉぉーーーッ！！」|"And I win this battle!"
+seen03000:11143|Midow|「ぐはぁっ…！！」|"Guhaaa...!"
+seen03000:11144||数メートルほど吹き飛び、その場に倒れこむ。|Midow is thrown to the side and crumples to the floor.
+seen03000:11146|Kotarou|「……！！」|"...!"
+seen03000:11147||まだか…！？|Is there more...?!
+seen03000:11148||いや…。|No...
+seen03000:11149||魔物が、消えていく。|His familiar is fading away.
+seen03000:11151|Kotarou|「おまえの負けだ…！！」|"You... lose!"
+seen03000:11153|Midow|「う…ぐ…」|"Urgh..."
+seen03000:11155|Midow|「まだだ…」|"Not yet..."
+seen03000:11157|Midow|「俺を殺せ…！！」|"Kill me...!"
+seen03000:11159|Kotarou|「嫌だね…」|"No thanks..."
+seen03000:11161|Kotarou|「お前は負けたんだ」|"You've already lost."
+seen03000:11163|Midow|「気にいらねえ…」|"How dare you..."
+seen03000:11165|Midow|「なぜ俺はまた見下されている…」|"How dare you look down on me..."
+seen03000:11167|Midow|「テメエのような何も知らねえガキになぜ見下ろされている…」|"You're a dumb little punk who knows nothing about the world, and you're looking down on me..."
+seen03000:11169|Kotarou|「俺だけじゃない」|"I didn't beat you on my own."
+seen03000:11171|Kotarou|「…ちはやもいたから…」|"Chihaya helped me..."
+seen03000:11173|Midow|「…気に、いらねえ…」|"I hate this..."
+seen03000:11175|Midow|「テメエはなぜそれを持っていられる…」|"Why do you have it...?"
+seen03000:11177|Midow|「俺にはなぜそれがない…！」|"Why don't I...?!"
+seen03000:11178||怨嗟の声。|A voice filled with resentment.
+seen03000:11179||ミドウを突き動かしていたのは、その怨嗟ゆえだ。|But his vengeance is the only thing driving him.
+seen03000:11181|Kotarou|「………」|"......"
+seen03000:11182||力が欲しかった。|He wanted power.
+seen03000:11183||何かを持っていられるだけの力が。|Power to take hold of something.
+seen03000:11184||ミドウは、遅かったんだ。|But it's too late for Midow.
+seen03000:11185||それは、誰にでも与えられるものではないから…。|Power isn't something given to everyone...
+seen03000:11186||こいつは、俺だ。|He's me.
+seen03000:11187||俺のありえたはずの道だ。|He is a path I could've taken.
+seen03000:11188||哀れみでも、同情でもない。|I feel neither pity nor sympathy for him.
+seen03000:11190|Kotarou|「………くそっ」|"...Dammit."
+seen03000:11191||なぜ俺たちは、こうして見下し、睨み上げる立場になっている…？|Why do we have to look down on each other...?
+seen03000:11192||何が悪かったかと言えば…。|If there's anyone at fault here...
+seen03000:11193||こんな世界だ。|It's the world.
+seen03000:11195|Chihaya|「あなたは、うらやましかったんですよね、瑚太朗が…」|"You were jealous of Kotarou..."
+seen03000:11197|Midow|「…俺が、だと？」|"Me... Jealous?"
+seen03000:11199|Midow|「………」|"......"
+seen03000:11201|Midow|「俺も…」|"If only..."
+seen03000:11203|Midow|「てめえみたいな力があったら…」|"If only I had power like you..."
+seen03000:11205|Midow|「………」|"......"
+seen03000:11207|Midow|「くだらねえ…」|"So stupid..."
+seen03000:11208||一瞬、涙が見えた気がした。|For a moment, I think I see a tear.
+seen03000:11209||それは、炎中ですぐに蒸発し、消えてしまう。|But it immediately evaporates in the intense heat.
+seen03000:11211|Midow|「テメエは、俺に勝った。俺は、負けた…」|"You beat me. You win. I lost..."
+seen03000:11213|Midow|「テメエの道は先に進む。俺の道はここで終わる…それだけだ」|"You can keep going down your path, while my path ends here... That's all there is to it."
+seen03000:11215|Kotarou|「…お前は、ガイアに引き渡す…それでも俺を襲うようなら、何度でも…」|"I'll hand you over to Gaia... but if you still insist on attacking me, I'll take you on any time..."
+seen03000:11217|Midow|「何度でも、だぁ？」|"Any time, you say?"
+seen03000:11219|Midow|「ヒャハハハハ…命のやり取りに何度もはねえんだよッ！！！」|"Hyahaha! You don't have a duel to the death every day, moron!"
+seen03000:11221|Midow|「今てめえが踏み込んでいるのはその領域だ…！」|"You're heading into unknown territory now...!"
+seen03000:11223|Midow|「俺の歩けなかった道を、てめえは歩いていく…」|"You'll be walking the path I couldn't take..."
+seen03000:11225|Midow|「俺はそれを地獄から眺めていてやるよ…！」|"All I can do is watch you from hell...!"
+seen03000:11227|Kotarou|「………」|"......"
+seen03000:11228||…わかるんだ。|...I understand him.
+seen03000:11229||けれど、どこまでも分かり合えない。|Though we can never agree.
+seen03000:11230||このミドウという男とは…。|Not with this man named Midow...
+seen03000:11231||ミドウは、ミドウの歩けなかった道、といった。|He said I'm walking a path he couldn't walk.
+seen03000:11232||ちはやのいうとおり、こいつは…。|Maybe Chihaya's right about him...
+seen03000:11234|Kotarou|「なあ、今からでも、やり直せねえのか…？」|"It's not too late to start over. What if...?"
+seen03000:11236|Midow|「くだらねえ…俺を愚弄するんじゃねえ…！」|"Stop. Don't give me that crap...!"
+seen03000:11238|Midow|「道ってヤツは一方通行、どこまでも歩き続けるしかねえ…！」|"A road's only made for one man, and there's only one lane...!"
+seen03000:11240|Midow|「予言だ…人殺しにでもなっていたほうが楽だったと気付く時が来る…！！」|"Let me warn you... There will come a day when you realize it's much easier to be a murderer...!"
+seen03000:11242|Midow|「そうするしかねえ状況がいずれお前にも訪れるんだよ…！」|"You'll face that kind of situation sooner or later...!"
+seen03000:11244|Midow|「それでもてめえはその道を歩き続けることが出来るのか…？」|"Can you still walk your path then...?"
+seen03000:11246|Midow|「どれだけ拒もうと、てめえもいずれ俺になるさ…」|"Deny it all you want. The day will come when you will become just like me...!"
+seen03000:11248|Midow|「てめえは俺を殺してるんだからなッ！！」|"Because you are the one who killed me!"
+seen03000:11250|Kotarou|「なっ！？」|"What are you―?!"
+seen03000:11252|Midow|「フフフハハハハハ…」|"Heheheh..."
+seen03000:11254|Midow|「ヒャハハハハハハッ！！！」|"Hyahaha!"
+seen03000:11256|Kotarou|「………！！」|"...!"
+seen03000:11258|Chihaya|「じ、自分で…！！」|"He's...!"
+seen03000:11260|Midow|「ヒャハハハハハハッ！！！」|"Hyahaha!"
+seen03000:11261||…俺の耳には、いつまでもその笑い声が聞こえていた。|...I can hear his laughter long after it's gone.
+seen03000:11262||…意識が遠くなりながらも、その笑い声が…。|Even as my consciousness fades, that laugh remains...
+seen03000:11263||いつまでも…。|Always...
+seen03000:11264||消えずに…。|Forever...
+seen03000:11266|Yoshino|「天王寺ッ！！」|"Tennouji!"
+seen03000:11268|Chihaya|「…あ…吉野君…」|"Ah... Yoshino..."
+seen03000:11270|Yoshino|「生きてたか…！」|"You're alive...!"
+seen03000:11272|Kotarou|「なんだよ…助けに来てくれたんか…」|"'Course, buddy... Can't believe you came back for us."
+seen03000:11274|Yoshino|「勘違いするんじゃねえ…」|"Don't get me wrong..."
+seen03000:11276|Yoshino|「てめえが死ぬと悲しむやつが、確実に一人いんだよ…！！」|"I know one person who's going to be miserable when you're gone...!"
+seen03000:11278|Kotarou|「かっこいいじゃん、お前…」|"You're a bona fide hero, man..."
+seen03000:11280|Kotarou|「ついでにちょっと担がれてっていいかな…」|"Don't suppose you could carry me for a bit..."
+seen03000:11282|Kotarou|「足、もう動かなくてさぁ…」|"My legs have checked out..."
+seen03000:11283||…強化したからといって、怪我を全くしないわけじゃない。|...I enhanced them, but that doesn't make them impervious to damage.
+seen03000:11284||足はもうずたぼろだった。|My legs are in shambles right now.
+seen03000:11286|Chihaya|「私は、大丈夫です…まだ歩けます」|"Don't worry about me... I can walk on my own."
+seen03000:11288|Yoshino|「くそッ…崩れたりしねえだろうな…」|"Dammit... You better not collapse on me."
+seen03000:11289||吉野に担がれて外に出る。|Yoshino throws me over his shoulder and drags me out.
+seen03000:11290||引きずられていく格好。少しでも意識を残そうと、落ちそうになるまぶたに力を入れる。|I'm barely conscious, and it takes effort just to stay awake.
+seen03000:11291||…待っていたのは、生徒達の歓声と、サイレンの音。|...The last things I hear are the cheers of the other students and sirens.
+seen03000:11292||安堵の瞬間、まぶたが落ちた。|My eyes close with relief.
+seen03000:11293||…俺、勝ったんだ…よな…。|I won... didn't I...?
+seen03001:0||すぐさま救急車で運ばれる。|They quickly put me in an ambulance.
+seen03001:2|Kotarou|「…大丈夫かなぁ…俺、あの火事で生き残ってるとかおかしいし…」|"Are you sure about this...? It's weird that I even survived that raging fire..."
+seen03001:4|Chihaya|「とりあえず、ここガイアの病院ですから」|"Don't worry. This is a hospital owned by Gaia."
+seen03001:6|Kotarou|「そっか…」|"I see..."
+seen03001:8|Chihaya|「あと…テンジンですけど」|"And about Tenjin..."
+seen03001:10|Chihaya|「咲夜がガイア本部に引き渡したそうです」|"Sakuya managed to hand him over to Gaia."
+seen03001:12|Chihaya|「…この後どうなるかは知りませんけど…」|"Not that I know what's going to become of him..."
+seen03001:14|Kotarou|「そっか…」|"I see..."
+seen03001:15||俺はミドウを死なせた。|I let Midow die.
+seen03001:16||テンジンは生きている。|Tenjin is still alive.
+seen03001:17||あいつは、咲夜はそれを、簡単に、一人で…。|Sakuya managed to incapacitate him and his familiar by himself...
+seen03001:19|Kotarou|「………」|"......"
+seen03001:20||担ぎ込まれて、すぐに治療を受ける。|The hospital takes me in and begins treatment immediately.
+seen03001:21||が、身体の傷はほとんどが回復に向かっている状態。|But most of my wounds are already healing.
+seen03001:22||…全身の何％が火傷になると死ぬんだっけ…。|I wonder how much of your body needs to be burned in order to die.
+seen03001:23||俺は、確実にそれを超えてるはずなのに。|I've definitely crossed over that percentage.
+seen03001:24||…俺、もうほとんど化け物だな…。|I'm turning more and more into a monster...
+seen03001:27|Chihaya|「咲夜…！！」|"Sakuya...!"
+seen03001:29|Sakuya|「大丈夫でしたか、ちはやさん」|"Lady Chihaya, you're all right."
+seen03001:31|Chihaya|「ええ…制服とか、ちょっと焦げちゃいましたけど…」|"Yes... although my uniform is burnt in some places."
+seen03001:33|Chihaya|「それより、そっちは大丈夫でした？　こっちに来る余裕もなかったみたいですけど…」|"How were things on your end? It didn't seem like you would have time to visit us..."
+seen03001:35|Sakuya|「申し訳ありません。キリマンジャロとかに絡まれていまして」|"I deeply apologize. Kilimanjaro held me up."
+seen03001:37|Gil|「こいつ…やべえ…」|"This guy's crazy..."
+seen03001:39|Pani|「姿を捉えたら、後はほとんど一瞬でしたわ…」|"It was over in a moment once he saw its form..."
+seen03001:41|Sakuya|「そうでもありません。包帯を破られたのは本当にピンチだったんですよ」|"Not at all. It was dangerous to the point that it broke my bandage."
+seen03001:43|Sakuya|「今の私に防御能力はありませんから」|"I don't have much in the way of defense the way I am now."
+seen03001:45|Chihaya|「そうですね…ミドウ相手だったら、咲夜でも危なかったかもしれません」|"I see... Midow might have given you trouble even if you were there."
+seen03001:47|Sakuya|「それでも、そのミドウは瑚太朗君が倒したのでしょう」|"And yet Kotarou managed to defeat him."
+seen03001:49|Chihaya|「ええ…」|"He did..."
+seen03001:51|Sakuya|「ちはやさんのサポートがあればこそ、といったところでしょうか」|"I suppose it's only because he had your help."
+seen03001:53|Chihaya|「…瑚太朗、強くなってますよ」|"...He's a lot stronger now."
+seen03001:55|Sakuya|「そうですね。守るものがあれば人は強くなります」|"Indeed. Men become stronger when they have something to protect."
+seen03001:57|Sakuya|「ですが、それゆえに命を落とす危険も大きい」|"Although it does make them reckless to the point of losing their lives."
+seen03001:59|Sakuya|「瑚太朗君は、あまり戦わないほうがいいのかもしれません」|"It might be better if he didn't fight."
+seen03001:61|Chihaya|「………」|"......"
+seen03001:63|Sakuya|「それに…」|"In any case..."
+seen03001:65|Sakuya|「火事騒動の中に、怪しい気配がありましたしね」|"I sensed a strange presence in the fire."
+seen03001:68|Akane|「…見つけたわ」|"...There you are."
+seen03001:70|??|「………！！」|"...!"
+seen03001:72|Akane|「心配しなくてもいいわ。あなたに危害は加えない」|"Don't worry. Nothing bad will happen to you."
+seen03001:74|Akane|「もっとも、危害を加えようが無いと思うけど」|"I see no reason to add any further misfortune."
+seen03001:76|Akane|「『鍵』はそこね」|"But I see you have the Key."
+seen03001:78|??|「どうして…」|"How..."
+seen03001:80|Akane|「結界よ」|"The barrier."
+seen03001:82|Akane|「完璧に隠されていたけれど、そんな完璧な結界があるとわかれば、ここの割り出しはそう難しくはなかったわ」|"You hid it away perfectly, but once a perfect barrier is spotted, it isn't hard to deduce what's behind it."
+seen03001:84|Akane|「…渡してもらうわね」|"...I need you to hand it over now."
+seen03001:85||―――鍵と、それを守るドルイドの力―――|The Key and the power of the druids who protect it―
+seen03001:87||結局、すぐにちはやの家まで戻れることになった。|It doesn't take long before I'm back at Chihaya's house.
+seen03001:89|Kotarou|「もう、普通に歩けるけどさぁ…」|"I know I can walk now, but..."
+seen03001:90||…ちはやは咲夜と一緒に先に戻っていった。|...Chihaya has already gone ahead with Sakuya.
+seen03001:92|Gil|「まあいいじゃねえか。オレらがいるじゃん」|"Oh, cheer up. We're still with you."
+seen03001:94|Kotarou|「ちはやが良かったんだよ」|"Yeah, but I'd rather have Chihaya."
+seen03001:96|Kotarou|「無駄にけが人の振りして、甘える楽しみとかがあったりする」|"Maybe I should've acted like I was still injured so she would treat me longer."
+seen03001:98|Pani|「そんなことしても、肩に担がれて運ばれるだけなんじゃありませんの？」|"Wouldn't she just sling you over her shoulder and carry you home?"
+seen03001:100|Kotarou|「かも…」|"Probably..."
+seen03001:102|Kotarou|「っと、お前らそろそろ隠れとけ。こっち人通り多いし」|"Anyway, you guys need to hide. There'll be a lot of people soon."
+seen03001:104|Gil|「じゃあ、空から先に戻っとくぜ」|"We'll take to the skies and go on ahead."
+seen03001:106|Pani|「私は心配ですから、ご一緒しますわよ」|"I'll stay with you. I'm still quite worried."
+seen03001:108|Kotarou|「…いや、いいや。だいじょぶ」|"You don't have to, really... I'm fine."
+seen03001:110|Kotarou|「ちょっと寄るとこあっから、先行っていいよ」|"There's somewhere I'd like to stop by anyway, so you guys go on ahead."
+seen03001:112|Gil|「だってよ！　行くぞ！！」|"You heard the man! Come on!"
+seen03001:114|Pani|「仕方ありませんわねぇ。待ってますわー」|"Well, if you insist. We'll be waiting for you."
+seen03001:115||二匹は飛んでいった。|The two fly away.
+seen03001:117|Kotarou|「………」|"......"
+seen03001:118||少し、一人で歩きたい気分だった。|I just felt like being alone.
+seen03001:120|Kotarou|「ミドウ…」|"Midow..."
+seen03001:121||あの炎だ。テンマと同じように、死体も残らないだろう。|Nothing remained of him in those flames. Just like Tenma.
+seen03001:123|Kotarou|（俺…）|(Did I...)
+seen03001:125|Kotarou|（俺が殺したんかな…）|(Did I kill him...?)
+seen03001:126||違う。あいつが最後に自分で炎に焼かれただけだ。|No. He burned himself with his own flames.
+seen03001:127||最後まで、あいつは理解できなかった。|I couldn't understand him to the very end.
+seen03001:128||でも…。|But...
+seen03001:129||あいつは最後に、涙を見せた。|In the end, I saw him crying.
+seen03001:130||望んでいたわけじゃないと思うんだ。|I don't think he wanted to walk his path.
+seen03001:131||それだけしか道がなかったと、それだけの事で…。|But he probably thought it was the only path he had...
+seen03001:133|Kotarou|（………）|(......)
+seen03001:134||これからこんな風に戦ってたら…。|If fights like that break out again...
+seen03001:136|Kotarou|「俺…」|"Why..."
+seen03001:138|Kotarou|「何でこんなことしてんのかなぁ…」|"...am I doing all this...?"
+seen03001:139||…もっと強ければ。|...I have to get stronger.
+seen03001:140||強ければ…。|If I just get stronger...
+seen03001:142|Kotarou|「………」|"......"
+seen03001:143||くそ…。|Dammit...
+seen03001:144||何一つ割り切れやしねえ…。|I can't solve this on my own...
+seen03001:146|Kotarou|「咲夜の野郎だったら…」|"What would that jerk Sakuya do..."
+seen03001:147||…多分、目の前の道に塞がるやつくらい、余裕で排除できるだろう。|...He would quickly eliminate whatever stood in his path.
+seen03001:149|Kotarou|「…魔物か…」|"A familiar..."
+seen03001:150||背中をさする。|I rub my back.
+seen03001:151||ここだけ、皮膚の質感が違う。|The texture of the skin there feels different now.
+seen03001:152||強化のし過ぎだろうか。すでに俺の身体が異常に変形し始めていた。|My body is already undergoing strange changes. I probably enhanced myself too much.
+seen03001:154|Kotarou|「………」|"......"

@@ -1,0 +1,300 @@
+seen08000:5278||木の葉一枚散らすことなく…とはいかないが、忍び足を思わせる静かな足取りだ。|Moving without rustling even a single leaf is impossible, but Mikuni runs as quietly as possible through the woods.
+seen08000:5279||武術の達人を連想する。|He reminds me of a martial arts master.
+seen08000:5280||魔物は人が操るというなら、さぞや熟練の使い手なんだろう。|If the familiar is controlled by someone, then they must be incredibly skilled.
+seen08000:5282|Kotarou|（援護するべきなのか？）|(Should I go and help out?)
+seen08000:5283||しかし俺の能力は、火力が皆無だ。|Sadly, my abilities have absolutely no punch behind them.
+seen08000:5284||あの魔物を牽制できるとは思えない。|I doubt I can keep that familiar pinned down.
+seen08000:5285||木々の合間を蛇行して、鉄器が飛ぶ。|Weaving a path around the trees, the boomerang flies through the air.
+seen08000:5286||竜、大きく迂回。|The dragon makes a big turn.
+seen08000:5287||しかし頭の横をすり抜ける瞬間、ブーメランの軌道は急変化した。|But the second the boomerang slips past the dragon's head, its trajectory suddenly changes.
+seen08000:5288||魔物に吸い寄せられるように、ほとんど直角に曲がったのだ。|It turns at a near right angle, as if being drawn into the familiar.
+seen08000:5290|Kotarou|（気流の乱れに反応させたか？）|(It was able to make the boomerang react by disrupting the air currents?)
+seen08000:5291||巨体が動けば、空気は乱れる。|When something as big as that moves, it will change the air currents.
+seen08000:5292||気流を感知する予測動作をインプットすることで、擬似的な誘導効果を実現したと言える。|You could say it was able to manipulate the boomerang's trajectory by sensing the air currents and reacting accordingly.
+seen08000:5293||魔物にとっては意表を突いた攻撃だったはず。|It should have been a surprise attack on the familiar.
+seen08000:5294||竜はただ悠然と頭を傾げ、迫り来る鉄塊をひと噛みで止めてしまった。|Instead, the dragon just tilts its head to the side and stops the incoming boomerang with a single bite.
+seen08000:5295||無数の牙に圧され、金属武器がキャラメルのように歪む。|The hunk of steel warps and contorts under the force of its countless fangs.
+seen08000:5296||口内で二度三度と、弾ませるようくわえなおし、竜は全身をたわませた。|The dragon's entire body twists about as it repositions the boomerang in its mouth, and then it leans backward.
+seen08000:5297||尻尾の先から頭部までの骨格が、力の流れを宿して波打つ。|Power ripples throughout the dragon, from the tip of its tail to the top of its head.
+seen08000:5298||…投げ返した。|It flings the boomerang back.
+seen08000:5299||ブーメランは、ほとんど工業機械めいた馬力を与えられ、抵抗らしい抵抗もなく途中の木々を伐採あるいは貫通していった。|Filled with power the likes of industrial machines possess, the boomerang cuts through or penetrates anything and everything that seems to be an obstacle.
+seen08000:5300||暗闇の中に消える。|It disappears into the night.
+seen08000:5301||遠くで、鈍い水音と悲鳴が重なった。|I hear the sounds of a dull squelching and a scream overlapping from a distance.
+seen08000:5302||森に静寂が戻った。|Silence returns to the forest.
+seen08000:5303||竜が無造作に歩み去る。|The dragon, meanwhile, saunters off without a care.
+seen08000:5305|Kotarou|「…」|"......"
+seen08000:5306||行きたくない…|I don't want to go.
+seen08000:5307||だが行かねばならない。|But I have to.
+seen08000:5308||せめて結果だけでも…|If nothing else, to bear witness to what happened.
+seen08000:5309||三国が潜んでいたあたりに向かう。|I head in Mikuni's direction.
+seen08000:5310||現場をこの目で確かめた。|I... find the scene.
+seen08000:5311||遺体は、人のかたちをしていなかった。|His corpse... It doesn't even look like a corpse anymore.
+seen08000:5312||投げ返された鉄塊は、牙でズタズタにされた上、高速で回転していたようだ。|The boomerang was turned into a twisted chunk of metal by the dragon's fangs, and it was rotating at a high speed.
+seen08000:5313||そんなものが肉体を直撃したら、こうなるのだろうなと他人事のように感じた。|If anyone took a direct hit from that, it would only be natural that this would happen... or so I think, as I try to distance myself from what just happened.
+seen08000:5315|Kotarou|（こんな強いヤツでも…あっさりとしたもんだ）|(Even someone as strong as him got done in so easily.)
+seen08000:5316||突然、ずっと我慢していた吐き気が襲ってきた。|Suddenly, the nausea that I'd been suppressing immediately assaults me.
+seen08000:5317||全て戻す。|I vomit everything out of me.
+seen08000:5318||戦い続けていたら、いつか必ず死ぬ時が来る。|Sooner or later, death will come to anyone who continues to fight.
+seen08000:5319||天才でも死ぬ。|Even a genius.
+seen08000:5320||一歩間違えたら死ぬ。|One wrong step and you're dead.
+seen08000:5321||一生で、一歩も間違えない者がどこにいる？|Is there anyone who never makes a single misstep?
+seen08000:5322||そんな者はいやしない。|No. No one like that exists.
+seen08000:5323||俺だって間違ってばかりじゃないか。|Hell, I make mistakes all the damn time.
+seen08000:5324||誰でも死ぬ。ふと死ぬ。つい死ぬ。|Everyone dies. And it happens in a instant. Without even realizing it.
+seen08000:5325||三国は死んだ。|Mikuni died.
+seen08000:5326||江坂さんでも死ぬ。|Even Esaka will die.
+seen08000:5327||この戦場で、一番死にやすいのは俺だろう。|On this battlefield, I'm probably the most likely to die.
+seen08000:5329||いや。 / 朱音が…いた。|There's also... Akane.
+seen08000:5331|Kotarou|「………」|"......"
+seen08000:5332||自分より弱い者がいる。|Someone even weaker than me is here.
+seen08000:5333||それだけを動機にして、震えながら立ち上がった。|With that thought alone as my driving force, I get back on my legs even though I'm shaking.
+seen08000:5334||ルートＡ|Route A
+seen08000:5335||ルートＢ|Route B
+seen08000:5336||ルートＣ|Route C
+seen08000:5337||ルートＤ|Route D
+seen08000:5338||…あてどもなく朱音を捜す。|I search for Akane aimlessly.
+seen08000:5339||ひたすら足下だけを見て歩く。|I walk, constantly staring down at my feet.
+seen08000:5340||ついに小さな靴跡を見つけた。|I finally find some small shoeprints.
+seen08000:5341||歩幅が広がっている。|The strides are getting longer.
+seen08000:5342||走り出したものと判断できた。|I determine that this is where she's started running.
+seen08000:5343||怯える理由も、逃げる理由もいくらでもある。|There's countless reasons for her to be scared or to run away.
+seen08000:5344||朱音は右往左往しながら、森を駆けずりまわっている。|Akane dashed through the forest left and right, in utter confusion.
+seen08000:5345||やがて登りやすそうな大木の根本に辿り着く。|Eventually, I find a tall tree that seems to be easy to climb.
+seen08000:5346||足跡はそこで消えていた。|The shoeprints stop here.
+seen08000:5347||つまり――|Therefore...
+seen08000:5348||見上げる。|I look up.
+seen08000:5350|Kotarou|「…いた」|"There you are."
+seen08000:5351||朱音だ。|It's Akane.
+seen08000:5352||高い位置にいる。|She's high up in the tree.
+seen08000:5353||足場の多い木を選んだことが災いし、てっぺん近くまで登り切っている。|She picked a tree with a lot of footholds and climbed up nearly all the way to the top.
+seen08000:5354||幹にしがみついて、遠目にもわかるほど震えていた。|Akane is clinging onto the trunk. Even from a distance, it's obvious that she's quivering from fear.
+seen08000:5356|Kotarou|（降りられなくなってるな、あれは）|(Looks like she can't even get down.)
+seen08000:5357||今にも滑り落ちそうだ。|She's practically about to slip off.
+seen08000:5358||…どうするか。|What do I do?
+seen08000:5359||登る|Climb up
+seen08000:5360||声をかける（大声）|Shout at her
+seen08000:5361||声をかける（小声）|Call out to her quietly
+seen08000:5362||幹をノックする|Knock on the trunk
+seen08000:5363||小石を投げて知らせる|Throw a pebble to get her attention
+seen08000:5364||助けを呼ぶ|Call for help
+seen08000:5365||落ちてきたところをキャッチする|Catch her when she falls
+seen08000:5366||もし朱音が錯乱していたら、下手に登っても怯えさせるだけだ。|If Akane's panicked, then me climbing up will only make her even more scared.
+seen08000:5367||危険なようで、一番確実な方法かも知れない。|It might be dangerous, but this is probably the most reliable way to do it.
+seen08000:5368||俺だって超人のはしくれだ。できないことじゃない。|Even if I'm just a reject, I'm still a superhuman. I can do it.
+seen08000:5370|Kotarou|（…ただ、どうやって落とそう？）|(How do I get her to fall, though?)
+seen08000:5371||問題はそれだ。|That's the real question here.
+seen08000:5372||迷っていると、背後から獰猛な気配が急接近してきた。|As I ponder my options, I feel a savage presence quickly closing in from behind me.
+seen08000:5373||考えるより体が先に反応してくれた。|My body moves before I can think.
+seen08000:5374||ノールックで右に転がる。|I roll to the right without even looking.
+seen08000:5375||熱い息がうなじのあたりをかすめた。|Hot breath barely grazes the back of my neck.
+seen08000:5377|Kotarou|（魔物！）|(A familiar!)
+seen08000:5378||黒い影は、突進の勢いのまま、真っ直ぐに幹に激突する形になった。|Thanks to the momentum of its lunge, the black shadow crashes violently into the tree trunk.
+seen08000:5379||木が大きく揺れる。|The tree shakes wildly.
+seen08000:5380||樹上で、朱音が放り出される。|Akane gets thrown off the top of the tree.
+seen08000:5381||悲鳴を発することもなく、小さな体は幹からはがれた。|Without even making a scream, her small body comes loose from the tree's trunk.
+seen08000:5382||受け止めなければ。|I gotta catch her.
+seen08000:5383||魔物が頭を振りながらこちらを向く。|The familiar shakes its head as it faces me.
+seen08000:5384||受け止めながら、対処できるか？|Can I even deal with it while catching Akane?
+seen08000:5385||無理だ。すぐ逃げなければ俺が死ぬ。|Impossible. I have to run or I'll die.
+seen08000:5386||だが逃げたら朱音が死ぬ。|But if I run, then Akane will die.
+seen08000:5387||どちらを選んでも悲劇。|Either option will lead to a tragedy.
+seen08000:5388||俺の脳が激しいエラーを吐き出す。|My brain is throwing up these crazy errors.
+seen08000:5390|Kotarou|（嘘だろ？）|(You gotta be kidding me...)
+seen08000:5391||犬がばねのようにたわみ、跳ねた。|The dog creature crouches down and leaps like a spring.
+seen08000:5392||朱音がゆっくりと落ちてきた。|Akane slowly falls downward.
+seen08000:5393||全てがスローモーションがかる。|Everything's happening in slow motion.
+seen08000:5395|Kotarou|（効率を）|(Efficiency...)
+seen08000:5396||超人は皆、効率をどこまでも積み重ねる。|All superhumans continue to try and improve their efficiency.
+seen08000:5397||三国が投げるだけの動作を、あれだけ高度化したように。|In the same way that Mikuni bettered his throwing ability to that level of refinement...
+seen08000:5398||動作を高密度にすることもできるはずだ。|I should also be able to get my movements to that level of skill.
+seen08000:5399||小刻みな行動の組み合わせで、可能性を模索することができる。|By combining a series of precise actions, I can explore the realm of possibilities.
+seen08000:5400||より精密なものさしさえあれば。|If only I had an even more precise way to measure.
+seen08000:5401||たくさんの可能性から、正解を見出すのは至難を極めるだろう。|In the sea of possibilities, finding the right answer is exceedingly difficult.
+seen08000:5402||極めて低い可能性であっても、それが唯一の道なら…選ぶしかない。|Even if the chances are extremely low, if that's the only path, then I'll have no choice but to take it.
+seen08000:5403||精密動作の集積。成功経路の摘出。|I accumulate all these small actions and search for the path to success.
+seen08000:5404||そういうものを一瞬のうちに俺は欲求していた。|For just an instant, I strongly desire that.
+seen08000:5405||パターンＡ|Pattern A
+seen08000:5406||パターンＢ|Pattern B
+seen08000:5407||パターンＣ|Pattern C
+seen08000:5408||パターンＤ|Pattern D
+seen08000:5409||パターンＥ|Pattern E
+seen08000:5410||パターンＦ|Pattern F
+seen08000:5411||パターンＧ|Pattern G
+seen08000:5412||パターンＨ|Pattern H
+seen08000:5413||パターンＩ|Pattern I
+seen08000:5414||パターンＪ|Pattern J
+seen08000:5415||パターンＫ|Pattern K
+seen08000:5416||パターンＬ|Pattern L
+seen08000:5417||パターンＭ|Pattern M
+seen08000:5418||パターンＮ|Pattern N
+seen08000:5419||パターンＯ|Pattern O
+seen08000:5420||パターンＰ|Pattern P
+seen08000:5421||パターンＱ|Pattern Q
+seen08000:5422||パターンＲ|Pattern R
+seen08000:5423||パターンＳ|Pattern S
+seen08000:5424||パターンＴ|Pattern T
+seen08000:5425||パターンＵ|Pattern U
+seen08000:5426||パターンＶ|Pattern V
+seen08000:5427||パターンＷ|Pattern W
+seen08000:5428||パターンＸ|Pattern X
+seen08000:5429||パターンＹ|Pattern Y
+seen08000:5430||パターンＺ|Pattern Z
+seen08000:5431||パターン∞|Pattern ∞
+seen08000:5432||これが正解のはず！|This should be right!
+seen08000:5433||予知めいた確信とともに、戦うための意識に切り替える。|With a foreboding certainty, I switch my consciousness to combat mode.
+seen08000:5434||眼前に迫る黒犬。|The black dog approaches.
+seen08000:5435||思い切って、後ろ向きに身を投げる。|I throw myself backward as far as possible.
+seen08000:5436||犬の牙が、鼻先をかすめていく。|The dog's fangs just barely graze the tip of my nose.
+seen08000:5437||後転しながら毛を掴み、腹を蹴り上げ、車投げの形で投げ飛ばす。|While I somersault backwards, I grab the dog by its fur, kick it in the stomach, and fling it away with all my might.
+seen08000:5438||回る視野に、落下中の朱音を捕捉する。|With my field of vision still spinning, I spot where Akane is mid-fall.
+seen08000:5439||今のもみあいの最中、爪か牙が腕の皮膚を深く裂いて、血がどっと溢れた。|While that's happening, a claw―or perhaps a fang―rips deeply into my arm, causing blood to pour out.
+seen08000:5440||…流れるくらいなら活用する。|...Well, if I'm bleeding, I might as well make use of it.
+seen08000:5441||再び反転して飛びかかってくる魔犬。|The dog familiar rolls over and lunges at me once more.
+seen08000:5442||つららのように固めた血槍を、眼前に掲げる。|I hold up my blood spear, which I've formed into the shape of an icicle.
+seen08000:5443||重圧。|Pressure.
+seen08000:5444||相手がのしかかる重圧。|It's the pressure of my opponent pressing against me.
+seen08000:5445||大きく開いた口蓋に、血槍をねじ込む。向こうの勢いを利用して。|I thrust the blood spear straight into the dog's open mouth, making use of its momentum.
+seen08000:5446||血液武器を自らへし折り、横に転がり抜けた。|I break the weapon forged from blood and roll to the side.
+seen08000:5447||立ちあがったその位置で、ちょうど落下してきた小さな体を受け止める。|At the spot right where I stand, I catch Akane just as she falls into my arms.
+seen08000:5449|Kotarou|「………やった」|"...I did it."
+seen08000:5450||朱音は気絶していた。|Akane is unconscious.
+seen08000:5451||遅れて、どっと汗が噴き出る。|Like some kind of delayed response, it's only now that I'm sweating bullets.
+seen08000:5452||よくやれたと思う…本当に…|I think I did a damn good job there... Seriously.
+seen08000:5453||木の幹に横たえる。|I lay her down against the tree trunk.
+seen08000:5454||口の中に杭を打たれても、まだ激しくもがいている黒犬に背後からのしかかった。|Even after having a spear thrust into its mouth, the black dog is still struggling violently as it attacks me from behind.
+seen08000:5455||首を裸絞めにする。|I apply a choke hold to it.
+seen08000:5456||筋肉の束が腕の中で爆発していた。|A bundle of muscles in my arm explodes.
+seen08000:5457||が、こっちも渾身だ。|This guy's still going at it, all the way to the end.
+seen08000:5458||上体ごと横方向にねじる。|I twist my entire upper body sideways.
+seen08000:5459||一分ほどの格闘後、犬の頸骨が砕けた。|After about a minute of struggling, the dog's neck finally snaps.
+seen08000:5460||魔物から力が抜けていく。|The familiar goes limp.
+seen08000:5462|Kotarou|「狩った…」|"Hunted..."
+seen08000:5463||限界だった。|This is my limit.
+seen08000:5464||背後にぶっ倒れる。|I collapse flat on my back.
+seen08000:5465||腕が痺れるほど疲労をたくわえていた。|The fatigue built up in my arms is so intense that they're going numb.
+seen08000:5466||黒犬は塵化しはじめていた。|Meanwhile, the black dog is now turning into dust.
+seen08000:5468|Kotarou|（で、これからどうする）|(Well. What do I do now?)
+seen08000:5469||今宮たちが気にはなるが、まずは朱音を逃がすのが先決だと判断した。|I'm curious about Imamiya and Nishikujou, but I decide to prioritize evacuating Akane.
+seen08000:5470||少女を抱き起こそうとして、奇妙な気配を察知する。|I lift the little girl up in my arms, but I sense a strange presence.
+seen08000:5472|Kotarou|「…ん？」|"...Hm?"
+seen08000:5473||危険信号ではない。|It's not a danger signal.
+seen08000:5474||けれど心臓はバクバク脈打っている。|Still, my heart is pounding like crazy.
+seen08000:5475||体だけが緊張していて、心が追いついていないような状態だ。|It's like my body is all tense, but my head can't seem to keep up.
+seen08000:5476||…行かない方がいい。|...Don't get any closer.
+seen08000:5477||怪しいものには近寄らない。長生きの秘訣だ。|Don't approach anything suspicious. That's the secret to living longer.
+seen08000:5478||朱音もいる今、無用の危険からは遠のくべきだ。|With Akane here now, it's best to distance yourself from any needless danger as fast as possible.
+seen08000:5479||だが、惹かれた。|But I'm captivated.
+seen08000:5480||強烈に。|Immensely.
+seen08000:5481||行く|Go
+seen08000:5482||行かない|Don't go
+seen08000:5483||…行く、のか？|...So I'm going, then?
+seen08000:5484||愚行だ。|This is foolish.
+seen08000:5485||好奇心は俺を殺す。|Curiosity kills more than just cats.
+seen08000:5486||だが好奇心様には逆らえないらしい。|But I just can't fight against it.
+seen08000:5487||用心深く、一歩ずつ気配に近づく。|Gingerly, I approach the presence one step at a time.
+seen08000:5488||舞い上がるような高揚と、高所から落ちるような恐怖を味わう。|I feel a mix of interest as it dances about, as well as a sinking feeling of terror.
+seen08000:5489||木々を左右に押しのけ、草木をかき分ける。|I push the trees aside, making my way through the shrubbery.
+seen08000:5490||やけに緑が濃い。|The vegetation here is awfully dense.
+seen08000:5491||異常に繁殖している。木も草も。|It's almost abnormal how much grass and how many trees have grown here.
+seen08000:5492||瑞々しいほどの茂みは、触れるとぬめっていて、生々しい命の感触がした。|The bushes are so fresh that they almost feel slimy to the touch; they seem to be raw and filled with life.
+seen08000:5494|Kotarou|（あれ…これ、どこかで？）|(Wait... This place. Where did I...?)
+seen08000:5495||記憶のはしに引っかかるものがある。|Something in the back of my memories tugs at me.
+seen08000:5496||思い出すより先に、視野が開ける。|Before I manage to recall it, my field of vision opens up.
+seen08000:5497||緑色の光が、目に飛び込んできた。|A green light shines brightly into my eyes.
+seen08000:5499|Kotarou|（ああ…そうだったな…）|(Ahh, that's right...)
+seen08000:5500||一瞬で思い出した。|I remember in a flash.
+seen08000:5501||竹取物語。|The tale of the bamboo cutter.
+seen08000:5502||魔物狩りをしていた頃、その芽に触れたことがある。|When I was hunting these monsters back then, I touched that bud.
+seen08000:5503||芽は育ち、花をつけた。|The bud has grown and bloomed into a flower.
+seen08000:5504||人の形をした花を…|A flower... in the shape of a person.
+seen08000:5505||後光を背負い、儚く透けるような少女が立っていた。|There stands an ethereal girl with a halo of light surrounding her.
+seen08000:5506||可視化した奇跡だ。|She's a miracle, given form.
+seen08000:5507||大地の生み出す魔物とも。|And also a familiar created by the earth.
+seen08000:5508||いや、全ての魔物こそ、模造品に過ぎない。|No... All other familiars are mere imitations.
+seen08000:5509||こちらが原型だ。|This one is the genuine article.
+seen08000:5511|Kotarou|「…鍵」|"...The Key."
+seen08000:5512||後光と思えたのは、少女の背後から噴出する光の奔流だ。|What seemed to be a halo is actually streams of light gushing forth from behind her.
+seen08000:5513||間欠泉のようにも見える。|It looks reminiscent of a geyser.
+seen08000:5514||そんな現象があることさえ、俺は知らない。|I didn't even know about this phenomenon.
+seen08000:5515||少女の手首を繋ぐ枷のような皮膜が、周囲にヴェールのように舞っていた。|The membrane that shackles her wrists together dances around like some kind of veil.
+seen08000:5517|Kotarou|「………」|"......"
+seen08000:5518||動けない。|I can't move.
+seen08000:5519||視線が吸い寄せられ、魂まで引き抜かれて。|My gaze is drawn to her. It's as if she's sucking away my very soul.
+seen08000:5520||美しいとか、可愛いとか、そういう観点ではない。|It's not that I think she's beautiful or cute. Nothing like that at all.
+seen08000:5521||原始的な信仰心に似ていた。|It's akin to a primitive faith.
+seen08000:5522||鍵を確保ないしは排除する――|Capture the Key, or dispose of it.
+seen08000:5523||排除。|Dispose.
+seen08000:5524||頭がぐわんぐわんと鳴る。|My head is ringing.
+seen08000:5525||江坂さんの顔がちらつく。|Esaka's face flashes in my mind.
+seen08000:5526||俺はガーディアンとして、鍵の少女を…|As a member of Guardian, I have to... This Key girl...
+seen08000:5528|Kotarou|「排除…しなければ、ならない？」|"I need to... dispose... of her?"
+seen08000:5529||だって俺は、狩猟者なのだから――|I mean, I am a hunter, so I―
+seen08000:5531||確保する|Capture her
+seen08000:5532||排除する|Dispose of her
+seen08000:5533||逃がす|Let her go
+seen08000:5534||…拘束を試みる。|I should try to restrain her.
+seen08000:5535||排除しなければ…|I need to dispose of her.
+seen08000:5536||俺は悪意をもって鍵に近づいた。|With violent intent, I approach the Key.
+seen08000:5537||少女の目がこちらを射抜いた。|Her eyes pierce right through me.
+seen08000:5538||皮膜が突風に煽られたように、俺に絡みついた。|The veil tangles around me like a gust of wind.
+seen08000:5539||次の瞬間、切断された右腕が地面にぼとりと落ちた。|The next moment, my right arm has fallen to the ground, severed.
+seen08000:5540||腕だけじゃない。|It's not just my arm, either.
+seen08000:5541||頭と胸から、大量の血液がこぼれていた。|From my head to my chest, a torrent of blood gushes forth.
+seen08000:5542||俺はほとんど瞬間的に、昏倒する。|In almost an instant, I faint.
+seen08000:5543||自分がどんな攻撃を受けたのかも把握できないまま…|Still unable to process just what kind of attack hit me, I...
+seen08000:5545||………。 / 途中、一度だけ意識が戻った。|My consciousness returns to me just once, partway.
+seen08000:5546||朧気な視野に、小柄な影が揺れていた。|In my hazy field of vision, I see a small figure waving about.
+seen08000:5547||この髪型に覚えがある。|I remember this hairstyle.
+seen08000:5548||………小鳥？|...Kotori?
+seen08000:5549||また気を失って、次に目覚めたのは数年後だった。|I lose consciousness once again. The next time I wake up, several years have already passed.
+seen08000:5550||何年も、俺は病室で寝ていたという。|Apparently, I was asleep in a hospital bed all those years.
+seen08000:5551||やせ細った体と、体中にできた床ずれに、さらにしばらく苦しんだ。|I suffered a little while longer with my emaciated body and bedsores.
+seen08000:5552||記憶はあいまいになっていた。|My memories are hazy.
+seen08000:5553||頭部に受けた傷のせい。|It's because of the head injury I suffered.
+seen08000:5554||だけど医師は、頭に怪我などしていないという。|However, the doctor said I didn't have any brain damage.
+seen08000:5555||そんなことはない。|That can't possibly be right.
+seen08000:5556||俺は…大きな仕事をしようとして…|I was... trying to do some kind of big mission...
+seen08000:5557||細かくは、思い出せなかった。|I can't remember the details.
+seen08000:5558||混乱がまだ続いていた。|I'm still confused.
+seen08000:5559||面会に来る者は少なかった。|There weren't many people who came to visit.
+seen08000:5560||両親と、小鳥。|Just my parents, and Kotori.
+seen08000:5561||あとは名前も覚えていないくらい疎遠な親戚。|And a whole bunch of relatives so distant that I don't even remember their names.
+seen08000:5562||親と親戚が、寝台の横でよく口論をしていた。|My parents and relatives often argued by my bed.
+seen08000:5563||内容は聞き取れなかったが、自分が責められているみたいで嫌だった。|I couldn't tell what they were saying, but it seemed like they were just blaming me. I hated it.
+seen08000:5564||一度、見ず知らずの人間がやってきたことがある。|Once, a bunch of people I didn't even know came.
+seen08000:5565||確か夜のことだ。|If I remember right, it was at night.
+seen08000:5566||夜でも面会はしているのだろうかと、ちょっと不思議だった。|I was wondering if they even allowed visits at night. It was weird.
+seen08000:5567||彼らはいくつかの質問をした。|They asked me a bunch of questions.
+seen08000:5568||俺はぼんやりとした頭で答えた。|I answered them with my head still in a daze.
+seen08000:5569||ただ全ては答えなかった。|I didn't answer everything, though.
+seen08000:5570||なんとなく、あまり話してはいけないという意識があった。|Somehow, I was aware that I shouldn't talk too much about it.
+seen08000:5571||だから俺は、自分のちょっとした超能力については、打ち明けなかった。|That's why I didnt confess to them about my little superpower.
+seen08000:5572||^|They whispered amongst themselves and gave me a weird injection.
+seen08000:5573||彼らは小声で相談し、俺に妙な注射を打った。|And then another.
+seen08000:5574||^| And another.
+seen08000:5575||^|After that,
+seen08000:5576||何本も、| my consciousness...
+seen08000:5577||何本も。| slowly...
+seen08000:5578||すると| faded...
+seen08000:5579||たちまち| and...
+seen08000:5580||意識が| and...
+seen08000:5581||ぐ / る| and...
+seen08000:5582||ぐ / る| and...
+seen08000:5585||………。 / 俺は日常を過ごしていた。|I spend my days in peace.
+seen08000:5586||天王寺家は少し変わっている。|The Tennouji household changed a little.
+seen08000:5587||親は仕事でほとんど家に帰らず、子供は放任。|My parents are always busy at work, so they barely come home, leaving me a latchkey kid.
+seen08000:5588||気楽だが、家の空気はいつも冷えていた。|It's liberating, but the house's atmosphere has turned cold.
+seen08000:5589||愛情がなかったわけではないと思う。|It's not that they don't love me or anything.
+seen08000:5590||中学卒業が近づくと、進学についての問題が俺を待っていた。|With middle school graduation fast approaching, the problem of moving up to high school awaits me.
+seen08000:5591||親は何度も学校に足を運び、事務局の人と話し合いをしてくれた。|My parents visited the school quite often and had discussions with the teachers.
+seen08000:5592||俺のためだと聞いた。|I hear it was all for my sake.
+seen08000:5593||せっかく通うようになった高校だが、なかなかうまくやれず、友人はできなかった。|I went to high school, but I didn't manage to do well and didn't make any friends.
+seen08000:5594||でも昔馴染みの神戸小鳥がいつもいてくれたから、悲しいってほどじゃなかった。|But my old childhood friend, Kanbe Kotori, was always there for me, so it wasn't especially sad.
+seen08000:5595||…そしてまあ、いろいろあったわけだ。|And then, well... Stuff happened.
+seen08000:5596||そのうち、俺もいろいろなことを考えるようになった。|Eventually, I starting thinking about things.
+seen08000:5597||このままじゃイカン、というようなことをだ。|I realized that I couldn't keep going on like this.
+seen08000:5598||なんたって人間、ハッピーに生きなきゃ駄目さ。|I mean, after all, humans need to live happily, don't they?
+seen08000:5599||明るく元気に、広く浅くだ。|Fun and happy, with a wide-reaching circle.
+seen08000:5600||そこで俺はイカした目標を立てた。|It's then that I decided to come up with a crazy goal.
+seen08000:5601||今しかできないことを思いきりしよう。|Everything that I can do only now, I do with all my vigor.
+seen08000:5602||そう。|That's right...

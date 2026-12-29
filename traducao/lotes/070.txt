@@ -1,0 +1,300 @@
+seen01024:1128||群れで狩りをする習性。|It may be a manifestation of its old habits when hunting in a pack.
+seen01024:1129||それかこちらを見くびっていて、のんびりと仕留めるつもりなのか。|Or perhaps it's looking down on me, thinking there's no reason to hurry.
+seen01024:1130||何だっていい、今はそれが助けてくれる。|Either way, I hope it won't change its mind anytime soon.
+seen01024:1131||人間は弱い。|Humans are weak.
+seen01024:1132||筋力を倍にしても、倍強くなったりはしない。|They won't grow twice as strong just from having twice as much muscle mass.
+seen01024:1133||精妙なバランスを欠くと、奇跡的な均衡によってかろうじて成立している二足歩行の生き物は、途端に効率ロスに押し潰される。|Mess up the delicate balance maintaining their miraculous ability to walk on two feet, and you'll end up with an immobile piece of meat.
+seen01024:1134||二足歩行とは、身体的な強度の面でとても非効率なのだ。|Walking on two feet is actually incredibly inefficient at maintaining a tough body.
+seen01024:1135||だから俺は今まで、薄皮を重ねるようにして、自らを強めてきた。|I've been strengthening myself in extremely small amounts until now.
+seen01024:1136||結果、同年代の中では頭ひとつ身体能力が高い程度には、調整できた。|As a result, I ended up maybe twice as strong as an average person my age.
+seen01024:1137||だから今みたいな行為は、恐い。|Therefore, I'm terrified by what I'm doing now.
+seen01024:1138||バランスが崩壊したら、取り返しがつかないためだ。|I might irrevocably mess myself up if I fail to balance it properly.
+seen01024:1139||少しだけ強める。|I strengthen myself a little.
+seen01024:1140||本気を出す時、アクセルを踏むとき、薄皮一枚分以上の大胆な自己改革は行わないと決めている。|I'd decided to never step on the accelerator more than just the slightest bit.
+seen01024:1141||だけど今、薄皮一枚で状況を打開する力を得られるか？|But will that be enough to pull me through this situation?
+seen01024:1142||絶対に無理だ。|No way.
+seen01024:1143||だから俺は今日、危ない橋を渡るしかない。|As such, I have no choice but to bite the bullet.
+seen01024:1145||…やれやれだ。 / 人は、身体の強さという自然界では最大価値のパラメーターを諦めて、知恵を手にした。|Humans chose intelligence over physical ability on the evolutionary ladder.
+seen01024:1146||できれば知恵で生存すべきだ。|And that's always proved to be the best tool for our survival.
+seen01024:1147||けど今だけは、力がいる。|But this time, I need strength.
+seen01024:1148||非効率をカバーできる過度の出力が…|An explosion of power that makes up for all the inefficiencies within my human body.
+seen01024:1149||体幹がじわりと熱くなり始めた。|I slowly grow hot.
+seen01024:1150||焼け石を飲んだみたいに、胃が発熱していた。|It's like I've swallowed a hot coal; my stomach is burning.
+seen01024:1152|Kotarou|（…来た）|(...Here it comes.)
+seen01024:1153||心奥にある熱水湖からすくった、仮想熱量。|Virtual heat capacity I've pulled from the seething spring within my mind.
+seen01024:1154||だけどそれは俺の体を通し、現実のものへと変換される。|It passes through my body, slowly becoming part of reality.
+seen01024:1155||いったい俺はどこで、この代価を支払っているのだろう？|Just where and how am I paying the price for this power?
+seen01024:1157|Black Hound|「…！」|"...!"
+seen01024:1158||動物的な感覚で、犬がこちらの変化に気付いた。|The dog notices my change thanks to its animal instincts.
+seen01024:1159||即座に飛びかかってきた。|It immediately jumps at me.
+seen01024:1161|Kotarou|「…ちっ」|"...Tch."
+seen01024:1162||強くなろうが、襲われれば身が竦む。|Regardless of whether I'm growing stronger or not, being attacked by a wild beast still feels horrifying.
+seen01024:1163||それでも自らを奮い立たせて、犬の顔面に向かって左足を突き出した。|But I control myself, sticking my left leg out toward the approaching dog's face.
+seen01024:1165|Black Hound|「…」|"......"
+seen01024:1166||外れた。|I miss.
+seen01024:1167||予想通り、伸ばしたふくらはぎに噛みつかれた。|As expected, the dog locks its jaws around my calf in response.
+seen01024:1169|Kotarou|「…っ！」|"...!"
+seen01024:1170||牙が致命的な穴を穿つ前に、右足を突き出した。|I stick out my right leg before its fangs can tear my other limb apart.
+seen01024:1171||顔面に直撃。|It crashes straight into the dog's face.
+seen01024:1172||蹴りの勢いは殺さず、うしろに転がる力へと転用した。|I use the inertia of the impact to quickly roll away.
+seen01024:1173||距離を取れたので起きあがる。|Once at a safe distance, I get back to my feet.
+seen01024:1174||犬は顔面ダメージを受けながらも、すぐこちらに向かってきた。|The dog is already heading my way again despite suffering serious damage to its face.
+seen01024:1175||少しヒットすると後退する人間とは大違いだ。|This isn't like fighting a human who'd wimp out the moment they felt pain.
+seen01024:1176||動物に、人間の打撃は何の抑止力にもならない。|Our meager violence has little potential to restrain a truly wild beast.
+seen01024:1177||再攻撃で突進してくる犬を、横っ飛びで回避する。|I step out of the dog's way as it lunges at me.
+seen01024:1178||すぐに反転して、また突っ込んでくる。|It turns around immediately and attacks again.
+seen01024:1179||同じように横軸でかわす。|I once again step out of its trajectory.
+seen01024:1180||噛みつきは人間の体術では裁けないし、反射神経も向こうのが上。|There's no way to counter a bite with human martial arts, and on top of that, the thing has better reflexes than me.
+seen01024:1181||二度の回避運動で、俺はいい具合の場所に移動できた。|But after evading it two times, I finally manage to maneuver myself into a favorable position.
+seen01024:1182||すなわち塀のそばに。|Right next to the fence.
+seen01024:1184|Kotarou|（うまくいった…）|(It's going well...)
+seen01024:1185||たかが塀に接近するだけのことで、ずいぶん神経を使わされたな。|I suffered quite a bit of mental damage just to get this far, though.
+seen01024:1186||そのくらい獣と人とは、力の差が大きいわけだ。|That's just how big the difference is between humans and beasts.
+seen01024:1187||だから勝てないこともわかっている。|I know I can't beat it head-on.
+seen01024:1188||ちょうど塀を大回りしてきた黒犬二頭が、こちらに走ってくるのが見えた。|Besides, I can already see the two other dogs in the distance. They must've circled around the area.
+seen01024:1190|Kotarou|「はや…」|"Just how fast are they?"
+seen01024:1191||時速１００キロくらい出てるんじゃないか、あれ？|I wouldn't be surprised if they were running over 100km/h.
+seen01024:1192||何もかもが異様だ。|Nothing in this place makes sense.
+seen01024:1193||でも夢ではない証拠に、左脚の噛み傷はまだじくじくと疼く。|But the aching wound on my left leg proves this isn't a dream.
+seen01024:1194||狂犬病とか、ないといいんだが…|Hopefully they're not rabid or anything like that.
+seen01024:1195||三度目の攻撃を受ける前に、俺は跳躍した。|I jump before the third attack connects.
+seen01024:1196||垂直に２メートルほど飛んで、危なげなく塀に乗る。|Rising about two meters into the air, I once again land on the edge of the fence.
+seen01024:1197||今度は助走も必要ない。|I didn't need a running start this time.
+seen01024:1198||…もう必要なくなった。一生。|...I'll probably never need it again in my life.
+seen01024:1200|Kotarou|「ちびもす！」|"Chibimoth!"
+seen01024:1202|Chibimoth|「もっ」|"Moph!"
+seen01024:1203||とはいえ塀も安全じゃないのは先ほどの通り。|I already know standing on the fence isn't safe.
+seen01024:1204||塀の上を走って、近くの屋根に飛び移る。|I dash along its length, eventually jumping to a neighboring house's roof.
+seen01024:1205||忍者のように屋根から屋根に。|I continue jumping from roof to roof like a ninja.
+seen01024:1206||さすがに犬もここまでは追ってはこない。|Not even that crazy dog can follow me like this.
+seen01024:1207||十分に移動してから、また裏通りに飛び下りた。|After gaining enough distance, I jump back down into one of the alleyways.
+seen01024:1208||すると。|Which leads me to...
+seen01024:1210|Lehman|「わっ」|"Whoa?!"
+seen01024:1212|Kotarou|「あ、すんません…」|"Ah, excuse me."
+seen01024:1213||通りがかりのサラリーマンが、目の前に下りてきた俺に驚いて尻餅をついていた。|I land right in front of an office clerk, sending him backwards onto his butt from the shock.
+seen01024:1215|Kotarou|「大丈夫ですか？」|"Are you okay?"
+seen01024:1217|Lehman|「リーマンショック！」|"Lehman shock!"
+seen01024:1219|Kotarou|「…ごめんなさい」|"...I'm sorry."
+seen01024:1221|Lehman|「まったく最近の若者は…！」|"Young people these days..."
+seen01024:1222||ぷりぷりと立ち去る。|He angrily stands up.
+seen01024:1224|Kotarou|「すいませんしたー」|"I'm truly sorry!"
+seen01024:1225||戻れた。|I've made it back.
+seen01024:1226||その場を離れ、身を隠して待つことにした。|I decide to get further away and hide.
+seen01024:1227||うまく撒けたようだ。|It seems like I somehow lost it.
+seen01024:1228||ここで待とう…。|(Now I can just wait here...)
+seen01024:1229||その間、ちびもすを観察する。|In the meantime, I turn my thoughts to Chibimoth.
+seen01024:1230||…さっきの鼻が伸びた姿を思い出した。|...His nose extended back there.
+seen01024:1231||あれは…。|That was...
+seen01024:1232||どこかで見たような。|I'm pretty sure I saw something like that before.
+seen01024:1234|Kotarou|「…象っていうか」|"Rather than an elephant..."
+seen01024:1235||マンモス…？|A mammoth...?
+seen01024:1237|Kotarou|「う…」|"Uh..."
+seen01024:1238||一瞬目の前が揺らぐ。|My vision swims momentarily.
+seen01024:1239||ようやく思い出した。|Ah, that's right...
+seen01024:1240||その生き物は、もうとうの昔に絶滅してしまっていることを。|...Those animals are long extinct.
+seen01024:1242|Kotarou|「…生き残りか、おまえ？」|"...Are you one of the survivors?"
+seen01024:1244|Chibimoth|「もす？」|"Moth?"
+seen01024:1246|Kotarou|「ま、いいか…本当にそうでも、人にバレたら大騒ぎされちまうもんな」|"Well, whatever... Better keep it a secret or it'll turn into an international incident."
+seen01024:1248|Kotarou|「犬ってことで」|"Let's just say that you're a dog and never bring this up again."
+seen01024:1250|Chibimoth|「もす」|"Moth."
+seen01024:1251||わかったような顔で頷く。|He nods as though understanding my words.
+seen01024:1252||知能も高いようだ。|It looks like he's quite intelligent for an animal.
+seen01024:1253||…マンモスがこんな時代に生き残ってるわけないもんな。|...There's no way a mammoth could've survived this long anyway.
+seen01024:1254||再び辺りに目をやる。|I check my surroundings again.
+seen01024:1255||気配が消えていた。|There isn't a hint of my pursuers anywhere.
+seen01024:1257|Kotarou|「やりすごせた…か？」|"Did I manage to wait them out?"
+seen01024:1259|Kotarou|「…あれま」|"...Oh wow."
+seen01024:1260||夕方になった。|I glance up at the orange sky.
+seen01024:1261||学校の廊下のときと同じだ。時間が急速に進んでしまった感覚。|It feels like time has suddenly jumped forward, like what happened back in school.
+seen01024:1263|Kotarou|「絶対…なにかある…」|"There's definitely something weird about all of this."
+seen01024:1264||考えてみるが、何も思いつかない。|I try coming up with an explanation, but I've got nothing.
+seen01024:1265||異次元は存在する。それだけ。|All I can tell is that there's an alternate dimension here or something.
+seen01024:1267|Chibimoth|「もすっ」|"Moth!"
+seen01024:1269|Kotarou|「わり、そうだな。ご主人様んとこ戻ろうな」|"Yeah, you're right. Let's go look for your master."
+seen01024:1270||…いつか解き明かす時は来るだろうか。|...Would there ever be a day I discovered the truth of this mysterious phenomenon?
+seen01024:1271||ただ、それは遠い先のことではない気がした。|I have a feeling that I will, and that day isn't far off.
+seen01024:1272||待ち合わせ場所に向かうと、小鳥がうろうろしていた。|I find Kotori confusedly lingering at our meeting spot.
+seen01024:1274|Kotarou|「小鳥、スマン！」|"Sorry, Kotori!"
+seen01024:1276|Kotori|「外国に拉致されちゃったのかと思って心配した」|"I was worried you got yourself kidnapped by foreign terrorists."
+seen01024:1278|Kotarou|「ちびと一緒にファンタジックに道に迷ってて…」|"Chibi and I got fantastically lost, Alice in Wonderland style."
+seen01024:1280|Kotori|「あっちの道のが正解だったんだよ」|"The path I picked was the right one."
+seen01024:1282|Kotarou|「そうね…」|"Yeah..."
+seen01024:1284|Kotori|「どこ行ってたの？」|"Where were you?"
+seen01024:1286|Kotarou|「うーんと…」|"Uh..."
+seen01024:1287||うまく説明できる自信がなかった。|I'm not confident I can explain.
+seen01024:1289|Kotarou|「…知らない道」|"...A place I don't know."
+seen01024:1290||だから黙っておくことにした。|Guess I'll just keep silent then.
+seen01024:1292|Kotori|「なんかほっぺた、かすり傷できてる」|"I think you've got a scratch on your cheek."
+seen01024:1294|Kotori|「まさか、ケンカ…？」|"Don't tell me you got into another fight."
+seen01024:1296|Kotarou|「違う違う。転んだりしたんで、すりむいたんだよ」|"Not at all! I just tripped."
+seen01024:1297||黒犬ともみあってる最中についたものだろうな。|That probably happened when I was running from those dogs.
+seen01024:1298||小鳥は俺の全身をしげしげと眺めた。|Kotori checks me up and down.
+seen01024:1300|Kotori|「全体的に、ダメージが蓄積されてない？」|"Actually, you kinda look pretty beaten up as a whole."
+seen01024:1302|Kotarou|「…何度も転んだから」|"...I tripped multiple times."
+seen01024:1304|Kotori|「手当しなきゃ」|"We've got to fix you up."
+seen01024:1306|Kotarou|「家帰ってから自分でやるわ」|"I can do that myself once I get home."
+seen01024:1307||医者には行きたくない。|I don't want to see any doctors.
+seen01024:1309|Kotori|「やったげようか？」|"Want me to do it?"
+seen01024:1311|Kotarou|「いいよ、自分でできるし」|"It's okay. I can manage myself."
+seen01024:1313|Kotarou|「あ、こいつ返す。ありがとな。頼もしかった」|"Ah, I'll return this guy to you. Thanks. He proved quite reliable."
+seen01024:1315|Chibimoth|「もす」|"Moth."
+seen01024:1316||引き綱を渡す。|I hand her the leash.
+seen01024:1318|Kotarou|「じゃ俺、クスリ買って帰るから、ここで」|"I'll go the other way to buy some medicine, so... See you later."
+seen01024:1320|Kotori|「あ、ばいばい…」|"Ah... Goodbye."
+seen01024:1322|Kotarou|「ばいばーい」|"Bye."
+seen01024:1323||普段と違うことをして、落ち着かなかった。|It's hard to calm down after that whole ordeal.
+seen01024:1324||それでも少し歩き回りたい気分で、夕暮れに赤らむ街を目的もなくぶらついた。|I end up aimlessly wandering around the orange town.
+seen01024:1325||帰宅の時間帯で、大勢の人々が街に溢れていた。|It's absolutely packed with people, since most folks tend to head home around this hour.
+seen01024:1326||その光景が、何より俺をほっとさせる。|The sight of the bustling city life relieves me more than anything.
+seen01024:1327||あれほど怪奇現象を追い回していたにも関わらず、今は平凡な日常に戻れたことを心の底から安堵していた。|I'm glad from the bottom of my heart to be back amongst this common scenery.
+seen01024:1328||不思議なことが、世の中にはたくさん隠れている。|This world is full of mysteries.
+seen01024:1330|Kotarou|「………」|"......"
+seen01024:1331||そのことを…今はじめて恐いと思った。|And for the first time... I'm actually terrified by that thought.
+seen01024_m00:1|Kotarou|「…ハズレ」|"...This isn't the right road."
+seen01024_m00:3||進めども進めども見知らぬ風景が続くばかりだった。|I'm not recognizing a single landmark no matter how long I walk.
+seen01024_m00:4||小鳥の方が正解らしい。|That means Kotori was probably right.
+seen01024_m00:6|Kotarou|（にしても、なんちゅう寂れた通りだ）|(Just how desolate is this place?)
+seen01024_m00:8||私道でもなかろうに、人っ子一人歩いていない。|I'm all alone, as if this is my personal road.
+seen01024_m00:9||それは、おかしなことなのだ、たぶん。|That... probably isn't normal.
+seen01024_m00:11|Kotarou|「………」|"......"
+seen01024_m00:13||予感を胸に、待ち合わせ場所に到着。|I return to our meeting point with a bad feeling in my gut.
+seen01024_m00:14||もちろん小鳥はいない。|Kotori is nowhere to be seen.
+seen01024_m00:16|Chibimoth|「もすっ」|"Moth!"
+seen01024_m00:18|Kotarou|「うおっ、驚かすなよ…」|"Whoa! You surprised me!"
+seen01024_m00:20||ちびもすが背後にいた。|Chibimoth must have crept up behind me.
+seen01024_m00:22|Kotarou|「飼い主はどうしたんだ？」|"Where's your master?"
+seen01024_m00:24|Chibimoth|「ぶっ」|"Booh."
+seen01024_m00:26||さあ、と言ったように思えた。|It feels like he's saying he has no idea.
+seen01024_m00:27||首輪に繋がれた綱を引きずっている。|He's dragging his leash behind him, too.
+seen01024_m00:29|Kotarou|「おまえ、俺についてきちまったのか？」|"Did you follow me?"
+seen01024_m00:31|Chibimoth|「もすっ」|"Moth."
+seen01024_m00:33|Kotarou|「そりゃまた結構なことで…」|"Well, I guess I appreciate that in this case."
+seen01024_m00:35||そんな懐いていただろうか？|Just when did he start liking me that much?
+seen01024_m00:36||動物はわからん…|Animals are weird.
+seen01024_m00:38|Kotarou|「おまえがいるってことは、ここは現実世界だよな」|"If you're here... then I guess it means we're in the real world."
+seen01024_m00:40|Chibimoth|「もっ？」|"Moph?"
+seen01024_m00:42|Kotarou|「いや、何度かこういう場所に迷い込んだことがあって…」|"No, uh... I got pulled into this kind of place multiple times already."
+seen01024_m00:44||なに動物に話しかけてんだ、俺。|The hell am I doing, talking to animals?
+seen01024_m00:45||座りこむ。|I sit down.
+seen01024_m00:46||小鳥に電話してみるが、やっぱり不通。|I try calling Kotori, but she doesn't pick up.
+seen01024_m00:48|Kotarou|「不思議だ…」|"This is all so strange..."
+seen01024_m00:50||待ち合わせ場所は交差点で、車道もあるのに、なぜか無人なのだった。|Our meeting point is an intersection on a major street, but there hasn't been a single person passing by.
+seen01024_m00:51||車も通らない。|Nor can I hear any cars, either.
+seen01024_m00:52||人も、鳥も、猫もいない。|No people. No birds. No cats. Nothing.
+seen01024_m00:53||俺とちびもす以外、動くもののない世界。|An empty, stagnant world outside of me and Chibimoth.
+seen01024_m00:54||たまたま人や鳥がいないというのはあるだろう。|It's possible that there are areas where you might not see any birds or people for extended periods of time.
+seen01024_m00:55||けど、ここまでの偶然が重なるだろうか？|But just how many coincidences need to overlap to create this current situation?
+seen01024_m00:57|Kotarou|「現代社会の隙間か、これ…」|"Did I discover a gap in our modern world or something?"
+seen01024_m00:59||どこにでも人がいる現代社会にも、たまには隙間が生まれるはずだ。|I'm sure even our modern society still has gaps that are untouched by human hands.
+seen01024_m00:60||そこに迷い込んだらどうなるのか…|And once you wander into one...
+seen01024_m00:61||今の俺みたいになるんじゃないのか？|...you'll end up like this.
+seen01024_m00:63|Kotarou|「ここイヤなんだよな…薄気味悪いし…」|"I'm not a fan of this. It's creepy."
+seen01024_m00:65|Chibimoth|「もっ？」|"Moph?"
+seen01024_m00:67|Kotarou|「ほとんど怪奇現象みたいなもんだし…」|"I mean, talk about occult phenomena, right?"
+seen01024_m00:69|Kotarou|「…怪奇現象？」|"...Occult?"
+seen01024_m00:71||携帯で周囲を撮影していく。|I take a few photos of the area.
+seen01024_m00:73|Chibimoth|「もっ、もっ？」|"Moph? Moph??"
+seen01024_m00:75|Kotarou|「悪い、あとでな。取材しときたいんで」|"Sorry, I'll hear you out later. Gotta investigate."
+seen01024_m00:77||取材といっても撮影くらいしかできない。|That said, taking photos is about all I can do.
+seen01024_m00:78||インタビューする相手だっていないのだ。|I'd do some interviews if there were people around, but...
+seen01024_m00:79||じきにすることはなくなり、その場に体育座りをしてぼんやりと過ごす。|I soon run out of things to do and return to my seat.
+seen01024_m00:81|Kotarou|「…」|"......"
+seen01024_m00:83|Kotarou|「……」|"......"
+seen01024_m00:85|Kotarou|「………」|"........."
+seen01024_m00:87|Kotarou|「なあ、ちびもす」|"Hey, Chibimoth."
+seen01024_m00:89|Chibimoth|「もむ」|"Momh."
+seen01024_m00:91|Kotarou|「…これ何待ち？」|"...What are we waiting for?"
+seen01024_m00:93|Chibimoth|「も…？」|"Moph...?"
+seen01024_m00:95|Kotarou|「待ってても解決しない気がするんだけど」|"I don't think we'll solve anything by waiting."
+seen01024_m00:97|Chibimoth|「もす」|"Moth."
+seen01024_m00:99||頷く畜生。|The animal nods.
+seen01024_m00:100||人の言葉を理解している節があった。|It really seems like he understands human speech.
+seen01024_m00:102|Kotarou|「おまえ、本当は…象だろ？」|"Your true identity is... an elephant, right?"
+seen01024_m00:104|Chibimoth|「も、もすっ、もすっ」|"M-Moth! Moth!"
+seen01024_m00:106||強く否定している。|He strongly denies it.
+seen01024_m00:107||そして慌ててもいる。|...Fidgeting as he does so.
+seen01024_m00:108||圧力をかけてみることにした。|Let's crank up the pressure a bit.
+seen01024_m00:110|Kotarou|「さて、いつまでとぼけていられるのかねぇ…」|"We'll see how long you can keep up this act."
+seen01024_m00:112|Chibimoth|「もす…もっ…」|"Moth! Moph!"
+seen01024_m00:114||おーおー、焦っとる焦っとる。|Haha, his fidgeting is so obvious.
+seen01024_m00:116|Kotarou|「ふざけるのもそこまでにして、移動しよう」|"Okay, enough messing around. Let's get a move on."
+seen01024_m00:118|Kotarou|「この現代社会の闇から抜け出すんだー」|"We're going to escape from this dark shadow of modern society!"
+seen01024_m00:120|Chibimoth|「ぶもー」|"Boomoph!"
+seen01024_m00:123||■マッピー／既読■　ID:| (Z
+seen01024_m00:127|Kotarou|「…脱出できないねぇ、今日は…」|"...It doesn't seem like it's working."
+seen01024_m00:129|Chibimoth|「も？」|"Moph?"
+seen01024_m00:131|Kotarou|「なんか焦ってきたよ俺」|"I'm starting to panic here."
+seen01024_m00:133||喉も乾いたし。|I feel thirsty, too.
+seen01024_m00:134||自販機を見つける。|Ah, there's a vending machine.
+seen01024_m00:135||コインを入れるのだが、反応してくれない。|Nothing happens after I insert a coin, though...
+seen01024_m00:136||どうも電気が通っていないようだ。|It doesn't seem to be getting any electricity.
+seen01024_m00:138|Kotarou|「くそ、コインのまれた…」|"Damn, there go my coins."
+seen01024_m00:140||取り消しレバーを捻っても、入れたコインは戻ってこなかった。|I rattle the return lever a few times, but they're gone for good.
+seen01024_m00:141||内部機構が働いていないようだった。|The mechanism doesn't seem to be working, either.
+seen01024_m00:143|Kotarou|「ちびもす…」|"Chibimoth..."
+seen01024_m00:145|Chibimoth|「も、もす？」|"M-Moth?"
+seen01024_m00:147||俺のただならぬ気配に、ちびもすは怯えた。|Chibimoth is frightened by the cold fury in my tone.
+seen01024_m00:149|Kotarou|「これは正当防衛だ。そうだろ？」|"This is self-defense. Am I right?"
+seen01024_m00:151|Chibimoth|「…もっ、もっ」|"...M-Moph."
+seen01024_m00:153|Kotarou|「どうせこの世界は現代社会の病巣なんだ、構やしない。やるんだちびもす、自販機を破壊しろ！」|"This world is just a lesion on our modern society. Our actions here don't matter. As such, Chibimoth... Do it! Destroy this vending machine!"
+seen01024_m00:155|Chibimoth|「も、も…」|"M...Moph..."
+seen01024_m00:157|Chibimoth|「もすっ！」|"Moth!"
+seen01024_m00:159||ぎゅるるるるるっ|*ROLL* *ROLL* *ROLL*
+seen01024_m00:160||だこん、と大きな音を立てて、自販機が横倒しになった。|The vending machine collapses onto its side with a loud clang.
+seen01024_m00:161||その拍子に扉のように前面パネルが開く。|Its front panel opens like a door.
+seen01024_m00:163|Kotarou|「…見ろこれ、やっぱりだ」|"...Look at this. I knew it."
+seen01024_m00:165||隙間から出てきたコインを無視して、中身を覗き込む。|I ignore the coins rolling out and peek inside instead.
+seen01024_m00:166||おおざっぱな機械が、そこに詰まっていた。|It's just a mess of random mechanical parts.
+seen01024_m00:167||自動販売の中身を、俺はちゃんと見たことはない。|I haven't seen the insides of a vending machine before.
+seen01024_m00:168||ただ缶を入れるレールみたいのがあって、それを制御する機械があることは知識としてわかる。|All I knew was that the machine controlled a bunch of drinks on rails.
+seen01024_m00:169||それを雑に模したものが、目の前にある。|However, even I can tell that this is only a rough reproduction of that.
+seen01024_m00:170||粘土か何かで形だけ同じくしようとすれば、こんなものにもなるだろうか。|You'd probably end up with something like this if you tried to recreate it out of modeling clay.
+seen01024_m00:171||機械モドキ。|A vending machine impostor.
+seen01024_m00:172||市内の公園に展示されてる前衛芸術で、よくこういうのがある。|I saw something like that in a modern art exhibit once.
+seen01024_m00:174|Kotarou|「缶なんて一本も入ってない。入ってるのは…」|"There's not even a single drink. All these things inside are..."
+seen01024_m00:176||円筒の一本を手にしてみる。|I pick up one of the cylinders.
+seen01024_m00:178|Kotarou|「…石、か？」|"...Is this a stone?"
+seen01024_m00:180||軽石で模した５００ミリリットル缶だ。|I'm holding a 500-milliliter can made of stone.
+seen01024_m00:181||本物のドリンクはなく、劣化模造品だけが詰まっていた。|There are no drinks in this thing. Just shoddy replicas that look like them on the outside.
+seen01024_m00:183|Kotarou|「………」|"......"
+seen01024_m00:185||にわかに。|I'm kind of...
+seen01024_m00:186||恐怖が忍び寄ってきた。|...terrified of the implication.
+seen01024_m00:188|Kotarou|「…街の中に、そんな場所があるのか？　それとも…」|"Is this just some sort of weird part of town, or..."
+seen01024_m00:190||別の場所？|Am I somewhere else?
+seen01024_m00:191||別ってどういうんだ。|But if so, then where?
+seen01024_m00:192||俺はただ街を歩いていただけで、怪しい洞窟に入ったり荷台に乗り込んだり落とし穴に落ちた覚えはない。|I was just wandering around town. I didn't walk into a suspicious cave, board a windowless carriage, or fall into a pit.
+seen01024_m00:193||別の場所に運ばれる、なんてことが起こるはずがない。|It doesn't make any sense for me to suddenly appear in a totally different place.
+seen01024_m00:195|Kotarou|「…こんがらがってくるな」|"...My head's getting messed up."
+seen01024_m00:197||もう少し歩いてみることにした。|I decide to walk for a little while longer.
+seen01024_m00:199||■マッピー／既読■　ID:| (Z
+seen01024_m00:202||■マッピー／コンプリート■ / 人間がいた。|I spot a person.
+seen01024_m00:204|Kotarou|「待て、隠れろ」|"Hide."
+seen01024_m00:206|Chibimoth|「もっ？」|"Moph?"
+seen01024_m00:208|Kotarou|「怪しいんだよ…まずは様子見だ」|"This is way too suspicious... Let's observe them for a bit."
+seen01024_m00:210||物陰から、そいつを観察した。|I watch the person from the shadows.
+seen01024_m00:211||体格などから察するに、たぶん男。|It's probably a man, judging from the silhouette.
+seen01024_m00:212||ざっくりとしたパーカーを着ているから性別が…|They have a hoodie on, so it's hard to tell.
+seen01024_m00:214|Kotarou|「………」|"......"
+seen01024_m00:216||パーカーじゃないよアレ。|No, wait. That isn't a hoodie...
+seen01024_m00:217||…ローブだよ。|It's a robe.
+seen01024_m00:218||魔法使いがよく着用している、フード一体型のローブ。|The kind wizards in fantasy worlds wear.
+seen01024_m00:220|Kotarou|（…どこかで見たことあるな）|(...I've seen this somewhere before.)
+seen01024_m00:222||そうだ、しばらく前にも、一度すれ違ったことがあった。|Right. I passed by a person like this on the road once.
+seen01024_m00:223||こういう服が流行ってるのか？|Is this some new fashion trend or something?
+seen01024_m00:224||聞いたこともない。|I've never heard of it.
+seen01024_m00:225||あの時と、同一人物か？|Could it be the same person as before?
+seen01024_m00:226||いや、なんとなく違うような気がする。|No... I don't know why, but that's not the impression I'm getting.
+seen01024_m00:227||フードで顔まで隠しているため表情もわからない。|I can't read their expression because of the hood covering their face.
+seen01024_m00:228||とても怪しい。|Talk about suspicious.
+seen01024_m00:230|Kotarou|（流行の兆しを見せるこの冬の最強のオサレアウター、ロング丈ミスリルローブということにしておこう…）|(I'll just choose to believe that long mithril robes are all the rage in the fall this year.)
+seen01024_m00:232||そう考えないことには不気味すぎて。|Otherwise, this would be too creepy.
+seen01024_m00:234|Kotarou|「とにかく人がいるってことは…まあ、夢じゃないよな？」|"Anyway, if there's a person there, then it lowers the chances of this being a dream, I guess."
+seen01024_m00:236|Chibimoth|「…も」|"...Moph."
+seen01024_m00:238||市内のどこかに、この不思議な場所はあるんだ。|I simply wandered into a strange, lonely alleyway in town.
+seen01024_m00:239||アートの一種かも知れない。|Maybe it's part of some urban art project or something.
+seen01024_m00:241|Kotarou|「…撮影は」|"...Gotta take a picture."
+seen01024_m00:243||携帯で撮ろうとして、思いとどまる。|I ready my phone, but I pause.
+seen01024_m00:244||携帯カメラは撮影時に音が鳴って目立つ。|It'll let out a loud sound if I take a picture.
+seen01024_m00:245||相手に見つかる。|The person would notice me.
+seen01024_m00:247|Kotarou|（うわー、ちゃんとした機材を用意していれば！）|(Crap... If only I brought a proper camera with me!)
+seen01024_m00:249||後悔してもしきれない。|That said, it's a bit too late for regrets.

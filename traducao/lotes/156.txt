@@ -1,0 +1,300 @@
+seen02000:11779|Kotarou|「…俺たちの本能は、歌を怯えてるんだな。どうしてだろう」|"...It seems we're terrified of that song at an instinctual level... I wonder why."
+seen02000:11780||小鳥は立ちあがる。|Kotori stands up.
+seen02000:11781||そして圭介さんの荷物から、長い棒のようなものを取り出す。|She then retrieves something that looks like a long stick from Mr. Kanbe's stuff.
+seen02000:11782||驚いたことに猟銃だ。|It's a hunting rifle.
+seen02000:11783||呆気に取られていると、銃口を〈鍵〉に向けた。|As I stare at it, startled by the sudden appearance of a weapon, Kotori points it at the Key.
+seen02000:11785|Kotarou|「待てって！」|"Wait!"
+seen02000:11786||銃口を掴んで狙いを外すのは、なかなかに勇気がいった。|It requires quite a bit of courage to touch that long barrel.
+seen02000:11788|Kotori|「…殺さなきゃ」|"...I've got to kill it."
+seen02000:11790|Kotarou|「錯乱すんなよ。〈鍵〉はおまえにとって大切なんだろ？」|"Hey, don't suddenly go nuts on me. I thought we were supposed to protect it."
+seen02000:11792|Kotori|「守る…そう、守ろうとした…」|"Protect... Yeah, that's what I was trying to do."
+seen02000:11794|Kotori|「救済が起こったら、〈鍵〉はどうなると思う？」|"What do you think will happen to the Key once Salvation occurs?"
+seen02000:11796|Kotarou|「社会に大混乱が起こるんだろ？　でもそれが地球のシステムなら…」|"It's gonna upset the very foundations of our society, right? But it's the planet's tried and true system, so..."
+seen02000:11797||その時、小屋の外に危険な気配を察知した。|Suddenly, I feel a dangerous presence from outside.
+seen02000:11799|Kotarou|「ちょっと銃貸せ、な？」|"Can I have that gun?"
+seen02000:11800||猟銃を取りあげ、机の上に置く。|I take the hunting rifle and place it on a desk.
+seen02000:11801||磨りガラスの割れた場所から、外をうかがう。|Then, I peek outside using the reflection from a broken piece of glass.
+seen02000:11802||…黒犬型の魔物の群れが、小屋を取り囲んでいた。|...A band of black hounds is surrounding the shack.
+seen02000:11804|Kotarou|「…囲まれてる」|"...We're surrounded."
+seen02000:11805||幸いにして、厄介な魔物狩りたちの姿はない。|Luckily, there's no monster hunters in sight.
+seen02000:11806||…とはいえ黒犬だけでもつらい。|...That said, black hounds are a threat in their own right.
+seen02000:11807||一頭でも手に余るのに、あの数…。|I had trouble fighting a single one, so with numbers like that...
+seen02000:11808||小屋だってとても立て籠もれるほどの強度はない。|This shack isn't something we could fortify and defend, either.
+seen02000:11810|Kotarou|「…やるしかないか」|"...I guess we've got no choice."
+seen02000:11811||生存の目があるとすれば、俺があいつらを蹴散らすことだけだ。|Our only chance of survival might be me kicking their ass.
+seen02000:11812||猟銃を使うか？|Can I use the hunting rifle to my advantage?
+seen02000:11813||使ったことのない武器を使いこなす自信はない。|I'm not confident I could utilize a weapon I've never touched before in a real-life battle.
+seen02000:11814||なら…もう俺にできることなんて、ひとつしかないんだ。|In which case... there's only one thing left for me to do.
+seen02000:11815||室内に爆音が響いた。|An explosive noise reverberates through the room.
+seen02000:11816||理香子さんがキャリングケースから取り出したらしい、大型チェーンソーを動かしていた。|Mrs. Kanbe is holding an enormous chainsaw she must've retrieved from her carrying case.
+seen02000:11817||エンジン式だ。|It's running on its own engine.
+seen02000:11818||女性が使えるサイズではない。|And it's definitely larger than what any normal woman could've wielded.
+seen02000:11819||それを、理香子さんは軽々と持ちあげた。|Yet, Mrs. Kanbe is holding it like it's nothing.
+seen02000:11821|Kotarou|「…荷物、それだったんすか」|"...So that's what you were making them carry."
+seen02000:11823|Rikako|「…」|"......"
+seen02000:11824||日常場面ではないから会話が起こらないわけか。|It seems like they're not programmed to respond to anything other than normal daily conversation.
+seen02000:11825||圭介さんも立ちあがる。|Mr. Kanbe stands up.
+seen02000:11826||細長いバッグをあさる。|He then rummages through his long, narrow bag.
+seen02000:11827||ふたりは自主的に行動しているわけじゃない。|They're not moving by themselves.
+seen02000:11828||小鳥がそうオーダーしたのでなければ。|Kotori is ordering them around.
+seen02000:11830|Kotarou|「なあ…」|"Hey..."
+seen02000:11832|Kotori|「だめだよ、力を使ったら」|"No, you can't use your power here."
+seen02000:11834|Kotori|「人の姿ではいられなくなっちゃう」|"You'll stop being human."
+seen02000:11836|Kotori|「瑚太朗君のままでいて。何も変えないで」|"Please remain as you were. Don't change anything."
+seen02000:11838|Kotori|「今の心までなくなっちゃったら…」|"If even you end up losing your mind, I'll..."
+seen02000:11840|Kotori|「瑚太朗君がそのままでいてくれることだけが…あたしの救いなんだから」|"You being the way you are is the only thing keeping me together."
+seen02000:11842|Kotarou|「…俺のかわりにふたりに戦わせるのか」|"...You want to make those two fight in my place?"
+seen02000:11844|Kotori|「魔物なんだもん。使うか、使わないかだよ」|"They're just familiars, in the end."
+seen02000:11846|Kotori|「悲しくなんてない」|"There's nothing to be sad about."
+seen02000:11848|Kotori|「ペロと一緒だよ」|"They're just like Pero."
+seen02000:11850|Kotori|「どってことない」|"It's nothing."
+seen02000:11852|Kotori|「だから同情しないでおくれよ」|"You don't need to feel sympathy for them."
+seen02000:11854|Kotori|「悲しみなんて、とっくの昔に、枯れちゃってんだから」|"My sadness... ran out ages ago."
+seen02000:11856|Kotarou|「…そっか」|"...I see."
+seen02000:11857||他にどう答えられた？|What else can I say?
+seen02000:11858||思いつかないよ、俺には…。|I can't think of anything.
+seen02000:11860|Kotori|「魔物を先に出して、あたしたちはあとから出る」|"Let's send them out first, and then we'll slip out in the confusion."
+seen02000:11862|Kotori|「で、ふたりが戦ってるうちに、あたしたちは逃げる」|"We'll run while they keep the hounds busy."
+seen02000:11864|Kotarou|「…わかった」|"...Okay."
+seen02000:11865||それはふたりを見捨てるということだ。|It means abandoning the two of them.
+seen02000:11866||修復して心ない魔物にして、それでも今まで保持してきたご両親の体。|They may just be empty husks, but they're still the bodies of her parents that she's kept preserved for years.
+seen02000:11867||ご遺体と呼ぶべきか。|Or should I call them corpses?
+seen02000:11868||これ以上に思い入れることのできるものが、あるだろうか。|Is there anything to even feel sentimental towards?
+seen02000:11869||…ありはしないんだ。|...No way.
+seen02000:11871|Keisuke|「…おい」|"...Hey."
+seen02000:11872||圭介さんが頭をかく。|Mr. Kanbe scratches his head.
+seen02000:11874|Rikako|「何かしら、あなた」|"What is it, dear?"
+seen02000:11875||理香子さんが柔らかい口調で答える。|Mrs. Kanbe answers in a gentle voice.
+seen02000:11876||小鳥の手から、荷物が落ちた。|Kotori drops her bag.
+seen02000:11877||起こるはずのないことが起きていた。|Something impossible is happening.
+seen02000:11879|Keisuke|「私の銃はどこにやったかな？　あれはロッカーに保管してないとまずいんだよ」|"Where'd you put my gun? It's not a good idea to take it out of the locker."
+seen02000:11881|Keisuke|「最近は猟友会も厳格化が進んでいるんだからね」|"The hunting regulations have been growing more strict lately."
+seen02000:11883|Rikako|「馬鹿ねあなた。机の上にあるじゃない」|"Oh, you big oaf. It's right there on the desk."
+seen02000:11885|Keisuke|「おお、本当だ。うっふふ」|"Ohh, I see. Ahaha."
+seen02000:11886||圭介さんは猟銃を手に取る。|Mr. Kanbe picks up his hunting rifle.
+seen02000:11888|Keisuke|「これがあれば、家族を守れる」|"I can protect my family as long as I have this."
+seen02000:11890|Rikako|「ええそうねあなた。行きましょう」|"Yes, that is certainly true. Let us go."
+seen02000:11892|Keisuke|「ああ、そうしよう」|"Yeah."
+seen02000:11893||ふたりは夫婦で買い物に出かけるみたいに、扉の外に出て行った。|The husband and wife step outside, as though going shopping.
+seen02000:11894||すぐに銃声と、チェーンソーの轟音が連なる。|The sharp sounds of gunshots and the rumbling of the chainsaw soon follow.
+seen02000:11896|Kotori|「………うそ」|"...No way."
+seen02000:11897||今の会話。|That conversation.
+seen02000:11898||錯覚だろうか。|Was it just an illusion?
+seen02000:11899||バグなんだろうか。|A bug in the system?
+seen02000:11900||反射に過ぎないのだろうか。|A reflex ingrained in their bodies?
+seen02000:11901||一瞬だけ、正気に戻っていたようだった。|For just a moment, it seemed like they'd returned to their normal selves.
+seen02000:11903|Kotarou|「小鳥、俺たちも出よう…〈鍵〉もだ」|"Kotori, we've got to go... The Key, too."
+seen02000:11905|Kotori|「え…だって…そんなことないって宿り木は…」|"Eh...? But... The Mistletoe said..."
+seen02000:11906||ふたりを引っ張って、小屋を出る。|I pull the two of them outside.
+seen02000:11907||なるたけ戦闘を見ないよう、圭介さんと理香子さんに殺到する魔物の間隙を縫って、駆け足で進む。|To avoid looking at the battle as much as I can, I break into a dash, weaving through the gaps in the familiars rushing at Mr. and Mrs. Kanbe.
+seen02000:11908||背後に銃声とエンジン音。|I can still hear gunshots and the rumbling of an engine behind me.
+seen02000:11909||…牙が肉に食い込む音。|...And then the sounds of fangs digging into flesh.
+seen02000:11911|Kotarou|「っ！」|"...!"
+seen02000:11912||振り返るものか。|I won't look back.
+seen02000:11913||圭介さん、理香子さん、好きだった。|I really liked Mr. and Mrs. Kanbe.
+seen02000:11914||小鳥の両親じゃないとしても、大好きになれる大人たちだった。|They were the kind of adults I could have found common ground with even if they weren't Kotori's parents.
+seen02000:11915||でも振り返らないよ。|But I won't look back.
+seen02000:11917|Key|「…は」|"...Hah."
+seen02000:11919|Key|「あはははは」|"Ahahahaha!"
+seen02000:11920||腕を引かれながらも後ろに目をやって、〈鍵〉が声を出して笑う。|I glance back at the owner of one of the hands I'm pulling and find the Key laughing.
+seen02000:11921||楽しそうに。とても楽しそうに。|Laughing like it's having the time of its life.
+seen02000:11923|Kotori|「お父さん！　お母さん！」|"Dad! Mom!"
+seen02000:11925|Kotori|「いやあぁぁぁぁぁぁぁぁっ！」|"NOOOOOOOOOOO!"
+seen02000:11930||小鳥を引っ張る。|I continue pulling Kotori along.
+seen02000:11931||戻らせたらおしまいだ。|It'll be the end of everything if I let her go back.
+seen02000:11932||俺だけが前を見ていた。|I alone focus solely on the road ahead.
+seen02000:11933||〈鍵〉が笑う。|The Key laughs.
+seen02000:11934||小鳥が泣く。|Kotori cries.
+seen02000:11935||頭がおかしくなりそうだった。|I feel like I'm going mad.
+seen02000:11936||戦いの音を遠く背後に置き去りにしても、小鳥はまだ泣いていた。|The sounds of battle have long drawn distant, but Kotori is still sobbing.
+seen02000:11939|Kotori|「…反射…なんだ」|"It was just... a reflex."
+seen02000:11941|Kotarou|「うん」|"Yeah."
+seen02000:11943|Kotori|「生前の記憶の…反射…」|"The reflection of a memory from when they were still alive..."
+seen02000:11945|Kotori|「それだけなんだよ…」|"That's all..."
+seen02000:11947|Kotarou|「ああ…」|"Yeah..."
+seen02000:11949|Kotori|「魔物化したら心なんてないんだから」|"You lose your independent mind as soon as you become a familiar."
+seen02000:11951|Kotarou|「そうだな」|"Yeah."
+seen02000:11953|Kotori|「ぜったい…お父さんじゃないんだよ」|"They definitely weren't my parents."
+seen02000:11955|Kotarou|「おかしいよな」|"Yeah."
+seen02000:11956||涙が溢れた。|Tears are overflowing from my eyes.
+seen02000:11957||ボロボロの顔で、ふたりを引っ張る。|I drag the both of us forward, looking like a miserable wretch.
+seen02000:11958||視界がかすんで、歩きにくくてしょうがなかった。|The tears are blocking my vision, making it difficult to walk.
+seen02000:11959||荷物もない。|We have no supplies.
+seen02000:11960||希望もない。|We have no hope.
+seen02000:11961||それでも俺は、自らの信念の命じるまま、前進を続けた。|Still, I advance forward, guided solely by my own conviction.
+seen02000:11962||やがては涙も慟哭も過ぎ去った。|Eventually, my tears stop.
+seen02000:11963||もう俺たちは、談笑することも理知的に話すこともできなかった。|At this point, small talk isn't on the table. Neither is discussing anything sensible.
+seen02000:11964||破滅に向かって歩むとは、こういうことなのだ。|That's what it means to walk the path of your own destruction.
+seen02000:11965||そんな俺たちの前に、一軒の小屋が現れた。|And... as we advance a bit further, a shack appears before us.
+seen02000:11967|Kotarou|「…ふざけるな」|"...Don't mess with us."
+seen02000:11969|Kotori|「………」|"......"
+seen02000:11971|Kotarou|「ありっこないだろう、そんなこと！」|"This is impossible!"
+seen02000:11973|Kotori|「………」|"......"
+seen02000:11975|Kotarou|「馬鹿にしてんのかっ！」|"Are you screwing with me?!"
+seen02000:11977|Kotarou|「嘲笑ってんのかっ！」|"Are you mocking me?!"
+seen02000:11978||天に向かって叫ぶ。|I scream to the heavens.
+seen02000:11979||大地に向かってそうするべきか？|Or should I actually be directing my complaints to the earth?
+seen02000:11980||小屋は…俺たちが休憩した小屋と、寸分違わぬものだった。|The shack looks identical to the one we camped at before.
+seen02000:11981||そんなことは有り得ない。|It's impossible.
+seen02000:11982||人間、真っ直ぐに歩いたつもりで逸れてしまうことはあるという。|There are times when people accidentally circle around despite thinking they're heading forward.
+seen02000:11983||それでもまったく同じ場所にたどり着くなんて、ありっこない。|But... it's still impossible to end up in the exact same place you started.
+seen02000:11984||現場には、死体も遺体も死肉も残っていなかった。|There's no bodies nor any other kind of gore in the surrounding area.
+seen02000:11985||戦いの痕跡さえも見当たらない。|There's no signs of combat at all.
+seen02000:11986||だから違う場所とは言い切れない。|But... I can't quite assume it's a different place.
+seen02000:11987||魔物は死んだら粒子に還る。|Familiars turn into dust when they die.
+seen02000:11988||時の因果に吸われたみたいに、なかったことになる。|It's like they're absorbed by the laws of time, erased from existence.
+seen02000:11989||小屋の扉を開けてみた。|I try opening the shack's door.
+seen02000:11990||圭介さんも理香子さんもいない。|Mr. and Mrs. Kanbe aren't there.
+seen02000:11991||徹底していれば、あるいは信じることもできた。|I might have been fooled if the illusion was perfect.
+seen02000:11992||まったく同じ佇まいの、別の場所だと。|I could have believed it was another place that merely looked identical.
+seen02000:11993||逃げる際に置き忘れた荷物さえ、見つけないでいられたなら。|If the gear we forgot in our hurry to escape wasn't resting where we left it.
+seen02000:11995|Kotarou|「………」|"......"
+seen02000:11996||きっと俺たちは、とうに狂っている。|We've probably long gone insane.
+seen02000:11997||頑張ったつもりだった。|I thought I did my best.
+seen02000:11998||破滅的な結末にならないよう、ベストを尽くしてきたはず。|I thought I did everything to avoid the worst possible end.
+seen02000:11999||人間の心は、残酷の前には無力すぎる。|But a human's mind is helpless before the cruelty of reality.
+seen02000:12000||心打ちのめされて立ち尽くしていると、また〈鍵〉が歌いはじめる。|While I stand there with my thoughts in ruins, the Key begins singing again.
+seen02000:12001||…ひどく苛立った。|...The sound grates on my mind.
+seen02000:12004|Key|「―――――」|"―――――"
+seen02000:12006|Kotarou|「…よせ」|"...Stop it."
+seen02000:12008|Key|「―――」|"―――"
+seen02000:12010|Kotarou|「やめろっ！」|"I told you to stop it!!"
+seen02000:12011||つよく肩を揺らす。|I grab its shoulder, shaking it.
+seen02000:12013|Key|「―――」|"―――"
+seen02000:12015|Kotarou|「おまえの目的は何なんだよっ！　どうしたいんだよっ！」|"What the hell is your goal?! What do you want to do?!"
+seen02000:12017|Kotarou|「おまえを守って…あるいは狙って…こんなことになってんだろ！」|"All of this happened because we were protecting you... Because people were after you...!"
+seen02000:12019|Kotarou|「責任取れよ！　釈明のひとつもしろよっ！」|"Take responsibility! At least look sorry!"
+seen02000:12020||小屋の裏手から、一頭の黒犬がぬっと姿を見せた。|A single black hound appears at the back of the shack.
+seen02000:12021||…生き残りだ。|...That's probably one of the few that survived the battle.
+seen02000:12022||熊のような筋骨隆々の怪躯。|Bear-like muscles cover its body.
+seen02000:12023||黒犬にも個体差があって、わけてもこいつは最大のものだろう。|Black hounds aren't all completely identical, and this one definitely looks like the strongest of the bunch.
+seen02000:12025|Kotarou|「…そうかい」|"...I see."
+seen02000:12026||オーロラ展開。リストブレード構築。|I deploy my Aurora and form a wristblade.
+seen02000:12028|Kotarou|「まったく、現実ってのはさ…」|"That's just how it is..."
+seen02000:12029||黒犬がぬっと地を蹴る。|The black hound darts forward.
+seen02000:12030||輝く刃をサイドスロー気味に構える。|I hold my glimmering blade sideways.
+seen02000:12032|Kotarou|「消え失せろぉぉぉぉぉぉぉっ！」|"GO TO HELL!!"
+seen02000:12033||^|...I can't even remember how I fought.
+seen02000:12034||…どんな風に戦ったのか、記憶にない。|Looking at the result, I guess I won.
+seen02000:12035||結果だけを見れば、俺は勝ったようだ。 / 左手はネズミが食い荒らしたみたいだった。|My left hand looks like it was served as dinner for hundreds of starving rats.
+seen02000:12036||じくじくと濡れた、赤いミンチとなっていた。|It's more like bloody minced meat than a part of a human body.
+seen02000:12037||痛みはない。感じていないだけだが。|It doesn't hurt. I don't feel anything.
+seen02000:12038||黒犬と俺、丁々発止。|The black hound and I were evenly matched.
+seen02000:12039||最後に黒犬が自爆したことだけは、かろうじて印象に残っている。|The only thing I vaguely remember is that it exploded when it drew its last breath.
+seen02000:12040||黒犬の体内に埋められた鉄片弾は、死亡と同時に爆散する仕組み。|The idea seems to have been a gift of shrapnel to whoever happened to kill the familiar.
+seen02000:12041||だから今も周囲は硫黄臭い。|That's the reason the place currently stinks like sulfur.
+seen02000:12042||同様のものは相当数いたはずだ。|There were a bunch of these black hounds at the beginning.
+seen02000:12043||圭介さんと理香子さんは、ほとんどの敵を仕留めてくれたらしい。|But it seems like Mr. and Mrs. Kanbe had successfully taken care of most of them.
+seen02000:12044||それに引き替え俺ときたら、たった一匹の魔物と相打ち。|Meanwhile, I almost ended up in a draw against a single beast.
+seen02000:12045||凡夫らしい結末。|A conclusion fitting for my mediocre nature.
+seen02000:12046||…笑っちまうね。|...I chuckle to myself.
+seen02000:12047||〈鍵〉はまだ歌っている。|The Key is still singing.
+seen02000:12048||もう止まることはないようだ。|It doesn't look like it's planning to stop anymore.
+seen02000:12049||〈鍵〉。歌。救済。|The Key. Its song. Salvation.
+seen02000:12050||…興奮の境を過ぎ、左腕が痛み出した。|...The adrenaline wears off, and my left hand begins hurting.
+seen02000:12051||手当をしている暇はない。|But I have no time to patch myself up.
+seen02000:12053|Kotarou|「…行こう」|"...Let's go."
+seen02000:12055|Key|「――――――」|"――――――"
+seen02000:12056||〈鍵〉は、変貌していた。|The Key has changed.
+seen02000:12057||これがあの〈鍵〉？|Is it really... still the same being?
+seen02000:12058||姿が変わっている…。|It looks physically different.
+seen02000:12059||両脚が…木の根のように地面に食い込んでいた。|Its legs have dug into the ground like the roots of a tree.
+seen02000:12060||これじゃもう歩けない。|We won't be able to move like this.
+seen02000:12061||〈鍵〉は樹木になろうとしているのか？|Is it actually trying to become a tree?
+seen02000:12063|Key|「―――――」|"―――――"
+seen02000:12065|Kotarou|「〈鍵〉ってなんなんだ…」|"Just what are you...?"
+seen02000:12066||この歌を聴いていると不安になる。|The sound of its songs intuitively makes me anxious.
+seen02000:12067||すべてが優しく分解されてしまうような感覚。|It feels like it's gently trying to decompose everything that exists.
+seen02000:12068||これは、良くないものだ。|That's... not good.
+seen02000:12069||…殺さねばならない。|...I have to kill it.
+seen02000:12070||〈鍵〉を、ここで、手遅れになる前に、殺さねばならない。|I have to kill the Key before it's too late.
+seen02000:12071||その声は、遺伝子の向こうから届いてくるかのようだ。|It feels like the voice is reverberating in my very genes.
+seen02000:12072||種としての本能が、〈鍵〉を危険視していた。|All of my primal instincts are marking the Key as the ultimate threat.
+seen02000:12073||だからといって…|That said...
+seen02000:12075|Kotarou|「小鳥…」|"Kotori..."
+seen02000:12077|Kotori|「…瑚太朗君」|"...Kotarou."
+seen02000:12078||小鳥は散弾銃を手にしていた。|Kotori is holding a shotgun in her arms.
+seen02000:12079||穂波に沈んでいたものを探し当てたに違いない。|I'm pretty sure she just randomly found it in the field.
+seen02000:12081|Kotori|「おねがい」|"Please."
+seen02000:12083|Kotori|「これからすること、見ないで」|"Don't look at what I'm going to do."
+seen02000:12085|Kotarou|「………」|"......"
+seen02000:12087|Kotarou|「…確かに、〈鍵〉は良くないものかもしれない」|"...I admit that the Key might not be the most beneficial thing to us as members of humankind."
+seen02000:12089|Kotarou|「でも…今まで守ってきたものを殺せるのか？」|"But... are you sure you can kill something you've been protecting for years?"
+seen02000:12091|Kotarou|「おまえの心は、それに耐えられるのか？」|"Can your heart handle that?"
+seen02000:12093|Kotori|「…とっくに限界だよ」|"...It's long past its limit anyway."
+seen02000:12094||自嘲するように笑い、話しはじめる。|Kotori gives me a self-deprecating smile and begins talking.
+seen02000:12096|Kotori|「…本来、魔物は契約者の寿命と引き替えに活動するの」|"...Normally, familiars function by utilizing the life energy of their contractor."
+seen02000:12098|Kotori|「強い魔物ほど、膨大な時間を吸い取る」|"The stronger the beast, the more time it'll suck out of you."
+seen02000:12100|Kotori|「でも宿り木の魔物使いたちが編み出した禁断の技術は…」|"But the forbidden technique discovered by those that designed the Mistletoe..."
+seen02000:12102|Kotori|「〈鍵〉の産道…パワースポットから地球の生命力を吸い出して、支払いにあてることができる」|"They learned how to siphon energy from the power spot ― the Key's birth canal."
+seen02000:12104|Kotarou|「まさか、俺も…？」|"Could it be that I, too...?"
+seen02000:12105||小鳥はうなずく。|Kotori nods.
+seen02000:12107|Kotarou|「でも、それじゃあ〈鍵〉が死んでしまったら…」|"But then, if the Key dies..."
+seen02000:12109|Kotori|「どうなると思う？」|"What do you think will happen?"
+seen02000:12111|Kotori|「あたしの使役する魔物すべての生命力が…一瞬で枯渇することになる」|"I can absorb the life force of every familiar in my arsenal and reduce them to dust with a single snap of my fingers."
+seen02000:12113|Kotarou|「そうだ…俺が魔物なら、助からないことになる」|"I see... I might end up wasting away if I actually turned out to be a familiar."
+seen02000:12114||電気で動くものが、充電する手段を失うようなものだ。|It's just like unplugging an electrical appliance.
+seen02000:12116|Kotori|「でも唯一、消息不明の場合…」|"But if it instead ends up missing and untraceable..."
+seen02000:12117||星から見て、〈鍵〉の消滅が確認できない場合…と小鳥は付け足した。|In the event that the planet can't confirm whether the Key is living or dead...
+seen02000:12118||たちどころに俺は察した。|I quickly catch on to where this is going.
+seen02000:12119||死んだ〈鍵〉は分解し、その生命力は星に還る。|Once the Key dies, it decomposes, returning its life energy to the planet.
+seen02000:12120||人間が死んだら土に還るのと同じに。|It's sort of like how humans normally return to the earth after death.
+seen02000:12121||それをもって、星は〈鍵〉の死を確認できる。|That's most likely how the planet confirms the Key's death.
+seen02000:12122||そして、力の源泉は消滅することとなる。|Once that happens, the energy will probably stop being released from the power spot, as well.
+seen02000:12123||ならば、星に還るその流れを断ってしまえば…|However, if we somehow disrupt that process...
+seen02000:12124||たとえばコンクリートの密室で殺すとか、|For example, if we killed it in a small room made solely out of concrete...
+seen02000:12125||あるいは小鳥なら、結界のようなもので〈鍵〉の死が大地に伝わらないようにできるのかも。|Or maybe Kotori could erect a barrier that would cut off the signal to the planet.
+seen02000:12127|Kotori|「すぐには、星も〈鍵〉の死を判断できないから」|"It takes some time for the planet to process the Key's death."
+seen02000:12129|Kotarou|「俺の命も持つわけだ」|"Which means my life will last however long that takes."
+seen02000:12130||〈鍵〉を星に還さず殺せば助かる。|We'd avoid all risks if we ended up killing the Key in a way that it couldn't return to the planet.
+seen02000:12131||〈鍵〉をこのままにしておけば、救済は起こるが、俺はきっと助からないだろう。|But if we let it do its thing, it'll cause Salvation, and who knows how all of our lives will change.
+seen02000:12132||こんなことになっていたなんて…|I can't believe I've found myself in this situation.
+seen02000:12134|Kotori|「こんなに早く救済が起こるなんて…」|"I didn't expect for Salvation to start so soon..."
+seen02000:12136|Kotarou|「地球がそれだけダメージを受けてるってことかもな」|"Maybe that's just how badly our planet is damaged at the moment."
+seen02000:12138|Kotori|「だから、見ないで」|"So... don't look."
+seen02000:12139||銃口を〈鍵〉の顔に向ける。|Kotori points the gun at the Key.
+seen02000:12140||小鳥は〈鍵〉を保護する誓いをした。|She had promised to protect it with her life.
+seen02000:12141||だけど今、その誓いを破ろうとしている。|Yet, she's now going to break that vow.
+seen02000:12142||とても良くないことのように思えた。|It feels incredibly wrong.
+seen02000:12143||そう、それは…間違っているから。|Yeah... That's because it is.
+seen02000:12145|Kotarou|「…」|"......"
+seen02000:12146||銃口と〈鍵〉の間に立ちふさがる。|I stand in front of the gun.
+seen02000:12148|Kotarou|「…証明できる」|"...I'll prove it to you."
+seen02000:12150|Kotori|「証明？」|"Prove what?"
+seen02000:12152|Kotarou|「俺が魔物じゃないってこと」|"That I'm not a familiar."
+seen02000:12154|Kotori|「…そんなの、無理」|"...That's impossible."
+seen02000:12156|Kotarou|「おまえは魔物に、念じて命令を出してるだろ？」|"You order your familiars around, right?"
+seen02000:12158|Kotarou|「もし俺が魔物なら、おまえの願望に添った行動を取るはずだ」|"If I really was one, I'd always follow your commands."
+seen02000:12160|Kotarou|「だからおまえの願望の反対を実行すれば、魔物ではないと証明できる」|"In which case, all I have to do to prove it is do the opposite."
+seen02000:12162|Kotori|「あたしの願望…？」|"The opposite of what I want...?"
+seen02000:12164|Kotarou|「何もかも投げ出したいって思ってる」|"I'm thinking of throwing everything down."
+seen02000:12166|Kotori|「…」|"......"
+seen02000:12168|Kotarou|「だから俺はおまえに強いるよ」|"As such, I'm going to make you pick..."
+seen02000:12170|Kotarou|「一番過酷な選択を」|"...the toughest choice."
+seen02000:12171||小鳥が泣き笑いの顔になる。|Kotori gives me a smile through her tears.
+seen02000:12173|Kotori|「…まだ苦しめってーの？」|"...You're telling me to suffer even more?"
+seen02000:12175|Kotarou|「そうだ」|"Yeah."
+seen02000:12177|Kotarou|「だって俺は魔物じゃない。天王寺瑚太朗、本人だからな」|"Since I'm no familiar. I'm Tennouji Kotarou, the real thing."
+seen02000:12179|Kotori|「そんなのわかんないじゃない…」|"You don't know that."
+seen02000:12181|Kotarou|「わかる」|"I do."
+seen02000:12183|Kotori|「ならどうして…」|"Then why..."
+seen02000:12185|Kotori|「どうして、性格が正反対になってるんだよぉ！」|"Then why is your personality different from the original Kotarou?!"
+seen02000:12187|Kotarou|「…それは」|"That's..."
+seen02000:12189|Kotori|「瑚太朗君は、そんな明るくなかった！」|"Kotarou wasn't cheerful at all!"
+seen02000:12191|Kotori|「根暗だった！　愛想なしだった！　冷たかった！」|"He was gloomy and cold! He didn't know how to express himself!"
+seen02000:12193|Kotori|「…これっぽっちも優しくなかった」|"...He wasn't nice at all."
+seen02000:12195|Kotori|「あたしのこと…何度も無視した…」|"He ignored me..."
+seen02000:12197|Kotori|「助けてくれなかった…」|"And he didn't save me..."
+seen02000:12199|Kotori|「今の…その性格自体が…あたしの願望の証拠だよっ」|"Your... current personality itself... is the proof that you're affected by my subconscious desires!"
+seen02000:12201|Kotori|「おまえは魔物だ！　あたしが生み出した…心の形をした魔物だ！」|"You're a familiar! You're a familiar that I modeled after my own heart!"
+seen02000:12203|Kotori|「本当の瑚太朗君じゃない…」|"You aren't the real thing at all..."
+seen02000:12205|Kotori|「あたしは、自分の欲望と、恋してたんだ…」|"I fell in love... with my own desires..."
+seen02000:12206||銃口が激しく震える。|The gun trembles.
+seen02000:12208|Kotarou|「…なあ小鳥」|"...Kotori."
+seen02000:12210|Kotarou|「〈鍵〉はおまえにとって重荷なんだろう？」|"The Key is nothing but a burden to you, isn't it?"
+seen02000:12212|Kotarou|「圭介さんたちを蘇生させてくれず、俺に怪我させて、自分の人生まで捧げさせられて」|"Your parents never really resurrected, it ended up injuring me, and it pretty much stole your life away."
+seen02000:12214|Kotarou|「おまえはこいつのこと、持てあましてるみたいだった」|"I think it's too much for you to handle."
+seen02000:12216|Kotori|「違う…」|"No..."
+seen02000:12218|Kotarou|「殺せば契約が破られて力も失うかもしれない」|"You may break your contract and lose your powers if you kill it."
+seen02000:12220|Kotarou|「けど、こいつを狙う連中に殺させる機会はあった…」|"But... you could have easily let the others in pursuit take care of it."
+seen02000:12222|Kotarou|「おまえはそんなことを、何度か考えたはずだ」|"You must have considered that multiple times."

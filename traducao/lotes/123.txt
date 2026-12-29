@@ -1,0 +1,300 @@
+seen01303:369|Kotarou|「こんなとこに人がいるかよ…まともな道もないんだぞ？」|"What would a person be doing here? It's the middle of a forest!"
+seen01303:370||いるとすれば、俺らみたいな物好きくらいだ。|Only thrill-seekers like myself would hang around a place like this.
+seen01303:371||にしても、こんな音を立てたりはしない…。|But I don't know any thrill-seekers who could make a sound like that.
+seen01303:373|Kotarou|「近いってことだ…」|"They must be close..."
+seen01303:375|Kotarou|「木人ってのが凶暴な連中だとまずいな…もう一度遠くから様子を見よう…」|"It'd be bad if these wooden people were aggressive or something... I'd better take another look from a distance."
+seen01303:376||双眼鏡で先を探ってみる。|I scan the area ahead with my binoculars.
+seen01303:378|Kotarou|「………」|"......"
+seen01303:379||いた…。|I can see them.
+seen01303:380||あれが木人…？|Are those wooden men...?
+seen01303:382|Kotarou|「………」|"......"
+seen01303:383||木人と戦う男の姿が見える。|There's a person fighting them.
+seen01303:384||なんだと…やはり木人とは、人を襲う物の怪の類だというのか…？|Huh...? Are they monsters that prey on weary travelers, then...?
+seen01303:386|Kotarou|「ん…」|"Hmm..."
+seen01303:387||よく見ると、木人は動いていない。|Now that I'm getting a better look, it doesn't look like the wooden men are moving.
+seen01303:388||むしろ腹に座布団のようなものが巻き付けられており…。|Rather, they have some sort of cloth wrapped around their stomachs.
+seen01303:389||男はそれに蹴りを入れている…。|And the human man is repeatedly kicking it.
+seen01303:391|Kotarou|「………」|"......"
+seen01303:392||変な汗が出てきた…。|I break into a cold sweat.
+seen01303:394|Sizuru|「………」|"......"
+seen01303:396|Kotarou|「静流…見えたのか？」|"Did you see that, Sizuru?"
+seen01303:398|Sizuru|「かかしさんが…」|"Poor scarecrows..."
+seen01303:400|Kotori|「かかし？」|"Scarecrows?"
+seen01303:402|Sizuru|「ついでにそれを蹴る胴着姿の男も」|"There's a man dressed in martial arts attire kicking them."
+seen01303:404|Kotarou|「………」|"......"
+seen01303:405||俺の目にも、それはかかしを相手に特訓をする格闘家の姿にしか映らなかった。|No matter how I look at it, it's just a martial artist training with wooden dummies.
+seen01303:407|Lucia|「まさかとは思うが、そのネタというのも…」|"Don't tell me this is what that lead was about."
+seen01303:409|Akane|「かかしの見間違えね。はい無駄足、と」|"Someone mistook a dummy for a wooden man. Yep, that's the sound of our afternoon being wasted."
+seen01303:411|Kotarou|「そ、そんなことあるもんか！」|"N-No way!"
+seen01303:413|Kotarou|「今回はたまたまそうだっただけで、実際はあの格闘家も木人に襲われたトラウマを払拭するためにここで修行してるのかもしれないじゃないか！」|"M-Maybe that martial artist is fighting wooden dummies to overcome the trauma of having been attacked by wooden men in the past!"
+seen01303:415|Akane|「愉快な妄想ね…」|"You've got quite a fluid imagination."
+seen01303:417|Sizuru|「だったらあの人に話を聞いてみよう」|"Let's ask him."
+seen01303:419|Kotarou|「え、でもなんかこええよあのひと…そっとしておいて上げたほうがいい類だよ…」|"Huh? You sure? I dunno, he's kinda scary-looking. I don't think I want to get involved."
+seen01303:421|Akane|「じゃ、ぱぱっと町へ帰りましょ。今回も科学の勝利ね」|"In that case, it's time to leave this cursed place. Another victory for science, yay."
+seen01303:423|Akane|「木人はオッサンの残したかかし」|"The wooden man was a wooden dummy that old man left behind in the forest."
+seen01303:425|Kotarou|「絶対違う！　きっと最強の木人にやられた屈辱を晴らすためにあの人は今、堅木を貫く必殺キックを修行してるんだ！」|"No! I'm sure he's just trying to acquire a wood-shattering kick to get his revenge on the wooden people for their past transgressions!"
+seen01303:427|Lucia|「そんなのジムででもやればいいだろ…」|"You can do that in a gym."
+seen01303:429|Kotarou|「とにかく、覚悟決めた！　話を聞いてみるぞ！」|"I changed my mind! I'll go talk to him!"
+seen01303:431|Martial Artist|「拙者はかつてこの森で奇怪な木人に襲われ、その屈辱を晴らすためこうして堅木を貫く必殺の蹴りを修行しているので御座候」|"Aye, 'm trainin' t' acquire a wood-shatterin' kick so I can exact me revenge on th' strange wooden people that attacked me on th' road, me lad."
+seen01303:433|Kotarou|「………」|"......"
+seen01303:434||自分でも引いてしまうほどドンピシャだった。|I can't believe I was right on the mark.
+seen01303:435||てか、人が言ってみるとわかる。|But now that I'm hearing someone else say it...
+seen01303:436||これ妄想の類だ。|It sounds like a complete delusion.
+seen01303:437||脳内でクオリアが崩壊してるんだ。|His perception of the world must've fallen apart long ago.
+seen01303:438||俺自身もそれに囚われかけている迷宮のラビリンスのメイズのような…。|And it's like I've been slowly sinking into a similar labyrinth of entanglement, too...
+seen01303:440|Chihaya|「…瑚太朗？」|"...Kotarou?"
+seen01303:442|Kotarou|「はっ！？　あ、いや…」|"Huh?! Ah, um..."
+seen01303:444|Akane|「大丈夫よ。私も今タイムスリップでもしてきたのかと脳内を混乱させられたわ…」|"It's okay. I felt like I had slipped through time just now, too."
+seen01303:446|Akane|「そうね、この人はいわゆるレイヤーね。ゲームやアニメの登場人物と自分を同一視するあまりにこうしているのだわ…」|"I see. So this person is a so-called soulbonder. He thought of himself as some game or anime character to the extent that it all became real to him."
+seen01303:448|Martial Artist|「拙者は世界をまたに駆け、修行の旅を続けている男」|"My trainin' has carried me all o'er th' world."
+seen01303:449||パスポートを差し出される。|He shows me his passport.
+seen01303:451|Kotarou|「会長…この人マジで全世界またにかけてるんですけど…」|"Prez, this guy isn't kidding about having traveled all over the world."
+seen01303:452||ロシアの国旗の前でレスラーと戦っている写真が挟んであった。|There's a picture of him fighting a giant wrestler in front of a Russian flag stuck between the pages.
+seen01303:454|Akane|「世界をまたにかけるレイヤーなのね…」|"A soulbonder that travels all around the world..."
+seen01303:456|Kotarou|「現実を見てくださいよ。存在してるんすよこれ」|"It's time to face reality, Akane. He's standing right in front of your eyes."
+seen01303:458|Martial Artist|「君たちはなぜここへ？」|"But what brings y' here, little ones?"
+seen01303:460|Kotarou|「あ、いや…その木人とやらを探しにですね…」|"Ah, no... We were looking for a wooden man..."
+seen01303:462|Martial Artist|「危険で御座るぞ！　今すぐに町へ引き返すべきで御座る！」|"That's dangerous! I insist ye return t' town at once!"
+seen01303:464|Kotarou|「あ、いやー」|"Ah..."
+seen01303:466|Kotori|「…格闘家さん、こんなところで本当にその木の人に襲われたの？」|"Mr. Martial Artist, is it really true that you've been attacked by similar people here?"
+seen01303:468|Martial Artist|「うむ…忘れもしない、あれは数年前のこと…」|"Aye, I'd ne'er forget it, lassie. It all happened some years ago..."
+seen01303:469||具体的な数字は忘れてるじゃねえか、と突っ込みたかったが、なんだか無粋な気がして黙っておくことにした。|I consider bringing up that he's already forgotten how many years it's been, but I don't want to needlessly upset this big, muscular man.
+seen01303:471|Martial Artist|「拙者はこの魔の住むといわれる森に篭り、武者修行をするつもりで御座候…」|"I shut meself away from th' mundanity o' th' world in this forest that's been said t' host demons."
+seen01303:473|Martial Artist|「ちょうどこの丘の上を修行地と定め、先人に倣い片眉を落とし、しばし俗世とは離れる心構えで御座った」|"Choosin' this hill as me trainin' grounds, I shaved one o' me eyebrows, as told by me ol' masters, 'n spent some time meditatin' t' let go o' th' pleasures o' th' flesh."
+seen01303:475|Chihaya|「何で眉毛なんか落とすんです？」|"Why would you shave your eyebrow?"
+seen01303:477|Kotarou|「かっこ悪くて里に下りられないからだよ。眉が生えるまでは修行続けなきゃいけなくなるだろ」|"It makes you look dumb so you can't go back to the village until it grows back."
+seen01303:479|Martial Artist|「…そしてその夜のことで御座る。このように周囲の倒木で作った木偶を相手に打ち込みをしていると…」|"It happened one night as I was polishin' me fists on one o' them dummies I made from th' local trees..."
+seen01303:481|Martial Artist|「なんと、突如、背に不意打ちを受けたので御座る」|"...I suddenly received a blow from me rear!"
+seen01303:483|Martial Artist|「背を狙うとは卑怯なり！　拙者はもんどりうって転がり、その曲者へ向けえいやと…」|"'Tis th' highest o' dishonors t' attack someone from the rear! I furled o'er th' ground 'n faced me assailants, but..."
+seen01303:485|Kotarou|「あの、現代口語文で説明してもらえないでしょうか」|"Could you please explain this in a more modern language?"
+seen01303:487|Martial Artist|「なんか背中やられたーと思ったら木の人立ってましたー、みたいな？」|"So I felt this blow from behind, and when I looked back, there was this wooden dude staring straight at me, right?"
+seen01303:489|Kotarou|「ああ、うん…なんか拍子抜けたけどそれわかりやすいです…」|"Ah, okay... It kinda loses the solemnity, but now I can at least understand what you're saying."
+seen01303:491|Martial Artist|「そして拙者は圧倒的な力の差を前に屈し、命からがら森を抜け出たので御座る」|"I succumbed t' its o'erwhelmin' power 'n barely made it out o' th' forest alive."
+seen01303:493|Martial Artist|「そんな拙者を待っていたのは、片眉者の罵声といつ背後を取られるやも知れぬという恐怖で御座った…」|"Wha' awaited me from th' on were long days o' ridicule fer me shaved eyebrow 'n th' terror o' bein' assailed from me back."
+seen01303:495|Martial Artist|「マジトラウマで御座候」|"The shit traumatized me for life, me lad!"
+seen01303:497|Kotarou|「うーん…」|"Hmm..."
+seen01303:498||正直、勘違い分とか抜きにしても、この人は強そうに見える。|This guy definitely looks pretty tough, no matter how you look at him.
+seen01303:500|Kotori|「………」|"......"
+seen01303:501||小鳥が周囲を見回す。|Kotori looks around.
+seen01303:502||辺りにはロープに吊るしたものや、縄を縛りつけたものなど、様々なお手製修行器具が転がっている。|There's all sorts of homemade training equipment there. Some of it is hanging on ropes from the tree branches, too.
+seen01303:504|Kotori|「格闘家さん、結論を言います」|"Mr. Martial Artist, allow me to express my opinion."
+seen01303:506|Martial Artist|「何で御座るか」|"Wha' be it, lassie?"
+seen01303:508|Kotori|「…頭でも打って何か幻でも見たんじゃ…」|"...Are you certain you didn't hit your head and hallucinate the whole thing?"
+seen01303:510|Martial Artist|「……！！」|"...!"
+seen01303:512|Kotarou|「わー、バカ！　こういう人に幻とか禁句！」|"Whoa! You fool! That's a forbidden word in front of these kind of people!"
+seen01303:514|Akane|「もしくは木の枝やなんかを身につけたままのサルを、見間違えでもしたのではなくて？」|"It is also possible you could have mistaken a monkey covered in tree branches for one of your assailants."
+seen01303:516|Kotarou|「そんなはずは…だってこの森、そもそもサルなんて見たことないし」|"That can't be... I've never seen a single monkey in these woods."
+seen01303:518|Akane|「では聞くけれど、木人なんてものをきちんと見たものはいるのかしら？」|"Then have you seen a wooden man? Or has anyone else, for that matter?"
+seen01303:520|Akane|「サルは全世界どこにでもいる。どこにも木人などいない。それが存在するなどというほうが余程『そんなはずは』よ。そんな思考も出来ないの、うつけ」|"Monkeys are common across the world. Wooden people are not. Which one is more likely, hm? Can't you even reason that much, you empty-headed imbecile?"
+seen01303:521||なんかいつも以上に全力で否定されとる…。|Akane sounds even more aggressive than usual.
+seen01303:523|Kotarou|「だ、だって、見た人がいるから…調べたけど、１０年位前からネットでウワサになってたんだぞ？」|"B-But we came all the way here because someone did see them! This stuff was flying around the Internet for over ten years!"
+seen01303:525|Martial Artist|「すまぬ…１０年前の風祭スレ３に初情報として書き込みをした２３１は拙者で御座る…」|"Me apologies, if ye're natterin' about th' Kazamatsuri's Thread #3 from ten years ago, then th' #231 who supplied that information was me."
+seen01303:527|Kotarou|「ぷおおおおおぉぉぉい！」|"PWWHHEEEEY!"
+seen01303:528||変なツッコミしちゃったよ！|I temporarily lose my composure.
+seen01303:530|Martial Artist|「さらに２３６の煽りにイラっときてしまい、フォトショでそれっぽく加工した画像をアップしたのも拙者で御座る…」|"Ah, 'n irritated by #236's rude comments, I was also th' one who uploaded that edited image o' th' monster."
+seen01303:532|Martial Artist|「ちなみにあまりの荒れっぷりに途中で分化、現在の風祭スレは実際の通し番号で言うと１５７に当たるので御座る…」|"Speakin' o' which, th' discussion on that thread heated up too much, so it ended up split into two. Th' current Kazamatsuri's Thread's real number should be #157, if ye wants t' be technical."
+seen01303:534|Kotarou|「このレイヤー野郎！　ＩＴバリバリじゃねえかぁっ！」|"You cosplaying piece of shit! Where's all that knowledge of modern technology coming from?!"
+seen01303:536|Akane|「これが真相ね」|"I believe we've finally arrived at the truth."
+seen01303:538|Martial Artist|「そうで御座るな…拙者は何か勘違いをしていたのかもしれぬ…」|"Indeed... I might 'ave been mistaken all along."
+seen01303:540|Akane|「まあ、色んなところをね…」|"And probably in more ways than one..."
+seen01303:542|Martial Artist|「ありがとう、少年たち。俺、これから副業だったＷｅｂデザイナーに戻るよ！」|"Thank you, kids. Now I can return to my old job as a web designer in peace."
+seen01303:544|Kotarou|「ああ、うん…そうですか…」|"Oh... Yeah, uh... You're welcome."
+seen01303:545||急に普通の人に戻ったぞ。|He suddenly becomes normal.
+seen01303:547|Web Designer|「じゃ、Ｗｅｂの事で何か困ったら俺に連絡してくれ！　いつでも力になるよ！」|"If you ever need a web page designed, be sure to give me a call. I'll make myself available any time for you kids."
+seen01303:549|Kotarou|「………はい」|"...Okay."
+seen01303:550||元格闘家・現Ｗｅｂデザイナーの男は憑き物が落ちたような顔で去っていった。|The ex-martial artist / web designer leaves with a refreshed smile.
+seen01303:554|Kotarou|「………」|"......"
+seen01303:556|Akane|「捏造」|"Forgery."
+seen01303:558|Kotarou|「う、うわぁーんっ！」|"U-Uwaaahhh!!"
+seen01303:560|Kotori|「まあそういうものだよ瑚太朗君」|"Well, there's nothing you could've done, Kotarou."
+seen01303:562|Kotarou|「…いや！　まだ俺は足掻く！」|"...No! I refuse to give up!"
+seen01303:564|Chihaya|「えー、だってもう嘘ってことになったじゃないですか」|"Egh? I thought we already agreed it was all made up."
+seen01303:566|Kotarou|「…あの人の言ってたことが幻じゃなかったって確率がまだ残されてるんだよ！」|"...There's still a possibility he didn't imagine everything!"
+seen01303:568|Lucia|「なんだか聞いてると小数点以下の確率な気がするが」|"From the sound of that story, I feel that possibility has a single-digit percent chance at best."
+seen01303:570|Sizuru|「…下手に動くと危ない」|"...We should be careful."
+seen01303:572|Kotarou|「じゃあわかった、あの人が言ってたのってこの上だろ？　そこだけ見て帰る」|"Okay, that guy said it all happened on that hill, right? Let's check it, and if we find nothing, we go home."
+seen01303:574|Lucia|「残念だが、このままでは日が暮れてしまう。夕闇でも森の中は真っ暗も同然だぞ」|"Unfortunately, the sun's about to set. I'd advise against wandering the forest in the dark."
+seen01303:576|Lucia|「…ここからなら町はすぐだが、奥にいったらどうなるか」|"...We can return to town relatively quickly from here, but it's another story if we push any deeper."
+seen01303:578|Kotarou|「それでも行く」|"I'll still go."
+seen01303:580|Kotarou|「委員長、みんなを引率して帰れるよな？」|"Class Rep, think you could lead everyone back to town?"
+seen01303:582|Lucia|「まあ、それくらいなら…」|"I should be able to manage that, but..."
+seen01303:584|Kotori|「瑚太朗君、こういうとき変に意地になるんだからもー」|"Why do you always have to get so stubborn with these things, Kotarou..."
+seen01303:586|Kotori|「ちゃんとすぐに戻ってくるんだよ？」|"Promise not to take too long, okay?"
+seen01303:588|Kotarou|「ご理解サンクス」|"I knew you'd understand, Kotori."
+seen01303:590|Kotarou|「じゃ、ここで半分解散な」|"I guess we can call it a day here, then."
+seen01303:592|Chihaya|「知りませんよー？」|"Don't blame us if something happens."
+seen01303:594|Kotarou|「まあ、すぐ登って帰ってくるし…心配すんな。むしろおまえらが気をつけて帰れよ」|"Hey, I'll just go up, check, and come right back. Nothing to worry about. You guys take care on the way back."
+seen01303:596|Sizuru|「………」|"......"
+seen01303:597||静流は最後まで心配そうにこっちを振り返る。|Sizuru alone keeps looking back at me with worried eyes.
+seen01303:599|Kotarou|「……さて」|"...Well then."
+seen01303:600||土壁を登りきる。|I clamber up the muddy slope.
+seen01303:602|Kotarou|「………」|"......"
+seen01303:603||周囲に目をやるが…。|I check around.
+seen01303:605|Kotarou|（別に変わったことはねえな…）|(Nothing out of the ordinary...)
+seen01303:606||少し歩いてみる。|I wander for a bit.
+seen01303:608|Kotarou|「ん？」|"Hm?"
+seen01303:609||朽ちたかかしを見つけた。|I find the remains of a rotten wooden dummy.
+seen01303:611|Kotarou|「これがあの格闘家の使ってたやつか…？」|"Is this the thing that martial artist used?"
+seen01303:612||何か、引き裂かれたような痕がある。|It looks like something tore it in two.
+seen01303:613||人間の手でこんな風に木に裂傷をつけられるものだろうか？|Is it even possible to do that with human hands?
+seen01303:615|Kotarou|「うーむ」|"Hmm..."
+seen01303:616||ひとまず写真を撮っておこうか…。|(For starters, I should take a picture, I guess.)
+seen01303:617||懐のデジカメに手をやる。|I ready my digital camera, when suddenly...
+seen01303:619|Kotarou|「！？」|"...?!"
+seen01303:620||背後に気配を感じ、身を翻す。|I feel a presence behind me.
+seen01303:622|Kotarou|「なっ…」|"Wha..."
+seen01303:623||そこにはかかしが立っていた。|A training dummy is standing there.
+seen01303:625|Kotarou|（かかし…こんなとこにあったっけ…）|(I don't remember seeing this one before.)
+seen01303:626||ぎ、とかかしが震える。|It suddenly begins trembling, letting out dry wooden sounds.
+seen01303:628|Kotarou|「………」|"......"
+seen01303:629||ぎぎ。|*CREAK*
+seen01303:630||ぎちぎちぎちぎちぎちぎちぎちぎちぎちぎちぎち……。|*CREEEEEEEEEEEEEEAAAAAK*
+seen01303:632|Kotarou|「も、も…」|"I-It's..."
+seen01303:634|Kotarou|「もくじんだーーー！！！」|"IT'S A WOODEN MAN!!!!!!"
+seen01303:635||カメラ！　いや、人呼ぶのが先か！？|(Picture...! Or should I call someone first?!)
+seen01303:636||みんなもうどこまで行ってるだろ！？　声届くか！？|How far is everyone by now? Will my voice still reach them?!
+seen01303:638|Kotarou|「う、うわぁっ」|"U-Uwahh!"
+seen01303:639||木人がこちらへ歩み寄ってくる。不自然に滑らかで気持ちが悪い。|The wooden man begins advancing towards me with a choppy, creepy gait.
+seen01303:641|Kotarou|「こ、小鳥ー！　ちはやー！　いる、いるんだよ！！」|"K-Kotori!! Chihaya! I found it! I found it!!"
+seen01303:642||全力で叫ぶが、返事はこない。|I scream at the top of my lungs, but there's no reply.
+seen01303:644|Kotarou|「くそ…」|"Damn..."
+seen01303:645||木人に向き直る。|I face the wooden man.
+seen01303:647|Kotarou|「………」|"......"
+seen01303:648||ぐぎぎぎぎ。|*CREEEAK*
+seen01303:650|Kotarou|「…あれ」|"...Huh?"
+seen01303:651||なんか弱そうだぞ、こいつ。|It looks pretty weak, actually.
+seen01303:653|Kotarou|「もしや、友好的に接することが出来るのでは…」|"Maybe I can establish friendly communication with this mysterious beast."
+seen01303:654||よく見れば、ユーモラスな動きをしている。|Its movements can be interpreted as quite humorous, depending on how you look at it.
+seen01303:655||急に危機感が薄れてきた。|The tension leaves my body.
+seen01303:657|Kotarou|「…ハ、ハロー」|"...H-Hello."
+seen01303:658||ぎちぎちぎち。|*CREEEAK*
+seen01303:659||寄ってきた。|It walks up to me.
+seen01303:661|Kotarou|「心が通じたのか…」|"Wow... I'm communicating with it..."
+seen01303:662||目の前に迫ってくる。|It stops right in front of me.
+seen01303:664|Kotarou|「こんにちは、森の人…私の言葉がわかりますか？」|"Hello, proud denizen of this marvelous forest. Do we speak a common language?"
+seen01303:665||努めてやさしく、丁寧に振舞ってみた。|I try to act as cordial as possible.
+seen01303:666||次の瞬間、見事にアッパーをくらい俺はダウンした。|The next moment, an uppercut connects with my jaw, sending me crashing to the ground.
+seen01303:668|Kotarou|「…ガッデム…肉体言語かよ…」|"Goddammit... No need to get all physical right off the bat."
+seen01303:670|Kotarou|「このやろう！　とっ捕まえてサーカスに売り飛ばしてやらぁーっ！」|"You piece of shit! I'm gonna catch you and sell you to the circus!"
+seen01303:671||木人を突き飛ばす。|I push the wooden man away.
+seen01303:672||そしてそのまま掴みかかり…。|Then, I grab its...
+seen01303:674|Kotarou|「…あ、あれ？」|"...H-Huh?"
+seen01303:675||掴もうと思ったら、そのまま倒れてしまった。|I was going to throw it, but it collapsed from my initial push.
+seen01303:676||そして起き上がれない様子。|And now it can't even stand up.
+seen01303:677||ようやく手を突き、立ち上がろうとするが…。|After a few moments, it finally seems to get some leverage with its arm, but...
+seen01303:679|Kotarou|「ふんっ」|"Hmph!"
+seen01303:680||ばき、と蹴りを入れてやった。|I kick it.
+seen01303:681||諦めたのか、そのまま動かなくなった。|It stops moving.
+seen01303:683|Kotarou|「………」|"......"
+seen01303:685|Kotarou|「勝利したのか、俺は…」|"Did I win that easily?"
+seen01303:686||やったぞ。|Yay.
+seen01303:687||モンスターを討伐した…。|I defeated a monster.
+seen01303:688||てか、弱いなこいつ。|Just how weak was that thing?
+seen01303:690|Kotarou|「むっ！？」|"Mm?!"
+seen01303:691||がさ、と茂みの音が。|I hear rustling in the grass behind me.
+seen01303:693|Kotarou|「なんだテメエ！　来るなら何匹でもこいや！　俺がまとめてノックアウトしてやんよ！」|"What now?! You can all come at me at the same time! I'll knock ya all out!"
+seen01303:694||まだ見えぬ敵へ向かって、しゅっしゅっ、とジャブを繰り出す。|I make a few jabs in the direction of the still-invisible enemy.
+seen01303:696|Kotarou|「………」|"......"
+seen01303:698|Kotarou|「……おや、まあ」|"...Oh my."
+seen01303:699||視界が暗転する。|My surroundings grow dark.
+seen01303:700||最後に見たのは、言葉通り小山のような木人の姿だった。|The last thing I see is a wooden man the size of a small mountain.
+seen01303:701||……俺は踏み潰され、地面に埋まった。|...I sink into the soil as it steps on me.
+seen01303:702||合掌。|GG.
+seen01303:705|Kotarou|「…ん…」|"...Ngh."
+seen01303:706||目が醒める。|I open my eyes.
+seen01303:707||誰かに背負われている自分。|Someone is carrying me on their back.
+seen01303:709|Kotarou|（だれだ…）|(Who's this...?)
+seen01303:710||一瞬、横顔が見える。|I catch a glimpse of their profile.
+seen01303:711||見知った顔。小鳥の親父さん、圭介おじさんだ…。|A familiar face, belonging to Kotori's father. Kanbe Keisuke.
+seen01303:712||単身赴任だったはずだが…どうして？|I was out in the woods on my own, so how on earth did I end up in this situation?
+seen01303:713||そういやこの人、猟友会とかでよく森に入ってたな…。|Right. I think he belongs to a hunting association and frequents the woods when he's in town.
+seen01303:714||休日を利用してこっちに帰ってきてたのかもしれない。|Maybe he returned home for the weekend?
+seen01303:715||…助けてもらいましたか、俺。|...Did he save me?
+seen01303:716||安堵すると、再び意識が深くに沈んでいった。|I feel my consciousness slipping away as a wave of relief washes over me.
+seen01303:720|Kotarou|「…面目ない」|"...I'm sorry."
+seen01303:722|Kotori|「だからすぐ戻りなって言ったのに、ほんとにもー」|"That's why I told you to go back right away! Geez!"
+seen01303:723||介抱してくれている小鳥に叱られた。|Kotori scolds me, nursing my wounds.
+seen01303:725|Kotarou|「…あの、圭介おじさんが俺助けてくれたんだよな？　その辺になんかでかいのいなかったか？」|"...Um, Mr. Kanbe saved me, right? Did he see anything big in the area?"
+seen01303:727|Kotori|「でかいのって、どうぶつ？」|"Big? Like an animal?"
+seen01303:729|Kotarou|「あ、うん…」|"Ah... Yeah."
+seen01303:730||今思えば、にわかには信じ難いことだった。|Now that I think about it, everything that transpired is probably a bit hard to believe.
+seen01303:732|Kotarou|「でも俺、実際に木人倒したんだよ。最後にでかいボスが来てやられたけど…」|"I defeated a wooden man, but their huge boss appeared and got me."
+seen01303:734|Kotori|「…お父さんが言うには、瑚太朗君だけが倒れてたって。何もいなかったって」|"...Dad said that you were lying on the ground alone."
+seen01303:735||心配そうに言われる。|I can hear the worry in her voice.
+seen01303:736||これはあれだ。|I know what that sounds like.
+seen01303:738|Kotarou|（小鳥…俺が錯乱してると思ってる…）|(Kotori thinks I'm confused.)
+seen01303:740|Kotarou|「…夢だったんか…？」|"...You think I dreamed it all up?"
+seen01303:742|Kotori|「あの格闘家さんみたいな感じじゃないかな」|"It sounds awfully like that martial artist's story."
+seen01303:744|Kotarou|「うおおぉぉ…そう言われると急激に自信がなくなってきた…」|"Uggghh... It totally makes me lose confidence when you put it like that."
+seen01303:745||結局、デジカメにも撮っておかなかったし、証拠も何もない。|I didn't have time to take any pictures, so I have no way to prove anything.
+seen01303:746||夢だと思っているほうが、俺自身にも良策な気がした。|I feel like admitting it was all a dream would be best for my mental health.
+seen01303:748|Kotarou|「ってこたあ、今回のクエストは…」|"Which means, this week's quest..."
+seen01303:749||俺は一人の男を妄想からリアルに引き戻した！|I was pulled back into reality thanks to a certain man's delusion.
+seen01303:750||…成果、以上。|...That's all we accomplished today.
+seen01303:751||…ということをレポートにまとめ、井上に送ってみた。|...I sum it up in a report and send it to Inoue.
+seen01303:753|Inoue|『ガッカリ度だけは満点』|"That's the most disappointing thing I've ever read."
+seen01303:755|Kotarou|「ふおおおぉ…」|"Ghhh..."
+seen01303:756||全く評価は得られなかった…。|That's the worst evaluation possible...
+seen01304:1|Kotarou|「これにしよう」|"Let's try this."
+seen01304:3|Kotarou|「心霊スポットねぇ…」|"A haunted building..."
+seen01304:4||ま、ひとまずみんなを待とう。|Well, for starters I should wait for everyone to gather in the club room.
+seen01304:6|Akane|「血文字はやんちゃなガキの落書き」|"The bloody letters are a prank by some misbehaving local children."
+seen01304:8|Kotarou|「………」|"......"
+seen01304:9||集まるなりげんなりさせられる。|A way to ruin the mood right off the bat.
+seen01304:11|Akane|「死体の噂はマネキン」|"The rumors of the body come from sightings of a mannequin."
+seen01304:13|Kotarou|「いつもの事のように話の腰を折らんでください」|"I'd appreciate it if you let me finish."
+seen01304:15|Kotori|「心霊スポット、かぁ…」|"A haunted building..."
+seen01304:17|Kotarou|「ん、心当たりでも？」|"Hm? Do you know of it?"
+seen01304:19|Kotori|「小学校の頃、絶対に誰も近寄らない廃屋があったね」|"There was this abandoned building we were told to stay away from in elementary school."
+seen01304:21|Kotarou|「うそ、どこ？」|"Really? Where was it?"
+seen01304:23|Kotori|「学校の裏の林の中…」|"It was in the woods behind school."
+seen01304:25|Kotarou|「…あったっけぇ？」|"...I can't quite remember."
+seen01304:27|Kotori|「思い返してみれば、いっぱい噂があったよ」|"Now that I think about it, there were a lot of rumors about that place."
+seen01304:29|Kotori|「化け物とか殺人鬼が住んでるとか、幽霊の声が聞こえるとか…」|"Like, that monsters or murderers were living there, or that you could hear ghostly voices inside..."
+seen01304:31|Kotarou|「そうだったんか…」|"Dang..."
+seen01304:32||怪談話とか、意外と女子のほうが好きなのかもな。|I remember that girls tend to like ghost stories and such.
+seen01304:34|Akane|「より探索の意味がなくなったわね。都市伝説の類は、大半が小学生の与太話」|"Now there's even less of a reason to investigate it. Most of those urban legends are just nonsense grade-schoolers come up with."
+seen01304:36|Akane|「上半身だけの妖怪なんか、その最たるものね。元はなにがしかの創作で、後は子供たちがうろ覚えで脚色…」|"Especially the stories about monsters that only have an upper body. Those usually come from cartoons the children watch and then mistake vague shadows for familiar shapes."
+seen01304:38|Akane|「結果時速１４０キロの速度で匍匐前進してくる、なんて奇妙珍妙な設定が生まれていくのだわ」|"And then you end up with bizarre setups, like monsters being able to run at 140 km/h."
+seen01304:40|Chihaya|「そんなのに追いかけられてる状態で速度なんて計ってるわけないですしねぇ」|"It's not like you'd have time to measure their speed while you're running away from it."
+seen01304:42|Kotarou|「馬鹿だな、車に乗ってたらスピードメーターで一発だろ」|"You're so freaking dumb. You'd only need one look at the speedometer to see that if you were in a car."
+seen01304:44|Akane|「ふふふ。だとしたらどれだけ強靭な体なのかしらね」|"Hahaha. I wonder what their body would have to be made of?"
+seen01304:46|Akane|「両手だけで体引きずって動いていたら、地面に削れてなくなってしまうんじゃない？　消しゴムみたいに」|"If it doesn't have legs and drags itself against the asphalt at that speed, I'd imagine it'd end up eroding itself like an eraser."
+seen01304:48|Kotarou|「こええこと言わんでくださいよ…」|"Ugh, that's one nasty image you just gave me."
+seen01304:50|Lucia|「まあ、テケテケの話はもういいだろう」|"I think that's enough talk about Teke Teke already."
+seen01304:52|Akane|「そうね。心霊スポットの書き込みなら、すでにいくつか寄せられているわ」|"Indeed. In any case, I already saw a couple of leads regarding ghost-infested locations."
+seen01304:54|Kotarou|「あ、そういやあったな」|"Ah, right. I saw we had some online."
+seen01304:55||改めてブログのコメントを見てみる。|I check the comments on our blog again.
+seen01304:56||投稿者『匿名希望さん／二年ひみつ組』|ID: "Anonymous/second year of [redacted] class" 
+seen01304:57||タイトル『心霊スポット』|Title: "Ghost Location"
+seen01304:58||ゎたレんちの近所の林にあるょ。|There're some woods close to my house. 
+seen01304:59||聞ぃたのゎ自殺者がそこで出て閉鎖されたんだって|I heard a murder happened there and they're closed to the public now. 
+seen01304:60||調査ょろレくね　く|Investigate it for me. Thankies.
+seen01304:62|Kotarou|「なんか『ゎ』とか見ると超イラっとこねえ？」|"Am I the only one who gets irritated at the sight of that word?"
+seen01304:64|Kotori|「でも内容はまともだよ。我慢我慢」|"The content is perfectly fine, though. You've got to control yourself here."
+seen01304:65||投稿者『匿名希望さん／一年ひみつ組』|ID: "Anonymous/first year of [redacted] class" 
+seen01304:66||タイトル『Ｒｅ：心霊スポット』|Title: "Re: Ghost Location"
+seen01304:67||小学校の頃とか男子が噂してたの聞きました！|I remember hearing boys in elementary school talking about that!
+seen01304:68||壁中札が貼ってある部屋があるとか、|Like, there were rooms with lots of charms attached to the wall. 
+seen01304:69||呪いの言葉が書いてあるとか・・・|And there were letters spelling out curses on them and so on.
+seen01304:70||オカ研さんが調査してくれたらうれしいな。|It'd be cool if ORS could check it out. 
+seen01304:71||怖くて中は入れません・・・|I'd be too scared to go there myself.
+seen01304:73|Kotarou|「ほほぅ、一年女子か」|"Oh, that girl's a first year. I see, I see."
+seen01304:75|Chihaya|「どこに食いついてるんです？」|"How is that important?"
+seen01304:77|Kotori|「でも、これはあたくし様情報の裏が取れたと見てよろしいかと」|"But I believe we can agree that this coincides with the information I have shared."
+seen01304:79|Kotarou|「そうだな…よし、行ってみよう」|"Yeah... All right, let's go and check it out then."
+seen01304:81|Akane|「私は後から行くわ」|"I'll catch up later."
+seen01304:83|Kotarou|「え、そもそも来るんですか？」|"Huh? Will you really come?"
+seen01304:85|Akane|「ほっといていいならそれでいいけど」|"I won't if you don't need me."
+seen01304:87|Kotarou|「や、そりゃ来てもらった方がいいですけど…」|"No, uh... I'd love for you to come with us."
+seen01304:89|Chihaya|「最初から来てくれた方が何かと助かるんですけどー」|"I think it'd be more fun if you came with us from the start."
+seen01304:91|Akane|「その廃墟はどこの管理下なのかしらね。交番の中まで調査したいなら、私は何もせずただ付いて行くわ」|"Do you know whose property that abandoned building is? I can come right away if in your investigation you don't mind including an overnight stay in prison."
+seen01304:92||要は根回ししといてくれるって事か。|In short, she's going to make sure our activities won't attract the eyes of law enforcement.
+seen01304:94|Kotarou|「いや…じゃ、お願いします」|"Uh... Your help is much appreciated."
+seen01304:96|Akane|「…ええ」|"...Yes."
+seen01304:98|Lucia|「廃墟か…不良のたまり場なんかになってなければいいんだが」|"An abandoned building... I hope it hasn't turned into a secret ground for delinquents."
+seen01304:100|Kotarou|「まあ前衛２支援・回復２のＰＴだから余裕だろ」|"We've got two damage dealers and two support/healers in the party. It'll be a piece of cake."
+seen01304:101||前衛。|Damage dealers.
+seen01304:104|Kotori|「…瑚太朗くんは？」|"...What about you?"
+seen01304:106|Kotarou|「俺は勇気が最大の武器な人で」|"My main weapon is courage."
+seen01304:108|Kotori|「村人？」|"A villager?"

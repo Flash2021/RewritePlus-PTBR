@@ -1,0 +1,300 @@
+seen01025_m00:536| (Z
+seen01025_m00:540|"Mais um troço."
+seen01025_m00:542|Você obteve Garra Jacaré!
+seen01025_m00:544| (Z
+seen01025_m00:548|"Como era de esperar de um depósito de lixo, tá cheio de troço."
+seen01025_m00:550|Você obteve Casca de Ovo!
+seen01025_m00:552|"Pegou coisa demais! Já chega!"
+seen01025_m00:554|A Kotori jogou fora todos os seus troços!
+seen01025_m00:556|"...E eu queria juntar esses itens de material pra fazer uma arma nova."
+seen01025_m00:558|"Não tem esse sistema."
+seen01025_m00:561| (Z
+seen01025_m00:565|"Como era de esperar de um depósito de lixo, tá cheio de troço."
+seen01025_m00:567|Você obteve Casca de Ovo!
+seen01025_m00:569|"Aqui... parece um lugar que daria um ponto de plantio, mas..."
+seen01025_m00:571|"Tem pássaro voando com fome no céu, o chão tá cheio de prego enterrado, parece que tem muito inseto e tá escuro demais pra trabalhar."
+seen01025_m00:574|"Assim não dá pra plantar semente."
+seen01025_m00:577|"Tem uma lâmpada. Acho que dá pra acender com pilha..."
+seen01025_m00:579|"Tenho uma pilha AA e uma garra jacaré. Vamos tentar acender com isso."
+seen01025_m00:581|A lâmpada acendeu!
+seen01025_m00:583|"Agora tenho que dar um jeito nos pássaros..."
+seen01025_m00:585|"Por sorte, tenho o bumerangue."
+seen01025_m00:587|Você espantou os pássaros!
+seen01025_m00:589|"Agora, a terra..."
+seen01025_m00:591|"Já sei! Juntando com o ímã não fica mais rápido?"
+seen01025_m00:593|Você recolheu os pregos com o ímã!
+seen01025_m00:595|"Quanto aos insetos... o pão de porco de papelão solta um cheiro que parece espantar inseto, então com certeza serve."
+seen01025_m00:597|Você espantou os insetos com o cheiro do pão de porco de papelão!
+seen01025_m00:599|"Por último, se eu misturar a casca de ovo na terra como adubo..."
+seen01025_m00:601|"Milagrosamente, consegui fazer um ponto de plantio com os itens que juntei!"
+seen01025_m00:603|"Não era só jogar a semente, sem toda essa preparação?"
+seen01025_m00:605|"Não fala assim."
+seen01025_m00:607|Plantei as sementes que ganhei naquela terra.
+seen01025_m00:609| (Z
+seen01026:3|Terça-feira, 26 de outubro
+seen01026:5|"Muito beeem, hoje também vou dar o meu melhor!"
+seen01026:7|"Vou me animar e fazer a ginástica do programa infantil da manhã antes de ir pra escola! Uhu! Wonderful morning!"
+seen01026:9|"Vou virar o leite de uma vez sóóó!"
+seen01026:11|"Bufooo! Cuspi!"
+seen01026:13|"......"
+seen01026:15|"Uma mudança desse tamanho até que cairia bem, mas..."
+seen01026:16|Tirando o leite escorrendo pelo nariz, era a mesma manhã de sempre.
+seen01026:18|"Ué... a Sizuru não veio de novo?"
+seen01026:20|"Ela disse que ia se atrasar um pouco."
+seen01026:22|"Hmm."
+seen01026:23|...Não vai me dizer que fizeram ela pegar a faxina de novo.
+seen01026:25|"Vou dar uma de herói da justiça rapidinho."
+seen01026:27|"Vai se transformar?"
+seen01026:29|"Transformar, não. Batalha, talvez."
+seen01026:31|"Que trabalheira, hein."
+seen01026:33|"...Não entendi muito bem, mas tome cuidado."
+seen01026:35|"Pode deixar!"
+seen01026:36|...Bom.
+seen01026:39|"......"
+seen01026:41|"Eu sabia."
+seen01026:42|A Sizuru estava varrendo sozinha.
+seen01026:44|"?"
+seen01026:46|"Vim te buscar."
+seen01026:48|"...Hmm."
+seen01026:49|Ela encolhe os ombros, desanimada, com cara de quem pede desculpas.
+seen01026:51|"Faxina sozinha de novo?"
+seen01026:52|Assente, assente.
+seen01026:54|"Deixa eu perguntar: quando é o seu dia de faxina?"
+seen01026:56|"...Quando?"
+seen01026:58|"É."
+seen01026:59|Hmm, ela começa a pensar.
+seen01026:61|"Não é ontem nem hoje, né?"
+seen01026:62|Assente.
+seen01026:64|"...Então por que é você que tá fazendo?"
+seen01026:66|"Parece que tinham compromisso."
+seen01026:68|"...Ah, é."
+seen01026:70|"Você é amiga dessas pessoas?"
+seen01026:72|"...Amiga, não."
+seen01026:74|"Entendi..."
+seen01026:75|Resumindo.
+seen01026:76|Estão empurrando o serviço para a Sizuru, não é?
+seen01026:78|"Sizuru, uma coisa dessas você pode recusar de vez em quando, viu."
+seen01026:80|"Recusar...?"
+seen01026:82|"Você não tem obrigação de fazer."
+seen01026:84|"Me pediram, então tenho que fazer."
+seen01026:85|Ela deve ser do tipo que não consegue dizer não quando pedem...
+seen01026:87|"Haah..."
+seen01026:89|"...O que foi, Kotarou?"
+seen01026:91|"Se não quiser, recusa."
+seen01026:93|"......?"
+seen01026:94|"Não é que eu não queira, algum problema?" — diz a cara serena dela.
+seen01026:96|"Entendi..."
+seen01026:97|Ela é assim.
+seen01026:98|Isso não é ruim. Pelo contrário, no sentido de ser gente boa, é quase o nível máximo.
+seen01026:99|O problema é quem se aproveita disso pra jogar o serviço nas costas dela.
+seen01026:100|Senti raiva dessa gente.
+seen01026:102|"Kotarou, você está bravo?"
+seen01026:104|"Não com a Sizuru."
+seen01026:106|"Com o quê?"
+seen01026:108|"Com o grande mal chamado sociedade humana."
+seen01026:109|Sou um rapaz que se indigna com a existência desse tipo de gente na sociedade.
+seen01026:111|"Kotarou."
+seen01026:113|"Hm."
+seen01026:115|"Se o Kotarou está bravo por minha causa, quero que espere na sala do clube depois da aula."
+seen01026:117|"Vou me atrasar um pouco, mas vou com certeza."
+seen01026:119|"...Você..."
+seen01026:120|Não é gente boa demais, não?
+seen01026:121|Isso, ao contrário, me deixou preocupado.
+seen01026:123|"Não, eu vou ajudar."
+seen01026:125|"......"
+seen01026:127|"Se você mandar eu parar chorando e berrando, eu paro, mas..."
+seen01026:129|"Basicamente, eu sou o tipo de personagem que vem ajudar."
+seen01026:131|"......"
+seen01026:133|"Então, vamos resolver isso rapidinho."
+seen01026:134|Como ontem, começo a limpar o quadro.
+seen01026:136|"...Tá."
+seen01026:138|"Parece contente."
+seen01026:140|"Dois é melhor que um."
+seen01026:142|"Pois é."
+seen01026:143|Se a Sizuru está bem com isso, então tudo bem.
+seen01026:144|Então, pelo menos, vou deixar a coisa o mais divertida possível.
+seen01026:146|"Hm-hm-hmm ♪ hm-hm-hmm-hm-hmm ♪"
+seen01026:148|"Taaa-rari-ra-ta-tará ♪"
+seen01026:149|Ritmado, cantarolando.
+seen01026:150|Fazendo assim, a coisa fica divertida mesmo.
+seen01026:152|"......"
+seen01026:154|"Ei!"
+seen01026:155|E você, não vai?, tento animá-la.
+seen01026:157|"......"
+seen01026:158|Ela ficou sem jeito.
+seen01026:160|"Entendi. Dizem que até macaco sabe sentir remorso. Eu entendo, não liga."
+seen01026:162|"......"
+seen01026:163|Agora ela começou a pensar.
+seen01026:164|...O clima já não está para cantarolar...
+seen01026:166|"Hã, o que houve, Sizuru-san?"
+seen01026:168|"......"
+seen01026:170|"Se eu não conheço, não consigo cantar..."
+seen01026:171|Pelo jeito, ela não conhecia.
+seen01026:173|"Vamos de uma que você conhece, então."
+seen01026:174|Era uma música que tocava em todo lugar quando eu era criança... um ano só de diferença e já tem abismo de geração?
+seen01026:175|Talvez seja melhor tema de novela recente.
+seen01026:177|"Ja-ja ♪ ja-ja-ja-ra-ja-ja-ja-jaaan ♪"
+seen01026:179|"Tcha-ra-ri-raaa ♪ tcha-ra-tcha-tcha-tcha-raaa ♪"
+seen01026:181|"Tcha-ra-ri-raaa."
+seen01026:182|Ela entrou na onda.
+seen01026:183|Como não era um trabalho grande, acabou num piscar de olhos.
+seen01026:185|"Então, vamos?"
+seen01026:187|"......"
+seen01026:188|Enquanto guardamos a vassoura e a pá no armário.
+seen01026:190|"Desculpa, Nakatsu-san!"
+seen01026:191|A porta se abre com um ruído e duas alunas entram correndo.
+seen01026:192|Uma delas é a garota alta que vi ontem. A diferença de altura entre as duas é enorme: a outra é mais ou menos do tamanho da Sizuru.
+seen01026:194|"?"
+seen01026:196|"É-é que... o compromisso acabou cedo, então voltamos correndo."
+seen01026:198|"A faxina já acabou."
+seen01026:200|"Ah... desculpa."
+seen01026:202|"Se for agradecer, agradeça a ele também."
+seen01026:204|"...Não, que é isso."
+seen01026:205|O clima estava meio difícil de entrar, então eu pretendia ficar escondido.
+seen01026:207|"Hã?! V-você é veterano, né..."
+seen01026:209|"Sou do segundo ano."
+seen01026:211|"Hã, por acaso você ajudou a Nakatsu-san...?"
+seen01026:213|"Bom, a gente é do mesmo clube, digamos."
+seen01026:215|"A Nakatsu-san tá num clube?!"
+seen01026:217|"Mais ou menos, como ajudante."
+seen01026:219|"Se tivesse falado, eu pedia pra outra pessoa...!!"
+seen01026:221|"Não tô entendendo muito bem, qual é a situação?"
+seen01026:223|"Ah, é que a gente tinha uma reunião de elenco e precisava ir logo depois da aula..."
+seen01026:225|"É a próxima peça do clube de teatro, mas uma pessoa saiu e a gente tinha que escolher um substituto às pressas."
+seen01026:227|"A gente é líder do primeiro ano, então tinha que chegar antes pra preparar as coisas..."
+seen01026:229|"...Entendi."
+seen01026:230|Era um motivo de força maior, então...
+seen01026:232|"Hã, acabou rápido, então voltamos, mas..."
+seen01026:234|"Aqui também acabou, não precisa se preocupar."
+seen01026:236|"Obrigada, Nakatsu-san..."
+seen01026:238|"Ah, obrigada também, senpai."
+seen01026:240|"Ah, é, esqueci de me apresentar... sou colega de turma da Nakatsu-san, Tsukamoto."
+seen01026:242|"Sou a Umeda. Muito obrigada."
+seen01026:243|As duas fazem uma reverência ao mesmo tempo.
+seen01026:245|"De nada..."
+seen01026:247|"Não precisam voltar?"
+seen01026:249|"Ah, então, na próxima vez que for a sua vez, a gente troca com você!"
+seen01026:251|"...Não precisa, tudo bem."
+seen01026:253|"Não, nessa hora a gente faz, sim..."
+seen01026:255|"Que nada..."
+seen01026:257|"Não, eu faço."
+seen01026:259|"C-como é?!"
+seen01026:261|"Pelo contrário, me deixem fazer..."
+seen01026:262|Para me punir pela suspeita esquisita que tive.
+seen01026:264|"N-não, imagina, você é veterano!"
+seen01026:266|"Idade não tem nada a ver."
+seen01026:268|"A-acho que tem, sim!"
+seen01026:270|"Então... e se o veterano fizer junto com a gente?"
+seen01026:272|"É isso."
+seen01026:274|"Acho que não é isso, não!!!"
+seen01026:276|"...Kotarou."
+seen01026:278|"Hm."
+seen01026:280|"Está deixando elas sem jeito."
+seen01026:282|"...Entendi."
+seen01026:284|"Não, sem jeito não, é mais que a gente fica constrangida..."
+seen01026:286|"Hã, sério, não precisa, a gente faz sozinha."
+seen01026:288|"Entendi..."
+seen01026:290|"Então, muito obrigada mesmo, viu."
+seen01026:292|"Tá."
+seen01026:294|"A gente troca com certeza!"
+seen01026:296|"...Entendido."
+seen01026:301|As duas voltaram, apressadas.
+seen01026:303|"......"
+seen01026:304|Foi engano meu.
+seen01026:306|"...É."
+seen01026:308|"É?"
+seen01026:310|"É."
+seen01026:312|"É."
+seen01026:313|Tipo "viu?".
+seen01026:315|"Pois é..."
+seen01026:317|"Então, vamos."
+seen01026:319|"...Eu sou um vexame?"
+seen01026:321|"O Kotarou não é vexame."
+seen01026:323|"Em qualquer lugar?"
+seen01026:325|"Em qualquer lugar, não é vexame."
+seen01026:327|"Acho que, se eu aparecer em qualquer lugar mesmo, vai ser um vexame..."
+seen01026:329|"......"
+seen01026:330|Hmm, ela começa a pensar.
+seen01026:332|"Foi mal, bom, vamos?"
+seen01026:334|"Vamos."
+seen01026:335|Saímos da sala.
+seen01026:336|...Pelo jeito, o mundo não está tão perdido assim.
+seen01026:337|Talvez eu só seja desconfiado demais, nada mais.
+seen01026:338|Tem muita gente boa por aí também.
+seen01026:339|Fui obrigado a reconfirmar uma coisa óbvia, que nem precisava ser reconfirmada.
+seen01026:341|"Outro dia, graças ao Yoshino-kun, fizemos um vídeo maravilhoso! Então, desta vez, quero fazer algo pra deixar o Yoshino-kun feliz!!"
+seen01026:343|"...Em vez disso, não seria melhor deixá-lo em paz? Acho que ele ficaria mais feliz."
+seen01026:345|"É verdaaade."
+seen01026:347|"Nada disso. Ele, lá no fundo, deve ter ficado todo animado de brincar com a gente."
+seen01026:349|"É mesmo..."
+seen01026:351|"Bom, retribuir não é uma coisa boa?"
+seen01026:353|"E o que vamos fazer?"
+seen01026:355|"Outro dia eu tava ouvindo rádio e tinha um quadro tipo carta pra um amigo."
+seen01026:357|"Aí o DJ lê em voz alta, e acho que, se a pessoa ouvir isso no rádio de verdade, vai se emocionar demais."
+seen01026:359|"Vai mandar agora? Não é uma coisa demorada demais?"
+seen01026:361|"Ingênua. Hoje em dia, qualquer um transmite fácil, a qualquer hora, por rádio na internet."
+seen01026:363|"Depois do site de vídeo, de novo uma coisa cibernética, hein."
+seen01026:365|"Por falar nisso, o que aconteceu com o vídeo daquele dia?"
+seen01026:367|"Revi e era um vídeo vergonhoso demais, então desisti de publicar."
+seen01026:369|"Então não fizemos vídeo maravilhoso nenhum..."
+seen01026:371|"Mas ele colaborou, né. Quero fazer alguma coisa por ele."
+seen01026:373|"Isso quer dizer que você quer zoar com ele?"
+seen01026:375|"Nada disso. O meu coração transborda pureza."
+seen01026:377|"E o que nós devemos fazer?"
+seen01026:379|"Primeiro..."
+seen01026:381|"Presidente, posso pegar o microfone e o PC emprestados?"
+seen01026:383|"Equipamento de gravação? Não tenho nada de mais."
+seen01026:385|"Dá e sobra."
+seen01026:386|Ligo o microfone no PC.
+seen01026:388|"Hmm..."
+seen01026:389|Abro o programa de gravação.
+seen01026:391|"Alô, alô, testando."
+seen01026:392|Reproduzir.
+seen01026:394|"Alô, alô, testando."
+seen01026:395|A gravação de teste também deu certo.
+seen01026:397|"Então, todo mundo chama o nome do Yoshino."
+seen01026:399|"E o que você vai fazer com isso?"
+seen01026:401|"Vou gravar e editar depois. O principal é a minha narração."
+seen01026:403|"Quero pôr como efeito sonoro. Com a voz de todo mundo, fica mais emocionante..."
+seen01026:405|"Com certeza ele vai ficar feliz."
+seen01026:407|"É-é, né!"
+seen01026:409|"Você engasgou por um segundo."
+seen01026:411|"Você mesmo não está com a consciência pesada?"
+seen01026:413|"Nada disso. O meu coração transborda pureza."
+seen01026:415|"Parece a palavra que menos combina com você..."
+seen01026:417|"Bom, vamos gravar!"
+seen01026:418|Mudo de assunto à força.
+seen01026:420|"Bom, então chamem o nome com todo o sentimento de gratidão."
+seen01026:422|"Então, primeiro a presidente."
+seen01026:423|Mexo no mouse ao mesmo tempo.
+seen01026:425|"Clique! Vai!!"
+seen01026:427|"Tsc, Yoshino."
+seen01026:429|"Não fala como quem cospe."
+seen01026:431|"Falei como sempre."
+seen01026:432|Bom, isso é verdade.
+seen01026:434|"Posso regravar?"
+seen01026:436|"Por quê?"
+seen01026:438|"É que essa voz... com isso no fundo, qualquer carta emocionante só vai levantar suspeita..."
+seen01026:440|"Sinto muito, mas não tenho o menor sentimento de gratidão."
+seen01026:442|"Aí é que tá, faz por educação, vai. Não precisa sentir nem um pingo de gratidão."
+seen01026:444|"Parece que, de repente, o objetivo original virou pó..."
+seen01026:446|"Então, vai! Pode ir."
+seen01026:448|"Yoshinooo ♪"
+seen01026:450|"Yoshinooo."
+seen01026:452|"Yoshino."
+seen01026:454|"Y-Yoshino?"
+seen01026:456|"Yoshiiino."
+seen01026:458|"Agora todo mundo junto, cantando."
+seen01026:460|"Yoshiii-nooo ♪"
+seen01026:462|"OK, perfeito."
+seen01026:463|Confiro os dados salvos também. Tudo certo.
+seen01026:465|"Bom, então vou dar uma saída pra editar."
+seen01026:467|"Não dá pra fazer aqui?"
+seen01026:469|"Dá vergonha. A narração é minha."
+seen01026:471|"Então vai na paaaz~"
+seen01026:473|"Vai na paaaz, freguês!"
+seen01026:474|Parecia uma feirante.
+seen01026:476|"......"
+seen01026:478|"Bem-vindo de volta, Kotarou-kun."
+seen01026:480|"Vai na paaaz, freguês!"
+seen01026:481|Parece que ela gostou.

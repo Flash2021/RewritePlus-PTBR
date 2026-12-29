@@ -1,0 +1,300 @@
+seen01006:1643||^|A blackout?! Did I blow a fuse?!
+seen01006:1644||停電か？　ブレーカー飛んだか？ / まさか霊…|It wouldn't happen to be the work of a ghost, would it...?
+seen01006:1645||暗闇の中に閉じこめられたのか？|(Don't tell me it used some dark power to entrap me.)
+seen01006:1646||密室と闇…まずい組み合わせだと思った。|Trapped in a pitch-black room... That doesn't sound safe at all.
+seen01006:1648|Kotarou|「や、闇の力が増大する！？」|"I-Is it me, or is the darkness growing thicker?!"
+seen01006:1649||ここにはいられない！|I have to get out of here!
+seen01006:1650||廊下に逃れようとしたが、ドアが開かない。|I try to escape into the corridor, but the door won't budge.
+seen01006:1651||ガチッ！　ガチッ！|*RATTLE* *RATTLE*
+seen01006:1653|Kotarou|「オゥフッ！」|"Oowgh!"
+seen01006:1655|Kotarou|「開けろやコラ！」|"Open up, you piece of...!!"
+seen01006:1656||なんで閉鎖されてんだ！|What's with this door?!
+seen01006:1657||ポリゴンゲームによくある罠かよ！|One of the most common traps in 64-bit games!
+seen01006:1659|Kotarou|「開けっ！　助けてー！　小鳥ーっ！！」|"Open up! Help!! Kotori!!"
+seen01006:1660||恐怖のあまり女に助けを求める俺。|Out of desperation, I begin begging for a woman to come save me.
+seen01006:1661||必死に叫ぶのだが、誰も駆けつけてくる様子がない。|I shout from the bottom of my lungs, but unfortunately, it doesn't sound like any help is coming.
+seen01006:1662||当然だ。無人なんだから。|Not too surprising, given the empty state of my house.
+seen01006:1663||心霊映画でも、霊に襲われている場所ってのは閉鎖空間化していることが多かった。|In most horror movies, people get attacked by spirits in these kind of isolated spaces all the time.
+seen01006:1665|Kotarou|「ならンダ！」|"Whalcony!"
+seen01006:1666||舌がもつれて『ならベランダだ』という言葉が縮んでしまった。|My tongue has grown numb from panic, forcing me to pronounce "What about the balcony?!" in a weird and slurred manner.
+seen01006:1667||反対側のガラス戸に飛びつく。|I rush to the glass windows on the opposite side of the room.
+seen01006:1668||二階だが、いざとなれば飛び下りるまでだ。|My room is on the second floor, but if worst comes to worst, I can probably jump down without breaking my neck.
+seen01006:1669||どんなに力をこめても開かない。|But no matter how hard I push on the balcony's door, it won't open, either.
+seen01006:1670||凍結したみたいに微動だにしない。|It almost feels like it has been frozen.
+seen01006:1672|Kotarou|「こうなったら…！」|"In that case..."
+seen01006:1673||椅子を手に取り、思いっきりガラスに叩きつけた。|I pick up my chair and smash it against the glass.
+seen01006:1674||タイヤを叩いたような感触だった。|...But it's just like hitting rubber.
+seen01006:1675||固いものを叩いた反作用で、俺はよろめく。|I stagger back, repelled by the force of the impact.
+seen01006:1676||そして、ガラスは割れていなかった。|The glass didn't break.
+seen01006:1678|Kotarou|「心霊ＦＩＥＬＤ！？」|"Is this a ghost field?!"
+seen01006:1679||強力な霊的障壁が、物理的な破壊を拒んでいるに違いなかった。|A powerful paranormal shield must be protecting the window from any physical harm.
+seen01006:1680||怨霊映画でもしばしば見られる現象だ。|This phenomenon comes up in movies from time to time.
+seen01006:1681||バットで殴ろうが蹴りをくれようが、無駄なのだ。|When those kind of shields were activated, you could hit them with a baseball bat, but it wouldn't have any effect.
+seen01006:1682||粗暴な者、向こう見ずな者から順にとり殺されていくのだ。|And of course, ghosts always make sure to punish the most violent characters first.
+seen01006:1683||恐怖の霊的密室に閉じこめられてしまった。|So in short, I'm trapped inside a haunted room of pure terror.
+seen01006:1685|Kotarou|「…っ！」|"...!"
+seen01006:1686||途端に闇が深まった気がした。|It feels like the darkness has suddenly grown even thicker.
+seen01006:1687||霊が人を襲うタイミングを感じた。|Signifying the moment when the monsters shift to a more direct attack.
+seen01006:1689|Kotarou|「…ご冗談」|"...This is all a joke, right?"
+seen01006:1690||不意に電気がつく。|The lights suddenly turn back on.
+seen01006:1692|Kotarou|（霊が…攻撃の機を逸した…？）|(Did it... miss?)
+seen01006:1693||あるいは本気でただの停電だったか。|Or maybe it really was just a blackout after all?
+seen01006:1695|Kotarou|「そうだよ…」|"Of course it was..."
+seen01006:1697|Kotarou|「霊なんているはずないって…」|"Ghosts aren't real..."
+seen01006:1698||人の足形が部屋中にスタンプされていた。|Footprints fill my entire room.
+seen01006:1699||天井や壁、ありとあらゆる場所に、足形。|The ceiling, the walls... They're everywhere.
+seen01006:1700||汚れた足で、壁や天井を歩き回ったみたいな。|As though someone had been strolling around on every surface with their dirty feet.
+seen01006:1701||そんなことが人間にできるはずもなく。|There was no way a human could have accomplished something like that.
+seen01006:1703|Kotarou|「………あたしって霊感強い方なのー」|"...They follow me around, you see."
+seen01006:1704||どっかで聞いたようなうわごとを吐いて、俺は気絶した。|I repeat some nonsensical line I heard on TV once... and promptly faint again.
+seen01006_m00:1|Kotarou|「人も少ないし、この辺なら見つかることはなさそうだ」|"Not many people over there. Might be a good way to go if I want to slip by unnoticed."
+seen01006_m00:4||■マッピー／既読■　ID:| (Z
+seen01006_m00:8|Kotarou|（なんかおかしいな…ここってこんな長い道だったっけ？）|(Odd... Was this street always so long?)
+seen01006_m00:10|Kotarou|（見覚えのない道ってわけじゃないんだが…）|(It's not like it's my first time through here...)
+seen01006_m00:13||■マッピー／既読■　ID:| (Z
+seen01006_m00:17|Kotarou|（誰ともすれ違わない…）|(I haven't passed a single person.)
+seen01006_m00:19|Kotarou|（この時間に歩いてる人が誰もいないって…ゴーストタウンじゃあるまいし）|(It suddenly feels like I'm in a ghost town. This can't be right.)
+seen01006_m00:22||■マッピー／既読■　ID:| (Z
+seen01006_m00:26|Kotarou|「………」|"......"
+seen01006_m00:28|Kotarou|（何か違和感を覚える…）|(Okay, there's definitely something wrong with all this.)
+seen01007:3||１０月７日(木)|Thursday, October 7th
+seen01007:5|Kotarou|「………」|"......"
+seen01007:7|Kotori|「しょんぼりしてる」|"You don't look so good."
+seen01007:9|Kotarou|「げんなりしてるんだ…」|"I'm totally worn out."
+seen01007:11|Kotarou|「あと寝不足かな」|"I didn't get a lot of sleep, either."
+seen01007:13|Kotori|「不眠？」|"Insomnia?"
+seen01007:15|Kotarou|「怖眠だな」|"No, just sleepophobia."
+seen01007:16||昨日の夜のこと。|After yesterday night...
+seen01007:17||十二分な恐怖体験だが、朝に目が覚めると、部屋から足形が消え去った後だった。|All of the creepy footprints in my room had disappeared by the time I regained consciousness.
+seen01007:18||…夢で済まされないような事態が続いている。|...I can't really write this stuff off as just nightmares anymore.
+seen01007:20|Kotori|「妙だね」|"That's weird."
+seen01007:22|Kotori|「君んちのベランダガーデン、安眠効果の高いハーブが植わってるのに」|"The herbs growing on your balcony have a calming effect, so you really should be sleeping better."
+seen01007:24|Kotarou|「ベランダのアレか？　そんな効果があったのか？」|"Really? I didn't know they did anything."
+seen01007:26|Kotori|「リラックス効果、加湿効果、空気清浄効果、心理的効果」|"Relaxation, humidification, air purification..."
+seen01007:28|Kotori|「個々の組み合わせで、様々な効き目が」|"The lineup on your balcony does all sorts of things."
+seen01007:30|Kotarou|「寒いから窓閉じてんだけど…」|"It was cold outside, so I closed the window..."
+seen01007:32|Kotori|「それでも効果があるようにしてある」|"That still shouldn't have made a difference."
+seen01007:34|Kotori|「どんな隙間からでも室内に入り込んで、わずかな量でも中の人間に確実な影響を引き起こす…」|"The scent of my herbs can pass through the smallest of gaps, and your body only needs a little bit for it to start working anyway."
+seen01007:36|Kotarou|「超高性能の毒ガスみたいな説明だな」|"You're making it sound like poison gas or something."
+seen01007:37||うちのベランダは、小鳥が趣味で作ったガーデンで埋まっている。|Kotori had planted a small garden on my balcony.
+seen01007:38||いわゆるガーデニングというやつ。|In fact, gardening is kind of a hobby of hers.
+seen01007:39||小鳥はうちの両親から金を出してもらって、やりたい放題やっていた。|She had gone all out on my place since my parents paid for the expenses.
+seen01007:40||外国の高いハーブとか、道具とか、そういうものを輸入しまくった。|Importing expensive plants from overseas and such.
+seen01007:42|Kotori|「実際、かなり強いハーブも植えてある」|"Some of those herbs are pretty powerful, too."
+seen01007:44|Kotarou|「ハーブの効果ってあるかないかくらいのもんなんじゃないの？」|"Wait, some are stronger than others? I thought they either just worked or they didn't."
+seen01007:46|Kotori|「ノー」|"No."
+seen01007:48|Kotarou|「おお小鳥、そんな怪奇植物を俺のベランダに気軽に植えないでおくれ…」|"Kotori... Don't plant anything weird on my balcony, okay?"
+seen01007:50|Kotori|「朝顔ってどれもヤバいよねぇ」|"The morning glories I put there are pretty rad."
+seen01007:52|Kotarou|「言い方がいちいち怖いんだが…」|"I'm not sure if I like the sound of that."
+seen01007:54|Kotori|「オリジナルブレンド、ここ大事」|"They're my original blend."
+seen01007:56|Kotori|「あくまで計算されたハーブ同士のコンビネーション効果がキモなんだから」|"See, it all comes down to the combined effects of the herbs, and I'm confident in my calculations."
+seen01007:58|Kotori|「世界にたったひとつ、瑚太朗君のためだけのガーデンです」|"No other garden in the world is exactly like yours."
+seen01007:60|Kotori|「また最近、いろいろ新しいの仕入れた」|"And just the other day, I got my hands on a few new friends, too."
+seen01007:62|Kotori|「今度いろいろ持っていくね」|"I'll bring them to your place sometime soon."
+seen01007:64|Kotori|「効能に希望とかある？　不安解消から鎮痛効果までなんでもござれだよ」|"Do you have any requests? I can make anything, from anxiety relief to anesthetics."
+seen01007:66|Kotarou|「じゃ除霊ハーブ」|"Can I get something that'll keep ghosts away?"
+seen01007:68|Kotori|「ないよ」|"No herbs like that exist."
+seen01007:70|Kotori|「どうして霊？　霊ブーム？」|"Why? Are you in your ghost phase now?"
+seen01007:72|Kotarou|「そんなんじゃない…」|"No, not that..."
+seen01007:74|Kotori|「瑚太朗君、そういう不思議な話、好きだよね」|"You've always loved these kind of things."
+seen01007:76|Kotori|「ＵＦＯとか超能力とか未発見生物とかさ」|"Like UFOs or superpowers or monsters."
+seen01007:78|Kotarou|「好きというか、好奇心というか」|"I wouldn't say I love them. I'm just really curious about stuff."
+seen01007:80|Kotarou|「…ただ霊だけはヤバいと思った」|"...But ghosts are one thing I'd rather not have anything to do with."
+seen01007:82|Kotori|「遭遇したの？」|"Well, have you run into any?"
+seen01007:84|Kotarou|「…よくわからんのだが」|"...I'm not exactly sure."
+seen01007:85||これまでの体験を話した。|I tell Kotori what happened over the past few days.
+seen01007:87|Kotori|「…その手形ってのは？」|"What happened to that handprint on your arm?"
+seen01007:89|Kotarou|「アザになってたのに、もう消えてしまった…」|"It turned into a bruise for a little while, but it's gone now."
+seen01007:91|Kotori|「ふーむ」|"Hmm..."
+seen01007:93|Kotori|「プロのまじない師とかに頼るのはどう？」|"Maybe you need to see a professional."
+seen01007:95|Kotarou|「すげえ怪しい。それいくらかかるのよ」|"That sounds like a quick way to get scammed out of a lot of money."
+seen01007:97|Kotori|「わからん…」|"I dunno, but..."
+seen01007:99|Kotori|「でも魔女さんだったら何かわかるのかな」|"A witch would probably know something."
+seen01007:101|Kotarou|「あ、それだ…」|"Well, yeah..."
+seen01007:103|Kotarou|「学園の魔女。これ」|"The Witch of the Academy."
+seen01007:105|Kotori|「でもまだ連絡来てないよね」|"But she hasn't contacted you yet, right?"
+seen01007:107|Kotarou|「また捜してみようかな」|"Guess I'll try looking for her again."
+seen01007:109|Kotori|「手伝う？」|"Need any help?"
+seen01007:111|Kotarou|「いや、例の部室に行くだけだから大丈夫」|"Nah, we know where her room is anyway."
+seen01007:113|Kotori|「おーけー」|"Okay!"
+seen01007:115|Kotori|「今のうちにおトイレ」|"Then I'm going to the bathroom."
+seen01007:117|Kotarou|（しかし）|(Seriously, though...)
+seen01007:119|Kotarou|（最近、立て続けなんだよな…）|(I really can't catch a break lately.)
+seen01007:120||いろいろなことがありすぎる。|So many things have been happening, and so fast.
+seen01007:121||もしかして、すべての出来事に意味があるんじゃあないだろうか。|Maybe they're all secretly connected somehow.
+seen01007:122||そんな荒唐無稽なことを考えたりもする。|Or maybe the stress is making me fly off the deep end.
+seen01007:124|Kotarou|（…学園の魔女、ね）|(...The Witch of the Academy, huh?)
+seen01007:125||展望が開けるといいんだが。|Hopefully she'll be able to help somehow.
+seen01007:126||と、鳳に挨拶をしよう。|Well, I should say hi to Ohtori while I have the chance.
+seen01007:128|Kotarou|「よう鳳。ウルトラメンって直訳すると『極度に男』だよな」|"Yo, Ohtori. Did you know that if you translated 'Ultraman' literally, it would be called 'Man to the Max'?"
+seen01007:130|Ohtori|「そうかもしれませんがなぜ今…」|"Okay, but why are you telling me this?"
+seen01007:132|Kotarou|「『極度な男』？」|"Maybe 'Ultimate Man' would be better?"
+seen01007:134|Ohtori|「どっちでもいいです」|"I don't really care..."
+seen01007:135||担任が来て、ＨＲが始まった。|The bell rings, and our homeroom teacher arrives.
+seen01007:136||狙い澄ましたようなタイミングの遅刻で、吉野がやってくる。|Yoshino arrives a few seconds afterward, almost as though he'd been waiting behind the door to show up fashionably late.
+seen01007:138|Homeroom Teacher|「こら、吉野くん、遅刻はめっですよ～」|"Yoshino, please don't forget that you're supposed to be on time."
+seen01007:140|Yoshino|「………」|"......"
+seen01007:141||今日も始まる…か。|And so begins another day.
+seen01007:142||休み時間になる。|And, after first period...
+seen01007:143||そういや今日のリーダーは日本語訳の宿題があったんだった。|I remember that we were supposed to translate a few things for the following class.
+seen01007:145|Kotarou|「やべ…やってねえ」|"Crap, I totally forgot."
+seen01007:146||やる|Do it
+seen01007:147||気にしない|I don't really care
+seen01007:148||急いでやっておこう。|I can still make it in time if I hurry.
+seen01007:149||最初の一文は『|The first sentence is "I'm home."
+seen01007:150||私は在宅中、とか家にいる、とかそういう意味だ。|It means being home, inside your house... or something like that.
+seen01007:152|Kotarou|「………」|"......"
+seen01007:153||その先がめんどくさい。|It's way too much of a pain in the ass to actually do it.
+seen01007:154||誰かに写させてもらうか…。|It'll be more efficient to find someone nearby to copy from.
+seen01007:155||近所を覗いてみる。|I check around for my neighbors.
+seen01007:156||鳳が一生懸命問題を解いていた。|Ohtori seems to be doing her best to finish her homework.
+seen01007:157||…そういやこいつの学力はどんなもんだろう？|I quickly become curious as to how good she is with her schoolwork.
+seen01007:159|Kotarou|「鳳ー、宿題見せてくれー」|"Ohtori, can I see your homework real quick?"
+seen01007:161|Ohtori|「やです。それくらい自分でやってください」|"No. Do it yourself."
+seen01007:163|Kotarou|「いいじゃん」|"Aw, come on."
+seen01007:164||ちら、とノートを覗く。|I steal a peek at her notebook.
+seen01007:167|English Text||"I'm home."
+seen01007:169|Japanese Text|『私は家です。』|"I am a house."
+seen01007:170||感想に窮す記述である。|An answer that defies all description.
+seen01007:172|Kotarou|「ごめん、やっぱいい」|"You know what? It's okay."
+seen01007:173||アホの子だった。|This girl is dumb as a rock.
+seen01007:175|Ohtori|「な、なんですかそれはっ」|"Wh-What's that supposed to mean?!"
+seen01007:176||今度はどこかをブラブラしてて不在な、吉野のノートを見ることにする。|Yoshino is conveniently absent from the room, so I decide to check his homework next.
+seen01007:178|Kotarou|「吉野…お前が予習などやってきているとは思わんが、一縷の望みをお前に託すぜ…」|"Yoshino... I highly doubt you spend much time preparing for class, but I will nonetheless entrust my future to you."
+seen01007:179||机の中を探ってみる。|I rummage through his desk.
+seen01007:180||…あった。|...Found it.
+seen01007:181||なんかこいつがノートを持っていること自体が奇跡な気もする。|In a way, it's miraculous that he even has a notebook.
+seen01007:182||さらに奇跡は続いた。なんと宿題をやってあったのだ。|Another miracle. He actually did his homework.
+seen01007:184|Kotarou|「どれどれ…」|"Lemme see..."
+seen01007:187|English Text||"I'm home."
+seen01007:189|Japanese Text|『私はホメです。』|"I am Mr. Home."
+seen01007:190||流石の出来としか言い様がなかった。|I expected nothing less from my sworn rival.
+seen01007:192|Kotarou|「ホメさんと来たか…」|"He went with Mr. Home, huh."
+seen01007:194|Ohtori|「うわぁ…」|"Wow..."
+seen01007:195||鳳も覗きに来ていた。|Ohtori also decided to peek at Yoshino's answers.
+seen01007:197|Kotarou|「いや、お前も人のこと言えんぞ」|"No, uh... I don't think you're in a position to mock other people."
+seen01007:199|Ohtori|「し、失礼な…ホメさんと一緒にしないでください！」|"H-How rude! Don't group me with Mr. Home!"
+seen01007:201|Kotarou|「でもなあ」|"Well, uh..."
+seen01007:203|Ohtori|「じゃあいいです。これを見せてあげます」|"Hmph. I'll show you my answer to this one, then."
+seen01007:204||ば、とノートを広げて俺に見せる。|She spreads her notebook wide and points at her solution, but...
+seen01007:205||だが第一文目はどう見ても『私は家です。』と書いてある…。|It still says "I am a house."
+seen01007:207|Kotarou|「ん」|"Hm."
+seen01007:208||その先を見てみる。|I check her other answers.
+seen01007:210|Kotarou|「………」|"......"
+seen01007:211||合ってそうだ。|They actually seem perfectly fine.
+seen01007:213|Kotarou|「なるほど…」|"I see..."
+seen01007:215|Ohtori|「どうです」|"How do you like that?"
+seen01007:216||ふふん、と自慢げに。|I can hear the pride in her voice.
+seen01007:218|Kotarou|「………」|"......"
+seen01007:219||かりかりかり。|*scribble* *scribble*
+seen01007:220||書き写すことにした。|I copy her homework.
+seen01007:222|Ohtori|「あっ！　な、何やってんですかっ！！」|"Ah! Wh-What are you doing?!"
+seen01007:224|Kotarou|「実際に書き写して合ってるか確認してるんじゃないか」|"I'm copying your answers down so I can check if they're correct or not."
+seen01007:226|Ohtori|「ああ」|"Ahh."
+seen01007:228|Ohtori|「………」|"......"
+seen01007:230|Ohtori|「いや書き写す必要とかないですっ！　自分の宿題やってるだけじゃないですかっ！」|"Wait, you don't need to copy them to do that! You're just using them for yourself!"
+seen01007:232|Kotarou|「一応やっとかないと、指された時とかめんどくさいじゃん…」|"Well, it'd be real embarrassing if the teacher picked me and I hadn't done the work."
+seen01007:234|Ohtori|「だから先にやっておくんじゃないですか」|"That's why you should do it at home!"
+seen01007:235||ちなみに鳳がさっきからやっていたのは宿題範囲より先、まさに『予習』だった。|To be clear about earlier, Ohtori wasn't actually doing homework. She was working on problems from later in the textbook.
+seen01007:237|Kotarou|「なるほど。確かにお前の態度は偉い。尊敬すら覚えるほどだ」|"I must admit, your attitude is worthy of respect. I now see you in a completely different light."
+seen01007:239|Ohtori|「…急にそんなこと言われると逆に気持ち悪いんですが」|"...It's creepy when you suddenly change your tune like that."
+seen01007:241|Kotarou|「だが一文目は『私は家にいる』が正解だ…」|"But I've gotta say... the correct answer to this first one is 'I'm at home', actually."
+seen01007:243|Ohtori|「はい？」|"What?"
+seen01007:245|Ohtori|「………」|"......"
+seen01007:247|Kotarou|「はい、辞書」|"Here, you can check it in the dictionary."
+seen01007:249|Ohtori|「ああ、ありがとです…えーと…Ｉ、Ｉ…Ｈでしたっけ」|"Ah, thank you. Umm... I... I... and H, right?"
+seen01007:250||かりかりかりかり。|*scribble* *scribble*
+seen01007:252|Ohtori|「…しまった…うっかりでした…」|"...You're right. I messed up."
+seen01007:254|Kotarou|「だよなあ」|"See?"
+seen01007:256|Ohtori|「ええ…前にも似たようなことが…」|"Yeah. It's not the first time something like that's happened to me."
+seen01007:257||かりかりかりかりかり。|*scribble* *scribble*
+seen01007:259|Ohtori|「ってまたなにやってるんですかっ！！！」|"Wait! Stop copying me!!"
+seen01007:261|Kotarou|「うし、終わった。お疲れさん」|"And done. Thanks."
+seen01007:263|Ohtori|「なんだかすごい納得のいかない気分です…」|"This feels really unfair."
+seen01007:265|Kotarou|「いいじゃん、人助け」|"Hey, just think of it as helping out your fellow man."
+seen01007:267|Ohtori|「人に楽をさせるばかりが助けじゃありません」|"Making another person's life easier doesn't always mean you're helping them."
+seen01007:269|Ohtori|「…まあ、もういいですけど…」|"...Well, I guess it doesn't matter anymore."
+seen01007:271|Kotarou|「あと、ここの熟語も間違ってる」|"This idiom here is wrong, by the way."
+seen01007:273|Ohtori|「ええっ」|"Huh?!"
+seen01007:274||そういうのを直訳で書いてしまうあたり、素直すぎるとも言える。|Her overly literal translations were most likely because of her honest personality.
+seen01007:276|Kotarou|「ほら、俺に見せてよかったじゃないか。持ちつ持たれつだ」|"Bet you're happy you showed these to me now, eh? One hand washes the other and all that jazz."
+seen01007:278|Ohtori|「出来るんだったら自分でやってくればいいじゃないですか」|"Why don't you just do it yourself if you know this stuff so well?"
+seen01007:280|Kotarou|「まあまあまあ」|"Don't think too hard on that."
+seen01007:281||俺は忙しいのだ。|I'm a busy man.
+seen01007:282||まあいいか…たぶん当たらないだろうし。|In the end, it's not like the teacher would have picked me of all people anyway.
+seen01007:283||昼休みになる。|During lunch break...
+seen01007:284||さて、今日は学食でランチと洒落込んでやるか。|I was convinced that I'd manage to get a good lunch at the cafeteria for once, but...
+seen01007:285||と、思ったら、学食はものすごい混み様だった。|By the time I get there, the place is already packed full.
+seen01007:286||しまったな、迂闊だった。どうやら今日は例の日だったらしい。|I forgot that it was THAT day.
+seen01007:287||ウチの学食の厨房には、どうやら元パティシエの肩書きを持つ調理師がいるらしいのだ。|Apparently, a former patissier is among the chefs working at our school.
+seen01007:288||時折、その辣腕を振るって、学食に相応しくない豪華なデザートをメニューに載せる時があるのだ。|On some days, he puts his own original desserts on the menu, which are apparently so good that they put actual restaurants to shame, let alone other school cafeterias.
+seen01007:290|Kotarou|「何々？」|"Let's see..."
+seen01007:292|Kotarou|「Ａ定食はサバの味噌煮、Ｂ定食は中華丼。特別メニューが豪華フルーツパフェ、と」|"Menu A: Simmered Mackerel. Menu B: Chop Suey. Special: Exquisite Fruit Parfait."
+seen01007:294|Kotarou|「相変わらず、今日もカオスだな」|"Whoa, this is all over the place."
+seen01007:296|Kotarou|「しかしまぁ、いつぞやの、アジの開き納豆定食、プリンアラモード盛り合わせの時よりはまだ許せるか」|"But hey, it still sounds better than horse mackerel with dried natto and pudding a la mode."
+seen01007:298|Kotarou|「今日のは器が同じじゃないだけマシだな…」|"And thankfully everything's not on the same plate this time."
+seen01007:299||しかし、空席を探す女子がおぼんの上に、中華丼とパフェを同時に載せている光景は、まさにカオス…。|That said, it still looks kinda surreal to see girls carrying around trays with both chop suey and parfaits on them...
+seen01007:300||無骨な中華丼と、女性誌が取り上げそうなくらい繊細に作られたパフェの、甘い甘いハーモニー…？|The sweet harmony of the crude chop suey and a delicate parfait, as though straight from a women's magazine.
+seen01007:301||のわけは断じてない！　混ぜるな危険、学食に有毒ガスを撒き散らすつもりか。|(As if! I bet they'd turn into poison if you mixed them together!)
+seen01007:302||頼むから、その素晴らしいパティシエの辣腕は、メニューとのバランスを考えて奮ってほしいものだ…。|I wish they would consider the menu as a whole on the days they decide to let our resident patissier unveil his talents.
+seen01007:303||しかし、味については確かに申し分ない。その腕前は間違いなく本物だ。|That said, I can't complain about the guy's skills... Everything he's ever prepared has been finger-lickin' good.
+seen01007:304||だから、特別デザートが登場する日には、女子たちが、大挙して押し寄せてきて、大変な混み様になるのだ。|Which, of course, is also the reason why our cafeteria gets overloaded on days like this.
+seen01007:306|Kotarou|「こりゃ参ったな。空いてる席を探すだけで一苦労だ」|"This sucks. I'm not sure if there're even any open seats..."
+seen01007:307||と思ったら、見知った顔に出くわした。|However, I suddenly spot a familiar face.
+seen01007:309|Kotarou|「お、吉野。お前も学食か？」|"Oh, Yoshino! You're having lunch in the cafeteria, too?"
+seen01007:311|Yoshino|「ちッ、奇遇だな」|"Tch. What a coincidence."
+seen01007:313|Kotarou|「しかも正面の席までちゃんと確保して！」|"And you even saved me a seat!"
+seen01007:315|Kotarou|「お前、俺のために席を取っててくれたんだな！」|"I always knew I could rely on the iron bond we share!"
+seen01007:317|Yoshino|「誰がテメェのために席なんざ取るか…」|"Like hell I'd do anything of the sort."
+seen01007:319|Yoshino|「話し掛けんじゃねぇ。メシが不味くならぁ」|"Don't talk to me. Your voice makes the food taste bad."
+seen01007:321|Kotarou|「とか言いつつ、ちゃあんと俺のために席を取っててくれるんだよな？」|"You may say that, but it doesn't change the fact that you got a seat for me, my amigo."
+seen01007:323|Kotarou|「それでこそ、心の友よ！」|"I would expect nothing less from a blood brother of mine!"
+seen01007:325|Yoshino|「うぜぇ！　誰が心の友だ！」|"Shut the hell up! I never agreed to being your blood brother!"
+seen01007:327|Yoshino|「とっとと失せろ、メシがカビる」|"Get out of my face. You're making my lunch rot."
+seen01007:328||ドンッと、水の入ったコップが跳ねるくらいに、強く机を叩かれる。|He slams his cup on the table with enough strength to splash its contents about.
+seen01007:329||喧嘩かと、周りの生徒が一斉にこちらに振り返る。|The other students begin glancing at us.
+seen01007:330||よしよし、オーケー。こんな不機嫌そうに机を叩くヤツの正面に、好んで座るヤツは現れないだろうぜ。|Nobody would want to sit opposite a man taking out his frustrations on a table.
+seen01007:331||これで俺の席は、確保っと。|That seat is as good as mine.
+seen01007:332||ヤツのお陰で席が取れたんだから、お礼してやらないと悪いよな。|It's all thanks to him, so I have to return the favor somehow.
+seen01007:334|Old Lady|「ハイ、次の人～」|"Yes, next."
+seen01007:336|Old Lady|「おや、瑚太朗ちゃんじゃないの」|"Oh, Kotarou, it's you!"
+seen01007:338|Kotarou|「ヘイ、お嬢さん。今日もお美しいねぇ。お奨めは何だい」|"Hello, Miss. I see your beauty has yet to fade in the slightest."
+seen01007:340|Old Lady|「うっふっふ！　瑚太朗ちゃんたら、今日もおだてるのがうまいねぇ！」|"Uhaha! You sure know what a woman wants to hear!"
+seen01007:342|Old Lady|「中華丼はどうだい？　大盛りにしたげるよ！」|"Want some chop suey? I'll give you extra rice."
+seen01007:344|Old Lady|「あと今日はフルーツパフェがすごいんだよ！　ぜひ食べてきなさい」|"That fruit parfait is amazing, by the way! Make sure you get one."
+seen01007:346|Kotarou|「そりゃいいや。パフェに中華丼、当然大盛り」|"That sounds good. Get me chop suey and a parfait, one of each."
+seen01007:348|Kotarou|「うずらをオマケしてくれたら、今度デートしてやるぜ」|"And if you add something extra, I might ask you out on a date tonight."
+seen01007:350|Old Lady|「うっふっふ！　いやだよこの子ったら」|"Uhaha! You sure are funny, kid!"
+seen01007:352|Old Lady|「ハイよ！　中華丼大盛りだよ」|"Here you go! Chop suey with extra rice."
+seen01007:354|Old Lady|「あと、パフェだけ。ちょっと待ってね」|"As for the parfait..."
+seen01007:356|Old Lady|「大人気でね。今、大急ぎで作ってもらってるから、ちょっと時間掛かるけどいい？」|"They're very popular, so it'll take a bit of time for yours. Is that okay?"
+seen01007:357||予め、大量に作って用意はしているらしいのだが、これだけ客が押し寄せては、ひとたまりもなかっただろう。|They must have had a lot of those made before opening, but it looks like the dessert's popularity exceeded their expectations.
+seen01007:358||時間は掛かりそうだが、まぁ、作りたてが食べられると思えば、それも悪くないか。|I might end up spending the entire lunch break here, but considering I'll be eating a freshly made parfait in return, it should be worthwhile.
+seen01007:359||……む。そうだ。|Hmm. I know.
+seen01007:360||俺、吉野に席を取ってもらったお礼をしなくちゃならないんだよな。|I do need to express my gratitude to Yoshino for saving me that seat.
+seen01007:362|Old Lady|「ホラ、パティシエちゃ～ん！　また、パフェの注文はいったわよ～！」|"Hey, patissier! We got another order of that parfait!"
+seen01007:364|Old Lady|「今日の瑚太朗ちゃんも素敵だから大盛りにしてあげて～！」|"Kotarou's being really nice today, so make sure it's extra large!"
+seen01007:366|Kotarou|「あ、待ってくれオバチャン」|"Ah, can I have a moment, Miss?"
+seen01007:368|Kotarou|「ちょっと特別オーダーがあるんだけど、いいかい」|"I'd like to make a bit of a special order, if possible."
+seen01007:370|Old Lady|「悪いけど、これ以上の大盛りにはちょっと出来ないよ？」|"Sorry, but we can't make it any larger than that."
+seen01007:372|Old Lady|「何しろ最初っからすごい盛りなんだから…！」|"I mean, it already comes pretty huge as it is."
+seen01007:374|Kotarou|「違うぜ、そうじゃなくて」|"Ah, no, that's not what I meant."
+seen01007:376|Kotarou|「……ごにょごにょごにょ」|*whisper* *whisper* *whisper*
+seen01007:377||特別注文の豪華フルーツパフェを受け取り、吉野が番をしてくれてる席に戻る。|I retrieve the extra-special fruit parfait and return to Yoshino's table.
+seen01007:378||その少し前の机にパフェを置き、吉野の前へ、氷上を滑るカーリングのように、ツィーと滑らせる。|Placing it down some distance away, I gently push it forward so it'll slide to him as though on ice.
+seen01007:380|Yoshino|「……何の真似だ」|"...What the hell is this?"
+seen01007:382|Kotarou|「あちらのお客様からでございます」|"It's from the gentleman over there."
+seen01007:384|Kotarou|「気にするな、俺のおごりだぜ。キラーン」|"That one's on me, pal."
+seen01007:385||一人二役で西部劇の酒場のマスターとガンマンＡを演じきり、ウィンクを決めつつ、親指を立ててやる。|I play the roles of both the saloon owner and the gunman, giving Yoshino a wink and a thumbs up.
+seen01007:387|Yoshino|「ふざけるな。誰がテメェのおごりなんざ口にするか」|"You think I'm stupid? I won't eat anything you give me."
+seen01007:389|Yoshino|「どうせ、毒物か何かでも入ってるんだろう？」|"I bet you poisoned it or something."
+seen01007:391|Yoshino|「テメェの企みなど、お見通しなんだよ！」|"I know everything that's going on in that stupid brain of yours, shitface."
+seen01007:392||そう言い放つと、吉野もまた、パフェをツーっと滑らせて、長いテーブルの彼方へ放ってしまう。|Yoshino shoves the parfait aside, making it slide to the other end of the table.
+seen01007:393||大勢が食事するその長いテーブル上を、パフェが、涼やかに滑って行く光景は実にシュールだ。|The sight of it passing by countless students looks kind of surreal.
+seen01007:394||しかし、何てヤツ。俺の特製パフェに何てことを！|That said, I can't believe he'd do that to my special parfait!
+seen01007:395||真っ赤なイチゴジャムは、実は特濃ハバネロソース。|I even went through the trouble of having them switch the strawberry jam with habanero sauce.
+seen01007:396||鷹の爪にワサビにマスタード、七味唐辛子がたっぷりと練り込まれた、スペシャルパフェなのに…！！|Not to mention all the guinea peppers, chili peppers, wasabi, and mustard that will go to waste because of him.
+seen01007:397||吉野め。勘のいいヤツ。どうしてバレたんだ？|How on earth did he see through my plot?
+seen01007:398||前に食わせた、ハラペーニョ杏仁豆腐のことをまだ根に持ってるのか？|Could he still be angry over that jalapeno annin tofu I made him eat a while back?
+seen01007:399||俺は、遠くの席にまで滑っていったパフェを、謝りながら取り戻し、吉野の向かいに座る。|I recover the parfait from the other end of the table, apologizing to everyone whose lunch it had disturbed, and return to the seat in front of Yoshino.
+seen01007:401|Kotarou|「おいおい、毒物とは聞き捨てならねぇな」|"I can't believe you thought I'd poison you."

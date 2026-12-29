@@ -1,0 +1,245 @@
+{
+ "original": "backup/omv_original/op01_kfx.omv",
+ "fades": "videos/letras/op01_kfx_fades.npy",
+ "fonte": "videos/fontes/EBGaramond[wght].ttf",
+ "tamanho": 30.5,
+ "peso": 500,
+ "espaco": 0.85,
+ "borda": 2.25,
+ "base": 88,
+ "centro": 639,
+ "modelo": "reto",
+ "linha_cor": 600,
+ "linha_mascara": 840,
+ "fps": "30",
+ "linhas": [
+  {
+   "pt": "Reescreva a sua vida: liberte tudo agora",
+   "en": "Rewrite your life, release it right now",
+   "jp": "Rewrite of the Life 今解き放て",
+   "preench": [
+    255,
+    231,
+    214
+   ],
+   "contorno": [
+    102,
+    42,
+    23
+   ]
+  },
+  {
+   "pt": "O desejo que todos buscam",
+   "en": "Everyone has a desire they seek",
+   "jp": "誰もが求める欲望",
+   "preench": [
+    255,
+    231,
+    214
+   ],
+   "contorno": [
+    102,
+    42,
+    23
+   ]
+  },
+  {
+   "pt": "Chega... Mesmo que seja um caminho sem volta",
+   "en": "No more... Even if you're on a path you can never retrace",
+   "jp": "No more... 二度と戻れない道でも",
+   "preench": [
+    255,
+    231,
+    214
+   ],
+   "contorno": [
+    102,
+    42,
+    23
+   ]
+  },
+  {
+   "pt": "Não olhe para trás. Não, não olhe para trás",
+   "en": "Don't look back. No, don't look back",
+   "jp": "後ろは振り返るな Don't Look Back",
+   "preench": [
+    255,
+    231,
+    214
+   ],
+   "contorno": [
+    102,
+    42,
+    23
+   ]
+  },
+  {
+   "pt": "Se este mundo chegasse ao fim",
+   "en": "If the world were coming to an end",
+   "jp": "もしもこの世界に終わりが来るとして",
+   "preench": [
+    255,
+    231,
+    214
+   ],
+   "contorno": [
+    102,
+    42,
+    23
+   ]
+  },
+  {
+   "pt": "Para onde iria a minha alma?",
+   "en": "Where would my soul go?",
+   "jp": "ボクの魂はどこへ行くのだろう?",
+   "preench": [
+    255,
+    231,
+    214
+   ],
+   "contorno": [
+    102,
+    42,
+    23
+   ]
+  },
+  {
+   "pt": "A estes dias que não mudam e não saem como eu quero",
+   "en": "To these unchanging days that don't go as I imagine",
+   "jp": "思い通りじゃない変わらない日々に",
+   "preench": [
+    255,
+    231,
+    214
+   ],
+   "contorno": [
+    102,
+    42,
+    23
+   ]
+  },
+  {
+   "pt": "Posso dizer adeus sem hesitar",
+   "en": "I can say goodbye without hesitation",
+   "jp": "I can say Goodbye 迷いはない",
+   "preench": [
+    255,
+    231,
+    214
+   ],
+   "contorno": [
+    102,
+    42,
+    23
+   ]
+  },
+  {
+   "pt": "O impulso que mora nestas mãos quer destruir tudo",
+   "en": "The impulses that reside in these hands want to destroy everything",
+   "jp": "この手に宿る衝動 何もかも壊したい",
+   "preench": [
+    218,
+    217,
+    251
+   ],
+   "contorno": [
+    32,
+    31,
+    111
+   ],
+   "tamanho": 29,
+   "peso": 450,
+   "espaco": 1.5
+  },
+  {
+   "pt": "O cotidiano que era protegido começa a desmoronar",
+   "en": "The normalcy that had been protected begins to crumble",
+   "jp": "守られてた日常が崩れはじめる",
+   "preench": [
+    255,
+    231,
+    214
+   ],
+   "contorno": [
+    102,
+    42,
+    23
+   ]
+  },
+  {
+   "pt": "Este poder desperta e foge do controle",
+   "en": "This power awakens and runs out of control",
+   "jp": "目覚めてくこのチカラ 制御不能",
+   "preench": [
+    255,
+    231,
+    214
+   ],
+   "contorno": [
+    102,
+    42,
+    23
+   ]
+  },
+  {
+   "pt": "Reescreva a sua vida: liberte tudo agora",
+   "en": "Rewrite your life, release it right now",
+   "jp": "Rewrite of the Life 今解き放て",
+   "preench": [
+    255,
+    231,
+    214
+   ],
+   "contorno": [
+    102,
+    42,
+    23
+   ]
+  },
+  {
+   "pt": "O desejo que todos buscam",
+   "en": "Everyone has a desire they seek",
+   "jp": "誰もが求める欲望",
+   "preench": [
+    255,
+    231,
+    214
+   ],
+   "contorno": [
+    102,
+    42,
+    23
+   ]
+  },
+  {
+   "pt": "Chega... Mesmo que seja um caminho sem volta",
+   "en": "No more... Even if you're on a path you can never retrace",
+   "jp": "No more... 二度と戻れない道でも",
+   "preench": [
+    255,
+    231,
+    214
+   ],
+   "contorno": [
+    102,
+    42,
+    23
+   ]
+  },
+  {
+   "pt": "Não olhe para trás. Não, não olhe para trás",
+   "en": "Don't look back. No, don't look back",
+   "jp": "後ろは振り返るな Don't Look Back",
+   "preench": [
+    255,
+    231,
+    214
+   ],
+   "contorno": [
+    102,
+    42,
+    23
+   ]
+  }
+ ]
+}

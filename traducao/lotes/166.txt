@@ -1,0 +1,300 @@
+seen03000:3911|Pani|「その…ちょっと家捜しなどをされて荒らされましたわ」|"Yes... And they made an absolute mess of everything. I think they were looking for something."
+seen03000:3913|Kotarou|「………」|"......"
+seen03000:3914||俺を狙うのは、二つの組織。|Two organizations are after me.
+seen03000:3915||静流、ルチアの『敵』か、ガイアの…。|It's either Gaia or the enemy―the one Sizuru and Lucia belong to...
+seen03000:3917|Kotarou|「どういうやつらだった」|"What were they like?"
+seen03000:3919|Pani|「はあ、え、えーと」|"Umm, well..."
+seen03000:3921|Kotarou|「…魔物がどうとかならもう知ってるよ。俺、それに巻き込まれちゃったからさ」|"...I've already been told about the familiars. I know what I've been dragged into."
+seen03000:3923|Pani|「そうでしたの…」|"I see..."
+seen03000:3925|Gil|「げえ…じゃあもうお前の周りも危険地帯…」|"Crap... That makes you a one-man danger zone..."
+seen03000:3927|Kotarou|「きけん？」|"Danger zone?"
+seen03000:3929|Gil|「だってお前！　魔物使いに狙われてんだぞ！！」|"The summoners are after you now!"
+seen03000:3931|Gil|「やばいって！　絶対やばい！！」|"That is BAD! Very BAD!"
+seen03000:3933|Kotarou|「なるほど」|"I see."
+seen03000:3934||給食当番のほうか。|Lunch officers, then.
+seen03000:3935||『敵』のほうはそれほど表立って動いていないらしい。|I guess the "enemies" aren't as blatant with their tactics.
+seen03000:3937|Kotarou|「でも、なんで俺の部屋…？」|"But why my room...?"
+seen03000:3939|Kotarou|「それって今日のこと？」|"And did this just happen today?"
+seen03000:3941|Pani|「今日ですわー」|"Yes."
+seen03000:3943|Gil|「追い出されなきゃ出てこねえよ、普通。部屋にずっとこもっててえに決まってるだろ！！」|"Of course, today! We wouldn't have left your room if we didn't have to!"
+seen03000:3944||ニートみたいなこと言うな。|Spoken like a true shut-in.
+seen03000:3946|Gil|「大体よぉ、なんでお前こんなアブねえとこうろついてんだよ…」|"What are you even doing here? Don't you know how dangerous it is...?"
+seen03000:3948|Pani|「この先、犬がいっぱい集まってますわ…」|"There are a lot of dogs up ahead..."
+seen03000:3950|Kotarou|「は？」|"What?"
+seen03000:3953|Kotarou|「犬って、黒犬か」|"'Dogs', as in black dogs?"
+seen03000:3955|Pani|「え、ええ」|"Y-Yes."
+seen03000:3957|Kotarou|「…やべえ」|"...Crap."
+seen03000:3958||ちはや、もしかしたらそこに…！！|Chihaya's in trouble...!
+seen03000:3960|Gil|「ちょ、おまえっ！！　行ったら死ぬぞ！！」|"Wh... Hey! Get back here! You'll get yourself killed!"
+seen03000:3962|Kotarou|「死なねえ！！」|"No I won't!"
+seen03000:3963||リストブレード、発現…！！|Wrist blade, activate...!
+seen03000:3965|Pani|「ま、まあ！　瑚太朗さん、なんですのそれ！！」|"Wh-What is that, Kotarou?!"
+seen03000:3967|Kotarou|「説明は後だ！　これがありゃ犬っころくらいなら何とかなる！！」|"I'll explain later! This should be enough to kill those damn dogs!"
+seen03000:3969|Gil|「マジかよ！　かっけえ！！」|"Oh man, that's so cool!"
+seen03000:3971|Black Hound|「ガーーーッ！！」|"Grrr!"
+seen03000:3973|Kotarou|「きたっ…！！」|"They're here...!"
+seen03000:3974||どうする。|What do I do?
+seen03000:3975||突き刺して巨大化じゃ、後が続かない。|I won't be able to sustain a giant blade for long.
+seen03000:3977|Kotarou|「だったら…」|"In that case..."
+seen03000:3978||両手を合わせる。|I put my hands together.
+seen03000:3980|Kotarou|「一撃でぶったぎってやるぁーーっ！！！」|"I'll just kill you in one hit!"
+seen03000:3981||両の手から、一本の巨大な剣に。|One giant sword comes out of my hands.
+seen03000:3982||これなら真っ二つに出来る。|I can split this thing in half this way.
+seen03000:3983||この剣に質量は無い。広い空間なら、馬鹿でかくても扱いに困ることは無い…！！|The sword is weightless. In this wide-open space, I can swing it around all I want without worrying about hitting anything but my target...!
+seen03000:3985|Black Hound|「グワァーーーッ！！！」|"Gwaaargh!"
+seen03000:3987|Kotarou|「やった！」|"Got 'em!"
+seen03000:3988||成功！！|It worked!
+seen03000:3990|Gil|「ひゅう…やっぱり両手剣は勇者の象徴だぜ」|"Phew... Yep, nothing says hero like a two-handed sword."
+seen03000:3992|Kotarou|「巨大武器ならハンマーでも良いけど、カッコ悪いだろ！！」|"A hammer would work as a giant weapon too, I guess, but that's so lame!"
+seen03000:3993||と、雑談してる暇は無い。急げ…！！|Okay, that's enough talking. I have to hurry...!
+seen03000:3995|Pani|「ま、待ってくださいませー！　危険ですわー！！」|"H-Hold on! That's dangerous!"
+seen03000:3997|Kotarou|「え、なにが」|"What is?"
+seen03000:3999|Pani|「その剣をしまってくださいませ！　目立ちすぎますわ！」|"That sword! You need to put it away; it's attracting too much attention!"
+seen03000:4001|Kotarou|「え、ああ」|"Oh, right."
+seen03000:4003|Gil|「なんかあんの？」|"Does he have anything to worry about here?"
+seen03000:4005|Pani|「いっぱいいるんですのよ！！」|"He has lots to worry about!"
+seen03000:4007|Kotarou|「んだ、４～５匹か？　それくらいなら今の俺なら…」|"How many are there? Four? Five? I can handle that many, now..."
+seen03000:4009|Pani|「い、いえ…」|"N-No..."
+seen03000:4010||ぱにに言われたように、今度はこっそり近づく。|I do as Pani says and approach slowly.
+seen03000:4012|Kotarou|「……？」|"...?"
+seen03000:4013||何匹かの犬の姿が見えた。|I spot several dogs.
+seen03000:4014||木の上に登ってみる。|I should climb one of these trees.
+seen03000:4016|Kotarou|「…そうだ」|"...I know."
+seen03000:4017||ちょっと試してみたいことがあった。|There's something I've been wanting to try.
+seen03000:4018||再びオーロラを。|I take out Aurora again.
+seen03000:4020|Kotarou|「………」|"......"
+seen03000:4021||伸ばす。|I extend it.
+seen03000:4023|Kotarou|「…よし」|"...Okay."
+seen03000:4024||鞭状になった。|And it turns into a whip.
+seen03000:4026|Kotarou|「よっ…」|"Come on..."
+seen03000:4027||頭上の木にそれを放り、枝に絡めつかせる。|I throw it at a branch overhead, and it wraps tightly around it.
+seen03000:4029|Kotarou|「…いけるわ」|"...That works."
+seen03000:4030||オーロラの鞭は自在に動かすことが出来た。|I can now move the Aurora whip around.
+seen03000:4031||縮めれば、楽々と体が浮き上がっていく。|I tug, and it pulls me up towards the branch.
+seen03000:4033|Gil|「へー、便利じゃね？」|"Well, ain't that useful?"
+seen03000:4035|Kotarou|「だろ」|"I know."
+seen03000:4037|Pani|「だだだからっ！　見つかってしまいますわよッ！！」|"S-S-Stop! They'll find us!"
+seen03000:4039|Kotarou|「へいへい…」|"Okay, okay..."
+seen03000:4040||しまう。|I put it away.
+seen03000:4041||…この辺の扱いにも慣れてきた。|...I'm starting to get used to that motion now.
+seen03000:4042||さて…。|All right...
+seen03000:4043||犬達の集まる広場へ眼を凝らした。|I squint at the spot where the dogs are gathering.
+seen03000:4045|Kotarou|「………」|"......"
+seen03000:4047|Kotarou|「…洒落になってないだろ」|"...That's way more than four or five."
+seen03000:4048||ざっと見ても２～３０匹はいる。|There's twenty to thirty of them, at least.
+seen03000:4049||やれるかといったら、ＮＯだ。|Can I take them on? The answer would be: NO.
+seen03000:4050||…あんな数相手に無双的戦闘するほどの力は俺には無い。|...I'm not strong enough to come out of a brawl like that in one piece.
+seen03000:4052|Kotarou|「…確かに、これはやべえ…」|"Okay, this is bad..."
+seen03000:4053||と、気づく。|Then, I notice.
+seen03000:4054||犬の中心に人影…。|A figure in the middle of the pack...
+seen03000:4056|Kotarou|「あいつ…」|"Who..."
+seen03000:4057||目を凝らしてみる。|I squint my eyes.
+seen03000:4058||赤いフードつきのコート。見覚えがある男だ。|A red coat with a hoodie. I've seen this guy before.
+seen03000:4059||…それに、前に黒犬を連れてたやつらと同じ格好のやつらが二人…。|There were two of them the last time they showed up with a pack of black dogs...
+seen03000:4061|Kotarou|「あれが魔物使いか…」|"So he's a summoner..."
+seen03000:4062||思えば、オカ研で動いてるときにも、色々と不可思議なことがあった。|Now that I think about it, weird things were already happening even while I was still in the ORS.
+seen03000:4064|Kotarou|「あんだけ集めて何してんだ…」|"What is he doing with that many dogs...?"
+seen03000:4065||…聞こえるか？|Can I hear him...?
+seen03000:4066||耳を澄ます…。|I perk up my ears...
+seen03000:4068|Man in Red|「収穫はなしか」|"Nothing?"
+seen03000:4070|Robed Man|「いや。ターゲットの居住場所に僅かだが痕跡があった」|"Not exactly. We found clues that might lead to the target back at his house."
+seen03000:4072|Man in Red|「なに？　余計な手間かけさせやがって…」|"That's all? Little bastard's causing us so much trouble..."
+seen03000:4074|Robed Man|「貴様はこいつらを暴れさせたかっただけだろう…」|"Hmph. You just wanted to let your hounds run loose..."
+seen03000:4076|Man in Red|「ククッ、俺は警告してやったんだよ」|"Hey, I'm just giving everyone fair warning."
+seen03000:4078|Man in Red|「この平和ボケした国だ。手前らの命なんざポクっとどっかに行っちまうってことをな」|"This whole country's drunk on peace. Bastards need to realize their life can end with a snap of their neck."
+seen03000:4080|Robed Man|「…ミドウ！」|"...Midow!"
+seen03000:4082|Man in Red|「テンマ、てめえはどうだ」|"But what do you think, Tenma?"
+seen03000:4084|Robed Man|「くだらん」|"Foolishness."
+seen03000:4086|Man in Red|「そうかよ…むかつくんだよなぁ、この国…」|"That all...? God, I hate this country..."
+seen03000:4088|Kotarou|「………」|"......"
+seen03000:4089||なんだ？　何の話だ？|What are they talking about?
+seen03000:4090||とりあえず、赤いフードの男がミドウ。同じ色のローブを着込んだでかいほうの男がテンマ、と言うようだ。|Anyway, the guy in the red hood is Midow, and the one in a similar hood but slightly taller is Tenma.
+seen03000:4092|Gil|「お、おい…」|"H-Hey..."
+seen03000:4094|Pani|「あいつらは…」|"Those guys..."
+seen03000:4096|Kotarou|「なんだ、知ってんのか？」|"You know them?"
+seen03000:4098|Gil|「に、逃げろ…やばすぎる」|"W-We gotta go... It's too risky."
+seen03000:4100|Kotarou|「あ？」|"Huh?"
+seen03000:4102|Gil|「あいつら、ミドウにテンジン、テンマだ！　オレたちのいた研究所でも最悪の試験者！！」|"They're Midow, Tenjin, and Tenma! The worst of the researchers at our facility!"
+seen03000:4104|Gil|「見つかったら絶対死ぬ！」|"We're as good as dead if they find us!"
+seen03000:4106|Kotarou|「なんだよ、研究所って」|"Facility? Like a research facility?"
+seen03000:4108|Gil|「いいから逃げろって！」|"Look, we need to get out of here!"
+seen03000:4110|Kotarou|「わかんねえから」|"I don't understand..."
+seen03000:4112|Gil|「あああーー！！　逃げるんだ逃げるんだ逃げるんだ！！！」|"Aaaaaaah! Run, run, run!"
+seen03000:4114|Pani|「は、早く！！　本当にまずいんですわ！！！」|"H-Hurry! Before they see us!"
+seen03000:4116|Tenma|「…ん」|"...Hm."
+seen03000:4118|Midow|「どうした」|"What is it?"
+seen03000:4120|Tenma|「野良犬…いや、野良猫が迷い込んでいるようだ」|"It feels like a stray dog is afoot... No, not a dog. A stray cat."
+seen03000:4122|Midow|「ほう？」|"Oh?"
+seen03000:4124|Kotarou|「…気付かれた」|"...They've noticed us."
+seen03000:4126|Gil|「う、うわああーーーっ！！」|"Waaaaaah!"
+seen03000:4128|Midow|「おまえ…天王寺瑚太朗か」|"You... You're Tennouji Kotarou."
+seen03000:4130|Kotarou|「………」|"......"
+seen03000:4131||バレてる。|We're busted.
+seen03000:4132||俺は木の上から飛び降り、三人の男と対峙する。|I jump down from the tree and confront the three men.
+seen03000:4134|Tenjin|「まさか野良猫が、単身自ら網に掛かりに来るとは」|"I didn't think the stray cat would walk right into our net."
+seen03000:4136|Tenma|「間抜けな野良猫だ」|"Having nine lives is no excuse for foolishness."
+seen03000:4138|Midow|「…だからむかつくんだ。この国の連中、危機感が全くねえ…」|"This is exactly what I'm talking about... No one here can sense danger when it's rubbing against their neck."
+seen03000:4140|Midow|「夜の死地にノコノコ迷い込んでくるヤツがどこにいる？　犬が肥え太ってしょうがねえ」|"What kind of idiot would waltz into a dead zone at night? You'll fatten my dogs right up."
+seen03000:4141||ミドウが傍らの黒犬に一瞥をくれる。|Midow looks over to the black dog at his side.
+seen03000:4142||…黒犬？|...Black dog?
+seen03000:4143||いや、他の個体とはまた違う。赤黒い。|No, this one is slightly different. There's a tinge of red to its black fur.
+seen03000:4145|Midow|「食事後のこいつはさかってな。もう言うこともきかねえ」|"This one gets lazy after a meal. Won't listen to a word I say."
+seen03000:4147|Red Hound|「グルルル…」|"Grrr..."
+seen03000:4149|Kotarou|「食事…？」|"A meal...?"
+seen03000:4151|Akane|『なんだかよくわからないもの』|"I don't really know."
+seen03000:4153|Akane|『死んだらどろどろになるでしょ。そういう感じ』|"They're reduced to a formless mass when they die. You've seen it before."
+seen03000:4154||…そいつが赤いものを取り込むと…？|...Is that thing connected to the red stuff somehow...?
+seen03000:4155||赤。|Red.
+seen03000:4156||血だ。|Blood.
+seen03000:4157||…繋がった。|...There it is.
+seen03000:4159|Kotarou|「怪死事件の犯人…てめえらか」|"You're the ones behind the mysterious deaths..."
+seen03000:4161|Midow|「ジケン？　ハンニン？」|"We're the what?"
+seen03000:4163|Tenma|「…救い難い」|"...Salvation comes with a price."
+seen03000:4165|Midow|「ハハハっ、そうかよ！　本当に手前らは何もしらねえのか！」|"Hahaha, oh wow! You really don't know what's going on!"
+seen03000:4167|Kotarou|「なんだよ…」|"What's so funny...?"
+seen03000:4169|Kotarou|「てめえら、人を殺してるんだろ…」|"You killed people...!"
+seen03000:4171|Kotarou|「何がおかしい！！　この人殺しども！！」|"What's so damn funny, you murderers!"
+seen03000:4173|Midow|「おかしい？　俺たちは命のやり取りをする世界で生きている。そのとおりに生きて何がおかしい？」|"Funny? Look around, kid! People are dying every day! We're just playing an active part in the process!"
+seen03000:4175|Kotarou|「………」|"......"
+seen03000:4176||何も言葉が出なかった。|I'm at a loss for words.
+seen03000:4177||なんだ？　おかしいだろ？　こいつらは何故、そのおかしさに気付かない？|What can you say to people who are clearly deranged?
+seen03000:4179|Tenma|「ミドウ！」|"Midow!"
+seen03000:4181|Midow|「…むかつくんだよ…」|"He pissed me off, all right?"
+seen03000:4183|Tenjin|「まあいい。どうでもいいことだ」|"None of that matters now."
+seen03000:4185|Tenma|「天王寺瑚太朗。鍵はどこだ」|"Where is the Key, Tennouji Kotarou?"
+seen03000:4187|Kotarou|「………」|"......"
+seen03000:4188||鍵？|The Key?
+seen03000:4190|Akane|『…『鍵』は任せたわ』|"...I leave the Key in your hands."
+seen03000:4192|Akane|『…もうおまえの手の中にある』|"...In fact, it has been in your hands all along."
+seen03000:4193||朱音に言われたこと。|I remember Akane saying that.
+seen03000:4194||…でも、俺の手にそんなものは無い。|...But there was nothing in my hands back then.
+seen03000:4195||あったとしても…。|And even if there were...
+seen03000:4197|Kotarou|「渡すかよ」|"You can't have it."
+seen03000:4199|Tenma|「フン、そうだろうな」|"Hmph. Of course."
+seen03000:4201|Tenjin|「…まずい」|"...This is bad."
+seen03000:4203|Midow|「なんだ」|"What?"
+seen03000:4205|Tenjin|「奴が来た」|"They're here."
+seen03000:4207|Midow|「…ふん」|"...Hunh."
+seen03000:4209|Tenma|「捨て置け、と言いたいところだが」|"I'd prefer to ignore them, if possible."
+seen03000:4211|Tenjin|「我々は身を引くべきだ」|"It is time we take our leave."
+seen03000:4213|Midow|「…命拾いをしたな、野良猫」|"...I guess you get to keep your life, kitty cat."
+seen03000:4215|Kotarou|「………」|"......"
+seen03000:4217|Midow|「くくっ…次に会うときまでには、その震えを押さえられるようにしておくこったな」|"Heheh... Hope your knees don't buckle again next time we meet."
+seen03000:4218||…言われて気付いた。|...And then I notice it.
+seen03000:4219||俺、足ががくがくだ。|My legs are shaking.
+seen03000:4221|Tenma|「急ぐぞ、ミドウ」|"Come on, Midow."
+seen03000:4222||テンマはぞろぞろと黒犬を連れ、歩き去る。|Tenma walks away, black dogs in tow.
+seen03000:4224|Midow|「おっと、そうだ」|"Oh, I almost forgot."
+seen03000:4226|Midow|「…こいつは連れて行けねえんだ。仲良くしてやってくれ」|"...I can't bring this one along. Keep him company, will you?"
+seen03000:4228|Red Hound|「……ウゥ…」|"Hrrr..."
+seen03000:4230|Midow|「ハハハ！　次に会うときミンチじゃ笑い話にもならねえ！　せいぜい頑張りな！」|"Hahaha! Actually, you might be literal mincemeat the next time we meet! Good luck!"
+seen03000:4232|Kotarou|「ま、待てよっ」|"W-Wait!"
+seen03000:4234|Red Hound|「ガァアーーーッ！！」|"Graaaargh!"
+seen03000:4236|Kotarou|「このっ、テンプレート野郎っ！！」|"Ugh! Can't you do anything but copy these things from a template?!"
+seen03000:4237||剣を…！！|My sword...!
+seen03000:4239|Kotarou|「…！？」|"...?!"
+seen03000:4241|Kotarou|「うおっ」|"Whoa!"
+seen03000:4242||速い！！|It's so fast!
+seen03000:4243||殴りつけて防ぐ|Block and counter
+seen03000:4244||かわす|Dodge
+seen03000:4246|Kotarou|「このっ」|"Come on!"
+seen03000:4247||横っ飛びに牙を避ける。|I jump to the side to dodge its teeth.
+seen03000:4249|Kotarou|「…あ？」|"...Huh?"
+seen03000:4250||全身に炎が走ったような感覚。|Fire suddenly tears through my entire body.
+seen03000:4251||痛みだ。|Pain.
+seen03000:4252||…俺は、わき腹に食い付かれていた。|...My side has been ripped away by its fangs.
+seen03000:4253||瞬時に、意識を失う。|My consciousness immediately fades.
+seen03000:4255|Kotarou|（…あぁ…）|(Aah...)
+seen03000:4256||なんとなく理解した。|I think I understand what happened.
+seen03000:4257||…一瞬で、わき腹食いちぎられたんだ。|...That thing instantly took a bite out of my side.
+seen03000:4258||横に逃げたと思ったら、相手はすぐそれに反応して…。|I dodged, but it immediately reacted to that...
+seen03000:4260|Kotarou|（…しくじった…）|(I messed up...)
+seen03000:4261||俺…死んだ。|I'm... dying.
+seen03000:4262||確かに…ミンチじゃ笑い話にもならないな…。|I really am going to be mincemeat... What a joke.
+seen03000:4263||それが最後の思考。|That is the last thought I have.
+seen03000:4264||あとは闇に落ちていくだけだった…。|Before I fall into the darkness...
+seen03000:4265||≪ＧＡＭＥ ＯＶＥＲ≫ 選択肢の直前に戻ります…|<GAME OVER> Go back to the last option
+seen03000:4268||…いや。 / 咲夜のカードに比べりゃ、何てことない速さ…！|This is nothing compared to the cards Sakuya deals...!
+seen03000:4270|Kotarou|「このおっ！！」|"Not today!"
+seen03000:4271||犬の横っ面に一撃。|I strike at the dog's side.
+seen03000:4272||鳴き声のひとつも上げずに赤犬が倒れこむ。|The red hound crumples without so much as a whimper.
+seen03000:4273||今のうちに…。|Now...
+seen03000:4275|Kotarou|「よし！」|"Gotcha!"
+seen03000:4276||赤犬が体勢を立て直し、じりじりとこっちに向かってくる。|The red hound gets back up and runs towards me.
+seen03000:4277||こいつ、さっきの黒犬よりも遥かに動きが速い。|This thing moves faster than its black counterparts.
+seen03000:4278||血のせいか？|Is it the blood?
+seen03000:4280|Kotarou|「………」|"......"
+seen03000:4281||…そうだ。|...Of course.
+seen03000:4282||こいつは、人を食った。|This one's eaten people before.
+seen03000:4283||人を…。|Humans...
+seen03000:4285|Kotarou|「………」|"......"
+seen03000:4286||なぜか震えだす、俺の身体。|I start shaking again for some reason.
+seen03000:4288|Kotarou|（こんなときに、何で…！！）|(Why now...?!)
+seen03000:4289||これまでに何度も魔物とは向き合ってきたってのに…。|This isn't my first time fighting familiars...
+seen03000:4290||いや、違う。|But it's not the same.
+seen03000:4291||決定的に違う。|I'm not just facing a familiar.
+seen03000:4292||俺は今、命と言うものに向き合っているんだ。|I am also fighting for my life.
+seen03000:4293||俺の命を失うか否かの瀬戸際。|This encounter will determine whether I get to go on living.
+seen03000:4294||それに恐怖している…。|And that scares me...
+seen03000:4296|Kotarou|「うわあっ！？」|"Whoa?!"
+seen03000:4297||剣の峰で押し返す。|I fend it off with the tip of my sword.
+seen03000:4299|Kotarou|（…違うじゃん！）|(No...!)
+seen03000:4300||今、刃で受けて返せば良かったのに…！|I should've blocked and countered just now...!
+seen03000:4301||ダメだダメだダメだ！！|No, no, no!
+seen03000:4302||冷静に判断しろ！！|I need to calm down. I can do this!
+seen03000:4303||考えれば考えるほど思考が混濁してくる…！！|But the more I try to think, the muddier my mind becomes...!
+seen03000:4305|Kotarou|「やべっ…！！」|"Crap...!"
+seen03000:4306||組み付かれ、押し倒される。|It lunges, taking me down.
+seen03000:4307||…右手が押さえつけられた。|...I hold it at bay with my right hand.
+seen03000:4308||俺の喉元めがけ、牙を剥く赤犬。|The red dog snaps its fangs at my throat.
+seen03000:4310|Kotarou|「くっ」|"Urgh!"
+seen03000:4311||左手で犬の喉を押さえ、かろうじて防いだ。|I push back against its throat with my left hand.
+seen03000:4312||…目の前で聞こえる、犬の荒い息遣い。|...I can hear the dog snarling.
+seen03000:4314|Kotarou|「く、……ううっ…」|"Ugh...!"
+seen03000:4315||片手じゃ押さえきれない。|One hand's not enough.
+seen03000:4317|Kotarou|「う、ああああ…」|"Aaaahh...!"
+seen03000:4318||このままじゃ…！！|If this keeps going...!
+seen03000:4319||こ…。|I'm going...
+seen03000:4320||ころされる……！！！|...to be killed...!
+seen03000:4322|Gil|「どっせーーーいっ！！！」|"Get off!"
+seen03000:4324|Kotarou|「！？」|"...?!"
+seen03000:4325||ぎるが犬の顔面に飛びついた。|Gil flies into the hound's face.
+seen03000:4327|Gil|「今だっ！！」|"Now!"
+seen03000:4329|Kotarou|「！！」|"...!!"
+seen03000:4330||ぎるを振り払おうとしたのか、俺の右手を組み伏せていた犬の足が離れる。|The dog tries to swat Gil away, and takes its paw off of my right hand.
+seen03000:4332|Kotarou|「うおおっ！！」|"Uooooh!"
+seen03000:4333||右手の剣を突き立て…。|I thrust with the sword in my right hand...
+seen03000:4335|Kotarou|「りゃあぁぁーーーっ！！！」|"Yaaaah!"
+seen03000:4336||^|I place my left hand on it,
+seen03000:4337||両手に持ち替え、 / 腹から縦に、真っ二つに引き裂く…！！| and then cut the thing in two through its side...!
+seen03000:4339|Red Hound|「グ…」|"Blurgh..."
+seen03000:4341|Red Hound|「ギャアアァァァーーッ！！」|"Gyaaaaa!"
+seen03000:4342||断末魔の雄叫びと共に、崩れていく犬。|The dog disintegrates with a howl straight out of hell.
+seen03000:4344|Kotarou|「や…」|"I..."
+seen03000:4346|Kotarou|「やった…」|"I did it..."
+seen03000:4347||犬の体液を全身に浴びる。|I'm covered in the dog's fluids.
+seen03000:4348||生臭い…。|It stinks...
+seen03000:4350|Kotarou|「う…」|"Huh..."
+seen03000:4352|Kotarou|「うわあああーーーっ！！！！」|"Waaaaaah!"
+seen03000:4353||血だ。|Blood.
+seen03000:4354||…おそらく、こいつが食った人の…。|Probably the blood of the people this thing ate...
+seen03000:4355||起き上がり、上着を脱いで放り投げる。|I get up, shuffle out of my coat, and toss it to the ground.
+seen03000:4357|Kotarou|「はぁっ、はぁっ…」|"Huff, huff..."
+seen03000:4359|Gil|「や、やったじゃねえか、おい！」|"Y-You did it, man!"
+seen03000:4361|Kotarou|「………」|"......"
+seen03000:4363|Pani|「こ、瑚太朗さん？」|"K-Kotarou?"
+seen03000:4365|Kotarou|「……あ？」|"...What?"
+seen03000:4367|Kotarou|「あ、あぁ…」|"Oh. Yeah..."
+seen03000:4368||ようやく落ち着いてきた。|I calm myself down.
+seen03000:4369||…こんなに大量の血を見たの、初めてだったから…。|...I've never seen so much blood in my life.
+seen03000:4370||それに…。|On top of that...
+seen03000:4372|Kotarou|「初めて本気で殺される、って思った…」|"I've never felt something that wanted to kill me that much before..."
+seen03000:4374|Gil|「ば、バカ野郎！　だから逃げろっつったじゃねえか！」|"Th-That's why I told you to run, dumbass!"
+seen03000:4376|Kotarou|「そうだったな…」|"True enough..."
+seen03000:4378|Kotarou|「ぎる、ありがとな。助かったわ」|"Thanks, Gil. You saved me there."
+seen03000:4380|Gil|「え？　えぇ？　い、いやー、そりゃあお前、その、あれよ…」|"Uhh, what? Well, I... I mean, you know..."
+seen03000:4382|Pani|「でも、幸いでしたわ…あいつらの操る魔物がこの程度で」|"But lucky us... The familiar they used wasn't very strong."
+seen03000:4384|Kotarou|「え、魔物ってこういうやつらだけじゃ…」|"Wait, so you're saying there are stronger familiars...?"
+seen03000:4385||森の時、馬鹿でかい緑のドラゴンを見た。|I did see a huge green dragon back in the forest.
+seen03000:4386||でも、あやつられてるのを見たのはこの犬だけなんだけど…。|But I never thought that could be controlled like these dogs...
+seen03000:4388|Pani|「あの三人の魔物使い、それぞれ研究所では恐ろしい魔物を操ってましたわ…」|"Those three summoners have done enough research that they could manipulate more fearsome familiars..."

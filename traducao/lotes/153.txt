@@ -1,0 +1,300 @@
+seen02000:10448|Kotori|「でも寝れない…」|"But I can't sleep..."
+seen02000:10450|Kotori|「仕事できない…」|"And I can't work..."
+seen02000:10452|Kotori|「頑張らないと…本当に全部なくしちゃう…がんばらないと…」|"I have to do better... I'll lose everything. If I don't do better, I'll..."
+seen02000:10454|Kotori|「頭ぼんやりしてても、がんばらなきゃ…」|"I have to do this even if I'm dizzy..."
+seen02000:10455||自分を脅迫するような言葉を呟いて、作業場に向かおうとする。|Kotori tries moving towards her work area after giving herself a motivational speech.
+seen02000:10456||小鳥の手を取り、それを止めた。|I take her hand to stop her.
+seen02000:10458|Kotarou|「頑張らないでいい」|"You don't need to do it."
+seen02000:10460|Kotori|「ふえぇ…？」|"Fweh...?"
+seen02000:10462|Kotarou|「もう頑張らないでいい。サボれ」|"You don't need to do it. Skip work for today."
+seen02000:10464|Kotori|「でも」|"But..."
+seen02000:10466|Kotarou|「いいんだ。どのみち間に合わないって考えろ」|"It's all right. Just accept that you won't make it either way."
+seen02000:10468|Kotori|「…」|"......"
+seen02000:10470|Kotarou|「眠れないのか？　トランプでもするか？」|"You can't sleep? Then how about playing some cards?"
+seen02000:10472|Kotori|「いい…」|"I'm good..."
+seen02000:10474|Kotarou|「じゃあ…鬼ごっこでもしりとりでも何でもいい」|"We can do hide and seek or shiritori if you want."
+seen02000:10476|Kotarou|「人間、できないことはできないんだ」|"Humans can't do what they can't do."
+seen02000:10478|Kotori|「………あぁ」|"...Ah."
+seen02000:10479||力を失い、うずくまった。|Losing strength, she crumples to the ground.
+seen02000:10480||今度こそ小鳥は、夕方まで熟睡した。|This time, she sleeps until evening.
+seen02000:10481||夕飯を食べて、そのあとも何もせずにのんびりした。|We eat dinner and then do nothing in particular.
+seen02000:10482||会話はなかった。|We don't speak at all.
+seen02000:10483||小鳥はもう限界だ。|Kotori is at her limit.
+seen02000:10484||状況は絶望的なんだろう。|Our situation is most likely hopeless.
+seen02000:10485||俺には見えない現実を小鳥は見ている。|Kotori can see a future that I can't.
+seen02000:10486||そして翌日。|The next day.
+seen02000:10487||状況が変わる。|The situation changes.
+seen02000:10488||騒々しい物音が、森から轟いてきた。|Rumbling sounds thunder through the forest.
+seen02000:10490|Kotarou|「うおっ」|"Whoa!"
+seen02000:10491||強制的に起床させられてしまった。|I'm forcefully ripped from my sleep.
+seen02000:10492||早朝だ。|It's early in the morning.
+seen02000:10493||たっぷり眠れて、頭はスッキリしている。|I slept enough, so my head still feels clear.
+seen02000:10495|Kotarou|「小鳥、これって？」|"Kotori... Is this...?"
+seen02000:10497|Kotori|「…おしまいみたい」|"...It looks like it's over."
+seen02000:10498||隣の小鳥は、落ち着いた声をしていた。|Kotori answers me with a calm voice.
+seen02000:10500|Kotori|「花火…」|"Fireworks..."
+seen02000:10501||空を指さす。街の方だ。|She points at the sky, towards the direction of the town.
+seen02000:10502||盛大に花火が打ち上げられていた。|Gaudy fireworks are coloring the sky.
+seen02000:10503||だが森から聞こえる爆音の正体とはまったく違う。|But that's not the cause of the sounds that woke me up.
+seen02000:10504||あの花火は、今日収穫祭が終わるまでずっと続く。|They'll continue until the Harvest Festival officially ends tonight.
+seen02000:10505||爆音にあわせて、銃器を…？|Is someone actually trying to mask gunfire with them?
+seen02000:10507|Kotarou|「誰がそんなもん使ってんだ？」|"Who'd do such a thing?"
+seen02000:10509|Kotori|「膠着状態が続くと困る人たち」|"Those that don't like the idea of being in a stalemate."
+seen02000:10511|Kotori|「…瑚太朗君が森で見た、魔物を狩る人たち」|"...The people that were hunting familiars in the forest."
+seen02000:10513|Kotarou|「あの連中か…」|"Those guys..."
+seen02000:10514||特殊能力者だから銃は使わないと思っていたが。|I had assumed they were using weird powers instead of guns.
+seen02000:10515||もちろん使用できるなら使用するわけだ。|But it probably only makes sense to utilize everything in your arsenal.
+seen02000:10516||そりゃそうだよな…。|I should have known...
+seen02000:10519|Kotori|「近くで戦ってる」|"They're nearby."
+seen02000:10521|Kotarou|「結界見てくる」|"I'll check the barrier."
+seen02000:10522||ダッシュで見回る。|I dash around and examine the edges.
+seen02000:10523||全部を確認するまでもなかった。|I don't even need to confirm all the spots.
+seen02000:10525|Kotarou|「小鳥、かなり割れてた…結界消えてる」|"Kotori, a bunch of the carvings have shattered. The barrier's gone."
+seen02000:10527|Kotori|「負荷が大きすぎたね」|"The pressure was too strong."
+seen02000:10529|Kotori|「じゃあ、ゲームセットだ。あはは」|"I guess this is checkmate, then. Ahaha."
+seen02000:10530||他人事のように小鳥は微笑む。|Kotori smiles like it has nothing to do with her.
+seen02000:10531||ぞっとした。|My back is covered in a cold sweat.
+seen02000:10533|Kotarou|「逃げよう」|"Let's run."
+seen02000:10535|Kotori|「逃げるぅ…？」|"Run...?"
+seen02000:10537|Kotori|「どこにも逃げるところなんてないよ…」|"There's nowhere to go..."
+seen02000:10538||使命とともに生きる気力まで失って、小鳥は放心する。|Kotori looks distant, like failing her mission has also made her lose her motivation to live.
+seen02000:10540|Kotori|「…これで、おしまいかぁ」|"...This is it, huh."
+seen02000:10542|Kotori|「結局…あたしは…何したんだろ…」|"I wonder... what I was doing this whole time..."
+seen02000:10544|Kotori|「知らなければ良かった…こんな秘密なんて…」|"I wish I didn't know... a secret like this..."
+seen02000:10546|Kotori|「ばっかだなぁ、あたし…」|"I'm so stupid..."
+seen02000:10547||両手で顔を覆った。|She hides her face in her hands.
+seen02000:10549|Kotarou|「………」|"......"
+seen02000:10550||それが小鳥の、心折れる姿だった。|Kotori is breaking down.
+seen02000:10551||連なるノックを思わせる音が響いた。足下が爆ぜた。|A sound reminiscent of knocking reverberates through the area, and the ground below us explodes.
+seen02000:10553|Kotarou|「…？」|"...?"
+seen02000:10554||顔を向けた先に、ひとりの男が立っている。|I look up to find a man standing before me.
+seen02000:10555||森から現れたであろう男は、長くて黒いものを構えていた。|He's holding something long and black.
+seen02000:10556||最初それは、管楽器か何かに見えた。|At first, I think he's holding some kind of musical instrument.
+seen02000:10557||終焉を知らせるために現れた奏者は…持ち物を構えた。|That the messenger of the end has appeared to play us a requiem.
+seen02000:10558||棒の先端からまっすぐ小鳥に向かう不可視の線を、咄嗟に体で遮る。|I instinctively stand in the trajectory of the invisible line between the rod and Kotori as the man raises it up.
+seen02000:10559||タタッと玩具めいた音が奏でられた。|An explosive sound echoes.
+seen02000:10560||肩のあたりにバットで殴打されたような衝撃が走る。|An impact like that of a baseball bat slams into my shoulder.
+seen02000:10561||まるで手で押されたみたいな悠長な力が働き、俺は横倒しになった。|I fall sideways, as though pushed aside.
+seen02000:10562||肩に触れると、べったりと指先が濡れた。血。|I touch my shoulder and feel something wet at my fingertips ― blood.
+seen02000:10563||不思議なことに痛みはなかった。|Mysteriously enough, it doesn't hurt.
+seen02000:10565|Kotarou|「………銃かよ…バカタレ…」|"...That's a gun, you idiot."
+seen02000:10566||学生だぞこっちは？|We're students.
+seen02000:10567||撃つか普通？|Who on earth would shoot us on sight?
+seen02000:10570|Kotori|「…こたろう…くん？」|"Kota...rou...?"
+seen02000:10571||焦点を失っていた小鳥の瞳が、一瞬の後に再び瞳孔に集束する。|Kotori's lifeless eyes suddenly refocus.
+seen02000:10572||ライフルを構えながら接近してくる男を睨んだ。|She glares at the man approaching us with a rifle.
+seen02000:10573||周囲の雰囲気ががらりと一変する。|The atmosphere shifts.
+seen02000:10574||どこからともなく、広場に魔物が飛び出してきた。|A group of familiars jumps into the field we're in.
+seen02000:10575||猪型の魔物。|Modeled from wild boars.
+seen02000:10576||一頭だけではなかった。|And not just those.
+seen02000:10577||物陰から、木陰から、樹上から。|All sorts of critters start appearing from all over.
+seen02000:10578||獣の姿をしたものたちが、次々に姿を見せる。|From within the shadows. From under the bushes. From the thick branches of the trees.
+seen02000:10579||魔物の軍勢だ。|An army of beasts.
+seen02000:10580||草花で作られた鳥や蛇。|Birds and snakes made from flowers and vines.
+seen02000:10581||狼に似た獣。|A beast that looks like a wolf.
+seen02000:10582||ちびもすと似た小型マンモスも多数。|A group of small mammoths, like Chibimoth.
+seen02000:10583||それが小鳥の軍団だった。|This is Kotori's personal army.
+seen02000:10584||銃を持った男が突然のことにうろたえる。|The man with the gun freezes.
+seen02000:10585||軍勢に向けて連射するが、とても相手にできる数じゃない。|He opens fire, but there's little he can do in the face of those numbers.
+seen02000:10586||左右から迫る魔物。 / 男は逃げた。|The beasts rush at him from all sides.
+seen02000:10587||数匹の魔物が、木立に消えた男を追っていく。|The man tries to escape by jumping to the treetops.
+seen02000:10588||やがて…悲鳴が聞こえた。|A couple of familiars chase after him.
+seen02000:10589||殺したのか、と戦慄が走るが、すぐに加勢しなければと思った。|Eventually... a cry reverberates amidst the trees.
+seen02000:10590||小鳥ひとりの手を汚して終わらせてはならない気がした。|Is he dead...? The thought makes me shiver, but I probably should have gone with the beasts to assist them.
+seen02000:10591||^|I can't let Kotori bear that sin alone.
+seen02000:10594|Kotori|「瑚太朗君…よかった、鉄砲の弾、抜けてる」|"Kotarou... Thank goodness. The bullet seems to have gone straight through."
+seen02000:10595||けっこうエグい傷が、撃たれたのとは反対側にあいていた。|An awful wound is gaping on the opposite side of where I was shot.
+seen02000:10596||青ざめた顔で小鳥は傷口を調べる。|Kotori inspects it, her face pale.
+seen02000:10598|Kotori|「あれ出して、右手から出るやつ」|"Take it out. The thing that comes from your right hand."
+seen02000:10600|Kotarou|「オーロラを？」|"The Aurora?"
+seen02000:10602|Kotori|「傷薬のかわりになるから」|"You can use it to patch wounds."
+seen02000:10603||^|Really?
+seen02000:10604||そんなことができるのか？ / 右手を傷に当て、半信半疑でやってみた。|I place my right hand over the wound and try summoning it.
+seen02000:10605||傷口にオーロラを詰める。|I let it flow inside the wound.
+seen02000:10608|Kotori|「処理…」|"And..."
+seen02000:10609||小鳥が触れた。たちまち苦痛が引いていく。回復魔法めいた即効性。|Kotori touches it, and the pain slowly draws away. It really feels like she's casting healing magic on me.
+seen02000:10610||さらに手慣れた様子で三角巾を作り、俺の腕を吊る。|Then, she dexterously makes a sling and sets my arm in it.
+seen02000:10612|Kotori|「…３０分くらい動かさないで。それで安定するから」|"...Don't move it for thirty minutes. It should stabilize by then."
+seen02000:10614|Kotarou|「サンキュ。さすがだな…」|"Thanks. Damn, that was quite something..."
+seen02000:10616|Kotori|「…ううん」|"...It's nothing."
+seen02000:10617||することがなくなると、小鳥はまた消沈する。|Now that there's nothing to do again, Kotori once again sinks to the ground.
+seen02000:10619|Kotarou|「さ、脱出だ。敵はひとりじゃないし」|"We've got to run. I doubt that guy was acting alone."
+seen02000:10620||返事をもらえるまで、ずいぶん時間がかかる。|It takes a while for her to reply.
+seen02000:10622|Kotori|「…瑚太朗君…ひとりで行っていいよ」|"...You can go by yourself, Kotarou."
+seen02000:10624|Kotori|「あたし、ここを守らないと…」|"I've... got to protect this place..."
+seen02000:10626|Kotarou|「それは自殺だ」|"That's suicide."
+seen02000:10628|Kotori|「…そうなのかな…わかんないや」|"...You think so? I don't even know anymore."
+seen02000:10630|Kotarou|「いったん街に戻ろう」|"C'mon, let's go back to the town for now."
+seen02000:10632|Kotarou|「人が大勢いれば、銃は使えないだろ」|"They won't be able to shoot their guns in a crowd."
+seen02000:10634|Kotori|「………」|"......"
+seen02000:10635||きっと絶望的なのだろう。|Our chances are probably close to zero.
+seen02000:10636||それでも俺は、最後まであがいてみたいと思った。|Nonetheless, I want to struggle to the very end.
+seen02000:10638|Kotarou|「街で物資をかき集めて、駅を経由しないで穀倉地帯に向かう」|"Let's get supplies in town and then move towards the farms without using public transport."
+seen02000:10639||風祭の郊外には、広大な畑地があり、穀倉地帯と呼ばれる。|Kazamatsuri is surrounded by countless farms.
+seen02000:10640||駅を利用するよりかは、足取りは掴みにくいはず。|They'll probably have a harder time tracking us if we don't use the trains.
+seen02000:10641||迅速に隣町に出てしまえば、さらに選択肢は増える。|And our options will open up even further if we can just manage to get to the next town.
+seen02000:10642||そういった説明をした。|I lay out my plan to Kotori.
+seen02000:10645|Kotori|「………」|"......"
+seen02000:10647|Kotarou|「なあ、小鳥」|"C'mon, Kotori..."
+seen02000:10649|Kotori|「………」|"......"
+seen02000:10650||埒があかない。|Doesn't seem like I'm getting anywhere.
+seen02000:10651||強引に腕を取って立たせた。|I forcefully take her hand.
+seen02000:10653|Kotarou|「必要な道具とか、持てる範囲でまとめてきな」|"Take everything you think we'll need with you."
+seen02000:10654||覚束ない足取りで、小鳥は作業場に向かう。|Kotori moves towards her workspace with languid steps.
+seen02000:10655||俺も荷物をまとめた。すぐに済んだ。|I pack my stuff, as well. It takes no time at all.
+seen02000:10656||どうせ身元はバレているだろうが、調べられそうなものはライターで焼き払った。|They've probably already figured out who we are, but nonetheless, I use a lighter to burn everything that might give away our identities.
+seen02000:10657||小鳥が包みをさげて戻ってきた。|Kotori returns with a bag.
+seen02000:10659|Kotarou|「魔物にパワースポットを守らせるんだ。戦力は全てそこに集めていい」|"Have your familiars protect the power spot. Focus all of your forces there."
+seen02000:10661|Kotarou|「どうせ街には連れて行けないんだ」|"We can't take them to town with us, anyway."
+seen02000:10663|Kotori|「…」|"......"
+seen02000:10664||こくりと頷くと、魔物たちが広場に集まってくる。|Kotori nods, and all sorts of beasts begin appearing from the shrubbery.
+seen02000:10665||地響きがして、巨大な木人までもやってきた。|Even a giant wooden man lumbers towards us, its steps shaking the ground as it walks.
+seen02000:10667|Kotarou|「大物だな…」|"That one's pretty impressive..."
+seen02000:10668||高さ３０メートル近い大木を魔物化している。最大級の木人。|She must have turned a thirty-meter-tall tree into a familiar. That's definitely the strongest of the Mokujin.
+seen02000:10669||動きは鈍いが、パワーはありそうだ。|It moves slowly, but it looks like it packs quite a punch.
+seen02000:10670||木人（大）は他にも数体いた。|And it's not the only one. Kotori actually has multiple giants in her army.
+seen02000:10672|Kotarou|「でかいのは外側に置いて壁にするんだ」|"Have the big ones stand around it, forming a wall."
+seen02000:10673||指示通りに魔物たちは配置される。|Kotori positions her familiars like I recommended.
+seen02000:10675|Kotarou|「パワースポットに近づく者は追い払うように命じてくれ」|"Tell them to fend off anyone that tries to approach the power spot."
+seen02000:10677|Kotori|「…ん」|"...Okay."
+seen02000:10678||整然と広場に並ぶ魔物たち。|An army of beasts lines up in the open field.
+seen02000:10679||どことなくメルヘンな光景である。|It looks like a scene from a fantasy movie.
+seen02000:10680||さあ、やれるだけのことはやった。|All right, there's nothing else we can do.
+seen02000:10682|Kotarou|「行こう小鳥。さあ〈鍵〉も連れて」|"Let's go, Kotori. Ah, and don't forget to take the Key with you."
+seen02000:10683||木々が裂ける音が、急速に接近してきた。|The sound of trees splitting approaches us quickly.
+seen02000:10684||攻撃だ！|It's an attack!
+seen02000:10685||襖でも開くように、木々が左右にへし折れる。|Trees fall aside like sliding doors.
+seen02000:10686||ぬっと巨躯をのぞかせた恐竜型魔物。|The silhouette of a dinosaur peeks from the destruction.
+seen02000:10688|Kotarou|「走れ！」|"RUN!"
+seen02000:10689||ふたりの腕を引いて、俺は反対側に向かう。|I grab onto both of their hands and run in the opposite direction.
+seen02000:10690||振り返ると、応戦した木人（大）が一方的に巨竜に噛み砕かれていた。|I look back and see the giant wooden man getting helplessly crushed between the dinosaur's fangs.
+seen02000:10691||脇目もふらずに樹海に飛び込んだ。|Not wasting any more time with gawking, I jump straight into the shrubbery.
+seen02000:10698||明け方の小糠雨（こぬかあめ）が、森を冷たく湿らせていた。|It's thoroughly coated in dew this early in the morning.
+seen02000:10699||濃い朝靄は逃亡には都合が良い。|But the thick mist is convenient for escaping.
+seen02000:10700||脚力をみなぎらせて一気に駆け抜けたくなるが、連れがいる以上はそうはいかない。|I could have dashed through this area in seconds, but I can't leave these two behind.
+seen02000:10701||小鳥の息はすぐに切れた。|Kotori quickly runs out of breath.
+seen02000:10702||足を止め、水筒から水を飲ませる。|I stop and make her drink some water from a canteen.
+seen02000:10703||〈鍵〉は平気な顔をしている。|The Key looks fine.
+seen02000:10704||こちらは体力的な問題とは無縁のようだ。|I guess physical limitations aren't a concern for it.
+seen02000:10705||少し呼吸を整えて、すぐ移動した。|After letting Kotori catch her breath, we resume moving.
+seen02000:10706||気配があちらこちらにある。 / 魔物か、人間か。|I can feel various presences from all over the area.
+seen02000:10707||どちらも今の俺たちには敵だ。|I can't even tell if they belong to beasts or humans.
+seen02000:10708||広場の方からは最大規模の脅威を感知できた。|Though it hardly matters when we're fighting against both.
+seen02000:10709||総攻撃に近いことが起きている。|I suddenly sense a high-level threat from the field ahead of us.
+seen02000:10710||でもそれは、俺たちにとっては幸いだ。|It seems both factions have unleashed an all-out attack against each other.
+seen02000:10711||逃げる隙が生まれる。|But that only makes things more convenient for us.
+seen02000:10712||チャンスを殺すわけにはいかない。|Now there's holes around the perimeter that we can slip through.
+seen02000:10713||あいつらは撃ってきた。|I can't waste this chance.
+seen02000:10714||まともな状況であるはずがない。|They open fire without saying a word.
+seen02000:10715||向こうも覚悟を決めて、行動しているに違いない。|Both sides must be desperate.
+seen02000:10716||^|The time for questions or a truce is long past.
+seen02000:10718|Man|「止まれ」|"Stop."
+seen02000:10719||進行方向から数人の男が躍り出た。|A group of men suddenly appears in front of us.
+seen02000:10720||顔を隠し、自衛隊のような格好をして、全員が銃で武装していた。|They're wearing masks, dressed like JSDF soldiers, and armed with guns.
+seen02000:10722|Man|「動くな」|"Don't move."
+seen02000:10723||全部で３人。|Three in total.
+seen02000:10724||ひとりだけが話し、ふたりは油断なく銃を構えている。|One talks while the others keep their guns pointed at us.
+seen02000:10725||感情が削ぎ落とされた目。|Their gaze is emotionless.
+seen02000:10726||俺たちを人間としてではなく、モノとして見ている。|They're looking at us like we're things, not living beings.
+seen02000:10728|Man|「天王寺瑚太朗と、神戸小鳥だな」|"You are Tennouji Kotarou and Kanbe Kotori, aren't you?"
+seen02000:10730|Kotarou|「…はい」|"...Yes."
+seen02000:10731||やはりバレていた、か。|They know about us after all.
+seen02000:10733|Man|「拘束させてもらう。抵抗すれば処分する」|"I'm going to have you apprehended. You will be neutralized if you resist."
+seen02000:10735|Kotarou|「しません」|"We won't."
+seen02000:10737|Man|「持ち物をそっと捨てろ。大きな動きをしたら撃つ」|"Throw down your belongings. Any sudden movements and we'll open fire."
+seen02000:10738||足下にバッグを置く。|I place my bag at my feet.
+seen02000:10740|Man|「ふたりとも、この木に向かって立て。両腕は…」|"Both of you, stand facing this tree, and hold both of your hands..."
+seen02000:10741||そしてやはり、〈鍵〉はみえていない。|Doesn't look like they can see the Key, either.
+seen02000:10744|Key|「………」|"......"
+seen02000:10745||こいつが助けてくれれば…いや、危険か？|Maybe it can save us... or is trusting it too risky?
+seen02000:10746||精妙な判断などとうてい望めない。|I can't expect it to make carefully considered decisions.
+seen02000:10747||連行される方がマシだろうか。|Perhaps it's for the best to just let them capture us.
+seen02000:10749|Kotori|「…伏せて」|"...Get down."
+seen02000:10750||息を吐くほどの囁き。|A barely audible whisper mingled with an exhaled breath.
+seen02000:10751||俺だけが耳にできた。|Only I'm close enough to hear it.
+seen02000:10752||俺と小鳥は同時にしゃがんだ。|Kotori and I duck at the same time.
+seen02000:10753||背後に騒然とした気配が炸裂し、巨大な破壊力が頭上を通り抜けていった。|An enormous presence suddenly explodes behind us, and a destructive force passes overhead.
+seen02000:10754||わずか数秒で、沈黙が戻った。|Complete silence returns a few seconds later.
+seen02000:10755||首だけで振り返ると、そこにいたのは…。|I turn my head and see...
+seen02000:10757|Keisuke|「…」|"......"
+seen02000:10759|Rikako|「…」|"......"
+seen02000:10761|Kotarou|「…あれ？」|"...Huh?"
+seen02000:10763|Kotarou|「どうしたんですか、ふたりとも」|"What are you doing here?"
+seen02000:10765|Kotarou|「単身赴任って話じゃ…」|"I thought you moved away, and..."
+seen02000:10766||３人の男は倒れ伏していた。|The three men are lying on the ground.
+seen02000:10767||飛散した血が、ねじ曲がった手足が、破壊力の大きさを示していた。|The splattered blood and twisted limbs stand as testament to the destruction that just swept through here.
+seen02000:10768||呻き声からして生きてはいるようだが…|Judging from their moans, they're still alive, but...
+seen02000:10769||圭介さんはゴルフバッグのようなものを担ぎ、|Mr. Kanbe is carrying something like a golf bag on his shoulder.
+seen02000:10770||理香子さんは木を削りだしたような棍棒を手にしていた。|Mrs. Kanbe is holding a club seemingly carved from a large piece of wood.
+seen02000:10771||その棍棒には使用したあとがこびりついていた。|It looks like it's seen recent use.
+seen02000:10772||粘液のような血液が…。|Blood oozes down its length.
+seen02000:10774|Kotarou|「ど、どうして…？」|"Wh-Why...?"
+seen02000:10776|Keisuke|「大丈夫かい、ふたりとも」|"Are you two okay?"
+seen02000:10778|Rikako|「大丈夫ですか、ふたりとも」|"Are you two all right?"
+seen02000:10780|Kotarou|「このふたり…」|"What's up with them...?"
+seen02000:10781||動転の中で俺は気づく。|It all suddenly makes sense.
+seen02000:10782||いつからだ？|How long?
+seen02000:10783||いつから、そうだったんだ？|How long has it been like this?
+seen02000:10784||小鳥を見る。|I look to Kotori.
+seen02000:10785||俯いて、表情は読み取れない。|She's cast her gaze downward, making it impossible to read her expression.
+seen02000:10787|Kotarou|「…そんなことって」|"I..."
+seen02000:10788||^|Why didn't I notice earlier?
+seen02000:10789||なぜ気付けなかったんだ。 / わからないものなのか、日常の中では。|Was it simply hidden against the backdrop of a normal life?
+seen02000:10790||いつだって神戸夫妻は寡黙で、必要以上には話さなかった。|Kotori's parents always had a reticent air about them, never talking more than necessary.
+seen02000:10791||人間らしい揺らめきのない、書き割りの群衆のような存在。|Always extras at the back of the stage, acting with almost calculated humanity.
+seen02000:10792||だけど人は皆、個別の人なんだと、俺は知ったばかりじゃないか。|But I've learned that all people are individuals.
+seen02000:10793||理解ある父。|The understanding father.
+seen02000:10794||品の良い母。|The well-bred, elegant mother.
+seen02000:10795||そんな印象を疑うこともなく、ずっと真実を見れずにいた。|I never doubted that impression, averting my eyes from the real truth.
+seen02000:10797|Kotarou|「いつからなんだ？」|"How long have they been like this?"
+seen02000:10799|Kotarou|「ふたりは、いつから魔物だった？」|"When did you turn them into familiars?"
+seen02000:10801|Kotori|「…子供の頃からだよ」|"...It happened back when I was still a child."
+seen02000:10803|Kotarou|「魔物にした…のか？　おまえが？」|"Did you... do that to them?"
+seen02000:10805|Kotori|「そうだよ」|"That's right."
+seen02000:10806||小鳥は口答えするみたいに強がる。|Kotori has tensed up like a child talking back.
+seen02000:10808|Kotori|「ペロと一緒だよ」|"It's the same thing I did with Pero."
+seen02000:10810|Kotori|「死んだから、利用してるだけ」|"I used their bodies after they no longer needed them."
+seen02000:10812|Kotori|「親がいないと、この土地にいられないから」|"I wouldn't have been able to remain here without parents."
+seen02000:10814|Kotori|「魔物にして、ずっと演じさせてたんだよ」|"I turned them into familiars and had them fulfill their duties as my guardians."
+seen02000:10816|Kotori|「…それがどうかした？」|"...Is there a problem with that?"
+seen02000:10818|Kotarou|「どうもこうも…！」|"Are you kidding me...?!"
+seen02000:10819||親の命を、体を、何だと思って――|What does she think about her parents? Is this how you pay respect to their bodies?
+seen02000:10820||そんな偽善は、悲嘆を押さえるあまり唇を噛む小鳥の姿を見て、消し飛んでしまう。|But those words vanish into thin air the moment I see Kotori shivering and biting her lip.
+seen02000:10821||胸がカッと熱くなった。|A fire lights up in my chest.
+seen02000:10822||震える肩を抱き寄せる。|I embrace her trembling shoulders.
+seen02000:10823||もう倫理はどうでもいい。|I don't care about ethics or morality anymore.
+seen02000:10825|Kotarou|「…わかった。説明はいい」|"...I understand. You don't need to explain."
+seen02000:10827|Kotarou|「ふたりは、どのくらい使えるんだ？」|"How much can you control them?"
+seen02000:10829|Kotori|「武器があれば戦えて、あと生前やったことのある行動なら、記憶を参照して実行できる」|"They can fight if they have weapons, and they can do simple things they used to do when they were alive if I make them reference their dormant memories."
+seen02000:10831|Kotori|「会話は日常生活レベルで、相手に合わせられるくらい…」|"I can have them follow along with a simple conversation."
+seen02000:10833|Kotori|「ペロみたいに姿をごまかす能力はない…」|"They don't have camouflage powers like Pero."
+seen02000:10835|Kotarou|「そうか…」|"I see..."
+seen02000:10836||ふたりの尊厳について考えると、どんなコメントも口にできそうにない。|I don't know how to react in a way that wouldn't be disrespectful.
+seen02000:10837||受け入れるだけだ。|My only option is to accept it as it is.
+seen02000:10839|Kotarou|「行こう」|"Let's go."
+seen02000:10840||男たちの銃器を奪うかどうかは迷った。|I hesitate, wondering if it might be a good idea to take their guns.
+seen02000:10841||最低限の訓練も受けていない俺に、使いこなせるはずがない。|I probably couldn't do much with them without proper training, though.
+seen02000:10842||…なんとなく撃てそうな感じはあるが、素人考えというものだろう。|...I feel like I can see myself shooting them, but those are probably the naive ideas of an amateur.
+seen02000:10843||男たちの持っている銃器は、全てへし折った。|Instead, I break them.
+seen02000:10844||拳銃は壊れにくかったので、〈鍵〉にパスしてリボンで切断してもらった。|The pistols are a bit too difficult for me, so I pass them to the Key to destroy them with its ribbon.
+seen02000:10845||怪我の具合を見ると、追ってこれそうにはないが。|I highly doubt they'll follow us in the state they're in regardless.
+seen02000:10847|Kotarou|「悪いけど、あんたたちの手当はしてやれない」|"I'm sorry, but I can't treat your wounds."
+seen02000:10849|Man|「………」|"......"
+seen02000:10851|Kotarou|「トドメは刺さないから、勝手に生き残ってくれ」|"I won't kill you, so... survive if you can."
+seen02000:10853|Man|「…逃げ場など…ないぞ」|"You've got... nowhere to run."
+seen02000:10854||横たわったまま、男は声を絞り出す。|The man squeezes out a line despite lying prone on the ground.
+seen02000:10855||足から骨が突き出ている大怪我で、とても追撃は不可能だ。|A bone is peeking out from his broken leg. This one won't be chasing us for sure.
+seen02000:10856||逃げ場がない。|There's nowhere to run.
+seen02000:10858|Kotarou|「つまり、他に仲間がたくさんいるって意味っすね」|"I take that to mean that you've got more people in the forest."
+seen02000:10860|Man|「………」|"......"
+seen02000:10862|Kotarou|「そういう情報って漏らさない方がいいんじゃないっすかね」|"I don't think it's very smart to leak that kind of information."
+seen02000:10864|Kotarou|「ま、それでも最後まで逃げるんだ、俺たち」|"Well, we've got no choice but to run, anyway."
+seen02000:10866|Man|「………」|"......"
+seen02000:10867||連れが増えたとはいえ、大人がいるのは大きい。|Our group has gotten larger, but having adults on our side is reassuring.
+seen02000:10868||圭介さんが小鳥を抱きあげることで、移動速度は大幅に上がった。|Mr. Kanbe picks Kotori up, helping increase our movement speed significantly.
+seen02000:10869||〈鍵〉も運動能力は高いので、腕さえ引いてやれば、全力で走っても難なくついてくる。|The Key possesses top-notch physical abilities, so it can easily keep up as long as I'm holding its hand to direct it.
+seen02000:10870||こうして小一時間ほど山中を駆け、|And so, we spend almost an hour traversing the forest...
+seen02000:10871||街との境界線まで辿り着いた。|...until we finally emerge at the boundary of the city.
+seen02000:10872||公園のどこかだ。|We're somewhere in the park.
+seen02000:10873||遠くには、テントやパビリオンが見える。|I can see tents and pavilions in the distance.
+seen02000:10874||人の姿もちらほらと見るようになってきた。|And some people, too.

@@ -1,0 +1,300 @@
+seen08000:4905|Imamiya|「こんなショボい任務しかさせてくれねーんだもんな」|"I mean, they're only giving us boring-ass jobs like this."
+seen08000:4906||鍵探索ミッションの主舞台となるのは、市外に広がる広大な森だ。|The main stage for the Key search mission is the expanse of forest just outside the city.
+seen08000:4907||俺たちはその手前に足止めされる。|We've been stationed just a step away from it.
+seen08000:4909|Imamiya|「つまんねっしょ…俺もバトりてぇ」|"God, this is boring. I wanna fight..."
+seen08000:4911|Kotarou|「俺たちで、戦闘向けの魔物に勝てるかな」|"Can we even go up against a combat-oriented familiar?"
+seen08000:4913|Nishikujou|「１００％全滅」|"We'll get wiped out, 100%."
+seen08000:4915|Imamiya|「逃げりゃ全滅しない」|"We won't, if we run away."
+seen08000:4917|Kotarou|「ハウンドタイプでもこの三人の誰より速いから、無理だな」|"Hound types are faster than any of the three of us, so that's not possible."
+seen08000:4919|Imamiya|「…わあってるよ勇者様」|"Yeah, yeah, mister hero."
+seen08000:4920||さすがにムッとした。|That gets on my nerves.
+seen08000:4922|Kotarou|「その勇者って呼び方、二度とするな」|"Don't ever call me that again."
+seen08000:4924|Imamiya|「ああ？　言うじゃん。今日は何、強気な日？」|"Yeah? Big mouth on you, huh? What, feeling tough today?"
+seen08000:4926|Nishikujou|「ケンカしたら作戦から外されるからね」|"If you fight, you're going to get pulled out of the operation."
+seen08000:4927||機先を制してぴしゃりと言われる。|She steps in and tells us off.
+seen08000:4928||…どうも苛立ってる。俺も今宮も。|We're all on edge. Me and Imamiya both.
+seen08000:4929||最下層ストレス。長居も去った。|It's the stress of being in last place. Nagai left us, too.
+seen08000:4931|Imamiya|「…それもわかってるけどさ」|"Look, I know that, all right?"
+seen08000:4933|Imamiya|「あー、ダリィ、全てが」|"Ahh, god, this sucks. Everything sucks."
+seen08000:4934||途端、今宮はやる気なさげに地べたに座り込んだ。|Suddenly, Imamiya sits on the ground, seemingly having lost all motivation.
+seen08000:4935||まだ先は長い…|We've got a long, long road ahead of us.
+seen08000:4936||この任務は、想像以上に退屈との戦いだった。|Our assignment is a far worse fight against tedium than I imagined.
+seen08000:4937||収穫祭当日。|Today is the Harvest Festival.
+seen08000:4938||祭りの喧騒に紛れ、鍵探索作戦はひっそりと開始された。|In the midst of the festival's hustle and bustle, the operation to search for the Key quietly begins.
+seen08000:4939||収穫祭の賑わいは市全体を覆っている。|The festivities of the event extend throughout the city.
+seen08000:4940||市街は地元民や観光客で溢れるほどになり、ほぼ全ての交通機関が停止していた。|With the streets brimming with people, locals and tourists alike, almost all public transport has come to a standstill.
+seen08000:4941||人々は目当てのイベントを目指した。|People head towards their planned events.
+seen08000:4942||上空からは、複雑に入り混じる海流のように見えたはずだ。|From high up, it would look like a complicated ocean current.
+seen08000:4943||彼らは祭りの熱気にうかされ、これからはじまる催し物に背を向けて逆流する一団や、|There are those who are carried away by the heat of the festival. Meanwhile, some turn their backs and head away from programs that are just about to begin.
+seen08000:4944||目的もなく同じ場所にとどまる奇妙な集団がいることには、ついぞ気付くことはなかった。|And there's also a strange group with no real goal, staying in a single place, but I haven't really paid them much mind.
+seen08000:4946|Kotarou|「したらさ、あいつ何て言ったと思う？」|"So what do you think he said when I did it?"
+seen08000:4948|Nishikujou|「えー、何て言ったのー？」|"Well, what did he say?"
+seen08000:4950|Imamiya|「待て待て、当ててみるっしょ。えーとねー…」|"Wait, wait. We're supposed to guess, right? Lemme think..."
+seen08000:4952|Youth|「うっそ、それって完全に二股じゃん？」|"No way, he's TOTALLY cheating on her then!"
+seen08000:4954|Youth|「いや、まだそーと決まったわけじゃねーよ」|"Nah, we still can't be sure yet."
+seen08000:4956|Youth|「それは希望捨てなさすぎだろ」|"There's such a thing as being TOO hopeful."
+seen08000:4957||すれ違う二つの若者たちは、一般人にはそうとわからない小さなハンドサインを交換する。|Two young people pass by, exchanging small hand signs that the average person wouldn't even recognize.
+seen08000:4959|Imamiya|「おーし…変更なし。配置つくべ」|"All right, no changes. Get in position."
+seen08000:4960||所定の場所に向かう。|We head to our designated posts.
+seen08000:4961||そのあたりは祭り中でも人通りがやや少ない。|Fairly few people pass by this area even during the festival.
+seen08000:4962||目撃されればどうしても目立つ。|Anyone seen here will definitely stand out.
+seen08000:4963||緊張してぎくしゃくしてしまう。|I get so nervous that I start moving awkwardly.
+seen08000:4964||俺たちの任務は、簡単に言えば見張りだ。|Our duty is―to put it simply―to be lookouts.
+seen08000:4965||担当エリアは、森と町を繋ぐ最短ルートのひとつ。|The area we're in charge of has one of the shortest routes from the city leading into the forest.
+seen08000:4966||しかも比較的、人通りが少ない。|There are relatively few people who pass by here, too.
+seen08000:4967||森で事が起こった時、魔物使いが通過する可能性は低いがある。|Though small, there is a possibility that a summoner will pass by if something happens in the forest.
+seen08000:4968||万が一には、鍵がこのルートに向かってくるかも知れない。|And there is a chance that the Key might pass through this route.
+seen08000:4969||そういうものをモニターするのが俺たちの役目だ。|Monitoring that is our job here.
+seen08000:4970||同時に、観光客が迷い込むのも防がねばならない。|At the same time, we also have to prevent any tourists from wandering into this place.
+seen08000:4971||ルートは他にいくつかあり、ここは優先度の低いポイントだ。|There are several other similar points. This one is fairly low priority.
+seen08000:4972||おそらく何もないはずだ。|It will probably be uneventful.
+seen08000:4973||だがそれが、今宮には不服らしい。|But Imamiya isn't happy with that.
+seen08000:4974||時が流れた。|Time passes.
+seen08000:4975||どこからか祭囃子が聞こえてきた。|I can hear the festival's music coming from somewhere.
+seen08000:4977|Imamiya|「…楽しそ。いいよなパンピーは」|"That sure sounds fun. Must be nice to be a civvie."
+seen08000:4979|Nishikujou|「言うほどプロになってないじゃない」|"Not like you're the pro that you think you are."
+seen08000:4981|Imamiya|「経験値積ませてくれりゃいつでもプロになってやるよ」|"If they let me get some real experience, I'd already be a pro."
+seen08000:4982||その時、森の奥からかすれるような笛の音が届いた。|Just then, the faint sound of a whistle comes from the forest.
+seen08000:4983||超人的な聴覚でなければ聞き取れない波長。|It's a frequency that you wouldn't be able to hear without superhuman hearing.
+seen08000:4984||俺などはかすかにしか聞き取れない。|Someone like me can only just barely hear it.
+seen08000:4986|Nishikujou|「今の」|"Was that...?"
+seen08000:4988|Imamiya|「ん…緊急シグナルだな」|"Mm... It's an emergency signal."
+seen08000:4989||単発の警笛は、左右に展開する班に緊急事態を知らせるためのものだ。|A single whistle is used to alert the squads on either side in case of an emergency.
+seen08000:4991|Kotarou|「これ…隣の班が攻撃されている？」|"Does this mean the team nearby is getting attacked?"
+seen08000:4992||こんな外縁に魔物が出るなんて、どういうことだ？|What kind of familiar would be all the way back in this remote area?
+seen08000:4994|Imamiya|「おいおい、何か起こっちゃってますかこれ？」|"What the hell, man, is something finally happening?!"
+seen08000:4996|Nishikujou|「警戒しなよバカ」|"Keep an eye out, stupid."
+seen08000:4997||他班がトラブルに巻き込まれたとして、俺たちが勝手にフォローすることは許されない。|We're not allowed to come to the aid of another squad just because they got into trouble.
+seen08000:4998||そうした独断は作戦を崩壊させてしまう。|Acting on our own like that will cause the operation to collapse.
+seen08000:4999||鍵探索班は戦闘能力もじゅうぶんに考慮されて選別されているし、作戦の性質上、交戦規定も厳密に定められている。|The Key search teams have been specifically selected because of their combat capabilities. Because of the nature of the operation, the rules of engagement have been strictly determined.
+seen08000:5000||支援班も動くはず。|The support team should already be on their way.
+seen08000:5001||俺たちが焦る必要はない。|There's nothing for us to panic over.
+seen08000:5002||必要は、ない。|No need to panic.
+seen08000:5004|Imamiya|「おい西九条、動こうぜ」|"Yo Nishikujou, let's get moving."
+seen08000:5006|Nishikujou|「普通に命令違反なんだけど？」|"You know that's going against orders."
+seen08000:5008|Imamiya|「だから？」|"So what?"
+seen08000:5010|Nishikujou|「ダメに決まってんでしょ」|"We obviously can't do that!"
+seen08000:5012|Imamiya|「手柄立てたくねぇ？」|"You don't wanna gun for a medal or two?"
+seen08000:5014|Nishikujou|「この仕事を責任もって終える方が確実」|"It's safer to carry out this duty to completion."
+seen08000:5016|Imamiya|「ここで動かなかったら、次のし上がるチャンスがいつ来るかわかんねーぞ？」|"If we don't make a move now, who knows when we'll get another chance to stand out from everyone else?"
+seen08000:5018|Nishikujou|「………」|"......"
+seen08000:5019||何を話しているんだこいつらは？|The heck are those two even talking about?
+seen08000:5021|Kotarou|「おい、何考えてる」|"Hey, what are you two up to?"
+seen08000:5023|Imamiya|「おめーには相談してねーよ」|"No one asked you, dick."
+seen08000:5024||どつかれる。|A slight jab from him.
+seen08000:5026|Imamiya|「西九条、協力しろ。見逃す手はねぇよ」|"Nishikujou, help me out here. We can't let this slip."
+seen08000:5028|Nishikujou|「………」|"......"
+seen08000:5030|Imamiya|「空振っても最下層の俺らに失うもんなんてねーだろ？」|"We're the bottom of the pack. We don't got anything to lose."
+seen08000:5032|Imamiya|「考えろよ、もし鍵を確保できりゃあ…」|"Think, Nishikujou! What if we manage to capture the Key...?!"
+seen08000:5034|Kotarou|「おい、いくらなんでも…そりゃむちゃくちゃだぞ」|"Hey, no matter how desperate you are, that's just crazy."
+seen08000:5036|Imamiya|「いいからおめーは黙ってろ。マジでいい。本当にいらない」|"You just shut up. For real. We don't need to hear any of it right now."
+seen08000:5037||本気の拒絶に、口を閉じる。|I fall silent after being confronted with such a blunt rejection.
+seen08000:5038||これは説得は無理だ…|Looks like it'll be pointless convincing him...
+seen08000:5040|Imamiya|「こういうとこで手柄立てねーと、いつまでも上行けねーぞ、いいのか？」|"Don't you get it? If we don't come up with some real results, we're never gonna get to move up."
+seen08000:5042|Nishikujou|「でも誰か残らないわけには…」|"But someone still has to stay here..."
+seen08000:5044|Imamiya|「そんなの勇者先生が残ってくれんだろ、真面目なお方なんだしよ」|"Just leave that to our great hero. He's so serious about his work, you know?"
+seen08000:5045||西九条はうつむいて考え込む。|Nishikujou looks down and sinks into thought.
+seen08000:5046||やがて顔をあげると、今宮と同じ顔をしていた。|Eventually, she looks up; her expression is the same as Imamiya's.
+seen08000:5048|Nishikujou|「天王寺はここにいて」|"Tennouji, stay here."
+seen08000:5050|Imamiya|「しっかり見張っとけよテメー」|"You better keep a good lookout."
+seen08000:5052|Imamiya|「どうしても納得できねーなら、言いつけろ。この件についちゃ恨みゃしねーよ」|"If you still can't swallow it, then tell on us. I ain't gonna hold it against you."
+seen08000:5053||今宮は森に走った。|Imamiya dashes toward the forest.
+seen08000:5055|Nishikujou|「…悪いけど、あとは任せるから」|"Sorry to leave everything here to you, but I'm counting on you."
+seen08000:5057|Kotarou|「おまえまで行くなんてな」|"Didn't expect you to run off, too."
+seen08000:5059|Nishikujou|「上に行かなきゃ、ずっと息が詰まったままだから」|"I have to move up. Otherwise, I'll just be suffocating here."
+seen08000:5060||小柄な体が、俊敏な猫のように暗がりにまぎれた。|Her small body fades into the darkness like a nimble cat.
+seen08000:5061||ひとり残される。|That leaves just me behind.
+seen08000:5063|Kotarou|「………」|"......"
+seen08000:5064||ふたりの会話が、いなくなったあとも異様な重さをともなって俺を圧迫した。|Even after they leave, their conversation continues to weigh on me with a strange pressure.
+seen08000:5065||もっともな考えだ。|It makes absolute sense.
+seen08000:5066||俺たちが選んだのは、もらうのではなく自力で勝ち取る道なのだから。|We chose to blaze our own trail, not to constantly wait for things to go our way.
+seen08000:5067||なら俺は…どうする？|But then... what do I do?
+seen08000:5068||追う|Follow
+seen08000:5069||追わない|Don't follow
+seen08000:5070||追うことにした。|I decide to chase after them.
+seen08000:5071||連れ戻すのか、便乗するのか。|I could either bring them back, or join them.
+seen08000:5072||いまいち行動に思考が追いついていない。|My thoughts haven't caught up with my actions yet.
+seen08000:5073||ただ、正しい選択をしている。そういう確信だけがある。|I just know I'm doing the right thing. That much I'm sure of.
+seen08000:5074||だから俺の両足は、力強く動いた。|That's why my legs are running as hard as they can.
+seen08000:5075||今の自分じゃ足手まといにしかならない、とか。|I know I'm nothing but a burden right now.
+seen08000:5076||叱責だけじゃ済まないだろう、とか。|And we're definitely not getting off with just a verbal chewing out.
+seen08000:5077||いろんな懸念が脳裏に浮かんだ。|All sorts of worries pop into my head.
+seen08000:5078||そのことをわかっていながら、今宮たちの向かった方角に走った。|Even though I know all that, I still run towards Imamiya and Nishikujou.
+seen08000:5079||…合流できない。|...I can't catch up with them.
+seen08000:5080||脚力の差か、先行したふたりを見失った。|Maybe it's our difference in leg strength. I've lost sight of the two ahead of me.
+seen08000:5082|Kotarou|（…マズイな）|(...Damn, not good.)
+seen08000:5083||今からでも配置に戻るべきだろうか。|Maybe I should head back to my post for now?
+seen08000:5084||そう思いかけた時、地面に落ちている、名刺大の光沢を発見した。|Just as I'm about to, I find something the size of a business card glinting on the ground.
+seen08000:5085||拾い上げてみると、朱音が首からさげていたネームケースだ。|I pick it up and find that it's the encased name card that Akane keeps around her neck.
+seen08000:5086||こいつが落ちているってことは…|If this was dropped here, then that means...
+seen08000:5087||森に迷い込んだのか？|Did she wander into the forest?
+seen08000:5088||こんな時に？|At a time like this?
+seen08000:5090|Kotarou|「…マジカヨ」|"...You gotta be kidding me."
+seen08000:5091||優先順位がひっくり返る。|My priorities have changed completely.
+seen08000:5092||地面にへばりついて靴跡を探す。|I get on all fours and inspect the ground for shoeprints.
+seen08000:5093||あった。|Found 'em.
+seen08000:5094||子供のサイズだ。|They're around a kid's size, too.
+seen08000:5096|Kotarou|（えにしの家って…今はマーテル出資の施設だっけ？　やばくないか…）|(So the Enishi House is now a Martel-funded place, right? That sounds pretty bad...)
+seen08000:5097||嫌な予感がする。|I have a bad feeling about this.
+seen08000:5098||危険な糸が絡みついている気がした。|This entire thing feels tied to danger.
+seen08000:5099||無事に保護し、すみやかに施設に戻さなければ、間違いなくトラブルになる。|Unless I find her, keep her safe, and bring her back to the foster home, this is absolutely going to lead to trouble.
+seen08000:5101|Kotarou|（急げ…！）|(Gotta hurry...!)
+seen08000:5102||しばらく進むと、魔物の行動跡を見つけた。|A bit farther ahead, I come across a familiar's tracks.
+seen08000:5103||大型魔物の移動跡だ。|They're from a big one.
+seen08000:5104||いや、それだけじゃない。|Not just that, either...
+seen08000:5106|Kotarou|「…戦闘！」|"It's a combat type...!"
+seen08000:5107||魔物と交戦状態に陥ったようだ。|Looks like the familiar fought with someone.
+seen08000:5108||血痕もある。|There are traces of blood, too.
+seen08000:5109||短距離通信機は…見通し距離で数百メートルしか届かない。|My near-field communicator is only effective at a line of sight range of a few hundred meters.
+seen08000:5110||一応つけてみたが、ノイズがひどく通話できる状態じゃない。|I try to use it anyway, but the noise is so bad that it's unusable for communications.
+seen08000:5111||おかしい…|Something's off.
+seen08000:5112||静かすぎるし、それに雰囲気が粘つくようだ。|It's too quiet. And the atmosphere is dense and sticky.
+seen08000:5113||死体がないのだけが救いか、などと思った直後に死体が転がっていた。|The only good thing is that there are no corpses... or so I thought, until I find one nearby.
+seen08000:5114||確認するまでもなく死んでいる。|Even without checking to confirm, I'm sure that they're dead.
+seen08000:5115||うつぶせの亡骸は、体がひしゃげていた。|The body is lying face-first on the ground, and everything except the head is completely crushed.
+seen08000:5116||途方もない圧力で破壊されたようだ。|It's as if some absurd force squashed it flat.
+seen08000:5117||無数の穴…牙が突き立った傷跡が目立つ。|I notice countless holes, as well. Bite marks.
+seen08000:5118||正視に堪えない。|I can't even bear to look at it.
+seen08000:5119||この殺傷力は、魔物特有のものだ。|This sort of brutality is something only a familiar could pull off.
+seen08000:5121|Kotarou|（…こいつ、三国班だ）|(...This guy's from Mikuni's team.)
+seen08000:5122||取り巻きのひとり。|It's one of his entourage.
+seen08000:5123||それでも腕前は同期じゃトップクラスだった。|Still, his skills were top notch compared his peers.
+seen08000:5124||強かろうと死ぬときは死ぬんだな。|I guess no matter how strong you are, when you die, you die.
+seen08000:5126|Kotarou|（朱音…）|(Akane...)
+seen08000:5127||恐れ知らずの小さな足跡は、さらに奥に向かっている。|Her tiny footsteps that know no fear head deeper into the forest.
+seen08000:5128||足跡はところどころ破壊活動によってかき消されていた。|Some of those footsteps are completely erased by the destruction wrought on the surroundings.
+seen08000:5129||朱音が森に入り込み、その直後、戦闘が発生したようだ。|It looks like she went into the forest, and then the fighting began shortly after.
+seen08000:5130||なんとか地面を読みつつここまで来たが、ついに靴跡が判別できなくなる。|I've somehow managed to follow the tracks all the way here, but I can't tell the shoeprints apart anymore.
+seen08000:5132|Kotarou|（どっちだ…？）|(Which one is it...?)
+seen08000:5133||いくつか見当をつけた。|I see several here.
+seen08000:5134||ルートＡ|Route A
+seen08000:5135||ルートＢ|Route B
+seen08000:5136||ルートＣ|Route C
+seen08000:5137||ルートＤ|Route D
+seen08000:5138||進む。|I move forward.
+seen08000:5139||手つかずの原生林を突っ切る。|I plow through the still-untouched parts of the forest.
+seen08000:5140||人が通った形跡はない。|There are no signs of anyone having passed through here.
+seen08000:5141||なぜここを選んだのかというと、むき出しの岩石が点々と存在したからだ。|As for why I picked this path, it's because it's dotted with plain rocks.
+seen08000:5142||子供の頃、横断歩道を渡る時、無意味に白い部分だけを踏むことがある。|When I was a kid, I would subconsciously only step on the white parts of the crosswalk.
+seen08000:5143||そういうことを思い出した。|I recalled that memory.
+seen08000:5144||岩を飛び移ったなら、足跡などは残りにくい。|If she started jumping only on the rocks, then it would be hard to leave any footprints behind.
+seen08000:5145||５分ほど歩くと、突然、大木がなぎ倒されていた。|Another five minutes of walking later, I come across a large tree that's been felled.
+seen08000:5147|Kotarou|（戦闘がここでも…）|(So the fighting even extended all the way over here...)
+seen08000:5148||大木…折れ方が力任せだ。|This tree... Something clearly caused it to fall.
+seen08000:5149||片手で車をひっくり返せても、大木をへし折るのは無理だろう。|Even if he could flip a car one-handed, I doubt he'd have the strength to topple a giant tree like this.
+seen08000:5150||伐採系なら刀剣で大木でも断つだろうが、断面が鋭利になるはず。|And if it were a cutter type, they would have used some kind of blade to slice through the tree. The trunk would have had a clean cut.
+seen08000:5151||…大型魔物でもなければ、この破壊は不自然だ。|The level of destruction I'm seeing would be unthinkable, except for a large familiar.
+seen08000:5153|Kotarou|（破壊しながら…西に向かっているのか？）|(This trail of destruction... Is it headed west...?)
+seen08000:5154||大木のそばには、また死体がある。|There's another corpse by the tree.
+seen08000:5155||斥候班のひとりだ。|It's someone from the recon team.
+seen08000:5156||三国と同じ班。|The same team as Mikuni...
+seen08000:5157||比較的きれいな死に方をしているが、胸から上が存在していない。|This one died pretty cleanly, but everything from the chest up has vanished.
+seen08000:5159|Kotarou|（食いちぎられたな…）|(So it bit them in two, huh...)
+seen08000:5160||むっとする血の臭いに、吐きそうになる。|The pungent stench of blood makes me want to vomit.
+seen08000:5161||…我慢して、状況を整理する。|I hold back the urge and take in the situation.
+seen08000:5162||偵察班が直接的な戦闘に入っているのは緊急事態だ。|The reconnaissance team shouldn't be forced into combat except in an emergency.
+seen08000:5163||当然考慮しなければならない可能性として、三国班が功を焦って独断した、という考えもある。|One possibility that I should consider is that Mikuni's team also wanted to hog the glory and moved on their own.
+seen08000:5164||優れた超人ほど、自我が強い。|The more excellent the superhuman, the greater their ego.
+seen08000:5165||そのくらいでなければ使い物にならない――|They have to have a strong ego, otherwise they're useless.
+seen08000:5166||組織にもまた、命令無視を許容する空気がある。|The organization itself also seems to have some level of tolerance for ignoring orders.
+seen08000:5167||手柄を狙った三国班が、特大の獲物を単独で追い、状況に穴ができた…|Mikuni's team, wanting to keep the credit to themselves, chased after a huge target, creating a hole in the entire operation.
+seen08000:5168||さすがにそれはマズい。|That's definitely not good.
+seen08000:5170|Kotarou|（誰かこのことに気付いているのか？）|(Has anyone even realized this?)
+seen08000:5171||偵察班との通信が途絶したなら、緊急対処プランが発動しているはずだ…|If all communications with the reconnaissance team are cut off, there should be a contingency plan already in action.
+seen08000:5172||送信しようにも、この鬱蒼とした森の中、無線機に必要な見通し線を確保することが…|Even if I want to try and get in contact, I can't get the line of sight necessary for the radio in this dense forest.
+seen08000:5174|Kotarou|「そうだっ！」|"Oh, right!"
+seen08000:5175||自分の側頭部を殴る。|I knock myself on the temple.
+seen08000:5176||近くの大木によじのぼった。|I clamber up a tall tree nearby.
+seen08000:5177||上空に警戒管制気球が待機しているはずだ。|There should be a warning and control balloon just above us.
+seen08000:5178||高所なら通信を阻む障害物はない。|At this altitude, there shouldn't be anything to impede communications.
+seen08000:5179||気球の中距離無線で指揮所と連絡をとれるかも知れない。|I might be able to get in touch with the command center through the balloon's medium-range radio.
+seen08000:5181|Kotarou|「…ちっ、ここもか」|"Shit, here too?"
+seen08000:5182||交信できない。妨害されているようだ。|I can't get in touch. Seems like I'm still getting interference here.
+seen08000:5183||ガイアは軍事的な対応に疎いという話はどうなったのか。|What happened to Gaia being incapable of a military response?
+seen08000:5185|Kotarou|「うー、どうすりゃいいのかわかんねぇ…」|"Urghh... What the hell am I even supposed to do...?"
+seen08000:5186||経験不足がきつい。|My lack of experience is coming back to bite me in the ass.
+seen08000:5187||と、樹上を突き抜けて一羽の鳥が舞い上がる。|Suddenly, I see a bird bursting through the canopy of trees.
+seen08000:5188||大鷲のような大型の鳥…|It's a large bird... A sea eagle.
+seen08000:5189||頭部に、無数のコイルのようなものが突き立っていた。|Sticking out from its head are countless coil-like things.
+seen08000:5191|Kotarou|（…ねじまきの生えた…鳥？）|(A bird... with some kind of wind-up key?)
+seen08000:5192||鳥が急接近する。|It's approaching fast.
+seen08000:5193||静電気でも帯びたみたいに、肌がざわっと泡立つ。|My skin tingles, as if it's been charged with static electricity.
+seen08000:5194||何かを放射されている気がした。|It feels like it's radiating something.
+seen08000:5195||そいつが、急降下気味に襲ってくる。|The bird is plummeting right in my direction.
+seen08000:5196||わざと落下し、一本下の枝につかまり直す。|I intentionally fall downwards and grab onto a branch.
+seen08000:5197||肥大化させられたかぎ爪が、直前までつかまっていた枝をバッサリと切断した。|Its giant claw cuts off the branch that I'd just been holding onto moments ago.
+seen08000:5198||すぐさま身を乗り出し、手刀を翼の根本に叩きつける。|I immediately lean forward, thrusting my knife into the base of the bird's wing.
+seen08000:5199||…手応えアリ。|There's some resistance.
+seen08000:5200||翼をばたつかせて揚力を取り戻そうとしているコイル鳥にとびつく。|As the coiled-up bird flaps its wings, trying to fly again, I jump right on top of it.
+seen08000:5201||さすがに人間ひとりは支えられないようだ。|Of course, it can't support the weight of an entire person.
+seen08000:5202||もろともに地面に落ちた。|Both the bird and I crash onto the ground.
+seen08000:5203||再び離陸させないため、無我夢中で翼を引っぱる。|To keep it from trying to fly off again, I yank on its wings as hard as I can.
+seen08000:5204||ぶちぶちと組織が千切れた。|They slowly rip and tear apart.
+seen08000:5205||千切った翼を投げ捨て、体重を乗せた踵で頭部を踏みにじる。|After tossing aside its torn wings, I stomp down on its head with the full weight of my body.
+seen08000:5206||べきべきという固い感触。|I can feel crunching sensations against my heel.
+seen08000:5207||頭蓋なのか、コイルなのか。|Either its skull, or more coils still.
+seen08000:5208||暴れていた魔物が、さらさらと塵に戻った。|Regardless, the familiar that had been thrashing about slowly turns to dust.
+seen08000:5210|Kotarou|「はぁ」|"Haah..."
+seen08000:5211||脅威がなくなったのを確認して、思い切り脱力する。|After confirming that the threat has been dealt with, I immediately break away.
+seen08000:5212||…戦闘は体力以上に気が疲れる。|Combat is more mentally tiring than it is physically.
+seen08000:5213||一匹撃破。報告すれば、手柄になるはずだ。|I've managed to take one down. If I report that in, I should be able to get some credit.
+seen08000:5214||もしかしたら俺も出世…|Maybe even a promotion...
+seen08000:5216|Kotarou|（いや、ワクワクしている場合じゃない）|(Wait. This isn't the time for me to get all excited.)
+seen08000:5217||朱音が心配だ。|I'm worried about Akane.
+seen08000:5218||通信は諦め、自力での捜索を再開することにした。|I stop trying to contact command and get back to searching on foot.
+seen08000:5219||２０分ほど進むと、どこからか物々しい音が聞こえてきた。|After another 20 or so minutes, I hear something terribly ominous.
+seen08000:5220||…戦闘が行われている。|...There's a fight.
+seen08000:5221||音のする方に接近する。|I move closer to where the sounds are coming from.
+seen08000:5222||…そいつは今まで見た中でも、最大級の魔物だった。|Before my eyes stands the biggest familiar I've ever seen.
+seen08000:5224|Kotarou|（こんなバケモノまで…）|(They even have monsters like this...?)
+seen08000:5225||脚が震えていた。|My legs are shaking.
+seen08000:5226||近づきたくない。|I don't want to get any closer.
+seen08000:5227||本能が逃げろと叫ぶ。|"RUN!" my instincts scream at me.
+seen08000:5228||食物連鎖の頂点に立った人類でさえ、いまだ狩ったことのない生物だ。|We humans stand at the apex of the food chain, but this creature is something that we have yet to hunt.
+seen08000:5229||だから人の狩猟本能には、そいつの狩り方は蓄積されていない。|Hence, the knowledge of how to hunt the creature isn't stored in our hunting instincts.
+seen08000:5230||ぞろりと牙が並ぶ、巨大な顎。|Its enormous jaws are lined with fangs.
+seen08000:5231||先ほどの死体を作ったのはこいつだとわかる。|I can clearly tell that it's responsible for the corpse I just saw earlier.
+seen08000:5232||周囲の木肌が、したたるほどにまき散らされた血で赤黒く染められていた。|The blood splattered and dripping all over the trees surrounding it dyes their bark a dark red.
+seen08000:5233||目の前で、竜が尾を振り回す。|Before my eyes, the dragon brandishes its tail.
+seen08000:5234||跳躍したひとりにジャストミートした。|It whips perfectly against someone jumping in the air.
+seen08000:5235||そいつの体は瞬時に破裂し、血肉を放射状に散らした。|His body immediately bursts, spraying blood in a circle.
+seen08000:5237|Kotarou|（馬鹿げている）|(This is screwed up.)
+seen08000:5238||あまりにも違いすぎる。|It's just too far away for me to reach.
+seen08000:5239||…力が。|What power...
+seen08000:5240||のしかかられれば致命傷、軽く叩くだけでも肉が爆ぜる。|If it gets on top of you, it'll be fatal. Even a light blow from it will destroy your body.
+seen08000:5241||単純にして明快な、ウェイトという戦力差だ。|It's a simple and obvious difference in combat power: weight.
+seen08000:5242||巨大で俊敏であることは、それだけでどんな超人的な能力より強烈な戦力だ。|Being both huge and agile is a more powerful asset in combat than any superhuman abilities.
+seen08000:5243||死体がいくつも転がっていた。|There are several more corpses strewn about.
+seen08000:5244||５人か、６人か。|Maybe five or six.
+seen08000:5245||竜が駆ける。|The dragon charges.
+seen08000:5246||巨大な顎の伸び行きは、巨躯がイメージさせる鈍重さを微塵も感じさせない。|Its huge jaw stretches open, without even a hint of the slowness that you would expect from a body that large.
+seen08000:5247||何者かが低い弧を描いて後方に飛ぶ。|Someone jumps backwards in a low arc.
+seen08000:5248||…鋭い動き。|It's a swift motion.
+seen08000:5249||あんな風に動けるヤツを知っている。|I know a guy who can move like that.
+seen08000:5250||そいつが手にしていた巨大な何かを、アンダースローで投じた。|Holding something giant, he throws it underhanded.
+seen08000:5251||夜に溶け込む、くの字型の鉄塊。|The object blends into the night. It's a solid piece of metal with a bend in the middle.
+seen08000:5252||三国だ。|That's Mikuni.
+seen08000:5253||ブーメランはあいつの得意武器だった。|He specializes in the boomerang.
+seen08000:5254||金属製で十数キロの重量があり、命中すれば人間などひとたまりもない。|It's made of metal and weighs well over 10 kilos. No human could possibly survive a direct hit from it.
+seen08000:5255||三国の投げたブーメランを、竜は上体をそらして回避した。|The dragon sways its body, dodging Mikuni's boomerang.
+seen08000:5256||外れた鉄塊はしかし、そのことを予測していたかのように急上昇し、竜の頭上に躍り出た。|However, the lump of metal surges quickly upwards above the dragon, as if he had anticipated it.
+seen08000:5257||空中で身をひねり、落下の加速をまとって急降下攻撃を仕掛けた。|It twists in midair and dives in a sudden downward attack, using the pull of gravity as a force multiplier.
+seen08000:5258||狙い違わぬ天才の技。|It's a feat of genius; an attack that cannot miss.
+seen08000:5259||ブーメラン全体に生えたフィンは、投擲されると無数の空気の渦を生む。|The fins all over the boomerang create countless swirls of air as it's thrown.
+seen08000:5260||それによって発生した揚力をとらえる特別のセンスが、三国にはあった。|Mikuni has a special sense for perceiving the lift force generated by them.
+seen08000:5261||物理への深い感覚的理解に加え、並はずれた器用さと腕力で、超常じみた技を体得する。|In addition to his deep sensory understanding of physics, his extraordinary dexterity and arm strength allow him to pull off these supernatural moves.
+seen08000:5262||非人間的な人間技。|It's almost inhuman.
+seen08000:5263||それが特異技能の正体だ。|That is the manifestation of his unique ability.
+seen08000:5264||フィンがあることで、空気抵抗によりどうしても初速は落ちる。|With the fins, there will definitely be some decrease in its initial velocity because of air resistance.
+seen08000:5265||その代償として無類の誘導性を得た。|In exchange, it has an unparalleled level of control.
+seen08000:5266||上昇させてしまえば、足りない速度は位置エネルギーで補うこともできる。|As long as it's in the air, it can compensate for the speed that it lacks with its potential energy.
+seen08000:5267||さっきやったように、落下の勢いを乗せるなどだ。|For example, with the speed that it gains when falling downward like I just saw.
+seen08000:5268||脳天攻撃を察知し、竜が後方に跳躍した。|Sensing that it would be an attack to the top of the head, the dragon jumps back.
+seen08000:5269||巨体でありながらインパラのように俊敏だ。|Despite being a huge, hulking creature, it is as nimble as an impala.
+seen08000:5270||ブーメランは地面に激突する直前、揚力を掴みホバリングするように水平滑空に軌道を変えた。|Just before the boomerang hits the ground, its flight trajectory changes through the lift in the air and switches to a horizontal glide, as if it were hovering.
+seen08000:5271||ゆるやかな動きで飼い主の足もとに戻る。|With a gentle motion, the boomerang returns to its owner's feet.
+seen08000:5273|Kotarou|（あれが噂の鷹狩りって技か）|"So that's why they call him the Falconer..."
+seen08000:5274||やっていることは野球の変化球と同じだが、柔軟性が段違いだ。|He's pretty much doing the same thing as a baseball player when they throw a curveball, except this technique is in an entire league of its own.
+seen08000:5275||地面に刺さったブーメランを回収し、三国が木々の向こうに退く。|He pulls the boomerang out of the ground and retreats into the trees.
+seen08000:5276||ヤツの能力なら、距離を取る方が有利だ。|With his ability, it would be better to keep some distance between them.
+seen08000:5277||竜が追う。|The dragon gives chase.

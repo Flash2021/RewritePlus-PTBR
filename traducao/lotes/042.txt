@@ -1,0 +1,300 @@
+seen01016:1521|Yoshino|「ちっ、もうちょっとだけ待ってやる。もし、それでも現れなかったら、これは多分、サプライズだってことになるな」|"Tch. I'll wait a little while longer. If they still don't appear, I'll assume you're trying to pull a... surprise on us."
+seen01016:1523|Kotarou|「サプライズって、別に俺、そんな準備は…」|"A surprise...? I'm not sure I follow."
+seen01016:1525|Yoshino|「つまり、あと１０分して、お前の言う挑戦者が現れなかったら。実は挑戦者は……」|"In other words, if the challenger doesn't appear in another ten minutes... I'll assume that you're trying to surprise us, since..."
+seen01016:1527|Yoshino|「テメエ、天王寺瑚太朗が実は挑戦者だったっていう、サプライズ！ってことになる」|"...the actual challenger is you, Tennouji Kotarou!"
+seen01016:1529|Student A|「う、うおおおおおおお、本当か天王寺いい！」|"U-Uoooohhh! Is that true, Tennouji?!"
+seen01016:1531|Student B|「お前なのか！？　お前が伝説を生み出すのか！？」|"Is it you?! Are you going to be the man who gives birth to a legend?!"
+seen01016:1533|Student C|「そうか、天王寺は気を溜めていたんだ！　この地獄のメニューを完食するために必要な気力を溜めていたんだ！」|"I see! Tennouji is gathering his strength! He's been focusing his will to conquer this menu from hell!"
+seen01016:1535|Student A|「そうだ、そうに違いない！　みんなの気を天王寺に集めるんだ…！！」|"That's right! No doubt about it! Everyone, send your energy into Tennouji!!"
+seen01016:1537|Yoshino|「ザマぁねぇな。見せてもらうぜ、テメェの散り様をな」|"Serves you right. I'll enjoy the spectacle of your demise."
+seen01016:1538||よ、吉野の野郎ぉ！　こいつ、全部知ってやがるな…。|Y-Yoshino, you goddamn... He knew everything from the start...
+seen01016:1539||知ってて周りを煽ってやがる。まずいぞ、これだけの観衆に囲まれちゃ、こっそり逃げ出すのも難しい。|He knowingly led me into a trap... and it'll be very difficult to escape now that so many people have gathered for this event.
+seen01016:1540||いやいや、そんなことよりも。このままじゃ、激辛マーボーを俺が食わされちまうはめに…！|(Oh my god, will I actually end up having to eat this thing?!)
+seen01016:1541||暗黒極辛会とかいう、どう聞いてもヤバそうな連中が軒並みに病院送りにされたとかいう危険物を、どうして一般人の俺が食せるというのか…！|(It sent those weirdos from the Black Company straight to the hospital! I can't even guess what will happen to a perfectly normal person like myself!)
+seen01016:1542||お、お願いですよ、どうか来て下さいよ委員長…！　委員長ぉおおおおお…！！|(P-Please, Class Rep, come on... Come here...! Preeeez...!!)
+seen01016:1546|Sizuru|「さんまは、煮ても焼いても、生クリームで和えても、粉にしてクッキーに混ぜてもおいしい」|"Saury is delicious whether you boil it or fry it. It's good with whipped cream, and you can even grind it into cookies."
+seen01016:1548|Lucia|「わ、私は普通に焼いたのが一番いい。料理は素直なのが一番だ」|"I-I think I prefer it fried! Cooking is best when it's straightforward!"
+seen01016:1550|Sizuru|「…がんばったが、ルチアの口には合わないか」|"...I did my best, but it seems it was not to your taste."
+seen01016:1552|Lucia|「いや、そんなことはないぞ。もちろん、これはこれでおいしいと思う」|"Not at all! I think this is delicious in its own right!"
+seen01016:1554|Lucia|「さんまの開きの生クリーム和えフルーツサンドとは、じ、実に面白い。ちょっと甘ったるくて苦手だが…」|"Saury stuffed with fruits and whipped cream is, uh, very interesting. I-I'm just not that big on sweets."
+seen01016:1556|Sizuru|「むう…ルチアにはだめか。がっくり」|"Mh... I see it was not your kind of food. Unfortunate."
+seen01016:1558|Lucia|「も、もちろん、静流ががんばって作ってくれたものだから、まずいわけもないぞ。うん、おいしいおいしい」|"B-But there's no way something you did your best to make could ever be bad! It's delicious! Yum!"
+seen01016:1559||静流が、おいしい新料理を考え出したというので、今日は二人でそれを食べることになっていた。|Sizuru told Lucia she came up with a delicious new recipe, so the two had agreed to test it today.
+seen01016:1560||しかしルチアもまさか、さんまの開き生クリーム和えフルーツサンドが出てくるとは、夢にも思わなかった…。|However, not even Lucia expected to receive a saury stuffed with fruits and whipped cream for lunch.
+seen01016:1561||しかしそれでも親友の努力に応えたくて、むしゃむしゃとそれを頬張るのだった。|Nevertheless, she could not let her friend down, so she tried her best to consume the peculiar dish.
+seen01016:1563|Sizuru|「…学食に行かないのか」|"...Would you rather go to the cafeteria?"
+seen01016:1565|Lucia|「まずいとは言ってない。これはこれで、さんまの新しい魅力を発見できたつもりだ。はむはむっ」|"I'm not saying it's bad! I had simply never thought of eating saury like this, so I'm discovering a side of it I never knew! Munch, munch!"
+seen01016:1567|Sizuru|「コタローと仲直りした方がいい」|"I think you should make up with Kotarou."
+seen01016:1569|Lucia|「今日は静流と一緒にお昼をする日だ。天王寺瑚太朗のことなんか知らない！　…何なんだあいつは。私にちょっかいばかり掛けてくる。本当に迷惑だっ」|"Today is our lunch date. I don't care about that idiot! ...What's his problem anyway? He keeps pestering me all the time. It's starting to drive me crazy."
+seen01016:1571|Sizuru|「…ルチアにも、他に友達がいてもいい」|"...You should have more friends."
+seen01016:1573|Lucia|「いらない。静流だけいてくれればそれでいい。仮に友達がもう一人増やせるとしても、あんな男、お断りだっ」|"No, thanks! You're more than enough for me! Besides, even if I made another friend, I wouldn't want it to be someone like him!"
+seen01016:1575|Sizuru|「………」|"......"
+seen01016:1576||ルチアはもくもくと、さんまのフルーツサンドを頬張り続けている。|Lucia continues to fight with the stuffed saury.
+seen01016:1577||そこへ興奮した様子で喋る男子たちが通りがかった。|Just then, a group of excited students passes by the inner courtyard.
+seen01016:1578||その話の内容が聞こえてくる…。|Their idle conversation reaches the ears of the two.
+seen01016:1580|Student A|「今日の学食、一体、何だったんだ、あの人だかりは！」|"What's up with the cafeteria today? I've never seen a crowd like that before."
+seen01016:1582|Student B|「何でも、あの伝説のメニューが蘇るって話だぜ。しかし、食わせる相手が来なくて待ちぼうけらしい」|"I've heard they were resurrecting THE legendary menu, but the person who's supposed to eat it isn't showing up."
+seen01016:1584|Student A|「へー！　それってアレだろ？　学食七大伝説に名を連ねるアノ！　しかしあのメニューは二度と蘇らないはず…」|"Oh?! One of the seven wonders of our cafeteria?! But I've heard that it's been sealed away forever."
+seen01016:1586|Student B|「それを天王寺が、学食のオバチャンたちを説得して蘇らせたらしい！　しかし、誰なんだ？　一体、誰にあれを食わすために用意したんだ…！？」|"Tennouji convinced the old ladies there to cook it up one last time! But I wonder... Who on earth was he trying to make that dish for?"
+seen01016:1588|Sizuru|「………」|"......"
+seen01016:1590|Lucia|「…て、天王寺のことなど知らん。私の都合も聞かずに、勝手におかしな料理の用意をされても困る。……あ、」|"I don't care about Tennouji! He could make the weirdest cuisine in the world, but I'm not going anywhere when he can't even ask what my plans are properly! ...Ah."
+seen01016:1591||ルチアが頬張っていたさんまフルーツサンドを、静流が奪い取る。|Sizuru snatches the stuffed saury out of Lucia's hands.
+seen01016:1592||そしてそれを、もきゅもきゅとかじりながら言った。|...And begins nibbling at it herself.
+seen01016:1594|Sizuru|「…もっとおいしいのを作って、またご馳走する。だから今日はおしまいだ」|"...I will make something better for you next time. This is it for today."
+seen01016:1596|Lucia|「だから別にあいつのことはっ！」|"Look, I don't care about that idiot, so...!"
+seen01016:1598|Sizuru|「………もきゅもきゅ」|"...Nibble, nibble."
+seen01016:1599||…このところ、どういうわけか続く、天王寺瑚太朗との腐れ縁。|Lucia seems unable to escape him.
+seen01016:1600||私の何が気に入られたのか、あるいは気に食わなかったのか知らないが、いやにまとわりついてくる。|She doesn't know whether it's because he found something he liked or hated about her, but he's been following her everywhere lately.
+seen01016:1601||何の茶番だか知らないが、本当に私との仲直りのために骨を折ってくれたのなら、その気持ちを無下にも出来ない…。|Nevertheless, if he really wants to apologize and make up with her, then Lucia can't possibly insult his sentiment.
+seen01016:1603|Lucia|「静流にまで妙な誤解を受けている。…仕方ないか」|"It seems that even you have misunderstood our situation... I guess I've got no choice but to set it straight."
+seen01016:1604||ルチアは立ち上がり、ご馳走様を告げる。|Lucia stands up, signaling the end of her meal.
+seen01016:1605||静流はさんまのフルーツサンドを頬張りながら、行ってらっしゃいとでも言うように、手をひらひらと振るのだった。|Sizuru, still nibbling on the stuffed saury, waves her goodbye.
+seen01016:1608|Lucia|「んな、…これは何の騒ぎだ！？」|"Huh?! What is going on here?!"
+seen01016:1610|Lucia|「こらぁ、無許可占用は許されんぞ、散れ散れ！」|"Hey, you can't take over the tables if you aren't eating anything! Scatter! Go back to your classrooms!"
+seen01016:1612|Kotarou|「………ぅ、……ぉぉ、…委員長…」|"Uoh... Class Rep..."
+seen01016:1614|Lucia|「天王寺瑚太朗…！？　ど、どうした！？　床に伏して涙を零しているとは只事ではない！　これは何事なのか！？　おい、誰か保健室の先生を…！」|"Tennouji Kotarou...?! Wh-What happened to you?! You're lying in a puddle of your own tears! What on earth is going on here?! Hey, someone call the nurse!"
+seen01016:1616|Kotarou|「…よ、……よかった…。…来て、……くれたんだな……」|"I... I'm so glad... you came..."
+seen01016:1618|Lucia|「ど、どうしたんだ、その唇…！　真っ赤になって腫れ上がっているぞ…！？」|"Wh-What happened to your lips...?! They're swollen and red as blood!"
+seen01016:1619||テーブルの上を見ると、そこにはマーボー豆腐の定食が。|Lucia glances at the table and finds a mapo tofu dish.
+seen01016:1620||マーボー豆腐の皿にはスプーンが刺さり、いつでも食べられるようになっていた。|It has a spoon in it, ready to be eaten.
+seen01016:1622|Lucia|「…きょ、今日のメニューにマーボー豆腐はないはず。…まさか、これなのか？　お前が私の仲直りのために特別に用意してくれたとかいうのは…！？」|"Th-There wasn't mapo tofu on the menu today... Could this be it? Is this the dish you made to make up with me?"
+seen01016:1624|Kotarou|「………」|"......"
+seen01016:1626|Lucia|「そ、そんな、涙を流してまで…」|"Y-You don't need to cry..."
+seen01016:1628|Lucia|「そうか…！　せっかくこれだけのものを用意したのに、私がいつまでも来なくて、お前を傷つけてしまったというんだな…！？」|"I see...! You went out of your way to have this made for me, yet I didn't come and hurt your feelings, putting you in this state!"
+seen01016:1630|Lucia|「…すまん、お前の仲直りしたいという純粋な気持ちを、私は軽んじてしまった。傷つけてしまった…！　すまない、天王寺瑚太朗。此花ルチア、心より謝罪する…！」|"I'm sorry. I belittled your attempt to stop our feud. I hurt you...! Forgive me, Tennouji Kotarou. I, Konohana Lucia, apologize from the bottom of my heart...!"
+seen01016:1632|Kotarou|（……あれ、何だか勝手に話を美化してくれてるような…）|(...Huh. That's quite the beautified version of events.)
+seen01016:1634|Lucia|「さっき、廊下で話してる男子がいたが、これが伝説のマーボー豆腐なのか？」|"I've heard boys talking about this in the corridor. Is this the legendary mapo tofu?"
+seen01016:1636|Lucia|「なるほど、これはおいしそうだ。ご飯と味噌汁までは無理だが、せめてこれだけはいただかせてもらうことにする」|"I see. It does look delicious. I don't think I can eat the rice and miso soup too, but I can't let this one go to waste."
+seen01016:1638|Kotarou|「あ、…はい。マーボーだけで結構ですので…」|"Ah... Yeah, as long as you taste the mapo..."
+seen01016:1640|Lucia|「うむ。せめてこれだけはいただくことにする」|"Okay. I'll make sure to eat that, at least."
+seen01016:1642|Yoshino|「い、委員長。あんた、辛いのは得意なのか…？」|"C-Class Rep... Were you that good with spicy stuff?"
+seen01016:1644|Lucia|「私に好き嫌いはないぞ。よほど独創的なものでなければ、何でも大好きだ。……はむ」|"I'm not too picky about food. I love everything as long as it's not... overly creative... Munch."
+seen01016:1645||うおおおおおおお…！|Uooooooohhh...!
+seen01016:1646||俺が一口で吐血しながら倒れたその地獄のマグマを、あっさりと口に運ぶ。|She put the infernal magma that made me vomit blood into her mouth like it was nothing.
+seen01016:1647||悶絶はしない。絶叫もしない。…ただ、次の一口を口に運ぶのみだ。|Lucia neither lost consciousness, nor screamed out loud... She's simply taking another spoonful.
+seen01016:1648||それを見届け、再び、うおおおおおと人垣がどよめく。|Witnessing that, the crowd bursts out in cheers again.
+seen01016:1650|Lucia|「…な、何なんだ、お前らは…！　わ、私がマーボー豆腐を食べるのが、そ、そんなに滑稽なのか！」|"...Wh-What is wrong with you people?! I-Is it so strange for me to eat mapo tofu?!"
+seen01016:1652|Lucia|「人の食事をジロジロ見るなど失礼極まりなし！　それ以上を続けるならば、鉄拳にて指導するぞっ！」|"Don't you know it's rude to stare when a person eats?! If you keep this up, I'll have to re-educate you all with my iron fists!"
+seen01016:1653||そう脅すと、人垣はばーっと散る。|The crowd disperses.
+seen01016:1654||だが、みんな、こそこそとこちらを窺い見ていた…。|But everyone still observes her out of the corner of their eyes.
+seen01016:1656|Kotarou|「ど、……どうだ、委員長。…仲直りのスペシャルメニュー…。気に入ってくれたか…？」|"H...How is it, Class Rep? ...My special.... making-up dish... Do you like it...?"
+seen01016:1658|Lucia|「うむ。悪くない。おいしいぞ」|"Mm. It's not bad. It's pretty good, actually."
+seen01016:1660|Yoshino|「ほ、本当に辛くないのか…？」|"I-It's really not too spicy for you?"
+seen01016:1662|Lucia|「少しは辛いようだが、マーボー豆腐とはそういうものだろう。うむ、うまかった。ご馳走様」|"It was a little spicy, but that's how mapo tofu usually is. Yes, it was quite good. Thank you, Tennouji Kotarou."
+seen01016:1663||^|U-Uoooooooooohhh!!
+seen01016:1664||う、うおおおおおおおおおおおおおおおお…！ / ルチアは満面の笑みで、空にした皿を置く。|Lucia places the empty plate on the table with a broad smile spreading across her face.
+seen01016:1665||味見して瀕死となった俺だけが、その神々しいまでの奇跡を心より理解できる…！|I almost died from a little taste, so I can tell how much of a divine feat it was better than anyone.
+seen01016:1666||神…！　至高神…！！　激辛界に究極の神が今、降り立った…！！|O God...! O Heavenly Father...!! The Goddess of Spice herself has just descended upon us! Praise the Lord!
+seen01016:1668|Kotarou|「……か、完敗だ…」|"...I-I give up."
+seen01016:1670|Lucia|「マーボー豆腐を乾杯とは言わんだろう。おいしかったぞ、天王寺瑚太朗。今度こそこれで、仲直りとしよう」|"What do you mean, give up? It was your treat, wasn't it? It was delicious, Tennouji Kotarou. It's been long coming, but let's finally make up once and for all."
+seen01016:1672|Lucia|「…もう二度と、私の皿を舐めたりなどするなっ」|"...Just promise to never lick my plates again."
+seen01016:1674|Kotarou|「しないしない、絶対しません…！」|"I would never! I promise!"
+seen01016:1675||冗談じゃない。もうひと舐めなんかしたら、今度こそ俺の舌が焼き切れる…！|No kidding. I might lose my tongue if I keep doing that.
+seen01016:1676||その激辛の究極を、…あっさりと平らげ、少し辛いようだが程度呼ばわりとは…！|After all, even this legend turned out to only be SLIGHTLY spicy to her.
+seen01016:1677||はぁ…！|Haah...!
+seen01016:1678||負けたぜ負けたぜ、俺の完敗だ…。|I lost! I completely lost! I never had a chance!
+seen01016:1679||今日の儲けで今度、何か辛いものでもご馳走するとしよう…。|I'll use the money I earned today to treat her to something spicy later.
+seen01016:1681|Lucia|「これで今度こそ全部、水に流したぞ。私もお前に、二度と公衆の面前で変態などと言わないし、暴力も振るわない。これまで通り、普通に接する。約束する」|"I forgive you for everything that has happened. I won't call you a pervert in front of people, and I promise not to hit you again. I'll treat you like I used to. You have my word."
+seen01016:1683|Kotarou|「あ、…あぁ、そりゃ嬉しいぜ。ありがとよ…」|"A... Ah, that's great. Thanks."
+seen01016:1685|Lucia|「それではこれで失礼する。静流を待たせているのでな」|"Anyway, I've got to go. Sizuru's waiting for me."
+seen01016:1686||委員長は爽やかに言うと、席を立つ。|Class Rep stands up, wearing a breezy smile.
+seen01016:1687||その後、どっと人垣が押し寄せ、俺と空になった皿を取り囲んだ。|After she leaves, the crowd once again surrounds me and her empty plate.
+seen01016:1689|Kotarou|「ど、どうだ、諸君。激辛界の究極神の降臨を、目の当たりにした感想は」|"H-How was it, everyone? Do you have any comments after witnessing the ascension of a god?"
+seen01016:1690||その問い掛けに返事できる者はいない。|Not a single person answers me.
+seen01016:1691||皆、驚愕の眼差しでポカンと口を開け放つのみだ。|Everyone stares at the plate in astonishment.
+seen01016:1693|Yoshino|「とんでもねぇレジェンドを目撃させてもらったぜ。…畜生、今頃になって震えが来るぜ」|"That was quite a legend! Darn, I'm literally shaking!"
+seen01016:1695|Kotarou|「偉人ってのは、案外身近にいるものかもしれねぇな…」|"Sometimes you can find heroes where you least expect them."
+seen01016:1697|Student A|「ちょっと待て！　俺たちは異議があるぞ！」|"Wait a second! I don't buy it!"
+seen01016:1698||人垣が不満そうにざわざわと騒ぎ出す。|The crowd begins to buzz.
+seen01016:1699||彼らは、地獄のような辛さの料理と格闘するところが見たかったに違いない。|They most likely wanted to witness the spectacle of someone fighting with the insane dish, not breezing through it.
+seen01016:1700||それが、ああもあっさりと平らげてしまったものだから、面白くないと騒いでいるのだ。|Now they're disappointed that it didn't live up to their expectations.
+seen01016:1701||いや、少し違う？|Wait, or was it...
+seen01016:1703|Student A|「そのマーボー豆腐、本当に辛いのか！？」|"Was the mapo tofu really that spicy?!"
+seen01016:1705|Student B|「おかしいよな。あんなにあっさりと食べてしまえるなんておかしい！」|"It doesn't make sense! No way she could've just eaten it like that!"
+seen01016:1707|Student C|「そうだそうだ。考えてみれば、味見して辛いと騒いだのは天王寺だけだ」|"That's right! Tennouji's the only one who tasted it earlier!"
+seen01016:1709|Yoshino|「何だ、テメェら。此花のレジェンドにケチをつけるのか？」|"What's up with you all? You got a problem with Konohana's legend?"
+seen01016:1711|Student A|「そのマーボー、検めさせてもらうぞ！」|"Let's check that mapo!"
+seen01016:1713|Kotarou|「あーハイハイ。もちろんそのオチは読めていましたとも。俺は舐めませんよ、えぇ舐めません」|"Ah, yeah... I'm not falling for that again. I'm not licking it. No thanks."
+seen01016:1714||そう何度も同じ手に引っ掛かるもんか。|Just how many times do they think it's been already?
+seen01016:1715||俺は降参するように両手を上げ、どうぞどうぞと空の皿を譲る。|I raise my hands and let them have the plate for themselves.
+seen01016:1716||その皿に大勢が群がり、皿に残ったマーボーを指先でなぞり取っては、次々に味見した。|The crowd gathers around and begins sticking their fingers in the leftover sauce to test its taste.
+seen01016:1717||そして悶絶しながら、種も仕掛けもなく、これが本当に伝説のメニューであったことを受け容れる。|It doesn't take long for everyone who didn't fall unconscious outright to start screaming that it truly is the legendary dish after all.
+seen01016:1719|Kotarou|「ハイハイ、納得していただけましたか、皆々様？　そしてここで都合よく委員長が登場するわけですよ。ほらね？ほらね？」|"Well, there you have it. Everyone's satisfied now? Class Rep showed up right at the perfect moment, just as I predicted."
+seen01016:1721|Lucia|「…こ、……これは、……ど、どういうことだ、天王寺瑚太朗…」|"Wh...What is... going on here... Tennouji Kotarou...?"
+seen01016:1722||お約束どおり、真っ赤になってぷるぷると怒りに震えながらの登場です。|All of a sudden, she appears, flushed red and trembling in anger like usual.
+seen01016:1723||わかってます、制裁ですね？　鉄拳ですね？　でも今回はセーフです。俺は今度こそ無実です。|I understand. It's time for punishment. For the iron fist. But this time, I'm safe. I truly haven't done anything wrong.
+seen01016:1725|Lucia|「な、なぜ、……私のお皿を、だ、男子たちが、奪い合って舐めているというのか…？」|"Wh-Why... are all the boys sharing... and licking... my plate...?"
+seen01016:1727|Kotarou|「本当に酷いヤツらですね。ささ、どうぞ委員長、自慢の鉄拳で存分に制裁してやってください。どうぞどうぞ、存分に！」|"I can't believe these guys myself. Go ahead, Class Rep, punish them with your famous iron fist. Give it your all. I'll be watching from over here."
+seen01016:1729|Lucia|「お前のことを、純粋なヤツだと信じたのに……、それなのに……！　天王寺瑚太朗…！」|"I believed you... Believed that your feelings were genuine... and this is what I get... Tennouji Kotarou...?!"
+seen01016:1731|Kotarou|「うええええ！？　ちょっと待った委員長！　今度の俺は完全無罪！　なぁ吉野！？　俺は委員長が去った後、皿には指一本触れちゃいないな！？」|"Ueeeeeh?! Wait, Class Rep! I haven't done anything this time! Right, Yoshino?! I haven't even touched the plate since she left!"
+seen01016:1733|Yoshino|「あぁ、オレも認めるぜ。こいつはチケットを売っただけだ」|"Yeah, that's true. He only sold the tickets."
+seen01016:1735|Lucia|「そ、そのチケットを買うと、……わ、わわ、私の皿を舐めることが出来るとでも言うのか…！！」|"Y-You're selling tickets for the right... t-to lick my plate?!"
+seen01016:1737|Kotarou|「うえええええええーッ！？　そ、そんな不埒な斡旋業、するわけないって！　そりゃあ確かにチケットは売りましたけどね…？」|"Ueeeeeh?! I'd never do such a ridiculously bizarre thing! I do admit to selling tickets, but that was―"
+seen01016:1739|Lucia|「ひどいッ！　…わ、私の皿を、……不潔な男子たちの慰みものにするためだけに、……こんなことを……。ううう、ひどい、ひどい……うぅッ！」|"I can't believe you...! Y-You sold my plate out... to be debauched by countless men... I can't even... Uah... This is too much... Uahh...!!"
+seen01016:1740||うっわ…。|Oh crap.
+seen01016:1741||あの、マジ泣きですか…？|Are those genuine tears...?
+seen01016:1742||委員長は両手で顔を覆い、さめざめと泣き始める。|Class Rep covers her face as a sob escapes her throat.
+seen01016:1743||自分の使った皿を、男子たちが奪い合いながら舐め合っている光景を、そう解釈したならば。…まぁ、衝撃度はバツグンだろうなぁ。|If that's how she interprets a bunch of guys fighting for her plate... Well, I can't blame her for that reaction.
+seen01016:1745|Kotarou|「な、泣くなよ委員長…。だから誤解だ。これはだな、その、」|"D-Don't cry, Class Rep. This is all a misunderstanding. This is just, uh..."
+seen01016:1746||あ、いけね。|Oh no.
+seen01016:1747||思わず慰めようとして、絶対射程に足を踏み入れてしまう浅はかな俺。|I step closer to console her, forgetting that I'm entering her reach.
+seen01016:1749|Lucia|「よ、よくもよくも…。…私を慰み者にしてくれたな……」|"H-How dare you... To violate me like that..."
+seen01016:1751|Kotarou|「いいえいいえ、誤解です。誤解っす委員長…」|"It's a misunderstanding, Class Rep! You misunderstand!"
+seen01016:1753|Lucia|「変態変態変態、不潔不潔不潔、ケダモノケダモノ、死ね死ね女の敵、天王寺瑚太朗ぉおおおおおおお！　お前なんか大嫌い、大嫌いぃいいいいいいいい！」|"PERVERT! DEGENERATE! FREAK! DISGUSTING! GROSS! YOU MAKE MY STOMACH TURN! YOU BEAST! MONSTER! FIEND! DIE! PERISH! YOU ENEMY OF ALL WOMEN! TENNOUJI KOTAROUUU! I HATE YOU! I HATE YOU! I HATE YOU MORE THAN ANYTHING!!!"
+seen01016:1755|Kotarou|「ごぱッ！　ぶるぴぎゃッ！？　ふげふがどぎゃむぎゃッ！」|"Kopwh! Brwpgh?! Fghgadghmgh!"
+seen01016:1756||クラスチェンジしました。|You've changed classes!
+seen01016:1757||称号が「黒幕変態男レベル１」になりました。|You've received title "Conniving Pervert Level 1"!
+seen01016:1758||「女の皿舐めさせ屋」の実績が解除されました。|The skills of "Plate Licker" have been withdrawn from your character.
+seen01016:1759||外で何か食うことにした。|I decide to get something to eat outside.
+seen01016:1760||この際、コンビニでも何でも良かった。|At this point, I'd be fine with just a convenience store lunchbox.
+seen01016:1761||昼時だけあって、商店街には活気があった。|The town always bustles with activity during lunch hour.
+seen01016:1762||そこに意外な人物を見つけた。|I suddenly spot someone I never expected to see here.
+seen01016:1764|Kotarou|「会長」|"Hey, it's the president."
+seen01016:1766|Akane|「あら、天王寺…」|"Oh, Tennouji."
+seen01016:1768|Kotarou|「珍しいですね、こんなところで。何してたんですか？」|"Never thought I'd find you here. What are you doing?"
+seen01016:1770|Akane|「イラッとしていたの」|"I was being irritated."
+seen01016:1772|Kotarou|「いきなり厄介なことになってるんすね…」|"Ugh, I've got a bad vibe right from the start."
+seen01016:1774|Kotarou|「ちはやが行くって言ってましたけど」|"Chihaya said something about going into town earlier..."
+seen01016:1776|Akane|「………」|"......"
+seen01016:1777||なんかその辺に原因があるっぽい…。|This sounds like it's most likely related to that.
+seen01016:1779|Akane|「たまには外食でもしようかと思ったのだけど、選択肢が多すぎて決められないのよ」|"I decided to eat outside for a change, but there are so many options here that I cannot decide."
+seen01016:1781|Kotarou|「へー…」|"Oh?"
+seen01016:1782||一人で食おうかと思ってたけど、この偶然は嬉しい。|I was about to eat lunch on my own, so this sounds perfect.
+seen01016:1783||会長とランチなんてのもいいかもしれない。|It might be fun to invite her.
+seen01016:1785|Kotarou|「店いっぱいあるのはいいことですよ」|"It's good to have options."
+seen01016:1787|Akane|「似たような店ばかりだわ」|"All of those establishments look the same, though."
+seen01016:1788||確かにこのあたりは、チェーン店が軒を連ねている。|Right. Lots of chain restaurants operate in this area.
+seen01016:1789||牛丼、ラーメン、カレー…|Beef bowl. Ramen. Curry.
+seen01016:1790||競合店がいてもお構いなしに並んでいる。|I even spot some of the same specialty restaurants lined right next to each other, seemingly not caring the slightest about competition.
+seen01016:1791||適当に店に入ろうとしても、ちょっと迷う多さだ。|It really is difficult to pick a place randomly when surrounded by this much stuff.
+seen01016:1793|Akane|「そうだわ天王寺、おまえが案内なさい」|"Right. Tennouji, you have permission to escort me."
+seen01016:1795|Akane|「このあたりで一番いい店はどこなの？」|"Which is the best restaurant in this area?"
+seen01016:1797|Kotarou|「答えのない質問するなぁ…」|"I don't think that question has an objective answer."
+seen01016:1799|Kotarou|「あのっすね、食の好みなんてものは人それぞれで…」|"It depends on what you like, so..."
+seen01016:1801|Akane|「これはラーメンのにおいなのかしら？」|"Is this the smell of ramen?"
+seen01016:1803|Kotarou|「だから、そんなチャーシュー的な質問は……」|"Look, it's impossible to give an instant noodle to such an abstract question."
+seen01016:1805|Akane|「抽象的でしょ」|"You mean an instant answer."
+seen01016:1807|Kotarou|「あんたが唐突にラーメンの話なんてするからでしょっ」|"That's 'cause you brought up ramen out of nowhere."
+seen01016:1809|Kotarou|「ラーメンがいいんですか？」|"Is that what you want to eat today?"
+seen01016:1811|Akane|「食べるための決まり事がたくさんある、うるさいラーメン屋は嫌いね」|"There are too many rules for how to eat it. I can't stand places that complain about your manners."
+seen01016:1813|Kotarou|「ここらにはそういう店はないですよ」|"I don't think there's any restaurants like that in this area."
+seen01016:1815|Kotarou|「でも、めちゃくちゃうまいって店もないですけど」|"That said, none of the places here serve exceptionally good ramen, either."
+seen01016:1817|Akane|「じゃ却下」|"Then no thanks."
+seen01016:1819|Kotarou|「ちなみに同じ理屈で、牛丼とカレーも消えます」|"If we follow that logic, beef bowls and curry are eliminated, too."
+seen01016:1821|Akane|「じゃ平凡な高級料亭でいいわ」|"In that case, I'm fine with an average high-class restaurant."
+seen01016:1823|Kotarou|「どこにあるかも知りません！」|"I wouldn't even know where to find one!"
+seen01016:1825|Akane|「ちょっと、エスコート失格じゃない」|"Huh? You're a complete failure of a guide."
+seen01016:1827|Kotarou|「ファミレスじゃダメなんですか」|"Can't we just go to a family restaurant?"
+seen01016:1829|Akane|「レンジでチンがイヤだから外に出たのよ」|"I couldn't stand the harsh sound of the register, so I went outside as soon as I entered one."
+seen01016:1831|Akane|「このストレス社会に、身をさらすというリスクを冒してまでね」|"This is what I get for risking my good health and going outside to mingle in this stress-ridden society."
+seen01016:1833|Kotarou|「引きこもり思想だ…」|"Said like a true shut-in."
+seen01016:1835|Akane|「高級でなくてもいいから、変わったものが食べたいということよ」|"I don't particularly care whether it's high-class or not. I just want something different from what I usually eat."
+seen01016:1837|Kotarou|「じゃそのキーワードで探してみますから、待っててくださいよ」|"Well, let me see if I can find something."
+seen01016:1838||理不尽な話だが…。|She sure doesn't make it easy, though.
+seen01016:1840|Kotarou|（会長なら別にいいか…）|(Well, I can't get too angry with Prez.)
+seen01016:1841||振り回されるのも悪くない、と思ってしまう。|It doesn't feel that bad to be pushed around by her.
+seen01016:1842||商店街を巡って、めぼしい店を三店ほど見つけた。|After exploring for some time, I discover three worthwhile-looking places.
+seen01016:1845|Akane|「なかなかいいわね。どこにしましょうか」|"These don't look half bad... but which one should I pick?"
+seen01016:1847|Kotarou|「じゃあ……」|"How about..."
+seen01016:1848||ステーキハウス《クレイジービーフ》|Crazy Beef Steakhouse
+seen01016:1849||イタリアン《Ｓａｅｚｕｒｉｙａ》|Saezuriya Italian Cuisine
+seen01016:1850||定食屋《学食》|Lunchtime Cafeteria
+seen01016:1852|Akane|「ステーキはいいけど…その店名、なんだか病気の牛を連想してしまうわね」|"I don't mind steaks, but that name... It almost sounds like they're using ingredients from mad cows."
+seen01016:1854|Kotarou|「脳がスポンジみたいになる病気ですね」|"Ah, that illness that turns your brain into a sponge."
+seen01016:1856|Akane|「正気でつけた店名とも思えないわね…」|"I have no idea how a sane person could name their restaurant that."
+seen01016:1858|Akane|「でもそんなお店ほど、おいしいのかも知れないわ」|"But perhaps it's the actual quality of the menu that keeps them afloat, then?"
+seen01016:1860|Kotarou|「では行きましょう」|"Well, let's go and see for ourselves."
+seen01016:1861||丸太小屋風にデザインされた店内は、昼時だというのにやけにすいていた。|There are suspiciously few guests inside the log house-like interior, despite it being the very height of lunch hour.
+seen01016:1862||メニューを開くと、マスコットキャラのビーフくんが目に入る。|I open the menu and spot their original mascot, Mr. Beef.
+seen01016:1863||『うますぎてオカしくなるぜ！』|"So good it'll make you go crazy!"
+seen01016:1864||と叫びながら、カウボーイ姿の牛が肉を食っているイラストだ。|There's a picture of a cow in cowboy's attire eating meat.
+seen01016:1865||二重三重にツッコみたいイラストだ。|I have a couple things I'd like to say about that.
+seen01016:1866||朱音はそれを冷たく眺めた。|Akane stares coldly at the picture.
+seen01016:1868|Akane|「人間にたとえて言えば、人食いの奴隷商人みたいなものね」|"Hmm... So this would be a cannibal slave trader, if it were a human."
+seen01016:1870|Kotarou|「たとえないでください…」|"I don't even want to think about it..."
+seen01016:1872|Akane|「もし不祥事レベルの味だった場合、ここの払いはおまえ持ちね」|"If the taste disappoints me, I will have you cover the bill."
+seen01016:1874|Kotarou|「げえぇっ！」|"Egh?!"
+seen01016:1876|Akane|「安心して。美味だった場合、私がおごってあげる」|"Don't worry. If it turns out to be good, I will pay for us both."
+seen01016:1878|Kotarou|「不利だ…」 / とりあえずステーキを二皿注文した。|"I don't think I'm at an advantage here..."
+seen01016:1879||すぐにカップスープが出てきた。|We order two steaks.
+seen01016:1880||^|A cup of soup is delivered to our table right away.
+seen01016:1882|Shopkeeper|「まいど。こちら特製スープの皇帝液、サービスです」|"Welcome. This here is our special Herbal Essence Soup. It's on the house."
+seen01016:1884|Akane|「…」|"......"
+seen01016:1886|Kotarou|「…」|"......"
+seen01016:1887||わざとやってんのか、という疑念さえ出てくる。|I grow suspicious as to whether they're doing this all on purpose.
+seen01016:1889|Akane|「天王寺、毒味」|"Tennouji, taste it for poison."
+seen01016:1891|Kotarou|「俺っすか…くそ、わかりましたよ」|"You're throwing me under the bus, huh? Well, whatever."
+seen01016:1892||おそるおそる飲んでみる。|I carefully take a little sip.
+seen01016:1894|Kotarou|「…あ、意外にすごくうまい。本格的な味」|"...Hey, this is actually really good. Tastes like the real deal."
+seen01016:1896|Akane|「あとは変な病気に感染さえしなければ、文句なしね」|"In other words, you have no complaints... as long as it doesn't carry a certain cow disease."
+seen01016:1898|Kotarou|「日本の店でそんな感染とかありえないっす…たぶん」|"I don't think that's possible in a Japanese restaurant... Probably."
+seen01016:1900|Akane|「わからないわよ」|"You can never know."
+seen01016:1902|Kotarou|「もう少し行政を信じましょう！」|"Can't we trust our government at least that much?"
+seen01016:1903||結局、朱音はスープには口をつけなかった。|Akane doesn't end up tasting the soup at all.
+seen01016:1905|Shopkeeper|「はい、クレイジーステーキ二皿」|"Here you are. Two plates of crazy steak."
+seen01016:1906||たっぷりの油で表面をカリカリに焼いた、分厚いステーキが出てきた。|We're served thick steaks crisply fried in a generous amount of oil.
+seen01016:1907||鉄板がじゅうじゅうと音を立てていて、いかにもうまそうだ。|The metal plate sizzles, stimulating my appetite.
+seen01016:1909|Kotarou|「この肉…病気になった牛の肉じゃないですよね…？」|"This meat isn't from sick animals or anything like that, is it?"
+seen01016:1911|Shopkeeper|「当店は最高のオージービーフをクレイジーな焼き加減で提供しているだけの、ありふれた町のステーキハウスに過ぎません…」|"Our establishment merely uses CRAZY frying techniques to deliver the best-tasting Aussie beef to our customers. We aren't much different from any other steakhouse in town, otherwise."
+seen01016:1913|Shopkeeper|「確かに当店には保健所が調査に来たこともあります」|"We did indeed have a team of investigators visit us before, however."
+seen01016:1915|Kotarou|「あるんだ」|"So that actually happened?"
+seen01016:1917|Shopkeeper|「安全性には何も問題などなかった。ですが評判は損なわれ、客足は遠のいてしまった…」|"It was discovered that our establishment poses no risk to anyone's health. However, we also received an average score overall, which hurt our business considerably."
+seen01016:1919|Shopkeeper|「そこで採算度外視でスープのサービスもはじめましたが、状況はまるで良くなりません」|"We began offering complimentary soup since then, but it did little to help."
+seen01016:1921|Akane|「この店主には考える力が不足しているようね…」|"I feel as though the master of this establishment might lack in the intelligence department."
+seen01016:1923|Shopkeeper|「ともかく！　当店の肉は安全です。どうぞ安心して召し上がってください」|"In any case, our meat is as safe as can be! Please do not worry and enjoy yourselves."
+seen01016:1925|Shopkeeper|「…ごゆっくり」|"...Take your time."
+seen01016:1926||店主は厨房に消えた。|He disappears into the kitchen.
+seen01016:1928|Kotarou|「安全みたいですよ？」|"It's safe, apparently."
+seen01016:1930|Akane|「…いただこうかしら」|"...I suppose I can try it then."
+seen01016:1931||肉の味は最高だった。|It tastes delicious.
+seen01016:1933|Kotarou|「うまい…断面が、軽く火が通ったピンク色になってて…口の中でとけて…」|"This is good. The inside's all pink, and the outside is fried just right. It practically melts in my mouth."
+seen01016:1935|Akane|「なかなかやるじゃない、あの店主」|"That man may be better than I gave him credit for."
+seen01016:1936||ふたりで瞬く間にたいらげた。|We wolf the food down in a matter of minutes.
+seen01016:1939|Akane|「グッドだったわ。褒めてつかわす」|"I enjoyed this. You have my thanks."
+seen01016:1941|Akane|「約束通り、おごってあげましょう」|"As promised, I shall take care of the bill."
+seen01016:1943|Kotarou|「ははあ」|"Haha..."
+seen01016:1944||会長はたいへん満足してくれたようだ。|Our president seems quite satisfied.
+seen01016:1945||イタリアン料理さえずり屋。|Saezuriya Italian Cuisine.
+seen01016:1947|Akane|「あの看板のマーク、どこかで見たことがあるような気がするわ」|"I feel like I've seen the mark on that sign somewhere before."
+seen01016:1948||緑の楕円の中に、赤字で描かれた店名。|Red letters inside a green circle spell out the establishment's name.
+seen01016:1949||イタリアンで、ファミレスで、緑の入った楕円の看板。|Italian... Family restaurant... Green circle...
+seen01016:1950||共通点が多いなんてレベルじゃなかった。|That can't just be a coincidental similarity.
+seen01016:1952|Kotarou|「わざと似ているんだと思いますよ、たぶん」|"I'm pretty sure they're doing that on purpose."
+seen01016:1953||捨て身商法。訴訟されるまでがかき入れ時…的な。|A last desperate attempt at doing some business... At least until the lawsuit comes and it's time to bail.
+seen01016:1954||店内は普通のファミレスと変わりなかった。|The interior isn't much different from an average family restaurant.
+seen01016:1955||メニュー内容もそうだ。|Neither is the menu.
+seen01016:1957|Kotarou|「味も普通」|"It tastes okay."
+seen01016:1959|Akane|「…おかしいのは経営者の覚悟だけみたいね」|"...In the end, the only odd thing about this one was the audacity of the person who runs this place."
+seen01016:1960||それでも、店はなかなか賑わっていた。|That said, the establishment has a fine amount of guests inside.
+seen01016:1961||客層は主婦層や学生層が多いみたいだ。|Most of them are housewives and students, though.
+seen01016:1962||そのあたりも本物と変わりないらしい。|It's not much different from the place it's mimicking.
+seen01016:1964|Akane|「やはりレストランは落ち着かないわね」|"I can't relax in a restaurant after all."
+seen01016:1966|Kotarou|「苦手でした？」|"You didn't enjoy yourself?"
+seen01016:1968|Akane|「どうもね……」|"I can't say I did."
+seen01016:1970|Akane|「食事は落ち着いてとりたいものよね。ネットとか見ながら」|"I'd rather relax with my meals... while surfing the Internet."
+seen01016:1972|Kotarou|「ひきこもりの習慣、早く直した方がいいですよ？」|"I think you should do something about that before it gets out of hand."
+seen01016:1973||普通に食事を終えて、ふたりで店を出ようとしたその時。|But as we're about to leave the restaurant...
+seen01016:1974||ただならぬ一団が、店内に踏み込んできた。|...a certain group of people steps inside.
+seen01016:1976|Police Officer|「あのー、警察の者だけど、経営者の方は？」|"This is the police. Where can we find the manager of this establishment?"
+seen01016:1978|Man|「私ですが？」|"That would be me."
+seen01016:1980|Police Officer|「逮捕状出てますよ、あんた」|"We have a warrant for your arrest."
+seen01016:1982|Police Officer|「任意出頭無視しすぎだよ」|"That's what happens when you keep missing court dates."
+seen01016:1984|Man|「…ついに、この日が来たか」|"...I knew this day would come."
+seen01016:1986|Man|「副店長、今日から君がここのボスだ。あとは頼む」|"Assistant Manager, this place belongs to you now."
+seen01016:1988|Assistant Manager|「オーナー…」|"Boss..."
+seen01016:1989||そして男は連れて行かれた。|The man is escorted outside.
+seen01016:1990||客は唖然としてそれを見つめていた。|The guests observe the incident in solemn silence.
+seen01016:1992|Kotarou|「マ、マジで逮捕されたっ！」|"H-He seriously just got arrested!"
+seen01016:1994|Akane|「…ロックだわね」|"...That's rather wild."
+seen01016:1995||楽しいランチタイムに不釣り合いな、とんでもないイベントが起こってしまった…|We end up being witnesses to an incredible event that has nothing to do with lunch.
+seen01016:1998|Akane|「味はともかく、出し物は楽しめたわ」|"I can't say much for the taste, but I enjoyed the spectacle."
+seen01016:2000|Kotarou|「出し物じゃないですけどね、最後のは…」|"I don't think that was supposed to entertain."
+seen01016:2001||会長はかなり満足してくれたようだ。|The president seems satisfied by the overall experience.
+seen01016:2003|Kotarou|「一番変わった店でしたよ」|"This was the weirdest one of the lot."
+seen01016:2005|Akane|「そうなの？　素朴な印象もあるようだけど」|"Really? It sounds fairly generic, if anything."
+seen01016:2007|Kotarou|「まあ、行ってみましょうか」|"Well, it'll be faster if you see it with your own eyes."
+seen01016:2009|Kotarou|「これは嘘かなぁ、って思いますよね」|"Unbelievable, isn't it?"
+seen01016:2011|Akane|「不自然の一言だわ」|"This is the most unnatural thing I have ever seen in my life."
+seen01016:2013|Kotarou|「でも現実っす」|"But it's real."
+seen01016:2014||注文のシステムは、学校とまったく一緒だった。|Even the way you order food is identical to that of our school.
+seen01016:2016|Kotarou|「さすがにメニューは微妙に豪華になってました」|"Though they do offer a wider menu selection."

@@ -1,0 +1,300 @@
+seen01025_m00:536||■マッピー／既読■　ID:| (Z
+seen01025_m00:540|Kotarou|「またしてもブツだ」|"An item again."
+seen01025_m00:542||みの虫クリップを入手した！|You've received "Alligator Clip"!
+seen01025_m00:544||■マッピー／既読■　ID:| (Z
+seen01025_m00:548|Kotarou|「さすがゴミ捨て場だけあって、ブツだらけだな」|As expected of a garbage dump... It's full of items.
+seen01025_m00:550||卵のカラを入手した！|You've received "Eggshell"!
+seen01025_m00:552|Kotori|「拾いすぎ！　いーかげんにしなさい」|"You should stop picking up trash from every corner!"
+seen01025_m00:554||小鳥に全てのブツを捨てられてしまった！|All your items have been discarded.
+seen01025_m00:556|Kotarou|「…こういう素材アイテムを集めて、新しい武器とか作りたかったのに」|"...I wanted to make a new weapon from all the materials I found."
+seen01025_m00:558|Kotori|「そんなシステムはない」|"This isn't that kind of game."
+seen01025_m00:561||■マッピー／既読■　ID:| (Z
+seen01025_m00:565|Kotarou|「さすがゴミ捨て場だけあって、ブツだらけだな」|As expected of a garbage dump... It's full of items.
+seen01025_m00:567||卵のカラを入手した！|You've received "Eggshell"!
+seen01025_m00:569|Kotarou|「ここは…種まきポイントになりそうな場所なんだが…」|"This looks like an area I can plant some seeds, but..."
+seen01025_m00:571|Kotarou|「空には鳥が腹をすかせて飛んでおり、地面は釘がたくさん埋まっている。どうやら虫も多いらしく、作業するには暗すぎる」|"There's hungry crows circling in the sky, the ground is full of buried nails, countless insects are buzzing around, and it's too dark to see what I'm doing."
+seen01025_m00:574|Kotarou|「このままでは種まきには適さないぞ」|"I can't plant seeds like this."
+seen01025_m00:577|Kotarou|「電球がある。電池でも動かせそうだが…」|"There's a lamp here. I could probably get it working if I had some batteries."
+seen01025_m00:579|Kotarou|「手元に単三電池とみの虫クリップがあった。これで電気をつけてみよう」|"Ah, I've got an AA Battery and Alligator Clip. Let's see if I can use them to turn the lamp on."
+seen01025_m00:581||電球に光が灯った！|The lamp turned on!
+seen01025_m00:583|Kotarou|「次は鳥を何とかしないと…」|"I've got to do something about those crows next."
+seen01025_m00:585|Kotarou|「ちょうどよくブーメランを持っていたぞ」|"Right, I found that boomerang."
+seen01025_m00:587||鳥を追い払った！|The crows scatter!
+seen01025_m00:589|Kotarou|「次は土か…」|"Next, the soil..."
+seen01025_m00:591|Kotarou|「そうだ！　磁石で集めたら早いんじゃないか？」|"I can use the magnet to get the nails out!"
+seen01025_m00:593||磁石で釘を回収した！|The nails have been cleared away!
+seen01025_m00:595|Kotarou|「虫が多いのは…ダンボール肉まんが何か虫を寄せないような臭いを発しているので、きっとこれが使えるに違いない」|"This cardboard pork bun emits a scent that attracts insects. I'm sure I can use it to make them go away."
+seen01025_m00:597||ダンボール肉まん臭で虫を追い払った！|The insects disperse!
+seen01025_m00:599|Kotarou|「最後に卵の殻を肥料として土に混ぜれば…」|"Finally, I can use this eggshell as fertilizer for the soil..."
+seen01025_m00:601|Kotarou|「奇跡的に集めたアイテムで種まきポイントを作ることが出来たぞ！」|"I miraculously used up all the items I collected to plant the seeds!"
+seen01025_m00:603|Kotori|「別にそんな準備しなくてもまくだけでよかったんじゃない？」|"I think you could've just scattered the seeds on the soil. It probably would've worked."
+seen01025_m00:605|Kotarou|「そう言うな」|"Don't say that."
+seen01025_m00:607||もらった種を、その土地にまいた。|I plant the seeds in the soil.
+seen01025_m00:609||■マッピー／既読■　ID:| (Z
+seen01026:3||１０月２６日(火)|Tuesday, October 26th
+seen01026:5|Kotarou|「よぉーっし今日も頑張るぞぉー！」|"Raaagh! I'm gonna do my best today!!"
+seen01026:7|Kotarou|「テンションあげて朝の子供番組の体操してから学校行っちゃうぜ！　ヒュウ！　ワンダフルモーニング！」|"I'm gonna go to school after following along with the morning stretches on this children's program!! Whew! It's a wonderful morning!!"
+seen01026:9|Kotarou|「牛乳一気いっちゃいまぁーっす！」|"I'm gonna drink this whole pack of milk in a single gulp!!"
+seen01026:11|Kotarou|「ぶほぉぅっ！　吹いた！」|"Bwooohh! I ended up spitting half of it out!"
+seen01026:13|Kotarou|「………」|"......"
+seen01026:15|Kotarou|「くらいの変化はあってもいいもんだが」|"I wish I could change that much overnight."
+seen01026:16||鼻から牛乳が流れている以外は変わらぬ朝だった。|The only thing different about today is that I have milk dripping from my nose.
+seen01026:18|Kotarou|「あれ…また静流来てねえの」|"Huh. Sizuru's not here again?"
+seen01026:20|Lucia|「少し遅れるという話だったが」|"She said she'd be late today."
+seen01026:22|Kotarou|「ふむん」|"Hmph."
+seen01026:23||…また掃除当番やらされてるんじゃないだろうな。|...I really hope someone didn't force cleaning duty on her again.
+seen01026:25|Kotarou|「ちょっち正義のヒーローやってくる」|"I'll go be a hero of justice real quick."
+seen01026:27|Kotori|「変身するの？」|"You're going to transform?"
+seen01026:29|Kotarou|「変身はしない。バトルはあるかも」|"I'm not. There might be some battles, though."
+seen01026:31|Kotori|「そりゃタイヘンだぁね」|"No peace for the wicked, no rest for the weary."
+seen01026:33|Lucia|「…よくわからないが気をつけてな」|"...I'm not sure I understand, but be careful."
+seen01026:35|Kotarou|「おうっ」|"'Course."
+seen01026:36||…さて。|...Well then.
+seen01026:39|Sizuru|「………」|"......"
+seen01026:41|Kotarou|「やっぱりか」|"I knew it."
+seen01026:42||静流は一人で掃き掃除をしていた。|Sizuru is mopping the classroom's floor all by herself.
+seen01026:44|Sizuru|「？」|"...?"
+seen01026:46|Kotarou|「呼びにきたんよ」|"I came for you."
+seen01026:48|Sizuru|「…むう」|"Mh..."
+seen01026:49||申し訳なさそうに、しょぼん、と肩をすくめる。|Sizuru slumps her shoulders apologetically.
+seen01026:51|Kotarou|「また一人で掃除当番か」|"They left you all by yourself again?"
+seen01026:52||こくこく、と頷く。|Sizuru nods.
+seen01026:54|Kotarou|「ちょっと訊きたいんだが、お前の掃除当番っていつよ」|"So, uh... When exactly is your REAL cleaning duty supposed to be?"
+seen01026:56|Sizuru|「…いつ？」|"...When?"
+seen01026:58|Kotarou|「うん」|"Yeah."
+seen01026:59||うーん、と考え出す。|Sizuru falls deep into thought.
+seen01026:61|Kotarou|「昨日でも今日でもないよな」|"It wasn't yesterday, and it's not today, right?"
+seen01026:62||こくん、と頷く。|Sizuru nods.
+seen01026:64|Kotarou|「…なんでお前がやってんだ」|"...So what are you doing here?"
+seen01026:66|Sizuru|「用事があるらしい」|"They were busy today."
+seen01026:68|Kotarou|「…あ、そ」|"Oh, really..."
+seen01026:70|Kotarou|「そいつらと仲いいのか」|"Are you great friends with whoever that was?"
+seen01026:72|Sizuru|「…良くはない」|"...No."
+seen01026:74|Kotarou|「なるほどね…」|"I see, I see."
+seen01026:75||要するに。|In short...
+seen01026:76||静流はそいつらに仕事押し付けられてるってことじゃねえか。|Those bastards are forcing all of their work on Sizuru.
+seen01026:78|Kotarou|「静流、そういうのは適度に断っていいんだぞ」|"You should refuse things like that, you know."
+seen01026:80|Sizuru|「断る…？」|"Refuse...?"
+seen01026:82|Kotarou|「お前やる必要ないじゃん」|"There's no reason for you to do other people's work."
+seen01026:84|Sizuru|「頼まれたからやらないといけない」|"But they asked me to."
+seen01026:85||こいつ、頼まれたら嫌って言えないタイプなんだろうな…。|Grgh, she's probably the type of person that can't say no when asked for a favor.
+seen01026:87|Kotarou|「はぁ…」|"Haah..."
+seen01026:89|Sizuru|「…どうした、コタロー」|"What's wrong, Kotarou?"
+seen01026:91|Kotarou|「嫌なら断れよ」|"You should learn how to say no to favors you'd rather not do."
+seen01026:93|Sizuru|「……？」|"...?"
+seen01026:94||嫌じゃありませんが何か？　と澄ました表情。|Her puzzled eyes tell me that she's never even considered it before.
+seen01026:96|Kotarou|「そうか…」|"I see..."
+seen01026:97||こいつはそういうやつなんだ。|That's just the kind of girl she is.
+seen01026:98||それは悪いことじゃない。むしろいいヤツって意味じゃ最上級に近い。|It's not a bad trait. If anything, it puts her among the nicest people in our academy.
+seen01026:99||問題はそんな静流に体よく仕事を押し付けるような連中だ。|The problem lies with the scumbags that decided to exploit that kindness.
+seen01026:100||そいつらに怒りを覚えた。|Anger wells up inside me.
+seen01026:102|Sizuru|「コタロー、怒ってるのか」|"Are you angry, Kotarou?"
+seen01026:104|Kotarou|「静流にじゃない」|"Not at you."
+seen01026:106|Sizuru|「何に？」|"Then what?"
+seen01026:108|Kotarou|「人間社会という巨悪に」|"At the evils of human society."
+seen01026:109||そういうやつらが社会に存在することに憤る少年です。|I'm a young man that can't handle the idea of people like that being a part of our world.
+seen01026:111|Sizuru|「コタロー」|"Kotarou."
+seen01026:113|Kotarou|「ん」|"Hm?"
+seen01026:115|Sizuru|「もし私のせいでコタローが怒ってるなら、放課後は部室で待ってて欲しい」|"If it's my fault that you are angry, then I would like you to wait for me in the club room today."
+seen01026:117|Sizuru|「ちょっと遅れるけど絶対に行くから」|"I will be late, but I swear I will come."
+seen01026:119|Kotarou|「…おまえ」|"......"
+seen01026:120||いいヤツ過ぎねえか。|There's limits to how nice a person should be.
+seen01026:121||逆にそれが不安になった。|Her statement only worries me.
+seen01026:123|Kotarou|「いいや、手伝うね」|"No, I'll help."
+seen01026:125|Sizuru|「………」|"......"
+seen01026:127|Kotarou|「お前が泣き叫んででも止めろって言うなら止めるが」|"As long as you don't start crying or screaming, anyway."
+seen01026:129|Kotarou|「基本俺は手伝いに来るキャラだ」|"I'm a natural-born busybody, if you didn't notice."
+seen01026:131|Sizuru|「………」|"......"
+seen01026:133|Kotarou|「だから、ぱぱっとやっちまおう」|"So let's get this over with and go to the club together."
+seen01026:134||昨日と同様、黒板掃除に取り掛かる。|I move to begin cleaning the blackboard.
+seen01026:136|Sizuru|「…うん」|"...Okay."
+seen01026:138|Kotarou|「嬉しそうね」|"You seem happy."
+seen01026:140|Sizuru|「一人より二人」|"Two is better than one."
+seen01026:142|Kotarou|「まあ」|"Yep."
+seen01026:143||それで静流がいいならいいんだが。|If Sizuru doesn't mind, then I'm not in a position to tell her different.
+seen01026:144||なら、せめて精一杯楽しげにしてやろう。|I can at least try to make the affair more fun, though.
+seen01026:146|Kotarou|「ふんっふふん♪　ふふふんふふーん♪」|"Hmhmhm♪ Lalalalala♪"
+seen01026:148|Kotarou|「たーーらりらたったらっ♪」|"Yay! Tatata♪"
+seen01026:149||鼻歌交じりにリズミカルに。|I continue cleaning as I hum a cheerful song.
+seen01026:150||実際こういうことしながらやると楽しいもんだ。|It actually makes the undertaking a lot more fun by itself.
+seen01026:152|Sizuru|「………」|"......"
+seen01026:154|Kotarou|「ヘイ」|"Heya!"
+seen01026:155||お前もどうだい、とノらせてみる。|I urge her to join me.
+seen01026:157|Sizuru|「………」|"......"
+seen01026:158||困っていた。|Sizuru looks troubled.
+seen01026:160|Kotarou|「そうか。すまない気持ちはサルにもあるとか言うからな。わかってるから気にすんな」|"I see. They say that even monkeys know when to be sorry. I understand, so no worries."
+seen01026:162|Sizuru|「………」|"......"
+seen01026:163||今度は考え出した。|She falls into thought.
+seen01026:164||…鼻歌交じりどころじゃない雰囲気…。|...It doesn't look like we'll be singing songs together anytime soon.
+seen01026:166|Kotarou|「あの、どうされましたか静流さん」|"Um, is something the matter, Ms. Sizuru?"
+seen01026:168|Sizuru|「………」|"......"
+seen01026:170|Sizuru|「知らないと歌えない…」|"I can't sing a song I do not know."
+seen01026:171||ご存じなかったようで。|Oh, so she just isn't familiar with the melody.
+seen01026:173|Kotarou|「知ってる曲にするか」|"We can switch it to something you know."
+seen01026:174||俺がガキの頃には、どこ行っても掛かってたような曲なんだが…わずか一年でジェネレーションギャップすか。|It's a song I heard everywhere as a kid, though. I didn't expect there to be such a wide generation gap in only one year.
+seen01026:175||最近のドラマ主題歌とかがいいかもしれない。|Maybe something from a popular movie would resonate with her better.
+seen01026:177|Kotarou|「じゃじゃっ♪　じゃじゃじゃらじゃじゃっじゃーん♪」|"Jaja♪ Jajajajajajan♪"
+seen01026:179|Kotarou|「ちゃらりらー♪　ちゃらっちゃっちゃちゃらー♪」|"Dlala♪ Dlalalalala♪"
+seen01026:181|Sizuru|「ちゃらりらー」|"Dlalala."
+seen01026:182||ノってくれた。|Oh, she finally joined in.
+seen01026:183||元々たいした仕事でもないので、あっという間に片付く。|Cleaning a single classroom isn't a huge undertaking, so we finished the whole thing before we knew it.
+seen01026:185|Kotarou|「んじゃ、行くか」|"And that's that. Let's go."
+seen01026:187|Sizuru|「………」|"......"
+seen01026:188||ロッカーに箒とちりとりを片付けてると。|But as we're stuffing the mops into the locker...
+seen01026:190|Female Student A|「ごめーん、中津さんっ」|"I'm sorry, Nakatsu!"
+seen01026:191||がらら、とドアが開いて女生徒が二人駆け込んできた。|The doors slide open, and two girls rush into the classroom.
+seen01026:192||片方は昨日見かけた背の高い女子だ。二人の身長差はかなり激しく、片方の女子は静流くらいしかない。|One is the tall girl I saw yesterday, and the other one is... no taller than Sizuru. It's quite a surreal sight to see them standing next to each other.
+seen01026:194|Sizuru|「？」|"...?"
+seen01026:196|Female Student B|「あ、あの…用事、早く終わったから急いで戻ってきたんです」|"U-Um... We finished early, so... we hurried back."
+seen01026:198|Sizuru|「掃除、もう終わっちゃった」|"I'm already done."
+seen01026:200|Female Student A|「そっか…ごめんなさい」|"I see... I'm sorry."
+seen01026:202|Sizuru|「お礼ならあっちにも」|"You can thank him, too."
+seen01026:204|Kotarou|「…いやまあ」|"...Ah, don't worry about it."
+seen01026:205||なんか入りづらい雰囲気だったから、隠れてようと思ったのに。|Geez. I feel pretty out of place here. It'd be better if they didn't even notice me.
+seen01026:207|Female Student B|「えっ！？　せ、先輩ですよね…」|"Huh? You're... a senior, aren't you?'
+seen01026:209|Kotarou|「２年です」|"I'm a second year."
+seen01026:211|Female Student A|「あの、ひょっとして中津さんの手伝い…？」|"Um... Could it be that you were... helping Nakatsu clean?"
+seen01026:213|Kotarou|「まあ、部活仲間というか」|"Yeah. I came looking for her when she didn't show up to club."
+seen01026:215|Female Student A|「中津さん部活やってたの！？」|"You were in a club, Nakatsu?!"
+seen01026:217|Sizuru|「一応、手伝い」|"I'm just helping."
+seen01026:219|Female Student A|「言ってくれたら他の人に頼んだのに…！！」|"I would've asked someone else if you told me!"
+seen01026:221|Kotarou|「よくわからんのだがどういう状況なんだ」|"So, uh, what happened here exactly?"
+seen01026:223|Female Student B|「あ、その、私たち配役の話し合いで授業終わったらすぐ行かなきゃいけなくて…」|"Ah... We had a cast meeting right after class, and..."
+seen01026:225|Female Student A|「演劇部で今度やる舞台なんですけど、ちょっと一人抜けちゃって、急いで代役決めなきゃいけなかったんです」|"We're in the theater club, and one of our actors suddenly can't perform, so we had to decide on a replacement in a hurry."
+seen01026:227|Female Student A|「私たち一年リーダーだから、早く行って準備とかもしなきゃいけなくて…」|"We're responsible for leading the first years, so we had to get there ahead of everyone and prepare, too."
+seen01026:229|Kotarou|「…なるほど」|"...I see."
+seen01026:230||しょうがない事情だったんじゃん…。|Well, that certainly sounds like urgent business they couldn't have postponed.
+seen01026:232|Female Student B|「あの、すぐ終わりましたから、戻ってきたんですけど」|"It didn't take that long, so we hurried back, but..."
+seen01026:234|Sizuru|「こっちも終わったから、気にしないでいい」|"We're already finished, so you've got nothing to worry about."
+seen01026:236|Female Student A|「ありがと、中津さん…」|"I really appreciate your help, Nakatsu!"
+seen01026:238|Female Student A|「あ、先輩もありがとうございました」|"And thank you, too!"
+seen01026:240|Female Student A|「そうだ、挨拶遅れました…中津さんのクラスメイトの塚本です」|"Ah, I forgot to introduce myself. I'm Nakatsu's classmate, Tsukamoto."
+seen01026:242|Female Student B|「梅田です、ありがとうございました」|"I'm Umeda. Thank you very much."
+seen01026:243||二人に同時に頭を下げられる。|The two bow their heads to me.
+seen01026:245|Kotarou|「どういたしまして…」|"You're welcome..."
+seen01026:247|Sizuru|「戻らないでいいの？」|"Don't you need to go back?"
+seen01026:249|Umeda|「あ、じゃあ、今度中津さんの番のとき代わりますからっ」|"Ah, yeah... We'll take cleaning duty when it's your turn."
+seen01026:251|Sizuru|「…別に、大丈夫だ」|"...You don't need to."
+seen01026:253|Tsukamoto|「いや、その時はやっぱりやるよ…」|"No, uh... Let us do that much, at least."
+seen01026:255|Sizuru|「いやいや…」|"You are exaggerating..."
+seen01026:257|Kotarou|「いや、俺がやる」|"I'll do it."
+seen01026:259|Tsukamoto|「は、はい！？」|"E-Excuse me?!"
+seen01026:261|Kotarou|「むしろ俺にやらせてくれ…」|"No, rather... Let me do it, please."
+seen01026:262||変な疑いを持った自分を戒めるべく。|I have to atone for my suspicious thoughts.
+seen01026:264|Tsukamoto|「い、いえいえだって先輩じゃないですか」|"N-No way! You're our senior!"
+seen01026:266|Kotarou|「年の差なんて関係ない」|"Age differences don't matter."
+seen01026:268|Tsukamoto|「あ、あると思いますっ」|"I-I think they do!"
+seen01026:270|Umeda|「じゃあ…先輩も一緒にやったらいいんじゃないでしょうか」|"Then... we can all do it together."
+seen01026:272|Kotarou|「それだ」|"Ah, that's a great idea!"
+seen01026:274|Tsukamoto|「それじゃないと思いますっ！！！」|"I don't think so!!"
+seen01026:276|Sizuru|「…コタロー」|"...Kotarou."
+seen01026:278|Kotarou|「ん」|"Hm?"
+seen01026:280|Sizuru|「困ってる」|"You're troubling them."
+seen01026:282|Kotarou|「…そうか」|"...I see."
+seen01026:284|Tsukamoto|「いや困るって言うか恐縮っていうか…」|"I'm not troubled. It's more like... taken aback."
+seen01026:286|Tsukamoto|「あの、ホント全然大丈夫です、私たちだけで」|"Um... We can really handle it on our own."
+seen01026:288|Kotarou|「そうか…」|"I see."
+seen01026:290|Tsukamoto|「じゃ、本当にありがとね」|"Anyway, we're really grateful for everything!"
+seen01026:292|Sizuru|「うん」|"Mm."
+seen01026:294|Umeda|「絶対代わりますからっ」|"We'll clean the classroom when it's your turn, and that's not open for discussion!"
+seen01026:296|Sizuru|「…わかった」|"...I understand."
+seen01026:301||二人はまたせわしなく戻っていった。|The two promptly leave.
+seen01026:303|Kotarou|「………」|"......"
+seen01026:304||俺の勘違いです。|It was all a misunderstanding on my part.
+seen01026:306|Sizuru|「…うん」|"...Yep."
+seen01026:308|Kotarou|「うん？」|"Yep?"
+seen01026:310|Sizuru|「うん」|"Yep!"
+seen01026:312|Kotarou|「うん」|"Yep."
+seen01026:313||ね？　って感じ。|I guess this is her way of saying "I told you so".
+seen01026:315|Kotarou|「だよなあ…」|"Yeah, you were right all along."
+seen01026:317|Sizuru|「じゃ、行こう」|"Let's go, then."
+seen01026:319|Kotarou|「…俺恥ずかしい？」|"...You think I'm embarrassing?"
+seen01026:321|Sizuru|「コタローは恥ずかしくない」|"You are not embarrassing."
+seen01026:323|Kotarou|「どこに出しても？」|"Anywhere?"
+seen01026:325|Sizuru|「どこに出しても恥ずかしくない」|"You are not embarrassing anywhere."
+seen01026:327|Kotarou|「どこにでも出たら恥ずかしいと思うよ…」|"I can think of a few places where my presence could be pretty embarrassing."
+seen01026:329|Sizuru|「………」|"......"
+seen01026:330||うーん、と考え出す。|Sizuru starts thinking again.
+seen01026:332|Kotarou|「わり、まあ行くか」|"Sorry, let's get a move on."
+seen01026:334|Sizuru|「うん」|"Yep!"
+seen01026:335||教室を後にする。|We leave the classroom.
+seen01026:336||…別に、世の中も捨てたわけじゃないってことだった。|...It seems like I was a bit quick to condemn the world.
+seen01026:337||俺がひねくれもの過ぎた、ただそれだけなのかもしれない。|Perhaps I just have a dark soul.
+seen01026:338||他のやつらだって、いいヤツいっぱいいるんだって事。|There's lots of good people outside of my narrow circle of friends.
+seen01026:339||そんな再確認するまでもない当たり前のことを、俺は再確認させられたのだった。|I reconfirm obvious truths that really didn't need to be rehashed.
+seen01026:341|Kotarou|「先日は吉野君のお陰で素晴らしい映像が出来た！　そこで今回は吉野君を喜ばせるようなことをしてやりたいと思う！！」|"It was all thanks to Yoshino that we ended up with that masterpiece of a commercial. As such, I think we should do something to pay him back today!"
+seen01026:343|Akane|「…そんなことより、そっとしておいてあげるほうが彼は喜ぶんじゃないかしら」|"...I think he'd appreciate simply being left alone."
+seen01026:345|Chihaya|「そーですねぇー」|"I have to agree."
+seen01026:347|Kotarou|「そんなことはない。あいつはあれで内心みんなと遊べて心ウキウキなはずだ」|"That's not true. He might not look it, but he's actually dying to play with everyone."
+seen01026:349|Sizuru|「そうなのか…」|"Really?"
+seen01026:351|Kotori|「まあ、お礼してあげるのはいいことなんじゃない？」|"Well, it's never bad to express your feelings of gratitude."
+seen01026:353|Lucia|「で、なにをするんだ？」|"What exactly are you planning to do?"
+seen01026:355|Kotarou|「こないだラジオ聞いてたらさ、友人に宛てた手紙みたいなコーナーがあったんだよ」|"I was listening to the radio the other day and learned they have a short segment for messages to friends or whatnot."
+seen01026:357|Kotarou|「それでＤＪの人が読み上げるんだけど、あれラジオで実際に聞いたら超感動するんじゃないかって思うんだよね」|"The DJ reads them aloud, so I'm sure he'll be touched if he hears it."
+seen01026:359|Akane|「今から投稿？　ずいぶん気の長い話じゃない？」|"Are you planning on submitting it now? It's probably going to take a while."
+seen01026:361|Kotarou|「あまい。今の時代ネットラジオでいつでも誰でも簡単に放送が出来るんだぞ」|"Don't underestimate me. Everyone can do an Internet radio show in this modern era!"
+seen01026:363|Kotori|「また動画サイトに続いてサイバーな話だねえ」|"First video sites, and now this... You really like your techy stuff, don't you?"
+seen01026:365|Chihaya|「そういえばこないだの映像はどうなったんです？」|"Speaking of which, what happened to that video we made?"
+seen01026:367|Kotarou|「見直してみたら、あまりにも恥ずかしいムービーだったから、掲載を見送った」|"I looked it over and felt it was too embarrassing to put online."
+seen01026:369|Chihaya|「全然素晴らしい映像できてないじゃないですか…」|"That doesn't sound like a masterpiece at all!"
+seen01026:371|Kotarou|「でも協力してくれただろ。何かしてやりたい」|"Well, he still helped. I want to do something for him in return."
+seen01026:373|Akane|「それは何かいじってやりたいという意味かしら」|"Are you sure you don't mean 'do something to him'?"
+seen01026:375|Kotarou|「そんなことはない。俺の心は純粋さで溢れている」|"Not at all. My feelings are genuine."
+seen01026:377|Lucia|「で、私たちは何をすればいい」|"So what do you want us to do?"
+seen01026:379|Kotarou|「まずはだな…」|"Well..."
+seen01026:381|Kotarou|「会長、マイクとＰＣ借りていい？」|"Prez, can I borrow your microphone and laptop?"
+seen01026:383|Akane|「録音機材？　大したものは無いわよ」|"You want recording equipment? I don't have anything high-end here."
+seen01026:385|Kotarou|「十分十分」|"That's all I need."
+seen01026:386||マイクをＰＣにつなぐ。|I plug the microphone into the laptop.
+seen01026:388|Kotarou|「えーと」|"Now..."
+seen01026:389||録音ソフトを立ち上げた。|I open the recording software.
+seen01026:391|Kotarou|「あ、あ、テステス」|"Ahem. Test, test."
+seen01026:392||再生。|And now the play button...
+seen01026:394|PC|「あ、あ、テステス」|"Ahem. Test, test."
+seen01026:395||テスト録音も成功。|Seems like it's working fine.
+seen01026:397|Kotarou|「じゃあみんなで吉野の名前を呼んでやってくれ」|"Okay, everyone. Call out Yoshino's name in unison!"
+seen01026:399|Chihaya|「呼んでどうするんです？」|"What are you going to do with that?"
+seen01026:401|Kotarou|「録音して後で編集するんだ。メインは俺の語りだし」|"I'm gonna edit it in after we record it. The bulk of it is gonna be my speech, anyway."
+seen01026:403|Kotarou|「効果音的に入れたいな。みんなの声でより感動的になるような…」|"I want to use it like a sound effect. He'll be even more touched hearing all of your voices."
+seen01026:405|Sizuru|「きっと喜んでくれるだろう」|"I'm sure he will love it."
+seen01026:407|Kotarou|「そ、そうだなっ」|"O-Of course."
+seen01026:409|Lucia|「一瞬詰まったな」|"You stuttered."
+seen01026:411|Akane|「あなた自身何か思うところがあるんじゃない？」|"It sounds like you're well aware of what you're doing."
+seen01026:413|Kotarou|「そんなことはない。俺の心は純粋さで溢れている」|"Not at all! My feelings are genuine!"
+seen01026:415|Lucia|「一番縁遠い言葉に聞こえるが…」|"That's one word I'd never use to describe you."
+seen01026:417|Kotarou|「まあ録ろうぜ！」|"Well, let's just record it!"
+seen01026:418||強引に場を切り替える。|I forcefully end the discussion.
+seen01026:420|Kotarou|「さて、早速こう、感謝の気持ちを込めて名前を呼んでくれ」|"Anyway, don't forget to try and sound gracious as you call out his name."
+seen01026:422|Kotarou|「じゃあはい、まずは会長」|"Let's start with you, Prez."
+seen01026:423||マウスを同時に操作。|I maneuver the mouse as I speak.
+seen01026:425|Kotarou|「クリック！　どうぞー！！」|"Okay! Now!"
+seen01026:427|Akane|「チッ吉野」|"Tch, Yoshino."
+seen01026:429|Kotarou|「吐き捨てるように言わんでください」|"Don't say it like you're annoyed with him!"
+seen01026:431|Akane|「いつもどおりよ」|"I just said it like I always do."
+seen01026:432||まあそうなんですけど。|Well, that's true, but...
+seen01026:434|Kotarou|「録りなおしていい？」|"Is it okay if I do another take?"
+seen01026:436|Akane|「何故」|"Why?"
+seen01026:438|Kotarou|「だってこの声…これバックに入ってたら、どんな感動的な手紙も疑念しか抱かなくなるぞ…」|"No, I mean... Your tone's gonna upset the mood of the recording, regardless of how emotional my speech turns out."
+seen01026:440|Akane|「悪いけど全く感謝の気持ちも無いわ」|"I'm sorry, but I don't feel a sliver of gratitude."
+seen01026:442|Kotarou|「そこはほら、なんか社交辞令的なとこでお願いしますよ。別に微塵も感謝なんてしなくていいから」|"Look, um... Can't you just try to do some general lip service? You don't need to actually feel grateful."
+seen01026:444|Chihaya|「なんかいきなり本来の目的がみじんこになりましたね…」|"It kind of sounds like we're starting to stray from our original objective."
+seen01026:446|Kotarou|「じゃあはいっ！　どぞー」|"Okay! Go!"
+seen01026:448|Kotori|「よしの～♪」|"Yoshinoo ♪"
+seen01026:450|Sizuru|「よしのー」|"Yoshinoo."
+seen01026:452|Chihaya|「よしの」|"Yoshino."
+seen01026:454|Lucia|「よ、よしの？」|"Y-Yoshino?"
+seen01026:456|Akane|「ヨッシーノ」|"Yoshiino."
+seen01026:458|Kotarou|「じゃあみんなでふしつけて」|"Now, everyone at the same time!"
+seen01026:460|Everyone|「よっしーの～♪」|"Yoshino♪"
+seen01026:462|Kotarou|「ＯＫ、パーフェクト」|"All right! Perfect!"
+seen01026:463||保存されたデータも確認。バッチリだ。|I save the recordings.
+seen01026:465|Kotarou|「よしじゃあ俺はちょっと編集作業に行ってくるわ」|"Okay. I'll go edit this now."
+seen01026:467|Kotori|「ここじゃできないの？」|"You can't do it here?"
+seen01026:469|Kotarou|「恥ずかしいやん。俺語りだし」|"It's embarrassing. I mean, I'm gonna be giving a heartfelt message."
+seen01026:471|Kotori|「そんじゃいってらっさいー」|"In that case, godspeed."
+seen01026:473|Sizuru|「ぇラッシャイー」|"Godspeed!"
+seen01026:474||野菜売りのようだった。|I never hear that used outside of army movies these days.
+seen01026:476|Kotarou|「………」|"......"
+seen01026:478|Kotori|「お帰りなさい瑚太朗君や」|"Welcome back, Kotarou."
+seen01026:480|Sizuru|「ぇラッシャイー」|"Godspeed!"
+seen01026:481||気に入ったようだった。|Sounds like she took a liking to it.

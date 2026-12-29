@@ -1,0 +1,300 @@
+seen04002:276|Tsukuno|『…ええ、そうですね…お願いします』|"Ah... Yes. Thank you very much."
+seen04002:277||なぜだか歯切れが悪かった。|There's an odd hint of hesitation in her tone.
+seen04002:278||こんなこともあろうと、学校の制服は取ってある。|I bring a school uniform that I've been keeping at home just for this kind of occasion.
+seen04002:279||学校に潜入するのは思いのまま。|Infiltrating the place should be a piece of cake now.
+seen04002:280||しまこはおおかた、学校内をうろついているんだろう。|Shimako is most likely wandering around the school grounds, as usual.
+seen04002:281||そのくらいに考えていた。|I'm not too concerned about her disappearance, with that in mind.
+seen04002:283|Kotarou|（…いなかったな）|(...I couldn't find her.)
+seen04002:284||津久野さんに電話報告をしようとしたが、繋がらなかった。|I try to report the outcome to Ms. Tsukuno anyway, but she isn't answering her phone.
+seen04002:285||留守電にメッセージを入れておく。|I leave a message for her voicemail instead.
+seen04002:287|Female Member|「…天王寺さん、朱音様の居場所、ご存じありませんか？」|"...Tennouji, would you happen to know where Lady Akane might be?"
+seen04002:289|Kotarou|「そういや朝から見てないですけど…」|"Ah, now that you mention it, I haven't seen her since this morning either."
+seen04002:290||電話してみるも、繋がらない。|I try calling her, but she doesn't answer.
+seen04002:291||津久野さんも。|Same as Ms. Tsukuno.
+seen04002:292||そういえば今日は、聖女会を誰ひとり見ない。|Thinking back, I haven't seen anyone from the Disciples today.
+seen04002:294|Kotarou|「…ん？」|"...Hm?"
+seen04002:295||建物内をひととおり見て回ったが、誰一人としてその姿を発見できなかった。|I walked through the entire building, but I didn't find a single member.
+seen04002:296||タイミング次第では、そういうこともあるだろう…|I guess it could have just been coincidental timing...
+seen04002:297||夕方になると、他のスタッフも気にし始めた。|But by evening, other staff are starting to grow worried, too.
+seen04002:298||放送で呼びかけもした。 / しかし連絡はない。|We even try paging them over the loudspeakers.
+seen04002:299||どうもこれはおかしいということになる。|However, there's still no response.
+seen04002:300||^|This is... odd.
+seen04002:302|Kotarou|「みんなで手分けして、ルームチェックしていきましょう」|"Let's split up into teams and inspect their rooms."
+seen04002:303||これも徒労に終わり、聖女会の主要メンバーのほとんどがいないことが判明した。|That doesn't lead us anywhere outside of reaffirming that all the main members of the Disciples have vanished.
+seen04002:304||集まった警備スタッフらが騒ぎ始める。|The security staff I brought with me are getting anxious.
+seen04002:306|Male Member|「どうしたんだろう、こんな時期に？」|"What's going on? And at a time like this..."
+seen04002:308|Female Member|「まさか…脱走？」|"They couldn't have... run away?"
+seen04002:310|Male Member|「冗談じゃない。朱音様だぞ？」|"What are you even saying? We're talking about Lady Akane here."
+seen04002:312|Male Member|「いや、しかし状勢を考えると…」|"But considering the current situation..."
+seen04002:314|Female Member|「待ってよ、私たちはどうすればいいの？」|"Hold on. Then what are we supposed to do?"
+seen04002:316|Male Member|「誰か聞いてないのか？」|"Has anyone heard anything?"
+seen04002:318|Female Member|「天王寺君は？」|"What about you, Tennouji?"
+seen04002:320|Kotarou|「…いえ」 / 俺も知らない。|"...I wasn't told anything."
+seen04002:321||ただ嫌な予感が的中したような、居心地の悪さがあった。|I have no idea what's going on.
+seen04002:322||^|But there's some kind of discomfort inside me. It's like a bad feeling being right on point.
+seen04002:324|Kotarou|（どうしたんだ…朱音さん？）|(What are you up to, Akane?)
+seen04002:325||もしそういった行動に出るのだとしても、俺は連れて行くはずじゃないか。|You were supposed to take me with you if you decided to actually act.
+seen04002:327|Male Member|「…警察に届け出た方が良くないか？」|"...You think we should inform the police?"
+seen04002:329|Male Member|「それは」|"I'm not sure."
+seen04002:330||警備部の多くが、秘儀には触れていない。|Most of the security personnel know nothing of our organization's secrets.
+seen04002:331||彼らの大半がガイア主義について知らない、一般のマーテル会員だ。|They're just normal Martel Group members with no connections to Gaia.
+seen04002:332||セキュリティのカメラで、誰かが出入りしたかどうか確認してもらった。|I check over the security camera feed to see who entered and left the building today.
+seen04002:333||…誰も出て行っていなかった。|...None of the Disciples are on the tapes.
+seen04002:334||忽然と、女たちは消えてしまったのだ。|It's like the women have simply vanished into thin air.
+seen04002:336|Male Member|「これはどうすべきなんですかね？」|"What should we do about this?"
+seen04002:338|Female Member|「今、警察と何かあったらヤバいよね…責任者不在でさ」|"I think it could develop into a problem if we involved the police... especially when the person in charge isn't even around."
+seen04002:339||集まった全員が押し黙る。|Everyone falls silent.
+seen04002:340||無理もない。|I can't blame them.
+seen04002:341||もともと不安な毎日が続いていたんだ。|All of our recent days have been steeped in anxiety to begin with.
+seen04002:342||一時間後。|An hour passes.
+seen04002:343||俺たちは再び集まった。|We reconvene.
+seen04002:344||集計のためだった。|To confirm our numbers.
+seen04002:346|Female Member|「聖女会の方たちはほぼ全員いなくなっていますね」|"Almost everyone from the Disciples seems to have truly disappeared."
+seen04002:347||籠城していた約２８０名。|Out of 280 people that shut themselves inside this building when the media siege began...
+seen04002:348||そのうち、１２０名近くがいなくなっている。|...nearly 120 are now gone without a trace.
+seen04002:349||部屋にも、トイレにも、ホールにも、どこにもいない。|We couldn't find them in their rooms, the toilets, nor wandering through the corridors.
+seen04002:350||外出した可能性も低い。|Still, the possibility of them going outside is next to zero.
+seen04002:351||建物周囲は報道に囲われている。|Our building is still surrounded by the media.
+seen04002:352||ではどこに？|In that case, where could they...
+seen04002:354|Kotarou|「…待てよ」|"...Wait."
+seen04002:355||まだ捜していない場所があった。|There's one area I've yet to investigate.
+seen04002:356||だけどそこは…|But it's...
+seen04002:358|Male Member|「じゃあ今晩中に警察に踏み込まれたらどうするんだよ！」|"What are we going to do if the police storm us tonight?!"
+seen04002:359||思考が断ち切られる。|My thoughts are interrupted.
+seen04002:360||警備部員たちが口論しているようだ。|The security personnel have begun arguing.
+seen04002:362|Female Member|「踏み込まれても、私たちには関係ないでしょう！」|"They can storm anything they want. It's got nothing to do with us."
+seen04002:364|Male Member|「だから関係あるんだって。洲崎派か聖女会かなんて、内部事情なんだから」|"It does. Suzaki's faction and the Disciples have been at odds for ages now."
+seen04002:366|Male Member|「関係者ということにはなるからなあ…」|"They'll probably treat us like an enemy..."
+seen04002:368|Female Member|「冗談じゃないわよ…そんなの」|"Are you kidding me? I didn't sign up for this."
+seen04002:370|Female Member|「以前の別件逮捕って、証拠みたいなものでも出てきたのかしら？」|"I wonder if they got any proof from those people that got arrested."
+seen04002:372|Male Member|「どうかな…そういうのは出ても伏せられるからな。ただ向こうとしちゃ、施設を強制捜査するための理由がひとつでもあればいいわけで…」|"I don't know. In any case, I doubt they'd let that information leak. On their end, all they need is something to use as an official excuse to investigate the facility."
+seen04002:374|Female Member|「警察沙汰も、時間の問題かもね」|"It might only be a matter of time before we get arrested, too."
+seen04002:376|Male Member|「じゃ私たちは犯罪者ってことですか？」|"Does that mean we're criminals now?"
+seen04002:377||場が静まりかえった。|Silence spreads through the room.
+seen04002:378||パニックに陥る寸前の、危険な静寂だった。|A dangerous silence that usually foreshadows panic.
+seen04002:380|Kotarou|「あー、皆さん」|"Ah, everyone..."
+seen04002:381||すがるような視線が、一斉に俺を射ぬく。|Their desperate gazes instantly bore into me.
+seen04002:383|Kotarou|「千里朱音が見つかるまでに起こったことについては、俺が責任をとります」|"I'll take responsibility for anything that happens in Senri Akane's absence."
+seen04002:385|Kotarou|「緊急時は冷静に行動してください。警察が入ってきても、抵抗する必要はないですから」|"We've got to remain calm in a state of emergency, and there's no reason to resist even if the police come to investigate."
+seen04002:387|Male Member|「…そうなのかい？　しかし君は、ここにいる誰よりも若いのだし…」|"Really? But you're the youngest one here..."
+seen04002:389|Kotarou|「年齢というより立場の問題ですから」|"I think it's more an issue of position than age..."
+seen04002:391|Female Member|「そうよね…守人だものね」|"Indeed... You're her personal bodyguard, after all."
+seen04002:393|Male Member|「そうだ、洲崎さんだって元守人だし…責任ある立場だ」|"Right. Mr. Suzaki used to hold the exact same post. It's a role of great responsibility."
+seen04002:395|Kotarou|「そんなわけで、通いの方も気にせず帰宅してくれて構いません」|"Anyway, everyone who commutes to work from home is free to call it a day."
+seen04002:396||皆は落ち着きを取り戻したようだった。|Everyone seems to calm down.
+seen04002:397||責任の所在を明確にするだけでも、効果はあるものだ。|Just forming a clear chain of command is surprisingly effective.
+seen04002:398||しかし…とため息。|That said, I can't do anything but sigh.
+seen04002:399||組織って、大変だ。|Running an organization isn't easy.
+seen04002:400||ここに詰めている聖女会以外のスタッフは、洲崎派でも朱音派でもない、純粋なマーテル会員だ。|The staff that remained in the building are mostly neutral Martel Group members that belong neither to Suzaki's nor Akane's factions.
+seen04002:401||自然を愛し、地域を愛しているだけの、善良な人々。|Just good people that love nature and treasure their land.
+seen04002:402||彼らの身の安全だけは保証してあげるべきなのだ。|I have to guarantee their safety, if nothing else.
+seen04002:403||どこからともなく、歌が聞こえはじめた。|Suddenly, I realize I can hear faint singing.
+seen04002:404||低く流れるラジオかテレビのような、ひそやかな歌。|An extremely low tune that you'd normally hear from a nearly muted radio or TV.
+seen04002:405||気になって窓をあけた。|Curious, I open the window.
+seen04002:406||歌は外から届いていた。|The song is coming from outside.
+seen04002:407||不思議な歌だった。|How odd.
+seen04002:408||風の唸りや木々のざわめきが、歌っているかのような…|It almost feels like it's coming from the growling wind or the rustling trees.
+seen04002:409||だがその旋律には、聞き覚えがある。|The melody feels familiar.
+seen04002:411|Kotarou|「…これ、聖歌じゃないか」 / …聖歌。|"...Isn't this the song the Disciples were singing?"
+seen04002:412||ガイア主義者が大地に捧げる、全地が鳴動する様を祝福する歌。|The Song of Destruction.
+seen04002:413||^|A blessing that Gaians offered to the earth.
+seen04002:414||今、そんなものを歌える場所なんて一箇所しかない。|There's only one place they could be singing it.
+seen04002:415||屋上――|The roof―
+seen04002:416||物理的にのぼる手段がなくとも、よじのぼってはいけた。|I can't find a normal route, so in the end, I decide to climb the wall.
+seen04002:418|Kotarou|「…こ、こえぇぇぇ」|"...Y-Yikes!!"
+seen04002:419||高所を命綱なしでクライミングするのは、今の俺でもかなりこわい。|Even I'm afraid of climbing tall buildings with no safety measures below.
+seen04002:420||そんな思いをしてまで来た屋上は、やけに殺風景な場所だった。|Yet, despite risking my life to get there, I find the roof completely devoid of human presence.
+seen04002:421||聖女会の面々も、いない。|There's no sign of the Disciples anywhere.
+seen04002:423|Kotarou|「あてが外れた…か」|"I guess I made the wrong call here."
+seen04002:424||屋上階段の小屋を見つけて近づく。|Spotting a structure that should house the stairs to the roof, I walk over to it.
+seen04002:425||扉はコンクリで埋められていた。|The doors are covered in concrete.
+seen04002:426||完全に利用できないようにされているのだ。|There's no way anyone could use it like this.
+seen04002:428|Kotarou|（なぜわざわざこんなことを…）|(But why go out of your way to do that?)
+seen04002:429||俺は来ることができたが、朱音たちには無理だろう。|I managed to find a way up here, but it would definitely be impossible for Akane and the others.
+seen04002:430||だけどこの場所は、歌だけはよく聞こえる。|But oddly enough, I can hear the song more clearly here than anywhere else.
+seen04002:431||すぐそばに歌い手がいるような錯覚を覚えた。|It almost feels like the singers are standing right beside me.
+seen04002:433|Kotarou|（…本当に、俺を置いていなくなったのか、朱音さん）|(...Did you really leave me behind, Akane?)
+seen04002:434||加島桜が命を憎んでいて、その怨嗟を朱音が受け継いで…|Kashima Sakura despised life, and Akane could do nothing but inherit those feelings.
+seen04002:435||だけどそれは、本人の恨みでも絶望でもないはずだ。|But that hatred and despair aren't her own.
+seen04002:436||どうでもいい罪。|A sin that she never committed.
+seen04002:437||悩む必要のない咎。|A crime that she can't blame herself for.
+seen04002:438||なのに朱音は消えた。|And yet, Akane disappeared.
+seen04002:440|Kotarou|「なんで…ひとりで勝手に消えるんだよ…」|"Why the hell... didn't you take me with you...?"
+seen04002:442|Kotarou|「そばにいるって言っただろ！」|"I told you I'd always be by your side, goddammit!"
+seen04002:444|Kotarou|「ふざけんなよ！」|"What the hell is this?!"
+seen04002:445||ここにはいない朱音に叫ぶ。|I shout, despite Akane not being here.
+seen04002:447|Kotarou|「…臆病者！」|"...Coward!"
+seen04002:448||必ず見つけ出す。|I'll find her no matter what.
+seen04002:449||そして…連れ戻してやる。|And... force her to return.
+seen04002:450||意味がなくたって、そうしてやる。|I don't care if there's any meaning in that at all. I'll still do it.
+seen04002:451||朱音との心の繋がり。|The bond between our hearts.
+seen04002:452||それをこんな不完全なまま、捨て置くことなどできない。|I can't just casually throw it away.
+seen04002:453||朱音の部屋を、じっくりと調べてみた。|I investigated every nook and cranny in Akane's room.
+seen04002:454||室内に誰もいないことは調べてある。|I already checked that nobody was hiding in it, but...
+seen04002:455||ただ…私物をチェックはしていなかった。|I still have to look over her personal items.
+seen04002:456||サイドボードに手帳が残されているのを発見した。|There's a notebook on the side table.
+seen04002:457||朱音の愛用していた手帳だ。|A notebook that Akane always kept with herself.
+seen04002:458||^|I open it.
+seen04002:459||ページをめくってみる。|The last entry appears to be a message to me.
+seen04002:460||巻末に、俺へのメッセージが残されていた。 / 達筆な、朱音の字。|Elegant letters, definitely written by Akane's hand.
+seen04002:461||『瑚太朗へ』|"To Kotarou."
+seen04002:462||『やはり、この道を捨てることはできません』|"I knew it all along, but I cannot give up on my mission."
+seen04002:463||『この行動は、皆を救うものであり、私自身の望みであり、聖女としての衝動です』|"This act is my wish and the natural instinct of the Holy Woman. Most importantly, it will lead everyone to Salvation."
+seen04002:464||『あなたには謝罪の言葉もありません』|"There is nothing I can say to excuse myself to you."
+seen04002:465||『瑚太朗をこのことから遠ざけようとして、結局、頼ってしまったのは私の弱さです』|"I tried to distance you from this as much as possible, yet in my weakness, I ended up relying on you anyway."
+seen04002:466||『本当に申し訳なく思います』|"I am truly sorry."
+seen04002:467||『もうこれ以上、あなたから奪うことはできません』|"I cannot allow myself to take any more from you."
+seen04002:468||『だから去ることにしました』|"As such, I decided to leave."
+seen04002:469||『もうじき救済がはじまります』|"Salvation will begin soon."
+seen04002:470||『それは、誰の手も届かない場所で起こります』|"It will happen somewhere beyond anyone's reach."
+seen04002:471||『この手帳とともに残した鍵が、私があなたにしてあげられる、最後のはからいになるでしょう』|"The key I have entrusted to you with this notebook will most likely be the last thing I ever give to you."
+seen04002:472||『あなたと、あなたの選んだ人々に、穏やかな余生がありますように』|"May you and the people you have chosen live the remainder of their lives in peace."
+seen04002:473||『私は人を受け入れることができない、心の欠落した人間でした』|"I was a person with no heart, unable to accept others to the very end."
+seen04002:474||『だから、どうか私を許さないでください』|"As such, please do not forgive me."
+seen04002:475||『さようなら』|"Goodbye."
+seen04002:477|Kotarou|「…」|"......"
+seen04002:478||動けなかった。|I can't move.
+seen04002:479||手帳を何度も読み返す。|I read the message over and over again.
+seen04002:480||理解はできても、頭にはまるで残らない。|It won't register in my head.
+seen04002:481||脳に押し込もうとした言葉は、ぱらぱらと破片のようにこぼれていった。|The words I try to force into my brain shatter like pieces of glass, falling to the ground.
+seen04002:482||朱音は救済を実行しようとしている。|Akane is about to proceed with that Salvation of hers.
+seen04002:483||救済…それは、人の滅びだ。|Without a doubt, it'll lead to the destruction of mankind.
+seen04002:484||命を星に還元する儀式。|A ritual to return life back to the planet.
+seen04002:485||だがそのためには、鍵がいるのではなかったか？|But don't they need the Key for that?
+seen04002:486||手帳をめくる。|I flip through the notebook.
+seen04002:487||細かい文字がびっしりと書き込まれている。|Small, neat letters fill all of its pages.
+seen04002:488||それは俺あてへのメッセージではない。|These aren't messages to me.
+seen04002:489||朱音個人のメモだ。|They're Akane's personal memos.
+seen04002:490||それらに目を通そうとした時、勢いよく扉が開けられた。|Just as I'm about to start reading them, the doors violently swing open.
+seen04002:492|Male Member|「天王寺君、ここにいたのか。電話…なんだけどさ」|"I finally found you, Tennouji. There was a phone call..."
+seen04002:494|Kotarou|「俺にですか？」|"To me?"
+seen04002:496|Male Member|「いや…千里さんを出せって言ってて」|"Not exactly... Rather, they're asking for Ms. Senri."
+seen04002:498|Kotarou|「誰が？」|"Who is?"
+seen04002:500|Male Member|「洲崎さんが」|"Mr. Suzaki..."
+seen04002:502|Kotarou|「なにぃ？」|"What?"
+seen04002:503||俺が出ることにした。|I decide to pick it up.
+seen04002:505|Kotarou|「…千里ならもういませんよ、洲崎さん」|"...Senri is no longer here, Mr. Suzaki."
+seen04002:507|Suzaki|『君は…？』|"Who are you?"
+seen04002:509|Kotarou|「天王寺です。守人の」|"Tennouji. The protector."
+seen04002:511|Suzaki|『ああ…』|"Ah..."
+seen04002:513|Kotarou|「他にあなたと話す人がいないので」|"There's no one else that can speak to you here."
+seen04002:515|Kotarou|「どうしますか、切りますか？」|"What will you do? Call later?"
+seen04002:517|Suzaki|『いや、君で良い…』|"No, you'll do."
+seen04002:519|Suzaki|『聖女会のしようとしていることには、気付いているな？』|"I assume you know what the Disciples are about to do."
+seen04002:521|Kotarou|「…ええ」|"...Yes."
+seen04002:523|Suzaki|『それで、まだ彼女たちに賛同するのか？』|"And you still approve of it?"
+seen04002:525|Kotarou|「………」|"......"
+seen04002:527|Suzaki|『君は千里の心に近づけたと思っているようだが…それは間違いだ』|"You seem to think you have grown close to Senri's heart, but that's a mistake."
+seen04002:529|Suzaki|『あれは、自分の眷属しか信用しない。よくわかっただろう？』|"That... thing doesn't trust anyone but her spawn. I'm sure you've already realized that."
+seen04002:531|Kotarou|「…認めたくないけど、そうみたいですね」|"...As much as I'd like to say no, the present situation speaks for itself."
+seen04002:533|Suzaki|『聖女会の結論はひとつだ。そこに妥協はない』|"The Disciples have only one goal, and they allow for no compromise."
+seen04002:535|Kotarou|「でもそれは、あんただって同じはずだ。鍵を狙っていた」|"Aren't you the same, though? You were after the Key yourself."
+seen04002:537|Suzaki|『管理するためにだ』|"I wanted to manage it."
+seen04002:539|Suzaki|『我々は、鍵を確保し、封印していたのだよ』|"We were trying to secure and seal it away."
+seen04002:541|Kotarou|「どういう意味」|"How exactly were you planning to do that?"
+seen04002:543|Suzaki|『十年ほど前、我々は鍵をとらえることができた。以来、あれは我々の管理下にあったのだ』|"Ten years ago, we managed to capture the Key. Ever since then, it's been under our supervision."
+seen04002:545|Suzaki|『だが、行き届かず、逃してしまった…』|"But... we failed to keep hold of it and let it escape."
+seen04002:547|Kotarou|「…待ってくれ。それを朱音さんは知ってたんですか？」|"Wait. Did Ms. Akane know that?"
+seen04002:549|Suzaki|『教えるはずがないだろう。感づいてはいたかも知れんが』|"There's no way we could tell her, although I cannot deny the possibility of her finding out."
+seen04002:550||洲崎はこの十年に限っていえば、鍵を用いることはなかったということだ。|In other words, despite having the option, Suzaki didn't use the Key for almost ten years.
+seen04002:552|Kotarou|「あんたは、鍵をいつか使うつもりだったのか」|"When were you planning to use it?"
+seen04002:554|Suzaki|『鍵の審判によって人間が一掃されれば、星の命脈は保たれると言われている…』|"They say that the life of the planet could be saved if the Key eradicated mankind."
+seen04002:556|Suzaki|『が、そんなことは断じて許容できない』|"But... I couldn't allow it."
+seen04002:558|Kotarou|「でも星は枯渇しかかってると朱音さんは言っていた…」|"Ms. Akane said the planet would wither away if we didn't hurry."
+seen04002:560|Suzaki|『事実だ。人類にはもう恒久的な未来はないと私も判断している』|"That's the truth. I don't believe there's a lasting future for mankind, either."
+seen04002:562|Suzaki|『だからといって、滅びてどうなる』|"But that doesn't mean we should all kill ourselves."
+seen04002:564|Suzaki|『我々がいなくなったあと、どれだけ星が回復しようと、何の意味がある』|"What meaning is there in the planet's recuperation after we are gone?"
+seen04002:566|Kotarou|「…つまり、あんたは鍵を…」|"In other words, you've..."
+seen04002:568|Suzaki|『世界に変革をもたらす、究極の抑止力になりえたのだよ、鍵は』|"The Key could have turned into an ultimate threat that forced the world to change."
+seen04002:570|Kotarou|「それは支配じゃないか」|"You sound almost like you wanted to rule over the world."
+seen04002:572|Suzaki|『この高度情報化社会に、絶対的な支配など成立せんよ。必要な改革を実現できるだけの力があれば良い。鍵を手にする者が、それを得る』|"There is no absolute rule in this modern society of information. All we needed was enough power to bring about our revolution, and only the Key held it."
+seen04002:574|Suzaki|『その力で、私は組織を大きく変革してきた。あと一歩のところにまで…』|"I used that power to change our organization, but when I was one step away from fulfilling my goal..."
+seen04002:576|Suzaki|『人類は増えすぎた。平均寿命も延びる一方だ。それが星に負担をかけ、鍵を発生させた』|"The human population grew too far, not to mention an increasing average lifespan. It put too much pressure on the planet, and it gave birth to the Key."
+seen04002:578|Kotarou|「だから人を滅ぼすんじゃないのか？」|"Isn't that exactly why you should be out destroying humans right now?"
+seen04002:580|Suzaki|『魔物は使い手の命を消費して動くことは知っているな？』|"I assume you are aware of the fact that familiars use the life force of their masters."
+seen04002:582|Suzaki|『仮に民衆がこの“テクノロジー”を広く受け入れたら、世界はどう変わると思う？』|"How do you think the world would change if average people accepted THAT kind of technology?"
+seen04002:584|Kotarou|「…自分の寿命を支払うなんて、誰も受け入れやしないさ」|"...No one's gonna agree to pay their life for anything."
+seen04002:586|Suzaki|『抵抗はあるだろうが、それに見合う利便があればどうだ？』|"There might be some resistance, but what if the gains overshadowed the costs?"
+seen04002:588|Suzaki|『本人が納得の上、わずかな寿命を支払う。結果として資源浪費はおさえられ、平均寿命もわずかに低下する。老いた日々が短くなり、若き日の生活水準は向上する』|"If people agreed to trade a bit of their own life, we could both preserve natural resources while lowering the average lifespan. You would spend less time in old age, but the quality of your young life would improve."
+seen04002:589||考えたこともなかった。|I've never thought of it like that.
+seen04002:590||それはつまり…|In other words...
+seen04002:592|Kotarou|「魔物の…産業化か」|"You want to industrialize familiars?"
+seen04002:594|Suzaki|『そうだ。地球規模で実施すれば、星への負担は大幅に減らせる』|"That's right. You could remove a lot of pressure from the planet if you adapted it to the entire world."
+seen04002:596|Suzaki|『星の寿命を延ばすこともできたはずだ』|"We had a chance at prolonging the planet's life."
+seen04002:598|Kotarou|「………」|"......"
+seen04002:599||しゃくな話だが、思っていたよりずっと受け入れられる言葉だった。|It sounds crazy at first, but it might actually be something I'm okay with.
+seen04002:600||洲崎とは、こういう人間だったのかと驚く。|I didn't realize Suzaki was that kind of person.
+seen04002:601||憎い相手だが…筋は通っている気がする。|He was always a target of hatred for me, but... he's making sense.
+seen04002:602||朱音はこの意見とも対立していたのか？|Was Akane actually opposing this all this time?
+seen04002:604|Suzaki|『聞く気があるのなら本題に入る。我々の魔物使いたちが不安を訴えている。彼らは歌が聞こえると言っている。心当たりはあるか？』|"I see you've decided to listen to me. Our summoners are worried, saying they're hearing some sort of music. Do you have any idea what that might be?"
+seen04002:606|Kotarou|「…たぶん聖歌だ」|"...It's probably the Song of Destruction."
+seen04002:608|Kotarou|「天変地異を祝う歌…そんな意味合いだったはずだよ」|"A song that celebrates natural catastrophes... as far as I understand it, anyway."
+seen04002:609||朱音から聞いた話を、思い出せる範囲で洲崎に伝える。|I tell Suzaki everything Akane has told me.
+seen04002:611|Suzaki|『…その歌とやら、どうやら滅びの呼び水らしいな』|"...It sounds like this song is something to summon destruction."
+seen04002:613|Kotarou|「でも鍵は死んでいるんですよ」|"But the Key is already dead."
+seen04002:615|Suzaki|『私もそう聞いている。が…鍵の亡骸を千里たちが秘匿したことは知っているかね？』|"That's what I've heard as well, but... did you know that the Disciples have its body in their possession?"
+seen04002:617|Kotarou|「何ですって！？」|"What?!"
+seen04002:619|Suzaki|『やはり知らされてはいないようだな』|"As I thought. They've kept that information hidden from you."
+seen04002:620||洲崎の声は、にわかに同情の響きを帯びた。|I can feel an odd sense of sympathy in his words.
+seen04002:622|Suzaki|『鍵はまだ生きている、たぶんな』|"The Key is probably still alive."
+seen04002:624|Suzaki|『仮死状態ではあるだろうが…』|"Though I imagine it's most likely in a critical state."
+seen04002:626|Kotarou|「そんな…聞いてない…」|"I hadn't heard... anything about that..."
+seen04002:628|Suzaki|『私の時と同じだな』|"It sounds just like what happened to me."
+seen04002:630|Suzaki|『彼女たちは個体差こそあれ、同源なのだよ』|"They may differ individually to an extent, but they all come from the same source."
+seen04002:632|Kotarou|「でも朱音さんは、そこまで病んではいなかった！」|"Akane wasn't acting crazy like that!"
+seen04002:634|Suzaki|『無駄だ。聖女を受け継いでしまったなら…』|"It's too late. As soon as she let the Holy Woman inside her, she..."
+seen04002:636|Suzaki|『聖女とは、単なる資格や役職ではない。人の精神を蝕む病のようなものなのだ』|"The Holy Woman isn't just a title or a position; it's a disease that devours your mind from inside out."
+seen04002:638|Suzaki|『加島もそうだった…』|"This is exactly what happened to Kashima..."
+seen04002:639||洲崎の声は疲労の際にあるみたいに掠れていた。|A sense of exhaustion creeps into Suzaki's tone.
+seen04002:640||少しだけ洲崎に共感を覚えた。|I'm feeling a little sympathetic for him now.
+seen04002:642|Suzaki|『千里がいない以上、私は君に交渉するしかないわけだな』|"If Senri's gone, then you're the only one I can negotiate with."
+seen04002:644|Suzaki|『彼女を止める気はあるか？』|"Would you help me stop her?"
+seen04002:646|Kotarou|「………俺は」|"I..."
+seen04002:648|Suzaki|『率直に質問したい。君は、彼女の居場所を知っているのか？』|"I'll ask you directly. Do you know where she is?"
+seen04002:650|Kotarou|「いや、知りません。建物内にはいないみたいで…」|"No, I don't. It doesn't seem like she's in the building."
+seen04002:652|Suzaki|『だろうな。簡単には見つかるまい』|"I imagine so. I doubt she'd be in a place easy to find."
+seen04002:654|Suzaki|『千里を見つけられるなら最善だが、保険は必要だと思わないか』|"It would be best if we could find her, but don't you think we could use some insurance?"
+seen04002:656|Kotarou|「そんなものがあるのか？」|"What do you mean?"
+seen04002:658|Suzaki|『風祭市には、未知の空間が存在する。そこに我々は、もうひとつの町を作った』|"There's an alternate space in Kazamatsuri. There, we created an alternate city."
+seen04002:660|Suzaki|『つまりはシェルター都市だ。そこに住人を避難させたい』|"You could think of it as a shelter of sorts. I'd like to evacuate the people there."
+seen04002:662|Kotarou|「未知の空間というのは…？」|"What's this alternate space...?"
+seen04002:664|Suzaki|『我々は重畳空間と呼んでいる。専門的な話はあとにするが…』|"We call it a superimposed space. I can explain the details later."
+seen04002:666|Suzaki|『風祭市とほぼ同じ面積があり、周辺には植林も進み、生態系が再現されている。電気や水道といったインフラは備わっていないが、じゅうぶんな量の備蓄資源がある』|"It's identical to Kazamatsuri, down to the surrounding forests. The ecosystem should be perfectly preserved. Basic utilities like running water and electricity aren't working, but there are enough resources to figure that out later."
+seen04002:667||ふと朱音の手帳をめくってみる。|I flip through Akane's notebook.
+seen04002:668||そこに石の町という表記を見つけた。|I find an entry on the "City of Stone".
+seen04002:669||しおりのように挟まれている、緑色のキープレートも。|There's a green key fob stuck in the relevant page like a bookmark.
+seen04002:671|Kotarou|（この手帳…）|(This notebook...)
+seen04002:673|Suzaki|『古代に発見され、我々の祖先が移り住んで以来、長い年月をかけて建造してきた』|"It was discovered in ancient times, and it's been developed over many centuries by our forebears."
+seen04002:675|Kotarou|「それは、風祭と物理的に繋がっているんですね？」|"Is it physically connected to Kazamatsuri?"
+seen04002:677|Suzaki|『そうだ。全住民を避難させても、まだ余裕はある』|"Yes. We could evacuate all of the citizens, and we'd still have extra space."
+seen04002:679|Suzaki|『救済が起これば、おのずと混乱が起こる。その時なら、人々を導くこともできるはずだ』|"Once Salvation begins, people will most likely panic. You should be able to guide them outside with the promise of safety."
+seen04002:681|Kotarou|「要するに、この土地の人間だけしか助けられないと」|"In other words, we'd only be saving the people in this area."
+seen04002:683|Suzaki|『すべては望めないものだ。そんな中でも、最善と思える選択をしていくべきだ』|"When saving everyone is out of the question, we have no choice but to choose the second best option."
+seen04002:685|Kotarou|「…それは、そうだけどな」|"I agree with that, but..."
+seen04002:687|Suzaki|『問題対処に際して、いくつか課題がある』|"That said, there are still multiple difficulties regarding this problem."
+seen04002:689|Suzaki|『ひとつは石の町側への通路を管理するシステムが、聖女会によるクラックを受けたことだ』|"One is that the system that manages the entry to the City of Stone has been cracked by the Disciples."
+seen04002:691|Suzaki|『こちらからはコントロールができん』|"We cannot control it from this side."
+seen04002:693|Kotarou|「…それは、なんとかなるかも知れない」|"...I might be able to do something about that."
+seen04002:695|Suzaki|『事実か？』|"Are you certain?"
+seen04002:697|Kotarou|「未確認だけどな、それらしき鍵なら俺の手にある」|"I haven't confirmed it yet, but I think I own a key that might open it."
+seen04002:699|Suzaki|『本当か！　早急に確認するんだ』|"Is that true?! Confirm it right away!"
+seen04002:701|Kotarou|「構わないが、今ここは警察にマークされていて…」|"I would, but the police are watching us closely."
+seen04002:703|Suzaki|『私の方で手を回そう。時間稼ぎくらいはできる。急げ！』|"I'll do something on my end. I should be able to buy you some time, at least. Hurry!"
+seen04002:704||いったん電話を終え、手帳を読みながら本部ビルの地下に向かう。|Hanging up the phone, I move towards the underground, scanning through the notebook at the same time.
+seen04002:705||朱音の手帳には、組織の機密レベルの情報が大量に書き込まれていた。|It contains lots of top secret information related to Akane's faction.
+seen04002:706||建設途中で放置された地下鉄の駅にある、巨大な貨物用の鉄扉が、行く手を遮る。|A giant metal door on one end of the unfinished subway station blocks my way.
+seen04002:708|Kotarou|「…これか…」|"Is this it...?"
+seen04002:709||制御は近くのコントロールルームで行う。|There's something that looks like a control room nearby.
+seen04002:710||その部屋に入ってみて、ぎょっとした。|I enter and am immediately rendered aghast by the sight that waits for me beyond the door.
+seen04002:711||陽光も届かない室内に、緑色の不気味な木が、生えていたのだ。|An eerie green tree is growing in the middle of the room with no light.
+seen04002:712||木の根は四方に張り巡らされていて、そのうちの多くが機材と接続されていた。|Its roots have spread in all directions, connecting to weird machines.
+seen04002:714|Kotarou|「暗くてお見せできないのが残念です」|"It's too bad that it's this dark."
+seen04002:715||俺にはよく見えるが。|Regardless, I can see it pretty clearly.
+seen04002:716||手帳の指示通り、グリーンのキープレートを器機に噛ませた。|As instructed by the notebook, I stick the green key fob in one of the machines.
+seen04002:717||電子音が短く鳴り、システムにログインできた。|There's a short electronic beep, and then I can log in to the system.
+seen04002:719|Kotarou|「…ドアを開くには…」|"So to open the door, I should..."
+seen04002:720||操作を終えると、重い響きが靴の裏に伝わってきた。|When I finish fiddling with the controls, the floor begins vibrating, and a heavy sound begins reverberating through the darkness.
+seen04002:721||鉄扉が開いている。|The metal doors open.
+seen04002:722||向こう側は闇だ。|On the other side, I see nothing but darkness.
+seen04002:723||石の町と現世は、暗闇によって接続されている。|It might actually be this darkness that connects the City of Stone to our world.
+seen04002:724||あの向こうに、シェルター都市…洲崎が人工来世と呼んだ巨大空間が広がっている。|A shelter city ― an artificial future, as alleged by Suzaki ― is waiting for me beyond this point.

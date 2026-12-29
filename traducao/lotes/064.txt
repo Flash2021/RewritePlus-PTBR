@@ -1,0 +1,300 @@
+seen01023:650|Kotarou|「ん？」|"Hm?"
+seen01023:652|Sizuru|「お前はルチアの友人なのか」|"Are you Lucia's friend?"
+seen01023:654|Kotarou|「そのつもりだぞ」|"That's what I'd like to think, at least."
+seen01023:656|Sizuru|「…なら、友人の友人だから、私とも友人だ」|"A friend of a friend is a friend, so that makes you my friend, too."
+seen01023:658|Kotarou|「その前から友人のつもりだぞ」|"I thought we were already friends..."
+seen01023:660|Sizuru|「そうだったか。これはうっかり」|"That's right. I forgot."
+seen01023:661||静流は可愛らしい仕草で頭をぽりぽりと掻く。|Sizuru ruffles her hair in an endearing display of embarrassment.
+seen01023:662||そして、じっと俺の目を見つめた。|Then, she gives me a hard look.
+seen01023:663||値踏みするような、…いや、俺の真意を測るような目だった。|As though she's evaluating me... or maybe judging my sincerity.
+seen01023:664||だからしばらくの間。俺もじっと見つめ返し、不真面目な興味本位で委員長のことを聞いてるわけじゃないと教えてやった。|I return her gaze, conveying that I'm not merely looking out for Class Rep out of boredom.
+seen01023:666|Sizuru|「……話してもいい」|"...I think I can tell you."
+seen01023:668|Kotarou|「ん…」|"......"
+seen01023:670|Sizuru|「ずっとルチアの友人でいてくれるのなら」|"If you promise to be Lucia's friend."
+seen01023:672|Kotarou|「安心しろ。いつまでもいてやる。俺は宇宙には行けねぇ男だからな」|"Don't worry, I'll be her friend no matter what happens. I'm a man that can't make it to space, after all."
+seen01023:674|Sizuru|「宇宙…？？」|"Space...??"
+seen01023:676|Kotarou|「あぁ、すまん。こっちの話」|"Ah, I'm sorry. That was an inside joke."
+seen01023:677||放課後、再び静流と合流。|I meet up with Sizuru again after school.
+seen01023:678||公園にはクレープ屋のワゴン車が来ていたので、適当なヤツを買ってきてやった。|There's a crepe wagon sitting in the park, so I buy each of us a treat.
+seen01023:679||夕焼けの公園には、もうすぐ帰宅時間を迎えるだろう子供たちが、最後の一秒までも惜しんで、駆け回っていた。|Kids frolic along the evening-sun-illuminated paths, using the last minutes of daylight to play.
+seen01023:681|Kotarou|「プリンアンドストロベリーと、アンチョビー、どっちがいい」|"I've got one with strawberries and one with anchovies. Which would ya like?"
+seen01023:683|Sizuru|「アンチョビー」|"Anchovies!"
+seen01023:685|Kotarou|「うお、静流さん、あんた案外、渋いのな」|"Uoh. You've got pretty manly tastes, you know?"
+seen01023:687|Sizuru|「おいしいぞ。コタローも一口食べるか？」|"It's delicious. Do you want a bite, Kotarou?"
+seen01023:688||もきゅもきゅとアンチョビークレープを頬張る静流。ひょいっとそれをこちらに向ける。|After nibbling on her crepe like a starving squirrel for a few seconds, Sizuru sticks it out to me.
+seen01023:689||アンチョビって、ピザとかに乗ってる、塩漬けの魚のことな。それが生クリームに塗れていて実に甘じょっぱそうだ。見てるだけで、実に俺のクレープが美味しく感じるっ。|Anchovies are salty fish you'd usually find on pizza, snack foods, and the like. With all that cream on them, though, they look pretty sweet. The more I look at them, the happier I feel with my own crepe.
+seen01023:691|Kotarou|「い、いやいや、遠慮するぜ」|"N-Nah, I'm good."
+seen01023:693|Sizuru|「そうか。残念」|"I see. That's too bad."
+seen01023:695|Kotarou|「……あれ。確か静流ってさ。委員長と一緒に弁当を食ってたことあるよな」|"...Which reminds me. There was that time you and Class Rep ate lunch together, right?"
+seen01023:697|Sizuru|「ある。ランチにさんまのフルーツサンドをご馳走した」|"Yes. I made her saury fruit sandwiches."
+seen01023:699|Kotarou|「その突っ込みどころ満載のメニューへの追及は後にするぜ」|"I'll... make a joke about that menu choice later."
+seen01023:701|Kotarou|「ということはつまり、静流の作ったメシを、委員長は食えたってことだよな？」|"Anyway, the point is, Class Rep ate food that you prepared, right?"
+seen01023:702||猫も花も不潔だと言い切った此花ルチア。|Lucia called cats and flowers unclean.
+seen01023:703||…そんな彼女なら、他人が作った弁当など食べられるだろうか？|...Could she possibly eat food prepared by someone else's hands?
+seen01023:704||いや、それを言ったら、そもそも学食で食事なんて出来るはずがない。|Wait a sec. I saw her eat in the cafeteria a bunch of times. That makes even less sense.
+seen01023:706|Sizuru|「……ルチアは別に潔癖症なんかじゃない」|"...Lucia isn't a clean freak."
+seen01023:708|Kotarou|「じゃあどうして、そういうことになってるんだ」|"Then why is she acting like that?"
+seen01023:710|Sizuru|「…………」|"......"
+seen01023:711||静流はクレープから一度口を離す。|Sizuru draws her mouth away from her crepe.
+seen01023:712||そして俯き、何を話すべきかをしばらくの間、悩んでいるようだった…。|She looks at the ground, falling silent as she most likely considers how much she can say.
+seen01023:714|Kotarou|「四六時中、ずっと手袋をしてる。さぞや暑苦しいだろうよ。……そこまでして、何で潔癖症じゃないなんて言えるんだ？」|"She wears gloves twenty-four hours a day, even during summer. How can you say she's not a clean freak?"
+seen01023:716|Sizuru|「あの手袋に、意味なんてない」|"There's no special meaning to those gloves."
+seen01023:718|Kotarou|「意味なんてない…？」|"Huh...?"
+seen01023:720|Sizuru|「…前に、ルチアの手を見せてもらったはず」|"...Lucia showed you her hands before."
+seen01023:721||あ、あぁ。そういや、そんなことがあったな。|Ah, right. That happened.
+seen01023:722||あの手袋の下に何か秘密があると思い込んで、彼女に手袋を取ってもらったことがあった…。|I thought there was some deep secret lurking underneath those gloves and made her take them off, but...
+seen01023:724|Kotarou|「覚えてる。何の変哲もないどころか、……綺麗な白い手だった」|"I remember. There was nothing wrong with her hands. Rather, they were beautiful."
+seen01023:726|Sizuru|「ルチアの手は綺麗な手だ」|"Lucia has beautiful hands."
+seen01023:728|Sizuru|「手袋の必要なんてない。…でも、彼女は手袋をしないと、…怖いんだ」|"She doesn't need to wear gloves... but she's scared not to."
+seen01023:730|Kotarou|「不潔だからか」|"Because it's unclean?"
+seen01023:732|Sizuru|「…不潔だからだ」|"...Yes."
+seen01023:734|Kotarou|「ちょっと待て、それを巷じゃ潔癖症って言うんじゃねぇのか」|"You realize you're literally saying she's a clean freak, right?"
+seen01023:736|Sizuru|「違う。そうじゃない」|"No. You misunderstand."
+seen01023:738|Kotarou|「あいつは綺麗な白い手だった」|"Her hands are clean and beautiful."
+seen01023:740|Kotarou|「あいつは綺麗な手だって、今言ったじゃないか」|"You just said her hands were beautiful."
+seen01023:742|Sizuru|「そうだ。ルチアの手は綺麗な手だ」|"Yes. Lucia has beautiful hands."
+seen01023:743||静流は何を言ってんだ…？|What is Sizuru trying to say?
+seen01023:744||潔癖症じゃなくて、その上、手袋に意味もないなら。何だってんだ！？|If she isn't a clean freak, and if there's no point to those gloves, then what...?!
+seen01023:746||子供たちの、楽しげな笑い声が聞こえてくる。|The cheerful voices of children...
+seen01023:747||それは、駆け回って遊ぶ楽しい声でもあり。先生と一緒にお唄を歌う愉快な声でもあり。|They play tag and sing songs together with their teacher.
+seen01023:748||ボールの跳ねる音や、ピアニカの音が、とてもとても懐かしい…。|The nostalgic sounds of kicking a ball and playing a melodica.
+seen01023:749||ひまわりって知ってる？|Do you know about sunflowers?
+seen01023:750||毎日、お水をあげると、すくすくと育って、夏にはとても元気な黄色の花を見せてくれるの。|They grow up and bloom into an energetic yellow if you give them water every day.
+seen01023:751||そして花を終えると、とってもたくさんの種を実らせてくれる。|And then they produce a huge amount of seeds.
+seen01023:752||早く大きくなぁれ。すくすく大きくなぁれ。|Bigger. Grow bigger.
+seen01023:753||そして種をつけて、あなたの実りの豊かさを教えてほしい。友達と、誰のが多くの種を実らせるのか、競争をすることになったから。|Grow many seeds and prove how healthy you are. I'm competing with my friends to see whose sunflower will grow the most seeds.
+seen01023:754||ひまわりは、とてもとてもたくさんの種を実らせる、と先生に聞いた。|Teacher told me that sunflowers grow lots of seeds.
+seen01023:755||なら、私のひまわりが種をつけ、それらがまたたくさんのひまわりになったなら。|If my sunflower grows a bunch and gives birth to a whole lot of other sunflowers...
+seen01023:756||そしてそれを何度も何度も繰り返したなら、世界中をひまわりでいっぱいに出来るのではないか。|The world will be covered in them if I repeat it over and over again.
+seen01023:757||ひまわりは、きっと幸せの象徴。|Sunflowers symbolize happiness.
+seen01023:758||幸せが、きっと世界中を覆いつくせる。|It would envelop the world.
+seen01023:759||そして、その最初の一粒が、私の種であったなら、それは何と素敵で幸せなことなのか。|And what could be better than knowing that it was my seed that gave birth to it all?
+seen01023:760||それを想像した時。|As soon as that thought passes through my head...
+seen01023:761||私の世界は、一面のひまわり畑となった…。|My world turns into a field of sunflowers.
+seen01023:762||真っ青な、眩しいくらいの青空。真っ白な綿菓子のような雲。|Under a sunny blue sky with long clouds like cotton candy drifting through it...
+seen01023:763||そしてひまわり畑を波のように揺らす、夏らしい暑さを持った鮮烈な強い風。|...thousands of sunflowers sway in the hot summer's wind.
+seen01023:764||それが、私の思い描いた、理想の世界。|That's the perfect world I envision.
+seen01023:765||葉っぱのひとつに、てんとう虫がよちよちと這っていた。|A single ladybug crawls along a leaf.
+seen01023:766||かわいい。|It's cute.
+seen01023:767||ちょんと突っついたら、コロンと転げて葉っぱから落ちる。|I touch it with the tip of my finger, and it falls to the ground.
+seen01023:768||あ、ごめんね。元の葉に戻してあげる。|Ah, I'm sorry. I'll put you right back up.
+seen01023:769||私はてんとう虫を拾い上げ、葉っぱに乗せる。|I pick it up and place it back on the leaf.
+seen01023:770||でも、またコロンと転げて葉っぱから落ちてしまった。ドジな子だ。|But it falls down again. It seems like it's pretty clumsy.
+seen01023:771||多分、怯えてしまって、死んだふりをしているのだろう。|It probably got scared of me and feigned death to avoid danger.
+seen01023:772||こんな小さな体で、こんな高いところにある葉っぱまでせっかく登ったのに。|That's too bad. It can't be easy for it to climb all the way up there with those short legs.
+seen01023:773||うまく葉っぱの角度を変えて、上手にちょこんと置けないだろうか。そうすれば、私がいなくなった後で死んだフリをやめてくれるだろう。|Maybe I can change the angle of the leaf and put it back on it. Then it can stop feigning death once I leave.
+seen01023:774||私は葉っぱを摘み、うまくてんとう虫を支えてくれる角度になるよう、いじってみる。|I grasp the leaf and try turning it so it can support the ladybug's weight.
+seen01023:775||…難しい。ひまわりも好きに葉っぱを茂らせてる。私のわがままをなかなか聞いてはくれなかった。|...It's not easy. The sunflower's leaves point where they want, ignoring my attempts to adjust them.
+seen01023:777||……あ。 / たくましく茂っていた葉っぱなのに、…ぽろりと取れてしまう。|That leaf looked so strong and healthy at first, but now it's fallen off.
+seen01023:778||その拍子に、てんとう虫も転がり落ちて、再び地面に落ちてしまう。|And so does the ladybug, rolling and falling back on the ground.
+seen01023:779||裏返ったまま、身動き一つしないてんとう虫。…その小さいたくさんの足が、天を掻くことはない。|It's lying on its back, motionless.
+seen01023:780||…引っ繰り返り、絡まった足を見せたまま、身じろぎ一つしないてんとう虫。|Its many small legs show not a hint of stretching towards the sky.
+seen01023:781||その姿は、見ていて、とても不安な気持ちにさせられる……。|The sight makes me deeply anxious.
+seen01023:782||…見ると、もいでしまった葉っぱが、くすみ、私の手の平でしなびていた。|Now that I look at it, the leaf in my hand is shrinking, withering before my eyes.
+seen01023:783||…さっきまであんな元気な葉っぱだったのにどうして……。|It looked so healthy before, so why?
+seen01023:784||その時、その大輪の花が、お辞儀をするように頭を垂れてくる。|The sunflower suddenly hangs its huge head down, as though bowing.
+seen01023:785||風もないのにどうして…。そんなにお辞儀をしちゃったら、茎が折れちゃう。|There's no wind, so why? Its stem might give out if it bows like that.
+seen01023:786||私は慌てて、その大きな花を受け止める。……まるで貧血を起こした人を抱きとめるかのように。|I hurriedly catch the flower before it falls to the ground, like I'm catching someone fainting.
+seen01023:787||でも、花びらもはらりと落ちて、色がどんどんくすんで…。……どうして？　どうして？|But as soon as I do, its flower petals begin scattering away, all color draining from them... Why? Why?
+seen01023:788||あぁ、もうわかってる。てんとう虫は死んだふりをしてるんじゃない。本当に死んでるんだ。|Ah, I already knew. The ladybug wasn't feigning death. It had really passed away.
+seen01023:789||そして、ひまわりまでもが急に萎れて死んでしまって…。……どうしてどうして！？|And the sunflower had withered away and died in front of my eyes, as well... Why? Why?!
+seen01023:790||私の手の平で、ひまわりの花はどんどん萎れ、ぐずぐずになり……。|Its flower petals rot away in my palms, turning muddy.
+seen01023:791||……まるで雨上がりの日に泥の中で無残に踏み躙られてしまったかのように。|As though they'd been callously trampled into the mud on a rainy day.
+seen01023:792||見る影もなく、どろどろに崩れてしまう…。|They no longer retain any of their original shape.
+seen01023:793||……私の手は、まるで腐った汚泥の水溜りに浸したかのような。いや、汚泥の水溜りそのものにさえ見えた。|My hands look like I stuck them into mud, or rather, like mud itself.
+seen01023:794||それどころか、手の平の内から、膿のように湧き出してさえ…。|There seems to be something like pus gushing out from my palms.
+seen01023:795||私はその汚い両手をどうすればいいかわからなくて。…服に擦り付けることも出来ず、強く手を振り、払い捨てた。|Not knowing what to do with these dirty hands and unable to even wipe them off on my clothes, I begin shaking them violently.
+seen01023:796||すると、払い捨てた泥を浴びた数本のひまわりが、まるでそこが溶けてしまったかのように崩れて、そこからばさばさと音を立てて折れ曲がってしまう…。|The sunflowers hit by the mud from my hands bend and begin falling down, like they're melting.
+seen01023:797||何…、これ……？|What... is happening...?
+seen01023:798||私の手、……ど、……どうなってるの……？|What happened... to my hands...?
+seen01023:799||自分の両手から、汚らしい膿のような何かが、後から後から滲み出てくる。|Disgusting pus continues to gush out from both of my hands.
+seen01023:800||……どんどん溜まる。ぼたぼたと指先から零れ落ちる。|It collects together, dripping down my fingers.
+seen01023:801||嫌だっ、嫌だっ、嫌だっ、こんなの汚い、怖い、嫌だっ。|No! No! No! What is this filth?! I'm scared! No!
+seen01023:802||私はその汚いのを全て拭い去りたくて。でも拭き取るものもないから、闇雲に両手を振り回す。|I want to get this disgusting stuff off of me, but there's nothing to wipe it on, so I just continue shaking my arms frantically.
+seen01023:803||その度に両手から、びしゃり、びちゃっ、と汚らしい飛沫が飛び散った。|As I shake my hands, the filth is scattered through the air.
+seen01023:804||そして、それを浴びると、次々とどさどさと、ひまわりたちが曲がり、折れ、崩れていく。それらは皆、地面に横たわるのだ。|And wherever it lands, flowers bend and fall one after another, lying prone on the ground.
+seen01023:805||見れば、いつの間にか青々としていたはずの大地は、一面を汚水の泥濘に変えていた。|Before I realize it, the green land surrounding me has turned into a muddy black swamp.
+seen01023:806||その中に次々と美しかったひまわりが崩れ落ちては、ぐずぐずのどろどろに溶けていってしまう…。|The once beautiful sunflowers melt into black sludge.
+seen01023:807||それはまるで、ひまわりたちが彼女を中心に遠退いて逃げていくかのよう。|It's like they're running away from me, blackness spreading around me in a circle.
+seen01023:808||……どさどさ、ばさばさ。|*thud* *thud* *thud*
+seen01023:809||まるで彼女を中心に、ひまわりのドミノ倒しが起こっていくかのように。|The sunflowers around me fall one after another like dominoes.
+seen01023:810||後には、青空のひまわり畑など、どこにもない…。|The green and yellow field disappears, as if it was never there in the first place.
+seen01023:811||汚泥の泥濘に踏み躙られた、腐ったひまわりが敷き詰められているだけだった…。|Only rotten sunflowers in a pool of mud remain.
+seen01023:812||その時、……その泥濘の中に、まだ一本だけ、辛うじて元気を保っているひまわりがあるのを見つけた。|In that moment, I spot one last sunflower that managed to escape the grisly fate of its comrades.
+seen01023:813||嬉しかった。思わず、それに駆け寄る。……無事が確かめたくて。|It makes me happy. Not thinking, I hurry to it, wishing to confirm that it's okay.
+seen01023:814||触るなっ！|Don't touch it!
+seen01023:815||その男の子の声にびくっとして、彼女は暗闇の中、足を止める。|I stop, startled by the boy's voice.
+seen01023:816||いや、男の子だけでなく、女の子の声もあるかもしれない。……言葉としては聞こえないけれど、ひそひそという囁きを感じることが出来た。|Or perhaps it's a girl... I can't hear it as words, but muffled whispering.
+seen01023:817||怒られるのも、無理もない話だ。|I can't blame anyone for getting angry.
+seen01023:818||だって、ひまわりはみんな、私の汚い手で触ったから枯れてしまったのだから……。|After all, I ruined all of the beautiful sunflowers with my dirty hands.
+seen01023:819||その最後の一輪のひまわりだって、私が触ってしまったら、枯れてしまうのだ…。|If I try to touch this last flower, it will no doubt wither, as well.
+seen01023:820||みんなのひまわりだから。|They belong to everyone.
+seen01023:821||…私は下唇を噛みながら俯き、……ひまわりを愛でたいという気持ちをぐっと抑え、それを両手の中に握り潰す。|I bite my lip and lower my head. Suppressing my affection towards the flower, I clench my fists.
+seen01023:822||そして、そっと音を立てないようにしながら、後退りする。|I begin backing off silently.
+seen01023:823||そうしなかったら、ばさりと最後のひまわりが朽ちて倒れてしまうような気がして…。|I feel like if I don't, the last sunflower will begin withering and fall into the mud, too.
+seen01023:824||……そして、一目散に駆け出す。|Then I turn and run away at full speed.
+seen01023:825||後ろのほうで、みんなの楽しい声がようやく蘇るのが聞こえた。|I can hear the cheerful voices finally resuming behind my back.
+seen01023:826||私が触れずにそっとしておいたから、最後のひまわりは大丈夫だった。だからみんなは笑顔でいられた…。|The last sunflower survived because I didn't touch it. That's why everyone could remain happy.
+seen01023:827||暗闇をどこまでも駆けて行くと、……無機物な何かが、無慈悲なまでに真っ白な蛍光灯に照らし出されていた。|I run through the darkness. There's something illuminated by cold fluorescent light.
+seen01023:828||……それは、洗面台だった。|...It's a sink.
+seen01023:829||私は痛いくらいに冷たい流水をほとばしらせると、そこに汚れた両手を突っ込み、じゃぶじゃぶと洗う。|I stick my dirty hands into the brutally cold water, rinsing them with all my strength.
+seen01023:830||排水溝に消えていく清流の渦は、私が手を洗い出すと、あっという間に腐った汚水に変わった。|The whirlpool disappearing into the drain soon turns into rotten sewage.
+seen01023:831||白磁の洗面台は、汚物をまき散らかしたかのように、汚らしい飛沫でいっぱいになる。|It splatters all over the once-beautiful crystal-white sink.
+seen01023:832||ざぶざぶ、ざぶざぶ。|*rub* *rub* *rub* *rub*
+seen01023:833||こんなにも痛くて冷たい流水で洗ってるのに、一向に手は綺麗にならない…。|I'm washing my hands in an ice-cold stream, yet I still can't get the dirt off.
+seen01023:834||^|No matter how hard I try.
+seen01023:835||洗っても洗っても。|No matter how hard I rinse.
+seen01023:836||洗っても洗っても洗っても洗ってもっ！　止め処なく、汚らしい膿が湧き出してくる。 / この汚いのはどこから湧き出すの？　手の平のしわから湧いてくるの？　それとも爪の間から湧いてくるの？|The filthy pus continues to gush out of my palms. Where is it coming from? Is it coming from the wrinkles on my palms? Or from under my nails?
+seen01023:837||歯ブラシを取り、それで丹念に丁寧に執拗に病的に、十指の爪の間を削るように洗う。|I pick up a toothbrush and meticulously, obsessively begin cleaning my nails.
+seen01023:838||でも駄目。爪の間をいくら綺麗にしても駄目だ。もっと、根元から、根源から絞り出さなきゃ…！|But it's no good. Cleaning my nails won't work. I have to get the filth out from much deeper; the very core.
+seen01023:839||そうしている間にも洗面台にどんどんと汚水が満ちていき、しまいにはあふれ出してしまう。|The rotten water fills the sink and begins to overflow.
+seen01023:840||ごぼりごぼりと音を立て、排水管が逆流し、汚物の詰まりを噴出している。|The dirt clogs it up, causing the filth to come back up.
+seen01023:841||ごぼり、ぼこり。…排水管に詰まっていたそれが、洗面台にあふれ出す。|Whatever is stuck in the drain bubbles back to the surface.
+seen01023:842||……そこには、腹を見せた金魚の死骸が、４匹、…いいや、覚えてる、５匹、…浮かんでいた。|It's the bodies of four dead goldfish. No, there's five. I can remember it.
+seen01023:843||ごぼりごぼごぼ…。…排水管はもっとひどい音を立て、もっともっと詰まったよりひどいものを噴出そうとしている。|More things begin bubbling up from the drain.
+seen01023:844||それが姿を現さなくても、私にはそれが何か想像がついている…。………きっとそれは、……ウサギの、死骸……。|I know what it is without even seeing. A body... of a dead rabbit.
+seen01023:845||私は悪くないよ、私が殺したんじゃないもん……。|It's not my fault. I didn't kill it.
+seen01023:846||でも、私が近寄ったり撫でたりしなければ、きっと死ななかった。今も生きてた。みんなも笑顔できっといてくれた…。|But it wouldn't have died if I hadn't petted it. It would've lived on. Everyone would've remained happy.
+seen01023:847||じゃあやっぱり、悪いのは私なんだ。|So it's all my fault after all.
+seen01023:848||ぼろぼろと涙を零しながら、……怒りと悲しみが同時に混在する激情の中、金魚の死骸を手にまとわり付かせながらも、なおも手を洗い続ける。|With tears streaming down my face, and anger and sorrow tearing my heart, I continue to wash my hands, now with bodies of goldfish sticking to them.
+seen01023:849||あぁ、やっぱりこの膿は私の手の内から湧き出してるんだ。|Ah, it looks like all of this filth is coming from the inside of my hands.
+seen01023:850||なら、奥の奥から搾り出さなきゃ。どうやって？　もっともっと膿を出して出して出して、出し切ってしまえば…。|I have to squeeze the dirt out from deeper inside. If only I could get all of this pus out...
+seen01023:851||私は新品のカミソリを取り出し、その刃を手の平に当てる。|I pick up a razor and press it against my palm.
+seen01023:852||……この分厚くて邪魔な皮を裂いてしまおう。するときっと、中からぶわっと膿があふれ出すはず……。|I have to get this thick skin out of the way. If I do, even more sludge will surely come out.
+seen01023:853||私はその刃を垂直に立てる。|I push the sharp blade into my flesh.
+seen01023:855|Lucia|「…………っ」|"...!"
+seen01023:856||チクリとした痛みが、ルチアを現実に引き戻す。|A twinge of pain brings Lucia back to reality.
+seen01023:857||いつからここで、手を洗っていたのだろう…。|How long has it been since she began washing her hands?
+seen01023:858||彼女はずっとずっとずっとずっと。……こうして洗面所で手を洗い続けていたのだ…。|It's been a while since she entered the bathroom.
+seen01023:860|Lucia|「何を…、……してるんだ、…私は…」|"What... on earth... am I doing...?"
+seen01023:861||彼女は蛇口を閉め、悪態をつきながらタオルで手を拭く。|Lucia turns off the tap and dries her hands.
+seen01023:862||すっかり冷え切り、まるで凍傷のように手が痛んだ。|Her flesh has turned blue, aching as though frostbitten.
+seen01023:863||温めるためでなく、…その痛みを握り潰すために、ルチアは両手を抱く。|Lucia squeezes her hands into fists without even attempting to warm them up... and savors the pain.
+seen01023:864||そしてそのまま壁にもたれかかって、……ゆっくりと、ずるずると崩れ落ち、床にしゃがみ込んだ。|She leans against the wall before slowly sliding to the ground.
+seen01023:865||そして、まだ冷え切ったままの両手で顔を覆い、……呻く。|Covering her face with her still-freezing hands, she lets out a sob.
+seen01023:867|Lucia|「……ごめんね、みんな……。……私が、……汚いから……。……だから、……ごめんね、……鳳さん…」|"I'm sorry, everyone. I'm... filthy... I'm sorry... Ohtori..."
+seen01023:868||……可愛らしい猫の、その華奢さや柔らかさ、温かさを共有してほしくて、私に猫を差し出す鳳ちはやの無垢な笑顔。|The smile that Ohtori Chihaya wore when she stuck out the cat to her, only wishing to share its gentle warmth.
+seen01023:869||そして、私のこの両手で突き飛ばされ、床に転ぶ彼女が浮かべていた、…硬い床に落とした陶器のようなひび割れた笑顔。|And her broken expression once Lucia's hands shoved her down to the cold, hard ground.
+seen01023:871|Lucia|「……ごめん、……ごめんね……。……私にはね、……抱けないんだよ…。………ぅ、……ぅぅぅ…」|"...I'm sorry... I'm sorry. I... I can't hold it...! Uah... Uah...!"
+seen01023:872||自らの顔を掻き毟り、……その白く透き通った手を見て、ルチアはすでに涙で腫れ上がった眼から再び、涙を零れさせるのだった…。|Lucia rubs her face, and after giving her delicate white hands another look, breaks into another fit of sobbing.
+seen01023:876||１０月２５日(月)|Monday, October 25th
+seen01023:879|Kotarou|「ちはやは、小学校でひまわりの栽培とかやったか？」|"Have you ever grown sunflowers for school, Chihaya?"
+seen01023:881|Chihaya|「……アサガオならやりましたけど。何か？」|"...I did morning glories. Why?"
+seen01023:883|Kotarou|「無事に育ったか？」|"Did they grow up okay?"
+seen01023:885|Chihaya|「まぁ、普通に」|"Well, more or less."
+seen01023:887|Kotarou|「クラス全員がうまく育ったか？」|"Did they grow okay for everyone?"
+seen01023:889|Chihaya|「運の悪い子が何人か、途中で枯らしちゃいましたね。…だから、それが何なんです？」|"There were a few unlucky ones that had their flowers wither midway, but what are you getting at?"
+seen01023:891|Kotarou|「そうさ、お前の言うとおりなんだ。たまたま運が悪かった。……委員長が育てたひまわりも、たまたま運が悪かったんだ」|"Yeah, it's just like you said. They were simply unlucky. So was Class Rep and her flowers."
+seen01023:893|Chihaya|「……此花さんの話なら、特にしたくないんですけど」|"...If it's about Konohana, I don't really want to talk about it."
+seen01023:894||ちはやは、俺がわざわざ中庭にまで呼び出した理由が、委員長絡みであることを察すると、実に素直に不快な表情を見せた。|Chihaya makes a face as soon as she realizes I called her all the way to the yard to talk about Class Rep.
+seen01023:896|Chihaya|「私、別に此花さんと仲が悪いつもりもありませんし」|"I don't really think of me and Konohana as enemies or anything."
+seen01023:898|Chihaya|「あなたに仲直りのお膳立てなんてされても、大きなお世話です。それが用事なら、これで失礼しますけど」|"If you're trying to help us make up, you're just wasting your time. If that's all you wanted, I'll be going now."
+seen01023:900|Kotarou|「ひまわりだけじゃなかったんだ。運の悪いことが、たまたま重なっただけだったんだ」|"It wasn't just sunflowers. A whole bunch of unlucky accidents overlapped in her case."
+seen01023:902|Kotarou|「クラス全員で交代で金魚にエサやりをしていた。だが、委員長がエサをやった次の日、金魚は浮かんでいた」|"Everyone in the class fed their goldfish in turns, but the day after Class Rep did it, they found them all floating belly up."
+seen01023:904|Chihaya|「…金魚なんて、すぐ死にますし」|"...Goldfish die all the time."
+seen01023:906|Kotarou|「彼女がウサギの世話を買って出て、世話をした次の日。ウサギは息を引き取っていた」|"One time, she volunteered to look after a rabbit, and the same thing happened again."
+seen01023:908|Chihaya|「……ウサギだって、か弱い動物ですし」|"...Rabbits are weak creatures, too."
+seen01023:910|Kotarou|「そうさ。そのどれもが、小学校の頃には個別に起こりうるし、どんなに世話をしても、運が悪ければ被ってしまう不幸だ」|"That's right. Either of those can happen to anyone in elementary school, and no matter how hard you try, sometimes it's simply impossible to avoid bad luck."
+seen01023:912|Kotarou|「……委員長は、たまたまその不幸が短期間の間に密集して起こったんだ」|"...Class Rep had a lot of unfortunate accidents happen to her in a short span of time."
+seen01023:914|Chihaya|「……それで？」|"...And what about it?"
+seen01023:915||幼い子供社会の残酷な決め付けは、それらの全てが、……彼女のせいであるとした。|The cruel mechanics of a society of children made it all out to be her fault.
+seen01023:916||彼女の手は“不潔で汚れているから”、触れたひまわりは枯れてしまって、金魚もウサギも死んでしまったのだと。…そういうことになった。|It was because her hands were dirty that the sunflowers she touched withered and animals she fed died.
+seen01023:918|Kotarou|「彼女はそれ以来、人一倍、清潔に気を遣うようになったんだ。…でも、一度与えられてしまった汚名は子供の世界では返上できない」|"Ever since then, she became more self-conscious about cleanliness than anyone else, but once you receive a title in a society of children, it stays with you for as long as you're part of it."
+seen01023:920|Kotarou|「委員長がどれだけ手を綺麗にしても、残酷な子供社会は、二度とそれを認めなかったんだ」|"No matter how clean Class Rep tried to be, none of the kids acknowledged her efforts."
+seen01023:922|Chihaya|「……それで、あの手袋をするようになった、と？」|"And that's when she began wearing those gloves?"
+seen01023:924|Kotarou|「そうだ。……委員長がものに直接手を触れるのを嫌がるようになったのは、それ以来のことらしいんだ」|"That's right... That's when Class Rep became afraid to touch things with her bare hands."
+seen01023:925||此花ルチアが潔癖症と呼ばれるほどに頑なに手袋をし、ものに直接触れることを不潔だと嫌がる…。|Konohana Lucia never removed her gloves and refused to let her skin come in contact with anything, earning the title of a clean freak.
+seen01023:926||それは、ものが不潔だから触れたくないんじゃない。|It wasn't because she thought the world around her was dirty.
+seen01023:927||……自分の手が不潔だから、…触りたくない。…いや違う。……触れないのだ。|It's because she thought her own hands were.
+seen01023:930|Sizuru|「ルチアは今でも。怖くてものに手が触れられない」|"Lucia is still too scared to touch anything with her bare hands."
+seen01023:932|Kotarou|「手なんて関係ねぇだろ…。ひまわりを枯らすヤツなんか珍しくないし、金魚くらい死ぬことだってある」|"Her hands have nothing to do with it. I mean, a bunch of kids ended up accidentally killing their sunflowers or goldfish."
+seen01023:934|Sizuru|「運が悪かった。それらが短い期間にルチアに集中し過ぎた」|"It was bad luck, but it concentrated around Lucia within a short amount of time."
+seen01023:936|Kotarou|「…でも、それは幼い頃の話だろ？　俺たちはもう高校生だぜ？」|"...But that's back when she was a kid, right? We're in high school right now."
+seen01023:938|Kotarou|「なのに未だに、そんな幼い頃の偶然を気に病んでるというのか…？」|"But she's still tortured by some coincidence from a decade ago?"
+seen01023:939||静流はクレープの最後の一切れをもきゅもきゅと頬張る。|Sizuru nibbles on the last piece of her crepe.
+seen01023:940||彼女がそれを飲み込み終えるまで、俺は夕暮れの公園ではしゃいで遊ぶ子供たちをぼんやりと眺めているしか出来なかった。|I have nothing else to do but vacantly stare at the children in the orange evening sunlight until she gulps down her meal.
+seen01023:941||子どもたちは、何の遊びをしているのだろう。|What are they playing anyway?
+seen01023:942||一見、それは鬼ごっこのようにも見えたが、どうにもよくルールがわからない。|It looked like tag at first, but I can't quite understand the rules.
+seen01023:943||…彼らだけにわかるルールで遊んでいるに、違いない。|...They're most likely playing something that only makes sense to them.
+seen01023:944||幼い子どものコミュニティには、彼らだけに理解できる特別なルールが、今なお、存在するのだ…。|There are always rules that only kids can comprehend.
+seen01023:946|Sizuru|「もし。また花に触れて。枯れてしまうことがあったなら。……ルチアはそれが恐ろしい」|"Lucia is too scared to see a flower wither from her touch again."
+seen01023:948|Kotarou|「それで、普段の振る舞いがああなるわけか」|"And that's why she's acting like this?"
+seen01023:949||だから、花に、触れられない。|And why she wouldn't touch flowers.
+seen01023:950||サッカーボールが飛び込んだ花壇に、入れない。|She couldn't pick up a ball from a flowerbed.
+seen01023:951||だから、生き物に、触れられない。|And she couldn't touch animals.
+seen01023:952||愛くるしい猫を突き出されても、抱き締めることが、出来ない。|She couldn't embrace an adorable cat, no matter how much she wished for it.
+seen01023:954|Sizuru|「……私は聞いただけだから、その当時にどんな辛いことがあったのか全部は知らない」|"...I've only heard it from her, so I don't know exactly how it happened."
+seen01023:956|Sizuru|「だが、…未だにルチアにとって、深い心の傷になっているのだけは、間違いない」|"But it's true that this has haunted Lucia for a very long time."
+seen01023:958|Kotarou|「…………」|"......"
+seen01023:960|Sizuru|「ルチアもルチアなりに、その傷と向かい合ってきた。忘れようとしたり、乗り越えようとしたり、色々と試みてきた」|"It's not like she's never tried to face her fears. She tried various ways to forget and conquer it."
+seen01023:962|Sizuru|「……その挙句、一番、自分にやさしく向かい合えたのが、あの手袋だった」|"...And the method that helped her most was the gloves."
+seen01023:964|Kotarou|「何にも接触しなければ、もう何も枯らさない、殺さないと？」|"In short, she feels she'll no longer kill anything if she doesn't touch them directly?"
+seen01023:966|Kotarou|「それはおかしい。それじゃ、自分がひまわりや金魚を本当に殺したと認めるのと同じじゃないか」|"That doesn't make sense. It sounds like she's acknowledging she actually did kill those sunflowers and goldfish."
+seen01023:968|Sizuru|「さっきコタローは、ひまわりが枯れたり、金魚が死んだりするのはよくあることだと自分で言った」|"You said that sunflowers and goldfish die all the time, Kotarou."
+seen01023:970|Sizuru|「ならもし。悪い偶然がもう一度起こったなら。どうするのか」|"But what would you think if another bad coincidence happened?"
+seen01023:971||それを言われると、……言い返せない。|I have... nothing to say.
+seen01023:973|Kotarou|「……じゃあつまり」|"Then..."
+seen01023:975|Kotarou|「彼女は生涯、自らに怯え、花にも生き物にも触れず、ひとりで寂しく生きていくことを受け容れたと。…そういうわけなのかよ？」|"Are you telling me that she's actually decided to live the rest of her life alone in fear of ever touching another living thing?"
+seen01023:977|Sizuru|「ルチアだって、本当は花が好きだし、動物だって大好きだ。……ルチアの部屋は、そういうものへの憧れで、満ちている」|"Lucia actually loves both flowers and animals. You can see that just by checking her room."
+seen01023:980|Chihaya|「…それで、部屋には造花やぬいぐるみがいっぱいあるって言うんですか？」|"...So you're saying her home is filled with artificial flowers and plush toys?"
+seen01023:982|Kotarou|「あぁ、そうらしい。……だからさ、ちはやが怒ってることは全て誤解なんだ」|"Yeah, apparently... In other words, everything you've been angry about is just a misunderstanding."
+seen01023:984|Chihaya|「…………」|"......"
+seen01023:986|Kotarou|「猫の時もそうなんだ。委員長だって、猫が好きだし抱きたくもあった」|"It's the same with the cat. Class Rep loves animals and would've wanted to hold it if she could."
+seen01023:988|Kotarou|「でも、もしも抱いて、…猫が死んでしまうようなことがあったら。それが怖かったんだよ」|"But she was too afraid it would die."
+seen01023:990|Chihaya|「それで、猫ごと私を突き飛ばし、花壇にも近寄らないと…？」|"That's why she pushed me away and refused to approach the flowerbed?"
+seen01023:992|Kotarou|「そうなんだ。…たまたま不幸な偶然が重なって、そうなっちまっただけなんだ。その辺りの事情を察してやってくれ」|"That's right... It was just a bunch of unlucky coincidences again. I hope you have a better view of the situation now."
+seen01023:993||ちはやは理屈ではわかり始めているようだった。|It seems like Chihaya is slowly beginning to understand where Lucia is coming from.
+seen01023:994||でも、それで全てに納得できるほど、彼女の心は単純ではないようだった。|But her heart isn't simple enough to accept everything just like that, either.
+seen01023:995||……やれやれ、一度ヘソを曲げたら、なかなか機嫌を直せん娘だ。|...Phew. So she's the kind of girl that gets quite stubborn when it comes to matters like this.
+seen01023:997|Chihaya|「幼い頃に、非常に気の毒な事情があったってのは、…まぁ、理解しました」|"I understand that she had an unfortunate past."
+seen01023:999|Kotarou|「おぉ、わかってくれたか」|"Oh, I'm glad you do."
+seen01023:1001|Chihaya|「でも、納得しろと言われたら、はいそうですかと頷きたい気分でもありません」|"But if you want me to let everything slide just like that, I'm afraid I can't."
+seen01023:1003|Kotarou|「じゃあ、どうしろと」|"Then what do you want me to do?"
+seen01023:1005|Chihaya|「そういう話は、当人同士がするもんです。違いますか？」|"I think a discussion about that should be carried out by the two persons concerned, don't you think?"
+seen01023:1006||ちはやの表情が、わずかに和らぐ。|Chihaya's expression softens a little.
+seen01023:1007||それは一見、悪態をついて肩を竦める風ではあったが、彼女は少しずつ事情を理解し始めていた。|At first sight, it may look like she's being needlessly stubborn, but inside, she's already starting to understand the situation.
+seen01023:1009|Chihaya|「私も、このままじゃ空気が悪くて嫌ですし」|"I don't want the atmosphere between us to be bad, either."
+seen01023:1011|Chihaya|「ならばこそ、きっちりと腹を割りあって、キチンと仲直りしたいです」|"That's why I want to first talk it out and make up with her properly."
+seen01023:1013|Kotarou|「俺も同感だ。委員長とお前に、これ以上ギスギスされたら、俺は窒息しちまうからな」|"I agree. I'm gonna suffocate if the vibe between you two gets even worse."
+seen01023:1015|Chihaya|「……あなた、その程度の理由で、私と此花さんにお節介焼いて回ってるんですか？　物好きな人です」|"...Is that the reason you got involved in this? You're too nosy for your own good."
+seen01023:1017|Kotarou|「あぁ。ご町内のことは何でもお任せが俺のスタンスだ」|"Yep. I'm gonna get involved with any problem in this town as long as it happens within my line of sight."
+seen01023:1019|Chihaya|「ご町内のことは何でも？　…じゃあ、此花さんのお家、どこか教えてもらえます？」|"Anything in this town? ...In that case, can you tell me where Konohana lives?"
+seen01023:1021|Kotarou|「どうして？」|"Why do you want to know?"
+seen01023:1023|Chihaya|「まぁ。お見舞いにでも、行ってやろうかと思いまして」|"Well, I thought I might as well pay her a get-well visit."
+seen01023:1024||委員長は今日、学校を欠席した。|Class Rep didn't attend class today.
+seen01023:1025||風邪で休んだ、ということになっているが。…色々あったし。気に病んでしまって、寝込んでしまったのかもしれない。|Officially, she was absent because of a cold, but given what happened, I wouldn't be surprised if she was simply depressed.
+seen01023:1026||同じことはちはやも思っているようだった。|And Chihaya seems to be thinking the same thing.
+seen01023:1028|Chihaya|「私も事情を知らずに言い過ぎましたし。…責任取って、私が自ら足を運ぶことにします。それでいいですか？」|"I ran my mouth without knowing the full story... I'll take responsibility and visit her myself. Is that okay?"
+seen01023:1030|Kotarou|「あぁ。いいも何も、完璧だ」|"Of course. I couldn't ask for anything more."
+seen01023:1032|Chihaya|「…私、まだこっちに来て日が浅いですし、町とかわかりません。あなたが案内して下さい」|"...It hasn't been long since I came to this town, so I'm not exactly familiar with its streets. I would like you to show me the way."
+seen01023:1033||委員長の家は知らないが、静流に聞けば教えてくれるだろう。|I don't know where Class Rep lives, but I can always ask Sizuru.
+seen01023:1034||静流は、彼女に友人が増えることを望んでいた。|She was hoping for Class Rep to make more friends, too.
+seen01023:1035||委員長がああいう性分で、友人を作ることが出来ないのを理解していて。それでもなお、友人が増えてほしいと願っていた。|Class Rep understands that she can't make friends with the way she is, but she wishes for them all the same.
+seen01023:1036||静流はきっと教えてくれるに違いない。|I'm sure that Sizuru will tell us.
+seen01023:1038|Kotarou|「了解した。放課後にさっそく行くか？」|"Roger. Wanna go right after school?"
+seen01023:1040|Chihaya|「もちろんです。お見舞いなんですから」|"Of course. It's a get-well visit, after all."
+seen01023:1041||ちはやは相変わらず不機嫌そうな表情だが、多分、表情とは裏腹に、もう全て許してる。|Chihaya maintains a dissatisfied expression, but beneath it, she's most likely already forgiven her.
+seen01023:1042||あとは、これを以って許したという切っ掛けがほしいだけなんだ。|Now all she wants is a good excuse to bring it up.
+seen01023:1043||俺は案内を引き受けることにした。|I've accepted the role of showing her the way.
+seen01023:1044||さて、委員長の家ってどの辺なんだろうな。|Now, where is Class Rep's house anyway?
+seen01023:1045||静流には、放課後に聞けばいいやと思っていたら、うちのクラスのホームルームが長引いたせいで、先に帰られてしまった。|I figured I could ask Sizuru after school, but our homeroom ended up taking longer than usual, so she's already left.
+seen01023:1046||…まずい。ここまでお膳立てして、委員長の家は知りませんでは、カッコがつかない。|Damn, I can't just tell her I don't know where Class Rep's house is after all of that.
+seen01023:1048|Kotori|「それなら、先生に聞いてみたら？　お見舞いに行くって言えば、教えてくれると思うよ～」|"How about asking the homeroom teacher? I think she'll tell you if you say you want to give her a get-well visit."
+seen01023:1050|Kotarou|「おう、それは正攻法だな。小鳥も来ないか、委員長のお見舞い」|"Ah, that sounds like the most natural way of doing things. Why don't you tag along, Kotori?"
+seen01023:1052|Kotori|「うん。私も、あの二人が仲直りしてくれた方が嬉しいからねぇ。ご一緒して仲人に徹するよ～」|"I'd be happy to have those two make up, as well. I'll play the part of the mediator for you."
+seen01023:1054|Kotarou|「そりゃお見合いだ」 / 先生に事情を説明すると、案外あっさりと住所を教えてくれた。|"I think you're mixing this up with an arranged marriage meeting."
+seen01023:1055||こうして俺たち３人は、委員長の家へお見舞いに行くことになったのだった…。|The teacher gave us Class Rep's address as soon as we explained the purpose of our visit.
+seen01023:1056||委員長の住んでいるアパートは、少し遠かった。|And so, the three of us proceed to Class Rep's house.
+seen01023:1057||誰の家からも逆方向で離れており、転校生のちはやは無論、俺も小鳥もあまり詳しくない街並みにあった。|Class Rep's apartment is a bit far away.
+seen01023:1058||^|It's in the opposite direction of where everyone else's house is. Chihaya isn't familiar with the area, since she's a transfer student, but neither are Kotori or I.
+seen01023:1060|Kotori|「こっちに来るのは初めてだねぇ」|"It's my first time in this part of town."
+seen01023:1062|Kotarou|「何だかんだで行かない辺りだよな。先生に地図を書いてもらって正解だったな」|"We never really find any reason to come here anyway. Good thing we asked for directions earlier."
+seen01023:1064|Chihaya|「あ、ケーキ屋さん。あそこでお見舞いを買っていきましょう」|"Oh, there's the cake shop. Let's get something for her before we go."
+seen01023:1065||小さな可愛らしいケーキ屋に立ち寄り、４個のケーキを割り勘で買う。|We head into the small, cute cake shop and buy four little cakes, splitting the cost amongst ourselves.
+seen01023:1066||委員長の好みがわからないからと、ショートケーキにチョコレートケーキにモンブランに抹茶ケーキと、多彩に選んでみた。|Since none of us know what Class Rep likes, we get a variety: shortcake, chocolate cake, Mont Blanc, and a matcha cake.
+seen01023:1067||一応、激辛ケーキはないかと聞いてみたが、良い病院を紹介しましょうか的な眼差しで、微笑まれてしまうだけだった。|We did ask for a super spicy cake, but they just smiled and looked at us like we ought to be going to a mental hospital.
+seen01023:1068||ケーキ屋を出ると、その隣は、ついでにお花もいかがですかと言わんばかりの花屋だった。|After leaving the cake store, we spot a flower shop right beside it. It's as if the universe itself is telling us to get some flowers, too.
+seen01023:1070|Kotori|「気が利くねぇ。何だか、総合病院のテナントみたいだよ」|"Well, isn't that convenient? It's like a one-stop shop for people visiting the hospital."
+seen01023:1072|Chihaya|「あ、ここも寄ります。お花も買っていきましょう」|"Ah, let's stop in here. We should get her some flowers, too."
+seen01023:1074|Kotarou|「……花、か。…普通のお見舞いになら付き物だとは思うが、委員長は苦手だろうしな」|"Flowers, huh...? They're standard for visiting a sick friend, but I'm not sure if Class Rep will like them."
+seen01023:1076|Chihaya|「いえ、買ってこうと思います」|"No, I think I'll buy some."

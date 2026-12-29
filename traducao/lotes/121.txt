@@ -1,0 +1,300 @@
+seen01302:461|Old Lady|「はいはい、なんでしょ」|"Yes, what is it?"
+seen01302:463|Kotarou|「あ、いえ…」|"Ah, uh..."
+seen01302:464||本当にただの家じゃん！|It really is just a normal house!
+seen01302:466|Old Lady|「すみませんねえ、店のほうは今開けてないんですよ」|"I'm sorry, the shop is closed today."
+seen01302:468|Kotarou|「店？」|"The shop?"
+seen01302:470|Old Lady|「ええ…もしかして、子供のころに遊びに来てくれた子かい？　じゃあ開けてあげないとねえ…」|"Yes... Are you one of the kids that came by when you were younger? In that case, I should open it..."
+seen01302:471||そういうと、よろよろとしながら軒先のシャッターに手をかける。|With that, she falteringly reaches out to the shutters.
+seen01302:473|Old Lady|「よい、しょっと…」|"A-Ah..."
+seen01302:475|Lucia|「手伝いましょう」|"We'll help."
+seen01302:477|Old Lady|「あら、悪いわねえ」|"Ah, thank you."
+seen01302:478||がらららら、と音を立ててシャッターが開いていく。|The shutters rattle open.
+seen01302:479||引き戸のガラス窓の向こうには、見覚えのあるお菓子たちが並んでいた。|Familiar snacks line the counter on the other end of the glass.
+seen01302:481|Kotarou|「あー」|"Ah."
+seen01302:482||ここ、駄菓子屋か。|This is a candy store.
+seen01302:484|Old Lady|「ふう…さ、どうぞ」|"Phew... Well, there you go."
+seen01302:486|Kotarou|「あ、はい…」|"Ah, okay..."
+seen01302:487||大儀そうに歩くばあちゃんに言われるまま、中へ。|We follow the old lady inside.
+seen01302:488||…といっても、ほとんど軒先だけで、奥行きは玄関先程度しかない。|...That said, with a house of this size, there's hardly any space inside.
+seen01302:490|Kotarou|「うわー」|"Wow..."
+seen01302:491||こういうところ独特の匂いがする。|The unique smell of old-fashioned candy fills the area.
+seen01302:493|Kotori|「あ、これ懐かしいね」|"Ah, this is so nostalgic."
+seen01302:495|Chihaya|「なんですこれ？」|"What is this?"
+seen01302:497|Kotori|「練り飴。水飴かな？　割り箸に練って巻きつけて食べるの」|"Neriame. It's a kind of sugar candy that you wrap around chopsticks."
+seen01302:499|Chihaya|「へー」|"Wow..."
+seen01302:501|Lucia|「見たことのないものだな…美味しいのか？」|"I've never seen this before. Is it good?"
+seen01302:503|Old Lady|「あら、知らないのかい。これはこうやって…」|"Oh, you don't know? You do it like this."
+seen01302:504||袋を開け、中の水飴を割り箸二本でからめとる。|The old lady opens a bag and scoops some neriame with a pair of disposable chopsticks.
+seen01302:506|Lucia|「………」|"......"
+seen01302:508|Old Lady|「はいよ」|"Here you go."
+seen01302:509||その割り箸をルチアに手渡す。|She hands the chopsticks to Lucia.
+seen01302:511|Lucia|「いや、私は…」|"No, I..."
+seen01302:513|Kotori|「いいんちょ、ねりねりするの。こうやって」|"Class Rep, you wrap it around like this."
+seen01302:515|Lucia|「………」|"......"
+seen01302:516||ねりねり。|*squish* *squish*
+seen01302:518|Lucia|「な、なるほど…」|"I-I see..."
+seen01302:520|Sizuru|「これは…ヒトデカッターか」|"So this is... the starfish cutter."
+seen01302:521||静流の手にあるのはプラスチック製のとげとげが付いたわっかだ。|Sizuru picks up a spiky plastic toy.
+seen01302:523|Kotarou|「手裏剣だからな、静流」|"That's a shuriken, Sizuru."
+seen01302:525|Sizuru|「むう」|"Mm..."
+seen01302:527|Kotarou|「これ、当たると結構痛いんだよな」|"It actually hurts if you get hit by it."
+seen01302:528||懐かしい。|That brings back memories.
+seen01302:530|Kotarou|「お、こっちは…」|"Ah, this is..."
+seen01302:532|Sizuru|「刀か」|"A katana?"
+seen01302:534|Kotarou|「聖剣エクスカリバーだ」|"The Holy Sword, Excalibur."
+seen01302:536|Sizuru|「聖剣エクスカリバーとはプラスチック製だったのか…！」|"So the Holy Sword was made of plastic all along...!"
+seen01302:538|Kotori|「おもちゃの刀だよ」|"It's just a toy sword."
+seen01302:539||とりあえず、刀を手にとって見る。|I try picking it up.
+seen01302:541|Kotarou|「ん」|"Nm..."
+seen01302:543|Kotarou|「んんっ…」|"Nmgh..."
+seen01302:545|Kotarou|「抜けねえ！」|"I can't pull it out!"
+seen01302:547|Sizuru|「聖剣エクスカリバーは選ばれし者にしか引き抜くことは出来ない」|"Only the chosen one can pull out the Holy Sword, Excalibur."
+seen01302:549|Kotori|「おもちゃの刀だってば」|"It's a toy sword."
+seen01302:551|Old Lady|「ああ、それね…地震かなんかのとき、挟まっちゃって取れないんだよ」|"Ah, that... It got stuck there after an earthquake, and no one's been able to pull it out since."
+seen01302:553|Kotarou|「マジか…」|"Seriously..."
+seen01302:555|Chihaya|「抜いてみていいです？」|"Can I try?"
+seen01302:557|Old Lady|「いいけど、大の大人がやってみても無理だったよ」|"You can if you want, but not even grown adults can pull it out."
+seen01302:559|Chihaya|「平気ですー」|"It should be fine."
+seen01302:561|Kotarou|「………」|"......"
+seen01302:562||シミュレートする。|I simulate it in my mind.
+seen01302:563||全力で抜く|Chihaya uses her full power
+seen01302:564||→すっぽ抜ける| > The sword gets pulled out
+seen01302:565||→反動で後ろの戸棚へ突っ込む| > Chihaya crashes into the opposite wall due to inertia
+seen01302:566||→大惨事世界大戦勃発| > World War III
+seen01302:567||結論：世界が滅ぶ|Result: the end of the world
+seen01302:569|Kotarou|「やばい、止めろ！」|"No! Cease that at once!"
+seen01302:571|Akane|「すごく珍妙な思考回路を見た気がするわ」|"I feel I just glimpsed a very peculiar logic sequence."
+seen01302:573|Chihaya|「せーのっ」|"One, two..."
+seen01302:574||遅かった！|I'm too late!
+seen01302:575||それでも何とか後ろにカバーに入る。|I step behind her to prevent the calamity.
+seen01302:577|Chihaya|「しょっ…」|"Phew...!"
+seen01302:578||引っこ抜けた。|She pulls the sword out.
+seen01302:580|Chihaya|「わぁっ」|"Wah!"
+seen01302:581||ごちーん。|*THUD*
+seen01302:583|Kotarou|「げっ」|"Ugh."
+seen01302:584||顔面にちはやの後頭部がヒットした。|The back of Chihaya's head crashes into my face.
+seen01302:585||そのまま倒れこむ。|...And we fall to the ground together.
+seen01302:587|Kotarou|「い、いてて…」|"O-Ouch..."
+seen01302:589|Chihaya|「あたた～」|"Awww..."
+seen01302:591|Chihaya|「な、何で瑚太朗が後ろにいるんですかっ」|"Wh-Why were you standing behind me?!"
+seen01302:593|Akane|「バカね。かばってくれたのよ」|"Fool. He protected you."
+seen01302:595|Chihaya|「はい？」|"What?"
+seen01302:597|Akane|「ま、別にあなたならそのままでも怪我なんてしなかったでしょうけど」|"Well, not like you would've gotten hurt either way."
+seen01302:599|Kotarou|「まあそうなんすけどね…」|"I suppose that's true..."
+seen01302:601|Chihaya|「………」|"......"
+seen01302:603|Chihaya|「そ、そうです。別に助けてなんて貰わなくても…」|"Y-Yeah. You didn't need to..."
+seen01302:605|Chihaya|「ただ瑚太朗が痛い思いしただけじゃないですか」|"You only ended up getting hurt."
+seen01302:607|Akane|「余計な痛い思いさせて申し訳ないって言ってるみたいよ」|"She's saying she's sorry for getting you hurt over nothing."
+seen01302:609|Kotarou|「何、気にすんな」|"Don't worry about it."
+seen01302:611|Chihaya|「ち、違いますっ！　変な解釈しないでくださいっ！！」|"Th-That's not true! Don't misrepresent my words!"
+seen01302:613|Akane|「じゃあどう解釈するべきなの」|"Then how should one interpret it?"
+seen01302:615|Chihaya|「…え、えーと、それはぁ…」|"U-Um... That's..."
+seen01302:617|Lucia|「楽しそうだな」|"You seem to be having fun."
+seen01302:619|Chihaya|「楽しくないですっ！！」|"I'm not!!"
+seen01302:620||すかさずキャッチに回る。|I get into position to catch her.
+seen01302:622|Chihaya|「しょっ…」|"Phew..."
+seen01302:623||引っこ抜ける。|She pulls it out.
+seen01302:625|Chihaya|「わぁっ」|"Wah!"
+seen01302:627|Kotarou|「ほっ…」|"Hoh..."
+seen01302:629|Kotarou|「お、おおっ！？」|"O-Ohh?!"
+seen01302:630||上方向の慣性が思ったより強い！|The upwards momentum was stronger than I expected!
+seen01302:631||そのまま抱えあげる形になり…。|I end up embracing her in my arms, and...
+seen01302:633|Chihaya|「ぎゃああああぁぁーーーっ！！！」|"Gyaaaaaaaaa...!!!"
+seen01302:634||どがぁっ！|*THUD*
+seen01302:636|Kotarou|「………」|"......"
+seen01302:637||イイ感じにバックドロップが極まった。|...perform a perfect back body drop.
+seen01302:639|Akane|「………」|"......"
+seen01302:641|Kotarou|「あ、はい、どうぞ会長」|"Ah, go ahead, Prez."
+seen01302:643|Akane|「なんなの…二人そろって馬鹿なの？」|"What... was that? Are both of you stupid or something?"
+seen01302:644||がばあ、とちはやが立ち上がる。|Chihaya jumps to her feet with a whoosh.
+seen01302:646|Chihaya|「わ、私はばかじゃないですっ！」|"I-I'm not stupid!"
+seen01302:648|Kotarou|「大丈夫か、ちはや」|"Are you okay, Chihaya?"
+seen01302:650|Chihaya|「大丈夫なわけありますかーーーっ！！」|"Of course I'm not!!"
+seen01302:652|Lucia|「平気そうだな」|"You look okay."
+seen01302:654|Chihaya|「痛いですっ！！」|"I'm hurting all over!"
+seen01302:656|Chihaya|「なんなんですか瑚太朗はっ！」|"What's your problem, Kotarou?!"
+seen01302:658|Kotarou|「いや…被害を最小限に食い止められたんだから、感謝してほしい」|"Um... I minimized the possible damage, so I'd appreciate some gratitude."
+seen01302:659||品物への被害は近くの菓子類が床に落ちただけだった。|In the end, only a few bags of candy fell from the shelves.
+seen01302:661|Chihaya|「ああ、それはどうも…」|"Ah, thank you..."
+seen01302:663|Chihaya|「なんてバックドロップ極められて言うわけないじゃないですかぁーーーーーっ！」|"Is that what you thought I'd say after being thrown?!"
+seen01302:665|Kotarou|「いや、その、なんと言うかスマン」|"No, uh... Yeah... I'm sorry about that."
+seen01302:667|Chihaya|「だから瑚太朗は嫌いなんですっ！！！」|"That's why I hate you!!"
+seen01302:668||…予想以上に俺の腕力が上がってたみたいだった。|...It looks like my physical strength has increased more than I thought.
+seen01302:670|Akane|「まあ、どうでもいいわね。怪我もなかったようだし」|"Well, not like it matters. It doesn't seem like anyone got hurt anyway."
+seen01302:672|Chihaya|「どうでも良くはないんですけど～」|"It does matter..."
+seen01302:674|Sizuru|「さすがだ。ちーは頑丈だ…」|"You're so sturdy, Chii!"
+seen01302:676|Chihaya|「うれしくないです～」|"That doesn't make me happy..."
+seen01302:678|Old Lady|「おや、抜けたのかい。すごいねえ…」|"Oh, you actually pulled it out?"
+seen01302:680|Old Lady|「かれこれ十年は刺さったままだったんだけど、これで思い残すこともないね」|"That's been stuck there for over ten years... I suppose with that, I've got no regrets left."
+seen01302:682|Kotori|「思い残すこと？」|"No regrets?"
+seen01302:684|Old Lady|「この店も、来月でたたんじまおうと思っててね」|"I was thinking of closing this shop next month."
+seen01302:686|Kotarou|「え、なんで…」|"Huh? Why...?"
+seen01302:688|Old Lady|「あたしももう年だからね…近頃は店を開けるのも億劫で…」|"I'm not as young as I used to be... Running the shop has been getting difficult lately."
+seen01302:690|Kotarou|「そ、そうなんすか…」|"I-I see..."
+seen01302:692|Chihaya|「えー、もったいないですねえ…」|"Egh...? That's too bad..."
+seen01302:694|Voice|「…邪魔すんぜ」|"...Pardon me."
+seen01302:696|Kotarou|「ん」|"Hm?"
+seen01302:697||声に振り返る。|I turn around.
+seen01302:699|Yoshino|「………」|"......"
+seen01302:701|Kotarou|「ポカパマズさん！　ポカパマズさんじゃないか！」|"Pokapamus! I never expected to meet you here!"
+seen01302:703|Yoshino|「んな珍奇珍妙な名前で呼ばれたこたあ一度もねえ！」|"No one has ever called me by such a bizarre name!"
+seen01302:705|Kotarou|「え？　でも似てるなあ…」|"Huh? But you look just like him."
+seen01302:707|Yoshino|「ぶっ殺すぞ」|"I'll bash your stupid skull in."
+seen01302:709|Old Lady|「おや、あんたは」|"Oh, aren't you..."
+seen01302:711|Yoshino|「久しぶりだ。ここが潰れちまうって話を聞いてな」|"It's been a while. I heard this place is closing down."
+seen01302:713|Old Lady|「わざわざ来てくれたのかい」|"You came to visit just because of that?"
+seen01302:715|Kotarou|「え、お前元ここの客か」|"Huh? Are you a former customer?"
+seen01302:717|Yoshino|「ガキの頃の話よ…よしな、オレは過去は捨てた男だ」|"Back when I was a kid... but don't ask me anymore. I've already discarded my past."
+seen01302:719|Kotarou|「こいつ昔どういうガキだったんですか」|"What kind of child was he?"
+seen01302:721|Old Lady|「ええ、ええ、よく覚えてますよ。よくケンカばっかりしてたねえ。親御さんが謝りにきたり」|"Oh, I remember very well. He kept fighting with everyone, and sometimes his parents would even come to apologize for it."
+seen01302:723|Yoshino|「止めろぉーっ！　狼の過去を暴くんじゃねぇーーっ！！」|"STOP IT!! THE PAST OF A WOLF IS NOT TO BE DISCUSSED!!"
+seen01302:725|Old Lady|「シンゴ君、今は一緒じゃないのかい」|"Is Shingo not with you today?"
+seen01302:727|Yoshino|「あいつは中学別になっちまってから、たまにしか会わねえ」|"We split up after middle school. Now, I only meet him once in a blue moon."
+seen01302:729|Old Lady|「そうかい、いつもケンカばかりしてたから、どうなってるか心配だったんだけどねえ」|"I see. You kept fighting all the time, so I was worried if you two would be okay."
+seen01302:731|Kotarou|「お前本当に成長してねぇな…」|"You really haven't grown at all, have you..."
+seen01302:733|Yoshino|「いつまでも牙を失わねえと言え…」|"Let's say time has failed to dull my fangs."
+seen01302:735|Chihaya|「過去は捨てたんじゃなかったんです？」|"I thought you discarded your past."
+seen01302:737|Yoshino|「ぐっ…」|"Gh..."
+seen01302:739|Yoshino|「ぐおおおおぉぉぉ…」|"Ghuooooh!!"
+seen01302:741|Akane|「知恵熱が出るからそのあたりにしてあげなさい」|"His head is going to boil over, so let him be already."
+seen01302:743|Kotori|「それで、吉野君は最後の挨拶？」|"So did you come here to say goodbye, Yoshino?"
+seen01302:745|Yoshino|「…ぐ…」|"Gh..."
+seen01302:747|Yoshino|「…そんな殊勝なもんじゃねえ…心残りがあったからよ」|"It's nothing that admirable. There was just something still in the back of my mind..."
+seen01302:749|Kotarou|「ほう」|"Oh?"
+seen01302:751|Yoshino|「かつてここに…伝説と呼ばれた武器があった」|"In the past, there used to be a legendary weapon."
+seen01302:753|Yoshino|「だがそいつは、誰にも抜くことが出来ねえ…選ばれし者にしか抜けない剣だというレジェンドさ」|"But no one could pull it out. It was a sword only the chosen one could claim."
+seen01302:755|Yoshino|「無論、かつてのオレにはどうにもならなかったものだ」|"And the past me failed the challenge, as well."
+seen01302:757|Sizuru|「聖剣エクスカリバーか…」|"The Holy Sword, Excalibur..."
+seen01302:759|Yoshino|「あるいはそう呼ぶのかも知れねえ」|"That may be one of its names."
+seen01302:761|Kotori|「プラスチック…」|"Made of plastic..."
+seen01302:763|Yoshino|「くだらねえ伝説だが、レジェンドをレジェンドのままにはしておきたかぁねえ」|"It's a ridiculous legend, but I couldn't leave it hanging like that."
+seen01302:765|Yoshino|「このオレが…レジェンドにピリオドを打ってやろうと思ってな」|"I came here to put a period at the end of its long story."
+seen01302:767|Yoshino|「さあ、どきな…これはオレの永劫ともいえる意地と…レジェンドとの戦いだ」|"Well then, out of my way, commoners. This is a battle between my will... and a legend!"
+seen01302:769|Yoshino|「誰にも邪魔はさせねえ…これが本当にオレの過去との決別なのさ」|"I won't let anyone interfere. This is how I'll finally be able to part with my past!"
+seen01302:771|Yoshino|「フィナーレを奏でてやる…この手でな…！」|"These hands of mine shall play the finale to this tale."
+seen01302:773|Kotarou|「その伝説なら、さっきちはやが何の苦もなくピリオドを打ったばかりだぞ」|"I hate to break it to you, but Chihaya has already put a period at the end of this legend, and with little effort to boot."
+seen01302:775|Yoshino|「………」|"......"
+seen01302:777|Chihaya|「ああ、はい、これですね」|"You're talking about this, right?"
+seen01302:779|Chihaya|「あ」|"Ah..."
+seen01302:780||ぽっきり折れた。|The sword's tip is cracked and broken off.
+seen01302:782|Yoshino|「レジェンドを折るんじゃねえええぇーーっ！　ち、ちっくしょおおぉぉおぉぉーーッ！！」|"DON'T BREAK THE LEGEND!! G-GODDAMMIT!!!"
+seen01302:784|Kotarou|「まあ待て、こいつでようやくってことは人類には不可能だったということだ」|"Well, hold on. If this one had to struggle with it, that means it was impossible for humans to begin with."
+seen01302:786|Chihaya|「人類ですってばっ！」|"I'm human!"
+seen01302:788|Chihaya|「あ、これ、商品だったのに…すみません、買いますから…」|"Ah, you were selling this, right? I'm sorry. I'll pay for it."
+seen01302:790|Old Lady|「いいって、どうせあのままじゃ売り物にもならなかったしねえ」|"It's okay. I wouldn't have been able to sell it stuck in there, anyway."
+seen01302:792|Old Lady|「邪魔かもしれないけど、記念に持ってっておくれよ」|"It may only get in the way for you, but you can take it to remember this day."
+seen01302:794|Kotarou|「だとよ、吉野」|"You heard her, Yoshino."
+seen01302:796|Yoshino|「要るかよ…レジェンドはテメエの手で掴み取るもんだ…」|"I don't need it. One has to grasp a legend with their own hands."
+seen01302:798|Yoshino|「くそ、邪魔したな」|"Dammit, I've had enough."
+seen01302:800|Old Lady|「あら、もう帰るのかい」|"Oh, you're leaving already?"
+seen01302:802|Yoshino|「………」|"......"
+seen01302:804|Yoshino|「ち、折角だ…なにか頂いておくぜ」|"Tch, it'd be a waste to leave empty-handed. I'll get something from your shop."
+seen01302:805||吉野は辺りの商品を手に取り始めた。|Yoshino begins looking over the merchandise.
+seen01302:807|Yoshino|「いくらだ」|"How much is this?"
+seen01302:808||どさ、と手にした商品をカウンターに載せる。|He places an item on the counter.
+seen01302:810|Old Lady|「あらら…いいよ、持っていきな」|"Oh, it's okay. You can have it for free."
+seen01302:812|Yoshino|「よしてくれ。狼は施しを受けねえ」|"Quit it. Wolves don't accept charity."
+seen01302:814|Yoshino|「それにこれから高齢者には厳しい社会が待ってるぜ…少しでも足しにしてくんな。釣りはいらねえ」|"Besides, the future world won't be kind to the elderly, so use this to help yourself, even if only a little. You can keep the change."
+seen01302:816|Old Lady|「そうかい…」|"If that's what you want..."
+seen01302:818|Kotarou|「ばあちゃんすげえ…吉野節に真っ向から受け答えしてるぞ…」|"Wow, that grandma is amazing... She can actually keep up with Yoshino's rambling."
+seen01302:819||年の功と言うヤツだろうか…。|I suppose that comes with age.
+seen01302:821|Kotarou|「じゃあ、俺もこれ」|"In that case, I'll take this."
+seen01302:823|Kotori|「すいーつすいーつ～安くていいもの大好き～♪」|"Sweets! Sweets! I love everything that's cheap!"
+seen01302:825|Chihaya|「じゃあ、私も」|"I'll have this, then."
+seen01302:826||二人は辺りの駄菓子を両手いっぱいにして手渡す。|The two place a mountain of candy bags on the counter.
+seen01302:828|Sizuru|「装備品を」|"I need this equipment..."
+seen01302:829||静流が差し出したのは手裏剣やブーメランだ。使用用途は謎だが…。|Sizuru holds out a shuriken and a boomerang. I have no idea what she's planning to do with those.
+seen01302:831|Lucia|「………」|"......"
+seen01302:832||委員長はまだねりねりしていた。|Class Rep is still busy wrapping neriame around her chopsticks.
+seen01302:834|Kotarou|「…それ、よっぽど気に入ったんだなー」|"...You sure took a liking to that."
+seen01302:836|Lucia|「う、うるさいっ」|"Sh-Shut up."
+seen01302:838|Lucia|「………」|"......"
+seen01302:840|Lucia|「すみません、これください」|"Excuse me. Can I get this?"
+seen01302:842|Old Lady|「はいよ」|"Here you go."
+seen01302:843||やっぱり気に入っていた。|She really did like it, huh.
+seen01302:846||店を出る頃には、すでに日も傾き始めていた。|The sun is already setting by the time we leave the shop.
+seen01302:848|Kotarou|「そうかー、駄菓子屋、潰れちゃうんだな」|"I see... So that candy shop is going out of business."
+seen01302:850|Akane|「ふぉうひっはっほほうもひょのふへほ」|"Thawht's jfust the nathuhal progresh of the wohld."
+seen01302:852|Kotarou|「会長…２０円カツをもりもり食べながら喋らんでください…」|"Prez, please don't speak with 20-yen katsu in your mouth."
+seen01302:854|Akane|「ほむ」|"Homph."
+seen01302:855||ちなみに会長は丸ごと一箱大人買いだった。|Akane actually bought a whole box of those.
+seen01302:857|Akane|「そういったものが世の常よ。古い形態の小売店が生きていくことの厳しさは、この町の現状を見てもわかるわ」|"That's just the natural state of the world. You can tell from a glance that there's no hope for a small-time shop to survive in our current town."
+seen01302:859|Akane|「…巨大企業資本の大型店舗、チェーン店のスーパー、それに、コンビニエンスストア」|"...Giant mega stores of big corporations, supermarkets, and convenience stores."
+seen01302:861|Akane|「そうしたものに押されていくのも、時代の流れなのかしらね」|"It may just be a sign of the age that smaller stores are disappearing."
+seen01302:863|Kotarou|「…そうだよな。この辺のガキもみんなコンビニとかに行くわけだから、幽霊屋敷なんて噂が立っちまうんだろうな…」|"...Yeah. Most kids go to convenience stores for their candy nowadays, which is why they mistook this establishment for a haunted house."
+seen01302:865|Chihaya|「うーん…何とかならないんでしょうかー」|"Hmm... Is there nothing we can do?"
+seen01302:867|Akane|「残念だけど、なんともならないでしょうね」|"Unfortunately, I don't think there is."
+seen01302:869|Akane|「そもそも、あのお店は継ぐ人もおらず、店主は高齢化…逆に言えば、よく今まで持っていた、と言える」|"There's no one to inherit the store, and the owner is far past her prime. I'm actually impressed it held out for so long."
+seen01302:871|Akane|「売り上げだけの問題でもなし、とてもじゃないけれど、私たちではなす術もないわ」|"It's not even a problem of sales and profit at this point. There's nothing we can do about it."
+seen01302:873|Akane|「…それに、店をたたむのはあのご老人の意思ではないかしら」|"...Besides, it sounds like that old woman wishes to close the store out of her own will."
+seen01302:875|Kotori|「………」|"......"
+seen01302:877|Kotarou|「だってよ、なんかないか吉野」|"Do you have any ideas, Yoshino?"
+seen01302:879|Yoshino|「…さも当然のようにオレに話を振るんじゃねえ…」|"...The hell you addressing me like I'm part of the group for?"
+seen01302:881|Yoshino|「大体なんでテメエらついてきてんだ！　ウゼえ！　散れ！！」|"Why're you all following me, anyway?! Get away from me!!"
+seen01302:883|Kotarou|「みんな帰り道こっちのほうなんだもん」|"We're all going in the same direction..."
+seen01302:885|Yoshino|「………」|"......"
+seen01302:887|Sizuru|「この伝説も今日でおしまいか…」|"Today marks the end of this legend..."
+seen01302:888||静流がちはやから借りた聖剣エクスカリバーを振りかざす。|Sizuru is holding the Holy Sword, Excalibur, that she borrowed from Chihaya.
+seen01302:889||ちなみに先は折れてしまってびょんびょんになっていた。|Its broken tip hangs limply at the end of the blade.
+seen01302:891|Chihaya|「気に入ったんです？」|"Do you like it?"
+seen01302:893|Sizuru|「………」|"......"
+seen01302:894||無表情でぶんぶん振り回す。気に入ったようだ。|Sizuru swings it a few times with a blank expression. It seems like she has taken a liking to it.
+seen01302:896|Kotarou|「なあ、コイツには何人の男たちが挑み散っていったんだ」|"How many men have failed this, by the way?"
+seen01302:898|Yoshino|「数え切れないほどさ…オレが通う頃にはすでに存在していた」|"I couldn't possibly count them all. It was already there by the time I began frequenting the store."
+seen01302:900|Kotarou|「ふむ」|"Hmm..."
+seen01302:902|Yoshino|「伝説の終わりか…」|"And so, this is how the legend comes to a close..."
+seen01302:904|Yoshino|「兵どもが夢の跡…ロング・ロング・アゴー・ストーリーよ」|"The remnants of a soldier's dreams... A story from a long, long time ago..."
+seen01302:906|Kotarou|「むかしむかしのお話でした、か…」|"A story from long, long ago, huh..."
+seen01302:908|Yoshino|「ほのぼの訳を付けるんじゃねえ」|"Don't try to make it into a fairy tale, okay?"
+seen01302:910|Yoshino|「くだらねえ連中が築き上げた、くだらねえ伝説さ…」|"It was a stupid legend made up by a bunch of stupid kids."
+seen01302:912|Kotarou|「なるほどなるほど」|"I see, I see."
+seen01302:914|Yoshino|「…何か良からぬことを企んでんじゃねえだろうな…」|"...I hope you're not planning anything again."
+seen01302:916|Kotarou|「いや、企めるなら企みたいところだが」|"No, uh... If there was something to plan, I'd love to do it, but..."
+seen01302:917||会長の言うとおり、俺たちの手ではどうしようもない問題だ。|Like Akane said, the situation is beyond our control.
+seen01302:919|Yoshino|「ちっ、テメエらとの戯言はここまでだ」|"Tch, I've had enough of flapping my lips with you."
+seen01302:921|Yoshino|「オレはオレの…ロンリー・ワインディングロードを行く」|"I'll go down my own lonely, winding road."
+seen01302:923|Yoshino|「あばよ」|"So long."
+seen01302:925|Kotarou|「そうか…頑張ってロンリー・ワインディングロードを行けよ…」|"I see. Good luck on your lonely, winding road, then."
+seen01302:927|Sizuru|「………」|"......"
+seen01302:929|Lucia|「………」|"......"
+seen01302:931|Yoshino|「付いてくんなってことだよ！　何食わぬ顔で後ろをつけてくるんじゃねえっ！」|"I meant that as in don't follow me anymore! Why the hell are you still following me?!"
+seen01302:933|Sizuru|「ワインディングしていないから…」|"The road is not winding, so..."
+seen01302:934||確かに道はきちんと舗装された真っ直ぐのアスファルトだった。|Indeed. He's following a straight path down an asphalt road.
+seen01302:936|Lucia|「なんだかよくわからないが、私たちもこっちだ」|"I didn't quite get what you were talking about, but we live in that direction."
+seen01302:938|Yoshino|「………」|"......"
+seen01302:939||吉野は早足でよくわからん路地に入っていった。|Yoshino disappears into a nearby alleyway with hurried steps.
+seen01302:941|Kotarou|「迷子になるなよっ」|"Don't get lost!"
+seen01302:943|Akane|「そういうわけで、解散ね」|"With that, I suppose it's time to call it a day."
+seen01302:945|Sizuru|「………」|"......"
+seen01302:946||ばいばい、と手を振る。|Sizuru waves us goodbye.
+seen01302:948|Lucia|「では、また学校で」|"So long. See you in school later."
+seen01302:950|Kotori|「うん、ばいばい」|"Yep. Bye-bye."
+seen01302:952|Chihaya|「お疲れ様でしたー」|"Goodbye."
+seen01302:954|Kotarou|「さって、帰るか」|"Well then, I guess it's time to head back."
+seen01302:955||挨拶を交わし、俺たちもそれぞれの帰途についた。|We exchange farewells and head home.
+seen01302:957|Kotarou|「………」|"......"
+seen01302:958||一人、今回の記事をまとめながら思う。|I fall deep into thought as I'm finishing up my article.
+seen01302:960|Kotarou|「変わっていく町か…」|"The ever-changing town..."
+seen01302:961||題材としてはいい感じだと思う。一昔前のＣＭが無い放送局のドキュメンタリーでありそうだ。|It feels like a nice theme; something you'd be able to find amongst old documentary radio records.
+seen01302:962||しかし、今時の若いもんが、そんなことを記事にして喜ぶもんだろうか。|But would it appeal to the youths of the modern age?
+seen01302:964|Kotarou|（…どうだろう）|(...I wonder.)
+seen01302:965||なんかこう、エンターテイメントはもうちょっと…明るいものであって欲しい。|Entertainment needs to contain a fun angle to catch attention these days.
+seen01302:966||こんなちょっとした記事ならなおさらだ。|Especially when it comes to small articles like this.
+seen01302:968|Kotarou|「うーん」|"Hmm..."
+seen01302:969||一つ思いついたことはある。|I have one idea.
+seen01302:970||ガキの頃、あの駄菓子屋に通った…それこそ吉野のような人間は結構いるはずなんだ。|There has to be a bunch of people around ― like Yoshino ― that used to frequent that old candy shop.
+seen01302:971||そういう人たちを呼び集めてみたらどうだろう。|What if I tried to find and interview them?
+seen01302:973|Kotarou|（でもなあ…）|(But...)
+seen01302:974||俺、部外者なんだよな。|I'm an outsider.
+seen01302:975||そんな人間が声を掛けたところで、人はわざわざ来るものだろうか。|They probably wouldn't open up to someone like me.
+seen01302:976||ついでに、掛ける宛てもなし…。|Besides, I have no leads as to who to contact, either.
+seen01302:977||なんか、余計なこと考えてるな、俺。|Haah. I'm getting all wrapped up in useless thoughts.
+seen01302:978||俺なんかの出る幕じゃない|It's not my place to meddle
+seen01302:979||余計なことをする / そりゃそうだ。|Might as well do something useless
+seen01302:980||逆に変な事したら、あのばあちゃんに無理をさせる結果になりかねないし。|Duh.
+seen01302:981||^|(Besides, if I mess up, I might cause trouble for that old lady.)
+seen01302:982||閉める日聞いて、挨拶にでも行こうかな。|(Might as well ask for the date they're planning to close and go see them.)
+seen01302:983||吉野も誘えば来てくれるかもしれない。|(Perhaps Yoshino would join me if I asked him.)
+seen01302:985|Kotarou|「…そうじゃん」|"...Right."
+seen01302:986||むしろ、それだけで十分じゃないだろうか。|That sounds like more than enough already.
+seen01302:988|Kotarou|（俺、そんなハートウォーミングマンだったっけかねぇ…）|(Was I always such a warm-hearted man?)

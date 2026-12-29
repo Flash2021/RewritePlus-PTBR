@@ -1,0 +1,300 @@
+seen04000:5188|Akane|「神戸小鳥の件よ」|"It's about Kanbe Kotori..."
+seen04000:5190|Kotarou|「え…どんな？」|"Oh? What is it?"
+seen04000:5192|Akane|「行方不明が続いているそうね。本人だけではなく、ご両親も」|"It appears she is still missing. And not only her, but her parents, too."
+seen04000:5194|Akane|「あの子の父親、何年も昔に仕事を辞めているわね」|"Did you know that her father quit his job many years ago?"
+seen04000:5196|Kotarou|「本当ですか？」|"Is that true?"
+seen04000:5198|Akane|「信頼できる興信所に調べさせたから、間違いないでしょうね」|"I had a trustworthy agency look into it, so I doubt they made a mistake."
+seen04000:5200|Akane|「今、預金の動きからたどってもらっているところだけど…時間がかかるようね」|"I'm having them look into his bank account right now, but that will take a bit of time."
+seen04000:5202|Kotarou|「…あいつ、何やってんだ」|"Just what on earth is going on with her...?"
+seen04000:5203||人付き合いはぞんざいだったし、友達もろくに作ろうとしなかった。|Kotori only ever half-heartedly associates with people. She never makes any real friends.
+seen04000:5204||気を抜けば、すぐに孤立してしまう。|The moment I take my eyes off her, she always ends up isolating herself.
+seen04000:5205||名前の印象通り、手を離したらどこかに飛んでいってしまいそうな…そんなヤツだった。|True to her name, it always feels like she might just sprout wings and fly far away with no warning.
+seen04000:5207|Akane|「大切なものと、そうでないものに、明確な線引きをしている子だったわね…」|"She's someone who draws a very clear dividing line between what's important to her and what isn't."
+seen04000:5209|Kotarou|「…俺に対してもそうでしたよ。どこかで距離があった」|"...I felt that, too. There was always an odd distance between us despite everything."
+seen04000:5211|Akane|「根拠はないけれど、あの子、おまえのことはとても大切にしていたんじゃないかしら」|"I have no proof, but I think you were one of the few things she treasured very much."
+seen04000:5213|Kotarou|「だったらどうしていなくなるんですか」|"Then why did she disappear without telling me anything?"
+seen04000:5215|Akane|「わからない…巻き込まれた、とは考えたくないけど」|"I don't know. I don't want to imagine that she got involved with the conflict somehow, but..."
+seen04000:5217|Kotarou|「他の連中は？」|"What about the others?"
+seen04000:5219|Akane|「…鳳ちはや、彼女、家庭の事情で引っ越したみたいよ」|"Ohtori Chihaya has moved out of her residence due to her family circumstances."
+seen04000:5221|Kotarou|「引っ越し？」|"Moved out?"
+seen04000:5223|Kotarou|「なんでこのタイミングで？」|"Why did that happen at such a convenient time?"
+seen04000:5225|Akane|「身内に不幸でもあったのかも知れない。詳しいことは、なんとも」|"Perhaps something unfortunate happened to one of her relatives. I have not been made aware of the details."
+seen04000:5226||突っかかりを感じた。|I feel like she's trying to throw me off.
+seen04000:5227||朱音の言い方が妙に軽い。|Akane's tone is way too breezy for that to be true.
+seen04000:5228||問いつめようとして…だけど疑問は喉から上には行かない。|I want to interrogate her further, but the words are stuck in my throat.
+seen04000:5229||…知って、どうしろと？|What could I even do if she told me the truth?
+seen04000:5230||ひとりの人間が辿れる人生は、ひとつだけ。|A single person can only lead a single life.
+seen04000:5231||今の俺は、朱音のそばにいるって決めた。|And I've decided to spend it by Akane's side.
+seen04000:5232||決めてしまった…|I've made my decision.
+seen04000:5233||他の事情を耳にしてしまって、決意が乱れるなんてことが…起こらないとも限らない。|But if I hear the circumstances surrounding the others, it's possible that it might lead to cracks in my resolve.
+seen04000:5235|Akane|「つらい？」|"Is this hurting you?"
+seen04000:5236||朱音がすぐそばにいた。|Akane is right by my side.
+seen04000:5238|Kotarou|「あの日…」|"That day..."
+seen04000:5240|Kotarou|「あの日に…歯車が狂ってしまったんですよ、きっと」|"Everything went to hell that day... permanently..."
+seen04000:5242|Kotarou|「絶対に元には戻らないって、今ならわかります」|"I can tell there's no way back now."
+seen04000:5244|Kotarou|「居場所を決めてしまった今は…絶対に迷うべきじゃないって」|"That I shouldn't let doubt cloud my judgment when I've already chosen a place for myself."
+seen04000:5246|Akane|「…そう、わかったわ」|"...I see. I understand."
+seen04000:5248|Akane|「その先の調査は、私の胸にしまっておく。それでいい？」|"I'll keep the rest of the information to myself. Is that fine with you?"
+seen04000:5250|Kotarou|「…はい」|"...Yeah."
+seen04000:5252|Kotarou|「それで、いいです…」|"That's... fine."
+seen04000:5253||黙り込んだ俺の頭を、朱音の手がたどたどしく撫でてくれた。|Akane reaches out and strokes my head as I fall silent.
+seen04000:5254||それは今までの遠い関係ではなく、人間同士の、ぬくもりのある触れ方だった。|Her touch is warm and human, quite unlike the distant physical contact we experienced before.
+seen04000:5255||気がつくと、俺と朱音は互いに寄りかかるようにしてソファで眠っていた。|When I come to my senses, I find the two of us sleeping on a couch, still in each other's embrace.
+seen04000:5257|Kotarou|（…うわ、こんな）|(...Uwah, I totally didn't expect this.)
+seen04000:5258||慌てて身を離した。|I quickly jump to my feet.
+seen04000:5259||朱音はそのままソファを占領する形で、丸まってしまった。|Akane takes over the entire couch after I give her more space.
+seen04000:5260||…もう俺の入る隙間はない。|...I can't get back in there anymore.
+seen04000:5261||もったいない気がした。|I just did something pretty unfortunate.
+seen04000:5263|Kotarou|（やだ、寝顔…ちょう可愛い…）|(Dang... Her sleeping face is ridiculously cute.)
+seen04000:5264||何かしたくなる。何か。|It makes me want to do something. Anything.
+seen04000:5265||自分でも正体がわからない熱情に身もだえる。|I stand there feeling inexplicable passion welling up within me.
+seen04000:5267|Akane|「ん…」|"Nm..."
+seen04000:5268||寝言を言うようだ。|I guess she talks in her sleep.
+seen04000:5270|Akane|「おむつは、いや」|"I don't like... diapers..."
+seen04000:5272|Kotarou|「………」|"......"
+seen04000:5273||何だ…今の感情は…？|What is... this feeling...?
+seen04000:5274||初めて経験する、電撃的な感覚だった。|It's like a bolt of lightning just struck me.
+seen04000:5275||よからぬ衝動がもたげる前に、冷水で顔を洗う。|I use ice cold water to wash my face before I end up giving in to my delinquent passions.
+seen04000:5277|Kotarou|（どういうシチュエーションで…あんなセリフを口にしたのか気になる）|(I wonder just what kind of situation would make her say something like that...)
+seen04000:5278||と、部屋の電話が鳴った。|The shrill sound of a phone suddenly pierces the air.
+seen04000:5280|Kotarou|「…あ…ええと」|"Ah... Umm..."
+seen04000:5281||もうしばらく朱音は休ませてやりたかった。|I want to let Akane sleep for a while longer.
+seen04000:5282||なので、迷ったが俺が取った。|As such, after a moment of hesitation, I pick up the receiver.
+seen04000:5284|Kotarou|「…はい」|"...Yes?"
+seen04000:5286|Suzaki|『誰だ？』|"Who is this?"
+seen04000:5288|Kotarou|「天王寺です…付き人の」|"Tennouji. The attendant."
+seen04000:5290|Suzaki|『君はそこで何を…いや、とにかく千里を出すんだ』|"What are you doing the― Ah, that doesn't matter. Get Senri on the phone."
+seen04000:5292|Kotarou|「今お休み中ですので、かわりにうかがいます」|"She is currently resting. I will take your message."
+seen04000:5294|Suzaki|『…』|"......"
+seen04000:5296|Suzaki|『千里を出せと言った』|"I told you to get her on the phone."
+seen04000:5298|Kotarou|「ですから、今日はもうお休みで…」|"As I said, she is currently resting, and as such, is unavailable."
+seen04000:5300|Suzaki|『千里を出さないか』|"Get her on the phone!"
+seen04000:5302|Kotarou|「だから…出られないと」|"I just explained why I cannot do that."
+seen04000:5303||なんだのこの人、まるで人のこと無視してるみたいに…。|What's with this guy? It's like he's not listening to a word I'm saying.
+seen04000:5305|Suzaki|『寝ているのか？』|"Is she asleep?"
+seen04000:5307|Kotarou|「そうです」|"Yes."
+seen04000:5309|Suzaki|『起こすんだ』|"Wake her up."
+seen04000:5311|Kotarou|「…」|"......"
+seen04000:5313|Suzaki|『付き人が考える必要はない。ただ命令通りに動け。千里を電話に出すように』|"You don't need to think, attendant. Just follow orders. Get Senri on the phone immediately."
+seen04000:5315|Kotarou|「…お断りします」|"...No."
+seen04000:5317|Suzaki|『貴様…』|"You insolent..."
+seen04000:5319|Kotarou|「本当に体調が悪くて倒れたんですって！」|"Goddammit, she fainted from overwork!"
+seen04000:5321|Suzaki|『付き人風情が煩わしい。今、人をやる。君は我々の組織には不要な人間だ。出て行ってもらう』|"You don't know your place. I'll send someone there. You're not needed in our organization. I'll have you resign at once."
+seen04000:5323|Kotarou|「入れませんよ、部屋には」|"I'm not letting any of your people inside the room."
+seen04000:5325|Suzaki|『子供が幼稚なことを』|"I feel like I'm talking to a child..."
+seen04000:5327|Kotarou|「あんただって付き人だったんでしょっ」|"You used to be an attendant too, didn't you?"
+seen04000:5328||一瞬、洲崎は黙り込む。|Suzaki hesitates for a moment.
+seen04000:5330|Suzaki|『古い話を持ち出す。だが答える義理も義務もないな』|"That's... an old story. And I have no obligation to tell you anything."
+seen04000:5332|Kotarou|「いくらなんでも酷使が過ぎます。まともじゃないですよ」|"You're pushing her too hard. This isn't normal."
+seen04000:5334|Suzaki|『だがやってもらわねばならん。それが要人の義務でもある』|"But I need to have her fulfilling her duties. That's what she signed up for."
+seen04000:5336|Suzaki|『あとから入ってきた者が、先人のやることに底の浅い感情をぶつけるものではない』|"A new recruit shouldn't judge his seniors on the basis of his shallow emotions."
+seen04000:5338|Suzaki|『マーテルは、君の恋を成就するためにあるものではないのだ』|"The Martel Group does not exist solely to assist you in your infatuation."
+seen04000:5339||ぴしゃりと言われた。言葉に詰まる。|I'm momentarily unable to argue.
+seen04000:5341|Suzaki|『人情話は組織の外でやってもらおうか』|"Keep your private affairs out of the organization."
+seen04000:5343|Akane|「代わるわ」|"I'll take it."
+seen04000:5345|Kotarou|「朱音さん…」|"Akane..."
+seen04000:5347|Akane|「仮眠をとっていたから、誰も通すなと言いつけただけよ。いちいち大げさに騒がないで」|"I told you not to let anyone in because I was taking a quick nap. Stop overreacting to all of my orders."
+seen04000:5349|Akane|「すぐに行くわ。無用の波風を立てないで」|"I need to go right away. Don't cause any further needless discord."
+seen04000:5351|Akane|「少し眠れたから、楽になってる。心配しないで」|"I got some sleep, so I'm feeling better. Don't worry."
+seen04000:5352||そう言い残して、朱音は去った。|With that, Akane leaves the room.
+seen04000:5353||夜風に当たるため外に出て、そのまま市の中心まで来ていた。|I went outside to get some fresh air, but I ended up going all the way to the town center.
+seen04000:5354||マーテル資本だろうビルの屋上に、勝手に出てみる。|I climb on the roof of one of the buildings that belongs to the Martel Group.
+seen04000:5355||高所の風はひときわ冷たい。|The wind up here is icy on the skin.
+seen04000:5356||頭はよく冷えた。|I've managed to cool my head a bit.
+seen04000:5357||自分の無力さを噛みしめる。|The taste of my own powerlessness is still on my tongue, though.
+seen04000:5358||結局、俺にできる貢献は鍵を見つけることだけだ。|In the end, the only thing of value I can do for Akane is find the Key.
+seen04000:5359||強い視線を感じた。|I feel an intense gaze on me.
+seen04000:5360||隣のビルの屋上に、鍵が立っていた。|The Key is standing on the roof of a neighboring building.
+seen04000:5362|Kotarou|「…俺をどうしたいんだよ、おまえ」|"...What do you want to do with me?"
+seen04000:5363||わからない。|I have no idea.
+seen04000:5364||これだけはわかる。|But there's one thing I can tell.
+seen04000:5365||このチャンスを活かせなかったら、俺はクズ。|If I don't utilize this chance, I'll be utter trash.
+seen04000:5366||鍵を森におびき寄せた。|I've lured the Key to the forest.
+seen04000:5367||今、鍵はぼんやりと木々の合間に立っている。|It's absentmindedly standing between the trees.
+seen04000:5368||距離をとって、鍵を観察していた俺の肩に、カラフルな鳥が舞い降りた。|A colorful bird lands on my shoulder while I'm observing the Key from a distance.
+seen04000:5370|Akane|『瑚太朗、聞こえて？』|"Kotarou, can you hear me?"
+seen04000:5372|Kotarou|「…トリが会長の思念を発しています」|"...The bird is telepathically relaying your voice to me."
+seen04000:5373||鍵の確保には、聖女会の支援が不可欠だ。|I stand no chance of capturing the Key without the help of the Disciples.
+seen04000:5375|Akane|『鍵は？』|"Where is it?"
+seen04000:5377|Kotarou|「…まだ同じ場所にいます」|"...It's still standing in the same place."
+seen04000:5379|Akane|『どうするつもり？』|"What is your plan?"
+seen04000:5381|Kotarou|「魔物だけで取り押さえる…ってのはナシですか？」|"I suppose it wouldn't be possible to use an army of familiars to overwhelm it?"
+seen04000:5383|Akane|『私たちの今の戦力では困難ね』|"I don't think we possess enough fighting power for that plan."
+seen04000:5385|Akane|『これを受け取って』|"Take this."
+seen04000:5386||物見鳥が小さな筒状のケースを俺の手に落とした。|The bird drops a small cylinder into my hands.
+seen04000:5388|Kotarou|「これは？」|"What's this?"
+seen04000:5390|Akane|『毒よ。除草剤などに使われる溶剤だわ』|"Poison. Specifically, herbicide."
+seen04000:5392|Akane|『魔物に対しては、麻酔に似た作用を引き起こすの』|"It has a soporific effect on familiars."
+seen04000:5393||ケースは薬液をたくわえたアンプル。|I find an ampule filled with liquid inside the cylinder.
+seen04000:5394||針がついていて、じかに打ち込めるようになっている。|It has a needle on it. I probably have to administer it directly.
+seen04000:5396|Kotarou|「俺が生身で…ってことすか」|"You want me to do that with my own hands?"
+seen04000:5398|Akane|『それが一番確実よ』|"That's the most reliable method."
+seen04000:5400|Kotarou|「…了解。やってみます」|"...Roger. I'll see what I can do."
+seen04000:5401||ケースの中のアンプルには、ドッグタグのような細いチェーンがついていた。|There's a thin chain around the ampule, reminiscent of dog tags.
+seen04000:5402||俺はそれを首から下げ、服の中に入れ込んだ。|I put it around my neck and hide the thing under my clothes.
+seen04000:5404|Akane|『聖女会をそちらに向かわせているわ』|"I have some people heading to your destination."
+seen04000:5406|Akane|『私はここを動けないけれど、この物見鳥を通して他の者への指示を出せる』|"I cannot move from here, but I can order others through my scout bird."
+seen04000:5408|Akane|『皆、闘争は苦手よ。おまえが仕切りなさい』|"None of them are particularly good at fighting. Make sure to take the lead."
+seen04000:5410|Kotarou|「…へい」|"...Sure."
+seen04000:5411||鍵捕獲作戦が開始された。|And so, "Operation Capture" begins.
+seen04000:5412||最初は飛ぶ魔物による、投網を用いた捕獲が試みられた。|First, we try using flying familiars to throw nets on our target from above.
+seen04000:5413||俺の指定したポイントに、魔物たちは正確に仕掛けを投じる。|I locate the target and the familiars strike with perfect accuracy.
+seen04000:5414||見事に網は棒立ちの鍵を包んだ。|The nets successfully envelop the motionless Key.
+seen04000:5415||だがリボンが閃き、細かく寸断されてしまう。|But her ribbons suddenly flash and shred them to pieces.
+seen04000:5416||鍵自身は、脅威とも思わなかったのか無反応のままだ。|The Key itself shows no reaction whatsoever, probably not even deeming it worthy of attention.
+seen04000:5418|Kotarou|「…無駄か」|"...This won't work."
+seen04000:5419||別プランに切り替える。|Time for Plan B.
+seen04000:5420||物見鳥を経由して、鍵の周辺に魔物を配置。|I use my scout bird to order the familiars to surround the Key.
+seen04000:5421||魔物たちに、一斉に襲いかかってもらう。|Then, I have all of them jump at it at the same time.
+seen04000:5422||極光が閃いた。|There's a blinding flash.
+seen04000:5423||数体の魔物が、両断されて塵に還った。|A couple of familiars are cut in half and promptly turned into dust.
+seen04000:5424||リボンが増殖をはじめる。|The ribbons seem to have multiplied.
+seen04000:5425||二本、四本、八本…分裂によってその数を急激に増していく。|Two, four, eight... They continue splitting until I've lost count.
+seen04000:5426||一本だけなら可愛らしくも見えるが、増殖すると一転して不気味だ。|One might have looked cute, but with a bunch of them like that, the sight is beyond creepy.
+seen04000:5427||それは深い海に棲む、名も知らぬおぞましい生物を連想させた。|It reminds me of one of those freaky animals from the deep sea.
+seen04000:5428||鍵が警戒している……|The Key has grown wary.
+seen04000:5429||喉が渇く。|My throat dries up.
+seen04000:5430||酸素が濃くなった気がした。|It feels like the oxygen level in the area has increased.
+seen04000:5431||攻撃のタイミングがとらえられない。|I can't figure out a good window for an attack.
+seen04000:5432||にじり寄るように距離を縮めると、リボンがひとひら、進路を塞いだ。|I try sneaking closer, but ribbons instantly block my path.
+seen04000:5433||切断されるのはご免だ。|I don't want to end up in two pieces like those familiars.
+seen04000:5434||オーロラをブレード状に展開。|I summon Aurora and shape it into a blade.
+seen04000:5435||皮膜をなぎ払うと、切っ先はハンダのように呆気なく融けた。|But when I swing it at the translucent membrane surrounding the Key, the whole thing instantly melts like solder.
+seen04000:5436||そして根本から引っこ抜かれるように吸収されてしまう。|It's like it was absorbed.
+seen04000:5438|Kotarou|（なんだっ、通じないのかよ！？）|(Huh? It's not working at all?!)
+seen04000:5439||考える暇もなく、複数のリボンが、投げ縄のように飛びかかってきた。|Before I have time to think, a bunch of ribbons fly at me like a lasso.
+seen04000:5440||魔物が一匹、俺を庇うように飛び出す。|A single familiar jumps to shield me.
+seen04000:5441||バターのように切り刻まれた。|It's cleaved in two like butter.
+seen04000:5442||迷う。|I hesitate.
+seen04000:5443||この隙に懐に飛び込むべきだが、鍵の殺傷力に対する恐怖が拭えない。|I can use this window to get close, but I'm too intimidated by her ability to kill in a split second.
+seen04000:5444||鍵が人を殺すのを見たことはない。|Though I have yet to see it kill a person.
+seen04000:5445||なんとなく自分は平気なのではないかという、漠たる予感もある。|Something in the back of my mind is telling me that it'll be fine.
+seen04000:5446||だが、本当にそうか？|But will I really?
+seen04000:5447||鍵は襲いかかるものを漏れなく迎撃している。|The Key has counterattacked everything that went after it with no hesitation so far.
+seen04000:5448||接近し、アンプルを打ち込むことは攻撃と見なされないだろうか？|If I go up to it and inject it with the ampule, that'd basically be an attack, wouldn't it?
+seen04000:5449||進むか、退くか。|(Should I press on or retreat for now...)
+seen04000:5450||気持ちは、逃げたがっていた。|As an individual, I just want to run as far as possible.
+seen04000:5451||千里朱音の顔が浮かぶ。|But Akane's face pops into my mind.
+seen04000:5452||役に立たねばならない。|I have to prove myself to be of use to her.
+seen04000:5453||前に出なければ、俺が彼女のそばにいる意味がなくなる。|If I can't step forward here, there's no meaning in me being by her side.
+seen04000:5454||恐怖のことは忘れて、飛び込む。|Pushing myself past the fear, I jump forward.
+seen04000:5455||それでも喉の奥が絞られるように鳴った。|Yet, my throat still lets out a choked scream.
+seen04000:5456||前方に、激しく明滅する輝線がちらつく。|Blinding lights flicker ahead of me.
+seen04000:5457||あのすべてを回避することは不可能だ。|It's impossible to dodge them all.
+seen04000:5458||魔物たちが俺を追い抜いていった。|A couple of familiars jump in front of me.
+seen04000:5459||…ありがたい。|...That may have saved my life.
+seen04000:5460||枝に飛びつく。高所から接近すべきだ。|I leap onto a tree branch. It'll probably be easier to get closer to it from above.
+seen04000:5461||鍵が魔物に気を取られている隙に、枝から枝を伝う。|I jump from one branch to another while the Key is busy with the familiars.
+seen04000:5462||頭上近くに移動。|Eventually, I get right over its head.
+seen04000:5464|Kotarou|（…ナムアミもんだよ）|(...Here goes nothing.)
+seen04000:5465||鍵を取り巻く皮膜が、上から見ると描かれた磁力線のように広がっていた。|From up above, the membrane surrounding the Key looks like a magnetic field.
+seen04000:5466||包囲する魔物たちより、鍵の防衛力が勝っている。|The Key's defenses outperform the familiars by a wide margin.
+seen04000:5467||より強力な魔物を、さらに大規模にぶつけなければ対処できなさそうだ。|It doesn't seem like we'll get anywhere with that approach unless we get our hands on much stronger individuals.
+seen04000:5468||だが今、頭上のガードはないに等しい。 / どの魔物にも地上から攻めさせているためだ。|But, at the same time, the Key doesn't seem to be guarding against an aerial attack at all right now.
+seen04000:5469||人間のように油断してくれていることを望みつつ、枝から飛び降りた。|It's because I made sure to only use familiars that attacked from the ground so far.
+seen04000:5470||鍵に飛びつくや否や、その膝は思ったよりたやすく曲がり、もろともに転がる。|Hoping it'll let its guard down like a human, I jump from the branch.
+seen04000:5471||地面に組み敷く。アンプルを打たねばと思った。|I land on the Key, its knees giving out surprisingly easily under my weight, sending us rolling to the ground.
+seen04000:5472||リボンが俺の首に、右腕に、左腕に、打ち付けられて高い音を立てた。|I latch on as we roll, thinking only of administering the ampule.
+seen04000:5473||動きを封じた上、強く締め上げてくる。|Ribbons coil around my neck and both arms.
+seen04000:5474||^|They start choking me.
+seen04000:5476|Kotarou|「…くふっ」|"Kwh..."
+seen04000:5477||鍵は俺を少しだけ敵視したらしい。|It seems like the Key is beginning to perceive me as an enemy.
+seen04000:5478||魔物はほとんど全滅していた。|Most of the familiars have already been killed.
+seen04000:5479||首が絞まる。|Her ribbon is choking my neck.
+seen04000:5480||凄まじい力。気が遠のく。|With incredible force. My consciousness blurs.
+seen04000:5482|Kotarou|（まじい…！）|(Is this it...?!)
+seen04000:5483||その時、小さな飛翔体が上空から矢のように突っ込んできた。|At that moment, something from up above darts at the Key like an arrow.
+seen04000:5484||物見鳥！|It's a scout bird!
+seen04000:5485||瞬間的な放電が、視界を真っ白に染めた。|My vision goes white from the sudden jolt of electricity.
+seen04000:5486||何が起こったのか、全てを見失う。|I can't see what's happening anymore.
+seen04000:5487||しかし意識だけは、ただひとつの欲求を志向していた。|But my mind latches on to one thing and one thing only.
+seen04000:5488||アンプル。|The ampule.
+seen04000:5489||腕が動く。少しぎこちない。だが動く。|My hands move. Awkwardly, but surely.
+seen04000:5490||胸元に下げていたチェーンを引きちぎる。|I tear through the chain on my neck.
+seen04000:5491||視力が回復しはじめた。|My vision begins to come back.
+seen04000:5492||世界が色づいていく。|The color returns to the world.
+seen04000:5493||俺を拘束していたオーロラが、すべてほどけて地面に垂れていた。|The Auroras restraining me unwind and fall to the ground.
+seen04000:5495|Akane|『瑚太朗、鍵を！』|"Kotarou, the Key!"
+seen04000:5496||物見鳥が枝に留まっている。|The scout bird perches on a branch.
+seen04000:5497||…わかっている。|...I already know what to do.
+seen04000:5498||口でキャップをねじりきり、針を露出させる。|I bite off the cap, exposing the needle.
+seen04000:5499||米軍の医療キットなどでも採用されている注射器だ。|It looks like a syringe from a US army med kit.
+seen04000:5500||不随意的に痙攣している鍵の、色素を感じさせない白い首筋に打った。|I stick it in the pale, lifeless-looking neck of the momentarily distracted Key.
+seen04000:5502|Kotarou|「悪いな」|"Sorry."
+seen04000:5503||薬嚢（やくのう）を握りつぶす。|I push the plunger down.
+seen04000:5504||溶液が体内に送りこまれた。|The mysterious liquid travels into the Key's body.
+seen04000:5505||鍵の動きが鈍くなっていき、やがて凍り付くように停止した。|Its movements grow sluggish, and eventually, it stops moving entirely, as if frozen.
+seen04000:5507|Kotarou|「やった…」|"I did it..."
+seen04000:5508||そのまま横に転がって大の字になる。|I fall to the ground, exhausted beyond reason.
+seen04000:5510|Kotarou|「鍵は…気絶しました…」|"The Key's... unconscious, it seems..."
+seen04000:5512|Akane|『よくやってくれたわ、瑚太朗！』|"You did a fantastic job, Kotarou!"
+seen04000:5513||物見鳥が鍵のかたわらにおりる。|The scout bird lands by the Key.
+seen04000:5515|Akane|『これが…鍵の姿だと言うの？　この少女が…』|"Is this what the Key looks like? This girl?"
+seen04000:5517|Kotarou|「見えるんですか？」|"You can see it?"
+seen04000:5519|Akane|『気絶したことで、認識をあざむく力が働かなくなったようね。すぐに運び出さなければ』|"It seems like its camouflage power stopped working when it lost consciousness. We have to move it out of there right away."
+seen04000:5520||それは俺の仕事ではなかった。|That isn't my job anymore.
+seen04000:5521||寝そべったまま、右腕からオーロラを伸ばしてみる。|I try summoning Aurora from my right hand while I'm lying on the ground.
+seen04000:5522||あの時、根こそぎ奪い取られたわけではないらしい…が。|It doesn't look like the Key took it away from me when it got absorbed back there.
+seen04000:5524|Kotarou|「役たたずめ」|"You useless piece of junk."
+seen04000:5525||俺の使い方が間違っているのだろうか。|Perhaps I'm using it incorrectly.
+seen04000:5526||この力はいったい、どういう性質のものなんだろう。|I still have no idea what kind of power it is exactly.
+seen04000:5527||武器や攻撃のための力では、ないのかも知れないとふと思った。|It's possible it isn't even supposed to be used as a weapon.
+seen04000:5528||やがて聖女会の人たちが来て、鍵の運搬準備を開始した。|Eventually, people from the Disciples arrive and begin preparing to transport the Key.
+seen04000:5529||拘束をし、袋に詰め、それを木人の魔物が背負う。|They tie it up, put it into a bag, and have a giant wooden man familiar carry it away.
+seen04000:5530||再び物見鳥が俺の肩にとまった。|The scout bird lands on my shoulder again.
+seen04000:5532|Akane|『瑚太朗…まずいことになりそうよ』|"Kotarou, this is bad."
+seen04000:5534|Akane|『こちらの動きが、洲崎たちに察知されたようなの。魔物使いたちがそちらに向かっているわ』|"It seems like Suzaki has caught on to what we were doing; a group of summoners have been dispatched to your location."
+seen04000:5536|Akane|『人と魔物を大勢使いすぎたようね』|"We used too many people and familiars to avoid attention."
+seen04000:5538|Kotarou|「まずいっすね…」|"This isn't good..."
+seen04000:5539||鍵の姿はもう誰の目にも明らかだ。|Anyone can see the Key right now.
+seen04000:5541|Kotarou|「何人来てます？」|"How many?"
+seen04000:5543|Akane|『工作や荒事専門の連中ね。最低でも十五人は動いている』|"It's a group of combat experts. At least fifteen."
+seen04000:5545|Akane|『どうやら、山狩りを行うようね…』|"They're probably planning to hunt us down."
+seen04000:5547|Kotarou|「どうします？」|"What do you want me to do?"
+seen04000:5549|Akane|『今、彼らにおさえられたら言い訳できないもの。なんとしても鍵の存在を隠す必要があるわ』|"I'd have no excuse if they caught us red-handed like this. You've got to conceal the Key no matter what."
+seen04000:5551|Akane|『聖女隊に陽動を行わせるしかなさそうね』|"I'll have the Disciples act as a diversion."
+seen04000:5552||その隙に、魔物ではなく俺が鍵を抱えて森を出る。|And during that window, I'll be responsible for escaping the forest with the Key instead of a familiar.
+seen04000:5553||市街に入れば、車なり地下通路なり、洲崎たちにバレずに移動する手段はある。|Once I'm out, I can use a car or train to move without Suzaki being able to track me.
+seen04000:5555|Kotarou|「彼女たちに危険は？」|"Won't it be dangerous for your people?"
+seen04000:5557|Akane|『当然あるわ。高砂は身元不明を理由に、警告なしで攻撃を仕掛けてくるかも知れない』|"It will. Since they are unidentified and unauthorized to be there, Takasago might use that as a pretext to launch an attack without warning."
+seen04000:5559|Akane|『でも、それでも鍵は確保しなくては』|"But we have to secure the Key at all costs."
+seen04000:5561|Kotarou|「そうですか…」|"I see..."
+seen04000:5562||なら、部外者の俺が口出しする領分ではない。|In that case, it isn't my place as an outsider to tell them what to do.
+seen04000:5564|Akane|『瑚太朗は顔を隠して頂戴。魔物を通じて面が割れぬよう』|"Hide your face. They might be able to transfer the sight of their familiars."
+seen04000:5565||聖女会の人が、俺にマスクを手渡した。|One of Akane's people hands me a mask.
+seen04000:5566||銀行強盗が愛用している、目鼻口以外を覆うマスクだ。|It's the kind that bank robbers love: a black covering with holes for your eyes and nose.
+seen04000:5568|Akane|『いいこと、相手が洲崎である以上、魔物による援護はできない…決して捕まってはいけないわ、瑚太朗』|"Just understand this... I cannot use any familiars to support you when we're against Suzaki. You can't let yourself be caught, Kotarou."
+seen04000:5570|Kotarou|「はい」|"Roger."
+seen04000:5571||変装を済ませる。|I put the mask on.
+seen04000:5572||細かい段取りを決めると、聖女会の面々はしずしずと場を離れた。|After we decide on the plan, Akane's people scatter into the woods.
+seen04000:5573||彼女たちは、危険を承知で高砂ら山狩り班の鼻先を横切る役目だ。|Their role is to distract Takasago's hunting squad regardless of the risk to their own lives.
+seen04000:5574||俺は無言で頭を下げるしかなかった。|All I can do is bow my head in silence.
+seen04000:5575||魔物が運ぶはずだった鍵を、背負う。|I take the Key from the giant familiar and heave it onto my back.
+seen04000:5576||専門の固定具があるので、両手は自由にできた。|I've been given a special harness to keep her attached to me, so both of my hands are free.
+seen04000:5577||朱音のガイドのもと、俺は大きく弧を描く迂回路をとる。|I follow a wide arching route out of the forest, in accordance with Akane's orders.
+seen04000:5580|Akane|『…やってくれる』|"...That bastard."
+seen04000:5581||低く抑えられた口調からでも、押し込められた怒気がよくわかった。|I can hear seething anger in her suppressed voice.
+seen04000:5583|Akane|『囮が捕らえられたわ。重体二名』|"One of the groups has been captured. Two members are in critical condition."
+seen04000:5585|Kotarou|「こ、攻撃されたんですか？　身内なのに…」|"Th-They attacked? I thought you were on the same side."
+seen04000:5586||聖女会の陽動班のひとつが、高砂らの操る魔物の襲撃を受けた。|One of the diversion teams was ambushed by the Takasago squad's familiars.
+seen04000:5587||そして一方的な攻撃を受けたということだった。|They didn't even fight back.
+seen04000:5589|Akane|『私たちはここにはいないことになっているもの。裏切りの嫌疑だろうが、聖女に化けたガーディアンだろうが、言い掛かりのつけようはいくらでもあるということね』|"We are not officially here. They might argue they suspected us of treason, or that they thought it was Guardian masquerading as the Disciples. There are plenty of excuses available to them."
+seen04000:5591|Kotarou|「そしてもし鍵が発見されたら、聖女会が組織を裏切ったということになる…」|"And if they find the Key in my hands, they'll argue that you really betrayed the organization."
+seen04000:5592||洲崎は、聖女という古い権威の追い落としをはかっているんだ。|Suzaki has obviously wanted to do away with the old chains of the Holy Woman's authority constraining his actions.
+seen04000:5593||俺は足を速めた。|I quicken my pace.
+seen04000:5594||だが所詮は人間の足。|But I'm just human.
+seen04000:5595||強化された軍用犬のような魔物とは、速度が違いすぎた。|There's no way I can outrun those dog familiars. They're like military dogs but faster and stronger.
+seen04000:5596||遠方から冷たい殺意が接近してくる。|I can feel blood-chilling murderous intent drawing closer from behind.
+seen04000:5598|Kotarou|「どうやら、気取られたみたいですね」|"I think they've noticed me."
+seen04000:5600|Akane|『…猟犬が五頭、まっすぐに接近しているわね。数分の距離だわ』|"...Five hounds are heading straight to your position. They'll catch up in a few minutes."
+seen04000:5602|Kotarou|「数分か」|"A few minutes, huh."
+seen04000:5603||わずか数分。|Just a few minutes.
+seen04000:5604||逆を言えば、数分の猶予があるということ。|Though you can also spin that into a few minutes' advantage for me.
+seen04000:5605||顔は隠している。|I have my face hidden.
+seen04000:5606||正体を確定させるものはない。|There's nothing they can identify me with.
+seen04000:5607||もし俺が魔物を退けて逃げ延びたなら、聖女会の関係者ではないと言い張ることが可能だ。|If I manage to fend these familiars off and escape, no one will be able to prove I was connected to the Disciples.
+seen04000:5608||なぜなら、あの黒犬五頭を生身の人間が撃退することは不可能だからだ。|Especially since a normal human stands no chance at fighting five of those things.
+seen04000:5609||そんなことができるのは、魔物以上の力を持った特殊な存在だけ。|Only those with special powers exceeding even those of familiars can do that.
+seen04000:5610||ガーディアンだけだからだ。|Guardian.
+seen04000:5612|Kotarou|「朱音さん、レーダー役お願いします」|"Akane, please be my radar."
+seen04000:5614|Akane|『どうするの？』|"What are you going to do?"

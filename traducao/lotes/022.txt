@@ -1,0 +1,300 @@
+seen01008:611|Kotarou|「そうだろう、マイブラザー吉野」|"Don't you agree, my blood brother?"
+seen01008:613|Yoshino|「うるせえ黙れ。オレが何を食おうと勝手だ」|"Shut up! I eat whatever I want!"
+seen01008:615|Yoshino|「オレはオレの、オレだけの道を行く」|"I follow my own path!"
+seen01008:617|Yoshino|「ついてくるな。死ぬぜ？」|"Don't come after me, or you'll end up dead."
+seen01008:618||カッコつけたところで、ＡかＢしかバリエーションはないんだがな。|As cool as he tries to act, there's only two choices available on the menu.
+seen01008:619||いや、カツカレーには一応バリエーションがあるか。|Well, to be fair, cutlet curry has a couple of variations.
+seen01008:620||実は、ウチの学食には元カレーショップの料理人がいるらしく、ベースとなるカレーも実に美味しい。|Actually, one of our school's chefs used to work at a curry restaurant, so even the base has a unique taste here.
+seen01008:621||しかも、辛さも１０段階、トッピングも自在の、自分だけのカスタムカレーを作ってくれるのだ。|You can also choose your desired spiciness on a scale from one to ten, as well as various toppings.
+seen01008:623|Kotarou|「そういや、元中華料理店の料理人や、元フランス料理店の料理人もいるんだよな？」|"Now that I think about it, one of our chefs used to work at a Chinese restaurant, and another at a French one."
+seen01008:625|Kotarou|「もう、窓口のオバチャンが高級料亭の元女将でも驚かねえぞ」|"At this point, I wouldn't be surprised if the old lady running the register used to be a waitress at some high-class hotel."
+seen01008:627|Kotarou|「ところでマイブラザー。お前はカレーの辛さは何段階目にする？」|"By the way, my blood brother. How spicy will your curry be?"
+seen01008:629|Yoshino|「お前に言う義務はねぇ」|"I've got no reason to tell you."
+seen01008:631|Kotarou|「本当は辛いのダメなんだろ」|"Guess you can't handle spicy food after all."
+seen01008:633|Kotarou|「リンゴとハチミツと王子様じゃないと辛くてらめぇええええ～ってんだろ？」|"You always start crying if it's not mild or honey-flavored."
+seen01008:635|Yoshino|「最後の晩餐をカツカレーにしてえようだな」|"You seem to want this curry to be your last supper."
+seen01008:637|Kotarou|「最高峰の１０段階を食えるのは、学年に３人いるかどうかって話だ…」|"I've heard only three people in our school managed to survive level 10, the highest stage."
+seen01008:639|Kotarou|「学年にたった３人！」|"Just three!"
+seen01008:641|Kotarou|「その選ばれし者の枠内に入れるかどうか。燃えるシチュだよな」|"Doesn't the sound of that get your blood pumping?!"
+seen01008:643|Kotarou|「これに挑まずして男と言えるか？」|"Can you truly call yourself a man without taking on this challenge?!"
+seen01008:645|Yoshino|「オレにＡ定食を食う権利はねぇのか」|"Don't I have the right to order Meal A if I want?"
+seen01008:647|Kotarou|「ない。俺と一緒にカレーを食うぞ」|"No. You'll be eating curry together with me!"
+seen01008:649|Kotarou|「ほら、そこに席が２つ空いた。吉野、キープ頼むな」|"Look! Two seats just opened up over there! Go hold them for us!"
+seen01008:651|Yoshino|「お、おいてめぇ、待ちやがれ！！」|"H-Hey, wait! You...!!"
+seen01008:653|Yoshino|「オレはカレーだぞ、辛さは中辛。福神漬けは大盛りだ」|"I want it medium spicy! With extra pickles!"
+seen01008:655|Yoshino|「ふざけて辛くしてみろ、テメェの血をカレーにかけて食ってやる！」|"If it's any hotter, I'll use your blood for sauce!"
+seen01008:656||吉野とて、座る席で難儀したくはない。|Yoshino doesn't want to wait around for seats.
+seen01008:657||メシを受け取ってから、座る席が見つからなくておろおろするのは、実に虚しいからな。|It sucks to walk around looking for a place to sit down as your meal gets colder by the minute.
+seen01008:658||席の確保が出来たら、次の戦いは、厨房のカウンター前だ。そして此処こそが、学食最大の戦場と言える。|Now that our seats are secured, the next battle awaits me at the counter... and it is there where the bloodiest struggles are waged.
+seen01008:659||そこはまさに無政府地帯！|For our school, that place is basically no man's land.
+seen01008:660||自分の注文を一秒でも早くして、一秒でも早くメシにありつこうという亡者たちがごった返す地獄の釜の底だ。|The deepest abyss, where every cursed soul struggles to get their order even a second faster in order to escape.
+seen01008:661||ここでは己の力だけが物を言う。見てろよ、華麗かつ強引な俺の割り込みテクをな！|In such a place, you can only rely on your own strength... and thus the time is nigh for me to reveal my masterful technique of skipping the line.
+seen01008:662||……の、はずが。|Or at least that's what I'd expected, but...
+seen01008:664|Kotarou|「な、何だこりゃ。嘘だろ」|"Wh-What the hell? You've gotta be kidding me."
+seen01008:666|Kotarou|「何でこんなにも列が整然としてるんだ！？」|"Why is this line so organized? Where'd the chaos go?"
+seen01008:668|Kotarou|「我が校、最大のクライムビルに秩序があるだと！？」|"How can there be order in the blackest pits of the abyss?!"
+seen01008:670|Kotarou|「列のズル込み、順番待ちを巡って、猟銃乱射事件さえ頻発したというのに！？」|"People have been shot over this, dammit!"
+seen01008:672|Lucia|「天王寺瑚太朗おおおおおお！！」|"TENNOUJI KOTAROUUUU!!"
+seen01008:674|Lucia|「列にちゃんと並べ。ズル込みは許さない、秩序は私が守る、制裁する！」|"Line up with the others! There'll be no skipping the line under my watch! I will protect the order of this cafeteria... and punish all offenders!"
+seen01008:676|Kotarou|「い、いえいえ並びますよ、はいはいはいはい」|"I-I'm lining up. Your wish is my command."
+seen01008:677||我らが委員長が、純白の拳をぶるぶる震わせ、実力行使にて自ら秩序を回復させたことを、言葉なく語ってみせる。|Our class representative shakes her white-gloved fist, which has brought order to this lawless place through brute strength alone.
+seen01008:678||彼女によって、治安回復の生贄とされた無残な犠牲者が、３人ほど床に転がって呻いていた。|I spot three of its victims―sacrificial examples to restore discipline―writhing in pain at her feet.
+seen01008:679||しかし、この秩序回復も束の間のものだろう。|But this peace can't possibly last forever.
+seen01008:680||委員長が注文を受け取って列を離れれば、再び混沌と化すに違いない…。|The line is sure to return to its old chaotic ways the moment Class Rep gets her own meal and returns to her seat.
+seen01008:682|Kotarou|「委員長は学食派なのか？」|"Do you always eat here?"
+seen01008:684|Kotarou|「あれ？　弁当の時もあるよな」|"Hm? Wait... I could've sworn I've seen you with a lunchbox before."
+seen01008:686|Lucia|「気が乗らなかったり、体調が悪い時には弁当を作らず、学食に頼ることもある」|"I go to the cafeteria on days I'm not feeling well, or when I'm not in the mood for cooking."
+seen01008:688|Kotarou|「なるほどな。先日に続いてまた学食ってことは、ここ数日は体調が悪いってことだな」|"So the fact you're in the cafeteria for the second day in a row means you haven't been feeling well lately?"
+seen01008:690|Kotarou|「お前、長引く性質なのか？」|"I see. Yours are pretty heavy, huh?"
+seen01008:692|Kotarou|「お腹は冷やすなよ。ホウレン草がいいらしいな、鉄分を欠かすなよ」|"Be careful not to let your stomach get cold. Oh, and I've heard spinach helps. You shouldn't skimp out on iron-rich foods during a time like this."
+seen01008:694|Kotarou|「ヘソの少し下くらいのところに、痛みを和らげるツボがあるらしいぞ」|"I've been told of this spot below your belly button that can reduce the pain if you press on it."
+seen01008:696|Kotarou|「押してやろうか」|"Would you like me to do it for you?"
+seen01008:698|Lucia|「んな、な、ななななな…何の話をしているんだあああああああ！！」|"WH-WHA... WH-WH-WHAT ARE YOU EVEN TALKING ABOUT?!?!"
+seen01008:699||シャイニングフィストこと、彼女の純白に輝く拳が、唸って吼えて大変なことになる。|Her white fists tremble, groaning like ravenous beasts eager to devour their prey.
+seen01008:700||顔のフレームがこれ以上歪むと、サービスマンコールが必要になっちまうぜ…。|I'd need the services of a plastic surgeon if they bent my face even further out of shape.
+seen01008:701||すみませんと降参し、大人しく彼女の後に並ぶことにする…。|Giving up, I apologize and line up behind her.
+seen01008:702||くそー、暴力委員長めー。ちょっとした冗談にこの仕打ちは、すでにツッコミの領域を超えてるぞ…。|Damn, this woman has issues. She almost sent me to the hospital for a little joke.
+seen01008:703||こいつが委員長でなく、そして女でさえなかったなら、遠慮なく応戦してやるところなのだが。|If she wasn't our class representative (and a girl), I wouldn't have gone down without a fight. I would've kicked her ass instead. Yeah.
+seen01008:704||振り返り吉野を見ると、その一部始終を見ていたようで、軽蔑した眼差しで肩を竦めている。|I glance behind me and see Yoshino giving me a mocking look.
+seen01008:705||女に暴力で屈服させられるなんて情けない、男のクズだな、とでも言いたいような目つきだ。|It looks like he thinks I'm a pathetic loser for being scared of a woman.
+seen01008:706||おのれ、暴力委員長め…。このままでは済まさねぇ。|I swear I'll make this savage class representative pay for disrespecting me.
+seen01008:707||む、しかし暴力はいけない。|But... I can't use violence myself.
+seen01008:708||ここは学食。食事をする場所。復讐もそれに従うべきだ…。|We're in a cafeteria, a place where people eat. As such, to exact my revenge, I'll instead have to...
+seen01008:710|Old Lady|「ハイ、次の人～！　注文は何！？」|"Next! What would you like, dear?"
+seen01008:712|Lucia|「Ｂのカレーで。カツはいりません。辛さは普通で」|"Lunch B. Curry. No cutlets. Medium spice."
+seen01008:714|Old Lady|「あいよ！　いっぱい食べて、いっぱい元気になりなね！」|"'Kay! Eat a lot and play a lot, as I say!"
+seen01008:716|Old Lady|「ハイお待たせ、お次の人～！」|"Here you go! Next!"
+seen01008:718|Old Lady|「あら、瑚太朗ちゃん」|"Oh, if it isn't Kotarou!"
+seen01008:720|Kotarou|「おい、あの車を追ってくれ」|"Hey, quick! Follow that car!"
+seen01008:722|Old Lady|「ハア？」|"What?"
+seen01008:724|Kotarou|「タクシーに乗って一度は言ってみたいセリフだよな…」|"That's something I always wanted to say when boarding a taxi."
+seen01008:726|Kotarou|「じゃなくて！　さっきのヤツと同じメニューにしてくれ」|"But that doesn't matter right now! Give me the same as the previous person."
+seen01008:728|Old Lady|「さっきのヤツって、ルチアちゃんと同じってこと？」|"You mean you want the same meal as Lucia?"
+seen01008:730|Old Lady|「カツなしカレー、辛さ普通でいいのかい？」|"Curry with no cutlets. Are you okay with medium spice, too?"
+seen01008:732|Kotarou|「カツなしカレー。ただし辛さは、……オバチャンの歳と同じだけだ」|"Curry with no cutlets, yeah. As for the level of spice... Make it the same as your age."
+seen01008:734|Old Lady|「あらやだよォ！　つまり何辛にしたいわけ、瑚太朗ちゃあん？」|"Oh my! Just how spicy do you want it?"
+seen01008:736|Kotarou|「決まってるじゃないか、１７辛だ。女は１７歳になったら、永遠に１７歳のままなのさ」|"Why would you even need to ask? 17! No woman has ever gotten older than that!"
+seen01008:738|Old Lady|「うっふっふ！　相変わらずうまい子だよォ！」|"Hahaha! You're always so funny!"
+seen01008:740|Old Lady|「でも本当にいいの？　１０辛だって、食べきれる子は滅多にいないよ？」|"But are you sure? Almost no one can even handle a 10 in this school."
+seen01008:742|Old Lady|「１７辛なんて、この間の激辛パフェより大変なことになっちゃうよ！？」|"I imagine 17 would be even worse than your parfait yesterday."
+seen01008:744|Kotarou|「ちなみに、先日の激辛殺人地獄パフェの辛さは何辛に相当する？」|"What level would you give to that murderous parfait from hell?"
+seen01008:746|Old Lady|「１０辛ってところだねぇ」|"About a 10, I suppose."
+seen01008:748|Kotarou|「極めて素晴らしい。頼むぜセニョリータ、１７辛だ」|"Perfect. My order stands, señorita. Give me a 17."
+seen01008:750|Old Lady|「それ、本当に瑚太朗ちゃんが食べるのかい…？」|"Are you ordering this for yourself...?"
+seen01008:752|Kotarou|「当然さ。先日のパフェは手違いがあって食べ損ねたからな」|"Of course. I lost the chance to enjoy my parfait yesterday."
+seen01008:754|Kotarou|「今度こそ辛さの限界に挑戦するのさ。黙って、死地へ赴く俺を見送ってくれ…」|"I intend to challenge the very limits of spiciness. Just see me off in silence as I embark on my journey to uncharted lands."
+seen01008:756|Old Lady|「男だねぇ…！　あいよ、１７辛～！」|"What a man! All right! Here you go, spice level 17!"
+seen01008:757||そんなわけで。俺のおぼんにはカツなしカツカレーが。|And so, the cutlet-less cutlet curry lands on my tray.
+seen01008:758||一見、それは普通に見える。|It looks normal at first glance.
+seen01008:759||しかし、ものすごい速度で回転するコマは、むしろ静止しているかに見えるもの。|However, just like a top that's spinning so fast that it looks like it's standing still...
+seen01008:760||真の王者とは、一見してそれとはわからぬものなのだ。|...the truth is always deceptive to the naked eye.
+seen01008:762|Kotarou|「よし、……一応は味見だ。ぺろり」|"All right, let's taste it, just in case. Mlep."
+seen01008:763||ぶぎゃあああぁあああああああ、ぐ、が……ぐ…ッ。|BGGGGGGGGGGGGGGGGGGGGGGGGGGGGHGHGHGHGHJGHJGJ.
+seen01008:764||そう叫びたくなるのを、何とか堪える。|My body screams in pain, but I manage to prevent it from escaping through my mouth.
+seen01008:765||こいつはマジにヤバ過ぎるぜ、１７辛…。|(Okay, this is no joke. An average person really might die from this.)
+seen01008:766||すでにカレーへの冒涜とすら言い切れる辛さだ。ＩＦＦ（識別装置）は食物でなく敵性危険物と識別するに違いない。|It's so spicy that it's essentially an insult to cooking. The IFF would likely categorize it as a hazardous substance rather than food.
+seen01008:768|Lucia|「ここ、空いてますか？　……ありがとう」|"Is this seat free? Thank you."
+seen01008:769||委員長はようやく空席を見つけ、着席したばかりのところだった。|Class Rep finds a seat and places her curry on the table.
+seen01008:770||席にカレーを置き、着席して…。|But just as she's about to sit down...
+seen01008:772|Kotarou|「あー、ズル込みだああああああ！！」|"Ahh!! Someone's jumping the line again!!"
+seen01008:774|Lucia|「何い！　誰だ、ズル込みをしたのは…！！」|"What?! Who?! Which one of you did it?!"
+seen01008:776|Lucia|「法を遵守できぬ者には正義の鉄槌で思い知らせてやる！」|"I will make sure that the hammer of justice falls on all those who disrespect the law!"
+seen01008:777||予想通り、委員長は過剰反応を示し、カレーを置いたまま、治安維持活動に向かっていく。|As usual, Class Rep overreacts and rushes off to maintain order, leaving her curry unprotected.
+seen01008:778||その隙に、彼女のカレーをひょいっと…。|I use that opportunity to switch our plates.
+seen01008:779||辛さ普通というのは大体、５辛。それが１７辛になったのだから、その戦闘力は実に３倍以上！|Medium spice is around level 5, so the one I switched for hers (17) is over three times as strong.
+seen01008:780||インド人どころか、某大佐もびっくりだ。|Not even Indian people would be able to handle that.
+seen01008:781||ちなみに、一段階違うだけでも倍は辛さが違うので、実際の辛さは何倍になるのか想像もつかない。|By the way, an increase of one level actually means that the spiciness of the dish doubles, so... I lack the mathematical pedigree to even calculate how many times spicier the thing I served her is supposed to be.
+seen01008:782||多分、スコアアタック系ＳＴＧ（シューティングゲーム）の最高倍率くらいにはなってるはずだ。|The final number probably looks like a high score in an arcade shooter.
+seen01008:783||さぁ、もう一度勝負だぞ、此花ルチア…。|(The fight is on, Konohana Lucia!)
+seen01008:784||あの１０辛のパフェを涼しげに完食して見せたお前なら。この１７辛、…どう乗り越えて見せる…！？|(You've survived my killer parfait, but will you be able to handle this?)
+seen01008:786|Kotarou|「これは見物だな」|"I can't wait."
+seen01008:788|Kotarou|「ぎゃーと叫んで飛び上がるところを見られればもちろん面白い」|"It'll be great to see her jump out of her seat screaming."
+seen01008:790|Kotarou|「だがもし、またしても涼しげに完食してみせようものならば」|"But if she ends up eating it all with a calm look on her face..."
+seen01008:792|Kotarou|「……俺たちはとんでもないレジェンド誕生の瞬間に立ち会うことになるぞ」|"...we'll end up being witness to the birth of a new legend."
+seen01008:794|Yoshino|「わけわかんねぇこと言ってんじゃねぇ」|"How long are you planning on talking to yourself?"
+seen01008:796|Yoshino|「それよりテメェ。今日の昼は断食か？」|"And are you not eating or something?"
+seen01008:798|Kotarou|「何を言ってんだ？　そういえば吉野、お前メシはどうしたんだ？」|"What are you talking about? Speaking of which, where's your plate, Yoshino?"
+seen01008:800|Yoshino|「どうやら本気でブッ殺されてぇみたいだな。表に出やがれ！！」|"It sounds like you really want to die today. Step outside!"
+seen01008:802|Kotarou|「えぇい、うるさいうるさい、静かにしろ」|"Tch, just be quiet for a moment."
+seen01008:804|Kotarou|「……お、来たぞ来たぞ。食うぞ、食うぞ…」|"...Oh, she's back! She's gonna eat it!"
+seen01008:805||テンションマックスの吉野を適当にあやしながら、委員長の様子をうかがう。|I focus my attention on Class Rep as I fend off another one of Yoshino's random angry fits.
+seen01008:806||カウンター前の治安を回復し、ようやく席に戻ってきて、最初の一口を頬張ろうという瞬間だった…。|She returns to her seat after reinstating order in the lineup and prepares to put a spoonful of my dangerous curry into her mouth.
+seen01008:807||もし普通の人間だったなら。あの１７辛カレーを一口、口にしたなら。|If she were a normal person...
+seen01008:808||古い推理物の映画なんかで、猛毒を盛られて死ぬ人ってよくいるじゃないか。|This would probably turn into a murder by poison, like one of those old detective movies.
+seen01008:809||あれみたいに、涎と炎をぶばーっと撒き散らして、悶絶しながら倒れるに違いない。|Whoever ingests this meal will literally breathe fire and collapse, motionless.
+seen01008:810||しかし、相手は１０辛の激辛パフェで、のんびりデザートタイムを堪能した激辛界の新女王だ。|However, we're dealing with the Queen of Spice here, who has already conquered my level 10 parfait... or rather, enjoyed it as if it were a perfectly good dessert.
+seen01008:811||辛いと言っても、あらほんのりピリピリ、程度にしか感じないかもしれない…。|Perhaps she'll merely think this is slightly on the spicy side.
+seen01008:812||いや、下手をすると、またしても涼やかに完食してしまうなんてこともあるのではないか…！？|Or maybe not even notice it at all, like last time.
+seen01008:814|Lucia|「はむはむ。……はむはむ。……福神漬けもおいしい。こりこりこりこり」|"Munch, munch... Munch, munch... Oh, these pickles are really good. Nom, nom, nom."
+seen01008:815||う、おおおおおおおおおおお…！！　何だとおおおおおおお…！？|U-Uooooooohh!! I can't believe this!!!
+seen01008:816||激辛界に、新女王現る……。|I bear witness to the rise of the Empress of Spice.
+seen01008:817||衝撃的瞬間は、当人にとってさも当たり前であるかのように、あっさり達成されたのだった。|We've reached a fabled moment with no fanfare; she doesn't even frown as she wolfs down that monster of a dish.
+seen01008:819|Kotarou|「んな、……馬鹿な……」|"I-Impossible..."
+seen01008:821|Yoshino|「馬鹿はテメェだ！　オレのカレーをどうしてくれるんだ！」|"You're the one who's impossible! What've you done with my lunch?!"
+seen01008:823|Yoshino|「このカツカレー、カツがねぇじゃねぇかよ！」|"I can't find a single cutlet in this cutlet curry!"
+seen01008:825|Kotarou|「あ、あぁ。勝つつもりだったんだがな」|"Ah... I truly thought victory would be mine for once."
+seen01008:827|Kotarou|「……俺の、負けだ。ガクッ」|"...I failed."
+seen01008:829|Yoshino|「ハァ？　さっきから何を言ってんだお前」|"Huh? Just what are you blathering about?"
+seen01008:831|Yoshino|「午後は早退して病院へ行け。犬猫のな」|"You should leave school early and get examined by a veterinarian."
+seen01008:833|Lucia|「うん、たまには学食のカレーも悪くないな。美味しかった」|"Phew, it's not so bad to eat in the cafeteria every once in a while. This curry was delicious."
+seen01008:835|Kotarou|「よ、…よう、委員長。今食べ終わったとこか？」|"H...Hey, Class Rep. Have you finished your meal?"
+seen01008:837|Lucia|「……て、天王寺！？」|"...T-Tennouji?!"
+seen01008:839|Lucia|「そうだが、……わ、悪いか？」|"That's right, I have... Y-You have a problem with that?"
+seen01008:841|Lucia|「私がカレーを食べてると、…そんなにも可笑しいか…！？」|"Is it strange for me to eat curry?!"
+seen01008:842||畏怖と尊敬と怪訝さの入り混じった複雑な表情で話しかけてしまったものだから。|I address her with a complex blend of admiration and fear on my face, which probably gives her the wrong idea.
+seen01008:843||委員長は警戒心バリバリでそう答える。|Class Rep tenses up, eyeing me suspiciously.
+seen01008:844||その表情には、カレーを食べてたところを見られて恥ずかしい～、という乙女チックなものは浮かんでいるものの。|It seems like her maidenly sensitivities were upset by having been witnessed eating curry.
+seen01008:845||地獄のマグマをそのままぶっ掛けたような１７辛カレーを見事完食し切ったという、偉業の達成感は微塵ほどもない。|I can't glimpse a hint of fulfillment from conquering a magmatic dish from the depths of hell on her face.
+seen01008:847|Kotarou|「まさか、また誰かのカレーと入れ替わった？」|"I didn't mix up the plates again, did I?"
+seen01008:849|Kotarou|「そんなはずはない！　味見もした。ずっと監視した！」|"No, it can't be! I tasted it! And I didn't once let it out of my sight!"
+seen01008:851|Kotarou|「誰かのと入れ替わったなら、その人間が憤死してるはず…！」|"Not to mention that whoever got that plate would've been dead by now!"
+seen01008:853|Kotarou|「間違いなく委員長は１７辛を食ったはずなんだ！」|"There's no doubt about it. Class Rep ate that cursed level 17 curry, and no one else!"
+seen01008:855|Lucia|「な、…何だ。わ、私がカレーを食べるのが、そ、そんなにおかしいか…！？」|"Wh...What? I-Is it so strange for me to enjoy curry?!"
+seen01008:857|Kotarou|「おかしい。舌か頭のどっちかおかしい」|"Yes. There's definitely something strange with either your tongue or your head."
+seen01008:858||その純白のアッパー一発で、天井と床にそれぞれキスすることができた。|I then kiss both the ceiling and the floor, courtesy of her snow white uppercut.
+seen01008:859||学食には色々メニューがあるわけだが、天井の味を確かめたヤツは、後にも先にも俺一人だろうな…。|There's all sorts of items in the cafeteria, but I bet I'll always remain the only one to ever taste the ceiling.
+seen01008:861|Lucia|「失礼だ、まったくもって失礼だ…！　女の敵！　天王寺瑚太朗ぉおおおおお！」|"How dare you?! That's... beyond rude! You, you enemy of women! Tennouji Kotarou!!"
+seen01008:862||委員長は憤慨しながら、俺の屍を尻目に、食器を返却口へ持っていく。|Class Rep carries her dishes to the return window, observing my cadaver from the corner of her eyes all the while.
+seen01008:863||……ありえん。まったくもって考えられん。|...Impossible. None of this makes any sense, no matter how I look at it.
+seen01008:864||『よくもこんな辛いカレーをー』と殴られるならまだ納得できる。|I'd understand if she had hit me for the spicy prank I pulled on her.
+seen01008:865||しかし、今のアッパーは明らかに俺の失言に対するものであって、カレーの辛さは問題視されていない。|But she didn't even bring it up; her burst of violence was caused solely by my thoughtless remark.
+seen01008:866||やはり、何かの事故があって、またしても誰かのカレーと入れ替わってしまったのか？|No way. The plates must have swapped somehow.
+seen01008:867||それともまさか、やはり本当に、激辛の先の先にはまったく違う味覚の世界が広がっているとでも言うのか…！？|Or did she truly live in a different world from the rest of us? In the distant lands of taste that lay beyond the threshold of the ultimate spice?
+seen01008:869|Kotarou|「そんな馬鹿な！　ありえん。何かの手違いがあったとしか思えん」|"This is ridiculous! Impossible! There has to have been some sort of mistake! There's no other explanation!"
+seen01008:870||やはりこれはサッカリン理論に違いない！|Or... it might be proof of my saccharine theory.
+seen01008:871||辛さは限界を超えると甘くなるという逆転現象が起こるに違いない！|The phenomenon where spiciness turns into sweetness once it reaches a certain threshold.
+seen01008:873|Kotarou|「仮説は実証を経て初めて確かなものとなる！」|"But to turn hypothesis into fact, you must produce undeniable proof."
+seen01008:874||俺はシャキン！と立ち上がると食器返却口へ駆ける。|I dash to the dish return window.
+seen01008:875||委員長の食器、これだ。間違いない…！|...And find Class Rep's plate right away.
+seen01008:877|Kotarou|「一体、このカレーに何が起こった…？」|"Just what on earth happened to this curry?"
+seen01008:879|Kotarou|「未知の化学反応？　度を超えた辛さはむしろ逆に収縮するのか！？」|"An undiscovered chemical reaction? Does the spiciness begin to recede once it passes a certain threshold?"
+seen01008:881|Kotarou|「やはりビッグバンの次に起こるのはビッグクランチだというのか…！」|"Does the Big Crunch indeed follow the Big Bang after all?!"
+seen01008:883|Kotarou|「その秘密が今っ、この皿に付着したカレーに残されている！！」|"The answer to all those questions... lies on this plate!"
+seen01008:885|Kotarou|「……いざ挑戦、１７辛の世界！！」|"...I'll challenge it myself, then. The world of level 17!"
+seen01008:887|Kotarou|「舌が焼き切れるかもな…。だが恐れるな！」|"I might lose my tongue, but my heart knows no fear!"
+seen01008:889|Kotarou|「俺こそが、味の新宇宙への到達者となるのだ…！！」|"For I know this will ascend me to the new paradigm of the cosmos!!"
+seen01008:891|Kotarou|「ぬぉおおおおおおおおおおおおおおおおおおおおおおおおおおおおお！！」|"Nuooooooooooohhh!!"
+seen01008:893|Kotarou|「ベロリ」|"Mlep."
+seen01008:895||……ジュウ。 / ほら、あれだ。熱々の鉄板に肉を敷いた時の、あのお馴染みの音だ。|That's the sound of meat frying on seething iron.
+seen01008:896||もっと言えば、熱々の鉄板を、自分の舌で直に舐めたような感じ…？|In other words, the sensation feels akin to licking... a hot frying pan.
+seen01008:898|Kotarou|「ぎゅをおおおおおおおおおおがががががが！！」|"GUOOOOOOOOOOOOOOOOOOOOOGHHH!!"
+seen01008:899||死ぬ死ぬ！　水ぅううう！　さもなきゃ塩とレモンだ！|(I'm going to die! Water! Salt and lemon! Anything!)
+seen01008:900||きっと今の俺の舌は、さぞやこんがりうまいだろうよ…！|My tongue must be quite confused.
+seen01008:901||と、とにかく、ひとつわかった。|But it's finally become clear.
+seen01008:902||委員長の食ったカレーは間違いなく１７辛だ。そこには何の化学反応も奇跡もない。ただただ無慈悲に、……１７辛！|Class Rep, without a doubt, consumed level 17 curry; no miracle or undiscovered chemical reaction had changed it. It was just... mercilessly spicy, as I should have known.
+seen01008:903||以上の実験により確認されたことは２つ。|In any case, I learned two things from the experiment just now.
+seen01008:904||１、此花ルチアのカレーは確かに１７辛だったこと。|1. The spiciness level of Konohana Lucia's curry was, without a doubt, 17.
+seen01008:905||２、それをまたしても平然と、此花ルチアは完食したこと。|2. Konohana Lucia ate it without batting an eye.
+seen01008:907|Kotarou|「何と言うことだ…」|"I can't believe this..."
+seen01008:909|Kotarou|「この命懸けの実験で得られた結果は、委員長、恐るべし、のただ一つだというのか…？」|"Does that mean that all I found out from this terrifying experiment... is that I underestimated her?"
+seen01008:911|Kotarou|「ん、何だ、これ？　モーゼ？」|"Hm? What's going on? Is Moses walking through there?"
+seen01008:912||モーゼというのはアレだ。海がぐわーっと裂けて、道が開けるというアレだ。|Moses split the Red Sea in order to cross over it.
+seen01008:913||注文と食器返却でごった返すカウンター前の人垣が、ぐわーっと裂けて開く。|In the same way, the dense crowd of students begins parting, making a tunnel leading straight to me.
+seen01008:914||そして、海の向こうには、漆黒のオーラと純白の拳を震わせ、顔を真っ赤にして激高した鬼神の姿が……。|And from it, shaking its white fists, emerges a demon in human form, a dark aura emanating from its body as its face burns in crimson fury.
+seen01008:915||そして、海のこっち側には？|And the object of the demon's furious gaze...
+seen01008:916||彼女のカレー皿を持ち、べろりとそれを舐めている俺の姿が…。|...is I, my tongue still just centimeters away from her plate.
+seen01008:918|Lucia|「ふ、………不潔不潔不潔…」|"D...Disgusting! Disgusting! Disgusting!"
+seen01008:920|Lucia|「またしてもまたしても、私のお皿を私のお皿を………」|"You did that... to my plate... yet again..."
+seen01008:922|Kotarou|「まぁ待て。この命懸けの実験で得られた科学的実験結果を聞け」|"Calm down. This was all just a scientific experiment."
+seen01008:924|Lucia|「……そうか、命に未練はないのだな」|"...I see. I guess you have no regrets, then."
+seen01008:926|Lucia|「不潔不潔不潔、変態変態変態！！　馬鹿馬鹿死んじゃえ、天王寺瑚太朗ぉおおおおおおおおおおおお！！」|"GROSS! GROSS! GROSS! YOU PERVERT! MONSTER! BEAST! DIE, YOU STUPID FOOL! TENNOUJI KOTAROUUU!!!"
+seen01008:927||……そう言えば、聞いたことがあるな。|I once heard something interesting.
+seen01008:928||光速に近付けば近付くほど、時間の流れは緩やかになるらしい。|Apparently, the closer you approach the speed of light, the slower time moves around you.
+seen01008:929||限りなく光速に近い速度で連打を食らい、フルボッコにされる俺。|As such, I feel like I've managed to observe myself receiving countless lightning-speed punches and flying into the air, all in slow motion.
+seen01008:930||宙を舞い続けながら、いやにゆっくりと進む時計の針をぼんやりと眺めているのだった…。|I watch the hands of the clock on the wall inching forward at a snail's pace as I fly past it...
+seen01008:931||テレレレ、テッテッテ～ン。レベルがあがりました。|Dan dan dandandan! You've leveled up!
+seen01008:932||称号が「女の食器を舐めた男レベル２」になりました。|You've received the title "Boy Who Licked Up a Girl's Leftovers Level 2".
+seen01008:934|Homeroom Teacher|「はい、じゃあ今日はここまで～」|"And that is all for today."
+seen01008:935||放課後は、部室に報告に行くことになっていた。|I have to go report to the club.
+seen01008:936||^|I've never attended one in my life, actually.
+seen01008:937||俺には部活の経験はない。 / だから初体験となる。|In other words, this will be my first time attending a club meeting.
+seen01008:938||少し胸が躍る。|My heart is racing.
+seen01008:939||こういうのも、たまにはいい。|This kind of feeling... isn't too bad, once in a while.
+seen01008:941|Kotarou|「っつれーしまーす」|"Exqueeze me."
+seen01008:943|Akane|「来たわね」|"Welcome."
+seen01008:945|Kotarou|「ども」|"Hi."
+seen01008:946||室内をざっと眺める。|I look around the room.
+seen01008:948|Akane|「どうかして？」|"Is something the matter?"
+seen01008:950|Kotarou|「他の部員はいるのかなって」|"I was wondering if there were any other members, actually."
+seen01008:952|Akane|「いないわよ」|"There are not."
+seen01008:954|Kotarou|「…まったく？」|"...Not a single one?"
+seen01008:956|Akane|「オカルト研究会は限りなく幽霊部に近いの」|"You could say that the Occult Research Society is something of a ghost club."
+seen01008:958|Kotarou|「最低三人はいるんでしょう、愛好会や研究会でも」|"Um, I'm pretty sure you need at least three members to establish a society or whatever."
+seen01008:959||そういう規則だ。|I remember that being one of our school rules.
+seen01008:961|Akane|「我が部室の有様を見て、ここがまともな研究会だと思えて？」|"Does this room look like it belongs to an average society to you?"
+seen01008:963|Akane|「だとするなら、それはおまえの現状認識能力について非常にかわいそうな評価を下すことになるわよ」|"If it does, then I would have no choice but to question your ability to perceive reality."
+seen01008:965|Kotarou|「…」|"......"
+seen01008:966||まともじゃないことはわかりきっている。|It takes only a single glance to tell that this place isn't normal.
+seen01008:967||問題は、どうやってこの状況を学校に認めさせるかだ。|The question I have is how she got the school to allow this at all.
+seen01008:968||まさか無断でここまで改装したわけでもあるまい。|There's no way she just renovated a whole room without official permission.
+seen01008:969||本当に何者なんだ、この女は…|Seriously, who on earth is this woman?
+seen01008:971|Akane|「書類の上では、部員は定員を満たしているけれど」|"We have enough members on paper, but..."
+seen01008:973|Kotarou|「幽霊部員」|"None of them actually attend. Almost as though they're ghosts."
+seen01008:975|Akane|「その通り」|"Exactly."
+seen01008:977|Kotarou|「幽霊部員ばかりの幽霊部が幽霊問題を解決…」|"So your ghost club solves ghost troubles with its ghost members."
+seen01008:979|Kotarou|「すごいことですよね、こりゃあ」|"That's pretty incredible, when you think about it."
+seen01008:981|Akane|「ああ、結果が出たのね」|"Oh, it sounds like you've got something to report to me."
+seen01008:983|Kotarou|「悲しい結末がね…」|"Well, the end result was pretty bittersweet."
+seen01008:984||昨夜のことについて話した。|I tell her about last night.
+seen01008:985||証拠品としてボロボロになった式神も持参した。|And then I show her the shreds of paper that used to be a shikigami.
+seen01008:987|Akane|「…そう、効き目があったの」|"I see... So it actually worked."
+seen01008:989|Akane|「ふうん」|"Hmm."
+seen01008:991|Kotarou|「いやぁ、これモノホンっす」|"Yeah, these things are the real deal."
+seen01008:992||陰陽道の実在に、俺は興奮を抑えきれない。|I can't contain my excitement at having proven the existence of exorcist abilities.
+seen01008:994|Kotarou|「式神はこれからのトレンドになるかもっ」|"I wouldn't be surprised to see shikigami becoming a big fad one day."
+seen01008:996|Akane|「びっくりくりくりね」|"Most surprising indeed."
+seen01008:998|Kotarou|「…」|"......"
+seen01008:1000|Kotarou|「あんたが作ったんでしょ？」|"You made them yourself, didn't you?"
+seen01008:1002|Akane|「いいえ、私ではないのよ」|"No, they weren't mine."
+seen01008:1004|Akane|「もともとここにあったもの。いわばゴミね」|"I found them in one of those old boxes, among other similar trash."
+seen01008:1006|Kotarou|「！？」|"...?!"
+seen01008:1008|Akane|「過去のオカ研のメンバーが入手したか、作ったかしたのでしょうね」|"They were probably acquired or made by the previous members of the Occult Research Society."
+seen01008:1010|Kotarou|「………」|"......"
+seen01008:1012|Akane|「効果があって良かったじゃない」|"But I'm glad they proved to be effective."
+seen01008:1014|Akane|「まさか本物だったとは思わなかったけれど」|"I would have never suspected they were actually real."
+seen01008:1016|Akane|「感謝なさいな、幸運を呼びし私に」|"You are free to thank me for bringing you such good fortune."
+seen01008:1018|Kotarou|「もしニセモノだったら…」|"So if they happened to be fake..."
+seen01008:1019||ぶるっと震える。|I shudder.
+seen01008:1021|Kotarou|「危ない橋渡ってたなぁ俺…」|"I'm walking on a tightrope here..."
+seen01008:1023|Kotarou|「あんないいやつだったのに…俺を守ってこんなズタボロになっちまったんですよ？」|"She was such a nice girl, and look at what happened to her for trying to protect me."
+seen01008:1025|Akane|「…どういう現象なのかしら。不思議だわ」|"...I can't even imagine what kind of phenomenon this could be."
+seen01008:1027|Akane|「カラクリは置いて素直に結果を見ると、一日一枚本人にかわって呪いを引き受けてくれるということになるのかしら」|"The mechanism aside, I suppose they function by taking your curse onto themselves."
+seen01008:1029|Akane|「なら三枚あったから、あと二日はゆっくり休めるんじゃなくて？」|"We had three, so you can probably look forward to about two more nights of peaceful sleep."
+seen01008:1031|Kotarou|「そうか、残り二枚じゃ抜本的解決じゃないな…」|"I see. That doesn't sound like a long-term solution."
+seen01008:1033|Akane|「心配しないでも二日もあるなら考えておくわよ」|"Don't worry. I'll think of something before then."
+seen01008:1035|Akane|「…怪しいアイテムならいくらでもあるのだし」|"...This room is full of strange trinkets, anyway."
+seen01008:1037|Kotarou|「よく聞こえませんでした。今なんて？」|"I'm sorry, I didn't catch that. What did you just say?"
+seen01008:1039|Akane|「解決したも同然よ」|"I said, your problem is as good as solved."
+seen01008:1041|Kotarou|「な、なんて頼りになる人なんだ…来て良かった」|"How reassuring! I'm really glad I came here!!"
+seen01008:1043|Akane|「報告は欠かさぬこと」|"Just make sure to report everything that happens to me."
+seen01008:1045|Kotarou|「わかりました」|"Understood."
+seen01008:1047|Kotarou|「ところで先輩、オカルト研究会ではどんな活動をしているんですか？」|"By the way, what kind of activities does the Occult Research Society usually partake in?"
+seen01008:1048||朱音は怪訝な顔をした。|Akane gives me an exasperated look.
+seen01008:1050|Akane|「…していないわよ、活動だなんて」|"We don't partake in anything."
+seen01008:1052|Kotarou|「しかし部室がある」|"But you've got a club room here."
+seen01008:1054|Akane|「私室よ」|"It's my personal room."
+seen01008:1056|Kotarou|「そんなばかな」|"That's, uh... ridiculous."
+seen01008:1058|Akane|「ひとつ言っておくわ」|"Let me tell you something."
+seen01008:1060|Akane|「まずこの部室のことだけど、みだりに人に話さないこと」|"Firstly, regarding this room. I would appreciate if you didn't go around babbling about it to people."
+seen01008:1062|Kotarou|「…秘密の部屋だと」|"...The club room's a secret. Got it."
+seen01008:1064|Akane|「大きな声では言えないけど、この部室、あまりきれいな経緯で用意されたものじゃないのよ。だから、ね」|"I can't say it too directly, but this club room didn't exactly come into my hands through entirely legal means, so... You understand, don't you?"
+seen01008:1066|Kotarou|「なるほど。権力と癒着するなどして確保したと」|"I see. You got it through your connections. Understood."
+seen01008:1068|Kotarou|「さすがです先輩」|"I'd expect nothing less from you."
+seen01008:1070|Akane|「そうそう教育委員会やＰＴＡなどの有力組織とエンヤコラ…」|"Yeah. I had to rely on many favors from the school council, the PTA, and..."
+seen01008:1072|Akane|「って、何を言わせるの。舐めているの、おまえ？」|"Wait. What are you making me say? Are you mocking me, Tennouji?"
+seen01008:1074|Kotarou|「自滅したのあんたでしょ…」|"Sorry, but I'm pretty sure you dug your own hole there."
+seen01008:1076|Kotarou|「しかし癒着とか、現実味のない話」|"In any case, I find it all a little hard to believe."
+seen01008:1078|Kotarou|「どうやって学校側を納得させてるのかって思いますよ」|"It couldn't have been easy to make a government institution like a school just let you do as you please."
+seen01008:1080|Akane|「本当にわからないの？」|"You really cannot tell?"
+seen01008:1082|Kotarou|「まさか…魔法で？」|"Don't tell me you used... magic?"
+seen01008:1083||朱音は答えず、かわりにニタリと笑った。|Akane only smiles meaningfully.
+seen01008:1085|Akane|「ふふふ、黒魔法…」|"Heh heh heh... Black magic..."
+seen01008:1087|Kotarou|「く、黒魔法…」|"B-Black magic..."
+seen01008:1089|Kotarou|「ファイアボールとか」|"Like, fireball?"
+seen01008:1091|Akane|「撃てるわけがないでしょう」|"Who do you think I am?"
+seen01008:1093|Kotarou|「じゃサンダー」|"What about... thunder?"
+seen01008:1095|Akane|「うつけ」|"You buffoon."
+seen01008:1097|Kotarou|「うつけて…」|"......"
+seen01008:1098||昔の人か。|She sounded like an old lady when she said that.
+seen01008:1100|Akane|「仕方ないわね。黒魔術の深奥…少しだけ教えてあげましょう」|"I suppose I have no choice. Let me tell you a little about the true nature of black magic."
+seen01008:1102|Akane|「私のもとにはいろいろな筋から様々な情報が入ってくる」|"Due to certain circumstances, a lot of information happens to come my way."

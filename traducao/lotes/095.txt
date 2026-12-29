@@ -1,0 +1,300 @@
+seen01103:820|Kotarou|「超にげえ…食えんのホントにこれ」|"This is bitter as hell... You absolutely sure this is edible?"
+seen01103:822|Sakuya|「だまされたと思いましたか？」|"Did you think I tricked you?"
+seen01103:824|Kotarou|「まあ、多少」|"A bit."
+seen01103:826|Sakuya|「でしょう。だましましたからね」|"I would think so. I did trick you, after all."
+seen01103:828|Kotarou|「…食え、てめーも食え」|"...Eat this crap yourself!!"
+seen01103:830|Sakuya|「冗談ですよ。大人気ないですね」|"It was just a light jest. No need to throw a tantrum like a little child."
+seen01103:832|Kotarou|「こんなもんわざわざ用意してるあんたのほうが大人気ないわい」|"And it was very mature to go out of your way to prepare such an elaborate prank!"
+seen01103:834|Sakuya|「そうですね。準備しているとき、年甲斐も無くちょっぴり楽しかったです」|"Indeed. I found myself so excited with my work that I almost forgot my age."
+seen01103:836|Kotarou|「………」|"......"
+seen01103:838|Kotarou|「そういや、あんた歳いくつよ」|"How old are you, anyway?"
+seen01103:840|Sakuya|「さあ？　瑣末なことですね」|"Ah, that's a matter of little significance."
+seen01103:842|Kotarou|「へいへい…」|"Whatever you say."
+seen01103:843||こいつにこう言われた時は、確実にその後まともに応えない。|It's impossible to get anything out of him after that line.
+seen01103:845|Sakuya|「ちなみにこちらはキャビアに卵、よく炒めたオニオンを混ぜ、オリーブオイルとビネガー、塩胡椒で味を調えレモンで香り付け、最後にパセリを軽く振ったものです」|"Incidentally, this is a little snack of caviar, eggs, and well-simmered onion in olive oil and vinegar. I seasoned it with sea salt, scented it with lemon, and sprinkled some parsley on top."
+seen01103:847|Sakuya|「お手軽でお恥ずかしい限りですが」|"I am deeply ashamed to offer such a plain dish, but please help yourselves if it piques your interest."
+seen01103:848||十分手間かかってる気もします。|Plain, my ass.
+seen01103:850|Akane|「どうせならそのまま出してくれればよかったのに」|"You could've given it to us from the very start."
+seen01103:852|Sakuya|「いえいえ、量が大変少なかったので、こうして皆さんに味わっていただこうかと」|"Unfortunately, I only managed to prepare very little of it, so I decided to offer it as a little appetizer at best."
+seen01103:854|Kotori|「おいしーねー」|"It's gooood..."
+seen01103:856|Sizuru|「はむはむ」|"Munch, munch, munch."
+seen01103:857||こくこくと頷く。|Sizuru nods hurriedly.
+seen01103:859|Sakuya|「そうそう、こちらは以前にうんこ野郎君が食べ損ねたサンドイッチです」|"Speaking of which, here are the leftover sandwiches Shitheadrou failed to finish the other day."
+seen01103:861|Sakuya|「わざわざあなたのためにご用意しましたので、よろしければ感謝しつつ頬張っていただけますか」|"I went out of my way to prepare them for you, so if you prefer, you could use them to fill your belly with utmost gratefulness."
+seen01103:863|Kotarou|「野郎にランクダウンしてる上にやたら恩着せがましいが…」|"That's quite a thing to ask after promoting me to shithead, but..."
+seen01103:865|Kotarou|「なんだ、結局俺のために作ってくれたのか？」|"Hrm. You actually did make them just for me?"
+seen01103:867|Sakuya|「…別にそういうわけでは」|"...I-I wouldn't phrase it like that exactly."
+seen01103:869|Kotarou|「なにそのツンデレっぽいけど偉いドライな全く萌えない反応」|"What's with that sudden tsundere reaction? Though it's kind of... weak."
+seen01103:871|Sakuya|「さあ？　どうでしょうね」|"I wouldn't know."
+seen01103:873|Chihaya|「まあ食べてみてください。美味しいですよ」|"Please try them. They're good."
+seen01103:875|Kotarou|「ふうん？」|"Hm?"
+seen01103:876||ちはやに勧められるまま食べてみる。|I'll trust Chihaya on this one.
+seen01103:878|Kotarou|「…ほむ」|"...Hromf."
+seen01103:879||一口。|I take a bite.
+seen01103:880||…てか、やたらちはやが注目してくるのでとても食べづらい。|...I feel a burning stare that's making it difficult to chew.
+seen01103:882|Kotarou|「ふむぐむぐ」|"Munch, munch."
+seen01103:883||しかし、サンドイッチは相変わらず変な声が出るほど美味い。|That said, the sandwich is just as delicious as before, forcing odd noises out of me once again.
+seen01103:885|Chihaya|「どうですか？」|"How was it?"
+seen01103:887|Kotarou|「んむぐ…うめえ」|"Nghm... Phew. It was great."
+seen01103:889|Chihaya|「そうですかー」|"I see!"
+seen01103:891|Sakuya|「良かったですね、ちはやさん」|"Congratulations, Lady Chihaya."
+seen01103:893|Chihaya|「い、いや、別に良かったとかないですし…」|"H-Huh? You're exaggerating..."
+seen01103:895|Kotarou|「？」|"...?"
+seen01103:896||なんでちはやが照れるのか。|Why is she blushing all of a sudden?
+seen01103:898|Kotarou|「なんだ、ちはやが用意してくれたん？」|"Hm? Could it be you made these, Chihaya?"
+seen01103:900|Sakuya|「ハハハうぬぼれも大概にしたほうがよろしいですよ？」|"Hahaha, I would advise not to forget who you are, my dear friend."
+seen01103:902|Kotarou|「………」|"......"
+seen01103:903||深く追求すると御付のナイト様が怖そうだった。|My health may be in danger if I push any further.
+seen01103:904||ただ、そうだとしたら…。|But if that's true...
+seen01103:906|Kotarou|（…可愛いとこ、あるじゃん）|(...I didn't know she could be cute like that.)
+seen01103:907||そう思い、俺の頬が微妙に綻ぶのを感じた。|The corners of my lips curl up.
+seen01103:908||昼食も終わり、再び作業に。|Lunch ends, and we return to work.
+seen01103:910|Kotarou|「へいへーいはいなーとんかんとんかーんっと」|"Hey! Hey! Bam! Bam! Yay!"
+seen01103:911||俺の担当はのこを掛けた材木を組み上げ、かすがいで止める作業。|My job is to assemble the planks and join them together with an iron clamp.
+seen01103:912||要はレイズドベッドとやらの組み立てだ。|In short, I'm in charge of making the so-called raised beds.
+seen01103:914|Chihaya|「まだですかー」|"Aren't you done yet?"
+seen01103:916|Kotarou|「まてまて、重いんだってこの木…」|"Hold on a second. This wood is heavy, okay?"
+seen01103:917||四角に組んだ枕木の上にレンガの破片を敷き、隙間を作ってから、さらに二段目を乗せる。|I assemble the planks into a rectangle, fill it with brick fragments, and place another wooden rectangle on it while being sure to leave a gap.
+seen01103:918||んで再びかすがいをトンカンするわけである。|After that, I use the iron clamp again.
+seen01103:919||これが材木も硬いし、結構デカくて頑丈なかすがいを使ってるせいで、中々の重労働だ。|We need to use a big, sturdy clamp for wood this hard, so this is more physically demanding than it looks.
+seen01103:921|Kotarou|「ふっふーん」|"Hmhmhm."
+seen01103:922||でも結構楽しい。鼻歌交じりに手を動かす。|But it's fun. I continue working while humming a song under my breath.
+seen01103:924|Kotarou|「ビバ、ものづくり…」|"Viva la making things..."
+seen01103:926|Chihaya|「楽しそうですねえ」|"You seem to be having fun."
+seen01103:928|Kotarou|「てかちはやも手伝えよ」|"Would it kill you to help me a little?"
+seen01103:930|Chihaya|「手伝ってるじゃないですか。私は運ぶのが仕事ですよ」|"I am! My job is to carry stuff!"
+seen01103:931||この枕木、一個でもくそ重いんだが…。|These lengths of wood are incredibly heavy...
+seen01103:932||平気でそれを三本抱えているちはやは、何か人としておかしい。|There's something seriously wrong with Chihaya. She's carrying three of them like it's no big deal.
+seen01103:934|Kotori|「こっちはシャクナゲとギボウシかな？　足元にジャノヒゲで道の境作るかんじ」|"I think hymenanthes and plantain lilies would look good here, and we could use mondo grass to mark the boundary near the road."
+seen01103:936|Akane|「いいんじゃない？　でもちょっとごちゃごちゃしすぎね。和風にするならフウチソウとかもいいわよ」|"That sounds fine, but I feel you might be cramping one area with too many things. I think hakone grass would be better here, if you're going for a Japanese style."
+seen01103:937||あの二人は頭脳労働。|Those two are responsible for the mental tasks.
+seen01103:939|Sizuru|「なめくじさんだ」|"Look, it's a slug."
+seen01103:941|Lucia|「………」|"......"
+seen01103:942||なめくじをスコップで拾い上げる静流に、微妙にあとずさるルチア。|Sizuru raises a slug on her shovel, while Lucia steps away from her.
+seen01103:944|Kotori|「あー、しずちゃんなめなめはガーデニングの天敵ー」|"Ah, Sizu, those slimy things are the sworn nemesis of gardening!"
+seen01103:946|Kotarou|「あー、そういや俺もベランダの鉢の根っこやられたな」|"Ah, I remember one of the pots on my balcony falling prey to them."
+seen01103:948|Sizuru|「………！！」|"...!"
+seen01103:950|Sizuru|「おまえは敵だったのか…！！」|"So you were our enemy...!!"
+seen01103:951||友に裏切られた感じの凄まじい衝撃を受けたようだ。|Sizuru looks like she was just betrayed by a dear friend.
+seen01103:953|Kotori|「外の溝にぽいしてきてね」|"Throw it in a ditch over there."
+seen01103:955|Sizuru|「………」|"......"
+seen01103:957|Sizuru|「さらばなめなめ…」|"Farewell, slimy slug."
+seen01103:958||つかの間の友との別れであった。|It's like I'm watching two close friends being separated.
+seen01103:960|Lucia|「…いいから、穴は私が掘る。静流は苗を…」|"...I-I'll dig the holes, so you can take care of the seedlings instead."
+seen01103:962|Sizuru|「………」|"......"
+seen01103:964|Lucia|「わー！　ここここっち向けるなー！！」|"Wah!! Don't get that thing near me!!"
+seen01103:966|Sizuru|「？」|"...?"
+seen01103:968|Lucia|「な、なめっ！　だめー！！」|"S-Slimy...!! N-No...!!"
+seen01103:970|Sizuru|「？？？」|"...???"
+seen01103:971||苗を植えつけながら楽しく追いかけっこをしているようだった。|Looks like they're having fun playing tag.
+seen01103:972||んで、あの男はというと。|As for THAT man.
+seen01103:974|Sakuya|「フッ…」|"Heh."
+seen01103:975||スタイリッシュに樹の剪定をしていた。|He's pruning the trees with utmost grace.
+seen01103:977|Kotori|「咲夜さん、そこは切り過ぎないでね。今回のテーマは木陰を生かしたガーデニングー」|"Mr. Sakuya, don't go too far over there. Our current theme depends on that shade."
+seen01103:979|Sakuya|「了解いたしました。ではここはこのくらいでいいですね」|"Understood. I assume this should be enough for this tree, then?"
+seen01103:981|Kotori|「じゃあ、あっちはねぇ…」|"Yep. Next, I'd like you to..."
+seen01103:982||小鳥から指示を受けつつなため、作業速度は抑えがちなようだ。|His pace has slowed dramatically, since he's now asking Kotori for directions with more subtle tasks.
+seen01103:983||ま、周りはどうあれ、とりあえず俺は俺の作業を続けよう。|Well, everyone has their own jobs, so I'll just focus on mine.
+seen01103:985|Kotarou|「ヘイちはや、木材そっち押さえてくれよ」|"Chihaya, can you hold the opposite end of this for me?"
+seen01103:987|Chihaya|「それくらい一人でやってください」|"You can do it yourself."
+seen01103:989|Kotarou|「だって重いんだもんこれ」|"It's too heavy for me."
+seen01103:991|Chihaya|「非力ですねえ瑚太朗は」|"You're such a weakling."
+seen01103:993|Kotori|「ちーちゃん、折角のベランダだからちょっとプランターでも置きたいんだけど」|"Chii, you have a beautiful veranda going to waste, so I was thinking of placing some greenery there, too."
+seen01103:995|Chihaya|「あ、はい。じゃあちょっと何か見繕ってきます？」|"Ah, okay. Would you like me to go and look for some pots for you?"
+seen01103:997|Sakuya|「こちらが一段落しましたら、私が行ってきましょう」|"I shall go as soon as I finish this task."
+seen01103:999|Kotori|「うん、じゃあ咲夜さんで」|"Okay, I think it'd be faster if you went, Mr. Sakuya."
+seen01103:1001|Sakuya|「承知いたしました」|"Understood."
+seen01103:1003|Akane|「こっちはどうするの？」|"What are you going to do with this area?"
+seen01103:1005|Kotori|「えーとねえ…」|"Umm..."
+seen01103:1007|Chihaya|「………」|"......"
+seen01103:1009|Kotarou|「どうしたよお嬢」|"Is something the matter, Milady?"
+seen01103:1011|Chihaya|「なんか楽しいですね」|"It's pretty fun, isn't it?"
+seen01103:1013|Kotarou|「とんかんするのも結構楽しいよ」|"It's pretty fun to swing the hammer, too."
+seen01103:1015|Chihaya|「それは瑚太朗のお仕事です」|"You're not going to trick me into helping you."
+seen01103:1017|Kotarou|「手伝えよなあ。お前ずっとそれ抱えたままじゃん」|"Geez. You're just standing there with that timber on your shoulder."
+seen01103:1019|Chihaya|「瑚太朗が組み終わったら乗っけてあげますよ」|"I'll put it on top once you finish assembling your thing."
+seen01103:1021|Kotarou|「へいへい…」|"All right."
+seen01103:1022||とんかんとんかん。|*klunk* *klunk* *klunk*
+seen01103:1024|Sizuru|「ことりー」|"Kotori."
+seen01103:1026|Kotori|「はーい、なにー？」|"Yes, what is it?"
+seen01103:1028|Lucia|「何かみすぼらしくなってしまったぞ。苗が足りないんじゃないか？」|"It looks kind of empty. Are you sure we planted enough?"
+seen01103:1030|Kotori|「最初はしょうがないねぇ。でもちょっと経ったらすぐ成長するから大丈夫さー」|"That's how it looks at the beginning, but they'll grow out and cover everything real quick."
+seen01103:1031||騒がしく後ろでも作業が続けられている。|They've been busy working behind my back despite all the clamor.
+seen01103:1033|Kotarou|「楽しいか」|"Having fun?"
+seen01103:1035|Chihaya|「そうですねえ」|"Yeah."
+seen01103:1037|Chihaya|「…なんでしょうね。あんまりこういうことって今までありませんでしたから」|"...I don't know how to describe it. It's something I've never done before."
+seen01103:1039|Chihaya|「だから、楽しいんですよ。たぶん」|"It's quite a bit of fun. I think."
+seen01103:1041|Kotarou|「そうねえ」|"Yeah."
+seen01103:1042||明るい笑顔だった。|Chihaya has a broad smile on her face.
+seen01103:1043||みんなの声も、俺の耳にはその楽しさの一部分。|Everyone's voices echoing around me makes it feel even more upbeat and fun.
+seen01103:1044||だから、ちはやがそう感じてくれているなら、俺はこの集まりを作った意味があるというものだ。|As such, it feels like there was meaning to organizing something like this... Even if it was only to have Chihaya feel like this.
+seen01103:1045||嬉しくなった。|It makes me happy.
+seen01103:1047|Kotarou|「これ出来上がってもさ」|"After we're done with this..."
+seen01103:1048||とんかんとんかんしながら、ちはやに話しかける。|I address her while I continue hammering.
+seen01103:1050|Chihaya|「はい？」|"What?"
+seen01103:1052|Kotarou|「またなんかみんなでやりたいよな」|"It'd be cool if we could do something together again."
+seen01103:1054|Chihaya|「そうですね」|"Yeah."
+seen01103:1056|Kotarou|「ああ。収穫祭とかあるかあ」|"Ah, right... The Harvest Festival's just around the corner."
+seen01103:1058|Chihaya|「楽しいでしょうね」|"It sounds like fun."
+seen01103:1060|Kotarou|「決まってるだろ」|"Of course."
+seen01103:1061||楽しいに決まってる。|There's no doubting that.
+seen01103:1063|Chihaya|「…いいんでしょうか」|"...You sure it's okay?"
+seen01103:1065|Kotarou|「なにが」|"What's okay? What do you mean?"
+seen01103:1067|Chihaya|「…なんだかよくわかりませんが」|"...I don't really know myself."
+seen01103:1069|Chihaya|「楽しくていいのかなぁ…」|"I wonder if it's okay for everything to be so fun."
+seen01103:1071|Kotarou|「いいに決まってるじゃん。楽しくて悪いことってなんだよ」|"Why wouldn't it be? There's nothing wrong with things being fun."
+seen01103:1072||そう、言い切る。|I declare it with conviction.
+seen01103:1074|Chihaya|「瑚太朗はいつもそうですね」|"You're always like that, Kotarou."
+seen01103:1076|Kotarou|「俺はいつだって楽しいぞ」|"Yep. I'm always having fun."
+seen01103:1078|Chihaya|「そうですね」|"Yeah."
+seen01103:1079||願うなら。 / この先も、その先にもずっと。|If I could only have one wish...
+seen01103:1080||楽しいことばかりが待っていることを。|I'd ask for fun stuff like this to continue forever.
+seen01103:1081||^|Forever and ever.
+seen01103:1083|Kotori|「みみずさんはいい土の味方ー」|"Earthworms are allies of good soil!"
+seen01103:1085|Sizuru|「仲間か…」|"You're a friend...?"
+seen01103:1087|Lucia|「う…」|"Ugh..."
+seen01103:1089|Akane|「…クレマチスのアーチでもあったら美しいんだけど…」|"It'd be nice if you could make an arch out of clematis here."
+seen01103:1091|Sakuya|「ベランダ用の鉢を持ってまいりましたよ。こちらでよろしいでしょうか」|"I brought pots for our veranda. Are those going to be all right?"
+seen01103:1093|Kotori|「おっけー。重い鉢のほうが風に強いし安定しそう」|"Okay. Heavy and stable pots are better in windy areas, so that was a good choice."
+seen01103:1095|Chihaya|「あ、じゃあ私それやりますっ」|"Ah, I can do that."
+seen01103:1097|Kotarou|「おいい材木持ってくなっ！！」|"Hey, you're taking my timber away!!"
+seen01103:1098||こんな、みんなと一緒の。|Together, our hearts are united towards a single goal.
+seen01103:1100|Kotarou|「おらーがむらーのいちばんたいしょうー♪」|"I'm theee♪ beeeest carpenteeer♪ in the whoooole♪ knoooown uuuuniiiiveeeerse♪"
+seen01103:1101||とんかんとんかん。|*klunk* *klunk* *klunk*
+seen01103:1103|Sizuru|「げじげじさんだ」|"Look, it's a centipede."
+seen01103:1105|Lucia|「ぎゃぁー！！　こっちくるなこっちくるなっ！！」|"Gyaah!! Don't come near me!! Go away!!"
+seen01103:1107|Kotori|「いいよー、びゅーてぃふる！　そうそうその感じその感じ～」|"Yes! That's striking! Marvelous! Keep going!"
+seen01103:1109|Chihaya|「ぎゃああああはしごから落ちますー！！」|"Gyaaaaaaaa...!! My ladder is falling!!"
+seen01103:1111|Sakuya|「大丈夫ですかちはやさん」|"Are you okay, Lady Chihaya?"
+seen01103:1113|Akane|「なんであなたがこんなの登るのよ」|"Why would you even climb one to begin with?"
+seen01103:1115|Chihaya|「登ってみたかったんですー」|"I wanted to see how things looked from up there!"
+seen01103:1117|Kotarou|「ヘイ！　ヘイ！！　ＦＵーＷＵーＵＨー♪」|"Hey! Hey! FU-WU-UH!♪"
+seen01103:1118||とんかんとんかん。|*klunk* *klunk* *klunk*
+seen01103:1119||俺の美声ととんかちのドラミングをバックにみんなの作業は進んでいく。|Work continues, with my beautiful voice and the drumming of my hammer acting as background music.
+seen01103:1121|Akane|「ところでさっきからうるさいわよ」|"You know, your horrible squeaking is starting to get more and more annoying."
+seen01103:1123|Chihaya|「瑚太朗歌下手ですねえ」|"You're really bad at singing, Kotarou."
+seen01103:1125|Kotarou|「…ごめんなさい」|"...I'm sorry."
+seen01103:1126||とんかんとんかん…。|*klunk* *klunk* *klunk*
+seen01103:1127||ドラムンベースになった。|I'm more confident in my drumming, anyway.
+seen01103:1128||程なくして、レイズドベッドが完成。|And before long, the raised bed is complete.
+seen01103:1129||あとはルチアと静流に苗を植え付けてもらって完了だ。|All we have left is for Sizuru and Lucia to plant the seedlings inside it.
+seen01103:1130||その作業にはベランダで色々といじっていた小鳥も入ることになった。|Kotori returns from the veranda to help them out.
+seen01103:1131||俺とちはやはちょっぴり休憩。|Meanwhile, Chihaya and I are told to take a break.
+seen01103:1133|Chihaya|「ちょっとはしご借りますねー」|"I'll borrow that ladder real quick."
+seen01103:1135|Kotarou|「また落ちるぞ」|"You're gonna get hurt again."
+seen01103:1137|Chihaya|「大丈夫です、今度は気をつけます」|"It's going to be okay. I'll be more careful this time."
+seen01103:1139|Kotarou|「大体何に使うんだよ」|"What do you need it for, anyway?"
+seen01103:1141|Chihaya|「ベランダのほうを見たいんです」|"I want to check the veranda."
+seen01103:1143|Kotarou|「家の中とおっていけばいいじゃん」|"You can just use the stairs in your house."
+seen01103:1145|Chihaya|「…そうですけどー」|"I know, but..."
+seen01103:1146||はい、要は使ってみたいだけですね。|Yeah, whatever. I know she just wants to play with the ladder.
+seen01103:1148|Kotarou|「…止めておいたほうがいいかなー」|"...I wonder if I should stop her."
+seen01103:1150|Chihaya|「大丈夫ですってば」|"I'm going to be okay!"
+seen01103:1152|Chihaya|「とにかく貸してください」|"Anyway, give it to me."
+seen01103:1153||がしゃん、と音を立てて運び出す。|She heaves it over her shoulder with a clang.
+seen01103:1155|Kotarou|「………」|"......"
+seen01103:1156||付いていく。絶対こいつ落ちる。|I chase after her, anticipating a mighty crash.
+seen01103:1158|Chihaya|「…なんで瑚太朗まで来るんです」|"...Why are you following me?"
+seen01103:1160|Kotarou|「心配だから」|"I'm worried."
+seen01103:1162|Chihaya|「大丈夫…」|"I'm going to be―"
+seen01103:1163||一瞬。|Suddenly.
+seen01103:1164||風が吹いた。|A gust of wind.
+seen01103:1165||頭上で乾いた音がする。|I hear a clang above my head.
+seen01103:1166||はしごが何かとぶつかった音だ。|The upper tip of the ladder seems to have hit something.
+seen01103:1168|Kotarou|「！？」|"...?!"
+seen01103:1169||鉢が…！！|It's a pot...!!
+seen01103:1171|Kotarou|「あぶねぇっ！！！」|"Get out of there!!"
+seen01103:1173|Chihaya|「あっ…」|"Ah..."
+seen01103:1174||とっさに俺は駆け出す。|I dash towards her.
+seen01103:1177||………。 / …………。 / …落ちてこない？|(...Huh? Where'd the pot go?)
+seen01103:1179|Chihaya|「い、痛いですー」|"Y-You're hurting me!"
+seen01103:1180||俺が押し倒す形になったちはやも、下でうめいている。|Chihaya squirms underneath me.
+seen01103:1182|Sakuya|「大丈夫ですか？」|"Are you all right?"
+seen01103:1183||俺たちを、眼鏡の外れた咲夜が見下ろしていた。|Sakuya looks down on us, glasses gone from his face.
+seen01103:1185|Sakuya|「間に合ったようですね。良かった」|"It seems I made it in time. Thank goodness."
+seen01103:1187|Kotarou|「あ、あんた…」|"Y-You gotta be kidding me..."
+seen01103:1188||状況はすぐに理解できた。|It's clear what happened.
+seen01103:1189||『この男は俺たちに向かって落ちてくる鉢を、自分の身体で防いだ』んだ。|He used his own body to protect us from the falling pot.
+seen01103:1191|Kotarou|「ち、血出てんぞ…」|"Y-You're bleeding."
+seen01103:1194|Sakuya|「はい？　ああ、流血していますね」|"What? Oh, it appears I am."
+seen01103:1196|Kotarou|「はい？　じゃねえだろ！！　お前頭打ったんじゃねえか！？」|"How can you act this normal?! That thing got you on the head!!"
+seen01103:1198|Kotori|「え、どうしたのー？」|"Huh? What happened?!"
+seen01103:1200|Sizuru|「血だ」|"It's blood."
+seen01103:1202|Chihaya|「さ、咲夜！！　大丈夫なんですか！？」|"S-Sakuya!! Are you okay?!"
+seen01103:1204|Sakuya|「ご心配には及びません」|"You needn't worry about a scratch of this caliber."
+seen01103:1206|Sakuya|「そんなことよりご無事で何よりでした」|"Rather, I'm glad to see you safe and sound."
+seen01103:1208|Kotarou|「バカヤロウ！！　とにかく手当てだ！！」|"You idiot!! We've got to bandage that right away!!"
+seen01103:1211|Sakuya|「…大げさな。ちょっぴり頭を切っただけですよ」|"...You're exaggerating. It's just a minor cut."
+seen01103:1213|Kotarou|「大ごとだろうが！！」|"You could have a concussion, you fool!!"
+seen01103:1214||強引に咲夜を連れて家の中へ。|I pull Sakuya inside the house.
+seen01103:1217|Sakuya|「ほら、もう出血が止まりました。大したことはないでしょう」|"See? The blood's stopped already. It was nothing, like I said."
+seen01103:1219|Sakuya|「頭に鉢の直撃を受けたわけじゃありません。腕に当たって割れただけです。鋭い破片で少し切ってしまったようですね」|"The pot didn't hit me on the head. It shattered on my shoulder, and one of the pieces seems to have cut my head slightly."
+seen01103:1220||ほら、と袖を見せる。鉢の底らしい土の模様が浮かんでいた。|He shows me his sleeve, covered with a pattern of soil stains.
+seen01103:1222|Kotori|「でも結構血が出てたよ…」|"But that was quite a lot of blood."
+seen01103:1224|Sakuya|「頭部の出血などそういうものです。浅くても出血が多いのはごく普通ですね」|"That's not unusual for head injuries... There's usually a lot of blood, even if it's just a shallow cut."
+seen01103:1226|Kotarou|「…だからはしごなんて使うなって言ったんだよ」|"...That's why I told you to stay away from that ladder."
+seen01103:1228|Chihaya|「し、仕方ないじゃないですか…急に風が吹いてきたんですから」|"H-How was I supposed to know the wind would suddenly start blowing me around like that?"
+seen01103:1230|Sakuya|「まあ、誰に非があるかなど些細なことです。それにあの鉢は私が置き忘れたものですから」|"Well, responsibility matters little. Not to mention, it was I who forgot a pot on that edge."
+seen01103:1232|Kotori|「え？」|"Huh?"
+seen01103:1234|Sakuya|「皆さんは作業に戻ってください。私はこの通り心配無用です」|"Please return to work, everyone. There's no need to worry about me, as you can see."
+seen01103:1236|Akane|「じゃ、そうするわ」|"Then we shall do so."
+seen01103:1238|Kotarou|「淡白ね」|"It's like you don't even care."
+seen01103:1240|Akane|「…実際あのくらいで騒ぐほどじゃないし。特にあの男は」|"...It was nothing to get excited about, especially when it comes to that man."
+seen01103:1242|Sakuya|「朱音さん」|"Lady Akane."
+seen01103:1244|Akane|「なに？」|"What?"
+seen01103:1246|Sakuya|「ありがとうございます」|"Thank you very much."
+seen01103:1248|Akane|「…意味わからないわね」|"...Maybe you did hit that head of yours after all."
+seen01103:1250|Sizuru|「………」|"......"
+seen01103:1251||静流が頭に手を伸ばす。|Sizuru reaches out to Sakuya's head.
+seen01103:1253|Sakuya|「おっと」|"Ah!"
+seen01103:1254||その手を咲夜が制した。|Sakuya stops her hand mid-way.
+seen01103:1256|Sakuya|「血がついてしまいますよ？」|"You will get your hands dirty."
+seen01103:1258|Sizuru|「…むう」|"Mh..."
+seen01103:1260|Lucia|「静流、行こうか」|"Sizuru, let's go."
+seen01103:1262|Sizuru|「………」|"......"
+seen01103:1264|Kotori|「あ、じゃあ私も…」|"Then I guess... I'll go, too."
+seen01103:1266|Kotori|「咲夜さん、本当はひどい傷だったらすぐ病院行ってね」|"Mr. Sakuya. Please go to the hospital if it's actually something serious, okay?"
+seen01103:1268|Sakuya|「お気遣いありがとうございます」|"Thank you for your concern."
+seen01103:1270|Chihaya|「………」|"......"
+seen01103:1272|Sakuya|「そんなにご心配なさらず、ちはやさん」|"Your worry is wasted on me, Lady Chihaya."
+seen01103:1274|Kotarou|「てか、消毒くらいはしてけよ」|"We've got to disinfect it, at least."
+seen01103:1276|Sakuya|「では、君にお願いしましょうか。逆に雑菌が入り込むようなことがなければいいのですが」|"Then can I ask you to do it for me? I just hope it doesn't cause more microbes to enter the wound."
+seen01103:1278|Kotarou|「本人までうんこ扱いすんな」|"My name wasn't enough, so now you're starting to treat me like actual excrement?"
+seen01103:1280|Chihaya|「…じゃ、私は先に戻ります」|"...Then I'll go back with everyone."
+seen01103:1282|Sakuya|「ええ、そうしてください。本当に申し訳ございません」|"Yes, please do. I am truly sorry for what happened."
+seen01103:1284|Chihaya|「咲夜は悪くないです」|"It's not your fault."
+seen01103:1285||言い残して部屋を出て行った。|Chihaya leaves the room with that.
+seen01103:1287|Sakuya|「…参りましたね。無傷でやり過ごせればよかったのですが」|"...That was quite unseemly of me. I should have done it without getting hurt."
+seen01103:1289|Kotarou|「しょうがねえだろ、あの状況じゃ…」|"Not much else you could do in that situation..."
+seen01103:1290||あそこで庇いに入れたほうが奇跡だ。|It's already a miracle he managed to get there in time.
+seen01103:1292|Sakuya|「ぶっちゃけ、あの位置にいたあなたが邪魔だったのですよ。仕方なく身体を張りましたが…」|"To be honest, you were in the way, so I had no choice but to take other measures."
+seen01103:1294|Sakuya|「踏みつけるのをためらったせいでこの様です」|"It's all because I hesitated to trample you."
+seen01103:1296|Kotarou|「ああ、はいはいそうでっか」|"Well, thank you for rubbing it in my face."
+seen01103:1298|Sakuya|「まあ、そのことを責めるつもりはありません。たとえ私の邪魔だったとしても」|"I'm not blaming you for this, even if it was mostly your fault."
+seen01103:1299||責められています。|It sounds like that's exactly what he's doing.
+seen01103:1301|Sakuya|「ちはやさんを庇ってくれたんですから。ありがとうございます」|"You tried to protect Lady Chihaya yourself. I appreciate that."
+seen01103:1303|Kotarou|「………」|"......"
+seen01103:1304||…俺は救急箱から消毒液と脱脂綿を一枚取り出す。|I take out the disinfectant and a bandage from the first aid kit.
+seen01103:1306|Kotarou|「なあ」|"Listen..."
+seen01103:1308|Sakuya|「はい？」|"Yes?"
+seen01103:1310|Kotarou|「あんなもん落ちて頭打ったらさ」|"You know that if something like that falls on your head..."
+seen01103:1312|Sakuya|「はい」|"Yes...?"
+seen01103:1314|Kotarou|「死ぬよな」|"...you could die."
+seen01103:1316|Sakuya|「はい。当たり所が悪ければ」|"Yes, depending on where it hits you."
+seen01103:1318|Kotarou|「あんた…仕方なく体張ったってさ…」|"You said you had no choice but to take measures, but..."
+seen01103:1320|Kotarou|「自分が死ぬとか考えなかったのか？」|"Did you think of the possibility of dying?"
+seen01103:1322|Sakuya|「無論当たり所が悪かったら死ぬ、とは思いましたが」|"The possibility crossed my mind."
+seen01103:1324|Kotarou|「ためらわなかったのか？」|"That didn't make you hesitate?"
+seen01103:1326|Sakuya|「いえ、全く」|"No. Not at all."
+seen01103:1327||俺だってちはやを庇った。|I tried protecting Chihaya, as well.
+seen01103:1328||けど、そこには明確な違いがある。|But there was a cardinal difference between our acts.
+seen01103:1329||俺はちはやを突き飛ばして二人とも避けるつもりだった。|I was planning to push Chihaya out of the way, dodging it with her.
+seen01103:1330||咲夜は…。|While Sakuya...
+seen01103:1332|Kotarou|「死ぬかもしれないのに盾になったのかよ」|"You'd act as her shield even if it cost you your life?"
+seen01103:1334|Sakuya|「それが何か？」|"What about it?"
+seen01103:1336|Kotarou|「おかしいだろ」|"I'm just saying it's abnormal."
+seen01103:1338|Kotarou|「お前ら血も繋がってないのに…」|"You're not even real siblings or anything..."
+seen01103:1340|Sakuya|「………」|"......"
+seen01103:1341||少し傷口に消毒液をしみこませた脱脂綿を当てる。しみるはずだが、咲夜の表情は全く変わらない。|I spray the disinfectant on his wound and press the bandage against it, but Sakuya doesn't even twitch.
+seen01103:1343|Sakuya|「ごく普通のことです」|"It's absolutely normal for me."
+seen01103:1344||あっさりと言われる。|He says that like it's the most natural thing in the world.

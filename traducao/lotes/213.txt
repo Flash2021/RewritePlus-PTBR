@@ -1,0 +1,300 @@
+seen04001:757||静流やルチアもそう。|Sizuru and Lucia disappeared without a trace, as well.
+seen04001:758||調べてもらったし、自分でも調べた。|I had Akane look into it, and I conducted a few searches myself.
+seen04001:759||興信所からのレポートはこう結ばれていた。|The detective agency's report ended with a simple truth.
+seen04001:760||これ以上の調査不能。|"Any further investigation is beyond the scope of this agency."
+seen04001:761||その結果に、実はほっとしたものだ。|That result was actually a relief.
+seen04001:762||調べすぎて、知りたくもないことを知りたくはなかった。|I was afraid I'd learn things I would be better off not knowing.
+seen04001:763||誰が、どの勢力に属しているとか、そういうことを知りたくはなかった。|I didn't want to know who belonged to what organization and what they did.
+seen04001:764||ふと背後に何者かが立った。|Suddenly, I feel someone's presence right behind my back.
+seen04001:765||…そいつは少しばかり、こわい。|...An intimidating someone, to say the least.
+seen04001:766||こわいが、それだけ。どうとでもできる相手。|But that's all. Intimidating, but I can probably handle them in a fight.
+seen04001:768|Kotarou|「なんか御用？」|"Is there something you need of me?"
+seen04001:770|???|「…私のこと、覚えてる、天王寺」|"...Do you remember me, Tennouji?"
+seen04001:772|Kotarou|「その声…」|"That voice..."
+seen04001:773||ぎょっとして振り向く。|I spin around in surprise.
+seen04001:775|Kotarou|「西九条先生…？」|"Ms. Nishikujou...?"
+seen04001:776||ひどく悲しげな顔をした先生が、そこにいた。|My old teacher regards me with sorrowful eyes.
+seen04001:778|Nishikujou|「先生…か。なるほどね」|"...You still call me that. I see."
+seen04001:780|Nishikujou|「…久しぶりね天王寺君。一年ぶり？」|"It's been a while, Mr. Tennouji. You've been gone for a year or so now, haven't you?"
+seen04001:782|Kotarou|「はい、ご無沙汰してます」|"Yes, it certainly has been a long time."
+seen04001:784|Kotarou|「俺は中退してしまいましたけど、その節はどうもお世話になりました」|"I ended up quitting school, but thanks for looking after me when I was there."
+seen04001:786|Kotarou|「今はなんとかうまくやってます」|"I'm doing pretty well right now, despite everything."
+seen04001:788|Nishikujou|「…」|"......"
+seen04001:790|Nishikujou|「人間は害毒でしかない」|"Humans are poison."
+seen04001:792|Kotarou|「え？」|"Huh?"
+seen04001:794|Nishikujou|「人の活動は、環境を汚染するものだから」|"All human activities only serve to pollute the environment."
+seen04001:796|Kotarou|「…先生、なんの話です？」|"What are you talking about?"
+seen04001:797||疑問をよそに、先生は淡々と語り続ける。|Ignoring my question, Ms. Nishikujou continues.
+seen04001:798||ふたりの距離が遠い。|There's a significant distance between us.
+seen04001:799||１０メートルも離れている。|About ten meters.
+seen04001:800||なぜもっと近寄ってこないのか。|Why isn't she coming any closer?
+seen04001:801||まるで。|It's as though...
+seen04001:802||まるで…この距離は…|As though...
+seen04001:804|Nishikujou|「人間は傲慢で、独善的で、残酷」|"Humans are arrogant, self-righteous, and cruel."
+seen04001:806|Nishikujou|「それは確かに罪よね」|"Those are indeed sins that cannot be forgiven."
+seen04001:808|Nishikujou|「でも天王寺君」|"But Tennouji..."
+seen04001:810|Nishikujou|「…それでも、人は生きるべきなの」|"...Humans have to live, regardless."
+seen04001:812|Kotarou|「…」|"......"
+seen04001:814|Nishikujou|「どんなに罪深くとも、他を犠牲にしようとも」|"No matter how sinful their lives or what they have to sacrifice to survive..."
+seen04001:816|Nishikujou|「意地汚く、生きるべきなの」|"...they have to live, even if it means tenaciously clinging to dirt."
+seen04001:818|Kotarou|「………」|"......"
+seen04001:820|Kotarou|「でも先生、もし今のままいけば、世界があと３０年もたないとなったらどうでしょう？」|"Could you say the same if you knew that the world wouldn't last for another thirty years if things continued like that?"
+seen04001:822|Nishikujou|「変わらないわ。それでも人は生きるべきよ。最後まで」|"I would. Humans have to live, to the very end."
+seen04001:824|Nishikujou|「人が人を犠牲にすることは許されないわ」|"Humans don't have the right to sacrifice their own species."
+seen04001:826|Kotarou|「それはおかしいな。人は人を虐げてますよね？」|"That doesn't make sense. Last time I checked, people were fighting each other all the time."
+seen04001:828|Nishikujou|「…今すぐ皆が幸せになれないのは認めます」|"...I acknowledge that everyone won't become happy in a single day."
+seen04001:830|Nishikujou|「だとしても私たちは、進んでいかなければならない」|"But, despite all of that, we have no choice but to press forward."
+seen04001:832|Nishikujou|「無実の人々の暮らしまで滅ぼし去る権利は、誰にもないはずよ」|"No one has the right to take the freedom to live away from all the innocents living in peace."
+seen04001:834|Kotarou|「ありますよ。たとえばこの地球には」|"There is someone. This planet itself."
+seen04001:836|Nishikujou|「それは…」|"That's..."
+seen04001:838|Kotarou|「地球に魂があったなら、人類にはＮＧを出すでしょうね」|"If Earth had a mind, I'm sure it would've long told humans to pack their bags."
+seen04001:840|Nishikujou|「だけど、私たちには星を救うための努力だってできるはずだわ」|"But we can put effort into saving the planet ourselves."
+seen04001:842|Kotarou|「現実味のない話ですよ。精神論、理想論だ」|"That's not realistic. It's just an empty ideal that's incompatible with the nature of our species."
+seen04001:844|Nishikujou|「…今は望み薄だとしても、最後まで諦めないでいれば…いつか必ず達成できる」|"...There might be little hope, but as long as we don't give up, there may come a time when we succeed at changing ourselves."
+seen04001:846|Kotarou|「いいや、決してできません」|"No, that's impossible. You may have all the time in the world, and you'll still never get there."
+seen04001:848|Nishikujou|「できるわ。それこそが人の強さなのだから」|"We will. That's the strength of humans you fail to realize."
+seen04001:850|Nishikujou|「教師としての私は、それを皆に教えてあげたいと思っているの」|"That's what I want to teach everyone as a proud member of my profession."
+seen04001:852|Nishikujou|「人の美しさ、生きる意思のすばらしさを」|"The beauty of mankind and the wonders of the will to live."
+seen04001:854|Nishikujou|「あなたにもね、天王寺君」|"And I'd love for you to learn it too, Tennouji."
+seen04001:856|Kotarou|「…人は美しくなんかねぇよ先生」|"...Humans ain't beautiful, Teach."
+seen04001:858|Kotarou|「人は食えるだけ食う。壊すだけ壊す。差別できるだけ差別する」|"We eat as much as we can, destroy everything we touch, and start discriminating the moment we're given the means."
+seen04001:860|Kotarou|「最後まで諦めないとか、やればできるとか、そういう強者の論理を果てしなく美化してる」|"Not giving up until the end or achieving your goals as long as you work hard is just an embellished, beautified argument of the strong."
+seen04001:862|Kotarou|「人は罪深いかも知れないけど私は人のカノウセイを信じているんだ～、って？」|"Regardless of how sinful humans are now, you want me to believe in their nice and fluffy possibilities?"
+seen04001:864|Kotarou|「で、涙の一粒でも流すのかな。我々はこの悲劇を乗りこえねばならない～、っつうて？」|"Then you shed a tear or two and wail about how we have to overcome this tragedy with the power of friendship or some crap."
+seen04001:866|Kotarou|「バカじゃねぇの。そういうの欺瞞っつうんだよ先生」|"I thought you were smarter than that, Teach. That's called a delusion. You should get looked at."
+seen04001:868|Nishikujou|「………」|"......"
+seen04001:870|Kotarou|「罪がない？　違うね。全人類に等しく罪があるんだよ」|"Innocent? Bullshit. All humans are guilty the moment they are born."
+seen04001:872|Kotarou|「無罪の人間なんてひとりもいない。文明に張り付いて生きてるヤツは、みんな同罪さ」|"All that have tasted the fruits of civilization are sinners beyond redemption."
+seen04001:874|Kotarou|「もし星を生き延びさせたいなら、俺たちは今すぐ、便利な暮らしを捨てるべきだな」|"If you want to prolong the life of the planet, we should all throw our conveniences away right this very moment."
+seen04001:876|Nishikujou|「…」|"......"
+seen04001:878|Kotarou|「人は愚かかもしれないけど、でも人は美しいから私は人を信じますぅ～、って言いながら、毒を垂れ流し続けてんじゃな」|"You say humans may be foolish, but you still believe in the goodness of their hearts, but as you speak, poison's pouring forth form your own mouth."
+seen04001:880|Kotarou|「それが、あんたらなの？　そんなあんたらの言う人のスバラシサで、手遅れになる前に状況を変えられるの？」|"Is that how you think over there? You actually believe the wonders of mankind will somehow change the fact that we've already headed over the edge of a cliff?"
+seen04001:881||西九条先生は目を伏せる。|Ms. Nishikujou lowers her eyes.
+seen04001:883|Nishikujou|「…そう。天王寺君の結論が、それなの」|"...I see. So that's your answer."
+seen04001:884||上げられた顔には、もう悲しみはカケラも残っていなかった。|When she raises her face, there's no longer a hint of sadness in her expression.
+seen04001:885||鋭く硬い意思があった。|Just sharp, strong will.
+seen04001:887|Nishikujou|「君の言うことにも一理ある」|"I admit that there's truth in your words."
+seen04001:889|Nishikujou|「人は美しくない、たぶん」|"Humans aren't beautiful. That may be so."
+seen04001:891|Nishikujou|「…でも生きなければならない」|"...But we have to live."
+seen04001:893|Nishikujou|「自殺は人のとるべき選択じゃない」|"Suicide is not a valid choice."
+seen04001:895|Nishikujou|「もっと許せないのは、その自殺に人を巻きこむこと」|"And the least forgivable of all is forcing suicide upon others."
+seen04001:897|Nishikujou|「それは生きる権利の侵害だ」|"That infringes on the basic human right to live."
+seen04001:899|Kotarou|「生きる権利ね…」|"So you want to talk about rights..."
+seen04001:901|Kotarou|「あんたらの考えって、目先の利益ばかりだな。将来的な展望がないというか」|"You idiots are just obsessed with the easy profit right in front of your eyes. You're not thinking about the future one bit."
+seen04001:903|Nishikujou|「私たちがまず今を生きるものだから」|"We're beings that live in the present."
+seen04001:905|Kotarou|「…教えてやるよ先生。もう手遅れなんだ」|"Let me tell you one thing, then. It's already too late."
+seen04001:907|Kotarou|「残された時間を、どう生きるかを考えるべきだ」|"All we've got left to do is decide on how to use up the meager time remaining to us."
+seen04001:909|Nishikujou|「そんなことは、まだわからない。可能性はいくらだってあるはず」|"You can't know that. This world is ripe with possibilities."
+seen04001:911|Kotarou|「自分に自信持ちすぎだ。楽観論だよそれ」|"You're too confident in yourself. If blind optimism could save the world, we wouldn't be in this situation to begin with."
+seen04001:913|Nishikujou|「君は昔から悲観論者だったな」|"You were always a pessimist."
+seen04001:914||言葉はあきらかに挑発合戦の様相を帯びている。|Our conversation begins devolving into name calling.
+seen04001:915||先生らしくない口調に変わりつつある。|Ms. Nishikujou doesn't even sound like her usual self anymore.
+seen04001:916||向こうも頭に血がのぼったか…|There's a high possibility the frustration is getting to her head.
+seen04001:918|Kotarou|「…話はもうしない方が良さそうですね」|"...I don't think we should speak anymore."
+seen04001:919||予感していた。|I could tell from the start.
+seen04001:920||先生はおそらく…|Ms. Nishikujou is most likely...
+seen04001:922|Nishikujou|「最後にひとつだけ教えさせて」|"Just allow me to tell you one last thing..."
+seen04001:924|Nishikujou|「私はもう風祭を離れるつもりだから、これは最後の授業ね」|"I'll be leaving Kazamatsuri soon, so this will be my last lecture."
+seen04001:926|Kotarou|「…伺います」|"...What is it?"
+seen04001:928|Nishikujou|「彼女ね、世界を滅ぼすわよ」|"She will destroy the world."
+seen04001:929||風が吹いた。|A gust of wind blows across the street.
+seen04001:930||先生…いや西九条が手に握り込んでいた砂を、パッと撒く。|Ms... No, Nishikujou grasps a fistful of dust and throws it at my face.
+seen04001:931||砂粒はどういう技によるものか、狙い過たず俺の目を打った。|I don't know how it worked, but all the grains of sand flew straight into my eyes, almost like tiny homing missiles.
+seen04001:932||不思議な力の脈動を感じた。|There was a hint of a superpower in it.
+seen04001:933||両目を塞がれると同時に、危険を避けて後ろに飛んだ。|The moment I lose my sight, I leap backwards to make some distance between myself and the threat.
+seen04001:934||攻撃の気配はなかった。|But no follow-up attack comes.
+seen04001:935||砂粒を涙で洗い流すが、もう西九条の姿はない。|By the time I get the sand out of my eyes, Nishikujou is gone without trace.
+seen04001:937|Kotarou|「…世界を…滅ぼす…？」|"Destroy... the world...?"
+seen04001:938||歌声。|I listen to the singing.
+seen04001:939||風祭総合文化ホールは、本来音楽関係のイベントを考慮して設計されている。|Kazamatsuri's Culture Hall was originally designed with music performances in mind.
+seen04001:940||メインホールでは最近、聖女会の選抜されたスタッフによる、歌のレッスンが行われている。|Recently, we started using the main hall for singing lessons of a few chosen Disciples.
+seen04001:941||朱音はこのレッスンに、かなり無理をして時間を割く。|And despite her extremely busy schedule, Akane goes out of her way to personally attend these lessons.
+seen04001:942||今も最後列に座り、偉そうに腕と脚を組んで見守っている。|Right now, she's sitting in the last row, watching the performance with her arms and legs loftily crossed.
+seen04001:944|Kotarou|「変わったコーラスですね」|"That's an odd chorus."
+seen04001:945||ひどく単純な曲だ。|It's an unusually monotonous song.
+seen04001:946||歌というか、声を引き延ばしているだけみたいな印象。|I'm not sure if I can call it singing, as it feels like they're stretching one syllable as long as they can.
+seen04001:948|Akane|「古代のモノフォニーをもとにした歌なの」|"It's an arrangement of an ancient monophony."
+seen04001:950|Kotarou|「伴奏とかもないんですね。こういうのアカペラって言うんでしたっけ？」|"They're not even using any instruments. Is this like a cappella or something?"
+seen04001:952|Akane|「ア・カペラは無伴奏の声楽とは限らないわよ」|"A cappella music does not necessarily consist of unaccompanied vocals alone."
+seen04001:954|Kotarou|「そうなんですか？」|"I didn't know that."
+seen04001:956|Akane|「これは単に、モノフォニーと理解しておけばいいわ」|"In any case, you should think of this as monophony."
+seen04001:958|Kotarou|「モノフォニーね」|"Monophony, huh..."
+seen04001:960|Akane|「単旋律の音楽ね。そうね…グレゴリオ聖歌というのは知っていて？」|"It's music that follows only one melody. Have you ever heard of Gregorian chants?"
+seen04001:962|Kotarou|「さあ…クラシックとかは詳しくはないので」|"Maybe? I'm not very well-versed in classical music."
+seen04001:964|Akane|「これと似た、単旋律で伴奏のない宗教音楽よ」|"It's religious music without instruments somewhat similar to this."
+seen04001:966|Kotarou|「じゃこいつも宗教曲？」|"Is this religious music, too?"
+seen04001:968|Akane|「…それは宗教の定義にもよるわね」|"That depends on your definition of religion."
+seen04001:970|Akane|「聴いて、何か感じ入ることはある？」|"Does listening to it make you feel anything?"
+seen04001:972|Kotarou|「ふむ、そうですな」|"Hmm..."
+seen04001:973||今の音楽に比べると、ゆったりとしている。|It's relaxing compared to modern music.
+seen04001:974||伴奏もないし、曲調もシンプルだ。|There's no instruments, and the melody is simple.
+seen04001:975||今の曲は、クラシックでも目まぐるしく音が移り変わるけど、|Even classical music continues changing and jumping around these days, but...
+seen04001:976||こいつはひとつの音が長く続き、なかなか次の音に進まない。|This one just keeps stretching the same sound and refuses to move anywhere beyond it.
+seen04001:977||いっちゃなんだが、退屈な歌だ。|In short, it's boring.
+seen04001:978||しかもその退屈な歌を、全員で同じように歌っている。|Not to mention that everyone here is singing that boring song in the exact same way.
+seen04001:980|Kotarou|「厚みはあるけど、それだけって感じ…」|"It feels solemn, but that's about it."
+seen04001:982|Akane|「どんな情景が浮かぶ？」|"What do you see in your mind as you listen to it?"
+seen04001:984|Kotarou|「情景…」|"Hmm..."
+seen04001:986|Kotarou|「まあ、厳かな感じですかね」|"Well, it's solemn, so..."
+seen04001:988|Kotarou|「風がうなる場面とか」|"Like wind growling or something?"
+seen04001:989||俺の回答がお気に召したのか、|Seemingly satisfied by my answer...
+seen04001:990||朱音はにやりと笑う。|...Akane smiles.
+seen04001:992|Akane|「結構。それはとてもガイア的な感じ方ね」|"Good. That sounds just like my image of Gaia."
+seen04001:994|Kotarou|「人の歌って感じじゃないかなってのは、まあ思いますよ」|"I guess it does, in the sense that it doesn't sound like it's people singing."
+seen04001:996|Akane|「そう、そうなの。人の歌じゃないのよ」|"Right. Exactly. This isn't a human song."
+seen04001:998|Kotarou|「誰の歌なんです？」|"Whose is it, then?"
+seen04001:1000|Akane|「…星の歌」|"...The planet."
+seen04001:1002|Akane|「吹きすさぶ風や、軋む大地、森が焼けて、大気の響く様」|"The growling wind, quaking earth, flaming forests, and pulsating atmosphere."
+seen04001:1004|Akane|「そうした天変地異の予兆となる、かすかな異変を表現しているのね」|"It expresses those kinds of small changes that prophesize the coming of the apocalypse."
+seen04001:1006|Kotarou|「…あまり平和な歌じゃなさそうですね」|"...I guess it isn't as peaceful as I thought."
+seen04001:1008|Akane|「でしょうね…」|"Indeed."
+seen04001:1010|Kotarou|「どんくらいの時代の曲なんですか？」|"When is it from?"
+seen04001:1012|Akane|「そうね…確か」|"If memory serves..."
+seen04001:1014|Akane|「ざっと６億年前ってところかしら」|"It's about six billion years old, I believe."
+seen04001:1016|Kotarou|「………」|"......"
+seen04001:1018|Kotarou|「…は？」|"Come again?"
+seen04001:1019||朱音はくすくす笑っている。|Akane chuckles.
+seen04001:1021|Kotarou|「なんだ、冗談か」|"Ah, you were kidding..."
+seen04001:1023|Kotarou|「朱音さんのギャグはどうも若者向けじゃあないね」|"Your gags are a bit hard to keep up with for the younger generation."
+seen04001:1025|Akane|「あながち冗談とも言い難いのだけれど…まあ笑い話には違いないわね」|"It's not exactly a joke, but it's a funny story nonetheless, I suppose."
+seen04001:1027|Akane|「でもネアンデルタール人だって歌っていたという説もあるし」|"There are hypotheses that Neanderthals used to have music."
+seen04001:1029|Akane|「だとすれば、まあ数万年前には普通に音楽の概念は生まれていたということにはなるでしょうね」|"Which would mean that the concept was born at least a few tens of thousands of years ago."
+seen04001:1031|Akane|「ちなみに最古の笛とされるものは３５０００年前。より単純な打楽器や骨笛は当然もっと以前からあったはずよ」|"Incidentally, the oldest discovered flute is 35,000 years old. As such, more basic percussion instruments and bone flutes must have already existed long before that."
+seen04001:1033|Kotarou|「古代の音楽ってこんな感じだったと？」|"So you're saying this is how ancient music would sound?"
+seen04001:1035|Akane|「センシティブな魔物使いが、古い地層との対話から拾ってきた旋律よ」|"It's a melody that a sensitive summoner collected from an old conversation with the earth."
+seen04001:1037|Akane|「中世以降の音楽理論からは逸脱していて、しかも断片的なものばかりだから、ここまで再現するのに時間がかかったのよ」|"It was removed from music theory around the middle ages, and all we've managed to discover were fragments, so it took a while for us to recreate it to this state."
+seen04001:1039|Akane|「その歌は、自然の脅威を再現したものと分析されているわ…」|"It's been theorized that this song reimagines the threat of nature."
+seen04001:1040||ガイア主義に関わるこうした研究や探求も、聖女会の仕事のひとつなのだった。|Research into materials related to Gaia Theory is also a part of the Disciples' duties.
+seen04001:1042|Kotarou|「凄いもんだ」|"It's quite incredible."
+seen04001:1044|Kotarou|「…けどヒットチャートに載るには、ちょおっと厳しいかなぁ」|"Though it might be a bit difficult for it to land on the top of the charts."
+seen04001:1046|Akane|「出だしだから荒涼としているのよ」|"This is just the beginning, so it feels a bit dull now."
+seen04001:1048|Akane|「この曲は、進行にともなってよりポリフォニックに変化していくの」|"But this song slowly starts becoming polyphonic as it progresses."
+seen04001:1050|Kotarou|「だんだん豪華になるんだ」|"So it's still going to turn more fancy?"
+seen04001:1052|Kotarou|「でも楽器、全然用意されてないですよ？」|"But I'm not seeing any instruments prepared."
+seen04001:1054|Akane|「…いらないのよ。協和する他のパートは、自然が演奏する部分だもの」|"...They're not needed. Nature itself will accompany the other parts."
+seen04001:1056|Akane|「人間には再現不可能だわ」|"Humans cannot replicate it."
+seen04001:1057||よくわからなかった。|I don't quite understand.
+seen04001:1058||コーラス隊にはしまこの姿もある。|Shimako is among the women in the chorus.
+seen04001:1059||歌えはしないのだが、同席して懸命に声を出そうとしている。|She can't sing, but she still stands with them, trying her best to squeeze sounds out of her throat.
+seen04001:1061|Akane|「今のところ、共感が少し乱れたわね。気をつけなさい」|"You lost your connection there for a short while. Be careful about that."
+seen04001:1063|Akane|「相互の同調を手放さないで。慣れないでしょうけど、絶対に必要なことよ」|"Perfect synchronization is essential for this project. I know you are not used to it, but we will not go far without it."
+seen04001:1064||朱音が指導に乗り出し、話は途切れた。|Akane begins talking to the performers, ending our conversation.
+seen04001:1066|Disciple|「天王寺さん、来週の警備プランについて確認したいことがあるそうです」|"Mr. Tennouji. There are some confirmations you need to make about the security details next week."
+seen04001:1068|Kotarou|「ああ、じゃあココの交替頼むよ」|"All right. Have Koko sit in for me."
+seen04001:1069||去り際に朱音に目線を送る。|I steal a glance at Akane as I leave.
+seen04001:1071|Akane|「今のところをもう一度繰り返してみて。あまり技巧的な追及は意識しないでいいから。それより心の状態を一定させて…」|"Try repeating this one more time. You need not worry about the skill or timbre of your voice too much ― having all your hearts synchronized is far more important."
+seen04001:1072||別れの言葉も満足には交わせない。|I can't even exchange a farewell.
+seen04001:1073||最近はずっとこうだった。|This is how it's been lately.
+seen04001:1074||すれ違ってはいないのだが… / …なぜか遠い。|It's not like we're on different pages, but...
+seen04001:1075||その雑誌は、かつて出版不況の煽りを受けて一度休刊したこともある、|...she feels like she's drifting somewhere farther away ever day.
+seen04001:1076||^|That magazine was once hit by a recession, closing it for a time.
+seen04001:1077||マイナーな写真週刊誌だ。|It was a minor picture publication.
+seen04001:1078||復刊に際しても特に人々の関心をひくこともなく、|Few people paid attention to it when it suddenly resurfaced from its hiatus.
+seen04001:1079||実直な記事作りをポリシーとして数号、ひっそりと世に送りだされた。|And so, a few of its editions ― with "sincerity as our number one priority" as their motto ― spread around, barely noticed.
+seen04001:1080||誠実ではあっても地味な内容。|But while its text might be sincere, the contents were hardly interesting.
+seen04001:1081||多くの関係者が、利益に繋がらないその復刊に首をかしげた。|Most of the parties concerned were confused by the sudden reappearance of such an unprofitable business model.
+seen04001:1082||週刊誌は特別な意図と予算で発行されているらしく、|But, apparently, the magazine operated on special provisions, with a goal other than profit in mind.
+seen04001:1083||知名度に反して書店では優先的に売り場を確保していた。|Despite having no name, it appeared in all local bookstores.
+seen04001:1084||雑誌を置くことで、書店はその他の便宜をはかってもらうことができる。|The establishments that sold it received special treatment from a particular organization.
+seen04001:1085||そんな噂も囁かれた。|Or at least, those were the rumors.
+seen04001:1086||この雑誌が、復刊８号目の特集記事として大々的に掲載したのが、|And finally, in its eighth issue, the magazine published a large special article on...
+seen04001:1087||『オカルト団体マーテル会の奇行』という告発記事だった。|"The Martel Group as an Occult Organization."
+seen04001:1088||記事は誠実な誌面作りという方針からはかけ離れた、|The article was nothing like the rest of the sincere and objective content of the publication.
+seen04001:1089||偏見と感情論で満ち満ちたものとなった。|It was full of prejudice and steeped in sentimental arguments.
+seen04001:1090||マーテルの全容や歴史が書き立てられた。|It published the entire history and background of the Martel Group.
+seen04001:1091||調査は深い部分まで及んでおり、元会員などのインタビューも多数掲載した。|Its investigation penetrated quite deep into the organization, with countless interviews from former members for everyone to read.
+seen04001:1092||それらの記事は、一見すると正しいもののように思えた。|At first glance, it looked like an accurate, factually correct article.
+seen04001:1093||だが読み進めるに従い、巧妙に虚偽やつくりの文意が差しこまれ、読者の印象をある方向に操作していた。|However, as you read further into the various subtle phrasings, you could notice obvious intent to guide the readers to a particular conclusion.
+seen04001:1094||不透明な予算運用、宗教団体から科学団体への強引な転身、|Opaque economics. Forced transformation from a religious into an environmental organization.
+seen04001:1095||様々な癒着や、それにともなう利便供与の実態を非難した。|Even the treatment of the diseased had been connected to an attempt to gain favor.
+seen04001:1096||特に目をひくのが、組織の象徴である聖女の行う奇跡について。|In fact, the miracles of the Holy Woman ― the symbol of the organization ― had been given special attention.
+seen04001:1097||朱音の隠し撮りされた写真が公開されてしまった。|There were public pictures of Akane I had no recollection of letting anyone take.
+seen04001:1098||本名こそ伏せられ、目線こそ隠されていたが、どう見ても朱音本人だ。|Her name wasn't mentioned, and there was a bar on her eyes, but it was definitely her.
+seen04001:1099||脳死患者などに対する蘇生の技が、すっぱ抜かれている。|It was from the time she resurrected a person who had suffered brain death.
+seen04001:1100||記事によれば、それは組織や被害者ぐるみの自作自演でしかないと言う。|According to the article, it was just an elaborate show put on by the organization and the so-called victim.
+seen04001:1101||あらかじめ正常な人間を脳死と認定し、蘇生を演出するのだという。|The Martel Group falsified the records of a perfectly healthy person and then cured them from the invented ailment.
+seen04001:1102||奇跡によって人心を惑わし、会員を増やす…そういう内容だ。|Such miracles captured the hearts of people, attracting more members as a result.
+seen04001:1103||ここからが怒濤の勢いになる。|And from then on, the text turned into complete slander.
+seen04001:1104||有り得ない証拠が多数並ぶ。|They began listing "proof" that couldn't possibly exist.
+seen04001:1105||誤診を依頼する書類、支払われた報酬の記録。|Documents asking for a false diagnosis, and records of money flowing to doctors.
+seen04001:1106||蘇生詐欺に協力したという人物の、匿名インタビューまである始末だ。|There was even an interview from a person that allegedly cooperated in the conspiracy.
+seen04001:1107||間違いなく捏造されていた。|That, without a doubt, was manufactured.
+seen04001:1108||だが誰が？|But who would do such a thing?
+seen04001:1109||どういう目的で？|And for what end?
+seen04001:1110||この号は売れに売れ、すぐにテレビや新聞、雑誌が追従してきた。|The issue of the magazine flew off the shelves, making it to TV, newspapers, and even other magazines.
+seen04001:1111||聖女会は報道の矢面に立たされた。|The Disciples appeared at the center of the unwanted attention.
+seen04001:1112||朱音が俺にかばわれて車に駆け込む様が、一部始終放送された。|There was a video of Akane rushing into the car as I protected her from the crowd on TV news.
+seen04001:1113||朱音は未成年だ。|Akane is still underage.
+seen04001:1114||本名は公表されないはずだった。|They can't publicly announce her name.
+seen04001:1116|Onlooker|「千里朱音さん、奇跡は嘘だったって認めてください！」|"Ms. Senri Akane! Admit that your miracles were a lie!"
+seen04001:1117||追いすがる善意の民衆の声が、そのまま生放送された。|But the voices of the crowd pursuing her were broadcast without censorship.
+seen04001:1118||局の手抜かりとは思えない。|It didn't feel like a simple mistake on the station's end.
+seen04001:1119||意図して、その形で本名を報道したのだろう。|They made Akane's name public on purpose.
+seen04001:1120||日を追うごとに報道は過熱していった。|The situation got more and more heated.
+seen04001:1121||どこに行っても取材班がついてきた。|Reporters were following us everywhere we went.
+seen04001:1122||必然、朱音の活動は縮小を強いられる。|And as a result, Akane was forced to limit her movements.
+seen04001:1123||おかげで俺も暇ができるようになったが、ろくに外に出られないのだから意味がない。|I ended up getting more free time, but it didn't matter much when I couldn't go outside.
+seen04001:1124||ネットなどはもうひどい有様だ。|The Internet was even worse.
+seen04001:1125||非難、弾劾は当然としても、何も知らない連中が印象だけで|I expected us to get some flak, but it seemed like people there didn't even care about anything resembling substance as long as they had something to attack.
+seen04001:1126||「宗教だからクソ」|"They were religious nuts all along. Go to hell."
+seen04001:1127||と騒いでいるのは見ていてあまり良い気はしない。|It doesn't feel nice to read countless comments like that.
+seen04001:1128||愉快犯的な書き込みも多かった。|And there were lots of other threads that fanned the flames on purpose.
+seen04001:1130|Kotarou|「…一部、熱狂的なファンできてますよ」|"...You've made some crazy passionate fans, Akane."
+seen04001:1132|Akane|「いらないわよ、そんなファン…」|"I don't need fans like that."
+seen04001:1133||当初こそ、聖女会も対応に翻弄されたが、|There was some pressure against the Holy Woman in the past as well, but...
+seen04001:1134||今では完全に籠城に徹している。|Now we can't even leave our room.
+seen04001:1135||さすがにお膝元都市・風祭。|As one might expect from our main base of operations, Kazamatsuri...
+seen04001:1136||善意の市民が神殿を囲み、立ち退きを求めてシュプレヒコール…といったことにはなっていない。|...the local citizens remain supportive and haven't surrounded our temple, chanting for us to leave... for now, at least.
+seen04001:1137||だが全国の研究グループでは、厳しい状況のところもあると聞く。|However, it sounds like our parent science organization has been having trouble overseas.
+seen04001:1138||活動自粛は二週間目に突入中。|It has been two weeks since we paused our activities.
+seen04001:1139||この頃になると、内部のスタッフも皆わきまえたものだった。|At this point, the inside staff have started growing used to it.
+seen04001:1140||いつも通り報道陣を押しのけて神殿に来て、|They pass through the countless reporters outside...
+seen04001:1141||いつも通りクレームや悪戯電話に対応し、|Deal with the prank calls and complaints...
+seen04001:1142||各グループとの連携を取り…|Relay information between groups...
+seen04001:1143||どんなトラブルも長く続けば日常化するものだ。|No matter what the trouble is, when it continues long enough, it becomes a part of ordinary life.
+seen04001:1144||まだ皆の顔には余裕があった。|Nobody is anywhere near as on-edge as I thought they'd be.
+seen04001:1146|Akane|「私たちは迫害慣れしているのよ。古代の、原始宗教だった時代からね」|"We are used to this kind of thing, back from the ancient times when we were a primordial religion."
+seen04001:1147||と朱音も涼しい顔をしていた。|Akane doesn't seem that pressured, either.
+seen04001:1148||一緒にいる時間は増えた。それは嬉しい。|The amount of time we spend together has increased. That makes me happy.
+seen04001:1149||なかなか得られなかった時間だ。|The precious time that I've been having a lot of trouble securing lately.
+seen04001:1150||新展開のないマーテル叩きは、いよいよ朱音個人の交友関係にまで探りを入れていた。|As people started to grow bored of condemning the Martel Group for the same thing over and over again, they began looking into Akane and her personal acquaintances.
+seen04001:1151||今週発売の週刊誌では、ついに俺も芸能界デビューを果たした。|I finally made my idol debut in this week's issue of the magazine.
+seen04001:1152||『情夫疑惑！？　美少女教祖のただれた性生活』|"A secret lover?! Illicit sexual life of the cultist leader."
+seen04001:1153||いつか来るだろうとは思っていた。|I knew that'd come sooner or later.
+seen04001:1154||俺も報道カメラには何度か晒されている。|The media seem to have taken lots of my pictures when I wasn't looking, too.
+seen04001:1155||順当妥当なところだろう。|Well, I can't blame them for doing their job.
+seen04001:1156||しかしここまで扇情的な内容だとは予想していなかった。|That said, I didn't expect for the articles to go that far into obscene territory.
+seen04001:1157||ひどい。エロい。|It's turned into an erotic novel at this point.
+seen04001:1158||このことは、俺の胸にしまっておこう。|I decided to keep these articles to myself.
+seen04001:1159||と思って部屋に置いておいたら、しまこが目をつけて、|Or that was my intention until Shimako found them in my room.
+seen04001:1160||朱音のもとに持っていってしまった。|And brought them to Akane.
+seen04001:1161||読んだ朱音のドライな一言。|Akane made just one dry comment while reading them.
+seen04001:1164|Akane|「へえ、それなりに当たっているじゃない」|"Hmm. I suppose they are not that far off the mark."
+seen04001:1165||…図太い。|...Talk about thick-skinned.
+seen04001:1166||俺の方は、本名公表だけは免れた。|I managed to avoid my name going public, at least.
+seen04001:1167||ただ少年秘書とあるだけだ。|They called me a young male secretary and didn't go beyond that.
+seen04001:1168||少年秘書って言い方もアレだ。|Though that in itself kinda sounds like...
+seen04001:1169||無闇に好奇心を煽る言い方だと思う。|...they wanted to attract attention through the mysterious, potentially obscene sound of that description.
+seen04001:1171|Akane|「どうやって調べたのかしらねぇ？」|"I wonder how they found all that out, though."
+seen04001:1173|Kotarou|「…でっち上げですってそんなん」|"...I'm sure they just made it up."
+seen04001:1175|Kotarou|「おかげでカーテンも開けられない…」|"We can't even open our curtains because of those bastards."
+seen04001:1176||窓のある部屋は、だいたい望遠レンズで狙われていると思っていい。|We can assume that pretty much all of our windows are under observation by telescopic lenses.
+seen04001:1177||実際にそれで撮られたことが何度かある。|In fact, we've already been photographed by some of those already.
+seen04001:1178||俺と朱音が自室でくつろいでいる姿だけは、撮られるのは避けたい。|I don't want them to get a picture of me and Akane relaxing in a room together.
+seen04001:1179||だから一日中、カーテンは閉めきりだ。|Which is why our curtains have stayed closed for the entire day.
+seen04001:1180||ガーディアン連中は、この件が起きてからはなりを潜めた。|Guardian went completely silent after this blew up.
+seen04001:1181||彼らとしても、藪をつついて蛇を出すような真似は避けたいのだろう。|They probably don't want to stir the hornet's nest and receive the brunt of the media attention themselves.
+seen04001:1183|Kotarou|「どの記事でも魔物についてはまったく触れてないんですよね」|"Not a single article mentions familiars, though."
+seen04001:1185|Akane|「それは簡単には調べられないわよ」|"That's not something you can find out easily."
+seen04001:1187|Kotarou|「…そうかな。ここまで探っておいて…」|"...I'm not sure. They found out a lot of stuff that was supposed to be just as secret already."
+seen04001:1188||不自然と言えば不自然だ。|That feels unnatural.
+seen04001:1189||元会員による証言だって、中には本物があってもおかしくはない。|I wouldn't be surprised if some of those former member testimonies were genuine.
+seen04001:1191|Kotarou|「ガイアの魔物使いって、辞める人っているんですか？」|"Are there any summoners that quit?"
+seen04001:1193|Akane|「一応いないということになっているわ。でもたまに、組織を抜ける人は出てしまうけれどね」|"None officially, but there are times where some choose to desert."
+seen04001:1194||そういう人々はどういう人生を歩むんだろう。|Just what kind of life can you lead after something like that?
+seen04001:1195||彼らが組織と対立して辞めたなら、内部告発をするということは有り得ないのか。|If they've grown disillusioned enough to quit the organization, then they might be willing to come out in the open with that information, too.
+seen04001:1196||同じことはガーディアンにも言える。|Though the same applies to Guardian, as well.
+seen04001:1197||彼らはどうやって秘密を秘密としてきたんだ？|How exactly do they suppress their secrets so well?
+seen04001:1198||ドアが開く。|The doors open.
+seen04001:1199||しまこが遊びに来た。|Shimako has come to visit.
+seen04001:1200||以前にも増して、こいつは感情表現が豊かになってきている。|Her face is becoming more and more expressive compared to before.

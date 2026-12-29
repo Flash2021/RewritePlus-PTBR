@@ -1,0 +1,300 @@
+seen01031:81|Kotarou|「まだ昼前か」|"It's not even noon yet."
+seen01031:82||こんなに暗いのに、森の外は快晴だという。|The lighting is as dim as a late evening inside the thick forest, but it's still bright as day outside according to my phone.
+seen01031:83||不思議な感覚だった。|It feels kind of unnerving.
+seen01031:84||追跡を続ける。|I continue tracking the beast.
+seen01031:85||しばらく進むと、小川の水量はどんどん減り、やがて湿地のような場所で完全に消えてしまっていた。|The stream grows narrower until it eventually disappears into a marsh-like area.
+seen01031:87|Kotarou|「…危ねーな、これ」|"...This is getting dangerous."
+seen01031:88||沼地というほどでもないが、どこに深い縦穴があるかわかったもんじゃない。|It doesn't look like a swamp, but there's no telling where a deep pit might be hiding underneath the pools of water.
+seen01031:89||底なし沼ってやつだ。|Worst case, it might cost me my life.
+seen01031:90||うかつに足を踏み入れることはできない。|I can't continue like this.
+seen01031:92|Kotarou|「引き返すか…」|"Guess I've got no choice but to go back."
+seen01031:94|Kotarou|「…むうっ！」|"...Mhh!!"
+seen01031:95||強い気配を察知した。|I feel the presence of something powerful.
+seen01031:96||ちょっと懐かしい感じがあるのが不思議だ。|It's also... nostalgic, for some reason.
+seen01031:97||けどそんなことはあるまい。|That's gotta be impossible.
+seen01031:98||ここは人里離れた、魔の森なのだから。|I'm inside a mysterious forest far from human civilization.
+seen01031:99||気配は前方からビンビンに来ていた。|The presence is coming from somewhere ahead of me.
+seen01031:100||俺は見つからないよう、息を殺す。|I hold my breath...
+seen01031:101||そして忍び足で気配に近づいた。|...and slowly sneak towards it.
+seen01031:102||ヒィヤッ…|Hyaaaah...
+seen01031:103||…ヒェッ…キョエェェッ…|Hyeeeeh... Kyoeeeeh...
+seen01031:104||なんだろう…|What is that?
+seen01031:105||獣の鳴き声みたいな音がする。|It sounds like animal noises.
+seen01031:106||怪鳥？ / それとも野犬か？|Some kind of bird monster?
+seen01031:107||いずれにしても、鳴き声から察するに凶暴な存在のようだ。|Or is it a wild dog?
+seen01031:108||^|In any case, it sounds pretty dangerous, judging by the voice.
+seen01031:109||緊張が高まる。|My body tenses up.
+seen01031:110||いざという時は、戦闘になるかも知れない。|I might end up having to fight whatever it is.
+seen01031:111||森は人間のいるべき場所じゃない。|The forest is no place for a human being.
+seen01031:112||気を引き締めて行くことにする。|I continue on, steeling my heart.
+seen01031:113||ヒィャッ…|Hyaaaah...
+seen01031:114||イーヤァッ…|Yaaaaah...
+seen01031:115||なんと不気味な鳴き声だ…|It sounds even spookier from up close.
+seen01031:117|Kotarou|（この大木の向こう側に…いる）|(It's... beyond that tree...)
+seen01031:118||キェェェェッ…|Kyeeeeeh...
+seen01031:119||シャアァァッ…|Shyaaaah...
+seen01031:120||どんなモンスターが出ても驚かないよう覚悟を決めて、そっと顔を突き出した。|Steeling myself for the shock of whatever form the beast might take, I peek around the tree.
+seen01031:123|Yoshino|「キェェェェッ！」|"Kyeeeeh!"
+seen01031:124||吉野が秘密特訓していた。|Yoshino is doing martial arts training in the middle of the forest.
+seen01031:126|Kotarou|「ざけんなーっ！」|"You've gotta be kidding me!!"
+seen01031:128|Yoshino|「何ぃぃぃぃっ！？」|"WHAT THE?!"
+seen01031:129||俺は動転し、吉野に襲いかかった。|My confusion turns into anger as I lash out at Yoshino.
+seen01031:131|Kotarou|「はい|"Hey, hey, hey, hey!"
+seen01031:133|Yoshino|はい / はい|"Uoh, oh, ooooohh?!"
+seen01031:134||はい / っ！」 / 「うおっ、 / おっ、 / おおおおっ！？ / 」 / 俺たちはカンフーした。|We immediately go full kung fu on each other.
+seen01031:136|Yoshino|「ハッ、 / セイッ、 / フンッ！ / 」|"Hah! Sey! Fun!"
+seen01031:138|Kotarou|「おおおおおっ！」|"Uoooohh!!"
+seen01031:139||一進一退の攻防を繰り広げた。|We force each other forwards and backwards, refusing to give up ground.
+seen01031:141|Kotarou|「ぐわっ」|"Guah!"
+seen01031:142||慣れない地形に、スリップしてしまう。|I slip on the unfamiliar terrain.
+seen01031:144|Yoshino|「天王寺ぃぃぃぃっ！」|"Tennouji!"
+seen01031:146|Yoshino|「テ、テメェがどうしてここにいるんだぁぁぁぁっ！」|"WH-WHY THE HELL ARE YOU HERE?!"
+seen01031:148|Kotarou|「やっぱり吉野か…わ、悪い…ちょっと動揺して」|"Oh, so it really is you, Yoshino... Sorry, I got confused there for a second."
+seen01031:150|Yoshino|「おまえは動揺すると襲撃を仕掛けるのかっ」|"Do you always attack people when you get confused?!"
+seen01031:152|Kotarou|「動揺の程度にもよる」|"Depends on how confused we're talking about."
+seen01031:154|Kotarou|「そのくらい、尋常じゃないレベルで驚いたんだ」|"That's just how surprised I was by this turn of events."
+seen01031:156|Yoshino|「くっ…この場所が見つかるとは…」|"Khh... I can't believe someone would ever find this place..."
+seen01031:158|Kotarou|「どうしてこんなところで………その、修行を？」|"What were you doing here? Training?"
+seen01031:160|Yoshino|「………」|"......"
+seen01031:161||吉野には黙秘する権利があるのだった。|Yoshino exercises his right to silence.
+seen01031:162||周囲を眺める。|I check around.
+seen01031:163||丸太がロープで結ばれ、いくつも吊されていた。|A tied log is dangling from a tree.
+seen01031:165|Kotarou|「あ、あれはまさか…漫画とかでよく見る…」|"Isn't that... one of those things you see in manga...?"
+seen01031:167|Yoshino|「…ああ…そうさ」|"Yeah, that's right."
+seen01031:168||また別の場所には、荒く削りだした木人が突き立っている。|I also spot a worn wooden dummy by the trees.
+seen01031:170|Kotarou|「昔のクンフー映画の人みたいだぞ、おまえ…」|"This one looks like something from an old kung fu movie."
+seen01031:171||昨日の格闘家といい…流行か何かなのか？|First the martial artist yesterday, and now this. Is this kind of thing popular nowadays?
+seen01031:172||こんなんじゃかかしが乱立して、木人の集落だのなんだの言われるようになるわけだよ…。|No wonder people keep mistaking training dummies for wooden men living in the forest when everyone and their moms are doing stuff like this.
+seen01031:174|Yoshino|「ここは修行場だ。昔のクンフー映画みたいになるのは道理だ」|"These are my training grounds. It's only natural they'd look like an old kung fu movie."
+seen01031:176|Kotarou|「あんなもん修行になるかぁっ」|"There's no way that works."
+seen01031:178|Yoshino|「なるからやってんだっ」|"It does! That's why I'm doing it!!"
+seen01031:180|Kotarou|「おまえいつの時代のジャッキーだよ！」|"Which century are you from, Jackie Chan?"
+seen01031:182|Yoshino|「く、よりによってテメェに神聖なる修行を目撃されるとはな…！」|"Khh... I can't believe my sacred training rites have been witnessed by you, of all people..."
+seen01031:184|Kotarou|「…あのさ、危ないぞ、こんな場所で」|"...I'm not really one to talk, but this place is dangerous. Seriously."
+seen01031:186|Kotarou|「特訓なら平地でやっとけよ。ジムとかさ」|"Can't you train in a gym or something?"
+seen01031:188|Yoshino|「ジムで己の獣性と向き合えるか！」|"How am I supposed to hone my beastly instincts in a gym?!"
+seen01031:189||そんなのと向き合おうとしてたんだ…|Is that what he's trying to do here?
+seen01031:190||さすがに引いてしまう。|Even I'm stunned by that.
+seen01031:192|Kotarou|「おい、その修行ってまさか…俺のことを倒すためじゃないだろうな？」|"Hey, uh... You wouldn't happen to be training here just to defeat me?"
+seen01031:194|Yoshino|「…違うな」|"...No."
+seen01031:196|Yoshino|「オレが本当に倒すべき相手…それはトゥルー」|"The one I have to defeat is... True."
+seen01031:198|Kotarou|「トゥルー？」|"Trew?"
+seen01031:200|Yoshino|「ああ…トゥルーこそが、オレの唯一の敵だ」|"Yeah... He's my one true enemy."
+seen01031:202|Kotarou|「オレじゃないんだ」|"It's not me?"
+seen01031:204|Kotarou|「そのトゥルーってのが誰かは知らないが、ならよかった」|"I don't know who this Trew guy is, but that's a relief."
+seen01031:206|Yoshino|「…テメェだよ」|"...It's you."
+seen01031:208|Kotarou|「どういう意味だ」|"What's that supposed to mean?"
+seen01031:210|Yoshino|「自分の胸に聞いてみるんだな」|"Ask your own heart."
+seen01031:212|Yoshino|「テメェが隠している、本気のテメェのことだ！」|"I'm talking about the malevolent identity you hide!"
+seen01031:214|Kotarou|「…俺、今、自分の胸に聞こうとしてたんだけど…」|"...I was just about to ask my heart..."
+seen01031:215||クイズ出題された次の瞬間に答え言われたみたいな。|This feels like a quiz show announcer answering his own question before you can even react.
+seen01031:217|Yoshino|「…本当のテメェ………ザ・トゥルー」|"...The real, true you. In short, The TRUE!"
+seen01031:219|Yoshino|「いつか必ずデケェの食らわしてやるぜ…首を洗って待っているんだな」|"I'll hit you so hard that he'll have no choice but to come out. Make sure to wash up, as I'll be sending you to an early―"
+seen01031:221|Kotarou|「米を洗って待ってるわ」|"Oh, I wash my hands all the time. My favorite's blueberry, by the way."
+seen01031:223|Yoshino|「うまいおかずを食わせるって意味じゃねぇ！」|"I'm not talking about sending you a pie!!"
+seen01031:225|Kotarou|「トゥルーねぇ…また吉野節の効いた、カッコイイ名前つけてくれちゃって…」|"True, eh? Well now, that's quite a cool new name you came up with for me."
+seen01031:226||本気の俺か。|The real me.
+seen01031:227||なんだかんだで、吉野は強い。カンも鋭い。|After all is said and done, Yoshino is indeed quite tough. He's got a sharp intuition.
+seen01031:228||…困ったもんだ。|...This is starting to become an actual problem.
+seen01031:230|Kotarou|「…本当に、おまえと対等になんかできたら良かったんだが」|"...I'd love nothing more than to fight you on equal footing."
+seen01031:232|Yoshino|「何だそりゃ…舐めてんのか？」|"What's that supposed to mean? You mocking me again?"
+seen01031:234|Kotarou|「いや…そんなんじゃないから、あんまいじめんでくれよ」|"No, not at all. Don't bully me too much."
+seen01031:236|Yoshino|「白々しい野郎だな。誰も恐れてなんかいないくせしやがって」|"You're obvious, you ass. I can see you ain't afraid of nothing."
+seen01031:238|Kotarou|「そのあたりからおまえの誤解なんだよ…」|"That's a misunderstanding on your part."
+seen01031:240|Kotarou|「無理に俺を傲慢キャラにすんなよ」|"Stop trying to turn me into an arrogant asshole in your head."
+seen01031:242|Kotarou|「俺はただ、無茶して日常壊したくないだけなの」|"I just don't want things to get out of hand and destroy my peaceful everyday life, okay?"
+seen01031:243||本気で不便なんだ。冗談じゃない。|Does he think that's what I want? Screw that.
+seen01031:245|Yoshino|「…オレは」|"I..."
+seen01031:246||言葉に詰まる。|He runs out of words.
+seen01031:247||言いかけて、止める。|He tries to open his mouth again, but he can't respond.
+seen01031:248||そんなことを数度繰り返して、最後は諦めてそっぽを向いた。|He makes a few more attempts before giving up and facing away from me.
+seen01031:250|Kotarou|「とにかく帰れ。このあたり危ないから」|"Go home. It's dangerous out here."
+seen01031:252|Yoshino|「…危ないから特訓になるんだろ」|"...That's why it's good for training."
+seen01031:254|Kotarou|「だってあの丸太にぶち当たってもし怪我でもしたら、病院にも行けなくなるぞ」|"I mean, if that wooden log crashes into you and breaks something, you won't even be able to get to a hospital."
+seen01031:256|Yoshino|「その緊張感が、オレを強くする」|"The tension makes me stronger."
+seen01031:257||なんかこいつは思春期の病気みたいなもんにかかってるのか…|This guy sounds like his brain is stuck in puberty.
+seen01031:258||ヨッシーもう高校二年生だよぼくら？|Yoshino... We're second years in high school already...
+seen01031:260|Kotarou|「…本気で危ないんだって」|"...I'm serious. This is dangerous."
+seen01031:262|Kotarou|「魔物が出るかもだぞ」|"There might be monsters here."
+seen01031:264|Yoshino|「魔物だ？」|"What?"
+seen01031:266|Kotarou|「今、そいつを追ってる」|"I'm following one right now."
+seen01031:268|Yoshino|「…ふん。くだらねぇ、最近テメェがハマってるオカルト遊びか」|"...Hmph. Ridiculous. Is this one of your occult games again?"
+seen01031:270|Yoshino|「もしそんなモンが出てきたら、修行の肥やしにするだけだ」|"If a thing like that really appeared, I'd just use it as sustenance for my training."
+seen01031:272|Yoshino|「…消えな。今日はまだ機じゃねぇ」|"...Begone. The time is not yet ripe."
+seen01031:274|Kotarou|「…うーむ」|"Ugh."
+seen01031:275||説得は通じないんだろうな。|I don't think I can convince him with words.
+seen01031:277|Kotarou|「携帯くらい持ってきてんだろ？」|"Did you bring a cell phone, at least?"
+seen01031:279|Yoshino|「ああ…」|"Of course..."
+seen01031:281|Kotarou|「ＯＫ。消えるわ。邪魔して悪かったよ」|"Okay. I'll leave, then. Sorry for bothering you."
+seen01031:283|Yoshino|「………」|"......"
+seen01031:284||吉野を残して、追跡を再開した。|I leave Yoshino behind and return to tracking the beast.
+seen01031:285||ガサッ|*rustle*
+seen01031:287|Kotarou|「今のは…」|"What was that?"
+seen01031:288||俺の足音ではなかった。|It wasn't the sound of my steps.
+seen01031:289||その場に止まり、耳をそばだてる。|I stop and strain my ears.
+seen01031:290||魔物、だったら…|It might have been the beast.
+seen01031:291||にわかに焦りが生じた。|Anxiety begins welling up in my heart.
+seen01031:292||魔物を追ってきたわりには、遭遇した時の対応を決めていなかった。|I'm following a potential monster, but I haven't quite figured out what I'm going to do if I actually find it.
+seen01031:293||無計画な俺。|I better come up with a plan.
+seen01031:295|Kotarou|（まず…バトル…じゃなくて撮影だな）|(First, I'll have to fight... No, no. I need pictures...)
+seen01031:296||証拠写真をゲットする必要がある。|Getting proof is paramount here.
+seen01031:297||バトルはその次だ。|I can fight after that.
+seen01031:299|Kotarou|（いや、バトルしてどーする）|(No, wait, what am I saying...?)
+seen01031:300||稀少な生物なら、倒したらまずいはずだ。|It'd be bad if I accidentally killed a rare species of animal.
+seen01031:301||闘うメリットがまるでない。|Nothing good would come out of fighting it.
+seen01031:303|Kotarou|（襲ってきたら逃げて…どうしてもって時はバトる…ってことだろ）|(I'll run if it attacks me... I'll only fight if there's no other choice.)
+seen01031:304||可能な限り逃げに徹するべきだ。|I have to focus all of my attention on escaping, if possible.
+seen01031:305||だいたい全長１０メートルの大蛇と闘って…人は勝てるものなのか？|Besides, how can a human like me fight a ten-meter-long snake?
+seen01031:306||蛇って巻きつき攻撃してくるんだよな。|They normally constrict and strangle their prey.
+seen01031:307||一瞬で首折られたりして。|It'd probably break my neck in a single motion.
+seen01031:308||内臓破裂とか。|And crush my internal organs, while it's at it.
+seen01031:309||例によって、パンチとか打っても全然効かないとかな。|I probably wouldn't even be able to throw a punch from that position.
+seen01031:311|Kotarou|「…勇者の剣はないのか」 / できたら銃が欲しいくらいだ。|"...Wish I had a magic sword or something."
+seen01031:312||ガササッ|Or maybe a gun.
+seen01031:313||…近い！|*rustle*
+seen01031:314||俺は腰を落とした。|...It's right beside me!
+seen01031:315||^|I duck.
+seen01031:316||いつでも行動できるように。|I need to be ready to spring into action at any moment.
+seen01031:317||そして物音のした方向に、意識を絞った。|I focus all my senses towards where I heard the sound.
+seen01031:318||カササッ…カサッ|*rustle* *rustle*
+seen01031:319||枯葉がもぞもぞと動いている。|The leaves are moving ever so slightly.
+seen01031:320||拍子抜けする。|I relax.
+seen01031:321||下に何者かが移動しているのだが、枯葉がまるで盛り上がっていない。|There's something moving underneath them, but it's too small. I can't even see its body.
+seen01031:322||つまり小動物の可能性が高い。|It's most likely some kind of small animal.
+seen01031:324|Kotarou|「なんだよ、脅かしやがって」|"Geez. Don't scare me like that."
+seen01031:325||ネズミか、リスか、猫か。|A rat, a squirrel, or a cat...
+seen01031:327|Kotarou|「ふん、雑魚めが」|"Hmph. Small fry."
+seen01031:328||緊張させられた礼に、少し脅かしてやることにした。|I'm gonna give it a scare for wasting my time.
+seen01031:329||ガササササッ|*rustle* *rustle* *rustle*
+seen01031:330||タイミングを見計らって…|I wait for it, and...
+seen01031:332|Kotarou|「捕まえたぞっ！」|"Got you!!"
+seen01031:333||右腕を突き出し、枯葉ごとそいつを掴み上げた！|I stretch out my right arm and grab hold of the animal and some leaves.
+seen01031:334||うねうねうねうね|*squirm* *squirm*
+seen01031:336|Kotarou|「………」|"......"
+seen01031:337||なんか、みみず。|This looks kind of... worm-like...
+seen01031:338||長さ５０センチくらいの。|But it's fifty centimeters long.
+seen01031:339||とても激しくうねっていたといいます（他人事）。|It furiously squirms in my hands... (It's like I'm observing this from outside my body...)
+seen01031:340||手の中で、ミミズの胴体が躍動する感触が感触が感触が|A giant worm in my hands... squirming... Slimy... Slimy... Sli...my...
+seen01031:342|Kotarou|「ギャーーーーーーーッ！！」|"Gyaaaaaaaaaaa...!!"
+seen01031:343||キモーイ！　キモーイ！|Disgusting!! Gross!!
+seen01031:344||動き激しいぃぃぃぃぃっ！|It's wriggling all over the place!!
+seen01031:345||長いぃぃぃぃぃぃぃぃっ！|Why is it so long?!
+seen01031:346||茶色いぃぃぃぃぃぃぃっ！|And brown?!
+seen01031:347||なんか胴体がミチミチしてる！　手の中で！|Its body is so squishy... in my hands...!!
+seen01031:349|Kotarou|「ミチミチィィィィィィッ！」|"GROSS!!"
+seen01031:351|Kotarou|「ぎゃばーーーーーっ！」|"Gyaabwh!!"
+seen01031:352||^|I throw it into the distance.
+seen01031:353||放り投げた。 / 遅れて、ぞわぞわっと背筋が震えた。|A delayed shiver runs down my spine as I begin trembling.
+seen01031:354||必死で右手を地面にこすりつける。|I desperately brush my right hand against the ground.
+seen01031:355||だが本当に拭い去りたいのは、神経にこびりついたミミズの感触だ。|Truthfully, all I want is to brush the sensation of having touched that out of my mind altogether.
+seen01031:357|Kotarou|「でかいでかい！　でかすぎ！」|"Why was it so huge?! What the hell?!"
+seen01031:358||蛇みたいなサイズだったよ！|It was like a snake!
+seen01031:359||有り得ない…|Impossible...
+seen01031:360||夢に見そうだ…|It's like something out of a nightmare...
+seen01031:361||あのサイズ感で、ヒルとか毛虫とかムカデに襲撃されたら、俺発狂するかもしれん。|I'd totally lose my mind if a leech, caterpillar, or centipede of that size suddenly attacked me.
+seen01031:363|Kotarou|「か、帰りたい…」|"I-I want to go home..."
+seen01031:364||途端に意欲がブチ折れてしまった。|My motivation has been instantaneously crushed like a grape.
+seen01031:366|Kotarou|「…痛ッ」|"...Ouch."
+seen01031:367||地面にこすりつけていた右手に苦痛が走った。|The hand I'm rubbing against the ground kind of hurts.
+seen01031:368||見てみると、手首のやや下あたりにぽっかりと赤い斑があった。|There's a small scratch right below my wrist.
+seen01031:369||たらっ…|*drip*
+seen01031:370||斑ではなく、出血なのだった。|Ah, it's not just a scratch... It's bleeding...
+seen01031:372|Kotarou|「え、なんで？　…いつ？」|"Huh? Why? When...?"
+seen01031:373||^|There's a big hole in it.
+seen01031:374||大きな穴があいている。|About five millimeters wide.
+seen01031:375||５ミリくらいだろうか。|A wound that you don't normally see.
+seen01031:376||日常生活ではかなりビックリな傷口だ。|It's starting to overflow with blood.
+seen01031:377||血はどんどん溢れてくる。 / 場所も場所だ。|This place is so far removed from normal life that it's not even funny.
+seen01031:378||ひとまず指先で押さえる。|I try holding it closed with my fingers.
+seen01031:380|Kotarou|（地面で枝でも刺さったか？）|(Did I snag it on a twig on the ground?)
+seen01031:381||靴底でさらってみても、凶器っぽい枝などなかった。|I check below my feet, but there's nothing that could've done it.
+seen01031:383|Kotarou|「…さっきのミミズか？」|"...Was it the worm?"
+seen01031:384||^|Can they bite?
+seen01031:385||ミミズって噛みつくものなのか？|That is... quite a mysterious wound.
+seen01031:386||よくわからない負傷だった。|The bleeding won't stop.
+seen01031:387||出血はなかなか止まらなかった。 / 血液は空気に触れると固まるものだが…|I thought blood was supposed to clot when exposed to outside air, but...
+seen01031:388||あまりにも出血が続くので、持ってきたガーゼを当てて包帯を巻いた。|It's not showing any signs of slowing down. I prep it with some gauze and wrap it with a bandage... Good thing I came prepared.
+seen01031:389||ガーゼの下でも出血は激しく、歩きながら何度も取り替える羽目になった。|It's bleeding through the bandage, though, so I end up having to change it repeatedly while continuing my adventure.
+seen01031:390||しばらくぶりに時計を見た。|I glance at the clock.
+seen01031:391||午後三時。|3 p.m.
+seen01031:392||微妙な時間帯だ。|I'm not sure what to do.
+seen01031:393||午前からの行軍だ。|My adventure started early this morning.
+seen01031:394||途中、休憩も小刻みに挟んだから、それらを考慮すると帰路はもう少し短縮される。|I took a bunch of breaks, and I didn't exactly follow a straight path, so getting back won't take too long, but...
+seen01031:395||だとしても、街に戻るのに数時間以上はかかるはずだ。|It'll still probably take at least a few hours.
+seen01031:396||夜の森を戻るのは、さすがに危険が多そうだ。|I really don't want to do that in the dark, either.
+seen01031:397||マッピーを活用しても迷いかねない。|I might get lost even with Mappie.
+seen01031:398||なにしろ街灯のひとつもないため、真っ暗になってしまうのだ。|After all, with no city lights, this place will be as dark as a cave.
+seen01031:399||ちょうどこのあたりが、折り返しの限度線となる。|Looks like I need to turn back.
+seen01031:401|Kotarou|「…日曜丸一日使って収穫なしか」|"...I wasted my entire Sunday on this."
+seen01031:402||わびしい話だ。|That's... frustrating.
+seen01031:403||考えて、あと１０分だけ前進することにした。|After some thought, I decide to continue for another ten minutes before turning back.
+seen01031:404||大蛇の移動跡が、確認しづらくなってきた。|It's getting harder and harder to make out the giant snake's trail.
+seen01031:405||枯葉や倒木が多くなり、地形が雑然としていることも一因だ。|Partly because of the increase in leaves and fallen trees covering the ground, and also because the terrain is generally rougher.
+seen01031:407|Kotarou|「頃合いか…」|"I guess it's about time."
+seen01031:408||ちょうど１０分が経過していた。|Ten minutes pass.
+seen01031:409||収穫なしは残念だが、もう引きあげ時だろう。|It's unfortunate, but I have no choice but to turn back.
+seen01031:410||と思っていると。|Suddenly...
+seen01031:412|Kotarou|「…う」|"Ugh."
+seen01031:413||奥から漂ってきた悪臭が、強烈に鼻をついた。|A terrible smell blasts my nose like a cannon.
+seen01031:415|Kotarou|「なんだこれ…鉄…？」|"What the hell is that? Lead?"
+seen01031:416||ツンと鼻をつく、酸性の刺激臭だ。|A discomforting, acidic scent...
+seen01031:417||強いて言えば、それは放置されて腐った鉄を連想させる。|It's like something made of iron was abandoned and left to decay here.
+seen01031:419|Kotarou|「奥からか…」|"It's coming from over there."
+seen01031:420||臭いは、這いずる跡が続く方角と一致している。|The trail leads right to it.
+seen01031:421||少しだけ足を伸ばしてみることにした。|I decide to explore a little bit further.
+seen01031:422||…そして、見つけた。|...Found it.
+seen01031:424|Kotarou|「こりゃ…」|"This is..."
+seen01031:425||横たわっていたのは、異様な物体だった。|A weird object is lying on the ground.
+seen01031:426||のたうつ大蛇のシルエット。|It has the shape of a huge snake.
+seen01031:427||だが動いてはいない。|However, it's not moving.
+seen01031:428||体長１０メートル以上。|It's about ten meters long.
+seen01031:429||胴回り直径３０センチ以上。|And thirty centimeters wide.
+seen01031:430||蛇特有の頭部がなく、傘の先端のように細っている。|It doesn't have a head, instead ending in a lump like a closed umbrella.
+seen01031:431||尻尾にあたる部分も同様。|The tail side looks exactly the same.
+seen01031:432||つまりもしこいつが生物だとするなら、感覚器官が外部に露出していないことになる。|If this is an animal, it doesn't expose any of its sensory organs to the outside.
+seen01031:433||環形動物のように。|Like an annelid.
+seen01031:434||^|Like a worm.
+seen01031:435||たとえばそれはミミズのように。 / 悪臭のもとは、全身からたちのぼる白い蒸気だ。|It's emanating a white steam that seems to be the source of the smell.
+seen01031:436||劇的な化学反応。|A spectacular chemical reaction.
+seen01031:438|Kotarou|（というより…腐敗か？）|(Is it... rotting?)
+seen01031:439||つまりこいつは、生きていない。|This thing isn't alive.
+seen01031:440||おそらくは有機物だった巨体は、今急速かつ劇的に、分解されている最中なのだ。|Its formerly organic body must be in the middle of an extra-quick decomposition.
+seen01031:441||おそるおそる指先で触れてみる。|I carefully touch it with the tip of my finger.
+seen01031:443|Kotarou|「熱ッ！」|"Ow! Hot!"
+seen01031:444||反応にともなう、かなり高い熱を持っていた。|Its decomposition seems to be giving off an intense heat.
+seen01031:445||指先が受けた感触は、蒸気を浴びる時に似ていた。|It almost feels like I ran my finger through hot steam.
+seen01031:447|Kotarou|（水分が蒸発してるのか）|(That must be the water evaporating off.)
+seen01031:448||ひとまず、撮影を行う。|I take a picture.
+seen01031:449||角度をかえて何枚も撮る。|And a few more from other angles.
+seen01031:450||見た目は、よくわからない。|I have no idea what this might be.
+seen01031:451||蛇の形に盛った土のようでもある。|It almost looks like a piece of dirt molded into the shape of a snake.
+seen01031:452||生物だったのかどうかも定かではない。|I can't even tell if it's an animal or not.
+seen01031:453||けど蛇が死んで、こんな風に急激に変化するものだろうか？|That said, I haven't heard of anything like this happening to snakes after they died.
+seen01031:454||状況から察するに、死んで間もないはず。|It doesn't look like it's been lying here that long, either.
+seen01031:455||^|...Is this even a snake?
+seen01031:456||そもそもこいつは…蛇だったのか？|It looks like nothing more than a mountain of humus.
+seen01031:457||ただの腐葉土… / ただの隆起した地形…|Some land that's been forced up from underground...
+seen01031:458||ただの倒木…|A fallen tree...
+seen01031:459||科学的な可能性はたくさんある。|There's many possibilities.
+seen01031:460||どう考えても不可思議なことが、知らない科学で解明されることだってざらだ。|Sometimes, even the most mysterious things can be explained by simple science.
+seen01031:461||俺たちが無知なだけ。|Humans just always lack knowledge.
+seen01031:462||世界に知らないルールがたくさんあるだけ。|There's countless laws that we've yet to discover.
+seen01031:464|Kotarou|（熱くて触れないけど…）|(I can't touch it when it's this hot, but...)
+seen01031:465||棒きれを拾い、つついてみる。|I grab a twig and poke at it.
+seen01031:466||深く突き刺す。|I try pushing it further inside, too.
+seen01031:467||ずぶり、と先端が刺さった。|...The tip slides into the thing's body.
+seen01031:468||どっ|*drip*
+seen01031:469||刺さった箇所から、液体が溢れてきた。|Some sort of fluid gushes from the area I poked.
+seen01031:470||なんだろう、それは。|What was that?
+seen01031:471||茶色い液体だ。|It's brown.
+seen01031:472||同時に、凄まじい臭い。|And it... smells terrible.
+seen01031:473||ムッとするような生のにおいだ。|A strong, raw smell that's almost enough to knock me out.
+seen01031:475|Kotarou|「…ッ…げほっ」|"Khehh... Khohh..."
+seen01031:476||瞬時に戻しそうになってしまった。|I almost puke all over it.
+seen01031:477||日常にはない種類の悪臭、光景だった。|You don't run into these kinds of smells in real life.
+seen01031:478||生理的に、目を背けたくなる。|My nose is telling me to get as far away as possible.
+seen01031:479||蛇ではない謎の生物が死んだ。|This mysterious animal that isn't a snake somehow died.
+seen01031:480||それだけで説明することはできない気がした。|It's not much of an explanation, but that's all I have.
+seen01031:482|Kotarou|「ありゃ？」|"Oh?"
+seen01031:484|Akane|「………」|"......"
+seen01031:485||いつでもいるな、この人…|She really never leaves this room.

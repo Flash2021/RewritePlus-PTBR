@@ -1,0 +1,300 @@
+seen01025:741|Kotarou|「どういう意図で握らせてんだよ！　意味ねー！」|"Why the hell would you take control of the counselor?! That's completely pointless!"
+seen01025:743|Akane|「まあ、提案があるなら聞いてもいいけれど、ないのでしょう？」|"I can hear you out if you have any interesting suggestions, but you don't, do you?"
+seen01025:745|Kotarou|「…この際、室内でやれる実験みたいなことでもいいかな」|"...Geez. All right, I guess we can experiment with something indoors."
+seen01025:747|Akane|「占いとか？」|"Like fortune telling?"
+seen01025:749|Kotarou|「こっくりさんとか」|"Or kokkuri divination."
+seen01025:751|Akane|「つまり、超常現象の検証をしたいというわけね」|"In other words, you want to verify supernatural phenomena."
+seen01025:753|Akane|「まだ私のおっぱいを諦めていなかったようね…」|"It sounds like you haven't given up on my breasts yet."
+seen01025:755|Kotarou|「ええ、俺はまだ諦めてないですよ…」|"Of course not."
+seen01025:756||つきあってもないのに合法でさわれるなんて、そうはない。|There's very few opportunities to do that to a girl you aren't even dating.
+seen01025:757||諦めるつもりはなかった。|I'll never give up.
+seen01025:759|Akane|「性欲の虜なのね…」|"You're a prisoner of your libido."
+seen01025:761|Akane|「…いいわ。ならばその劣情もろとも、否定してあげるわ」|"...Fine. I'll deny everything you throw at me, along with your nasty feelings."
+seen01025:762||会長は引き出しから謎の木盤を取り出した。|Akane takes a mysterious wooden board out of a drawer.
+seen01025:764|Akane|「超常現象大好きな天王寺君、これわかるかしら？」|"Do you know what this is, Mr. Supernatural Phenomena Lover?"
+seen01025:766|Kotarou|「なんだっけ…ウィなんとか盤」|"Uh, it's called Ou... something, I think."
+seen01025:768|Akane|「ウィジャ盤」|"It's Ouija."
+seen01025:770|Kotarou|「ああ、それです」|"Yeah, that."
+seen01025:771||外国のこっくりさん、みたいなものだ。|It's kind of like a foreign version of kokkuri.
+seen01025:772||下敷きサイズの盤表面には、アルファベットとアラビア数字が印字されている。|The board has the alphabet and Arabic numbers printed on its surface.
+seen01025:773||はじには「ＹＥＳ」「ＮＯ」「ＧＯＯＤ　ＢＹＥ」などの単語群もまとめられている。|The words "YES" and "NO" are written along the sides, and "GOOD BYE" is spelled out at the bottom.
+seen01025:775|Kotarou|「ウィジャ盤を使えば、霊と交信することができる」|"You can use this thing to communicate with spirits."
+seen01025:776||こっくりさんはコインを使うが、ウィジャ盤は専用のピックを使う。|Kokkuri uses a coin, but you have to move a special heart-shaped piece of wood called a planchette for this one.
+seen01025:777||指を重ねて質問をすれば、霊が答えてくれる。|You use it to spell out questions, and the spirit answers them for you.
+seen01025:778||こっくりさんと同様、注意しなければならない点はいくつかあるが…|And just like with kokkuri, there's a couple of things you have to be aware of.
+seen01025:780|Kotarou|「じゃあこのピックに指を置いてください」|"Okay, put your fingers on that planchette."
+seen01025:781||朱音が指を軽く板きれに置いた。|Akane slides her fingers onto the wooden surface.
+seen01025:782||その上から手を重ねる。|I place my hand on hers.
+seen01025:784|Akane|「暑苦しい」|"Don't touch me."
+seen01025:785||邪険に振り払われた。|She shakes my hand away.
+seen01025:787|Kotarou|「感じ悪…」|"Rude."
+seen01025:789|Kotarou|「…これならいいでしょ」|"...How about this?"
+seen01025:790||両側から人差し指だけをかける形だ。|We end up only placing the tips of our fingers on the planchette from opposite sides.
+seen01025:792|Kotarou|「質問行きます。霊がいるなら、ピックが動く」|"I'll ask a question. If there's a spirit here, this thing should move."
+seen01025:793||逆に霊がいなければ、ピックは微動だにしない。|And if it doesn't, this room is spirit-free.
+seen01025:795|Akane|「…手の力で動かす気ではないでしょうね」|"...I hope you're not planning to move it yourself."
+seen01025:797|Kotarou|「こっちのセリフですよ。ピックを力任せに押さえ込んだりしないでくださいよ」|"That's my line. Don't forcefully hold the planchette in place if it tries to move."
+seen01025:799|Akane|「みくびらないで。これでもシャカの生まれ変わりよ」|"Don't underestimate me. I'm the reincarnation of Buddha himself."
+seen01025:801|Kotarou|「そんな人は息するみたいに嘘つかないと思うけどな…まあ、行きましょ」|"I think someone like that would have a harder time lying than you do, but whatever. Let's go."
+seen01025:802||さて、質問の内容が肝心だ…。|The question itself is important here...
+seen01025:803||エッチ系の質問|Lewd question
+seen01025:804||恋の質問|Romantic question
+seen01025:805||オカルト絡みの質問|Occult question
+seen01025:807|Kotarou|「…千里朱音が、興味あることは何ですか？」|"...What is Senri Akane interested in?"
+seen01025:809|Akane|「は？」|"Huh?"
+seen01025:811|Kotarou|「教えてください」|"Please tell us."
+seen01025:813|Akane|「そんなもの私に訊けばいいのじゃない？」|"You could ask something like that directly."
+seen01025:815|Kotarou|「それだと嘘つかれるでしょ」|"I feel I wouldn't get an honest answer if I did."
+seen01025:817|Kotarou|「俺は霊に真実を教えてもらいたいんです」|"I want the spirit to tell me the truth."
+seen01025:819|Akane|「嘘なんてつかないわ。私が今イチバン興味あるのはぶっちゃけ世界平和よ」|"I won't lie. If I had to sum it up, the one thing I'm most interested in right now is world peace."
+seen01025:820||そのとき、ピックが激しく動いて「ＮＯ」に移動した。|The planchette suddenly darts to the word "NO".
+seen01025:822|Akane|「え…？　天王寺、動かした？」|"Huh? Did you just move it?"
+seen01025:824|Kotarou|「違いますよ…これは…これこそ霊の力。心霊体験そのものだ」|"No. This is... the power of the spirits! We're experiencing a supernatural phenomenon firsthand!"
+seen01025:826|Kotarou|「霊が言ってるんだ。あんたが嘘ついてるって。平和に興味があるなんて大嘘だ！」|"The spirit says you're lying. You're not interested in world peace at all!"
+seen01025:828|Akane|「そ、そんな馬鹿なことが…」|"Th-That's impossible..."
+seen01025:830|Kotarou|「千里朱音は何に興味があるんだ！　教えてくれ！」|"What is Senri Akane interested in?! Tell me the truth!"
+seen01025:831||ピックが勢いよく滑る。|The planchette smoothly slides to the alphabet.
+seen01025:832||アルファベットのＳを指し、そしてＥに移動した。|It moves to S first, then E...
+seen01025:833||さらにピックの先端は後ろから数えて三番目にある文字めがけて、まっしぐらに駆けていった！|And then it swiftly slides diagonally across the board to...
+seen01025:835|Kotarou|「わかったぞ！　会長の興味あるのはＳＥ…」|"I see! You're interested in SE―"
+seen01025:836||俺の指に朱音の指が絡み、きゅっと締め上げた。|Akane's fingers coil around mine.
+seen01025:838|Akane|「征ッ！」|"Haah!"
+seen01025:839||指関節を極められたのだと理解した瞬間、横倒しに投げ出され、床に叩きつけられていた。|By the time I realize what's happened, I'm already lying with my back against the floor.
+seen01025:841|Kotarou|「…いっでぇぇぇぇ…」|"Agh, the paaaain..."
+seen01025:842||こんなスゴ技喰らったの、生まれてはじめて。|It's the first time I've been thrown by fingers alone.
+seen01025:843||這いつくばった俺のすぐそばに、朱音が覇王のように立っている。|Akane stands above my writhing carcass like a conqueror of worlds.
+seen01025:845|Akane|「明らかに人力！」|"That was obviously fake."
+seen01025:847|Kotarou|「…僕がやりました。すいませんでした」|"...Yeah. It was me, I'm sorry."
+seen01025:849|Akane|「霊などこの世にはおらぬ…わかったわね」|"Spirits don't exist in this world. Understand?"
+seen01025:851|Kotarou|「少なくとも…この部屋にはいませんね…」|"At least... not in this room..."
+seen01025:852||くだらないえろ心のせいで、力で屈服させられる結果となってしまった。|The fickleness of my lewd heart led me to be subjugated by her power.
+seen01025:854|Kotarou|「千里朱音は、彼氏を欲しがっていますか？」|"Does Senri Akane secretly long for a boyfriend?"
+seen01025:856|Akane|「ちょっと」|"Hey."
+seen01025:858|Kotarou|「お答えください」|"Please answer me!"
+seen01025:860|Akane|「どっちに言ってるのよ」|"Are you talking to me or the spirit?"
+seen01025:862|Kotarou|「霊に」|"The spirit."
+seen01025:864|Akane|「どうして霊が私の恋心を見抜いているのよ」|"Why would a spirit know about my feelings?"
+seen01025:866|Kotarou|「霊だから」|"Because it's a spirit."
+seen01025:868|Akane|「だからおまえはダメなのよ」|"This is why you're hopeless."
+seen01025:870|Kotarou|「でもこれで答えがあったら、霊のすごさが証明できる…！」|"But if we get an accurate answer here, it'll prove how amazing spirits are!"
+seen01025:872|Kotarou|「頼む！　答えてくれ霊！」|"Please! Answer us, noble spirit!"
+seen01025:873||しかしピックは…動かない。|But the planchette... doesn't move.
+seen01025:875|Kotarou|「霊子…頼む…」|"I beg of you... Spiritina..."
+seen01025:877|Akane|「萌えキャラに擬人化して懇願しても無駄よ」|"Personifying it as some moe character won't help you."
+seen01025:879|Akane|「霊などいないのだから」|"Spirits don't exist."
+seen01025:881|Kotarou|「ちっくしょぉぉぉぉっ」|"DAAAAAMN!!"
+seen01025:882||そのとき歴史が…じゃなくてピックが動いた！|But in that moment, history... or rather, the planchette... moves.
+seen01025:884|Akane|「何！？」|"What?!"
+seen01025:885||ハート形のようにも見える先端が、「ＹＥＳ」を指し示す。|The heart-shaped piece of wood stops on "YES".
+seen01025:887|Kotarou|「ＹＥＳッ！」|"YES!"
+seen01025:889|Akane|「…手の力ね」|"...That's a trick if I ever saw one."
+seen01025:891|Akane|「天王寺、これはおまえのハンドパワーに違いないわ」|"All of this stems from your own hands, Tennouji."
+seen01025:893|Kotarou|「いいえ。俺は神に誓って動かしてない」|"I haven't moved it an inch. I swear to god."
+seen01025:895|Kotarou|「これは霊の力でムーブしてますよ」|"The spirit did it."
+seen01025:897|Kotarou|「さあ、おっぱいを揉ませてもらいますよ」|"I think the time has come fer ye to bare yer bosom 'fore me, milady."
+seen01025:899|Akane|「ぐぬ…」|"Gngh..."
+seen01025:901|Kotarou|「…あきらめるんですねボス。もう揉ませるしかないんだ」|"...Give up, boss. You can't get out of this."
+seen01025:903|Kotarou|「選択肢などないさ！」|"You've got no other options."
+seen01025:905|Akane|「…選択肢はある。選択してみせるわ！」|"...I do. I'll prove that I do!"
+seen01025:907|Akane|「おまえのいやらしい罠を逆手にとる…！」|"I'll use your underhanded trap against you!"
+seen01025:909|Kotarou|「何！？」|"What?!"
+seen01025:910||本当に選択肢が出た！？|Wait, the choices actually popped up?!
+seen01025:911||逆手にとる|Turn it around
+seen01025:912||逆手にとる（武道）|Turn it around (physically)
+seen01025:914|Kotarou|「そんなことできるものか！」|"That's impossible!"
+seen01025:916|Akane|「できる！　なぜなら…」|"It's not... because..."
+seen01025:918|Kotarou|「なぜなら？」|"Because...?"
+seen01025:920|Akane|「…今のは私が動かしたのだから」|"...I moved it myself."
+seen01025:922|Kotarou|「………え？」|"......Huh?"
+seen01025:924|Akane|「私が自分の力で動かし、そしてＹＥＳを選んだ。よって人力！　風車よりも人力！」|"I moved it to 'YES' myself. As such, this was the work of human hands. It was more reliant on human power than a windmill!"
+seen01025:926|Kotarou|「風車は風力でしょ…」|"Well, windmills use the power of wind, not..."
+seen01025:928|Akane|「これが人類の力よ。思い知って？」|"As such, this is the power of mankind. Have you learned your lesson?"
+seen01025:930|Kotarou|「…ぜってー嘘だ！」|"...I know you're lying!"
+seen01025:932|Akane|「それを証明する術なし！」|"There's no way to prove it!"
+seen01025:934|Kotarou|「あーきったねー！　ずるぅ！　卑劣！」|"Ah, there you go! Cheater! Coward!"
+seen01025:936|Akane|「なんとでもお言い」|"You can call me whatever you want."
+seen01025:938|Kotarou|「く…」|"Kh..."
+seen01025:939||開きなおった悪代官は無敵だ…|There's nothing you can do about a willfully biased tyrant.
+seen01025:940||もう退くしかないのか…|I have no choice but to give up.
+seen01025:942|Kotarou|「…そうですか…彼氏欲しいンですか。それは認めるンですか」|"...I see. So you admit you want a boyfriend."
+seen01025:944|Akane|「認め…る…わよ」|"I... do..."
+seen01025:946|Kotarou|「じゃ今はいないってことだ」|"Which means you don't have one right now."
+seen01025:948|Akane|「…いいじゃない、別に」|"...What business is that of yours?"
+seen01025:950|Kotarou|「今はフリーで、彼氏欲しいんだ。人並みに、恋に恋してんだ…」|"You're currently free, but you want a boyfriend. You long for warmth like any other normal person..."
+seen01025:952|Akane|「わ、私とて乙女よ…当然の権利だわ。悪い？」|"I-I'm a youthful maiden. That's just my basic right. Do you have a problem with that?"
+seen01025:954|Kotarou|「いや…普通に可愛いなと思って」|"No, I think it's cute."
+seen01025:956|Akane|「………くっ」|"...Kh."
+seen01025:957||珍しく朱音は唇を噛み、赤面していた。|Akane bites her lip as her face flushes.
+seen01025:958||それは屈辱に耐えているようにも、照れているようにも見えた。|I can't tell if she's frustrated, embarrassed, or both.
+seen01025:959||これはこれでアリかなと思った。|This... isn't such a bad sight.
+seen01025:961|Kotarou|「逆手にとるだと？　そんなことできるもの…ぐわぁぁぁっ！？」|"And just how do you think you're― Guaaahhhh?!"
+seen01025:962||朱音は無言で、俺に腕関節を極めた。|Akane calmly twists my arm.
+seen01025:963||これがハンパなく痛い。|It hurts like hell.
+seen01025:965|Kotarou|「生誕以来最高ランクの痛みぃぃぃっ！？」|"I've never been in this much PAIN in my life!!"
+seen01025:967|Akane|「おまえが動かしたと認めなさい！」|"Admit that you moved it!"
+seen01025:969|Kotarou|「み、認めるっ！　俺じゃないけど…認めるぅ！」|"I-I do! It wasn't me, but I admit everything!"
+seen01025:971|Akane|「じゃ霊はいないってことで」|"That's one spirit incident settled, then."
+seen01025:972||解放された。|She finally releases me.
+seen01025:974|Kotarou|「…暴力じゃないっすか、こんなの」|"This is literal violence."
+seen01025:976|Akane|「さあ？　勝ちは勝ちでしょ。今日も乳を死守できた。喜ばしいことね」|"Whatever do you mean? Victory is victory. I managed to protect my chest again. It's a happy day."
+seen01025:978|Kotarou|「…いつかもみくちゃにしてやるからな」|"...I swear I'll fondle you to tears when the time comes."
+seen01025:980|Kotarou|「…答えてください。霊の世界はどうなっているんですか？」|"Answer us. How does the spirit world function?"
+seen01025:981||質問を空中に投げかけてみる。|I ask the question while facing the ceiling.
+seen01025:982||ピックは…動かない。|The planchette... doesn't move.
+seen01025:984|Kotarou|「この混迷の国際情勢は、どうなってしまうんですか？」|"Where is the political landscape of our country heading to?"
+seen01025:985||動かない。|No reaction.
+seen01025:987|Kotarou|「人類はいつ宇宙人と出会えるんですか？」|"Will mankind ever meet aliens from outer space?"
+seen01025:988||動きゃしない。|Nope.
+seen01025:990|Akane|「全然だめだめじゃない」|"It's useless."
+seen01025:992|Kotarou|「…おっかしいなぁ」|"...Weird."
+seen01025:994|Kotarou|「スルー力が高い幽霊なのかも？」|"Maybe it's a ghost that doesn't like to talk to people."
+seen01025:996|Akane|「スルー力が高い幽霊イコール無」|"That's just another way to describe empty space."
+seen01025:998|Akane|「ふん、この実験は失敗のようね」|"Hmph. It seems this experiment has already failed."
+seen01025:1000|Kotarou|「待った！　まだいないと決まったわけじゃ…」|"Wait! That doesn't prove there's no one here!"
+seen01025:1001||去る朱音を止めようと伸ばした手が、思い切り尻を触ってしまった。|I reach out to her, accidentally brushing my hand against her butt.
+seen01025:1002||俺は舞った。|Suddenly, I'm in the air.
+seen01025:1003||どういう技かはわからなかったが、数回転ほどして逆さまに床に激突したようだ。|I have no idea what sort of technique she used, but after spinning in the air a few times, I crash head-first into the floor.
+seen01025:1004||だから目に見える世界が逆さだった。|The world looks upside down.
+seen01025:1006|Akane|「破廉恥なことをしないで！」|"How dare you?!"
+seen01025:1007||朱音はスカートをひるがえして、つかつかと奥のプライベートルームに去っていった。|Akane, holding her skirt down with one hand, swiftly disappears into her private room.
+seen01025:1008||ひとり残されて、未練たらしくピックをいじる。|Left behind, I miserably play with the planchette all on my own.
+seen01025:1010|Kotarou|「どうすればもっとビッグになれますか？」|"What do I have to do to become big?"
+seen01025:1011||やはり無反応。|Still no reaction.
+seen01025:1012||ウィジャ盤は低級の霊を呼び出す術だ。|Ouija functions as a method to summon low-level spirits.
+seen01025:1013||こういうの、ひとりでやるのは危険だと聞くが、俺には式神があるから平気だろう。|I heard it was dangerous to try it alone, but I have nothing to worry about with my shikigami protecting me.
+seen01025:1014||しかしもう、質問のネタも出てこない。|However, I can't think of any more questions.
+seen01025:1016|Kotarou|「千里朱音のパンツは…」|"What color are Senri Akane's panties?"
+seen01025:1017||盤面を眺めていて、ふと思う。|Suddenly, I have a realization while glancing at the board.
+seen01025:1019|Kotarou|「もしかして、英語がわからない…とか？」|"Maybe it doesn't understand English."
+seen01025:1020||日本の霊なら、英語が苦手なのは当然だ。|It'd make sense if it was a Japanese spirit.
+seen01025:1022|Kotarou|「あの…幽霊さん英語はできますか？」|"Um... Mr. Spirit, can you speak English?"
+seen01025:1023||その質問をしてしばらく経ち、ピックがするすると動いた。|After a few moments, the planchette slowly moves.
+seen01025:1024||それは「ＹＥＳ」を指した。|It stops on "NO".
+seen01025:1026|Kotarou|「げえぇ…」|"Wow..."
+seen01025:1027||幽霊といってもやっぱりベースは人間か。|All spirits used to be humans at one point.
+seen01025:1028||すごい…|Incredible...
+seen01025:1029||こりゃすごいぞ…|I made an awesome discovery...
+seen01025:1031|Kotarou|「そうか、イエスかノーで答えられる質問をすれば良かったんだ」|"I see. I should've asked questions with yes or no answers."
+seen01025:1032||複雑な質問ばかりしていたことに気付く。|Everything I asked about was pretty complicated.
+seen01025:1034|Kotarou|「あなたは…真実がわかるんですよね？」|"Do you know the truth?"
+seen01025:1035||ピックはぐるりと盤上を一週して、再び同じ場所に停止した。|The planchette moves to the other side of the board.
+seen01025:1036||「ＹＥＳ」|"YES".
+seen01025:1038|Kotarou|「おおお…」|"Ooh!"
+seen01025:1040|Kotarou|「俺、彼女できますか？」|"Will I ever have a girlfriend?"
+seen01025:1041||「ＹＥＳ」|"YES".
+seen01025:1043|Kotarou|「おほーほほー」|"Ohohoho!"
+seen01025:1045|Kotarou|「一年以内にできる？」|"Will that happen within a year?"
+seen01025:1046||「ＹＥＳ」|"YES".
+seen01025:1048|Kotarou|「ちょっと待ってちょっと待って。それはもう…近いっ」|"Wait, wait, wait... That's not far off at all..."
+seen01025:1050|Kotarou|「えーと…俺、金持ちになれますか？」|"Umm... Will I be rich?"
+seen01025:1051||「ＹＥＳ」|"YES".
+seen01025:1053|Kotarou|「金持ち具合を数字で表現すると？　１がフリーター、９が石油王ランクとして」|"Could you convey the amount of my wealth in a number? Let's say 1 stands for part-time worker, and 9 for oil tycoon."
+seen01025:1054||「９」|"9".
+seen01025:1056|Kotarou|「ははは…」|"Hahaha..."
+seen01025:1058|Kotarou|「俺がそこまでの男だったとはな…わからないもんだな」|"Huh, I never knew I had all that potential."
+seen01025:1060|Kotarou|「これは調子乗りすぎないよう、むしろ注意しないと危険だな」|"I've got to be careful not to let it get to my head, though. I might change my destiny by accident."
+seen01025:1062|Kotarou|「そうだ、千里朱音は俺のことが好きですか？　たぶんノーだろうけど…」|"Oh, right. Does Senri Akane love me? I know it's a no, but you can't blame a man for tryin', right?"
+seen01025:1063||「ＹＥＳ」|"YES".
+seen01025:1065|Kotarou|「なんだよっ」|"WHAT?!"
+seen01025:1067|Kotarou|「そんな気持ちを隠していたなんて、可愛いところもある女じゃないか」|"How cute of her to mask her feelings from me so well."
+seen01025:1069|Kotarou|「結婚するかどうかは別として、付き合ってやるくらいなら構わないんだけどな」|"I can't promise to marry her, but I wouldn't mind giving dating a try."
+seen01025:1071|Kotarou|「待てよ…」|"Wait..."
+seen01025:1073|Kotarou|「他の仲間にも、俺のことスキなやつがいるんじゃ？」|"Is there anyone else in our group that loves me?"
+seen01025:1074||「ＹＥＳ」|"YES".
+seen01025:1076|Kotarou|「な、なんにん？」|"H-How many?"
+seen01025:1077||「４」|"4".
+seen01025:1079|Kotarou|「フルじゃん！　そうだったのかよ！　ってことは…」|"That's everyone! I can't believe it! That means..."
+seen01025:1081|Kotarou|「………」|"......"
+seen01025:1083|Kotarou|「やべ、ちょっと妄想がオーバーフローしかかってた…」|"Okay, I should probably rein in my imagination here a little. That image went a bit too far."
+seen01025:1085|Kotarou|「つまりこいつは！」|"But in short...!"
+seen01025:1087|Kotarou|「…………………………」|"......"
+seen01025:1089|Kotarou|「まただよ！　油断したらすぐ向こう側だよ！」|"Ah, again! The moment I let my guard down, my mind crosses to the other side!"
+seen01025:1091|Kotarou|「ああ、ダメだ俺…」|"I... can't... fight it..."
+seen01025:1092||そこで目が覚めた。|I wake up.
+seen01025:1093||朱音の顔が間近にある。のぞき込まれていた。|Akane's face is centimeters from mine, regarding me with worried eyes.
+seen01025:1095|Akane|「ごめんなさい。軽く投げ飛ばしただけなのに、まさか気絶するとは思わなくて」|"I'm sorry. I didn't expect you to lose consciousness from that throw."
+seen01025:1097|Akane|「頭は打ってないはずだけど…」|"It doesn't look like you have a concussion, but..."
+seen01025:1099|Kotarou|「………」|"......"
+seen01025:1100||俺はさめざめと泣いた。|Tears stream from my eyes.
+seen01025:1102|Akane|「ど、どうしたの？　そんなに痛かった？」|"Wh-What's wrong? Does it still hurt?"
+seen01025:1104|Kotarou|「あんたが打ち砕いたのは、俺の頭なんかじゃない」|"It's not just my head that you shattered."
+seen01025:1106|Kotarou|「俺の夢そのものだったんだ」|"But my very dreams!"
+seen01025:1108|Akane|「…やだ…頭おかしくなってる」|"Oh no... He's acting all strange now..."
+seen01025:1110|Kotarou|「なってないすよ！」|"My head is fine!"
+seen01025:1112|Kotarou|「…俺、あてないし…」|"...I've got no leads."
+seen01025:1114|Kotori|「ま、いいけどねえ…」|"Well, you can come along if you insist."
+seen01025:1115||小鳥についていくことにした。|I decide to go with Kotori.
+seen01025:1117|Kotarou|「アテって何なの？」|"So what's your lead?"
+seen01025:1119|Kotori|「たいしたアテじゃないんだけど…」|"It's nothing huge, but..."
+seen01025:1121|Kotori|「もしかすると、不思議な出来事かもだ」|"It might be quite mysterious if it's true."
+seen01025:1123|Kotarou|「本当かい…」|"Really...?"
+seen01025:1125|Kotarou|「どのくらい不思議なんだ？」|"How mysterious are we talking about?"
+seen01025:1127|Kotori|「…あたしの見たところ」|"As far as I can tell..."
+seen01025:1129|Kotori|「ノストラダムス級」|"It's on the level of Nostradamus."
+seen01025:1131|Kotarou|「やべーな…」|"Whoa..."
+seen01025:1132||俺は汗をぬぐった。|I brush sweat off my forehead.
+seen01025:1134|Kotarou|「体が熱くなってきた」|"I'm getting hot."
+seen01025:1136|Kotori|「今日は存分にドキドキするがいい」|"And I'm just getting started!"
+seen01025:1137||さて、寄り道でもしながら向かうことにしよう。|Well, let's head there, making a detour or two on the way.
+seen01025:1138||ここらしい。|It's apparently here.
+seen01025:1139||どう見てもただの民家だが…。|It looks like a perfectly average house.
+seen01025:1141|Kotarou|「こんな身近にミステリーがあったんだなぁ」|"I never knew there was a mystery so close to our home."
+seen01025:1143|Kotori|「今、クライアントとメールやりとりしてる」|"I'm currently discussing the situation over email with my client."
+seen01025:1145|Kotarou|「クライアントって言葉の響き、俺好き」|"I love the ring of that word... Client."
+seen01025:1147|Kotarou|「プロっぽいし」|"Sounds professional... and kind of like 'Cry Ant'."
+seen01025:1149|Kotarou|「なあ、どうしてアリは泣いてるんだと思う？」|"Hey, why do you think ants cry?"
+seen01025:1151|Kotori|「英語の成績が悪いせいだと思うよ」|"I'd say it's because their English grades are so bad."
+seen01025:1153|Kotori|「そのクライアントのご家族がね…見えるんだって」|"Anyway, the client's family can apparently... see things."
+seen01025:1155|Kotarou|「見える。そいつはまさか…」|"Are you saying..."
+seen01025:1156||小鳥は重々しくうなずく。|Kotori gives a solemn nod.
+seen01025:1158|Kotori|「霊視、だね」|"They can sense ghosts."
+seen01025:1159||近所の山口さんという家に案内された。|Kotori guides me to the nearby Yamaguchi house.
+seen01025:1160||若い奥さんが、俺たちを出迎えてくれ、縁側に通される。|A young housewife meets us at the gates and lets us onto the porch.
+seen01025:1161||奥さんと小鳥は顔見知りのようだった。|Seems like Kotori and her are acquainted.
+seen01025:1163|Housewife|「小鳥ちゃん。今、お義母さん来るから、ちょっと待っててね」|"I'll go call my mother. Wait here for a little if you can, Kotori."
+seen01025:1165|Kotori|「おかまいなく」|"Don't mind me."
+seen01025:1167|Housewife|「こちらの彼はボーイフレンド？」|"Is this young man your boyfriend?"
+seen01025:1169|Kotori|「ボーイ知り合いです」|"Boyquaintance."
+seen01025:1171|Kotarou|「せめて友達枠くらいにはさ…」|"At least call me your friend..."
+seen01025:1173|Housewife|「ああ、あなた天王寺さんとこの…」|"Ah, you're Tennouji's..."
+seen01025:1174||ちょっと微妙な空気が流れた。|There's an awkward silence.
+seen01025:1176|Kotarou|「俺がどうかしました？」|"Is something the matter?"
+seen01025:1178|Housewife|「いえ、何でもないのよ」|"No, it's nothing!"
+seen01025:1180|Housewife|「…」|"......"
+seen01025:1181||じーっと顔を観察される。|She stares at my face.
+seen01025:1183|Kotarou|「あの？」|"Excuse me?"
+seen01025:1185|Housewife|「あら失礼。じゃあゆっくりしてらしてね。これ、召し上がれ」|"Ah, I'm sorry! Take your time! You can have this while you wait!"
+seen01025:1186||奥さんはさっと引っ込んだ。|The housewife disappears into the house.
+seen01025:1188|Kotori|「やった、おケーキだ」|"Yay! It's a cake!"
+seen01025:1190|Kotarou|「…なんか俺、ご近所で評判悪い気がするんだよねぇ」|"...Do I have a bad reputation in this neighborhood?"
+seen01025:1192|Kotarou|「最近越してきた人とは、普通に接してくれるんだけど、昔からいる人からさぁ…」|"People who moved in recently treat me like normal, but everyone else is kinda..."
+seen01025:1194|Kotori|「気のせい気のせい」|"You're imagining things."
+seen01025:1196|Kotarou|「だといいんだが」|"I really hope so."
+seen01025:1198|Old Woman|「小鳥ちゃんや」|"Kotori."
+seen01025:1199||ケーキをつついていると、今度は猫を抱いたおばあさんがやってきた。|A grandma with a cat in her arms appears in the doorway as we help ourselves to the cake.
+seen01025:1201|Kotarou|「こ、この人が、霊能力者…！」|"Th-This person has psychic powers!" 
+seen01025:1203|Kotori|「違うよ。猫の方だよ」|"No, it's the cat."
+seen01025:1205|Kotarou|「…へ、猫？」|"...The cat?"
+seen01025:1207|Old Woman|「ああ、この子がそうだよ」|"Yes, this little baby does."
+seen01025:1209|Kotarou|「霊視の話だよな？」|"We're talking about seeing ghosts and such, right?"
+seen01025:1211|Old Woman|「若いの。この猫がそうなんだ」|"Yes, this cat can see ghosts."
+seen01025:1213|Kotarou|「え？」|"Huh?"
+seen01025:1214||猫は床におろされると、来客になど怯える様子も見せず、周囲を見渡した。|The cat pays us little attention after being set on the ground. It's looking all over the place.
+seen01025:1216|Old Woman|「…さあ、来るよ」|"...It's coming."
+seen01025:1217||そして猫は、目を見開いて庭の一角を見た。そこには何もない。|The cat opens its eyes wide, gazing at the empty corner of the garden.
+seen01025:1218||小鳥がすかさず言う。|Kotori parts her lips.
+seen01025:1220|Kotori|「霊見てる～」|"It's looking at a ghost!"
+seen01025:1222|Kotarou|「動物芸じゃねーか！」|"You brought me here to watch an animal show?"
+seen01025:1223||俺は撮影の準備までして、万端整っていたというのに。|I brought my camera with me and everything.
+seen01025:1225|Kotori|「ずっと見てるんだよ。可愛いねぇ～」|"It's still looking at it. What a cute critter."
+seen01025:1227|Kotarou|「…可愛いけどさ」|"I admit it's cute, but..."
+seen01025:1229|Old Woman|「面白かったかい、若いの」|"What did you think, young man?"
+seen01025:1231|Kotarou|「…ちょっと置いて行かれた感じです」|"...I think I'm missing the joke."
+seen01025:1233|Old Woman|「そりゃあんた笑いのセンスが足りてないねぇ」|"It's because you've got a bad sense of humor."
+seen01025:1234||ダメ出しまでされてしまう始末だ。|Now I'm getting scolded, too.
+seen01025:1235||そのあとはもう、茶飲み話でしかなかった。|All we did after that was drink tea while chatting.
+seen01025:1238|Kotori|「どうだった？」|"How was it?"
+seen01025:1240|Kotarou|「…収穫ゼロなのが気になった」|"...The main thing that grabbed my attention was that we learned nothing useful."
+seen01025:1242|Kotori|「猫の霊視で持ってきゃいーじゃん」|"You can use the cat in your article."
+seen01025:1244|Kotori|「お茶の間のハート、ぎゅぎゅーっとわしづかみ！」|"It'll instantly grab the hearts of all your readers."
+seen01025:1246|Kotarou|「目指してる場所が違いすぎる…」|"That's... not what I'm going for with my blog."

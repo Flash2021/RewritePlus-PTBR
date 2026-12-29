@@ -1,0 +1,300 @@
+seen02000:4581|Kotarou|「回収してなかったのか」|"She probably missed this one..."
+seen02000:4582||けっこうな霊能アイテムなのにもったいない。|Those guys were pretty effective, so it's quite a waste.
+seen02000:4583||もっと早く見つかっていたら…。|If I had only found it a bit earlier...
+seen02000:4585|Kotarou|「……全部破れてたかもな」|"...It might have been in shreds by now."
+seen02000:4586||預かっておくことにした。|I decide to keep it.
+seen02000:4587||こいつはかつて、確かに俺を悪夢のような夜から救ってくれた。|These have saved me from never-ending nights of nightmares previously.
+seen02000:4588||この世界には、そうした力が確かに存在する。|Paranormal powers definitely exist in this world.
+seen02000:4589||でも…もう関係ないことだけどな。|But... it doesn't have anything to do with me anymore.
+seen02000:4590||俺には守るべきものがない。|I have nothing to protect.
+seen02000:4591||放課後だけあって人なんていないな。|It's just after school, and there's nobody here for me anymore.
+seen02000:4592||明かりもなく真っ暗い一画で、自販機だけが鈍い光を放っている。|A vending machine emanates dim light in the darkness.
+seen02000:4593||ここにもいない…か。|Nothing here, either...
+seen02000:4595|Kotarou|「…誰が？」|"...Someone?"
+seen02000:4597|Classmate|「天王寺君」|"Tennouji."
+seen02000:4599|Kotarou|「ああ…何してんの？」|"Ah, what are you doing here?"
+seen02000:4601|Classmate|「今、鬼ごっこしてたんだ。天王寺君もどう？」|"We're playing hide-and-seek. Wanna join in?"
+seen02000:4603|Kotarou|「いや、そういう空気ではないかな…悪いね」|"Nah, I don't feel like it. Sorry."
+seen02000:4605|Classmate|「いいよ、じゃまたね」|"It's all right. See you around, then."
+seen02000:4606||走り去る。|The classmate runs off.
+seen02000:4608|Kotarou|「ハハ…」|"Haha..."
+seen02000:4609||街に出ればお祭りだってのに、校内で鬼ごっことは。|There's a festival in town, yet they're playing hide-and-seek inside the school.
+seen02000:4610||楽しい連中だ。|They're certainly an odd bunch.
+seen02000:4611||俺もあいつと一緒に、行ってみるかな。|Maybe I should check it out with her.
+seen02000:4613|Kotarou|「あいつって誰だ…？」|"Her? Who?"
+seen02000:4614||…吉野がハードボイルド風味の姿勢で壁に寄りかかっている。|...Yoshino is leaning against the wall in a pose like a hard-boiled detective.
+seen02000:4616|Kotarou|「今日はスラムにゃ行かないのか？」|"You're not going to the slum today?"
+seen02000:4618|Yoshino|「テメェにゃ関係ねぇ」|"It's none of your business."
+seen02000:4620|Kotarou|「そっすか」|"Okay..."
+seen02000:4622|Kotarou|「じゃ俺行くわ」|"I'll be on my way, then."
+seen02000:4624|Yoshino|「…おい」|"...Hey."
+seen02000:4626|Kotarou|「ん？」|"Hm?"
+seen02000:4628|Yoshino|「誰か捜してんのか？」|"Who are you looking for?"
+seen02000:4629||その質問に、俺はなぜだかショックを受けた。|The question hits me like a hammer for some unknown reason.
+seen02000:4631|Kotarou|「………」|"......"
+seen02000:4633|Yoshino|「おい」|"Hey."
+seen02000:4635|Kotarou|「…悪い。そういうわけじゃないと思うが」|"...Sorry. I don't think I was looking for anyone."
+seen02000:4637|Yoshino|「…神戸だったら、ここにはいねぇ」|"Kanbe's not here."
+seen02000:4639|Kotarou|「？　…ああ、そう」|"...? ...Okay."
+seen02000:4641|Yoshino|「神戸はたまに学校を休む。ありゃいったい、何をしてんだ？」|"Kanbe skips school from time to time. What's up with that?"
+seen02000:4643|Kotarou|「いや、俺に訊かれてもな…」|"Huh? How would I know?"
+seen02000:4645|Kotarou|「病弱なんだろ」|"I guess she's got health issues or whatever."
+seen02000:4647|Yoshino|「そうか？　元気だけは余ってるように見えるがな」|"Really? I never saw her sick."
+seen02000:4649|Kotarou|「いや、わからんけど」|"Well, I don't know."
+seen02000:4651|Yoshino|「あ？」|"Huh?"
+seen02000:4652||また凄まれる。|He glares at me again.
+seen02000:4654|Kotarou|「な、なんだよ。いちいち」|"Wh-Why do you keep doing this?"
+seen02000:4656|Yoshino|「…ま、人のことに関与するつもりはねぇがな」|"...Well, not like I want to get involved with any of this."
+seen02000:4657||別れの言葉もなく、吉野はいなくなった。|Yoshino walks off without even saying goodbye.
+seen02000:4659|Kotarou|「…なんだあいつ、いきなりわけのわからんことを」|"...What's his problem? None of that made any sense."
+seen02000:4660||…さ、帰るか。|Well, I might as well go home.
+seen02000:4661||足が止まる。|My feet stop.
+seen02000:4662||よく通る道。|It's the path I walk all the time.
+seen02000:4663||馴染み深い家。|And a house I'm familiar with.
+seen02000:4664||表札には『神戸』とある。|It has "Kanbe" written on the nameplate.
+seen02000:4665||神戸家の電気は消えていて、不在を証明していた。|The lights are off, as proof that the place is empty.
+seen02000:4666||とりあえず、と指を伸ばしかけて慌てて引っ込める。|I quickly stop my hand as it unconsciously extends towards the doorbell.
+seen02000:4668|Kotarou|「…おっと」|"...Mm."
+seen02000:4669||いきなりピンポンを押そうとしていた自分に驚く。|Why did I do that?
+seen02000:4670||…魔が差すとは、こういうことか。|...Was that what they call the imp of the perverse?
+seen02000:4672|Kotarou|「マガサスよりペガサスだね、俺は」|"More like the imp of the perverted."
+seen02000:4673||やべぇ、ハイクオリティ。|Haha, that was good.
+seen02000:4674||新作の出来映えにひとしきり満足すると、俺は家路を急ぐことにした。|Satisfied by my new creation, I hurry home.
+seen02000:4675||自宅に戻ってきた。|I'm standing in front of my house.
+seen02000:4677|Kotarou|「…」|"......"
+seen02000:4678||あとはくつろぐだけだ。|All that's left is to kick back and relax.
+seen02000:4679||が、どうしてかスッキリしない。|But... for whatever reason, I feel tense.
+seen02000:4680||忘れ物なんてないはずなのに…。|I'm not forgetting anything.
+seen02000:4681||いくら考えても思い当たることがない。|No matter how hard I think, I can't come up with a single thing.
+seen02000:4682||鍵を開けて我が家に入った。|I unlock the door and step inside.
+seen02000:4683||風呂・メシ・テレビ。|Bath, food, TV.
+seen02000:4684||全部済んだ。|I've gone through the list.
+seen02000:4685||本日の予定は全て消化できた…はず。|I'm pretty sure I did everything I was supposed to today.
+seen02000:4687|Kotarou|「充実した一日だったな」|"It sure was a fulfilling day."
+seen02000:4688||また明日ものんびりできると思うと嬉しくなる。|The thought that I'll be able to take tomorrow easy as well cheers me up.
+seen02000:4689||布団に入る。|I slip into the futon.
+seen02000:4690||何かが指先に触れた。|My fingers come into contact with something hard.
+seen02000:4691||取り出してみると、マンモス盤だった。|I pull it out and find a mammoth-shaped wooden slab.
+seen02000:4693|Kotarou|「おっと、いけね」|"Oh, crap."
+seen02000:4694||大切なものだ。|This is something important.
+seen02000:4695||枕元にそっと置いておく。|I set it down by the side of the bed.
+seen02000:4696||安心して布団に潜り込んだ。|Relieved, I slip into the futon.
+seen02000:4698|Kotarou|「………」|"......"
+seen02000:4699||なぜ大切？|Wait, why was it important?
+seen02000:4700||俺を幽霊から守ってくれるからだ。|It's because it protected me from the spirit.
+seen02000:4701||論理的破綻はない。|There's no contradictions in that.
+seen02000:4702||ならどうして気になる？|But then why does it bother me?
+seen02000:4703||…それだけが、わからない。|...That's the one thing I can't understand.
+seen02000:4705|Homeroom Teacher|「神戸さんは本日もお休みだそうです」|"It seems like Ms. Kanbe will be absent today again."
+seen02000:4707|Homeroom Teacher|「では皆さん、今日もよい一日を」|"Well, I hope today proves to be a good day for you all, too."
+seen02000:4709|Classmates|「はーい」|"Yep."
+seen02000:4711|Kotarou|「…」|"......"
+seen02000:4712||神戸小鳥の欠席は、収穫祭中の空席ラッシュに紛れてまるで目立たない。|Kanbe Kotori's absence is barely perceptible in the Harvest Festival rush.
+seen02000:4713||目に入っても意識できない、道ばたの石ころのように。|Like a pebble on the side of the road that you see but never pay attention to.
+seen02000:4715|Yoshino|「………」|"......"
+seen02000:4716||この日も、学校でくつろいだ。|I take it easy at school again.
+seen02000:4717||便宜上、放課後まではいないといけないが、つらくはない。|We have to stay inside until the afternoon, but it's only for show anyway.
+seen02000:4718||多くの生徒がバイトをする中、少数のクラスメイトと取り残され感を共有する。|I'm savoring the "being left behind" vibe with the few classmates that aren't working outside.
+seen02000:4719||これはこれで、妙な高揚感があって楽しいものだ。|The sensation has an odd thrill to it, which makes it surprisingly fun.
+seen02000:4721|Kotarou|「熱い」|"These people are really into it."
+seen02000:4723|Kotarou|「熱いわＵＭＡ…」|"Damn, cryptids are all the rage lately."
+seen02000:4724||夜はネットを楽しんだ。|I enjoy surfing the Internet in the evening.
+seen02000:4725||最近は風祭市周辺にて多数の未確認生物が目撃されている。|A lot of unidentified animals have been spotted in Kazamatsuri's vicinity lately.
+seen02000:4726||ネット界は騒然としていた。|The Internet is in quite an uproar.
+seen02000:4727||一つの街で、これほど多種多様なＵＭＡが報告されたことはない。|There's never been this many cryptid reports in one area before.
+seen02000:4728||それが我が町と来れば、俄然盛り上がるというもの。|And it's happening in my town, of all places. I can't help getting excited.
+seen02000:4729||掲示板に俺も書き込みまくったりした。|I write all sorts of crap in the thread, too.
+seen02000:4730||その手のマニアに羨ましがられて、気分が良かった。|It's kind of cool to have occult maniacs from all over the country jealous of me.
+seen02000:4731||チャンスがあれば探検に行ってみたいところだが、森は今、立ち入り禁止だ。|I'd love to go investigate myself, but the forest is off limits right now.
+seen02000:4732||遊び半分で森に入ろうとした大学生グループなど、警察に保護されてしまったらしい。|According to the news, some student group that entered for the fun of it ended up getting arrested by the police.
+seen02000:4733||厳重抗議が大学に行って、大変だとか。|The university was informed, and they ended up in a world of trouble.
+seen02000:4734||抜け道でも知らない限り、そう簡単には侵入できないだろう。|It'd probably be hard to get inside right now without knowing some secret path.
+seen02000:4735||『風祭市政府（笑）が先手を打って封鎖したんだ』というジョークが流行った。|"Kazamatsuri's government (lol) was a step ahead and sealed it off" is a running joke on the boards.
+seen02000:4736||もっとも有名なネタは、コビトマンモスだろうか。|The most famous story is probably the pygmy mammoth.
+seen02000:4737||コビトマンモス…１メートル程度に小型化したマンモス。|Those are small mammoths that barely reach one meter in height.
+seen02000:4738||島に住んでいた種で、創作などではなく実在したらしい。|It's a species that actually existed in isolation on an island, so people aren't just making it up.
+seen02000:4739||そんなものが風祭市にひっそりと棲息していたなんて、ロマンだ。|It'd be pretty amazing if some of them had somehow randomly survived in the Kazamatsuri area.
+seen02000:4740||本当にコビトマンモスの子孫なのか。|They might be real descendants of pygmy mammoths.
+seen02000:4741||あるいは酷似した別の動物なのか。|Or different animals that look a lot like them, anyway.
+seen02000:4742||疑問と興味は尽きない。|I can barely contain my curiosity.
+seen02000:4743||ただひとつわかっていることがある。|There's one thing I know about them for sure.
+seen02000:4744||俺は自信満々、こう書き込む。|I write it down with absolute confidence.
+seen02000:4746||　　　　　『もすって鳴くんだぜ、そいつ』|　　　　　
+seen02000:4747||^|"They say 'moth'."
+seen02000:4748||水曜日。|Wednesday.
+seen02000:4749||緊急連絡網によって、全員が朝の出欠に顔を出していた。 / というのも、この日、ちょっとしたニュースがあったからだ。|There's an emergency notice at school, so everyone shows up in the morning.
+seen02000:4750|||In other words, we're receiving some unexpected news.
+seen02000:4752|Homeroom Teacher|「とても急な話なのですが、今日は残念なお知らせをしなければなりません…」|"Um, it's very sudden, but I have very unfortunate news for you today..."
+seen02000:4753||珍しくシリアスな顔で、担任は言った。|The homeroom teacher addresses us with an uncharacteristically serious expression.
+seen02000:4755|Homeroom Teacher|「今まで皆さんと仲良くやってきた神戸小鳥さんですが、この度、急に転校することになったそうです」|"Kanbe Kotori, with whom all of you got along so well, has informed us that she will be changing schools."
+seen02000:4756||えーマジーそうなのーおまえ知ってたー知らねーそれって天王寺君がいやでも――|Huh? Seriously? Did you know? Not at all. What about Tennouji? But...
+seen02000:4757||教室中の声が重なる。|All sorts of voices fill the classroom.
+seen02000:4759|Kotarou|「………」|"......"
+seen02000:4760||転校、だと？|She's... changing schools?
+seen02000:4761||俺は立ちあがる。|I stand up.
+seen02000:4762||椅子が床をひっかいて、ガコッと音を立てた。|The chair slips and falls behind me with a metallic sound.
+seen02000:4764|Kotarou|「先生」|"Teacher..."
+seen02000:4766|Homeroom Teacher|「天王寺君…今回のこと…」|"Mr. Tennouji..."
+seen02000:4768|Kotarou|「先生、教えてください」|"Please tell me..."
+seen02000:4770|Homeroom Teacher|「はい」|"Yes."
+seen02000:4772|Kotarou|「神戸さんは今日も学校に来ていないみたいなんですけど」|"It doesn't look like Ms. Kanbe is at school today either."
+seen02000:4774|Homeroom Teacher|「はい、学校には顔を出さず、このまま転校されるそうです」|"Yes, it seems she'll be changing schools just like that."
+seen02000:4776|Kotarou|「なんだって…」|"What..."
+seen02000:4778|Homeroom Teacher|「天王寺君…心中、お察しします」|"Mr. Tennouji... I know how you feel..."
+seen02000:4780|Kotarou|「このまま転校って、それじゃ…それじゃあ…」|"If she changes school like this... Then... Then..."
+seen02000:4781||担任の顔が、憂いを帯びた。|The homeroom teacher's expression clouds over.
+seen02000:4783|Kotarou|「お別れ会、できないっすね」|"We won't be able to organize a farewell party."
+seen02000:4784||がこっ|*thud*
+seen02000:4785||担任はくの字に折れて教卓に頭をぶつけた。|The teacher suddenly leans forward, banging her head on the desk.
+seen02000:4787|Kotarou|「すっげ、ブーメランみたいになってましたよ今？」|"Oh wow, you looked just like a boomerang there for a moment."
+seen02000:4789|Homeroom Teacher|「…痛いです」|"...It hurts."
+seen02000:4791|Kotarou|「しっかし急な話ですよねー」|"That sure came out of nowhere, though."
+seen02000:4793|Homeroom Teacher|「…それだけなんですか？」|"...Is that all you have to say?"
+seen02000:4795|Kotarou|「は？　いや、寂しいですよ？　なあ皆の衆？」|"Huh? No, uh... I mean, it's sad, sure. Isn't it, everyone?"
+seen02000:4796||クラスメイトたちは、一様にぎょっとしたような顔。|Everyone looks at me, confused.
+seen02000:4797||あれ、俺…ＫＹっぽい？|Huh? It looks like I'm not reading the room somehow.
+seen02000:4799|Kotarou|「いやいやそんな、悲しんでますよ？　お別れ会とかやったら俺超全力出すと思うし」|"Come on, I'm heartbroken here. Word. I'd totally go all out if we organized a farewell party."
+seen02000:4801|Kotarou|「先生、神戸小鳥さんに、新しい環境でもうまくやれるよう応援してたって伝えといてくださいよ」|"Um, please tell Ms. Kanbe Kotori that she's got my best wishes, and I'll be praying she'll do great in her new environment."
+seen02000:4803|Kotarou|「これはクラス一同からってことの方がいいな」|"Wait, maybe tell her it's from the entire class, not necessarily me personally."
+seen02000:4805|Kotarou|「あ、寄せがきだ！　みんなで色紙に寄せがき書こう！」|"Ah, I have an idea! Let's make some decorations with our wishes for her!"
+seen02000:4807|Kotarou|「うっは、神戸さん感動して泣いちゃうんじゃね？」|"Whew, I'm sure she's gonna tear up when she gets them."
+seen02000:4809|Kotarou|「あの人、あんま人と話そうとしなかったけどさ」|"She didn't speak much, but..."
+seen02000:4811|Kotarou|「でも、完全には打ち解けられなくても、やっぱり仲間なんだってことは間違いないわけでさ」|"...she was still one of us."
+seen02000:4813|Kotarou|「そのことだけは、知っといてもらわないとな？」|"We've got to make sure she knows that much, at least."
+seen02000:4814||誰ともなく呼びかける。|I address everyone... anyone...
+seen02000:4815||重い静寂が虚しく俺の言葉を飲み込んだ。|But it's like the heavy silence is swallowing my every word.
+seen02000:4817|Kotarou|「ふむ」|"Hmm."
+seen02000:4818||なるほど。俺は即座に理解した。|I get it.
+seen02000:4819||^|Everyone is sad.
+seen02000:4820||みんな悲しんでるのか。 / 彼らと神戸小鳥の関係は、思ったより通じ合っていたに違いない。|It seems like Kanbe Kotori means more to this class than I thought.
+seen02000:4822|Kotarou|「ちょっと軽く騒ぎすぎたな。悪い。失礼した」|"I got a bit too excited, sorry. My bad."
+seen02000:4824|Kotarou|「もち俺も悲しいぜ」|"I'm devastated, too."
+seen02000:4826|Kotarou|「元クラスメイトのひとりとして、神戸さんの成功を心から祈ることにする」|"I'll pray for Kotori's success from the bottom of my heart as her dutiful classmate."
+seen02000:4827||近くで椅子が鳴った。|I hear a chair squeak from nearby.
+seen02000:4828||次の瞬間、俺はうしろの壁に身を押しつけられていた。|The next moment, someone slams me against the wall.
+seen02000:4830|Kotarou|「…え？　吉野？」|"...Huh? Yoshino?"
+seen02000:4832|Yoshino|「テメェは…テメェはぁぁぁぁぁッ！」|"You... You... YOU PIECE OF UNGRATEFUL SHIT!!"
+seen02000:4833||吉野の拳が、俺の胸ぐらを巻きこんで、強く押していた。|Yoshino's fist presses against my chest as it clutches my collar.
+seen02000:4835|Kotarou|「吉野…ちょ、マジ苦しいんですけど…」|"Uh, man... You're strangling me..."
+seen02000:4837|Yoshino|「テメェ………は………ッ」|"YOU... KHHHH...!"
+seen02000:4838||なんだこいつ、マジギレじゃないか？|What's up with him? He's totally flipping out.
+seen02000:4840|Yoshino|「正気かテメェェェッ！」|"ARE YOU GODDAMN INSANE?!"
+seen02000:4842|Kotarou|「………いや、どうしたよ…」|"...Um, what's going on?"
+seen02000:4844|Yoshino|「神戸が、転校するってんだぞ！？」|"KANBE'S CHANGING SCHOOLS!"
+seen02000:4846|Yoshino|「テメェがイの一番に知ってなきゃいけねぇことだろうが！」|"THAT'S SOMETHING YOU SHOULD HAVE KNOWN BEFORE ANYONE!"
+seen02000:4848|Kotarou|「…は？」|"...Huh?"
+seen02000:4850|Yoshino|「誰よりもショックを受けてねぇといけねぇ局面だろうがっ！」|"YOU'RE SUPPOSED TO BE THE MOST DEVASTATED OF US ALL!"
+seen02000:4852|Kotarou|「いや、いったい全体どういうことなんだか…」|"Man, you're seriously confusing me..."
+seen02000:4854|Yoshino|「ざっけんなぁ！」|"SHUT THE HELL UP!"
+seen02000:4856|Yoshino|「お別れ会だ？　クラス一同からだ？」|"A FAREWELL PARTY? FROM THE CLASS?"
+seen02000:4858|Yoshino|「そんなモン、あいつが欲しがるとでも思ってんのか！」|"YOU THINK SHE WANTS THAT?!"
+seen02000:4860|Yoshino|「今まで、この一年…何を見てきた！」|"WHAT WERE YOU LOOKING AT FOR THIS ENTIRE YEAR?!"
+seen02000:4862|Yoshino|「そんなどうしょうもねぇくらい…節穴なのかよ、おまえ…」|"JUST HOW... blind... are you..."
+seen02000:4864|Kotarou|「吉野、おまえなんで泣い…」|"Yoshino... Are you cryi―"
+seen02000:4866|Yoshino|「うっせぇ！」|"SHUT UP!"
+seen02000:4868|Yoshino|「オレはクズだ。どうしようもねぇ人間のひとりだ」|"I'm trash. I'm someone beyond help."
+seen02000:4870|Yoshino|「けど、それでも、テメェには負けるぜ！」|"But, goddamn, I can't even begin to compare to you."
+seen02000:4872|Yoshino|「テメェはクズの中のクズ…キングオブクズだ！」|"You're scum among scum ― the king of scum!"
+seen02000:4874|Yoshino|「元クラスメイトだと？　心から祈ってるだと？」|"A former classmate? Pray for her from the bottom of your heart?"
+seen02000:4876|Yoshino|「マジでそんな程度にしか思ってねぇのか？」|"Is that really all that you feel for her?"
+seen02000:4878|Kotarou|「いや俺…」|"No, I..."
+seen02000:4880|Yoshino|「黙れ！」|"SHUT UP!"
+seen02000:4882|Kotarou|「………」|"......"
+seen02000:4884|Homeroom Teacher|「吉野君、よしなさい。天王寺君の事情は…」|"Yoshino... Stop it. Tennouji's..."
+seen02000:4886|Yoshino|「…あいつは、ずっとおまえの面倒をみてきた」|"...She's been looking after you this entire time."
+seen02000:4888|Yoshino|「最初からだ。一年の最初の頃から、そしてたぶんもっと以前から、あいつは…」|"From the very start. From the very first day we stepped foot in this class, and probably way before that, too."
+seen02000:4890|Yoshino|「誰の入り込む隙間もなかっただろうが！」|"There was no space for anyone to slip in between you two!"
+seen02000:4892|Yoshino|「そこまでの仲だったんじゃねぇのか？　それがどうして、他人事みてーにあいつの転校を話せる？」|"You were that close! How the hell can you talk about her like a stranger?!"
+seen02000:4894|Yoshino|「教えろ、テメェが薄情なのか？　それとも…オレだけがずれてんのか？」|"Tell me, do you not have a heart? Or am I the only sane man in an insane world?"
+seen02000:4896|Yoshino|「仁義はねぇのか、筋ってモンは通らねぇのか？」|"Are you even human? Is nothing sacred to you?"
+seen02000:4898|Yoshino|「絆は嘘っぱちか、人の心は尊さとは無縁か？」|"Are human bonds nothing but lies to you?"
+seen02000:4900|Yoshino|「そんな上っ面だけの人付き合いだけで、この世界はできてんのかよ？」|"Is everything superficial in this world? Is there nothing beyond what's on the surface?"
+seen02000:4902|Yoshino|「もしオレだけがおかしいってんなら…おまえらが正しいってんなら…上等だ」|"If I'm the one who's weird... If you're the one who's in the right... That's fine!"
+seen02000:4904|Yoshino|「そんなクソッタレな世の中、オレの方から否定してやる！」|"I don't want anything to do with that kind of messed-up world!"
+seen02000:4906|Yoshino|「逆らって逆らって、一生叛逆してやるよ！」|"I'll fight! I'll rebel! I won't give up!"
+seen02000:4908|Yoshino|「おまえのことも、見誤っていたってことだ」|"I misjudged you."
+seen02000:4910|Yoshino|「軽くても最後はやるヤツだと思ってた。ムカつくが、認めなきゃいけねぇ部分もあるってよ…」|"I thought that even though you came off superficial on the surface, you were the kind of man that stepped up when it counted. You pissed me off to no end, but there was a side to you I had no choice but to acknowledge."
+seen02000:4912|Yoshino|「でもそんなことはなかったぜ！」|"But all of that seems to have been a lie anyway!"
+seen02000:4914|Yoshino|「おまえの中に、輝きなんざこれっぽっちもなかった！」|"There wasn't even a glimmer of light shining inside you!"
+seen02000:4916|Yoshino|「ハッ、とんだお笑いぐさだ」|"Hah! What a joke!"
+seen02000:4918|Yoshino|「自分の眼力のなさに失望するぜ。おまえは、心底表面だけの野郎だった」|"I'm astounded by my own lack of insight. You exist only on the surface."
+seen02000:4920|Yoshino|「そんな薄っぺらな、空っぽのヤツを気にしてたなんてよ…」|"I actually paid attention to an empty and shallow husk like you..."
+seen02000:4922|Yoshino|「時間の無駄、想いの無駄だったぜ」|"I wasted my time. I wasted my feelings."
+seen02000:4924|Yoshino|「おまえはクズでさえない。無価値な、透明さだ」|"You're not even trash. You're worthless... Nothing."
+seen02000:4925||反論できなかった。|I can't argue.
+seen02000:4926||抗弁する言葉さえない。|I can't even find the words.
+seen02000:4927||ただ圧倒されていた。|I'm overwhelmed.
+seen02000:4928||吉野の突然の告白に。|By Yoshino's sudden confession.
+seen02000:4929||その本気の、怒りの熱さに。|By the earnestness of his fury.
+seen02000:4931|Kotarou|（どうしてこいつ、こんなに…？）|(Why is he so...?)
+seen02000:4932||俺の態度がこいつの逆鱗に触れた。それはわかる。|I can understand that my behavior flipped something in him.
+seen02000:4933||けどこんな程度のノリ、今までだって何度もあった。|But I've done a lot of crap to piss him off before.
+seen02000:4934||その度にこいつは苛ついていたようだが、ここまで糞味噌にけなされるのは初めてだ。|He's acted irritated or even violent, but it was never... like this.
+seen02000:4935||俺の犯した致命的なミス。|I must have made some fatal mistake.
+seen02000:4936||それはいったい、どこにある？|But what was it...?
+seen02000:4938|Yoshino|「…クソ野郎！|"...You piece of shit! 
+seen02000:4939||　クソが！」|　
+seen02000:4940||^|Goddamn!"
+seen02000:4941||何度も壁に叩きつけられる。|He punches the wall.
+seen02000:4942||抵抗する気力はなかった。|I have no energy to argue.
+seen02000:4943||やらかしてしまった自分に落胆していた。|I'm only depressed by the fact I messed up.
+seen02000:4945|Homeroom Teacher|「吉野君、いけません」|"Yoshino, stop it."
+seen02000:4947|Yoshino|「…うるせぇ！　すっこんでろ！」|"...Shut up! Go to hell!"
+seen02000:4948||吉野は拳を振り上げた。|Yoshino raises his fist.
+seen02000:4949||殴られるのか…。|Is he going to punch me?
+seen02000:4950||まあ殴られるよな。|Yeah, that seems pretty certain.
+seen02000:4951||原因はわからないけど、仕方ない…。|I have no idea what caused this, but it seems like I have no choice but to take it.
+seen02000:4953|Homeroom Teacher|「暴行はやめてください。先生は吉野君を処分したくありません…」|"Please, no violence in this classroom. I don't want to suspend you, Yoshino."
+seen02000:4955|Homeroom Teacher|「あなたは、次に暴力事件を起こしたら大変なんですよ？」|"You'll be in serious trouble if you cause another incident. You know that."
+seen02000:4957|Yoshino|「…退学か。そりゃイヤだな」|"...You're gonna expel me this time? Yeah, I'd rather not have that."
+seen02000:4959|Homeroom Teacher|「でしたら」|"Then..."
+seen02000:4961|Yoshino|「だがよ、どうしても今、俺はこいつを叩きてぇのさ」|"But... My entire soul is screaming to punch him right now."
+seen02000:4963|Yoshino|「…退学になりゃ、このツラも見ずに済むしな」|"...And if I get expelled, I at least won't have to see his ugly mug."
+seen02000:4964||吉野は俺を思いっきり殴りつけた。|Yoshino punches me with all his strength.
+seen02000:4965||再び壁に叩きつけられ、床にしゃがみ込む。|I bounce against the wall again and collapse to my knee.
+seen02000:4967|Homeroom Teacher|「吉野君！」|"Yoshino!"
+seen02000:4969|Yoshino|「もう手は出さねぇよ。好きに処分すりゃいいさ」|"That's all. I won't do anything else. You can do whatever you want with me."
+seen02000:4970||そして吉野は、俺を見下しつつ言った。|Yoshino says that while looking down on me.
+seen02000:4972|Yoshino|「いいか聞け、オレの視界から、今日を限りにテメェは消えた」|"Listen... I'll erase you from my field of view starting today."
+seen02000:4974|Yoshino|「そこにいても、オレはテメェをいないものとして扱うからだ」|"I'll treat you like you don't exist."
+seen02000:4976|Yoshino|「今までとは違う。もはや怒りも反感さえもねぇ。ただ存在せぬ者として扱う」|"Not like before. I won't even get pissed off or fight back. You don't exist to me anymore."
+seen02000:4978|Yoshino|「…考えてみりゃ、テメェは最初からそうだったな」|"...Now that I think about it, you were like that from the start."
+seen02000:4980|Yoshino|「オレのことなんて眼中にねぇ。高みからただ見下してやがった」|"You never treated me as an equal. Just looked down on me from whatever mountaintop you thought you were on."
+seen02000:4982|Yoshino|「上から見りゃ隣同士。だが横から見りゃ、ずいぶんと遠いもんさ」|"We were next to each other if I had to look up, but looking sideways... you were never there."
+seen02000:4984|Yoshino|「いねぇも同然ってわけだ。テメェは誰にだってそうなんだろうぜ」|"It's no different from you not existing. And I'm sure you're like that with everyone."
+seen02000:4986|Yoshino|「…神戸にまで、そうだったとは思わなかったがよ」|"...Though I never thought you were like that with Kanbe, too."
+seen02000:4988|Yoshino|「今の一打がオレの終止符。天王寺瑚太朗、空気のように透けてゆけ」|"That punch was the period on our story. Tennouji Kotarou, melt into the air and never come back."
+seen02000:4990|Kotarou|「吉野、おまえ…」|"Yoshino..."
+seen02000:4991||吉野は悠然と教室を出て行く。|Yoshino solemnly leaves the classroom.
+seen02000:4993|Homeroom Teacher|「天王寺君、大丈夫ですか？」|"Are you okay, Mr. Tennouji?"
+seen02000:4995|Kotarou|「…はい。あいつ、処分しないでいいっすから」|"...Yes. Um, please don't report this."
+seen02000:4997|Homeroom Teacher|「本当に？」|"Are you sure?"
+seen02000:4999|Kotarou|「ええ。これは…プロレスごっこってことで」|"Yes... We were just pretending to be pro wrestlers."
+seen02000:5001|Homeroom Teacher|「…ありがとうございます、天王寺君」|"...Thank you, Mr. Tennouji."
+seen02000:5002||泣きそうな自分がいた。|I feel like crying.
+seen02000:5003||断じて怖かったからじゃない。|It's not because I'm scared.
+seen02000:5004||もっと別の理由…。|There's another reason.
+seen02000:5005||俺はずっと、あいつの本質を感じ取っていたんだと思う。|I have a good grasp on his nature.
+seen02000:5006||時に粗暴なくらい、好ましいまっすぐさを。|His almost-violent assertiveness.
+seen02000:5007||だから…友達になりたかったんだ。|That's what made me want to be friends.
+seen02000:5008||結果がこれだ。|But this was the result.
+seen02000:5009||本当に好かれたい相手からは好かれない。いつもそうだ。|The people I want to like me never do. It's always like this.
+seen02000:5011|Kotarou|「礼を言うのは…俺の方なんです…」|"I should be the one... saying words of gratitude..."
+seen02000:5013|Homeroom Teacher|「え？」|"Huh?"
+seen02000:5015|Kotarou|「吉野に…あいつに…」|"To Yoshino..."
+seen02000:5017|Kotarou|「あいつと小鳥と俺は、遠いようでいて、繋がっていたんだ…」|"Him, Kotori, and I... Although we looked distant, we were always connected..."
+seen02000:5019|Kotarou|「俺の中で、３人はトリオになってて…つまり、ずっとそうだったらいいなって…願望っす」|"We were always a trio inside of me, and I wanted to make us like that in the real world, too."
+seen02000:5021|Kotarou|「孤立しがちな小鳥のためだなんて言っちゃって」|"I said it was for Kotori since she was isolated, but..."
+seen02000:5023|Kotarou|「でもね、本当は自分のためだった」|"It was actually all for myself."
+seen02000:5025|Kotarou|「小鳥にかこつけて、自分の欲求を薄めてたんす」|"I wanted to show off in front of Kotori, so I suppressed my own desires."
+seen02000:5027|Kotarou|「挙げ句、俺は小鳥のことを…道ばたの石みたいに思うようになって…」|"And in the end, I even started thinking of her as a mere pebble on the road."
+seen02000:5029|Kotarou|「今だってまだ、大切な部分が麻痺してるみたいで…」|"And even now, most of my feelings for her are paralyzed."
+seen02000:5031|Kotarou|「いったいどうしてこんなことが、起こるんでしょうねぇ…人の心が、こんな…」|"Why do you think something like that happens? Human hearts are so..."
+seen02000:5033|Kotarou|「俺の心って、そこまで腐ってるんすかねぇ…」|"Maybe my heart is just rotten..."
+seen02000:5035|Homeroom Teacher|「天王寺君。あなたは病気なんですよ」|"Tennouji... You're ill."
+seen02000:5037|Kotarou|「…病気、きっとそうだ。俺は冷たいっすよ。どうしようもない、クズの王様なんだ」|"...Ill. I'm sure that's it. I'm cold. I'm the king of scum, and I'm beyond help."
+seen02000:5039|Homeroom Teacher|「いいえ天王寺君。あなたは本当に…」|"That's not what I meant, Tennouji. You're really..."
+seen02000:5041|Kotarou|「いいんです。解釈はどうだって」|"It's all right. You don't need to explain."
+seen02000:5043|Kotarou|「大切なのは、あいつを通して…俺が印象だけでも取り戻せたってことだ」|"The important part is that I managed to get the picture thanks to him..."
+seen02000:5045|Kotarou|「だって俺は…最初…あいつと俺と小鳥で…うまくやれるって思ってたから」|"I mean... At the beginning, I thought that him, Kotori, and I would get along."
+seen02000:5047|Kotarou|「ひとりは孤独で、ふたりは妥協、でも３人からなら…」|"One is isolation, and two is a compromise, but three..."

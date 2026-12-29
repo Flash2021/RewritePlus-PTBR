@@ -1,0 +1,55 @@
+REWRITE+ - TRADUÇÃO PT-BR v1.0
+================================
+
+Tradução PT-BR: Flash21
+Apoie o tradutor (opcional): https://livepix.gg/flash21
+Arquivos da tradução: https://github.com/Flash2021/RewritePlus-PTBR
+
+Jogo original: Rewrite+, da Key (VISUAL ARTS), versão Steam.
+
+O QUE É INSTALADO
+- O roteiro inteiro em português: prólogo, rota comum, as rotas da
+  Kotori, Chihaya, Akane, Sizuru e Lucia, Moon, Terra e os extras.
+- Os nomes na caixa de fala, menus, opções, mapa, galeria, músicas,
+  fichas dos personagens e monstros, dicas, avisos e o diário.
+- As legendas dos vídeos: karaokê da abertura e dos finais, as falas
+  da abertura e o vídeo do Yoshino (frases vermelhas e karaokê).
+
+A tradução foi feita a partir do JAPONÊS original, com o inglês de
+apoio, sem cortes nem suavizações: o que a versão em inglês cortou ou
+amenizou voltou como está no japonês. Os honoríficos (-san, -kun,
+-chan, -sama, sensei, senpai) foram mantidos.
+
+Continuam no original: os créditos da equipe, o logotipo e os títulos
+dos vídeos, e o que a Steam mostra fora do jogo.
+
+As conquistas da Steam e o jogo salvo não são afetados.
+
+COMO INSTALAR
+1. Feche o jogo.
+2. Execute o instalador. Ele procura o jogo sozinho; confira o caminho
+   do "SiglusEngine_SteamEN.exe" (ou clique em Procurar e selecione o
+   executável na pasta do jogo) e clique em Avançar.
+3. Abra o jogo pela Steam. O português entra no lugar do inglês.
+
+São precisos uns 3 GB livres no disco do jogo durante a instalação.
+O instalador confere cada arquivo do jogo antes de mexer em qualquer
+coisa. Os vídeos são montados no seu PC a partir dos vídeos originais
+(só as partes com legenda vêm no instalador). Os arquivos originais
+são guardados em PTBR_Traducao\original, na pasta do jogo, para
+poder desinstalar.
+
+COMO DESINSTALAR
+Painel de Controle > Programas > "Rewrite+ - Tradução PT-BR".
+Todos os arquivos do jogo voltam a ser os originais.
+
+SE A STEAM ATUALIZAR O JOGO
+Se a Steam restaurar os arquivos, basta executar o instalador de novo.
+Se ele disser que um arquivo não é da versão esperada, o jogo recebeu
+uma atualização e a tradução precisa ser ajustada.
+
+FONTES
+As legendas dos vídeos usam fontes livres (licença OFL: Coelacanth,
+EB Garamond, Libre Caslon Text, Comfortaa, Alegreya) e fontes
+licenciadas apenas para desenhar as letras; nenhum arquivo de fonte é
+distribuído neste instalador.

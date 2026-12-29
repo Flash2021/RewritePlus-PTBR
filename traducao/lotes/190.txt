@@ -1,0 +1,300 @@
+seen03001:4747|Kagari|「それは多分、良い記憶」|"That might make a good memory."
+seen03001:4749|Kotarou|「良い…？　前言ってたな、会長がいい記憶を、って」|"Good...? You said that Prez had good memories before..."
+seen03001:4751|Kotarou|「こんなもんを見せられてあんなことになっちまったのがいい記憶だってのかよ！？」|"Do you think anything you showed her counts as a good memory?!"
+seen03001:4753|Kagari|「誰にとって良い記憶？」|"Good for whom?"
+seen03001:4755|Kotarou|「…何？」|"...What?"
+seen03001:4757|Kagari|「…あなたも、良い記憶を」|"...May you have good memories, too."
+seen03001:4758||そう言い終わるか否や。|She ends the conversation, never really denying the charge laid against her.
+seen03001:4759||篝の身体は、魔物と同じように崩れ、地面に消えていった。|Kagari's body disintegrates like a familiar, disappearing into the ground.
+seen03001:4761|Kotarou|「…わかんねえ…」|"I don't know..."
+seen03001:4762||何なんだ。記憶？　今現状が『良い』？|What was she talking about? Memories? And this current situation is supposed to be "good"?
+seen03001:4763||会長の行動の、一体なにがだ？　とんでもない化け物を作り出そうってんじゃないのか？|And what was Prez doing? It looked like she was trying to make some kind of monster.
+seen03001:4765|Kotarou|「………」|"......"
+seen03001:4767|Kotarou|「そうかい…」|"I see..."
+seen03001:4769|Kotarou|「そういうことかい…」|"I see now..."
+seen03001:4770||俺たちは滅びりゃいいってか？|So it's better if we're destroyed?
+seen03001:4772|Kotarou|「ふざけやがって…」|"She's got a bad sense of humor..."
+seen03001:4773||…鍵、消える前に一発ブン殴ってやればよかった。|...I should've knocked some sense into the Key before she disappeared.
+seen03001:4775|Chihaya|「行きましょう」|"Let's go."
+seen03001:4777|Kotarou|「ん…」|"Yeah..."
+seen03001:4779|Chihaya|「咲夜を取り返すんです」|"We are going to take back Sakuya."
+seen03001:4781|Kotarou|「…ちはや」|"...Chihaya."
+seen03001:4783|Chihaya|「今ちょっと気づいたんですけど…」|"I just realized something..."
+seen03001:4784||傍らの瓦礫をひょい、と持ち上げる。|She easily picks up a piece of rubble next to her.
+seen03001:4786|Chihaya|「私、まだ力強いんですよ」|"I'm still strong."
+seen03001:4788|Kotarou|「どういうことだ？」|"How's that possible?"
+seen03001:4790|Chihaya|「…これ、咲夜の能力ですから…」|"This is supposed to be Sakuya's strength..."
+seen03001:4792|Chihaya|「咲夜、まだ消えてません」|"So he isn't gone yet."
+seen03001:4794|Kotarou|「なるほど…」|"I see..."
+seen03001:4796|Gil|「そこなんだがよう…」|"About that..."
+seen03001:4798|Chihaya|「…咲夜の体、もう維持の限界なんですよね」|"I know... He's at the limit of maintaining his body."
+seen03001:4800|Gil|「ぐむう…」|"Hmph..."
+seen03001:4802|Chihaya|「確かに…取り返すって言っても、すぐにまた消えちゃうかもしれないんですけど…」|"I know he's going to disappear as soon as we get him back..."
+seen03001:4804|Chihaya|「せめて、納得行く形にしたいんです」|"But at least it'll give me closure."
+seen03001:4806|Kotarou|「………」|"......"
+seen03001:4808|Chihaya|「だから、行きましょう」|"Let's go, then."
+seen03001:4810|Kotarou|「ああ、わかった」|"All right."
+seen03001:4811||ちはやは歩き出す。|Chihaya steps forward.
+seen03001:4813|Gil|「ちはやん、辛そうだな」|"Chihayan's really hurting."
+seen03001:4815|Kotarou|「………」|"......"
+seen03001:4816||気丈に見えるのは、やせ我慢だ。|Her veneer of strength is wearing thin.
+seen03001:4818|Kotarou|「そりゃそうだよな」|"Yeah."
+seen03001:4820|Kotarou|「決まってるよな…」|"Of course..."
+seen03001:4821||俺は一瞬、そんなこともわからなかったのか。|I didn't even notice it for a moment.
+seen03001:4822||馬鹿だ。|How stupid of me.
+seen03001:4824|Gil|「なんかさ、こういうのってさ、突然なんだよな」|"This thing just came out of nowhere."
+seen03001:4826|Gil|「突然過ぎるんだよ。いつだってさ」|"I mean, no one was expecting this to happen."
+seen03001:4828|Kotarou|「そうだな」|"You're right."
+seen03001:4829||整理がつくまで時間がかかる。|All of this will take some time to process.
+seen03001:4830||…ただ、その分…がむしゃらに今やることができるのかもしれない。|All we can do now... is solve the problem in front of us, no matter how recklessly.
+seen03001:4831||ちはやの歩調はそんなことを言っている気がする。|I feel like that's what Chihaya is saying.
+seen03001:4832||さて。|In that case.
+seen03001:4833||俺の足は何に向かってがむしゃらに進む？|What am I charging headlong into?
+seen03001:4835|Kotarou|「…なんかさ」|"You know..."
+seen03001:4837|Kotarou|「信念ってやつがそもそもの争いの原因なんじゃねえかって思う」|"I feel like beliefs are the main reason behind conflicts."
+seen03001:4839|Kotarou|「…みんなそんなもん捨てて逃げたら、争いも何もなくなるんじゃないかね…」|"If everyone just left their beliefs behind... maybe there wouldn't be any wars..."
+seen03001:4841|Gil|「それじゃ進歩なんてねえよ。みんなそういうの在って生きてくから、歩けんだよ」|"That's not much better. People can't live without beliefs."
+seen03001:4843|Kotarou|「またどっかで見た戦争の話かよ」|"What war stories have you been reading?"
+seen03001:4844||中学生みたいに影響受けるな、こいつ。|He's as impressionable as a kid in middle school.
+seen03001:4846|Kotarou|「…戦争が人類の発展を促したって話な」|"...They say that war contributes to the development of humanity."
+seen03001:4848|Kotarou|「そんなことしてまで発展する意味ってあんのかね」|"But what's the point of developing with a cost like that?"
+seen03001:4850|Gil|「オレ魔物だから知んねえよ」|"I'm a familiar, so I wouldn't know."
+seen03001:4852|Kotarou|「そらそうね…」|"Of course..."
+seen03001:4854|Gil|「なんだよ、なに悩んでんだ？」|"What are you worried about now?"
+seen03001:4856|Kotarou|「ん…」|"Hmm..."
+seen03001:4858|Gil|「いいじゃねえかよ。お前らはさ、お前の考えたことにちはやんがついてって、ちはやんが考えたことにお前がついてけば」|"I think the two of you are in a good spot. Chihayan does everything you want, and you do everything she wants."
+seen03001:4860|Gil|「今更難しいこと考えてんのか？」|"Are you really gonna muddle your head with some pretentious arguments at this point?"
+seen03001:4862|Kotarou|「今更じゃねえよ」 / ずっと考えてた。|"...It's not like I just started thinking about it a second ago."
+seen03001:4863||俺、モノを知らない。|I've been thinking about it the whole time.
+seen03001:4864||正しいことってなんだろう。何をすればいいんだろう。|I really don't know anything.
+seen03001:4865||^|What is right? What should I do?
+seen03001:4866||俺ひとりのわがままでどこまでも行っていいんだろうか。|How far will following my desires get me?
+seen03001:4867||揺らいでいる。揺らぎ続けている。|I waver and keep on wavering.
+seen03001:4868||だから、不安がどこかにあるんだろう。|Deep down, I'll always be anxious.
+seen03001:4870|Kotarou|「なんか、わかるんだよなぁ…」|"I think I get it now..."
+seen03001:4872|Kotarou|「宗教とか国家とか理念とか、誰かが掲げてくれたら一番楽なんだよな。だからみんな集うんだよな」|"Why people look to their government or religion for answers. It's easier that way."
+seen03001:4874|Gil|「馬鹿だなあ。お前はいいんだよ、女の子の為に生きるって言ってりゃそれで」|"You're being stupid. There's nothing wrong with wanting to live for a girl."
+seen03001:4876|Gil|「いいじゃねえか。宗教も国家も理念も全部敵に回して、ちはやんのために動けよ。お前、それ超カッコイイよ」|"I think it's pretty cool. You can make the religions and governments of the world your enemy, all for the sake of Chihaya. That's badass."
+seen03001:4878|Kotarou|「いいんすかね」|"But is it right?"
+seen03001:4880|Gil|「いいとおもうぜ！」|"Hell yeah!"
+seen03001:4882|Gil|「ああ、それと」|"And one more thing."
+seen03001:4884|Kotarou|「ん」|"Yeah?"
+seen03001:4886|Gil|「歩かねえと置いてかれちまうぞ」|"She's gonna leave you behind if you don't get going."
+seen03001:4888|Kotarou|「あ」|"Oh."
+seen03001:4889||ちはやはどんどん先に進んでしまっていた。|Chihaya is walking farther and farther.
+seen03001:4891|Kotarou|「あいつ、行き先も知らんだろうに」|"She doesn't even know where she's going."
+seen03001:4892||一緒に歩かなきゃいけないんだ。|We have to walk together.
+seen03001:4894|Kotarou|「行くか」|"Let's go."
+seen03001:4896|Gil|「おう」|"Yep."
+seen03001:4897||行ってやるさ。|I'll go.
+seen03001:4898||^|Wherever she goes.
+seen03001:4899||どこまでも。|I'm nowhere near as good as him.
+seen03001:4900||あいつほど何でも出来なくたって。|But I can still walk together with Chihaya.
+seen03001:4901||あいつ以上に、俺はちはやと同じ道を歩くことが出来るんだから。|We're walking through the forest on the city outskirts.
+seen03001:4902||森の中を進む。 / 町外れの森。その奥に隠されたパワースポットがあるらしい。|Apparently there is a power spot hidden away inside it.
+seen03001:4903||獣道ですらない場所だ。虫はわんさか飛んでるし、草を踏み倒しながらじゃないと進めない。|The path we are on doesn't even have a game trail. Insects are buzzing about, and our feet are finding nothing but grass.
+seen03001:4905|Kotarou|「懐中電灯でも持って来るべきだったかね…」|"We should've brought a flashlight..."
+seen03001:4906||頼りは、携帯の小さなライトだけ。|Our cell phones are our only source of light.
+seen03001:4907||空はすでに日が落ちて、頼りない月の光だけが頭上を照らす。|The sun has already set, and the unreliable moonlight shines down from on high.
+seen03001:4908||開けたところでは、足元に葉の影が揺れる。|We reach a clearing, and we finally see the shadows of falling leaves.
+seen03001:4909||…月の光って案外明るい。|...Moonlight is brighter than I expected.
+seen03001:4911|Gil|「もーちょっとだ。結界があるみたいだけど」|"We're almost there. There should be a barrier around here."
+seen03001:4913|Kotarou|「結界？」|"A barrier?"
+seen03001:4915|Gil|「…すごく単純なもんだ。小さくて多分結界がかかってたことさえわかんねえんだろうな」|"...It's a very simple one, and very small. You probably wouldn't notice if you bumped into it."
+seen03001:4917|Gil|「完全に封印された、って言うか、忘れられた場所なんだろうな」|"This place is blocked off, after all. Actually, the fact that it's forgettable is its best defense."
+seen03001:4919|Chihaya|「どうしましょう…結界を破る魔物なんてないですよ、私」|"What should we do...? I don't have familiars that can break through barriers."
+seen03001:4921|Gil|「なあに、単純だって言ったろ？　オレはぱにの場所がわかるから、それに向かって歩きゃいい」|"It's a simple one, remember? I know where Pani is, and all we have to do is go to her."
+seen03001:4923|Gil|「場所がわかってたら入れるんだよ。無意識的にそこに向かわないように、そこには何も無い、って認識させる結界なんだよ」|"The barrier will let us through as long as we know where we're going; that's how it works, see? If you just walk blindly into it, you won't find anything."
+seen03001:4925|Kotarou|「なんかよくわからんが、ついてきゃいいんだな」|"That doesn't explain anything, but we just have to follow you, right?"
+seen03001:4927|Gil|「おう」|"That's right."
+seen03001:4928||さらに奥へ。|We move deeper into the forest.
+seen03001:4929||一瞬、違和感を覚える。|Suddenly, I feel a disturbance.
+seen03001:4930||結界を越え、空間の中に踏み込んだのだろう。|We must've gone through the barrier and into another realm.
+seen03001:4932|Gil|「…着いたか？」|"...Did we make it?"
+seen03001:4933||森の中に、開けた空間。|The portal in the forest has led us into the other dimension.
+seen03001:4934||背の高い草に覆われた場所。周囲にわずかに覗く、いくつかの無骨なコンクリート剥き出しの建物。|The grass is much taller here, and there are abandoned concrete buildings when I look around.
+seen03001:4935||放棄された集落、って感じの光景だ。|A derelict village.
+seen03001:4936||…けど、ここってどっかで見たような。|...But I feel like I've seen this place before.
+seen03001:4938|Chihaya|「ここ、もしかして…」|"Is this...?"
+seen03001:4940|Kotarou|「ちはやの住んでたとこじゃねえか？」|"The place where you lived?"
+seen03001:4941||咲夜の記憶の中で見た光景と一緒だ。|It looks exactly the way it did in Sakuya's memory.
+seen03001:4943|Gil|「そうなんか？　わかんねえけど、元々ガイアの隠れ里だったみたいだぜ」|"Really? Apparently, this is one of Gaia's hidden villages."
+seen03001:4945|Chihaya|「こんなところにあったなんて…」|"To think it would be in a place like this..."
+seen03001:4947|Gil|「折角だ。ちょっと実家とか覗いてきたらどうだい」|"You should see your old place, while we're at it."
+seen03001:4949|Chihaya|「え？　で、でも、時間が…そんなことしてる場合じゃないですし」|"What? B-But now's not the time..."
+seen03001:4951|Gil|「急ぐこともねえよ。それより、多分ここのパワースポットが消滅したら、それでここ自体が無くなっちまう」|"We're not in a huge rush. Also, this place will probably get erased when the power spot is destroyed."
+seen03001:4953|Gil|「最後のチャンスだ。行った方がいいと思うぜ」|"It's your last chance. You should go take a look."
+seen03001:4955|Chihaya|「………」|"......"
+seen03001:4956||ちはやが俺のほうを見る。|Chihaya turns to me.
+seen03001:4958|Kotarou|「俺はちはやに従うよ」|"I'll follow wherever you go."
+seen03001:4960|Chihaya|「…そうですか」|"...I see."
+seen03001:4962|Chihaya|「じゃあ、ちょっとだけ…本当にちょっとだけです」|"I'll go see it for a while... Just a little while."
+seen03001:4964|Gil|「おう」|"Sure."
+seen03001:4966|Chihaya|「あ、あと、瑚太朗」|"A-Also, Kotarou..."
+seen03001:4968|Kotarou|「ん？」|"Yeah?"
+seen03001:4970|Chihaya|「今の言い方、なんか咲夜みたいでした」|"You sounded a lot like Sakuya just now."
+seen03001:4972|Kotarou|「え、そう？」|"Really?"
+seen03001:4974|Chihaya|「いいですよ、代わりとか、そんなこと考えなくても」|"You really don't have to be his replacement."
+seen03001:4976|Chihaya|「大丈夫ですから、私」|"I'm all right."
+seen03001:4978|Kotarou|「…そっか。わりい」|"I see... Sorry about that."
+seen03001:4980|Chihaya|「私の家、こっちです」|"My house is this way."
+seen03001:4982|Gil|「あ、うん」|"Okay."
+seen03001:4983||ちはやとぎるが一つの建物に向かう。|Chihaya and Gil lead the way to a certain building.
+seen03001:4985|Kotarou|「………」|"......"
+seen03001:4986||そんなつもりはなかった。|I really had no intention of speaking that way.
+seen03001:4988|Kotarou|「代わり、ねぇ…」|"To be his replacement..."
+seen03001:4989||咲夜の代わり？|Can I possibly replace Sakuya?
+seen03001:4990||そんなもんになれるなら、俺の悩みの大半はどっかに吹っ飛んじまうだろう。|Most of my worries disappear when I pose that question to myself.
+seen03001:4992|Kotarou|「………」|"......"
+seen03001:4993||けど、多分、代わりじゃなくて、違う何かに成ろうと俺はしている。|I don't think I'm trying to replace him. I want to be something different to Chihaya.
+seen03001:4994||なれそうな気がしている。どこかの誰かに。|Although in doing that, it does feel like I have to be like a certain someone.
+seen03001:4996|Kotarou|「………」|"......"
+seen03001:4997||行くか。|I should get going.
+seen03001:4999|Kotarou|「ひでえなこりゃ…」|"This is awful..."
+seen03001:5000||電気なんか当然点かない、暗い室内。|The place is dark, and there are no lights.
+seen03001:5001||携帯のライトで中を照らす。|Our cell phones are all we have for light.
+seen03001:5002||建物の中は荒れ放題だった。|The inside of the building is in tatters.
+seen03001:5003||床の穴から草が生え、ガラスの割れた窓からはツタが伸びてきている。|Grass sprouts from the holes in the floor, and vines creep in through the broken windows.
+seen03001:5004||食器棚やキッチン回りに僅かに生活感が見えるものの、家具の大半は木材で、苔むした残骸に成り果てていた。|The kitchen and its utensils give it a lived-in atmosphere, but moss has grown over the wooden furniture.
+seen03001:5006|Kotarou|（こんな状況になった実家見たら、なんて思うんだろう…）|(I don't know what I'd think if I saw my old home like this...)
+seen03001:5007||今の俺のように、ひどく寒々しく感じるんだろうか。|I feel a chill just looking at it, so I imagine it's worse for Chihaya.
+seen03001:5008||ちはやは奥の部屋にいる。|She's gone to look inside the house.
+seen03001:5009||…とりあえず今はそっとしておいてやろう。|...The best I can do is leave her to her own devices.
+seen03001:5011|Gil|「おい、こんなん見つけたぜ」|"Look what I found."
+seen03001:5013|Kotarou|「ん、なんだ」|"What is it?"
+seen03001:5014||ぎるが持ってきたのは、手のひらにすっぽりと収まるサイズの何か。|Gil brings something that could fit comfortably in the palm of my hand.
+seen03001:5015||アンモナイトの化石とかがそれに近い。|It looks like a fossilized ammonite.
+seen03001:5017|Kotarou|「なんだこりゃ」|"What's this?"
+seen03001:5019|Gil|「わかんねえか？　魔物だよ」|"Can't tell? It's a familiar."
+seen03001:5021|Kotarou|「魔物？　これが？」|"This? A familiar?"
+seen03001:5022||まさしく貝の抜け殻のようで、生命感は微塵もない。|It looks like a very dead shell of a mollusk to me.
+seen03001:5024|Kotarou|「でも、なんだこれ…」|"I don't get it..."
+seen03001:5026|Gil|「契約ってわかるか」|"Do you understand contracts?"
+seen03001:5028|Kotarou|「いや…そんなんやったことねえし」|"Not really... I've never done it before."
+seen03001:5030|Gil|「ちょっと手を触れてみ」|"Touch my hand."
+seen03001:5032|Kotarou|「こうか？」|"Like this?"
+seen03001:5034|Gil|「念じろ」|"Now, use your will."
+seen03001:5036|Kotarou|「何をだよ」|"For what?"
+seen03001:5038|Gil|「なんかこう、契約！！　って感じの」|"Just say something like 'Contract!' in your head."
+seen03001:5040|Kotarou|「わかるかそんなもん」|"That doesn't explain anything."
+seen03001:5041||契約…？|Contract...?
+seen03001:5043|Kotarou|「………」|"......"
+seen03001:5045|Kotarou|「あ…」|"Ah..."
+seen03001:5046||何か、指先に違和感。|There's a tingling in my fingertips.
+seen03001:5047||この感じか？|Is this it?
+seen03001:5049|Gil|「なんか変なのがあったら、そこに集中」|"If anything weird happens, focus on it."
+seen03001:5051|Kotarou|「………」|"......"
+seen03001:5052||わかった気がする。|I think I understand now.
+seen03001:5053||手ごたえがあった。|I can feel a certain something.
+seen03001:5054||それを手繰り寄せる…。|And it's solid enough that I can reel it in...
+seen03001:5056|Kotarou|「……？」|"...?"
+seen03001:5057||脳裏に何かが浮かんできた。|Something arises in the back of my mind.
+seen03001:5058||…文字？|...Words?
+seen03001:5059||声にも聞こえる。|And a voice that is saying those words.
+seen03001:5060||篝に見せられた映像と同じ感覚。|It feels a lot like the images Kagari showed me.
+seen03001:5061||記憶だ。|Memories.
+seen03001:5062||鮮明な映像じゃない。小説の内容を思い出している感覚に近い。|The images aren't as clear, though, and it feels more like the words in a novel rather than a film.
+seen03001:5063||…もし。|...To whoever is seeing this.
+seen03001:5064||これを見ている人間が、娘…ちはやじゃなければ。|If the one who found this isn't my daughter Chihaya...
+seen03001:5065||可能なら、娘に渡してやってほしい。|I would like you to pass this on to her somehow.
+seen03001:5066||それが叶わない場合、これを焼却処分してしまってほしい。|And if that is not possible, then please burn it.
+seen03001:5067||…ちはやへ。|...Dear Chihaya.
+seen03001:5068||手を離す。|I let go.
+seen03001:5070|Kotarou|「これ…」|"This is..."
+seen03001:5072|Gil|「親父さんの遺言状かな…」|"Her dad's last will and testament, I guess..."
+seen03001:5074|Kotarou|「親父さん、魔物作る人って言ってたもんな」|"Her dad was someone who made familiars, after all."
+seen03001:5075||これは、最後まで俺が先に見ちゃいけない。|I shouldn't look at this.
+seen03001:5076||これ以上は見ないでおこう。|So I stop reading it.
+seen03001:5078|Gil|「洒落たもん作るな、親父さん」|"Her dad's will sure is fancy."
+seen03001:5080|Kotarou|「とにかく、ちはやに渡してやろう」|"We have to give this to Chihaya."
+seen03001:5082|Chihaya|「これ…」|"This is..."
+seen03001:5084|Kotarou|「親父さんのみたいだ」|"I think it's your dad's."
+seen03001:5086|Gil|「記憶を遺しておくための魔物さ」|"It's a familiar made to pass on memories."
+seen03001:5088|Chihaya|「………」|"......"
+seen03001:5090|Chihaya|「あの…」|"Umm..."
+seen03001:5092|Kotarou|「うん」|"Yeah."
+seen03001:5094|Gil|「じゃ、俺らちょっと外に出とくわ」|"I'll wait outside."
+seen03001:5096|Kotarou|「………」|"......"
+seen03001:5097||星空を仰ぐ。|I look at the starry sky.
+seen03001:5098||…思うんだ。|...I think to myself.
+seen03001:5099||争いで一体何が生まれるんだろう。|Has conflict ever produced anything?
+seen03001:5100||そんな疑問を抱けるのは、安い価値観だ。|I pose the question because of my dollar-store values.
+seen03001:5101||人はこれまでの歴史でも争いを続けてきたし、未来永劫変わることはないだろう。|People have been warring with each other throughout history, and it doesn't look like that's going to change any time soon.
+seen03001:5102||俺自身、今でもそう思う。|I still think that, even now.
+seen03001:5103||争いを無くすなんてのは結局のとこ、ただの妄言でしかない。|Getting rid of war ends up being nothing but an empty platitude.
+seen03001:5104||その手段はこの世の誰もが実行し得ないものであるだろうから。|No one on this side of life could possibly manage that.
+seen03001:5105||ただ、話し合って、お互いの望む道を探す。|The best we can do is talk to each other and find a way forward.
+seen03001:5106||人類にとって、これ以上難解な命題は存在しない。|This is humanity's unsolvable problem.
+seen03001:5108|Kotarou|（…くだらねえな）|(...It's all so stupid.)
+seen03001:5109||高尚な価値観、達観した思考。|Considering all the lofty ideals and esoteric philosophies.
+seen03001:5110||そんなものが真理だっていうなら、そんなもんは本当にくだらないものでしかない。|It would be really stupid if "talking it out" turned out to be the actual solution to our problems.
+seen03001:5111||考えてもみろ。|Think about it.
+seen03001:5112||話し合ってお互いに理解を得るだけだぞ。|All we have to do is talk and understand each other.
+seen03001:5113||なぜそんなものが出来ないのだ。|So why can't anyone do it?
+seen03001:5114||そのせいで…。|And because everyone falls short of that truth...
+seen03001:5115||…ちはやだって、静流だって、西九条さんだって、あのミドウだって…。|Chihaya... Sizuru, Nishikujou... Even Midow.
+seen03001:5116||結局、ガイアだのガーディアンだの言ってたりしなきゃ、もっと別の人生があったんじゃないだろうか。|It really doesn't matter whether you're on Gaia's side or Guardian's.
+seen03001:5117||話し合いで済むような事に、何人の人間が不幸にされてきたんだろう。|How many lives have been ruined by our stubborn refusal to talk things out?
+seen03001:5118||けど、出来ない。|But even if we wanted to, we couldn't.
+seen03001:5119||俺だって、今こうしている。|Why else am I doing what I'm doing?
+seen03001:5120||数限りなく敵は想定しなければならないし、それらと戦うことで勝ち取るしかない。|I have to deal with my seemingly endless enemies somehow, and fighting them seems to be the only way out.
+seen03001:5121||馬鹿馬鹿しいとは思わないだろうか。|How could I not think all of this was absurd at some point?
+seen03001:5122||…そうするしかないってのは。|...It's like there's no way out.
+seen03001:5124|Gil|「なあ、ちょっといいか」|"Hey, you got a minute?"
+seen03001:5126|Kotarou|「ん…」|"Sure..."
+seen03001:5128|Gil|「肩つかまっていい？　ちょっと飛んでるのもしんどくてさあ…」|"Lend me your shoulder, yeah? Literally. All this fluttering is tiring me out..."
+seen03001:5130|Kotarou|「んだよ、しょうがねえな…」|"Really? All right, go for it."
+seen03001:5132|Gil|「わりいね」|"Thanks."
+seen03001:5134|Kotarou|「疲れたんか？」|"That tired?"
+seen03001:5136|Gil|「ちょっと…」|"Little bit, yeah..."
+seen03001:5138|Kotarou|「………」|"......"
+seen03001:5140|Gil|『なんかなぁ…』|"It's like..."
+seen03001:5142|Pani|『このあたりの大地の力が急速に弱まってるような…』|"There was a sudden drop in the energy of the land..."
+seen03001:5144|Gil|『俺たちも、力吸い取られてくみたいでさぁ…』|"It's hard for us to absorb energy from the environment..."
+seen03001:5146|Kotarou|「お前…！」|"You're not..."
+seen03001:5148|Gil|「いや、行けると思ったんよ…ここにくりゃ体力補給も出来るかなーとか」|"I'm not dying yet, okay? This place actually has a decent supply of energy for me."
+seen03001:5150|Gil|「けどわりい、ちょっと無理」|"Still, it's pretty tiring. Sorry about this."
+seen03001:5152|Kotarou|「どうすんだよ…！」|"So, what now...?"
+seen03001:5154|Gil|「ぱにんとこ、行かなきゃ…」|"I have to go to where Pani is..."
+seen03001:5156|Gil|「ちはやんがいないのもちょうどいいや…パワースポットんとこまで連れてってくんねえかな」|"Actually, it's good that Chihayan isn't here... Could you take me to the power spot?"
+seen03001:5158|Kotarou|「パワースポットって…」|"Where is it...?"
+seen03001:5159||空に目をやる。|I look to the sky.
+seen03001:5160||うっすらと光が立つ一点。|A certain light stands out among the rest.
+seen03001:5162|Kotarou|「あれか？」|"That one?"
+seen03001:5164|Gil|「いや、あれは多分最後の場所。本当の意味でのパワースポットの源泉だよ」|"No, that's probably the last spot. That's the original power spot, the source of it all."
+seen03001:5166|Gil|「その前にやることがあるんよ」|"But there's something I have to do first."
+seen03001:5168|Kotarou|「………」|"......"
+seen03001:5169||あの光の柱の下が、最後の場所。|The place beneath the pillar of light is our final destination.
+seen03001:5170||多分、会長がいる場所。|Prez is probably there.
+seen03001:5172|Kotarou|「わかった。急ぐぞ、どっちだ」|"All right, let's hurry. Where to?"
+seen03001:5174|Gil|「ああ、たぶんあっち…建物の中かな」|"Uhh, that way... Probably. Inside the building."
+seen03001:5175||ぎるが指差したほうへ駆け出す。|I go to where Gil is pointing.
+seen03001:5177|Kotarou|「ここか」|"Here?"
+seen03001:5178||淡く光る大穴。|A pit with a faint glow.
+seen03001:5179||赤緑に明滅する周囲の壁。|The surrounding walls flicker red and green.
+seen03001:5180||大地から零れ出る光。神秘的な光景だった。|Light seems to be seeping through the ground. A mysterious sight.
+seen03001:5181||覗く限り、底は見えない。|The pit seems bottomless.
+seen03001:5182||…その光は、俺のオーロラに似ていた。|...And the light resembles my Aurora.
+seen03001:5184|Gil|「ふう」|"Hmph."
+seen03001:5185||ぎるが飛び上がり、穴の上へ。|Gil flies over to the pit.
+seen03001:5187|Gil|「まだ間に合うな…でも、ここもそのうち枯れちまいそうだ」|"Looks like I made it... but it's only a matter of time before this place dries up, too."
+seen03001:5189|Kotarou|「どうすんだ？」|"Why's that?"
+seen03001:5191|Gil|「とりあえずな、今はこのエネルギーが一箇所に全部流れ込むような流れになってんだ」|"Well, the energy that's supposed to flow through here is converging in one spot."
+seen03001:5193|Gil|「…ここのは大元から引かれたバイパスなんだけど、それが枯れるほどに集中させられてる…」|"This is a bypass from the source itself... but the energy's been so diverted that even this spot is drying up."
+seen03001:5194||なんとなく、井戸のようなものを想像する。|It's something like a well.
+seen03001:5195||地下水は水源から様々に分化して、地下を流れている。さっきの光の柱はその大元の地底湖、これは井戸、って感じだろう。|Groundwater flows underground, diverging from a single source. The pillar of light was the source, like an underground lake, and this power spot is like a well.
+seen03001:5197|Kotarou|「超強力なポンプで地下水が一箇所から汲み上げられてる、って感じか」|"So it's like the groundwater is being forced into a particular spot by a powerful pump."
+seen03001:5199|Gil|「その流れを元に戻さねえと」|"We have to revert the flow back to normal."
+seen03001:5201|Kotarou|「そうすりゃ、会長が集めてるエネルギーが全部また散るってことか」|"And then the energy Prez has been concentrating will be dissipated?"
+seen03001:5203|Gil|「ああ」|"That's right."
+seen03001:5205|Kotarou|「ところでぱには？　ここにいるんじゃないのか？」|"But where's Pani? Is she here?"
+seen03001:5207|Gil|「…それな」|"About that..."
+seen03001:5209|Gil|「ここ」|"There."
+seen03001:5210||穴を指差す。|He points at the pit.
+seen03001:5212|Kotarou|「………」|"......"
+seen03001:5214|Gil|「…多分、意識体レベルじゃまだ残ってるかもしんねえけど…」|"I think her will is still left..."
+seen03001:5216|Gil|「あいつの身体、もう無い」|"But her physical body is gone."
+seen03001:5218|Kotarou|「…は？」|"...What?"
+seen03001:5220|Gil|「オレたちは明確な意識を持った魔物だ。で、魔物はこの大地のエネルギーから生る存在」|"We are familiars with our own wills. Familiars exist by subsisting on energy from the land."
+seen03001:5222|Gil|「…つまり、俺たちは意識のあるエネルギーの流れになれるんだよ」|"...Basically, we can exist as conscious streams of energy."
+seen03001:5224|Gil|「ぱにはそうなって、流れをたどってここを教えてくれたんだ」|"Pani told me where to go after she turned into that."

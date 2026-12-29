@@ -1,0 +1,300 @@
+seen08000:6813||そのあとのことも考えなければ。|I'll have to figure out what to do after that, too.
+seen08000:6814||町があったとして、現金など持ち合わせてはいない。|Even if we find a town, we don't have any money.
+seen08000:6815||水もいる。手当も。|We need water. And help.
+seen08000:6816||絶望的に思える。|This honestly feels hopeless.
+seen08000:6817||助かる可能性はないのだろうか。|Are we really beyond salvation at this point?
+seen08000:6818||ルートＡ|Route A
+seen08000:6819||ルートＢ|Route B
+seen08000:6820||ルートＣ|Route C
+seen08000:6821||ルートＤ|Route D
+seen08000:6822||ルートＥ|Route E
+seen08000:6823||ルートＦ|Route F
+seen08000:6824||ルートＧ|Route G
+seen08000:6825||ルートＨ|Route H
+seen08000:6826||ルートＩ|Route I
+seen08000:6827||ルートＪ|Route J
+seen08000:6828||ルートＫ|Route K
+seen08000:6829||ルートＬ|Route L
+seen08000:6830||ルートＭ|Route M
+seen08000:6831||ルートＮ|Route N
+seen08000:6832||ルートＯ|Route O
+seen08000:6833||ルートＰ|Route P
+seen08000:6834||ルートＱ|Route Q
+seen08000:6835||ルートＲ|Route R
+seen08000:6836||ルートＳ|Route S
+seen08000:6837||ルートＴ|Route T
+seen08000:6838||ルートＵ|Route U
+seen08000:6839||ルートＶ|Route V
+seen08000:6840||ルートＷ|Route W
+seen08000:6841||ルートＸ|Route X
+seen08000:6842||ルートＹ|Route Y
+seen08000:6843||ルートＺ|Route Z
+seen08000:6844||ルート∞|Route ∞
+seen08000:6845||…生きて還る。|...I'm going home alive.
+seen08000:6846||決意が、むしろ果敢に選択させた。|My determination makes a rather bold choice.
+seen08000:6847||ヤスミンは俺のベルトにつかまり、足を引きずるようにして歩いている。|Jasmine grabs onto my belt, practically dragging her feet as she walks.
+seen08000:6848||三人の子供。|Three children.
+seen08000:6849||仲間を裏切ってまで助けた。|I even betrayed my own comrades to rescue them.
+seen08000:6850||居場所を失いかねない判断だったが…助けた。|This decision may have cost me the one place where I could belong... but I rescued them.
+seen08000:6851||納得できなかったからだ。|I couldn't accept it.
+seen08000:6852||俺はもう、どこの誰にもなれないんじゃないかという不安。|I'm nervous. Nervous that I can't be someone to anyone anymore.
+seen08000:6853||それだけの選択をしてきてしまった。|That's the sort of decision I've made.
+seen08000:6854||自分の生きる理由を、自力で探さないといけない。|I have to find my reason to live with my own power.
+seen08000:6855||ヤスミン、気を失う。|Jasmine loses consciousness.
+seen08000:6856||足を止め、三人を寝かせた。|I stop marching and lay all three down.
+seen08000:6857||もう限界だ。|They're already at their limit.
+seen08000:6858||水の一滴もなしに、これ以上三人を動かすことはできない。|Without a single drop of water, I can't force them to keep going any further.
+seen08000:6859||奇跡でも起こらない限り…|At least, not unless a miracle happens.
+seen08000:6861|Kotarou|「………」|"......"
+seen08000:6862||上書きする|Rewrite
+seen08000:6863||しない|Don't rewrite
+seen08000:6865|Kotarou|（…やってみるか）|(...Might as well give it a shot.)
+seen08000:6866||念じると、体の芯から力が沸き出してくる。|When I wish for it, power gushes forth from the core of my body.
+seen08000:6867||^|It spreads throughout my entire body, invigorating my cells.
+seen08000:6868||全身に広がり、細胞を / ふかつ|As usual, I feel myself losing something in exchange.
+seen08000:6870|Kotarou|（そうか…）|(So that's how it is...)
+seen08000:6872|Kotarou|（命を、力に変えているんだな…）|(I'm converting my own life into power...)
+seen08000:6873||やっとわかった。|I understand now.
+seen08000:6874||上書きが本能的恐怖をともなう理由はそれだ。|That's why I have an instinctual fear associated with rewriting.
+seen08000:6875||寿命を削り落として、力を増しているようなものだ。|It's like I'm shaving off my own lifespan to add to my power.
+seen08000:6876||力には代償がある。|This power comes at a price.
+seen08000:6877||即席のレベルアップという奇跡の代価は、数年単位の命だ。|The price for the miracle of an instant level up is several years of my life.
+seen08000:6879|Kotarou|（いいさ、持って行けよ）|(You know what? Take 'em.)
+seen08000:6881|Kotarou|（どのみち、いつ死ぬともわからないんだ…）|(Who knows when I'm going to die anyway...)
+seen08000:6882||上書きが終わると、いつものように立ちくらみがした。|When I finish rewriting, I get the same anemic, dizzying sensation.
+seen08000:6883||酩酊というものに似ているかも知れない。|Maybe it's similar to the feeling of being drunk.
+seen08000:6884||実際、大きく上書きした直後、しばらく千鳥足になってしまうことは否めない。|In fact, after finishing such a major rewrite, I totter about in a near-intoxicated stupor for a while.
+seen08000:6885||まずわかるのは、視力の向上だ。|The first thing I notice is the improvement in my eyesight.
+seen08000:6886||遠方がよく見通せた。|I can see clearly for quite a distance.
+seen08000:6887||双眼鏡でも使っているみたいだ。|It's like I'm using binoculars.
+seen08000:6888||四肢に力がみなぎっていた。|My four limbs are brimming with power.
+seen08000:6889||これなら、もしかして…|Now, maybe I can...
+seen08000:6891|Kotarou|「いいか、助けになるようなものを探してくる」|"Listen. I'm going to look for anything that will help us."
+seen08000:6892||少女がうっすらと目を開く。|The little girl opens her groggy eyes.
+seen08000:6893||力なくかぶりを振る。|She shakes her head feebly.
+seen08000:6895|Jasmine|「ここでいい」|"Here is fine."
+seen08000:6897|Kotarou|「え？」|"Huh?"
+seen08000:6899|Jasmine|「もうたすからないと思うの」|"I don't think we're going to make it anymore."
+seen08000:6901|Jasmine|「せめてしずかなここで…」|"At least it's quiet here."
+seen08000:6903|Jasmine|「だから、こたろうだけでも、行って…」|"Just go on your own, Kotarou..."
+seen08000:6905|Kotarou|「…断る」|"...No."
+seen08000:6907|Kotarou|「好きなように生きることにしたんだ。ルイスの分まで」|"I'm going to live the way I want to. For my sake, and for Luis's."
+seen08000:6909|Jasmine|「…」|"......"
+seen08000:6911|Kotarou|「自分勝手に生きてやるんだ」|"You ought to live for yourself."
+seen08000:6912||手を握る。握り返す力は弱々しい。|I grasp her hand. Her grip is weakening.
+seen08000:6914|Kotarou|「車を持ってくる。水と、薬も」|"I'm gonna get a car, some water, and some medicine."
+seen08000:6916|Kotarou|「死ぬのはいつでもできるだろ、ヤスミン」|"You can die anytime you want anyway, right Jasmine?"
+seen08000:6917||少女は涙を流した。|She sheds tears.
+seen08000:6918||気絶するように眠りに落ちる。|She falls asleep... or rather, passes out.
+seen08000:6919||さあ、可能性を模索しよう。|Okay, time to consider our options.
+seen08000:6920||ルートＡ|Route A
+seen08000:6921||ルートＢ|Route B
+seen08000:6922||ルートＣ|Route C
+seen08000:6923||ルートＤ|Route D
+seen08000:6924||ルートＥ|Route E
+seen08000:6925||ルートＦ|Route F
+seen08000:6926||ルートＧ|Route G
+seen08000:6927||ルートＨ|Route H
+seen08000:6928||ルートＩ|Route I
+seen08000:6929||ルートＪ|Route J
+seen08000:6930||ルートＫ|Route K
+seen08000:6931||ルートＬ|Route L
+seen08000:6932||ルートＭ|Route M
+seen08000:6933||ルートＮ|Route N
+seen08000:6934||ルートＯ|Route O
+seen08000:6935||ルートＰ|Route P
+seen08000:6936||ルートＱ|Route Q
+seen08000:6937||ルートＲ|Route R
+seen08000:6938||ルートＳ|Route S
+seen08000:6939||ルートＴ|Route T
+seen08000:6940||ルートＵ|Route U
+seen08000:6941||ルートＶ|Route V
+seen08000:6942||ルートＷ|Route W
+seen08000:6943||ルートＸ|Route X
+seen08000:6944||ルートＹ|Route Y
+seen08000:6945||ルートＺ|Route Z
+seen08000:6946||ルート∞|Route ∞
+seen08000:6947||新しい体はかろやかに駆けてくれた。|Running feels so light in my new body.
+seen08000:6948||オーバーハングをものともせず、獣のような速度で走れた。|I run at an absolute beastly speed without any feelings of imbalance.
+seen08000:6949||それを制御するための感覚も備わっていた。|That's because I've also developed the senses to control it.
+seen08000:6950||おかげで、前ほど地形に混乱しなくなった。|Thanks to that, I'm not as confused by the terrain as I was earlier.
+seen08000:6951||見たような光景でも、わずかな違いを見分けることができた。|Even though it seems to be scenery that I've seen before, I can manage to spot the small differences.
+seen08000:6952||狩猟者として、格段に高みに達した。|As a hunter, I manage to reach a much higher level.
+seen08000:6953||丘陵から周囲を見渡すと、南の方角に農場らしきものを発見した。|Looking around me from the hill, I spot something that looks like a farm to the south.
+seen08000:6954||地図には載っていないが、それは確かにあった。|It's not on the map, but it's definitely there.
+seen08000:6955||農地内にはピックアップトラックが置いてある。|There's also a pickup truck on the farmland.
+seen08000:6956||人も住んでいるにおいがした。|It smells like people are living there.
+seen08000:6957||ライフルは捨ててきたが、拳銃もナイフも持ってる。|I got rid of my rifle, but I still have my handgun and knife.
+seen08000:6958||どうせ言葉も通じないことだし、ひとつ山賊の真似事でもしてみようと決めた。|We won't understand what the other is saying anyway, so I might as well try my hand at some banditry.
+seen08000:6959||山賊行為は、初体験だった。|It's the very first time I'm attempting armed robbery.
+seen08000:6960||いろんなことが思い通りになってくれた。|Things more or less fell into place.
+seen08000:6961||子供たちは無事、回収できたし、治療もしてもらえた。|I managed to pick up the kids safely and have them treated.
+seen08000:6962||ヒゲも生えてない俺は、よほど子供に見えるらしい。|Since I haven't even gotten any facial hair, I probably looked like a kid, too.
+seen08000:6963||銃で脅したわりには、農場の老夫婦は優しかった。|Even though I threatened them at gunpoint, the old couple on the farm were nice to me.
+seen08000:6964||数日後、俺は思い切ってキャンプに戻ってみた。|After a few days, I resolved myself and returned to the camp.
+seen08000:6965||俺は裏切り者ではなく、未帰還者扱いになっていた。|They hadn't treated me like a traitor, but as a non-returnee.
+seen08000:6966||作戦に参加したチームはほとんど全滅。|Almost every team that participated in the operation was wiped out.
+seen08000:6967||隣国の爆撃は、潜伏地点ごと焼き払ったのだそうだ。|Apparently, the bombing by the neighboring country had engulfed even the field base that we'd set up.
+seen08000:6968||ヴァリアントチームでは俺が唯一の生還者となった。|I'm the only survivor from Valiant Team.
+seen08000:6969||事情説明を終えると、特に怪しまれることもなく、すぐに解放された。|After explaining what happened, they didn't find anything suspicious and immediately released me.
+seen08000:6970||ルイスと親しかったため、彼の荷物を整理するよう命じられた。|Because I was close with Luis, I was ordered to organize his belongings.
+seen08000:6971||つらい作業だったが、遺品をまとめているうち、気持ちは整理された。|It pained me to do it, but as I was putting his things away, I managed to come to terms with his passing.
+seen08000:6972||俺はひとつの決意をした。|I've decided.
+seen08000:6973||停滞をやめてみようと思ったのだ。|I'm done being stuck like this.
+seen08000:6974||貯金の一部をヤスミンに渡し、比較的安全と思える都市に移住させた。|I give Jasmine a part of my savings and move her to a relatively safe city.
+seen08000:6975||子供たちも連れていってもらった。|I have her bring the other two kids with her.
+seen08000:6976||貧困が彼女らを苦しい立場にする。|Poverty had put them in a difficult situation.
+seen08000:6977||確かにヤスミンは魔物使いだが、主義者とひとくくりにできるほど強い敵意を持っているわけじゃない。|Jasmine was a summoner, sure, but she wasn't hostile like the other fanatics, so I'm not lumping her together with them.
+seen08000:6978||利用されていただけだ。|She was just being used.
+seen08000:6979||あの土地で栽培させられていた植物こそ、本命の魔物だったそうだ。|She said that the true monsters were the plants that they were being forced to grow in that area.
+seen08000:6980||安価で大量に栽培でき、年に何度も収穫できる。|They're cheap, can be grown in large quantities, and can be harvested several times a year.
+seen08000:6981||国を蝕むはずである。|The crop eats away at a country's soul.
+seen08000:6982||秘密は、世界の根深いところに組み込まれている。|Secrets are embedded in the deepest parts of the world.
+seen08000:6983||それは隠蔽され、一部の者たちだけがこれを操っている。|They're hidden, with only a select few being able to manipulate them.
+seen08000:6984||任務の日々は退屈で危険だったが、組織を利用する方法をおぼえた。|My days on duty are tedious and dangerous, but I learn ways to use the organization.
+seen08000:6985||麻薬撲滅作戦以降、実力を増した俺は以前ほど邪険にはされない。|Ever since that drug bust operation, I've become more competent. People don't belittle me as much now.
+seen08000:6986||むしろこちらが相手を突き放し、組織ではかえって孤独の度合いを深めた。|Rather, I'm the one pushing others away from me. Now I'm even more of a lone wolf within the organization.
+seen08000:6987||でももう傷付くことはない。|But at least I won't get hurt anymore.
+seen08000:6988||傲慢な奴らは嫌いだし、無理して付き合うことはしない。|I hate arrogant jerks, and I'm not going out of my way to associate with them.
+seen08000:6989||人間、このくらいでちょうどいい。|This feels about right, as a human being.
+seen08000:6990||動き回っている限り、たまにいいやつと出会う。|During my travels, I'll sometimes meet some nice people.
+seen08000:6991||それで満足だ。|I'm satisfied with that.
+seen08000:6992||ときには組織に隠れて魔物使いの逃亡を手引きした。|Once in a while, I hide from the organization to help a summoner escape.
+seen08000:6993||まれに捕捉される前の超人と出会うこともあった。|On rare occasions, I bump into a superhuman before they get apprehended.
+seen08000:6994||ヤスミンが学校に通いながら、細々としたことを引き受けてくれた。|Jasmine would take care of the minor details, all the while going to school.
+seen08000:6995||魔物使いと超人の両方が属するグループだ。|It's resulted in a gathering that includes both summoners and superhumans.
+seen08000:6996||ある者たちが言うように、両者が決して相容れないということはなかった。|Despite what others have said, the two were never irreconcilable.
+seen08000:6997||ガイアとガーディアンが対立するのは、単に復讐の連鎖や利害の問題であり、さらに噛み砕いて言うなら人間だからなのだろうと思った。|I believe that the conflict between Gaia and Guardian simply stems from a chain of revenge and conflicting interests. To be blunt, it's because they are human.
+seen08000:6998||俺は仕事をしてもらう報酬のほとんどを、彼らに渡した。|A majority of the money I make goes to Jasmine's bunch.
+seen08000:6999||時が経つにつれ…グループは規模を増した。|As time passed, the group grew in size.
+seen08000:7000||ヤスミンらが資金の運用をはじめてからは、いろんなことがぐっと楽になった。|Ever since Jasmine and the others started managing the funds, a lot of things got easier for me.
+seen08000:7001||直接、顔を出すことはしない。|I don't show my face to them directly.
+seen08000:7002||俺と接触したことで、組織にマークされるような愚を避けた。|If we screw up and have them make contact with me, they'll be marked by the organization.
+seen08000:7003||俺より若い連中ばかりいるグループだ。|Their group is full of people even younger than me.
+seen08000:7004||なぜだか俺は姿なきリーダーとして神格化されてしまった。|For some reason, I've been deified as a ghost leader.
+seen08000:7005||いつか俺が号令をかける日が来る、なんて噂も流れた。|There are even rumors that I'll one day appear to take command of them.
+seen08000:7006||俺としては、グループを養護施設以上のものにする気はなく、頭を痛めた。|Personally I don't intend for that group to be anything more than an orphanage, so my head hurts just thinking about it.
+seen08000:7007||ガイアでもなく、ガーディアンでもない第三勢力？|They're neither Gaia, nor Guardian, but a third force?
+seen08000:7008||そんなのは、ぞっとしない。|That's not such a bad thought.
+seen08000:7009||思索と調査と任務。|Speculation, investigation, and missions.
+seen08000:7010||多くのことを学び、考え続けた。|I learn all sorts of things and continue thinking.
+seen08000:7011||幸い、死ぬこともなく――|Thankfully, I still haven't died.
+seen08000:7013|Kotarou|（俺は停滞せずに進めてるだろうか？）|(Am I moving forward? I'm not stagnating in the same place?)
+seen08000:7014||さらに数ヶ月が過ぎた頃、日本から連絡が来た。|After a few more months, I receive a message from Japan.
+seen08000:7015||江坂さんからだった。|It's from Esaka.
+seen08000:7020||駅を出て、飛び込んできた日本人だけの光景に、しばし畏怖した。|As I head out of the station, the sight of nothing but Japanese people awes me.
+seen08000:7022|Kotarou|（…に、日本人しかいない）|(Th-There's no one but Japanese people here.)
+seen08000:7023||驚きなのだった。|It's a shock to me.
+seen08000:7024||皆、本当に無防備だ。|Everyone is so defenseless.
+seen08000:7025||テロにあうことなんて少しも警戒していない。|They don't even have a shred of caution that they'll be caught up in a terrorist attack.
+seen08000:7026||日本は平和な国だと強く実感するばかりだ。|It's a stark reminder that Japan really is a peaceful country.
+seen08000:7027||この国では、車は滅多に爆発しないのだ。|For one, cars here almost never explode.
+seen08000:7028||駆け寄ってきて銃を乱射する子供もいない。|There aren't any kids running up and firing blindly at me.
+seen08000:7029||人の多い場所で自爆する男も。|Neither are there any suicide bombers blowing themselves up in crowded areas.
+seen08000:7030||見たことのある車がゆっくりと滑り込んできた。|A familiar car slowly inches up to me.
+seen08000:7032|Esaka|「天王寺、見違えたな」|"Tennouji? I hardly recognized you."
+seen08000:7034|Kotarou|「ご無沙汰しております」|"It's been a while, sir."
+seen08000:7036|Esaka|「うむ」|"Indeed."
+seen08000:7038|Esaka|「相当もまれたようだな。見ればわかる」|"You look like you've been through the wringer. I can tell at a glance."
+seen08000:7040|Kotarou|「…どうも」|"Thanks, sir."
+seen08000:7042|Esaka|「よく死なずに戻った」|"Good job on getting back here alive."
+seen08000:7044|Esaka|「今度こそ、私の期待に応えてくれるな」|"This time, you're not going to let me down, are you?"
+seen08000:7045||一瞬、胸が詰まった。|My chest tightens up for an instant.
+seen08000:7046||今の俺は…|This time, I...
+seen08000:7047||だけど。|But...
+seen08000:7049|Kotarou|「はい」|"No, sir."
+seen08000:7051|Kotarou|「…引退されたんですか？」|"Did you retire?"
+seen08000:7053|Esaka|「うむ。年始めにな」|"I did. At the start of the year."
+seen08000:7055|Kotarou|「騎士団は？」|"How about the rest of the Knights?"
+seen08000:7057|Esaka|「解散ということになった」|"We've agreed to disband."
+seen08000:7058||帯剣緑地騎士団の解散を聞かされた。|So the Knights of the Green Sword have disbanded.
+seen08000:7059||正式名称、バイアーン帯剣緑地騎士団。|They were officially known as the Bayern Knights of the Green Sword.
+seen08000:7060||その歴史は古く、十字軍時代の騎士修道会にまでさかのぼる。|They had a long history, dating back to the knightly orders from the Crusades.
+seen08000:7061||組織は当時とは激変しているが、歴史の影をその主戦場とする超人戦闘集団であることは今昔変わりない。|The organization has changed drastically since then, but what hasn't changed is that it is still a group of superhumans who fight primarily in the shadows of history.
+seen08000:7062||そんなものを畳もうというのだ。よほどの決断だ。|So they've decided to put an end to all of that? Must have been quite the decision.
+seen08000:7063||主要団員の高齢化や、欠員などによる総合的判断だそうだが、|Apparently, considering the members' ages and the many vacancies, that was the decision they reached.
+seen08000:7064||江坂さん自身は後進の指導という形で組織に関わることにしたそうだ。|And now, Esaka is working with the organization in order to raise and mentor the next generation.
+seen08000:7066|Kotarou|「指揮に徹するんですね」|"So you'll be up in Command now?"
+seen08000:7068|Esaka|「それに近い」|"Something like that."
+seen08000:7070|Kotarou|「それは残念でした。お疲れ様です」|"That's too bad. But thank you for everything."
+seen08000:7072|Esaka|「いや、頃合いだった。今は趣味に割く時間もできて、なかなか良い」|"No, it was about time anyway. Now I have more time to devote to my hobbies, which is quite nice."
+seen08000:7073||本当に気にしている風ではない。|It really doesn't seem like it bothers him.
+seen08000:7074||むしろ、奇妙なくらいすっきりした顔をしていた。|Rather, it's almost odd how refreshed he looks at this development.
+seen08000:7076|Esaka|「皆も好きなことをはじめている。何人かは市内にいる。遊びに行ってやるといい」|"Everyone else is pursuing their own passions now, with many of them in the city. You ought to pay them a visit."
+seen08000:7078|Kotarou|「はい、いずれ」|"I will, one of these days."
+seen08000:7080|Esaka|「当面、貴様には私の手伝いをしてもらいたい」|"In the meantime, I'd like you to be my assistant."
+seen08000:7082|Kotarou|「了解です」|"Yes, sir."
+seen08000:7084|Kotarou|「最近の状勢はどうですか。自分は、長く国を離れていたもので」|"How are things these days? I've been out of the country for so long."
+seen08000:7086|Esaka|「うむ、由々しき問題がいくつか発生している」|"Mm, we have a handful of rather grave problems."
+seen08000:7087||江坂さんは深刻な顔で手を組む。|Esaka joins his hands together and makes a serious expression.
+seen08000:7089|Kotarou|「それは…？」|"Which would be...?"
+seen08000:7091|Esaka|「…アンコたこやきのマルちゃんが潰れた」|"Maru-chan―the red bean takoyaki stand―has closed down."
+seen08000:7093|Kotarou|「マジっすか！？」|"Seriously?!"
+seen08000:7094||最悪の事態だ。|This is the worst possible thing that could have happened.
+seen08000:7096|Esaka|「チーズたいやきの名店、石丸屋も潰れた」|"Ishimaru―the cheese taiyaki stand―has also closed."
+seen08000:7098|Kotarou|「げえぇぇぇっ！」|"Guuuuhhhh!"
+seen08000:7100|Esaka|「英国堂のワッフルは…スタッフが入れ替わって味が落ちた」|"The English Waffle Shop's staff have changed, and the taste has declined."
+seen08000:7102|Kotarou|「お、俺の好物がっ」|"Dang it, they were my favorite!"
+seen08000:7104|Esaka|「サンジェリナのこんにゃくパンが…」|"And San Jelina's konjac bread..."
+seen08000:7106|Kotarou|「う、嘘でしょう！？」|"Say it ain't so!"
+seen08000:7108|Esaka|「子供が丸飲みしたため喉に詰まって病院に運ばれる事件が起き、販売禁止になってしまった」|"There was an incident where a child swallowed it whole and was hospitalized, so it's been banned from sale."
+seen08000:7110|Kotarou|「…………」|"......"
+seen08000:7112|Esaka|「すまん…私の力不足で…」|"I apologize... for being so powerless..."
+seen08000:7113||世は乱れに乱れていた。|The world is truly in turmoil.
+seen08000:7115|Kotarou|「…じゃなくて、仕事の方です」|"...Not that, I was talking about work."
+seen08000:7117|Esaka|「ああ、そちらの方は沈静化している。双方、大きな動きはない」|"Ahh, in that regard, things have quieted down. There haven't been any big moves from either side."
+seen08000:7119|Kotarou|「鍵については？」|"What about the Key?"
+seen08000:7121|Esaka|「特に報告は受けていない」|"We haven't received any reports."
+seen08000:7123|Kotarou|「鍵っていまだによくわからないんですが、放置しておいて良いものなんでしょうか？」|"I still don't understand what the Key is all about. Is it okay for us to just leave it alone?"
+seen08000:7125|Esaka|「そのこともあって、今のうちに貴様を呼び寄せることにした」|"Because of that, I've decided to bring you in here while I still can."
+seen08000:7127|Esaka|「強い力を持っている魔物だけに、マーテルには悪用させたくない」|"I don't want Martel to misuse a familiar with that much power."
+seen08000:7129|Esaka|「鍵は潜伏期が過ぎると生まれた土地に戻る。この地で網を張っておくのが確実なのだよ」|"The Key will return to the land where it was born after its incubation period. Laying a net here will be a surefire way to catch it."
+seen08000:7131|Esaka|「だから人手がいる」|"That's why I need assistance."
+seen08000:7133|Kotarou|「…向こうでは、ずっと足手まといでしたけど」|"I've been nothing but a burden over there, though."
+seen08000:7135|Esaka|「変わらないな貴様は」|"You never change, do you?"
+seen08000:7137|Kotarou|「すいません。多少はマシになってるとは思いますけど…」|"Sorry. I do think I've gotten a little better, though."
+seen08000:7139|Esaka|「そうか」|"I see."
+seen08000:7140||おまえはそれでいい。|Just stay the way you are.
+seen08000:7141||そう言われたような気がした。|It feels like that's what he's telling me.
+seen08000:7142||呆れ混じりではあったけど。|Though perhaps with a hint of resignation mixed in.
+seen08000:7144|Esaka|「向こうでは甘シャリには不自由したはずだ」|"I'm sure you had some trouble finding good sweets over there."
+seen08000:7146|Kotarou|「会社の売店で売られていたチップスとチョコバーは最悪でした」|"The chips and chocolate that the companies sold there were the worst."
+seen08000:7148|Kotarou|「そんなものでも奪い合いだ」|"And we even fought over that stuff."
+seen08000:7150|Esaka|「うむ。そうだろう。用意してあるぞ」|"Hmm, I'd expected as much. I've prepared something for you."
+seen08000:7151||秘書が極上のケーキをいくつも乗せた三段トレイを持ってくる。|His secretary brings a three-tiered tray with several exquisite-looking cakes atop it.
+seen08000:7153|Esaka|「おかわりだ」|"One more."
+seen08000:7154||江坂さんがはやくも二つ目のトレイを要求していた。|Esaka asks for yet another one of those trays.
+seen08000:7155||さすが…人より迅い。|At the speed of lightning, even.
+seen08000:7156||秘書が紅茶を注ぐ。|The secretary pours us some black tea.
+seen08000:7157||すでに唾液が止められない。|I'm already drooling at the spread.
+seen08000:7159|Esaka|「さあ、戦場の話を聞かせたまえ」|"All right, let's hear some war stories."
+seen08000:7160||日本のホテルを、俺は愛している。|I love Japan's hotels.
+seen08000:7161||これこそホテル。|This is what a hotel should be like.
+seen08000:7162||これこそサービス。|This is what service should be like.
+seen08000:7163||水もお湯も不自由なく出る。素晴らしい。|As much water for drinking and baths as you'd like. Splendid.
+seen08000:7164||自宅には当然戻れない俺は、ホテル暮らしだ。|Since I can't go back to my actual house, I've been living in a hotel.
+seen08000:7165||窓から風祭の夜景を眺めてみる。|I gaze out the window into Kazamatsuri's cityscape.
+seen08000:7166||…少し知らない建物ができている。|There's a few buildings I don't recognize that have been built.
+seen08000:7168|Kotarou|「…ん？」|"...Hm?"
+seen08000:7169||懐かしい感じに、惹かれているような気がした。|This feeling of nostalgia is drawing me in.
+seen08000:7171|Kotarou|（いない…か）|(Not there, huh...)
+seen08000:7172||あの時。|That time...
+seen08000:7173||収穫祭での作戦で、俺は鍵を逃がした。|During the Kazamatsuri operation, I let the Key escape.
+seen08000:7174||その時にかくまった場所だったが、やはりいない。|I check the place where I let her hide, but she isn't there.
+seen08000:7175||いるはずもない。|Of course she isn't.
+seen08000:7176||その場に座り込む。|I take a seat then and there.
+seen08000:7178|Kotarou|（良い思い出などないはずの町なのに…懐かしいんだ）|(I don't even have any fond memories of this place... but it feels nostalgic all the same.)
+seen08000:7179||目を閉じると、まぶたの裏が痛いほど痺れた。|As I close my eyes, they sting so much that it hurts.
+seen08000:7180||理由もなく泣きそうになる。|For no particular reason, it feels like I want to cry.
+seen08000:7181||もう俺は酒だって飲める年齢だったのに。|Even though I'm already old enough to drink alcohol.
+seen08000:7183|Kotarou|（鍵…大地より生まれる、魔物の原型）|(The Key... Born from the earth itself. The origin of all familiars.)
+seen08000:7184||ヤスミンと俺で調べた鍵の実態は、おそるべきものだった。|Jasmine and I looked into the Key, and the reality of it is horrifying.
+seen08000:7185||歴史上、何度か現れたとされる鍵。|The Key has appeared several times over the course of history.
+seen08000:7186||人の形をとって生まれ、魔物使いを持たない。|It takes the form of a person once it's born, and it has no summoner controlling it.
+seen08000:7187||必要な活動力をすべて内在した状態で誕生し、独立して動き回る。|It has its own energy already within itself once it's born, and it moves around on its own.
+seen08000:7188||９０年代に、中東で国がひとつ消えたという事件がある。|In the 90s, an entire country in the Middle East vanished.
+seen08000:7189||内戦中だったため、大量破壊兵器の使用が疑われたが、結局真相はわからずじまい。|The country was in the middle of a civil war. Weapons of mass destruction were suspected to have been used, but the truth was never fully known.
+seen08000:7190||ガイアとガーディアン双方の働きかけにより、大資本が投じられ、隠蔽工作が行われた。|With pressure from both Gaia and Guardian, huge sums of money were expended to create a cover-up.
+seen08000:7191||よって主たる文献からは記録が削除されている。|Consequently, all traces of it from mainstream literature have been erased from memory.
+seen08000:7192||その真相には、鍵の存在と消滅が絡んでいた。|The truth of the matter involves the existence and disappearance of the Key.
+seen08000:7193||鍵は誕生後、時が来ると自身を中心に大破壊を引き起こす。|After the Key is born, there will come a time when it will cause great destruction around itself.

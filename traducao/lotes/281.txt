@@ -1,0 +1,300 @@
+seen06003:986||瑚太朗は、生きることに意味があると言った。 / ならば、私は生きる。|There is me, who cannot exist in the old world, and there is humanity, who cannot exist in the new world. We can pit our raisons d'etre against each other.
+seen06003:988||そしてそれは、人類に黄昏と終焉を告げることになる。|Lies. I am only deceiving myself.
+seen06003:989||私に抗うことだけが、人類に許された、生き延びるための、努力となろう。 / 神とその御使いが、ノアとロトにだけ生き延びられるチャンスを囁いたように。 / 私も、瑚太朗たちだけにそれを囁けるだろうか。 / 私は、姿も見ずに滅ぼしてしまった“鍵”に代わり、それを引き継ぐ。 / 旧世界で許されない存在である私と、新世界で許されない存在である彼らが、互いの存在意義をかけて、問い合う。|Either way, the answer will soon emerge.
+seen06003:990||………………。 / 欺瞞だ。自分を欺いてる。|If one dies, it is meaningless.
+seen06003:991||いずれにせよ、もうじきその答えは出る。|No. If one is meaningless, they die.
+seen06003:992||滅べば、無意味。 / 違う。無意味ならば、滅ぶ。|Only those with meaning will remain.
+seen06003:993||意味ある存在ならば、残る。 / 人間という今期の支配生物に、果たしてこれ以上、地球に留まる資格はあるのだろうか？|Do humans, as the current dominant species of this era, still have the right to remain on earth?
+seen06003:994||それを問うことが、今の私の、最後の意味。|Asking that question... is my final purpose.
+seen06003:998|Chihaya|「今さらですが、聞いていいですか？」|"I know this is kind of late, but do you mind if I ask?"
+seen06003:1000|Chihaya|「どうしてあなたは、この瘴気の中でも平気なんです…？」|"How are you still okay in the middle of all this poison?"
+seen06003:1002|Kotarou|「ちはやが平気なんだから、お相子だろ」|"Right back at you. You're doing just fine, too."
+seen06003:1003||俺はといえば、上着は至近距離で浴びた瘴気のせいか、変色してしまっていたので着替えたが、体のほうには特に変化はない。|In my case, I had to change out of my jacket because it changed color, probably because it got hit by a blast of poison at point blank range. My body wasn't affected, though.
+seen06003:1005|Chihaya|「私だって生身だったらさすがに無理ですっ」|"If it was just my flesh and blood here, I would've been a goner!"
+seen06003:1007|Chihaya|「私は、これが…」|"I... This is..."
+seen06003:1008||ちはやが制服の袖をまくると、包帯のようなものが腕に巻いてあった。|Chihaya rolls her uniform's sleeve up. There's some kind of bandage wrapped around her arm.
+seen06003:1010|Kotarou|「これ…」|"What's that...?"
+seen06003:1011||一見するとただの包帯だ。けど、何か不思議な感覚を覚える。|At a glance, it just looks like a bandage, but it feels strangely familiar.
+seen06003:1013|Nishikujou|「…能力とは違うようね」|"...This isn't your power, then."
+seen06003:1015|Chihaya|「咲夜の力です」|"This is Sakuya's."
+seen06003:1017|Chihaya|「…咲夜は、私を助けるためにこれを作って、倒れてしまいました…」|"Sakuya... He made these to help me, and then he collapsed..."
+seen06003:1019|Chihaya|「助けなきゃって思って…」|"And I just felt that I had to help him..."
+seen06003:1021|Kotarou|「よくわかんねえけど、おまえはそのためにあの町をうろついてたんだな」|"I don't really get it, but that's why you were walking around that part of town, right?"
+seen06003:1023|Chihaya|「私は魔物つ…ぶ」|"I'm a summone― Mmph!"
+seen06003:1025|Nishikujou|「それ以上はこの場で言わないほうがいいわ」|"You'd best leave it at that, considering where we are."
+seen06003:1026||西九条さんがちはやの口を押さえる。|Ms. Nishikujou covers Chihaya's mouth.
+seen06003:1028|Chihaya|「………」|"......"
+seen06003:1030|Chihaya|「…これ、とても強力な結界です。それくらいじゃないと、あの瘴気の中じゃ生き残ることも出来ません」|"This is a very strong barrier. It has to be, otherwise I wouldn't survive in the poison."
+seen06003:1032|Chihaya|「なのにどうしてあなたは…」|"But how are you even...?"
+seen06003:1034|Sizuru|「……それはずっと思ってた」|"...I've been wondering the same thing."
+seen06003:1036|Sizuru|「コタローは一体、何者なんだ」|"Kotarou, just what are you?"
+seen06003:1038|Nishikujou|「一切、謎よ。数億人に１人の、奇跡の体質だとしかわからないわ」|"It's all a mystery. All I know is that he's got some miraculous constitution that's maybe one in several hundred million."
+seen06003:1040|Nishikujou|「検査の結果、わかってるのは、ルチアちゃんと限りなく近い体質であるということ」|"According to our tests, he has a physique that is exceedingly similar to Lucia's. That's all we've got."
+seen06003:1042|Nishikujou|「ルチアちゃんの毒に、抵抗してさえいない。当たり前なものとして受け入れていた」|"He isn't even 'resisting' Lucia's poison. He can take it in as if it were perfectly natural."
+seen06003:1043||ルチアの毒に打ち克ち、そしてルチアを受け入れたいと願ってアクセルを踏んだからな。その検査結果は正しい。|That's because I stepped on the accelerator with the intent of overcoming Lucia's poison and accepting her. The test's pretty much spot on.
+seen06003:1044||そして、……ひまわり畑で倒れた俺は、さらにそれを望んだはずなんだ。|And as I collapsed in the sunflower field, I should have wished for that even more strongly.
+seen06003:1045||今の俺の体はきっと、西九条先生がたちが知るよりも、はるかにルチアに近いはずだ…。|I bet my body right now is far, far more similar to Lucia's than Ms. Nishikujou and the others know.
+seen06003:1047|Chihaya|「目を覚ました時は、今にも倒れちゃいそうな顔色でしたけど、……今はわりと平気そうですね」|"When he first woke up, he looked so pale that he could collapse any second... but now he looks perfectly fine."
+seen06003:1049|Kotarou|「あぁ。むしろ、こんな状況で申し訳ないが、快調過ぎるくらいだぜ」|"Yeah. Actually, as terrible as things are going right now, I feel amazing."
+seen06003:1051|Sizuru|「コタローはすごい。存在が謎だ」|"You're amazing, Kotarou. Your existence is a mystery."
+seen06003:1053|Kotarou|「……俺が、いつの間にか持っていた力だ」|"...This is a power that I had before I even realized it."
+seen06003:1055|Kotarou|「俺には、望んだ力を自らに与える不思議な何かがある」|"There's something strange inside me that gives me whatever power that I wish for."
+seen06003:1057|Chihaya|「…………その力って」|"That power..."
+seen06003:1059|Kotarou|「いつの間にか持ってた」|"I dunno when, but I've always just had it."
+seen06003:1061|Kotarou|「心の中でアクセルを踏み込むと、ゆっくりと体を変えていくことが出来るんだ」|"When I step on that accelerator inside me, I can get my body to slowly change."
+seen06003:1063|Sizuru|「ルチアの毒に、最初から抵抗があったわけではない…？」|"So you're saying you weren't originally resistant to Lucia's poison...?"
+seen06003:1065|Kotarou|「あぁ。最初はばっちり痣になって、じんじん痛んだぜ」|"Yeah. At first, it actually left a mark, and it was throbbing with pain."
+seen06003:1067|Kotarou|「でも、それがルチアを悲しませてると知り、痣を作っちまう貧弱な自分がどうしても許せなかった。……それで、アクセルを踏んだ」|"But when I learned that made Lucia sad, I just couldn't forgive myself for being so weak and getting that mark... So, I stepped on the accelerator."
+seen06003:1068||ただし、アクセルはあってもブレーキはない。|There's only an accelerator, though. There are no brakes.
+seen06003:1069||あらゆる身体変化は不可逆的で、何かの破滅へ近付いているという恐怖感は拭えない。|Any changes made to my body are irreversible. I just can't shake off the fear that I'm approaching some kind of self-destruction.
+seen06003:1070||しかし、それはルチアだって同じなんだ。|The same goes for Lucia, though.
+seen06003:1071||彼女だって、元の体には戻れない。|Her body can no longer go back to the way it was.
+seen06003:1072||なら、お相子だ。|That just makes us even.
+seen06003:1074|Nishikujou|「それであなたは。……ルチアちゃんを悲しませたくなくて、そういう体に自らを作り変えたのね」|"So... because you didn't want to make Lucia sad, you changed your body on your own?"
+seen06003:1076|Sizuru|「……色々と妬ける」|"...I am jealous in all sorts of ways."
+seen06003:1078|Chihaya|「え？　あ、これってそういう話だったんですか！？　あー、へー、ほー」|"Wha?! Ahh! So THAT'S how it is?! Ahh, huh... Ohh..."
+seen06003:1080|Kotarou|「な、何だよ、この流れ！」|"Wh-What's with those reactions?!"
+seen06003:1082|Kotarou|「そこは神秘のスーパーパワー、瑚太朗様に尊敬の眼差しを向けるところだろがっ」|"I've got some legit mysterious superpowers here. This is where you're supposed to be looking up to the Great Kotarou with respect!"
+seen06003:1084|Nishikujou|「くす。君の正体は、本当に謎ね」|"Hehe, your true identity really is an enigma."
+seen06003:1086|Nishikujou|「……でも一つだけわかることがあるわ」|"...But there is one thing I know for sure."
+seen06003:1088|Nishikujou|「あなたの存在が、ルチアちゃんにとって、どれほど救いになっていたか、想像もつかないってことよ」|"I can't even imagine how much your presence has helped Lucia."
+seen06003:1089||それは俺も、自覚してる。|Even I'm aware of that.
+seen06003:1090||だからこそ、彼女を支えられる存在になりたくて、今の自分を生み出したのだから。|That's why I became the way I am right now. I want to be someone who can support her.
+seen06003:1091||西九条先生たちは、傷心のルチアを説得できるのは俺しかいないと言ってくれる。|Ms. Nishikujou and the others keep telling me I'm the only one who can convince the heartbroken Lucia.
+seen06003:1092||……だが、ルチアとの電話の最後に聞いてきた、問い掛けが、俺を苛む。|Just... the last question that Lucia told me on the phone is eating at me.
+seen06003:1093||“こんな私に、この世界に存在する、どんな意味があるというのか…？”|"Is there even any meaning to my existence in this world...?"
+seen06003:1094||そう問い掛けたルチアに、俺は確かな返事が出来ず、傷つけた。|I hurt Lucia because I couldn't answer her question with certainty.
+seen06003:1095||彼女を傷つけたくなくて、支えたい一心で、ここまでやって来た。|I've come this far because I wholeheartedly want to support her, and I don't want to hurt her.
+seen06003:1096||しかし、最後のその問い掛けの答えは、……いくらアクセルを踏み込もうとも、得られない。|But faced with her last question... That answer is not something I can create, no matter how hard I step on the accelerator.
+seen06003:1097||きっとルチアは、あそこにいるだろう。|I'm sure I know where Lucia is.
+seen06003:1098||だから、彼女に直接会って、もう一度説得できる機会を得られることは、疑ってない。|That means I can meet her directly to get another chance to convince her. I'm certain of that.
+seen06003:1099||しかし、………自らの存在に深く絶望する彼女を、どうすれば救うことが出来るのか。|But she's deeply in despair about her own existence. Just how can I save her from that?
+seen06003:1100||それについては未だ、どうすればいいかわからない…。|I still don't have an answer to that question...
+seen06003:1102|Pilot|「ビルの屋上は無理です！　あそこの駐車場なら降りられると思います！」|"Landing on the roof is a no-go! I can descend on the parking lot over there!"
+seen06003:1104|Nishikujou|「それでいいわ。お願い。もう時間があまりないわ」|"That's fine, please do. We don't have any more time."
+seen06003:1105||俺たちのヘリは、駐車場の一角にゆっくりと降りていく。|The helicopter we're on makes a gentle landing in a corner of the parking lot.
+seen06003:1106||そこは、ルチアとデートで行った、……ショッピングタワーＫＡＺＡＭＯの駐車場だった。|It's the parking lot of the Kazamo Shopping Tower, where Lucia and I went on a date.
+seen06003:1107||深夜ではあっても、町は煌々と灯りで照らされている。|Even though it's late at night, the city's lights are still shining brightly.
+seen06003:1108||ＫＡＺＡＭＯも明るく、懐中電灯の必要はなさそうだった。|Kazamo is no exception. Guess we won't need flashlights for this one.
+seen06003:1110|Chihaya|「でっかいショッピングセンターですね。本当にこんなとこに居るんですか？」|"This shopping center is huge. Is she really here?"
+seen06003:1112|Sizuru|「他の心当たりは全て探した。……ここにいなければお手上げ」|"We've already searched everywhere else... If she isn't here, then that's it for us."
+seen06003:1114|Nishikujou|「信じましょ。天王寺君の勘を」|"Let's trust in Tennouji's intuition."
+seen06003:1115||……ここにいるさ。|...She's here.
+seen06003:1116||他の心当たりのどこにもいないなら、……ルチアはここにいるとしか、考えられない。|If Lucia wasn't anywhere else they suspected her to be at, then this is the only place I can think of.
+seen06003:1119|Nishikujou|「時間にだけ気を付けて」|"Make sure to pay attention to the time."
+seen06003:1121|Nishikujou|「シェルターを閉じたり、ルチアちゃんを隔離して、冷凍睡眠装置に入ってもらったり、色々と時間がかかるのよ」|"Closing the shelter, isolating Lucia, placing her in the cryo sleep chamber... All of these things will take time."
+seen06003:1123|Kotarou|「わかってます。もし、どうしようもなくなった時は、置いてって下さい」|"I know. If things look hopeless, just leave me behind."
+seen06003:1125|Nishikujou|「教師の真似事をしてから、初めて心から言うわ」|"Since I started pretending to be a teacher, this will be the first time I'm saying this from the bottom of my heart..."
+seen06003:1127|Nishikujou|「……遅刻すんじゃないわよ。絶対に、帰って来なさい」|"Don't you dare be late. You'd better come back. No excuses."
+seen06003:1128||ショッピングタワー、ＫＡＺＡＭＯ。|Kazamo Shopping Tower.
+seen06003:1129||ルチアとのデートにはどこがいいかと、色々とネットで情報を漁って、ようやく見つけた場所だった。|After scouring the internet for ideas on a place to go on a date with Lucia, I came across this spot.
+seen06003:1130||女の子とメシを食うために店を予約するという、生まれて初めての経験も出来たっけ。|It was the first time in my entire life that I had to book a reservation just to eat with a girl.
+seen06003:1131||あそこのバス停に降りた時の俺たちは、さぞや目も当てられないくらいに浮かれた、……よくいる、若々しいカップルだったろうよ。|When the two of us got off at that bus stop, we were so giddy that it must have been hard to watch... We were just like one of those young excitable couples.
+seen06003:1132||あの、甘酸っぱ過ぎて恥ずかしくなるような一日が、……ものすごく遠い昔のようだ。|That day was bittersweet, and so, so embarrassing... It feels like it was ages ago.
+seen06003:1133||もう慣れはしたが、………大勢の横たわる亡骸は、あの日の光景とはあまりに対照的で、ここがあの日と同じ場所であると、信じたくない…。|I've already gotten used to it, but the sight of so many corpses strewn about is such a sharp contrast to what I saw when we were here before. I refuse to believe that this is the same place.
+seen06003:1134||ＫＡＺＡＭＯの入り口を入れば、そこは、地上２０階までの広大な吹き抜けのエントランス。|After going through Kazamo's entrance, I find myself in front of a vast atrium spanning 20 floors from ground to ceiling.
+seen06003:1135||あの日、ルチアと手を繋ぎながら、感嘆の溜め息でこれを見上げたっけ…。|I remember Lucia and I just sighed in admiration as we held hands back then...
+seen06003:1137|Kotarou|「ルチア。……いるか」|"Lucia... Are you here?"
+seen06003:1138||この広大なエントランスで、その呟くような声は静寂に飲み込まれるだけだ。|My meek whisper is simply swallowed up by the silence of the atrium's cavernous space.
+seen06003:1139||だから、思い切りの大声で、もう一度その名を呼ぶ。|Instead, I shout her name once more, as hard as I can.
+seen06003:1141|Kotarou|「ルチアぁあああああああああああああああ！！」|"Luciaaaaaaaaa!!"
+seen06003:1142||その叫びが、木霊して、何度も残響する。|That shout becomes an echo, reverberating throughout the space.
+seen06003:1143||彼女の名を、こんなにも大きい声で叫んだなんて、これが初めてだった。|This is the first time I've ever called out her name this loudly.
+seen06003:1144||……すると、３階辺りの回廊に、人影が動くのが見えた。|...There. I spot a silhouette moving on the third floor's corridor.
+seen06003:1145||今、この町で自分たち以外に存在する人影は、……彼女しかいない。|The only other person that it could belong to in this entire city... is her.
+seen06003:1147|Lucia|「…………瑚太朗。……よくここが、……」|"...Kotarou. I'm surprised..."
+seen06003:1148||よくここがわかったな。彼女はそう言いたかったのだろう。|I suppose she's trying to say that she's surprised I figured out this is where she is.
+seen06003:1149||しかし、そんな台詞はただの茶番だ。|That's just another cliched line, really.
+seen06003:1150||……俺がここに現れることを、彼女はとっくに予見していたのだから。|She predicted long ago that I would come here.
+seen06003:1151||だから、それ以上の蛇足な言葉を静かに飲み込む…。|However, those excess words are simply swallowed by the silence.
+seen06003:1153|Kotarou|「時間もあまりねぇ。手短に言うぜ」|"There's no time left. Let's keep things short."
+seen06003:1155|Lucia|「私は行かない」|"I'm not going."
+seen06003:1157|Kotarou|「手短過ぎるっ。俺にも少し喋らせろ」|"Okay, maybe too short. Lemme finish here!"
+seen06003:1159|Lucia|「関心はないが聞こう」|"I don't care to listen, but fine."
+seen06003:1161|Kotarou|「俺と来い。ここで死ねばそれまでだ」|"Come with me. If you die here, that'll be the end of that."
+seen06003:1163|Kotarou|「しかし、生きてりゃあらゆる可能性がある。ルチアのその毒を抑える、何らかの方法を見つける無限のチャンスがあるはずなんだ」|"If you live, there's a world of possibilities out there. There are countless chances to figure out some way to suppress your poison."
+seen06003:1165|Kotarou|「だから生きろ。それが生きる意味だ…！」|"So live. That's the point of living...!"
+seen06003:1167|Lucia|「生きることだけが、意味なのか」|"So, what? Is living an end unto itself?"
+seen06003:1169|Kotarou|「死んだら何の意味もねえ！！」|"If you die, then there'll be no meaning at all!!"
+seen06003:1171|Lucia|「瑚太朗。それは間違ってる」|"Kotarou, that's where you're wrong."
+seen06003:1173|Kotarou|「何を…！？」|"How...?!"
+seen06003:1175|Lucia|「生きて意味があることは、死んでも意味を持つ」|"If living has meaning, then so does dying."
+seen06003:1177|Lucia|「……死んで、何の意味もないことなら、生きていても何の意味もない」|"If there is no meaning in dying, then there is no meaning in living."
+seen06003:1179|Lucia|「例えば、地球のどこかで死んだ一匹の蝶が、瑚太朗に対して何の意味も持たないように」|"It's like how a butterfly dying somewhere in the world holds no meaning to you, Kotarou."
+seen06003:1181|Lucia|「その蝶が地球のどこかで如何に美しく羽ばたいていたとしても、……それは瑚太朗に対し、何の意味も持たない」|"No matter how beautiful the butterfly was as it flapped its wings, it holds no meaning to you."
+seen06003:1183|Kotarou|「いいや違うぜ！　蝶は生きて羽ばたいたことに意味があった！」|"Nope, that's where you're wrong! There was meaning behind the butterfly flapping its wings!"
+seen06003:1185|Lucia|「地球の裏側で羽ばたいた蝶が、瑚太朗に何をもたらしたというのか」|"What significance did that butterfly have in flapping its wings halfway across the world for you, then?"
+seen06003:1187|Kotarou|「そ、……それは…、」|"W-Well, that's..."
+seen06003:1188||こんな時に、……俺たちは何を禅問答みたいな真似をしてるんだ…。|Why the heck are we even getting all zen here?
+seen06003:1189||煙に撒かれてる場合じゃない。引っ叩いてでもシェルターに連れてかなきゃならないってのに…。|This isn't the time to get lost waxing philosophical. I need to get her to the shelter... Dragging her, if need be...
+seen06003:1190||しかし俺は、謎掛けみたいなルチアの言葉を、何とか理解しようと努めている。|Yet here I am, trying to understand Lucia's words like some kind of riddle.
+seen06003:1191||ルチアは、ここにいた。|Lucia is here.
+seen06003:1192||ここは、俺とルチアにとってのみ意味のある場所だ。|This is a place with significance to her and I.
+seen06003:1193||俺を避けるつもりなら、ここにはいなかった。ここに居る時点で、彼女は俺を待っていたのだ。|If she truly wanted to avoid me, then she wouldn't have been here. The fact that she's here means she was waiting for me.
+seen06003:1194||そして俺の呼び掛けに応じて姿を現し、自らの生きる意味を問う。|She showed herself when I called her name, and now she's asking me about the meaning behind her life.
+seen06003:1195||その答えを、俺なら与えられると信じているのだ…。|Lucia believes that I can give her the answer to that question...
+seen06003:1197|Lucia|「一体、……このエントランスだけで、どれほどの人間が死んでいるのか」|"Just... how many people have died in this entranceway alone?"
+seen06003:1198||あの瘴気は、昼過ぎに町を覆った。|Her miasma blanketed the city just a little past noon.
+seen06003:1199||収穫祭の前夜祭で賑わっていたここの買い物客を、きっと直撃しただろう。|The people here who were in high spirits as they went about shopping the day before the festival were hit directly.
+seen06003:1200||ルチアと一緒に訪れた日の賑わいを、よく覚えてる。|I still vividly remember the excitement in the air when Lucia and I first came here.
+seen06003:1201||……それが全て、…死体となっているのだから、…あまりに、ここの光景は辛い。|But now, there's nothing but corpses here... It hurts to even look around.
+seen06003:1203|Lucia|「私がそこへ訪れただけで、……そこは、死ぬ」|"Just from me being nearby... everything dies."
+seen06003:1205|Lucia|「私が歩けば、そこは死の領域となる」|"If I so much as set foot somewhere, it becomes a realm of death."
+seen06003:1207|Kotarou|「……毒を抑える新しい薬が見つかれば、またいつだって、どこへだって出掛けられるさ…！」|"Once we find a new medicine to suppress your poison, you can go anywhere you want to again, anytime...!"
+seen06003:1209|Lucia|「ない。もはや私の毒を抑えられる抑制剤は存在しない」|"Impossible. There is no suppressant that can combat my poison anymore."
+seen06003:1211|Kotarou|「どうしてそう決め付けられる！？」|"Why are you so convinced?!"
+seen06003:1213|Lucia|「ブレンダが私にそう言った」|"Because Brenda told me so."
+seen06003:1215|Kotarou|「そんな胡散臭い女の言うことなんか信じられるか！」|"Why would you even believe some shady nutjob like her?!"
+seen06003:1217|Lucia|「彼女たち以外に、誰も抑制剤を開発できない」|"Only they can develop the suppresants."
+seen06003:1219|Lucia|「私にずっと与えられていたものも、当時の資料から生産されていただけのことだ」|"The ones I've been using all this time are ones that were made from their data at the time."
+seen06003:1221|Kotarou|「じゃあ、俺がそいつらの胸ぐらを掴み上げて必ず新しい抑制剤を作らせてやるッ！」|"Well, I'll just have to grab 'em by the collar and make them come up with a new suppressant!"
+seen06003:1223|Lucia|「…………無駄だ」|"...It's impossible."
+seen06003:1225|Lucia|「瑚太朗たちは、彼女らのことを何もわかっていない」|"You don't know anything about them."
+seen06003:1226||確かに俺は、次世代人類プロジェクトの連中がどういうヤツらか、まるでわからない。|Lucia's right. I don't know jack about those bastards from the Next Generation Humanity Project.
+seen06003:1227||彼らをよく知り、その上で絶望する彼女に対し、俺が必ずヤツらに薬を作らせると意気込んだところで、あまりに無意味だ…。|She's much more familiar with them. With how hopeless she feels right now, just yelling about how I'll make them come up with a new suppressant is totally pointless...
+seen06003:1228||しかしそれでも、俺は絶対に方法を探す。|Still, I WILL find a way.
+seen06003:1229||ルチアが毒に怯えず、また太陽の下を自由に歩けるようになるまで、ずっとずっとその方法を探す。|I'm going to keep looking for a way for Lucia to freely walk under the sun, without ever being afraid of her poison.
+seen06003:1230||それは、ルチアが生きていてこそだ。死んだら、何の意味も、猶予も機会もない。|But that will only happen if Lucia stays alive. If she dies, there won't be any meaning. There's nothing after this; no more chances.
+seen06003:1231||しかし、いくら探そうともそれは無駄なことだと諦めるルチアに、……生きる意味、即ち、猶予や機会は、何の意味も持たない。|No matter how hard I search, though, Lucia continues to resign herself, saying it's impossible... To her, living, anything after this one moment, or any other chances... They all have no meaning.
+seen06003:1233|Lucia|「瑚太朗。認めたくないのはわかるが、認めてほしい」|"Kotarou, I know you don't want to accept it, but I want you to."
+seen06003:1235|Kotarou|「……何をだよ」|"...Accept what?"
+seen06003:1237|Lucia|「私の毒を抑える方法は、もはやこの世には存在しない」|"That there no longer exists a means on this world to suppress my poison."
+seen06003:1239|Kotarou|「それを認めて堪るもんか…！！」|"Like hell I'm going to accept that...!!"
+seen06003:1241|Lucia|「もしその方法があったなら、ブレンダたちは私を連れ去っているはず」|"If there really was a way, then Brenda would have brought me with her."
+seen06003:1243|Lucia|「なぜ、風祭市に置き去りにし、……核で死ぬか、千年後まで冷凍睡眠するかを選ばせたか、それを考えるべきだ」|"Just think about it. Why would she abandon me here in Kazamatsuri, leaving me to choose between a nuclear death or cryogenic sleep for a thousand years?"
+seen06003:1245|Kotarou|「……それは、…連中がお前を捨て駒にしたからで……」|"Because... you're just a pawn that they can toss away..."
+seen06003:1247|Lucia|「私の毒を、もはや抑える術はない」|"There is no longer any means to suppress my poison."
+seen06003:1249|Kotarou|「だからって死ぬのか！？」|"So what, you're gonna give up and die?!"
+seen06003:1251|Kotarou|「生きてさえいれば、それをどうにかする方法だって、きっと見つけられるはずだッ！」|"If you stay alive, then there'll be some way to deal with it! We'll find a way!"
+seen06003:1252||すると、………ルチアは俯く仕草を見せた後、…苦笑いを見せた。|Suddenly, Lucia casts her head down and smiles bitterly.
+seen06003:1253||その自虐的な、いや、あるいは俺の無知を嘲笑うような笑いが、……とても嫌だった。|It looks self-deprecating ... or perhaps she's mocking my naivety... I hate it.
+seen06003:1255|Kotarou|「何がおかしい…！？」|"What's so funny...?!"
+seen06003:1257|Lucia|「ようやく、……私と瑚太朗の話の食い違う場所が理解できた」|"I've finally understood where the point of friction lies between you and I."
+seen06003:1259|Kotarou|「食い違い？」|"Friction?"
+seen06003:1261|Lucia|「瑚太朗は、私に生きろという」|"Kotarou, you want me to live."
+seen06003:1263|Lucia|「……それは、生きてさえいれば、私の毒をどうにかする方法が、きっと見つかるからだと言う」|"You're telling me that as long as I'm alive, you can find a way to deal with my poison."
+seen06003:1265|Lucia|「……それで間違いないか？」|"...Is that correct?"
+seen06003:1267|Kotarou|「そうだとも。ルチアが死んだ後に、毒をどうにかする方法が見つかっても、もはや手遅れで何の意味もないだろうが…！！」|"That's right! If you die, then even if we do find a solution for your poison, there's no point! It'll be too late for anything!!"
+seen06003:1269|Lucia|「それはつまり。……毒をどうにかしない限り、私には意味がない、ということだ」|"In other words, until my poison is dealt with, then my existence has no meaning."
+seen06003:1271|Kotarou|「そんなこと、俺は一言も……、」|"I didn't say anything like..."
+seen06003:1273|Lucia|「私に生きろという理由は、毒をどうにかする方法を見つけるためだと言った」|"Your reason for me to stay alive is so that you can find a solution for my poison."
+seen06003:1275|Lucia|「それはつまり、毒を持つ私に、意味がないことを如実に認めたものだからだ」|"In other words, you are admitting that my existence with the poison has no meaning."
+seen06003:1277|Kotarou|「ど、毒の体のままじゃ、隔離室に閉じ込められたままだろ！？」|"I-I mean, if you've got the poison, then you're just gonna get thrown into some isolation room, right?!"
+seen06003:1279|Kotarou|「そんなの嫌だし、お前だって悲しいじゃねぇか…！　だから俺は、」|"I'd hate for that to happen, and I know that'd only make you sad! That's why I―"
+seen06003:1281|Lucia|「毒のない私が、此花ルチアだとしよう」|"Let's say that the me without any poison is Konohana Lucia."
+seen06003:1283|Lucia|「……そのルチアは、お前とともに手を繋ぎ、ここで二人、デートを楽しんだ」|"That Lucia held hands with you and went with you on a date here."
+seen06003:1285|Lucia|「……その認識に間違いはないな？」|"Am I correct in saying that?"
+seen06003:1287|Kotarou|「ねぇよ」|"Yeah."
+seen06003:1289|Lucia|「では、毒のある私は、此花ルチアでない」|"So then, the me with this poison is not Konohana Lucia."
+seen06003:1291|Kotarou|「じゃあ、お前は誰だよっ」|"Then who the hell are you?!"
+seen06003:1293|Lucia|「今の私は此花ルチアではない」|"This self of mine is not Konohana Lucia."
+seen06003:1295|Lucia|「サンタブローシアの、……アサヒハルカだ」|"This is Asahi Haruka... from Santa Brosia."
+seen06003:1296||その名を、よもや再び聞くことになろうとは……。|Well, I sure didn't expect to hear that name again...
+seen06003:1297||アサヒハルカは、彼女にとって苦々しい記憶のはず。|Asahi Haruka is a much-loathed memory of hers.
+seen06003:1298||彼女だって思い出したくないだろうし、だから俺だってその名を忘れようとした。|I'm sure she doesn't want to remember it, and even I tried to forget the name myself.
+seen06003:1299||なのにその名を、彼女が自ら、再び名乗る……。|Despite that, she's mentioning that name once again...
+seen06003:1301|Lucia|「だから。今より私は、アサヒハルカと、もう一度名乗ろう」|"So from now on, I will once again be known as Asahi Haruka."
+seen06003:1303|Kotarou|「……よせ。その名を語るな…」|"Stop it. Quit using that name..."
+seen06003:1305|Lucia|「なぜ？　この名は私の本当の名」|"Why? This is my real name."
+seen06003:1307|Lucia|「……ルチアとは、プロジェクトのスタッフが割り振ったコードネームに過ぎない」|"...Lucia is nothing but a codename created by the Project's staff."
+seen06003:1309|Lucia|「なのに瑚太朗は私を、未だに彼らが付けた実験用のコードネームで呼ぶのか……？」|"Are you going to keep calling me the codename they created for the experiment...?"
+seen06003:1310||それを言われたら、……もう二度と、…ルチアの名では呼べない。|If she tells me that, then I can't call her Lucia again...
+seen06003:1311||そうだな、……そうだろうな。|Right... That's right.
+seen06003:1312||お前は、プロジェクトの鎖と呪いから、解放されなくちゃならない。|You need to be freed from the chains and curse of the Project.
+seen06003:1313||……ならば、例え呪われた名であっても、…お前をその名で呼ばなくちゃならない。|Even if it is a cursed name, that's what I need to call her by.
+seen06003:1315|Kotarou|「……そうだな」|"...You're right."
+seen06003:1317|Kotarou|「久しぶりだな。……アサヒハルカ」|"It's been a while... Asahi Haruka."
+seen06003:1319|Lucia|「そうだ。久しぶりだ」|"Indeed, it has."
+seen06003:1321|Kotarou|「……お前には、俺の部屋の蛍光灯代の請求がまだだぜ」|"...You still owe me for the light bulbs that you broke in my room."
+seen06003:1323|Lucia|「５００円くらいか」|"Will 500 yen do?"
+seen06003:1325|Kotarou|「４８０円だ。レシートもあるぜ」|"480. I still have the receipts."
+seen06003:1327|Lucia|「聞こう、天王寺瑚太朗」|"Tennouji Kotarou."
+seen06003:1329|Lucia|「……お前は、此花ルチアの意味を求めるために、この私に生きろという」|"You want me to live so that Konohana Lucia can find meaning."
+seen06003:1331|Lucia|「私、アサヒハルカを生かし、いつか私を殺して、此花ルチアを蘇らせるために、私に生きろという」|"You want me to continue living so that you can one day kill me and bring Konohana Lucia back to life."
+seen06003:1333|Lucia|「………ならば。私の意味は、何だというのか」|"So I ask you: what is my meaning, then?"
+seen06003:1335|Kotarou|「………………」|"......"
+seen06003:1337|Lucia|「毒を持つ私に、何の意味があるというのか。いや、問いを変える」|"What is my purpose, with this poison of mine? No, let me change the question."
+seen06003:1339|Lucia|「……もし私が、永遠に毒を失わないとしたら。……お前はその私に、何の意味を持つというのか」|"Let's say I'll forever have this poison. What, then, can you say my purpose is?"
+seen06003:1341|Kotarou|「どうしてそうと決め付けられる！？　お前の毒の体だって、人間が生み出したものだ。それを抑える薬だって人間に、」|"Why are you so convinced of that?! Your poisonous body was created by people. People can also create medicine to suppress―"
+seen06003:1343|Lucia|「私は、抑えられねばならない存在なのか」|"So I am an existence that must be suppressed?"
+seen06003:1345|Kotarou|「だってそうだろ、お前だって毒の体じゃ…、」|"Of course, since you've got that poisonous body..."
+seen06003:1347|Lucia|「それが、お前の答えなのだ。天王寺瑚太朗」|"So that is your answer, Tennouji Kotarou."
+seen06003:1349|Kotarou|「お、……俺の答え…」|"M-My answer..."
+seen06003:1351|Lucia|「お前は、毒を抑えた私、ルチアにしか意味を見出せない」|"I only have meaning when my poison is suppressed, as Lucia."
+seen06003:1353|Lucia|「……毒を持つ私、ハルカには、意味を見出せない」|"You see no meaning in me when I have this poison, as Haruka."
+seen06003:1355|Kotarou|「それはどういう……、」|"What do you mean...?"
+seen06003:1357|Lucia|「認めろ、天王寺瑚太朗」|"Admit it, Tennouji Kotarou."
+seen06003:1359|Kotarou|「何をだよっ」|"Admit what?!"
+seen06003:1361|Lucia|「此花ルチアは、この瘴気で、もう死んだ」|"Konohana Lucia is already dead, in the midst of this poisonous miasma."
+seen06003:1363|Kotarou|「生きてるだろッ、そこにそうして…！」|"You're alive, aren't you?! You're right there!"
+seen06003:1364||…ルチアは、……いや、…ハルカは。|Lucia... No, Haruka...
+seen06003:1365||俺のその言葉に、もはや落胆を隠さない。|She's no longer hiding her disappointment with my answer.
+seen06003:1366||……そして、ひどく冷め切った表情で、言い放つ。|With an icy cold expression, she fires back.
+seen06003:1368|Lucia|「……やはり」|"It looks like..."
+seen06003:1370|Lucia|「……お前には私を理解することなど、出来ない」|"...you cannot understand me."
+seen06003:1372|Kotarou|「出来なきゃどうする…！」|"And what if I can't...?!"
+seen06003:1374|Lucia|「私の好きにさせてもらう」|"Then I will do as I please."
+seen06003:1376|Lucia|「お前の言いなりになる理由がない」|"There is no reason why I should do as you say."
+seen06003:1378|Kotarou|「お前の好きに？　何をするんだよ！」|"As you please? What are you going to do?!"
+seen06003:1380|Lucia|「この塔の最上階で、朝日を迎えたい。それがアサヒハルカの、唯一の望みだ」|"I want to see the sun rise from the top of this tower. That is Asahi Haruka's one and only wish."
+seen06003:1382|Kotarou|「……悪いが、そいつを叶えさせるわけには行かない」|"Sorry, but I can't let that happen."
+seen06003:1384|Kotarou|「お前は俺と一緒にシェルターへ来るんだ。朝日は必ず俺が見させてやる。必ず、健康な体に戻して…！」|"You're coming with me to the shelter. I will show you the sun rising, and I will get you back to normal...!"
+seen06003:1386|Lucia|「決裂だな」|"We are at an impasse."
+seen06003:1388|Lucia|「………アサヒハルカは、お前との交渉に応じる必要がもはやない」|"I no longer see a need to negotiate with you."
+seen06003:1389||ルチアは屈むと何かを手に持つ。……何だ？|Lucia bends over and picks something up... What is that?
+seen06003:1390||鞘から抜く仕草で、それが刀のようなものであることを理解する。|She seems to be pulling something out. I suddenly realize she's drawing a sword out of its scabbard.
+seen06003:1391||どこからあんなものを？　……しかしその刀を抜き、それを俺に向けるその仕草は、何よりも明白な拒絶の意思を示した。|Where did she even get that...? The way she draws her sword and points it right at me, though... There can be no clearer sign of her rejecting me.
+seen06003:1392||此花ルチアは俺に、自分の生きる意味を教えて欲しいと言った。|Konohana Lucia wanted me to tell her the meaning of living.
+seen06003:1393||俺はそれに対する答えを明白に持てずにここへ来た。|I came here without a clear answer to her question.
+seen06003:1394||そしてルチアはハルカとなり、改めて同じことを問い掛けた。|Lucia then became Haruka and asked me the same thing.
+seen06003:1395||此花ルチアは、……いや、もはやそうじゃない。|Does Konohana Lucia... No. She isn't here anymore.
+seen06003:1396||アサヒハルカは、生きる意味があるのか？|Does Asahi Haruka have any meaning to her life?
+seen06003:1397||ハルカとは、ただ居るだけで生き物を殺し、花を枯らす、呪われた少女。|Just by existing, Haruka kills other living beings, and causes plants to wither... She is a cursed girl.
+seen06003:1398||ルチアは抑制剤によって、そのハルカと決別して新しい人生を歩めたはずなんだ。|Lucia used her suppressants to completely separate Haruka from her and live a new life.
+seen06003:1399||しかし、抑制剤がもはや効かない彼女は、……再びハルカに戻ったと言ってもいい。|But now that the suppressants no longer work, she's pretty much returned to her old self as Haruka.
+seen06003:1400||毒をもはや抑えられない呪われた少女、アサヒハルカは、……この世に存在する意味が、あるのか……？|Is there any reason for this cursed girl, whose poison can no longer be subdued, to continue existing in this world...?
+seen06003:1401||ルチアになら、意味はあったと即答できる。|If it were Lucia, I could give an immediate answer.
+seen06003:1402||クラスの委員長としていろいろ頑張ってとか、そういう風にも言える。|I could say she's worked so hard as the class representative, or something along those lines.
+seen06003:1403||しかし、ハルカに、どんな意味があったと答えられる？|But what meaning could I attribute to Haruka?
+seen06003:1404||ハルカの存在は、有毒で有害なだけだった。|Haruka's very existence has been nothing but poisonous and harmful.
+seen06003:1405||彼女が存在して、何かに貢献したことはない。|She hasn't contributed anything in her own life.
+seen06003:1406||呪われた少女の名の通り、……忌むべき、許されざる存在だ。|She has earned her title as a "cursed girl"... A detestable being whose existence cannot be allowed.
+seen06003:1407||その彼女に、意味を理解し教えられない限り、……俺にはルチアを、……ハルカを救うことが出来ない！|Until I can discover and tell her the meaning of her existence, then I can't save Lucia... I can't save Haruka!
+seen06003:1408||そこまでは理解出来てる…！　でも、……アサヒハルカの望む答えが、俺にはわからないッ！|I know that much! But... But I don't know the answer that Asahi Haruka is looking for!
+seen06003:1410|Kotarou|「……わかったよ。その答えを、俺は必ず見つけるから…！」|"Fine. I'll find that answer for you...!"
+seen06003:1412|Kotarou|「だからその為にも、今は黙って一緒に来てくれ！」|"But for that, you need to pipe down and come with me for now!"
+seen06003:1414|Lucia|「その答えがないなら、早々にここを立ち去れ。二度と帰らぬルチアの思い出と共に」|"If you don't have an answer for me, then leave now, together with the memories of Lucia. She won't be coming back."
+seen06003:1416|Lucia|「………さらばだ、天王寺瑚太朗」|"...Goodbye, Tennouji Kotarou."
+seen06003:1418|Lucia|「残念だ。…ルチアは、お前なら私の意味を教えてくれると期待していた」|"What a shame... Lucia believed that you could be the one to tell her the meaning of her existence."
+seen06003:1419||わからない…！！|I don't know...!!
+seen06003:1420||忘れたい名だと言ったその名を、なぜ今、語り、なぜその存在に意味を求める！？|You said you wanted to forget that name. Why did you bring it up now? Why are you looking for the meaning behind her existence?!
+seen06003:1421||“いつか必ず毒は治るから”。俺がずっと言っている言葉だ。|"Your poison will be cured someday"... That's what I keep on telling her.
+seen06003:1422||その言葉の裏には、……もし毒が治らなかったら受け入れられないという、残酷さが裏返しになって隠れていると、彼女は思ったのかもしれない。|Perhaps she's thinking that there's some cruel undertone behind those words that she won't be accepted if her poison isn't cured?
+seen06003:1423||俺も、……もし本当に毒が治らなかったらどうしようとは、……わざと考えなかった。|I... I never even gave any thought to the possibility that her poison wouldn't be cured.
+seen06003:1424||ルチアが俺に言うように。もし、永遠に毒を抑えられないことが決まってるなら。|Just as Lucia told me, what if it's a given that her poison will never be cured?
+seen06003:1425||……俺は彼女に、隔離室での生涯を強要できるのか…？|Will I just force her to stay in some quarantine room for the rest of her life...?
+seen06003:1426||これだけの惨劇の引き金となり、もはやこの世に生きることに絶望している彼女に、どうしてそんな辛い生を強いてまで、生き延びろと説得出来るのか…？|How could I possibly convince her to continue living a life filled with so much pain, when she has already lost hope in living after having caused so much tragedy...?
+seen06003:1428|Kotarou|「く……そ…………」|"Dammit..."
+seen06003:1430|Lucia|「さよなら。天王寺瑚太朗」|"Goodbye, Tennouji Kotarou."
+seen06003:1432|Lucia|「……私を追うな。死ぬぞ」|"Don't come after me. You'll die."
+seen06003:1433||ルチアはゆっくりと歩き出し、上へのエスカレーターを目指す。|Lucia slowly walks off, heading towards the escalators going up.
+seen06003:1434||俺もその後を追おうと、エスカレーターに駆け出す。|I run toward them to catch up to her.
+seen06003:1436|Kotarou|「ま、待てよッ！！」|"W-Wait!!"
+seen06003:1438|Lucia|「………消えろ」|"...Begone."
+seen06003:1439||ルチアが何かを呟き、指を鳴らすような仕草をすると、はるかな頭上で何かが割れるような音がした。|Lucia whispers something and snaps her fingers. I hear something far above me fracture.
+seen06003:1440||え、と思う間もなく、何か巨大な物の影が俺に覆い被さる。|Moments after, a huge shadow looms over me.
+seen06003:1442|Chihaya|「避けてッ！！！」|"Move!!!"
+seen06003:1444|Kotarou|「え？　ぅわ、」|"Huh? Whoa!!"
+seen06003:1445||凄まじい破砕音が響き渡った。|I hear the thunderous crash of something shattering.
+seen06003:1446||エントランスのはるか上空に吊るされていた重量感あるシャンデリアが、俺めがけて落下してきたのだ。|The massive chandelier hanging high above the entrance has fallen directly on where I was standing.
+seen06003:1447||物陰からちはやが飛び出して来て庇ってくれたお陰で、俺は命拾いする。|Chihaya dove in from the shadows to push me out of the way, saving my life.
+seen06003:1448||しかし、俺たち二人は巨大シャンデリアの下敷きになってしまっていた…。|But now, the two of us are pinned down by the enormous chandelier...
+seen06003:1450|Kotarou|「う、……ぉ……、」|"Urgh..."
+seen06003:1452|Chihaya|「い、……ったぁああ………」|"Man, that huuurts!"
+seen06003:1453||ちはやが覆い被さるようにして俺を庇ってくれていた。|Chihaya covered me, protecting me from the impact.
+seen06003:1454||……信じられないことに、ちはやの華奢な体は、シャンデリアの直撃に耐えているのだ…。|With that frail body of hers, she withstood the direct impact of the falling chandelier.
+seen06003:1456|Chihaya|「う、ぐぐ…………」|"Ugh... Ngh..."
+seen06003:1457||何とか膝を立て直し、数百ｋｇはありそうなそれを、何とか持ち上げようとする。|She manages to get up on her knees, lifting what should weigh hundreds of kilos.
+seen06003:1458||……常軌を逸したその力に一瞬、俺は戸惑うものの、彼女がいなければ自分が潰されて死んでいたことも理解した。|Though her superhuman strength leaves me baffled for a moment, I realize that without her, I would have been crushed to death.
+seen06003:1460|Sizuru|「コタロー、無事かっ」|"Kotarou, are you okay?!"
+seen06003:1462|Kotarou|「生きてはいる…。……ちはやが庇ってくれた」|"I'm alive... Chihaya saved me."

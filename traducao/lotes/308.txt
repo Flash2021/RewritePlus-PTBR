@@ -1,0 +1,300 @@
+seen08000:4000||三国が面白がるような口調で言った。|Mikuni makes no attempt to hide his amusement.
+seen08000:4002|Mikuni|「いや、チームメイトだから言えなかったのかな」|"Oh wait, I suppose she didn't say because you're teammates."
+seen08000:4004|Kotarou|「…どういう意味？」|"What do you mean?"
+seen08000:4006|Esaka|「長居は辞めた」|"Nagai quit."
+seen08000:4008|Kotarou|「………」|"......"
+seen08000:4010|Kotarou|「…ええっ？」|"Bwuh?!"
+seen08000:4012|Kotarou|「ど、どうして？」|"Wh-Why?!"
+seen08000:4014|Esaka|「限界を感じたそうだ」|"It seems that she hit her limit."
+seen08000:4016|Kotarou|「でも辞めてどうなるんです？」|"But what's she gonna do after quitting?"
+seen08000:4017||組織がそんなことを許すのか？|Is the organization even okay with that?
+seen08000:4019|Esaka|「関連会社で事務の仕事をするという道もあるが、彼女はリタイヤを希望した」|"She could have taken an office job at a sister company, but she asked to retire."
+seen08000:4021|Esaka|「組織から離れるということだな」|"In other words, she'll be parting ways with the organization."
+seen08000:4023|Esaka|「無論、家族の元には当分戻れないし、監視もつくが、いくらかの条件をのめば脱退は可能だ」|"Of course, she won't be returning to her family for a while, and she will be kept under surveillance, but it is possible to leave if you accept certain conditions."
+seen08000:4025|Kotarou|「長居が…」|"So, Nagai..."
+seen08000:4027|Esaka|「なまじ狩猟者の資質を持つ者は、挫折に弱いことがある」|"Those who only barely have the qualities of a hunter can have trouble coping with failure."
+seen08000:4029|Esaka|「…貴様は折れるなよ」|"I hope you don't give in to yourself."
+seen08000:4030||肩を叩いて、江坂さんは三国と歩いていった。|After a pat on the shoulder, Esaka walks over to Mikuni and his crew.
+seen08000:4031||風祭市だった。|Kazamatsuri, huh.
+seen08000:4032||数年ぶりのような気もするが、実はたかだか数ヶ月だ。|It feels like it's been years since I left, when in actuality, it's only been a few months.
+seen08000:4033||これほど長く地元を離れたことはない。|I've never been away from my hometown for this long.
+seen08000:4034||街は驚くほど雑然としている。|The city feels surprisingly chaotic.
+seen08000:4035||業者のトラックが行き交い、人々はめまぐるしく動いている。|Delivery trucks come and go; people move to and fro at a dizzying pace.
+seen08000:4036||そうだ。収穫祭が近いのだ。|That's right. It's time for the Harvest Festival.
+seen08000:4038|Esaka|「では三日後九時、本部に出頭するように」|"In three days, you are to report to Headquarters at nine o'clock."
+seen08000:4039||江坂さんの車は、俺を駅前でおろして走り去った。|After dropping me off at the station in his car, Esaka speeds off.
+seen08000:4040||後部座席に今宮と西九条を乗せて。|Imamiya and Nishikujou are still in the back seat.
+seen08000:4042|Kotarou|「さて」|"Well now."
+seen08000:4043||…風祭はガイアの聖地らしい。|Kazamatsuri is apparently Gaia's holy land.
+seen08000:4044||そしてガーディアンも多数、潜入しているという。|I've been told that many of Guardian's agents have already infiltrated.
+seen08000:4045||今まで知らなかった地元の真実が、作り話みたいに遠かった。|I never knew the truth behind my hometown until now. It still feels removed from reality, like it's all just made up.
+seen08000:4047|Kotarou|（どこ泊まるかな…）|(Now where do I stay...?)
+seen08000:4048||実家には戻れない。戻るなとも言われている。|I can't go back to my house. I was specifically given orders not to.
+seen08000:4049||なぜなら俺は失踪しているからだ。|I mean, I disappeared and all.
+seen08000:4050||そういうことになっている。|At least, that's how things are supposed to be.
+seen08000:4051||だから俺は今、天王寺瑚太朗じゃない。|That means I'm not "Tennouji Kotarou".
+seen08000:4052||^|I confirm the passport given to me.
+seen08000:4053||渡されたパスポートを確認してみる。|The name given to me by the organization: Kazamatsuri Bond.
+seen08000:4054||組織に与えられた名前は|That pseudonym is way too on the nose.
+seen08000:4055||かざまつりぼんど / 風祭凡人|It's not even a pseudonym. This is supposed to be my real, legal name.
+seen08000:4057|Kotarou|（いいのかこれ？　怪しまれないか？）|(Is this even okay? They're not gonna find me suspicious?)
+seen08000:4058||年齢は２０歳。ビールも飲めるし、タバコも吸える。|It says I'm 20 years old, which means I can drink beer and smoke cigarettes.
+seen08000:4059||ネカフェにも泊まれるし、カプセルホテルだって利用できる。|I could stay in an internet café, or use a capsule hotel instead.
+seen08000:4060||金もある。|I've got money.
+seen08000:4061||俺たち超人の年俸は、たとえ駆け出しでも生涯の自由とひきかえだけあってか、それなりの額だ。|The annual salary for us superhumans is a pretty hefty sum, even if we're just starting out. I suppose it makes sense, since it's in exchange for a lifetime of freedom.
+seen08000:4062||手付け金みたいなものをすでにもらっていた。|I've already received something like a deposit.
+seen08000:4063||年俸の一部の前渡しだが、それでもとんでもない大金だ。|Even though it's just a part of this year's pay, it's a huge amount of money.
+seen08000:4064||つまり今の俺は、もうガーディアンのエージェントである。|That also means I'm already one of Guardian's agents.
+seen08000:4065||スパイ映画の気分。|Feels like I'm in one of those spy movies.
+seen08000:4067|Esaka|「言い忘れていた」|"I forgot to mention this―"
+seen08000:4069|Kotarou|「どおぉっ！？」|"Dowoohhh?!"
+seen08000:4070||江坂カーが戻ってきて、俺を軽く轢いた。|Esaka's car returns, literally bumping into me.
+seen08000:4071||吹き飛ばされ、壁に激突した。|I'm sent flying, crashing into a wall.
+seen08000:4072||普通の人間なら内臓破裂ものだが、幸い怪我はなかった。|A normal person's internal organs would have ruptured, but I'm thankfully all right.
+seen08000:4073||頑丈なことは素晴らしい。|It's nice being tough.
+seen08000:4075|Kotarou|「危ないじゃないっすか…」|"Hey, that was dangerous..."
+seen08000:4077|Esaka|「そのくらいで死ぬわけがなかろう」|"You wouldn't die from something like that."
+seen08000:4078||かなりのショッキング映像だったはずだ。|That must have been a crazy scene.
+seen08000:4079||目撃者がいなかったから良かったものの…|Here's hoping no one saw that...
+seen08000:4081|Esaka|「ねぐらは決まっているのか？」|"Have you decided on where to stay?"
+seen08000:4083|Kotarou|「いや、特には」|"No, not yet."
+seen08000:4085|Esaka|「アテはあるのか？」|"Do you have any place in mind?"
+seen08000:4087|Kotarou|「漫画喫茶とかネットカフェで過ごそうと思います」|"I'm thinking of staying in a manga or internet café."
+seen08000:4089|Esaka|「万が喫茶とはなんだ？　熱湯カフェとは？」|"What is that, some kind of a café for mangoes?"
+seen08000:4091|Kotarou|「ええとですね…」|"Umm, how do I put it..."
+seen08000:4092||説明した。|I explain what a manga café is.
+seen08000:4094|Esaka|「…なんだその施設は。今はそんなものがあるのか？」|"What the... Facilities like that exist now? Are they a new fad?"
+seen08000:4096|Kotarou|「いや、普通に昔からあります」|"No, I think they've been around for a while now."
+seen08000:4098|Esaka|「健康センターのようなものか」|"So it's something like a spa resort?"
+seen08000:4100|Kotarou|「はい」|"Sort of."
+seen08000:4101||江坂さんの目に弟子への慈しみが光る。|A sort of affection for his protégé shines in Esaka's eyes.
+seen08000:4103|Esaka|「利便性、娯楽性が極めて高く、戦士の疲れた魂をも癒してくれる、完成されたレジャー施設…」|"A complete leisure facility that is extremely convenient, entertaining, and soothing to the soul of a warrior..."
+seen08000:4105|Esaka|「健康センターは簡易宿泊施設としてベスト・オブ・ベストだ。このこと、忘れるな」|"Spa resorts are the best of the best in terms of simple accommodations. Don't forget that."
+seen08000:4107|Kotarou|「はい」|"Yes, sir."
+seen08000:4108||江坂さんの教え|The Teachings of Esaka: Part 2.
+seen08000:4110|Esaka|「それを知っているなら何の問題もない」|"If you know that, then there's no problem."
+seen08000:4112|Kotarou|（…そうか？）|(...Really?)
+seen08000:4114|Esaka|「では三日後だ。盛り場をさまよって、変な女になど捕まるな」|"Still, it's in three days. Don't wander the streets and get caught by strange women."
+seen08000:4116|Kotarou|「…そんな甲斐性ないです」|"I couldn't imagine myself doing that."
+seen08000:4118|Esaka|「誰もがそう言う」|"That's what they all say."
+seen08000:4120|Esaka|「子供のひとりもできてから、私に泣きついてくるのだ」|"It's always the same; they come crying to me, child in hand."
+seen08000:4121||再び江坂カーは走り去る。|The Esa-kar speeds off once again.
+seen08000:4123|Kotarou|「本当にないんだけどな…」|"That seriously isn't going to happen, though..."
+seen08000:4124||まず身だしなみを整えよう。|First off, let's tidy ourselves up.
+seen08000:4125||とりあえず人並みにはしたい。|I want to look like an average Joe, at least.
+seen08000:4126||髪もぼさぼさだし、服もシワシワだ。|My hair's all frazzled, and my clothes are all wrinkled.
+seen08000:4127||見るからにボロっちいので、怪しまれることうけあいだ。|I look so shabby that I'm bound to be suspected.
+seen08000:4128||知り合いに見つかる可能性もあるから、外見は念入りに変えないとならない。|There's also a chance that I'll bump into someone I know, so I need to be careful and change how I look.
+seen08000:4129||適当な服屋に入った。|I head into a random clothes store.
+seen08000:4130||高そうな、こういう雰囲気の店ははじめてだ。|It's the first time I've been to an expensive-looking place like this.
+seen08000:4131||なにしろ金は十万単位である。|I can afford to throw six figures around, so I might as well.
+seen08000:4132||薄いグレーのスーツを上下で買い、その場で身につけた。|I buy a light gray suit and fit it on the spot.
+seen08000:4133||上物のスーツはしっとりと肌にまとわりついて、まるでパジャマでも着ているみたいに軽い。|The high-class fabric drapes against my skin just right. It feels light, like I'm wearing pajamas.
+seen08000:4134||シャツも買った。|I get some shirts to go with it.
+seen08000:4135||軽やかな肌触りの、淡いブルーのストライプシャツ。替えも含めて三枚。|I go for a pale blue striped shirt that feels gentle to the touch, as well as another two spares.
+seen08000:4136||歩きやすそうな併売品の革靴も買う。|Might as well get some leather shoes, too. Something easy to walk in.
+seen08000:4137||あわせて１２万にもなった。|All in all, the bill totals 120,000 yen.
+seen08000:4138||シャツが色ものだが、意外に上着でほとんど隠れて差し色にしか見えない。|While the shirt is brightly colored, it's surprisingly almost hidden by the jacket and serves as just as an accenting splash of color.
+seen08000:4139||…いい感じだと思った。|I think this looks pretty good.
+seen08000:4141|Kotarou|（体、めちゃくちゃ引き締まってんだな俺…）|(Dang, I've really gotten buff...)
+seen08000:4142||訓練のおかげか。|Thanks to the training, I suppose.
+seen08000:4143||知らず知らずのうちに体型まで変わっていた。|Without even realizing it, my entire physique had changed.
+seen08000:4144||店員は「お客さんスポーツ選手でしょ」と決めつけて感心しっぱなしだった。|The sales assistant even seemed convinced that I'm an athlete and heaped on the praise.
+seen08000:4145||人に認められる。悪い気分じゃない。|It's nice to get complimented by someone.
+seen08000:4146||金を支払い礼を告げて店を出た。|I give both payment and thanks and leave the store.
+seen08000:4147||メンズもＯＫな美容院に入る。|After that, I go into a unisex hair salon.
+seen08000:4148||飛び込みでも平気な店にあたるのに、数件断られた。|I tried heading into a few other stores that seemed okay with walk-ins, but several turned me away.
+seen08000:4149||髪型の流行はわからない。|I have no idea what hairstyling trends are like now.
+seen08000:4150||ただ今までとは違うものにしなければならない。|Just that I'm sure it's different from what it was before.
+seen08000:4151||今まで決してしなかった髪型をオーダーしてみた。|Instead, I try for a hairstyle that I've never seen before.
+seen08000:4152||カットの間中、ハサミの人には筋肉をやたら褒められた。|While giving me the haircut, the stylist comments
+seen08000:4153||^|―repeatedly―on my musculature.
+seen08000:4154||…仕上がりが終わると、鏡の中には別人がいた。|After the finishing touches, I check myself out in the mirror. It's like someone else's reflection entirely.
+seen08000:4155||明らかに俺ではない。|That is clearly not me.
+seen08000:4156||これなら旧知に出くわしてもバレないでいられる。|This way, I shouldn't get recognized even if I run into an old acquaintance.
+seen08000:4157||金を払い、礼を告げて店をあとにした。|I again give both payment and thanks and leave the store.
+seen08000:4158||メガネを買った。|I buy some glasses.
+seen08000:4159||セルフレームのアクの強いやつ。|I pick a plastic frame, something that's distinct looking.
+seen08000:4160||メガネキャラという印象を強めれば、俺だとバレない確率も上がる。|If I play the guy with glasses persona, then there'll be less of a chance that my identity will get exposed.
+seen08000:4161||つけてみると、お笑い芸人みたいなキャラになっていた。|With them on, I look like some kind of comedian.
+seen08000:4163|Employee|「お客さんマッチョないい体してますから、体当たり芸がいいと思いますよ」|"You have a nice, muscular body, so physical jokes would be a good match for you."
+seen08000:4165|Employee|「滑ることを恐れてては、動きの芸はやれませんからね」|"If you're afraid of the glasses slipping, you won't be able to do any physical gags."
+seen08000:4166||店員も俺を芸人と決めつけていたくらいだった。|Even the store clerk thinks I'm a comedian now.
+seen08000:4167||礼は言わないで金だけ払って店を出た。|I give payment, but none of the thanks this time when I leave the store.
+seen08000:4168||…なんとか身だしなみを整えることができた。|All right, I guess I look the part now.
+seen08000:4169||加えて、能力で顔の印象を一時的に変えてみた。|In addition, I use my abilities to temporarily change the look of my face.
+seen08000:4170||体液を操る応用で、リンパ系をいじってみたらできた。|Manipulating my bodily fluids, I tweak my lymphatic system a little.
+seen08000:4171||少し輪郭をふっくらとさせることができるのだ。|I plump up my outline just a tiny bit.
+seen08000:4172||だいぶ印象が違う。|Now I look pretty dang different.
+seen08000:4173||自分でも完全に別人の域になっていると思った。|Like a completely different person, if I do say so myself.
+seen08000:4175|Kotarou|（俺は…伝説のスパイ、風祭凡人だ）|(I'm the legendary spy, Kazamatsuri Bond.)
+seen08000:4176||公園のトイレで格好をつけていたら、個室から出てきたオッサンに見られて変な顔をされた。|An old dude pops out from the toilet stall in the park bathroom. He catches me making some poses in front of the mirror and looks at me weird.
+seen08000:4177||別人だから恥ずかしくない。|I'm a completely different person, so I'm not embarrassed.
+seen08000:4178||これはなかなかいいと思えた。|This honestly feels pretty nice.
+seen08000:4179||開放感がある。|Liberating, in a sense.
+seen08000:4180||新しい俺には、今までできなかった、いろんなことができそうだった。|It's like this new me can do anything that I couldn't do before; anything I want.
+seen08000:4182|Kotarou|（よし、宿を決めるか）|(All right, time to find a place to crash.)
+seen08000:4183||作戦はそう長くは続かないはずだ。|The operation shouldn't take very long.
+seen08000:4184||ずっと風祭にいるわけじゃない。|It's not like I'll be in Kazamatsuri forever.
+seen08000:4185||終わったらすぐに別の仕事が割り振られる。|After this is over, I'll end up assigned to a different job.
+seen08000:4186||仮の宿で充分だろう。|Someplace temporary should be good enough.
+seen08000:4187||生まれてはじめてホテルにチェックインした。|For the first time in my life, I check into a hotel.
+seen08000:4188||ビジネスホテルとかいうやつ。|It's one of those so-called business hotels.
+seen08000:4189||入ってみると、多少手狭だが庶民の目にはラグジュアリーな個室に驚いた。|I head up to my room. I'm surprised to see how luxurious this sort of solo accommodation is, at least to my eyes. It's a little cramped, though.
+seen08000:4191|Kotarou|（これがビジホか…）|(So this is what a business hotel is like...)
+seen08000:4192||まだ日は高かったので、外出した。|The sun is still up, so I decide to head out.
+seen08000:4193||屋台でホットドッグとサイダーを買い、公園で通行人を眺めながらたいらげた。|I grab a hotdog and cider from a food cart and devour them in the park while I watch the crowds pass by.
+seen08000:4194||久しぶりの自由を満喫していた。|I enjoy my long-awaited slice of freedom.
+seen08000:4195||宿も決め、作戦までは日があり、金も唸っている。|I've got a place to stay, a few more days before the operation, and money to burn.
+seen08000:4196||それだけのことで、自分が立派にエージェントとしてやっていけてるような錯覚を覚えた。|That alone is enough to create the illusion that I'm a real, honest-to-goodness agent.
+seen08000:4197||誰かにこの気持ちを伝えたい。|I wish I could share this feeling with someone.
+seen08000:4198||だけどすぐに、伝えるべき相手などいないことを思いだした。|Suddenly, I remember. I don't have anyone I can actually confide in right now.
+seen08000:4199||一転して、寒々しい気分になる。|My mood does a 180, and now I feel cold and empty.
+seen08000:4200||これからだ、と自分を奮い立たせた。|I try to encourage myself. We're just getting started here.
+seen08000:4201||良い仕事をして信頼を得る人生。|I'm going to do a good job and earn people's trust.
+seen08000:4202||その第一歩には立っているはずだ。|I should already be ready to take my first step.
+seen08000:4204|Kotarou|（長居のようにはならない…！）|(I'm not gonna turn out like Nagai...!)
+seen08000:4205||決意を新たにしていると、少女がこちらをジロ見していることに気付いた。|As I renew my resolve, I notice a little girl staring right at me.
+seen08000:4207|Young Girl|「………」|"......"
+seen08000:4208||…どこかで見た顔だ。|...I've seen that face before.
+seen08000:4209||近寄ってみる。|I get a little closer.
+seen08000:4210||胸からプラケースに入れた札みたいなものを下げていた。|There's a little card inside a plastic case hanging on her chest.
+seen08000:4211||名前と連絡先が書かれているようだ。|Seems like it has her name and contact information.
+seen08000:4212||千里朱音（せんり・あかね）|Senri Akane. 
+seen08000:4213||もしこの子がひとりで歩いていたら、|If you see this girl walking around on her own...
+seen08000:4214||以下まで連絡してください。金一封さしあげます。| please get in touch with me here. Cash reward to be given.
+seen08000:4215||児童養護施設えにしの家・代表　福井子|Children's Foster Home - Enishi House Representative ― Fuku Iko 
+seen08000:4216||（電話）＊＊＊－＊＊＊＊－＊＊＊＊|(Phone: ***-****-****)
+seen08000:4218|Kotarou|（…朱音じゃねーかこいつ！）|(This is Akane!)
+seen08000:4219||いた、こんなやつ。|I remember her.
+seen08000:4220||いつ以来だろう？|How long has it been?
+seen08000:4221||もとより朱音という少女は、あまりＭＴＧに顔を出さなかった。|She―Akane―rarely showed up to the meetings in the first place.
+seen08000:4222||日本マーテル会…|The Japanese Martel Group...
+seen08000:4223||あれはガイアの隠れ蓑的組織のひとつだという話だ。|The organization is actually one of Gaia's fronts.
+seen08000:4224||会員のほとんどは、その背後関係を知らない。|Most of the members don't even know that's what's behind the scenes.
+seen08000:4225||この朱音が敵ということはないはずだ。|Akane shouldn't be an enemy of mine.
+seen08000:4227|Kotarou|「お嬢ちゃん、迷子になってるのかい？」|"Hey there, are you lost?"
+seen08000:4229|Akane|「…」|"......"
+seen08000:4230||変装用につけた伊達眼鏡を、ガキの好みそうなアクションで取り去る。|I yank off my disguise glasses and strike a pose that kids would like.
+seen08000:4232|Kotarou|「シャキーン」|"Cool, right?"
+seen08000:4234|Akane|「…ちっ」|"...Tsk."
+seen08000:4235||…舌打ちしたぞ？|Did she just click her tongue at me?
+seen08000:4237|Kotarou|「なんだよおまえ…そんな、態度は」|"What the hell, kid? No respect?"
+seen08000:4239|Akane|「…」|"......"
+seen08000:4240||けろっとした顔だ。|She looks completely disinterested.
+seen08000:4241||さっきの舌打ちは何だったんだ。|What was with that tongue clicking?
+seen08000:4243|Kotarou|「無口だな。言葉って、まだ話せないのか？」|"You're pretty quiet. What, you still can't talk or something?"
+seen08000:4245|Akane|「…」|"......"
+seen08000:4246||俺をまっすぐ見ている。|She's staring straight at me.
+seen08000:4247||無視してるのか、話せない事情があるのか。|Either she's ignoring me, or there's a reason why she can't talk.
+seen08000:4249|Kotarou|「と、とにかく連絡するから」|"All right, I'll call this number..."
+seen08000:4250||しかし携帯がない。|Except, I don't have a phone.
+seen08000:4251||そうだった…|Oh right...
+seen08000:4252||近くにあった公衆電話からかけた。|I call from a nearby public payphone.
+seen08000:4254|Kotarou|「あの、千里朱音ちゃんを保護した者ですけど…」|"Umm, I'm looking after Senri Akane right now..."
+seen08000:4256|Iko|『あらあら、どうもすみません』|"Oh my, I apologize for the trouble."
+seen08000:4258|Iko|『失礼ですが、お名前をうかがってもよろしいかしら？』|"I'm sorry, but could I please get your name?"
+seen08000:4259||つい挨拶しそうになった。|I almost introduce myself without thinking.
+seen08000:4260||俺だということは、隠しておく方がいい。|I should probably hide my identity.
+seen08000:4261||作戦に差し支えたら大変だ。|It'd be a problem if she got in the way of the operation.
+seen08000:4263|Kotarou|「鈴木……凡人です」|"I'm Suzuki... Bond."
+seen08000:4265|Kotarou|「とにかく朱音ちゃん、連れていきますから」|"Anyway, I'll bring Akane over there."
+seen08000:4267|Iko|『まあ、お願いできますか？』|"Oh dear, could I trouble you to?"
+seen08000:4269|Kotarou|「よし、行こうか」|"Okay, kiddo, let's go."
+seen08000:4270||電話ボックスを出て、待っていた朱音の頭をくしゃっと撫でてやる。|I walk out of the phone booth and pat Akane on the head as she waits for me.
+seen08000:4272|Akane|「…ちっ」|"...Tch."
+seen08000:4274|Iko|「本当にありがとうございましたぁ」|"Thank you sooo much!"
+seen08000:4275||連れていくと、熱烈歓迎を受けた。|I arrive to a shower of gratitude.
+seen08000:4276||引っ張り込まれ、茶を振る舞われた。|She drags me in and even serves me tea.
+seen08000:4278|Iko|「鈴木さん、お仕事は？」|"What do you do, Mr. Suzuki?"
+seen08000:4280|Kotarou|「は…ええと…芸人です」|"Huh... Umm, I'm a comedian."
+seen08000:4281||俺はとっさに嘘をつくのが下手だ。才能がない。|I'm terrible at lying on the spot. Absolutely no talent for it.
+seen08000:4283|Iko|「まあ、芸能人？」|"Oh wow, a performer?"
+seen08000:4285|Kotarou|「か、駆け出しです」|"J-Just getting started."
+seen08000:4287|Kotarou|「テレビにも出られないくらいのランクです…」|"I'm still not at the level of making TV appearances, though..."
+seen08000:4289|Iko|「修行中なんだ」|"You're still in training, then?"
+seen08000:4291|Kotarou|「そうですね…」|"I suppose..."
+seen08000:4293|Kotarou|「ところでこのえにしの家、ですか」|"By the way, about this place... The Enishi House?"
+seen08000:4294||俺は室内を見渡す。|I gaze around the room.
+seen08000:4296|Kotarou|「こう言っちゃ何ですけど…」|"Excuse me for saying this, but..."
+seen08000:4298|Iko|「はい」|"Yes?"
+seen08000:4300|Kotarou|「儲かるんですか？」|"Are you actually in the black?"
+seen08000:4302|Iko|「いいえ、ちっとも！」|"Nope, not at all!"
+seen08000:4304|Iko|「あ、そうだ、金一封あげないと」|"Ah, right. I need to get your reward."
+seen08000:4306|Kotarou|「予算とか苦しいんでしょう？　いいですよ…」|"You're struggling with budget, right? It's fine..."
+seen08000:4307||井子さんはきょとんとした。|Iko is stunned.
+seen08000:4309|Iko|「そんなこと全然ないのよ？」|"Oh, not at all."
+seen08000:4311|Iko|「昔とは状況もだいぶ変わったの」|"Things are much different now than they were before."
+seen08000:4313|Kotarou|「そうなので？」|"How so?"
+seen08000:4315|Iko|「待っていてね」|"One moment."
+seen08000:4316||ひとりで残された。|She leaves me on my own.
+seen08000:4317||棚にアルバムがおさまっていた。|There's an album on the shelf.
+seen08000:4318||『えにしのいえ、しあわせアルバム』|"Enishi House Happy Memories Album"
+seen08000:4319||見てみる。|Let's have a look.
+seen08000:4320||施設の子供たちを撮った記念写真を集めたものらしい。|It looks like a collection of commemorative photos of the children at the foster home.
+seen08000:4321||何十枚もある。|There's several dozen of these photos.
+seen08000:4322||井子さんがまだいない時代から続けられてきた習慣なのだ。|It's a tradition that stems back to even before Iko joined.
+seen08000:4323||最初の頃は、見るからに貧乏な写真。|The kids from the earliest photos were clearly quite poor.
+seen08000:4324||小屋のような建物、ツギハギだらけの衣服、ドロまみれの子供たち。|It was a small house, more like a shed. The kids wore patchwork clothing and were covered in dirt.
+seen08000:4325||笑顔だけが眩しい。|The only bright thing is their smiles.
+seen08000:4326||設立以来、ずっと貧乏だったのだ…|So they've been struggling ever since they founded this place.
+seen08000:4327||写真には撮影日時が表示され、ときにはマジックでコメントが記されていることもあった。|The date when each picture was taken is printed on the photo. Some of them even have comments written on.
+seen08000:4328||＊＊年、貧乏だけどみんな元気！――|Year: xx ― We may be poor, but we're doing great!
+seen08000:4329||（町内会の皆さんから、古着の寄付を段ボール８箱分！　ありがとー！）|(The neighborhood association donated eight boxes of used clothes! Thank you!)
+seen08000:4330||（近所の自然公園にピクニック！　前向きな気持ちがあれば、外国旅行より楽しいかも！）|(Picnic at the nearby park! If we use our imagination, this might even be better than a trip abroad!)
+seen08000:4331||＊＊年、貧乏でも元気！――|Year: xx ― We may be poor, but we're still doing great!
+seen08000:4332||（家庭菜園ができました♪　自給自足なるか？（笑））|(We made a vegetable garden♪ No need for groceries now! (Haha))
+seen08000:4333||＊＊年、貧乏元気！――|Year: xx ― Poor, but doing great!
+seen08000:4334||（貧乏元気、私たちの標語です！）|(Poor, but doing great ― that's our catchphrase!)
+seen08000:4335||（けーこちゃん出産、たけし君中学無事卒業。おめでとう！）|(Keiko gave birth, and Takeshi graduated from junior high school. Congratulations!)
+seen08000:4336||＊＊年、貧乏元気！――|Year: xx ― Poor, but doing great!
+seen08000:4337||（飯嶋先生、入院。はやく良くなってね…）|(Ms. Iijima is in the hospital. Get well soon...)
+seen08000:4338||＊＊年、あいかわらずの貧乏元気！――|Year: xx ― As always, poor, but doing great!
+seen08000:4339||（井子ちゃん先生が、新家長になってくれました♪）|(Ms. Iko is now our new caretaker♪)
+seen08000:4340||（家庭菜園、大豊作！）|(Huge harvest from our garden!)
+seen08000:4341||＊＊年、貧乏元気――|Year: xx ― Poor, but doing great!
+seen08000:4342||（苦しいけど頑張った！）|(It was tough, but we tried hard!)
+seen08000:4344|Kotarou|（ここから…さらに貧困の一途みたいだな…）|(Looks like they're just constantly out of money...)
+seen08000:4345||＊＊年――|Year: xx
+seen08000:4346||（家庭菜園が病気で全滅してしまいました…）|(The vegetable garden got sick, and everything went bad...)
+seen08000:4347||＊＊年――|Year: xx
+seen08000:4348||（洗濯機が壊れてしまいました…毎日手洗い…）|(The washing machine broke down... Now we're hand washing everything.)
+seen08000:4349||＊＊年――|Year: xx
+seen08000:4350||（入浴が二日置きになりました…）|(We can only take baths every other day now...)
+seen08000:4351||貧乏元気なる標語は書かれなくなっていた。|The catchphrase "poor, but doing great" stops showing up.
+seen08000:4352||その単語にさえ触れたくない感じ。|It's like they don't even want anything to do with the phrase anymore.
+seen08000:4353||空元気であることを逆に強調しかねないからだろう。|It's as if it emphasizes how they're only pretending to be happy.
+seen08000:4354||写真は語る。|The pictures speak for themselves.
+seen08000:4355||関係者から笑顔が消えていくのもこの頃だ。|It's around this time when the smiles in the pictures start fading.
+seen08000:4356||特に子供たちは、一様に無表情だった。|The kids, in particular, are all expressionless.
+seen08000:4357||そして貧乏が極まったと思われるその年。|And this year seems to be when they've been hit the hardest.
+seen08000:4358||＊＊年――|Year: xx
+seen08000:4359||（栄養失調で職員・児童ら合計８人が入院！　もうダメ！）|(Eight staff and children went to the hospital because of malnutrition! I can't take this anymore!)
+seen08000:4361|Kotarou|「やべぇ…」|"Oh geez..."
+seen08000:4362||ひしひしと伝わる危機的状況に、俺は焦りすら感じた。|The seriousness of the situation is even making me worried.
+seen08000:4363||過去のことなのに、なんとかしなきゃという気にさせられる。|Even though it's all in the past, it feels like I have to do something for them.
+seen08000:4364||助けてやりたい。アルバムをめくった。|"I want to help them out", I think to myself as I turn the page.
+seen08000:4365||＊＊年――|Year: xx
+seen08000:4366||（施設を建て直しました♪　冷暖房完備。職員寮、学生寮もあるヨ）|(The facility has been rebuilt♪ We even have air conditioning, heating, and dorms for the staff and students!)
+seen08000:4367||（買い物用にツーベン（Ａクラス）を導入しましたぁ♪）|(We got a Benz (A-class) for our shopping♪)
+seen08000:4368||（家庭菜園はやめ、近所に農地２ヘクタールを購入しました♪　広い！）|(We gave up on the vegetable garden and bought a two hectare plot of land nearby!♪ So much land!)
+seen08000:4369||（今年からピクニックは市民公園からヨーロッパ旅行になりました！　初海外にみんな目を白黒！）|(No more picnics at the park this year. We 're going to Europe! Everyone lost it at their first overseas experience!)
+seen08000:4371|Kotarou|「どういうことだよ！」|"What the hell, man?!"
+seen08000:4373|Kotarou|「この一年で何があったんだ！」|"What happened this year?!"
+seen08000:4375|Iko|「実はね」|"Actually..."
+seen08000:4377|Kotarou|「どわぁっ！」|"Huhwha?!"
+seen08000:4378||いつの間にか後ろにいた。|She suddenly appeared behind me.
+seen08000:4380|Iko|「マーテル会から資金援助が入るようになったの。知ってる？　日本マーテル会」|"We received some financial support from the Martel Group. Do you know them? The Japanese Martel Group."
+seen08000:4382|Kotarou|「あ、あの有名な…環境保護団体」|"Ahh, that famous, uhh... environmental protection organization."
+seen08000:4383||井子さんは話した。|Iko tells me all about what happened.
+seen08000:4384||それは、俺が組織を離れてからの話だった。|It all happened after I left the organization.
+seen08000:4385||以前はろくに人も雇えないほど財政難だった、えにしの家。|The Enishi House used to be so strapped for cash that it couldn't afford to hire anyone.
+seen08000:4386||マーテルからの多額の寄付により、経済的問題の一切が解決してしまった。|Martel made a huge donation, though, and it solved all of their money problems.
+seen08000:4388|Kotarou|「ベンツ？」|"And the Benz?"
+seen08000:4390|Iko|「Ａクラスだよ？　乗用車、乗用車」|"It's an A-class! Just a passenger car!"
+seen08000:4392|Kotarou|「前は冷暖房なかったんすか…」|"So you guys didn't even have air conditioning or heating before?"
+seen08000:4394|Iko|「今は床暖房も壁暖房もトイレ暖房もエコシステムもあるよ」|"Now we have a whole heating system for the floor, walls, and toilet."
+seen08000:4396|Kotarou|「まさか、ここの裏手にあったもうひとつの豪邸みたいのが寮なんですか？」|"Don't tell me the huge, fancy building in the back is the dormitories."
+seen08000:4398|Iko|「あれは倉庫」|"That's our storage."
+seen08000:4399||完全に金満施設に成り果てている。|This place suddenly got a load of money.
+seen08000:4401|Kotarou|「…金銭問題が解決したのは喜ばしいですね」|"It must be great that all your financial problems were solved, then."

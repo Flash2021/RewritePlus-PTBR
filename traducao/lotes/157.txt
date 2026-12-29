@@ -1,0 +1,300 @@
+seen02000:12224|Kotarou|「狭間で苦しみ、揺れていたはずだ」|"You must have been quite torn."
+seen02000:12226|Kotori|「ちがう…」|"No..."
+seen02000:12228|Kotarou|「俺はおまえの弱さに抗う」|"I'm gonna fight against your weakness."
+seen02000:12230|Kotarou|「おまえが揺れるというなら、俺が〈鍵〉を守る」|"If your conviction's wavering, I'm gonna protect the Key."
+seen02000:12232|Kotarou|「最後の最後まで…」|"To the very end..."
+seen02000:12234|Kotarou|「過酷な選択の果てに、納得がある」|"There's satisfaction after the cruelest of choices."
+seen02000:12236|Kotarou|「そこまで、一緒に行こう」|"Let's get to that point together."
+seen02000:12237||手を差し伸べた。|I stick my hand out to her.
+seen02000:12238||小鳥は黙っていた。|Kotori is dead silent.
+seen02000:12239||銃口はもう地面を向いていた。|The gun has been pointing at the floor for a while now.
+seen02000:12240||小さな手が、俺の指先を掴む。|A small hand grasps my fingertips.
+seen02000:12241||幼い子供が、頼れる大人の裾をつかむ仕草で。|It looks like a small child tugging on an adult's sleeve.
+seen02000:12242||新たな魔物が、黄金原野に悠然と立っていた。|A new beast is standing within the golden fields.
+seen02000:12243||…森で見た恐竜型の魔物。|...The dinosaur that I'd seen in the forest.
+seen02000:12244||俺の知る限り、最強の個体。|As far as I know, this is their trump card. Their strongest force.
+seen02000:12245||だがもう恐怖はなかった。|But I'm not afraid anymore.
+seen02000:12246||心だけなら非凡な境地には立てたようだ。|My heart alone seems to have transcended to some other level.
+seen02000:12247||俺の戦力では、こいつには勝てないだろう。|There's no way I can stand a chance against it with my current strength.
+seen02000:12248||〈鍵〉を守って、戦って、希望を捨てず。|I have to protect the Key, fight, and maintain hope.
+seen02000:12249||後悔などない。最後には、ふたりでいればいい。|The only way to avoid regrets in the end is to stay together with her.
+seen02000:12251|Kotarou|「最後にひとつ教えてくれ」|"Tell me one last thing."
+seen02000:12253|Kotori|「…なに」|"...What?"
+seen02000:12255|Kotarou|「救済って、何だったんだ？　人の世をより良くするものなのか？」|"What's this Salvation? Will it make our world better?"
+seen02000:12258|?|「…破滅だ」|"...It's destruction."
+seen02000:12260|Kotarou|「！？」|"...?!"
+seen02000:12261||今の宙を割るような爆音は…？|Where'd that explosion come from...?
+seen02000:12263|Kotori|「〈鍵〉が…」|"The Key..."
+seen02000:12264||〈鍵〉の胸元に、巨大な風穴があいていた。|A large hole has been opened in the Key's chest.
+seen02000:12265||あれは…静流じゃないか。|Isn't that... Sizuru?
+seen02000:12266||ばかでかいライフルを構え、こちらを見下ろしていた。|She looks down at us through the scope of a giant rifle.
+seen02000:12267||あんなもので〈鍵〉を？|Did she just shoot the Key with that?
+seen02000:12269|Key|「―――」|"―――"
+seen02000:12270||歌声が割れる。|The song goes out of sync.
+seen02000:12271||透き通った水晶を思わせる旋律が、壊れたラジオの雑音へと劣化する。|It's as if the crystal-clear melody suddenly transformed into the static of a broken radio.
+seen02000:12272||掠れて砕け、すり潰される。|It blurs and disintegrates.
+seen02000:12273||〈鍵〉は枯れていく。|The Key is withering.
+seen02000:12274||早送りを見るみたいに。|It's like I'm watching a sped-up nature video.
+seen02000:12275||急速に、徹底的に、萎れていった。|Irrevocably, it's wilting at an ungodly speed.
+seen02000:12276||見ていられず、俺は〈鍵〉を抱き止める。|Unable to watch, I embrace it.
+seen02000:12277||〈鍵〉は呼吸をしていなかった。|It's not breathing.
+seen02000:12278||虚空を見たまま、痙攣するばかり。|Its eyes empty, it merely convulses in my arms.
+seen02000:12279||完全な致命傷だった。|That is, without a doubt... a lethal wound.
+seen02000:12280||視線の先に立つ静流が、目を伏せ、背を向け、歩いていく。|Sizuru averts her eyes, turns around, and walks away.
+seen02000:12281||恐竜型の魔物も踵を返すと、地響きを立てて去っていく。|The Tyrannosaurus rex turns as well, leaving only the quaking ground as it walks away.
+seen02000:12282||彼女と、彼らと、俺たち。|She. They. We.
+seen02000:12283||三者が闘争の終焉を見届けたのだった。|All three groups witnessed the end.
+seen02000:12286|Kotori|「〈鍵〉…死んじゃった…」|"The Key... died..."
+seen02000:12287||夜空に、花火が舞っていた、|Fireworks color the night sky.
+seen02000:12288||収穫祭の花火だ。|They're celebrating the end of the Harvest Festival.
+seen02000:12289||夢でも…見ていたのか？|Was I... dreaming?
+seen02000:12290||あの肥沃な平原はいったい…。|The endless golden field has disappeared.
+seen02000:12291||…異次元空間から、急に現世に戻されたのか。|...Almost like we've been transported back to reality from some parallel dimension.
+seen02000:12292||今となっては、実っていた穀物が稲だったのか麦だったのかさえわからない。|Now that I think about it, I don't even remember whether those fields were corn or wheat.
+seen02000:12293||ともかく俺たちはうってかわって貧相な、収穫後の田園に膝をついていた。|In any case, we're kneeling in a modest, long-harvested rice field.
+seen02000:12294||あの銃を持った静流の姿もない。|Sizuru has disappeared too, along with her weapon.
+seen02000:12295||〈鍵〉を地面に寝かせる。|I lay the Key on the ground.
+seen02000:12296||か細い手が俺の頬に触れた。|Her petite hand touches my cheek.
+seen02000:12298|Key|「………こた、ろう」|"Kota...rou."
+seen02000:12300|Kotarou|「え？」|"Yes?"
+seen02000:12302|Key|「…しょう…めい…」|"Proof..."
+seen02000:12303||^|What?
+seen02000:12304||しょうめい…証明？ / 粒子となって〈鍵〉は消える。|The Key turns into particles and disappears into the air like dust.
+seen02000:12306|Kotarou|「消えてしまった…」|"It's gone..."
+seen02000:12307||変化はすぐに訪れた。|The change occurs immediately.
+seen02000:12309|Kotori|「…うっ」|"Ugh..."
+seen02000:12310||小鳥が胸を押さえて苦痛の呻きをあげた。|Kotori clutches her chest and lets out a pained groan.
+seen02000:12312|Kotarou|「おい、どうし…」|"Hey! What..."
+seen02000:12313||途端に、俺も強烈な渇きを覚える。|The next moment, I'm overcome by an insane thirst.
+seen02000:12314||それは窒息にも似ていた。|It almost feels like I'm choking.
+seen02000:12315||生きるための必要な何かが、与えられていないと感じた。|The supply of something vital to my life has been suddenly cut off.
+seen02000:12317|Kotori|「途切れてる…力が…」|"My power's... fading away..."
+seen02000:12319|Kotori|「〈鍵〉が…死んじゃったから…」|"It's because the Key died..."
+seen02000:12320||俺は昏倒した。|I crumple to the ground.
+seen02000:12321||右腕がまったく動かない。|My right arm is paralyzed.
+seen02000:12322||胸のあたりに焼けた棒が置かれたように熱い。|My chest feels hot, like someone has stuck a searing steel rod into it.
+seen02000:12323||そして苦しみ…体を引き裂かれる苦しみだった。|And the pain... It's as though something is trying to tear my body apart from within.
+seen02000:12325|Kotori|「…うううっ」|"Ughhhh!"
+seen02000:12326||小鳥も心臓を押さえた。|Kotori clutches her chest, as well.
+seen02000:12327||俺たちふたりの身の上に、死が覆い被さっていた。|Death is approaching for both of us.
+seen02000:12328||〈鍵〉の最後の言葉、証明。|The Key's last words were... "proof".
+seen02000:12329||何を証明しろと？|What did she mean by that?
+seen02000:12330||まさか…。|Could it be...
+seen02000:12332|Kotarou|「小鳥…俺の…魔物の部分を…解除できるか…？」|"Kotori... Can you release the part of me that was a familiar...?"
+seen02000:12334|Kotori|「そんなことしたら…瑚太朗君が死んじゃう…」|"No... You're going to die if I do that..."
+seen02000:12336|Kotarou|「俺…今…小鳥の命、吸ってるぞ…」|"I'm... draining your life. I can see it."
+seen02000:12337||パワースポットからの力が途絶えたに違いなかった。|Her link with the power spot has been severed.
+seen02000:12338||結果がこれだ。|And this is the result.
+seen02000:12339||魔物化された俺の肉体は、今や本来のやり方で、エネルギーを得ようとしている。|My enhanced body that's been affected by familiarization magic is trying to absorb energy in its default way.
+seen02000:12340||すなわち小鳥の寿命を、吸うというやり方で。|In other words, it's trying to suck life from Kotori.
+seen02000:12342|Kotarou|「共倒れになる…解除しろ…できるはずだ」|"We're both gonna waste away like this... Undo it. I know you can do it."
+seen02000:12344|Kotori|「やだ…」|"No..."
+seen02000:12345||脂汗を流しながら、小鳥は言う。|Kotori replies, sweating profusely.
+seen02000:12347|Kotori|「ぜったいやだ…」|"Never..."
+seen02000:12349|Kotori|「最後まで一緒に…生きる…」|"I'll be with you to the very end..."
+seen02000:12351|Kotarou|「…〈鍵〉は…俺たちが最後まであがけるか見たいってよ」|"...The Key said it wanted to see us struggle to the very end."
+seen02000:12353|Kotori|「…やだ…やだ…」|"No... No...!"
+seen02000:12355|Kotarou|「魔物化を解除するんだ…」|"Undo it."
+seen02000:12356||小鳥はかぶりを振る。|Kotori violently shakes her head.
+seen02000:12358|Kotarou|「大丈夫だ、俺に考えがある…」|"It's all right. I've got a plan..."
+seen02000:12360|Kotarou|「…本当なんだ、信じてくれ」|"...I'm not lying. Trust me."
+seen02000:12362|Kotori|「考え…？」|"A plan...?"
+seen02000:12364|Kotarou|「そうだ…ふたりとも、助かる方法…」|"That's right. There's a way to save us both."
+seen02000:12366|Kotarou|「でもこのままじゃ…どっちも助からない…」|"But... if we keep this up, we're both gonna die."
+seen02000:12368|Kotarou|「だから、解くんだ…」|"So... undo it."
+seen02000:12370|Kotori|「………」|"......"
+seen02000:12371||しばらく迷っていたが、小鳥の手は俺の傷に触れた。|Kotori hesitates for a few moments before touching my wound.
+seen02000:12372||欠けた部位を埋めていたものが、鱗粉となって舞う。|Whatever was substituting for the missing parts in me turns into dust and disperses into the air.
+seen02000:12373||〈鍵〉からわけてもらった一片のリボン。|The ribbon I received from the Key.
+seen02000:12374||鱗粉は、金色をしていて、美しかった。|The particles are golden in color, beautiful beyond compare.
+seen02000:12376|Kotarou|「…どうだ…楽になった…だろ？」|"...Well? You feel better... don't you?"
+seen02000:12378|Kotori|「…どうして」|"Why...?"
+seen02000:12379||魔物化が解除されて、俺と小鳥との契約が切れたからだ。|The contract between Kotori and me has been cut off.
+seen02000:12380||小鳥はこれで大丈夫と。|Now Kotori will be fine.
+seen02000:12382|Kotori|「きゃあぁぁぁぁっ」|"KYAAAAAAAAAAH!!"
+seen02000:12383||魔法が切れる。|The magic dissipates.
+seen02000:12384||結果、当時の怪我がそのままに蘇るわけだ。|And as a result, my wound from that time returns.
+seen02000:12386|Kotarou|「いて…いててててて…げほっごほっ！」|"Ow... Ughhh! Gagh! Ghegh!"
+seen02000:12387||突然、体が重くなった。|My body suddenly feels heavy.
+seen02000:12388||苦しみが増した。|The pain intensifies.
+seen02000:12389||痛みが激化した。|I have trouble breathing.
+seen02000:12390||視力が落ちた。|My vision blurs.
+seen02000:12391||空気が濁った。|The air feels muddy.
+seen02000:12392||全てが、等身大の人間の感覚へと退いた。|All of my sensations recede inside myself.
+seen02000:12393||生きるということは、ここまでつらく苦しい。|That's just how much it hurts to be alive.
+seen02000:12396|Kotori|「いやぁぁっ、血が、血がっ！」|"No!! You're bleeding! You're bleeding!!"
+seen02000:12398|Kotori|「傷がふさがらない…力が使えない…！」|"It's not closing up...! I can't use my powers...!"
+seen02000:12400|Kotarou|「落ち着け…ただの人間に戻ったんだ…俺もおまえも」|"Calm down... We simply returned to being normal human beings."
+seen02000:12402|Kotarou|「おまえはこれで生きる。へへ」|"You can live in peace now, hehe."
+seen02000:12404|Kotori|「やだ、やだやだ、どうして、どうし…っ」|"No! No, no, no! Why?! Why...?!"
+seen02000:12406|Kotarou|「落ち着け小鳥」|"Calm down, Kotori."
+seen02000:12408|Kotarou|「最後のチャンスを見逃すな」|"Don't waste your last chance."
+seen02000:12410|Kotori|「チャンス…？」|"What...?"
+seen02000:12412|Kotarou|「奇跡じゃなくて、病院に…連れてくんだろ、こういう時は」|"Instead for hoping for a miracle, take me to the damn hospital."
+seen02000:12414|Kotarou|「俺をかついで、おまえ自身の力で」|"Help me up on your shoulder, and carry me there with your own strength."
+seen02000:12416|Kotarou|「普通の、人間の治療を受けさせてくれ」|"Let me be treated normally by humans."
+seen02000:12418|Kotarou|「運が良ければ、助かる」|"I'll survive if luck is with us."
+seen02000:12420|Kotori|「無理…だよ…遠すぎるよ…」|"It's no good... It's too far..."
+seen02000:12421||ここから病院まで、歩いて一時間以上はかかる。|The hospital is about an hour's walk from here.
+seen02000:12423|Kotori|「人を呼んで、救急車を」|"Maybe if I find someone and we call an ambulance..."
+seen02000:12425|Kotarou|「収穫祭」|"It's the Harvest Festival."
+seen02000:12426||混雑と渋滞が、救急医療を阻害するだろう。|An ambulance would have a whole lot of trouble getting through the crowds.
+seen02000:12427||小鳥も気付いてハッとする。|Realizing that as well, Kotori inhales sharply.
+seen02000:12429|Kotarou|「俺は自力じゃ動けない。動けるのは、おまえだけだ」|"I can't move by myself, but you can."
+seen02000:12431|Kotarou|「おまえの細腕に頼るしかない」|"I've got no choice but to bet it all on your slender hands."
+seen02000:12433|Kotori|「…大怪我してるのに…途中で…死んじゃうよ…」|"You're severely injured... You're going to... die mid-way..."
+seen02000:12434||俺は笑った。|I smile.
+seen02000:12436|Kotarou|「かもな。でも、いいじゃん」|"Maybe... But that's fine."
+seen02000:12438|Kotarou|「そんなもんだ、普通」|"That's how it usually works in the real world."
+seen02000:12440|Kotarou|「…げほっ…肺に血でも入ってんのかこれ…気持ち悪ぃ」|"...Kheghh! Is this how it feels when blood enters your lungs? Damn, it's disgusting."
+seen02000:12442|Kotarou|「どうする？　ここで最後まで看取ってくれてもいい。どっちでもいい」|"What do you wanna do? You can also nurse me for the last few moments of my life. That'd work, too."
+seen02000:12444|Kotori|「は…」|"Huh..."
+seen02000:12445||ほうはいと流れる涙にブレていた瞳が、決意という像を結んだ。|Determination lights up her tear-soaked eyes.
+seen02000:12446||よし、それでいい。|Good.
+seen02000:12448|Kotarou|「背負っていけ。多少はもつ。で、なるべく…途中で死なないよう…俺も頑張る…」|"Take me on your back. I think I can handle it. And... I'll do my best not to die on the way."
+seen02000:12450|Kotori|「本当に、動かしても平気なの？」|"Are you sure it's okay to move you?"
+seen02000:12452|Kotarou|「ああ…いろいろなくなってるから、体重も軽いはずだ…血も足りないしな…」|"Yeah... I've lost all sorts of things, so I should be lighter than before, too... And I'm losing more blood as we go."
+seen02000:12454|Kotori|「…瑚太朗君、行くよ」|"...Brace yourself, Kotarou."
+seen02000:12456|Kotarou|「ああ」|"All right."
+seen02000:12457||小鳥は思いきりよく俺を背負う。|Kotori lifts me onto her back.
+seen02000:12458||魔物化を解かれた体は、筋力も衰えていて、枯れ枝のように細かった。|Having lost their infusion of power, my muscles have deteriorated. My entire body is withered like an old tree.
+seen02000:12459||小鳥が足を動かす。|Kotori begins moving.
+seen02000:12461|Kotori|「負けるな、負けるな」|"You can do it, you can do it."
+seen02000:12462||励ましの言葉を聞く。|I listen to her encouraging words.
+seen02000:12463||とても、気持ち良い。|It feels... nice.
+seen02000:12465|Kotori|「はっ、はっ…」|"Haah, haah..."
+seen02000:12466||景色が霞む。|The scenery grows blurry.
+seen02000:12467||強化した五感もリセットされて、刺激は乏しかった。|My enhanced senses have reset, making me feel like I'm perceiving less than before.
+seen02000:12469|Kotarou|「はは…」|"Haha..."
+seen02000:12471|Kotarou|「ズルばっかだったからな」|"I've been cheating for so long."
+seen02000:12473|Kotarou|「当然の報いだ」|"I had this coming."
+seen02000:12475|Kotori|「はっ、はっ」|"Haah, haah..."
+seen02000:12477|Kotarou|「ペースを維持しろ。焦って走ったりするな」|"Keep the pace. Don't try to rush it."
+seen02000:12479|Kotarou|「転べばロスになる。じれったくても…着実にな…」|"We're gonna lose lots of time if we fall. I know it may be irritating... but try to keep it up..."
+seen02000:12480||傷口が圧迫されて、言葉はしばしば途切れた。|The intermittent pressure against my injury keeps interrupting my voice.
+seen02000:12481||それでも楽なものだ。|But all I have to do is hold on.
+seen02000:12482||きついのは小鳥だ。|Kotori is doing all the work.
+seen02000:12485|Kotori|「がんばれっ、がんばれっ」|"You can do it, you can do it."
+seen02000:12486||二回ずつ呼びかける。|She repeats everything twice.
+seen02000:12487||一回は自分に、一回は俺に。|Once to herself, and once to me.
+seen02000:12489|Kotarou|「いいぞ、いいペースだ」|"This is good. A perfect pace."
+seen02000:12492|Kotori|「はっはっ、はっ」|"Haah, haah, hahh..."
+seen02000:12493||よたつき、もたつく。|We stagger along.
+seen02000:12494||いくら衰弱していても、人間ひとり分の重み。|No matter how atrophied my body is, Kotori is still shouldering an entire person's weight.
+seen02000:12495||女の子に軽々と運べるものじゃない。|It's not something a girl could casually carry around.
+seen02000:12496||でも頑張らないとな。|But we have to do our best.
+seen02000:12497||それがたぶん〈鍵〉の導きだ。|That's probably what the Key wanted us to do.
+seen02000:12498||見てるか〈鍵〉？|Is it watching us right now?
+seen02000:12499||俺たちの生き様、見てるか？|The way we're struggling on the surface of this planet.
+seen02000:12502|Kotori|「がん、ばれ…」|"You can... do it..."
+seen02000:12504|Kotori|「がん…ばれっ…」|"You can... do it..."
+seen02000:12506|Kotori|「もっと…もっと…」|"More... More..."
+seen02000:12508|Kotori|「もっとがんばれぇぇ、あたしぃ！」|"I can do better... I can...!"
+seen02000:12510|Kotori|「負け、るな…」|"Don't... give in..."
+seen02000:12512|Kotori|「う…」|"Ugh..."
+seen02000:12514|Kotori|「生きてる？」|"Are you alive?"
+seen02000:12516|Kotarou|「…おー」|"...Yeeh."
+seen02000:12518|Kotori|「はっ、はっ…」|"Haah, haah..."
+seen02000:12520|Kotori|「動いて…足っ」|"Move... stupid legs!"
+seen02000:12522|Kotori|「もう魔物は使えないのっ」|"I can't use familiars anymore!"
+seen02000:12524|Kotori|「自力でないとだめなのっ」|"I've got to do this by myself!"
+seen02000:12526|Kotori|「うううーーーっ」|"Ughhhhh!"
+seen02000:12527||ゆらゆらと。|*sway* *sway*
+seen02000:12528||小鳥が揺れると、世界も揺れる。|My entire world shakes as Kotori sways.
+seen02000:12529||自分の状態がわからない。|I have no idea what's happening to me anymore.
+seen02000:12530||浮いているような気分。|It feels like I'm floating.
+seen02000:12531||ただ満ち足りていた。|I just feel fulfilled.
+seen02000:12532||俺はこの結果に、まったく文句などなかった。|I have nothing to complain about.
+seen02000:12534|Kotori|「うんせ、うんせっ」|"Huff, huff..."
+seen02000:12536|Kotori|「うっ…くっ…」|"Ugh... Khhh...!"
+seen02000:12538|Kotori|「はーっ、はーっ」|"Haah, haah..."
+seen02000:12540|Kotori|「まだ…まだだよ…」|"I can still... do it..."
+seen02000:12542|Kotori|「まだがんばらないとだよっ」|"I have to do this!"
+seen02000:12543||己を叱咤しながら、小鳥は進む。|Kotori advances, encouraging herself every couple of seconds.
+seen02000:12544||もう景色が見えない。|I can't see the scenery around us anymore.
+seen02000:12545||夜空しか見えない。|Just the night sky.
+seen02000:12546||どのあたりまで来ているかさえ、どうでも良かった。|I don't even care how far we've gone.
+seen02000:12548|Kotori|「うごけっ、うごけっ」|"Move...! Move...!"
+seen02000:12550|Kotarou|「…」|"......"
+seen02000:12552|Kotori|「うごけっ、うごけぇっ」|"Move...! Move...!!"
+seen02000:12554|Kotori|「…なに、おまえ？」|"...What do you want?"
+seen02000:12556|Kotori|「もう〈鍵〉は死んだよ」|"The Key's dead."
+seen02000:12558|Kotori|「まだ何か用なの？」|"What else do you want from us?"
+seen02000:12559||ありゃりゃ、魔物にでも出くわしたか？|Oh, did we run into a familiar?
+seen02000:12560||見逃してくれたわけじゃなかったのか。|I thought they let us go.
+seen02000:12561||そりゃあ困ったな。|That's too bad.
+seen02000:12564|Kotori|「もういいでしょ」|"You've already done enough harm, haven't you?"
+seen02000:12566|Kotori|「あとにしてよ」|"Let us be."
+seen02000:12568|Kotori|「あとで、文句言いにきてよ」|"I'll listen to your complaints later."
+seen02000:12570|Kotori|「逃げも隠れもしないよ」|"I won't run or hide."
+seen02000:12572|Kotori|「そうです、あたしが森の魔物使いですっ」|"Yes, I'm the summoner of the forest."
+seen02000:12574|Kotori|「瑚太朗君を病院に連れて行くんだ…」|"I'm taking Kotarou to the hospital."
+seen02000:12576|Kotori|「あの時、本当にしたかったことをするんだっ」|"I'm doing what I really wanted to do back then!"
+seen02000:12578|Kotori|「だから…」|"So..."
+seen02000:12580|Kotori|「…あっちいけぇっ！」|"...Get out of our way!"
+seen02000:12581||そしてまた揺れはじめる。|The world starts swaying again.
+seen02000:12582||気合いだけで追い払ったのか？|Did she fend off the beast with her spirit alone?
+seen02000:12583||だとしたら、たいしたもんだ。|If that's true, then... that was quite something.
+seen02000:12586|Kotori|「ひっ、ひっ…ううっ、んっ…」|"Haah, haah... Uhahh, nmghh..."
+seen02000:12588|Kotori|「がんばれっ、がんばれっ」|"You can do it! You can do it!"
+seen02000:12590|Kotori|「瑚太朗君？」|"Kotarou?"
+seen02000:12592|Kotarou|「………」|"......"
+seen02000:12594|Kotori|「瑚太朗君！　瑚太朗君っ！？」|"Kotarou! Kotarou?!"
+seen02000:12596|Kotarou|「……あぁ…」|"...Ahh."
+seen02000:12598|Kotori|「だめだよ、しっかりしてよっ」|"No way, you have to hold on!" 
+seen02000:12600|Kotori|「がんばってよっ」|"You promised to hold on!"
+seen02000:12602|Kotarou|「…おー………」|"Yeeeh..."
+seen02000:12604|Kotori|「はっ、はっ、急ぐからっ」|"Haah, haah... I'll make it quick."
+seen02000:12606|Kotori|「はっ、はっ、はっ…すぐだから…」|"Haah, haah, hahh... It's not that far now..."
+seen02000:12607||足を引きずるように、街を目指す。|I drag my feet towards the direction of the town.
+seen02000:12608||どんくらい歩いたものか。|How long has it been since we started walking?
+seen02000:12609||やがて周囲の空気が一変していた。|The atmosphere around us changes.
+seen02000:12610||人々の悲鳴？|I hear someone screaming.
+seen02000:12611||ああそうか。|Ah, that makes sense.
+seen02000:12612||俺、大怪我して大出血中だからな。|I'm severely hurt and bleeding all over.
+seen02000:12613||見たらびっくりするよな。|Anyone would be surprised to see someone in that kind of state.
+seen02000:12615|Kotori|「どいてください、どいてくださいっ」|"Please, move out of the way. Please, move out of the way."
+seen02000:12617|Kotori|「医者に、医者に行くんですっ」|"I'm going... I'm going to the hospital...!"
+seen02000:12619|Kotori|「道をあけて…道を…っ」|"Out of the way... Out of the...!"
+seen02000:12621|Kotori|「ああ…お願いです…」|"Ahh... Please..."
+seen02000:12623|Kotori|「道を…」|"Out of the... way..."
+seen02000:12625|Kotori|「瑚太朗君が、死んじゃう…」|"Or Kotarou... will die..."
+seen02000:12627|Kotori|「ここまで来て…」|"I came this far..."
+seen02000:12630|?|「…神戸か？」|"...Kanbe?"
+seen02000:12632|?|「…オイ、なんだそりゃ！」|"Wh...What the hell is that?!"
+seen02000:12633||懐かしい声を聞いた。|A nostalgic voice reaches my ears.
+seen02000:12634||ここから俺の意識も途切れがちになる。|My consciousness starts intermittently cutting out.
+seen02000:12635||目も霞んで、見えなくなった。|I can't see anything anymore.
+seen02000:12636||スピードが上がったような…。|But I feel like our speed has increased.
+seen02000:12637||揺れ方が少し楽になったような…。|And the world isn't swaying as bad anymore.
+seen02000:12638||息遣いが二重になったような…。|It feels like another set of breaths has joined Kotori's...
+seen02000:12640|Kotarou|「…フ」|"...Haah."
+seen02000:12641||なんだか、おっかしいぜ。|This is weird.
+seen02000:12642||なあ？|Right?
+seen02000:12643||どれほどの時間が過ぎたろう。|How much time has passed?
+seen02000:12644||絹糸一本分ほどに繋がった意識が、小鳥の叫びを聞いた。|My consciousness hanging by a thread, I hear Kotori's scream from somewhere far away.
+seen02000:12647|Kotori|「助けてくださいっ！」|"Please help us!"
+seen02000:12649|Kotori|「お願い、この人を助けてくださいっ！」|"Please help him!"
+seen02000:12650||ありがとさん――|Thanks...
+seen02000:12653|Medic|「天王寺さん？」|"Mr. Tennouji?"
+seen02000:12655|Medic|「天王寺さん、意識はありますか？」|"Mr. Tennouji, are you awake?"
+seen02000:12657|Medic|「…結構。施術に入る」|"...All right. We're going to operate."
+seen02000:12659|Medic|「…喉頭鏡…声門よし」|"Laryngoscope... His glottis looks fine."
+seen02000:12661|Medic|「気管チューブ挿管」|"Preparing for tracheal tube insertion."
+seen02000:12663|Medic|「綿球」|"Pledget."
+seen02000:12665|Medic|「よし」|"Good."
+seen02000:12667|Medic|「ガーゼを…」|"Gauze."
+seen02000:12669|Medic|「執刀開始。メス。丸ノコ…」|"Starting operation. Scalpel. Sternal saw..."
+seen02000:12670||意識が戻ったのは二日後だった。|My consciousness returns two days later.
+seen02000:12671||病院のベッドに寝ていた。|I find myself on a hospital bed.
+seen02000:12672||覚醒とともに、慌ただしく看護師が駆けていく。|A nurse rushes to me the moment I open my eyes.
+seen02000:12673||見知った顔はなかった。|I don't see anyone I recognize.
+seen02000:12674||でも理解はできた。|But I instantly understand.
+seen02000:12676|Kotarou|「………生きたぁぁぁぁっ」|"I'm... ALIIIVE!"
+seen02000:12677||声を出したら喉がズキズキ痛んだ。|My throat aches as I yell.
+seen02000:12678||けど気にならん。|But I don't care.
+seen02000:12679||俺は生き残った。生きたんだ。人間の力で。|I survived. I'm alive. Through human power alone.
+seen02000:12680||ひとり、生を噛みしめる。|All by myself, I savor the flavor of life.
+seen02000:12681||生還！|I'm back!
+seen02000:12682||　生還！| I'm alive!
+seen02000:12683||　生還！| I'm back!

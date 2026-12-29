@@ -1,0 +1,300 @@
+seen04002:4260||もはや安価な労働力などはない。|There's no cheap labor available anymore.
+seen04002:4261||誰もが額に汗して働く必要があった。|Everyone has to sweat to earn their bread.
+seen04002:4262||四週間目。|The fourth week...
+seen04002:4263||新たな暮らしに人々は馴染みはじめる。|People are getting used to their new lives.
+seen04002:4264||今までに比べて不便ではあった。|It's much more inconvenient than before, but...
+seen04002:4265||それでも思ったよりはずっと快適な暮らし。|It's not as bad as everyone had feared.
+seen04002:4266||人々の顔から戸惑いが消え、笑顔が戻るようなったのはこの頃だ。|Anxiety has begun disappearing from people's faces, and even smiles peek through on occasion.
+seen04002:4267||悪夢からの解放だった。|The nightmare has ended.
+seen04002:4268||月刊テラは風祭市の公式新聞となった。|Terra has become our city's official newspaper.
+seen04002:4269||閉鎖空間とはいえ、十万を越える避難民がいる。|We're living in a closed-off environment, but we have over 100,000 people in the city.
+seen04002:4270||ネットも雑誌もない世界。|In a world that no longer has the Internet or magazines...
+seen04002:4271||新聞は今まで以上に必要とされるはずだ。|The newspaper has become a much more sought-after commodity than ever before.
+seen04002:4272||資源節約のため、少部数回覧形式ではあったが、第一号となった週刊テラは熱のこもった内容が皆に評価された。|To conserve resources, there's only a small number of copies printed, and you have to enter a special area to read them. Still, the heartfelt content of Terra's first edition nonetheless receives much praise from the public.
+seen04002:4273||新たな需要として、魔物使いの資質を持っている者も求められた。|People that have the aptitude for controlling familiars are the other resource that's widely sought after.
+seen04002:4274||この世界では科学より、魔物に頼った方が手っ取り早いことが多い。|In this world, it's a lot quicker to leave some things to familiars instead of science.
+seen04002:4275||魔物は使用者の寿命を削る。|They use the life energy of their hosts.
+seen04002:4276||冷たい話ではあるが、それもまた閉鎖世界では都合がよろしい。|But as cold-blooded as that sounds, mechanics like that are actually convenient for this closed-off world.
+seen04002:4277||医療の発達で人は死ににくくなり、日本は高齢化社会の一途を辿った。|Thanks to the development of medical technology, people had stopped dying, and the population of Japan had been aging.
+seen04002:4278||魔物使いの存在は、その再現に歯止めをかけてくれるだろうか。|The existence of summoners will help us avoid falling into the same pitfall.
+seen04002:4279||必ずしも長生きだけが幸福ではない。|Long life doesn't necessarily mean happiness.
+seen04002:4280||そういう文化をもたらしてくれるのではないか？|That will most likely be the sentiment that takes over the new world.
+seen04002:4281||いずれにしても、命を削り必要を満たす彼らには、相応の名誉と報酬が約束されるはずだ。|In any case, those that have chosen to sacrifice themselves receive their fair share of respect and compensation, as expected.
+seen04002:4282||五週間目。|The fifth week...
+seen04002:4283||社会は安定を見せはじめる。|Society has begun stabilizing.
+seen04002:4284||目立つところでは義務教育が再開された。|One of the most notable acts is the resumption of compulsory education.
+seen04002:4285||次いで高校と大学が慌ただしく開校し、現役生だった人間を中心に、大規模な募集がかけられた。|In its wake, high schools and universities resumed their operations as well, recruiting new people while old students filled in some of the vacancies in management.
+seen04002:4286||風祭学院はそのままの形で存続。|Kazamatsuri Hospital has continued operating as before.
+seen04002:4287||おそらくそこには吉野たちの姿もあることだろう。|I imagine Yoshino is most likely still recuperating there.
+seen04002:4288||色々な制度が、従来のものとは様変わりした。|The overall system that we live under has changed dramatically, though.
+seen04002:4289||中でも食生活はもっとも変化した部類だ。|One of the most notable changes is our culture surrounding food.
+seen04002:4290||なにしろ食材の多様性がなくなった。|The variety of ingredients available to us has decreased significantly.
+seen04002:4291||市販品というものもない。|There are no shops where we can go and buy whatever we want.
+seen04002:4292||穀物と野菜が主食だ。|We're mainly eating grains and vegetables.
+seen04002:4293||牛肉や豚肉はないこともないが、貴重品となる。|There are farms raising cattle and pigs, but meat is a delicacy these days.
+seen04002:4294||かわりに公共事業として養鶏がはじまった。|Most of the effort is concentrated on cultivating poultry farming.
+seen04002:4295||もっとも手っ取り早い動物性蛋白質は、鶏と卵だからだ。|Eggs are the cheapest and quickest way to secure necessary animal proteins.
+seen04002:4296||環境への負荷もさほどではない。|And they don't burden the environment all that much.
+seen04002:4297||とはいえ当面、それらは限定された配給制となる。|That said, it'll take a while before we can proceed past the strict rationing system and eat as much as we want.
+seen04002:4298||また火の使用が許可制となった。|You also have to receive permission to use fire.
+seen04002:4299||環境が以前より脆弱であるため、各家庭で竈（かまど）をたくことは違法となった。|Since our environment is much more susceptible to pollution than before, things like private kitchen stoves have been outlawed.
+seen04002:4300||とはいえまったく火が使えないというわけでもない。|But it's not like we can go without using fire altogether.
+seen04002:4301||近いうちに、専用の調理施設が地域ごとに用意される予定だという。|There are plans to establish special strictly managed cooking facilities in each district.
+seen04002:4302||今、人々は穀物を水にふやかす調理法を、いろいろと考案している。|Currently, people are mainly experimenting with preparing dishes using nothing but grains and water.
+seen04002:4303||いずれまともに食せるものも、出てくることだろう。|Before long, I'm sure it'll result in something delicious.
+seen04002:4304||ベビーブームを懸念してか、一人っ子政策が実施された。|Concerned about possible population growth, our government released an edict allowing only one child per family.
+seen04002:4305||人口増加は資源消費を早める。|More people will result in faster consumption of resources.
+seen04002:4306||少なすぎても問題だが、しばらく人口増加は抑制されることになりそうだ。|There are problems with there being not enough people as well, but we'll probably have to live under this system for a while.
+seen04002:4307||俺には関係ない話だ。朱音にも。|That isn't something that concerns me, though. Or Akane.
+seen04002:4308||原則としてこの世界では、一人暮らしは認められていない。|As a rule, living alone isn't permitted in this world.
+seen04002:4309||家族とともに暮らすか、親類のもとに身を寄せるか。|You have to either start a family or stick with your relatives.
+seen04002:4310||住居が限られているためだ。|That's due to the fact that the amount of lodging is limited.
+seen04002:4311||５０万人の余裕があるとはいえ、贅沢をしていてはあっという間に埋まってしまうだろう。|We have space for 500,000 people, but there's no telling when we'll run out if we don't manage it properly.
+seen04002:4312||個室化した現代社会に慣れた人達には、少しきついことだ。|It's a bit hard to get used to for people who've come from a modern society where the individual was king.
+seen04002:4313||快適さに慣れすぎた現代人。|Modern people had grown too used to convenience.
+seen04002:4314||いずれ時間が解決するだろうと俺は思う。|Though I believe that time will most likely solve that issue sooner or later.
+seen04002:4315||世代交代でも起これば。|Just wait for the next generation, and everyone will have forgotten the conveniences of the old world.
+seen04002:4316||でも今の世代に属する人々は、ずっとストレスと闘っていくことになる。|That said, the people of the current generation will have to live with this stress for the remainder of their lives.
+seen04002:4317||満たされすぎた欲求は、かえって人を病ませた。|Overly satiated needs caused people to become addicted to superfluous desires.
+seen04002:4318||様々な政策については、住人に下手に知恵がある分、紛糾が続いている。|Since most people only partially knew how things worked in the old world, there's bound to be many complications.
+seen04002:4319||通貨制にするか配給制にするかさえ、まだ結論が出ていない。|It still hasn't been decided when or if we should reintroduce money to our society.
+seen04002:4320||死刑制度の採否も議論が過熱化している点だ。|There are still endless discussions of whether we should resurrect the death penalty or not.
+seen04002:4321||最大の争点は、どこまで生活と人権に制限をかけるか、になるだろうか。|As always, it all comes down to arguing over how much the government can be allowed to affect the rights of individuals.
+seen04002:4322||中には「どんな環境だろうが自分の権利は当然のものとして行使する。必要以上に義務は負わない」という人間だっている。|There are some people that argue for human rights regardless of the environment, saying that there is no reason to obey the government more than necessary.
+seen04002:4323||彼らはまだ古い世界と地続きでいると思っている。|They probably still believe we can continue our lives just like we did in the old world.
+seen04002:4324||難しいのだ。大勢の知恵ある人間というものは。|It's difficult to control a throng of people with differing opinions and ideas.
+seen04002:4325||対立、言い争い、揚げ足の取り合い…|There are conflicts, arguments, aggressions...
+seen04002:4326||知恵があるならそれらは解消されてしかるべきなのに、決してなくならない。|You'd expect that wisdom from the old world would allow us to avoid all of that, but that isn't the case at all.
+seen04002:4327||なぜそうなのか。|Why does it have to be this way?
+seen04002:4328||答えは、人間だから、としか言いようがない。|The answer is that we are human, and nothing beyond that.
+seen04002:4329||鍵は俺たちを滅ぼそうとした。|The Key chose to destroy us.
+seen04002:4330||その結果が全てだった。|That should answer any possible question.
+seen04002:4331||現時点で、人間は人間的にしか正しくない。|At the moment, humans can only justify themselves within the values of their own species.
+seen04002:4332||議論は街のいたるところで繰り返されていた。|Discussions fill every stratum of the city.
+seen04002:4333||それらは将棋や囲碁、ダーツなどを楽しむサロンで交わされた。|They're mainly exchanged in pleasure salons where you can play shogi, go, or darts.
+seen04002:4334||こうした娯楽サロンは、またたくまに数を増やした。|The number of these salons has skyrocketed, too.
+seen04002:4335||１８世紀英国あたりの社交クラブみたいなものだ。|Our city has started turning into something you'd expect from 18th century England.
+seen04002:4336||ネットも大企業もなく、レジャーも遠出もできない今、そうした娯楽の場こそが市民の交流を活性化した。|With no Internet, no corporations offering entertainment, and nowhere to travel, these kinds of leisure spots have turned into the main venues of interaction for most people.
+seen04002:4337||臨時政府は解散し、選挙も行われた。|The emergency government disbanded, and we ran proper elections.
+seen04002:4338||市長に就任したのは、街のガンコ親父みたいな人で、|The guy that was elected as mayor is a caricature of a stubborn old man.
+seen04002:4339||口にする政策といえば「江戸でいいんだよ！」の一点張りなのだが、|...All he said when asked about his policies was that we'd do it like they did back in the Edo period.
+seen04002:4340||これが意外と好評らしい。|And that was... surprisingly popular, for whatever reason.
+seen04002:4341||江戸というのはあれでなかなか完成されたシステムであったそうだ。|That said, the Edo period did possess a well-polished, self-sustaining system.
+seen04002:4342||だから風祭市も江戸を目指せば万事解決と、実にわかりやすい。|As such, the idea that we have to strive to be more like that is both relieving and easy to understand.
+seen04002:4343||実のところ選挙では、いかにも政治に長けたタイプも大勢いた。|There were other candidates that actually had way more experience in politics.
+seen04002:4344||政治の専門家や、語りに隙のない知識人といった方々。|Actual professional politicians and intellectuals that gave perfect, calculated speeches.
+seen04002:4345||でも選ばれたのは押しの強い江戸っ子オヤジだった。|And yet, the one that was elected was the old guy that kept shouting about Edo.
+seen04002:4346||強力な指導者が求められた、ということかも知れない。|Perhaps people want a strong, unorthodox leader in these unusual times.
+seen04002:4347||変化についてはいくらでも語れる。|There are more changes to our society than I can name.
+seen04002:4348||人々は衣服にツギハギを当てるようになった。|People have begun walking the city in patched clothes.
+seen04002:4349||人々は銭湯に集まるようになった。|People have begun gathering at the public bath houses in much larger numbers.
+seen04002:4350||人々はメイクや整髪料を使わなくなった。|People have stopped using makeup and styling their hair.
+seen04002:4351||人々は健康に気を遣うようになった。|People have begun paying much more attention to their health.
+seen04002:4352||だがまあひとまずは、このあたりにしておこう。|And... Well, I've probably already said enough.
+seen04002:4353||そんな中、世界が滅びた原因を探求しようという流れも、もちろんあった。|And among all of that, there's a sentiment of trying to pinpoint the reason for the previous world's destruction.
+seen04002:4354||断片的に真実を知る者もいたし、まったく疎い者もいた。|There are some that know bits and pieces of the truth, and some that don't know anything.
+seen04002:4355||原因究明は必須だったし、情報公開が強く求められた。|It's necessary for them to learn the reason, and people have been pleading with the public sector for an answer.
+seen04002:4356||同じ災厄が、来世側でも起こりはしないかと不安がった。|They're worried that another disaster might strike this side, as well.
+seen04002:4357||もちろん起こらない。|Of course, it won't.
+seen04002:4358||閉じた世界には鍵は生まれないはずだ。|The Key can't possibly appear in this closed-off space.
+seen04002:4359||そうしたことを説明できる唯一の人物、朱音は言葉を失っていた。|But the only person who can explain that―Akane―has stopped talking.
+seen04002:4360||^|It's not like she's completely lost her ability to speak or anything, but...
+seen04002:4361||失語したわけではない。 / おそろしく無口になったのだ。|She's almost become mute. It's nearly impossible to squeeze a single word out of her.
+seen04002:4362||放っておけば一日中でも、椅子に座ってぼんやりとしている。|And if left to her own devices, she'll spend the entire day absentmindedly sitting in her chair.
+seen04002:4363||たまに声もなく涙を流す。|At times, she'll start crying without letting out a sound.
+seen04002:4364||俺は朱音を散歩に連れ出す。|I bring her outside for walks.
+seen04002:4365||昼に出歩いて人に会うのが恐いという。|She said she was too scared of people to go out during the day.
+seen04002:4366||だから夜の散歩となる。|So we take our walks at night.
+seen04002:4367||夜…|At night...
+seen04002:4368||光源となる雲は、一定時間ごとに管理組合（市の一部門となった）の魔物使いによって“消灯”させられる。|The clouds that have become our light source are "turned off" by the public sector's summoners at designated times.
+seen04002:4369||だからこの世界にも、夜の闇はある。|As such, we have nights and darkness in this world, as well.
+seen04002:4370||街灯などひとつもないし、家の明かりもほぼ存在しない。|There are no streetlights, and very few houses have light sources of their own.
+seen04002:4371||ほぼ完全な闇を、俺が朱音の手を引いて歩くのだった。|I pull Akane's hand through nearly complete darkness.
+seen04002:4373|Akane|「この夜には、星もないのね」|"There are no stars in this night."
+seen04002:4374||嘆くでもなく悲しむでもなく、朱音は呟いた。|Akane utters, neither lamenting, nor trying to attract attention to the sorrow in that statement.
+seen04002:4375||食が細くなった。|She's begun eating much less than before.
+seen04002:4376||夜も寝付けないことが多いようだ。|And I've seen her having trouble sleeping at night.
+seen04002:4377||日常のことも怠りがちになる。|Of course, that makes her exhausted and lifeless during the day.
+seen04002:4378||家を空けたくはなかったが、労働しなければ食べていけない。|I don't want to leave her alone, but a man has to work to eat in this society.
+seen04002:4379||穀倉地帯に働きに出る。|The fields of crops have turned into my new workplace.
+seen04002:4380||仕事はいくらでもあった。|There's no lack of work there.
+seen04002:4381||そこで吉野と再会した。|And it's also where I finally meet Yoshino again.
+seen04002:4383|Kotarou|「おまえ、学校は？」|"What about school?"
+seen04002:4385|Yoshino|「通ってる。どうせ家にいても弟妹どもがうるせぇ。することもねぇし、他の時間は働いてんだ」|"I'm still going, but my siblings don't give me any space during the day, so I figured I might as well use the extra time to work."
+seen04002:4386||察するに、家族の食い扶持を稼いでいるのだろう。|He's probably working to feed his family.
+seen04002:4387||そういうヤツだ。|That's just the kind of guy he is.
+seen04002:4388||茶化すようなことでも、掘り下げて聞くようなことでもない。|It's not something to tease him about or pry too deep into, though.
+seen04002:4389||こいつには、ただ接すればいい。|All I have to do is simply... communicate with him.
+seen04002:4390||俺たちは以前より、ずっと落ち着いた会話をするようになった。|Our conversations have become a lot more peaceful and calm compared to before.
+seen04002:4391||生活に根ざした話をした。|We talk about our lives.
+seen04002:4392||俺は、いつだって会話には笑いや勢いが必要だと思いこんでいた。|I always thought that all good conversations needed jokes, energy, and momentum.
+seen04002:4393||同世代のやつだってみんなそう思っている。|Everyone my age must have thought the same.
+seen04002:4394||真面目すぎるのはノリが悪い。|It wasn't fun to be overly serious. It ruined the mood.
+seen04002:4395||明るく楽しく話さねばならない。|You had to be cheerful all the time.
+seen04002:4396||それができなきゃ、クラスじゃ取り残される。|If you couldn't do that, you'd end up left behind by the class.
+seen04002:4397||…全然そんなことはなかった。|...But that wasn't true at all.
+seen04002:4398||人はいずれ本質を問われる。|Sooner or later, people have to grow into themselves.
+seen04002:4399||思えば教室での吉野は、その境地にもっとも近かった気がする。|And Yoshino was most likely the one closest to that back in our classroom.
+seen04002:4400||今は話に空回りするギャグは挟まない。|I'm no longer riddling our conversations with stupid gags.
+seen04002:4401||ケンカバトルもなければ、挑発合戦もない。|We're no longer fighting or asking each other for duels.
+seen04002:4402||だけど俺たちは、いくらでも対話ができる。|But... we can talk.
+seen04002:4403||このこと、過去の自分に教えてやりたい。|I wish I could tell that to my previous self.
+seen04002:4404||もっとも過去の俺が、そんな助言を聞き入れるかどうかは甚だ疑問ではあるが。|Although I'm not sure if my past self would accept advice like that anyway.
+seen04002:4406|Yoshino|「先生な、児童養護の仕事はじめたそうだ」|"Teach has started an orphanage, apparently."
+seen04002:4408|Kotarou|「学校、やめちゃったのか」|"She quit school?"
+seen04002:4410|Yoshino|「ああ。必要の大きい仕事がしたいと」|"Yeah. She wanted to do something more important."
+seen04002:4412|Yoshino|「あの時に連れてた連中、いたろ。親のない子どもとか助けて回ってたんだよ、先生はよ」|"You've seen the kids she had with her back then, right? She was walking around rescuing orphaned children."
+seen04002:4414|Kotarou|「そうだったのか…」|"I see..."
+seen04002:4415||^|How can a person be so kindhearted?
+seen04002:4416||どうやったらそんな善人になれるんだろう。 / 今の俺に、善人は眩しい。|Those kinds of people are too hard for me to look in the face right now.
+seen04002:4418|Yoshino|「………」|"......"
+seen04002:4420|Yoshino|「東の畑で、牛肉に似た食感のサボテンが開発されたって話は？」|"Have you heard about the cactus that tastes like beef that they invented in the eastern fields?"
+seen04002:4422|Kotarou|「へぇ…」|"Oh?"
+seen04002:4424|Yoshino|「あの魔物使いの力ってのはすごいもんだな。そんなものまで短期間で作っちまうんだから」|"Those summoners are quite incredible. They can make anything."
+seen04002:4426|Kotarou|「いや、味の再現は地道な繰り返しだと思うけどな…」|"No, uh... I'm pretty sure that was a long, dull process of trial and error..."
+seen04002:4428|Kotarou|「そういうことのできる魔物使いは、滅多にいない」|"I don't think there are many summoners that are capable of something like that."
+seen04002:4430|Yoshino|「試験栽培に入るそうだ。求人をかけてる」|"They're entering the experimentation stage and looking for more hands for cultivation."
+seen04002:4432|Kotarou|「でも、それじゃ求人倍率高いだろう」|"There'll probably be way more applicants than they'll need."
+seen04002:4434|Yoshino|「ああ、家庭持ちが優先だろうしな」|"Yeah, I'm sure the ones with families are going to get preferential treatment."
+seen04002:4436|Kotarou|「行ってみるのか？」|"You're gonna give it a try?"
+seen04002:4438|Yoshino|「応募だけはしてみるさ。そっちは？」|"I'll try to apply and see where it goes. What about you?"
+seen04002:4440|Kotarou|「…いいや。うちは肉なんて、俺しか食わないし」|"Nah... I'm the only one who eats meat in our household anyway."
+seen04002:4442|Yoshino|「先輩さん、まだ落ち込んでんのか」|"Is she still depressed?"
+seen04002:4444|Kotarou|「ああ…ずっとな」|"Yeah... Can't say I'm seeing any signs of improvement..."
+seen04002:4445||朱音は衰弱するばかりだ。|Akane is growing weaker by the day.
+seen04002:4446||生来、偏食だわ偏頭痛持ちだわ偏屈だわの偏な女なのだ。|She's always been an obnoxious woman who was picky with food and suffered from chronic migraines.
+seen04002:4447||それが、精神的にも沈んでいる。|And now she's at rock bottom, on top of all of that.
+seen04002:4449|Yoshino|「オレんちで育ててる生薬、持ってけよ。弟妹どもも会いたがってたしな」|"Take some medicinal herbs from my house. My siblings were looking forward to seeing you, too."
+seen04002:4451|Kotarou|「ありがとよ。でもあれもともとの体力がないと効かないだろう。気持ちだけもらっておく」|"Thanks, but I don't think those work if you don't have basic endurance to begin with. I appreciate the sentiment, though."
+seen04002:4453|Yoshino|「わかった。何かあれば」|"All right. If there's anything I can do to help..."
+seen04002:4455|Kotarou|「ああ、何かあれば、頼む」 / しまこについては消息知れずとなってしまった。|"Yeah, you'll be the first one I'll ask if I need a favor."
+seen04002:4456||親を失った子どもは多い。|I haven't been able to find Shimako anywhere.
+seen04002:4457||市内には数え切れないほどの児童施設が生まれた。|There are many parentless children in this world.
+seen04002:4458||役所の名簿には載っていない。|Orphanages fill every corner of our city.
+seen04002:4459||しまこは名前を変えている可能性があった。|I can't find her name in the government's registry.
+seen04002:4460||足で捜査する他ない。|There's a high possibility that she's changed it.
+seen04002:4461||だが何十箇所と施設を見回っても、見つからなかった。|We had no other choice but to look for her ourselves.
+seen04002:4462||…考えてみれば、俺は最後、あいつにずいぶんぞんざいな扱いをした気がする。|However, I haven't found her even after visiting dozens of facilities.
+seen04002:4463||しまこだって朱音の断片のようなもの。|Thinking back, I didn't treat her that well when we separated.
+seen04002:4464||そのことを、俺はあまり深く考えなかった。|Shimako is a fragment of Akane as well, after all.
+seen04002:4465||傷つけてしまったろうか。|Back then, I didn't think too much about it, but...
+seen04002:4466||…ごめんなしまこ。|I probably hurt her badly.
+seen04002:4467||どこかでうまくやっている。|(...I'm sorry, Shimako.)
+seen04002:4468||そう信じて、俺は調査を終えることにした。|Deciding to believe that she's found happiness somewhere without us...
+seen04002:4469||^|I end my investigation.
+seen04002:4471|Kotarou|「…調理会館で煮汁を作ってきたんだ」|"...They were making soup in the Cooking Hall."
+seen04002:4473|Kotarou|「これなら消化もしやすいし、食べられないかな」|"It's probably easy to digest, so I brought you some."
+seen04002:4475|Akane|「………」|"......"
+seen04002:4476||物憂げに俺を見る目は、濁っている。|There's life in the dim eyes that are staring back at me.
+seen04002:4478|Kotarou|「さあ」|"Here, try it."
+seen04002:4479||口元に運ぶと、食べてはくれる。|She does as told when I bring the spoon to her face.
+seen04002:4480||じゃがいももとける寸前まで煮てある。|The few potatoes in the soup were boiled to the point of dissolving.
+seen04002:4481||消化はしやすいはずだ…|This has to be easy to digest.
+seen04002:4482||少量ではあるが、食事をさせることができた。|It's not much, but I've finally managed to get something into her stomach.
+seen04002:4484|Akane|「…っ」|"...!"
+seen04002:4485||だが、数分もしないうちに吐き戻してしまった。|But she ends up puking a few minutes later.
+seen04002:4486||朱音は自分で処理しようと椅子から立ちあがり、つまずく。|Akane, intending to clean it up herself, stands up from her chair, faltering.
+seen04002:4488|Kotarou|「いい、いいよ。俺がやる」|"It's okay. I'll take care of it."
+seen04002:4489||口元をぬぐってやり、ベッドに寝かせた。|I wipe off her lips and lay her on the bed.
+seen04002:4490||後始末をする。 / しながら思う。|Then, I move to cleaning up the mess.
+seen04002:4491||もう限界かも知れない。|Hmm...
+seen04002:4492||^|This might be her limit.
+seen04002:4494|Akane|「…ごめんなさいね、やらせて」|"...I'm sorry. Let me do it."
+seen04002:4496|Kotarou|「………」|"......"
+seen04002:4498|Kotarou|「自白…しますか？」|"Are you... going to confess?"
+seen04002:4499||そう問いかけると、朱音の目は可哀想なほど泳いだ。|Akane's body twitches with enough force to make me sorry for her.
+seen04002:4501|Akane|「…償えないわ…私には…何も…」|"I can't do anything... There's no way I can repent..."
+seen04002:4503|Akane|「責任なんて…取れない…みんな死んでしまった…」|"I can't bear... the responsibility... Everyone's dead..."
+seen04002:4505|Akane|「大人も子供も…いっしょくたに…」|"Adults and children... Everyone..."
+seen04002:4507|Akane|「…こわい………」|"...I'm scared."
+seen04002:4508||怯えるばかりだ。|Akane spends her time in fear.
+seen04002:4509||人に責められるにも体力がいる。|Taking on the blame requires endurance.
+seen04002:4510||罪を告白すれば、それで朱音は落ち着くだろうと考えていたが、甘かった。|I thought it'd be a relief to confess her sins, but I was too naive.
+seen04002:4511||世の中、そう簡単にはいかない。|The world isn't that simple.
+seen04002:4512||今手厳しい世論にさらされたら、本当に死んでしまうのではないかと思えた。|If I make her do it in the current climate, she might actually end up dying from stress.
+seen04002:4513||朱音はこちらに来て、５キロも痩せた。|Akane has lost five kilograms since coming to this world.
+seen04002:4515|Yoshino|「…故障でもしてんのか？」|"...Are you sick or something?"
+seen04002:4516||一緒に仕事をしていた吉野が、唐突にそんなことを訊いてきた。|Yoshino suddenly asks me a question after we finish the day's load.
+seen04002:4518|Kotarou|「…いや、健康のはずだが？」|"...No, I'm perfectly fine. Why?"
+seen04002:4520|Kotarou|「なんか、故障する予兆とかを見て取ったということか？」|"Is there something wrong with me?"
+seen04002:4522|Yoshino|「そうじゃねぇが、なにやらパワーが落ちているみてぇだからよ」|"Not exactly... but your power seems to have dropped dramatically..."
+seen04002:4524|Kotarou|「すごいな…わかるのか、見ただけで」|"That's amazing. You can tell that just from looking?"
+seen04002:4526|Yoshino|「なんとなくな…」|"It's just a vague feeling, but..."
+seen04002:4528|Yoshino|「昔は、そんなことばかり気になってたからな」|"That's what I was obsessing over in the past, so..."
+seen04002:4529||藁束を積み上げる俺の動きから、吉野は看破したようだった。|It seems like Yoshino saw through me just from the way I piled up bags of crops.
+seen04002:4530||その通り。|It's true.
+seen04002:4531||俺の超人的な力は、こちらに来て衰える一方だ。|My superpowers have been waning ever since I came to this side.
+seen04002:4532||あれだけ酷使した左手が回復したのは幸いだったが、オーロラはもう使えないし、膂力だって人並みにまで落ちている。|It's a miracle my left hand healed up, but I can no longer use the Aurora, and my strength seems to have returned to that of an average person.
+seen04002:4533||きっと俺は、もう超人ではない。|I'm no longer a superhuman.
+seen04002:4534||すべて吐き出してしまったせいだろうか。|It's probably because I used up all I had during my final battle.
+seen04002:4536|Kotarou|「パワーダウンしてんだ。ま、俺はズルしてたからな。今はおまえの方が強いはずだぞ」|"I'm weaker now. I was cheating that whole time, so you're probably stronger than me now."
+seen04002:4538|Yoshino|「そんなことはねぇさ」|"That's not true."
+seen04002:4540|Yoshino|「今のテメェの方が、前よりずっと恐ぇよ」|"You're way scarier now than you ever were before."
+seen04002:4542|Kotarou|「…恐い？」|"...Huh?"
+seen04002:4544|Yoshino|「覚悟ができてやがる。そういうヤツがケンカじゃ一番ヤバい」|"You've got resolve. Those kinds of people are the most dangerous in a fight."
+seen04002:4546|Yoshino|「…俺はもうケンカは恐ぇんだ。強さなんてあぶくみてぇなものに、どうして取り憑かれていたのやらだ」|"...I'm too scared to fight anymore. I've got no idea what made me obsess with a transient thing like strength."
+seen04002:4548|Kotarou|「俺もケンカは御免だな」|"I don't want to fight ever again, either."
+seen04002:4550|Yoshino|「そこ行くと、仕事はいいな。メンツとか考えずに済む。黙って働いてりゃ、それだけでうまくいく」|"In that sense, working is great. You don't need to think about how you look. All goes well as long as you do your job."
+seen04002:4552|Kotarou|「ああ」|"Yeah."
+seen04002:4553||まったくの同感である。|I feel the same way.
+seen04002:4555|Kotarou|「仕事はいい」 / 黄金の原。|"Working is great."
+seen04002:4556||積み上げた収穫物によりかかり、俺たちは労働の喜びを噛みしめる。|A golden field stretches as far as the eye can see.
+seen04002:4557||^|Leaning against the bags of harvested crops, we savor the joys of our labor.
+seen04002:4558||ある日、刑事が訪ねてきた。|One day, a detective comes to my house.
+seen04002:4559||見覚えがある顔。|I know the guy.
+seen04002:4561|Detective|「私を憶えてくれているだろうか？」|"Do you still remember me?"
+seen04002:4563|Kotarou|「…ええ。マーテル関連の捜査員を指揮していた方ですよね」|"...Yeah, you led the team that investigated the Martel Group."
+seen04002:4564||あの時の捜査員と機動隊は、今は風祭市の秩序を守っている。|The men that helped us keep order during the end of the evacuation have now turned into the new world's official police force.
+seen04002:4565||彼がここに来た理由を、俺は察することができた。|I can guess the reason he's here.
+seen04002:4567|Detective|「そうだ。今は風祭市警に鞍替えしている」|"That's right. I'm currently working for the Kazamatsuri Police Department."
+seen04002:4569|Kotarou|「避難の時はお世話になりました」|"Thank you for your help during the evacuation."
+seen04002:4571|Detective|「いや、あの時はろくな挨拶もなく失礼した」|"Ah, I'm sorry for not having the time to talk more with you back then."
+seen04002:4573|Detective|「あとで、君が風祭の勇者だと聞いたよ」|"I only heard that you were the hero of Kazamatsuri later."
+seen04002:4575|Kotarou|「いや、そんなことはないはずですが…」|"I'm sure you're mistaking me for someone else."
+seen04002:4576||俺だって人類滅亡の片棒を担いだようなものだ。|I'm one of the people that, for all intents and purposes, cooperated with ending the world.
+seen04002:4578|Detective|「避難民を虐殺していた凶悪な魔物使いを止めたのは君だろう」|"You're the one who stopped the mad summoner that was killing the refugees, weren't you?"
+seen04002:4580|Kotarou|「あれはそうですが…」|"Well, I suppose that's technically true, but..."
+seen04002:4582|Kotarou|「よく調べられましたね？」|"I'm surprised you managed to find that out."
+seen04002:4584|Detective|「同じ現場で部下が６名、殉職しているはずだ」|"Six of my subordinates passed away at that scene."
+seen04002:4586|Kotarou|「ああ…」|"Ah..."
+seen04002:4588|Kotarou|「でも、あの時の人達こそ本当の勇者ですよ。俺は帳尻を合わせただけです」|"Those people were much more heroic than me. I just used the opportunity they created in the end."
+seen04002:4590|Detective|「花を持たせてくれて感謝する。その献花で、彼らも浮かばれることだろう」|"I appreciate your words of praise. I'm sure they're happy to hear it in the afterlife."
+seen04002:4592|Detective|「あの避難計画だって君の意向なんだろう？」|"I've heard you were the one who organized that evacuation plan to begin with."
+seen04002:4594|Detective|「なぜ名乗りでないのかね？　君のことを憶えている者は多い。本当に、この世界の英雄にだってなれる」|"Why don't you come out in public? A lot of people still remember you. You could truly become the hero of the new world."
+seen04002:4596|Kotarou|「いや…とても」|"No, I couldn't..."
+seen04002:4598|Kotarou|「俺はお膳立てされたものを、供しただけですから」|"I was in a convenient position. That's all."
+seen04002:4600|Kotarou|「勇者や英雄ではないです」|"I'm the furthest thing from a hero."
+seen04002:4601||褒められすぎるとゾッとする。|His praise feels like stabs to my chest.
+seen04002:4602||俺は人殺しで、戦犯のひとりなのだ。|I'm a murderer and a war criminal, at best.
+seen04002:4603||そんな鬱屈を抱えたまま勇者をやれるほど、強くはない。|I can't act like a hero with that kind of truth eating me up from the inside.
+seen04002:4605|Kotarou|「本題って、それじゃないですよね？」|"But that's not why you've come here, is it?"
+seen04002:4607|Detective|「ああ、うむ…込み入った話なんだが、いいかな？」|"Ah, yes... It might be a long story, but... will you hear me out?"
+seen04002:4609|Kotarou|「…ええと…」|"Umm..."
+seen04002:4610||朱音が奥で寝ている。|Akane is sleeping in another room.
+seen04002:4611||いきなりショックな話は聞かせたくない。|I don't want her to hear anything shocking, if possible.
+seen04002:4613|Kotarou|「外でいいですか？」|"Can we do it outside?"
+seen04002:4615|Detective|「いいカフェがある。もっとも、飲み物は持参なのだがね」|"I know a good café nearby. We have to bring our own drinks, though."
+seen04002:4616||刑事さんは、魔法瓶を掲げた。|The detective shows me a vacuum flask.
+seen04002:4618|Detective|「さて、何から話そうか」|"Well then, I don't even know where I should start."
+seen04002:4619||ここは公共で利用できるカフェとなっていた。|This place has turned into a public café.
+seen04002:4620||飲み物さえ持参すれば、食器は借りることが出来る。|You can borrow glasses and plates as long as you bring your own snacks and drinks.
+seen04002:4621||高級アンティークの食器が集められている。|The place has a whole selection of antique tableware.
+seen04002:4622||俺はここの主人さえ知っていたが…|I know the person who used to run this place in the other world, but...
+seen04002:4624|Kotarou|「まあだいたい予想はつくんですがね」|"I can imagine what's it about."
+seen04002:4625||久しぶりの熱い紅茶が体に染みた。|The nostalgic heat of tea spreads across my body.
+seen04002:4627|Kotarou|「…千里朱音のことでしょう」|"...It's about Senri Akane, isn't it?"
+seen04002:4629|Detective|「ああ…そうだ」|"Yeah, that's right."
+seen04002:4631|Detective|「我々はずっと、あの件について捜査を進めていたから…それなりに事情にも精通している」|"We investigated this matter back in the previous world, so we have a general idea of what might have happened."
+seen04002:4633|Detective|「実のところあの時点で、世界中で不可思議な力を持った連中が暗躍していることは、我々も掴んでいたのだ」|"To tell the truth, even back then we found clues about individuals with unusual powers planning to do something to the world."
+seen04002:4635|Detective|「だが私を含め身内には信じぬ者も多かったし、有力筋からの圧力もあってね」|"But no one ― including myself ― believed it, not to mention we were pressured from above."
+seen04002:4637|Detective|「そうした可能性は除外して行う、という条件であの一斉捜査は実施されたんだよ。つまり魔法のようなものが証拠として出てきたら捜査は中止になっていたはずだ」|"Our investigation was originally started solely to deny that possibility. In other words, discovering proof of magic or something along those lines would've instantly spelled the end for it."
+seen04002:4638||殺した人間は誰一人忘れていない。|I haven't forgotten a single person I killed.
+seen04002:4639||殺めてしまった刑事のことを思い出す。|I remember the detectives I fought.
+seen04002:4640||確かに彼らは超人について知っている風だった。|They seemed to know about superhumans, at least.
+seen04002:4642|Kotarou|「あの、捜査の初期に何人かの刑事さんが…」|"At the beginning of that investigation, a few detectives..."
+seen04002:4644|Detective|「それは、今は置いておこう」|"Let's... forget that for now."
+seen04002:4645||俺の言うことをわかっているみたいに、刑事さんは話を止める。|The detective interrupts me as though knowing what I'm about to say.
+seen04002:4647|Detective|「人の命が軽くなりかけていた矢先だった。歴史ではそういう瞬間が往々にあるものだよ。それを見抜けなかった我々の落ち度でもある」|"It happened just as the value of human lives plummeted as low as it could go. It wasn't the first time that kind of thing happened in our history, and it's our responsibility for not realizing it quick enough."
+seen04002:4649|Detective|「話を戻すが、原因究明のために情報を集めていると…彼女が再び浮かび上がってきた」|"Anyway, returning back to the matter at hand... As I investigated the possible cause for the calamity... her name started coming up again."
+seen04002:4650||予想通りの話に、渇いた笑いしか出ない。|I can do nothing but offer him a dry smile at the expected turn.
+seen04002:4652|Kotarou|「…いつかそういう話になるかとは思っていましたよ」|"...I thought this would come sooner or later."

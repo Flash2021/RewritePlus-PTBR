@@ -1,0 +1,300 @@
+seen03000:1820|Kotarou|「…ごめんなさい」|"...I'm sorry."
+seen03000:1822|Akane|「全く、二人揃って」|"Both of you, I swear."
+seen03000:1824|Chihaya|「………」|"......"
+seen03000:1825||見れば、後ろでちはやがしょぼーんとしていた。|Chihaya is looking quite sad behind her.
+seen03000:1826||おそらく説教後。|She probably got an earful, too.
+seen03000:1828|Sakuya|「ちはやさん…おいたわしや…」|"Oh... Lady Chihaya..."
+seen03000:1829||男の目尻に涙がきらりと光った。|The man's eyes are glistening with tears.
+seen03000:1831|Kotarou|「だから来るなって言ったのに」|"I told you not to come with me."
+seen03000:1833|Chihaya|「い、言いましたけどその後行くかって言ったのそっちですっ！」|"Y-Yes, but you were the one who insisted on going anyway!"
+seen03000:1835|Kotarou|「そりゃお前が寂しそうだったから、置いてくとかは言えないじゃんか」|"Because you looked lonely. You didn't expect me to leave you behind, did you?"
+seen03000:1837|Chihaya|「別にそんな風にしてませんから！」|"I wasn't lonely at all!"
+seen03000:1839|Kotarou|「えー？　そう？」|"Oh, really?"
+seen03000:1841|Chihaya|「し、してないったらしてないんですっ」|"Yes, really."
+seen03000:1843|Akane|「バカップルね」|"Ah, fools in love."
+seen03000:1845|Chihaya|「ち、違いますッ！！　なんですかその言い方わぁっ！！」|"N-No! It's not like that between us!"
+seen03000:1847|Akane|「…うらやましいこと」|"...So very jealous."
+seen03000:1848||ちっともうらやましそうには言わない。|There isn't a hint of jealousy in her voice.
+seen03000:1850|Akane|「ホラー映画なら二番目に殺されるわね」|"You'd be the second person to get killed in a horror movie."
+seen03000:1852|Kotarou|「大丈夫さーボクが付いてるさーとか言いながらか…」|"Probably while saying 'Don't worry baby, I'm right here'..."
+seen03000:1854|Akane|「わかっていてやってる辺りが天王寺瑚太朗ね」|"So you do have some self-awareness, Tennouji Kotarou."
+seen03000:1856|Kotarou|「言っちゃったからなあ」|"You gave me a point of reference."
+seen03000:1858|Akane|「何を」|"In what way?"
+seen03000:1860|Kotarou|「トラックが以下略」|"That whole truck thing."
+seen03000:1862|Chihaya|「助けてくれるんです？」|"You'll help?"
+seen03000:1864|Kotarou|「助けてしまうらしい」|"I'll end up helping."
+seen03000:1866|Sakuya|「…ほう」|"...Oh."
+seen03000:1868|Akane|「で、それで死にたいわけ？」|"Anyway, do you want to die so badly?"
+seen03000:1870|Kotarou|「死にたくはねえよ」|"Of course not."
+seen03000:1872|Kotarou|「…だって死なないし」|"...I'm not dead, am I?"
+seen03000:1873||ちらり、とちはやのほうを見る。|I cast a glance over at Chihaya.
+seen03000:1875|Akane|「ま、ね」|"Yes, well."
+seen03000:1877|Chihaya|「はい？」|"What?"
+seen03000:1879|Akane|「まあ、二人一緒なら安全ってのはわかったわねえ」|"It seems that the two of you can keep each other safe."
+seen03000:1881|Chihaya|「それって咲夜の役目じゃないですー？」|"Isn't that Sakuya's job?"
+seen03000:1883|Sakuya|「全くです。与太郎君に付き合わされてちはやさんが争いに巻き込まれるなど…」|"Indeed. Lady Chihaya will get involved in this mess if she keeps following Yotarou..."
+seen03000:1885|Akane|「じゃああなたが付き人でも…男二人っきりで」|"Very well, butler... You accompany him by yourself."
+seen03000:1887|Sakuya|「謹んでご遠慮いたします」|"I must respectfully decline."
+seen03000:1889|Kotarou|「まあ、そういうわけね」|"I guess that's that."
+seen03000:1890||現状がベストといえばベストなわけだ。|This is the best we can do with what we've been dealt.
+seen03000:1892|Akane|「ところで天王寺瑚太朗…聞きたいことがあるんじゃなくて？」|"By the way, Tennouji Kotarou... you said you had questions?"
+seen03000:1894|Kotarou|「そりゃまあ、山ほど」|"Yeah. A lot of them."
+seen03000:1896|Akane|「明日うちのＭＴＧ（ミーティング）があるわ。そのついでにうちでお話でもいかが？」|"Our house is holding a meeting tomorrow. How about we talk there?"
+seen03000:1898|Kotarou|「超裏がありませんかその言葉」|"You're definitely hiding something."
+seen03000:1900|Akane|「虎穴に入らずんば虎児を得ず」|"Nothing ventured, nothing gained."
+seen03000:1902|Kotarou|「自分で虎穴って言ってるじゃん…」|"That doesn't make me feel better..."
+seen03000:1904|Akane|「まあ、そういうわけだから今日のところはおとなしく寝ときなさい」|"In any case, just get some rest today."
+seen03000:1906|Kotarou|「…この場じゃダメなん？」|"...I can't ask you here?"
+seen03000:1908|Akane|「そもそも私がこんなところにまで足を運んでることが大サービス。で、サービス期間はもう終わり」|"You should consider it a great honor that I even bothered coming here today. This is all the courtesy I will extend."
+seen03000:1910|Akane|「今後は私のところにお前が赴くべき」|"Tomorrow, you come to my house."
+seen03000:1912|Kotarou|「…へいへい」|"...Okay, fine."
+seen03000:1914|Kotarou|「で、うちってどこ？　ミーティングって何やるん？」|"So, where is your place? And what's this meeting?"
+seen03000:1916|Sakuya|「…そのあたりは直接現地で見ていただいたほうが早いでしょう」|"...You'll know it when you see the place."
+seen03000:1918|Kotarou|「なんか最近勿体つけられてばっかな気がするんですけど…」|"I've been getting treated like crap lately..."
+seen03000:1919||ま、いいか…。|Oh, well...
+seen03000:1921|Chihaya|「そういえば腕、大丈夫でした？」|"By the way, is your arm doing all right?"
+seen03000:1923|Kotarou|「うで？　あー、そういや食いつかれたっけ」|"My arm? Oh right, it got bitten."
+seen03000:1924||袖をまくってみる。|I roll up my sleeve.
+seen03000:1926|Kotarou|「…平気ですが」|"...Looks fine now."
+seen03000:1927||包帯も綺麗なもんだ。|The bandages are still in perfect condition.
+seen03000:1929|Chihaya|「巻いといて良かったじゃないですか」|"Good thing I wrapped it up."
+seen03000:1931|Kotarou|「…防御力的な意味で？」|"...What, you mean this thing increased my defense?"
+seen03000:1932||ただの布切れに見えるが。|They look like ordinary bandages to me.
+seen03000:1934|Akane|「ちはやのお守りよ。大事になさい」|"Take good care of it. That's one of Chihaya's charms."
+seen03000:1936|Kotarou|「はあ」|"Uh-huh."
+seen03000:1937||ちょっと解いてみる。|I pick at it to unwrap it.
+seen03000:1939|Kotarou|「………」|"......"
+seen03000:1941|Kotarou|「げ、取れねえ」|"Uh, I can't get it off."
+seen03000:1943|Chihaya|「取らないでくださいっ！　せっかく作ったんですからっ！！」|"Well, don't! Not after I wrapped it for you!"
+seen03000:1945|Kotarou|「えー…」|"Uhh..."
+seen03000:1946||お風呂のときとかどうするのよ、これ…。|But what am I supposed to do in the bath?
+seen03000:1948|Sakuya|「では、私たちはここで」|"We shall be taking our leave."
+seen03000:1950|Chihaya|「おやすみなさいー」|"Good night."
+seen03000:1952|Kotarou|「…おやすみ」|"...Night."
+seen03000:1954|Sakuya|「ちょっとお休みの挨拶萌えるとか思いませんでしたか？」|"You weren't thinking of how cute she was when she wished you good night, were you?"
+seen03000:1956|Kotarou|「…あんた結構オタっ気ありますよね」|"...You'd make a fine nerd, you know that?"
+seen03000:1958|Sakuya|「ハハハ。では失礼」|"Hahaha. If you'll excuse me."
+seen03000:1959||黒笑いを浮かべる咲夜を最後に、三人は出て行った。|Sakuya laughs bitterly, and the three of them exit the room.
+seen03000:1961|Kotarou|「…なんすかね」|"...What was that about?"
+seen03000:1962||とりあえず、まだ体がだるい。|My body still feels heavy.
+seen03000:1963||寝ちゃうかぁ…。|I guess I'll get some sleep...
+seen03000:1965|Kotarou|（明日次第ってか…）|(I'll have to see what happens tomorrow.)
+seen03000:1966||体のせいで、幸いか身構えて眠れなくなることもなさそうだ…。|But for better or worse, my body won't allow me to rest...
+seen03000:1969|Akane|「反省した？」|"Have you learned your lesson?"
+seen03000:1971|Chihaya|「しましたー」|"Yes."
+seen03000:1973|Akane|「全く…」|"Seriously..."
+seen03000:1975|Sakuya|「しかし、雑魚とはいえ魔物に集団で襲われたのですか？」|"But were you really attacked by a pack of weak familiars?"
+seen03000:1977|Chihaya|「はい、結構な数に」|"Yes, there were quite a lot of them."
+seen03000:1979|Akane|「………」|"......"
+seen03000:1981|Chihaya|「こう、フツーのよりは大きかったから、戦闘型かもしれません」|"They were a lot bigger than standard familiars. Probably combat types."
+seen03000:1983|Akane|「…で、それに普通に応戦したの？」|"...So you just fought them off?"
+seen03000:1985|Chihaya|「だって、襲ってきたんですよー」|"I mean, they came after us first."
+seen03000:1987|Akane|「大問題に発展しかねないわよ、それ」|"Still, it could turn into a huge problem."
+seen03000:1989|Chihaya|「街であんなのいるわけないじゃないですか。多分野良かと」|"You're not supposed to run into that type in the city. I was thinking they were feral."
+seen03000:1991|Akane|「『戦闘型』が『集団』で『街中』にいて『野良』？」|"Combat types. Attacking in groups. In the city. And you're saying they're feral?"
+seen03000:1993|Akane|「この町に野良の魔物使いがいるって言うの？　あんな典型的な形の？」|"Are you saying there is a summoner in the city conjuring up those things?"
+seen03000:1995|Chihaya|「う、う…そう言われると」|"Uhh... When you put it that way..."
+seen03000:1997|Sakuya|「動いてるようですね」|"They're on the move."
+seen03000:1999|Akane|「狙われてるのは、天王寺瑚太朗で間違いなし」|"Their target is definitely Tennouji Kotarou."
+seen03000:2001|Chihaya|「そういえば瑚太朗ばっかり狙われてましたねえ」|"It seems like he's always been the target so far."
+seen03000:2003|Akane|「まあいいわ。そもそもが背教者に等しい。獅子身中の虫に正当性を問われることもないわ」|"Very well. We're probably dealing with a renegade. I'm not about to question the loyalty of turncoats."
+seen03000:2005|Sakuya|「…まあ、何一つ問題はありません。ちはやさんは私が守りますから」|"Well... It won't be a problem. I shall defend Lady Chihaya."
+seen03000:2007|Akane|「穏便にね」|"How reassuring."
+seen03000:2009|Sakuya|「ええ」|"Trust me on this."
+seen03000:2011|Chihaya|「瑚太朗はどうするんです？」|"But what about Kotarou?"
+seen03000:2013|Akane|「それは明日」|"We shall see to him tomorrow."
+seen03000:2015|Akane|「…ちょっとね、真面目に動こうと思うの。立場的なモノを活かして、ね」|"...I'm considering making a serious move. Take advantage of my position."
+seen03000:2017|Chihaya|「………」|"......"
+seen03000:2019|Sakuya|「ところでお車は」|"Where is your car?"
+seen03000:2021|Akane|「タクシー呼んであるわ」|"I'll call a cab."
+seen03000:2023|Sakuya|「…なるほど」|"...I see."
+seen03000:2025|Akane|「じゃあ、後はよろしく」|"All right, then. Do take care of the rest."
+seen03000:2027|Chihaya|「はいー」|"Yep."
+seen03000:2029|Akane|「頼んだわよ、咲夜」|"I'm counting on you, Sakuya."
+seen03000:2031|Sakuya|「ええ」|"I understand."
+seen03000:2033|Chihaya|「…あの、私がマスター…」|"I'm... supposed to be the master here..."
+seen03000:2035||朝だ。|Morning.
+seen03000:2037|Kotarou|「………」|"......"
+seen03000:2038||起き上がる。|I get up.
+seen03000:2040|Kotarou|「元気いっぱいモリモリ回復…」|"Vitality has been restored..."
+seen03000:2041||ＲＰＧじゃないんだから、一晩泊まったくらいで完全回復はしません。|But of course, a good night's sleep does next to nothing because this isn't an RPG.
+seen03000:2043|Kotarou|「…筋肉痛だー」|"...All my muscles are sore."
+seen03000:2044||ぼふ、と再びベッドに倒れこむ。|I collapse back into the bed.
+seen03000:2046|Kotarou|「うわあ気持ちいい」|"Oh, this feels so good."
+seen03000:2047||ふかふかなのに、身体を支える適度な弾力と硬さがある。|It's fluffy, yet it has just the right amount of resistance to support my body weight.
+seen03000:2048||眠り自体はこれ以上ないくらい快眠だった。|I've never had a better sleep in my life.
+seen03000:2049||洗面所で顔を洗ってからリビングへ。|I wash my face and head to the living room.
+seen03000:2051|Kotarou|「………」|"......"
+seen03000:2052||椅子に座り足を組み、膝上にカップを載せて新聞を読む、過剰に爽やかな朝を演出する男の姿があった。|A man is reading the newspaper in a chair, legs crossed with his cup perched on top of his knees. The epitome of an ideal morning.
+seen03000:2053||朝っぱらからゲンナリする絵だ…。|I can't believe I have to deal with this sickening sight right off the bat...
+seen03000:2055|Sakuya|「おや、おはようございます与太郎君」|"And a good morning to you, Yotarou."
+seen03000:2057|Kotarou|「こたろうですけどね」|"It's Kotarou."
+seen03000:2059|Sakuya|「食事はちはやさんが起きてからにしましょう。それまでは適当にくつろいでいてください」|"We shall have breakfast once Lady Chihaya wakes up. You are free to wander about until then."
+seen03000:2061|Kotarou|「あーい」|"A'ight, sure."
+seen03000:2062||テレビでも見ていよう。|Guess I'll watch TV.
+seen03000:2064|Kotarou|「ふむ…」|"Hmm..."
+seen03000:2065||昨日が早寝だったせいで、いつもよりかなり早い時間に起きてしまったようだ。|I woke up pretty early this morning because of how quickly I fell asleep last night.
+seen03000:2067|Kotarou|「お…アニメの再放送…」|"Oh... Anime reruns..."
+seen03000:2068||小学校の頃はこういうの見てから学校行ってたなあ。|I used to watch these before going to school back in the day.
+seen03000:2070|Kotarou|「俺起きたのだいぶ早いみたいなんだけど、ちはやってどれくらいで起きてくるん？」|"I know I'm up early, but what time does Chihaya usually get up?"
+seen03000:2071||キッチンで作業している咲夜に訊く。|I ask Sakuya as he's working in the kitchen.
+seen03000:2072||なんかかしゃかしゃ音がする。朝ごはんでも作ってるんだろう。|I hear some rustling, so he must be making breakfast.
+seen03000:2074|Kotarou|「…おーい」|"...Hello?"
+seen03000:2076|Sakuya|「聞こえてますよ」|"I can hear you."
+seen03000:2077||音が止まる。|The sounds stop.
+seen03000:2079|Kotarou|「で、何時くらいよ」|"Well, what time does she get up?"
+seen03000:2081|Sakuya|「さあ？　いつもならもう少し遅いですが、何分ちはやさんの活動はランダム要素が多いもので」|"Who knows? Lady Chihaya usually gets up a bit late, but it all depends on what she did the previous day. It's random, essentially."
+seen03000:2083|Kotarou|「まあ気まぐれね…」|"I can totally see that..."
+seen03000:2085|Sakuya|「さすがにミーティングがあるとなればそろそろ降りてくるかと思いますが…」|"Still, she should be coming down since there is a meeting today..."
+seen03000:2087|Chihaya|「ふあー、おあよーございますー」|"Good morning..."
+seen03000:2088||がちゃ、とドアが開いて気まぐれお嬢様が下りてきた。|The door clicks open, and out comes the whimsical princess.
+seen03000:2090|Kotarou|「よ、おはよ」|"Hey, morning."
+seen03000:2091||ぼさぼさ頭でパジャマ姿のちはやに挨拶。|I greet Chihaya while she's still in her crumpled pajamas.
+seen03000:2093|Chihaya|「………」|"......"
+seen03000:2095|Chihaya|「………！！！」|"...!"
+seen03000:2096||びたーん、とドアを閉める。|The door slams shut.
+seen03000:2098|Sakuya|「清清しい朝ですね。早速嫌われているご様子で」|"She hates you already. What a wonderful morning."
+seen03000:2100|Kotarou|「いやー」|"Give me a chance."
+seen03000:2102|Chihaya|「…おはようございます」|"...Good morning."
+seen03000:2104|Kotarou|「なんか偉くきっちりしてきたな」|"You look a bit tidier than before."
+seen03000:2106|Chihaya|「いつも通りです」|"This is how I always look."
+seen03000:2108|Sakuya|「…ちはやさん、瑚太朗君相手ならばそんなにお気を使わなくとも」|"...Lady Chihaya, there is no need for you to be so considerate with Kotarou."
+seen03000:2110|Chihaya|「は、はいっ！？」|"Wh-What?!"
+seen03000:2112|Chihaya|「………」|"......"
+seen03000:2114|Chihaya|「ど、どういう意味です」|"A-And what do you mean by that?"
+seen03000:2116|Sakuya|「はあ。瑚太朗くん如きに気など使ってもしょうがないという意味ですが」|"I mean that it's quite pointless to show any consideration to someone like Kotarou."
+seen03000:2118|Kotarou|「ちはや的には『気を使うような堅い仲じゃない』って意味に捉えたんじゃないかと」|"I think Chihaya considers me close enough that she doesn't have to show consideration for me."
+seen03000:2120|Sakuya|「ハハハまさかそんな」|"Hahaha. You jest."
+seen03000:2122|Chihaya|「も、もーっ！　咲夜は黙っててくださいッ！！」|"Ugh! Sh-Shut up, Sakuya!"
+seen03000:2124|Sakuya|「な…！！」|"Wha...?!"
+seen03000:2125||突如、執事の周囲のみに冬が訪れた。|Suddenly, a cold winter wind blows around the butler.
+seen03000:2127|Sakuya|「………」|"......"
+seen03000:2129|Kotarou|「あの、基本こいつと仲の悪い俺が見ても、可哀想なくらいショック受けてますけど」|"We never really got along, but even I can't help feeling sorry for you at this point."
+seen03000:2131|Chihaya|「あ、ああ…言い過ぎました。早くご飯が食べたいので咲夜お願いします」|"S-Sorry... I said too much. I would like to have breakfast as soon as possible, please. Get to it, Sakuya."
+seen03000:2133|Sakuya|「は、はっ、ただいま…」|"R-Right away..."
+seen03000:2134||涙をかみ締めながらキッチンへ向かう。|Sakuya heads to the kitchen while fighting back tears.
+seen03000:2136|Kotarou|「めんどくせえな、お前んとこ…」|"You are such a pain to take care of..."
+seen03000:2138|Chihaya|「瑚太朗が余計なこと言うからです」|"It's because you keep shooting your mouth off."
+seen03000:2140|Kotarou|「へいへい」|"Uh-huh, sure."
+seen03000:2141||というわけで朝食。|And so, it's time for breakfast.
+seen03000:2143|Kotarou|「お、ホットケーキね」|"Oooh, hotcakes."
+seen03000:2145|Sakuya|「本日はパンケーキとミネストローネにしてみました。瑚太朗君は水とティーとミルク、どちらがよろしいですか？」|"Today, we are serving pancakes and minestrone. What would you like with it, Kotarou? Water, tea, or milk?"
+seen03000:2146||なんとなくパンケーキって言い方がキザでむかつく。|It kind of annoys me how he insists on calling them pancakes.
+seen03000:2148|Kotarou|「じゃ、牛乳」|"I'll take milk."
+seen03000:2150|Sakuya|「冷蔵庫にありますよ」|"It's in the fridge."
+seen03000:2152|Kotarou|「出してくれるんじゃねえのかよ！」|"You're not going to serve it to me?!"
+seen03000:2154|Sakuya|「当家の朝食はティーと決まっておりまして」|"We always have tea for breakfast in this household."
+seen03000:2156|Chihaya|「朝はあったかい紅茶がいいですねえ」|"Nothing beats a hot cup of tea in the morning."
+seen03000:2158|Kotarou|「あ、そ…」|"I see..."
+seen03000:2159||冷蔵庫（でかい）の中からビン入りの牛乳を取り、席に戻る。|I take a bottle of milk out of the (huge) fridge and return to my seat.
+seen03000:2161|Kotarou|「ティーカップで牛乳ってのも落ちつかねえなあ」|"Drinking milk out of a teacup feels... wrong."
+seen03000:2162||思わず音がしないように飲んでしまう。|I end up drinking it without making a sound.
+seen03000:2164|Chihaya|「別にいつも通りでいいんじゃないです？」|"This isn't how you have your milk in the morning?"
+seen03000:2166|Kotarou|「ラッパ飲みだが、いいか？」|"I drink straight out of the carton. You really want me to help myself?"
+seen03000:2168|Sakuya|「………」|"......"
+seen03000:2170|Kotarou|「しませんとも」|"Yeah, didn't think so."
+seen03000:2171||さて、食うか。|Right, let's dig in.
+seen03000:2173|Kotarou|「むう…」|"Hrmp..."
+seen03000:2174||フォークとナイフでホットケーキを切り分ける。|I cut the hotcakes with a fork and knife.
+seen03000:2175||なんだろう、これは。|What is this thing?
+seen03000:2176||フツーに見た目はホットケーキっぽいんだが、切り口がとてもホットケーキっぽくない。|It looks like an ordinary hotcake, but it doesn't cut like one.
+seen03000:2177||なんと表現すればいいか困るんだが、例えるなら少し固いオムレツだ。|It's hard to describe, but the texture feels like a slightly stiff omelette.
+seen03000:2178||口に運ぶ。|I put it in my mouth.
+seen03000:2180|Kotarou|「むうっ…！！」|"Mmm...!"
+seen03000:2181||とろけた。|And it immediately melts.
+seen03000:2183|Kotarou|「うめえよ！！」|"It's delicious!"
+seen03000:2185|Chihaya|「なんでキレてるんですか」|"You sound so excited."
+seen03000:2187|Kotarou|「くそ…腹立つくらいうめえ。なんだこれ。なんでこんなにとろけて混ざってふくよかな甘味なんだよ！！」|"Dammit... It's annoyingly good. What is this? Sweetness is spreading as fast as it melts!"
+seen03000:2189|Sakuya|「そういう作り方をしたからですよ。ポイントはヨーグルトです」|"That's because I made it that way. Yogurt is the key."
+seen03000:2191|Kotarou|「マジかよ！」|"Really?!"
+seen03000:2193|Sakuya|「レシピはまず…」|"First off..."
+seen03000:2194||咲夜がなにやら語り始めたが、全く耳に通さず、ひたすら食い続けた。|Sakuya starts prattling on about the recipe, but I can't hear any of it. I'm too preoccupied with the food.
+seen03000:2195||瞬時に食べ終わってしまった。|I finish my plate in a flash.
+seen03000:2197|Kotarou|「足りねえ！　おかわり！！」|"Not enough! More!"
+seen03000:2199|Kotarou|「くそう、お前にこう言わなきゃいけないから腹立つ」|"Ugh, it pisses me off that I'm asking YOU for more."
+seen03000:2201|Sakuya|「残念ながら今日はそれだけですよ」|"Unfortunately, that is all I made this morning."
+seen03000:2203|Chihaya|「ふぁと、ふぉうすふぉひふぉちふいてふぁべてふだふぁい」|"Hou heed ho heat hore hlowly."
+seen03000:2205|Kotarou|「すげえ勢いでお前に言われたくない感じなんだけどさ…」|"I don't wanna hear that from you..."
+seen03000:2206||もぐもぐしおってからに…。|I can barely make out what you're saying anyway...
+seen03000:2208|Chihaya|「もぐもぐ」|"Munch, munch."
+seen03000:2209||すげえ！　もぐもぐって音が現実に存在した！！|Her chewing noises sound like something out of a cartoon!
+seen03000:2211|Kotarou|「…私ダイエット中だからちょっとあげるー、とか気を使ってくれることはありませんか」|"...I thought you were gonna share some of yours after claiming you were on a diet or something."
+seen03000:2213|Chihaya|「ふぁい？」|"Hwuh?"
+seen03000:2214||どぷどぷとホットケーキに蜂蜜を追加しながら答える。|Chihaya glances at me while pouring more honey on her hotcakes.
+seen03000:2216|Sakuya|「ちはやさんはきちんとバランスの取れた食事で節制を行っておりますから」|"Lady Chihaya's meals are perfectly constructed to provide a well-balanced diet."
+seen03000:2218|Kotarou|「嘘つけよ…」|"I don't buy it..."
+seen03000:2219||節制してるヤツがホットケーキに死ぬほど蜂蜜かけたり、ぽてこ一袋丸々平らげたりしねえよ。|Unless your idea of balance is hotcakes drenched in honey and snacks whenever she pleases.
+seen03000:2221|Kotarou|「うーむ…」|"Hmmm..."
+seen03000:2222||だが、こいつの腕を見ても、いつももぐもぐしてるヤツとは思えない細さだ。|Still, her arms are so slender that I can't imagine her gorging herself.
+seen03000:2224|Kotarou|「………」|"......"
+seen03000:2225||ぷに。|*poke*
+seen03000:2227|Chihaya|「ひんっ」|"Egh!"
+seen03000:2228||二の腕をつつく。|I poke her biceps.
+seen03000:2230|Kotarou|「やはりここはぷについて…|"Okay, it's a little soft here...
+seen03000:2231||ぶばっ！！」| Pwah!"
+seen03000:2233|Chihaya|「な・に・触るんですかぁーーーッ！！」|"Who said you could touch me!"
+seen03000:2234||脳天への一撃で、テーブルに俺の顔面が叩きつけられる形で朝食の時間は終了となった。|Breakfast ends with my face smashed squarely into the table.
+seen03000:2236|Sakuya|「さて、では早速向かいましょうか」|"All right. Let's head out."
+seen03000:2238|Kotarou|「ミーティング？」|"To the meeting?"
+seen03000:2240|Sakuya|「ええ」|"Yes."
+seen03000:2242|Chihaya|「うー…めんどくさいですねえ…」|"Ugh... It's such a pain."
+seen03000:2244|Kotarou|「めんどくさいもんなのか…」|"That bad...?"
+seen03000:2246|Chihaya|「基本話聞くだけなんですよー」|"You just sit there and listen for the most part."
+seen03000:2248|Kotarou|「ふーん…」|"Uh-huh..."
+seen03000:2250|Kotarou|「ってか、ちはやは制服で行くん？」|"You're going in your uniform, Chihaya?"
+seen03000:2252|Sakuya|「正装ですから」|"It's a formal occasion."
+seen03000:2254|Kotarou|「正装？　俺スーツとかのほうがいいのかな」|"Formal? Should I be wearing a suit?"
+seen03000:2256|Sakuya|「学生の正装は制服かと」|"A student in uniform is formal enough."
+seen03000:2258|Kotarou|「なるほど。そういや葬式とかもそうだな」|"I see. I guess you could wear a uniform to a funeral."
+seen03000:2260|Sakuya|「ちなみに私の正装はこちらになりますので」|"By the way, this is what I do for formal wear."
+seen03000:2261||きゅ、とタイを絞め直す。|Sakuya pulls up his tie.
+seen03000:2263|Kotarou|「…ま、いいんじゃないの」|"...Sure, that works."
+seen03000:2264||いちいち突っ込んでたらキリがねえ。|We'll never leave if I take issue with every little thing.
+seen03000:2265||移動は車。|We make our way by car.
+seen03000:2266||運転手は雇われた人のようで、挨拶以外は全くしゃべることはない。|The chauffeur seems to be a private driver, and he doesn't say much save the initial greetings.
+seen03000:2267||車内は無言で、異様な緊張感が…。|It feels strangely tense in this quiet car...
+seen03000:2269|Chihaya|「………」|"......"
+seen03000:2270||…ちはやが窓の外を膝立ちで見ているせいで、そういうのはなかった。|...Although Chihaya breaks the tension by getting up on her knees and looking out the window.
+seen03000:2272|Kotarou|「何なんだ。おしりこっちに突き出してるってのはスカートめくってくれって事か？」|"Are you asking me to flip your skirt with the way you're poking your butt at me?"
+seen03000:2274|Chihaya|「ち、ちがいますっ！！」|"N-No!"
+seen03000:2276|Sakuya|「ハハハ殺しますよ」|"Hahaha. I will kill you, you know."
+seen03000:2277||…助手席からは異様な殺気が。|...I feel a strange murderous intent from the passenger seat.
+seen03000:2279|Kotarou|「ん？」|"Hm?"
+seen03000:2280||車はかなり大仰な施設に入っていく。|The car enters a large facility.
+seen03000:2282|Kotarou|「ここ？」|"This the place?"
+seen03000:2284|Chihaya|「はい。日本マーテル会日本支部です」|"Yes. This is the Japanese branch of the Japanese Martel Group."
+seen03000:2286|Kotarou|「そりゃ日本の会なのに日本支部なのか…」|"I'm surprised the Japanese Martel Group would need a separate Japanese branch..."
+seen03000:2288|Sakuya|「ちはやさん。マグナ・マーテル会日本支部です」|"Lady Chihaya, this is the Japanese branch of the Magna Martel Group."
+seen03000:2290|Sakuya|「日本マーテル会は通称ですよ」|"People call it the Japanese Martel Group for short."
+seen03000:2292|Chihaya|「そ、そうでしたそうでした」|"O-Oh. I see."
+seen03000:2294|Kotarou|「説明間違えられると困るんですけどね…」|"You can't screw up the explanation of something that important..."
+seen03000:2296|Kotarou|「…マグナ・マーテル会…」|"...The Magna Martel Group..."
+seen03000:2297||聞いたことがある。|I've heard of it before.
+seen03000:2298||というか、よく耳にしていた。|Many times, actually.
+seen03000:2299||両親が通う集会。そこにあった文字。|This is the meeting my parents attend. I recognize the logo from their letterhead.
+seen03000:2300||…家にだって、資料やなんやらがいくつもあった。|...There's a few documents bearing their name back home.
+seen03000:2301||小さい頃には集会に連れて行かれたこともある。|I think they even dragged me to a meeting once.
+seen03000:2302||…ただ、両親に対して反抗心の塊だった頃の俺は、何を言われても反発しかしなかった。|But as I was in my rebellious phase... I fought back with every ounce of my soul.
+seen03000:2303||そもそも、わざわざこの風祭に移り住んでくるような人たちだ。環境とかそういう関連について、心底真面目に考えていたんだろう。|They were the kind of people who moved to Kazamatsuri. They must be deeply concerned about the environment.
+seen03000:2304||ただ、それだけに俺は家で孤独だった。|As a result, I was left alone at home.
+seen03000:2305||うちの両親はそろってサラリーマンだ。|My parents are both office workers.
+seen03000:2306||ただ、数学関係の研究職であるということは知っているが、その内容なんて聞いた事もない。|I know they work in some kind of science lab, but I never followed up on the details.
+seen03000:2307||その程度にしか親子の繋がりがないのか、と真面目に考えた時期もあった。|There was a time when I contemplated my lack of parental bonds.
+seen03000:2308||だが、改善されることもなく今に至っている。それが気楽でもあったんだが。|Those bonds have not improved at all since then. It's easier that way, though.
+seen03000:2309||はっきり言って、俺は両親が好きじゃない。|Honestly, I never liked my parents anyway.
+seen03000:2310||故に、俺はこの文字列に対しても、少しばかりの反発心を覚えていた。|Just looking at the name stirs up some bad memories.
+seen03000:2312|Chihaya|「瑚太朗？」|"Kotarou?"
+seen03000:2314|Kotarou|「あ、いや…どんなことする会だっけ」|"Uh, it's nothing... So, what kind of group is it?"
+seen03000:2315||…自然と、ごまかしていた。|...I immediately change the subject.
+seen03000:2317|Sakuya|「ナポリに本部を構える環境保護団体です」|"It's an environmental protection group based in Naples."
+seen03000:2319|Sakuya|「内実はいろいろありますが…」|"I can go into the details, but..."
+seen03000:2321|Sakuya|「まあ、魔物を使ったり敵と戦ったりもしている会ですね」|"Basically, they're an organization that fights their enemies with familiars."
+seen03000:2323|Kotarou|「あっさり言うね…」|"How very frank of you..."
+seen03000:2324||冗談にしか聞こえない。|It sounds like a joke.
+seen03000:2325||…けど、冗談じゃないのはわかっていた。|...But I know that it isn't.
+seen03000:2326||両親はそんなこと、知ってるんだろうか？|Did my parents know?
+seen03000:2327||多分、知らない。|Probably not.
+seen03000:2329|Kotarou|「なんか、俺が知ってるのだと科学団体めいたものだったんだけど」|"I just know them as some kind of science organization."
+seen03000:2331|Sakuya|「いえ、環境保護は実際に行っていますし」|"Well, they are quite intent on protecting the environment."
+seen03000:2333|Sakuya|「ちはやさんも街の植樹活動、ゴミ拾いなどには積極的でした」|"Even Lady Chihaya actively partakes in the planting of trees and disposing of trash in the city."
+seen03000:2335|Chihaya|「昔は良くやりましたねえ」|"I used to do a lot of that stuff."

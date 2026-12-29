@@ -1,0 +1,300 @@
+seen01016:6||がば、と起き上がる。|And so, I jump out of bed.
+seen01016:7||体が軽かった。|My body feels very light.
+seen01016:9|Kotarou|（今日は…）|(Today...)
+seen01016:11|Kotarou|（なにか、ネタ集めでも出来たらいいが…）|(It'd be nice if I could discover a clue or two.)
+seen01016:12||今の俺には目標がある。|Finally, a goal in life.
+seen01016:14|Kotarou|「よし」|"Okay."
+seen01016:15||それは、何よりも肉体を躍動的にする原動力だった。|A goal is the strongest motivational force one's body could ever ask for.
+seen01016:16||教室で、今までにストックしたネタを確認してみた。|In the classroom, I look over the clues I've already accumulated.
+seen01016:18|Kotarou|「うーむ」|"Hmm."
+seen01016:19||面白そうなものはいくつかある。|Some of them seem pretty interesting.
+seen01016:20||だが…勝つためには、もう少し選択肢が欲しい。|But... to prevail, I'll have to widen my options.
+seen01016:22|Kotarou|「学校ネタって結構あるんだよな…」|"A lot of weird things seem to be happening in this school."
+seen01016:23||まずはそのあたりを探ってみるのもいいかもしれない。|I should probably investigate it from that angle.
+seen01016:24||それなら俺一人でも、日常的に気を配って探していけばいい話だ。|I may be able to discover something new just by being more alert as I go about my normal day.
+seen01016:26|Ohtori|「何見てるんです？」|"What are you looking at?"
+seen01016:28|Kotarou|「ああ、ネタだ」|"My clues."
+seen01016:30|Ohtori|「はあ」|"Oh..."
+seen01016:32|Kotori|「なんか本当にやる気ね、瑚太朗君」|"You seem really motivated lately, Kotarou."
+seen01016:34|Kotarou|「そうだな…それが部活パワーじゃないのか？」|"Yeah... That's what happens when you belong to a club, I guess."
+seen01016:36|Ohtori|「よくわかりませんけどー」|"I can't say I understand."
+seen01016:37||大体、今だって鳳から俺に話しかけてきたんだ。|As an example, Ohtori addressed me on her own today.
+seen01016:38||気まずいヤツとも仲良くなることが出来る。それこそ部活パワーの力に他ならない。|Clubs have the power to mend awkward relationships.
+seen01016:39||小鳥だって、部活をはじめてから毎日学校に来てくれている。|Kotori has been coming to school every day since joining, too.
+seen01016:40||ビバ、部活パワー。|Viva the Club!
+seen01016:41||休み時間。|During lunch break...
+seen01016:42||ちょっとネットのチェックもしたい。部室に行ってみよう。|I want to check something on the Internet, so I head to the club room.
+seen01016:43||…誰かいるかな？|...I wonder if anyone's there.
+seen01016:44||まあ、誰もいなくても、本とか色々いっぱいあったし暇つぶしにはなりそうだ。|Well, even if there isn't, there's lots of books and other stuff there to keep me entertained. It's not like I'll be bored.
+seen01016:45||とりあえず入ってみることにする。|I enter the room.
+seen01016:48|Kotarou|「誰もいない…かな？」|"No one's here... I guess?"
+seen01016:49||と思ったら、いた。|Or so it seems at first, but...
+seen01016:52|??|「………」|"......"
+seen01016:53||その男は本を片手に構え、こちらを見ていた。|A man stares at me, holding a book in one of his hands.
+seen01016:54||窓の外の光から逆光になり、姿が暗く見える。|He stands in front of the window, shadows obscuring his features.
+seen01016:55||すぐに目が慣れてくると、眼鏡を掛けた、男の俺から見ても『整った』という形容がふさわしい顔立ちが鮮明になってくる。|As my eyes adapt to the dim light, I make out a handsome (even from a straight guy's perspective) face, with glasses hanging on their nose.
+seen01016:56||厳かで、うっすらと冷たい雰囲気。|The guy has a solemn and somewhat cold air about him.
+seen01016:57||男の印象は例えるなら、誰もいない雪の教会に似ていた。|He reminds me of an empty church in the middle of winter.
+seen01016:58||男はすぐに視線を本に戻す。|His gaze returns to his book.
+seen01016:59||誰だ？|Who is he?
+seen01016:60||この学校では見たことがない。|I've never seen him around school before.
+seen01016:62|Kotarou|「ねえ」|"Hey."
+seen01016:64|??|「………」|"......"
+seen01016:65||無視された。|He ignores me.
+seen01016:67|Kotarou|「誰？　オカ研の人？」|"Who are you? Are you part of the Occult Research Society?"
+seen01016:69|??|「………」|"......"
+seen01016:71|Kotarou|「おーい」|"Hey?"
+seen01016:73|Kotarou|「聞いてるんだけど…」|"I'm talking to you..."
+seen01016:75|Kotarou|「あ、先輩の人？　だったら敬語じゃなくてごめんなさい」|"Are you a senior? I'm sorry for coming off as rude, if that's the case."
+seen01016:77|Kotarou|「シカトっすか」|"Are you ignoring me?"
+seen01016:79|Kotarou|「挨拶くらいしてくれませんかー」|"You could at least say hello, you know."
+seen01016:81|Kotarou|「………」|"......"
+seen01016:83|Kotarou|「ねえってば」|"Hellooo?"
+seen01016:84||ブンブンと手を振ってみる。|I wave at him.
+seen01016:85||と、再び視線がこっちへ。|He finally looks at me again.
+seen01016:87|??|「こんにちは」|"Hello."
+seen01016:89|Kotarou|「………」|"......"
+seen01016:90||瞬間、氷が融解したような気が。|It feels like the ice melts instantly.
+seen01016:92|Kotarou|「…あ、ああ、こんにちは」|"...Ah, yeah. Hello."
+seen01016:94|??|「そして、かえりなさい」|"And... go back."
+seen01016:95||その言葉すら、一瞬耳から頭に抜けていかなかった。|For a moment, I can't understand what he means.
+seen01016:96||ワンテンポ遅れて、脳まで到達する。|My brain finally catches up after a bit.
+seen01016:97||…かえりなさい？|...Go back?
+seen01016:98||『おかえりなさい』ってことだろうか。|Did he mean "go to the back"?
+seen01016:100|Kotarou|「はあ…ただいま」|"Oh... Sure, I guess."
+seen01016:101||思わずそう答えてしまう。|I respond reflexively.
+seen01016:102||その言葉に満足したのか、男は視線を本に戻す。|Satisfied by my response, the man returns his gaze to the book.
+seen01016:103||…いったいなんなんだろう、この男は。|(...What's up with this guy?)
+seen01016:104||メンバーの誰かの知り合いだろうか。|(Does he know one of the other club members?)
+seen01016:105||何の理由もなく、こんなところにいるわけはないと思うけど…。|It's a bit hard to believe he'd just randomly hang out in a place like this.
+seen01016:106||なんだか近寄り難い気がするので、離れたところに座ることにした。|He feels a bit hard to approach, so I sit some distance away.
+seen01016:108|Kotarou|「………」|"......"
+seen01016:110|??|「………」|"......"
+seen01016:111||気がつけばこっちを見ている。|I realize he's looking at me again.
+seen01016:112||ていうか、にらまれてる、に近い。|Or rather... glaring at me.
+seen01016:114|??|「何を？」|"What is the meaning of this?"
+seen01016:116|Kotarou|「はい？」|"Huh?"
+seen01016:117||端的過ぎる質問に素っ頓狂な返事をしてしまう。|I have no idea what's going on at all.
+seen01016:119|Kotarou|「何を、とは？」|"The meaning of what?"
+seen01016:121|??|「何をしているのですか」|"Would you be so kind as to tell me what you are doing here?"
+seen01016:123|Kotarou|「はあ、別に何も…」|"Uh... Nothing in particular?"
+seen01016:125|??|「あなたは先ほどの会話をなんと？」|"Did you forget our previous conversation?"
+seen01016:126||だから端的過ぎるって。|Damn, this guy has to learn to speak a bit more clearly.
+seen01016:128|Kotarou|「えーと…」|"Um..."
+seen01016:130|Kotarou|「お帰りなさいといわれたから、ただいまと」|"You said 'go to the back', and I said 'sure'."
+seen01016:132|??|「ふむ…」|"......"
+seen01016:134|??|「そうですか、これは言葉足らずでした」|"I see. It seems I wasn't clear enough."
+seen01016:136|Kotarou|「や、お互いに」|"Haha, I guess we both weren't!"
+seen01016:138|??|「私は言葉のそのままの意味で言ったつもりです」|"I meant it literally."
+seen01016:140|??|「つまり帰れと、ここは部外者が立ち入っていい場所ではありませんよ」|"I was asking you to leave. This is not a place for an outsider."
+seen01016:142|Kotarou|「えぇー」|"Excuse me?"
+seen01016:143||いきなりんなこと言われても。|Wait a second, my dude.
+seen01016:144||ていうか、この人誰？　むしろこいつのほうが部外者じゃない？|First off, who is he? If anyone's the outsider here, it's him.
+seen01016:145||生徒会の役員かなんかで、この部を潰しに来た？|Oh. Maybe he's from the student council, on an errand to disband our mostly illegal club.
+seen01016:146||なんか、そんな雰囲気はある。|Yeah, he looks like the type.
+seen01016:147||でも、そもそもこの人この学校で見かけたことすらない気がするんだけど。|That said, I've never seen him around before now.
+seen01016:148||…そういや、そうだ。こんな独特の雰囲気の男がいたら、なんかで目にして印象に残るだろう。|...And it's really unlikely I'd forget someone so distinct-looking, anyway.
+seen01016:150|Kotarou|「あんた、誰だよ」|"Who the hell are you?"
+seen01016:152|??|「そんな瑣末なことはどうでもいいでしょう。帰れと言っているのです」|"That is of little significance. I am asking you to leave."
+seen01016:154|??|「人が静かに本を読んでいるというのに、邪魔をするのは無神経だとは思いませんか」|"Do you not find it unseemly to interrupt someone silently reading a book?"
+seen01016:156|Kotarou|「えぇ…」|"Huh?"
+seen01016:157||さっきの印象。|Okay, I take back what I said earlier.
+seen01016:158||『厳かで、うっすらと冷たい雰囲気』。|The part about the guy having a solemn and somewhat cold air about him.
+seen01016:159||ありゃ、嘘だ。厳かって感じではない。態度は柔らかいし、紳士的ですらある。|This dude isn't solemn at all. He's on the mild and flexible side if anything, kinda reminding me of an English gentleman.
+seen01016:160||でもやっぱり、冷たい。|My guess about him being cold is right on the money, though.
+seen01016:161||と、がらら、とドアが開いた。|The door suddenly opens behind me.
+seen01016:163|Akane|「…あら」|"...Oh."
+seen01016:164||魔女様、登場。|The witch ascends to the stage.
+seen01016:166|Akane|「珍しいわね。男子がふたり、こんなところまで」|"Quite unusual to see two boys in this place."
+seen01016:168|??|「これはお嬢様。ご機嫌麗しゅう」|"Milady. I am glad to find you in good spirits."
+seen01016:170|Akane|「………？」|"...?"
+seen01016:172|Akane|「ああ…確かあなたは」|"Oh... If memory serves, you were..."
+seen01016:174|??|「ええ、そうです」|"Indeed, I am."
+seen01016:176|Akane|「そうだったわね」|"I see."
+seen01016:178|??|「その通りです」|"Indeed."
+seen01016:180|Akane|「じゃ、その辺でくつろいでて」|"Well, I suppose you should go ahead and find something to occupy yourself with."
+seen01016:182|??|「はい、そうさせていただきます」|"If that is your command."
+seen01016:183||ナチュラルに書架へ戻る男。|The guy returns to the bookcase as though nothing happened.
+seen01016:185|Kotarou|「待て待て待て」|"Wait a second."
+seen01016:187|Akane|「何？」|"What?"
+seen01016:189|Kotarou|「何って言われてもこっちが困る。誰だよこいつ」|"Don't 'what' me! Who's this guy?!"
+seen01016:191|??|「こいつとは失礼ですね。部外者といえばあなたのほうがよほど部外者です」|"It appears as though no one has taught you manners. You are the outsider here, not myself."
+seen01016:193|Kotarou|「え、なに？　リアル知り合い？」|"Huh? Is he your acquaintance, for real?"
+seen01016:195|Akane|「何を持ってリアルなのかわからないけど、知り合いは知り合いね」|"I don't know what you mean by 'for real', but you could say he is an acquaintance of an acquaintance of sorts."
+seen01016:197|Kotarou|「えぇ…」|"Huh."
+seen01016:199|Kotarou|「でもこいつ学校の制服着てるけど、俺一回も見たことないよ？」|"He's wearing our school's uniform, but I haven't seen him before."
+seen01016:201|??|「でしょうね」|"I suppose you wouldn't have."
+seen01016:203|Kotarou|「でしょうねって、やっぱりそっちが部外者じゃん」|"And why do you suppose that? Cause you're not actually a student here, right?"
+seen01016:205|Akane|「待って、あなたも転校してきたんじゃないの？」|"Wait. Didn't you transfer to our school?"
+seen01016:207|??|「いいえ？　今更学び舎通いしたところで得るものなどないでしょうから」|"No. It's not like there is anything new for me to learn."
+seen01016:209|Kotarou|「それを部外者って言うんだが」|"And you're calling me an outsider, huh."
+seen01016:211|Akane|「…そうねぇ…」|"I see..."
+seen01016:213|Akane|「あ、じゃあその制服は？」|"Hm, but what about your uniform then?"
+seen01016:215|??|「これはちはやさんのものです」|"I borrowed it from Lady Chihaya."
+seen01016:217|Kotarou|「はい？」|"Huh?"
+seen01016:218||ちはや？|Chihaya?
+seen01016:220|??|「発注書になぜか私のプロフィールを書いて出してしまったようです。だから今は別の制服を着てるでしょう」|"I do not know how, but she happened to fill in my measurements when she ordered the uniform. That's the reason she is currently still wearing the uniform of her previous school."
+seen01016:222|Kotarou|「あー」|"Oh..."
+seen01016:224|Akane|「違和感ないのはありがたいけど…あんまり好ましくないわね」|"It's convenient that it helps you to blend in, but I'm not certain how I feel about it."
+seen01016:226|??|「そうですか？　私は割と気に入っておりますが」|"Is that so? I have to say I do like it myself."
+seen01016:228|Akane|「…あらそう…それは良かったわね…」|"I see. Well, good for you then."
+seen01016:229||会長殿も、この男は苦手な様子だ。|It doesn't seem like our club president likes this guy much.
+seen01016:231|Kotarou|「え、この人どういう人なの？」|"Uh... so who IS this guy?"
+seen01016:233|Akane|「ちはやの…えーと」|"He's Chihaya's... uh... something..."
+seen01016:235|??|「兄です」|"I'm her brother."
+seen01016:237|Akane|「だそうよ」|"Apparently."
+seen01016:239|Kotarou|「へー」|"Hmm."
+seen01016:240||あんまり似てないな。|They don't look alike at all.
+seen01016:242|Akane|「とりあえず、やっぱりここにいられたら色々まずいと思うの。出て行ってくれない？」|"In any case, I don't think it's a good idea for you to be here right now. I would appreciate if you could leave as soon as possible."
+seen01016:243||追い出しにかかった。|Hehe, she's trying to force him out.
+seen01016:245|??|「それはお断りします」|"I have to refuse."
+seen01016:247|Akane|「………」|"......"
+seen01016:248||お嬢様、かちーん。|I can almost hear the sound of the vein popping in her head.
+seen01016:250|Akane|「お願いしてるんじゃないの。命令よ」|"I'm not asking you. It's an order."
+seen01016:252|??|「これは異なことを。ここではお嬢様はお嬢様でしかありませんよ？」|"You say the oddest of things. I thought that you were just a schoolgirl here."
+seen01016:253||にっこり笑ったまま。|He says that with a gentle smile.
+seen01016:255|Akane|「へえ、そうなの」|"Oh, is that a fact..."
+seen01016:256||こっちもにっこり。|Akane gives him a gentle smile as well.
+seen01016:258|??|「ああ、でしたらお茶でも淹れましょうか？　こちらは私の好意ということで」|"Indeed. As such, would you like me to make some tea? It is the least I could do."
+seen01016:260|Akane|「結構よ。『部外者』の出した飲食物は喉を通さないことにしているの」|"No, thank you. I avoid putting anything made by... outsiders into my mouth."
+seen01016:262|??|「それは残念」|"That is most unfortunate."
+seen01016:264|Akane|「ほほほ」|"Hohoho."
+seen01016:266|??|「フフフ」|"Hahaha."
+seen01016:268|Akane|「ほほほほほ」|"Hohohohoho."
+seen01016:270|??|「フフフフフ」|"Hahahahaha."
+seen01016:272|Kotarou|「ひいっ」|"Eek!"
+seen01016:273||なんかこの空気怖いんですけどっ。|These two are terrifying.
+seen01016:274||出てった方がいいのか…！？|Maybe I should leave...
+seen01016:275||でもなんか動くのも怖い気がする…。|But I feel too scared to move.
+seen01016:277|Ohtori|「あれー、なんか多いです？」|"Huh? It looks pretty crowded in here."
+seen01016:278||緊張感のない声が。|A carefree voice reaches me from the corridor.
+seen01016:280|Kotarou|「おおとりっ！　助かったっ！」|"Ohtori! Thank god!"
+seen01016:282|Ohtori|「は、はい？　なんです？」|"H-Huh? What is it?!"
+seen01016:284|??|「ちはやさん、遅かったですね」|"You took quite a while, Lady Chihaya."
+seen01016:286|Ohtori|「ああ、咲夜、来てたんですか？」|"Ah, Sakuya. You came today?"
+seen01016:288|??|「ええ」|"Yes."
+seen01016:289||名前は何？　さくや？|What did she call him? Sakuya?
+seen01016:291|Akane|「ちはや、この無礼者を早々に追い払ってちょうだい」|"Chihaya. Please show this insolent man out."
+seen01016:293|Ohtori|「はい？　まあ、じゃあ咲夜は追い払われてください」|"Huh? In that case, Sakuya, please show yourself out."
+seen01016:295|Sakuya|「承知しました。どちらへ行けば？」|"Your wish is my command. Where should I go?"
+seen01016:297|Ohtori|「校内でもぶらぶらしてたらいいんじゃないです？」|"You can hang around the school, I guess."
+seen01016:299|Sakuya|「では、そのように」|"In that case, I shall do as you say."
+seen01016:301|Akane|「ダメ」|"No."
+seen01016:303|Akane|「…目立たないようにしてちょうだい」|"Please don't attract any unneeded attention."
+seen01016:305|Ohtori|「じゃあ、目立たないように校内をぶらぶらしてきてください」|"Then, please go hang around the school without attracting unneeded attention."
+seen01016:307|Sakuya|「では、そのように」|"In that case, I shall do as you say."
+seen01016:309|Akane|「ダ・メ」|"No!"
+seen01016:311|Akane|「…もういいわ。その辺でおとなしくしててちょうだい」|"...This is getting silly. You may remain here."
+seen01016:313|Ohtori|「だそうです」|"You heard her."
+seen01016:315|Sakuya|「了解いたしました」|"Very well."
+seen01016:317|Sakuya|「では、お茶でもご用意いたしましょう」|"In that case, I shall make some tea."
+seen01016:319|Akane|「いや、だから…」|"Hey, seriously..."
+seen01016:321|Sakuya|「お嬢様はいりませんか？　いらなければちはやさんと私の分のみのご用意となりますが」|"Are you not thirsty, Milady? If that is the case, I shall only make enough for Lady Chihaya and myself."
+seen01016:323|Akane|「………わかった、淹れて」|"...I give up. Just make your stupid tea."
+seen01016:325|Sakuya|「承知いたしました」|"Very well."
+seen01016:326||疲れた表情の会長に、相変わらずにこやかな男。|I can see exhaustion on Akane's face as the man smiles gently.
+seen01016:329|Kotarou|「あれ…俺は？」|"Huh. What about me?"
+seen01016:331|Sakuya|「はい？　誰ですかあなたは？」|"Oh, excuse me. Who might you be?"
+seen01016:332||存在すら認められていなかった。|He looks right through me, as if I didn't exist.
+seen01016:334|Kotarou|「…天王寺瑚太朗と申します」|"...My name is Tennouji Kotarou."
+seen01016:336|Sakuya|「これはこれは。鳳咲夜です」|"Nice to meet you. I am Ohtori Sakuya."
+seen01016:338|Sakuya|「ではお嬢様とちはやさん、お茶を用意してきましょう」|"Well then, I shall be off to prepare tea for Milady and Lady Chihaya."
+seen01016:340|Kotarou|「あの…だから俺は？」|"What about... me?"
+seen01016:342|Sakuya|「はい？　誰ですかあなたは？　部外者はさっさと帰ったほうがいいですよ」|"Oh, excuse me. And who might you be? I am afraid we must insist that all outsiders leave the premises at their earliest convenience."
+seen01016:344|Kotarou|「…おい鳳、なんなんだこの人を人とも思わん傲岸不遜で慇懃無礼なやつは」|"...Ohtori, who's this master of passive aggression?"
+seen01016:346|Ohtori|「はい？」|"Huh?"
+seen01016:348|Kotarou|「こいつこいつ」|"This guy."
+seen01016:349||男を指差す。|I point at the guy.
+seen01016:351|Ohtori|「帰れと言われてるんだから、帰ったらいいんじゃないです？」|"He told you to leave, so why don't you?"
+seen01016:352||…そういえばこいつも大概同じだった。|...Right. I forgot that she hates me.
+seen01016:354|Sakuya|「心外ですね。私はいつでも温故知新・後生可畏をモットーとしております」|"That was uncalled for. I always strive for modesty, and I respect all human beings equally."
+seen01016:356|Ohtori|「いつもの咲夜ですよ」|"Sakuya's just acting like he always does."
+seen01016:358|Kotarou|「いや…いつものとか知らないから…」|"Um... I don't know him, in case you forgot."
+seen01016:359||知っている前提の話をされても困る。|I'd appreciate if she kept that in mind when answering my questions.
+seen01016:361|Kotarou|「お前の兄ちゃんだろ？」|"He's your brother, right?"
+seen01016:363|Sakuya|「兄ですが何か？」|"I am. Is there an issue with that?"
+seen01016:365|Ohtori|「違いますよ？　咲夜は咲夜です」|"Not really. He's just Sakuya."
+seen01016:367|Sakuya|「………」|"......"
+seen01016:369|Kotarou|「………」|"......"
+seen01016:371|Sakuya|「…コホン」|"...Ahem."
+seen01016:373|Ohtori|「あ」|"Ah."
+seen01016:375|Ohtori|「兄です」|"He's my brother."
+seen01016:377|Sakuya|「こんにちは。兄です」|"Hello. I'm her brother."
+seen01016:379|Kotarou|「そうですか」|"I see."
+seen01016:380||嘘ですね。|No way that's true.
+seen01016:382|Akane|「…ちはや」|"...Chihaya."
+seen01016:384|Ohtori|「あ、はい」|"Ah, yes?"
+seen01016:386|Akane|「あなた設定忘れてたでしょ」|"You forgot the whole setup, didn't you?"
+seen01016:388|Ohtori|「あ、いやー、そうでしょうか」|"Ah, uh... Maybe...?"
+seen01016:390|Akane|「そのうっかり悪癖は直したほうがいいわね」|"You should do something about your airheadedness already."
+seen01016:392|Ohtori|「はい…」|"I'm sorry..."
+seen01016:394|Sakuya|「ははは。ちはやさんは嘘のつけない清廉潔白な方ですから。なんら問題はありません」|"Hahaha. Lady Chihaya's lips are simply too pure to utter falsehoods. I have no issues with that."
+seen01016:396|Sakuya|「さあさ、お茶が入りましたよ。ミルクはつけますか？　砂糖は何杯ほど？」|"And with that, the tea is ready. Would you like some milk? How much sugar would you prefer?"
+seen01016:398|Ohtori|「ありがとうございますー。一杯でいいですよー」|"Thank you very much. I'm fine with one cup."
+seen01016:400|Sakuya|「ではてんこ盛り一杯」|"In that case, have the extra-large one."
+seen01016:402|Akane|「あなたの甘やかしっぷりは時に感心さえするわ…」|"At this point, I'm more impressed than shocked by how much you spoil her."
+seen01016:404|Sakuya|「お嬢様もどうぞ」|"Have some too, Milady."
+seen01016:406|Akane|「ありがと…」|"Thank you."
+seen01016:408|Kotarou|「でまあ、兄ではないと」|"This guy isn't her brother, is he?"
+seen01016:410|Akane|「他人同士が一緒に暮らしてるんじゃ、世間的に不自然ですものね」|"It would be unnatural for two strangers to live together."
+seen01016:412|Kotarou|「え、一緒に？」|"Uh. They live together?"
+seen01016:414|Ohtori|「あー」|"Ah!"
+seen01016:416|Ohtori|「そうでしたそうでした、そういう設定でした」|"That's right! That was the setup!"
+seen01016:418|Akane|「黙ってなさいうっかり魔人」|"Silence, you gaffe monster."
+seen01016:420|Ohtori|「魔人…」|"Monster..."
+seen01016:422|Kotarou|「じゃあ、なんなのこの人。内縁の妻？」|"So who's this guy? Her common-law wife or something?"
+seen01016:423||実の兄じゃなくて一緒に暮らしてるとか、変に勘ぐっちゃうんですけど。|I can't help but grow curious after learning that they're living together.
+seen01016:425|Sakuya|「妻にはなれませんね」|"I couldn't be her wife."
+seen01016:427|Kotarou|「逆ですから」|"But you could be the opposite."
+seen01016:429|Kotarou|「なに？　恋人同士とか？　ってこと」|"So what? Are you two like a couple or something?"
+seen01016:431|Ohtori|「……？」|"...?"
+seen01016:433|Sakuya|「………」|"......"
+seen01016:434||二人で顔を見合わせる。|The two look at each other.
+seen01016:436|Ohtori|「そうかー、そう見られるんですね」|"I see. So that's what it looks like."
+seen01016:438|Kotarou|「普通そう思わないか？」|"That's the most natural assumption, at least."
+seen01016:440|Sakuya|「ハハハ、これはまた短絡的な。なかなか面白い友人をお持ちのようですね、お嬢様」|"Hahaha, what a myopic way of thinking. You have some interesting friends, Milady."
+seen01016:442|Kotarou|「…だそうですけど」|"Look who's talking..."
+seen01016:444|Akane|「………」|"......"
+seen01016:445||疲れるからどうでもいい、という顔をされる。|She makes an "I don't even care anymore" face.
+seen01016:447|Ohtori|「うーん、そういうんじゃ全然ないですね」|"Hmm... We're not like that at all, though."
+seen01016:449|Sakuya|「正直に申し上げますと、私は故あってちはやさんの身の回りの世話をさせていただいているものです」|"To be completely honest, due to some private circumstances, I am responsible for looking after Ms. Chihaya's chores."
+seen01016:451|Kotarou|「え…それは執事的な何か？」|"Huh? Are you like her butler or something?"
+seen01016:453|Sakuya|「そういった認識が近いかと」|"I think that assumption wouldn't be far from the truth."
+seen01016:454||そんな人種、初めて見た。|It's my first time ever meeting someone like that.
+seen01016:455||メイドと並んで幻想上の生物だと思ってたけど、実在するんだ…。|I thought they were just mythical creatures, like maids, but this means they really do exist.
+seen01016:457|Sakuya|「そうですね…言うなれば私はちはやさんの」|"Indeed. If I had to put it into the most accurate terms, I'd say I am Lady Chihaya's..."
+seen01016:459|Sakuya|「ナイト」|"Knight."
+seen01016:461|Sakuya|「といったところでしょうか」|"More or less."
+seen01016:463|Kotarou|「…はあ、そうですか」|"...I see."
+seen01016:464||詮索する気が失せた…。|I suddenly lose any motivation to pursue this discussion further.
+seen01016:465||暖簾に腕押しってワケではないが、なんかひらひらしたのに構ってても、結局何にも得られないような気がする。|There's nothing useful I can get out of the guy no matter how hard I push him.
+seen01016:466||よく言えば飄々、悪く言ったらインマイスペーシーな感じ。|He'll lead me by the nose at best, or turn the interrogation against me at worst.
+seen01016:468|Kotarou|「ま、とりあえずこちらも鳳さんなわけね…」|"So then I guess I should call you Ohtori, too."
+seen01016:469||こういう輩は流すのが一番だと思う。|It's best not to pry too deep with these kind of folks.
+seen01016:471|Ohtori|「あー、そういえばそうですね。二人とも鳳さんになっちゃまずい気がします」|"Ah, that's right. It would be weird for you to call us both the same name."
+seen01016:473|Akane|「いいんじゃない、ちはやと咲夜で」|"Why not just go with Chihaya and Sakuya?"
+seen01016:475|Sakuya|「ハハハ、お嬢様は冗談がきつい。どこぞの馬の骨様に、ちはやさんのファーストネームを呼ばせるなどとは」|"Hahaha. You must jest, Milady. It is simply unthinkable for me to allow some nobody to call Lady Chihaya by her first name."
+seen01016:477|Kotarou|「いちいち腹の立つ野郎だなー」|"You just can't give me a break, can you?"
+seen01016:479|Sakuya|「…ふん？　とりあえずあなたの初対面の印象は最悪でした。もう少し落ち着きというものを持っていただきたい」|"...Hm? In any case, I must admit my first impression of you was quite terrible. I would appreciate if you learned how to act in a more composed manner."
+seen01016:481|Kotarou|「こっちとしてもガン無視とか最悪だったけどな」|"I can't say I was too impressed by you ignoring me, either."
+seen01016:483|Ohtori|「別にちはやでもいいですけどね」|"You can call me Chihaya. I don't care."
+seen01016:485|Sakuya|「さすがはちはやさん。どこぞの馬の骨様にも慈悲深いことで」|"As expected of Lady Chihaya; kind, even to the worst of nobodies."
+seen01016:487|Ohtori|「いえいえー」|"You're flattering me."
+seen01016:489|Kotarou|「じゃ、ちはや」|"I'll go with Chihaya, then."
+seen01016:491|Sakuya|「何を馴れ馴れしく言いますか。無遠慮選手権というものがあれば、あなたは世界トップランクの栄誉を得ることでしょうね」|"How dare you address her so casually? If there were a competition for hubris, you would, without doubt, become the champion of all the world."
+seen01016:493|Kotarou|「ホントに慇懃無礼ね、おたく」|"You really are one smug bastard, aren't you?"
+seen01016:495|Sakuya|「………」|"......"
+seen01016:497|Sakuya|「個人的にも私はあなたが嫌いです」|"I must admit that on a personal level, I quite strongly dislike you."
+seen01016:499|Kotarou|「うわあ、どっかで聞いたような台詞」|"Ugh, I feel like I've heard that before."
+seen01016:500||兄妹揃ってこいつら…。|Like brother, like sister.
+seen01016:501||あ、兄妹ではないんだっけ。|Oh wait, they aren't actually related.
+seen01016:503|Sakuya|「では、私はそろそろお暇するとしましょう」|"In any case, I believe it is about time I excused myself."
+seen01016:505|Sakuya|「ちはやさんも歓談は結構ですが、夕食には帰宅されるようにお願いします」|"I am glad you are enjoying yourself, Lady Chihaya, but I would appreciate if you could make it home by dinnertime."
+seen01016:507|Chihaya|「わかりましたー」|"I understand!"
+seen01016:509|Sakuya|「それと、お茶菓子をお持ちしていたのを忘れていました」|"Oh, and I forgot. I brought some refreshments for you."
+seen01016:510||どこからともなく菓子包みを取り出した。|He pulls a little bag out from somewhere.
+seen01016:512|Sakuya|「お嬢様もよろしければお上がりください。中身はクッキーです」|"Milady, please help yourself as well if any of them strike your fancy. There are cookies inside this bag."
+seen01016:514|Akane|「…ありがと」|"...Thanks."
+seen01016:516|Sakuya|「えーと、それから…あなたは…」|"And, ah... you..."
+seen01016:518|Sakuya|「馬ノ骨ゲス野郎君でしたか？」|"Your name was Somenobody Loserou, is that correct?"
+seen01016:520|Kotarou|「て・ん・の・う・じ・こ・た・ろ・うだ！！！」|"It's TENNOUJI KOTAROU!!"

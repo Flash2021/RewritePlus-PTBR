@@ -1,0 +1,300 @@
+sys40_mp50_01011_m00:82|Escada
+sys40_mp50_01011_m00:84|Escada
+sys40_mp50_01011_m00:86|Corredor
+sys40_mp50_01011_m00:88|Corredor
+sys40_mp50_01011_m00:90|Corredor
+sys40_mp50_01011_m00:92|Corredor
+sys40_mp50_01011_m00:94|Seguir em frente
+sys40_mp50_01011_m00:96|Seguir em frente
+sys40_mp50_01011_m00:98|Seguir em frente
+sys40_mp50_01011_m00:100|Seguir em frente
+sys40_mp50_01011_m00:123|Corredor
+sys40_mp50_01011_m00:125|Corredor
+sys40_mp50_01011_m00:127|Corredor
+sys40_mp50_01011_m00:129|Corredor
+sys40_mp50_01011_m00:131|Sala de aula
+sys40_mp50_01011_m00:133|Sala de aula
+sys40_mp50_01011_m00:135|Sala de aula
+sys40_mp50_01011_m00:137|Sala de aula
+sys40_mp50_01011_m00:139|Seguir em frente
+sys40_mp50_01011_m00:141|Seguir em frente
+sys40_mp50_01011_m00:143|Seguir em frente
+sys40_mp50_01011_m00:145|Seguir em frente
+sys40_mp50_01011_m00:160|Sala de aula
+sys40_mp50_01011_m00:162|Sala de aula
+sys40_mp50_01011_m00:164|Sala de aula
+sys40_mp50_01011_m00:166|Sala de aula
+sys40_mp50_01011_m00:189|Seguir em frente
+sys40_mp50_01011_m00:191|Seguir em frente
+sys40_mp50_01011_m00:193|Seguir em frente
+sys40_mp50_01011_m00:195|Seguir em frente
+sys40_mp50_01011_m00:218|Quarto
+sys40_mp50_01011_m00:220|Quarto
+sys40_mp50_01011_m00:222|Quarto
+sys40_mp50_01011_m00:224|Quarto
+sys40_mp50_01011_m00:226|Seguir em frente
+sys40_mp50_01011_m00:228|Seguir em frente
+sys40_mp50_01011_m00:230|Seguir em frente
+sys40_mp50_01011_m00:232|Seguir em frente
+sys40_mp50_01011_m00:255|Corredor
+sys40_mp50_01011_m00:257|Corredor
+sys40_mp50_01011_m00:259|Corredor
+sys40_mp50_01011_m00:261|Corredor
+sys40_mp50_01011_m00:263|Seguir em frente
+sys40_mp50_01011_m00:265|Seguir em frente
+sys40_mp50_01011_m00:267|Seguir em frente
+sys40_mp50_01011_m00:269|Seguir em frente
+sys40_mp50_01011_m00:271|Corredor
+sys40_mp50_01011_m00:273|Corredor
+sys40_mp50_01011_m00:275|Corredor
+sys40_mp50_01011_m00:277|Corredor
+sys40_mp50_01016_m00:13|Para o segundo andar
+sys40_mp50_01016_m00:15|Para o segundo andar
+sys40_mp50_01016_m00:17|Para o segundo andar
+sys40_mp50_01016_m00:19|Para o segundo andar
+sys40_mp50_01016_m00:34|Quadro de recados
+sys40_mp50_01016_m00:36|Quadro de recados
+sys40_mp50_01016_m00:38|Quadro de recados
+sys40_mp50_01016_m00:40|Quadro de recados
+sys40_mp50_01016_m00:42|Parede
+sys40_mp50_01016_m00:44|Parede
+sys40_mp50_01016_m00:46|Parede
+sys40_mp50_01016_m00:48|Parede
+sys40_mp50_01016_m00:50|Aluno
+sys40_mp50_01016_m00:52|Aluno
+sys40_mp50_01016_m00:54|Aluno
+sys40_mp50_01016_m00:56|Aluno
+sys40_mp50_01016_m00:58|Aluno
+sys40_mp50_01016_m00:60|Aluno
+sys40_mp50_01016_m00:62|Aluno
+sys40_mp50_01016_m00:64|Aluno
+sys40_mp50_01016_m00:66|Aluno
+sys40_mp50_01016_m00:68|Aluno
+sys40_mp50_01016_m00:70|Aluno
+sys40_mp50_01016_m00:72|Aluno
+sys40_mp50_01016_m00:74|Corredor
+sys40_mp50_01016_m00:76|Corredor
+sys40_mp50_01016_m00:78|Corredor
+sys40_mp50_01016_m00:80|Corredor
+sys40_mp50_01016_m00:82|Professor
+sys40_mp50_01016_m00:84|Professor
+sys40_mp50_01016_m00:86|Professor
+sys40_mp50_01016_m00:88|Professor
+sys40_mp50_01016_m00:90|Cantina
+sys40_mp50_01016_m00:92|Cantina
+sys40_mp50_01016_m00:94|Cantina
+sys40_mp50_01016_m00:96|Cantina
+sys40_mp50_01016_m00:98|Corredor
+sys40_mp50_01016_m00:100|Corredor
+sys40_mp50_01016_m00:102|Corredor
+sys40_mp50_01016_m00:104|Corredor
+sys40_mp50_01016_m00:106|Chão
+sys40_mp50_01016_m00:108|Chão
+sys40_mp50_01016_m00:110|Chão
+sys40_mp50_01016_m00:112|Chão
+sys40_mp50_01016_m00:114|Chão
+sys40_mp50_01016_m00:116|Chão
+sys40_mp50_01016_m00:118|Chão
+sys40_mp50_01016_m00:120|Chão
+sys40_mp50_01016_m00:122|Para o primeiro andar
+sys40_mp50_01016_m00:124|Para o primeiro andar
+sys40_mp50_01016_m00:126|Para o primeiro andar
+sys40_mp50_01016_m00:128|Para o primeiro andar
+sys40_mp50_01016_m00:143|Voltar pra sala do clube
+sys40_mp50_01016_m00:145|Voltar pra sala do clube
+sys40_mp50_01016_m00:147|Voltar pra sala do clube
+sys40_mp50_01016_m00:149|Voltar pra sala do clube
+sys40_mp50_01016_m00:151|Quadro de recados
+sys40_mp50_01016_m00:153|Quadro de recados
+sys40_mp50_01016_m00:155|Quadro de recados
+sys40_mp50_01016_m00:157|Quadro de recados
+sys40_mp50_01016_m00:159|Aluno
+sys40_mp50_01016_m00:161|Aluno
+sys40_mp50_01016_m00:163|Aluno
+sys40_mp50_01016_m00:165|Aluno
+sys40_mp50_01016_m00:167|Sala de aula
+sys40_mp50_01016_m00:169|Sala de aula
+sys40_mp50_01016_m00:171|Sala de aula
+sys40_mp50_01016_m00:173|Sala de aula
+sys40_mp50_01016_m00:175|Sala de aula
+sys40_mp50_01016_m00:177|Sala de aula
+sys40_mp50_01016_m00:179|Sala de aula
+sys40_mp50_01016_m00:181|Sala de aula
+sys40_mp50_01016_m00:183|Lucia
+sys40_mp50_01016_m00:185|Lucia
+sys40_mp50_01016_m00:187|Lucia
+sys40_mp50_01016_m00:189|Lucia
+sys40_mp50_01016_m00:191|Corredor
+sys40_mp50_01016_m00:193|Corredor
+sys40_mp50_01016_m00:195|Corredor
+sys40_mp50_01016_m00:197|Corredor
+sys40_mp50_01016_m00:199|Aluno
+sys40_mp50_01016_m00:201|Aluno
+sys40_mp50_01016_m00:203|Aluno
+sys40_mp50_01016_m00:205|Aluno
+sys40_mp50_01016_m00:207|Aluno
+sys40_mp50_01016_m00:209|Aluno
+sys40_mp50_01016_m00:211|Aluno
+sys40_mp50_01016_m00:213|Aluno
+sys40_mp50_01016_m00:215|Sala de aula
+sys40_mp50_01016_m00:217|Sala de aula
+sys40_mp50_01016_m00:219|Sala de aula
+sys40_mp50_01016_m00:221|Sala de aula
+sys40_mp50_01017_m00:16|Chihaya
+sys40_mp50_01017_m00:18|Chihaya
+sys40_mp50_01017_m00:20|Chihaya
+sys40_mp50_01017_m00:22|Chihaya
+sys40_mp50_01017_m00:40|Sizuru
+sys40_mp50_01017_m00:42|Sizuru
+sys40_mp50_01017_m00:44|Sizuru
+sys40_mp50_01017_m00:46|Sizuru
+sys40_mp50_01017_m00:64|Rua
+sys40_mp50_01017_m00:66|Rua
+sys40_mp50_01017_m00:68|Rua
+sys40_mp50_01017_m00:70|Rua
+sys40_mp50_01017_m00:72|Rua
+sys40_mp50_01017_m00:74|Rua
+sys40_mp50_01017_m00:76|Rua
+sys40_mp50_01017_m00:78|Rua
+sys40_mp50_01017_m00:80|Terreno baldio
+sys40_mp50_01017_m00:82|Terreno baldio
+sys40_mp50_01017_m00:84|Terreno baldio
+sys40_mp50_01017_m00:86|Terreno baldio
+sys40_mp50_01017_m00:88|Parque
+sys40_mp50_01017_m00:90|Parque
+sys40_mp50_01017_m00:92|Parque
+sys40_mp50_01017_m00:94|Parque
+sys40_mp50_01017_m00:96|Rua
+sys40_mp50_01017_m00:98|Rua
+sys40_mp50_01017_m00:100|Rua
+sys40_mp50_01017_m00:102|Rua
+sys40_mp50_01017_m00:104|Plantação
+sys40_mp50_01017_m00:106|Plantação
+sys40_mp50_01017_m00:108|Plantação
+sys40_mp50_01017_m00:110|Plantação
+sys40_mp50_01017_m00:112|Rua
+sys40_mp50_01017_m00:114|Rua
+sys40_mp50_01017_m00:116|Rua
+sys40_mp50_01017_m00:118|Rua
+sys40_mp50_01017_m00:120|Arbustos
+sys40_mp50_01017_m00:122|Arbustos
+sys40_mp50_01017_m00:124|Arbustos
+sys40_mp50_01017_m00:126|Arbustos
+sys40_mp50_01017_m00:128|Voltar pra casa
+sys40_mp50_01017_m00:130|Voltar pra casa
+sys40_mp50_01017_m00:132|Voltar pra casa
+sys40_mp50_01017_m00:134|Voltar pra casa
+sys40_mp50_01017_m00:136|Senhor
+sys40_mp50_01017_m00:138|Senhor
+sys40_mp50_01017_m00:140|Senhor
+sys40_mp50_01017_m00:142|Senhor
+sys40_mp50_01017_m00:144|Senhora
+sys40_mp50_01017_m00:146|Senhora
+sys40_mp50_01017_m00:148|Senhora
+sys40_mp50_01017_m00:150|Senhora
+sys40_mp50_01017_m00:152|Criança
+sys40_mp50_01017_m00:154|Criança
+sys40_mp50_01017_m00:156|Criança
+sys40_mp50_01017_m00:158|Criança
+sys40_mp50_01017_m00:160|Assalariado
+sys40_mp50_01017_m00:162|Assalariado
+sys40_mp50_01017_m00:164|Assalariado
+sys40_mp50_01017_m00:166|Assalariado
+sys40_mp50_01017_m00:168|Colegial
+sys40_mp50_01017_m00:170|Colegial
+sys40_mp50_01017_m00:172|Colegial
+sys40_mp50_01017_m00:174|Colegial
+sys40_mp50_01017_m00:176|Cachorro
+sys40_mp50_01017_m00:178|Cachorro
+sys40_mp50_01017_m00:180|Cachorro
+sys40_mp50_01017_m00:182|Cachorro
+sys40_mp50_01017_m00:184|Gato
+sys40_mp50_01017_m00:186|Gato
+sys40_mp50_01017_m00:188|Gato
+sys40_mp50_01017_m00:190|Gato
+sys40_mp50_01017_m00:192|Terreno baldio
+sys40_mp50_01017_m00:194|Terreno baldio
+sys40_mp50_01017_m00:196|Terreno baldio
+sys40_mp50_01017_m00:198|Terreno baldio
+sys40_mp50_01017_m00:200|Voltar pra casa
+sys40_mp50_01017_m00:202|Voltar pra casa
+sys40_mp50_01017_m00:204|Voltar pra casa
+sys40_mp50_01017_m00:206|Voltar pra casa
+sys40_mp50_01017_m00:208|Passarela
+sys40_mp50_01017_m00:210|Passarela
+sys40_mp50_01017_m00:212|Passarela
+sys40_mp50_01017_m00:214|Passarela
+sys40_mp50_01017_m00:216|Parque
+sys40_mp50_01017_m00:218|Parque
+sys40_mp50_01017_m00:220|Parque
+sys40_mp50_01017_m00:222|Parque
+sys40_mp50_01017_m00:224|Caixa de correio
+sys40_mp50_01017_m00:226|Caixa de correio
+sys40_mp50_01017_m00:228|Caixa de correio
+sys40_mp50_01017_m00:230|Caixa de correio
+sys40_mp50_01017_m00:232|Edifício
+sys40_mp50_01017_m00:234|Edifício
+sys40_mp50_01017_m00:236|Edifício
+sys40_mp50_01017_m00:238|Edifício
+sys40_mp50_01021_m00:13|Passante
+sys40_mp50_01021_m00:15|Passante
+sys40_mp50_01021_m00:17|Passante
+sys40_mp50_01021_m00:19|Passante
+sys40_mp50_01021_m00:21|Passante
+sys40_mp50_01021_m00:23|Passante
+sys40_mp50_01021_m00:25|Passante
+sys40_mp50_01021_m00:27|Passante
+sys40_mp50_01021_m00:29|???
+sys40_mp50_01021_m00:31|???
+sys40_mp50_01021_m00:33|???
+sys40_mp50_01021_m00:35|???
+sys40_mp50_01021_m00:37|Passante
+sys40_mp50_01021_m00:39|Passante
+sys40_mp50_01021_m00:41|Passante
+sys40_mp50_01021_m00:43|Passante
+sys40_mp50_01021_m00:45|Seguir em frente
+sys40_mp50_01021_m00:47|Seguir em frente
+sys40_mp50_01021_m00:49|Seguir em frente
+sys40_mp50_01021_m00:51|Seguir em frente
+sys40_mp50_01021_m00:66|Passante
+sys40_mp50_01021_m00:68|Passante
+sys40_mp50_01021_m00:70|Passante
+sys40_mp50_01021_m00:72|Passante
+sys40_mp50_01021_m00:74|Passante
+sys40_mp50_01021_m00:76|Passante
+sys40_mp50_01021_m00:78|Passante
+sys40_mp50_01021_m00:80|Passante
+sys40_mp50_01021_m00:82|Passante
+sys40_mp50_01021_m00:84|Passante
+sys40_mp50_01021_m00:86|Passante
+sys40_mp50_01021_m00:88|Passante
+sys40_mp50_01021_m00:90|Passante
+sys40_mp50_01021_m00:92|Passante
+sys40_mp50_01021_m00:94|Passante
+sys40_mp50_01021_m00:96|Passante
+sys40_mp50_01021_m00:98|Passante
+sys40_mp50_01021_m00:100|Passante
+sys40_mp50_01021_m00:102|Passante
+sys40_mp50_01021_m00:104|Passante
+sys40_mp50_01021_m00:106|Prédio
+sys40_mp50_01021_m00:108|Prédio
+sys40_mp50_01021_m00:110|Prédio
+sys40_mp50_01021_m00:112|Prédio
+sys40_mp50_01021_m00:114|Passante
+sys40_mp50_01021_m00:116|Passante
+sys40_mp50_01021_m00:118|Passante
+sys40_mp50_01021_m00:120|Passante
+sys40_mp50_01021_m00:122|Floresta
+sys40_mp50_01021_m00:124|Floresta
+sys40_mp50_01021_m00:126|Floresta
+sys40_mp50_01021_m00:128|Floresta
+sys40_mp50_01021_m00:130|Passante
+sys40_mp50_01021_m00:132|Passante
+sys40_mp50_01021_m00:134|Passante
+sys40_mp50_01021_m00:136|Passante
+sys40_mp50_01021_m00:138|Passante
+sys40_mp50_01021_m00:140|Passante
+sys40_mp50_01021_m00:142|Passante
+sys40_mp50_01021_m00:144|Passante
+sys40_mp50_01021_m00:146|Passante
+sys40_mp50_01021_m00:148|Passante

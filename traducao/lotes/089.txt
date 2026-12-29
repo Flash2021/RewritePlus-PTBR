@@ -1,0 +1,300 @@
+seen01101:983|Sizuru|「むう」|"Mh..."
+seen01101:985|Sizuru|「お昼が長いほうがいい…」|"I like long afternoons."
+seen01101:987|Kotarou|「そうだなぁ」|"Who doesn't?"
+seen01101:988||けど、俺たちの希望なんか、まるで無視して季節は過ぎる。|But seasons care little for our hopes and preferences.
+seen01101:990|Kotarou|「…冬になったら外で日向ぼっこもきつくなるしな」|"It'll be hard for you to continue your sun-basking habit once winter comes."
+seen01101:992|Sizuru|「それを我慢したら春が来る」|"But spring will come after."
+seen01101:994|Kotarou|「その後は暑いぞ」|"It might be too hot to bear later."
+seen01101:996|Sizuru|「暑い日の芝生は気持ちいい」|"Grass feels very pleasant on hot days."
+seen01101:998|Kotarou|「ん、それもそうだ」|"Mm. That's true."
+seen01101:999||ガキの頃を思い出した。寝転がる草っぱらの、ひんやりとした心地よい感触。|I recall my childhood days and the pleasant, soothing texture of grass against my skin.
+seen01101:1001|Kotarou|「…でも背中に枯草とか虫とかいっぱいくっついてくんだよな」|"...But then all sorts of bugs stick to your back."
+seen01101:1003|Sizuru|「掃って洗えばいいと思う」|"You can wash them off."
+seen01101:1005|Kotarou|「ま、そうね」|"That's true."
+seen01101:1006||そんなこと気にしてたら何も出来ない。|You wouldn't be able to do anything if you kept worrying about little things like that.
+seen01101:1007||汚したくもない高い服を着る意味もわかるが、汚してもかまわない服を常時着ていなければ、思いつきもしないことがある。|I understand liking to wear expensive clothes that you want to keep clean, but at the same time, there's things you can only do if you wear cheap stuff.
+seen01101:1009|Kotarou|「…でも制服って、替えがなきゃ汚せないしなぁ…」|"...You've got to be careful with our uniforms unless you've got lots of spares, though."
+seen01101:1011|Sizuru|「むう」|"Mh..."
+seen01101:1012||俺たちは服を汚さない生活を学んでいるのだ。|We've been learning to live a clean life.
+seen01101:1013||そうやって段々と『服を汚したくない人間』になっていく。|But with every passing day, we become people who limit themselves because of it more and more.
+seen01101:1015|Kotarou|「…リーマンとか、スポーツやっててもなんか小奇麗よね」|"Most businessmen look neat and tidy even when doing sports."
+seen01101:1016||彼らにとって泥だらけでスポーツをすることは、ごく一部の人間の趣味でしかない。|Not that many enjoy playing sports in the mud to begin with.
+seen01101:1018|Sizuru|「でも制服は好きだ」|"But I like my uniform."
+seen01101:1020|Kotarou|「そう？」|"Really?"
+seen01101:1022|Sizuru|「かわいい」|"It's cute."
+seen01101:1024|Kotarou|「そっか」|"I see."
+seen01101:1025||女の子らしい発言。|That's awfully girly of her.
+seen01101:1026||うちの制服は男女ともに奇抜だったが、それ故にこの服が着たくて入ってくる生徒もいるくらいだった。|Our uniforms have quite a flashy design, so there's students who enroll just because they want to wear them.
+seen01101:1027||個人的にはフツーのガクランやブレザーに憧れたりもするんだが。|I'd personally prefer my uniform to be a bit simpler, but...
+seen01101:1029|Kotarou|「…確かに、可愛いな」|"...It's definitely cute."
+seen01101:1030||俺がそうつぶやくと。|Despite saying that...
+seen01101:1031||隣で照れる静流が、とても可愛いと思った。|...I think the reddening Sizuru beside me is cuter than any clothes.
+seen01101:1032||自宅まで到着。|We reach my house.
+seen01101:1033||ひとまず玄関先に静流を待たせて、自室へ向かうことにした。|I decide it's probably best to make Sizuru wait by the entrance while I step inside for the iPot.
+seen01101:1035|Kotarou|「んじゃ取ってくるからちょっと待っててな」|"I'll go pick it up real quick, so hang around here for a bit, if that's okay."
+seen01101:1036||こくこく、と二回頷く。|Sizuru gives me two quick nods.
+seen01101:1038|Kotarou|「えーと、どこだっけ…」|"Umm... Where was it again..."
+seen01101:1040|Gil|「んだ？　なに探してやがる」|"Nmh? What're you lookin' for?"
+seen01101:1042|Kotarou|「アイポットだよ。音楽聴くヤツ」|"My iPot. A device to listen to music."
+seen01101:1044|Gil|「あぁ、それな！」|"Ah, that."
+seen01101:1046|Kotarou|「お、知ってんのか」|"You know what it is?"
+seen01101:1048|Gil|「しらん！　なんせオレ様謎の生物だからな！！」|"No! I mean, I'm an unknown lifeform, after all!!"
+seen01101:1050|Kotarou|「お前ほんっとうに役に立たねぇな…」|"You're seriously never good for anything."
+seen01101:1052|Gil|「なんだと！？　お前が俺の有用性に気付いてないだけだろうが！！」|"What?! You just haven't noticed my usefulness!!"
+seen01101:1054|Kotarou|「じゃあどういうときに役に立ってくれんだよ」|"Then what are you good for?"
+seen01101:1056|Gil|「え、えーとォ…」|"U-Umm..."
+seen01101:1058|Gil|「なんかのときに、なんやかんや役に立つ！！」|"I'll be useful when the time calls for it... At something!"
+seen01101:1060|Kotarou|「なんだそりゃ」|"What's that something?"
+seen01101:1062|Gil|「なんかのときにオレに出来る範囲でなんかやるに決まってんだろ！！」|"Something that's within my capabilities when it's time for me to be useful!"
+seen01101:1064|Kotarou|「だからなんだよ、具体性ゼロじゃねえか」|"That's not very specific. What is it, exactly?"
+seen01101:1066|Gil|「なんかは…なんかだ！！！」|"It's... something!!"
+seen01101:1068|Kotarou|「ぱにー、お前見なかった？」|"Pani, have you seen it?"
+seen01101:1070|Gil|「ごめんなさい今すぐ部屋中探し回りますぅー！！　無視はやめてぇーッ！！」|"I'm sorry! I'll look for it! Don't ignore me!!"
+seen01101:1072|Pani|「クローゼットの下の引き出しにそんなのが入ってた気がしますけど…」|"I think I may have seen something of that nature in the bottom drawer of the closet."
+seen01101:1074|Gil|「ここか！！」|"Here?!"
+seen01101:1075||びゅん、とクローゼットの引き出しに向かい、取っ手を引っ張る。|Gil dives into the closet, latching onto the drawer knob.
+seen01101:1077|Gil|「あかねぇ！？　んぐッ」|"It's not opening?! Nghh!"
+seen01101:1079|Kotarou|「まて、お前…」|"Hey, hold on..."
+seen01101:1081|Gil|「んどりゃああああぁぁーーー！！！」|"Ngggryaaaahh!"
+seen01101:1083|Gil|「アアアァァァギャアァァァーーーッ！！！」|"Uaaaaaaaaaaaghhh!!!"
+seen01101:1084||豪快な音を立ててクローゼットが倒れこんでいた。|The closet falls with a loud sound.
+seen01101:1086|Kotarou|「お前…役に立たねえどころか…」|"Geez, you're actually even worse than useless!"
+seen01101:1088|Kotarou|「いや、んなこたどうでもいい、今の大丈夫かアイポットぉー！！」|"Ah! More importantly, is my iPot okay?!"
+seen01101:1090|Pani|「あああぁぁぁ私たちの住処がぁー！！」|"Aaaaaaaah! Our nest!!"
+seen01101:1092|Gil|「お助けー！！」|"Help me!!"
+seen01101:1093||三者三様、てんてこ舞いだった。|A three-way panic overtakes the house.
+seen01101:1095|Sizuru|「…コタロー？」|"...Kotarou?"
+seen01101:1096||外から静流の声がした。|I hear Sizuru's voice from outside.
+seen01101:1098|Kotarou|「どーすんだよこれ！！　お前のせいでめちゃくちゃな上に静流待たせちまうじゃねえか！！」|"What am I supposed to do now?! You messed up my room, and now I'm wasting Sizuru's time, too!!"
+seen01101:1100|Pani|「おばかー！！」|"You dumbbell!!"
+seen01101:1101||ばきいっ。|*THWACK*
+seen01101:1102||ばきいっ。|*THWACK*
+seen01101:1103||ばきいっ。|*THWACK*
+seen01101:1105|Gil|「ノ、ノー！！　ギブ！！　ギブギブ！！」|"N-No!! I give up! I give up!!"
+seen01101:1106||はさまれたまま殴られていた。|Pani begins punching the half-buried Gil, who's still stuck in the rubble.
+seen01101:1108|Sizuru|「上がるぞー」|"I'm coming in."
+seen01101:1110|Pani|「まあ！！　私たち大ピンチですわ！！」|"Oh my!! We're in a great pickle!!"
+seen01101:1112|Kotarou|「ああ、そういや知られないようにしなきゃいけないんだっけ」|"Ah, right. You didn't want others knowing about you."
+seen01101:1114|Pani|「仕方ありませんわ…ここはぎるちゃんを良く叱りつけておきますから、外に出ちゃいますわ」|"We do not have a choice. I'll make sure to scold Gil for you, but we need to escape outside for now."
+seen01101:1116|Kotarou|「…よっく頼む」|"...Make sure he remembers it."
+seen01101:1118|Pani|「わかりましてよー」|"Of course!"
+seen01101:1120|Pani|「というわけで」|"As such..."
+seen01101:1121||ぱにはがっし、とクローゼットからはみ出たぎるの腕を掴み。|Pani takes Gil's hand from under the closet, and...
+seen01101:1123|Gil|「おお、たすか…」|"Oh, thanks..."
+seen01101:1125|Pani|「飛んでけーーーッ！！」|"Fly!!"
+seen01101:1127|Gil|「ぎゃああああぁぁぁーーっ！！！」|"Gyaaaaaaaaaa...!!"
+seen01101:1128||すっぽーん、と引っこ抜き窓の外へ投げ飛ばした…。|...throws him out the open window.
+seen01101:1130|Pani|「では、ごきげんよう」|"Well then. Until we meet again."
+seen01101:1132|Kotarou|「あぁ、うん…」|"Ah, yeah."
+seen01101:1134|Pani|「はぁっ！！」|"Haah!"
+seen01101:1135||高速で飛び立つ。|She whisks away at an ultra-fast speed.
+seen01101:1137|Pani|「追撃！！」|"Combo!"
+seen01101:1138||ぱぐしゃあっ。|*THUD*
+seen01101:1140|Gil|「ぎゃぁぁーっ！！」|"Gyaaah!!"
+seen01101:1141||遠くで掛け声と打撃音、悲鳴が聞こえた…。|I hear a thud and a scream in the distance.
+seen01101:1142||いいのかあんなに目立って。|Are they really trying to be inconspicuous like this?
+seen01101:1144|Sizuru|「わぁ」|"Wah!"
+seen01101:1145||上がってくるなりびっくりされる。|Sizuru lets out a surprised yelp as she enters my room.
+seen01101:1147|Kotarou|「わりい、ちょっとこれひっくり返しちまってな」|"Sorry, I kinda ended up dumping my closet on myself."
+seen01101:1149|Kotarou|「直すからちょっと待ってくれ」|"I'll fix it up, so just give me a moment."
+seen01101:1150||クローゼットを起こしにかかる。|I try lifting the bulky piece of furniture up.
+seen01101:1152|Sizuru|「…ごめん」|"...I'm sorry."
+seen01101:1154|Kotarou|「ん、なにが」|"Hm? What?"
+seen01101:1156|Sizuru|「私がわがまま言ったせいでこんなことに…」|"It's all because I was selfish."
+seen01101:1158|Kotarou|「いや、別に静流のせいじゃないし」|"Huh? It's not your fault."
+seen01101:1159||うちに居候してる謎生物のせいです。|It's all because of the unknown lifeforms that are infesting my house.
+seen01101:1160||静流も進んで手伝ってくれて、無事に元の配置に戻った。|Sizuru helps me return the closet back to its normal place.
+seen01101:1162|Kotarou|「そうか、そういやここほとんど空っぽだったんだな…」|"Right. I forgot it was almost empty."
+seen01101:1163||上部のハンガーには上着の類がみっしりと掛けられていて、重心が相当上に偏っていたのが原因のようだ。|There were only a bunch of jackets hanging in the top. This only happened because the center of gravity was off.
+seen01101:1164||加えて。|And in addition to that...
+seen01101:1166|Kotarou|「むっ」|"Mh..."
+seen01101:1167||一番上の引き出しが開かない。あいつがブッ倒したのもこれが原因か。|The top drawer won't open. That's what ended up crushing that dumb overgrown insect.
+seen01101:1169|Kotarou|「静流、上押さえて」|"Sizuru, hold the top of the closet."
+seen01101:1171|Sizuru|「うん」|"Mm."
+seen01101:1173|Kotarou|「よっ…」|"Ngh..."
+seen01101:1174||がこんがこんと、上下に揺らしながら引く。|I shake the drawer around as I try yanking it.
+seen01101:1176|Kotarou|「おっ」|"Oh."
+seen01101:1177||開いた。|It finally opens.
+seen01101:1179|Kotarou|「………」|"......"
+seen01101:1180||ここは数々の負の遺産…いや、思い出が詰まっていた。|There's a bunch of old embarrassing items from my edgy phase... Oh no, the memories...
+seen01101:1182|Kotarou|「中学の制服もここか…」|"My middle school uniform is here..."
+seen01101:1183||三年の時点で相当小さくなってたし、今じゃサイズ合わないかもしれないな。|It had gotten pretty small on me by the time I advanced to the third year. It probably doesn't fit me at all now.
+seen01101:1184||いや、そんなことはどうでもいい。|Well, that's not important anyway.
+seen01101:1185||がさごそと隙間だらけの中を漁り、目的の物を引っ張り出す。|I rummage around the drawer until I find what I'm looking for.
+seen01101:1187|Kotarou|「あったあった」|"Here it is."
+seen01101:1189|Sizuru|「おー」|"Oh!"
+seen01101:1191|Kotarou|「でも動くんかねこれ」|"I hope it still works."
+seen01101:1193|Sizuru|「むう…」|"Mh..."
+seen01101:1194||幸い密閉された箱の中に入っていたので、埃っぽさはほとんど無い。|Luckily, I stored it in its box, so it's not as dusty as everything else in the drawer.
+seen01101:1196|Sizuru|「でんちは？」|"What about batteries?"
+seen01101:1198|Kotarou|「充電のアダプタもあったはず…」|"The charger should be somewhere in here, too."
+seen01101:1199||探してみると、ＰＣ接続用のコードなんかの付属品もまとめて一緒に出てきた。|Found both that and the PC adapter.
+seen01101:1201|Kotarou|「んじゃ動かしてみっかね」|"Okay, let's try giving it a spin."
+seen01101:1202||コンセントとつないで電源ボタンを押してみる。|I connect the cable to the electrical socket and push the power button.
+seen01101:1203||ぱ、と液晶に明かりが点った。|The screen lights up.
+seen01101:1205|Kotarou|「お、いけた」|"Oh, it's working."
+seen01101:1207|Sizuru|「おー」|"Oh!"
+seen01101:1208||イヤホンを差し込んで音も確認。普通に再生できていた。|I plug in the headphones and check the sound. Music, loud and clear.
+seen01101:1210|Kotarou|「………」|"......"
+seen01101:1211||中学生当時の選曲とはいえ、このまま渡すには曲のラインナップが一部痛い…。|I hand-picked all of these songs back when I was back in middle school, but now they feel too embarrassing to let anyone else listen.
+seen01101:1213|Kotarou|（アニソンとかアイドル系の曲は削除しておこう…）|(I should at least delete the anime and idol songs before handing this to her.)
+seen01101:1214||まあそれ以外は残したままでいいや。|The others are probably fine.
+seen01101:1216|Kotarou|「んじゃこれ入れとくわ」|"Anyway, lemme try putting this CD on it."
+seen01101:1217||カバンから静流のＣＤを取り出し、ＰＣにセット。|I take Sizuru's CD from the bag and insert it into my PC.
+seen01101:1219|Sizuru|「コタローはサイバーだ…」|"You're like a super hacker..."
+seen01101:1220||静流さんがネイチャーすぎるんだと思います。|Sizuru might have spent a bit too much of her time in nature.
+seen01101:1221||静流に簡単に操作をレクチャーし、実際に聞いてもらう。|I teach her how to use the iPot and have her select the song herself.
+seen01101:1223|Sizuru|「おー」|"Oh..."
+seen01101:1225|Kotarou|「行けそうね」|"Looks like you got the hang of it."
+seen01101:1227|Sizuru|「いっぱい入ってる」|"It has so many songs."
+seen01101:1229|Kotarou|「昔入れたやつがそのままだからな。足したい時はまた俺に言ってくれ」|"It's full of the old stuff I used to listen to. Tell me when you want something new, and I'll add more."
+seen01101:1231|Sizuru|「こんなにいっぱいあったら聞ききれない…」|"I don't think I can listen through so many."
+seen01101:1232||アルバム５～６枚分なんだが…。|There's only five or six albums on there...
+seen01101:1234|Kotarou|「別に全部聞く必要もないだろ」|"You don't need to listen to them all."
+seen01101:1236|Sizuru|「コタローの好きな曲なんじゃないの？」|"Aren't these all songs you like?"
+seen01101:1238|Kotarou|「３年前のな」|"That I used to like three years ago, at least."
+seen01101:1239||たまに懐かしんで聞いてみたく思うときもあるが、そこまで思い入れのある曲はごくまれだ。|There's a few I still listen to from time to time for nostalgia's sake, but I don't have special feelings for most of them anymore.
+seen01101:1241|Sizuru|「３年前の曲はもう聞かないのか…」|"You don't listen to them anymore?"
+seen01101:1243|Kotarou|「いや、たまに聞くよ。今はこっち」|"No, I still do once in a while. I use this now, though."
+seen01101:1244||ＰＣをぽんぽんと叩く。|I tap my PC.
+seen01101:1246|Sizuru|「聞けるのか」|"You can listen to music on this?"
+seen01101:1248|Kotarou|「聞けます」|"You can."
+seen01101:1250|Sizuru|「でも、持ち歩けない」|"But you can't carry it with you."
+seen01101:1252|Kotarou|「…もう持ち歩く必要もないんよね」|"...I don't really have a reason to anymore."
+seen01101:1253||元々外でずっと音楽を聞いてるような性質でもなかったし。|I'm not the kind of guy that enjoys listening to music outside anyway.
+seen01101:1255|Sizuru|「ふむー」|"Hmm..."
+seen01101:1257|Sizuru|「もう新しいのは聞かないのか」|"You don't listen to new music anymore?"
+seen01101:1259|Kotarou|「いんや、ちょくちょく曲は仕入れて聞いてるよ」|"Ah, I sometimes do."
+seen01101:1260||机の棚にはＣＤ専用のスペースがあるし、新譜が出た時なんかには適宜入れ替わっていた。|There's a space for CDs on my shelf, and I add new stuff occasionally.
+seen01101:1262|Sizuru|「じゃあ、どうしてこれ使わなくなったの」|"Then why did you stop using this?"
+seen01101:1264|Kotarou|「ん…」|"Hmm..."
+seen01101:1265||話すべきだろうか。|I'm not sure if I should tell her or not.
+seen01101:1267|Kotarou|「中々答え辛いところを突いてくるねえ」|"You're asking me some tough questions."
+seen01101:1269|Sizuru|「イヤだったら、ごめん」|"I'm sorry if I asked something bad."
+seen01101:1271|Kotarou|「いい、いい。別に気にすることでもないし」|"Naw, it's nothing that serious."
+seen01101:1272||人って知り合いのこととか、多少なりとも気になるもんだしな。|People can't help getting interested in their friends.
+seen01101:1274|Kotarou|「…まあ、ちょっとした親への反発だ」|"...It's just one of the things I used to rebel against my parents."
+seen01101:1276|Sizuru|「………」|"......"
+seen01101:1277||なんだいそりゃあ、という顔を…。|"What do you mean?"... says Sizuru's face.
+seen01101:1279|Sizuru|「なんだいそりゃあ」|"What do you mean?"
+seen01101:1280||言われてしまった。|She actually said it.
+seen01101:1281||これまでの翻訳も案外当たっていたのかもしれない。|Maybe my translations aren't as far off as I thought.
+seen01101:1283|Kotarou|「お小言とか聞きたくないとき、これして廊下歩くんです」|"I'd plug my ears with this when I didn't want to listen to them."
+seen01101:1285|Kotarou|「すると全部スルーが可能で…」|"It helped me ignore everything."
+seen01101:1288|Kotarou|「あの時俺はバカだった」|"I was a dumb kid back then."
+seen01101:1289||心底そう思う。 / 髪を伸ばして粋がって。|I really feel that way from the bottom of my heart.
+seen01101:1290||けれど、その痛さに気付いて短くしたところで、その痛さは一生消えることはない。|I grew my hair long and acted as though I was better than everyone else.
+seen01101:1291||^|And although I realized how cringe-worthy that was and stopped relatively quickly, the embarrassment would most likely stay with me until the end of my life.
+seen01101:1292||後悔なんてそういうものだった。|I suppose that's how regret works.
+seen01101:1293||『何故あんな馬鹿な事をしていたんだろう』、と一生抱えて生きていくしかないのだ。|You have to live out the rest of your days asking yourself why you were so stupid.
+seen01101:1294||…俺はそれを、まだ笑い飛ばせるほどオトナじゃなかった。|...I'm still not old enough for it to become a nostalgic memory I can laugh off.
+seen01101:1295||封印していたとはいえ、俺は何故こんな負の遺産をいつまでも保存し続けていたんだろう。|I sealed it away deep in the closet, but I'm still not sure why I kept such a negative thing in my room to begin with.
+seen01101:1296||いつかそれを笑い飛ばせる日が来ると、そう思うからだろうか？|Am I hoping for a day when I can look back fondly?
+seen01101:1298|Kotarou|「…今でもまだまだ馬鹿だぁね…」|"...I guess I'm still pretty dumb right now, too."
+seen01101:1300|Sizuru|「………」|"......"
+seen01101:1302|Sizuru|「はんこーきか」|"Are you talking about your rebellious phase?"
+seen01101:1304|Kotarou|「まあ、それだな」|"Yeah, that."
+seen01101:1306|Sizuru|「今は？」|"What about now?"
+seen01101:1308|Kotarou|「うん、それなりには」|"I think I'm over it, for the most part."
+seen01101:1310|Sizuru|「そうか」|"I see."
+seen01101:1312|Sizuru|「じゃあコタロー、進歩してる」|"That means you're advancing."
+seen01101:1314|Kotarou|「たしかに、こりゃあ進歩ね」|"I guess that's one way to look at it."
+seen01101:1315||永遠の反抗期な人間になるつもりはない。|I don't want to become one of those people who stay rebellious forever.
+seen01101:1316||どっかの狂犬が頭を過ぎったが、彼について触れるのは止めておこう。|A certain someone instantly pops into my head, but I decide to keep his name private so as to not sully his reputation.
+seen01101:1317||何を言っても、それは俺自身にリターンするだけだ。|Besides, whatever I say about him just comes back to bite me in the ass anyway.
+seen01101:1319|Sizuru|「はんこーきか…」|"A rebellious phase..."
+seen01101:1321|Kotarou|「ん」|"Mm."
+seen01101:1323|Sizuru|「…コタローの秘密を聞いてしまった」|"...Now I know your secret."
+seen01101:1325|Kotarou|「秘密って程じゃ…」|"I wouldn't go as far as to call it a secret..."
+seen01101:1326||大体の流れは小鳥も知ってるし。|Kotori knows the gist of it anyway.
+seen01101:1327||…いや、アイポットの件は知らないだろうけど。|...Well, maybe she doesn't know about the iPot specifically.
+seen01101:1329|Sizuru|「これ、大事にする」|"I'll take good care of it."
+seen01101:1331|Kotarou|「ああ、そうしてやってくれ。暗い思い出ばかりを染み込ませちゃ、アイポットも可哀想だ」|"Yeah, do that. I'd feel bad for it if it was only used for negative things."
+seen01101:1333|Sizuru|「うん」|"Mm."
+seen01101:1335|Sizuru|「………」|"......"
+seen01101:1336||とてとてと寄ってきて、ＣＤも回収される。|Sizuru trots over and recovers her CD.
+seen01101:1338|Kotarou|「…聞けないんだし、もうそれ要らないんじゃない？」|"Do you even need it without a player?"
+seen01101:1340|Sizuru|「…コタローのぷれぜんとだし…」|"...It's a present from you."
+seen01101:1342|Kotarou|「んな大層なもんでもないけどな」|"You're exaggerating."
+seen01101:1344|Sizuru|「でも、初めてのぷれぜんとだ」|"But it's my first present."
+seen01101:1346|Kotarou|「ん…」|"Mm."
+seen01101:1347||そこまで思い入れ持たれるとは…。|I didn't expect her to value it that much.
+seen01101:1349|Kotarou|（もうちょっとマシなもんプレゼントするんだった…）|(I'd have picked something better if I knew...)
+seen01101:1350||まあ、今更後悔したところで、後の祭りだった。|Well, there's no use crying over spilled milk. You can't repeat the same party twice.
+seen01101:1352|Kotarou|「祭りの後ってのはなんであんなに虚しいもんなんだろうな…」|"I wonder why it always feels so empty and sad after a party."
+seen01101:1354|Sizuru|「？」|"...?"
+seen01101:1356|Kotarou|「別になんでもない」|"It's nothing."
+seen01101:1357||なんとなく呟いてみただけだ。|I just felt like saying it.
+seen01101:1359|Sizuru|「終わったら寂しいからだと思う」|"It's because you feel lonely after it's over."
+seen01101:1361|Sizuru|「その前が楽しければ楽しかった分だけ」|"The more fun it was, the sadder it feels afterwards."
+seen01101:1363|Kotarou|「ん」|"Mm."
+seen01101:1365|Kotarou|「…そうだな」|"...Yeah."
+seen01101:1366||終わったら寂しいよな。|It feels lonely when something ends.
+seen01101:1367||どんなことだってさ…。|Regardless of what it is.
+seen01101:1370|Sizuru|「じゃあ、また明日」|"See you tomorrow."
+seen01101:1372|Kotarou|「おう、暗くなる前に帰れよ」|"Yeah. Be sure to make it home before dark."
+seen01101:1374|Sizuru|「うん」|"Mm."
+seen01101:1375||ばいばい、と手を振り歩いていく。|Sizuru waves me goodbye.
+seen01101:1377|Kotarou|「………」|"......"
+seen01101:1378||その後姿を眺める。|I gaze at her receding back.
+seen01101:1379||と、静流は振り返り、また手を振ってきた。|Sizuru suddenly turns to me and waves again.
+seen01101:1381|Kotarou|「うむ」|"Mm."
+seen01101:1382||振り返す。|I wave back at her.
+seen01101:1384||………。 / また振り向いて手を振ってくる。|She turns and waves again.
+seen01101:1386|Kotarou|「いいから早く帰れー」|"You're not gonna get home before nightfall if you keep doing this!"
+seen01101:1388|Sizuru|「………」|"......"
+seen01101:1389||とてとてと走り出し、曲がり角に消えていった。|Sizuru breaks into a quick dash and disappears behind a corner.
+seen01101:1391|Kotarou|「ヘンなヤツだなあ」|"Geez, she's weird."
+seen01101:1392||でもそれを、俺は微笑ましく思ってしまうのだった。|But that's precisely what I find endearing about her.
+seen01101:1394||見れば、小鳥とちはやが談笑していた。|I spot Kotori and Chihaya talking as I enter the classroom.
+seen01101:1395||小鳥はあの性格なので積極的ではないが、ちはやのほうは仲間意識が強いみたい。|Kotori usually has trouble outright approaching people, but luckily, Chihaya seems to be more aggressive as far as friendships go.
+seen01101:1396||双方にとってもこれはいいことに違いない。|It's definitely good for both of them.
+seen01101:1397||体育の授業なんかだとコンビを組めないと柔軟体操のときとか気まずい思いしかしないし。|Now they won't have to suffer the awkwardness of not being able to find a stretching partner during PE class.
+seen01101:1398||常時先生とコンビ…という惨めさは体験した人間でなければ解るまい。|Only those that have experienced being paired with a teacher can understand this pain.
+seen01101:1400|Kotori|「へー、ちーちゃんちはそんなのなんだ」|"Wow... Your house sounds interesting."
+seen01101:1402|Chihaya|「広すぎて困ってます。庭とか咲夜一人じゃ手入れも出来ませんし」|"It's too big for comfort. Sakuya can't even manage the garden on his own."
+seen01101:1404|Kotori|「ほほぉー」|"Ohh?"
+seen01101:1406|Kotori|「実はそんな広い庭をいじるのに憧れてたんだよね、あたしゃ」|"To tell the truth, I always dreamed about taking care of a big garden."
+seen01101:1408|Chihaya|「いじりたいんです？」|"Want to give it a try?"
+seen01101:1410|Kotori|「です」|"Yeah."
+seen01101:1412|Chihaya|「うーん、そういうもんなんですか」|"Hmm... That's kind of weird, but I guess everyone has their own tastes."
+seen01101:1414|Kotori|「そうだよー」|"Yep."
+seen01101:1416|Kotarou|「小鳥は土と緑があれば一生退屈しない人種だからな」|"Kotori is the kind of person that never gets bored as long as she has soil around her."
+seen01101:1418|Kotori|「しないしない」|"I don't."
+seen01101:1420|Chihaya|「へえ、そうなんですか…」|"Really? That's... interesting."
+seen01101:1421||ちはやはあんまりガーデニングには興味がないらしい。|Chihaya doesn't sound like a big fan of gardening.
+seen01101:1423|Kotori|「どういう間取りなの？　日当たりは？　家賃いくら？」|"What's the layout of your house? How much sun does your garden get? What's the rent?"
+seen01101:1425|Kotarou|「新居でも探してるのかい、小鳥さんや」|"Are you looking to move in?"
+seen01101:1427|Kotori|「気になるじゃない」|"I'm just curious."
+seen01101:1429|Kotarou|「じゃ、気にしてください」|"Go for it, then."
+seen01101:1431|Kotori|「あいよー！」|"Yeah!"
+seen01101:1433|Chihaya|「えーと、ここに門があって…」|"Um... There's a gate here, and..."
+seen01101:1435|Kotori|「ふむふむ」|"Hm, hm."
+seen01101:1436||ちはやはノートに間取り（庭の場合は『間』じゃないと思うが）を書き込んでいく。|Chihaya begins sketching the layout of her garden in her notebook.
+seen01101:1438|Kotori|「なるほどー」|"I see."
+seen01101:1440|Kotori|「この辺はどうなってるの？」|"What about this area?"
+seen01101:1442|Chihaya|「くさぼーぼーです」|"There's just a bunch of weeds growing here."
+seen01101:1444|Kotori|「なんですとー！！」|"What?!"
+seen01101:1446|Kotori|「こっちは？」|"What about this?"
+seen01101:1448|Chihaya|「ぼーぼーかと」|"I think it's about the same."
+seen01101:1450|Kotori|「ななななんですとー！！！」|"Wh-Wh-What?!"
+seen01101:1452|Kotori|「ううぅ、もったいないよこれは…」|"Ugh... It's such a waste..."
+seen01101:1454|Kotarou|「んじゃ小鳥が行って、ちょちょいと改良してきたらいいんじゃない？」|"You can always go fix it for them."
+seen01101:1456|Kotori|「ザッツナイスアイディーア…と言いたいけど簡単にはいかないねえ」|"That's a good idea... is what I'd like to say, but it won't be that easy."
+seen01101:1458|Kotori|「大体ひとんちの庭を勝手にいじるなんて」|"I'm not sure if it's okay to mess with someone else's garden to that extent."
+seen01101:1460|Chihaya|「かまいませんよー」|"I don't mind."
+seen01101:1462|Kotori|「かまわないの！？」|"Really?!"
+seen01101:1464|Kotori|「じゃあいつ空いてる！？　草刈機とかある！？」|"Then when can I come?! Do you have a lawnmower?!"
+seen01101:1466|Chihaya|「あー、前に使ったら周囲傷だらけにして使用禁止になった、回転するやつが確か」|"Ah... I have some mowing thing that I was forbidden to use after messing up a little."
+seen01101:1467||ひっさつわざ：かいてんのこぎり　という惨劇が容易に脳裏に浮かぶ。|It's probably a very bad idea to let her handle sharp objects.
+seen01101:1469|Kotori|「うわあっ」|"Wow!"
+seen01101:1471|Kotori|「うわぁーっ！！」|"Wow, wow!!"
+seen01101:1473|Kotarou|「いや、そんなに眼を輝かせてこっちを見られても…」|"Uh, I'm glad you're so excited, but why're you looking at me?"
+seen01101:1475|Kotori|「絶対楽しいよ！！」|"It's going to be great!!"
+seen01101:1477|Kotarou|「手伝えってか」|"Sounds almost like you're asking me to come, too."
+seen01101:1479|Kotori|「手伝わないの？」|"You won't?"
+seen01101:1481|Kotarou|「来いと言われれば」|"I will if you want me to."
+seen01101:1483|Chihaya|「えー」|"Eghh?"
+seen01101:1484||露骨に嫌な顔をされる。|It doesn't sound like she wants me there.
+seen01101:1486|Chihaya|「………」|"......"
+seen01101:1488|Chihaya|「こき使いＯＫですか」|"You want your gofer to come?"

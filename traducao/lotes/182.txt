@@ -1,0 +1,300 @@
+seen03001:652|Kotarou|「お前散々食って回ったろ」|"You've had food from every stall at this point."
+seen03001:653||あれから往復で同じ程度の店を回っていた。|We spent most of the time stopping by food stalls.
+seen03001:655|Kotarou|「また来年来ればいいじゃん」|"And we can always come back next year."
+seen03001:657|Chihaya|「来年はちゃんと開催されるといいですねえ」|"I hope we get a proper festival next year."
+seen03001:659|Kotarou|「そうだな」|"Yeah."
+seen03001:660||その頃には、ガイアだのガーディアンだの、騒動も全部終わってて。|I hope all this mess with Gaia and Guardian will have subsided by then.
+seen03001:661||^|I just want to live an ordinary life.
+seen03001:662||ただ、平凡な日常を過ごせていたらいい。|Enjoying these little ordinary events when they pop up.
+seen03001:663||時折起こる、こんなイベントを楽しみにしながら。|...I've always viewed festivals that way.
+seen03001:664||…祭りって、本来そういうものだと思うんだ。 / 帰りの住宅地。|We make our way through a residential area on our way home.
+seen03001:665||ぎるぱにの土産に出店の食べ物が入ったビニール袋を提げ、二人で歩く。|A plastic bag filled with Gil and Pani's food is in my hand.
+seen03001:667|Chihaya|「なんか色々飾ってありますね」|"There are a lot of decorations here."
+seen03001:669|Kotarou|「本当はここら一帯もガーデニングの見物客とかでごった返すんだけどな」|"This place is usually crowded with people who want to see the gardening exhibit."
+seen03001:670||自粛ムードで、電飾はおろか、普段からついているようなライトアップ用の照明なんかも全て消されていた。|The festive lights which are supposed to liven up the streets have been turned off in the name of restraint.
+seen03001:671||本来ならこのあたりは色々と凝った庭が並び、収穫祭の一つの目玉だったはずだ。|This district was supposed to be the highlight of the Harvest Festival. The streets were supposed to be lined with elaborate gardens.
+seen03001:672||今はそれが、いつもの住宅地よりも寂しい光景に見える。|Now, it looks even lonelier than your usual residential district.
+seen03001:674|Kotarou|「この辺の人も、収穫祭を楽しみに手入れとかしてたんだろうけどな」|"And they went through the trouble of decorating the place, too. The people here must've been looking forward to the Harvest Festival."
+seen03001:676|Chihaya|「そうでしょうねえ…」|"Yeah..."
+seen03001:678|Chihaya|「来年はうちでもこういうのやってみるといいかもです」|"I think we should decorate our house like this next year."
+seen03001:680|Chihaya|「最近咲夜がそういうのに凝り始めたみたいですし」|"Sakuya seems to have been getting into this kind of thing lately."
+seen03001:682|Kotarou|「すげえのになりそうだな」|"I'm sure he'll make one hell of an exhibit."
+seen03001:683||部活でやったガーデニングを思い出す。|I remember the gardening we did at the club.
+seen03001:684||あの時のメンバーでまた、お庭改造計画なんかをやったらきっと楽しいだろう。|It would be a lot of fun if we could get the old crew back and work on the garden together again.
+seen03001:686|Chihaya|「あ」|"Ah."
+seen03001:688|Kotarou|「どした？」|"What's up?"
+seen03001:690|Chihaya|「咲夜帰ってるでしょうか？」|"Did Sakuya head home?"
+seen03001:692|Kotarou|「そういやすっかり忘れてたな」|"I completely forgot about him."
+seen03001:694|Chihaya|「いやー、大丈夫と思って…」|"I'm sure he'll be all right, but..."
+seen03001:696|Kotarou|「冷たいやつだな妹分」|"That's cold, little lady."
+seen03001:698|Chihaya|「ち、ちがいます！　だって今日は瑚太朗が…」|"N-No! It's just that I'm with you today, so..."
+seen03001:700|Kotarou|「ん？」|"Hmm?"
+seen03001:702|Chihaya|「あ、いえ」|"Uh, nothing."
+seen03001:704|Kotarou|「………」|"......"
+seen03001:705||…ちはやが、二人で回らせてくれたってとこか。|...I guess Chihaya wanted us to be alone today.
+seen03001:707|Kotarou|「ま、電話掛けてみよう」|"Anyway, you should give him a call."
+seen03001:709|Chihaya|「そ、そうですね」|"R-Right."
+seen03001:711|Chihaya|「…出ないです」|"...He's not picking up."
+seen03001:713|Kotarou|「何やってんだあいつ…」|"What is he doing...?"
+seen03001:714||まだ石化中か？|Is he still petrified?
+seen03001:716|Kotarou|「まあ、とにかく探しにいくかね」|"I guess I'll go look for him."
+seen03001:718|Chihaya|「あ、じゃあ私も」|"I'll go with you."
+seen03001:720|Kotarou|「いいよ、ここまで来ちゃったし、先帰ってて」|"That's all right. You just head on home since we're already here."
+seen03001:722|Chihaya|「…そうです？」|"...Are you sure?"
+seen03001:724|Kotarou|「たこ焼き冷めたら留守番連中が怒りそうだし」|"The guard familiars will get upset if their takoyaki gets cold."
+seen03001:726|Chihaya|「そうなんですけどー」|"I suppose."
+seen03001:728|Kotarou|「じゃ、任せた」|"Here you go then."
+seen03001:729||ちはやにビニール袋を渡す。|I hand Chihaya the plastic bag.
+seen03001:731|Chihaya|「早めに戻ってきてくださいよー」|"Come home as soon as you can."
+seen03001:733|Kotarou|「あいよ」|"I will."
+seen03001:734||今度は一人、来た道を引き返すことにした。|I backtrack along the path I just walked.
+seen03001:735||戻ってみると、路地の出店はほとんどが店じまいだった。|When I return, most of the shops in the alley have closed.
+seen03001:736||歩く人もまばらだ。|The crowd has dispersed.
+seen03001:738|Kotarou|「早いな…」|"That was quick..."
+seen03001:739||いつもだったらもっと遅くまでやってると思うんだけど。|The festival would usually continue until later.
+seen03001:740||型抜きの店を見つける。|I go back to the die cutting station.
+seen03001:742|Hawker|「あぁ、あのあんちゃんねぇ…小一時間もしたらどっかいっちまったよ」|"Mr. Professional...? I think he left about an hour ago."
+seen03001:744|Kotarou|「ありゃ、そうですか」|"Oh, he did?"
+seen03001:745||家に戻ってんのか？|Has he gone back to the house?
+seen03001:746||ちはやに電話で確認してみる。|I call Chihaya to make sure.
+seen03001:748|Chihaya|『こっちには戻ってないですよー』|"He hasn't come home yet."
+seen03001:750|Gil|『はふっ！　はひいいいぃぃぃっ！！』|"Mmph! Aiiiieee!"
+seen03001:752|Pani|『まあ！　汚いですわよぎるちゃん！』|"Gil, you're being a dirty pig!"
+seen03001:753||後ろでは、ほかほかのたこ焼きを楽しんでいると思われる、謎生物二匹の声が聞こえる。|The two strange creatures are eating their takoyaki in the background.
+seen03001:755|Kotarou|「…まあ、動いてるなら心配いらねえか…戻るわ」|"At least we know he's on the move... I'll head on back."
+seen03001:757|Chihaya|『咲夜なら大丈夫ですよ』|"Sakuya will be fine."
+seen03001:759|Kotarou|「だな」|"Yeah."
+seen03001:760||どうせ取り越し苦労になるだろう。|No use worrying about that powerful familiar.
+seen03001:761||表通りに戻る。|I head back to the main street.
+seen03001:763|Kotarou|（ほんとは今日だって、この時間ならまだまだ出店で賑わってるはずなんだけどな…）|(A lot of the shops should still be open this time of day...)
+seen03001:764||なんとなく、道行く人に目をやりたくなる。|I just want to see people walking down the road.
+seen03001:766|Kotarou|「ん…」|"Hm..."
+seen03001:767||あれ。|Huh.
+seen03001:768||誰もいない…？|No one's here...?
+seen03001:769||歩いてるのは俺だけだった。|I'm the only one out and about.
+seen03001:770||遠くにパトカーのサイレンが響いている。|I hear the wailing of police sirens in the distance.
+seen03001:772|Kotarou|「…なんだ？」|"...What's going on?"
+seen03001:774|Voice|「警戒態勢がしかれているのよ」|"There's a state of emergency declared."
+seen03001:776|Kotarou|「あれ、西九条センセ」|"Teach?"
+seen03001:778|Nishikujou|「夜にこんなところを歩いてる悪い子、あなたくらいよ」|"You're about the only person left who's out after dark."
+seen03001:780|Kotarou|「ありゃ…そうですか…」|"Uh... Really?"
+seen03001:781||祭り気分で浮かれてたけど、当然だ。ミドウが爆破事件起こして、この間体育館で盛大に火事起こしてるんだから。|The festival put me in a happy mood, but Midow did set fire to the school auditorium on top of the other incidents.
+seen03001:782||テロとかと思われて、学生の外出が禁止になっても仕方がない。|Students aren't supposed to be outside with so much terrorist activity.
+seen03001:784|Kotarou|「でも、先生もこんな中見回りですか？　一人で危ないんじゃないですか？」|"But you're walking about by yourself too, Teach. Isn't it a bit dangerous?"
+seen03001:786|Nishikujou|「見回り？　うふふ、違うわよ～」|"I'm not just taking a stroll, you see. Hee hee."
+seen03001:788|Kotarou|「はあ」|"Uh-huh."
+seen03001:790|Nishikujou|「…しかし、驚いたわね。あの炎の中で魔物使いと戦って、もうこうして歩いてるんですもの。能力者としては相当強力な部類ね、あなた」|"...But I really am surprised. You're already up and about after fighting a summoner in that inferno. You must be a powerful ability user."
+seen03001:792|Kotarou|「……は？」|"...Excuse me?"
+seen03001:794|Nishikujou|「そうねえ…そんな子がガイアにいたんじゃ、私達も危ないわね」|"Yes... We can't have someone as strong as you working for Gaia."
+seen03001:796|Kotarou|「なんです、それ…」|"What are you talking about...?"
+seen03001:797||西九条先生はいつもの表情のまま、ポケットから何かを取り出す。|Nishikujou maintains her usual expression as she takes something out of her pocket.
+seen03001:798||…ナイフだった。|...A knife.
+seen03001:800|Kotarou|「あ、危ないっすよ…先生、何考えてるんすかっ」|"Y-You really shouldn't be playing around with that thing, Teach... What are you thinking?"
+seen03001:802|Nishikujou|「何を考えてるか？　そうねえ。私は今あなたを殺そうかと考えてるわ」|"What am I thinking? Let's see. I'm thinking about killing you right now."
+seen03001:804|Kotarou|「………」|"......"
+seen03001:806|Nishikujou|「そして決めた。やはり殺す」|"All right, I've decided. I am going to kill you."
+seen03001:808|Kotarou|「！？」|"...?!"
+seen03001:809||本能的に身を引く。|I pull away instinctively.
+seen03001:811|Nishikujou|「その身のこなし、やはりお前は普通じゃない」|"The way you moved. I knew you weren't normal."
+seen03001:813|Nishikujou|「ガーディアンに仇成す存在。ガイアの手先、天王寺瑚太朗」|"Tennouji Kotarou. Member of Gaia, the organization opposed to Guardian."
+seen03001:815|Nishikujou|「お前は今後必ず我々に楯突くだろう。だから殺す」|"I am going to kill you, as you will definitely get in our way."
+seen03001:817|Kotarou|「………」|"......"
+seen03001:818||ぞくり、とする。|A chill runs down my spine.
+seen03001:819||…殺気がどうとか、そんなもん俺じゃわかるわけないとか思ってたけど…。|I don't know if there is such a thing as a murderous aura...
+seen03001:820||実感としてわかった。|But I sure am feeling it right now.
+seen03001:821||この人はやばい。相手にするべきじゃない。|She is not someone I want as an enemy.
+seen03001:822||殺意に種類があることを知る。|Now I know there are different kinds of murderous auras.
+seen03001:823||ミドウはどちらかと言うと肉食獣的な危険を感じた。|Midow's aura was predatory, like an animal.
+seen03001:824||けれどこの人は、冷酷な狩人のそれだ。|But hers is calm, like a hunter.
+seen03001:825||ぬるま湯の日常では一切味わったことのない感覚。急速に震え上がった本能が悲鳴を上げる。|I've never felt anything like this in my ordinary life. My instincts are screaming for mercy.
+seen03001:826||…この人、簡単に俺を殺せる…！！|This woman can easily kill me...!
+seen03001:828|Kotarou|「…っ！！」|"...!"
+seen03001:829||踵を返し、一目散に逃げ出す。|I turn around and start running as fast as possible.
+seen03001:831|Nishikujou|「逃がさん」|"You're not getting away."
+seen03001:833|Kotarou|「くそ…どういうことだよ…！！」|"Dammit... What is happening...?!"
+seen03001:834||西九条先生がガーディアン？|Nishikujou's in Guardian?
+seen03001:835||俺の敵か…？|Does that make her my enemy...?
+seen03001:836||いや、別におかしなことじゃない。静流にルチアの前例があるんだから。|No, this happened with Sizuru and Lucia, too. This isn't the first time I've run into this.
+seen03001:838|Kotarou|「どうしてこう、顔見知りばっかりに…」|"Why are all my friends and acquaintances..."
+seen03001:840|Kotarou|「！？」|"...?!"
+seen03001:841||光？|A light?
+seen03001:842||尾を引く何かが…。|Something is creating a trail of light...
+seen03001:844|Kotarou|「うわっ…」|"Oh no..."
+seen03001:845||こっちを狙ってる！？|And it's heading towards me?!
+seen03001:846||なんかやばい、逃げなきゃ…！！|Crap, I have to get away...!
+seen03001:847||塀と電信柱を伝い、上へ逃げる。|I move upwards, running along the fences and utility poles.
+seen03001:849|Kotarou|「追ってくる…！！」|"It's chasing after me...!"
+seen03001:851|Kotarou|「だめだ、まだ来る…！」|"And it's still coming...!"
+seen03001:852||なんだありゃ…！|What is that...?!
+seen03001:853||…眼を凝らしてみると。|...I strain my eyes to get a better look.
+seen03001:855|Kotarou|「ナイフだ…」|"A knife..."
+seen03001:856||光を帯びたナイフが、それこそゲームのホーミングレーザーみたいに追いかけてくる。 / これだ。|The knife shrouded by light homes in on me like a laser.
+seen03001:857||赤黒い、丸い光。いつの間にか俺の腹辺りに浮かび上がっていた。|Now I know how it's tracking me down.
+seen03001:858||これ目掛けて追いかけてきてる。ロックオンサイトみたいなもんだ…。|At some point, a round, dark-red light started hovering over my stomach.
+seen03001:859||^|It's like they're locked on...
+seen03001:861|Kotarou|「…このっ、消えろっ」|"...Go away!"
+seen03001:862||サイトを手で払ってみるが、全く効果はない。|I swipe at the target with my hands, but to no avail.
+seen03001:863||…こうなったら、受け止めるしかない…。|I have no choice but to block it...
+seen03001:864||地面に降りる。|I brace myself.
+seen03001:865||オーロラ、発動…。|Aurora, activate...
+seen03001:866||リストブレードを十字にし、ナイフを防ぐ。|I cross my wrist blades and block the knife.
+seen03001:868|Kotarou|「くっ…」|"Urgh...!"
+seen03001:870|Kotarou|「く！？」|"Guh!"
+seen03001:871||そのまま直進してくる…！|It's accelerating faster now...!
+seen03001:873|Kotarou|「や、やべえ…！！」|"Crap...!"
+seen03001:874||すげえ力だ…！！|Such power...!
+seen03001:875||ずりずりと足が後退していく。|It's so powerful that it's forcing me back.
+seen03001:877|Kotarou|「く…おおぉ…っ」|"Ooooh...!"
+seen03001:878||押し返してみるが、体が後ろに押されていくだけだった。|I try pushing back against it, but the knife's energy overwhelms me.
+seen03001:879||まずい。こんなんじゃ腕がもたない…！！|My arms are going to give out at this rate...!
+seen03001:881|Kotarou|「ち…く…しょ…う…！！」|"Dammit...!"
+seen03001:882||足が地面に埋まり始める。|I dig my heels deeper into the ground.
+seen03001:884|Kotarou|「だぁっ！！」|"Yaaargh!"
+seen03001:885||とっさに身体を反らし、ナイフを避ける。|I twist my body and barely evade the knife.
+seen03001:887|Kotarou|「………」|"......"
+seen03001:888||空中に残った赤い丸を通り抜け、そのままナイフは俺の背後へ飛んで行った。|The knife goes through the red circle in the air before zipping right behind me.
+seen03001:890|Kotarou|「助かった…」|"That was close..."
+seen03001:891||サイトの移動はそう正確なものじゃなかったらしい。|The target doesn't guarantee a hit.
+seen03001:892||直前で一気に避ければ、かわせるにはかわせるようだ。|You can evade it if you manage to dodge at the last moment.
+seen03001:894|Nishikujou|「凌いだか」|"So you're alive."
+seen03001:896|Kotarou|「…ええ、まあ」|"...Guess so, yeah."
+seen03001:897||気付けば、西九条先生は俺の目の前に立っていた。|Next thing I know, Nishikujou is standing in front of me.
+seen03001:899|Kotarou|「ご挨拶っすね…あれ、死んだらどうするつもりっすか」|"You've got a weird way of saying hello, Teach... What if I died from that?"
+seen03001:901|Nishikujou|「ふざけたことを…あの程度でお前は死なん。風祭学院での戦闘でお前はどれだけダメージを受けた」|"Oh, please... That kind of attack won't kill you. You've suffered worse during the battle at Kazamatsuri Academy."
+seen03001:903|Nishikujou|「それこそ…こんなものでは、腹を観音開きにして直接切り裂かん限りな」|"The knife would've eviscerated you... at best."
+seen03001:904||ナイフを弄びながら言う。|She's chatting while playing with her weapon.
+seen03001:905||…普段の西九条先生からは想像出来ない、冷徹な表情。|...She looks so cold; nothing at all like the usual Nishikujou.
+seen03001:907|Nishikujou|「私の力は多を同時に操り効果を成すもの」|"I have the power to manipulate many things at the same time."
+seen03001:909|Nishikujou|「今度はいくつがいい？　速度もまだ上がる」|"How many do you want to deal with next? I can even increase the speed if you want."
+seen03001:910||しゃり、という鋭い音。|A metallic ringing.
+seen03001:911||西九条さんの手には投げナイフの束が。|Nishikujou opens her hand to reveal a fan of knives.
+seen03001:913|Kotarou|「いえいえ…」|"Oh, I can't impose..."
+seen03001:914||…あんなの、二つ来ただけでどうにも出来ない。|...Two of those is more than enough to give me a hard time.
+seen03001:916|Nishikujou|「天王寺瑚太朗。肉体の強化と、オーロラと呼称する形態変化のエネルギー体を操る力のダブルホルダー」|"Tennouji Kotarou. Double Holder. Possesses the power of enhancing his physical body as well as being able to manipulate a form of energy called the Aurora."
+seen03001:918|Nishikujou|「何故お前はガイアに加担する」|"Why are you with Gaia?"
+seen03001:920|Kotarou|「何故も何も…」|"No particular reason..."
+seen03001:921||ちはやがいるからだ。|Chihaya's there, so.
+seen03001:923|Kotarou|「…多分、俺の信念ってやつで」|"...Chalk it up to my convictions."
+seen03001:925|Kotarou|「それはそちら側じゃなくてこっち側にあったとか、そういう感じでしょうかね…」|"I just happened to find the thing I was looking for on this side and not on that side..."
+seen03001:927|Nishikujou|「つまり…」|"Which means..."
+seen03001:929|Nishikujou|「今後も我々の妨害をする意思は大いにあると」|"You are definitely going to interfere with our plans in the future."
+seen03001:931|Kotarou|「あんたらが敵なら俺はそうする」|"If you are the enemy, then yes."
+seen03001:933|Nishikujou|「そうか。本当に殺すか」|"I see. I guess I should kill you after all."
+seen03001:935|Kotarou|「………！！」|"...!"
+seen03001:937|Nishikujou|「お前は『鍵』に近付き過ぎている。我々以外の手に渡るとなれば厄介だ」|"You are too close to the Key, and it is far too dangerous for anyone else to be in control of it."
+seen03001:939|Nishikujou|「…何本くらいで死にそうだ？　自己申告があれば、それ以下で苦しまぬように殺してやる」|"...How many will it take to kill you? I can adjust the amount to make it less painful."
+seen03001:940||…殺される？|...Am I going to die here?
+seen03001:942|Voice|『なら…』|"If you are..."
+seen03001:944|Voice|『お前もそう、返してやればいい…』|"You just need to kill her before that happens..."
+seen03001:946|Kotarou|「………」|"......"
+seen03001:947||声がする。|A voice...
+seen03001:948||俺の中の俺…。|The me inside of me...
+seen03001:950|Voice|『お前ももう、そういう世界の住人だ』|"You're one of us now."
+seen03001:952|Voice|『どうした？　殺しにかかれ。そのままじゃテメエが殺されるぞ』|"Go on. Kill her. You don't wanna get killed, do you?"
+seen03001:954|Voice|『テメエはもう俺を殺したんだ。人殺しが何人殺してもかわりゃしねぇ…！！』|"Hell, you killed me. A murderer's a murderer whether he's killed one or a thousand...!"
+seen03001:956|Voice|『テメエは生き残らなけりゃならねえんだろうが…！　さあ、殺せよ…！！』|"Might as well be a survivor while you're at it! Now... Kill her...!"
+seen03001:958|Kotarou|「………」|"......"
+seen03001:959||うるせぇ…！|Shut up...!
+seen03001:960||…離れない、俺の頭の中のミドウの声。それは俺が作り出した…。|Midow's voice. Of my own making, and yet I can't get it out of my head...
+seen03001:962|Kotarou|（ゴーストになりやがって…！！）|(Go haunt someone else...!)
+seen03001:964|Nishikujou|「どうした、何本がいい」|"Well? How many do you want?"
+seen03001:966|Kotarou|「そんなん…」|"How many...?"
+seen03001:967||知るかよ…！！|The hell should I know...!
+seen03001:969|Voice|「そうですね、２３本ほどがボーダーではないでしょうか」|"I think 23 is a safe bet."
+seen03001:970||西九条先生の腕を後ろから掴む、男の手。|A man grabs Nishikujou's arm from behind.
+seen03001:972|Nishikujou|「…貴様」|"...You."
+seen03001:974|Sakuya|「ただし貫通せず、刃の根元まで突き刺さったことが前提で。瑚太朗君は意外にしぶといですよ」|"But you have to make sure that the blade is driven all the way to the hilt. Kotarou is unexpectedly resilient, you see."
+seen03001:976|Kotarou|「咲夜…」|"Sakuya..."
+seen03001:978|Sakuya|「何をしているかと思えば、また君はこんなことに巻き込まれていたんですね」|"I was wondering what you were doing. It seems that you've gone and got yourself in trouble again."
+seen03001:980|Sakuya|「なんというか、トラブルを…」|"Trouble seems to have your address..."
+seen03001:982|Nishikujou|「薄汚い手で私に触れるな」|"Don't touch me with your tainted hands."
+seen03001:984|Nishikujou|「この化け物が…！！」|"Monster...!"
+seen03001:985||西九条さんがナイフを頭上に投げた。|Nishikujou throws a knife overhead.
+seen03001:987|Sakuya|「！？」|"...?!"
+seen03001:988||光線が二人の頭上で弧を描き、咲夜へ向かう。|The beam draws an arc in the air before rushing at Sakuya.
+seen03001:989||…さっきとは桁外れのスピードだ。|...The speed is nothing like the last one.
+seen03001:991|Sakuya|「…！！」|"...!"
+seen03001:992||がし、とその光を手で掴む。|Sakuya grabs the light with his hand.
+seen03001:994|Sakuya|「不躾な方ですね。話の途中ですよ」|"How rude. We were in the middle of a conversation."
+seen03001:996|Nishikujou|「化け物相手に礼儀も道義もない」|"No point in showing manners to a monster."
+seen03001:998|Nishikujou|「命拾いしたな天王寺瑚太朗」|"It's your lucky day, Tennouji Kotarou."
+seen03001:1000|Kotarou|「………」|"......"
+seen03001:1002|Nishikujou|「…敵として相見えるなら、いつでも私はお前を殺す」|"...The next time we see each other as enemies, I will kill you."
+seen03001:1004|Sakuya|「物騒ですね」|"Such violence."
+seen03001:1006|Nishikujou|「魔物…貴様も私は生かしてはおかない」|"I can't let you survive either, familiar..."
+seen03001:1008|Nishikujou|「貴様のような化け物は特に…」|"Not a monster like you..."
+seen03001:1010|Sakuya|「そうですか。悲しい限りです」|"I see. That is very unfortunate."
+seen03001:1012|Nishikujou|「………」|"......"
+seen03001:1014|Sakuya|「…行きましたか」|"...Shall we?"
+seen03001:1016|Kotarou|「あぁ…」|"Yeah..."
+seen03001:1017||…咲夜に助けられた。|...Sakuya saved me.
+seen03001:1019|Sakuya|「ところでこれですが」|"By the way."
+seen03001:1020||手の中の光を指す。|Sakuya points to the light in his hand.
+seen03001:1022|Sakuya|「…術者が去れば消えるかと思ったのですが、どうしたらいいでしょうね」|"I thought this would naturally disappear with the retreat of its user... but what should I do?"
+seen03001:1024|Kotarou|「ああ…ひきつけて、サイトが移動する前に避けきれば平気」|"Oh, that... You just need to dodge at the last moment before the target moves."
+seen03001:1026|Sakuya|「なるほど。再ロックに時間がかかると」|"I see. It takes time for the target to lock on again."
+seen03001:1027||…にしても…。|Still...
+seen03001:1029|Kotarou|「俺の周り…どうしてこう…」|"What is wrong with the people around me...?"
+seen03001:1030||こんな人ばっかりなんだよ…。|Why are they all involved...?
+seen03001:1032|Chihaya|「…そうですか」|"...I see."
+seen03001:1034|Kotarou|「どうしたもんかね…」|"What should we do?"
+seen03001:1036|Chihaya|「朱音さんはなんて？」|"What did Akane say?"
+seen03001:1038|Sakuya|「さあ…一切の連絡がありません」|"Don't know... Can't get a hold of her."
+seen03001:1040|Kotarou|「一回あいつに会わなきゃしょうがねえよ」|"We have to go see her again."
+seen03001:1042|Kotarou|「鍵だって見つかってないし、俺たちは眼を付けられてるし…」|"We haven't even found the Key, and we're already being targeted..."
+seen03001:1044|Sakuya|「そうですね。一度指示を仰ぎましょう」|"You're right. We should ask for orders."
+seen03001:1046|Kotarou|「いや…」|"That's not what I mean..."
+seen03001:1047||指示って言うか、俺はあくまで協力者で…。|I'm not sure if I want orders, since I'm only a collaborator...
+seen03001:1048||流されすぎじゃねえか、俺…。|I'm getting dragged into this way too much...
+seen03001:1050|Chihaya|「なんです？」|"What is it?"
+seen03001:1052|Kotarou|「…いや」|"...Nothing."
+seen03001:1054|Kotarou|「学校、どうなったかと思ってさ」|"I'm just wondering what'll happen at school."
+seen03001:1056|Sakuya|「大騒ぎですね。しばらくの間の休校が決まりました」|"I imagine there's going to be a ruckus. You should take some time off for now."
+seen03001:1058|Kotarou|「そっか、そうだよな…」|"Yeah, that's what I was thinking..."
+seen03001:1059||何とかできないだろうか。|I wonder if there's anything I can do.
+seen03001:1060||だんだんと帰るべき場所が遠ざかっていく気がした。|I'm slowly losing the places I thought I could return to.
+seen03001:1061||何とか…。|I need...
+seen03001:1063|Kotarou|（しなきゃいけない…）|(...to do something...)
+seen03001:1066|Akane|「…何もかもが上手くいっている気がするわ」|"...I think things are going smoothly."
+seen03001:1068|?|「………」|"......"
+seen03001:1070|Akane|「そもそもお歌の稽古は必要なかったわね…悪いことはしたと思うのだけど」|"There wasn't even a need to rehearse your song... although I think it's a shame that you never did."
+seen03001:1072|Akane|「もっとも…多分もう、私はそんなもの必要ないと思っているのだわ」|"But I suppose... it's because I no longer have a need for such things."
+seen03001:1074|Akane|「どうしてかしらね…」|"I wonder why..."
+seen03001:1076|Akane|「子供じみた幻想。けれど起こり得る夢想」|"Those childish fantasies seemed like dreams that could be grasped."
+seen03001:1078|Akane|「…多分、千里朱音の妄想だわ」|"...But they are most likely only the delusions of one Senri Akane."
+seen03001:1080|?|「………」|"......"
+seen03001:1082|Akane|「ああ、あなたに話してもわかりっこないわね」|"Well, I suppose that even if I talk to you, you can't understand me."
+seen03001:1084|Akane|「…何？」|"...What?"
+seen03001:1086|?|「記憶を」|"Memories."
+seen03001:1088|Akane|「………？」|"...?"
+seen03001:1090|Akane|「記憶？　私の…？」|"Memories? My memories...?"
+seen03001:1092|Akane|「………！？」|"...?!"
+seen03001:1094|Akane|「あ…」|"Ah..."
+seen03001:1096|Akane|「な、何…！？　何を見せる気…！？」|"Wh-What... What are you showing me...?!"
+seen03001:1098|Akane|「う…あ…」|"Aah..."
+seen03001:1100|Akane|「や、止め…！！」|"S-Stop...!"
+seen03001:1102||…あれから、二日後。|...Two days go by.
+seen03001:1104|Kotarou|「会長から連絡は？」|"Any news from the Prez?"
+seen03001:1106|Sakuya|「それが、全く」|"Not a word."
+seen03001:1108|Chihaya|「困りましたねぇ…」|"This is quite troubling..."
+seen03001:1110|Kotarou|「いい。もう直接行くぞ」|"Never mind. I'll go see her myself."
+seen03001:1112|Chihaya|「はい？」|"What?"
+seen03001:1114|Kotarou|「こないだの施設、いるんだろ」|"She's at the facility we went to last time, right?"
+seen03001:1116|Kotarou|「入れなきゃ暴れるってメールだけ入れとく」|"I'll text her saying that I'll throw a fit if they don't let me in."
+seen03001:1118|Chihaya|「…だいじょうぶなんですかそれ」|"...Are you sure about this?"
+seen03001:1119||連絡は翌日に来た。|A response comes the next day.
+seen03001:1120||朱音の御付の女性からだ。|One written by Akane's secretary.
+seen03001:1121||ただ、来るように、と。|All it says is "Please come".
+seen03001:1123|Kotarou|「どうなってんだよ、一体」|"What's going on over there?"
+seen03001:1125|Sakuya|「残念ながら、今の内部の混乱で私にもよくは把握できていません」|"Unfortunately, HQ is in such a mess that I don't know myself."
+seen03001:1127|Chihaya|「…今のガイアのトップ、朱音さんになったんじゃないです？」|"...Isn't Akane the head of Gaia at the moment?"
+seen03001:1129|Kotarou|「え、マジで」|"Wait, seriously?"
+seen03001:1131|Sakuya|「そうですね…件の強硬派の台頭、仮に誰かが頭になった場合、首を挿げ替えるだけでそれは組織の頂点になります」|"Yes... If one of the radicals were at the top, she could simply have removed them and taken their place as the head of Gaia."
+seen03001:1133|Kotarou|「会長さん、そっちでも会長になったってわけかい…」|"I guess Prez is Prez there, too..."
+seen03001:1134||要するに、会長は強硬派を泳がせておいて、油揚げを掻っ攫うトンビになったわけだ。|Prez has definitely stolen the spotlight from other candidates after driving out the radicals.
+seen03001:1135||元々年端も行かない小娘など、誰も気にしてはいなかっただろう。|They must be quite annoyed at this girl who is barely of age being their boss.
+seen03001:1136||だが、会長の知略とカリスマは組織内の誰もが予想していなかったものだった。|But no one in the organization expected Prez to be so wise and charismatic.
+seen03001:1137||ミドウ達にしたってそうだ。あいつらは強硬派でも多分、秘密裏に抱えられていた部隊。|Midow and his crew were radicals, but they were probably being controlled by others in their faction.
+seen03001:1138||出せば目的の達成はほぼ確実、と言う強力なカードだったはず。|They were a powerful trump card who could secure victory once played.
+seen03001:1139||…それをさらに上回るカード、ちはやと咲夜を温存していたのだから。|...But Akane had an even stronger trump card in the form of Chihaya and Sakuya.
+seen03001:1140||組織の内情まではよくわからないが、そこでも朱音は余程上手く立ち回ったに違いない。|I don't know much about Gaia's secrets, but Akane definitely took everything into account.

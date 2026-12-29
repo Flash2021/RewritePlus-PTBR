@@ -1,0 +1,300 @@
+seen02000:760||…少し照れくさい。|...I'm feeling a little bit bashful.
+seen02000:761||オカ研が始動する前の俺は、ひとりメシが多かった。|Before joining the ORS, I usually ate alone.
+seen02000:762||いつでも小鳥に付き合えるように、そうしていた。|So I could always be there for Kotori if she needed me.
+seen02000:763||適当にその場で誰かと話して、笑って…広く浅くの人間関係。|I'd exchange a few words with people here and there, trying to avoid getting too personal, building a great number of shallow relationships...
+seen02000:764||だから、こんな風に指名で誘われるのは新鮮だ。|I can't even recall the last time someone invited me like this.
+seen02000:766|Kotarou|「あ、そう？　…いや、嬉しいです」|"R-Really? ...Thank you."
+seen02000:768|Classmate|「敬語（笑）」|"No need to stand on ceremony, haha."
+seen02000:769||本当にそれは、純粋な好意なのだと思う。|It's most likely genuine goodwill on their part.
+seen02000:770||申し訳ない気持ちになる。|It makes me feel guilty.
+seen02000:771||俺が人間関係について本心でどう考えていたのか、自覚できてしまったから。|Because it makes me realize how I view everyone else.
+seen02000:773|Kotarou|「…あ、いっけね。用事あったんだ。ごめん、やっぱパス」|"...Ah, crap. I actually had something urgent to take care of. Maybe I'll catch you guys some other day."
+seen02000:775|Classmate|「そう、マジで遠慮とかいらないよ？」|"Oh. You really don't need to be considerate with us. Just saying."
+seen02000:777|Kotarou|「遠慮じゃないよ。なんかちょっと、最近ペース狂っちゃってさ」|"I'm not being considerate. It's just... I've been a bit out of it lately."
+seen02000:779|Classmate|「………そう」|"...Okay."
+seen02000:781|Kotarou|「なんで、食欲あんまねーんだわ。ごめんな」|"So, I'm not really hungry. Sorry."
+seen02000:783|Classmate|「じゃ帰りにパンでも買ってこようか？」|"Want me to get some bread for you on my way back?"
+seen02000:785|Kotarou|「いや、そんなパシリみたいなことせんでいいよ。俺、帰りの会に出されちゃう」|"No, uh... You don't need to run errands for me. I'd rather not get accused of running a ring of delinquents."
+seen02000:787|Classmate|「こっちから言い出したことだからパシリじゃないよ。お金だってちゃんともらうしさ」|"I don't think it counts as an errand if I'm the one offering it. Besides, I'm gonna be taking money for the bread, of course."
+seen02000:789|Classmate|「何がいい？」|"What'd you like?"
+seen02000:791|Kotarou|「…あー、じゃ余ってるやつ、適当にふたつくらい」|"...Ah, just grab two of something that's available."
+seen02000:793|Classmate|「了解。ドリンクは？」|"Roger. Any drinks?"
+seen02000:795|Kotarou|「ウーロンでもコーヒーでも」|"Oolong tea or coffee would do."
+seen02000:796||３００円を渡して、連中を見送った。|I hand him 300 yen and see the group of guys off.
+seen02000:797||…なんとも、ありがたい話だった。|...That was nice of them.
+seen02000:798||ここんとこ、ずっとメシは適当になっていたしな。|I haven't been eating much lately.
+seen02000:799||食欲がないってのは本当なんだけれど…|The part about not having an appetite was the truth.
+seen02000:801|Kotarou|（コミュニケーションスキルが大事って言うけどなぁ…）|(They say communication skills are important, but...)
+seen02000:802||人間関係を技術に落とし込むのって、ちょっと怖いな。|I'm just a bit intimidated by the concept.
+seen02000:803||だって技術って、上手い下手がある。|(I mean... There's good and bad ways of handling those skills...)
+seen02000:804||上手いやつが大勢から信頼され、下手なやつは孤立していく。|The ones who are good end up trusted by many, while the ones who are bad end up isolated.
+seen02000:805||そいつの本質的な善悪とは関係なく。|Regardless of how good or bad a person they are.
+seen02000:807|Kotarou|（俺、完全に悪の側かも知れん…）|(Not to mention that I'd probably be classified as evil anyway...)
+seen02000:808||だからオカ研をはじめた。|Which was why I started the Occult Research Society.
+seen02000:809||本当の人間関係を築こうと思った。|I wanted to finally establish proper human connections for a change.
+seen02000:810||本気の心で。|To finally face others with my true self.
+seen02000:811||小鳥と一緒に。|Together with Kotori.
+seen02000:812||オカ研では…社交技術の巧拙なんてクソ食らえだった。|Your communication skills meant nothing within the ORS.
+seen02000:813||本音のつきあいったって、言うほど簡単なことじゃない。|Hanging out with someone on honest terms isn't as easy as it sounds.
+seen02000:814||正解のない難しさ、というべきものがそびえ立っていた。|The difficulty of there not being a correct answer always looms like a wall.
+seen02000:815||崩壊してしまった俺のサークル…|And our little gathering ultimately fell apart, too.
+seen02000:816||いったいどうすれば、うまく行ったのか。|Was there anything I could've done to prevent that end?
+seen02000:817||いまだにわからない。|I still don't know.
+seen02000:818||せめて小鳥だけでも取り戻したい…|But I at least want to get Kotori back.
+seen02000:819||俺のみじめな敗戦から、あいつだけでも…|Save her from my miserable defeat.
+seen02000:822|Yoshino|「…おい！」|"...Hey!"
+seen02000:824|Kotarou|「なんだよ吉野」|"What do you want, Yoshino?"
+seen02000:825||吉野が横に立っていた。|Yoshino blocks my way.
+seen02000:826||こいつと話すのも久しぶりだ。|It's been a while since I talked to him.
+seen02000:828|Yoshino|「誘ってくれたなら、なぜ行ってやらねぇ」|"They invited you. Why didn't you go?"
+seen02000:830|Kotarou|「え…？」|"Eh...?"
+seen02000:832|Yoshino|「どうして断った。何様だ」|"Why'd you refuse? Who do you think you are?"
+seen02000:834|Kotarou|「誘ってくれたならって…おまえらしくもない」|"Huh? You don't sound like yourself."
+seen02000:836|Yoshino|「それが筋ってもんだろ」|"I'm talking about common decency."
+seen02000:838|Kotarou|「筋？」|"What?"
+seen02000:840|Yoshino|「言葉は何でもいい。義理だろうが借りだろうがよ」|"Duty, debt, obligation... Call it what you will."
+seen02000:842|Yoshino|「借りたままか、テメェは」|"And you only keep on borrowing."
+seen02000:844|Kotarou|「…何言ってんだよ」|"...The hell are you talking about?"
+seen02000:846|Kotarou|「そりゃ有り難い話だったけど…借り？」|"I appreciated their sentiment, but I don't feel indebted at the moment."
+seen02000:848|Kotarou|「つうかいつも一緒に食ってないのに、いきなり混ざったって」|"Besides, that came out of nowhere. I never ate with these guys before."
+seen02000:850|Yoshino|「…本気で言ってんのか」|"...Are you serious?"
+seen02000:852|Kotarou|「話の全容がわかんねーんだけど？」|"I've got no idea what you're trying to say, dude."
+seen02000:854|Yoshino|「全容だ？　テメェが恩知らず野郎だってことだ」|"I'm saying you're an ungrateful bastard!"
+seen02000:855||吉野がなぜキレているのか、まるで見えてこない。|I have no idea what he's so upset about.
+seen02000:857|Kotarou|「そんなのおまえだってアウトローじゃんかよ」|"Aren't you an outlaw? A lone wolf and all that?"
+seen02000:859|Kotarou|「誘われたらホイホイついて行くか？　行かないだろ？」|"Would you go with them if they invited you? Fat chance, right?"
+seen02000:861|Yoshino|「オレは人に借りは作らねぇ主義だ」|"I don't like taking on debts."
+seen02000:863|Yoshino|「だがテメェは違う」|"But you're different."
+seen02000:865|Kotarou|「俺があいつらに借りたっての？」|"Are you saying I owe a debt to them?"
+seen02000:867|Kotarou|「記憶にないぞ。いつの、どの話だよ？」|"I can't recall. When exactly did that happen?"
+seen02000:869|Yoshino|「…！」|"...!"
+seen02000:870||突然、吉野が俺の胸ぐらを掴んだ。|Yoshino suddenly seizes me by the collar.
+seen02000:871||すっかりお馴染みの展開だが、今日に限って経緯が見えてこない。|His usual fare, but today, I have no idea where he's going with this.
+seen02000:872||こいつはどこに腹を立てている？|What's he so angry about?
+seen02000:873||本気で困惑していると、|And as I stare at him, confused...
+seen02000:875|Classmate|「吉野君、やめろよ」|"Yoshino, cut it out!"
+seen02000:877|Yoshino|「…チッ」|"...Tch!"
+seen02000:878||目立たない感じの男子が、物怖じすることなく吉野に命じた。|A guy that never stood out from the flock before boldly orders Yoshino to stand down.
+seen02000:879||吉野もまた、威嚇をすることもなく従った。|And Yoshino obeys without even giving him an intimidating glare.
+seen02000:881|Kotarou|「なんだよ…いったい…」|"What the hell... is going on...?"
+seen02000:883|Yoshino|「…テメェみてぇな卑怯な野郎、俺は絶対に認めねぇ」|"...I can't stand sleazy cowards like you!"
+seen02000:884||俺の肩を突き押して、吉野は教室を出て行く。|Yoshino brushes past my shoulder and leaves the classroom.
+seen02000:886|Kotarou|「…だから、なんなんだっつうの…」|"...At least explain what the hell you want from me."
+seen02000:888|Classmate|「天王寺君は気にしないでいいよ」|"Don't pay attention to him, Tennouji."
+seen02000:890|Kotarou|「や、でもさあ菅ちゃん…今のはいつものとは違ってたみたいだし…」|"No, but... This seemed completely different from the usual, Kan."
+seen02000:892|Kotarou|「俺、知らないうちになんかやらかしてた？」|"Did I do something?"
+seen02000:893||最近ちょっと不安定だった。|I've been a bit unstable lately.
+seen02000:894||無意識に、誰かを傷つけていただろうか。|Perhaps I hurt someone without even realizing it.
+seen02000:896|Classmate|「天王寺君」|"Tennouji."
+seen02000:897||肩を掴まれる。|He places his hand on my shoulder.
+seen02000:899|Classmate|「何にもないよ。天王寺君は悪くない」|"You haven't done anything. It's not your fault."
+seen02000:901|Classmate|「…部活が駄目になって、ちょっと疲れているだけだよ」|"...You're just tired after what happened to your club."
+seen02000:902||モブ…群衆のこと。|A mob... A crowd.
+seen02000:903||クラスメイトというモブ。|The faceless masses of my classmates.
+seen02000:904||背景を埋めていた彼ら。|I always thought of them as part of the background.
+seen02000:905||会話はあってもどこか隔てられている他人。|We might have exchanged a few words, but I never felt like we were on the same page.
+seen02000:906||無関心な… / 今日に限ってなぜ…？|I didn't pay attention to them, and they didn't pay attention to me.
+seen02000:907||いろいろな歯車が、狂いはじめている気がした。|So what's going on today?
+seen02000:908||^|I feel like all sorts of things are beginning to crumble around me.
+seen02000:910|Homeroom Teacher|「神戸さんなら、しばらくお休みしますとだけ連絡をもらっていますよ？」|"Oh, I've been informed that Ms. Kanbe will be absent from school for a while."
+seen02000:912|Kotarou|「理由はなしですか」|"Did they give you a reason?"
+seen02000:914|Homeroom Teacher|「ええ、急のことだとか」|"No... Just that it was something sudden."
+seen02000:916|Kotarou|「それって誰からの連絡でしたか？　両親か、本人か」|"Who contacted you? Her parents? Kotori herself?"
+seen02000:918|Homeroom Teacher|「…受けたのは事務の人だからわかりません」|"...It was the person from the office who took the call, so I do not know."
+seen02000:920|Kotarou|「そうですか…」|"I see..."
+seen02000:922|Homeroom Teacher|「あまり長くお休みが続くようであれば、連絡をしてみようとは思いますが」|"I was thinking of contacting her family in case this continues for a while, but..."
+seen02000:924|Kotarou|「お願いします」|"Thank you very much."
+seen02000:926|Homeroom Teacher|「天王寺君、あなたも疲れているんじゃありません？」|"You seem pretty tired, Mr. Tennouji."
+seen02000:928|Kotarou|「いや、俺はたいして…」|"What? No, I..."
+seen02000:930|Homeroom Teacher|「カウンセラーの先生が暇そうなんです」|"I've heard that our school's counselor is free right now."
+seen02000:932|Kotarou|「はあ」|"Huh..."
+seen02000:934|Homeroom Teacher|「もしよければ、気分転換がわりにでも利用してあげてください」|"You could try talking to them, if only for a change of pace."
+seen02000:936|Kotarou|「は、そのうち機会があれば…」|"Sure... If I ever get the opportunity..."
+seen02000:937||自分のことは今はいい。|I don't care about myself for the time being.
+seen02000:938||小鳥から連絡があったという事実の方が気になる。|I'm more curious about that phone call.
+seen02000:939||事務員に尋ねても教えてくれるはずはない。|The office staff wouldn't tell me anything even if I asked.
+seen02000:941|Kotarou|（どこ行ってんだ、小鳥…）|(Where the hell did you go, Kotori...?)
+seen02000:942||深夜１２時まで、能力の研究に没頭した。|I researched my powers until midnight.
+seen02000:943||熱心にそうする理由は、実のところ特にない。|Though I don't have a clear reason to be so enthusiastic about them.
+seen02000:944||多少のことができたところで、それ以前に俺は一介の学生。|I might be capable of a few unusual things, but most of my life revolves around being a normal student.
+seen02000:945||人生を犠牲にしてまで、戦いに身を投じる理由がない。|I have no reason to randomly sacrifice my ordinary life and jump into the fray of supernatural battles.
+seen02000:946||魔物は実在する。|Monsters do exist.
+seen02000:947||謎の組織は実在する。|And so do secret organizations.
+seen02000:948||超能力は実在する。|And superpowers.
+seen02000:949||けどやっぱり、生活がいちばん大事だ。|Regardless, my own life is the most precious thing to me.
+seen02000:950||能力調整は、だから玩具をいじる感覚に近い。|As such, I'm tinkering with my powers like I'd tinker with a toy. Nothing serious.
+seen02000:951||ゲームや漫画と同じ。暇つぶしだ。|It's just a way to kill time, like video games and manga.
+seen02000:952||俺が考えるところ、能力の拡張性には三つの方向性がある。|According to my observations, there are three ways to develop my powers.
+seen02000:953||接近戦・中距離戦・長距離戦の三パターンだ。|For close-quarter combat, long-range warfare, and somewhere in between.
+seen02000:954||接近戦は鉤爪でいい。|The claws are good enough for close quarters.
+seen02000:955||オーロラの発生部位が固定なんだ。|I can't change where Aurora emerges from: my wrist.
+seen02000:956||人間工学的にあれ以上のものはなかなか望めない。|I probably can't expect anything better, considering the design of the human body.
+seen02000:957||中距離戦は…鉤爪の届かない範囲への対応。|For medium range, I had to come up with something to counter stuff beyond the reach of my claws.
+seen02000:958||緑竜のストロー攻撃みたいなものが理想だ。|Something akin to the dragon's straw attack would be perfect.
+seen02000:959||試行錯誤の結果…劣化バージョンであれば、なんとか実装の目処が立つ…かも。|After many tries, I managed to imitate an inferior version of it, so it seems like it's going somewhere at least.
+seen02000:960||…そのくらいだ。|...That's about it.
+seen02000:961||遠距離戦は飛び道具だが、実現の目処立たず。|I have nothing for long-range warfare for now.
+seen02000:962||ネットで調べてみたら、銃だって現在の完成度になるまで、長い研究の積み重ねがある。|After doing some research on the Internet, I learned that guns took a very long time to reach their current form.
+seen02000:963||初期の銃などひどいものだ。|The earliest stuff was terrible, and more often than not, it would blow up your own face instead of your enemy's.
+seen02000:964||オーロラ能力の本質は、イメージによって簡単な加工を行う力だ。|I can bend Aurora according to my will, but that also means it's limited by my knowledge and experience.
+seen02000:965||設計を行うのは俺。知識も経験もない。|And I've got no clue how to make a gun.
+seen02000:966||高精度な飛び道具がイメージできるはずがない。|I can't possibly imagine a functional rifle down to the most minute detail.
+seen02000:967||手裏剣みたいなものを作って、それを投げつける方がまだマシだ。|It would make more sense to imagine a shuriken and throw it at my enemies or something.
+seen02000:968||ただ体から切り離すと、オーロラはすぐに崩壊してしまう…。|But Aurora disintegrates the moment it loses contact with my body.
+seen02000:969||振りかぶって投げた瞬間に消えたりしそうだ。|The shuriken would probably be gone before I even managed to throw it.
+seen02000:971|Kotarou|「意味ねぇ…」|"That's pointless..."
+seen02000:972||ひたすら知恵をひねっているとぼんやりとしてくる。|The deeper I get into this, the less I have to think about other stuff.
+seen02000:973||余計なことを考えずに済むのだった。|That saves me from my dark thoughts.
+seen02000:975|Kotarou|「あれ、収穫祭って…」|"Wait... Isn't the Harvest Festival..."
+seen02000:976||２１日の日曜から。|It starts on Sunday the 21st.
+seen02000:978|Kotarou|「今日木曜だから…すぐ来週だ」|"Today is Thursday, so... it's right around the corner already."
+seen02000:979||失念していた。|I can't believe I forgot.
+seen02000:980||いかに余裕がなくなっていたか、よくわかる。|That's just how bad of a spot I'm in mentally.
+seen02000:982|Kotarou|（収穫祭と言ってもな…）|(That said...)
+seen02000:983||ひとりで、なんとする。|What could I even do there alone?
+seen02000:984||バイト…レポート作りでもやってみるか。|I could try to write up a report for my job.
+seen02000:985||身が入るとは思えないが…学校でずっと自習してるよりかはマシだ。|I really don't feel like it, but it beats endless self-study at school, if nothing else.
+seen02000:986||本当なら…皆で何かできたはずだった。|If things hadn't gone as they did, we all could've participated in it as a team.
+seen02000:987||オカ研のみんなと…|As the Occult Research Society.
+seen02000:988||窓から街並みを眺める。|I glance at the town from my window.
+seen02000:989||市外からの人が連日増えていているせいか、繁華街からは喧噪や工事の音が途絶えない。|I can hear the sounds of hustle and bustle from all the way over here, with everyone preparing for the festival and loads of new people coming into town.
+seen02000:990||さすがに住宅街の人通りにまでは変化はないが、電飾をつけるなどして準備を済ませている家庭はいくつもあった。|The preparations don't extend all the way to the residential area, but some of the households do go out of their way to attach thematic lights to their houses.
+seen02000:991||うきうきするようなお祭り直前の空気。|An exciting atmosphere just before the festival.
+seen02000:992||だけど俺の心は、沈んでいた。|And yet my heart may as well be lost at the bottom of the ocean.
+seen02000:994|Kotarou|「…ん！？」|"...Hm?!"
+seen02000:995||夜道を歩いてくる三つの影。|Three silhouettes are walking down the road further ahead.
+seen02000:996||一瞬街灯に照らされた姿は…|For a split second, I glimpse their faces under a streetlight.
+seen02000:998|Kotarou|「っ！」|"...!"
+seen02000:999||大あわてで家を飛び出す。|I frantically dash out of my house.
+seen02000:1000||ここ数日、暗いままだった小鳥の家に、電気がついていた。|There's a light in Kotori's window for the first time this week.
+seen02000:1001||インターホンにとびつく。|I ring the bell.
+seen02000:1002||すぐにドアが開いた。|The door opens immediately.
+seen02000:1004|Kotori|「…どちら様ですか？」|"...Who is it?"
+seen02000:1006|Kotarou|「こ、小鳥っ！」|"K-Kotori!"
+seen02000:1007||鉄門を飛び越えて（可能）、懐かしいその肩を両手で掴む。|I jump over the gates and clasp her shoulders with both of my hands.
+seen02000:1008||か細い肩の感触があまりにも悲しげで、そのまま抱きしめた。|Her delicate, fragile build fills me with sadness, so I pull her into an embrace.
+seen02000:1010|Kotarou|「小鳥…心配した…」|"Kotori... I was so worried..."
+seen02000:1013|Kotori|「うおぉ…」|"Uohh..."
+seen02000:1014||かすかな抵抗があったが、無視して抱き寄せた。|I feel a slight resistance, but I don't care, only squeezing her harder.
+seen02000:1015||下心で抱きついたんじゃない。|I have zero ulterior motives for making contact with her this time.
+seen02000:1016||安堵から、そうしたんだ。|I just can't contain my relief.
+seen02000:1019|Kotori|「…ごめん」|"...I'm sorry."
+seen02000:1021|Kotarou|「どこ行ってたんだよ…」|"Where have you been?"
+seen02000:1023|Kotori|「武道館ソロライブ…」|"I had a live performance at the Budokan Stadium."
+seen02000:1025|Kotori|「一万人のオーディエンスと交歓してたの」|"To pay respect to my 100,000 fans."
+seen02000:1027|Kotarou|「ばか」|"You dork."
+seen02000:1028||小鳥を抱いた記憶なんてほとんどない。|I have almost no memories of holding Kotori in my arms before.
+seen02000:1029||感触は痺れるように甘酸っぱい。|The sensation has a paralyzing bittersweet quality to it.
+seen02000:1030||脆そうな骨格が、腕の中でくしゃりと弛緩する。|I can feel her brittle bones against my skin.
+seen02000:1031||小鳥の首もとからは、かすかな土の臭いがした。|And smell a faint scent of soil from her neck.
+seen02000:1033|Kotarou|「…あの土曜日から…みんないなくなっちまって」|"...Everyone disappeared after that night."
+seen02000:1035|Kotori|「会長さんも？」|"Prez, too?"
+seen02000:1037|Kotarou|「ああ、みんな…」|"Yeah, everyone..."
+seen02000:1039|Kotarou|「オカ研は崩壊さ」|"The ORS is done for."
+seen02000:1041|Kotarou|「けどそのいなくなった顔ぶれに、おまえが入るなんて思ってもいなかったから…俺…」|"But I never expected you to disappear as well, so... I..."
+seen02000:1043|Kotarou|「こわくなって…」|"I got so scared..."
+seen02000:1045|Kotori|「ごめんよ…」|"I'm sorry."
+seen02000:1047|Kotori|「実家に戻ってたの。急な話で」|"Something urgent happened, and my parents had to immediately leave for my grandpa's house."
+seen02000:1049|Kotori|「あたしも付いていかないといけなくなって」|"And I had to go with them, so..."
+seen02000:1051|Kotori|「親戚がね」|"There was, um..."
+seen02000:1053|Kotori|「大きな問題で」|"A big problem relating to our relatives..."
+seen02000:1054||説明にはまったく説得力というものがない。|Her explanation sounds all over the place.
+seen02000:1055||まるで今適当に考えたみたいな内容だった。|Almost as though she just made it up on the spot.
+seen02000:1056||けど、追及する気はさらさらない。|But I don't feel like pushing the point right now.
+seen02000:1057||してどうするという気分だ。|I don't care about all that.
+seen02000:1058||戻ってきたこの小さなからだを、決して失いたくないだけなんだから。|I'm too afraid to let this small frame slip out of my embrace again.
+seen02000:1060|Kotarou|「…ちょっと痩せたな」|"...You lost weight."
+seen02000:1062|Kotori|「え、そんなのわかるの？　やだな…恥ずかしい」|"Huh? You can tell? Uh... That's embarrassing."
+seen02000:1064|Kotarou|「もうおまえしかいない…」|"You're all I've got now..."
+seen02000:1066|Kotarou|「みんなもう戻ってこない、たぶん」|"I don't think the others will return."
+seen02000:1068|Kotori|「そうなんだ…」|"I see..."
+seen02000:1070|Kotori|「瑚太朗君のお楽しみ、終わっちゃったね」|"Your fun has come to an end."
+seen02000:1072|Kotarou|「みんなの、だろ」|"Everyone's, right?"
+seen02000:1074|Kotarou|「俺ひとりが楽しむためのサークルじゃなかった」|"I didn't make that club just for my own sake."
+seen02000:1075||少なくとも俺は、そのつもりだった。|I'd like to think I didn't, anyway.
+seen02000:1077|Kotori|「…そうだったね。ごめん」|"...That's right. Sorry."
+seen02000:1079|Kotarou|「メールもレスないしさぁ…」|"You didn't return my emails..."
+seen02000:1081|Kotori|「携帯、バッテリー切れちゃってたの」|"My phone ran out of battery."
+seen02000:1083|Kotarou|「そうか」|"I see."
+seen02000:1085|Kotori|「あとで返信したげる！」|"I'll return them all later!"
+seen02000:1086||そしてもう、嬉しいだけだった。|But now, all I can feel is happiness.
+seen02000:1088|Kotarou|「小鳥」|"Kotori."
+seen02000:1090|Kotori|「うん？」|"Hm?"
+seen02000:1092|Kotarou|「俺、小鳥のこと、好きだ」|"I love you, Kotori."
+seen02000:1094|Kotori|「…うん」|"...I know."
+seen02000:1095||しばしの沈黙。|There's a short silence.
+seen02000:1096||やがて小鳥は小さく、しかしよく通る鈴のような声音で応えた。|Then, Kotori answers me with a small, clear voice.
+seen02000:1098|Kotori|「二度目、だね」|"This is the second time."
+seen02000:1099||きっとドラマチックになると思っていた二度目の告白は、想像以上にあっさりしたものとなった。|My dramatic second confession came out subdued, barely a whimper compared to the bang I imagined.
+seen02000:1100||二度目。そう、二度目なのだ。|Second. Indeed, it's the second time.
+seen02000:1101||だというのに、気の利いたセリフのひとつもない。|But I can't even come up with a line to make it sound good.
+seen02000:1102||思いつかなかった。|I can't think of anything.
+seen02000:1103||ムード作りの下手さ…いや、無力さとでも言おうか。|I'm terrible with setting a good mood... Or rather, powerless.
+seen02000:1104||痛感していた。|I've never felt it more acutely than I do now.
+seen02000:1105||けど…後悔はしていない。|But... I don't regret it.
+seen02000:1107|Kotarou|「ずっと前から好きだったんだぞ。知ってるよな？」|"I've been in love with you since way back. You know that, right?"
+seen02000:1109|Kotori|「そうなんだ」|"Really?"
+seen02000:1111|Kotarou|「とぼけるなって…一度、告白しただろ」|"Don't pretend you didn't. I mean, I've confessed to you once before already."
+seen02000:1113|Kotori|「…覚えてたんだね」|"...So you do remember."
+seen02000:1115|Kotarou|「忘れるわけないじゃないかっ」|"How could I possibly forget?"
+seen02000:1117|Kotarou|「確か時期は、高校に上がる直前だったな」|"It was just before we got into high school."
+seen02000:1119|Kotarou|「俺はおまえに気持ちを伝えたんだ…」|"I told you how I felt."
+seen02000:1121|Kotarou|「けど結果は…」|"But..."
+seen02000:1124|Kotori|『…ごめんねぇ』|"...I'm sorry."
+seen02000:1126|Kotarou|「…俺はどこかで小鳥はＯＫしてくれると思ってたんだ」|"...To be honest, I thought you'd say 'yes' back then."
+seen02000:1128|Kotarou|「自惚れだなんて、考えもしなかった」|"I was too full of myself. I didn't even consider the alternative."
+seen02000:1130|Kotarou|「だって俺たち、うまくやれてた」|"I mean, we were always on the same vibe."
+seen02000:1132|Kotarou|「付き合ってないのが嘘みたいだっただろ？」|"It already looked like we were dating."
+seen02000:1134|Kotarou|「まわりの連中だってそう思ってたはずだよ」|"At least everyone else thought so."
+seen02000:1136|Kotarou|「そんくらい、俺たちは近かった…」|"That's just how close we were back then."
+seen02000:1138|Kotori|「…」|"......"
+seen02000:1140|Kotarou|「けど断られた…」|"But you rejected me."
+seen02000:1142|Kotarou|「俺はショックで…信じられなくて…」|"I could barely believe it back then."
+seen02000:1144|Kotarou|「ぼんやりした…いつまでも頭がスッキリしなかった」|"It was like I got punched in the head and couldn't snap out of it."
+seen02000:1146|Kotarou|「そのうち調子が戻ってきて、小鳥はてっきり俺から離れるだろうって思った」|"I got over it eventually and returned to normal, thinking you'd keep your distance from me from that point on."
+seen02000:1148|Kotarou|「けど…そんな風にもならなかった」|"But... that never happened."
+seen02000:1150|Kotarou|「おまえは俺のそばにいてくれた。どうしてだ？」|"You remained by my side. Why?"
+seen02000:1153|Kotori|「だって…瑚太朗君だもの」|"Because you're Kotarou."
+seen02000:1155|Kotori|「そばにいるのが自然なくらいの、瑚太朗君だもの…」|"It's only natural for me to stick with you..."
+seen02000:1156||小鳥の腕を掴む。|I clasp her arm.
+seen02000:1157||男のものとは異なる、細く柔らかい、真綿のような腕。|It's slender and delicate, like silk. Completely unlike that of a man.
+seen02000:1159|Kotarou|「俺は安堵した。ああよかったって思った。一瞬だけな」|"I felt relieved. I thought I couldn't ask for more, though only for a fleeting moment."
+seen02000:1161|Kotarou|「でも時間が経つにつれ、自分の浅はかさを思い知ったよ」|"As time passed, I realized how shallow that was."
+seen02000:1163|Kotarou|「…きつかった」|"...It was tough."
+seen02000:1165|Kotarou|「近くにはいてくれたけど…バリアを張られているのはよくわかった」|"You were at my side, but I realized you'd erected a barrier between us."
+seen02000:1167|Kotarou|「恋愛の話にならないよう、小鳥が警戒してるのもわかった」|"I could tell you were careful not to let any of our conversations stray towards feelings or love."
+seen02000:1169|Kotarou|「告白についても、なかったことのようになっちまった」|"And it was like that confession never happened."
+seen02000:1171|Kotarou|「まるでこの好きって気持ちまで幻あつかいされてるようで…悲しかった」|"It felt like you were treating my feelings as some unreal phantasm. It broke my heart."
+seen02000:1173|Kotori|「そんなことは…ない…けど…」|"It... wasn't like that..."
+seen02000:1175|Kotarou|「責めてないさ」|"I'm not blaming you."
+seen02000:1177|Kotarou|「振られたなら、どうしたって痛いもんだろ」|"You can't avoid getting hurt after a rejection, one way or the other."
+seen02000:1179|Kotarou|「脈がないならそれでいい…とは言わないけどさ…」|"I'm not saying I just shrugged it off..."
+seen02000:1181|Kotarou|「いや、もうメチャクチャ認めたくないけどさ、血反吐はくけどさ、枕噛むけどさ」|"Actually, it ripped my guts out. I really don't want to admit it, but that was the first time I ever cried myself to sleep."
+seen02000:1183|Kotori|「そこまで…」|"I didn't know it was so bad..."
+seen02000:1185|Kotarou|「せっかく壊れなかったふたりの関係だ。つらかったけど、そう簡単に壊せるものじゃなかった」|"But despite the pain, I was still happy that our relationship managed to survive that."
+seen02000:1187|Kotarou|「小鳥のことそういう対象として見ないようにして…なんとか我慢した」|"I did my best not to look at you that way anymore."
+seen02000:1189|Kotori|「………」|"......"
+seen02000:1191|Kotarou|「小鳥はずっと俺のそばにいてくれる」|"And you remained at my side."
+seen02000:1193|Kotarou|「正直、きつい時もあったよ」|"To be honest, it got a bit tough at times."
+seen02000:1195|Kotarou|「付き合ってないなら、俺たちの関係って単なる幼なじみだ」|"If we're not dating, then we're just childhood friends, right?"
+seen02000:1197|Kotarou|「単なる幼なじみってだけで、ずっと一緒にいられるものかな」|"And those don't really stick together for that long, especially after reaching adulthood."
+seen02000:1199|Kotarou|「…ずっとは、いられないだろ？」|"...We won't be able to remain together forever like this, right?"
+seen02000:1201|Kotori|「………」|"......"
+seen02000:1203|Kotarou|「いつか…終わりが来るんだ」|"The end will come sooner or later."
+seen02000:1205|Kotarou|「今回のことみたいに…それは唐突に来るかも知れない」|"And out of nowhere, just like this time."
+seen02000:1207|Kotarou|「下手したら、小鳥が俺の目の前で誰かとくっついて…離れていってしまうことだってある」|"You might find some guy and end up spending all your time with him instead."
+seen02000:1209|Kotarou|「…そんなのはなぁ、イヤだよ」|"...I don't think I could take that."
+seen02000:1211|Kotarou|「そんなのに耐える強さなんて、俺いらないよ」|"I'm not that strong."
+seen02000:1213|Kotarou|「なあ小鳥」|"Kotori..."
+seen02000:1215|Kotarou|「おまえ、どうして俺から離れなかったんだ？」|"Why didn't you leave me?"
+seen02000:1217|Kotarou|「どうして俺を、バッサリ切り捨ててくれなかったんだよ？」|"Why didn't you just put an end to everything back there and then?"
+seen02000:1219|Kotarou|「告白をなかったことにしてそばにい続ける…」|"You know..."
+seen02000:1221|Kotarou|「とても残酷なことなんだぞ、それは？」|"It's pretty cruel to treat someone's confession as though it never happened and then remain by their side... I think."
+seen02000:1223|Kotori|「…ごめんなさい」|"...I'm sorry."
+seen02000:1225|Kotarou|「謝るなよ…教えて欲しいだけなんだ」|"Don't apologize... I just want to know."
+seen02000:1227|Kotori|「理由は…話しにくいよ」|"It's... hard to explain."
+seen02000:1229|Kotarou|「俺にそれを聞く資格がないって？」|"Are you saying I don't have the right to know?"
+seen02000:1231|Kotori|「そうは言わないけど…あたしの問題だから…」|"No... It's something with me..."
+seen02000:1233|Kotarou|「…無理強いしてまで聞こうとは思わないけどな」|"...I'm not going to force you."
+seen02000:1234||腕に食い込んでいた指を放す。知らず力がこもっていた。|I release her arm. Before I knew it, my grip had tensed up, and my fingers were digging into her skin.
+seen02000:1236|Kotori|「…でも、あたしが他の誰かとくっつくって話…」|"But that thing about me finding someone else..."

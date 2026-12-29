@@ -1,0 +1,300 @@
+seen01011:572|Akane|「そうよ」|"Indeed I am."
+seen01011:573||そうなのかよ。|She is?
+seen01011:575|Kotarou|「…吉野、俺たちドア壊しちゃったみたいなのよ」|"...Yoshino, it really does look like we broke her door."
+seen01011:577|Akane|「ドア代を支払い、すみやかに退出なさい」|"Pay the expenses for fixing it and begone... in as swift a manner as possible."
+seen01011:579|Yoshino|「ふん…断ったらどうとする」|"Hah. And what will you do if I refuse?"
+seen01011:581|Akane|「…その場合」|"In that case..."
+seen01011:583|Akane|「中年以上の女性にだけモテモテになる恋のおまじないをかけてくれる」|"I'll cast a charm on you so you'll only ever be popular among middle-aged women."
+seen01011:585|Kotarou|「それ呪い…」|"That sounds more like a curse..."
+seen01011:587|Akane|「私の魔力と知識、いにしえより伝わりし霊薬エリクシルをほんの一滴、そして年下好きのおばさま方との人脈が揃うことで、この玄妙なる魔術は成立するであろう」|"With my magical knowledge, I only need a single drop of an ancient elixir... and a phone call to a few acquaintances who are into young boys, and my sibylline spell will be complete."
+seen01011:589|Kotarou|「最後の一個だけで構成されてるじゃないすか…」|"I kinda feel like only the latter part of that matters."
+seen01011:591|Yoshino|「………」|"......"
+seen01011:593|Yoshino|「い、今はこれしか持ってねぇ…」|"Th-This is all I've got on me right now."
+seen01011:594||得体の知れない自信にビビッたのか、財布から数枚の札を出す。|Probably intimidated by her confidence, he pulls a few notes out of his wallet.
+seen01011:596|Akane|「…ん」|"Hah."
+seen01011:597||受け取り、顎でドアを示す。|She takes them and points toward the door with her chin.
+seen01011:599|Yoshino|「く、なんなんだこいつは…悪い冗談だ…」|"Kh... What the hell is going on today...? This is like a bad joke..."
+seen01011:600||廊下の向こうには、冷え冷えとした闇が広がっていた。|Cold darkness spreads out beyond the empty door frame.
+seen01011:602|Yoshino|「くそ、もう夜かよ…」|"Goddammit. Is it night already?"
+seen01011:603||…いつの間に？|...Just when did that happen?
+seen01011:604||さっきまでの窓は真っ白で何も見えなかったけど、夕日を拝んではいない。|I couldn't see anything through the white mist earlier, but I'd at least have noticed if the sun began to set.
+seen01011:605||ただ、時間の経過がわからない場所だったことは確かだ…。|We must have been stuck in a place where it was impossible to track the passage of time.
+seen01011:607|Yoshino|「天王寺、テメェにつきあってとんでもない一日だったぜ」|"Tennouji, this was the most messed-up day of my entire life, and it was all because of you."
+seen01011:609|Kotarou|「…疲れたのは俺だって一緒だっての」|"...I'm tired too, okay?"
+seen01011:611|Yoshino|「…ダリィ」|"...Screw this."
+seen01011:612||よろよろと吉野は帰っていった。|Yoshino leaves, taking exhausted, heavy steps.
+seen01011:614|Akane|「粗暴な男ね」|"What a savage man."
+seen01011:616|Akane|「同じ群れの仲間？」|"Is he from your band?"
+seen01011:618|Kotarou|「言い方おかしい…」|"That's a weird way to put it."
+seen01011:620|Kotarou|「クラスメイト！」|"He's my classmate."
+seen01011:622|Akane|「こんな夜になぜ学校に？」|"Why were you two wandering around school so late at night?"
+seen01011:624|Kotarou|「吉野とクエストしてましてね」|"We were out on an adventure."
+seen01011:626|Akane|「？？？」|"...???"
+seen01011:628|Kotarou|「で、なんか変な場所に出てしまって」|"And we kinda got stuck in a weird place."
+seen01011:630|Akane|「変な場所ですって？」|"What kind of weird place?"
+seen01011:632|Kotarou|「前もあったんですけどね」|"It's not the first time it's happened to me, but..."
+seen01011:634|Kotarou|「なんかこう、妙な場所でした」|"It's uh... you know... a weird place."
+seen01011:636|Akane|「どのような」|"In what way is it weird?"
+seen01011:637||やけに食いついてくる。|She seems oddly curious.
+seen01011:639|Kotarou|「なんていうのかな…その、狸だかに化かされたみたいな表現あったでしょう？」|"Hmm, I don't know how to explain it. You know, similar to the stories about tanuki casting illusions on people?"
+seen01011:641|Akane|「狐では？」|"Kitsune, you mean?"
+seen01011:643|Kotarou|「そう、それっす」|"Ah, yeah. Those."
+seen01011:645|Kotarou|「狐に包まれたような気分だったんです」|"It was like we had a kitsune pull the weeds over our eyes."
+seen01011:647|Akane|「ふふふ。あほ。ふふふふ」|"Hahaha. That's so stupid. Hahahaha."
+seen01011:649|Kotarou|「…狐につままれた、でした」|"...I meant pull the wool over our eyes."
+seen01011:651|Kotarou|「で、会長はなんでまたこんな時間に部室に？」|"So what are you doing in the club room at this hour anyway?"
+seen01011:653|Akane|「別に。気まぐれかしら」|"No reason. I just felt like being here tonight."
+seen01011:655|Kotarou|「もしかしてずっといるとか？」|"Don't tell me you live here."
+seen01011:657|Akane|「まさか」|"Absolutely not."
+seen01011:659|Akane|「でも寝泊まりすることは多いわね」|"I have been known to spend the odd night in here, though."
+seen01011:661|Kotarou|「やっぱり…」|"Somehow I'm not surprised..."
+seen01011:662||なんという存在か。|What a strange lifeform I've encountered.
+seen01011:663||さすが学園の魔女。|People don't call her the Witch of the Academy for nothing.
+seen01011:665|Kotarou|「警備員とか学校とか、うるさくないですか？」|"Don't you have problems with the security guards?"
+seen01011:667|Akane|「そこは金を握ら…」|"There are no problems that money can't so―"
+seen01011:668||金かい。|Money again.
+seen01011:670|Akane|「…我が魔術結界によって認識を欺いているのよ」|"...I have a magical barrier around this room that hides it from prying eyes."
+seen01011:672|Kotarou|「金魔術っすね」|"The green magic, right?"
+seen01011:674|Akane|「実際、金で金を稼ぐ資産運用は実に魔術的なものでしょうね」|"Well, in a way, making money from money can indeed feel like magic sometimes."
+seen01011:676|Kotarou|「…俺は汗水垂らして働きたいなあ」|"...I'd rather earn my money through hard work."
+seen01011:678|Kotarou|「あ、見たいテレビがあったんだ。帰らせてもらいます」|"Aw, crap. There was a show I wanted to catch on TV tonight. I think I'll be heading home."
+seen01011:680|Akane|「そう」|"Mm."
+seen01011:682|Kotarou|「じゃ、失礼します」|"Well, see you around."
+seen01011:684|Akane|「お待ちなさい」|"Wait."
+seen01011:686|Akane|「ドア代」|"You forgot to pay for my door."
+seen01011:688|Kotarou|「…ちっ」|"...Tch."
+seen01011:689||誤魔化しきれなかった。|I thought I'd managed to distract her.
+seen01011:690||さよなら野口たち…|Goodbye, my thousand-yen bills. It was nice knowing you.
+seen01011:692|Kotarou|「あ、ちょうどいいや。会長、式神が全滅してしまったんですけど」|"Oh, nearly forgot. All of my shikigami are dead, Prez."
+seen01011:694|Akane|「そう、ではプラシーボ効果も切れてしまうのね」|"I see. I suppose it means that's it for your placebo effect."
+seen01011:696|Kotarou|「プ、プラシーボじゃない！　マジで効いてたのに…！」|"I-It wasn't a placebo effect! They really worked!"
+seen01011:698|Kotarou|「あの式神作った人って誰かわかりませんか？」|"Do you have any idea who could have made them?"
+seen01011:700|Akane|「残念ながら、何一つ」|"Unfortunately, I have not a clue."
+seen01011:702|Akane|「それに現代の魔術師は、だいたい高校を過ぎる頃には我に返って私生活に復帰していくものだから」|"Besides, most modern magicians come to their senses after graduating high school."
+seen01011:704|Kotarou|「わあ、痛い人扱いだあ…」|"Well, thanks for treating me like a mental case."
+seen01011:706|Kotarou|「こりゃ歴代の会長たちも浮かばれねーや」|"I feel sorry for everyone whose legacy you've inherited by taking over this club."
+seen01011:708|Akane|「お化粧、装い、交際…高校のうちに身につけてしまいたいことが女にはたくさんあるものよ」|"Cosmetics, adornments, friendships... There are many things women need to master before leaving school."
+seen01011:710|Kotarou|「だぁ…」|"Yeah, whatever."
+seen01011:712|Akane|「でも吉報がないわけではないわ。追加で式神が見つかったの」|"Well, I do have good news for you. I found more of those shikigami the other day."
+seen01011:714|Kotarou|「本当に！？」|"Really?!"
+seen01011:716|Akane|「ええ、待っていて」|"Yes. Just give me a moment."
+seen01011:717||足下に手を伸ばし、紐でくくられた式神の束を取り出した。|She reaches down below her legs and pulls out a stack of shikigami bound together by a thick thread...
+seen01011:718||…ゴミ箱から。|...from the garbage bin.
+seen01011:720|Akane|「取っておいたのよ」|"I kept them for you."
+seen01011:722|Kotarou|「貴重品を捨てようとしていたのかっ！？」|"Were you planning to throw my only hope away?!"
+seen01011:724|Kotarou|「それでもオカ研の会長ですか！」|"How can you even call yourself the president of the Occult Research Society?!"
+seen01011:726|Akane|「状態も良好のようね。焼け、シミともにわずか。しかも初版、帯あり」|"They seem to be in good condition. I see no burn marks, and there are but a few stains on them. And besides, they even come with a most stylish thread."
+seen01011:728|Kotarou|「カップアイスのフタ張りついてるでしょ！　さっきあんたが食ってたやつ！」|"Is that the lid from your ice cream? The one you were eating when I fell into the room?"
+seen01011:730|Kotarou|「どこが良好なんだ！」|"How low are your standards for 'good condition'?!"
+seen01011:732|Akane|「騒がしい。静まりなさい」|"Stop shouting already. You're hurting my ears."
+seen01011:734|Kotarou|「貸してくださいよっ」|"Look, just give them to me."
+seen01011:735||式神の束を奪い取る。|I wrestle the stack of shikigami out of her hands.
+seen01011:736||もしアイスが付着したせいで効果がなくなったらどうしてくれるんだ。|I'll make her pay if that stupid ice cream lid ruins their effect.
+seen01011:738|Kotarou|「ああ、たくさんある…素晴らしい」|"Ohh, there are so many of them... This is great!"
+seen01011:739||何百枚とまとめられた束。式神軍団だ。|There's a few hundred in the stack. A whole shikigami army.
+seen01011:741|Kotarou|「…このくらいあれば帝都に霊的戦争が引き起こせるやもしれん」|"...With this many, I might be able to start a spirit war."
+seen01011:743|Akane|「起こしてどうするのかしらね…」|"And what would you hope to achieve with that?"
+seen01011:745|Kotarou|「いや、やっぱり小市民の俺としては安眠確保だな」|"Nah, an average villager like myself would rather just have a peaceful sleep instead of those kind of ambitions."
+seen01011:747|Kotarou|「これ、もらっていきますからねっ」|"I'll be taking these off your hands."
+seen01011:748||会長に宣言する。|I declare that to her.
+seen01011:750|Akane|「好きになさい。私はいらないわ」|"Do as you wish. I don't need them."
+seen01011:752|Kotarou|「怪奇現象か…。やっぱり超能力以外にもいろいろあったんだな」|"But who would have ever guessed there really were all sorts of supernatural phenomena, not just superpowers."
+seen01011:754|Kotarou|「ちょっと感動かも」|"I'm more impressed than terrified at this point."
+seen01011:756|Akane|「で、それを調べたいというわけ？　物好きにもほどがあるわね」|"And so you want to investigate those too now? You just can't focus on one thing, can you?"
+seen01011:758|Kotarou|「俺の周辺でここ最近、急激に霊的現象が増えてますからね」|"Well, all sorts of weird things have started happening around me lately."
+seen01011:760|Kotarou|「何か、歴史が動き出したんですよ、きっと」|"I'm telling you, history must be on the move."
+seen01011:762|Kotarou|「取材しないと」|"I can't miss my chance to investigate."
+seen01011:764|Akane|「白いカーテンに恐怖したこと、紙切れに霊的価値を見出してしまったこと、あとは何かしらね」|"First you were scared by your own curtains, and now you've imagined that some pieces of paper have spiritual powers. Was there something else I'm forgetting?"
+seen01011:766|Kotarou|「…超能力」|"...Superpowers."
+seen01011:768|Akane|「超能力は超手品よ」|"Super sleight of hand, more like."
+seen01011:770|Kotarou|「いや、ですから、あるって言ってるのに」|"No, uh... They really do exist. I guarantee it."
+seen01011:772|Akane|「証明してくれるのだったわね」|"And here I thought you were supposed to PROVE it."
+seen01011:774|Akane|「まあ、それは楽しみかも知れないわ」|"Well, I suppose I'll be looking forward to you doing that."
+seen01011:776|Akane|「ロハでイリュージョンを見物できるのだから」|"I wouldn't mind a free magic show."
+seen01011:778|Kotarou|「あ、あと七不思議」|"Th-Then there are the seven wonders."
+seen01011:780|Akane|「世界の七不思議？　それとも学校？」|"The seven wonders of the world? Or of the school?"
+seen01011:782|Kotarou|「学校の方で」|"I meant the school, yeah."
+seen01011:784|Kotarou|「さっきも話したでしょ。異次元空間」|"I just told you I wandered in here from some alternate reality."
+seen01011:786|Akane|「ああ、あれ…」|"Oh, that..."
+seen01011:788|Kotarou|「七不思議の１、謎の異次元空間への入口を捜せ！」|"Wonder #1, find the entrance to the mysterious alternate world!"
+seen01011:789||ネタ『七不思議の１　異次元への入り口』を入手した！|You've received Clue "Wonder #1, Entrance to the Alternate World"!
+seen01011:791|Kotarou|「会長はこの件、どう説明できると思いますか？」|"Try explaining that with science!"
+seen01011:793|Akane|「………フ」|"...Heh."
+seen01011:794||思いっきり侮蔑の笑みだった。|Akane lets out a snicker of disdain.
+seen01011:796|Kotarou|「…会長なのに不思議なことを否定する…」|"...How can the president of the Occult Research Society continue denying the occult...?"
+seen01011:798|Akane|「まあ頑張ってみたら良いのじゃない？」|"Well, good luck at whatever you wish to achieve."
+seen01011:800|Akane|「応援はしてあげてよ」|"I'll be cheering you on."
+seen01011:802|Kotarou|「札数えながら言われてもね…」|"That sounds kinda disingenuous when you say it while counting money."
+seen01011:803||しかも銀行員みたいなやり方で手際よく数えてるし。|Not to mention she looks very used to doing it, almost like a bank clerk.
+seen01011:805|Akane|「ねえ、それより明日から試験なのではない？　おまえ、ずいぶん余裕があるようだけれど」|"More importantly, don't you have exams tomorrow? You seem very relaxed, considering that."
+seen01011:807|Kotarou|「わっ、そーだったっ」|"Uahh! That's right!!"
+seen01011:808||試験勉強のことはすっかり忘却していた。|I completely forgot about my study plan.
+seen01011:810|Kotarou|（ヤバい、半徹二教科攻略計画が丸潰れだ！）|(Oh crap, I won't even be able to cover a single subject now.)
+seen01011:812|Kotarou|「あ、帰りますっ、この続きはまた今度！」|"I'm going home! We'll continue this next time!"
+seen01011:814|Akane|「ごくろうさま」|"Take care."
+seen01011:815||退出の間際、さらりとした風に朱音が告げた。|But just as I'm about to leave...
+seen01011:817|Akane|「天王寺、さっきの質問だけれど」|"Tennouji, about your question."
+seen01011:819|Kotarou|「…はあ」|"Huh?"
+seen01011:821|Akane|「きっと…夢でも見ていたのよ」|"You were probably just dreaming."
+seen01011:822||そういえば、さまよっている間にレポートを作っていたんだった。|That reminds me, I logged my adventures in that endless corridor into a report.
+seen01011:823||井上に送信した。|I send it to Inoue.
+seen01011:824||驚いたことにすぐに返信が来た。|And receive a reply immediately.
+seen01011:826|Inoue|『天王寺君、なかなかやるじゃない。これはなかなかのスクープね！』|"Tennouji, you're better than I thought! This is quite a scoop!"
+seen01011:828|Inoue|『でも私を倒すにはまだまだね。次を期待してるわ』|"But it's still nowhere near enough to beat me. I'll be looking forward to the next one."
+seen01011:830|Inoue|『期待を込めて、これを上げるね！』|"I'll give you this as a reward."
+seen01011:831||ネタ『七不思議の２　あかずの扉』を手に入れた！|You've received Clue "Wonder #2, Unopenable Door"!
+seen01011:832||なんだか井上に認めてもらったみたいだぞ…？|Huh. It kinda sounds like I just earned her respect.
+seen01011:833||井上から高い評価を得た！|You've received a highly positive evaluation from Inoue!
+seen01011_m00:1|Female Senior|「ここは四階。三年生の階よ」|"This is the seniors' floor."
+seen01011_m00:3||■マッピー／既読■　ID:| (Z
+seen01011_m00:7|Female Senior|「今日は祝日。部活も休みよ」|"It's a holiday today. Not even the clubs are meeting up."
+seen01011_m00:9||■マッピー／既読■　ID:| (Z
+seen01011_m00:13|Male Senior|「明日から中間テストだ！　勉強しなきゃ！」|"We've got tests tomorrow! Gotta study!"
+seen01011_m00:15||■マッピー／既読■　ID:| (Z
+seen01011_m00:19|Male Senior|「自主勉強のため学校は休み中でも開放されているんだ」|"The school's open today for people who wanna study somewhere quiet."
+seen01011_m00:21||■マッピー／既読■　ID:| (Z
+seen01011_m00:25|Kotarou|「しかしあれだね」|"You know..."
+seen01011_m00:27|Kotarou|「ちょっと出くわしただけで、みんな一言声をかけてくれるのは、上級生としての優しさからなんだろうか？」|"Everyone's going out of their way to say a word or two to us even though we're just passing by. You think that seniors are just naturally inclined to look out for their juniors?"
+seen01011_m00:29|Yoshino|「…本気で知るか」|"...I really don't care."
+seen01011_m00:31|Kotarou|「ある種の義務感を感じる」|"Maybe your sense of duty increases as you advance in years."
+seen01011_m00:32||一年や二年はいないものの、自主的に勉強しに来ている三年生は多いようだった。|Unlike the first and second years, some of our seniors actually still came to school today to do some extra studying.
+seen01011_m00:34|Kotarou|「三年って切羽詰まってるよなぁ」|"I guess they're in a tight spot, with more exams later and so on."
+seen01011_m00:36|Yoshino|「テメェはクズみてぇに気が抜けすぎだな」|"While you're not doing anything, like the scum you are."
+seen01011_m00:38|Kotarou|「俺、いざって時は本気出せるタイプだから」|"I'm the kind of guy who only unleashes his true potential at the last moment."
+seen01011_m00:40|Yoshino|「オレの最も嫌いなタイプだ」|"The kind that I hate the most."
+seen01011_m00:42|Kotarou|「…おっと」|"...Oh?"
+seen01011_m00:44|Yoshino|「感心するとでも思ったか？　バカが」|"You thought I'd be impressed by that? Go to hell."
+seen01011_m00:46|Kotarou|「…まあ、普段から全力でやってるヤツの方が好感度は高いか」|"Well, I guess it's easier to empathize with those that work hard from the beginning."
+seen01011_m00:48|Yoshino|「普段抜けたフリをするなんざ、人を見下してるヤツのすることだ」|"Your ilk act as though they're struggling, but behind that veil, they're actually looking down on everyone else!"
+seen01011_m00:50|Yoshino|「そいつが人を見下していることを自覚してりゃいいさ。筋は通ってら。気に食わねぇが、文句まではねぇ」|"I wouldn't complain if they were at least conscious of that. They'd still be assholes, but at least they wouldn't be hypocrites."
+seen01011_m00:52|Yoshino|「だが大概は否定しやがる。そんなことはありません、見下してなんかいませんってな」|"But most of them deny it. 'Oh, I'm not doing anything of the sort; I'm not looking down on anyone at all'."
+seen01011_m00:54|Kotarou|「む…」|"Mh..."
+seen01011_m00:56|Yoshino|「オレはそういううさん臭い野郎は信用しねぇし、つるもうとも思わねぇ」|"I could never, ever get along with anyone who stinks of so many lies!"
+seen01011_m00:58|Yoshino|「誰のことだかわかってるな？」|"You know who I'm talking about, right?"
+seen01011_m00:60|Kotarou|「いや…なんつうか」|"No, uh..."
+seen01011_m00:62|Kotarou|「能ある鷹は爪を隠すってことでは駄目か？」|"Have you ever heard of a saying like... 'the wise hawk hides its talons', or something?"
+seen01011_m00:64|Yoshino|「自分のことを鷹呼ばわりとは恐れ入るぜ」|"Oh, so you're calling yourself a hawk now?"
+seen01011_m00:66|Yoshino|「そこまで慢心してる分際で、人を見下してることは隠すのか？」|"You're that arrogant, and yet you keep trying to hide how much you look down on people?"
+seen01011_m00:68|Kotarou|「………」|"......"
+seen01011_m00:69||一理あるような気がしてきた。|I feel like he has a point.
+seen01011_m00:71|Yoshino|「本音隠してヘラヘラしやがって、イカポッポ野郎が」|"You keep acting like a fool, all while trying to hide your true colors. You damn squid monster."
+seen01011_m00:73|Kotarou|「そんな罵倒はじめてだよ俺…」|"Squid monster? That's a new one."
+seen01011_m00:75|Kotarou|「いや、俺も表層的なふるまいはちょっと思うところありきでな」|"Look, I'm not exactly proud of how I act either, but..."
+seen01011_m00:77|Yoshino|「ほう？　反省なんて上等なことができんのか、こりゃ驚きだ」|"Oh? I'd never would've thought you were capable of reflection."
+seen01011_m00:79|Kotarou|「待て、俺については性格的なものだってあんだぞ？　別に本音出したからってこの性格が変わるわけじゃねぇしさ」|"Hey, that's still a part of who I am, you know. It's not like my actual behavior would change if I suddenly became more honest."
+seen01011_m00:81|Yoshino|「…本気で言ってんのか」|"...Are you being honest right now?"
+seen01011_m00:83|Kotarou|「も、もちろん…」|"O-Of course..."
+seen01011_m00:84||吉野は俺を睨みつけた。|Yoshino glares directly at me.
+seen01011_m00:86|Kotarou|「な、なんだ…」|"Wh-What?"
+seen01011_m00:88|Yoshino|「…テメェからは何のソウルも感じねぇんだよ」|"...You've got no soul, as far as I can see."
+seen01011_m00:90|Yoshino|「見事なまでに表層的なところでハシャいでる野郎だぜ、天王寺」|"All you do is waste time on the superficial."
+seen01011_m00:92|Kotarou|「む…」|"Mh..."
+seen01011_m00:93||要するにこいつは、嘘が嫌いなんだろう。|Basically, Yoshino hates lies.
+seen01011_m00:94||なら俺を嫌うのは当然だった。|In which case, it's only natural for him to hate me, too.
+seen01011_m00:95||中途半端。それは正解だ。|I do everything half-heartedly. That much is true.
+seen01011_m00:96||まさに俺自身、そう思っている。|I myself am more than aware of that fact.
+seen01011_m00:97||だからマジに生きている人間は羨ましいし、憧れる。|Which is why I'm both jealous and respectful of those who can live with sincerity.
+seen01011_m00:98||本物は眩しい。|The real thing is much too bright for my eyes.
+seen01011_m00:99||俺は偽物。贋作。マガイモノ。|I'm a fake. An imitation. An impostor.
+seen01011_m00:100||俺が下から目線だってんならわかる。|I do look at others from a distance.
+seen01011_m00:101||だけど卑屈になったって仕方ない。|And I can't deny that leads me to being somewhat of a sycophant.
+seen01011_m00:102||陽気さは次なる一歩への足がかりだ。|But I have no choice. It's the only thing supporting my cheerful facade.
+seen01011_m00:103||だけどそういう陽気さが余裕のように見えて、人より上に立っていると錯覚させるのか。|However, that cheerfulness also gives the false impression of confidence, which in turn might make it look like I'm placing myself above others.
+seen01011_m00:105|Kotarou|（これが見下してるってことなんかね…）|(So is that what he means by me looking down on everyone?)
+seen01011_m00:106||本音のつきあいは難しい。|Genuine relationships are hard.
+seen01011_m00:107||基本的に茶化すタイプの俺には不向きなのか…|They aren't really a thing that a jester like myself is suited for.
+seen01011_m00:108||いや、本気はまずい。|In fact, they're just plain awkward.
+seen01011_m00:109||俺は本気を出せない。決して。|I can't put that effort in. No matter what.
+seen01011_m00:110||相手を損ない、萎縮させてしまうから。|It only leads to me overwhelming anyone I talk to and dragging them down.
+seen01011_m00:111||だから自重する。誠意で慎む。|As such, I'll have to suppress myself and treat him with as much sincerity as I can muster.
+seen01011_m00:112||俺が吉野に対してできる、唯一最善の態度であるはずだ。|That's the best and safest attitude I can take around Yoshino.
+seen01011_m00:113||そいつも慢心なのか？|So is that why he calls me arrogant?
+seen01011_m00:115|Kotarou|（くそ、わからん…）|(Dammit. I don't know...)
+seen01011_m00:117|Kotarou|「なあ吉野」|"Uh, Yoshino."
+seen01011_m00:119|Yoshino|「黙れ殺すぞ」|"Shut up or I'll break your neck."
+seen01011_m00:121|Kotarou|「青春って何だ？」|"What is youth?"
+seen01011_m00:123|Yoshino|「…あ？」|"Huh?"
+seen01011_m00:125|Kotarou|「どうやって、生きたらいいんだ？」|"How do you think a person should live?"
+seen01011_m00:127|Yoshino|「わかんねぇぞ」|"I don't know."
+seen01011_m00:129|Kotarou|「おまえは本気本気って言うけど」|"You keep saying I should be honest and take things seriously, but..."
+seen01011_m00:131|Kotarou|「本気の青春ってどんなだよ」|"What kind of youth is that serious youth of yours?"
+seen01011_m00:133|Yoshino|「テメェの人生だろ。テメェで考えろ」|"It's your life. Think for yourself."
+seen01011_m00:135|Kotarou|「考えてもわかんねぇから聞いてんだろ…あんだけ語った分は答えろよ」|"I'm asking because I can't find the answer no matter how hard I think. Surely you know, with everything you just said."
+seen01011_m00:137|Yoshino|「チッ、上等コキやがる。青春だぁ？」|"Tch... Well, you've got it. Youth, you say?"
+seen01011_m00:138||忌々しげに舌打ちする。|He clicks his tongue in an irritated fashion.
+seen01011_m00:140|Yoshino|「…知るか。いちいち考えることじゃねぇ」|"...Hell if I know. It's not something you think about, anyway."
+seen01011_m00:142|Kotarou|「考えないのか…」|"So your answer is to abandon thought altogether."
+seen01011_m00:144|Yoshino|「打算なんざいらねぇんだ」|"You don't need to be calculating to live."
+seen01011_m00:146|Kotarou|「それはバカを見るな」|"That sounds like the fastest way to start screwing things up."
+seen01011_m00:148|Yoshino|「ああ？」|"Haah?!"
+seen01011_m00:149||胸ぐらを掴まれる。|He seizes me by the collar.
+seen01011_m00:151|Kotarou|「馬鹿正直は、どこまでも潰されるだけだろ」|"You'll only end up ruining things for yourself by being so honest all the time."
+seen01011_m00:153|Yoshino|「だったらそこまでのことだろ」|"And I'm fine with that!"
+seen01011_m00:155|Kotarou|「…ふざけんなよ」|"...You're full of it."
+seen01011_m00:157|Yoshino|「ああ？」|"Haah?!"
+seen01011_m00:158||拳を固める。|I ball my hands into fists.
+seen01011_m00:160|Kotarou|「…俺にだって、まっとうに生きる権利はあんだろ」|"I've at least got the right to live a normal life, don't I?"
+seen01011_m00:162|Kotarou|「潰されないよう頭使ってやっていく権利だってあんだろ！」|"I've got the right to use my brain to avoid ruining myself, right?!"
+seen01011_m00:163||吉野の腹に拳を沈める。|I punch Yoshino in the stomach.
+seen01011_m00:164||内側を破壊してしまわないよう、細心の注意をこめて。|I make sure to hold back so as not to damage any internal organs.
+seen01011_m00:166|Yoshino|「…ッ！！」|"...!!"
+seen01011_m00:167||膝をつく。|He falls to his knees.
+seen01011_m00:168||手だけが胸元にしがみついていた。|But his hand remains on my collar.
+seen01011_m00:169||この根性があるから、俺はこいつを…|It's because of this determination of his that I...
+seen01011_m00:171|Yoshino|「………畜生…がッ…」|"...God...dammit."
+seen01011_m00:173|Yoshino|「これだけの…力を持ちながら…テメェ…！」|"You're this strong... and yet... You ass...!"
+seen01011_m00:175|Kotarou|「力がなんだ」|"What good is strength?"
+seen01011_m00:177|Kotarou|「俺はこんなものに、これっぽっちも価値を見いだしちゃいない…！」|"It's not worth anything at all!"
+seen01011_m00:179|Kotarou|「そんなことより、まっとうに生きたいんだ」|"I just want to live like a normal person!"
+seen01011_m00:181|Kotarou|「力が生き方を定義してどうすんだよ」|"I don't want strength to define my life!"
+seen01011_m00:183|Kotarou|「特別な奴がその力を全開にして…どうして孤高に生きるようなことになるんだよ！」|"All those special people unleash their true strengths, save the world or whatever, and then always, always end up all alone!!"
+seen01011_m00:185|Kotarou|「そういうの、いい迷惑なんだよ！」|"I don't want any goddamn part of that!"
+seen01011_m00:187|Kotarou|「勝手に人の生き方を決めてんじゃねーよ！」|"Don't decide my life for me!"
+seen01011_m00:189|Yoshino|「………ッ」|"Khh..."
+seen01011_m00:190||吉野はゆっくりと立ち上がる。|Yoshino slowly rises to his feet.
+seen01011_m00:191||俺に熱した眼光を突き立て…だが反撃するでもなく、無言で先に進む。|He gives me a seething glare, but instead of hitting me back, he begins walking away in silence.
+seen01011_m00:192||俺もついていく。|I follow him.
+seen01011_m00:193||やがて奴は口を開く。|Eventually he parts his lips.
+seen01011_m00:195|Yoshino|「オレは…」|"I..."
+seen01011_m00:197|Kotarou|「あ？」|"Huh?"
+seen01011_m00:199|Yoshino|「オレだけは…」|"I alone..."
+seen01011_m00:201|Yoshino|「本気のやつを…」|"If you were only serious..."
+seen01011_m00:202||顔も向けない。|He won't turn to face me.
+seen01011_m00:203||だから真意も読めない。|So I can't read his expression.
+seen01011_m00:205|Yoshino|「………」|"......"
+seen01011_m00:206||最後まで語ることもなかった。|He never finishes his thought.
+seen01011_m00:207||俺たちは微妙な空気をまとったまま、乾いた廊下を歩き続けた。|We continue walking down the dead-silent corridor.
+seen01011_m00:209||■マッピー／既読■　ID:| (Z
+seen01011_m00:213|Kotarou|「…何もなし、と」|"...Nothing here."
+seen01011_m00:215|Kotarou|（目を引くものはないみたいだ）|(Nothing of interest.)
+seen01011_m00:217|Kotarou|（休日の学校なんて、なんもありゃしないよな）|(There's nothing interesting at school on a holiday.)
+seen01011_m00:219|Kotarou|（…なんもないって）|(I said there's nothing here.)
+seen01011_m00:221|Kotarou|「と思ったら…なんとネタを入手した」|"Oh no, wait. There was actually a clue."
+seen01011_m00:222||ネタ『七不思議の３　ベートーベンの謎』を入手した！|You've received Clue "Wonder #3, Beethoven's Secret"!
+seen01011_m00:224||■マッピー／既読■　ID:| (Z
+seen01011_m00:227||■マッピー／コンプリート■ / 廊下に知ってるような知らないような人がいた。|A person who looks familiar stands in the corridor, but I'm not sure if I really know them or not.
+seen01011_m00:228||絶対にどこかで会ってる。 / けど思い出せない。|I could've sworn I saw this guy somewhere before, though.
+seen01011_m00:229||そんな微妙な知り合いだ。|But I simply can't remember where.
+seen01011_m00:230||スーツを着ているから教師だろう。吉野が近寄ってこないから分かる。|Everyone has those moments when they aren't sure if they recognize another person or not.
+seen01011_m00:231||あいつは教師と直接話すことと、職員室に入る事をこの学校で何よりも嫌う。|He's probably a teacher since he's wearing a suit. The fact that Yoshino kept away from him pretty much proves it, too.
+seen01011_m00:232||^|He hates few things more than talking to teachers.
+seen01011_m00:234|Kotarou|「で、何の先生だったっけな…」|"But what does he teach...?"
+seen01011_m00:236||教科が思い出せない。|I can't remember the subject.
+seen01011_m00:237||しかもそいつときたら、なぜかちらちらと明滅していた。|And... I have no idea how, but he kinda started flickering―blinking in the air―as I approached him.
+seen01011_m00:238||まるで消えかかった立体映像みたいに…|Almost as though he's an unstable hologram or something.
+seen01011_m00:240|Kotarou|「あの、向こう側が透けてみえてますよ？」|"Um, I think I can kinda see through you."
+seen01011_m00:243|???|「…何？」|"...What?"
+seen01011_m00:244||その人は、歯を食いしばった。|The strange person grits his teeth.
+seen01011_m00:245||するとチラチラがなくなり、普通の人になった。|And then he stops flickering, his body returning to normal.
+seen01011_m00:247|Kotarou|「今のはいったい…？」|"What was that?"
+seen01011_m00:250|???|「今さらなことを言ってくれるな、天王寺」|"A bit late to ask something like that, isn't it, Tennouji?"
+seen01011_m00:252|Kotarou|「俺の名前を？」|"You know my name?"
+seen01011_m00:255|???|「知っている。なぜなら…私は副担任だからな」|"Of course I do. I'm your vice-homeroom teacher."
+seen01011_m00:257|Kotarou|「え…？」|"Huh?"
+seen01011_m00:259||そういえばこんな人、いたような気がする。|After thinking, I do remember there being someone like that.
+seen01011_m00:260||副担任はたまにしか出てこないから、印象が薄いのだ。|Vice-homeroom teachers have little to do when the actual homeroom teachers are around, so I totally forgot about him.
+seen01011_m00:262|Kotarou|「す、すみません！　忘れちゃって！」|"I-I'm sorry! I forgot about you!"
+seen01011_m00:265|Vice-Homeroom Teacher|「いや、構わんさ…君に限ってのことではないからな…」|"It's fine. You're not the only one."
+seen01011_m00:267|Kotarou|「そうなんですか？」|"Is that so?"
+seen01011_m00:270|Vice-Homeroom Teacher|「最近、他の生徒や同僚教師たちからも、よく消えかかってると指摘されることが増えてな…」|"Lately, I've been hearing from other students and teachers that I'm flickering in and out of existence even more than usual."
+seen01011_m00:272|Kotarou|「マジで消えそうでしたよ」|"You really did almost disappear on me there."

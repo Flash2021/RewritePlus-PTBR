@@ -1,0 +1,300 @@
+seen01016:522|Sakuya|「似たようなものですね。よろしければどうぞ」|"One can hardly tell the difference. You are free to help yourself, as well."
+seen01016:524|Kotarou|「いちいち発言されるたびに腹が立つんですけどね」|"Why does every word you say sound like you're trying to pick a fight with me?"
+seen01016:526|Sakuya|「まあ、そんな瑣末なことはどうでもいいですね」|"Oh, let's not waste time discussing matters of such little significance."
+seen01016:527||初対面の印象でここまで嫌われるとは…。|Just what have I done to make him hate me so much?
+seen01016:528||思い返してみたら俺もちょっとうざいかなー、って行動はしてたけど。|I admit, I might have acted a bit annoying, but...
+seen01016:530|Sakuya|「ああ、あと…」|"Oh, and..."
+seen01016:532|Kotarou|「なんだよ」|"What else do you want?"
+seen01016:534|Sakuya|「…あまり余計なことに首を突っ込まないことです」|"...Don't stick your nose where it doesn't belong."
+seen01016:536|Sakuya|「私はあなたが『嫌い』ですから」|"As I have said, I detest you."
+seen01016:538|Kotarou|「…んな念を押されなくても」|"...You don't need to repeat yourself."
+seen01016:540|Sakuya|「………」|"......"
+seen01016:541||じろり、と見られる。|He glares at me.
+seen01016:543|Kotarou|「な、なんだよ」|"Wh-What is it now?"
+seen01016:545|Sakuya|「………」|"......"
+seen01016:546||今度は会長のほうを。|Now he's looking at the president.
+seen01016:548|Akane|「何？」|"What?"
+seen01016:550|Sakuya|「まあ、いいでしょう」|"Well, I suppose it's fine."
+seen01016:552|Sakuya|「お嬢様のお付きには相応しいのかも知れません」|"Perhaps he does suit you."
+seen01016:554|Akane|「褒められているのかしら？　天王寺も含めて」|"Are you praising me? And Tennouji?"
+seen01016:556|Sakuya|「さあ、どうでしょう。それも瑣末なことです」|"That is for you to decide. As insignificant as it is."
+seen01016:558|Sakuya|「では、御機嫌よう」|"Well then, may you all have a pleasant day."
+seen01016:559||一礼して出て行った。|He bows and leaves the room.
+seen01016:561|Akane|「………」|"......"
+seen01016:563|Kotarou|「…ねえお嬢さん、あいつ普通に出て行きましたが」|"...Hey, Miss. He just left by himself."
+seen01016:565|Akane|「………」|"......"
+seen01016:567|Kotarou|「目立っちゃまずいんじゃなかったっけ」|"Weren't you worried about him attracting attention?"
+seen01016:569|Akane|「もうどうでもいいわ…」|"I don't care anymore."
+seen01016:571|Kotarou|「あ、そう」|"If you say so."
+seen01016:572||ちらっと外を見に行く。|I take a little peek outside.
+seen01016:575|Sakuya|「おっと失礼、お嬢さん。お怪我はありませんでしたか？」|"Ah, pardon me, Miss. Did I hurt you?"
+seen01016:577|Female Student|「は、はい…大丈夫です」|"N-No... I'm okay!"
+seen01016:579|Sakuya|「それは良かった。無礼をお詫びいたします。それと、お話も結構ですが、前方は気を配ったほうがよろしいですよ」|"I am relieved to hear that. Allow me to apologize for my failure. And while it is perfectly fine to talk to your friends, I would advise you to look ahead as you walk."
+seen01016:581|Female Student|「は、はぁ…」|"O-Okay..."
+seen01016:583|Sakuya|「では」|"Well, then."
+seen01016:584||去っていく。|He leaves.
+seen01016:586|Female Student|「あんなひと、学校にいたっけ…」|"Have you ever seen that guy before?"
+seen01016:588|Female Student|「超イケメン…」|"He was so handsome!"
+seen01016:590|Female Student|「どこのクラスのひとかしら…」|"I wonder what class he's from."
+seen01016:592|Kotarou|「…お嬢さん、あの男話題性を振りまきながら歩いてますよ」|"...Miss, that guy's already causing rumors."
+seen01016:593||町中騒いでチャンバも走らんばかりの勢いだ。|He might as well have put an arrow over his head.
+seen01016:595|Akane|「どうでもいい…気にしてると疲れるから…」|"I don't care... You'll only get exhausted if you worry about these things..."
+seen01016:597|Kotarou|「あ、そ…」|"If you say so."
+seen01016:599|Chihaya|「咲夜はカッコいいですからねえ」|"That's what happens when you're as cool as Sakuya."
+seen01016:600||のほほーん、とクッキーをぽりぽり食べている妹分。|Meanwhile, the little sister is helping herself to the cookies without a care in the world.
+seen01016:602|Akane|「どうでもいいけど、もう休み時間終わるわよ」|"It doesn't concern me, but I believe you should know that break time is almost over."
+seen01016:604|Kotarou|「げっ！？　当初の目的が！」|"Huh?! I forgot why I came here to begin with!"
+seen01016:609|Kotori|「…」|"......"
+seen01016:611|Lucia|「…」|"......"
+seen01016:612||授業が終わるや否や、ふたりが同時に席を立つ。|The two of them stand as soon as class ends.
+seen01016:614|Kotarou|「どこ行くんだ？」|"Where're you going?"
+seen01016:616|Kotori|「お外のパン屋さん」|"To the nearby bakery."
+seen01016:618|Lucia|「昼食を摂りに行くんだ」|"I'm leaving to eat lunch."
+seen01016:619||それぞれ、すたすたと出て行った。|Both of them leave the classroom on their own.
+seen01016:620||…皆ドライだ。|How cold.
+seen01016:622|Kotarou|（そういや、ふたりとも帰らず昼飯食ってくのか…）|(That said, both of them went to eat instead of going home.)
+seen01016:623||用事でもあるんだろうか。|Do they have some other business in school today?
+seen01016:624||うちは私立だから土曜でも授業があることが多い。特に収穫祭前はランダムな日程となってしまう。|This is a private school, so we have classes on Saturdays most of the time, especially prior to busy periods like the Harvest Festival.
+seen01016:625||今週から収穫祭前までは、午前授業で終わりの日に当たる。|There'll be no free Saturdays for us until the festival is over.
+seen01016:626||午前授業のときは昼を食べてから帰る生徒も多いが、俺は今まではさっさと帰っていた。|Some students eat lunch before going home, but I'm not one of them. I always leave school right away.
+seen01016:628|Kotarou|「おおと…ちはやはどうするん？」|"So what are your plans, Ohto... Chihaya?"
+seen01016:630|Chihaya|「私は朱音さんのところに行きます」|"I'm going to Akane's room."
+seen01016:632|Kotarou|「そうか…」|"I see."
+seen01016:633||俺だけやることがなかった。|I'm the only one with nothing to do.
+seen01016:635|Kotarou|（いや、俺も今日は部活をしていこう）|(No, I should probably go to the club myself.)
+seen01016:636||その前に、腹を満たしておくことにした。|But I decide to fill my belly before that.
+seen01016:638|Kotarou|「吉野、メシ行こうぜ」|"Yoshino, let's go grab some lunch."
+seen01016:640|Yoshino|「…断る」|"...I refuse."
+seen01016:641||ヤツはニヒルの風に乗って立ち去った。|He leaves with the wind of nihilism at his back.
+seen01016:642||さて、どうするか…。|Now, what should I do?
+seen01016:643||小鳥を追いかける|Follow Kotori
+seen01016:644||学食に行くぜ|Go to the cafeteria
+seen01016:645||どちらの気分でもない|I don't feel like doing either
+seen01016:646||小鳥の行く店はだいたいわかる。|I know exactly which store Kotori is heading to.
+seen01016:647||すぐに見つけることができた。|It doesn't take long to find her.
+seen01016:649|Kotarou|「おーす」|"Hey."
+seen01016:651|Kotori|「あ、瑚太朗くんがおる」|"Oh, if it isn't Kotarou."
+seen01016:653|Kotarou|「俺も今日は部活するから、メシ食うんだ」|"I'm gonna go to the club today, but I figured I'd eat before that."
+seen01016:655|Kotarou|「まだ買ってないの？」|"You haven't bought your lunch yet, I guess?"
+seen01016:656||小鳥は手ぶらだ。|I don't see any bags in her hands.
+seen01016:658|Kotori|「…欲しいのぜんぶ売り切れてた。出遅れた」|"...Everything I wanted sold out. I came too late."
+seen01016:660|Kotarou|「パン屋がか？　そんなことってあるのか？」|"You came out of a bakery, right? I didn't know they could even sell out."
+seen01016:662|Kotori|「惣菜パンくらいは余ってたけどね。人気ない種類のだけ」|"They had some vegetable buns left, but only the ones that aren't popular."
+seen01016:664|Kotarou|「俺たちゲンキキッズのランチタイムは、最低でもカツサンドくらいからだよな」|"Right. Energetic kids like us need a pork sandwich, at the very least."
+seen01016:666|Kotori|「最低そのくらいからだね」|"Absolutely."
+seen01016:668|Kotori|「フォアグラサンドとかだと、だいぶ元気出るかもだ」|"A foie gras sandwich would be what I need to refill my energy right now."
+seen01016:669||すみませんね。|My apologies.
+seen01016:670||甘やかされて育てられてましてね、僕ら。|We've been spoiled too much while growing up.
+seen01016:671||許してやってくださいね。|Please forgive us.
+seen01016:672||…と何かに詫びておく。|...I feel like apologizing for no reason.
+seen01016:674|Kotarou|「コンビニでも行くか？」|"Want to check what they've got at the convenience store?"
+seen01016:676|Kotori|「うーん。もう今日は学食にしようかな…」|"Hmm... Might as well go to the cafeteria today."
+seen01016:677||どうしても昼飯は食べていくつもりらしい。|Kotori seems hell-bent on having a filling lunch.
+seen01016:679|Kotarou|「今日は午後に予定でもあるのか？」|"You've got plans afterward?"
+seen01016:681|Kotori|「ごはん食べたら、そのまま緑を増やそう委員会に出ようかなって」|"Well, I was gonna go straight to the Spread the Green Committee after filling myself up."
+seen01016:683|Kotarou|「ああ、あれか…」|"Ah, right."
+seen01016:684||緑を増やそう委員会は、学内に設置された支部である。|The Spread the Green Committee is a branch of a certain larger organization.
+seen01016:685||母体は、市が主催する同名の委員会だ。|Its parent and namesake is a committee sponsored by the city government.
+seen01016:686||都市緑化を市民の手で実施する、というコンセプトだと聞く。|The idea behind it is to have the inhabitants themselves be responsible for the vegetation in our town.
+seen01016:687||ガーデニング好きの小鳥は、無理矢理会員に入れられた割に楽しんでるようで、足繁く通っているらしい。|Although she was forced into it, Kotori enjoys gardening, so she ends up participating in most of the committee's activities.
+seen01016:689|Kotarou|「緑化運動だっけ…」|"You guys want to make our green town even greener."
+seen01016:690||いい画が撮れるかもしれない。|This might be a good opportunity for me to take some pretty pictures.
+seen01016:691||実は、すでにデジカメを手に入れてある。|I already have a digital camera.
+seen01016:692||以前、街で見かけたやつを、後に買いに行った。|I actually ended up buying the one I'd seen in town before...
+seen01016:693||金は生活費を切りつめて作った、秘蔵の金をおろした。|...using the savings I accrued by minimizing my living expenses.
+seen01016:694||痛い出費だ。|It was a pretty heavy blow to my budget.
+seen01016:695||だから絶対に元は取らなければならない。|As such, I absolutely have to make this baby pay for itself, at least.
+seen01016:697|Kotarou|「試し撮り…か？」|"I should test it... Huh?"
+seen01016:699|Kotori|「センチメンタルじゃーねー」|"I see you're off with the fairies. Have fun."
+seen01016:701|Kotarou|「ストップ！」|"Stop!"
+seen01016:702||さっさと学食に向かう小鳥を引き留めた。|I stop Kotori as she's about to head to the cafeteria.
+seen01016:703||小鳥ギャグの冷たさで我に返らなければ、ぼんやりと見逃すところだった。|If her heartless gag hadn't woken me up, I might have been totally left behind.
+seen01016:705|Kotarou|「緑化運動、見学させてくれ」|"Can I see what you guys do at this committee?"
+seen01016:707|Kotori|「…珍しいこともあるもんだ」|"...Well, that's an unusual request, coming from you."
+seen01016:709|Kotarou|「俺、アグレッシブに生きることにしたんだ」|"I've decided to live more aggressively from now on."
+seen01016:711|Kotarou|「今までやらなかったことも、どんどんやるぞ」|"I want to do all sorts of stuff I haven't done before."
+seen01016:713|Kotarou|「でもいきなりじゃ無理かな？」|"Is that too sudden?"
+seen01016:715|Kotori|「ううん。大丈夫だよ。うちは雰囲気とってもガジュマルだから」|"No, it's okay. Our place's pretty gajumaru."
+seen01016:717|Kotarou|「ガジュマル…？」|"Gaju... what?"
+seen01016:718||携帯でネット検索して調べた。|I look the word up on my phone.
+seen01016:719||沖縄とかに自生してる木のことだった。|It's the name of a tree that grows in Okinawa.
+seen01016:720||よくわからない…。|I don't get it.
+seen01016:722|Kotori|「雰囲気ガジュマル…ガジュアル………カジュアル！」|"The atmosphere of our place is pretty gajumaru... Cajumaru... Casual!"
+seen01016:724|Kotori|「うはっ」|"Ahah."
+seen01016:725||してやったり、という顔をしていた。|She gives me a proud look.
+seen01016:726||小鳥はいつかいじめられてしまいそうな気がする。|I'll have to keep a watchful eye in case she gets bullied at school.
+seen01016:728|Kotarou|「その時が来ても、俺だけは味方でいてやるからな…」|"I'll be on your side no matter what happens."
+seen01016:730|Kotori|「なに？　意味わかんない…」|"What? I don't understand."
+seen01016:732|Kotori|「そうだ、どうせだったら向こうでお昼食べようか」|"Right. How about we eat lunch over there, then?"
+seen01016:734|Kotarou|「へえ、そういうのもあるのか」|"Oh? We can do that?"
+seen01016:736|Kotori|「ボランティア参加者にはタダでお弁当が出るよ」|"Volunteers get boxed lunches for free."
+seen01016:738|Kotarou|「そりゃいいや。ちょうど金欠だったんだ。ゴチになろうかな」|"That's nice. I'm pretty short on money right now, so that'd help."
+seen01016:739||俺たちは緑を増やそう委員会に向かった。|We head to the Spread the Green Committee.
+seen01016:741|Youth|「あ、小鳥ちゃん！」|"Ah, Kotori!"
+seen01016:743|Gentleman|「神戸君じゃないか！　おーい、みんな、神戸君が来てくれたぞ？」|"It's Kanbe! Hey, everyone! Kanbe's here!"
+seen01016:745|Girl|「小鳥さん、お久しぶりです！」|"Kotori! Long time no see!"
+seen01016:747|Old Woman|「ありがたやありがたや」|"I was worried I might not see you again in this life."
+seen01016:749|Punk|「神戸さんこんちゃーす！」|"Heya, Kanbe."
+seen01016:751|Kotori|「こんちは～」|"Hello."
+seen01016:752||…小鳥はお姫様扱いだった。|...Kotori enters the facility like a princess.
+seen01016:754|Middle-Aged Man|「お鞄をお預かりします」|"Let me take care of your bag."
+seen01016:756|Kotori|「ありがとうございます」|"Thank you very much."
+seen01016:758|Middle-Aged Man|「おい、そこのみすぼらしい下男の君、預かっていてくれ。くれぐれも汚さないようにな」|"Hey, you. Plain-looking peasant boy. Hold it for me. And I'd advise you to be careful not to dirty it."
+seen01016:760|Kotarou|「………」|"......"
+seen01016:761||持たされた。|I take Kotori's bag.
+seen01016:762||下男に見えたのならしょうがないな。|That's what I get for looking like a peasant.
+seen01016:764|Kotarou|「…って、しょうがなくないよ！　おい、あんたが言ったんだから自分で預かれよ！」|"...Wait a second! You said you'd hold it for her!"
+seen01016:765||もう中年はいなくなっていた。|But the old man has already disappeared.
+seen01016:767|Kotarou|「だぁぁ…」|"Geez..."
+seen01016:768||小鳥の荷物を放り出すわけにもいかない。|That said, I can't exactly throw Kotori's bag away.
+seen01016:769||その小鳥は、集団に囲まれて頼られている風だった。|The girl in question, meanwhile, has been swallowed by a crowd of her zealous fans.
+seen01016:770||信じがたい光景だ。|I can't believe my eyes.
+seen01016:772|Kotori|「何か問題とかはあるでしょうか～？」|"Is anyone having any problems lately?"
+seen01016:774|Female Member|「この一般販売用の鉢植えが枯れかかっていて…病気ではないみたいなんですけど」|"I bought this plant from a store, but it's withering away. It doesn't seem like it's a disease, but..."
+seen01016:775||小鳥は鉢植えに手をかざした。|Kotori touches the plant.
+seen01016:776||枯れかかっていた植物がイキイキと蘇った。|The withered foliage suddenly regains its color and stands back up.
+seen01016:778|Kotori|「なおりました」|"I fixed it."
+seen01016:780|Kotarou|「馬鹿な！？」|"Impossible!"
+seen01016:781||一瞬の早業であった。|It barely took a few seconds.
+seen01016:783|Female Member|「ああっ、鉢植えが元気の波動を放っているぅぅぅっ！」|"Ah! My pot is emanating positive energy!"
+seen01016:785|Older Gentleman|「小鳥君。私の盆栽が割れてしまって…新しい鉢に移しかえたがどうも元気がないのだよ…我が子よりも可愛がっていたのに」|"Kotori... My bonsai's container was shattered. I tried replanting it in another, but it hasn't been doing well. I treated it better than I did my own kids all my life, but just look at it now..."
+seen01016:786||小鳥は盆栽をちょいちょいといじった。|Kotori fiddles with the bonsai tree for a few seconds.
+seen01016:787||盆栽は元気になった。|Bonsai revived.
+seen01016:789|Kotori|「なおりました」|"I fixed it."
+seen01016:791|Older Gentleman|「おおおっ、孫より愛おしいこの枝振り！」|"Ohh! I love these leaves more than my own grandkids!"
+seen01016:793|Kotarou|「嘘だろ…」|"This can't be happening..."
+seen01016:795|Punk|「神戸さん！　俺のハニーバニー（プチトマト）を助けてくれぇぇ！」|"Kanbe! Please save my Honey Bunny (cherry tomato)!"
+seen01016:797|Kotori|「なおりまった」|"I fixed it."
+seen01016:799|Punk|「うおおおおおっ、ハニィィィィィ！」|"Uoooohh! Honey!!"
+seen01016:801|Kotarou|「ま、魔法…？」|"I-Is this magic...?"
+seen01016:803|Male Member|「神戸さん、委員会のブロッコリー菜園が病気で全滅しそうなんです！」|"Kanbe, the committee's broccoli garden is being decimated by an unknown disease!"
+seen01016:805|Kotori|「なおりま！」|"Fixed!"
+seen01016:807|Male Member|「感じる…やさしい癒しの波動が…世界を覆っている…」|"I can feel it... The gentle healing waves are enveloping the world..."
+seen01016:809|Kotarou|「おいおいおいおい…」|"Wait. Hold on. No way."
+seen01016:810||小鳥の園芸テクは、ギャグマンガ並の回復速度を植物にもたらすのか。|Since when could Kotori fix plants with the speed of a gag manga?
+seen01016:812|Kotori|「よっしゃこ～い」|"I'm on a roll!"
+seen01016:813||調子に乗ってゴーゴーダンスを踊っている。|Letting it get to her head, she begins doing a gogo dance.
+seen01016:814||学校ではそうそう見られぬアホっぷりだ。|I've never seen her act like this in school.
+seen01016:816|Youth|「やっぱり神戸さんは…癒し神様だ」|"It's true. Kanbe is indeed the Goddess of Healing."
+seen01016:818|Female Voice|「癒し神様っ！」|"Goddess!"
+seen01016:820|Old Man|「ありがたやありがたや」|"Bless you."
+seen01016:822|Male Member|「天才園芸士、神戸小鳥ばんざい！」|"Kanbe Kotori, the genius gardener! Hip hip hurray!"
+seen01016:824|Everyone|「ばんざーい！！」|"Hurray!"
+seen01016:826|Kotori|「ＦＵ～！」|"Wooo!"
+seen01016:827||これだけリスペクトされたら、そりゃボランティアだって苦になるまい。|Now I understand why she doesn't mind volunteering for this committee.
+seen01016:828||やがて、ひとりが俺の存在に気付いて、険のある視線を向けてきた。|Eventually, one of the members finally notices my existence.
+seen01016:830|Male Member|「ところで君は誰？　アブラムシかな？」|"And who might you be? An aphid, perhaps?"
+seen01016:832|Kotarou|「は？」|"Excuse me?"
+seen01016:834|Male Member|「失敬。大切な花につく悪い虫の名前と間違えたよ」|"My apologies. I mistook you for a parasite."
+seen01016:836|Kotarou|「………」|"......"
+seen01016:838|Kotarou|「俺は小鳥の知り合いで…」|"I'm Kotori's friend, and..."
+seen01016:839||ヤンキーっぽいヤツに胸ぐらをつかまれる。|The punk-looking fellow grabs me by the collar.
+seen01016:841|Punk|「テメなに神戸さん呼び捨ててんだコラァ！」|"Who gave you permission to call Ms. Kanbe by her first name?!"
+seen01016:843|Kotarou|「…そんなプチトマト抱えながら凄まれても困ります」|"...You don't look very intimidating while carrying around a cherry tomato plant, man."
+seen01016:845|Punk|「あ！？　おめぇにプチトマトの何がわかんだコラァァァァァ！」|"Hrm?! What do you know about cherry tomatoes, punk?!?!"
+seen01016:847|Kotarou|「何もわからないですけど…」|"Not much."
+seen01016:849|Punk|「プチトゥマトォォォォォォォォォッ！」|"Cherry Tomatooo!!!"
+seen01016:851|Kotarou|「………」|"......"
+seen01016:852||ビョーキだ。|This guy isn't right in the head.
+seen01016:853||ビョーキ時空が形成されている。|He must live in a world all his own.
+seen01016:854||俺もその時空に引きずり込まれつつあるのか。|And I'm being slowly pulled inside of it.
+seen01016:856|Kotori|「これ、そのくらいで勘弁しておやりなさい」|"Halt! That shalt be enough!"
+seen01016:857||先の副将軍口調で止めてくれた。|She stops him using the language of the gods.
+seen01016:859|Male Member|「神戸さん、いったいこのかっぱん病みたいな男は誰なのです？」|"Ms. Kanbe... Who is this C. beticola-looking fellow?"
+seen01016:861|Kotarou|「どういう表現してんだアンタ」|"What did you just call me?"
+seen01016:862||葉に茶色の斑模様ができて枯れてしまう病気だ。|That's a fungus that makes plant leaves turn brown and wither.
+seen01016:864|Kotori|「その人は…」|"He is..."
+seen01016:866|Male Member|「まさか、恋人なのですか！？」|"Don't tell me he's your boyfriend!"
+seen01016:867||何？　この質問は！？|I was waiting for that question!
+seen01016:870|Kotarou|「ＹＥＳ！」|"YES!"
+seen01016:872|Kotori|「ＮＯ！」|"NO!"
+seen01016:874||…やっぱだめか。 / 小鳥がうまく説明してくれて、なんとかその場は収まる。|Kotori explains what's going on, dissipating the tension.
+seen01016:875||収まりはしたが、居心地の悪さはなくならない。|That said, I still feel pretty awkward around this group.
+seen01016:876||ボランティア参加者たちが、教祖様についた悪い虫（俺）を疎ましく思っていることは明らかだった。|It's obvious the other volunteers don't think particularly highly of the pest who has glued himself to their precious flower messiah.
+seen01016:878|Kotarou|（…小鳥が大切にされすぎている）|(...They sure do love Kotori, huh.)
+seen01016:879||それも若者の間でだけブレイクするカリスマ…じゃなく、国民的アイドルの感じである。|It could just be her youthful charisma... or maybe you could compare it more to the popularity of an idol.
+seen01016:880||ゴルフとかのスポーツで、若いやつが活躍するとお茶の間の人気者になる、あの感じだ。|Like when someone fairly young suddenly makes a name for themselves in golf or something and grows exponentially popular for a little while.
+seen01016:882|Punk|「本日のぉ、神戸さんサイン会場はここだコラァ！」|"Hey! The line for Ms. Kanbe's autograph session is starting over this way!"
+seen01016:883||今もサイン待ちの行列をさばいている。|I glance at the long line forming in front of Kotori.
+seen01016:884||若いのもいるが、大半が年配者だ。|There's a few young people here and there, but most of her fans seem to be long past their prime.
+seen01016:886|Kotarou|（孫のようなアイドル…的路線か…）|(An idol who's more like a grandchild. This won't last long.)
+seen01016:888|Male Member|「皆さんちゃんと並んでください。神戸さんは逃げたりはしません」|"Please form an orderly line, everyone! Ms. Kanbe won't run away!"
+seen01016:890|Kotori|「逃げません」|"I won't run."
+seen01016:892|Old Man|「ください！」|"Please!"
+seen01016:894|Youth|「ぼ、僕にも！」|"F-For me, too!"
+seen01016:896|Man|「俺もだ！」|"I need one, too!"
+seen01016:898|Female Voice|「私もよ！」|"Me, too!"
+seen01016:900|Punk|「神戸さんのおサインにゃ御利益があるぜぇ！　この機会にぜってーゲットでキマリだぜ！」|"You've got no idea how valuable Ms. Kanbe's signatures are! You fools sure are lucky!"
+seen01016:902|Punk|「わかってっかオメーラ！　神戸さんのおサインは、芸能人みたいにさらっと字体が崩れたそれっぽいモンじゃねぇが、そこは我慢だ！」|"Ms. Kanbe's signatures might not be as fancy-looking as those of professional idols, but you'll have to make do with what you get!"
+seen01016:904|Kotori|「かい書でＧＯ！」|"Let's go!"
+seen01016:905||小芝居をぼんやり眺めながら呟く。|I absentmindedly stare at the spectacle.
+seen01016:907|Kotarou|「しかしサイン会ネタってマジだったのか…ありえないだろ…」|"So that stuff she said about signatures the other day was true... I still can't believe it..."
+seen01016:909|Female Member|「そんなことない。神戸様は当委員会のカリスマよ」|"There's nothing strange about that! Lady Kanbe is the heart of our entire committee!"
+seen01016:910||通りかかった女性が、俺の言葉を聞きとがめた。|A woman passing by happens to hear me talking to myself.
+seen01016:912|Kotarou|「だってさっきのアレ、手品じゃないんですか？　一瞬で元気な鉢にすり替えるとかの…」|"Hey, was that thing earlier a magic trick or something? Did she switch the pots in a split second or what?"
+seen01016:914|Female Member|「………あ？」|"...What?"
+seen01016:915||ぎぬろり|She gives me a murderous look.
+seen01016:917|Kotarou|「…なーんちゃって」|"...Just kidding!"
+seen01016:919|Female Member|「ふん、幼なじみだかなんだか知らないけど、おとなしくしていなさいよ」|"Hmph! You might be her childhood friend, but don't let it go to your head!"
+seen01016:920||女性は俺を一瞥して歩いていった。|The woman gives me one last glare as she walks off.
+seen01016:922|Kotori|「おまた～♪」|"Thank you for waitin'!"
+seen01016:923||大量の貢ぎ物を抱えて戻ってきた。|She returns, cradling a mountain of offerings.
+seen01016:925|Kotarou|「いっぱいアイテムもらってるし」|"You even got loot."
+seen01016:927|Kotori|「いいっていうのに、どうしてもって渡してくるんだよ」|"I always try to refuse, but they pretty much force these into my hands, y'know."
+seen01016:929|Kotarou|「…びっくりしたわ」|"...You really surprised me today."
+seen01016:931|Kotori|「そう？　いつもサイン会のこととかは話してたはずだけど」|"Really? I'm pretty sure I told you about this multiple times."
+seen01016:933|Kotarou|「それギャグだと思ってたんだよ」|"I thought you were joking."
+seen01016:935|Kotarou|「小鳥には受け入れてくれる場所があったんだなー」|"I didn't know you had found a place for yourself."
+seen01016:936||疎外感を覚えた。|Knowing that is kind of... alienating.
+seen01016:938|Kotori|「ボランティアしてるから、感謝してくれてるだけだってば」|"They're just grateful to me for volunteering."
+seen01016:940|Kotarou|「いや、そんなレベルじゃなかったけどな…」|"That... definitely looked like more than just gratitude."
+seen01016:942|Kotarou|「俺の周辺でおひとり様って、もしかして俺と吉野だけなのかも」|"I guess the only real loners I know are Yoshino and myself after all."
+seen01016:944|Kotori|「吉野君聞いたら怒るよそれ」|"Yoshino would be pretty mad if he heard that."
+seen01016:945||みんな自分のことをしていて、俺だけ何もしてこなかったんだな。|Everyone has been taking care of themselves just fine... except for me.
+seen01016:946||どうして帰宅部なんてやってたんだ俺は。|Why is it that I never participated in any clubs before?
+seen01016:947||中学生くらいの女の子が、弁当をふたつ運んできた。|A seemingly middle-school-aged girl brings two boxed lunches over to us.
+seen01016:948||肩を寄せ、手を握りこむように小鳥に弁当をひとつ手渡す。|She carefully hands one to Kotori.
+seen01016:950|Girl|「どうぞ、小鳥お姉様の分です」|"Here you are. This is for you, Ms. Kotori!"
+seen01016:952|Kotori|「ありがとー」|"Thanks."
+seen01016:954|Girl|「…ほらよ」|"...Here."
+seen01016:955||女の子は俺には弁当をペッと放り投げた。|She pretty much throws my lunchbox at me.
+seen01016:957|Kotarou|「おい！」|"Hey!"
+seen01016:959|Girl|「ごゆっくりお姉様」|"Take your time, Ms. Kotori!"
+seen01016:961|Kotarou|「痛ッ！」|"Ouch!"
+seen01016:962||去り際、つま先まで踏んでいった。|She steps on my toes on her way back.
+seen01016:964|Kotarou|「…へこむ」|"...I'm starting to get depressed."
+seen01016:966|Kotori|「あ、松坂牛弁当だ。これ好きー」|"Oh, it's got Matsusaka beef! I love this stuff!"
+seen01016:968|Kotarou|「俺のはもやし炒め弁当か…」|"Mine has... roasted bean sprouts."
+seen01016:969||メインのおかずは…もやしをごま油で炒めたもの。|It mainly contains bean sprouts... and sesame oil.
+seen01016:970||雑草のおひたしが色を添えていた。|There's also a few boiled greens to give it color.
+seen01016:972|Kotori|「うん、おいしい♪　まんぞく♪」|"Yay, so delicious! Ahh, I'm super full!"
+seen01016:974|Kotarou|「………」|"......"
+seen01016:975||強火でさっと炒めたもやしは甘みがあり、微妙にうまいのが悔しかった。|Roasted hard enough, bean sprouts are actually surprisingly good... which makes it even more frustrating.
+seen01016:977|Kotarou|「それで、普段小鳥はここでどんな活動をしてんの？」|"So what do you usually do here, Kotori?"
+seen01016:979|Kotori|「街路に木を植えるお手伝いをしたり、掃除したり、駅前とかの庭園をお手入れしたりするんだよ」|"I mainly help with planting trees, cleaning stuff up, and taking care of the garden in front of the station."
+seen01016:981|Kotarou|「あー掃除ねぇ～。刺激的ですっげぇ楽しそう…来て良かった…」|"Ah, cleaning up, huh... That sounds fun... I'm glad I came..."
+seen01016:982||そうでも思わないとやってられない。|I have to convince her my motivation is pure.
+seen01016:984|Kotori|「瑚太朗君が園芸に興味を持つとはね」|"I didn't expect you to be interested in gardening at all."
+seen01016:986|Kotarou|「うん、興味ないことでも頑張ろうと思ってるよ」|"Well, I figured I should try something new."
+seen01016:988|Kotarou|「そうだ、今まで活動してて面白い事件とかなかった？」|"Has anything interesting happened since you started working here?"
+seen01016:990|Kotarou|「部活で使えるようなのがあればいいんだけど」|"It'd help if it's something I could use for the club."
+seen01016:992|Kotori|「珍しい花が咲いたとか、菜園が豊作だったとかなら、いくらでもあるよ」|"Oh, there's lots of things. Sometimes I find unusual flowers blooming in our garden, or there's that time when the harvest was better than usual."
+seen01016:994|Kotarou|「ほのぼの系だな」|"I feel that's not exactly what I'm looking for."
+seen01016:995||この際、どんなのでもいいと思えてくる。|But at this point, I'll listen to anything.
+seen01016:996||弁当を食べ終わると、さっそく小鳥は花の種をたくさん持ってきた。|After we finish, Kotori brings a lot of seeds over to me.
+seen01016:997||市販のものではないらしく、包装紙ではなく、じかに巾着に入れてあった。|They're not storebought, so they're just loose in a paper bag instead of wrapped up in packaging, but...
+seen01016:999|Kotarou|「見たことない種だな。これなんの種？」|"I've never seen these kind of seeds before. What species is this?"
+seen01016:1001|Kotori|「しあわせの種」|"These are the seeds of happiness."
+seen01016:1003|Kotarou|「へーそうなんだー」|"I see."
+seen01016:1005|Kotori|「ハッピー！」|"Happy!"
+seen01016:1007|Kotarou|「ふーん」|"Mhm."
+seen01016:1008||冷たくスルーしているんじゃない。|I'm not trying to be rude, but ignoring her is all I can do.
+seen01016:1009||優しく受け止めているだけなんだよ。|I can't allow myself to break her heart.
+seen01016:1011|Kotori|「瑚太朗君のお仕事はね、この地図に示された場所に花の種を植えることです」|"Your job will be to plant them in the areas marked on this map."
+seen01016:1012||植えるのは一カ所だけじゃなかった。|Not just one place, huh?
+seen01016:1013||あちこちの場所に、地図上に示されていた。|There's places marked all over the map.
+seen01016:1014||この依頼を達成するには、市内を縦横に歩き回る必要がありそうだ。|This... will require some hoofing it, I imagine.
+seen01016:1016|Kotarou|「一日じゃ終わらないぞ」|"One day won't be enough for all of these."
+seen01016:1018|Kotarou|「たとえばさ、何日かにわけて植えてもいいわけ？」|"Is it okay if I take my time with it?"
+seen01016:1020|Kotori|「うん、ローンＯＫ」|"Yep. Loans are fine."
+seen01016:1022|Kotarou|「こういうのローンって言わないけどさ。まあでも、理解したよ」|"I don't think you know what that word means, but I get the idea."

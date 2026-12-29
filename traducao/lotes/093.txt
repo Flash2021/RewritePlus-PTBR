@@ -1,0 +1,300 @@
+seen01102:471|Kotarou|「…こんな来てくれるなんてな」|"...I didn't expect so many people to come."
+seen01102:472||なぜかわからないけど、無性に嬉しい。|I don't know why, but that makes me happy.
+seen01102:473||人が集まってくれるってのは、本当に嬉しい。|Seeing so many people come together is such a warm sight.
+seen01102:474||そう思う。|I think so, anyway.
+seen01102:475||みんなは思い思いに過ごしている。|Everyone is hanging out in their own way.
+seen01102:476||駄菓子を頬張る人。|Some are focusing on wolfing down candies.
+seen01102:477||おそらく子供のころには手が出なかったであろう、おもちゃの類を手に取る人。|Others are grabbing toys they probably couldn't afford while they were kids.
+seen01102:478||昔とは違う絵柄の、メンコ勝負を始める人。|There are a few others starting card battles, too.
+seen01102:479||みんな一様に、昔話と今の自分を交互に語り続ける。|They're all talking about the past and how it was different from their present lives.
+seen01102:481|Businessman|「え、ここのムラマサ抜いたやつがいるのか！？」|"Eh? There's someone who actually managed to beat Muramasa in here?!"
+seen01102:483|College Guy|「どいつだどいつだ！？」|"Who's that?!"
+seen01102:485|Chihaya|「え、あー、私ですけど…」|"Huh? Ah... It's me...?"
+seen01102:487|Everyone|「マジかよ！？」「しんじらんねー！」「すげー！　あれ絶対無理だったのに！」|"Seriously?!" "I can't believe it!" "Wow! I thought that was impossible!"
+seen01102:488||ちはやはちょっとしたヒーロー扱いだった。|Chihaya becomes everyone's hero within seconds.
+seen01102:489||みんな、なぜかノリがいい。|Everyone is in a good talkative mood, regardless of age or occupation.
+seen01102:491|Kotarou|（…ガキンチョだからだな）|(...Everyone's returning to their days as kids.)
+seen01102:492||昔のガキンチョたちはすっかり大人になり、ここでまたガキンチョに一瞬だけ帰る。|They've all grown up, but in this special place, they're allowed to temporarily return to their past selves.
+seen01102:493||そういう場所だったはずだ、ここは。|That's the kind of place this is.
+seen01102:494||きっと、こんな機会でもなければ、普通は訪れない。|And they would've never come here if not for this opportunity.
+seen01102:495||…でも、『こんな機会』が、最後なのだ。|Unfortunately, that means this will be both the first and the last time.
+seen01102:496||ばあちゃんはただ、にこやかにその様子を眺めていた。|The old lady behind the counter is observing everything with a gentle smile on her face.
+seen01102:497||日が暮れる前。|And as the day comes to an end...
+seen01102:498||店にシャッターが下ろされる。|The shop's shutters close.
+seen01102:500|Kotarou|「…これで終わりか」|"...So this is it."
+seen01102:502|Kotori|「仕方ないね…」|"There's nothing else that we could've done."
+seen01102:503||…ちょっぴりだけ、これが機になって、ばあちゃんが店を続けてくれるんじゃないかと期待した。|...I almost hoped that this day could change the old lady's mind and make her reconsider.
+seen01102:504||でも、そういうものじゃない。|But nothing is that simple.
+seen01102:505||人は歳を取っていく。|People grow old.
+seen01102:506||俺たちは大人になる。|We become adults.
+seen01102:507||ガキンチョはスーツを着た社会人になる。|Kids turn into members of society wearing suits.
+seen01102:508||おばちゃんは、ばあちゃんになる。|And the old lady... grows even older.
+seen01102:509||そう、なっていくのだ。|That's how the world works.
+seen01102:511|Kotarou|「………」|"......"
+seen01102:513|Yoshino|「ちッ、何をシケたツラしてやがる」|"Tch. What's with the dumb gloomy face?"
+seen01102:515|Kotarou|「いや…」|"Nah..."
+seen01102:517|Kotarou|「うらやましいな、おまえ」|"I'm just jealous of you."
+seen01102:519|Yoshino|「あぁ？」|"Huh?"
+seen01102:520||吉野はここの常連だったのだろう。|Yoshino must have been one of this shop's regular customers.
+seen01102:521||仲間もいた。|He clearly had many like-minded friends, too.
+seen01102:522||ばあちゃんとも話をしていた。|He's talking with the old lady like the rest.
+seen01102:523||思い出話があった。|He has memories.
+seen01102:524||後悔する。|I feel a pang of regret.
+seen01102:525||俺もこの場所で、そういう輪の中に入っていたかった。|I wish I could have had a circle of people like this in the past, in a place like this.
+seen01102:527|Yoshino|「…フン、今回のこたあテメエが発起人らしいじゃねえか」|"...Hmph. You were the one who organized this whole thing, weren't you?"
+seen01102:529|Kotarou|「え、いや」|"Huh? Ah, no..."
+seen01102:531|Yoshino|「感謝してたぜ、ばあさんはよ」|"The old lady appreciated that."
+seen01102:533|Kotarou|「そっか」|"I see."
+seen01102:535|Chihaya|「あのおばあさん、これからはどうするんです？」|"What will she do from now on?"
+seen01102:537|Yoshino|「息子夫婦のとこにご厄介になるんだとよ。ずっと同居を断り続けてたらしい」|"She's gonna live with her son's family. I heard she's been refusing to do that up until now."
+seen01102:539|Kotori|「え、なんで？」|"Huh? Why?"
+seen01102:541|Yoshino|「旦那さんが開いた店だからだそうだぜ」|"This was the shop her late husband opened."
+seen01102:543|Kotarou|「…じゃあ、ここ…本当に幽霊屋敷になっちまうな」|"...So you're saying... this shop is literally gonna turn into a ghost building."
+seen01102:545|Akane|「………」|"......"
+seen01102:546||会長は少しずつカツをかじっていた。|Akane slowly nibbles at her katsu.
+seen01102:548|Akane|「…美味しいわね、これ」|"...This is good."
+seen01102:549||ぽそりと、本当に、少しだけ、会長は寂しさを見せた気がした。|I think I can spot a hint of wistfulness in her expression.
+seen01102:551|Old Lady|「ありがとね、あんちゃんがた」|"Thank you, kids."
+seen01102:553|Yoshino|「よしてくれ。礼を言われる柄じゃねえ」|"It's nothing. I'm not the kind of man you want to thank."
+seen01102:555|Old Lady|「こんなものしかないけど…」|"This is all I've got left..."
+seen01102:556||みんなにビニール袋に入った駄菓子を配っていく。|The old lady hands each of us a plastic bag filled with sweets.
+seen01102:558|Chihaya|「わ、こんなに」|"Wow! So many!"
+seen01102:560|Lucia|「ありがとうございます、おばあさん」|"Thank you very much, Grandma."
+seen01102:562|Sizuru|「残念だ」|"It's most unfortunate."
+seen01102:564|Kotori|「息子さん夫婦のところでも、元気でやってくださいね」|"I hope you'll have lots of fun at your son's place."
+seen01102:566|Old Lady|「ええ、ありがとう」|"Thank you. I will."
+seen01102:568|Kotarou|「………」|"......"
+seen01102:569||何を言ったらいいかわからなかった。|I don't know what to say.
+seen01102:570||ビニール袋から一本、うまい棒を取り出す。|I remove a single salty stick from the bag.
+seen01102:571||封を開け、それを頬張る。|I unwrap it and place it in my mouth.
+seen01102:573|Kotarou|「…これ、最高に美味いっす」|"...I've never tasted anything better."
+seen01102:574||俺は多分きっと、それをもっとガキの頃に言っておきたかったんだ。|I probably wanted to say something like that back when I was a kid.
+seen01102:575||機会はもう、完全に失われた。|However, that opportunity has already been irrevocably lost.
+seen01102:576||そんな、大きな町の中の、ほんの一角の話だった。|This was the story of an old candy store in the corner of our own town.
+seen01102:577||そのまま部室に戻り、一応記事に仕立て上げてみた。|I return to the club room and begin writing an article.
+seen01102:579|Kotarou|「………」|"......"
+seen01102:580||どうにも上手くいかない。|But it's not going well.
+seen01102:582|Kotarou|「……俺のほうでは没にすっか」|"...I guess I can throw this out."
+seen01102:583||井上にでも送ってやろう。|Might as well send the notes I jotted down to Inoue instead.
+seen01102:584||と、すぐにメールの返信があった。|I receive a reply as soon as I do.
+seen01102:585||送信者：井上|Sender: Inoue 
+seen01102:586||『いいネタくれたね。こういうの喜ぶ人も多いんだ』|"Thanks for the good lead. This kind of thing makes a lot of people happy."
+seen01102:588|Kotarou|「そうかい」|"I see."
+seen01102:589||あいつなら客観的に今回の事も記事に出来るだろう。|She'll probably be able to write a solid article on this.
+seen01102:591|Kotarou|「さて、オカ研らしい記事でも探すかねぇ」|"All right. Might as well look for a more occult article now."
+seen01102:592||今回の俺はそれで良いのだ。|That's fine by me.
+seen01102:593||そのまま部室に戻り、一応記事に仕立て上げてみた。|I return to the club room and begin writing my article.
+seen01102:595|Kotarou|「………」|"......"
+seen01102:596||どうにも上手くいかない。|But it's not going well.
+seen01102:598|Kotarou|「……俺のほうでは没にすっか」|"...I guess I can throw this out."
+seen01102:599||井上にでも送ってやろう。|Might as well send the notes I jotted down to Inoue instead.
+seen01102:600||と、すぐにメールの返信があった。|I receive a reply as soon as I do.
+seen01102:601||送信者：井上|Sender: Inoue 
+seen01102:602||『いいネタくれたね。こういうの喜ぶ人も多いんだ』|"Thanks for the good lead. This kind of thing makes a lot of people happy."
+seen01102:604|Kotarou|「…そうかい、よかったな」|"I see. I'm glad to hear that."
+seen01102:605||あいつなら客観的に今回の事も記事に出来るだろう。|She'll probably be able to write a solid article on this.
+seen01102:607|Kotarou|「さて、オカ研らしい記事でも探すかねぇえ」|"All right. Might as well look for a more occult article now."
+seen01102:608||今回の俺はそれで良いのだ。|That's fine by me.
+seen01102:609||で、今ここにいるのは、我らが脱力系会長だけだ。|The only person present in the club room is our unmotivated president.
+seen01102:611|Kotarou|「会長、探索に行きましょう」|"Prez, let's go investigate!"
+seen01102:613|Kotarou|「今回の分ボツったから、オカ研的には収穫ゼロっすよ！」|"I messed up on the last one, so we've still got nothing legitimate on our hands!"
+seen01102:614||放課後。|After school.
+seen01102:615||今日もだらけるだけだらけた後、会長以外はみんな帰ってしまった。|After lazing around with tea and snacks for a few hours as usual, everyone besides Akane has gone home.
+seen01102:616||俺はネタ探しをネットでしていて残っていた。|I'm still here looking up some leads on the Internet.
+seen01102:617||こうなると、またしても会長と二人っきりだ。|And just like that, Akane and I have ended up together in the club room again.
+seen01102:619|Kotarou|「他のメンバーがいない時にも、ちゃんと活動しましょう」|"We should do our jobs even if nobody else around."
+seen01102:621|Akane|「…いきなりね」|"...That came out of nowhere."
+seen01102:623|Kotarou|「会長はだらけすぎっす。ちょっとはアクティブになるべき」|"You're too lazy, Prez. You need to be more active."
+seen01102:625|Akane|「ここは私にとって安らぎの空間…」|"This is my sanctuary of respite."
+seen01102:627|Akane|「おまえたちには見せていないけれど、ここにいない時は、勤労少女そのものなのよ」|"I might not show it, but I'm a hard worker outside this room."
+seen01102:629|Akane|「故に断る！」|"As such, I refuse!"
+seen01102:631|Kotarou|「ぐ…強い…」|"Gh... That's hard to refute..."
+seen01102:633|Akane|「白鳥は水面下で頑張ると言うわ。私も同じよ」|"They say swans work hard underwater. I'm the same."
+seen01102:635|Akane|「部室を出たら、めっちゃバタ足よ」|"My legs whirl like a propeller outside this club."
+seen01102:637|Kotarou|「絶対嘘…」|"I'm not falling for that."
+seen01102:639|Akane|「嘘じゃないわ。本気になった私はあまりにも積極的すぎるため、皆から暴君竜と呼ばれ畏怖されているのよ」|"I'm not lying. I get so active when I'm serious that people fear me as the dragon of hurricanes."
+seen01102:641|Kotarou|「どちらかと言うと土竜でしょあんた」|"I'd say you're an earth dragon, if anything."
+seen01102:642||土竜（もぐら）。|Also known as a mole.
+seen01102:644|Kotarou|「光嫌いだし。引きこもりだし」|"You hate light, and you never leave your room."
+seen01102:646|Akane|「そ、そんなことはないわ」|"Th-That's not true."
+seen01102:648|Akane|「自宅にはハーレムもある女よ、私は」|"I have a whole harem back home."
+seen01102:650|Kotarou|「すぐバレる嘘つかんといてくださいよ」|"You don't need to make up stuff that's gonna fall apart if anyone digs into it."
+seen01102:652|Akane|「…うるさいわね。証明してみせれば良いのでしょう」|"...You have an impudent mouth. Want me to prove it?"
+seen01102:654|Kotarou|「どうやって」|"How are you going to do that?"
+seen01102:656|Akane|「おまえのオカルト調査につきあってあげるわよ」|"I'll... join you in your occult investigation."
+seen01102:658|Akane|「そこで私の、嵐のごとき行動力を見せつけることになるわ」|"And I'll show you how I take the world by storm right there and then."
+seen01102:660|Akane|「ただし校内だけにしといてもらえる？　外に行くのは面倒すぎるわ」|"But let's keep it within school grounds. It's too much of a pain to go outside."
+seen01102:662|Kotarou|「バッチリ支離滅裂ですからね、あんたの言い分」|"That by itself is already contradicting your statement."
+seen01102:663||校内で、朱音とふたりで調べられるネタがあっただろうか…？|Do I have any leads within school that I can investigate with Akane?
+seen01103:3||１１月３日(水)|Wednesday, November 3rd
+seen01103:4||メール着信音で目が覚める。|The sound of an email notification wakes me up.
+seen01103:6|Kotarou|「なにさ…」|"The hell..."
+seen01103:7||ようやく心地よく眠れるようになったのに。|Of course this happens right after I finally manage to have a good night's rest for once.
+seen01103:8||小鳥からだった。|It's from Kotori.
+seen01103:10|Kotarou|「先にいくって…？」|"She's going ahead...? Where?"
+seen01103:12|Kotarou|「あー」|"Ah."
+seen01103:13||今日はちはやんちに行くんだった。|Right. We were going to Chihaya's today.
+seen01103:15|Kotarou|「やべ、吉野も連れて行かないとダメなんだっけ」|"Aw, crap. I promised to bring Yoshino, too."
+seen01103:16||あいつは鳳家の場所を知らないし、まず合流しなければならない。|He probably has no idea where her house is, so I have to meet up with him first.
+seen01103:17||思えば朝にあいつと待ち合わせなんて初めての経験だ。|Come to think of it, this is the first time I'll be meeting him in the morning.
+seen01103:18||これが決闘の約束ならあいつは大喜びだろうなあ。|He probably would've preferred if it was for a duel or something, but...
+seen01103:20|Kotarou|「…でも、ケンカはナシ」|"...No fighting today."
+seen01103:21||出来る限り穏便かつ朗らかな、コメディ的朝の待ち合わせにしなければならない。|I'll have to make this morning meeting as peaceful and cheerful as possible, preferably with good comedic undertones.
+seen01103:22||こういう場合、どっちかが遅刻していったりするのがベタな展開でコメディ的になるかもしれん。|Hmm. One party being late sounds like something you'd see in a comedy.
+seen01103:23||俺が遅刻していくとどうだろう。|What if it was me?
+seen01103:25|Kotarou|「おーいっ！！　よっしのー！！」|"Heeey!! Yoshinooo!!"
+seen01103:27|Kotarou|「わりいわりい、寝坊しちまった！！」|"Sorry 'bout that! I overslept!"
+seen01103:29|Yoshino|「ぶっころす」|"Die!"
+seen01103:30||　　　　　　　　　　　　！　？ / べしっ！！　ばきっ！！　どかっ！！　げしっ！！|　　　　　　　　　　　　
+seen01103:31||^|...?!
+seen01103:32|||*wham!!* *bang!!* *crack!!* *crunch!!*
+seen01103:33|||　　　　　　　　　　　
+seen01103:34|||DEADEND...
+seen01103:36|Kotarou|「まずい、これはまずい」|"No good. This won't do at all."
+seen01103:37||朝からブッチメテヤンヨ的展開じゃないか。『　！　？　』が出たらもうまずい。|I told myself I'd avoid violence today.
+seen01103:38||俺が遅刻するのはナシだ。|As such, I can't allow myself to be late.
+seen01103:39||とすると。|In which case...
+seen01103:41|Kotarou|「あいつ、おっせーなぁ」|"Where the hell is he?"
+seen01103:43|Kotarou|「ひょっとして寝てるんじゃないか？　よし、あいつの部屋まで迎えにいってやろう」|"Maybe he's still sleeping or something? Might as well go straight to his house." 
+seen01103:45|Kotarou|「おーい、よっしのー！！」|"Heeey!! Yoshinooo!!"
+seen01103:47|Kotarou|「なんだい、まだ寝てるのかい！！　いい加減おきろって！！」|"I can't believe you're still asleep! Wake up!!"
+seen01103:49|Kotarou|「きゃっ…朝だからアレがソレしてるじゃないっ！！」|"Kyaa! I know it's morning, but don't show THAT to me!!"
+seen01103:51|Yoshino|「フフフ…どうだいオレのソレしてるアレは」|"Heh heh heh... How do you like it?"
+seen01103:53|Kotarou|「まあッ！！　目が覚めてたなんてよしのんったらいけないヒトッ！！」|"Oh my!! You're such a bad man, doing something like that this early in the morning!!"
+seen01103:55|Kotarou|「づあああぁぁぁーーっ！！」|"UOOOOOOOOOHHH!!"
+seen01103:56||やばい方向に話が展開していっていた。|I can't allow that to happen.
+seen01103:57||まあさっさと準備して…。|No more idle thoughts... It's time to get ready.
+seen01103:59|Kotarou|「ん」|"Hm?"
+seen01103:61|Kotarou|「………」|"......"
+seen01103:62||集合時間何時だっけ。|When did we agree to meet, again?
+seen01103:63||吉野に伝えたのは確かその…。|I told Yoshino to be ready...
+seen01103:65|Kotarou|「…１５分前、ね」|"Fifteen minutes ago."
+seen01103:66||はっはっは。|Hahaha...
+seen01103:67||余裕で遅刻しちゃうじゃん。|Guess I'll be late anyway.
+seen01103:68||妄想に時間を費やしすぎた…（あるいは低血圧的なもので見ていた夢なのかもしれない）。|I wasted too much time imagining the various outcomes (or maybe it was all a shallow dream... It's too hard to tell...)
+seen01103:69||朝からブッチメテヤンヨ的展開か…。|Seems I can look forward to getting beat up this morning.
+seen01103:70||いや、マッハで準備したらまだ間に合うかも。|(Wait, if I get ready super fast, I might still make it.)
+seen01103:72|Kotarou|「………」|"......"
+seen01103:73||って時に限って腹がゴロゴロ言うんだ。|But my stomach is growling like crazy.
+seen01103:74||ともかく最善を尽くすしかない…。|In any case, I have no choice but to do my best to rectify this situation.
+seen01103:75||吉野にはメールしておこう。|I hurriedly send an email to Yoshino.
+seen01103:76||『うんこでないからおくれる』|"I'm taking a huge shit right now, so I'll be late."
+seen01103:77||すぐ返ってきた。|I receive a reply immediately.
+seen01103:78||『このクソ野郎』|"You shithead."
+seen01103:79||ごもっとも。|I can't blame him.
+seen01103:80||割と早く済んだので、大急ぎで集合場所に向かう。|I manage to get ready pretty quickly and hurry to our meeting spot.
+seen01103:81||集合場所では吉野が手持ち無沙汰な様子で一人佇んでいた。|Yoshino is lingering empty-handed.
+seen01103:83|Kotarou|「や」|"Hey."
+seen01103:85|Yoshino|「………」|"......"
+seen01103:86||ギロリ、とガンをくれてくる。|He's glaring at me.
+seen01103:88|Kotarou|「いや、待たせたのは本当に悪かった。ごめんごめん」|"No, uh... I'm sorry to have kept you waiting. For real."
+seen01103:90|Yoshino|「こんだけオレを待たすくれえだ、出すもんは快調だったかクソ野郎？」|"I hope the shit that wasted my time was a good one, shithead."
+seen01103:92|Yoshino|「いや、むしろテメエはうんこ野郎、すなわちミスターうんこマンだ。うんここそテメエを支配する、いやむしろテメエ自身がうんこだなあ？」|"No, that's too kind... You're a shitman. Mr. Shitman. Shit is your master, or rather, you're actually made of shit."
+seen01103:94|Kotarou|「そんなにうんこうんこ連呼するなんて、吉野は本当にうんこが大好きなやつだな」|"You must really love shit to keep talking about it."
+seen01103:96|Yoshino|「テメエをコケにしてんだよっ！！」|"I'm mocking you!!"
+seen01103:98|Kotarou|「うんこをしてるとバカにされるのか！？　バカヤロウ！　うんこは誰だってするもんだぞ！　貴様のようなうんこを笑うやつはいずれうんこに泣くがいい！！」|"You're mocking me for taking a shit?! Are you dumb or something?! Everyone's gotta take shits to live! A fool who laughs at shit like yourself will end up crying tears of bitterness at your shitty end!"
+seen01103:100|Yoshino|「元はといえばテメエのうんこのせいだろうが！　テメエのうんこが悪いうんこだと…」|"It's your shit that started all of this! All I'm saying is that your shit is bad shit!"
+seen01103:102|Female Student|「まあ、小学生みたいね」|"Oh my. Those two sound like grade schoolers."
+seen01103:104|Female Student|「くすくす！　微笑ましいわね」|"Hahaha, they're so adorable."
+seen01103:105||部活動と思われるお姉さま方に通りすがりに笑われた。|A group of older ladies passes by, most likely on their way home after club practice.
+seen01103:107|Yoshino|「またこのパターンかよ！！」|"This again?!"
+seen01103:109|Kotarou|「やったな、うんこキャラがお姉さま方には高評価のようだぞ」|"Looks like older women are partial to shitmen. Ain't you glad, Yoshino?"
+seen01103:111|Yoshino|「うんこキャラはテメエだろうが！　うんこうんこ連呼しやがって！」|"You're the shitman here! Stop repeating shit over and over!!"
+seen01103:113|Kotarou|「お前のほうが言ってる回数多くない？」|"I think you said it more than I did."
+seen01103:115|Yoshino|「っせえ！」|"SHUT UP!"
+seen01103:117|Kotarou|「まあうんこはそれくらいでいいだろう…」|"Well, I think we've had enough shit for today."
+seen01103:119|Kotarou|「とにかく、行こうぜ。遅くなるとみんな待たせちまうよ」|"Anyway, let's go meet the others. It'll be bad to make them wait."
+seen01103:121|Yoshino|「ちっ…やっぱり今からでもフケちまうか…」|"Tch... Maybe I should scram while I still can."
+seen01103:123|Kotarou|「なんだよ、約束だろ？」|"What? Weren't you doing this because of some manly promise?"
+seen01103:125|Yoshino|「そいつはもうナシだ。ある男から再び連絡があってな…」|"That's a thing of the past already. That man contacted me later."
+seen01103:127|Yoshino|「どうも、もう間に合わねえからいいんだとよ…」|"He said it was too late now, so I needn't worry about it any longer."
+seen01103:129|Kotarou|「あら、そう」|"Is that so."
+seen01103:131|Yoshino|「だがこんな機会がいつ次にあるかわからねえ。折角だから付き合ってやるってんだよ」|"But then there's no telling when something like that might happen again. I figured I might as well go along with you this time."
+seen01103:133|Kotarou|「そりゃ友情に篤い事だな」|"I know you'd hate to let a friend down."
+seen01103:135|Yoshino|「あ、あぁ！？　ちげえよ！　機会ってのはテメエらと仲良く土いじりの機会じゃねえ！　また誰かにこんなことを聞かれたらってことだよ！」|"H-Huh?! The hell! I was talking about being asked for a similar favor, not playing around with you losers!!"
+seen01103:137|Kotarou|「いや、そっちの意味で言ってたんだけど」|"...That's actually what I said that in regards to."
+seen01103:139|Yoshino|「ちっ…な、ならいい」|"Tch... Th-That's fine, then."
+seen01103:141|Kotarou|「まあいくべ」|"Onwards!"
+seen01103:143|Yoshino|「…テメエの言いなりになるのも癪だが…行ってやらあ」|"...I hate to follow your lead, but screw this. Bring it on."
+seen01103:144||二人で歩き出す。|We start walking.
+seen01103:145||吉野は俺の後ろについてくる形だ。|Yoshino is following some distance behind me, though.
+seen01103:147|Kotarou|「てか、何で吉野は制服なんだ？」|"Why are you wearing a uniform, anyway?"
+seen01103:149|Yoshino|「戦闘服だからだ」|"They're my battle clothes."
+seen01103:151|Kotarou|「あ、そう…」|"Oh, really."
+seen01103:152||マジ顔で言われた…。|He said that with a straight face.
+seen01103:153||あたしこの服気に入ってるの！　と脳内変換することにした。|That sounds a lot closer to "I love this fabulous getup!" in my head.
+seen01103:155|Kotarou|「話しづらいじゃん。横に並べよ」|"Can't you walk next to me? It's hard to talk like this."
+seen01103:157|Yoshino|「るっせえ。何でオレがテメエと仲良しこよしみてえな真似をしなきゃなんねえんだ」|"Shut up. Why do I have to act like I'm on friendly terms with you?"
+seen01103:159|Yoshino|「わかってんのか？　オレが今回大人しくついてきてやってんのも、ただ利害が一致しただけだ。今日という日が終われば…オレは再び牙をむくぜ…」|"I'm only following you because we have a common goal. Got it? Come tomorrow, I'll face you with my fangs again."
+seen01103:161|Kotarou|「じゃあ俺から下がって並んでやる」|"Then I'll slow down until we're side by side."
+seen01103:163|Yoshino|「寄るなッッつってんだろうが！！　話聞けよテメエ！！」|"Get away from me!! Are you even listening?!"
+seen01103:165|Kotarou|「あまつさえ手など握ってくれる」|"And I'll hold your hand, too."
+seen01103:167|Yoshino|「ぐああぁーっ！　テメエ！　ぶっ殺すぞ！」|"Guaahh! I'm gonna kill you, shithead!"
+seen01103:169|Kotarou|「わはははは」|"Wahahaha!"
+seen01103:171|Yoshino|「逃げんな！　待ちやがれ！　血祭るぞコラァ！！」|"Stop running away! Wait! I'll break your skull!"
+seen01103:172||こうして吉野と楽しく追いかけっこしながら、鳳家へ向かうのであった。|And so we head to Ohtori's house, cheerfully playing tag along the way.
+seen01103:173||そのまま鳳家まで到着。|We're here.
+seen01103:175|Kotarou|「よし、ついたぞ」|"Okay, we made it."
+seen01103:177|Yoshino|「ぜー、ぜー…」|"Haagh... Haaghh..."
+seen01103:179|Kotarou|「なんだ、すでに完全燃焼か？」|"Oh? You're already spent?"
+seen01103:181|Yoshino|「うるせえ…テメエの体力が異常なんだよ…」|"Shut up... Your stamina is abnormal..."
+seen01103:183|Kotarou|「ヤニの食いすぎなんじゃない？」|"You shouldn't smoke so much, pal."
+seen01103:185|Yoshino|「オレの肺は真ッピンクだ！」|"My lungs are in perfect pink condition!"
+seen01103:186||そうだ、吉野はそういうとこはきちんとしてるやつだった。|Indeed, Yoshino is a guy I trust to manage himself when it comes to that kind of stuff.
+seen01103:188|Yoshino|「で、着いたって…」|"You said we were there, but..."
+seen01103:190|Yoshino|「…でけえ家だな」|"...It's huge."
+seen01103:192|Kotarou|「土地の無駄遣いだよな」|"It's a total waste of land, don't you think?"
+seen01103:194|Yoshino|「ちくしょう…なんで社会はこんなに格差ってやつがありやがるんだ…」|"Goddammit... How can there be such a gap between people in our society...?"
+seen01103:195||世に対する怨嗟を呻く吉野。|Yoshino is cursing our capitalist society.
+seen01103:196||でも、ぶっちゃけた話、ちはやんち程ではないにしろ、うちもそれなりにでかい家だし、俺が何を言っても皮肉になってしまう気がする。|That said, I'm living in a pretty big house myself, though it's nowhere close to Chihaya's. Anything I said would just sound like sarcasm.
+seen01103:197||…吉野はなんか貧乏っぽいからなあ…。|...Yoshino gives me the impression of being pretty poor.
+seen01103:199|Kotarou|「ま、とにかく行くべ」|"Well, let's get a move on."
+seen01103:201|Yoshino|「ちッ、気にくわねえが仕方ねえな…」|"Tch. It pisses me off to no end, but I've got no choice."
+seen01103:202||入り口のほうに行くと。|Once we reach the entrance...
+seen01103:204|Kotori|「こたろー、おっそーい」|"You're late, Kotarou!"
+seen01103:205||小鳥が出迎えてくれた。|Kotori is waiting for us there.
+seen01103:207|Kotarou|「やあ、わりいね」|"Uh, sorry about that."
+seen01103:209|Kotori|「あれ、吉野君も？」|"Huh? Yoshino is coming, too?"
+seen01103:211|Yoshino|「勘違いすんじゃねえぞ。ただの付き合いだ」|"Don't get the wrong idea. I'm just following him for my own reasons."
+seen01103:213|Kotori|「あ、付き合ってくれるんだ。優しいねえ」|"Oh, you're gonna lend us a hand? You're so nice."
+seen01103:215|Yoshino|「ぐっ…」|"Gh..."
+seen01103:217|Kotori|「あ、しずちゃんとルチアさんも来てるよ。咲夜さんが声掛けてくれたみたい」|"Ah, Sizu and Lucia are already here. It seems Sakuya invited them, too."
+seen01103:219|Kotarou|「へー」|"I see."
+seen01103:220||あの二人、案外付き合いがいい。|I never expected those two to participate in all of our events so actively.
+seen01103:222|Chihaya|「瑚太朗、遅いです」|"You're late, Kotarou."
+seen01103:224|Kotarou|「わりい、うんこしてた」|"Sorry, I was taking a shit."
+seen01103:226|Chihaya|「…ずっ！！　だ、もうちょっと違う言い方あるんじゃないです！？」|"...Buh!! C-Can't you choose your words more carefully once in a while?!"
+seen01103:228|Kotarou|「事実だしー」|"But it's true."
+seen01103:230|Sakuya|「ハハハ、相変わらずうんこ太郎君はうんこ太郎ですね」|"Hahaha, Shitarou is just being his good ol' Shitarou self, everyone."
+seen01103:232|Kotarou|「あんたに言われるとむかつくんだ。何故だろうな」|"I wonder why you saying it pisses me off so much more..."
+seen01103:234|Sakuya|「さあ？　私は気にしません」|"I wouldn't know. Nor can I confess to care."
+seen01103:236|Kotarou|「気にしろよ」|"I wish you'd care at least a little."
+seen01103:238|Yoshino|「なっ…！！」|"Wh...?!"
+seen01103:240|Sakuya|「おや、これは吉野君」|"Oh, if it isn't Yoshino."
+seen01103:242|Yoshino|「なんであんたがここに…」|"Why are you here?!"
+seen01103:244|Chihaya|「そりゃ、私のうちですから」|"Did you forget we were at my house?"
+seen01103:246|Sakuya|「私もこの家の者です」|"I live here."
+seen01103:248|Yoshino|「てめえ、天王寺ッ！！　謀りやがったな！！」|"Tennouji, you bastard! You set me up!!"
+seen01103:250|Kotarou|「いや、謀るも何も今目の前で何が起きてるかすらわからないんだが」|"Uh, what? I don't even understand what's going on right now."
+seen01103:252|Sizuru|「コタロー」|"Kotarou."
+seen01103:254|Lucia|「どうした、遅かったじゃないか」|"What happened? Why were you so late?"
+seen01103:256|Kotarou|「お、お二人さんか。ちょっと野暮用でな」|"Oh, hey there, you two. I had some urgent business to take care of."
+seen01103:258|Chihaya|「…なんですか私との対応の差は」|"...Am I just imagining things, or are you treating them differently than me?"
+seen01103:260|Yoshino|「バッくれんじゃねえ…てめえはオレに恥かかせにここまで連れてきたのか？」|"You can cut your act already. You only brought me here to embarrass me again."
+seen01103:261||ずい、といつもの間隔より一歩進んで凄まれる。|He throws me another one of his glares, though this one feels even more furious than usual.
+seen01103:263|Sizuru|「………らぶらぶ………？」|"...Is this love?"
+seen01103:264||まあ確かに至近距離で見詰め合ってる形だが…。|It looks like we're gazing at each other's eyes up close from the side.
+seen01103:265||割と、今回は冗談じゃ済まないらしい。|That said, it doesn't seem like I'll be able to play this off as a joke this time.
+seen01103:267|Kotarou|「むっ…」|"Mh..."
+seen01103:268||胸倉を掴まれる。いつものはほんのじゃれ合い程度なんだと思い知るほど、きつく首元が締め付けられた。|He seizes me by the collar. His grip around my neck feels like a pair of pliers... This is nothing like his usual jokes.
+seen01103:270|Kotarou|「まあ、待て待て…本当に俺は何も知らない」|"Hey, wait... I seriously don't understand what's going on."
+seen01103:272|Yoshino|「んだと…」|"What...?"
+seen01103:274|Kotarou|「本当だってば。大体相談持ちかけてきたのは吉野のほうだったじゃないか」|"I'm not lying. Besides, you were the one who asked me about gardening, remember?"
+seen01103:276|Kotarou|「てかそこの鳳男、助けてよ」|"And you, Ohtori Dude. Don't just stand there. Give me a hand."
+seen01103:278|Sakuya|「吉野君。あなたは私の要請を今でも気にされていたのですね」|"It appears you are still bothered by my request, Yoshino."
+seen01103:280|Yoshino|「………」|"......"
+seen01103:281||咲夜が吉野に語りかけると、俺の胸倉を掴む力が弱まる。|Yoshino's grip on my neck loosens as Sakuya addresses him.
+seen01103:283|Kotarou|「どういうこと？」|"What's going on?"
+seen01103:285|Sakuya|「今回、事前に少し知識を仕入れて置きたかったのでね。彼にひとつ相談を持ちかけていたのです」|"I wanted to prepare myself for this event, so I asked Yoshino for a sliver of advice."
+seen01103:287|Kotarou|「あー…」|"Ah..."
+seen01103:288||そりゃちょっと人選ミスだ。|Talk about a poor choice.

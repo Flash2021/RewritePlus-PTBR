@@ -1,0 +1,300 @@
+seen01020:974|Kotarou|「な、なんだぁ？」|"Wh-What the hell?"
+seen01020:976|Man|「………」|"......"
+seen01020:977||男はそんな喧騒を意に介すこともなく、こちらへ歩いてくる。|The man, showing not a hint of interest in what's happening behind him, continues toward me.
+seen01020:979|Man|「………」|"......"
+seen01020:981|Kotarou|「………」|"......"
+seen01020:982||引いた。|I step out of his way.
+seen01020:983||そのまま男は歩いていく。|He passes by me like nothing happened.
+seen01020:985|Kotarou|「なんなんだあいつ…」|"What the heck was that?"
+seen01020:986||フリョーさん達も火を消し終わると、どこかへ退散して行った。|The delinquents scatter after successfully putting out the flame.
+seen01020:988|Kotarou|「…むう」|"Hmm."
+seen01020:989||どういう事件だ。|Just what happened here?
+seen01020:991|Kotarou|「ライターの故障かなんかか？」|"Did he have a faulty lighter in his pocket or something?"
+seen01020:992||倒れた弾みで壊れたとか。|It might've exploded when he fell.
+seen01020:993||まあ、大したことじゃねえか…。|Well, it's not really something to wrack my brains about anyway.
+seen01020:995|Kotarou|「それにしてもこの街、ガラの悪い連中多いなぁ…」|"That said, I keep running into all sorts of shady characters everywhere lately."
+seen01020:996||我が街が荒んでいくのは悲しいことだった。|It's sad to see public safety decline like this.
+seen01020:997||ふと公園の近くを通りかかり、思い出す。|I suddenly remember something as I pass by a park.
+seen01020:999|Kotarou|「シャー猫、元気かなあ」|"I wonder how the grumpy cat's doing."
+seen01020:1000||行ってみることにした。|I decide to check on him.
+seen01020:1002|Kotarou|「おっと」|"Oh."
+seen01020:1003||手土産を忘れてた。|(I probably shouldn't come empty-handed.)
+seen01020:1004||ちょっとコンビニに寄ってちくわでも買っていこうか…。|I can drop by a convenience store to get a fish stick or something...
+seen01020:1005||四本入りのちくわとペットボトルのジュースを買い、再び公園へ。|I buy a pack of four fish sticks and a drink before heading back to the park.
+seen01020:1007|Kotarou|「あ」|"Ah."
+seen01020:1009|Chihaya|「あ」|"Ah."
+seen01020:1010||ばったり出会った。|I run into a certain someone.
+seen01020:1012|Sakuya|「これは変な上アホ朗君。ご機嫌麗しく存じます」|"Oh, if it isn't our dear friend Whoareyoukidding Dorkarou. I hope the day finds you well."
+seen01020:1014|Kotarou|「てんのうじこたろうです」|"My name's Tennouji Kotarou."
+seen01020:1015||件の慇懃無礼男もいた。|Mr. Passive-Aggressive is also present.
+seen01020:1017|Sakuya|「まあ似たようなものですね」|"One could barely tell the difference."
+seen01020:1019|Kotarou|「あんた絶対わざとだろ…」|"I know you're doing that on purpose..."
+seen01020:1021|Sakuya|「今日はなんですか。道端の小銭でも探す旅ですか？　小銭とビールの蓋を間違えてガッカリですね」|"What brings you here? Attempting to find small change? I see you are somewhat blue, so I assume you are sulking after mistaking a bottle cap for a coin."
+seen01020:1023|Kotarou|「そんなに貧乏じゃねえし、そんな頭の緩い事もしない」|"I'm neither that poor nor dumb enough to do something like that!"
+seen01020:1025|Chihaya|「私たちはお買い物でしたー」|"We were out shopping!"
+seen01020:1027|Kotarou|「ほーう」|"You don't say."
+seen01020:1029|Kotarou|「ところで極めて自然に接している俺自身にもビックリしているんだが、何だお前のその格好」|"By the way, I'm kinda shocked that I've managed to keep a straight face so far, but what on earth is with your getup, man?"
+seen01020:1031|Sakuya|「はい？　私ですか？」|"Excuse me? You're addressing me?"
+seen01020:1033|Kotarou|「なんかのコスプレか」|"You into cosplay or something?"
+seen01020:1035|Sakuya|「極めて自然なコスチュームですが。プレイ的な要素はございません」|"Is it not natural that I wear this outfit? There is not a sliver of 'play' in it."
+seen01020:1037|Kotarou|「あ、そ…」|"If you say so..."
+seen01020:1038||まあ、執事とか浮世離れしたジョブだし…。|Well, he did claim he was a professional butler.
+seen01020:1040|Chihaya|「折角だからちょっとお散歩していきましょうかー、咲夜」|"Why don't we go for a walk around, Sakuya?"
+seen01020:1042|Sakuya|「はい。今日は天気もよろしいですし、緑を眺めるには絶好の日かと」|"Certainly. The weather is beautiful today, so it is an excellent opportunity to spend some time watching nature."
+seen01020:1044|Chihaya|「ですよねー」|"Yeah!"
+seen01020:1046|Kotarou|「…えーと」|"...Umm."
+seen01020:1047||どうしようかなぁ…。|(What should I do?)
+seen01020:1048||男の態度は気に食わないが一緒に猫に会いにいく|I hate that guy, but I wanna see the cat again
+seen01020:1049||男の態度が気に食わないのでもう帰る|I hate that guy, so I'm going home
+seen01020:1051|Kotarou|「じゃ、俺もこっちに用があるし」|"All right. I actually have some business around here, too."
+seen01020:1053|Sakuya|「そうですか。では私達は帰宅しましょう」|"Is that so? In that case, I believe we should hurry home."
+seen01020:1055|Kotarou|「…はあ、さいですか」|"...Don't let me keep you."
+seen01020:1057|Chihaya|「えー」|"What?"
+seen01020:1059|Sakuya|「むっ…」|"Mh..."
+seen01020:1061|Sakuya|「………」|"......"
+seen01020:1063|Sakuya|「…仕方ありませんね」|"...I suppose I have no choice."
+seen01020:1065|Kotarou|「なにその葛藤」|"What was up with that moment of intense hesitation?"
+seen01020:1067|Sakuya|「わざわざ聞きたいですか？」|"Would you really like me to spell it out for you?"
+seen01020:1069|Kotarou|「やっぱいいです」|"On second thought, I'm good."
+seen01020:1071|Chihaya|「ところで瑚太朗の用事ってなんです？」|"So what's this business of yours, Kotarou?"
+seen01020:1073|Kotarou|「ああ、知り合いに差し入れ」|"I brought a present for an acquaintance of mine."
+seen01020:1075|Chihaya|「公園にです？　どんな人なんです？」|"To a park? What kind of person are they?"
+seen01020:1077|Kotarou|「人付き合いが苦手でな。いつもこそこそ隠れて生きてるようだ」|"Someone who doesn't like associating with people very much and lives in a perpetual state of hiding, as far as I'm aware."
+seen01020:1079|Kotarou|「近づくと『シャー』と言う」|"They say 'Hisss!' if you approach them."
+seen01020:1081|Chihaya|「それは…なんだか難儀な人ですねえ…」|"That... sounds like someone pretty hard to get along with..."
+seen01020:1083|Sakuya|「ハハハ。アホ朗君のお友達ですからね」|"Hahaha. They are Dorkarou's friend, after all."
+seen01020:1085|Kotarou|「まあそうね」|"Indeed they are."
+seen01020:1086||軽くスルーして、いつものベンチへ向かうことにした。|I ignore him and continue to the bench I usually sit at.
+seen01020:1088|Kotarou|「あ、いた」|"Ah, here he is."
+seen01020:1090|Chihaya|「どなたです？」|"What? Where?"
+seen01020:1092|Kotarou|「紹介しよう。俺の友人の通称シャー猫だ」|"Let me introduce you to... my friend, Hissy the Cat."
+seen01020:1094|Hissy Cat|「シャーー」|"Hissss!"
+seen01020:1096|Chihaya|「わー、猫ですー」|"Wah! It's a cat!"
+seen01020:1098|Hissy Cat|「シャー！　シャー！！」|"Hiss! Hiss!"
+seen01020:1100|Chihaya|「落ち着いて、敵じゃありませんよー」|"Calm down! I'm your friend!"
+seen01020:1102|Hissy Cat|「シャー」|"Hiss!"
+seen01020:1103||ちはやに寄ってきた。|It draws closer to Chihaya.
+seen01020:1105|Kotarou|「なんと、この女…容易くシャー猫を手懐けよった…」|"What?! How'd you do that so easily?!"
+seen01020:1106||今日は機嫌がいいんだろうか。|(Maybe it's in a good mood today...)
+seen01020:1107||試しに近づいてみる。|I try drawing closer to the two.
+seen01020:1109|Hissy Cat|「シャーーー！！！！」|"Hissss!!"
+seen01020:1110||激しく威嚇された。|It's threatening me like I'm a sworn enemy, though...
+seen01020:1112|Chihaya|「全然瑚太朗の友人じゃないですねえ」|"It doesn't look like you're friends at all."
+seen01020:1114|Kotarou|「友情の形は様々なんだぜ」|"There are many forms of friendship."
+seen01020:1116|Chihaya|「よくわかりませんけど」|"I'm not sure I understand."
+seen01020:1118|Hissy Cat|「………」|"......"
+seen01020:1119||なんと、ついにシャーシャー言わなくなった…。|Wow... It even stopped hissing.
+seen01020:1121|Kotarou|「シャー猫のアイデンティティを奪うとは…これじゃこいつシャー猫じゃなくてただの猫じゃねえか！！」|"How could you steal Hissy the Cat's identity like that?! Now he's no longer hissy, but just a cat!"
+seen01020:1122||ためしに俺が近寄ると。|I try drawing closer again.
+seen01020:1124|Hissy Cat|「シャーー」|"Hisss!"
+seen01020:1126|Kotarou|「それでこそシャー猫だ」|"Yes, that's the you I love."
+seen01020:1127||こいつには出来るだけ孤高であって欲しい。|I want it to remain proud and dignified, if lonesome.
+seen01020:1129|Chihaya|「嫌われてるんじゃないです？」|"Are you sure you didn't do something to it?"
+seen01020:1131|Kotarou|「いや、こいつあらゆる人間に対してこの態度だぞ」|"No, it treats all people the same way."
+seen01020:1133|Kotarou|「ん」|"Hm?"
+seen01020:1134||気がつけば周りには、主に高齢者の方々で構成されるギャラリーが。|I realize we're surrounded by old people.
+seen01020:1136|Onlooker|「あの猫がなついているとは…」|"I cannot believe my eyes..."
+seen01020:1138|Onlooker|「何もんじゃ、あの娘っ子…」|"Who on earth could that girlie be?!"
+seen01020:1140|Onlooker|「幾匹もの猫を手懐けてきたワシですら、あの猫は近寄らせようともせんのに…」|"I have broken in countless cats in my life, but not even I could get close to that one."
+seen01020:1141||公園散歩の達人たちが驚愕していた。|I can hear surprised gasps from the crowd.
+seen01020:1143|Kotarou|「お前、今ちょっとすごいみたいだぞ？」|"Uh... It looks like you've suddenly become an idol."
+seen01020:1145|Chihaya|「はい？」|"What?"
+seen01020:1147|Chihaya|「ん～…」|"Hmm..."
+seen01020:1149|Chihaya|「まあ慣れてますから。それよりなんか食べ物無いです？」|"Well, I'm used to animals. That aside, do you have anything edible with you?"
+seen01020:1151|Kotarou|「ああ、ある」|"As a matter of fact, I do."
+seen01020:1152||さっき買ってきたちくわを渡す。|I hand her one of the fish sticks I bought.
+seen01020:1154|Kotarou|「ほれ」|"Here."
+seen01020:1156|Chihaya|「はい、ありがとうございますー」|"Thank you very much."
+seen01020:1157||もぐもぐ。|Munch, munch.
+seen01020:1159|Kotarou|「………」|"......"
+seen01020:1161|Chihaya|「美味しいですねえー」|"Mm, it's really good."
+seen01020:1163|Kotarou|「………」|"......"
+seen01020:1164||ツッコむタイミングすらなく普通に口に運ばれてしまったわけだが…。|She stuffs it into her mouth before I can say anything.
+seen01020:1166|Kotarou|「食うなよ！　お前にやったんじゃねえ！」|"Don't eat it! I wasn't giving it to you!"
+seen01020:1168|Chihaya|「ふぁい？」|"Wfhat?"
+seen01020:1170|Kotarou|「あ、こいつきっちり完食しやがった！　猫にやるんだろそれ！」|"Ahh! I can't believe you ate the whole thing! It was for the cat!!"
+seen01020:1172|Chihaya|「ああっ、そうでしたっ」|"Ah! Whoops!"
+seen01020:1173||貴重なちくわの一本が食い意地女の胃袋に収まってしまった…。|And so, one of my valuable fish sticks is instantly devoured by our resident glutton.
+seen01020:1175|Hissy Cat|「シャー」|"Hissss!"
+seen01020:1177|Kotarou|「お前はお前で、鳴き方知らねえんじゃねえか？　もうちょっと人に媚びろよ」|"And you're hardly any better. Maybe you simply don't know how to meow or something? You should learn how to suck up to people."
+seen01020:1179|Chihaya|「そういえば一回もにゃーとか言いませんねぇ」|"Come to think of it, this cat hasn't meowed even once."
+seen01020:1181|Kotarou|「教えようにも教えられねえし、こいつ教わる気多分ゼロだしな…」|"Not like we humans can teach it how to do it, and even if we could, I doubt it'd have any intent to listen."
+seen01020:1183|Hissy Cat|「シャー」|"Hissss!"
+seen01020:1184||もしかしたら一部の『シャー』は喜びを表しているのかもしれない。|Is it possible that some of those hisses might actually be expressing joy?
+seen01020:1185||だが解読を試みようにも、こいつはあまりに無表情だ。|But then again, it's not like I can tell what a cat is thinking, either.
+seen01020:1187|Kotarou|「うーむ」|"Hmm..."
+seen01020:1189|Kotarou|「どう思うねそこの…」|"What do you think?"
+seen01020:1190||あれ。|Huh.
+seen01020:1191||咲夜に話振ろうと思ったのに、気がついたらちはやの傍らから消えていた。|I decide to finally stop ignoring Sakuya and let him participate in the conversation, but all I find is empty space when I glance in his direction.
+seen01020:1193|Sakuya|「………」|"......"
+seen01020:1194||離れてた。|He's standing far away from us.
+seen01020:1196|Kotarou|「何してんすか」|"The hell are you doing over there?"
+seen01020:1198|Sakuya|「いえ、別に」|"Ah... Do not concern yourself with me."
+seen01020:1200|Cat|「にゃ～ん」|"Meow."
+seen01020:1202|Kotarou|「お、ちょうどいい」|"Oh, perfect timing."
+seen01020:1203||大人しいほうの猫を抱え上げる。|I pick up the friendly cat.
+seen01020:1205|Kotarou|「こいつなんだが、なんか表情とかを…」|"Hey, can you understand a cat's facial―"
+seen01020:1207|Sakuya|「！！」|"...!!"
+seen01020:1209|Sakuya|「ハーーッ！！！」|"Haah!!"
+seen01020:1210||しゅばっ！　|*WHOOSH*
+seen01020:1211||ばばばばっ！！ / バク転からムーンサルトで華麗にその場を離れる。|He does a backflip, followed by a moonsault.
+seen01020:1213|Sakuya|「………」|"......"
+seen01020:1215|Kotarou|「…何してんすか大将」|"Mind explaining what you're doing?"
+seen01020:1217|Sakuya|「近頃運動不足で」|"I feel like I've been lacking in exercise lately."
+seen01020:1219|Kotarou|「そんだけ運動できりゃ、不足もへったくれも無いだろうよ」|"I kinda doubt that, after seeing what you did just now."
+seen01020:1221|Kotarou|「………」|"......"
+seen01020:1223|Sakuya|「………」|"......"
+seen01020:1225|Kotarou|「ＧＯ！」|"GO!"
+seen01020:1226||猫を咲夜に向けて解き放つ。|I launch the cat at Sakuya.
+seen01020:1228|Sakuya|「………！！！」|"...!!"
+seen01020:1229||かちーん、と動きが止まった。|He freezes.
+seen01020:1231|Kotarou|「………」|"......"
+seen01020:1233|Cat|「………」|"......"
+seen01020:1234||猫もその異様な光景に、引き返してくる。|The cat, after sensing something is off, stops and turns around.
+seen01020:1236|Kotarou|「…あんた、猫嫌いか」|"...You afraid of cats or something?"
+seen01020:1238|Sakuya|「………」|"......"
+seen01020:1239||まだ固まっていた。|He's still frozen.
+seen01020:1241|Kotarou|「どうなってんだお前さんとこの執事は」|"What the hell is going on with your butler?"
+seen01020:1243|Chihaya|「はい？　ああ、そういえば咲夜は猫が怖いんでした」|"What? Ah, right. Sakuya's scared of cats."
+seen01020:1245|Kotarou|「ほーう」|"Oh, really?"
+seen01020:1247|Kotarou|「そりゃあいい事を聞いた。ほれほれほれ」|"That's some valuable information. Let's see..."
+seen01020:1248||猫を抱えて咲夜のほうへ。|I retrieve the cat and begin walking towards Sakuya.
+seen01020:1250|Sakuya|「………！！！」|"...!!"
+seen01020:1251||しゅんっ！！|*WHOOSH*
+seen01020:1253|Kotarou|「う！？」|"Uah?!"
+seen01020:1254||後ろを取られた。|He's behind me before I even realize what's happened.
+seen01020:1256|Hissy Cat|「シャーッ！！」|"Hisss!!"
+seen01020:1258|Sakuya|「ギャァーーーッ！！！」|"Gyaaaaaa...!!"
+seen01020:1259||びくう、と背後からの声に身を震わせる。|He jumps in response to the snarl behind him.
+seen01020:1261|Chihaya|「どーどーどー」|"Calm down! It's okay!"
+seen01020:1263|Hissy Cat|「シャー」|"Hisss..."
+seen01020:1265|Kotarou|「…余程らしいな」|"...That looks like a serious condition."
+seen01020:1267|Chihaya|「とりあえず咲夜の周囲二メートルから、猫を離してあげてください」|"Anyway, please keep cats at least two meters away from him if you can."
+seen01020:1269|Kotarou|「ああ…そうしてやるか…」|"Yeah, I guess I'll try..."
+seen01020:1270||ちょっと離れたところに残りのちくわをセットしてやると、猫たちは一斉にそっちに群がっていった。|A group of cats surrounds me as I remove the remaining fish sticks from the pack.
+seen01020:1272|Sakuya|「ふう…危うく心臓が止まるところでした」|"Haah... My heart almost stopped beating."
+seen01020:1274|Kotarou|「なんなんだその反応は」|"I haven't seen anyone react to cats that way before."
+seen01020:1276|Chihaya|「咲夜は昔、耳を猫にかじられてから、猫が怖くなったんですよ」|"When Sakuya was little, a cat bit his ear, and he's been afraid of cats ever since."
+seen01020:1278|Sakuya|「ちはやさん。それは違います」|"Lady Chihaya... That is not entirely correct."
+seen01020:1280|Sakuya|「正確にはかじられた後に飛び上がりもんどりうって転げるとそのまま猫の餌場に突っ込み顔についた猫の餌目掛けて数十匹の猫が襲い掛かって幼少の私の眼前を爪と牙を剥き肉食獣の本性を露にした彼らが蹂躙して行くと」|"If we were to go into more detail, as I jumped after having my ear bitten, I tripped and fell face first into cat food, which caused all the cats around to jump at me and claw my face and eyes like the bloodthirsty beasts they are."
+seen01020:1282|Kotarou|「もういい、さっきはすまなかった」|"I've heard enough. I'm really sorry for earlier."
+seen01020:1283||とんでもない過去だった。|That's quite a story.
+seen01020:1285|Sakuya|「まあ、そうした幼少期の事件はトラウマを植え付けるに十分でした」|"In any case, that was enough to sow the seeds of a trauma in my young and impressionable mind."
+seen01020:1287|Chihaya|「そのせいで猫を見ると怖くて固まっちゃうんですよねぇ」|"Now he freezes whenever a cat comes his way."
+seen01020:1289|Kotarou|「んな嫌いったって、たかが猫じゃん。追い払うなりなんなりしたらいいだろ」|"I understand why you hate them, but they're just... cats. You can wave your arms and scare them away or something."
+seen01020:1291|Sakuya|「さっきから盛んに嫌い嫌い言っていますが、別に私は猫が嫌いなわけではない。むしろ動物愛護の精神として保護すべきと思うほどです」|"Contrary to your impression, I do not dislike cats. If anything, I love animals, and I believe we should cherish them all."
+seen01020:1293|Sakuya|「可愛いと言うのも理解は出来るのです。愛でて当然でしょう。だがしかし、私はただ怖いのです」|"I can understand that they are endearing animals. It's only natural for humans to love them. But I... cannot fight the deeply ingrained fear in my heart."
+seen01020:1295|Kotarou|「要するに絶対に手は上げないってことか…」|"In other words, you wouldn't hurt them under any circumstance?"
+seen01020:1297|Sakuya|「当然でしょう」|"Of course not!"
+seen01020:1299|Kotarou|「ふむ」|"Hmm."
+seen01020:1301|Kotarou|「それはいいことを聞いた」|"Well, thanks for the information."
+seen01020:1302||俺は猫を抱きかかえる。|I pick up a cat.
+seen01020:1303||しゅんっ！！|*WHOOSH*
+seen01020:1305|Kotarou|「！？」|"...?!"
+seen01020:1307|Sakuya|「…悪戯心程度で死んでは命が勿体ないと思いますが」|"...I would advise against throwing your life away for a prank, young man."
+seen01020:1308||後ろを取られた。|He gets behind me again.
+seen01020:1310|Kotarou|「ご、ごめんなさい」|"I-I'm sorry!"
+seen01020:1311||基本的にこいつに凄まれると、ガチで生命の危機を感じる。|For a moment, I genuinely feel like my life is being threatened.
+seen01020:1313|Cat|「にゃー」|"Meow."
+seen01020:1314||俺の肩口から猫が顔を出す。|The cat peeks its face out from behind my shoulder.
+seen01020:1316|Sakuya|「………！！」|"...!!"
+seen01020:1317||ば、と後ろに飛びのき…。|He jumps back.
+seen01020:1319|Hissy Cat|「シャーーーッ！！！！」|"Hissss!!!"
+seen01020:1320||その先にいたシャー猫を驚かせた。|Right to where the hissy cat is hanging.
+seen01020:1322|Sakuya|「ぎ…」|"Gh..."
+seen01020:1324|Sakuya|「ギャアアアァァァアァーーーッ！！！」|"Gyaaaaaaa...!!"
+seen01020:1326|Hissy Cat|「シャーッ！！！」|"Hissss!!"
+seen01020:1328|Cat|「フギャーーー！！」|"Fgyaaah!!"
+seen01020:1329||咲夜の絶叫にみんなビックリして去っていった…。|All of the cats scatter in response to Sakuya's scream.
+seen01020:1331|Kotarou|「………」|"......"
+seen01020:1333|Sakuya|「………」|"......"
+seen01020:1334||停まっている。|He's frozen again.
+seen01020:1335||目の前で手をブンブンして見るが、反応はゼロ。|I wave my hand in front of his eyes, but there's no reaction.
+seen01020:1337|Kotarou|「こいつ…立ったまま往生してやがる…」|"I think we lost him."
+seen01020:1339|Chihaya|「えー」|"......"
+seen01020:1341|Chihaya|「困りましたね、もう帰るのに」|"That's a pain. I was thinking about going home soon."
+seen01020:1343|Kotarou|「石化が解けるまで待つか？」|"What are you going to do? Wait until he thaws?"
+seen01020:1345|Chihaya|「しょうがないから持って帰りましょう」|"Nah, we can just carry him back."
+seen01020:1346||ひょい、と咲夜を両手で持ち上げる。|She picks Sakuya up like he's made of plastic.
+seen01020:1347||当の咲夜はマネキンのように固まったまま一切動かない…。|Sakuya is still frozen like a mannequin, though.
+seen01020:1349|Kotarou|「いや…これ相当異様な絵だからな…」|"Wow... Talk about a surreal sight..."
+seen01020:1351|Chihaya|「足引きずっちゃったらまずいですし、瑚太朗は足のほう持ってくださいー」|"It wouldn't be good if I dragged him by his legs, so hold them for me if you can."
+seen01020:1353|Kotarou|「えー、おまえんちまで？　遠いの？」|"Huh? You want me to hold him all the way to your house? Just how far is it?"
+seen01020:1355|Chihaya|「歩いて五分くらいです。嫌なら、いいですけど…」|"It's about a five-minute walk from here. You don't need to help if you don't want to."
+seen01020:1357|Kotarou|「もう何でもいい、手伝うさ」|"This is so crazy that I don't even care anymore. I'll help you out."
+seen01020:1358||足を抱える。|I grab on to his legs.
+seen01020:1360|Kotarou|「そーれわっしょい！　わっしょい！」|"Huff, puff! Huff, puff!"
+seen01020:1362|Chihaya|「掛け声とかいりません！　目立っちゃうじゃないですか！！」|"Hey, stop breathing all weird! We're attracting attention!!"
+seen01020:1364|Kotarou|「いや、もうすでに前提がまずおかしいからな」|"I'm pretty sure that's the least of your worries, as far as attracting attention is concerned."
+seen01020:1365||こうして咲夜御輿を担いだまま、ちはや宅へ向かうことになった。|We continue down the road to her house with Sakuya in our arms.
+seen01020:1366||わっしょいわっしょいと咲夜を担いで住宅街を歩いてきた。|We walk through the residential district, lugging him around like a log.
+seen01020:1368|Kotarou|「この辺？」|"Is it close?"
+seen01020:1370|Chihaya|「これですー」|"Over here."
+seen01020:1372|Kotarou|「いや、これなんかの施設じゃねえの？」|"Uh, what? This doesn't look like a private residence."
+seen01020:1373||塀が極端に先まで続いていた。|There's a whole park separating the fence from the building in there.
+seen01020:1375|Chihaya|「自分の家ですから間違えたりしません」|"I at least know my own house, okay?!"
+seen01020:1377|Kotarou|「…はあ」|"...Haah."
+seen01020:1378||…木々の向こうになにやら事件後炎上しそうな洋館が見えるんですが、あれがクラスメイトの家なんでしょうか…。|I'm curious if the western mansion peeking through the trees in the distance really belongs to one of my classmates.
+seen01020:1379||現実は小説よりも奇なり、だった。|Truth is stranger than fiction.
+seen01020:1381|Kotarou|「広っ！　しかもなんか歴史を感じさせる趣！！」|"Just how many rooms are there in here?! This feels more like a museum than a house!"
+seen01020:1383|Kotarou|「これはアンティークの照明ですか？　はー、窓からの光の射し具合にまた不思議な歴史観を覚えますね」|"Is this antique lighting? The light coming from the windows makes me feel like this place must have a mysterious history."
+seen01020:1385|Chihaya|「何してるんです？」|"What are you doing?"
+seen01020:1387|Kotarou|「おっと、こちらはお嬢さん。お綺麗な方で…」|"Oh, if it isn't the young Milady. You are becoming more beautiful with every passing day."
+seen01020:1389|Chihaya|「いや、よくわかりません」|"I don't understand."
+seen01020:1391|Kotarou|「建もの探訪ごっこ…」|"I got sucked into the history of this place."
+seen01020:1392||ビフォーアフターごっこに切り替えてもいい。|I could've been a lord in a mansion like this in my previous life.
+seen01020:1394|Chihaya|「後多分別にそんなに古くないです。引っ越してきたばっかりですし」|"Anyway, I don't think it's that old. I just moved in."
+seen01020:1396|Kotarou|「え、そうなん？」|"Huh? Really?"
+seen01020:1397||アンティーク風に建てただけなんだろうか。|Maybe it's just built in an old-fashioned style.
+seen01020:1399|Kotarou|「てかどうなってんのお前んとこ…金持ち？」|"Are you like super-mega-rich or something?"
+seen01020:1401|Chihaya|「はあ、よくわかりませんが、とりあえずこの家で資産の四分の一くらい使ったって言ってました」|"I don't really know, but I was told they used one-fourth of my inheritance for this house."
+seen01020:1403|Kotarou|「………」|"......"
+seen01020:1404||多分億単位よね、この家。|This place is easily worth a few hundred million yen.
+seen01020:1406|Kotarou|「よんぶんのいち…」|"One-fourth..."
+seen01020:1407||つまり残り四分の三の資産が残っていると言うこと…。|In other words, she still has the remaining three...
+seen01020:1409|Kotarou|「うわあ」|"Wow..."
+seen01020:1410||こいつ超金持ちだ…。|This girl is loaded.
+seen01020:1413|Sakuya|「………」|"......"
+seen01020:1414||固まったままの咲夜をソファーに寝転がらせる。|We place the frozen Sakuya on the couch.
+seen01020:1416|Kotarou|「んで、どうするよこのマネキン」|"What are we gonna do with him?"
+seen01020:1418|Chihaya|「こういうときは、確かハーブティーです」|"At times like this, I should make... Right, herb tea!"
+seen01020:1420|Kotarou|「いや俺のもてなしとかはどうでもいいから」|"Ah, you needn't concern yourself with me."
+seen01020:1422|Chihaya|「はい？」|"What?"
+seen01020:1424|Chihaya|「………」|"......"
+seen01020:1425||考え出す。|She falls deep into thought.
+seen01020:1427|Kotarou|「………」|"......"
+seen01020:1429|Kotarou|「いや、お客様にお茶を出してる場合じゃねえだろうと」|"It's... probably not the right time to bother yourself with preparing tea for guests."
+seen01020:1431|Chihaya|「あー」|"Oh."
+seen01020:1432||ぽん、と手を叩く。|She claps her hands together.
+seen01020:1434|Chihaya|「瑚太朗にそんなの出したりしません」|"I wouldn't do that for someone like you!"
+seen01020:1435||どうもそういう発想は全く無いようだ。|It's like she hadn't even considered the idea.
+seen01020:1437|Kotarou|「ま、そうよね…」|"Well, that's about what I expected."
+seen01020:1438||実にこいつらしい態度だった。|That really is just like her.
+seen01020:1439||つながりはよくわからんが、ハーブティーは俺のためのものではないらしい。|I don't get the connection, but it seems like the herb tea she mentioned isn't for me.
+seen01020:1441|Chihaya|「えーとなんでしたっけ。見たら思い出すかなぁ…」|"Hmm... What was it, again...? I wonder if I'll remember when I see it..."
+seen01020:1442||がさごそと高い棚を探し始める。|She begins rummaging through a tall shelf.
+seen01020:1444|Kotarou|「………」|"......"
+seen01020:1446|Kotarou|「あ」|"Ah."
+seen01020:1448|Chihaya|「ぎゃああああーーーーっ！！！」|"Gyaaaaaaa...!!"
+seen01020:1449||がんごろどっしゃーーんと盛大に棚の容器をぶちまけた…。|Half of the shelf's contents fall on her head.
+seen01020:1451|Kotarou|「しまった、久々だから忘れてた」|"Aw, crap. It's been a while, so I totally forgot."
+seen01020:1453|Chihaya|「忘れてたってなんです！？」|"What did you forget?!"
+seen01020:1455|Kotarou|「いや、基本自業自得だから俺は自分を責める必要も無いわけだが…」|"That said, you brought this on yourself, so I've got nothing to blame myself for."
+seen01020:1457|Chihaya|「じ、じごーじとく？」|"Brought this on myself? What's that supposed to mean?"
+seen01020:1459|Kotarou|「じぶんでやったことだから、じぶんがわるいのはあたりまえ、ってことです」|"You caused this, so it's only natural that you should suffer for it."
+seen01020:1460||小さい子にもわかりやすいセリフにした。|I phrase it in a way that even little kids could understand.
+seen01020:1462|Chihaya|「わ、悪いには悪いですけど、こういうときに手を差し伸べてくれてもいいと思います…」|"I know I caused it, but I think lending a helping hand at a time like this would be something a nice person would do."
+seen01020:1464|Kotarou|「じゃあ、はい」|"If that's what you want."
+seen01020:1465||手を差し伸べる。|I give her my hand.
+seen01020:1467|Chihaya|「あぁ、はい…」|"Ah, thanks."
+seen01020:1468||手を取る。|She takes my hand.
+seen01020:1470|Chihaya|「ってなんで私が瑚太朗と手握らなきゃいけないんですかっ！！」|"...What's the point of me holding your hand?!"
+seen01020:1472|Kotarou|「しろっていったのお前じゃん…」|"You're the one who asked for it."
+seen01020:1474|Chihaya|「例えです、例えっ！」|"It's a metaphor, you dunce!!"
+seen01020:1475||まあ、棚から落ちてきた容器は大半がプラスチックで割れることも無く、中身まで出たものはごく僅かだった。|Luckily, most of the jars on the shelf are made out of plastic, so nothing broke. There's just a few spills.
+seen01020:1477|Kotarou|「この辺きっとわかっててプラスチックにしてるんだよねぇ…」|"I guess he predicted this would happen and only used plastic for that reason."
+seen01020:1478||咲夜の苦労がほんの少し偲ばれる。|How is she going to live without Sakuya's care?
+seen01020:1479||いや死んでいないが。|Oh wait, he's not dead yet.
+seen01020:1481|Chihaya|「ああ、ありましたこれです」|"Ah, found it! Here it is!"
+seen01020:1483|Kotarou|「その頭痛くないですか」|"Doesn't your head hurt?"
+seen01020:1485|Chihaya|「痛くないです！　悪いのは私ですからかまわないでくださいっ！！」|"It doesn't! I understand it was my own fault, so stop bringing it up already!"

@@ -1,0 +1,300 @@
+seen01101:2502||金預けたままってのは不安だが、今夜は帰宅した方が良さそうだ。|I don't like the idea of leaving my money with her, but I decide to head home for tonight.
+seen01101:2503||立ちすくんでいると、慌ただしくパトカーが通り過ぎていった。|A police car with sirens blazing flies right by as I linger on the sidewalk.
+seen01101:2504||署内もやけに警官が少ない気がしたが…|Come to think of it, the police station looked pretty deserted when they apprehended me.
+seen01101:2505||大きな流れが、街全体を覆っている。|I have the feeling that...
+seen01101:2506||そんな印象だ。|...something big is happening in town.
+seen01101:2507||自分の問題が些細なものに思えてきて、俺はどっと気疲れした。|My personal problems are probably meaningless compared to that.
+seen01101:2509|Kotarou|「帰るか…」|"Might as well go home..."
+seen01101:2512|Pani|「なんだかお疲れみたいですわねぇ～」|"You appear quite tired tonight."
+seen01101:2514|Kotarou|「ああ…色々疲れた…」|"Yeah... A lot of things happened today..."
+seen01101:2515||荷物を机の上に放り投げる。|I throw my bag on the desk.
+seen01101:2516||ぎるは床でノートにペンを走らせていた。|Gil is scribbling something on a note on the ground.
+seen01101:2518|Kotarou|「なんだ…漢字の書き取りか」|"Huh? You practicing kanji or something?"
+seen01101:2520|Gil|「いい加減てめえに馬鹿にされ続けるのも癪だからな。オレサマの真の実力を思い知らせてやろうと思う」|"I had enough of you treating me like an idiot, so I decided to show you what I'm really made of!"
+seen01101:2522|Kotarou|「そうか…」|"I see..."
+seen01101:2523||これから養われていくものを『真』ということは多分無い。|I kind of have doubts that reality coincides with what he sees himself as.
+seen01101:2525|Pani|「ぎるちゃんはがんばりますわねぇ～」|"Gil is a hard worker!"
+seen01101:2526||かたやこっちはネットサーフィン（死語）に夢中だ。|Meanwhile, the other half seems to be busy surfing the net.
+seen01101:2528|Gil|「それはそれとしてよ…なんだこの『腰』って字は…」|"That said... what the hell is up with this kanji for hips?!"
+seen01101:2530|Gil|「なんでツキとニシとオンナなんだ？　オンナはわかる。腰のセクシーさとかそういうのはオンナの特徴だ。ツキもなんとなくオンナっぽい。|"Why is it made by combining the symbols for moon, west, and woman? I get the 'woman' part; their hips are sexy. Everyone knows that. 'Moon' kinda sounds like a woman as well, so it's still okay.
+seen01101:2531||だがよぉ、ニシって何だよぉー！！！　どっから出てくんだよォーーー！！！！」| But what's with the 'west'?! WHERE THE HELL DOES THAT COME FROM?!?!?!"
+seen01101:2533|Pani|「書き取りの問題で間違えたからって一々うるさいですわ」|"You don't need to shout just because you made a mistake."
+seen01101:2535|Kotarou|「これツキとカナメなんだよ」|"It's moon and cornerstone; the latter looks like west and woman combined together."
+seen01101:2537|Gil|「なにい！？　それは盲点だった！！」|"What?! I didn't think of that!!"
+seen01101:2539|Kotarou|「ツキって体を表す字には大抵入ってるだろ。腕とか肩とか臓とか」|"Moon comes up in a lot of kanji representing the human body, like arms, shoulders, or the heart."
+seen01101:2541|Kotarou|「腰は体のカナメだから、月と要なわけよ」|"And the hip is the cornerstone of the body, which is why it's written by combining 'moon' with 'cornerstone'."
+seen01101:2543|Gil|「じゃあなんでカナメはニシとオンナなんだよぉー！！！　くそっ！！！　やっぱり納得いかねぇーー！！！」|"Then why's cornerstone made up of west and woman?! ARGHH! IT STILL MAKES NO SENSE!!"
+seen01101:2545|Kotarou|「そういえばなんでニシとオンナなんだろうな…」|"Hmm... Yeah, I wonder why."
+seen01101:2547|Pani|「この字考えた人が西のほうに大事な女の人を残してきたのですわ、きっと？」|"I'm sure the person who came up with that symbol had a sweetheart he left in the west."
+seen01101:2549|Kotarou|「やべえ！　超ロマンティック！」|"Wow! That's so romantic!"
+seen01101:2551|Gil|「じゃあお前の将来の娘の名前はかなめちゃんに決定だな！」|"Then you should name your future daughter Kaname!"
+seen01101:2553|Kotarou|「待て待て、そうしたら愛娘のかなめちゃんを西のほうに残して、俺は旅立たねばならなくなる」|"Hold on. Why would I leave my beloved daughter in the west?"
+seen01101:2555|Gil|「超ロマンティックじゃん！」|"'Cause it's romantic!"
+seen01101:2557|Kotarou|「マジか！　俺の人生を超ロマンティックにするには、娘にかなめちゃんと付けなければならないのか！」|"Seriously?! Do I really not have a choice but to name my daughter 'Kaname' if I want a romantic life?!"
+seen01101:2559|Pani|「将来に夢が膨らみますわねぇ～」|"Sounds like you have a dreamy future ahead of you."
+seen01101:2560||んなくだらない話で夜は更けていった…。|And so, I spend the night wasting time with these guys.
+seen01102:3||１１月２日(火)|Tuesday, November 2nd
+seen01102:4||道ばたで主婦たちが会話をしていた。|Two housewives are chatting on the side of the road.
+seen01102:6|Housewife|「…でもあれ、事件なんじゃないの？　あんなに警察がたくさん来て…」|"Wasn't there some big incident? I saw police all over the place."
+seen01102:8|Housewife|「だってニュースでも取りあげられていなかったじゃない」|"But it wasn't on the news!"
+seen01102:10|Housewife|「でもおかしいわよ」|"It doesn't make sense."
+seen01102:12|Housewife|「報道規制ってやつじゃないの？」|"Maybe they're not allowed to report on it yet."
+seen01102:14|Housewife|「何のために？」|"Why would that be?"
+seen01102:16|Housewife|「犯人がまだ捕まってないからじゃないの？」|"The culprit might still be on the loose."
+seen01102:18|Housewife|「それより誰が通報したのかしら？」|"But who reported it?"
+seen01102:20|Housewife|「確か田島さんの奥さんが」|"I think it was Mrs. Tajima."
+seen01102:22|Housewife|「ああ、お隣だものね」|"Ah, she lives right next door."
+seen01102:24|Housewife|「でもどうして気付いたのかしら？」|"But how did she notice?"
+seen01102:26|Housewife|「毎朝、奥さんが庭掃除してたのが、数日も途絶えたって話らしいわ」|"She thought it was odd that the wife who used to take care of her garden every day suddenly stopped showing up."
+seen01102:28|Housewife|「よくそれで通報までしようと思うわねぇ…ちょっと出歯亀根性みたいでイヤだわ」|"I'm surprised that was enough to make her report it. I wouldn't want someone to report me just for abandoning my garden for a few days."
+seen01102:30|Housewife|「今回は結果オーライだけどね」|"Well, it turned out to be the right choice."
+seen01102:32|Housewife|「いやねぇ…そういうの早く見つけてくれるサービスがあればいいのに」|"Ugh... There should be some service responsible for taking care of these things."
+seen01102:34|Housewife|「あら、福祉にちゃんとあるのよ。けど独居老人ってプライドが」|"Well, welfare offers it, but these old loners are too prideful."
+seen01102:36|Housewife|「申し込まないから」|"They don't apply."
+seen01102:38|Housewife|「知らないでしょ。難しいもの」|"They probably don't even know about these complicated things."
+seen01102:40|Housewife|「やっぱりホームに入れないと駄目なのねぇ」|"The right thing to do would have been to put him into a home."
+seen01102:42|Housewife|「じゃあ田崎さんの当番って、今後はどうなるのかしら？」|"What will happen to Mr. Tasaki's community duties, then?"
+seen01102:44|Housewife|「飛ばすしかないんじゃない？　それか、誰かご家族の方に受け持ってもらうか」|"We'll have to skip their turn, or we could have a family member take over."
+seen01102:46|Housewife|「やだ奥さん、家族ってもう…」|"Uh... His family's already..."
+seen01102:48|Housewife|「あ、そうだったわね、いけない…」|"Ah, right... Me and my big mouth..."
+seen01102:50|Housewife|「どういうこと？」|"What do you mean?"
+seen01102:52|Housewife|「夫婦ごと、その、亡くなったから、田崎さん」|"Both of them passed away."
+seen01102:54|Housewife|「ミイラみたいな死体だったって。臭いもなかったって」|"They said they turned into mummies! There was no smell at all!"
+seen01102:55||主婦たちが何を話しているのか、俺にはまったく理解できなかった。|I have no idea what these women are going on about.
+seen01102:56||しばらく歩いて、田崎と表札のある家を通り過ぎた時、少し理解した。|But when I pass the Tasaki house, my mental image becomes clearer.
+seen01102:57||その家は、もう住む者のない気配に覆われていた…。|The house has an air of emptiness to it.
+seen01102:58||ネタ『謎の怪死事件』を入手した！|You've received Lead "Mysterious Death"!
+seen01102:60|Kotarou|「だから」|"Listen..."
+seen01102:61||向けられる怪訝な顔に向かって、教え諭すように言い直す。|I return her apprehensive look and repeat what I said.
+seen01102:63|Kotarou|「怪死事件があったみたいなんですけど」|"There was a mysterious death in town! Maybe a murder!"
+seen01102:65|Akane|「…いつ、どこで」|"...When? Where?"
+seen01102:67|Kotarou|「昨日。たぶん、うちの近所」|"Yesterday. Probably in my area."
+seen01102:68||オカ研は新たなネタを求めていた。|Our club needs more leads.
+seen01102:69||そんな矢先に飛び込んできたのが、怪死事件の噂話だ。|And this mysterious death happened at the perfect time.
+seen01102:70||早速昼休みにみんなを集めて、その話を披露したわけだが。|I gather everyone over lunch break and explain the situation.
+seen01102:72|Akane|「聞いたことないけれど」|"I haven't heard about it."
+seen01102:74|Kotarou|「俺も詳しくは知らないんです。何か知りません？」|"I don't know much, either. You really don't know anything?"
+seen01102:76|Akane|「聞いてないわ。本当にそんな事件は起こったの？」|"No. Are you sure it really happened?"
+seen01102:78|Kotarou|「はずです。人死、出てるんで」|"Yes. There were bodies."
+seen01102:80|Kotarou|「田崎さんって人が、夫婦で」|"The name's Tasaki. Husband and wife."
+seen01102:82|Akane|「………」|"......"
+seen01102:83||学校でも似たような話は聞いた。|I heard about it in school, too.
+seen01102:84||話し友達のひとりが、俺にこんなことを聞いてきたのだ。|One of my acquaintances was asking me about it.
+seen01102:86|Classmate|『なあ、おまえんちのそばで誰か死んだってマジ？』|"Hey, is it true that someone died a few blocks away from your house?"
+seen01102:87||俺もそいつもたいした情報は持ってなかった。|But neither of us had any valuable information.
+seen01102:88||けどどうやら、確かに怪しい事件は起きているらしいのだ。|That said, it's clear that something really did happen.
+seen01102:90|Kotarou|「警察署も、昨日ちょっと慌ただしかったみたいですしね」|"The police station seemed unusually busy last night, too."
+seen01102:92|Kotarou|「会長、警察に手を回してくれたんでしょ？」|"You used your connections to get me out, didn't you?"
+seen01102:94|Akane|「そこまではしていないわ」|"I didn't go that far."
+seen01102:96|Akane|「秘書の子に、後で誤解だったと連絡はさせたから、そのせいでしょう」|"I just made my secretary call and tell them it was a misunderstanding."
+seen01102:98|Akane|「はい、これ」|"Here."
+seen01102:99||給料袋が戻ってきた。|My salary envelope has been returned to me.
+seen01102:101|Kotarou|「…減ってない。会費取られるかと思っていたのに」|"...It's all here. I thought you were subtracting some membership fee or something."
+seen01102:103|Akane|「あれは冗談よ」|"I was only joking."
+seen01102:105|Akane|「ひとりから会費なんて取っても、雀の涙だわ」|"It'd just be a drop in the ocean if I only charged one person anyway."
+seen01102:107|Kotarou|「冗談ってより嫌がらせでしたよね」|"I think it was more like your usual bullying than a joke."
+seen01102:109|Akane|「あー楽しかった」|"Ah, it was so much fun."
+seen01102:111|Kotarou|「ゆるぎない悪意！」|"Unwavering cruelty!"
+seen01102:113|Kotori|「ねえねえ、殺人事件って何？」|"Um, so what was this about a murder mystery?"
+seen01102:115|Kotarou|「んー、昨夜そういう話があったんだと」|"It happened last night, apparently."
+seen01102:117|Kotarou|「おまえ、田崎さんって知ってる？」|"You know Mrs. Tasaki?"
+seen01102:119|Kotori|「いつも庭掃除してる人？」|"The person always taking care of her garden?"
+seen01102:121|Kotarou|「あ、知ってるのか。その人だ、たぶん」|"Ah, so you do. I think it was her."
+seen01102:123|Kotori|「亡くなったの？」|"She passed away?"
+seen01102:125|Kotarou|「怪死したって、夫婦そろって」|"They passed away due to mysterious circumstances. Both husband and wife."
+seen01102:127|Chihaya|「開始？　何を始めたんです？」|"They passed away? Where did they go?"
+seen01102:129|Kotarou|「ちはやさんは平和でいいですね」|"I bet I'd never have anything to worry about if I had your mind, Ms. Chihaya."
+seen01102:131|Chihaya|「ええ、平和が一番です」|"Yeah, being happy is the best."
+seen01102:132||皮肉です。|I'm being sarcastic.
+seen01102:134|Lucia|「まさか、そのことを調査するとか言い出すんじゃないだろうな」|"You're not saying we should investigate THAT?"
+seen01102:136|Kotarou|「ん…」|"Mm..."
+seen01102:138|Lucia|「何の関係もない学生が、遺族に向かって何があったのか、なんて根掘り葉掘り聞くような真似をするんだったら…」|"If you're planning to harass the bereaved with your dumb questions, I..."
+seen01102:140|Lucia|「私はこの件に関しては一切手伝わない」|"I'm not going to cooperate."
+seen01102:142|Kotarou|「…そうか」|"...I see."
+seen01102:143||人の生き死にについては特に慎重に扱わなければならない。|Death is certainly a delicate issue.
+seen01102:144||そういう何の配慮もない報道を見て怒りを覚えていたのは、何より俺自身じゃないか。|I can think of countless times I've been pissed at some tasteless report on TV.
+seen01102:146|Sizuru|「…私もよくないと思う」|"...I don't think it's a good idea, either."
+seen01102:148|Kotori|「…不謹慎かも」|"It might be a bit distasteful."
+seen01102:150|Kotarou|「…まあ、そうだよな」|"...Yeah, I know what you mean."
+seen01102:151||さすがに俺も、これは違うと思う。|I'm not planning on opening old wounds just for a scoop, either.
+seen01102:152||ふざけ半分じゃ済まないネタだ。|This isn't a lead we can take half-heartedly like another one of our jokes.
+seen01102:154|Kotarou|「そういうことがあったんならオカ研としてスルーするのも逆にヘンかなと思ったんだけど、やっぱやめとくか」|"I thought it'd be weird for an Occult Research Society to pass on something like this, but you guys convinced me."
+seen01102:156|Kotori|「それがいいよ」|"It's for the best."
+seen01102:157||ネタ『謎の怪死事件』を破棄した！|You've discarded Lead "Mysterious Death"!
+seen01102:159|Kotarou|「清く正しく健全な部活、だもんな」|"We're a healthy, unblemished club, after all."
+seen01102:161|Kotarou|「しかし死体がミイラになってたって…そんなことってあるもんかね、家の中で死んだってのに」|"That said, I wonder how those bodies turned into mummies. I didn't know that could happen inside of your own house."
+seen01102:163|Akane|「あるわよ」|"It can."
+seen01102:165|Akane|「腐敗は微生物などによって肉体が分解されることで起こるのだから、微生物がいない場所や活動できない状況であれば、死後も遺体は状態を保持するでしょうね」|"Decay is a process carried out by microorganisms decomposing your body, so if you store the bodies in an area where they can't get to it, you'd be able to preserve them indefinitely."
+seen01102:167|Kotarou|「ああ、そういやそうか…」|"Ah, I guess that makes sense."
+seen01102:169|Kotarou|「ならばその条件を満たす場所はひとつしかない」|"In that case, there's only one place that meets those conditions."
+seen01102:171|Kotori|「どこさ」|"Where?"
+seen01102:173|Kotarou|「…宇宙空間だ」|"Outer space."
+seen01102:175|Kotori|「宇宙連続殺人事件！」|"The Outer Space Murders!"
+seen01102:177|Lucia|「そのブックはオフだな」|"You should probably rethink that title."
+seen01102:179|Chihaya|「ぜんぜん売れなさそうですねえ」|"I don't think anyone would buy a book like that."
+seen01102:181|Sizuru|「………」|"......"
+seen01102:183|Akane|「アホの極致ね」|"I've never heard something so stupid in my life."
+seen01102:185|Kotarou|「じゃ冷凍庫」|"Then what about a freezer?"
+seen01102:187|Kotori|「冷凍庫密室殺人事件」|"The Mystery of the Locked Freezer!"
+seen01102:189|Lucia|「なんかいきなり普通にありそうな死体保存方法になったものだな…」|"That's suddenly sounding really normal..."
+seen01102:191|Akane|「別にそこまで限定せずとも、条件を満たす場所はたくさんある」|"There are other places that can meet those conditions."
+seen01102:193|Akane|「水中や土中、氷中もそうだし、砂の中なんかも水分を急激に吸い上げる腐敗を阻む環境ね」|"In water, or underground, and inside ice, of course. You can achieve a similar result by burying someone in the sand... or any other place that facilitates quick water loss."
+seen01102:195|Kotarou|「土葬された死体はみんなミイラっすか」|"You're saying that everybody we bury underground turns into mummies?"
+seen01102:197|Akane|「そういうわけでもないけれど、条件次第ね」|"It depends on the conditions."
+seen01102:199|Kotori|「水中の死体って腐らないんですか？」|"Bodies don't rot underwater?"
+seen01102:201|Akane|「低温湿潤の環境では、変化した脂肪が化学的に安定してしまい、蝋人形のようになって半永久化することがあるの。死蝋化といってね」|"In low-temperature humid conditions, the body's lipids undergo a change, and your body turns into something similar to a wax doll that can be preserved almost indefinitely."
+seen01102:203|Akane|「美しい死体になってよ」|"It's the best way to go if you want to remain beautiful after death."
+seen01102:205|Kotarou|「…こえぇ」|"...Creepy!"
+seen01102:207|Akane|「ただ自宅内で亡くなったのなら、どちらも考えにくいわね」|"That said, neither of those sound very likely if they passed away in their home."
+seen01102:209|Akane|「あるとすればミイラ化だけど、よほど室内が乾燥し、通気性が良くなければ」|"It'd be possible if the air in their house was extremely dry and it wasn't ventilated at all."
+seen01102:211|Kotori|「乾燥機がつけっぱだったのかも」|"Maybe they forgot to turn their dehumidifier off?"
+seen01102:213|Kotarou|「ミイラ化って死後どんくらい時間かかるんです？」|"How long does it take for one's body to turn into a mummy under those conditions?"
+seen01102:215|Akane|「最低でも数ヶ月」|"A few months, at least."
+seen01102:217|Kotori|「じゃデマだ。その奥さん、最近まで普通に生きてたから」|"That can't be it then. Mrs. Tasaki was alive until recently."
+seen01102:219|Chihaya|「映画で、吸血鬼に血を吸われて、短期間でミイラになったー、ていうのなら見たことありますねえ」|"I saw someone turn into a mummy really quick after a vampire sucked their blood in a movie."
+seen01102:221|Akane|「体内の水分がなんらかの理由で急速に失われた状態であれば、ミイラ化までの時間は短縮されるでしょうね」|"You can speed up the process if you can somehow extract the fluids from the body."
+seen01102:223|Kotarou|「…なんかどんどん興味出てきたな」|"...I'm really starting to get curious."
+seen01102:225|Kotori|「だめだよ、探り入れたら」|"I thought we agreed we weren't going to bother them."
+seen01102:227|Kotarou|「わかってるよ」|"I know. I won't."
+seen01102:229|Sizuru|「…コタロー、このネタあげる」|"...Kotarou. You can have this lead."
+seen01102:230||ネタ『七不思議の７　あかいひと』を入手した！|You've received Clue "Wonder #7, Red Man"!
+seen01102:232|Kotarou|「…これ、どこから持ってきたネタだ？」|"...Where'd you find this?"
+seen01102:234|Sizuru|「道でひろった」|"It was lying on the road."
+seen01102:236|Kotarou|「拾得物！」|"Like some piece of garbage?!"
+seen01102:237||そんなことってあんのかよ…|How is that even possible?
+seen01102:239|Sizuru|「元気を出して欲しい」|"Please cheer up."
+seen01102:241|Kotarou|「ありがとう…静流はいい子だな…」|"Thanks. You're a good kid, Sizuru."
+seen01102:242||放課後になる。今日はみんな集まっていたのだが…。|Everyone assembles in the club room after school.
+seen01102:244|Kotarou|「…わりいんだが、今日の活動はなしだ」|"...Sorry, but we're not gonna have any activities today."
+seen01102:246|Kotori|「えー」|"Egh?"
+seen01102:248|Chihaya|「何ですいきなり」|"What's up, all of a sudden?"
+seen01102:250|Kotarou|「実はな」|"To tell you the truth..."
+seen01102:251||みんなに事情を話した。|I fill them all in.
+seen01102:252||この間の駄菓子屋のこと。|Everything about the old candy store.
+seen01102:253||ＯＢに連絡が取れ、幾人かの賛同が得られたこと。|I managed to contact and receive the cooperation of a couple of our graduates.
+seen01102:254||言いだしっぺの俺が、オカ研と全く関係ない行動をとってしまったことの謝罪もした。|Since I did this on my own initiative, I owe them an apology for focusing on activities that have nothing to do with the Occult Research Society.
+seen01102:256|Akane|「チープな人情話だけど…オチにはまあ、使えるんじゃないかしら」|"It sounds like a cheap sappy story, but you can probably use it."
+seen01102:258|Kotarou|「………」|"......"
+seen01102:260|Chihaya|「せっかくですし、私もまた行きたいですねえ」|"It sounds like fun. I'd like to go, too."
+seen01102:262|Kotori|「何もないなら行ってみようかなー」|"If that's the case, why don't we all go together?"
+seen01102:264|Kotarou|「わり、さんきゅ」|"Thanks for your understanding, everyone."
+seen01102:266|Kotarou|「シズルチアはどうする？」|"What are you going to do, Sizulucia?"
+seen01102:268|Sizuru|「………」|"......"
+seen01102:269||ちょっと困っていた。|Sizuru seems slightly troubled.
+seen01102:271|Lucia|「私はあくまで活動の手伝いだ。別に、四六時中行動を共にする義理だって無い」|"I'm just here to help. I don't have any obligations to stick with you constantly."
+seen01102:273|Chihaya|「融通利かないですねえ」|"You're so stiff and dramatic all the time."
+seen01102:275|Lucia|「暇じゃないだけだ」|"I don't have as much free time as you do."
+seen01102:277|Chihaya|「むっ…」|"Mh..."
+seen01102:279|Lucia|「だが…」|"But..."
+seen01102:281|Sizuru|「………」|"......"
+seen01102:283|Lucia|「静流が行きたいんじゃないか？」|"You want to go, don't you, Sizuru?"
+seen01102:285|Sizuru|「………」|"......"
+seen01102:286||こくこくと頷く。|Sizuru nods.
+seen01102:288|Lucia|「だったら私も行かなければ、仕方ないだろう…」|"In that case, I've got no choice but to go."
+seen01102:290|Sizuru|「うむ…」|"I see..."
+seen01102:292|Lucia|「な、なんだ」|"Wh-What?"
+seen01102:294|Sizuru|「特になにもない」|"Don't worry about it."
+seen01102:296|Kotarou|「じゃ、行くひと」|"Then everyone who's going, raise your hands."
+seen01102:297||会長以外が手を上げる。|Everyone raises their hands except for Akane.
+seen01102:299|Kotarou|「会長は来ない、と」|"So Prez isn't coming then."
+seen01102:301|Akane|「…私たちが動こうが動くまいが、何一つ変わりはしないわ。もっと大きいものが変わらなきゃ、ね」|"...No matter what we do, it won't change anything. As long as there's no bigger change on the horizon, anyway."
+seen01102:303|Kotarou|「理屈なんてどうだっていいんすよ。もう動いちゃったから、リタイヤしたらカッコ悪いから」|"Logic doesn't matter to me at this point. I've already started, so I'd look pathetic if I stopped midway."
+seen01102:305|Akane|「くだらない意地ね」|"So it's just your superficial stubbornness that keeps you going."
+seen01102:307|Kotarou|「意地ですらないし…」|"I don't think it's even stubbornness."
+seen01102:309|Akane|「そうね…」|"Perhaps not..."
+seen01102:311|Akane|「たまには自分自身への反逆をしてみるのも面白いわ」|"It might be interesting to try and rebel against yourself from time to time."
+seen01102:313|Kotarou|「へ？」|"Huh?"
+seen01102:315|Akane|「この間のカツ、美味しかったのよ。買いに行きましょ」|"The katsu from before was delicious. Let's go buy some more."
+seen01102:317|Kotarou|「はあ…」|"Okay...?"
+seen01102:319|Chihaya|「別に来たいなら最初から言えば良かったじゃないですかー」|"If you wanted to go, you could've just said it from the start!"
+seen01102:321|Akane|「誰が行きたいと？　いいわね、あなたの思考回路は２ビットで」|"Who said I wanted to go? I sometimes envy your 2-bit thought processes."
+seen01102:323|Chihaya|「よくわからないですが…褒められてます？」|"I'm not sure what that means... Are you complimenting me?"
+seen01102:325|Kotarou|「よかったなあ、ちはや」|"Good for you, Chihaya!"
+seen01102:327|Chihaya|「わーい」|"Yay."
+seen01102:328||電卓未満と馬鹿にされているわけですが。|Akane was calling her less intellectually capable than a calculator, though.
+seen01102:330|Kotori|「何時に行くの？」|"When are we going?"
+seen01102:332|Kotarou|「ん、夕方には閉まっちゃうだろうからな」|"Hmm... They'll close by evening, so..."
+seen01102:334|Kotori|「じゃ、そろそろ出ないとだね」|"In that case, we should hurry on."
+seen01102:335||結局オカ研全員で現地に出向くこととなった。|In the end, the entire Occult Research Society headed to the location in question.
+seen01102:336||校門でヤツの姿を見かける。|I spot him just outside the school gates.
+seen01102:338|Kotarou|「お前…なぜここに」|"Why... are you here?"
+seen01102:340|Yoshino|「さあな」|"Who knows."
+seen01102:342|Yoshino|「ふと、伝説に挑み散っていった男たちを思い出したのさ」|"I remembered the men who challenged a legend and lost, returning to dust."
+seen01102:344|Yoshino|「ソウル・オブ・アンダードッグス…哀しい魂たちがな」|"The souls of the underdogs. The saddest spirits there are."
+seen01102:346|Sizuru|「マケイヌ魂たちがか…」|"The shadows of losers..."
+seen01102:348|Yoshino|「邦訳するんじゃねえ」|"You don't need to rephrase it..."
+seen01102:350|Kotarou|「しかしどういう風の吹き回しだ？　わざわざこんなとこで」|"But what made you come here?"
+seen01102:352|Yoshino|「風か…」|"The wind..."
+seen01102:354|Yoshino|「伝説は風を伝う。くだらねえ、旋（めぐ）るだけの風共が一所に還るときが来たのさ」|"Legends are carried on the winds, and all of them assembled in this spot tonight."
+seen01102:356|Yoshino|「俺にとってはなんてことのない、凪いだ風だ。だが、嬢ちゃんたちには荒れた旋風かもしれねえとな…」|"For me, those are but relaxing breezes, but for the girls behind you... they might turn into ravenous hurricanes."
+seen01102:358|Kotarou|「………」|"......"
+seen01102:359||しまった、『風』というワードが吉野節の琴線に触れてしまったらしい。|Aw crap, the word "wind" triggered one of Yoshino's manic outbursts.
+seen01102:360||ちなみに邦訳すると、『昔なじみの荒くれ者が駄菓子屋さんに集まってくるから、人除けをしてやらあ』ということだと思う。|I'm pretty sure he's trying to ask why I'm taking outsiders to a meeting of people who used to frequent an old candy store.
+seen01102:362|Kotori|「………」|"......"
+seen01102:364|Chihaya|「………」|"......"
+seen01102:365||クラスメイトの二人がまず理解不能の表情に。|The faces of two of the girls indicate that they have no idea what he's going on about, though.
+seen01102:367|Kotarou|（いかん…ボディガードを買って出てくれているという、吉野の株を上げてやるチャンスだというのに…）|(Crap... I could have used this situation to improve Yoshino's reputation by introducing him as our bodyguard.)
+seen01102:369|Kotarou|（このままではこの子の痛い指数だけが向上する結果になってしまう…！）|(But now he might end up as an object of mockery instead...!)
+seen01102:371|Kotarou|（何とか現実的な地点へ軟着陸させないと…！）|(I've got to bring this conversation back to reality, and fast...!)
+seen01102:372||だがそのままストレートに女子連中に理解できる形で解説を入れてやると、それは吉野の尊厳を傷つける結果になってしまう。|But if I translated his words so that the girls could understand them, it'd hurt his pride, too.
+seen01102:374|Kotarou|（くそっ、なんて厄介なやつだ！）|(Damn, what a troublesome lad!)
+seen01102:376|Akane|「何を苦悩しているの？」|"What are you so worried about?"
+seen01102:377||仕方ない。まずは吉野節に乗り、緩やかに現実路線へ誘導していくしかない。|I have no choice. I need to meet him on his level first, and then I can slowly guide him back to a paradigm that normal people can understand.
+seen01102:378||えーと…。|Umm...
+seen01102:380|Kotarou|「つまり…荒れた旋風が花びらを乗せて吹き抜けようってのかい、ザ・マン・ライク・ア・ウィンド」|"Are you saying that the ravenous hurricane will carry the blossoms away, The Man Like The Wind?"
+seen01102:382|Yoshino|「よしな。オレは死の匂いだけを乗せる血風。白い花弁を真紅に染める真似はしたかねえ」|"Stop it. I'm a gust of blood that only carries the scent of death. I wish not to paint the white petals in the color of crimson."
+seen01102:383||いつにもまして全開だった。|Okay, we started right off the deep end.
+seen01102:385|Kotarou|（相当難しいぞここからの軌道修正…）|(This won't be easy, but I've got to steer this back to reality...)
+seen01102:386||続けるしかない。|I have no choice but to continue.
+seen01102:388|Kotarou|「だが、吹き荒ぶ暴風の中でも、その真央には無風地帯があるという」|"But they say that within the center―the eye of the hurricane―there's an area of gentle calm."
+seen01102:390|Yoshino|「風は留まり続けることは出来ねえ。たとえそこがエルドラドであろうとな。野に咲く花を護ろうと、ただ一瞬の気紛れでしかない」|"The wind can never stop, even in El Dorado. Its wish to protect a few flowers is but a transient and short-lived whim."
+seen01102:392|Yoshino|「オレという風は、向かい風にぶち当たれば、いつでも竜巻となり…鮮血の花も散らしちまうのさ…」|"A wind like myself always scatters everything that it comes into contact with."
+seen01102:393||えーと、次何を言えば…。|Umm... What should I say next...?
+seen01102:395|Kotarou|「………」|"......"
+seen01102:396||なんだろう。|Uh...
+seen01102:397||だんだんなんかこう、恥ずかしいというか…。|It's starting to get pretty embarrassing, but...
+seen01102:399|Kotarou|（び、微妙に楽しくなってきた…）|(I-I feel like I'm beginning to enjoy this.)
+seen01102:401|Yoshino|「どうしたシェパード（羊飼い）…疾風は瞬きの間に向かう先を変え、吹き抜けていっちまうぜ」|"What is it, shepherd? A gale can change its direction at the slightest whim."
+seen01102:403|Kotarou|「フ、行こうぜ暴風…北へ」|"Hah. Let's go, Hurricane... To the north!"
+seen01102:404||吉野は絶好調でヨシノ言語を語り続ける。|Yoshino is continuing with his ridiculous lingo...
+seen01102:405||ちなみに今の会話を日本語に訳すとこうだ。|By the way, if you translated our conversation earlier, it'd be something like...
+seen01102:407|Kotarou|『つまり、吉野君が女の子たちを乗せて駄菓子屋へ向かってくれるのですね。吉野君のあだ名』|"In short, you're going to take the girls to the candy store. Am I right, Mr. Yoshino?"
+seen01102:409|Yoshino|『はい。ですが、私は乱暴者なのです。ケンカをして怖い思いをさせてしまうかもしれません』|"Yes. However, I am a brash individual. I'm worried I might get into a fight and scare them."
+seen01102:411|Kotarou|『でも、吉野君は実は優しい人ですね』|"But you are a kind person inside, Mr. Yoshino."
+seen01102:413|Yoshino|『そんなことはありません。私は気紛れなので、すぐに止めてしまうかもしれません』|"That is not true. I am a person of whim, and I could change in a heartbeat."
+seen01102:415|Yoshino|『他の乱暴者とケンカになってしまえば、相手をひどくやっつけてしまいます』|"If I end up fighting another brash individual, I do not normally stop until one is thoroughly defeated."
+seen01102:417|Yoshino|『どうしましたか、友人？　行かないなら私は帰ってしまいますよ』|"What is the matter, friend? I shall return home if you won't go."
+seen01102:419|Kotarou|『はい、吉野君、駄菓子屋へ行きましょう』|"Everything is fine, Mr. Yoshino. Let us proceed to the candy store."
+seen01102:420||ヨシ検２級くらいの難易度の会話だった。|I'd say deciphering that required an intermediate-level qualification in Yoshino lingo.
+seen01102:421||吉野を先頭に、駄菓子屋に到着する。|We reach the candy store with Yoshino leading the way.
+seen01102:423|Kotarou|「あれ…」|"Huh."
+seen01102:424||人だかり…といっても６、７人だが、俺たちと同年代の学生が集まっていた。|There's more people than I expected inside ― six or seven students our age.
+seen01102:426|Yoshino|「先客だな」|"It seems we have other guests."
+seen01102:428|Kotori|「ひょっとして集まってくれたのかな」|"Are they the people you invited?"
+seen01102:430|Kotarou|「………」|"......"
+seen01102:432|Sizuru|「どうしたコタロー」|"What's wrong, Kotarou?"
+seen01102:434|Kotarou|「いや…」|"No..."
+seen01102:436|Kotarou|「本当に来てくれる人とか、いるなんて思ってなくて」|"I didn't think anyone would come."
+seen01102:437||実際、俺と同年代のやつになんて、声を掛けた覚えはない。|Actually, I don't even remember inviting anyone our age.
+seen01102:439|Yoshino|「見知った顔もいやがるな」|"I know some of them."
+seen01102:440||一つ笑い、吉野はその中へ入っていく。|Yoshino smiles and joins them.
+seen01102:442|Kotarou|（…吉野はあるんだな、そういうの）|(...I see. So this, too, is a part of Yoshino's past...)
+seen01102:443||俺にはそんな思い出はない。|I don't have any fond memories like this.
+seen01102:445|Kotarou|（ま、いいさ…）|(Well, whatever...)
+seen01102:447|Kotarou|「いいんちょ、また水あめ買うんだろ」|"Class Rep, you said you wanted those candies, right?"
+seen01102:449|Lucia|「な、なぜ私がっ…！|"Wh-Why me...?! 
+seen01102:450||買うが…」|　
+seen01102:451||^|I will buy some, though..."
+seen01102:453|Chihaya|「最後ですし、色々食べていきましょう」|"It's the last day. We should try everything we can before it's too late."
+seen01102:455|Akane|「………」|"......"
+seen01102:456||会長は早速カツを物色し始めていた。|Prez immediately starts examining the katsu.
+seen01102:458|Old Lady|「おや、また来てくれたのかい」|"Oh, you came again."
+seen01102:460|Kotarou|「ええ、最後だって言うから」|"Yep. I heard today was the last day."
+seen01102:462|Old Lady|「そうかい…」|"I see..."
+seen01102:463||ばあちゃんは嬉しそうに店のカウンターから、その光景を見つめていた。|The old lady observes the customers from behind the counter with wistful happiness in her eyes.
+seen01102:464||時間が経つにつれ、人がさらに増えてくる。|More customers show up as time passes.
+seen01102:465||今度は大学生らしい一団。|A group of university students enters the shop...
+seen01102:466||ばあちゃんとの話も咲く。|...and begins having nostalgic conversations with the old lady.
+seen01102:467||夕方には、社会人と思われる背広姿の人も訪れ始めた。|By evening, adults in suits have begun showing up, too.
+seen01102:468||多分、来てくれたのは、ここで過ごしたことのある人たちの全体数から言えば、ごく僅かだろう。|It's probably just a small fraction of the people that used to frequent this shop over the years...
+seen01102:469||…それでも。|...but still.

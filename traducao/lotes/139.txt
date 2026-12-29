@@ -1,0 +1,300 @@
+seen02000:4171||木の枝が天蓋のように空を覆っていて、昼にも関わらず暗かった。|The thick tree branches are covering the sky, making it dark despite it still being noon.
+seen02000:4172||その中で、特に背の高い大木を選ぶ。|I choose the tallest tree of the bunch.
+seen02000:4174|Kotarou|「これでいいか」|"All right."
+seen02000:4175||幹をポンと叩く。|I tap its trunk.
+seen02000:4176||大人が５人で輪になっても一周できないくらいの幹だ。|It's so thick that even five adults holding hands couldn't form a circle around it.
+seen02000:4177||このあたりでは一番高く生育しているだろう。|It's probably the oldest tree here.
+seen02000:4178||少し後にさがって、走れる場所を見極める。|I take a few steps back, scanning for a good path to run.
+seen02000:4179||…ここでいい。|...This looks fine enough.
+seen02000:4180||助走をつけて、大木に駆ける。|I dash towards the tree...
+seen02000:4181||両脚に力を込めて跳躍。|...and after a small jump, kick off its trunk.
+seen02000:4182||一番下にある枝…４メートルほどの高さだ…に手をかける。|I latch on to the lowest branch... about four meters high...
+seen02000:4183||幹に靴底をひっかけ、腕の力とあわせてさらに上に『跳ぶ』。|Then, I press the soles of my shoes against the trunk again, simultaneously kicking while pulling myself up.
+seen02000:4184||６メートル、７メートル、８メートル…。|Six meters... Seven meters... Eight meters...
+seen02000:4185||なるべく勢いを殺さず、枝を掴み、幹を蹴って、跳躍力を保持する。|Trying to keep my momentum, I continue latching onto branches and kicking off the trunk, propelling myself ever higher.
+seen02000:4186||９メートル、１０メートル、１１メートル…。|Nine meters... Ten meters... Eleven meters...
+seen02000:4187||そのあたりで勢いがなくなった。|I lose my momentum there.
+seen02000:4188||あとは地道に自力でよじ登っていく。|I'll have to climb the rest in a boring way.
+seen02000:4189||３０メートルくらいか。|I still have about thirty meters left, from the looks of it.
+seen02000:4190||さすがに足が竦む高さだ。|A height that sends a shiver down my spine.
+seen02000:4191||そのかわり森林を俯瞰できる。|But it'll allow me to look over the forest.
+seen02000:4192||一方に、彩り豊かな街並みが広がっていた。|A colorful cityscape extends along the one side.
+seen02000:4194|Kotarou|「あっちか」|"There."
+seen02000:4195||位置確認終了。|I confirm my location.
+seen02000:4196||少し遠いが、数時間以内で戻れそうだ。|It's a bit far, but I can probably make it back in a few hours.
+seen02000:4197||携帯は使えなかった。|My phone isn't working.
+seen02000:4198||森全域で使えないというのは、なんだかおかしい。|It's kind of weird that it has no signal anywhere in the forest.
+seen02000:4199||まあいい。|Well, whatever.
+seen02000:4200||一気に木を滑り降りる。|I slide down the tree in a single go.
+seen02000:4201||とっとと帰ることにしよう。|Hurrying home would probably be best.
+seen02000:4202||かなり歩いた。|I walk for a while.
+seen02000:4203||ここらで一度、位置確認と行こう。|I should probably confirm my location again, just in case.
+seen02000:4204||大木にあたりをつけ、全力でよじ登る。|I find another tall tree and climb it in a similar fashion.
+seen02000:4205||てっぺんにしがみついて、風祭市を探した。|Clinging to its top, I look for Kazamatsuri again.
+seen02000:4207|Kotarou|「…ちっ」|"...Tch."
+seen02000:4208||あまり近づいていない。|I didn't make as much progress as I thought.
+seen02000:4209||思ったより深部に飛ばされたんだな。|It looks like I've been transported even deeper than I assumed.
+seen02000:4210||この分では、事によっては丸一日歩かされそうだ。|I might end up having to walk for an entire day, at this rate.
+seen02000:4211||ひとつ、発見をした。|However, I also discover something.
+seen02000:4212||すぐ近くの森の一帯が、ぼうっと光を発しているのだ。|A part of the forest nearby seems to be glowing with a faint light.
+seen02000:4213||下で焚き火でもしているのかと思ったが、あの光は火の手でも煙でもない。|My first thought is someone lighting a bonfire, but the light looks different, and there's no smoke to be seen.
+seen02000:4214||位置は目と鼻の先だ。|It's not that far off.
+seen02000:4215||何かあるのか？|What's going on over there?
+seen02000:4216||しばらく歩いていると、水音が聞こえはじめた。|After walking for a while, I hear the sound of running water.
+seen02000:4217||近くに小川があるらしい。|It seems like there's a river nearby.
+seen02000:4218||さらに進むと、周囲の様子が一変した。|After continuing a bit further, the vibe of the area changes completely.
+seen02000:4219||どす黒く濃度を高めていた森から、よそよそしさがなくなった。|The thick trees suddenly cease to feel as wild and unrestrained.
+seen02000:4220||季節柄かなりの冷え込みだったはずが、やけに温かくなっている。|The current season has made it colder recently, but this area feels warm for some reason.
+seen02000:4221||近くに火山でもあるみたいだった。|It's almost like there's a volcano nearby.
+seen02000:4223|Kotarou|（まさか…）|(Don't tell me...)
+seen02000:4224||不意に俺の意識はぼんやりと濁る。|My consciousness suddenly dims.
+seen02000:4226|Kotarou|（なんだ…？）|(What...?)
+seen02000:4227||違和感、と片づけるには大きすぎる異変だった。|It's a change I can't quite attribute to mere imagination.
+seen02000:4228||はっきりと、それは俺の体内に影響を与えようとしている。|Whatever happened is directly affecting my insides somehow.
+seen02000:4229||意識が濁る。|My consciousness flickers again.
+seen02000:4230||簡単に言うと、ぼんやりとしてしまうことだ。|It's like I'm spacing out.
+seen02000:4231||誰にでも、日常よくあることだろう。|That happens to everyone on a daily basis.
+seen02000:4232||強さが段違いなのだ。|But certainly not with such force.
+seen02000:4233||まるで呆然とさせる効果のある電波でも浴びているみたいな気分だ。|It's like I'm being showered by some sort of energy that forces your mind to stray.
+seen02000:4235|Kotarou|「…気持ち悪」|"...I feel sick."
+seen02000:4236||何かを見落としそうになった。|I almost missed something.
+seen02000:4237||嫌な感じだ。|I feel awful.
+seen02000:4238||この嫌な感じを避けるように移動したなら、きっと街に出ていたことだろう。|If I move away from this feeling, I'll probably make it to town.
+seen02000:4239||直感が告げていた。|That's what my intuition is saying.
+seen02000:4240||極めて特異な手段によって強化された、俺の直感が。|My intuition has been reinforced by powers beyond my own knowledge.
+seen02000:4241||でもそうはならなかった。|But that doesn't happen.
+seen02000:4242||俺は嫌な感じを避けることはなかった。|I don't avoid the awful feeling.
+seen02000:4243||嫌な感じの中心に、とんでもなく目を引くものが立っていたからだ。|For in its center... stands someone I can't quite bring myself to ignore.
+seen02000:4245|?|「………」|"......"
+seen02000:4247|Kotarou|「おまえは…霊…」|"You're... the spirit..."
+seen02000:4249|?|「………」|"......"
+seen02000:4250||無機的な視線で俺を観察する。|She looks me over in a mechanical fashion.
+seen02000:4251||瞳には感情がない。|There's no emotion in her eyes.
+seen02000:4252||恐怖がなく、喜びがなく、好奇がない。|They contain no fear, no joy, no curiosity.
+seen02000:4253||何も込められてはいない。|There's nothing.
+seen02000:4254||魂と呼べるものが搭載されていない。|It's as though there's no soul behind them.
+seen02000:4256|Kotarou|「あ…」|"Ah..."
+seen02000:4257||そして、俺は突然のフラッシュバックにさらされた。|I suddenly have a flashback.
+seen02000:4258||強烈な記憶の濁流が、暴力となって俺を打ち叩いた。|The muddy stream of memories hits me with the force of a hammer.
+seen02000:4259||視覚情報が網膜を独占した。|They envelop the entirety of my vision.
+seen02000:4260||どこかの集会所。|Some sort of a meeting.
+seen02000:4261||両親との口論。|A fight with my parents.
+seen02000:4262||何人もの大人。|Countless adults everywhere.
+seen02000:4263||江坂宗源。|Esaka Sougen.
+seen02000:4264||同じ制服を着ていても、顔の判別さえできないクラスメイトたち。|Students whose faces I can't even recognize despite wearing the same uniform.
+seen02000:4265||森を駆ける俺。|Me, running through the forest.
+seen02000:4266||今年のものとは異なる、収穫祭の風景。|The Harvest Festival from some other year.
+seen02000:4267||そして…|And...
+seen02000:4269|Kotarou|（…思い出した）|(I remember...)
+seen02000:4271|Kotarou|（俺が怪我をした時の記憶だ…）|(It's a memory from when I got hurt.)
+seen02000:4272||以前、森で大怪我をした。|There was a time I was seriously hurt in the forest.
+seen02000:4273||大木に登ったまま、降りられなくなった女の子を助けようとして…。|I was trying to save a girl who had climbed a tree and didn't know how to get down.
+seen02000:4274||失敗した。|But I messed up.
+seen02000:4275||女の子は、どうなったんだろう？|What happened to the girl?
+seen02000:4276||そういえば聞いてないな。|Now that I think about it, I never had the chance to ask.
+seen02000:4277||けど…落下したんだから、良くない結果になっただろう。|But... we fell together, so I doubt the answer will cheer me up either way.
+seen02000:4278||幸い、俺は一命をとりとめた。|Luckily, I didn't die.
+seen02000:4279||入院して、治療を受けて、再び学校に戻ってくることができた。|I was hospitalized, and after a long treatment, I returned to school.
+seen02000:4280||その頃には、怪我の記憶なんて忘れかけていた。|By that point, I had long forgotten about the injury.
+seen02000:4281||怪我をしたこの場所に再び来るまでは。|Until I ended up returning to the place where it happened.
+seen02000:4282||俺は倒れていた。|I'm lying on the ground.
+seen02000:4283||女幽霊が俺を見下ろしていた。|The spirit looks down on me.
+seen02000:4284||情というもののない双眼で。|With eyes that contain not a hint of emotion.
+seen02000:4286|?|「………」|"......"
+seen02000:4287||ああ、同じだ…。|Ah... They're the same.
+seen02000:4288||あの時と、同じ目だ。|Just like back then.
+seen02000:4289||意識が沈んでいく。|My consciousness sinks.
+seen02000:4290||俺は…その時から、こいつに取り憑かれていたのか？|Have I... been possessed by her since back then?
+seen02000:4291||そんな因縁があっただなんて…。|I never would've guessed we had such a long history.
+seen02000:4292||駄目だ、意識が…|Ah, no good... I can't hold on...
+seen02000:4293||途、切、れ、る…|...to my consciousness... anymore...
+seen02000:4294||最後の瞬間、俺に近寄ってくるもう一つの懐かしい足音を聞いた。|In my last moment before completely blacking out, I hear another familiar set of footsteps approaching me.
+seen02000:4296|Kotarou|「…小鳥…」|"Kotori..."
+seen02000:4297||息を吐いて、俺は意識を手放した。|I exhale and release my consciousness.
+seen02000:4300|?|『お願いします…』|"Please..."
+seen02000:4302|?|『どうか、お願いします…』|"I beg you..."
+seen02000:4304|?|『力を貸してください…』|"Help me..."
+seen02000:4306|?|『お願いします…』|"Please..."
+seen02000:4308|?|『誓いを捧げますから…』|"I'll pledge anything to you..."
+seen02000:4310|?|『だから…どうか…』|"So please..."
+seen02000:4312|?|『たすけて…！』|"Save him...!"
+seen02000:4314|?|『誓いの言葉…捧げます…』|"I'll give you... my oath..."
+seen02000:4316|?|『空が落ちてしまわないかぎり、私はお仕えします…』|"I will stand by your side until the sky itself falls upon us."
+seen02000:4318|?|『だから…助けて』|"So please..."
+seen02000:4320|?|『この人を…たすけてっ』|"Please save him."
+seen02000:4322|?|『お願いします、お願いします…』|"Please, I beg you..."
+seen02000:4324|?|『もうなにもあたしから死なせないでっ！』|"Don't let anyone else die because of me!"
+seen02000:4326|?|『血をとめて…命を戻して…』|"Stop the bleeding... Give his life back..."
+seen02000:4328|Kotarou|『…誰…だ…？』|"Who... is this...?"
+seen02000:4330|?|『うごいちゃだめっ』|"Don't move!"
+seen02000:4332|Kotarou|『…誰なんだ…？　俺…どうしてここに…』|"...Who is this? Why... am I here?"
+seen02000:4334|?|『喋ったらだめ…』|"Don't speak..."
+seen02000:4336|?|『今、傷口を閉じるから』|"I'll close your wound now."
+seen02000:4338|Kotarou|『なあ、どうなっているんだ？　俺は…』|"What happened to me? I..."
+seen02000:4340|Kotarou|『…寒いな、ここ…からだも動かない…』|"...It's so cold, and... I can't move."
+seen02000:4342|?|『え…これ…？　あたしに？』|"Huh? This? You're giving it to me?"
+seen02000:4344|?|『これを使うの？　それで…助かる？』|"Am I supposed to use it? Will it save him?"
+seen02000:4346|Kotarou|『その声…小鳥か？　神戸小鳥…か？』|"That voice... Is that you, Kotori? Kanbe Kotori...?"
+seen02000:4348|?|『瑚太朗君、治療するよっ！』|"Kotarou! I'll treat you right now!"
+seen02000:4350|Kotarou|『治療って…俺、どうなってる？』|"Treat me...? What happened to me?"
+seen02000:4352|Kotarou|『失敗したのか…俺…？』|"Did I mess up...?"
+seen02000:4354|?|『きっと苦しいけど…がまんして…絶対に、うまくやるから』|"It'll probably hurt, but try to be a man and take it... I swear I'll do my best!"
+seen02000:4356|?|『今度失敗したら…あたしはあなたたちを裏切ります！』|"If this fails, I'm going to turn against you all!"
+seen02000:4358|Kotarou|『おい…何をするって…？』|"What...?"
+seen02000:4360|?|『やるよっ』|"I'm doing it!"
+seen02000:4361||そして俺の体に、熱した楔を打ち込まれたくらいの激痛が生じた。|I feel pain akin to a searing iron piercing my body.
+seen02000:4362||悲鳴をあげたに違いない。|I must be screaming like mad.
+seen02000:4363||それはとうてい耐えがたい痛みだったのだから。|It's a pain that I can't possibly stand.
+seen02000:4364||意識が千々に乱れ、絡まり、絶え間なくのたうつ。|My consciousness shatters to pieces, twists, and severs itself.
+seen02000:4365||極端な苦痛は、心と体を分離する。|Insane pain has the power to separate your mind from your body.
+seen02000:4366||体は指一本動かない。|I can't even move a finger.
+seen02000:4367||ただ心だけが激しく揺さぶられる。|Only my heart continues violently swaying.
+seen02000:4368||普段は思いつけないような呪いの言葉を、いくつも吐いた。|I'm letting out curses I didn't even realize I knew.
+seen02000:4369||そんな自分を、冷静に観察してもいた。|And yet, I'm simultaneously observing myself in that state calmly.
+seen02000:4370||体が動かないから、何をされているかもわからない。|My body remains motionless, and I have no idea what's being done to me.
+seen02000:4371||小さな影が、ときたま近くをよぎるのが見えた。|I only see a small silhouette pass by from time to time.
+seen02000:4372||揺らめく頭…。|My head quivers and sways...
+seen02000:4373||…ほっと安らぐにおいがしていた。|...but I can make out a comforting scent.
+seen02000:4375|Kotarou|「………ん」|"...Hm?"
+seen02000:4376||ベッドの上で目覚めた。|I wake up in bed.
+seen02000:4377||ゆっくりと身を起こす。|I slowly raise myself up.
+seen02000:4378||額にあてられていた濡れタオルが枕元に落ちた。|A wet towel slides down from my forehead and lands beside my pillow.
+seen02000:4380|Kotarou|「やべ」|"Shit."
+seen02000:4381||怪我をしちまった。|I ended up getting hurt.
+seen02000:4382||調べてみるが、体のどこにも痛みはない。|I inspect my body, but I can't find anything.
+seen02000:4383||違う、怪我はずっと昔の話じゃないか。|No, wait... That injury happened years ago.
+seen02000:4384||そういう夢を見ただけだ。|I was just dreaming about it.
+seen02000:4385||腹が減っていた。|I feel hungry.
+seen02000:4386||時計は２３時過ぎ。|The clock says it's past eleven at night.
+seen02000:4387||爆睡してしまったらしい。|It looks like I slept for quite a while.
+seen02000:4388||階下でありものを口にして、特にテレビを観る気も起きず、また部屋に戻った。|I grab a few things to eat downstairs, but I don't feel like turning on the TV, so I return to my room again.
+seen02000:4389||遠くから賑わいが伝わってきた。|I can hear the sounds of festivities in the distance.
+seen02000:4390||ベランダの窓を開けると、それは音量を増した。|Opening the balcony windows instantly increases the volume.
+seen02000:4391||喧噪だった。|It's noisy.
+seen02000:4392||陽気な音楽と人々の声の連なり。|Cheerful music and the voices of dozens, if not hundreds, of people meld into one enormous racket.
+seen02000:4394|Kotarou|「ああそうか…今日から収穫祭だったな」|"Ahh, right... The Harvest Festival started today."
+seen02000:4395||２３時ならまだまだ夜のはじまりの範疇だろう。|It's 11:00 p.m., but things are just getting started.
+seen02000:4396||あの祭りは、一週間、夜を徹して止まることがないんだ。|This festival won't stop for an entire week, regardless of it being night or day.
+seen02000:4397||俺も飛び出して、参加したくなってくる。|I feel like going out and joining the fun.
+seen02000:4398||でも明日は…そう、学校がある。|But... I have school tomorrow.
+seen02000:4399||課外活動をしていない者は、収穫祭中は学校に出欠を取りに行く必要がある。|Those that don't participate in any extracurricular activities have to go to school even during the festival.
+seen02000:4400||そして自習を…といっても真面目にやる必要はない。|And they have to study by themselves... though no one takes it seriously.
+seen02000:4401||ぼんやりと図書館で時間を潰していたって構わないのだ。|I could kill time spacing out in the library and no one would care.
+seen02000:4402||一週間ものんびりしていいとは。|Taking it easy for an entire week doesn't sound too bad.
+seen02000:4403||収穫祭の神通力、まこと確かなものと言える。|The magic of the Harvest Festival is real.
+seen02000:4404||朝の出欠に出るなら、もう眠った方がいいだろう。|But I have to go to sleep, since I at least need to show up for roll call tomorrow.
+seen02000:4405||…眠れるだろうか。|...Can I even sleep?
+seen02000:4406||若さでカバーできるだろう（いくらでも眠れるはず）。|Nah, my youth will make it possible (I have the special ability to sleep as much as I want).
+seen02000:4407||何か忘れているような気もしたが、きっと気のせいであるはずだ。|I feel like I'm forgetting something, but I'm probably just imagining things.
+seen02000:4408||収穫祭二日目の朝、教室はガラスキだった。|The classroom is half empty on the second day of the Harvest Festival.
+seen02000:4410|Kotarou|「おーす」|"Hey."
+seen02000:4412|Classmate|「おはよう」|"Morning."
+seen02000:4414|Classmate|「やあ天王寺君」|"Hey, Tennouji."
+seen02000:4416|Kotarou|「みんなバイトは？」|"You're not working?"
+seen02000:4418|Classmate|「…肉体的に無理」|"...I can't stomach physical work."
+seen02000:4419||課外活動メニューにはボランティアも含まれるが、参加する生徒は皆無だ。|Volunteering counts as an extracurricular activity, but no one wants to participate in that.
+seen02000:4420||必然、大半はバイトになる。|Most students take on part-time jobs instead.
+seen02000:4421||バイトをしてレポートを書けば、一週間授業に出ないで済む。|You could work for a week and write a short report, and that'll get you free from school for a week.
+seen02000:4422||とはいえ来客数が尋常でないだけに、敬遠する者も多いのだった。|But with the number of guests the Harvest Festival brings in every year, some people just can't handle the workload.
+seen02000:4424|Classmate|「天王寺君は？」|"What about you, Tennouji?"
+seen02000:4426|Kotarou|「…いや、普通に楽しんだりしたいので」|"...Nah, I just want to enjoy it."
+seen02000:4428|Classmate|「なんか、ウェブ新聞のバイトってやってなかった？」|"Weren't you doing some sort of Internet newspaper job?"
+seen02000:4430|Kotarou|「ああ、あれ？　どうにも限界感じちゃってさ」|"Ah, that... Huh? Oh, I guess I felt like there was a limit to what I could do."
+seen02000:4432|Kotarou|「一週間、スローライフを決め込んだね俺は」|"I decided to take this week slow instead."
+seen02000:4433||こんな時でも、やっぱり吉野は最後に教室に現れた。|Yoshino appears last in the classroom even during times like this.
+seen02000:4434||ざわついていた会話が、ヤツの来訪とともにぴたりと収まる。|The conversation stops the moment he appears.
+seen02000:4435||吉野は圧政を敷かないエリートヤンキーだ。|Yoshino is an elite delinquent that doesn't really tyrannize or bully anyone.
+seen02000:4436||だから怖がられてはいるが、そんなには嫌われていない。|As such, while most are somewhat scared of him, no one really hates him.
+seen02000:4438|Kotarou|「…おはようございます吉野」|"...Good morning, Yoshino."
+seen02000:4440|Yoshino|「…あぁ？」|"...Huh?"
+seen02000:4441||…凄まれた。|...He glares at me.
+seen02000:4442||嫌いなヤツじゃないんだが、どうも友達になり損ねた。|I don't dislike him, but I failed to become friends.
+seen02000:4443||いろんなやつと仲良くなりてーんだけどなぁ、俺。|I wanted to hang out with all sorts of people...
+seen02000:4444||残念無念恐悦至極。|It's one of my biggest regrets.
+seen02000:4446|Homeroom Teacher|「はーい、おはようございまーす。お祭りには行きましたかー？」|"Okaaay. Good morning. Have you all been to the festival yet?"
+seen02000:4447||行きましたー行ってませーん。|Yeees. Nooo.
+seen02000:4448||バラバラに上がる声を、歌のお姉さんみたいな笑顔で受け、教師は出席簿を開く。|Accepting the barrage of voices with the smile of a singer, the teacher begins taking attendance.
+seen02000:4449||のんきウィークのはじまりはじまり。|It's the start of a laid-back week.
+seen02000:4451|Classmate|「ねー、マンガ中国志の１７巻って誰が読んでる？」|"Hey, who's reading the 17th volume of Chinese History in Manga?"
+seen02000:4453|Kotarou|「あーごめん、俺」|"Ah, sorry. It's me."
+seen02000:4455|Classmate|「天王寺君かぁ」|"Ohh..."
+seen02000:4457|Kotarou|「しかも読み始めたばっかり」|"I just started."
+seen02000:4459|Classmate|「いいよいいよ、じゃ俺、先に１８巻読むよ」|"Oh, it's all right. I'll just read the 18th first."
+seen02000:4461|Kotarou|「え、嘘？　順番に読もうぜ…速攻読むから待っててくれよ」|"Huh? Really? C'mon, you should read them in order. I won't take that long!"
+seen02000:4463|Classmate|「はいここでリバース！」|"And here I go with the reverse!"
+seen02000:4465|Kotarou|「…あー、やられた！」|"Ahh, that's a low blow."
+seen02000:4467|Kotarou|「このタイミングでリバースは致命傷」|"A reverse with that timing is lethal, man."
+seen02000:4469|Classmate|「悪いけどあがるわー」|"Sorry, but I've overtaken you."
+seen02000:4471|Classmate|「天王寺君が最下位だね」|"You're in last place, Tennouji."
+seen02000:4473|Kotarou|「あー！」|"Ah!"
+seen02000:4475|Classmate|「ねー、ゲンの８巻って誰が読んでる？」|"Hey, who's reading the 8th volume of Gen?"
+seen02000:4477|Kotarou|「あーごめん、俺」|"Ah, sorry. It's me."
+seen02000:4479|Classmate|「天王寺君だったのかー」|"Ohh..."
+seen02000:4481|Classmate|「じゃ待ってるから、読み終わったら声かけてー」|"I'll wait, so tell me when you finish."
+seen02000:4483|Kotarou|「…あのさ」|"Um..."
+seen02000:4485|Classmate|「うん？」|"Hm?"
+seen02000:4487|Kotarou|「…原爆の悲劇って、絶対に繰り返しちゃいけないよな」|"...As a society, we should really do our best to avoid any atomic disasters in the future."
+seen02000:4489|Classmate|「おいみんな、天王寺君がゲン読んで平和に目覚めちゃったよっ！」|"Everyone, Tennouji has awakened to the path of peace from reading Gen!"
+seen02000:4491|Classmate|「はいダウト！」|"Doubt!"
+seen02000:4493|Kotarou|「かーっ、ダウられたよ！」|"Kahh! Not now!"
+seen02000:4495|Classmate|「やった、当たりだ」|"Haha, I got you."
+seen02000:4497|Classmate|「天王寺君、また最下位だね」|"You're in last place again, Tennouji."
+seen02000:4499|Kotarou|「もーっ！」|"COME ON!"
+seen02000:4501|Classmate|「昼ご飯、外で食べたいよね」|"It'd be cool to have lunch outside."
+seen02000:4503|Kotarou|「外は厳しいな…絶対バレそうだし」|"I don't think we can do that without getting caught."
+seen02000:4505|Classmate|「キュイジーヌって今日やってんの？」|"Do you think Quisine is open?"
+seen02000:4507|Kotarou|「あのあたりなら、祭りともたいして関係ないし通常営業じゃない？」|"I don't think they're involved in the festival, so they're probably operating as usual."
+seen02000:4509|Classmate|「いや、やってなかったよ」|"No, they were closed."
+seen02000:4511|Kotarou|「うそ」|"No way."
+seen02000:4513|Classmate|「ほんとう。来るとき、今日から駅前の移動店舗で営業するって貼り紙してあったし」|"Way. There was a flier on their door saying they'll be running a food truck at the station for the week."
+seen02000:4515|Classmate|「ああ…中身ごと移動ね」|"Ahh, they moved entirely."
+seen02000:4517|Kotarou|「収穫祭って学校楽だけど、食い物だけは学食だと損した気になっちゃうなー」|"The Harvest Festival makes school a breeze, but it seriously limits our avenues to eat."
+seen02000:4519|Classmate|「ねー、無免許名医の３巻って…」|"Um, the 3rd volume of Unlicensed Surgeon..."
+seen02000:4521|Kotarou|「俺ー」|"Me."
+seen02000:4523|Classmate|「ロイヤルストレートフラッシュ！」|"Royal flush!"
+seen02000:4525|Kotarou|「ぎゃーっ」|"Gyahh!"
+seen02000:4526||時間が穏やかに過ぎていく。|Time peacefully passes.
+seen02000:4527||昼休み。|Lunch.
+seen02000:4528||クラスメイトと学食で食って、俺だけ教室に戻ってきた。|I return to the classroom alone while my classmates head to the cafeteria.
+seen02000:4529||みんなは図書室にマンガをあさりに行った。|Everyone else seems to have gone looking for manga at the library.
+seen02000:4530||教室には、数名の女子と吉野がいるだけだった。|There's only a few girls and Yoshino in the classroom.
+seen02000:4531||黒板に『体育館でバスケ。参加する人は来て』と伝言が書かれていた。|There's a message on the blackboard. "We'll do basketball for P.E. in the gym. Come if you want to join in."
+seen02000:4532||…バスケって気分ではない。|...I don't feel like playing ball.
+seen02000:4533||少し休むとしよう。|I'll take this time to rest a bit.
+seen02000:4535|Yoshino|「…おい」|"...Hey."
+seen02000:4537|Kotarou|「ん？」|"Hm?"
+seen02000:4539|Yoshino|「神戸は休みか」|"Is Kanbe absent?"
+seen02000:4541|Kotarou|「神戸…？」|"Kanbe...?"
+seen02000:4542||神戸小鳥。今日は空席だ。|Kanbe Kotori. Her seat is empty.
+seen02000:4544|Kotarou|「そうなんじゃねぇの？」|"I guess so."
+seen02000:4546|Yoshino|「………」|"......"
+seen02000:4547||怪訝な目で俺を見る。|He glares at me.
+seen02000:4549|Yoshino|「…そうか」|"...I see."
+seen02000:4550||ぶっきらぼうに言って、ふらりと教室を出て行く。|He walks out of the classroom with an awkward expression.
+seen02000:4552|Kotarou|「なんだいあいつ」|"What's his problem?"
+seen02000:4553||放課後、俺はひとりで廊下に立っていた。|I'm standing alone in the hallway after school.
+seen02000:4554||…少し意識が飛んだような。|...It seems like I've been spacing out for a while.
+seen02000:4555||クラスメイトに祭りに誘われたような気もするが、断ってしまったようだ。|I have a vague memory of my classmates inviting me to the festival, but I refused.
+seen02000:4556||らしくないな。|That's weird.
+seen02000:4557||もっと人生に積極的なのが、俺の流儀であるはず。|I thought my style was to take life by the horns and seize every opportunity.
+seen02000:4558||心に小骨が刺さったみたいな気分だ。|I feel like I have a fish bone stuck in my heart.
+seen02000:4559||大切なことを忘れている…みたいな。|As though I'm forgetting something important...
+seen02000:4560||せっかくのソロ活動だしな。|Well, I've finally got some time off by myself.
+seen02000:4561||適当に時間を潰しながら、考えてみよう。|I'm sure I can think of something cool to do.
+seen02000:4562||旧オカ研の部室だ。|The old Occult Research Society club room.
+seen02000:4563||…あの楽しい日々は、もう遠い昔のことのように思える。|...Those fun days feel like the distant past at this point.
+seen02000:4564||でも失われてしまった。|I've lost them all.
+seen02000:4565||いつまでも引きずってもしょうがない。|But I can't drag that behind me forever.
+seen02000:4566||だから前を見据える。|As such, I'll face forward.
+seen02000:4567||振り向かない。嘆かない。|I won't look back. I won't mope.
+seen02000:4568||楽しかったと、ポジティブに考える。|It was a good time. I'll think of it positively.
+seen02000:4569||それで、いつかは喪失を思い出へと変えることができる。|And eventually, I'll turn this feeling of loss into bittersweet memories.
+seen02000:4570||でも俺は、そもそもどうしてオカ研を立ち上げようと思ったんだ？|That said, why did I think of starting a club like that?
+seen02000:4571||誰のために、サークルを起こしたんだ？|Who did I make it for?
+seen02000:4572||思い出として保存するために、無くてはならぬ情報だ。|I need to know that if I'm going to process all of this into a memory.
+seen02000:4573||欠けていた。|But it's missing.
+seen02000:4574||忘れようもないことが、なぜか俺の記憶領域からは、はがれ落ちていた。|For whatever reason, something I couldn't possibly have forgotten is absent from my memories.
+seen02000:4576|Kotarou|「………」|"......"
+seen02000:4577||会長の机をさする。|I run my hand along Prez's desk.
+seen02000:4578||何気なく引き出しを開いてみた。|Then, I unconsciously open one of the drawers.
+seen02000:4579||式神がしまわれていた。|It has a shikigami inside.

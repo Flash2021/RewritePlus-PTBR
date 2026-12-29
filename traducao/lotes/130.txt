@@ -1,0 +1,300 @@
+seen02000:403||試し切り…豆腐（賞味期限切れ）。|I'll use my blade on this... tofu (past its expiration date).
+seen02000:404||切れた。|It cuts through.
+seen02000:405||あっさり。|Quite easily.
+seen02000:408|Kotarou|「切れるのは賞味期限だけじゃないってことだ」|"It looks like it wasn't just the expiration date that expired."
+seen02000:409||このギャグは面白いな…。|That was pretty good, if I do say so myself.
+seen02000:410||でも人に見せるわけにはいかないシチュエーションだ。|Too bad I can't tell this hilarious joke to the world.
+seen02000:411||試し切り…しいたけ。|Let's try it on... shiitake mushrooms next.
+seen02000:412||切れた。|It cut through.
+seen02000:413||抵抗を感じなかった。|There was no resistance at all.
+seen02000:414||まな板の上で切っている。|I'm cutting these things up on a chopping board.
+seen02000:415||刃をかぶせて、軽く押し潰すだけでサクッと行く。|Just readying the blade above my prey and pushing it down gently.
+seen02000:416||包丁は引いて切ると言うが、その必要もない。|You have to use a pulling motion to cut properly with a kitchen knife, but there's no need for that with this thing.
+seen02000:418|Kotarou|「獲物がショボすぎる」|"I need a better target."
+seen02000:419||もっといい対象はないのか。|But what else can I sacrifice for a test?
+seen02000:420||いろいろ探した結果、以下のものが出てきた。|After looking for a while, I end up with the following:
+seen02000:421||古スニーカー。|Old sneakers.
+seen02000:422||肉塊。|A lump of meat.
+seen02000:423||猫（生）。|Cat (alive).
+seen02000:424||こんにゃく。|Konjac.
+seen02000:425||いくつか切ってみよう。|I try my blade on them.
+seen02000:426||まずは履きつぶして、腐りかけたスニーカーだ。|First, on the rotting ancient sneakers.
+seen02000:427||サイズが小さいのでどのみちもう履けない。|They're too small for me by now, so I can't really put them to better use anyway.
+seen02000:428||捨てようと思っていたから、試し切りにはちょうどいい。|I would've thrown them away anyway, so they're perfect for a sacrifice.
+seen02000:430|Kotarou|（ただ斬るだけじゃ面白くないな）|(It's boring to just cut things up, though.)
+seen02000:431||実戦を想定して、空中に放り投げたところを攻撃してみよう。|With a real battle scenario in mind, I can toss the sneakers into the air and attack them as they come down.
+seen02000:432||スニーカーを片方だけ投げ、落ちてきたところをリストブレードで払う。|I toss one up and intercept it with the wristblade.
+seen02000:433||それは、音もなく４つの断片となって床に落ちた。|Four pieces of the decimated shoe land on the carpet.
+seen02000:435|Kotarou|「うおっ、すげえ切れ味…！」|"Uoh! This is amazing!"
+seen02000:436||スッと切れたぞ。|I cut it to pieces!
+seen02000:438|Kotarou|「もう一度…」|"One more time."
+seen02000:439||もう一足で再度挑戦。|I attempt it again.
+seen02000:440||ほとんど抵抗らしい抵抗もなく、スニーカーはばらける。|The other sneaker separates into pieces as well, offering no resistance at all.
+seen02000:442|Kotarou|「お、お、お…」|"Ohohoho!"
+seen02000:444|Kotarou|「………凶器だ！」|"...This is a lethal weapon!"
+seen02000:446|Kotarou|「次は…」|"Next..."
+seen02000:447||なぜか肉塊があった。|For some reason, I have a big lump of meat.
+seen02000:449|Kotarou|（何のだよ…）|(I don't even know what it used to belong to...)
+seen02000:450||不自然に大きい。子供の頭ほどもある。|It's also unnaturally large... About the size of a child's head.
+seen02000:451||食肉だろうが、元の動物は不明。|Probably something my parents bought for dinner and forgot about.
+seen02000:452||賞味期限さえわからないが、だいぶ前から冷蔵庫にあった気がする。|It doesn't have an expiration date to check or anything, but I feel like it's been in the freezer for as long as I can remember.
+seen02000:453||もう処分した方がいいだろうから、試し切りに使うことにした。|It's about time to dispose of it, so it's perfect as a sacrifice for my blade.
+seen02000:454||机に置いて、戦闘を想定しつつ斬りつけてみよう。|I'll put it on the desk and cut through it, imagining a real battle scenario.
+seen02000:456|Kotarou|「肉塊よ…この俺に抗うというのか…」|"Lump... You dare to defy me?"
+seen02000:458|Kotarou|「とう」|"Heyah!"
+seen02000:459||刃は肉塊にジャストミート（肉だけに）した。|My blade meets the lump of meat.
+seen02000:460||ずぐっ|*slash*
+seen02000:461||振り抜く腕にかすかな重みがかかる。|I felt a faint hint of resistance in my arm.
+seen02000:462||が、それだけだった。|But that's about it.
+seen02000:463||ブレードは肉塊を通り抜けた。|The blade cuts through the lump of meat like it's nothing.
+seen02000:464||肉塊を揺らしてみると、ぺろりと切断面からずれた。|I try moving it, but the top separates from the bottom.
+seen02000:466|Kotarou|「包丁より切れるんだな…」|"Well, we've established it cuts better than a kitchen knife for now."
+seen02000:467||人間でもまっぷたつにできそうで、ちょっと怖い。|I could probably cleave a person in two with this thing... A scary thought indeed.
+seen02000:469|Kotarou|「次は…」|"Next..."
+seen02000:470||なぜか猫がいた。|For some reason, there's a cat in the house.
+seen02000:471||勝手に入り込んできたのだろう。|It probably got in through an open window or something.
+seen02000:472||試し切りにはちょうどいい…|It's perfect as a sacrifice for my bloodthirsty wristblade.
+seen02000:474|Kotarou|「…って、斬れるか！」|"...Like hell it is!"
+seen02000:476|Cat|「なーう（訳：いいからエサよこせや）」|"Meow (Translation: I've had enough of your prattling. Serve me dinner already, schmuck.)"
+seen02000:478|Kotarou|「わしゃ残酷ショーかい！」|"This ain't a splatter show!"
+seen02000:480|Cat|「なーう（訳：さっさと食わせろ）」|"Meow (Translation: I demand food!)"
+seen02000:482|Kotarou|「おまえも勝手に入ってくるなよ！」|"Don't enter my house without permission!"
+seen02000:484|Cat|「なーう（訳：二丁目の森本さんなんかゴールド缶くれたぞ）」|"Meow (Translation: Morimoto from next door gave me a gold can.)"
+seen02000:485||猫は空腹のようだった。|The cat looks like it's hungry.
+seen02000:486||ささみを細かくカットし、レンジでチンしたものを恵んでやると、大喜びでたいらげ、満足げに出て行った。|I slice some chicken breast, heat it in the microwave, and feed it. Satisfied, the cat promptly leaves my house.
+seen02000:487||ブレードはささみをカットする際に使った。|I used the blade to slice the chicken breast.
+seen02000:488||刃物が長すぎて、ちょっと使いにくかった。|It's a bit too long for that kind of task.
+seen02000:489||調理には向かないことがわかった。|I guess it isn't the best tool for cooking.
+seen02000:490||続けてこんにゃくだ。|Next, it's the konjac's turn.
+seen02000:492|Kotarou|（こんにゃくごとき楽勝だろ…）|(Gonna slice this thing like butter.)
+seen02000:493||斬ってみることにした。|I cut it.
+seen02000:495|Kotarou|「おりゃっ」|"Rahh!"
+seen02000:496||斬れなかった。|It didn't work.
+seen02000:498|Kotarou|「あ、あれ？」|"Wh-What?"
+seen02000:500|Kotarou|「どりゃっ」|"Rahh!"
+seen02000:501||斬れない。もー全然だめ。|Nothing. I didn't even leave a scratch.
+seen02000:502||そんなことってあるのか？|How is that even possible?
+seen02000:503||スニーカーさえあっさり分断できんだぞ？|It sliced a pair of sneakers like they were made of wax.
+seen02000:504||何度試そうと、こんにゃくは斬れなかった。|But no matter how hard I try, I can't do anything about the konjac.
+seen02000:506|Kotarou|「斬れないんだ…」|"I can't cut it..."
+seen02000:507||弱点を発見してしまった。|It seems like I discovered my weapon's weakness.
+seen02000:508||敵がこんにゃくで全身をコーティングしてきたら超ヤバイな（ねぇよ）。|I'll be in big trouble if I meet an enemy wearing konjac armor.
+seen02000:509||この情報はトップシークレットにして、人に話さないようにしなくては。|I better keep this information to myself so no one can use it against me.
+seen02000:510||というわけで、こんにゃく以外に切れ味が良いのはわかった。|As such, I've learned that my wristblade is unstoppable as long as it doesn't have to face konjac.
+seen02000:511||人に斬りつけたら、大怪我をさせてしまうに違いない。|I could hurt a person pretty badly if I attacked them with this.
+seen02000:512||だけど、魔物相手にはどうだろう？|But what about a monster?
+seen02000:513||黒犬や緑竜。|Like the black dogs and the green dragon.
+seen02000:514||素早く、大きく、攻撃もしてくる。|They were big, fast, and attacked me as well.
+seen02000:515||飛んでいたり走ったりして、間合いも定まらない。|They ran or flew around, changing the distance between us constantly.
+seen02000:516||動くものに斬りつけるのは、想像以上に難しい。|It's a lot harder to slash a moving target than you'd expect.
+seen02000:517||頼もしい刃渡り５０センチのブレードも、心許ないものに思えてくる。|Fifty centimeters starts feeling awfully short when I consider that.
+seen02000:519|Kotarou|（結局、腕前なんだよな…）|(It all depends on one's skills in the end...)
+seen02000:520||いくら腕力を高めても、同じ体重の動物を凌駕することさえ難しい。|No matter how much muscle you build, it's nearly impossible to defeat an animal equal to your weight.
+seen02000:521||人の形が闘争に向いていないためだ。|The human body hasn't evolved to fight.
+seen02000:522||速く走るなら、四つ足の方がずっと優れている。|You could never outrun a four-legged animal on two legs.
+seen02000:523||四つ足は強く噛むための咬合力をも生む。|Four limbs also enhance one's ability to cause damage with fangs.
+seen02000:524||二足歩行によって人は知能を得たかも知れないが、同時に脆弱にもなった。|Men might have received wisdom in exchange for discarding four-legged locomotion, but we paid the price in physical strength.
+seen02000:525||今の身体能力で…成人男性の３倍か、それ以上あると見ていい。|My current physical abilities are probably about equal to three grown men at this point.
+seen02000:526||２～３人に囲まれてもゆうに対応できるパワーだ。|I have enough strength to fight off a whole group of assailants.
+seen02000:527||だけど一匹の大型犬にさえ敵わない。|But it's probably still not enough to fend off a single giant dog.
+seen02000:528||何しろ思いっきり殴っても、さしたるダメージにならないのだ。話にならない。|After all, I can't cause much damage even if I punch them with my full strength.
+seen02000:529||熊やサイが相手なら、たとえ１０倍のパワーがあっても危うい。|And in the case of a bear or rhinoceros, not even having ten times the normal strength of a human would guarantee my victory.
+seen02000:530||人の形を保ったまま強くなることは無理がある。|It's hard to toughen up while still retaining a human shape.
+seen02000:531||ブレードは護身用以上のものにはならないだろう。|And these wristblades would only serve to defend myself at best.
+seen02000:532||能力差を埋めるために戦闘技術が必要となってくる。|As such, I need martial abilities that can make up for the difference between myself and the beasts.
+seen02000:533||技術を高めるのは経験だけ。|And the only thing that hones such skills is experience.
+seen02000:534||しかも習得までは時間がかかる。|But acquiring that takes time.
+seen02000:536|Kotarou|（せめて槍みたいにできたら…）|(If I could at least turn this thing into a spear...)
+seen02000:537||聞いた話だと、刀より槍の方が素人には扱いやすいらしい。|From what I've heard, spears are more suitable weapons for amateurs than swords or claws.
+seen02000:538||遠くから刺す方が、斬りつけるよりかは楽そうだ。|Stabbing someone from a distance does indeed sound easier than cutting them with a blade in close quarters.
+seen02000:539||…試してみる。|...I decide to try it.
+seen02000:541|Kotarou|「戻すには…」|"How do I get rid of it?"
+seen02000:542||途端、ブレードは輝きを失う。|That very moment, my blade loses its glow.
+seen02000:543||滑らかだった表面がざらつき、砂細工みたいに呆気なく折れた。|Its smooth surface grows rough, and it breaks off like a thin piece of glass.
+seen02000:544||床に落ちる前に砕け散る。|It separates into a myriad of particles and disperses before hitting the ground.
+seen02000:545||まっとうな物質ではないのか、カケラひとつ残らない。|There's not a single shard left behind. Probably because it's not a part of this world.
+seen02000:546||完全な無になっている。|It returned to total nothingness.
+seen02000:547||魔物たちも死んだら粒子化して無になっていた。|Just like the monsters I killed.
+seen02000:548||何か関係があるのだろうか。|I wonder if they're related somehow.
+seen02000:550|Kotarou|「…便利だ」|"...It's convenient, though."
+seen02000:551||ブレードは俺の意識とリンクしている。|The blade has been connected to my consciousness.
+seen02000:552||もっとうまく使いこなす術もあるはずだ。たとえばその、完全犯罪とかな。|There must be more ways I could put it to use, like for a perfect crime or something.
+seen02000:553||さしあたっては槍だ。|...Or being able to turn it into a spear.
+seen02000:555|Kotarou|「…伸びろ！」|"Extend!"
+seen02000:556||槍をイメージして、手を突き出してみる。|I imagine a spear and stick my hand forward.
+seen02000:557||ＭＰがごそっと減る。|I feel my MP drain.
+seen02000:558||眉間の奥が、かすかに痛んだ。|There's a faint pain between my eyebrows.
+seen02000:559||手首からはオーロラのリボンが勢いよく伸びた。|An aurora ribbon extends from my wrist.
+seen02000:561|Kotarou|（行けるか？）|(Did I do it?)
+seen02000:562||俺の意志に応えてか、通常より長く伸びる。|It seems to have answered my request, elongating further than usual.
+seen02000:563||そして硬化。|And then it hardens.
+seen02000:565|Kotarou|「…失敗だ」|"...Nope."
+seen02000:566||できたのは、中途半端な長さの槍モドキだった。|All I manage is a short imitation of a spear.
+seen02000:567||長さは２メートルほど。|It's about two meters long.
+seen02000:568||重さがないのは幸いだが、とても戦いに使えるものではない。|It feels weightless, but there's no way I can use this for fighting.
+seen02000:569||いびつな形ではあるが、つららのような得物にはなっている。|The deformed thing I've created feels more like an icicle than a spear.
+seen02000:570||ただ槍というのは、万全に使うためには両手に持つ必要がある。|Besides, one has to use two hands to achieve results with a long stabbing weapon.
+seen02000:571||向きを変えたり、立てたり、持ち替えたり…そうした当たり前の動作でさえ、実はなかなかに複雑な術理だ。|You need two hands to raise it, aim it, or switch your grip... All very basic movements, but there's depth in how you combine them.
+seen02000:572||俺の能力では、手首からじかに武器が生えてしまう。|But with my power, all I have is a long blade on my wrist.
+seen02000:573||長ければ長いほど不便だ。|The longer it is, the harder it'll be to control.
+seen02000:574||腕が関節もなしに２メートルになったと思えばいい。|It feels similar to having your arm grow two meters without any joints to bend it.
+seen02000:575||それは腕としては機能しないはずだ。|An abomination like that wouldn't even serve the function of an arm anymore.
+seen02000:576||同じ理由で、刀も合理的じゃなくなる。|And the same applies to a sword.
+seen02000:577||手首を効かせることができないのでは、まともに上段打ちもできない。|I couldn't even strike someone from above without breaking my wrist.
+seen02000:578||^|As such, the original wristblade seems to be the most convenient shape.
+seen02000:579||最初のリストブレードが、もっとも扱いやすい形態だ。|I have to either stab with my short blades, or use it like a claw to tear through my enemies.
+seen02000:580||短い刃で突くか、鉤爪で引き裂く。 / それだけ。|Those are the only variations I can think of.
+seen02000:581||５０センチという刃渡りは、まともに扱える限度線かも知れない。|Perhaps 50 centimeters is the upper limit for it to remain functional.
+seen02000:582||いったん刃を解除する。|I make it disperse for now.
+seen02000:583||創意工夫の必要性を感じる。|I feel like I need more ideas.
+seen02000:584||もっとヒーローっぽい技があってもいいはずだ。|There has to be some secret technique that suits a hero better.
+seen02000:585||ビームとかな。|Like a beam.
+seen02000:587|Kotarou|（飛び道具とかできんのかね…）|(I wish I could turn this thing into a projectile...)
+seen02000:588||オーロラを撃ち出すというのはどうだろう。|Maybe I could shoot aurora bullets or something.
+seen02000:589||実験してみる。|I try it.
+seen02000:590||まな板を壁に立てかけて的にする。|I place the chopping board vertically on the table, turning it into a target.
+seen02000:591||的に向けて腕を突き出し、飛び出す槍をイメージする。|Sticking my hand out towards it, I imagine a spear shooting out from my wrist.
+seen02000:593|Kotarou|「行け！」|"Go!"
+seen02000:594||気力が削れる感覚とともに、手首から輝く槍が飛び出る。|I feel my energy being drained once again as a shining spear jolts out of my wrist.
+seen02000:595||コーン|*KRUNK*
+seen02000:596||景気の良い音。|A satisfying sound reverberates across the room.
+seen02000:597||槍の先端はまな板…ではなく、１メートルも横にずれた冷蔵庫に突き刺さっていた。|The tip of the spear is sticking out of not the chopping board, but the fridge, about one meter to the side of it.
+seen02000:599|Kotarou|「どわっ！」|"Ngah!"
+seen02000:600||外したなんてもんじゃない。|What kind of miss was that?
+seen02000:601||数メートルほどの距離から撃って、横に１メートルもずれた。|I was barely two meters from the target, but I missed it by a whole meter?
+seen02000:602||しかも冷蔵庫のダメージは軽微。|Not to mention the fridge looks barely scratched.
+seen02000:603||飛距離が短いため、硬化が先端部しか間に合わなかったせいだ。|Probably because only the tip of the projectile solidified by the time it reached the fridge, since I was so close.
+seen02000:605|Kotarou|「飛び道具なんだから、ライフルみたいに弾丸を飛ばす仕組みを作らないと駄目だよな…」|"It's useless if I can't make it shoot these in bursts like a machine gun or something."
+seen02000:606||何度か試してみるが、うまく飛ばなかった。|I try a few more times, but I keep missing.
+seen02000:607||銃のように、槍を安定させる筒状構造が必要なんだ。|I probably need a barrel like a gun to keep the aim of the spear steady.
+seen02000:608||槍も生成するごとに形が異なるため、飛ばしにくい。|Besides, each projectile I summoned was a little bit different, so it's very hard to get the hang of it.
+seen02000:609||弾丸が規格化されたように、飛翔体として適した形状にしないと駄目だ。|It seems like I won't get anywhere unless I change the spear into something more adapted to quick flight, like bullets.
+seen02000:610||ものを飛ばすという仕組みには、考えるべきことが多すぎる。|There's just too many things to consider if I want a long-range weapon.
+seen02000:612|Kotarou|「難し…」|"This is hard..."
+seen02000:613||今のままでは、１０メートルも離れたらまともには当たりそうにない。|I don't feel like I could hit anything from a distance of more than ten meters.
+seen02000:614||相手が動いていたらなおのことだ。|Not to mention that my opponent wouldn't be dumb enough to stay still.
+seen02000:616|Kotarou|「創意工夫がいるな」|"I need more ideas for this."
+seen02000:617||今後の課題ということにして、今日はもうやめておこう。|I decide to think about it later and call it quits for today.
+seen02000:618||あまり使い続けていると、気力低下の悪影響が出そうだ。|It's probably not a good idea to overuse it if it's continuously draining me.
+seen02000:619||にしても特殊能力に魔物とはな。|That said, how did I end up in this situation? Practicing special powers to fight monsters and all that.
+seen02000:620||魔物…|Monsters...
+seen02000:621||いったいどういう存在なんだ。|Just what kind of beings were those?
+seen02000:622||汚染による突然変異だけでもないのか？|Mutants born from the polluted environment?
+seen02000:623||未知の生物群？|A yet-to-be-discovered species?
+seen02000:624||いくら未知とはいえ、死んだら粉になる生物なんていない。|I'm not aware of any animal that crumbles to dust after dying.
+seen02000:626|Kotarou|（…まさしく魔物か）|(...I guess "monster" is the best way to describe them.)
+seen02000:627||クリーチャーでもモンスターでも妖魔でもいいだろう。|Beasts, demons, or fiends maybe.
+seen02000:628||わかりやすく、魔物としておこう。|But "monsters" is probably easiest to understand.
+seen02000:629||俺の能力もシンプルにオーロラでいいや。|And my power should have a simple name, too. I guess "Aurora" is fine.
+seen02000:630||凝ったネーミングもいいが、実態がショボすぎて名前負けしそうだし。|I could probably think of something cooler and longer, but the power itself is pretty shoddy, all things considered, so I don't want the name to promise too much.
+seen02000:631||ところで妙なことに気付いた。|I notice something funny, though.
+seen02000:632||右手が左手よりゴツくなっている。|My right hand seems to have become... bulkier than my left.
+seen02000:633||腕回りが太く、手自体も大きくなっている。|The arm feels thicker, and the hand itself looks bigger.
+seen02000:634||合掌するとサイズ差がわかる。７～８ミリほど、右手の方が長い。|If I press both of my palms together, my right appears to be seven or eight millimeters longer.
+seen02000:635||よく観察しないとわかりにくいが、皮膚も分厚くなって、脈は取れなくなっている。|You wouldn't notice if you weren't looking carefully, but the skin has grown thicker, too. I can't even see my blood vessels anymore.
+seen02000:636||不安な気持ちになる。|That's... a bit unsettling.
+seen02000:638|Kotarou|（これ、ヤバくないか…？）|(Is this bad...?)
+seen02000:639||人の輪郭を保ったままでは、人以上に強くはなれない。|I can't exceed human limits while confined to a human body.
+seen02000:640||そういう予感はしていた。|That's something I've been worried about for a long time.
+seen02000:641||今までの人生で、俺はオーロラ（？）を使って自分を強化してきた。|I've been boosting my abilities and using my Aurora a lot lately.
+seen02000:642||これまではただ脚力や腕力が上がるだけだった。|My power has only resulted in making me stronger and faster so far.
+seen02000:643||外見的変化はなかった。|There weren't any changes in my appearance before.
+seen02000:644||１３日の夜。|But on the night of the 13th...
+seen02000:645||あの日、俺はとうとう人としての許容範囲を逸脱してしまったのかも知れない。|I might have finally exceeded the limits of what a human body can tolerate.
+seen02000:646||求める強さに、人の殻では応じられなくなっているんじゃないか？|Could it be that my human shape can't answer my requests for power anymore?
+seen02000:647||だから肉体を突き破って、外部に変化が出てきた…。|And so, my changes have finally started appearing outwardly as well?
+seen02000:648||推測に過ぎない。|It's just conjecture for now.
+seen02000:649||だけど推測以外に、この現象をはかる術がない。|But I have no other way to explain or test this phenomenon.
+seen02000:651|Kotarou|（…これ以上、下手に強化しない方が良さそうだな）|(...I'll probably do better by conserving it going forward.)
+seen02000:652||正直、あまり有用なものとは思えない力だ。|To be honest, I see little value in my power at this point.
+seen02000:653||運動能力だってせいぜいちょっとした漫画格闘家クラス。|My physical abilities are on the level of an average martial artist in a manga, at best.
+seen02000:654||少年誌のバトル漫画なら雑魚レベルだろうな。|Probably an unimportant throwaway character, if we were talking in shonen manga terms.
+seen02000:655||だからといって、さらにアクセルを踏むというのは、あまりにもリスキーだ。|But stepping on the accelerator even further poses way too much risk.
+seen02000:656||この能力は後戻りが効かない。|I can't return to normal after changing myself.
+seen02000:657||ギアを引きあげたら、ずっとそのままなのだ。|I'll be stuck with my newfound powers for life.
+seen02000:658||今後、オーロラ能力に特化して自己強化を行えば、もっと強力なことができる可能性はある。|There's a possibility that I could become even stronger if I boosted myself to support this new Aurora ability.
+seen02000:659||ただ、もし代償に右腕が極端に変形してしまった場合、日常生活が営めなくなる。|But that'd mean the end of my normal life if that caused my right hand to turn into some indescribable monstrosity.
+seen02000:661|Kotarou|「………」|"......"
+seen02000:662||このことは、深刻に受け止めるべきだ。|I have to treat this with utmost seriousness.
+seen02000:663||理性を、常にヒロイズムより上位に置く。|I have to prioritize reason above heroism.
+seen02000:664||太さを増した右手首を握りしめ、強く自分に言い聞かせた。|I repeat this to myself over and over again, squeezing the thick wrist of my right hand.
+seen02000:665||誰とも話さないまま、水曜日が過ぎていく。|Wednesday is passing by in silence.
+seen02000:666||一日、ほとんど誰とも会話しなかった。|I really can't remember speaking to anyone today.
+seen02000:667||こんなにも長時間トークのない日は久しぶりだ。|It's been a long while since I kept silent for so long.
+seen02000:668||たまには新鮮？|Not so bad for a change, I guess?
+seen02000:669||まさか…|Yeah, right...
+seen02000:670||問題は何一つ解決していない。|I have yet to solve even one of my problems.
+seen02000:671||マラソンしたあとみたいな気怠さが、心を鈍くしていた。|Exhaustion akin to that of having run a marathon dulls my heart.
+seen02000:672||両親の顔もしばらく見てない。|I haven't seen my parents in a while, either.
+seen02000:673||いつものこととはいえ、こんな時には少し家の広さを持てあます。|Not that that's anything new, but the house feels really spacious with no one here.
+seen02000:675|Kotarou|「………」|"......"
+seen02000:676||機械的に課題を済ませると、もうやることがなくなった。|I mechanically finish my homework and suddenly realize I have nothing else to do.
+seen02000:677||だからオーロラ能力の調整をした。|As such, I begin testing the Aurora ability again.
+seen02000:678||気力と引き替えに、オーロラを加工することができる。|I can add extra features to it at the cost of my energy.
+seen02000:679||ただ発生箇所が手首固定であることや、空気に触れると硬化する性質などのため、利用手段は限られた。|But I'm also limited by the fact that I can only summon it from my wrist, and it solidifies after a set amount of time in contact with air.
+seen02000:680||新たな特性も浮き彫りになった。|My experiments with other applications for it have gone nowhere.
+seen02000:681||射出するなどして体から切り離すと、数秒で崩壊してしまうのだ。|It only takes a few seconds for Aurora to disintegrate if separated from my body.
+seen02000:682||その発見もろとも、飛び道具案も完全に崩壊した。|Given that, my hope of turning it into a projectile weapon has pretty much shattered.
+seen02000:683||もっとも欲しかったものなので、痛いところだ。|That's something I specifically wanted, so it's pretty unfortunate.
+seen02000:684||巨大な魔物と斬り結んで、勝利する自分が想像できない。|I can't imagine myself beating a giant beast by cutting it with Aurora in its current form.
+seen02000:685||盾の形状を試してみた。|I also tried making a shield out of it.
+seen02000:686||問題は…盾にしていると攻撃手段がなくなることだ。|The downside is that I have no means to attack if I do that.
+seen02000:687||左手からはオーロラは出ない。|I can't summon Aurora from my left wrist.
+seen02000:688||ブレードと一体化させることも試みたが、うまくいかない。|I tested out the idea of using the claw to parry blows, but it didn't work well.
+seen02000:689||盾にするには脆すぎる。|It's too fragile to function as a shield.
+seen02000:690||攻撃を受ける、というアプローチはナシになる。|As such, I can't devise any tactics that rely on me receiving an attack.
+seen02000:691||仮に盾があったところで、俺くらいの体格で大型魔物の突進は止められない。|Besides, even if it worked as a proper shield, I couldn't properly block a blow from a giant beast anyway with my build.
+seen02000:692||緑竜…|The green dragon...
+seen02000:693||あいつの攻撃は凄まじかった。|Its attacks were no joke.
+seen02000:694||いったいどうエディットすれば、まともに対抗できるのだろうか。|Just what kind of diet would I have to go on to keep up with something like that?
+seen02000:695||ストロー状の口から繰り出される、あの攻撃…|That weird attack that was like a straw from its mouth...
+seen02000:696||かいくぐってブレードが届く距離に接近するだけでも一苦労。|Just getting close to the thing while avoiding it sounds nearly impossible.
+seen02000:697||その上、接近戦に勝たねばならない。|And on top of that, I'd still have to beat it at close quarters.
+seen02000:698||下位と思われる黒犬でさえあのタフネスだ。|Even those black dogs were tough as hell, and they were probably lower-level beasts.
+seen02000:699||上位であるはずの緑竜は、ブレードで一撃したところでそう簡単には倒せまい。|I doubt I could do much with a few swings of my blade against the dragon.
+seen02000:700||向こうの攻撃は、一発でも致命傷と来た。|And every single one of its attacks would probably prove lethal to me.
+seen02000:701||ひどいゲームバランスだ。|That doesn't sound very fair.
+seen02000:703|Kotarou|「…クソゲーだな」|"...This is a crap game if I ever saw one."
+seen02000:704||その時、ひとつ閃いた。|But then, I suddenly have a revelation.
+seen02000:705||緑竜のストロー攻撃。|The dragon's straw attack...
+seen02000:706||あれをパクれないだろうか。|Could I steal it?
+seen02000:707||刺すことのできる鞭。擬似的な飛び道具といえる。|It was like a whip that functioned as a long-range attack.
+seen02000:708||体から切り離さなければオーロラは崩壊しない。|And as long as it remains attached to my body, my Aurora shouldn't fall apart.
+seen02000:709||硬化をどう防ぐか…|How can I prevent it from solidifying?
+seen02000:710||ブレードは形成時に俺の意識を参照している。|The form of the blade is influenced by my consciousness.
+seen02000:711||イメージが的確で、簡単なものであれば、構造体を作れるはず。|As long as I can vividly imagine it, I should be able to shape it however I wish.
+seen02000:712||銃のような複雑なものは無理でも、刃物やごく単純な仕組みなら…|Turning it into a complex mechanism like a rifle is beyond my abilities, but if we're talking about a simple cutting tool...
+seen02000:713||材質が硬い以上、まんまの鞭は無理だ。|I can't make it into a proper whip because of the way it hardens.
+seen02000:714||なら関節を作るか。|But what if I tried adding joints to it?
+seen02000:715||多関節のアームだ。|A long arm with many joints.
+seen02000:716||先端を針状にして、触腕みたいにして操れば…|If I made the tip sharp as a needle and used it like a tentacle...
+seen02000:718|Kotarou|「ええと」|"Umm..."
+seen02000:719||イメージしようとして、すぐに困難にぶちあたる。|I try imagining it, but I get stuck immediately.
+seen02000:720||自在に操れる多関節を実現するのは、簡単なことじゃない。|It's not easy to imagine functional joints that I can control at will.
+seen02000:721||関節を作れたとして、筋肉をどう再現したらいいのかわからない…|Even if I do figure out the joints, I have no idea when it comes to reproducing the muscle...
+seen02000:723|Kotarou|「だめじゃん…」|"Damn..."
+seen02000:725|Kotarou|「ああもうっ、この能力、すっげえ使いにくい！」|"Grrr... Why does this dumb power have to be so complicated?"
+seen02000:726||こんなんじゃ怪人に捕まったチビッコひとり助けられない。|I'd be unable to save a single kid from the jaws of a monster like this.
+seen02000:727||戦闘向けじゃねぇんじゃねぇの？|Maybe the stupid thing isn't even intended for use in combat.
+seen02000:728||バーベキュー用とかさ。|Maybe it's just a tool to prepare a good barbecue.
+seen02000:730|Kotarou|「いや待て…」|"No, wait..."
+seen02000:731||リボンは露出してからごく短時間、柔らかさをとどめている。|The ribbon remains limber for a couple of seconds right when I summon it.
+seen02000:732||その時間内でできることに限定したらどうだ？|What if I used it as whip within that timeframe?
+seen02000:734|Kotarou|「えーと…」|"Hmm..."
+seen02000:735||閃きそうで閃かない。|I feel like I'm close, but I haven't arrived at a perfect answer yet.
+seen02000:736||なんにせよ、今は感情抜きで頭を使っていたい。|In any case, I want to keep my mind occupied with something for now.
+seen02000:737||余計なことで悩んでしまわないように。|So I can keep my OTHER thoughts at bay.
+seen02000:739|Classmate|「…天王寺君」|"...Tennouji."
+seen02000:741|Kotarou|「ん？」|"Hm?"
+seen02000:742||昼休み、声をかけられた。|Someone addresses me during my lunch break.
+seen02000:744|Classmate|「一緒に学食に行かない？」|"How about grabbing some lunch at the cafeteria together?"
+seen02000:745||そいつがいつもつるんでいる数人の男子が、後ろで待機していた。|The group of friends he usually hangs with are lingering behind his back.
+seen02000:747|Kotarou|「俺もいいの？」|"You sure you want me to join?"
+seen02000:749|Classmate|「久しぶりに」|"It's been a while."
+seen02000:750||今日も仲間たちは姿を見せない。|None of my comrades are in school today, either.
+seen02000:751||誰とも馬鹿話をしない半日を過ごしていた。|Another half a day has passed without me getting the chance to fool around.
+seen02000:753|Kotarou|「えっと…いいよ、なんか邪魔しちゃって悪いし」|"Um... It's okay. I wouldn't want to impose on you guys."
+seen02000:755|Classmate|「邪魔なんかじゃないよ。仲間だって思ってるよ！」|"You wouldn't be! We all think of you as a friend, too!"
+seen02000:757|Kotarou|「えっ…と…」|"Ah... Mm..."
+seen02000:758||びっくりした。|That's surprising.
+seen02000:759||うまく反応できなくて、どもってしまった。|I falter, unsure how to react.

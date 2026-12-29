@@ -1,0 +1,300 @@
+seen01004:707||俺が立ち去ると。|As soon as I walk a certain distance away from the trash bin...
+seen01004:709|Cat|「シャー」|"Hisssss!"
+seen01004:710||さっきの凶暴猫がサンドイッチの残骸を漁りに向かっていた。|The wild cat quickly approaches it, looking for leftovers.
+seen01004:712|Kotarou|「…あいつ、常にシャーなんだな」|"...It doesn't look like it's planning to change its ways anytime soon."
+seen01004:713||シャー猫にも手を振ってやり、その場を後にした。|I wave goodbye to the hissing cat and leave.
+seen01004:716||学校へ向かう坂道。|I walk up the slope to school.
+seen01004:717||眼下には、緑まみれの街。|Below, a green town extends before my eyes.
+seen01004:718||他の街と比べたことなんて無いけど、ことさらに多い、緑。|I know no other towns to compare it to, but I'm pretty sure ours is greener than most.
+seen01004:719||特に、街を囲む山のほうなんか完全に緑一色だ。|Countless mountains covered with thick trees surround us on all sides.
+seen01004:720||小学校のころ『わたしたちの町』みたいな社会の授業で学んだところによると、あの辺は地域で管理されてる森らしい。|According to what I heard in elementary school, this area is part of an actual national forest.
+seen01004:721||人間の手で森の環境を守っているところ、ということらしい。|A place of natural beauty that humans work to preserve for a change.
+seen01004:722||夏になると、カブトやクワガタなんかを探しに行ったもんだ。|I used to venture out into these forests, looking for rhinoceros and stag beetles every summer.
+seen01004:723||思い出は美しい。|Those are beautiful memories.
+seen01004:724||ビバ、自然。|Viva la nature.
+seen01004:725||子供は虫採りに行かなきゃいけないと思う。|All kids should have to experience insect hunting at least once in their lives.
+seen01004:726||かしゃかしゃーとか、ああいうキモい動きのものに慣れておけば、Ｇ的な生物なんかにも、冷静に対処できたに違いない。|Once you get used to all the creepy things that bugs are capable of, you'd surely be able to calmly deal with anything else life throws at you, from aliens to a G-virus infection.
+seen01004:727||男の子が対処できないといけないよな、そういうのは。|After all, it's the man's role to take care of these things in most households.
+seen01004:728||飛び掛ってきても、『ふん』とひとことで叩き落せるのが理想だ。|I personally aspire to being able to swat anything in a single blow as soon as it draws near.
+seen01004:729||そして慣れる事のできなかった俺は今、割と虫の類が苦手なのだ。|Unfortunately, I missed the chance to get used to insects in my childhood, so I ended up being afraid of them.
+seen01004:730||『キャー！』とかなってしまう系の草食ダンシだ。|I'm the sort of guy who might even let out a scream at the sight of a particularly nasty specimen.
+seen01004:731||…虫とか、採りに行っても結局捕まえられなかったから。|...After all, I failed to catch a single bug when I went insect hunting.
+seen01004:733|Kotarou|「ん…」|"Hm...?"
+seen01004:734||がさ。|*rustle*
+seen01004:735||頭上で音がする。|I hear a rustling from above.
+seen01004:737|Kotarou|「？」|"...?"
+seen01004:738||…見上げるが、何もない。|I look up, but there's nothing there.
+seen01004:739||ふと視線を落とせば、木の根元にダンボールが落ちていた。|But when I look down, I see a box at my feet.
+seen01004:741|Kotarou|「なんじゃこりゃ？」|"What on earth?"
+seen01004:742||上に何かあるのか？|Is there something up there?
+seen01004:743||もう一度よく見ようと、木を見上げた。|I look at the tree again.
+seen01004:744||瞬間。|And just then...
+seen01004:746|???|「わああぁーーーーっ！？」|"AAAAAAAAAHHH?!"
+seen01004:747||がさがささぁーっ！|*rustle* *rustle* *rustle*
+seen01004:748||見上げた先で盛大な音がした。|Intense rustling reaches me from up above.
+seen01004:750|Kotarou|「うおっ！？　な、なんだっ？」|"Uoh?! J-Just what's going on here?!"
+seen01004:753|???|「い、いたた…」|"O-Oww..."
+seen01004:755|Kotarou|「うわぁ…」|"Whoa..."
+seen01004:756||女の子が天から降って来た…。|A girl fell from the sky.
+seen01004:757||服を見ると、うちの制服じゃない。他校の生徒だ。|She's wearing an unfamiliar uniform, so she probably belongs to a different school.
+seen01004:758||大変な事態だってのは思うけど、しばし思考が止まる。|I know the situation calls for a quick reaction, but my brain has frozen.
+seen01004:759||木漏れ日に、薄く高い葉擦れの音。|Sunshine filters through the gently rustling foliage.
+seen01004:760||ブロンドに近い髪の少女。|A girl with light-colored hair...
+seen01004:761||…が、漁師の網にかかった魚状態でもがいていた。|...is struggling in the branches like a fish trapped in a net.
+seen01004:762||詩的なのか漁師的なのかよくわからない。|I don't know if you can call this scene poetic at all, but...
+seen01004:763||いや、ていうか上から普通に落ちたんじゃないかこれ！？|Seriously, she literally fell from above.
+seen01004:765|Kotarou|「おーい、だ、大丈夫かあんたっ」|"Hey, are you all right up there?"
+seen01004:766||とりあえず声をかける。|I try calling out to her.
+seen01004:768|???|「あっ！」|"Ah!"
+seen01004:769||わたわたわた、と体を動かす。|She begins struggling harder.
+seen01004:770||木の枝がゆれるが、体勢は変わらない。|The branches around her shake, but her position remains unchanged.
+seen01004:771||身体が太い枝の隙間でＵの字にはまっていて、起き上がれないようだ。|It looks like she's gotten stuck with her back against a thick branch, and she can't find the proper leverage to raise herself out of the trap.
+seen01004:773|Female Student|「大丈夫じゃないみたいです…降りられません」|"I don't think I'm all right! I can't get down!"
+seen01004:775|Kotarou|「いや…」|"No, uh..."
+seen01004:776||あれだけ盛大に落下してきたんだから、怪我のひとつでもしていそうだが…。|I'm more concerned about her being injured after falling from that height.
+seen01004:778|Kotarou|「怪我は？」|"Are you hurt?"
+seen01004:780|Female Student|「枝で擦り切れて、あちこち痛いです～」|"I got scratched all over! It's really painful!"
+seen01004:781||大怪我はなさそうだ…。|That means I don't need to call an ambulance.
+seen01004:782||そう思うと、頭も冷静に動き始める。|Knowing that helps me finally calm myself down.
+seen01004:783||ともあれ、状況を見直すことにしよう。|That said, I have to reaffirm the current situation.
+seen01004:784||落ちてたダンボールは、上で引っかかってる女の子の物のようだ。|The box that almost fell on me most likely belongs to the girl up above.
+seen01004:785||ファンタジックな要素は無い、引越し業者のロゴが入ったありふれたもの。|It doesn't look like a magical item or anything, either. It has a logo of a well-known moving company printed on it.
+seen01004:786||不思議要素は皆無だった。|That's the first mystery solved. No supernatural happenings to see here.
+seen01004:787||女の子だって、天から降って来たわけじゃない。|The girl probably didn't literally fall from the sky, either.
+seen01004:788||坂の上から足を踏み外すか何かして落ちてきたんだろう。|More likely she tripped somewhere higher-up and tumbled down the cliff.
+seen01004:789||とはいえ、ガードレールはあるはずだし、何かよほどバランスを崩すことでもあったんだろうか。|That said, all the roads nearby are protected with guardrails. I have a hard time imagining how badly one would have to trip to go sailing over them.
+seen01004:791|Kotarou|「………」|"......"
+seen01004:792||落ちるか普通…？|I've never heard of it happening before, at least.
+seen01004:793||そういえば昔見たアメリカのアニメで、ダンプに吹っ飛ばされたキャラクターが荷物とともに豪快にぶっ飛んで、依頼主に届けるというものがあった。|This brings back a memory of an American cartoon I once saw where there was this guy that delivered parcels by being bounced around by a dump truck.
+seen01004:794||それにチャレンジしたんだろうか。|Maybe she was trying to imitate that?
+seen01004:795||びゅーんと飛んできて、|She'd jump up...
+seen01004:796||「ちわー、お届けものでーす！」|"Hello! You've got mail!"
+seen01004:797||と、着地と同時に配達完了。|...and deliver the box as soon as she landed.
+seen01004:798||うん、これは確かに早い。|Yeah, that does sound like it'd save a lot of time.
+seen01004:799||とすると、ダンプが突っ込んできたところに、|So, basically, she sat around and waited for a dump truck to pass by, and...
+seen01004:800||「ぅおぅりゃぁーーっ！　今がチャァーーンスッ！！」|"RAHH! Now's my chance!!"
+seen01004:801||とばかりに突っ込み、びゅーんとブッ飛ばされてここまでたどり着いたが、着地に失敗した…という感じか。|...jumped at it, getting sent flying towards her destination, but then failed to stick the landing and ended up in this predicament.
+seen01004:802||バッチリ、説明は通る。|That explains everything.
+seen01004:803||説明は通るが、それは普通死ぬのでやはり無い。|Except for the part where she'd probably be dead if that really happened.
+seen01004:804||アホな思考に区切りをつけ、再び目を上へ。|I put a stop to my dumb thoughts and refocus my attention on the girl.
+seen01004:806|Kotarou|「なんだってまた、こんな状況に」|"How did you get up there?"
+seen01004:808|Female Student|「落ちたんです～」|"I fell..."
+seen01004:810|Kotarou|「そうか…まあ、そうね」|"I see... Well, I guess that makes sense."
+seen01004:811||普通だ。|That's pretty normal.
+seen01004:812||落ちたんならしゃーないわな。|Nobody can resist the pull of gravity.
+seen01004:813||とりあえず動けないみたいだし、助けよう。|Anyway, it looks like she can't move by herself, so I have to figure out a way to save her.
+seen01004:815|Kotarou|「登って手ぇ貸してやるから、ちょっと待ってな」|"I'll climb up there and help you out. Just hold on for a sec."
+seen01004:817|Female Student|「あっ！」|"Ah!"
+seen01004:819|Kotarou|「ん？」|"Hm?"
+seen01004:821|Female Student|「ぱ、ぱんつ見たら怒りますよ！？」|"I-I'll be angry if you try to look up my skirt, okay?!"
+seen01004:824|Kotarou|「いや…別に見るつもりも無いけどさ…」|"Um... I wasn't planning on that..."
+seen01004:826|Kotarou|「ただ、その体勢でこの角度だとすでに危ういんだが」|"But I've got to break it to you... You're already in a bit of trouble on that account, what with lying upside down at that angle to the road."
+seen01004:828|Female Student|「わーっ！　わーっ！！」|"Wah! Wahh!!"
+seen01004:829||短いスカートのすそで隠そうと試みる。|She desperately tries to use her short skirt to cover herself.
+seen01004:830||…思うんだが、ジョシって連中は、何故そんなに見られたくないってのに、わざわざスカートを短く履くんだろうか。|It always puzzles me why girls wear such short skirts if they're so self-conscious about someone accidentally seeing underneath them.
+seen01004:832|Female Student|「こっち来るなら絶対見ないでくださいっ！」|"If you're really coming up, then please don't look at me!"
+seen01004:834|Kotarou|「見ないでって言われても、なんか登るとき上見たらそれでアウトじゃね？　という感じだ」|"I hear you, but I'm not sure if it's even possible to climb a tree without looking at what's above you."
+seen01004:835||木の根元に行ったら、まず間違いなく視界に入るだろう。|The moment I get closer to the trunk, I'll be seeing under her skirt whether I want to or not.
+seen01004:837|Female Student|「それでも見ないでくださいっ」|"Then don't look!"
+seen01004:839|Kotarou|「おいおいお嬢さん、じゃあどうしろって言うんだい」|"Um, then what do you propose I do, my dearest lady?"
+seen01004:841|Kotarou|「助けなくていい？」|"Would you rather I leave you there?"
+seen01004:843|Female Student|「だ、だめですっ、助けてくださいっ！　降りられませんからっ」|"N-No! Please save me! I can't get down by myself!"
+seen01004:844||考えてみる。|I think it over for a few moments.
+seen01004:845||なんという難題だ…。|This is quite a difficult problem to solve.
+seen01004:846||ためしにちょっと角度を変えてみる。|I try to move so that we're at different angles.
+seen01004:847||…あ、やべ、ちらっとピンクが見えた。|...Ah crap, I actually ended up seeing a flash of pink just now.
+seen01004:849|Kotarou|「なんかで隠せないか？」|"Do you have anything to cover yourself with?"
+seen01004:851|Female Student|「動けないから無理ですー」|"I can't even move!"
+seen01004:853|Kotarou|「じゃあつまり、上を見ずに、あんたもほぼ視界に入れずにこの木を登って救出しろと」|"So, basically, you want me to climb this tree and save you, but without looking where I'm going at all."
+seen01004:855|Female Student|「です！」|"Yes!"
+seen01004:857|Kotarou|「無理」|"Sorry, no can do."
+seen01004:859|Kotarou|「仕方ないから、俺は何も見なかったことにして通り過ぎることにする」|"I choose the option of passing on by and acting as though I haven't seen anything."
+seen01004:860||手をひらひらさせ、俺は背を向け歩き出す。|I wave her farewell and turn to leave.
+seen01004:862|Female Student|「あーっ！？　なんですかそれ冷たすぎませんかっ！？」|"Ahh!! Isn't that a bit mean?!"
+seen01004:864|Kotarou|「だって無理なんだからしゃーないだろ」|"It's 'cause you're asking for the impossible!"
+seen01004:866|Female Student|「それでも男ですかーっ！」|"And you still call yourself a man?!"
+seen01004:868|Kotarou|「それが助けてもらおうって人の態度か」|"Is that how you ask people for help?"
+seen01004:870|Kotarou|「まあ、俺は何も見てないから気にせず通り過ぎるよ…」|"Anyway, I haven't seen anything, so I'll be on my way."
+seen01004:872|Kotarou|「えろ紳士に見つかって『グッパン！（|"You can stay there, shaking in your boots as you imagine the possibility of a true pervert passing by and taking pictures of you in that position."
+seen01004:874|Female Student|「そ、そんなのいやです～っ」|"I-I don't want that!"
+seen01004:876|Kotarou|「おっと、何も見てないのに独りごと言っちまった。さて、モノ真似でもしながら歩くとしよう」|"Ah, I should really stop talking to myself. Well then, let's continue with an impression of someone."
+seen01004:878|Kotarou|「子供に混じってヒーローショウをみて、年甲斐も無く興奮する元総理の真似」|"There was this stage show I watched with a bunch of kids at a local park. I ended up totally entranced by the actor playing the former Prime Minister. Might as well do an impression of him."
+seen01004:880|Kotarou|「…あの、ネ、戦闘員が、ネ…お、ヒーロー！　この…組織を、ぶっ壊せ！！　感動した！！」|"Attention, all combatants! Oh, the heroes are here! Destroy... this evil organization! My, I am impressed!!"
+seen01004:882|Female Student|「ぷすーっ」|"Pfft."
+seen01004:883||あ、ウケてる。|Ah, she actually found it funny.
+seen01004:884||これまで誰一人としてウケることの無かったネタなのに。|That never worked on anyone else before.
+seen01004:886|Female Student|「い、いやっ、そんなことより男の子だったら助けるべきですっ」|"W-Well, that was funny and all, but as a boy, I think you should try to save me."
+seen01004:888|Kotarou|「見えてもいい？」|"Even if I end up seeing what's under your skirt?"
+seen01004:890|Female Student|「だ、だめですっ」|"N-No!!"
+seen01004:892|Kotarou|「じゃあ、グッパン！（ / ）」|"Well, you can look forward to begging for help from that pervert then."
+seen01004:894|Female Student|「わ、わかりましたからぁーっ！」|"P-Please! I get it already. I'm sorry!"
+seen01004:896|Kotarou|「よっと」|"Hmph."
+seen01004:897||無事救出を終える。|I get her down without much trouble.
+seen01004:899|Female Student|「はあ、助かりました…」|"Haah... You saved my life."
+seen01004:900||幸いなことに、本当に大した怪我はなかったようだ。|Luckily, it doesn't really seem like she's hurt at all.
+seen01004:901||…こいつ、頑丈すぎね？|...A bit robust for a girl, huh?
+seen01004:903|Kotarou|「で、なんでまたこんな状況に」|"So how exactly did you end up there?"
+seen01004:905|Female Student|「実は私、こう見えて転校生なんです」|"I might not look like it, but I'm a transfer student."
+seen01004:907|Kotarou|「へー」|"Good for you."
+seen01004:908||こう見えても何も、どう見ても転校生だ。|No matter how you look at her, she looks exactly like a transfer student.
+seen01004:909||じゃあ、うちに来るって言ってた転校生はこいつか。|Is she the one that was supposed to come to our class?
+seen01004:911|Female Student|「それが、この学校の位置がわからなくて…」|"I wasn't entirely sure where the school was located."
+seen01004:913|Female Student|「ようやく見つけてここまで歩いてきたんですが、疲れて荷物をガードレールに置いて休んでいたところ」|"And when I finally found it and decided to take a break, sitting down on the guardrail with my luggage..."
+seen01004:915|Female Student|「バランス崩して物の見事に落ちました…」|"...I lost my balance and ended up falling down the cliff."
+seen01004:917|Kotarou|「そりゃまた見事におマヌな…」|"That sounds like something from a slapstick routine."
+seen01004:919|Female Student|「う、うぅ…」|"Uhh..."
+seen01004:921|Kotarou|「いやあ、ドンマイ。そういうこともあらーな」|"Well, don't let it bother you. It could have happened to anyone."
+seen01004:922||快活な笑顔で慰めてやる。|I console her with a friendly smile.
+seen01004:925||「………」 / あ、赤面してる…。|Ah, her cheeks turned red.
+seen01004:926||怒ってるのか恥ずかしいのかは微妙なところだ。|I can't tell whether that's from anger or embarrassment, but...
+seen01004:928|Kotarou|「ってことは、午前中ずっと街をさまよってたのか」|"You spent all morning wandering around town, then?"
+seen01004:930|Female Student|「………」|"......"
+seen01004:932|Kotarou|「まあ、ドンマイ。そういうこともあるだろ」|"Well, don't let it bother you. It could have happened to anyone."
+seen01004:933||再び快活な笑顔で慰めてやる。|I give her another friendly smile.
+seen01004:935|Female Student|「うう…く、屈辱です…」|"Ugh... I-I'm a disgrace..."
+seen01004:937|Kotarou|「じゃ、行きますか」|"Well then, shall we go?"
+seen01004:939|Female Student|「はい？」|"Excuse me?"
+seen01004:941|Kotarou|「いや、学校」|"Aren't you going to school?"
+seen01004:943|Female Student|「あの、屈辱に打ち震えてるんですが」|"Um, I'm currently a bit busy trembling in shame."
+seen01004:945|Kotarou|「だから、ドンマイ」|"Sheesh. Like I said, don't let it bother you."
+seen01004:947|Female Student|「………」|"......"
+seen01004:949|Female Student|「え…あー、まあ、どんまい」|"Hm... Well... I guess you're right..."
+seen01004:951|Kotarou|「あ、これ荷物か」|"Is this your stuff?"
+seen01004:952||さっきのダンボールだ。|I point at the box that fell from the sky earlier.
+seen01004:953||こんなもんを抱えて街をさまよってたのか…。|Did she lug that thing all over town...?
+seen01004:954||ひとまず、持っていってやることにしよう。|I can probably carry it the rest of the way, at least.
+seen01004:956|Kotarou|「よっ…」|"Hm."
+seen01004:957||側面にある持ち手の穴に指をかけ、腰を上げる。|I slip my fingers into the handholds and lift it.
+seen01004:959|Kotarou|「………」|"......"
+seen01004:961|Kotarou|「………！？」|"...?!"
+seen01004:962||お、重い！？|It's insanely heavy!
+seen01004:963||それも半端な重さじゃねえ…！|I have to be imagining things...!
+seen01004:965|Kotarou|「ぐっ、ぐおおおぉぉぉおぉー…」|"Gh... Ghuoooooohhh!!"
+seen01004:966||どがぁっ。|*bam*
+seen01004:967||思わず取り落としてしまう。|It slides right out of my hands.
+seen01004:969|Kotarou|「………」|"......"
+seen01004:970||馬鹿な…。|No way.
+seen01004:971||もう一度、今度は下から抱えるように試してみる。|I try lifting it again.
+seen01004:973|Kotarou|「ぐっ、ぐおおおぉぉぉおぉー…」|"Gh... Ghuoooooohhh!!"
+seen01004:974||やっぱり重い。|What in the world is in there?
+seen01004:975||あっという間に腰が悲鳴を上げ始めた。|My back already hurts from the strain.
+seen01004:976||ためしに女の子に手渡してみる。|I try handing the cursed item to its owner.
+seen01004:978|Female Student|「？」|"...?"
+seen01004:979||平然とそれを受け取る。|She takes it from my hands like it weighs nothing.
+seen01004:981|Kotarou|「………」|"......"
+seen01004:982||いや、俺だってそう貧弱なつもりはないんだけど。|Um, I'm not actually super weak or anything. I swear.
+seen01004:984|Female Student|「あの～？」|"Uh...?"
+seen01004:986|Kotarou|「ちょいまち」|"One sec."
+seen01004:987||ためしにさっきの木にぶら下がり、懸垂をしてみる。|I dangle myself off the tree branch from earlier and do a few pull-ups.
+seen01004:989|Kotarou|「ふっ、ふっ」|"Phew."
+seen01004:990||軽快だ。|I barely broke a sweat.
+seen01004:991||むしろ腕力は強いほうだと思う。|My muscle strength should be above average, if anything.
+seen01004:992||とすると、なんかの間違いだ。|As such, that whole thing with the box has to be some kind of mistake.
+seen01004:993||これは女の子が細腕で持ち上げて、数時間さまよっていられる重さのダンボールなわけだから。|It's absolutely impossible that a girl that thin could lug that monster around town for several hours.
+seen01004:995|Female Student|「なにしてるんですか？」|"What are you doing?"
+seen01004:997|Kotarou|「確認だ」|"Just confirming something."
+seen01004:999|Female Student|「意味がわかりません」|"I'm not sure I understand."
+seen01004:1001|Kotarou|「よし、じゃあいこうか」|"Okay, let's go."
+seen01004:1002||ダンボールを受け取る。|I take the box off her hands.
+seen01004:1003||ずしぃっ。|Oh.
+seen01004:1005|Kotarou|「ぐっ、ぐおおおぉぉぉおぉー…」|"Gh... Ghuoooooohhh!!"
+seen01004:1006||やっぱり重い…！！|It's heavy as hell...!!
+seen01004:1008|Female Student|「あのー」|"Um..."
+seen01004:1010|Kotarou|「なんだいお嬢さん」|"What is it, young lady?"
+seen01004:1012|Female Student|「努めて冷静に振舞おうとしてるのはわかりますけど、顔真っ赤で血管浮いてます」|"I know you're trying your best to act cool, but your face is all red, and I can see veins popping out."
+seen01004:1014|Kotarou|「照れてるのさ」|"I'm just shy around girls."
+seen01004:1016|Female Student|「血管は浮かないと思います」|"I don't think blushing makes your veins do that."
+seen01004:1018|Female Student|「重いんですか？」|"Is it too heavy for you?"
+seen01004:1020|Kotarou|「女の子が細腕で持ち上げて、数時間さまよっていられる程度の重さのダンボールが重いはずがないだろう」|"There's no way a box that a girl carried all over town for hours could be too heavy for me!"
+seen01004:1022|Female Student|「腕、プルプルしてますけど」|"Your arms are shaking."
+seen01004:1024|Kotarou|「武者震いさ…」|"I'm just excited to get back to school."
+seen01004:1026|Female Student|「いや、私持ちますよ？　力強いですし」|"Um, I can carry it myself. I'm pretty strong, you know."
+seen01004:1028|Kotarou|「冗談じゃない…！！　細腕の女の子に荷物持たせて自分は手ぶらで歩くなんて…」|"Don't even joke! I couldn't possibly walk empty-handed next to a girl carrying such a huge box!"
+seen01004:1030|Kotarou|「俺の男の子としてのプライドがゆるさない…！！」|"My pride as a man... will not allow it...!!"
+seen01004:1031||妙な使命感に駆られつつ応える。|I feel an odd sense of purpose overtake me.
+seen01004:1033|Female Student|「いや…たいそう盛り上がってますけど、あまり落とされても困りますし」|"Uh, I appreciate the sentiment, but I'm worried you might drop it."
+seen01004:1035|Kotarou|「任してくれ…心配はいらない…！！」|"Just trust me! I can handle it myself!"
+seen01004:1037|Female Student|「あの、すでに任せるのが大心配です」|"But I'm really starting to get worried about my stuff."
+seen01004:1039|Female Student|「いいから持ちますから」|"Just let me have it back, okay?"
+seen01004:1041|Kotarou|「ええぇー…」|"Huh?!"
+seen01004:1042||ぐいぐいと箱を引っ張られる。|She begins pulling the box out of my hands.
+seen01004:1043||こっちとしてもそういうわけにはいかない。|But I can't back down.
+seen01004:1044||だって、かっこ悪いじゃん。|There are limits to how uncool I can allow myself to be.
+seen01004:1046|Female Student|「む」|"Mh..."
+seen01004:1047||ぐい。|*yank*
+seen01004:1048||引っ張られる。|I feel the box start to leave my hands.
+seen01004:1049||俺はそれに抵抗。|But nonetheless, I stand my ground.
+seen01004:1051|Female Student|「むむ…」|"Mhhh..."
+seen01004:1052||ぐいぐいぐい。|*yank* *yank* *yank*
+seen01004:1054|Female Student|「いいからっ、渡してくださいっ！！」|"Seriously, give it back!!"
+seen01004:1055||キレ気味に力を込めると。|She's starting to get mad.
+seen01004:1056||ばり。|*rip*
+seen01004:1058|Kotarou|「あ」|"Ah."
+seen01004:1059||ダンボールが破けた。|The box tears apart.
+seen01004:1061|Female Student|「わっ…」|"Wahh!"
+seen01004:1062||身体のバランスを崩し。|The girl loses her balance.
+seen01004:1064|Female Student|「わあぁぁぁーーっ！！！！」|"WAAAAAAAAAAHHH!!!"
+seen01004:1065||どさぁっ！|*trip*
+seen01004:1066||ゴロゴロごろごろがっしゃーーんっ！！！|*roll* *roll* *roll*
+seen01004:1067||盛大に坂を転げ落ちていった…。|She tumbles down the slope.
+seen01004:1069|Kotarou|「や、やばいやばいっ」|"O-Oh my god."
+seen01004:1070||ガードレールに突っ込んでそのまま下に落ちていった…！|She hits the guardrail and sails over the side!
+seen01004:1071||あわてて駆け寄る。|I dash after her.
+seen01004:1073|Kotarou|「おーいっ、えーと、転校せーっ！」|"Heeey, um... Ms. Transfer Student!!"
+seen01004:1074||声を掛ける。|I call out to her.
+seen01004:1076|Female Student|「い、いたいです～」|"I-It hurts..."
+seen01004:1077||返事があった。生きているようだ。|I receive a reply. It seems like she isn't dead, at least.
+seen01004:1078||見れば、また木に引っかかっていた。|I look around and find her stuck in a tree again.
+seen01004:1079||２回続けてとは、運のいいやつだ…。|Two times in a row... Talk about luck.
+seen01004:1080||いや、根本的には悪いかもしれない。|Though, on second thought, she's probably pretty unlucky overall.
+seen01004:1082|Female Student|「何てことするんですかこの人でなしーっ！」|"How could you do that?! You monster!"
+seen01004:1083||糾弾される。|Looks like she's decided to blame me.
+seen01004:1085|Kotarou|「え、いや…」|"Huh? Uh..."
+seen01004:1086||俺、悪い？|Is this my fault?
+seen01004:1087||ていうか、とりあえず無事な様子だ。|Well, at least she doesn't look seriously hurt.
+seen01004:1089|Female Student|「って、わぁあぁーっ！」|"Huh? Waaaahh!!"
+seen01004:1090||とか思ってたら落ちた。|Maybe I spoke too soon.
+seen01004:1091||ばさささっ、と盛大な葉擦れの音が響く。|She falls again, causing the tree branches to trickle down below me.
+seen01004:1093|Kotarou|「うわぁ…」|"Whoa..."
+seen01004:1094||なんかもう、そう漏らすしかない。|I'm at a loss for words.
+seen01004:1095||^|Then, all of a sudden...
+seen01004:1096||ふと。 / ぱーぷーぱーぷー、と騒がしいサイレンを鳴り響かせて、救急車が急行して来た。|I hear the sound of a siren, and an ambulance ascends the slope.
+seen01004:1098|Emergency Responder|「キミっ、大丈夫かねっ」|"Are you all right over there?!"
+seen01004:1100|Female Student|「え？　いや、まあ」|"Huh? Ah, yes. More or less."
+seen01004:1102|Emergency Responder|「たまたま通りかかってよかったよ！　さあ急いで病院へ！！」|"Thank goodness we were passing by! Come on, we'll bring you to the hospital!"
+seen01004:1104|Female Student|「あああのっ、大丈夫ですからっ」|"Um, w-wait, no! I'm perfectly fine!"
+seen01004:1106|Emergency Responder|「あの高さから落ちて大丈夫なわけないだろう！　おい、担架だっ」|"You can't possibly be fine after falling from that height, missy! Hey, hurry up and bring out that stretcher!"
+seen01004:1108|Female Student|「って、えええええーーっ！？」|"Wait! Huhhh?!"
+seen01004:1109||救急隊員たちはものすごく手際よく転校生を担架に乗せ、救急車に収容する。|The medics fasten the transfer student to the stretcher in the blink of an eye before stuffing her into the ambulance.
+seen01004:1111|Female Student|「だから大丈夫ですってばあぁぁあぁーーーっ！」|"Hey! Like I said, I'm okay! Listen to me!!"
+seen01004:1112||ぱーぷーぱーぷー…。|*wee-oo* *wee-oo*
+seen01004:1113||ドップラー効果なサイレンの音を残し、救急車は走り去っていった。|The ambulance drives off, its sirens lingering for a while due to the Doppler effect.
+seen01004:1115|Kotarou|「………」|"......"
+seen01004:1116||ぽかーん、とする以外無い。|I can do nothing else but absentmindedly stare at the road after them.
+seen01004:1118|Kotarou|「………」|"......"
+seen01004:1120|Kotarou|「嵐のような転校生だったな…」|"That transfer student sure came and went like a storm."
+seen01004:1121||さすが、転校生は事件を引き起こしてくれる。|But then again, it's the role of transfer students to upset the natural order of things.
+seen01004:1122||ちなみにさくらんぼだった。|Her panties had a cherry pattern on them, by the way.
+seen01004:1123||いや、なんだかんだでぱんつは見えてたから。|It was pretty much impossible not to see them in that situation.
+seen01004:1124||まあ、あの年の女の子にしては子供っぽい。見られたら恥ずかしいのも頷ける。|That pattern may have been a bit on the embarrassing side for her age, so it was no wonder she was dead set against them being seen by anyone.
+seen01004:1125||しかし…。|However...
+seen01004:1127|Kotarou|「大丈夫かあれ…」|"Can she really be okay after all that...?"
+seen01004:1128||緊張感はほとんど無いが、それでも坂道から約二回は落ちているわけで、普通だったら大怪我だ。|Her attitude caused me to overlook it, but she really did fall down two cliffs. That could have easily killed an average person.
+seen01004:1129||まあ、それでも連れてかれたのが救急車だから、大丈夫だろうけど…。|That said, she left in an ambulance, so there's nothing else I really could have done.
+seen01004:1130||なんか、頑丈そうだったし。|And she gave off the impression of being pretty... robust, anyway.
+seen01004:1132|Kotarou|「よし」|"Alrighty then."
+seen01004:1133||気を取り直して、坂道を登る。|I shift gears and ascend the slope.
+seen01004:1134||用務員室で台車を借りて、再び坂道へ。|When I get back to the school, I borrow a cart from the janitor's room.
+seen01004:1136|Kotarou|「まあ、そのままにしておくわけにもいかないしな」|"I can't just leave her stuff lying on the ground, at least."
+seen01004:1137||ダンボールを台車に載せ、引き返す。|I move the box onto the cart and turn back the way I came.
+seen01004:1138||幸い破れたのは取っ手の周辺だけのようだ。|Luckily, only the handles got torn off.
+seen01004:1139||ここを掴んで運ぶとまた破れそうだし、台車を持ってきたのは大正解だろう。|It would have been bad if I ended up tearing the box further by trying to lift it, so using a cart was truly a smart decision of mine.
+seen01004:1141|Kotarou|「むむ…やっぱ、重いぞ」|"Mh... Still, I can't believe how heavy it is."
+seen01004:1142||坂道だとふらつくなあ。|Gravity fights against me as I ascend the slope.
+seen01004:1143||そういや、中身はなんだろう。|What's inside this box anyway?
+seen01004:1144||でも、のぞくのはプライバシーの侵害です。|Not like I'll violate her privacy and peek, though.
+seen01004:1145||俺はそういう不正はしない性質だ。|I try to avoid that kind of thing as best as I can.
+seen01004:1146||気になるけど、それでも黙って届けてやるのが正しい人の道ってやつだろう。|Although curious, I know that returning it to her with no questions asked is only the right thing to do.
+seen01004:1147||がらごろー、と台車を押して学校へ戻る。|I push the cart up the slope all the way to school.
+seen01004:1148||廊下まできてふと気付く。|But a natural question occurs to me as I reach the first-floor corridor.
+seen01004:1149||これ、どこに置いといたらいいんだろ。|Where am I supposed to leave this box, anyway?

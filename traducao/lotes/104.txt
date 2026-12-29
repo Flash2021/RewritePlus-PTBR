@@ -1,0 +1,300 @@
+seen01106:2224||ときたま水を口にするばかりで、ほとんど口を開かない。|Outside of occasionally sipping their water, they've barely opened their mouths for the last half an hour.
+seen01106:2225||しばらくは平気だろうが、着実に疲労は蓄積されていく。|They'll probably be okay for a while longer, but fatigue will keep building up.
+seen01106:2226||時間は…まだ３時だ。|It's only 3 p.m.
+seen01106:2227||スタートしてから、２時間くらいしか歩いていない。|Not even two hours have passed since we started.
+seen01106:2229|Kotarou|（１０時間も彷徨っていた気がするな…）|(It feels like we've been wandering for at least ten hours, though.)
+seen01106:2230||蒼く翳る森の時間は、まとわりつくようにゆっくり流れる。|Time in this lush jade forest seems to slow to a crawl.
+seen01106:2231||マッピーによると、予定のポイントまではあと一息といったところだ。|According to Mappie, we're only a short distance away from our destination.
+seen01106:2232||全体的には、今回のオリエンテーションは実に順調。|It seems to be functioning perfectly fine so far.
+seen01106:2234|Akane|「…ああ、天王寺」|"Haah... Tennouji."
+seen01106:2235||疲れた声が呼ぶ。|Akane addresses me in a tired voice.
+seen01106:2237|Akane|「地図をもってこっちに来てちょうだい」|"Bring the map over here."
+seen01106:2239|Kotarou|「横柄な…」|"Your wish is my command, princess."
+seen01106:2240||とは思うが、今は体を動かしたくないのだろう。|I made fun of her, but I understand why she doesn't want to move right now.
+seen01106:2242|Kotarou|「はい、どうぞ」|"Here you go."
+seen01106:2244|Akane|「伝えるのを忘れていたけど、このあたりはもう立ち入り禁止区域なのよ」|"I forgot to mention it before, but the area we're in is off limits to the public."
+seen01106:2246|Kotarou|「は？」|"Huh?"
+seen01106:2248|Akane|「立ち入ってはいけない土地」|"You are not legally allowed to step on this soil."
+seen01106:2250|Kotarou|「え、まじで？」|"Huh? Seriously?"
+seen01106:2252|Akane|「ちょうどこのあたりからね」|"It starts right around here."
+seen01106:2253||朱音の指が、地図上に見えない国境線を引く。|Akane draws an invisible line on the map with her finger.
+seen01106:2255|Akane|「すでに公有林だわ。実質、林野庁ではなく風祭市の管理下にあるけれど」|"This is a government-owned forest, though it belongs to Kazamatsuri, not the Forestry Agency."
+seen01106:2257|Kotarou|「じゃこれ…犯罪行為？」|"Are we... literally breaking the law here?"
+seen01106:2259|Akane|「手を回して、許可を取ってあるわ。学校の課外活動という名目でね」|"I managed to secure permission before we left. This is officially an extracurricular activity of our school."
+seen01106:2261|Kotarou|「く…」|"Kh..."
+seen01106:2263|Kotarou|「国に顔が利くんだ！」|"I can't believe your influence extends to the actual government!"
+seen01106:2265|Akane|「声が大きい！」|"Don't shout!"
+seen01106:2266||少し離れた場所で、静流たちが怪訝そうな顔でこっちを見ていた。|Sizuru looks at us with a puzzled expression from further away.
+seen01106:2268|Kotarou|「…すいあせん」|"...My bad."
+seen01106:2270|Akane|「おまえ以外には聞かれたくない。声は気をつけて」|"I don't want others to hear this, so keep it down."
+seen01106:2271||そういう態度が壁を作ることになるんじゃないかなぁと思いつつ、頷く。|This is exactly what's building the wall between her and the others, but I nod for now.
+seen01106:2273|Akane|「別にたいしたコネではない。国有林といっても、特に厳密に管理されているわけじゃなし」|"It's not as significant as you think. This forest may be under the city's jurisdiction, but no one's really paying too much attention to it."
+seen01106:2275|Akane|「…もう少し上流となると、話は別だけれどね」|"...It's not like the area further upstream, at the very least."
+seen01106:2277|Akane|「とにかく、そのことだけは知っておきなさい。記事にする際、私たちの足場が崩れないようにしなければならない」|"In any case, be wary of this as you write your article, and make sure not to blow our cover."
+seen01106:2279|Kotarou|「うっわー、書きにくぅい…」|"Uh... I don't have a clue how I'm supposed to do that."
+seen01106:2281|Akane|「承諾を取ったとはいえ、極端に批判的な記事であれば、後々問題になるでしょうね」|"I might have received permission, but if the article contains something unfavorable to the parties responsible for this forest, it might become a problem."
+seen01106:2283|Akane|「だからこれから先、何を見たとしても、感情に流されることなく行動なさい」|"As such, regardless of whatever we encounter after this point, make sure not to let your emotions cloud your judgment."
+seen01106:2285|Kotarou|「はい…」|"Okay..."
+seen01106:2286||釘を刺されてしまった。|She went out of her way to make this as clear as possible.
+seen01106:2288|Kotarou|（俺も報道規制を受けるほどのジャーナリストになったか…）|(Who knew I'd become a censorship-worthy journalist in such a short time?)
+seen01106:2289||ちょっとイイ。|It makes me feel good about myself.
+seen01106:2291|Kotarou|「でも森の入口付近は立ち入り禁止ってわけじゃないですよね？」|"But the areas near the town aren't forbidden to enter, right?"
+seen01106:2292||子供の頃から（小鳥なんか今も）遊びまくりだ。|I hung around that forest all the time when I was a kid, and Kotori is still doing it now.
+seen01106:2294|Akane|「ええ、あのあたりは自然公園扱いで開放されているから」|"Yeah, they're treated as a public nature reserve."
+seen01106:2296|Kotarou|「いきなり立ち入り禁止って言われてもわからないですよね」|"I wonder how many people even know you can't go beyond a certain point."
+seen01106:2298|Akane|「気付かなかったでしょうけど、旧陸軍の境界標石が設置されていたのよ。それがほぼ、禁止地域の指標となっていてよ」|"You probably didn't notice, but there's an old army boundary marker telling you where to turn back."
+seen01106:2300|Kotarou|「気付かなかった…」|"I sure didn't..."
+seen01106:2302|Akane|「知らせなかったのよ。写真でも撮られたら困るから」|"I didn't tell you when we passed it. I didn't want you taking any pictures of it."
+seen01106:2304|Kotarou|「えーと…」|"Umm..."
+seen01106:2306|Kotarou|「俺たち今、知らないうちにやばいことに関わろうとしてるってこと？」|"Are you trying to say we're inadvertently sticking our noses into something dangerous?"
+seen01106:2307||会長の言葉のひとつひとつから、ある種の警戒…念押しを感じていた。|I can feel some kind of wariness in Prez's words.
+seen01106:2309|Akane|「…そこまでは言わないけど、一般論よ。下手に藪をつつくことはないでしょう」|"...I wouldn't go that far. I'm just telling you to be careful."
+seen01106:2311|Akane|「それにもし誰かに遭難でもされたら、口を利いた私にも面倒なことが押し寄せてくるじゃない」|"Not to mention that if any one of you goes missing, I'll end up taking the full brunt of the blame for having arranged this excursion."
+seen01106:2312||それが本音か…|I bet that's the main reason, actually.
+seen01106:2314|Kotarou|「ならどうして最初に却下しなかったんです？」|"Then how come you didn't reject this plan from the start?"
+seen01106:2316|Akane|「…そこまでの問題ではないからよ」|"...It wasn't a big enough issue to go that far."
+seen01106:2318|Kotarou|「立ち入り禁止ねぇ。環境保護とか、そういう理由で？」|"Forbidden to enter, huh... What's their reasoning? Protecting the natural environment or something?"
+seen01106:2320|Akane|「…と、なっているわね」|"...Officially, at least."
+seen01106:2321||理解できる話だ。|I can understand that.
+seen01106:2322||風祭はとにかく何でもエコ思想なのだ。|Kazamatsuri, as a city, always has its main focus on preserving the ecology of the surrounding areas.
+seen01106:2324|Kotarou|「そのわりには、街は木造建築ばっかですよね」|"And yet, most of our houses are built of wood..."
+seen01106:2326|Kotarou|「やべぇ、風祭市政府の暗部に触れてしまったかも…」|"Aw, crap... I feel like I just peeked behind the scenes of Kazamatsuri's government."
+seen01106:2328|Kotarou|「会長、俺政府に消されちゃうかも」|"Prez, what do I do if they send assassins after me?"
+seen01106:2330|Akane|「…おまえは環境保護と森林保護を混同しているのね」|"...You seem to be confusing environmental protection and forest conservation."
+seen01106:2332|Akane|「木材を効果的に利用することで、温暖化防止に貢献できるのよ」|"Using materials made of wood is actually highly recommended to avoid global warming."
+seen01106:2334|Akane|「十分に二酸化炭素を吸った木材を、燃料にしたり枯れさせるままにするより、木材として長期間地上に留めておく方が温室効果ガスを減らせるのよ」|"Rather than using carbon-rich trees for fuel or letting them rot, it's actually more beneficial to have them stay on the surface of the earth for as long as possible."
+seen01106:2336|Kotarou|「ん、どういうことで？」|"What do you mean?"
+seen01106:2338|Akane|「シンプルに理解なさい。二酸化炭素が一定量、環境から取り除かれるじゃない」|"It's a simple equation. Just subtract the amount of carbon that a tree contains from the atmosphere."
+seen01106:2340|Kotarou|「…」|"......"
+seen01106:2342|Kotarou|「あ、そうか…」|"Ah, I see..."
+seen01106:2344|Akane|「利用することで環境保全に寄与するのだから、年ごとの生産量を下回る範囲で木材を利用している限り、極めて有益よ」|"Using wood actually helps the environment, so as long as you don't gather it faster than it can grow, it's extremely beneficial in multiple ways."
+seen01106:2346|Kotarou|「はー、なるほど」|"I see."
+seen01106:2347||会長ってけっこう解説好きだよな。|Akane really likes explaining things.
+seen01106:2348||話し好きなら、もっと交流すればいいのにな、としみじみ思う。|Which again brings up the question of why she avoids associating with other people.
+seen01106:2350|Akane|「ただ単にひとつの問題を力で制御しようとしても、事態は改善されないということね。愚かだわ」|"In other words, you won't improve your situation by trying to forcefully control one factor causing it. It's beyond foolish."
+seen01106:2352|Kotarou|「オロカっすか」|"Beyond foolish, you say..."
+seen01106:2354|Akane|「蒙昧よ」|"The pinnacle of ignorance."
+seen01106:2356|Akane|「システムは全て繋がっている。調整とは、全体を見渡す高い視点がなければ成立しないわ」|"A system consists of a plethora of connected factors. If you want to regulate it, you have to look at it from a broader perspective."
+seen01106:2358|Kotarou|「難しいもんすね」|"Sounds complicated."
+seen01106:2360|Akane|「…だから人類もこの私によって調整されなければならないわね」|"...Which is why mankind should be regulated by me."
+seen01106:2362|Kotarou|「危険思想来た！」|"And now we've plunged straight into dangerous territory!"
+seen01106:2363||さらに進んでいくと。|We walk for a while longer.
+seen01106:2366|Sizuru|「…コタロー」|"...Kotarou."
+seen01106:2368|Kotarou|「ん、どした」|"Hm? What is it?"
+seen01106:2370|Sizuru|「へんなにおいがする」|"There's a strange smell."
+seen01106:2372|Kotarou|「え…いつ？」|"Huh? When did you smell it?"
+seen01106:2374|Sizuru|「今」|"Now."
+seen01106:2375||鼻で息を吸ってみる。|I take a deep whiff.
+seen01106:2377|Kotarou|「別にしないが？　普通に、森の生っとした空気じゃん」|"I'm not smelling anything out of the ordinary. Just the thick aroma of a live forest."
+seen01106:2379|Sizuru|「いや、すこしだけ、へん」|"No... It's a little bit... strange."
+seen01106:2381|Kotarou|「そーかあ？」|"Really?"
+seen01106:2383|Kotarou|「なあ、そのあたり異臭する？」|"Hey, do you smell anything strange?"
+seen01106:2385|Kotori|「…んー、わからん」|"...Hmm. I can't say."
+seen01106:2387|Chihaya|「植物の匂いしかしないですけど」|"I can only smell the plants."
+seen01106:2389|Lucia|「静流はそのあたり鋭いからな。嘘は言ってないだろう」|"Sizuru has very keen senses when it comes to stuff like this, so I'd trust her opinion."
+seen01106:2391|Lucia|「…ヘンというのは、具体的には説明できないか？」|"Can you explain why it's weird, exactly?"
+seen01106:2393|Sizuru|「………」|"......"
+seen01106:2394||困っている。|Looks like she's struggling to find the words.
+seen01106:2396|Sizuru|「こう…」|"It's..."
+seen01106:2397||身振りをまじえた説明を試みる。|She attempts to explain, additionally relying on gestures to help get her point across.
+seen01106:2399|Sizuru|「もわっとしていて」|"It's fluffy, and..."
+seen01106:2401|Sizuru|「それでいてぬめふっとしており」|"...squishy at the same time."
+seen01106:2403|Sizuru|「なおかつぺふりっという感じ」|"On top of that, it's kind of pointy."
+seen01106:2405|Kotori|「日本語でお願いしたいな…」|"Uh, I'd rather have the explanation in plain Japanese..."
+seen01106:2407|Sizuru|「………」|"......"
+seen01106:2409|Kotarou|「全然わからん。というか静流、擬音語と擬態語ごっちゃになってるだろ」|"I've got no idea what any of that is supposed to be. I'll buy you a dictionary when we get back home, Sizuru."
+seen01106:2411|Sizuru|「………」|"......"
+seen01106:2412||しょんぼりする。|Sizuru's shoulders sag.
+seen01106:2414|Kotarou|「…ん、まあ静流のいいところは他にいっぱいあるから、良しだ」|"Hey, you might not be good at some things, but you more than make up for it by being great at others."
+seen01106:2416|Sizuru|「…それほどでも」|"...I'm not that great."
+seen01106:2418|Lucia|「寛大な処置だな」|"You're pretty lenient with her."
+seen01106:2420|Kotarou|「静流は誉めて伸ばすしかない…」|"Sizuru grows when you praise her."
+seen01106:2422|Chihaya|「天才肌っぽいですもんね」|"Yeah, she does come off like some type of genius."
+seen01106:2424|Akane|「で、異臭というのは？」|"So what are we going to do about that smell?"
+seen01106:2425||朱音も立ち止まって、こちらの結論を待っていた。|Akane stops with all of us and urges me to make a decision.
+seen01106:2427|Kotarou|「なんかするらしいですけど…よくわかりません」|"Yeah... She's apparently the only one who can smell it, so I dunno what to do."
+seen01106:2429|Lucia|「異臭とは違うんだが、ひとついいか？」|"It's not about the smell, but I'd like to mention something else."
+seen01106:2431|Lucia|「辺りの植物が枯れてきてる気がしないか？」|"Don't you get the sense that the plants around us are looking more withered the further we go?"
+seen01106:2432||言われて気付いた。|Now that she mentions it...
+seen01106:2433||濃厚な緑の風景には、点々と枯色が目立つようになった。|I can spot some gray mixed into the scenery that was completely lush and green just moments ago.
+seen01106:2435|Kotori|「もうそろそろ冬だね」|"It's almost winter."
+seen01106:2437|Chihaya|「あ、ちょっと匂い、してきてません…？」|"Ah, I think I can smell something, too."
+seen01106:2439|Kotarou|「うん、してるね。静流が言ってたのはこれだったんだな」|"Yeah, I think I can, too. Is this what you were talking about, Sizuru?"
+seen01106:2441|Sizuru|「うむ」|"Yeah."
+seen01106:2443|Lucia|「…これは」|"This is..."
+seen01106:2444||例えようもない、ツンと来る臭い。|An unpleasant, hard-to-describe stench assails our noses.
+seen01106:2445||不快な臭気が、川下から漂ってきていた。|It seems to be coming from further downstream.
+seen01106:2447|Kotarou|「あまりいい感じはしないな、正直…」|"I can't say I'm a fan of this smell."
+seen01106:2448||まだ強くはないが、よからぬ臭いだった。|It's not that strong yet, but I have a bad feeling about it.
+seen01106:2449||本能が不安を訴えかけてくる。|My instincts are telling me to be wary.
+seen01106:2450||こういう感覚には、従った方がいい。|And they rarely betray me.
+seen01106:2452|Akane|「…どうするの天王寺、引き返す？」|"...What are we going to do, Tennouji? Turn back?"
+seen01106:2454|Kotarou|「うーん…」|"Hmm..."
+seen01106:2455||危険とは断定できないが、女の子がいる以上、無茶はできない。|I can't determine whether it's dangerous or not, but with the girls following me, I can't afford to be too reckless.
+seen01106:2457|Kotarou|「今日はひとまず…」|"Well, for today..."
+seen01106:2459|Sizuru|「………！！」|"...!!"
+seen01106:2461|Kotori|「どうしたの？」|"What is it?"
+seen01106:2463|Sizuru|「魔物！」|"A monster!"
+seen01106:2465|Sizuru|「おるとろすがあらわれた…！」|"Orthrus has appeared!"
+seen01106:2466||だっ、と駆け出す。|Sizuru breaks into a dash.
+seen01106:2468|Lucia|「ちょっと待て、静流！」|"Wha― Wait! Sizuru!!"
+seen01106:2469||ルチアが追う。|Lucia runs after her.
+seen01106:2470||残り、取り残される。|The rest of us remain frozen in place.
+seen01106:2472|Chihaya|「ま、魔物？」|"A-A monster?"
+seen01106:2474|Kotori|「タヌキとか？」|"Like a tanuki?"
+seen01106:2476|Kotarou|「…獣の類だろうな」|"...I bet she spotted some animal."
+seen01106:2477||静流らしいっちゃらしいが。|That sounds very much like something Sizuru would do.
+seen01106:2479|Akane|「どうするの？」|"What are we going to do?"
+seen01106:2481|Kotarou|「追いかけなきゃ！」|"We've got to follow them!"
+seen01106:2482||静流とルチアは速かった。|Sizuru and Lucia are fast as hell.
+seen01106:2483||静流の足は速いとは思っていたけど、それでも信じられないほど速かった。|I knew Sizuru could run, but this is getting kind of insane.
+seen01106:2485|Kotarou|（嘘だろ…全力の俺より速いなんてこと、あるか？）|(You've gotta be kidding me... She can't possibly be faster than me at my full strength.)
+seen01106:2486||だけど事実、どんなに走っても静流に追いつけない。|Still, no matter how hard I run, I can't catch up to her.
+seen01106:2487||俺だって体力的に劣っているわけじゃない。|Nobody's ever accused me of being slow.
+seen01106:2488||運動部に誘われたことだってある。|I was even invited to join the track and field club.
+seen01106:2489||そんな俺より速いって…|If she's outrunning me, then...
+seen01106:2490||男女の運動能力差を無視している。|It shakes the very concept of the physical difference between men and women.
+seen01106:2491||ふざけていた。|This is like a bad joke.
+seen01106:2492||すでにふたりの背中も見えない。|I've lost sight of their backs already.
+seen01106:2494|Kotarou|「ジーザス…だめだこりゃ…」|"Geez... I can't catch up..."
+seen01106:2495||追跡を断念する。|I give up on tracking them down.
+seen01106:2496||もはや気配も手繰れない。|I can't even sense their presence anymore.
+seen01106:2498|Kotori|「こ、瑚太朗…君…っ」|"K-Kotarou...!"
+seen01106:2499||その場に停止していると、小鳥たちが息せき切らして追いついてきた。|Kotori and the others eventually catch up after I stop.
+seen01106:2501|Kotarou|「悪い悪い、ついカッとなって」|"I'm sorry... I lost control there."
+seen01106:2503|Kotori|「はやーい！」|"You're too fast!!"
+seen01106:2505|Kotarou|「でもあのふたり、もっと速かったよ」|"They were even faster than me."
+seen01106:2507|Kotori|「え、うそん」|"Huh?! No way!"
+seen01106:2509|Kotori|「瑚太朗君、かけっこ速いのに」|"You were always really good at tag."
+seen01106:2511|Kotarou|「本当だ。今の俺じゃ追いつけないみたい」|"No, I'm not kidding. It doesn't look like I can catch up to them."
+seen01106:2513|Chihaya|「…ふう」|"...Phew."
+seen01106:2514||ちはやと朱音は一緒にやってきた。|Chihaya and Akane finally reach us, too.
+seen01106:2515||朱音はひどい有様だった。|Akane looks like she's about to die.
+seen01106:2517|Akane|「ぜはーっ、ぜはーっ、ぜはーっ」|"Haagghhh... Haaghhh... Haagghhh..."
+seen01106:2519|Kotarou|「すいませんボス。バラバラになっちゃいました」|"I'm sorry, Boss. Looks like I let them get away."
+seen01106:2521|Akane|「ぜはーっ、ぜはーっ、ぜはーっ」|"Haagghhh... Haaghhh... Haagghhh..."
+seen01106:2523|Kotarou|「…」|"......"
+seen01106:2524||傍目に不安になるくらいの病的息切れっぷりに、朱音のインドア体質を見る思いだった。|I'm guessing that her disconcerting heavy breathing is a testament to her indoor habits rather than some kind of deadly forest disease.
+seen01106:2526|Akane|「はーっ、はーっ……は…」|"Haah... Haah... H-Hahh..."
+seen01106:2527||へたり…|*flop*
+seen01106:2528||へたり込んだ。|She falls on all fours.
+seen01106:2530|Kotarou|「体力、おばあちゃん並っすね」|"You've got the stamina of a grandmother."
+seen01106:2532|Akane|「覇ッ！」|"Haah!"
+seen01106:2534|Kotarou|「ぐおっ！」|"Guoh!"
+seen01106:2535||アッパー気味の拳が、声をかけるために近づけていた俺のあご先を捉えた。|Her uppercut hits me straight on the chin.
+seen01106:2537|Kotarou|「いってぇ…首がくんってなった…」|"Ghagh... Geez, I think my neck cracked!"
+seen01106:2538||攻撃力はないくせに、打点はバッチリだったな。|Her punches barely have any power, but she always manages to land critical hits anyway.
+seen01106:2539||パワーないけど技だけあるのか。|Weak in power, but strong in technique.
+seen01106:2541|Akane|「インドア貴族の…この私を…走らせるだなんて…！」|"How dare you... make an indoor aristocrat... like myself... run..."
+seen01106:2543|Kotori|「インドア貴族…」|"Indoor aristocrat..."
+seen01106:2545|Chihaya|「外出ないでゲームばっかりしてるからですよー」|"This is what happens when you play video games cooped up in your room all the time."
+seen01106:2547|Akane|「…黙っておいで」|"...I advise you to be silent."
+seen01106:2549|Chihaya|「えー」|"Egh?"
+seen01106:2550||朱音の体力回復待ちによって、完全に静流たちを見失ってしまった。|Waiting for Akane to recover ruined any chance we had to catch up with Sizuru.
+seen01106:2552|Kotarou|「携帯通じない…」|"I can't get a signal..."
+seen01106:2554|Chihaya|「こっちもですねえ」|"Me, neither."
+seen01106:2556|Kotori|「あたしのもだ。電波状態悪いね。こんなのはじめて」|"Same here. It seems the connection is bad here. This is the first time that's happened to me."
+seen01106:2558|Akane|「どっちに向かったの？」|"Which direction did they go?"
+seen01106:2559||川下を指さす。|I point downriver.
+seen01106:2561|Akane|「徒歩で合流するしかないでしょうね」|"I suppose our only option is to walk in that general direction and hope we'll meet up."
+seen01106:2563|Kotarou|「あーいーつーらー、集団行動を乱しやがってぇぇぇ」|"THOSE LITTLE TWERPS!! HOW DARE THEY MESS WITH MY TEAMWORK LIKE THAT!!"
+seen01106:2564||いくら歩いても、静流たちに追いつく気配がなかった。|We can't catch a glimpse of Sizuru or Lucia no matter how long we walk.
+seen01106:2565||そうこうするうち、次第に夕刻の気配が近づいてきた。|Every minute brings us closer to nightfall.
+seen01106:2567|Kotarou|「くっ、こんな時…ちびもすがいてくれたら…」|"Khh... If only Chibimoth was here with us..."
+seen01106:2568||心の中で、頼もしいあいつのことを強く願った。|I call out the name of my trustworthy partner in my heart.
+seen01106:2569||すると、|And then...
+seen01106:2571|Chibimoth|「もすっ！」|"Mosu!"
+seen01106:2572||来た。|He appears.
+seen01106:2574|Kotarou|「えーーーー…」|"WHAT IN THE―?!"
+seen01106:2575||引いた。|Now I'm just creeped out.
+seen01106:2577|Kotori|「引かないで」|"Rude."
+seen01106:2579|Kotarou|「いや、インマイポケットなモンスターじゃないんだからさ…」|"No, I mean... He's not a pocket monster or something... right...?"
+seen01106:2581|Kotori|「ううん、ちびもすの心はいつでも瑚太朗君のポケットにあるんだよ」|"And that's where you're wrong. Chibimoth's heart is always inside your pocket."
+seen01106:2583|Kotarou|「そのセリフはどことなくおかしいな…うまく感動できなかったし」|"That's... kinda strange. I can't really get emotional over a line like that."
+seen01106:2585|Kotori|「きにすんな」|"Don't sweat the details."
+seen01106:2587|Akane|「…この生き物…犬？」|"...What is this animal? A dog?"
+seen01106:2589|Chihaya|「犬っぽいですねえ」|"It looks like a dog."
+seen01106:2591|Kotarou|「やっぱ犬に見えるんだ…」|"So other people really do think he looks like a dog..."
+seen01106:2593|Chihaya|「変わってますけど、犬だとしか思えない…」|"It looks strange, but I can't think of any other animal that's closer."
+seen01106:2595|Kotori|「ちびもすは最高の畜生なのです」|"Chibimoth is the greatest mongrel you'll ever see."
+seen01106:2597|Akane|「どう最高だというの？　番犬として役立つ体格とは思えないけれど」|"How is it great? It doesn't look like a particularly good guard dog from its physique."
+seen01106:2599|Kotarou|「いや、こいつ強いんすよ、これで」|"Don't be tricked by its cute demeanor ― this guy's a monster."
+seen01106:2601|Chibimoth|「もすっ」|"Mosu."
+seen01106:2603|Kotori|「そして、獣ならではの素敵能力があります」|"And on top of that, he gets a bunch of sweet abilities from being a beast."
+seen01106:2605|Akane|「素敵？」|"Sweet?"
+seen01106:2607|Chihaya|「ステーキになる能力ですか？」|"You're saying he tastes sweet?"
+seen01106:2609|Chibimoth|「も、もすっ…」|"M-Mosu..."
+seen01106:2610||俺の背後に隠れるちびもす。|Chibimoth hides behind my back.
+seen01106:2611||こやつの食欲を察知したに違いない。|He must sense the gluttony in the air.
+seen01106:2613|Kotori|「敵を素早く探す能力のこと」|"I'm talking about renaissance abilities, for finding our enemies."
+seen01106:2615|Kotarou|「索敵（さくてき）な、それ」|"You mean... reconnaissance abilities?"
+seen01106:2617|Kotori|「え…」|"Huh?"
+seen01106:2619|Kotarou|「字面が似てるから間違えたな」|"They sound similar, so you probably mixed them up."
+seen01106:2620||軍事用語だしな、良く知らないのも無理はない。|It's a military term as well, so I can't blame her for not being too familiar with it.
+seen01106:2622|Kotori|「あらやだ」|"Oh my."
+seen01106:2624|Akane|「鼻がきくというのね？」|"So you're saying he has a good sense of smell?"
+seen01106:2626|Chibimoth|「もっ」|"Moph!"
+seen01106:2627||自信ありげに、ちびもすは身を揺する。|Chibimoth jumps up and down, displaying his confidence.
+seen01106:2629|Kotarou|「よし、ここを先に進んだ人間の臭いを追跡するんだ、ちびもす！」|"All right, follow the scent of the people who went through here ahead of us, Chibimoth!"
+seen01106:2631|Chibimoth|「もす！」|"Mosu!"
+seen01106:2633|Kotarou|「…うー、合流できん」|"Ugh... They're nowhere in sight..."
+seen01106:2635|Akane|「これ以上歩いても、追いつくことは難しそうね」|"I'm not sure if it's worth walking any further."
+seen01106:2637|Kotori|「じゃふたりを見捨てて戻るしかないの？」|"Are you saying we've got no choice but to abandon them?"
+seen01106:2639|Chihaya|「落ち合う場所でもあればいいんですけど…」|"If there was an obvious place we could meet up..."
+seen01106:2641|Kotarou|「ガイドといったら川くらいだ」|"The river is about the only thing we've got."
+seen01106:2643|Akane|「それは向こうもわかっているでしょうね」|"They should be aware of that, as well."
+seen01106:2645|Kotori|「川に出て、上流か下流に行けば会える可能性は高いかも」|"We might increase our chances if we get to the river and walk upstream or downstream alongside it."
+seen01106:2647|Kotarou|「…つーか、いっそ目的地行くか。近いし」|"...Or we could go straight to our original destination. Actually, we're almost there."
+seen01106:2649|Kotarou|「帰りは多少遅くなるけど、懐中電灯やらは持ってきてるからさ」|"It'll be a bit late, but I brought flashlights and everything."
+seen01106:2651|Chihaya|「そうですね、いったん進んでみて…そこで落ち合えなかったら、戻った方がいいかも知れないですね」|"That sounds good. Let's head there, and if we don't find them, we can make our way back walking along the river."
+seen01106:2652||臭いが強烈になってきた。|The stench grows stronger.
+seen01106:2654|Kotarou|「こりゃ…なんともひどいな…」|"What's up with this terrible smell...?"
+seen01106:2656|Kotarou|「みんな平気そう？」|"Are you all okay?"
+seen01106:2658|Kotori|「あたしは大丈夫」|"I'm fine."
+seen01106:2660|Chihaya|「こっちもなんとか」|"I think I can handle it."
+seen01106:2662|Akane|「…頭痛がしてきたわ」|"...My head's starting to hurt."
+seen01106:2664|Kotarou|「引き返しますか？」|"Do you want to head back?"
+seen01106:2666|Akane|「年長者がひとりで弱音は吐けないわね…あと少しだけ進みましょう」|"I'm the oldest here, so I can't complain too much. Let's try going a bit further."
+seen01106:2668|Kotarou|「はい…」|"Okay..."
+seen01106:2669||目的地は、燦然とした輝きの中に見えた。|Our destination waits for us inside a brilliant light.
+seen01106:2670||川の下流域には、木々の途切れた一帯が広がっている。|The downstream area of the river seems to extend along a glade.
+seen01106:2671||数時間ぶりに森の暗がりから出た目に、陽光はあまりにも強く眩しかった。|The bright light momentarily blinds us as we emerge from hours of trekking through the dark forest.
+seen01106:2672||だから気付かなかった。|As such, it takes a moment for us to notice who else is here.
+seen01106:2674|Kotarou|「あ、いやがった」|"Ah, these two little rascals are here!"
+seen01106:2675||そこには静流とルチアがいた。|It's Sizuru and Lucia.
+seen01106:2676||静流はしゃがみこみ、何かを両手に乗せてまじまじと観察している。|Sizuru is crouching on the ground, observing something in her hands.
+seen01106:2677||ルチアはその傍らに、少しだけ頭を垂れるような姿勢で佇んでいた。|Lucia is standing beside her with her head slightly bowed.
+seen01106:2679|Kotarou|「おーい！」|"HEY!"
+seen01106:2681|Lucia|「来るな天王寺瑚太朗！」|"Stay away, Tennouji Kotarou!"
+seen01106:2682||ルチアが振り返って叫んだ。|Lucia lets out a shout as she turns to me.
+seen01106:2683||足を止めて、はじめて異変に気付いた。|I stop, finally realizing something isn't quite right.
+seen01106:2684||周囲の、情景に。|With the scenery in front of us.
+seen01106:2686|Kotori|「わっ、わっ、何これ、何これっ」|"Wah! Wah! Wh-What?! What is this?!"
+seen01106:2688|Chihaya|「ひえーーーっ」|"Eek!!"
+seen01106:2689||背後から悲鳴。|I hear screams from behind me.
+seen01106:2690||とても気遣っている余裕はない。|But I don't have the ability to calm them down.
+seen01106:2691||俺も驚いている最中だ。|As I'm just as surprised as the rest.
+seen01106:2693|Kotarou|「き、き、き…」|"C-C-C..."
+seen01106:2695|Kotarou|「きもーーーーーーーーーーーいっ！」|"CREEPY!!"
+seen01106:2696||^|I didn't notice it in the dark of the forest.
+seen01106:2697||森の暗がりでは気付けなかったこと。|The creepy color of the river.
+seen01106:2698||それは川の色。 / 青く光る、蛍光塗料のような水が流れている。|It's sparkling with a blue light like fluorescent paint.
+seen01106:2699||水？|Is this water?
+seen01106:2700||水なのかこれは？|This can't possibly be water.
+seen01106:2701||上流では透明だった…はず。|It was clear when we checked it a bit earlier upstream.
+seen01106:2702||暗かったので、今やその認識さえ怪しい。|It was hard to see after that though, so anything is possible, but...
+seen01106:2703||なぜわずかな距離で、ここまで濁るのか。|How could it be this different just a short distance away?
+seen01106:2704||青い光…文字の印象から受ける美しさは、微塵もない。|Blue light... and not as romantic or nice as the sound of it might imply.
+seen01106:2705||毒虫の鮮やかさにも似た、醜い輝きだ。|It reminds me of a poisonous bug.
+seen01106:2706||見る者を慄然とさせる、存在を許容しがたい異観なのだ。|A contemptible sight that makes the observer flinch in disgust.
+seen01106:2707||川の水はドロドロに濁っている。|It looks filthy.
+seen01106:2708||泥濘のような状態だ。|Like colorful mud.
+seen01106:2709||他の色…ピンク色の流れも混じっている。|There's hints of pink in it, too.
+seen01106:2710||けばけばしい青とピンクのマーブル模様。悪趣味な差し色。|A sickening pattern of blue and pink slowly bubbles downstream.
+seen01106:2711||目がチカチカしてくる。|My vision flickers.
+seen01106:2713|Kotarou|「別世界…楽園…理想郷？　これが？」|"An alternate world... Paradise... Utopia? This?"
+seen01106:2714||ある意味、この世のものとは思えない世界ではある。|It indeed looks like something out of this world.
+seen01106:2715||狂気をテーマにした前衛芸術みたいな、冒涜的カラーリング。|A modern work of art themed after insanity and colored incorrectly.
+seen01106:2716||投書のタイトルがやたら皮肉げだったのは、この信じがたい光景へのあてつけか。|I wonder if the names of those leads sounded unbelievable because the contributors were just as taken aback as we are.
+seen01106:2718|Kotori|「瑚太朗君…」|"Kotarou..."
+seen01106:2719||不安そうな顔で小鳥が寄ってくる。|Kotori approaches me with an anxious expression on her face.

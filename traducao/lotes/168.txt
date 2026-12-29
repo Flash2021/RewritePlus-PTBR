@@ -1,0 +1,300 @@
+seen03000:4939|Kotarou|「なあ、鍵ってどういうものなんだ」|"So what's this Key thing like?"
+seen03000:4941|Sakuya|「残念ながら私は知らされておりません」|"Unfortunately, I don't know the details."
+seen03000:4943|Chihaya|「聞いたことないですねえ」|"I've never heard of it, either."
+seen03000:4945|Kotarou|「核以上の兵器とか、そういうのじゃないよな…」|"Is it a weapon to surpass nuclear armaments...?"
+seen03000:4947|Sakuya|「兵器ではないでしょうが、危険度で言えば軽く凌駕するでしょう」|"It's not exactly a weapon, but it's about as dangerous as one."
+seen03000:4949|Kotarou|「馬鹿でかい？」|"Is it crazy huge?"
+seen03000:4951|Sakuya|「…そんな馬鹿でかいものだったら、『鍵』なんてまだるっこしい呼び名ではないでしょう」|"...I don't think it would be called the Key if it were 'crazy huge'."
+seen03000:4952||手の中にある…手のひらサイズ？|It's in my hands... so it's about the size of my palms?
+seen03000:4954|Kotarou|「………」|"......"
+seen03000:4956|Chihaya|「瑚太朗が持ってるんじゃないんです？」|"I thought you had it, Kotarou."
+seen03000:4958|Kotarou|「俺、そんなの持ってないし」|"But I don't."
+seen03000:4960|Sakuya|「………」|"......"
+seen03000:4962|Sakuya|「なるほど」|"I see."
+seen03000:4964|Kotarou|「え、何？」|"See what?"
+seen03000:4966|Sakuya|「あなたがそれに一番近かったということですよ。朱音さんの言葉は」|"Lady Akane means that you are the closest to it."
+seen03000:4968|Kotarou|「…俺が？」|"...Me?"
+seen03000:4969||思い出してみる。|I try to remember.
+seen03000:4970||…過去の活動で、俺がそれに最も近づいていた？|...Was I ever close to anything in the past?
+seen03000:4971||どういうことだ…。|I don't know what that means...
+seen03000:4973|Kotarou|「………」|"......"
+seen03000:4974||そういえば、俺がソロで活動しているとき、色々と不可思議な事態に遭遇したことがあった。|Now that I think about it, I ran into some weird situations when I was working alone.
+seen03000:4975||…黒いローブの男や黒犬のうろつく空間。|There were men in black robes and their black hounds in that strange dimension...
+seen03000:4976||あれは鍵を探していたのか？|Were they looking for the Key then?
+seen03000:4977||そうだ。|Of course.
+seen03000:4978||学校だ。|School.
+seen03000:4979||あそこ、何とも出会うこともなく、ただその不思議空間に入り込んだことがあった。|I stepped into that weird dimension without so much as looking for it.
+seen03000:4981|Kotarou|「………」|"......"
+seen03000:4982||いや、そんなところならあいつらが既に探ってたりしないか？|But then they would've found the Key by now.
+seen03000:4983||でも、他に心当たりなんて…。|But I can't really think of any other place...
+seen03000:4985|Kotarou|「………」|"......"
+seen03000:4986||なぜか、森で出会った少女のことを思い出した。|Suddenly, the face of the girl in the forest crosses my mind.
+seen03000:4987||…あれは、能力者？|...Was she an ability user?
+seen03000:4988||だとしたら、森に行くべきか…。|If so, maybe I should check out the forest...
+seen03000:4990|Kotarou|（いや…）|(No...)
+seen03000:4991||まずあの三人を何とかしたい。|I'd like to deal with those three first.
+seen03000:4992||成り行きで巻き込まれたけど、少なくともあいつらをほっといたら、平和な学校生活どころじゃなくなる。|They might not be at the root of all this, but I doubt I can have a peaceful school life with people like them around.
+seen03000:4993||…俺一人の力じゃどうにも出来なくても、ちはやと咲夜がいれば…。|I can't do anything about them by myself... but with Chihaya and Sakuya around...
+seen03000:4995|Kotarou|「学校か…」|"School, huh..."
+seen03000:4997|Chihaya|「明日は登校するんです？」|"Are you going to school tomorrow?"
+seen03000:4999|Kotarou|「ん、いや…」|"Uh, not exactly..."
+seen03000:5001|Kotarou|「次に暴れる場所？」|"It's the next place I plan on going wild."
+seen03000:5003|Chihaya|「目立ちすぎませんか」|"Won't you stand out too much?"
+seen03000:5005|Kotarou|「いや、目立つ分には問題ないよ。学校だったら会長が何とかしてくれてるはず」|"It shouldn't be a problem. Prez should be able to handle any problems at school."
+seen03000:5007|Kotarou|「できれば夜も行きたいとこだけど…朝からも行ったほうがいいかな」|"I'd prefer to just go there at night... but maybe I should prep for the morning."
+seen03000:5009|Sakuya|「そうですか。では今日は早めに寝ましょうか」|"Very well. You should tuck in early, then."
+seen03000:5011|Chihaya|「そうですね～」|"Yeah."
+seen03000:5013|Kotarou|「………」|"......"
+seen03000:5014||結局のところ、俺はこいつらに頼らざるを得ないのだ。|In the end, I can't help relying on these two.
+seen03000:5016|Kotarou|（もっと強化してしまおうか…）|(Maybe I should enhance myself some more...)
+seen03000:5017||俺はそれだけで、もっと強くなれるはずなのに…。|That's the only way I know to become stronger...
+seen03000:5018||夜が明ける。|Day breaks.
+seen03000:5020|Kotarou|「………」|"......"
+seen03000:5021||割と快調。|I feel great, all things considered.
+seen03000:5023|Kotarou|「ふあぁ～あ…」|"Fuaaaah..."
+seen03000:5024||大きく伸びをする。|I let out a big yawn.
+seen03000:5025||起きるか。|Guess I'll wake up.
+seen03000:5026||ベッドに手をつき、起き上がろうとする。|I brace against the bed and pull myself up.
+seen03000:5027||むに。|*squish*
+seen03000:5029|Kotarou|「ん」|"Hm?"
+seen03000:5030||なんかヘンなのが手に当たった。|My hand feels like it just touched something weird.
+seen03000:5032|Pani|「すかー…」|"Zzzz..."
+seen03000:5034|Kotarou|「………」|"......"
+seen03000:5035||ぱにが隣で添い寝していたらしい。|Pani is asleep next to me.
+seen03000:5036||^|I...
+seen03000:5037||なんだろう…。 / 反応に困る…。|...don't know how to deal with this.
+seen03000:5038||これがちはやとかだったら、コメディ的朝の目覚めになるんだが。|I mean, it'd be funny if I accidentally groped Chihaya first thing in the morning.
+seen03000:5039||なんというか、別にどうでもいい…。|But this leaves me feeling kind of deflated...
+seen03000:5041|Pani|「んに？」|"Hunh?"
+seen03000:5042||起きた。|She wakes up.
+seen03000:5044|Kotarou|「おはよう」|"Morning."
+seen03000:5046|Pani|「………」|"......"
+seen03000:5048|Pani|「ま、まあ！　私ったらはしたないっ！！」|"O-Oh, goodness gracious! I'm so sorry!"
+seen03000:5050|Kotarou|「いやー」|"Haha..."
+seen03000:5051||向こうは多少抵抗があるようだが…。|At least she's feeling flustered, too...
+seen03000:5053|Kotarou|「何だ、寒かったん？」|"Were you cold?"
+seen03000:5055|Pani|「い、いえー、その…」|"N-No, I..."
+seen03000:5056||もじもじ。|She starts fidgeting.
+seen03000:5057||ちょっとかわいい。|Which is kind of cute, actually.
+seen03000:5059|Pani|「寝ぼけて、瑚太朗さんの匂いがするところに思わず来てしまったようですわ～」|"I was half asleep, and so I just started following your scent. And when I noticed..."
+seen03000:5061|Pani|「前はずっと瑚太朗さんの部屋で寝てましたもの…」|"I've been sleeping in your room for so long, you see..."
+seen03000:5063|Kotarou|「あー、そうか」|"Oh, I see."
+seen03000:5064||猫が落ち着く場所に来て寝るのと同じ感じか。|She's like a cat who likes sleeping in the same place because it feels safe.
+seen03000:5066|Kotarou|「まあ、別にどうだっていいや…ふあぁ～」|"Well, that's all right, I guess."
+seen03000:5068|Pani|「まあっ！？　わ、私が隣に寝ていても全く動じませんの！？」|"What?! You aren't bothered by the fact that I was sleeping next to you?!"
+seen03000:5070|Kotarou|「うん」|"No."
+seen03000:5072|Pani|「今フラグへし折りましたわよ！　フラグクラッシャーですわー！！」|"I can't believe you! You can kiss my route goodbye!"
+seen03000:5073||いや、謎生物とフラグ立っても…。|I don't think I really need the route of a strange organism...
+seen03000:5074||適当に身支度を済ませて、廊下に出る。|I get dressed and step into the hallway.
+seen03000:5076|Kotarou|「そういや、ぎるは？」|"Where's Gil?"
+seen03000:5078|Pani|「部屋で寝てるんじゃありません？」|"Isn't he sleeping in one of the rooms?"
+seen03000:5080|Kotarou|「ふむ」|"Hm."
+seen03000:5081||…どの部屋だっけ。|...But which room?
+seen03000:5082||部屋が多すぎてわからん。|There's too many damn rooms in this house.
+seen03000:5084|Pani|「こっちですわ～」|"Over here."
+seen03000:5086|Kotarou|「おう」|"Coming."
+seen03000:5087||ぱにが飛びついた扉を開けてみる。|Pani hovers in front of a door. I open it.
+seen03000:5089|Kotarou|「…いねえぞ」|"...He's not here."
+seen03000:5091|Pani|「あら？　おかしいですわね」|"Oh? That's weird."
+seen03000:5093|Kotarou|「あいつ、ちはやんとこか…？」|"Is he in Chihaya's room...?"
+seen03000:5094||昨日やたらモーション掛けてたから、考えられんことでもない。|He's been putting the moves on her since yesterday. He might just do it.
+seen03000:5096|Kotarou|「まあ、人畜無害だろうが…」|"At least he's perfectly harmless..."
+seen03000:5098|Pani|「そうですわねえ。ぎるちゃんが女の子に何かできるわけでもないですし」|"Yes. He's not one to try anything funny with a girl."
+seen03000:5099||いいとこ小学校のエロガキくらいのいたずらだろう。|His worst behavior is on par with a perverted grade schooler.
+seen03000:5101|Chihaya|「あ、おはようございますー」|"Oh, good morning."
+seen03000:5103|Kotarou|「おう、おはよー」|"Hey, morning."
+seen03000:5104||向かいの廊下からちはやが歩いてきた。|Chihaya is already up and about before we can get her.
+seen03000:5105||今日は早いらしい。|She's up quite early today.
+seen03000:5107|Kotarou|「なあ、ぎる見なかった？」|"Have you seen Gil?"
+seen03000:5109|Chihaya|「はい？　見ませんでしたけど…」|"Hmm? I don't think so..."
+seen03000:5111|Kotarou|「えー？　どこいったんだ」|"Huh. I wonder where he went."
+seen03000:5113|Chihaya|「いないんです？」|"You can't find him?"
+seen03000:5115|Kotarou|「まあ、別にどうだっていいけど…」|"It doesn't really matter, I guess..."
+seen03000:5116||外に出てったって事はなさそうだし。|I don't think he'd leave the premises anyway...
+seen03000:5118|Sakuya|「…ちはやさん」|"...Lady Chihaya."
+seen03000:5120|Chihaya|「はい？」|"Yes?"
+seen03000:5121||ちはやの部屋から咲夜が顔を出した。|Sakuya sticks his head out of Chihaya's room.
+seen03000:5123|Sakuya|「…ちょっと来ていただけますか」|"...Can you come here for a minute?"
+seen03000:5125|Chihaya|「なんです？」|"Yes?"
+seen03000:5127|Sakuya|「ベッドにこんなものが」|"I found this in your bed."
+seen03000:5129|Gil|「………」|"......"
+seen03000:5130||ぎるが白目を剥いて倒れていた。|Gil is unconscious; the whites of his eyes are showing.
+seen03000:5132|Kotarou|「こいつ…夜に潜り込んだな…」|"Little bastard snuck in last night..."
+seen03000:5133||容易に想像できる。|I can imagine what happened.
+seen03000:5134||…ぎるはちはやの怪力を知らなかったのだ。|...Gil doesn't know about Chihaya's brute strength.
+seen03000:5135||おそらく寝ぼけながら、その恐るべきパワーを身体で味わうこととなったのだろう。|And he probably learned about it just as he was sneaking into her bed.
+seen03000:5137|Pani|「ぎるちゃん、しっかりしてくださいませー」|"Hang in there, Gil!"
+seen03000:5139|Pani|「まあ、自業自得なのでどうでも良いですけど」|"Though you did get what you deserved."
+seen03000:5141|Kotarou|「生きてるのか？」|"Is he alive?"
+seen03000:5143|Pani|「とりあえず潰されたくらいじゃ大丈夫ですわー」|"He's a bit flattened, but I think he'll be okay."
+seen03000:5145|Kotarou|「よかったなぁ、首とか引きちぎらないで…」|"Oh, good. Careful with his head now..."
+seen03000:5147|Chihaya|「な、なんです？　私そんなに寝相悪く…」|"Wh-What? I'm not that restless of a sleeper..."
+seen03000:5149|Chihaya|「はっ」|"Huh."
+seen03000:5151|Kotarou|「ん」|"Hm?"
+seen03000:5153|Chihaya|「こ、瑚太朗がなんで私の部屋入ってるんですかーっ！！」|"Wh-What are you doing in my room?!"
+seen03000:5155|Kotarou|「いや、だって事件だし」|"I mean, there's been an accident."
+seen03000:5157|Chihaya|「で、出てってくださいっ！！」|"O-Out! Get out!"
+seen03000:5159|Kotarou|「へいへい…」|"I'm going, I'm going."
+seen03000:5161|Gil|「ふう、偉い目にあったぜ…」|"Phew. That was a bad time..."
+seen03000:5163|Gil|「だが、いい香りだっ…|"But at least it smelled ni―
+seen03000:5164||ぶおっ」|Hurgh."
+seen03000:5166|Kotarou|「死ぬがよい」|"Your sentence."
+seen03000:5168|Pani|「断罪ですわ」|"Is death."
+seen03000:5169||俺とぱにの怒りの鉄槌ツープラトンが炸裂した。|Pani and I double team him in our rage.
+seen03000:5171|Chihaya|「いいじゃないですかー、私は別にかまいませんよ」|"Oh, that's all right. I'm not mad or anything."
+seen03000:5173|Kotarou|「いや、なんかむかつくから」|"Maybe you're not mad, but I am very annoyed."
+seen03000:5174||好き放題しやがって。|He can't just go doing as he pleases.
+seen03000:5175||しかも匂いかいだだと？|And it smelled nice?
+seen03000:5176||うらやましいじゃねえか。|He's making me jealous.
+seen03000:5178|Gil|「ご、ごめんなさい…もうしません…てかもうしたくありません…」|"I-I'm sorry... I won't do it again... I don't even want to do it again..."
+seen03000:5179||猛省しているようだった。|At least he's sorry about it.
+seen03000:5181|Sakuya|「…まあ、特に害はないようですし」|"...Well, at least no one got hurt."
+seen03000:5183|Kotarou|「そういやお前、なんでナチュラルにちはやの部屋から出てきたんだよ」|"By the way, you're pretty casual about coming out of Chihaya's room."
+seen03000:5185|Sakuya|「はい？　私はいつもちはやさんのお世話をさせていただいておりますから」|"Well, yes. I'm always taking care of Lady Chihaya."
+seen03000:5187|Kotarou|「え？　なにそれ！？」|"Excuse me, what?!"
+seen03000:5189|Sakuya|「起床のお手伝いなどを主に」|"She needs all the help in the world to get up in the morning."
+seen03000:5191|Kotarou|「なんでだよ！　こいつはいいのかよ！！」|"Wait, so HE'S fine?!"
+seen03000:5193|Chihaya|「だって咲夜は昔から起こしてくれてましたし」|"Sakuya's been waking me up forever."
+seen03000:5195|Kotarou|「じゃあ明日は俺が起こしに行く」|"I'll sub in for him tomorrow."
+seen03000:5197|Chihaya|「な、何でですかっ！　いやです！！」|"Wh-What? No!"
+seen03000:5199|Kotarou|「………」|"......"
+seen03000:5201|Sakuya|「フ」|"Heh."
+seen03000:5202||これが私とあなたの違い、長い年月の差ですよ…とでも言わんばかりの余裕の笑みを浮かべられる。|Sakuya smiles a smile that says, "This is the difference between us. I've known her for much longer than you have."
+seen03000:5204|Kotarou|「いや、待て」|"Wait, hang on."
+seen03000:5206|Kotarou|「これは俺を異性として意識しているちはやが、部屋に入られると恥ずかしいということじゃないか？」|"Doesn't this mean that Chihaya's bothered by me―a member of the opposite gender―entering her room?"
+seen03000:5208|Kotarou|「つまりある意味、お前よりも一歩進んだ立場に俺はいるということだ」|"That means I'm actually ahead of you."
+seen03000:5210|Chihaya|「本人目の前にしてなに恥ずかしいこと言ってるんですかっ！！」|"Can you not say these things in front of me?! It's embarrassing!"
+seen03000:5212|Sakuya|「…何を根拠に」|"...On what grounds do you say this?"
+seen03000:5214|Kotarou|「思春期の娘さんの気持ちを考えたことはないのか」|"What, don't you know anything about how girls feel when they're going through puberty?"
+seen03000:5216|Kotarou|「男に部屋を見られたくないというのが、年頃の娘さんの思考なんだぞ」|"Girls that age are very particular about their rooms being seen by men."
+seen03000:5218|Sakuya|「………！！」|"...!"
+seen03000:5220|Sakuya|「そうなのですか！？　ちはやさん！！　この与太郎君を男性として意識していると…！？」|"Lady Chihaya, is that true?! Do you really consider this Yotarou a man?!"
+seen03000:5221||瑚太朗ですが。|That's Kotarou.
+seen03000:5223|Chihaya|「だ、だからー！！」|"L-Look...!"
+seen03000:5225|Chihaya|「咲夜は慣れてますけど、瑚太朗は恥ずかしいってだけですっ！！」|"I'm used to having you around, but Kotarou... It's embarrassing!"
+seen03000:5227|Kotarou|「見ろ。恥ずかしいとか恋する乙女発言じゃないか」|"Embarrassing. That's the language of a girl in love."
+seen03000:5229|Chihaya|「だだだだれがですかぁっ！！」|"I-I-I am not in love!"
+seen03000:5230||ばき。|*smack*
+seen03000:5232|Kotarou|「いてっ」|"Ow."
+seen03000:5233||殴られた。|I got hit.
+seen03000:5235|Sakuya|「………！！」|"...!"
+seen03000:5237|Sakuya|「そんな馬鹿な！！」|"Impossible!"
+seen03000:5239|Chihaya|「さ、咲夜もそんな真面目に反応しないでくださいっ！！」|"D-Don't look at me that way, Sakuya!"
+seen03000:5241|Chihaya|「…じゃあもう、今度から咲夜も起こしに来ないでくださいっ」|"Fine... Then you don't have to come wake me up anymore."
+seen03000:5243|Sakuya|「は！？　何故！！」|"What? Why?!"
+seen03000:5245|Chihaya|「咲夜もヘンなこと言うからですっ」|"Because you've been saying weird things all morning."
+seen03000:5247|Sakuya|「………！！！！」|"...!"
+seen03000:5248||^|...And so, winter descends on the butler once more.
+seen03000:5249||…再び執事に冬が訪れた。 / こいつ、意外とその辺の機微に疎い。|The guy is surprisingly ignorant about these subtleties.
+seen03000:5251|Kotarou|「さて…まあ飯でも食うか」|"Anyway... Let's get something to eat."
+seen03000:5253|Chihaya|「そうですね」|"Yes."
+seen03000:5255|Pani|「私は部屋に戻って一眠りしますわー」|"I'm going back to sleep."
+seen03000:5257|Gil|「………」|"......"
+seen03000:5258||ぎるはそのまま、ぱにに引き摺られていった。|Gil is quietly dragged away by Pani.
+seen03000:5259||ひとまず凍りついた執事にかまっていては遅刻してしまうので、ほっぽって登校することにした。|We'll be late for school if we wait for the butler to unfreeze, so we quickly leave the house.
+seen03000:5261|Kotarou|「…そいや、朝に一緒に歩くなんて初めてだな」|"...You know, this is the first time we've walked together in the morning."
+seen03000:5263|Chihaya|「そうですねぇ…」|"Yeah..."
+seen03000:5264||いつも教室に入れば、先にこいつが来ていた。|Chihaya always beats me to the classroom.
+seen03000:5266|Kotarou|「…英文訳の宿題、どうなったろ」|"I wonder what's going to happen to my English homework..."
+seen03000:5268|Chihaya|「休んだのって昨日くらいですし、多分どうにもなってないんじゃないんです？」|"It'll still get graded, probably. You only took yesterday off."
+seen03000:5270|Kotarou|「げぇ…そうかぁ…」|"Urgh... Really..."
+seen03000:5271||…なんだかもっと長い時間が過ぎているような気がしていた。|...It feels like it's been longer than just a day.
+seen03000:5272||色んなこと、起こり過ぎてるからな…。|There's been way too much happening lately...
+seen03000:5273||教室に入る。|I enter the classroom.
+seen03000:5275|Male Student A|「あ！」|"Ah!"
+seen03000:5277|Male Student B|「おはよう天王寺君！」|"Morning, Tennouji!"
+seen03000:5279|Kotarou|「ん、おはよ…」|"Hey, morning..."
+seen03000:5280||妙に元気に挨拶された。|They're oddly energetic.
+seen03000:5282|Male Student A|「心配したよ。みんな天王寺君来なくなるんじゃないかってさ」|"We've been wondering where you were. We got worried."
+seen03000:5284|Kotarou|「いや、んなことないしさ」|"There's no need for that."
+seen03000:5286|Male Student B|「ここ最近、うちのクラスで欠席増えた人多くてさ」|"It's just that less and less people have been showing up to class."
+seen03000:5288|Male Student A|「神戸さんは前からそういうところあったけど、委員長がね」|"Kanbe's been gone for a while, but then Class Rep went and joined her, too."
+seen03000:5290|Male Student A|「しかも、みんなオカルト研究会の人ばかり」|"And they're all members of the Occult Research Society, if you think about it."
+seen03000:5292|Male Student A|「みんなで神隠しに遭ったんじゃないかって話してたくらいさ」|"We've been wondering if you got spirited away or something."
+seen03000:5294|Male Student B|「俺は猟奇殺人に巻き込まれたって！　探偵と一緒に逃避行中みたいな！」|"I've been involved in a murder case and am now on the run with the detective! Stuff like that, you know."
+seen03000:5296|Male Student C|「え？　ブラック会社に捕まって全員デスマーチ中じゃないの？」|"Huh, I thought they were abducted by a wicked company and forced to participate in a death match."
+seen03000:5298|Male Student D|「俺はバイヌトン・ウェルに召喚されたって聞いた」|"I heard you were summoned by another dimension."
+seen03000:5299||他にも、王家の秘宝に手を出して呪いが降りかかってたとか、伝説の勇者の血に目覚めて、魔王倒しに竹ざお持って旅立ったとか。|There are other theories. Some say I got cursed when I was about to lay my hands on the king's treasure. Some say I awakened to the hero's blood inside me and set out to defeat the demon lord with nothing more than a bamboo pole.
+seen03000:5301|Kotarou|「ちげえから…」|"That's not even close..."
+seen03000:5302||盛大に好き勝手言われてた…。|They're just making stuff up at this point...
+seen03000:5303||そのまま『僕の考えたかっこいい失踪物語』お披露目会となっていったので、ひとまず脱出。|Anyway, the contest for "Cool Disappearance Stories" goes on long enough for me to slip by them.
+seen03000:5304||…気楽なもんだ。|...They're so carefree.
+seen03000:5305||でも、こういう日常がここにあると、なんだか安心する。|But their carefree days are reassuring to me.
+seen03000:5307|Chihaya|「人気者じゃないです？」|"Aren't you popular today."
+seen03000:5309|Kotarou|「そうでもない。みんな俺がいなくなったほうが面白そう、みたいな話してんだからな」|"Oh, please. Everyone's just having fun speculating what happened to me while I was gone."
+seen03000:5310||席に着く。|I reach my seat.
+seen03000:5312|Kotarou|「…やあ、吉野」|"...Hello, Yoshino."
+seen03000:5314|Yoshino|「………」|"......"
+seen03000:5316|Kotarou|「やあ」|"Hello."
+seen03000:5318|Yoshino|「………」|"......"
+seen03000:5320|Kotarou|「やあってば」|"I said, hello."
+seen03000:5322|Yoshino|「神戸はどうした」|"What happened to Kanbe?"
+seen03000:5324|Kotarou|「え」|"Huh?"
+seen03000:5326|Yoshino|「…鳳と仲良く二人で登校してきておいて、『え』とは大層な話だな」|"You waltz in here with Ohtori, and 'Huh' is all you can say?"
+seen03000:5328|Kotarou|「まてまて、ちはやが何の関係あるんだよ」|"Hold up, what's Chihaya got to do with any of this?"
+seen03000:5330|Kotarou|「それに、小鳥のことは俺は本当に知らないし」|"And I really don't know what happened to Kotori."
+seen03000:5332|Yoshino|「………」|"......"
+seen03000:5334|Kotarou|「…なんだよ。俺とちはやが仲良しこよしなのがそんなに気にくわねえのか」|"...Are you seriously upset that I'm chummy with Chihaya?"
+seen03000:5336|Chihaya|「な、仲良しこよしじゃありません！！」|"W-We are not chummy!"
+seen03000:5338|Yoshino|「………！」|"...!"
+seen03000:5339||バン、と机を叩く音。|A table is slammed.
+seen03000:5340||…喧騒の中に紛れるが、それでも周辺の生徒には聞こえるほど。|...It's slightly muffled by the bustle of the classroom, but everyone could still hear it.
+seen03000:5342|Yoshino|「だまれ」|"Shut up."
+seen03000:5344|Kotarou|「………」|"......"
+seen03000:5346|Chihaya|「…調子に乗ってるから、怒らせちゃったんですよ」|"...See, you went too far. No wonder he's mad at you."
+seen03000:5348|Yoshino|「…チッ」|"Tsk..."
+seen03000:5349||苦虫を噛み潰したような顔。|Yoshino looks like he just swallowed a lemon.
+seen03000:5351|Homeroom Teacher|「はーい、ホームルーム始めますよ～」|"All right, class is in session."
+seen03000:5352||担任が入ってくる。|Our homeroom teacher walks in.
+seen03000:5354|Yoshino|「………」|"......"
+seen03000:5355||露骨にこちらに背を向けて座る吉野。|Yoshino takes his seat and turns his back towards me.
+seen03000:5356||話はそれっきりだった。|Our conversation is over.
+seen03000:5357||ホームルームは特に連絡事項もなく終わる。|Homeroom soon comes to an uneventful end.
+seen03000:5358||収穫祭が近いので、浮かれすぎないよう、真面目に授業を受けましょう。|It's almost time for the Harvest Festival, so the teacher reminded us not to slack off too much.
+seen03000:5359||それくらい。|That was about it.
+seen03000:5361|Yoshino|「………」|"......"
+seen03000:5362||ホームルームが終わると、吉野は席を立つ。|Yoshino gets up as soon as class ends.
+seen03000:5364|Kotarou|「どこ行くんだよ」|"Where are you going?"
+seen03000:5366|Yoshino|「………」|"......"
+seen03000:5367||無視された。|He ignores me.
+seen03000:5369|Kotarou|「………」|"......"
+seen03000:5370||追いかけることにした。|I decide to tag along.
+seen03000:5371||吉野の背を追って、廊下に出る。|I follow him into the hallway.
+seen03000:5373|Kotarou|「おい、どこ行くんだって聞いてんだけど」|"Did you hear me? I asked where you were going."
+seen03000:5375|Yoshino|「うるせえ。便所だ」|"Bathroom. Shut up."
+seen03000:5377|Kotarou|「なんだよ…前から態度は悪かったけどさ、それにしても今のはひどいぞ」|"Geez, dude... I know you never liked me, but you're being real toxic right now."
+seen03000:5379|Yoshino|「ひどいだと？」|"Toxic?"
+seen03000:5381|Yoshino|「どの口が言いやがる」|"Me? Toxic?"
+seen03000:5383|Kotarou|「なんだよ」|"What?"
+seen03000:5385|Yoshino|「神戸のことはどうでも良いってのか」|"You don't care what happens to Kanbe."
+seen03000:5387|Kotarou|「…どうでもって訳じゃないけど」|"...I didn't say that."
+seen03000:5389|Yoshino|「てめえは転校生と一緒で楽しそうだなぁ？」|"I know you're having fun with the transfer student..."
+seen03000:5391|Yoshino|「神戸はどうしたんだよ！！」|"But what the hell happened to Kanbe?!"
+seen03000:5393|Kotarou|「だからっ…」|"Look..."
+seen03000:5395|Yoshino|「オレは心底テメエに失望してんだよ！」|"You don't know how disappointed I am with you!"
+seen03000:5397|Yoshino|「あぁ？　何なんだテメエは。何をそんなにへらへらしてやがる！！」|"You walk in here and laugh it all up like there's nothing wrong!"
+seen03000:5399|Kotarou|「………」|"......"
+seen03000:5401|Yoshino|「…テメエとのデュエル…」|"And our duel..."
+seen03000:5403|Yoshino|「そんなもんを望み続けたオレが馬鹿らしくなって来る」|"I feel like an idiot for looking forward to that."
+seen03000:5405|Yoshino|「神戸がまた来なくなって、テメエは転校生と乳繰り合ってるってのか？」|"Do you think you can just fool around with the transfer student now that Kanbe's out of the picture?"
+seen03000:5407|Yoshino|「…そんなもんだったのかよ、テメエと神戸は」|"...Is that all Kanbe is to you?"
+seen03000:5408||なんだよ。|What is his problem?
+seen03000:5409||小鳥小鳥って、事情も知らないのに。|He keeps talking about Kotori without even knowing the situation.
+seen03000:5411|Kotarou|「…じゃあお前はなんなんだよ」|"Yeah...? Well, what about you then?"
+seen03000:5413|Kotarou|「俺に突っかかってくる前にお前が行きゃいいだろ！」|"Why don't you do something yourself before you take it out on me!"
+seen03000:5415|Yoshino|「…それ以上その癇に障る声を出すんじゃねえ…！！」|"You're pissing me off with that voice of yours...!"
+seen03000:5416||胸倉を掴まれる。|He grabs my shirt collar.
+seen03000:5418|Kotarou|「なんだよ」|"What?"
+seen03000:5420|Yoshino|「…黙れ」|"...Shut up."
+seen03000:5422|Kotarou|「だってお前、なんか…」|"Listen, you..."
+seen03000:5424|Yoshino|「黙れっつってんだろうがぁッ！！」|"I said, shut up!"
+seen03000:5426|Kotarou|「………」|"......"
+seen03000:5427||頬に一撃。|Yoshino punches my cheek.
+seen03000:5428||多分、こいつの全力だ。|With all his might, probably.
+seen03000:5429||…ほとんど痛みも感じなかった。|...I barely felt anything.
+seen03000:5431|Yoshino|「くッ…」|"Urgh..."
+seen03000:5433|Kotarou|「お前、拳砕けたんじゃないか…？」|"Did you just break your hand...?"
+seen03000:5435|Yoshino|「くそッ！！　黙れ黙れ黙れッ！！」|"Shit! Shut up, shut up, shut up!"
+seen03000:5437|Yoshino|「テメエはなんなんだ！　いつもいつもオレの前にばかり立ちやがって…！！」|"What the hell are you?! Why do you keep standing in my way...?!"
+seen03000:5439|Yoshino|「…くそッ！　ああぁッ！！　テメエは、テメエは目標だったんだよッ！！」|"Aaaaargh, damn it all! You were supposed to be my rival!"
+seen03000:5441|Yoshino|「いけすかねえ野郎だった、気にくわねえ、ウゼえ野郎だった！　だがどっかで認めなきゃなんねえところがあるってなぁッ！」|"You're annoying, obnoxious, irritating... but I still felt like I needed your approval!"

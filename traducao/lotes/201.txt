@@ -1,0 +1,300 @@
+seen04000:2304|Kotarou|「どうしてわざわざ学校内に」|"What made you pick the school for something like that?"
+seen04000:2306|Akane|「何もかも組織に拘束されっぱなしなのはシャクでしょう？」|"I wanted a place where I could have some distance from the organization, I suppose."
+seen04000:2308|Akane|「ちょっとした反抗、すなわちロックよ」|"You could call it a certain kind of rebellion; my own rock and roll, if you will."
+seen04000:2310|Kotarou|「吉野が好きそうな考え…」|"That sounds like something Yoshino would love."
+seen04000:2312|Akane|「学校に通っている気分も味わいたかったし」|"Besides, I wanted to see how it feels to attend school."
+seen04000:2314|Kotarou|「学校、本当にやめちゃうんですか？」|"Are you really quitting?"
+seen04000:2316|Akane|「ええ、そのつもりよ」|"Yes, that is my intention."
+seen04000:2318|Akane|「忙しくなってきたし…そろそろ遊んでもいられなくなってね」|"I've grown rather busy, so... I have no more time for playing around."
+seen04000:2320|Akane|「もともと決まっていたことだから、それはいいのだけれど…」|"It was something I'd been prepared for sooner or later, so it's not that big of an issue."
+seen04000:2322|Akane|「瑚太朗、今のうちに言っておくけど、私たちは時には超法規的な行いも辞さない立場だわ」|"Kotarou, just let me tell you so we are on the same page. Our organization is not above ignoring the law when it suits our interests."
+seen04000:2324|Akane|「魔物を用いることを、ガーディアンはテロ活動と位置づけている」|"Our use of familiars by itself is already labeled as terrorism by Guardian."
+seen04000:2326|Kotarou|「…魔物は実際、合法ではないですよね」|"...I suppose those wouldn't be legal."
+seen04000:2328|Akane|「私につくなら正義の味方にはなれない」|"You won't be on the side of justice if you join me."
+seen04000:2330|Akane|「やめるなら、たぶん今が最後のチャンスね」|"I think now is your very last chance to change your mind."
+seen04000:2332|Kotarou|「…いやいや、やめないですよ」|"...No way, I'm not quitting."
+seen04000:2333||あの孤独感はもうたくさんだった。|I've had enough of that oppressive loneliness already.
+seen04000:2335|Akane|「なら、最低限の覚悟はしておいた方がいいわよ」|"In that case, better steel your heart for what is to come."
+seen04000:2337|Kotarou|「覚悟…？」|"Which is...?"
+seen04000:2339|Akane|「殺し合うこと」|"You'll have to fight for your life and kill if the circumstances call for it."
+seen04000:2341|Kotarou|「…」|"......"
+seen04000:2342||覚悟しているつもりなのに、なかなか呑み込めなかった。|I thought I'd prepared myself for anything, but the thought still makes me pause.
+seen04000:2344|Akane|「…正常な反応ね」|"...That's a normal reaction."
+seen04000:2346|Akane|「私には本来、おまえを慰めてやることくらいしかできないの」|"I can do nothing for you, besides providing you with some comfort."
+seen04000:2348|Akane|「だから、お飾りの護衛で構わないと思っているのよ」|"As such, I don't mind if you're a bodyguard in name only."
+seen04000:2350|Kotarou|「いや、それはさすがに…」|"No way. I couldn't possibly exploit you to that extent."
+seen04000:2352|Akane|「ガイア主義というのは、地球環境を相対的にとらえる思想よ」|"Gaia's philosophy puts the environment above everything."
+seen04000:2354|Akane|「それは一言で説明すれば、人よりも星の存続を重視する考え」|"In short, we put more importance on the continued existence of the planet than mankind itself."
+seen04000:2356|Akane|「…だから、おまえみたいな人間には、つらい場所かも知れないの」|"...It might be a tough place for a person like you."
+seen04000:2358|Kotarou|「………」|"......"
+seen04000:2360|Akane|「だからもし私のそばにいてくれるなら…目を閉じて、耳をふさぎなさい」|"If you're going to insist on staying by my side, then please close your eyes and plug your ears."
+seen04000:2362|Akane|「だけどもし、どうしても我慢ができなくなったなら…そうね、その時は…おまえの好きにするといいわ」|"But... if at some point you find yourself unable to bear it anymore, then... yes, you are free to take whatever action you wish."
+seen04000:2364|Kotarou|「好きにって…」|"What's that supposed to mean?"
+seen04000:2366|Akane|「裏切っても、構わないという意味よ」|"I'm saying you can betray me if you feel that's the right thing to do."
+seen04000:2367||朱音が仕事でいなくなってから、俺はしばらく考え込んでしまった。|I spend some time thinking after Akane leaves for work.
+seen04000:2368||ガイアに味方するということは、ガーディアンと敵対するということで。|Joining Gaia's side means becoming an enemy to Guardian.
+seen04000:2369||それは命のやりとりでもあるということだ。|Sooner or later, it'll probably mean fighting for my life.
+seen04000:2370||できれば、正しいことをしたい。|If possible, I'd like to be on the side of justice.
+seen04000:2371||人を苦しめるような真似はしたくない。|I don't want my actions to make other people suffer.
+seen04000:2372||けど俺にとって、それは一番なんだろうか？|But is that my top priority in life?
+seen04000:2374|Shimako|「…」|"......"
+seen04000:2375||だからいつの間にか少女が侵入していたことに気付けなかった。|I'm so in my own head that I don't even notice a girl invading my space.
+seen04000:2376||視線を感じて振り返ると、|I feel a stare and look behind me.
+seen04000:2378|Kotarou|「ひいぃぃっ」|"Yikes!"
+seen04000:2379||こういう幽霊的な出方は本当に苦手だ。|I'm not good with this whole "ghost popping out of nowhere" thing.
+seen04000:2381|Kotarou|「接近するなら音出して近づいてこいよ！」|"At least be kind enough to make a sound if you're coming from behind me!"
+seen04000:2383|Shimako|「…」|"......"
+seen04000:2385|Kotarou|「そうか、話せないんだったな」|"Right, I forgot you couldn't speak."
+seen04000:2387|Kotarou|「その服、イケてるな。ゲームに出てくる魔法使いみたいで」|"I like your dress. You look like a wizard from a video game."
+seen04000:2388||つまりはローブだ。|In other words, it's a robe.
+seen04000:2389||本部ビルでも、着ている人をたまに見た。|I spotted a few people wearing them back at headquarters, too.
+seen04000:2390||街中を歩くには向いてなさそうだが…|They don't seem very comfortable to wear for an outing to town, though.
+seen04000:2392|Kotarou|「…こんな連中、いたな」|"...I remember those dudes."
+seen04000:2393||つまりこのローブは、ガイア主義者たちの制服みたいなものなんだろう。|In short, these robes are like a uniform for Gaians.
+seen04000:2395|Kotarou|「歳はいくつ？」|"How old are you?"
+seen04000:2397|Shimako|「…」|"......"
+seen04000:2398||少女は親指を下に向けた。|The girl slowly gives me a thumbs down.
+seen04000:2400|Kotarou|「おいっ！」|"Hey!"
+seen04000:2402|Shimako|「…！」|"...!"
+seen04000:2403||逃げてカーテンにくるまった。|She runs away and hides behind a curtain.
+seen04000:2405|Kotarou|「足首丸見えだからな、それ」|"I can see your feet, you know."
+seen04000:2407|Shimako|「………」|"......"
+seen04000:2408||出てきた。|She comes back out.
+seen04000:2410|Kotarou|「で、歳はいくつなんだって？」|"So how old did you say you were?"
+seen04000:2412|Shimako|「………」|"......"
+seen04000:2413||少女はてのひらを上にして拳を立て、ゆっくりと中指を…|The girl rolls her hand into a fist, turns it upside down, and slowly begins raising the middle fi―
+seen04000:2415|Kotarou|「わーっ、それだめぇっ」|"Wah! Stop that!"
+seen04000:2417|Shimako|「…！」|"...!"
+seen04000:2418||逃げてベッド下に潜り込んだ。|She flees again, this time hiding under the bed.
+seen04000:2420|Kotarou|「だから足首丸見えなんだけど」|"I can see your legs under there, too."
+seen04000:2422|Shimako|「………」|"......"
+seen04000:2423||出てきた。|She comes back out.
+seen04000:2425|Kotarou|「もう年齢は訊かない」|"I won't ask your age anymore."
+seen04000:2427|Kotarou|「隠れるのへただな、おまえ」|"And you're terrible at hide and seek."
+seen04000:2429|Shimako|「…」|"......"
+seen04000:2431|Kotarou|「勝手に出歩いていいわけ？　こんな遠くまで…」|"Is it okay for you to be on your own? This isn't exactly close to your home."
+seen04000:2432||こく、と頷いた。|The girl nods.
+seen04000:2433||簡単な言葉は理解できるみたいだ。|It seems like she can understand simple words, at least.
+seen04000:2435|Kotarou|「ふーむ…」|"Hmm..."
+seen04000:2437|Kotarou|「あ、トロッコを使って移動してきたのか」|"Did you use the locomotive to get here?"
+seen04000:2439|Kotarou|「普段はどこに住んでるんだ？」|"Where do you normally live?"
+seen04000:2440||しまこは両手を別々の方向に伸ばした。|Shimako extends her arms in opposite directions.
+seen04000:2442|Kotarou|「どっちよ？」|"Which way are you trying to point?"
+seen04000:2444|Shimako|「…？」|"...?"
+seen04000:2445||わからん…|I have no idea how this girl's head works.
+seen04000:2446||言葉が通じないことが、こんなにも大変だったとは。|Not having a common language makes things a lot more complicated than I would've imagined.
+seen04000:2448|Kotarou|「俺、おまえの仲間になったんだぞ。わかるか？」|"I've become one of you. Did you hear?"
+seen04000:2450|Shimako|「…」|"......"
+seen04000:2452|Kotarou|「でもいろいろ大変みたいよ、この世界も」|"But it seems your world isn't as easy as the one I used to inhabit."
+seen04000:2454|Kotarou|「でも…別に、善人になるために生きてきたわけじゃないからな…俺も」|"That said... it's not like my goal in life is to become a good person..."
+seen04000:2456|Kotarou|「そうか、そうだよな…」|"Yeah, I guess that's fine."
+seen04000:2457||正義とか悪とかどうでもいいんだ。|I don't care about good and evil.
+seen04000:2458||俺はもともと、そんなこと考えて生きてなかった。|Those definitely aren't the things that pass through my head on a normal day of my life.
+seen04000:2459||正しさは俺にとって、一番大事なものじゃないはず。|Being right was never the most important thing to me.
+seen04000:2460||俺の一番大事なもの…|Rather, it was...
+seen04000:2462|Kotarou|「それは…たぶん…」|"That'd probably be..."
+seen04000:2463||そうか、そういうことでいいんだ。|(I see. It's a lot simpler than I made it out to be.)
+seen04000:2464||霧が晴れたみたいな気分だった。|It feels like a fog is clearing from my brain.
+seen04000:2465||朱音に似通った雰囲気の少女を、高い高いする。|I lift the girl, who really does remind me of Akane, to eye level.
+seen04000:2467|Kotarou|「俺、朱音さんの護衛やるんだ。長いつきあいになるかもな」|"I'll work as Ms. Akane's bodyguard from now on. We might end up being together for a while."
+seen04000:2469|Shimako|「…っ！？」|"...?!"
+seen04000:2470||少女は顔を歪めて、激しく暴れた。|The girl cringes and begins struggling.
+seen04000:2472|Kotarou|「イヤなのか」|"Not a fan?"
+seen04000:2474|Kotarou|「なかなかショッキングな反応してくれるな…|"That's a pretty shocking reaction, to be hone―
+seen04000:2475||てっ」| Ouch!"
+seen04000:2476||みぞおちに偶然蹴りが入った。|One of her kicks randomly connects with my solar plexus.
+seen04000:2478|Shimako|「…！」|"...!"
+seen04000:2479||だーっ。|*whoosh*
+seen04000:2480||着地した少女が、廊下に飛び出した。|As soon as she lands on the ground, the girl dashes into the corridor.
+seen04000:2481||学校の廊下に。|...The school's corridor.
+seen04000:2483|Kotarou|「こら、そっち行くなよ！」|"Wait, you can't go there!"
+seen04000:2485|Kotarou|「待てぇ！」|"Wait!!"
+seen04000:2486||………|………
+seen04000:2488|Kotarou|「どうだ！　俺から逃げられると思うなよ！」|"Haha! You thought you could run away from me?!"
+seen04000:2490|Shimako|「～っ」|"...!!"
+seen04000:2491||校内を駆けめぐり、やっとで捕まえた。|I finally catch her after dashing through the halls for a while.
+seen04000:2492||しまこは子どもらしく、おそろしく素早かった。|Like most kids, Shimako is extremely nimble.
+seen04000:2493||鬼の形相で追い回すことになった。|Our chase ended up feeling like a game of tag.
+seen04000:2495|Kotarou|「暴れても無駄だよ。苦労させやがって…」|"It's too late for struggling now. You should know better than to cause adults trouble..."
+seen04000:2497|Teacher|「どうするつもりなのかな？」|"And what are you planning to do with her, exactly?"
+seen04000:2499|Kotarou|「そりゃこのまま部屋に連れ帰って閉じこめるでしょう」|"Well, that's obvious. I'll bring her back to the club room and lock her up."
+seen04000:2501|Teacher|「人気のない部屋に？」|"A room with only you inside?"
+seen04000:2503|Kotarou|「もちろん」|"Of course."
+seen04000:2505|Teacher|「なかなか問題がありそうな計画じゃないか、君」|"That plan sounds a tad bit problematic, young man."
+seen04000:2507|Kotarou|「…へ？」|"...Eh?"
+seen04000:2508||教師たちが俺を取り囲んでいた。|I suddenly realize I'm surrounded by teachers.
+seen04000:2509||津久野さんが迎えに来るまでの時間、俺は職員室で非人道的な尋問を受けた。|It takes a few hours of heartless interrogation in the staff room until Ms. Tsukuno finally appears to pick me up.
+seen04000:2510||しまこは隣で、もらったアイスをうまそうに食っていた…|Shimako is by her side, relishing an ice cream.
+seen04000:2513|Akane|「あほ」|"Idiot."
+seen04000:2514||昼どきになって、戻ってきた朱音が言った。|Akane greets me as she steps into the club room for lunch.
+seen04000:2516|Kotarou|「…今回は反論したいんですけど」|"...I'd like to strongly protest that assessment this time."
+seen04000:2518|Kotarou|「俺に刑事責任はないですよ」|"I was acquitted of any criminal liability."
+seen04000:2520|Akane|「刑事責任はないでしょうね」|"I suppose you were."
+seen04000:2522|Akane|「しまこがひとりでここまで来れたことに驚いたわ」|"I'm rather surprised Shimako managed to make it all the way here on her own."
+seen04000:2524|Kotarou|「あのくらいの年齢だと、どこにでも行っちゃうもんですよ」|"They always find a way at that age."
+seen04000:2526|Akane|「私がいる時は来なかったのにね」|"Back when I used this place, she didn't come here even once."
+seen04000:2528|Kotarou|「ん？」|"Hm?"
+seen04000:2529||なんだろう…よそよそしい感じが…|Hmm... Akane looked strangely awkward for a moment.
+seen04000:2531|Akane|「そんなことより、ランチ買ってきたわ」|"Well, that doesn't matter. I brought you lunch."
+seen04000:2532||朱音はふたりぶんの弁当を下げていた。|Akane places two lunchboxes on the desk.
+seen04000:2533||高い、食ったこともないようないい弁当だった。|They look expensive. I've never even seen a lunchbox like that before.
+seen04000:2535|Kotarou|「あーうまいこれ…」|"Ahh, this is damn delicious..."
+seen04000:2536||知らなかった。|I didn't know that...
+seen04000:2537||肉ってひと噛みで、こんなにも味が広がるものだったんだ。|...a single bite of meat could send so many flavors rolling across your tongue.
+seen04000:2538||俺が今まで食ってきたのは、全部ビーフジャーキーだったのか…|Have I only been eating beef jerky up until now?
+seen04000:2540|Kotarou|「いいもん食ってますねぇぇ」|"You sure do eat some good stuff."
+seen04000:2542|Akane|「たまによ、たまに」|"I don't eat it all the time."
+seen04000:2544|Akane|「力つけないと、やっていけないもの」|"I wouldn't be able to handle everything on an empty stomach."
+seen04000:2545||そう言うものの、朱音はあまり味わっているようには見えなかった。|But despite her words, Akane doesn't seem to be enjoying the meal much.
+seen04000:2546||食後、話を切り出してみる。|And finishing, she suddenly looks at me.
+seen04000:2548|Akane|「…ちゃんと仕事がしたい？　護衛の？」|"...Would you like to actually try? Being my bodyguard, I mean."
+seen04000:2550|Kotarou|「はい、是非」|"It'd be my pleasure."
+seen04000:2552|Akane|「説明は理解できたのよね？　どうしてまた…」|"You did understand my explanation earlier, didn't you? So why..."
+seen04000:2554|Kotarou|「別に俺、正義やりたいわけじゃないですから」|"It's not like I live for justice or anything."
+seen04000:2556|Kotarou|「だから、なんつうのかな…自分の一番やりたいことをしたいなと」|"So I figured I might as well choose to do what I want the most."
+seen04000:2558|Akane|「やりたいこと」|"And what would that be?"
+seen04000:2560|Kotarou|「だからさ…あんたを守ることでしょ」|"Well, you know... Protecting you."
+seen04000:2562|Akane|「ふうん」|"Hmm."
+seen04000:2563||カップに口をつける。|Akane takes a sip from her cup.
+seen04000:2564||口のはしから盛大に紅茶をこぼしていた。|But half of the green tea spills from the corner of her mouth.
+seen04000:2566|Akane|「あつ、あついっ」|"Ack! It's hot!"
+seen04000:2568|Kotarou|「そのこぼしかた、マンガ以外ではじめて見ました」|"I've never seen that happen outside of a manga before."
+seen04000:2570|Akane|「私はあいかわらず冷静だわ」|"I'm in full control of my faculties."
+seen04000:2572|Kotarou|「何言ってんすか」|"What are you even saying?"
+seen04000:2573||動揺してるなんて言ってなかったのに。|I didn't say a word about her getting flustered.
+seen04000:2575|Kotarou|「護衛の仕事、ちゃんとやりますよ俺」|"I'll do the bodyguard thing properly."
+seen04000:2577|Akane|「適任ではあるけれど…いざという時、実際に動くのはとても難しいことよ」|"I think you are fit for the job, as far as skills are concerned, but it is very difficult to actually react in an emergency."
+seen04000:2579|Akane|「悪いけれど、おまえにそれができるとは思えないわ」|"I'm sorry, but I don't see you being capable of that."
+seen04000:2581|Kotarou|「自分なりに覚悟は済ませました」|"I've resolved myself."
+seen04000:2583|Kotarou|「最初は迷惑かけるでしょうが、あとは実戦でなんとか」|"I might cause you trouble at first, but I'll make up for it when the time comes for a real battle."
+seen04000:2584||朱音がじっと俺を見つめる。|Akane gives me a long, hard look.
+seen04000:2586|Kotarou|「会長は守ってくれるって言ったけど…護衛が守られてたら、笑い話だから」|"I said I'd be your bodyguard, so it'd be a bad joke if I ended up being protected by you instead."
+seen04000:2588|Kotarou|「そういうことで、お願いできますか？」|"Can I ask that of you?"
+seen04000:2590|Akane|「…はあ」|"...Haah."
+seen04000:2592|Akane|「即興的な人間よね、おまえ」|"You live in the moment, don't you?"
+seen04000:2594|Kotarou|「それなりに真面目に考えましたよ」|"I seriously thought it through."
+seen04000:2596|Akane|「…ならまず、私たちのことについて、もう少し話しておかねばならないわね」|"In that case, I should probably tell you more about us."
+seen04000:2597||そして朱音は語り出した。|Akane begins talking.
+seen04000:2598||ガイアというものについて――|About Gaia and the circumstances surrounding it.
+seen04000:2599||ガイア主義者たちがいつから存在したのか？|How long have Gaians existed?
+seen04000:2600||それは言葉や文字のない時代からだと言う。|She says that they predate the invention of writing.
+seen04000:2601||魔物とは、ガイア主義者だけが生み出せる、かりそめの命。|Familiars are a type of false life that only Gaians can control.
+seen04000:2602||物体に働きかけ、自らの命を分け与えて操る。|They channel their own life force into otherwise inanimate objects to summon them.
+seen04000:2603||それは時には悪魔や妖怪と呼ばれるものだったかも知れない。|That's probably what started most ancient legends about monsters.
+seen04000:2605|Kotarou|「命を？」|"Their own life force?"
+seen04000:2607|Akane|「そう、操る魔物に自分の生命力を注ぐ…」|"Yes, you have to use your own life force to control familiars."
+seen04000:2609|Akane|「だから魔物使いは誰も、あまり長生きはしないわ」|"That's why none of the summoners live for too long."
+seen04000:2611|Akane|「ごくまれに極端な才能を持った者はいるけれど」|"Well, I suppose there are a few exceptions blessed with unusual talent."
+seen04000:2613|Kotarou|「それが聖女？」|"Like the Holy Woman?"
+seen04000:2615|Akane|「聖女は違う…現聖女の加島桜は、途方もない才能の持ち主だったと聞くけれど…」|"Not necessarily. I've heard that the current Holy Woman, Kashima Sakura, used to be a powerful summoner in the past, but..."
+seen04000:2617|Akane|「聖女は指名によって継承される、名誉職のようなものね」|"The Holy Woman is essentially an honorary role, chosen through appointment by one's predecessor."
+seen04000:2619|Akane|「だから私には、それほど魔物使いとしての才能はないのよ」|"Hence, I myself do not possess much talent as far as controlling familiars is concerned."
+seen04000:2621|Kotarou|「どうして人は、魔物を作ったのかな」|"Why do you think humans made such things?"
+seen04000:2623|Kotarou|「俺だって、そういうものが作れて操れるとなったら好奇心でやっちゃうだろうけど、寿命を縮めてまですることなんだろうか」|"I'd be excited to make and control my own monster too, but I'm not sure I'd go as far as sacrificing my lifespan for it."
+seen04000:2625|Akane|「その話は、少し深いテーマね」|"That's going to turn into a pretty heavy story."
+seen04000:2627|Akane|「人が魔物使いの才能を開花させるのは、そう難しいことじゃないの」|"It doesn't require great talent to become a summoner."
+seen04000:2629|Akane|「魔物使いの力とは資質、つまり精神の奥に眠る、ある種の願望みたいなものなのよ」|"The core of that power slumbers in the back of your mind in the shape of a certain craving, if you will."
+seen04000:2631|Akane|「自分を取り囲む世界に強い不満があると、人は閉塞してしまうでしょう？」|"People tend to shut themselves off from others when they are not satisfied with the world, yes?"
+seen04000:2633|Kotarou|「しますね」|"That's true."
+seen04000:2635|Akane|「その時、どう行動するかは人によって異なるはずよね」|"And how they deal with that depends on the individual."
+seen04000:2637|Kotarou|「その話、はじめてでしたっけ？　どこかで…？」|"Is this the first time we're talking about this? I swear I've heard this before."
+seen04000:2639|Akane|「アンケート、憶えていて？」|"Do you remember the questionnaire I gave you?"
+seen04000:2641|Kotarou|「あっ、あれか！」|"Ah, that's right!"
+seen04000:2642||噂の魔女に相談する時、そんなことがあった。|That was the first thing I found when I came here looking for the witch's help.
+seen04000:2644|Akane|「世界に不服がある。だけど自力では変えられない。その暗い衝動が、おそろしげな獣の姿となって漏れ出る…それが魔物ね」|"You are dissatisfied with the world, but you lack the power to change it. That dark instinct takes the shape of a terrifying beast, and its image slips into reality. That's what familiars are."
+seen04000:2646|Akane|「そこまで強い鬱屈は、時に破滅をもたらすほど衝動的なものなのよ」|"This kind of melancholy can sometimes turn into a destructive force."
+seen04000:2648|Akane|「魔物使いたちは皆、内にこもっているわりには強い感情を秘めているものよ」|"All of the summoners harbor heated emotions under their calm facade."
+seen04000:2650|Kotarou|「反対の方もありましたよね」|"There was another answer on that questionnaire, too."
+seen04000:2652|Akane|「問題に直面した時、自分に対処する力がない場合、それでも自身を改革して事態を乗り越えようとする者もいるわね」|"There are those that would instead choose to change themselves as they are faced with problems they cannot overcome."
+seen04000:2654|Akane|「彼らにとって、信じるべきは自分だけ。自らを強めることで克服を行う。それが…」|"They only believe in their own power and get through everything by strengthening themselves. Such people become..."
+seen04000:2656|Kotarou|「…超人」 / 朱音はうなずいた。|"...The superhumans."
+seen04000:2657||思い当たるどころじゃなかった。|Akane nods.
+seen04000:2658||^|That was an easy guess.
+seen04000:2659||自分を“強める”ことで問題を解決する。|Strengthening oneself to overcome your problems?
+seen04000:2660||それはまさに、俺の能力そのもので。|That's literally what my power is all about.
+seen04000:2662|Akane|「彼らの多くが外向的で、独善に陥りやすいのは、そういった資質が関係しているのね」|"Most of them are extroverted and quick to fall into self-righteousness."
+seen04000:2664|Akane|「でも自分がいればどうとでもなるという考えは、問題を根本的に解決しようという意志に欠けてしまうものよ」|"But the idea that you can fix anything as long as you try hard enough lacks the will to solve the root of the problem."
+seen04000:2666|Akane|「ガーディアンにとって闘争こそ自らの存在を証明する手段…」|"This war itself is merely a method for Guardian to validate their existence..."
+seen04000:2668|Kotarou|「でも俺…それって、どっちもわかる気がする」|"Hmm... I can kinda understand the stance of both sides, though."
+seen04000:2670|Kotarou|「自分を鍛えるのは基本だと思うけど、どうにもならないことっていっぱいあるし…」|"I think you should do your best to improve and solve issues with your own strength, but there are indeed times when nothing can be done within our limits."
+seen04000:2672|Kotarou|「イラッとした気持ち、抱え込むのってあるな」|"In the end, sometimes you just get consumed by frustration."
+seen04000:2674|Akane|「おまえの力は、確かに毛色の変わった能力ね」|"Your power is certainly an unusual one."
+seen04000:2676|Akane|「どういう本能が拡大されてああなったのか…想像もつかないわ」|"I can't even imagine what kind of craving it originated from."
+seen04000:2678|Kotarou|「色合いからオーロラって呼んでるんですけど…」|"I call it Aurora because of the color, but..."
+seen04000:2680|Kotarou|「正直、異物感があります」|"It feels like a foreign body inside me, to be honest."
+seen04000:2682|Akane|「未分化なのかもね」|"Maybe it's still undifferentiated."
+seen04000:2684|Kotarou|「というのは？」|"What do you mean?"
+seen04000:2686|Akane|「近いうちに、魔物が扱えるかどうか試してみましょう」|"Let's test if you are able to control a familiar sometime in the near future."
+seen04000:2688|Kotarou|「…はあ」|"...Huh."
+seen04000:2689||話がすっ飛んだ気がする。|I feel like she skipped a few steps in that conversation.
+seen04000:2690||朱音の考えは、いまいちよく見通せない。|I have no idea what she means.
+seen04000:2692|Kotarou|「で、ガイアってのは、どういう風に世界を変えたいんです？」|"So, anyway, Gaia wants to change the world, right?"
+seen04000:2694|Akane|「え？」|"Eh?"
+seen04000:2696|Kotarou|「そういう話なんでしょう？」|"That's what we were talking about, weren't we?"
+seen04000:2698|Kotarou|「世界が良くないから、魔物で変えるみたいな」|"The world isn't good, so you use familiars to turn it into a better place."
+seen04000:2700|Akane|「…ああ、そうね。そういう理解をしたのね」|"...Ah, I see. I suppose that's one way to interpret it."
+seen04000:2701||難しい顔をする。|Akane's face clouds over.
+seen04000:2703|Akane|「確かにそうね。私たちは魔物で世界に働きかけてきた」|"It's true that we've used our familiars to influence the world..."
+seen04000:2705|Kotarou|「それは日本だけの話じゃないですよね？」|"And that's not limited just to Japan, right?"
+seen04000:2707|Akane|「風祭がこの地域における聖地なだけで、魔物と狩人の闘争は、世界規模で続いてきたわ」|"Kazamatsuri is our Holy Land, but we've been fighting the hunters all over the world for a long time."
+seen04000:2709|Akane|「…でもね瑚太朗」|"But Kotarou..."
+seen04000:2711|Akane|「どれほど強力な魔物を生みだそうとも、世界は変わったりしないのよ」|"No matter how strong a familiar you create, it'll never possess enough power to change the world."
+seen04000:2712||午後になると、朱音はとんぼ返りで本部に戻ってしまった。|As the clock strikes noon, Akane quickly returns to headquarters.
+seen04000:2713||よほど忙しいらしい。|It seems like she wasn't lying about being quite busy lately.
+seen04000:2714||例によって俺は暇をもてあました。|I, on the other hand, have nothing to do.
+seen04000:2715||気休めに筋トレをしていると、携帯が鳴り出した。|My phone suddenly rings while I'm doing push-ups to kill some time.
+seen04000:2717|Kotarou|「は、はい、天王寺です」|"H-Hello. It's Tennouji."
+seen04000:2718||おそるおそる電話に出る。|I apprehensively answer the call.
+seen04000:2720|Tsukuno|『津久野です。力仕事をお願いすることはできますか？』|"This is Tsukuno. Would you able to perform some heavy manual labor for us?"
+seen04000:2722|Kotarou|「はい、是非使ってやってください」|"Yes, I'd be happy to help with anything."
+seen04000:2724|Tsukuno|『ありがとうございます。では３０分後に本部の玄関でお待ちしてます』|"Thank you very much. In that case, I shall be waiting for you in front of the headquarters in thirty minutes."
+seen04000:2725||念願の仕事だ。しかも力仕事。|I've finally been given something to do. Manual labor, too.
+seen04000:2726||頑張って、はやく組織に馴染むようにしよう。|This will be my first step in getting used to this organization.
+seen04000:2727||気がつけば、市街の賑わいは凄まじいものだった。|The town is unusually busy today.
+seen04000:2728||街のいたるところに出店やパビリオンが立ち並んでいる。|There's shopping stands and pavilions all over the place.
+seen04000:2729||引きこもっているうちに、世界はがらりと姿を変えてしまっていた。|The world has changed while I've been shut in that room.
+seen04000:2730||津久野さんの車に乗って現場に向かう。|I get into Ms. Tsukuno's car.
+seen04000:2732|Kotarou|「例年のこととはいえ、すんげぇですね…」|"It impresses me every year..."
+seen04000:2734|Tsukuno|「本当に、何が楽しいんでしょうね？」|"Indeed. I cannot imagine what they find fun about this."
+seen04000:2736|Kotarou|「…関係者が言っちゃイケナイことを」|"...I thought you were one of the organizers."
+seen04000:2738|Tsukuno|「食事をするのに２時間待ち、トイレに１時間待ち」|"It takes two hours of standing in line to receive a meal. One hour to get into the bathroom."
+seen04000:2740|Tsukuno|「もし間に合わずに漏出してしまったらと考えると、恐いですよね」|"The thought of not being able to hold it for that long terrifies me to my very bones."
+seen04000:2742|Kotarou|「他人事っすね…」|"I wouldn't know."
+seen04000:2743||目的地には、マーテル会の会員らしき女性が大勢いた。|A group of women most likely belonging to the Martel Group is waiting for us at our destination.
+seen04000:2744||津久野さんが、皆に俺を紹介してくれる。|Ms. Tsukuno introduces me to them.
+seen04000:2745||お年寄りが多かった。|Most of them are elderly.
+seen04000:2746||皆、古参のマーテル会員だと言う。|All of them introduce themselves as senior group members.
+seen04000:2748|Tsukuno|「会協賛のミニ植物園の準備が間に合いそうにないんです」|"It does not seem like we can finish the preparations for our mini botanical garden in time."
+seen04000:2750|Tsukuno|「あの土袋なんですが、業者の手違いで奥まで運んでもらえなかったんです」|"Those bags of soil have not been carried inside due to a mix-up with the delivery company."
+seen04000:2751||入り口近くに土嚢が積まれていた。|A mountain of huge bags looms in front of the entrance.
+seen04000:2753|Kotarou|「運べばいいんですね。お安い御用ですよ」|"You want me to carry those inside? I'll be done in a heartbeat."
+seen04000:2755|Kotarou|「もう全部俺に任せてください」|"Leave everything to me."
+seen04000:2757|Tsukuno|「お願いします」|"Thank you."
+seen04000:2758||津久野さんが耳元で囁く。|Then, Ms. Tsukuno whispers something in my ear.
+seen04000:2760|Tsukuno|「…バレない程度に、ひとつ」|"Make certain not to be found out."
+seen04000:2762|Kotarou|「…はい」|"...Okay."
+seen04000:2763||そうか、会員だからって魔物使いとは限らない。|Right. The group's members aren't necessarily summoners.
+seen04000:2764||秘密に触れた者と、そうでない一般の人がいるんだった。|They have members that are briefed on the secrets, and members who genuinely joined them for environmental causes.
+seen04000:2765||２マンパワーくらいの出力で行くことにした。|I decide to go with two manpower (mp) for now.
+seen04000:2766||………|………
+seen04000:2767||作業は滞りなく終了。|I finish everything without taking too long.
+seen04000:2768||楽なものだった。|It was easy.
+seen04000:2769||途中、植物用の冷蔵庫をひとりで持ちあげた時には、さすがに女性陣の目が点になって焦った。|The eyes of the women almost popped out of their sockets when I thoughtlessly lifted a fridge all by myself.
+seen04000:2770||…空っぽであれば、普通の人でもできることなんだが。|It wouldn't have been such a big deal if it was empty, but it had all the plants stored inside.
+seen04000:2771||休憩時間は、四十代以上の高齢女子たちから質問攻めにされた。|I ended up ambushed by questions from middle-aged women.
+seen04000:2772||そこで俺は、朱音が会の有名人であることを知った。|From that, I learned that Akane is actually pretty famous.
+seen04000:2773||聖女というのは、会のカリスマなのだ。|The Holy Woman is basically the symbol and voice of the group.
+seen04000:2774||そのしもべというのは、いわばカリスマ予備軍。|And her servants are basically her reserve army.
+seen04000:2775||年頃の少女となれば、可愛がられるのは至極当然だ。|It's only natural for the teenage girls in that position to get pampered.
+seen04000:2777|Female Member|「…でも朱音さんも大変よ。桜様のお世話と、聖務の両方をこなさないといけないんだもの」|"But Ms. Akane doesn't have it easy; she has to take care of the Holy Woman in tandem with her regular duties."
+seen04000:2779|Female Member|「このあいだの代理スピーチ良かったわァ。毅然となさってて。あれでこそ聖女よ」|"Her substitute speech the other day was fantastic. She spoke with the firmness of a true Holy Woman."
+seen04000:2781|Female Member|「昔は人前でほとんど喋ることができなかったって言うから、長足の進歩よね」|"They say she couldn't speak at all when she was younger, so that's quite an astounding improvement."
+seen04000:2783|Female Member|「聖女会って名称を変更しようって話、あれ本当なのかしら？」|"Is it true that they're thinking about changing the name of the Disciples?"
+seen04000:2785|Female Member|「やっぱりあれでしょ、宗教と間違えられるから！」|"I think it's because it keeps getting mistaken for a religious group."
+seen04000:2787|Female Member|「別にいいじゃないねぇ。神経質すぎるわ」|"And what's the problem with that? People are way too on edge these days."
+seen04000:2789|Female Member|「聖女会の名称変更、断固反対ね」|"I'm very strongly against a name change."
+seen04000:2791|Female Member|「連帯する？　活動しちゃう？　ピケなら任せてよ！　学生時代はピケットの怪物と呼ばれたのよ！　英語で言うなら――」|"You want to join up? Cause some action? If it's a protest you're looking for, you can leave all the organizing to me! I was called the beast of protests back in my school days!"
+seen04000:2793|Female Member|「やっぱり桜様が亡くなったら、本当そういう話になるのかしら？」|"I wonder if that's what'll happen when Lady Sakura passes away."
+seen04000:2795|Female Member|「ご容態、だいぶ悪いそうじゃない？」|"I've heard her health isn't in the greatest of conditions right now."
+seen04000:2797|Female Member|「それはお付きの天王寺さんがご存じかもよ？」|"Maybe the direct attendant, Mr. Tennouji, knows something about it?"
+seen04000:2799|Female Member|「どうなの天王寺さん！？　桜様のご容態！」|"How is it, Mr. Tennouji?! How is Lady Sakura looking?!"

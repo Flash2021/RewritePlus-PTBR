@@ -1,0 +1,300 @@
+seen01004:231|Kotarou|「言ってないし」|"I never said that."
+seen01004:232||たちが悪い。|This is getting out of hand.
+seen01004:234|Kotarou|「まあちょっと落ち着けよ。冷静に話そうぜ」|"Anyway, calm down a bit. Let's discuss this in a calm, rational manner."
+seen01004:236|Yoshino|「呑めねぇ要求だな」|"I'm not taking your bait this time."
+seen01004:238|Yoshino|「テメェとオレは白と黒、表と裏、光と闇」|"You and I... We're like white and black, front and back, light and darkness."
+seen01004:240|Yoshino|「ぶっ潰すか、ぶっ潰されるか…それだけだ」|"Either I crush you, or you destroy me. That's all there's to it."
+seen01004:242|Kotarou|「おまえの言葉遣いはいちいちすごいな」|"You know, the stuff you say sometimes is pretty incredible."
+seen01004:244|Yoshino|「黙れ」|"Shut up!"
+seen01004:245||吉野が腕を伸ばして、俺の胸ぐらを掴む。|Yoshino reaches out and seizes me by the collar.
+seen01004:246||ざわり、と。|The classroom falls silent.
+seen01004:247||教室に緊張が走るのがわかる。|You could cut the tension with a knife.
+seen01004:249|Yoshino|「…舐めてんのか、ああ？」|"Are you mocking me? Huh?!"
+seen01004:251|Kotarou|「舐めてないから落ち着け」|"Look, I'm not, so calm down, okay?"
+seen01004:253|Yoshino|「いいや、舐めてるな」|"No. You're mocking me, all right."
+seen01004:255|Kotarou|「なんで今日はそんな怒り狂ってるんだよ？」|"Why're you so angry today?"
+seen01004:257|Yoshino|「………」|"......"
+seen01004:259|Yoshino|「本気で言ってんのか？」|"You can't be serious."
+seen01004:261|Kotarou|「はい？」|"Huh?"
+seen01004:263|Yoshino|「自分の胸に手を当てて考えてみろ」|"Try looking inside your own heart."
+seen01004:265|Kotarou|「………」|"......"
+seen01004:267|Kotarou|「心当たりは何もないんだが？」|"Sorry, can't find anything in there."
+seen01004:269|Yoshino|「マジで言ってんのか？」|"Seriously?"
+seen01004:271|Kotarou|「なんかあったっけ？　悪い、俺忘れっぽくて…」|"Did something happen between us? Sorry, my memory isn't what it used to be..."
+seen01004:273|Yoshino|「………」|"......"
+seen01004:275|Yoshino|「なら病室でゆっくり思い出すんだな」|"Then you'll have plenty of time to remember in the hospital!"
+seen01004:276||吉野が拳を固めた。|Yoshino tightens his right hand into a fist.
+seen01004:278|Homeroom Teacher|「はーい、吉野くん。ＨＲですよ～。座りましょうね～」|"Good morning, Yoshino. I'd like to start homeroom, so would you be so kind as to return to your seat?"
+seen01004:280|Yoshino|「…ちっ。あとで覚えてろ」|"...Tch. We'll discuss this later."
+seen01004:281||吉野は自分の席に座る。|Yoshino sits back down.
+seen01004:282||助かったようだ。|I was saved, and not a moment too soon.
+seen01004:284|Homeroom Teacher|「皆さーん、おはようございまーす」|"Good morning, everyone."
+seen01004:286|Students|「先生おはようございます！」|"Good morning!"
+seen01004:288|Homeroom Teacher|「えー、今日はまず転入生が来るはずでしたが、なぜか来ませんでした～♪」|"Well, we were supposed to have a transfer student today, but it looks like she hasn't arrived yet."
+seen01004:289||クラス全体が、ずるっとずっこけた感じがした。|I can feel the wave of disappointment wash over the class.
+seen01004:291|Kotarou|（どういうことだよ…）|(What's going on...?)
+seen01004:293|Homeroom Teacher|「後日、改めて紹介しますね」|"As such, I'll introduce her to you tomorrow."
+seen01004:295|Homeroom Teacher|「もし授業中に教室に現れたら、職員室に来るように伝えておいてくださいね。では出欠です」|"If she happens to show up in the middle of class, please tell her to go to the staff room as soon as possible. Anyway, I'll be taking attendance now."
+seen01004:296||変な話だ。|That's odd.
+seen01004:299||ＨＲが終わると同時に、吉野が再び突っ掛かってきた。|Yoshino accosts me again as soon as homeroom is over.
+seen01004:301|Yoshino|「てめぇ、週末はよくもすっぽかして…！」|"You've got some guts for making a fool out of me last weekend!"
+seen01004:303|Teacher|「シッダン、ヨッシーノ！」|"Sit down, Yoshino!"
+seen01004:304||一限目の教師が早くもやってきた。|But the teacher for first period arrives before he can do anything.
+seen01004:306|Yoshino|「…ちっ。今に見てろ」 / 忙しいやつ。|"...Tch. I'm not letting you off that easy."
+seen01004:307||授業が半分ほど終わったあたりで、うしろのドアがするすると開きはじめた。|I wonder if being so angry all the time stresses him out.
+seen01004:308||^|When half of the day's classes are over, I hear the door slowly begin rattling open behind me.
+seen01004:310|Kotarou|「ん…？」|"Hm...?"
+seen01004:311||十秒ごとに一センチずつくらいで開いている。|It's opening at a rate of two centimeters every ten seconds.
+seen01004:312||誰かが教室にこっそり侵入しようとしているようだ。|It looks like someone is trying to enter the classroom undetected.
+seen01004:313||するする…|*rattle* *rattle*
+seen01004:314||するするする…|*rattle* *rattle* *rattle*
+seen01004:315||３０センチくらい開いたところで、それは止まった。|It stops around the thirty centimeter mark.
+seen01004:317|?|「んしょ、んしょ…」|"Huff, huff..."
+seen01004:318||侵入者はよつんばいで入ってきた。|The invader enters the classroom on all fours.
+seen01004:319||教師に見つからないように授業に紛れ込む気だろうが。|That's going a little too far just to avoid being spotted by the teacher.
+seen01004:320||…ものすごく無理がある。|...The situation doesn't look too favorable for her, though.
+seen01004:321||そいつの座席は、前から二番目という最悪の位置にある。|Her seat is in the second row from the front.
+seen01004:322||見つからず座れるものか。|Can she really make it and take her seat, all without being spotted?
+seen01004:323||偉大な挑戦が始まろうとしていた。|This looks to be the beginning of a most legendary challenge.
+seen01004:325|?|「んっ、ん…」|"Ngh, nh..."
+seen01004:326||鞄を口に咥えて、列の間を前進する。|She continues pressing forward, dragging her bag behind her with her teeth.
+seen01004:327||小柄だから、もしかするとうまく行くかもしれない。|(She might actually be able to pull this off with how small she is.)
+seen01004:329|Teacher|「神戸はすでに欠席扱いだから普通に座りなさい」|"You've already been marked absent, Kanbe, so please sit down in your seat like a normal person."
+seen01004:331|Kotori|「…うっぷす」|"...Oops."
+seen01004:332||ばつが悪そうに席につく。|Kotori sits down, wearing a guilt-ridden expression.
+seen01004:334|Kotori|「すみません…遅れました」|"Sorry for being late."
+seen01004:336|Teacher|「次からは注意するように」|"Be more careful next time."
+seen01004:337||休み時間。|During the following break...
+seen01004:339|Yoshino|「テメェ天王寺！　どうして週末…！」|"Tennouji, why the hell didn't you show―"
+seen01004:341|Kotori|「いやー、まいっちゃったよホント、見つかるとはー！　見つかるとはー！　教師侮り難しだよ！　せっかく苦労して侵入したのにねぇ、悪いことはできんもんだねぇ」|"Y'know, I really didn't think I'd get spotted! I shouldn't have underestimated the teachers, haha! And I went through all the pain of getting into the classroom undetected, too! I guess I'll know not to try anything like that again!"
+seen01004:342||にっこにこしながら話しかけてきた。|Kotori begins talking to me with a broad smile on her face.
+seen01004:344|Yoshino|「………」|"......"
+seen01004:345||すごすごと自分の席に戻る。|Yoshino hesitantly returns to his seat.
+seen01004:347|Kotori|「今朝はごめんねぇ」|"Sorry about this morning."
+seen01004:349|Kotarou|「気にせんでええで」|"Nah, don't sweat it."
+seen01004:350||むしろ助かった。|If anything, that turned out to be a blessing in disguise.
+seen01004:352|Kotori|「もうちょっとでこっそり紛れ込めるところだったんだけど」|"I was so close, though. Just a bit further and I'd have gotten into my seat without anyone being the wiser."
+seen01004:354|Kotarou|「いや、それはない。目立ってた」|"I wouldn't say that. You stood out quite a bit, actually."
+seen01004:356|Kotori|「そうかな」|"Really?"
+seen01004:358|Kotarou|「うしろのドアがあくの、俺見てたもん」|"I saw the door open behind me."
+seen01004:360|Kotori|「あれま」|"Oh..."
+seen01004:362|Kotori|「３０センチの隙間をくぐり抜けてお尻ひっかからなかった時は、正直…勝った！」|"I really thought it was my victory when I managed to slip through a thirty centimeter gap without getting stuck."
+seen01004:364|Kotori|「って思ったもんだけど」|"Guess I was sorta caught up in the moment, though."
+seen01004:365||後ろ手で自分の尻を揉む。|She rubs her behind as she speaks.
+seen01004:367|Kotori|「小さいお尻も捨てたもんじゃないよね」|"I guess there are good things about having a small butt sometimes, huh?"
+seen01004:369|Kotori|「でも今度は遅刻しないように来よう…」|"Anyway, I'll try not to be late next time."
+seen01004:371|Kotarou|「そうだな、５分遅刻でその授業は欠席扱いなんだし、出るなら最初から出た方がいいよな」|"Yeah, you get marked as absent if you're later than five minutes. If you're going to show up, it's smarter to wait until the beginning of the next class."
+seen01004:373|Kotori|「んだねぇ」|"Yeah..."
+seen01004:375|Kotori|「ちょいとお便所行ってくる」|"I need to use the bathroom real quick."
+seen01004:376||小鳥が去るとすぐ吉野が突っ掛かってきた。|Yoshino jumps at me as soon as Kotori leaves.
+seen01004:378|Kotarou|「せわしないな」|"In a hurry?"
+seen01004:380|Yoshino|「天王寺、聞け」|"Listen to me, Tennouji..."
+seen01004:382|Kotarou|「は、はい」|"O-Okay."
+seen01004:384|Yoshino|「オレはオレを舐める奴をぜってぇ許さねぇ…」|"Anyone who mocks me... ends up paying the price!"
+seen01004:386|Yoshino|「誰であろうとブッ倒してやる。それがたとえ神であろうともだ！」|"Even if it's God himself!"
+seen01004:387||バトル漫画の人みたいなことを言われた。|He must be a fan of shonen manga.
+seen01004:389|Kotarou|「それがたとえ神であろうともだ…」|"Even if it's God himself, you say..."
+seen01004:390||口にしてみるとおかしさがこみあげてきて、|It sounds even funnier when I say it.
+seen01004:392|Kotarou|「プ！」|"Pfft!"
+seen01004:393||つい吹いた。|I can't help but stifle a laugh.
+seen01004:395|Yoshino|「………ぶっ殺す」|"...You're dead."
+seen01004:396||胸ぐらを掴まれる。|He seizes me by the collar again.
+seen01004:397||その頃になってようやく思い出していた。|And that's when I finally remember what he's so upset about.
+seen01004:399|Kotarou|「し、週末のおまえとの約束をすっぽかしたことは悪いと思ってます…」|"I-I'm really sorry for not being able to keep my promise last weekend. Honest."
+seen01004:401|Yoshino|「やっぱり覚えてやがったな！」|"So you do remember!"
+seen01004:403|Kotarou|「今思い出したと言っても信じてくれないよな」|"Would you believe me if I said I only remembered it just now?"
+seen01004:405|Yoshino|「信じるかよ。人を見くびるのもいい加減にしろって話だ。オトシマエつけさせるぜ」|"No! Just how far will you go with your mockery?! We're going to end it all, here and now!"
+seen01004:407|Kotarou|「どうやら本気みたいだな」|"You seem pretty serious about this."
+seen01004:409|Yoshino|「ああ、覚悟しろ…テメェなんざテンミニッツで沈めてやるよ…鮮血の海にな」|"Yeah, so you better brace yourself. I'll make you drown in a sea of your own blood."
+seen01004:411|Kotarou|「テンミニッツで沈めてやるよ…だと？」|"You'll make me drown in my own blood, huh?"
+seen01004:413|Kotarou|「プフーッ！」|"Pfft!!"
+seen01004:415|Yoshino|「…貴様ぁぁぁぁぁッ！」|"...You bastard!!"
+seen01004:417|Kotori|「ふたりで何のお話？　楽しそう」|"What are you two talking about? Looks like fun."
+seen01004:419|Kotori|「あたしもお仲間に入れてよ」|"Can I join?"
+seen01004:420||振り上げられた拳が力なく下がる。|Yoshino lowers his fist.
+seen01004:422|Yoshino|「…おめーにゃ関係ねぇ。男同士のことだ」|"...It has nothing to do with you. This is between men."
+seen01004:424|Kotori|「ん？　もしかしてけんかしてた？」|"Hm? Don't tell me you were fighting."
+seen01004:426|Kotarou|「助けてくれ小鳥、吉野に殴られそうなんだ」|"Help me, Kotori. Yoshino wants to punch my lights out."
+seen01004:428|Yoshino|「…ちっ」|"...Tch."
+seen01004:430|Kotori|「吉野君、それ本当？」|"Is that true, Yoshino?"
+seen01004:432|Yoshino|「女にゃ関係ねぇ…」|"It's nothing a woman should stick her nose into."
+seen01004:434|Kotori|「あんた古いこと言うねぇ。そんなの流行らないよ、今どき」|"You're so old-fashioned. People stopped caring about that stuff ages ago."
+seen01004:436|Kotarou|「そうだ、いじめはよせ！」|"That's right. And bullying isn't cool, either!"
+seen01004:438|Yoshino|「ざけんな。被害者はこっちなんだよ！」|"What?! I'm the victim here!"
+seen01004:440|Kotori|「だって瑚太朗君」|"What do you say to that, Kotarou?"
+seen01004:441||小鳥の背後に隠れて、俺は強気に言う。|I feel a sudden burst of courage as I hide behind Kotori's back.
+seen01004:443|Kotarou|「大げさなんだよ。週末にちょっと約束すっぽかしたくらいで」|"He's overreacting. I just forgot a promise we made over the weekend."
+seen01004:445|Yoshino|「すっぽかしていい約束じゃなかった！」|"That's not the kind of promise you can simply forget!"
+seen01004:447|Kotori|「どんな約束だったんさ？」|"What was it?"
+seen01004:449|Kotarou|「いや、それがな…」|"Well, just listen to this..."
+seen01004:451|Yoshino|「言うな！　殴るぞ！！」|"Don't say it! I'll knock your teeth out!!"
+seen01004:453|Kotarou|「暴力の虜だなおまえ」|"You shouldn't turn to violence at the earliest opportunity, you know."
+seen01004:455|Yoshino|「ぐぐぐっ…」|"Gnghgngh..."
+seen01004:456||何かをこらえるように歯ぎしりした。|He grits his teeth in an effort to hold himself back.
+seen01004:458|Kotarou|「…って感じで、イジメられ中なんだ」|"...So yeah, when you came in, I was being bullied just like this."
+seen01004:460|Kotori|「仲良くけんかしてるように見える」|"You two looked like you were enjoying yourselves, though."
+seen01004:462|Kotori|「仲良しきよし」|"I bet that's what it means to be true friends."
+seen01004:464|Kotarou|「こよしだ」|"Right?"
+seen01004:466|Yoshino|「冗談じゃねぇ。誰がこんな野郎と…」|"You've gotta be kidding me. I'd never..."
+seen01004:468|Kotori|「最近はそういうのもアリだと思うよ？」|"That kind of thing is all the rage lately, you know?"
+seen01004:470|Kotori|「くっついちゃえ。ひっついちゃえ」|"You two should just hook up already."
+seen01004:472|Kotori|「ついちゃえ、ついちゃえ」|"Hook up! And give each other a big sloppy kiss!"
+seen01004:474|Yoshino|「ふざけろっ、気色悪ぃことを…」|"Shut up! The very thought's making me sick!"
+seen01004:476|Yoshino|「つけるのは…決着の方だ！」|"What we should do... is finish this, once and for all!"
+seen01004:477||再び拳を振りかざす。|He raises his fist again.
+seen01004:479|Yoshino|「天王寺…|"Tennouji...
+seen01004:480||Ｔａｋｅ　ｔｈｉｓ！！」|... Take this!!"
+seen01004:482|Teacher|「等加速度直線運動を意識してすみやかに着席しろ、吉野」|"Yoshino, please cruise back to your seat in a linear motion with uniform acceleration, if you would."
+seen01004:484|Yoshino|「…シット」|"...Goddammit."
+seen01004:486|Yoshino|「教育制度に助けられたな、天王寺…」|"You've been saved by the education system once again, Tennouji."
+seen01004:488|Kotarou|（だんだんおかしな言い方になってきたな…）|(He's sounding weirder and weirder by the minute.)
+seen01004:490|Kotori|「引きあげ引きあげ」|"Time to split up, boys."
+seen01004:491||ふたりが席に戻り、俺は少し心細くなる。|We both return to our seats, but I can't help feeling anxious.
+seen01004:492||こういう時、強く思う。|In moments like this...
+seen01004:493||きっと俺たちは、つるんだら楽しくやれるはずなんだ。|...I always think that we'd have been great friends... if we'd met under different circumstances.
+seen01004:494||昼休み。|During lunch break...
+seen01004:495||吉野は背もたれによりかかって目を閉じていた。|Yoshino is leaning against the backrest of his seat, eyes closed to the world.
+seen01004:496||もう俺に絡むのは諦めたらしい。|It doesn't look like he plans to assault me again.
+seen01004:497||ヤツはいつもひとりで飯を食っている。|Yoshino always eats his lunch by himself.
+seen01004:498||おひとり様ってやつだ。|He's a lone wolf, you might say.
+seen01004:499||昼になるとこのように時間を潰し、人の流れが落ち着いてからひとり出て行く。|He kills time like this every lunch break right up until people start to settle down, and only then will he leave the classroom.
+seen01004:500||そのことを何とも思っていないような顔で。|Wearing an aloof expression on his face, of course.
+seen01004:502|Kotarou|（…俺も似たような立場だな）|(...Not like I'm that much different, though.)
+seen01004:503||教室を見渡す。|I look around the room.
+seen01004:504||学食に行く者。|Students going to the cafeteria.
+seen01004:505||机を合体させて弁当をつつきあう者。|Students eating from boxed lunches at their desks.
+seen01004:506||楽しいランチのひとときだ。|Everyone seems to be having a lot of fun.
+seen01004:507||小鳥も自分の席で、持参してきた弁当を広げていた。|Kotori is in the middle of opening her own lunchbox.
+seen01004:508||吉野を誘う|Invite Yoshino
+seen01004:509||小鳥を誘う|Invite Kotori
+seen01004:510||吉野とはうまくやりたい。|I want to become better friends with Yoshino.
+seen01004:511||ひとつ昼飯に誘ってみるか…|(Might as well ask him out for lunch.)
+seen01004:513|Kotarou|「吉野、おまえってパシリとか使ってないんだろ？」|"Yoshino, you don't have any underlings to bring you food, do you?"
+seen01004:515|Yoshino|「………」|"......"
+seen01004:517|Kotarou|「いい不良だな、おまえ」|"You're a good delinquent, you know that?"
+seen01004:519|Yoshino|「………」|"......"
+seen01004:521|Kotarou|「でも、そんなだと食いっぱぐれるだろ？」|"But you know, the good stuff's gonna sell out if you don't hurry."
+seen01004:523|Yoshino|「………」|"......"
+seen01004:525|Kotarou|「だから学食にでも繰り出そうぜ」|"So, let's head to the cafeteria together!"
+seen01004:527|Yoshino|「………」|"......"
+seen01004:529|Kotarou|「ヘイ、ぐずぐずするなよ吉野」|"Hey, stop lagging behind, Yoshino!"
+seen01004:531|Kotarou|「人気のおこさまランチがなくなっちまうぜっ」|"Your favorite kid's meal is gonna sell out!"
+seen01004:533|Kotarou|「痛いぞ吉野」|"That hurts, Yoshino..."
+seen01004:535|Yoshino|「ダチ面して話しかけてくんじゃねぇ！」|"Stop talking to me like I'm your friend!"
+seen01004:537|Yoshino|「なんで三時間目からこっち、オレがテメェを無視してたのか…」|"Do you know why I've been ignoring you since third period?"
+seen01004:539|Kotarou|「飽きたんじゃないのか…」|"I figured you got tired of doing the same thing over and over again."
+seen01004:541|Yoshino|「見逃してやってたんだよ。わかれ。気付け！」|"I'm letting you off the hook! Can't you get that through your thick skull?!"
+seen01004:543|Kotarou|「相変わらず刺々しいやつだな」|"Yeesh. You're always so quick to anger, pal."
+seen01004:545|Yoshino|「テメェがウザく絡んでくるからな」|"That's 'cause you keep pestering me all the goddamn time."
+seen01004:547|Kotarou|「絡んだっつうか…」|"I wouldn't really call it pestering..."
+seen01004:549|Kotarou|「話しかけただけ？」|"I'm just trying to chat with you."
+seen01004:551|Yoshino|「オレの側にテメェと話す気はねぇ」|"Well, I don't want to talk."
+seen01004:553|Yoshino|「追加で殴られたくなかったら失せろ」|"Get out of my sight or I'll punch you in the face."
+seen01004:555|Yoshino|「テメェとはやりあう時だけだ」|"From now on, I'll only speak with my fists."
+seen01004:557|Kotarou|「嫌われたもんだ」|"You really don't like me, huh?"
+seen01004:559|Yoshino|「嫌ってるからな」|"I despise you."
+seen01004:561|Kotarou|「理不尽だな」|"That's pretty cruel."
+seen01004:563|Kotarou|「そんなだから孤立してんだぞ、おまえ」|"This is why you don't have any friends, y'know!"
+seen01004:565|Yoshino|「上等だ。オレは馴れ合いはしねぇ」|"And I like it that way."
+seen01004:567|Kotarou|「…」|"......"
+seen01004:568||こいつとのやりとりで学んだことがひとつある。|I've learned one thing from interacting with him.
+seen01004:569||格好良すぎると、ギャグになることがあるのだ。|It can come off as hilarious if you try acting too cool.
+seen01004:571|Yoshino|「…何ニヤついてんだ？」|"...What are you smiling about?"
+seen01004:573|Kotarou|「いや、笑ってないって」|"I'm not laughing... Not at all."
+seen01004:574||肩の震えだけはどうしようもなかった。|I can't keep my shoulders from trembling.
+seen01004:576|Yoshino|「…沈め」|"...Die."
+seen01004:578|Kotarou|「…鳩尾はキツいぜ…」|"Hngh... The solar plexus is... against the rules..."
+seen01004:580|Yoshino|「…ちっ」|"...Tch."
+seen01004:581||なぜか舌打ちして席を立った。|He clicks his tongue and stands up.
+seen01004:583|Kotarou|「メシは食わないのか？」|"Aren't you going to eat something?"
+seen01004:585|Yoshino|「テメェとは食わねぇ」|"Not with you, at least."
+seen01004:586||…どうにも、嫌われっぱなし。|...It looks like he really hates me.
+seen01004:588|Kotarou|「…小鳥」|"...Kotori."
+seen01004:590|Kotori|「ん？」|"Hm?"
+seen01004:591||おっかなびっくり声をかける。|I address her in a timid voice.
+seen01004:593|Kotarou|「ランチ、俺もここで食っちゃだめ？」|"C-Can I eat lunch... with you today?"
+seen01004:595|Kotori|「いいけど…お弁当持ってきた？」|"Sure, but... where's your lunchbox?"
+seen01004:597|Kotarou|「………」|"......"
+seen01004:598||そうだった。|Right.
+seen01004:599||弁当なんて持参してない。|I don't have one.
+seen01004:600||すでに学食にも出遅れている。|It's already too late to go to the cafeteria, too.
+seen01004:602|Kotarou|「…ひとりメシ行ってくら」|"...I'll go find something to eat."
+seen01004:604|Kotori|「いってら」|"Good luck."
+seen01004:605||…切ない距離がある。|...There's this wistful distance between us.
+seen01004:606||なぜだか、いつもつるむことに失敗する。|For whatever reason, I always mess things up when it really matters.
+seen01004:607||学校近くにあるキュイジーヌという高級弁当屋で、エサを確保した。|I secure my feed from a luxury deli in the vicinity of the school.
+seen01004:608||奮発して、パリ風サンドイッチ弁当という大仰な名前のものを買った。|Having momentarily lost myself in the excitement, I chose the most expensive lunch: a Parisian sandwich.
+seen01004:609||敷地外への外出は、もちろん禁止。|Of course, we're not actually allowed to leave school grounds during breaks.
+seen01004:610||けどお坊ちゃん学校の甘さか、見張りひとり立っていない。|But since our school consists mostly of good, well-behaved children, there aren't any staff assigned to keep watch.
+seen01004:611||来た時と同様、フェンスを乗りこえて敷地内に戻る。|I climb over the fence to return to school grounds.
+seen01004:612||さすがに教師に見つかれば没収だ。|I'll probably get my lunch confiscated if a teacher spots me, though.
+seen01004:613||行列ができていて時間も食ってしまったし。|I lost a lot of time waiting in that line.
+seen01004:614||今から教室に戻っても、みんな食い終わってる。|Everyone in the classroom probably already finished their meals.
+seen01004:615||適当な場所で済ませるか。|There's no use going there, so I might as well finish eating in some random place on my own.
+seen01004:617|Kotarou|（ずっとおひとりさまが続いている）|(I'm starting to feel lonely.)
+seen01004:618||まだ二年の二学期なのだぞ？　一緒に飯を食う友人を作るチャンスだってあるはずだ。|Still, I'm only in the second semester of my second year. I surely have enough time to find friends that would share their lunch with me... or so I hope.
+seen01004:619||この状況、なんとかしたいもんだな。|I have to do something about this situation eventually.
+seen01004:620||考えながら、フェンスを降りた。|I jump down off the fence.
+seen01004:622|Kotarou|「ん」|"Hm?"
+seen01004:623||ビニール袋がなんかに引っかかってる。|The plastic bag I'm carrying got snagged on something.
+seen01004:624||フェンスから突き出た針金のようだ。|It looks like a nail sticking out of the fence.
+seen01004:626|Kotarou|「や、やべ」|"O-Oh crap."
+seen01004:627||ビニールはいとも簡単に引き裂かれていく。|I watch as the plastic bag is shredded.
+seen01004:628||…ぐちゃ。|*plop*
+seen01004:630|Kotarou|「うわちゃっ」|"Noooo..."
+seen01004:631||弁当は中身がはみ出て、地面とキスしていた。|My boxed lunch flipped upside down, showering the ground with its contents.
+seen01004:633|Kotarou|「うわー、どうしよ」|"Oh man, what do I do now?"
+seen01004:634||こりゃ、買い直すしかないなぁ…。|It's inedible in that state. I'll have to buy another one.
+seen01004:635||店に舞い戻り、ふと気付く。|I realize something as I return to the deli.
+seen01004:636||財布が軽い。|My wallet feels oddly light.
+seen01004:638|Kotarou|「まずった…」|"Geez..."
+seen01004:639||なけなしの１５０円。|There's only 150 yen left in it.
+seen01004:640||一番腹を満たすことができるのは、カップラーメンだろう。|Instant ramen is the best I can afford with that.
+seen01004:641||仕方なくコンビニに駆け込み、適当なカップめんをひとつ見繕う。|I continue to the nearby convenience store and pick out one of the ramen cups.
+seen01004:642||そのまま店でお湯を入れ、店を出た。|The shop clerk fills it with hot water, and then I leave.
+seen01004:643||公園でカップラーメンを食べることにする。|I've decided to eat my ramen in the park.
+seen01004:644||ここは結構お気に入りの場所だ。|It's one of my favorite places in town.
+seen01004:645||一人でベンチに腰掛け、ボーっとしているという至福を得るには、最適の空間。|A spot where you can calmly submerge yourself in the absentminded, serene bliss surrounding you.
+seen01004:646||まばらな人も、割といい感じ。|Only a handful of people ever drop by here.
+seen01004:647||ずるーと、麺をすする音を響かせる。|I continue consuming my ramen, letting out loud slurping sounds as I do.
+seen01004:649|Kotarou|「うまい…」|"It's good..."
+seen01004:651|Kotarou|「けど、キュイジーヌ…」|"But my Parisian sandwich..."
+seen01004:652||落としたサンドイッチはなんか土とか付着してるし、これはあきらめたほうがいい。|As delicious as it looked, it's probably a bad idea to eat anything covered in dirt.
+seen01004:653||けど捨てられない辺り、ちょっと貧乏性の気。|The fact that I can't bring myself to throw it away must betray my economic situation.
+seen01004:654||しかし、パリ風サンドイッチ弁当とカップラーメン。|A Parisian sandwich and instant ramen, huh.
+seen01004:655||なんという差だ…。|A world of difference separates the two.
+seen01004:656||一方に『パリ風』などと冠している時点で、両者の戦力差はポメラニアンとグレーターデーモンほどに見える。|It's like trying to pit a pomeranian against a greater demon.
+seen01004:657||^|But then again, instant ramen is delicious in its own right.
+seen01004:658||でもカップラーメンもうまい…。|...Why are noodles so good, anyway?
+seen01004:659||たまに食うカップラーメンはなんてうまいんだ。|Especially for that price.
+seen01004:660||値段からしたら、十分すぎる味に思える。|They are, without a doubt, the poor man's greatest ally.
+seen01004:661||そんな庶民の強い味方がカップラーメンだ。|That said, I still wouldn't want to eat them every day.
+seen01004:662||でも、毎日は食いたくない。 / 不思議な食べ物だ。|A mysterious dish indeed, this instant ramen.
+seen01004:663||そういえば、カップラーメンとはなんと略すべきだろうか。|I wondered if there's a good way to abbreviate that name.
+seen01004:664||『カップラー』というのはどうだろう？|How about "Instamen", maybe?
+seen01004:666|Kotarou|「はー、カップラー、うめえ」|"Phew! This instamen is delicious!"
+seen01004:668|Kotarou|「ずる～」|*slurp*
+seen01004:670|Cat|「にゃ～」|"Meow."
+seen01004:671||人懐っこい猫が寄ってきた。|A friendly cat draws near.
+seen01004:673|Kotarou|「ありゃ、お前もなんか食うか？」|"Oh? You want something to eat?"
+seen01004:674||猫なら土ボコリくらい気にしないだろう。|A cat probably wouldn't mind a bit of dirt in its food.
+seen01004:676|Kotarou|「でもサンドイッチとか食うんかな」|"But can they even eat sandwiches?"
+seen01004:677||とりあえず猫の目の前に差し出してやった。|I try putting it on the ground in front of the cat.
+seen01004:679|Kotarou|「お…食った」|"Oh... It's eating it."
+seen01004:681|Kotarou|「うまそうね…」|"Looks like it's enjoying the meal..."
+seen01004:682||と、遠巻きにこちらを眺めている猫が一匹。|I spot another cat looking at me from further away.
+seen01004:684|Kotarou|「ほら、お前もこっち来て食べんさい」|"Hey, come over here and join in our feast, little one."
+seen01004:686|Cat|「シャーッ」|"Hissss!"
+seen01004:688|Kotarou|「む」|"Mh."
+seen01004:689||凶暴なやつのようだ。|This one looks a bit wild.
+seen01004:690||とりあえずサンドイッチのツナの部分をちぎって、凶暴猫に放ってやる。|I tear a piece of tuna from the sandwich and toss it toward the cat.
+seen01004:692|Cat|「シャーッ」|"Hissss!"
+seen01004:693||凶暴猫はそれを咥えて去っていった。|The wild cat takes the tuna in its jaws and scuttles away.
+seen01004:695|Kotarou|「不器用なやつだなぁ…」|"Ah, it's not a very clever kitty."
+seen01004:697|Kotarou|「お前みたいに人懐っこければ食いもんも困らないだろうにな」|"It'd never have problems with food if it tried opening up to people like you, pal."
+seen01004:699|Cat|「にゃ～ん」|"Meow."
+seen01004:700||ま、そんな不器用なのは人間でもいることだしなぁ。|Well, not like we're lacking in humans who aren't very clever, either.
+seen01004:701||ごみを片付け、公園を後にすることにした。|I clean up my trash and start to leave.
+seen01004:703|Kotarou|「おっと、忘れてた…」|"Ah, I almost forgot."
+seen01004:704||いつの間にか４匹ほどに増えていた猫たちから、ほぼ空になったサンドイッチの箱を回収する。|I retrieve the nearly empty sandwich box from the four cats that have assembled around it.
+seen01004:706|Kotarou|「じゃあな、強く生きろよ」|"Be strong, my friends."

@@ -1,0 +1,300 @@
+sys40_mp50_01011_m00:82||階段|Stairs
+sys40_mp50_01011_m00:84||階段|Stairs
+sys40_mp50_01011_m00:86||廊下|Hallway
+sys40_mp50_01011_m00:88||廊下|Hallway
+sys40_mp50_01011_m00:90||廊下|Hallway
+sys40_mp50_01011_m00:92||廊下|Hallway
+sys40_mp50_01011_m00:94||先へ進む|Proceed onward
+sys40_mp50_01011_m00:96||先へ進む|Proceed onward
+sys40_mp50_01011_m00:98||先へ進む|Proceed onward
+sys40_mp50_01011_m00:100||先へ進む|Proceed onward
+sys40_mp50_01011_m00:123||廊下|Hallway
+sys40_mp50_01011_m00:125||廊下|Hallway
+sys40_mp50_01011_m00:127||廊下|Hallway
+sys40_mp50_01011_m00:129||廊下|Hallway
+sys40_mp50_01011_m00:131||教室|Classroom
+sys40_mp50_01011_m00:133||教室|Classroom
+sys40_mp50_01011_m00:135||教室|Classroom
+sys40_mp50_01011_m00:137||教室|Classroom
+sys40_mp50_01011_m00:139||先へ進む|Proceed onward
+sys40_mp50_01011_m00:141||先へ進む|Proceed onward
+sys40_mp50_01011_m00:143||先へ進む|Proceed onward
+sys40_mp50_01011_m00:145||先へ進む|Proceed onward
+sys40_mp50_01011_m00:160||教室|Classroom
+sys40_mp50_01011_m00:162||教室|Classroom
+sys40_mp50_01011_m00:164||教室|Classroom
+sys40_mp50_01011_m00:166||教室|Classroom
+sys40_mp50_01011_m00:189||先へ進む|Proceed onward
+sys40_mp50_01011_m00:191||先へ進む|Proceed onward
+sys40_mp50_01011_m00:193||先へ進む|Proceed onward
+sys40_mp50_01011_m00:195||先へ進む|Proceed onward
+sys40_mp50_01011_m00:218||部屋|Room
+sys40_mp50_01011_m00:220||部屋|Room
+sys40_mp50_01011_m00:222||部屋|Room
+sys40_mp50_01011_m00:224||部屋|Room
+sys40_mp50_01011_m00:226||先へ進む|Proceed onward
+sys40_mp50_01011_m00:228||先へ進む|Proceed onward
+sys40_mp50_01011_m00:230||先へ進む|Proceed onward
+sys40_mp50_01011_m00:232||先へ進む|Proceed onward
+sys40_mp50_01011_m00:255||廊下|Hallway
+sys40_mp50_01011_m00:257||廊下|Hallway
+sys40_mp50_01011_m00:259||廊下|Hallway
+sys40_mp50_01011_m00:261||廊下|Hallway
+sys40_mp50_01011_m00:263||先へ進む|Proceed onward
+sys40_mp50_01011_m00:265||先へ進む|Proceed onward
+sys40_mp50_01011_m00:267||先へ進む|Proceed onward
+sys40_mp50_01011_m00:269||先へ進む|Proceed onward
+sys40_mp50_01011_m00:271||廊下|Hallway
+sys40_mp50_01011_m00:273||廊下|Hallway
+sys40_mp50_01011_m00:275||廊下|Hallway
+sys40_mp50_01011_m00:277||廊下|Hallway
+sys40_mp50_01016_m00:13||２階へ|To 2nd floor
+sys40_mp50_01016_m00:15||２階へ|To 2nd floor
+sys40_mp50_01016_m00:17||２階へ|To 2nd floor
+sys40_mp50_01016_m00:19||２階へ|To 2nd floor
+sys40_mp50_01016_m00:34||連絡板|Message Board
+sys40_mp50_01016_m00:36||連絡板|Message Board
+sys40_mp50_01016_m00:38||連絡板|Message Board
+sys40_mp50_01016_m00:40||連絡板|Message Board
+sys40_mp50_01016_m00:42||壁|Wall
+sys40_mp50_01016_m00:44||壁|Wall
+sys40_mp50_01016_m00:46||壁|Wall
+sys40_mp50_01016_m00:48||壁|Wall
+sys40_mp50_01016_m00:50|||Student
+sys40_mp50_01016_m00:52||廊下|Student
+sys40_mp50_01016_m00:54||廊下|Student
+sys40_mp50_01016_m00:56||廊下|Student
+sys40_mp50_01016_m00:58||廊下|Student
+sys40_mp50_01016_m00:60|||Student
+sys40_mp50_01016_m00:62|||Student
+sys40_mp50_01016_m00:64|||Student
+sys40_mp50_01016_m00:66|||Student
+sys40_mp50_01016_m00:68|||Student
+sys40_mp50_01016_m00:70|||Student
+sys40_mp50_01016_m00:72|||Student
+sys40_mp50_01016_m00:74|||Hallway
+sys40_mp50_01016_m00:76|||Hallway
+sys40_mp50_01016_m00:78|||Hallway
+sys40_mp50_01016_m00:80|||Hallway
+sys40_mp50_01016_m00:82|||Teacher
+sys40_mp50_01016_m00:84|||Teacher
+sys40_mp50_01016_m00:86|||Teacher
+sys40_mp50_01016_m00:88|||Teacher
+sys40_mp50_01016_m00:90||購買部|School Store
+sys40_mp50_01016_m00:92||購買部|School Store
+sys40_mp50_01016_m00:94||購買部|School Store
+sys40_mp50_01016_m00:96||購買部|School Store
+sys40_mp50_01016_m00:98||廊下|Hallway
+sys40_mp50_01016_m00:100||廊下|Hallway
+sys40_mp50_01016_m00:102||廊下|Hallway
+sys40_mp50_01016_m00:104||廊下|Hallway
+sys40_mp50_01016_m00:106||地面|Ground
+sys40_mp50_01016_m00:108||地面|Ground
+sys40_mp50_01016_m00:110||地面|Ground
+sys40_mp50_01016_m00:112||地面|Ground
+sys40_mp50_01016_m00:114||地面|Ground
+sys40_mp50_01016_m00:116||地面|Ground
+sys40_mp50_01016_m00:118||地面|Ground
+sys40_mp50_01016_m00:120||地面|Ground
+sys40_mp50_01016_m00:122||１階へ|To 1st floor
+sys40_mp50_01016_m00:124||１階へ|To 1st floor
+sys40_mp50_01016_m00:126||１階へ|To 1st floor
+sys40_mp50_01016_m00:128||１階へ|To 1st floor
+sys40_mp50_01016_m00:143||部室へ戻る|Return to club room
+sys40_mp50_01016_m00:145||部室へ戻る|Return to club room
+sys40_mp50_01016_m00:147||部室へ戻る|Return to club room
+sys40_mp50_01016_m00:149||部室へ戻る|Return to club room
+sys40_mp50_01016_m00:151||連絡板|Message Board
+sys40_mp50_01016_m00:153||連絡板|Message Board
+sys40_mp50_01016_m00:155||連絡板|Message Board
+sys40_mp50_01016_m00:157||連絡板|Message Board
+sys40_mp50_01016_m00:159|||Student
+sys40_mp50_01016_m00:161||教室|Student
+sys40_mp50_01016_m00:163||教室|Student
+sys40_mp50_01016_m00:165||教室|Student
+sys40_mp50_01016_m00:167||教室|Classroom
+sys40_mp50_01016_m00:169||教室|Classroom
+sys40_mp50_01016_m00:171||教室|Classroom
+sys40_mp50_01016_m00:173||教室|Classroom
+sys40_mp50_01016_m00:175||教室|Classroom
+sys40_mp50_01016_m00:177|||Classroom
+sys40_mp50_01016_m00:179||廊下|Classroom
+sys40_mp50_01016_m00:181||廊下|Classroom
+sys40_mp50_01016_m00:183||廊下|Lucia
+sys40_mp50_01016_m00:185||廊下|Lucia
+sys40_mp50_01016_m00:187|||Lucia
+sys40_mp50_01016_m00:189|||Lucia
+sys40_mp50_01016_m00:191|||Hallway
+sys40_mp50_01016_m00:193|||Hallway
+sys40_mp50_01016_m00:195|||Hallway
+sys40_mp50_01016_m00:197|||Hallway
+sys40_mp50_01016_m00:199|||Student
+sys40_mp50_01016_m00:201|||Student
+sys40_mp50_01016_m00:203|||Student
+sys40_mp50_01016_m00:205|||Student
+sys40_mp50_01016_m00:207|||Student
+sys40_mp50_01016_m00:209|||Student
+sys40_mp50_01016_m00:211|||Student
+sys40_mp50_01016_m00:213|||Student
+sys40_mp50_01016_m00:215||教室|Classroom
+sys40_mp50_01016_m00:217||教室|Classroom
+sys40_mp50_01016_m00:219||教室|Classroom
+sys40_mp50_01016_m00:221||教室|Classroom
+sys40_mp50_01017_m00:16|||Chihaya
+sys40_mp50_01017_m00:18|||Chihaya
+sys40_mp50_01017_m00:20|||Chihaya
+sys40_mp50_01017_m00:22|||Chihaya
+sys40_mp50_01017_m00:40|||Sizuru
+sys40_mp50_01017_m00:42|||Sizuru
+sys40_mp50_01017_m00:44|||Sizuru
+sys40_mp50_01017_m00:46|||Sizuru
+sys40_mp50_01017_m00:64||道路|Road
+sys40_mp50_01017_m00:66||道路|Road
+sys40_mp50_01017_m00:68||道路|Road
+sys40_mp50_01017_m00:70||道路|Road
+sys40_mp50_01017_m00:72||道路|Road
+sys40_mp50_01017_m00:74||道路|Road
+sys40_mp50_01017_m00:76||道路|Road
+sys40_mp50_01017_m00:78||道路|Road
+sys40_mp50_01017_m00:80||空き地|Empty Lot
+sys40_mp50_01017_m00:82||空き地|Empty Lot
+sys40_mp50_01017_m00:84||空き地|Empty Lot
+sys40_mp50_01017_m00:86||空き地|Empty Lot
+sys40_mp50_01017_m00:88||公園|Park
+sys40_mp50_01017_m00:90||公園|Park
+sys40_mp50_01017_m00:92||公園|Park
+sys40_mp50_01017_m00:94||公園|Park
+sys40_mp50_01017_m00:96||道路|Road
+sys40_mp50_01017_m00:98||道路|Road
+sys40_mp50_01017_m00:100||道路|Road
+sys40_mp50_01017_m00:102||道路|Road
+sys40_mp50_01017_m00:104||畑|Field
+sys40_mp50_01017_m00:106||畑|Field
+sys40_mp50_01017_m00:108||畑|Field
+sys40_mp50_01017_m00:110||畑|Field
+sys40_mp50_01017_m00:112||道路|Road
+sys40_mp50_01017_m00:114||道路|Road
+sys40_mp50_01017_m00:116||道路|Road
+sys40_mp50_01017_m00:118||道路|Road
+sys40_mp50_01017_m00:120||茂み|Shrubs
+sys40_mp50_01017_m00:122||茂み|Shrubs
+sys40_mp50_01017_m00:124||茂み|Shrubs
+sys40_mp50_01017_m00:126||茂み|Shrubs
+sys40_mp50_01017_m00:128||自宅へ帰る|Return home
+sys40_mp50_01017_m00:130||自宅へ帰る|Return home
+sys40_mp50_01017_m00:132||自宅へ帰る|Return home
+sys40_mp50_01017_m00:134||自宅へ帰る|Return home
+sys40_mp50_01017_m00:136|||Old Man
+sys40_mp50_01017_m00:138||おばさん|Old Man
+sys40_mp50_01017_m00:140||おばさん|Old Man
+sys40_mp50_01017_m00:142||おばさん|Old Man
+sys40_mp50_01017_m00:144||おばさん|Old Woman
+sys40_mp50_01017_m00:146||小学生|Old Woman
+sys40_mp50_01017_m00:148||小学生|Old Woman
+sys40_mp50_01017_m00:150||小学生|Old Woman
+sys40_mp50_01017_m00:152||小学生|Grade Schooler
+sys40_mp50_01017_m00:154||会社員|Grade Schooler
+sys40_mp50_01017_m00:156||会社員|Grade Schooler
+sys40_mp50_01017_m00:158||会社員|Grade Schooler
+sys40_mp50_01017_m00:160||会社員|Businessman
+sys40_mp50_01017_m00:162||女子高生|Businessman
+sys40_mp50_01017_m00:164||女子高生|Businessman
+sys40_mp50_01017_m00:166||女子高生|Businessman
+sys40_mp50_01017_m00:168||女子高生|High School Girl
+sys40_mp50_01017_m00:170|||High School Girl
+sys40_mp50_01017_m00:172|||High School Girl
+sys40_mp50_01017_m00:174|||High School Girl
+sys40_mp50_01017_m00:176|||Dog
+sys40_mp50_01017_m00:178|||Dog
+sys40_mp50_01017_m00:180|||Dog
+sys40_mp50_01017_m00:182|||Dog
+sys40_mp50_01017_m00:184|||Cat
+sys40_mp50_01017_m00:186|||Cat
+sys40_mp50_01017_m00:188|||Cat
+sys40_mp50_01017_m00:190|||Cat
+sys40_mp50_01017_m00:192||空き地|Empty Lot
+sys40_mp50_01017_m00:194||空き地|Empty Lot
+sys40_mp50_01017_m00:196||空き地|Empty Lot
+sys40_mp50_01017_m00:198||空き地|Empty Lot
+sys40_mp50_01017_m00:200||自宅へ帰る|Return home
+sys40_mp50_01017_m00:202||自宅へ帰る|Return home
+sys40_mp50_01017_m00:204||自宅へ帰る|Return home
+sys40_mp50_01017_m00:206||自宅へ帰る|Return home
+sys40_mp50_01017_m00:208||歩道橋|Bridge
+sys40_mp50_01017_m00:210||歩道橋|Bridge
+sys40_mp50_01017_m00:212||歩道橋|Bridge
+sys40_mp50_01017_m00:214||歩道橋|Bridge
+sys40_mp50_01017_m00:216||公園|Park
+sys40_mp50_01017_m00:218||公園|Park
+sys40_mp50_01017_m00:220||公園|Park
+sys40_mp50_01017_m00:222||公園|Park
+sys40_mp50_01017_m00:224||ポスト|Post Box
+sys40_mp50_01017_m00:226||ポスト|Post Box
+sys40_mp50_01017_m00:228||ポスト|Post Box
+sys40_mp50_01017_m00:230||ポスト|Post Box
+sys40_mp50_01017_m00:232||ビル|Multi-story Building
+sys40_mp50_01017_m00:234||ビル|Multi-story Building
+sys40_mp50_01017_m00:236||ビル|Multi-story Building
+sys40_mp50_01017_m00:238||ビル|Multi-story Building
+sys40_mp50_01021_m00:13|||Passerby
+sys40_mp50_01021_m00:15|||Passerby
+sys40_mp50_01021_m00:17|||Passerby
+sys40_mp50_01021_m00:19|||Passerby
+sys40_mp50_01021_m00:21|||Passerby
+sys40_mp50_01021_m00:23|||Passerby
+sys40_mp50_01021_m00:25|||Passerby
+sys40_mp50_01021_m00:27|||Passerby
+sys40_mp50_01021_m00:29|||???
+sys40_mp50_01021_m00:31|||???
+sys40_mp50_01021_m00:33|||???
+sys40_mp50_01021_m00:35|||???
+sys40_mp50_01021_m00:37|||Passerby
+sys40_mp50_01021_m00:39|||Passerby
+sys40_mp50_01021_m00:41|||Passerby
+sys40_mp50_01021_m00:43|||Passerby
+sys40_mp50_01021_m00:45||先へ進む|Proceed onward
+sys40_mp50_01021_m00:47||先へ進む|Proceed onward
+sys40_mp50_01021_m00:49||先へ進む|Proceed onward
+sys40_mp50_01021_m00:51||先へ進む|Proceed onward
+sys40_mp50_01021_m00:66|||Passerby
+sys40_mp50_01021_m00:68||建物|Passerby
+sys40_mp50_01021_m00:70||建物|Passerby
+sys40_mp50_01021_m00:72||建物|Passerby
+sys40_mp50_01021_m00:74||建物|Passerby
+sys40_mp50_01021_m00:76|||Passerby
+sys40_mp50_01021_m00:78||フォレスト|Passerby
+sys40_mp50_01021_m00:80||フォレスト|Passerby
+sys40_mp50_01021_m00:82||フォレスト|Passerby
+sys40_mp50_01021_m00:84||フォレスト|Passerby
+sys40_mp50_01021_m00:86|||Passerby
+sys40_mp50_01021_m00:88|||Passerby
+sys40_mp50_01021_m00:90|||Passerby
+sys40_mp50_01021_m00:92|||Passerby
+sys40_mp50_01021_m00:94|||Passerby
+sys40_mp50_01021_m00:96|||Passerby
+sys40_mp50_01021_m00:98|||Passerby
+sys40_mp50_01021_m00:100|||Passerby
+sys40_mp50_01021_m00:102|||Passerby
+sys40_mp50_01021_m00:104|||Passerby
+sys40_mp50_01021_m00:106|||Building
+sys40_mp50_01021_m00:108|||Building
+sys40_mp50_01021_m00:110|||Building
+sys40_mp50_01021_m00:112|||Building
+sys40_mp50_01021_m00:114|||Passerby
+sys40_mp50_01021_m00:116|||Passerby
+sys40_mp50_01021_m00:118|||Passerby
+sys40_mp50_01021_m00:120|||Passerby
+sys40_mp50_01021_m00:122|||Forest
+sys40_mp50_01021_m00:124|||Forest
+sys40_mp50_01021_m00:126|||Forest
+sys40_mp50_01021_m00:128|||Forest
+sys40_mp50_01021_m00:130|||Passerby
+sys40_mp50_01021_m00:132|||Passerby
+sys40_mp50_01021_m00:134|||Passerby
+sys40_mp50_01021_m00:136|||Passerby
+sys40_mp50_01021_m00:138|||Passerby
+sys40_mp50_01021_m00:140|||Passerby
+sys40_mp50_01021_m00:142|||Passerby
+sys40_mp50_01021_m00:144|||Passerby
+sys40_mp50_01021_m00:146|||Passerby
+sys40_mp50_01021_m00:148|||Passerby

@@ -1,0 +1,300 @@
+seen05001:3273|Akane|「そんなものがこの世のどこにあったのかしらね」|"I can only wonder where in the world those could've been."
+seen05001:3275|Akane|「現れてすぐに、鍵はこの世界を滅ぼすと決めたようよ」|"As soon as she appeared, the Key was set on destroying this world."
+seen05001:3277|Nishikujou|「…そんな…」|"It can't be..."
+seen05001:3279|Akane|「私たちは、あとは身を委ねるだけ」|"Now, we simply yield ourselves to her will."
+seen05001:3281|Akane|「おそらくあなた達にはどうしようもないでしょうけど…抗うことができるなら、してみせなさい」|"None of you can do anything to stop her, but feel free to oppose her if you think you can."
+seen05001:3283|Kotarou|「なんだよ、その物言い…」|"The hell is with that tone?"
+seen05001:3285|Akane|「私はガイアなの。その運命とやらに従ったまで」|"I am of Gaia. I am simply following 'fate', or whatever you'd call it."
+seen05001:3287|Akane|「私を殺したいなら殺しなさい。ただ、それで何が変わると言うわけでもないけれど」|"If you wish to kill me, kill me. However, that will change absolutely nothing."
+seen05001:3289|Akane|「…決めたのは、『鍵』の意思だから」|"For this is the Key's will."
+seen05001:3291|Sizuru|「……！」|"...!"
+seen05001:3292||ライフルを、幹に向け撃つ。|She shoots the rifle at the trunk.
+seen05001:3294|Akane|「無駄よ。それはただの抜け殻と言ったでしょう」|"Useless. I said that was simply its shell, did I not?"
+seen05001:3296|Kotarou|「なんか、なんかないのかよ！」|"Isn't there something we can do? Anything?!"
+seen05001:3298|Akane|「…それを私に聞くの？　お前は本当に純粋に馬鹿ね」|"Are you asking me? You truly are a pure-hearted idiot."
+seen05001:3300|Kotarou|「知ってるんだろ！？　なんかないのかよ！」|"You know, don't you?! Isn't there anything?!"
+seen05001:3302|Akane|「今からでも滅びを止めるような、『良い記憶』を用意して御覧なさい。無駄だろうけれど」|"Prepare and present memories good enough to stop it from destroying the world. Although, that in itself is impossible."
+seen05001:3304|Akane|「すでに『鍵』はこの世を十分に調査してきた上で、ここにいるはずよ。それを覆すことができるかしらね」|"The Key is most likely here after thoroughly investigating what this world has to offer. Can you really reverse her decision?"
+seen05001:3306|Akane|「…誰が手を下すまでもなく、星は滅びを選んだ。そういうわけね」|"By no other hand but its own did the planet choose destruction. That is all."
+seen05001:3308|Kotarou|「『良い記憶』って…」|"'Good memories'?"
+seen05001:3310|Akane|「少なくとも有り触れた陳腐なものではないことは確かね」|"At the very least, it's not interested in the kind of cliched memories you see every day."
+seen05001:3312|Kotarou|「なんだよ、それ…」|"The hell does that even mean...?"
+seen05001:3314|Akane|「希望を見出せるなら、そうしなさい」|"If you're able to find hope, then do as you will."
+seen05001:3316|Akane|「…私はただ、平穏無事に破滅を迎えられることを祈るわ」|"I simply pray that we can meet oblivion in peace and tranquility."
+seen05001:3318|Akane|「あなた達のことは嫌いじゃなかったかもしれないから」|"After all, I don't think I hated any of you."
+seen05001:3320|Kotarou|「だったら！」|"Then why...?!"
+seen05001:3322|Akane|「精々足掻いて見せなさい」|"Struggle as hard as you can."
+seen05001:3324|Akane|「…私はもう、ただ消えて行きたいだけだから…」|"All I wish now... is to simply disappear..."
+seen05001:3325||踵を返し、森の中へ消えていく。|She turns around and vanishes into the forest.
+seen05001:3327|Kotarou|「………」|"......"
+seen05001:3329|Nishikujou|「………！」|"...!"
+seen05001:3331|Sizuru|「！！」|"...!!"
+seen05001:3332||西九条先生の手を、静流が止める。|Sizuru stops Ms. Nishikujou's hand.
+seen05001:3334|Nishikujou|「………」|"......"
+seen05001:3336|Kotarou|「…会長からは多分、もう何も聞き出せないです」|"...I don't think we'll be getting anything else out of the president."
+seen05001:3338|Kotarou|「それより、こっちをどうにかしないと…」|"Besides, we have this to deal with..."
+seen05001:3339||『鍵』はただ静かにそこに佇んでいた。|There the Key stands, totally still.
+seen05001:3340||ただ…空気の震えを感じる。|But... I can feel the air quaking.
+seen05001:3341||僅かに明け初めの空に響く、シンプルで、でも重い旋律…。|A simple yet heavy melody echoes through the sky, which is faintly growing light.
+seen05001:3342||なんだ…この歌…。|What is this song...?
+seen05001:3343||空に、響き渡っている…美しいというには、あまりにも…。|It's reverberating through the sky, though it's not what I'd call beautiful...
+seen05001:3345|Kotarou|（寒々しい…）|(More like bleak...)
+seen05001:3346||歌に乗せて、誰かが語りかけてくる…。|It feels like someone is talking to us through the song...
+seen05001:3347||それは、目の前の鍵から…。|It's coming from the Key in front of us....
+seen05001:3348||けれど、大地の中から、足元から、振動のように伝わってくる…。|But it's traveling to us like vibrations from underground, from underneath us...
+seen05001:3349||…良い記憶？|...Good memories?
+seen05001:3350||なんだよ、それ…。|The hell does that even mean?
+seen05001:3351||こいつが、俺たちを裁く判定者？|Is this thing our judge?
+seen05001:3352||だとしたら、いったい何を見てやがったんだ。|In that case, what has she seen?
+seen05001:3353||…この世界に滅んでいいものなんてあるのかよ…！|What made her think it's okay to just destroy the world...?!
+seen05001:3354||―――良い記憶は、悲しいものであってはならない|―Good memories mustn't be something sad.
+seen05001:3355||悲しいもの？|Something sad?
+seen05001:3356||…確かにそんなもの、この世のどこにでも溢れてるだろ。|Yeah, the world is filled with stuff like that no matter where you go.
+seen05001:3357||けど、そんなのより…そんなのを乗り越えて、幸せに暮らしたいって願う人がいっぱいいるじゃないか。|But there's way more people who want to overcome things like that and live in happiness, isn't there?
+seen05001:3358||この街だけでも、本当にいっぱい…。|Even in the city alone, there's so many...
+seen05001:3359||みんな、日々を精一杯生きてる。|Everyone is living their days to the fullest.
+seen05001:3360||喧嘩したりとか、嫌な目にあったりとか、それでも…。|They may get into disagreements or bad situations, but even so...
+seen05001:3361||いいこと一つあったら、みんな笑い合えるじゃないか。|Everyone can smile together if something good happens, right?
+seen05001:3362||そんな俺たちの暮らし全てが『良い物』じゃないってのか！？|Are you saying that none of our lives are "good"?!
+seen05001:3363||―――良い記憶は、悲しいものであってはならない|―Good memories mustn't be something sad.
+seen05001:3364||その悲しみを生み出してるのはお前だろう！|You're the one causing that sadness!
+seen05001:3365||…みんな、みんな生きてるんだ！|Everyone... Everyone is living!
+seen05001:3366||心の汚いやつだっているかもしれない、幸福に生きることができないやつだっているかもしれない！|There might be some people out there with tainted hearts. There might even be people who can't find happiness in their lives!
+seen05001:3367||けど、それでも…。|But even so...
+seen05001:3368||解り合えるやつだっている、助け合えるやつだっている！|There's also people who can help one another. There's people who can understand one another!
+seen05001:3369||静流みたいに…。|Like Sizuru...
+seen05001:3370||何もかも投げ打って、一つの小さな幸せを求め続けてるような…。|People who throw everything away to keep searching for a single shred of happiness...
+seen05001:3371||それに付いていきたいって言う、馬鹿なやつだって…。|And the idiots who say they want to follow them...
+seen05001:3372||馬鹿だけど…。|Idiots, sure, but...
+seen05001:3373||それは、すごく大切なものじゃないのか！？|That's something extremely important, isn't it?!
+seen05001:3374||そんな世界が、無くなっていいものなのかよ！！|And you're saying a world like that isn't fit to exist?!
+seen05001:3375||俺たちがただここで、そんなちっぽけな願いを持って暮らしていくことが、そんなに悪いことなのかよおおぉぉぉぉっ！|You're saying that all of us simply living with a tiny shred of hope is bad enough to deserve THAT?!
+seen05001:3376||…音が、響いた。|A sound echoes.
+seen05001:3378|Key|「…良い記憶は、悲しいものであってはならない」|"...Good memories mustn't be something sad."
+seen05001:3380|Key|「悲しいな、よりどころを作るホモ・レリギオス」|"How sad, homo religiosus who craft things to rely on."
+seen05001:3382|Nishikujou|「…聞こえた」|"...I can hear it."
+seen05001:3383||全員がその少女を見る。|Everyone looks at the girl.
+seen05001:3384||鍵が、人の目にも映る姿で、姿を現した。|The Key shows herself in a form visible to human eyes.
+seen05001:3385||人にしか見えない。|She looks just like a human.
+seen05001:3386||人そのものなのかもしれない。|She might just be a human.
+seen05001:3387||ただ…。|However...
+seen05001:3388||この存在が、世界を滅ぼす。|This entity is trying to destroy the world.
+seen05001:3389||今、まさに…。|Right here and now...
+seen05001:3391|Kotarou|「…ダメだってのかよ…」|"You're saying it's hopeless...?!"
+seen05001:3393|Kotarou|「くそっ…」|"Dammit...!"
+seen05001:3395|Kotarou|「ちくしょおおおおおおおおおおおおおおおおおおおおおおおおおおおおッ！！！！！！」|"Dammiiiiiiiiiiiiiiiiiiiiiiiiiiiit!!"
+seen05001:3396||…地面が、揺らぐ。|The ground quakes.
+seen05001:3397||地震と言うには、あまりにも大きな…。|It's too large to call an earthquake...
+seen05001:3398||大地が、鼓動する。|The ground is throbbing.
+seen05001:3400|Sizuru|「………！」|"...!"
+seen05001:3401||ライフルを乱射する。|She shoots her rifle blindly.
+seen05001:3403|Nishikujou|「ダメ…」|"No use..."
+seen05001:3405|Nishikujou|「………」|"......"
+seen05001:3408|Nishikujou|「でも、やれるだけのことは、やりたいわね…」|"Still, I need to do whatever I can..."
+seen05001:3410|Kotarou|「…西九条先生？」|"Ms. Nishikujou?"
+seen05001:3412|Nishikujou|「少し離れて」|"Back away."
+seen05001:3414|Nishikujou|「…たぶん、この中じゃ一番可能性のあることをするから」|"I'm going to do the one thing that just might have a chance."
+seen05001:3416|Kotarou|「な、何する気です？」|"Wh-What do you plan on doing?"
+seen05001:3418|Nishikujou|「離れなさい」|"Get back."
+seen05001:3420|Kotarou|「…だから何を！」|"Answer me!"
+seen05001:3422|Nishikujou|「………」|"......"
+seen05001:3423||ナイフを構える。|She pulls out her knives.
+seen05001:3425|Nishikujou|「…出来る限りのことをします」|"I'm going to do the best I can."
+seen05001:3426||構えたナイフに光が伝う。|Her knives start to flash.
+seen05001:3428|Nishikujou|「………」|"......"
+seen05001:3430|Kotarou|「せ、先生…」|"T-Teach..."
+seen05001:3431||多分、俺はわかってた。|She probably knows.
+seen05001:3432||それは多分、無駄なこと。|Knows that it probably won't work.
+seen05001:3433||…言ってたじゃないか。朱音が、あれはただの抜け殻で…。|Akane said it's just a shell, didn't she?
+seen05001:3434||このために持ってきた弾丸も、意味なんてなくて…。|The bullets that we brought to kill it are pointless...
+seen05001:3435||西九条先生だって、多分わかってるはずなんだ。|Ms. Nishikujou probably already knows that.
+seen05001:3436||けど、それでも。|But even so...
+seen05001:3437||それでも、こうしている先生は、なんだか…。|Even so, as I watch her do this, she seems...
+seen05001:3438||すごく尊く見えて…。|Extremely noble...
+seen05001:3440|Nishikujou|「……！！」|"...!!"
+seen05001:3441||西九条先生の足元が光りだす。|The ground beneath Ms. Nishikujou starts shining.
+seen05001:3442||そこから沸き立つ、無数の光条…。|Countless rays of light erupt.
+seen05001:3443||西九条先生の能力は、たぶん…投げる物を、レーザー状にして、相手にぶつけるもの。|Ms. Nishikujou's ability probably involves turning projectiles into lasers and hurling them at her targets.
+seen05001:3444||…これは、足元の塵全てをレーザーに変換してる…？|Is she converting all the dirt at her feet into lasers, then...?
+seen05001:3446|Nishikujou|「はああああああああああああああああッ！！！」|"Haaaaaaaaaah!!"
+seen05001:3447||自身の身体が光に包まれたように、さらに光は勢いを増す。|As if engulfing her body, the light starts to glow even brighter.
+seen05001:3448||同時に、足から血が噴出した。|At the same time, blood sprays from her legs.
+seen05001:3449||…この勢いに、先生の体が耐え切れない。|Her body can't take the force.
+seen05001:3451|Nishikujou|「く…」|"Grk..."
+seen05001:3453|Kotarou|「せ、先生！」|"T-Teach!"
+seen05001:3455|Sizuru|「……！」|"...!"
+seen05001:3457|Nishikujou|「来たら駄目！」|"Don't come closer!"
+seen05001:3459|Nishikujou|「来たら、この光はあなた達の身体を貫くわ」|"If you do, this light will harm you both!"
+seen05001:3461|Kotarou|「で、でも…」|"B-But..."
+seen05001:3463|Kotarou|「だったら、止めてください！　もう無駄だよ！」|"Stop it, then! This is pointless!"
+seen05001:3465|Nishikujou|「…江坂さんが言ってたわ。奇跡って言うのはね、人が最大限のことをして、初めて訪れるものだって」|"...Mr. Esaka once said that miracles only happen when people do all they can."
+seen05001:3467|Nishikujou|「これが、私にできる最大限…」|"Well, this is all that I can do..."
+seen05001:3469|Nishikujou|「………」|"......"
+seen05001:3470||先生の身体はどんどん傷ついていく。|Her body is being ravaged.
+seen05001:3471||けど…。|But...
+seen05001:3472||無情なほど、辺りに変化はなかった。|In a cruel twist, nothing changes around us.
+seen05001:3474|Sizuru|「あ…あ…」|"Ah... Ah..."
+seen05001:3476|Nishikujou|「………」|"......"
+seen05001:3478|Nishikujou|「…ねえ…」|"Hey..."
+seen05001:3481|Nishikujou|「もしね、私の両親に会うことがあったら…」|"If you ever see my parents..."
+seen05001:3483|Nishikujou|「本部にいると思うのだけど、もし会う事が出来たら…」|"I think they're at HQ, but if you do manage to see them..."
+seen05001:3485|Nishikujou|「伝えてくれないかしら…」|"Could you tell them something for me?"
+seen05001:3487|Nishikujou|「…私、やりたいこと見つけて、精一杯それをやったって」|"That I found something I wanted to do, and I did it to the best of my abilities."
+seen05001:3489|Kotarou|「な、何言ってるんですか…」|"Wh-What are you saying?"
+seen05001:3491|Kotarou|「もういいです！　それ以上やる必要なんて無い！」|"This is enough! You don't need to do any more!"
+seen05001:3493|Kotarou|「あなたはもう最大限やったじゃないですか！！！」|"You've already done the best you could!!"
+seen05001:3495|Nishikujou|「…天王寺君」|"...Tennouji."
+seen05001:3497|Nishikujou|「あなたに教えてあげられなかったのが、残念」|"It's so unfortunate that I was never able to teach you."
+seen05001:3499|Nishikujou|「きっといい生徒になってくれたと思うの」|"I'm sure you would have been a great student."
+seen05001:3501|Nishikujou|「…たとえば、私が不良生徒にいじめられてたとしてもね、君は助けてくれるの」|"Even if, say, some delinquents tried to bully me, you'd come and help me."
+seen05001:3503|Nishikujou|「卒業式の日、あなたやルチアちゃんを見てたら、多分、先生泣いちゃうと思うの」|"And on graduation day, I'd probably cry as I watched you, Lucia, or any of the others."
+seen05001:3505|Nishikujou|「…きっと、それは多分、素敵な日々だったでしょうね」|"I'm sure that would have been a wonderful life."
+seen05001:3507|Kotarou|「な、なれるから…」|"Th-That can all happen..."
+seen05001:3509|Kotarou|「先生、絶対いい先生になれるから！」|"You can still become a great teacher!"
+seen05001:3511|Kotarou|「今こんなことしてちゃ何にもならないだろおおおおおおおッ！！」|"But if you do this right now, you won't become anythiiiiing!!"
+seen05001:3513|Nishikujou|「………」|"......"
+seen05001:3514||なりたかったな。先生。|That's what you wanted to be, right, Teach?
+seen05001:3516|Sizuru|「と……」|"To..."
+seen05001:3518|Sizuru|「とーかあああああああああーーーーっ！！」|"Toukaaaaaaaaaaa!!"
+seen05001:3519||先生の身体は光に変わっていく。|Teach's body starts to turn to light.
+seen05001:3520||力の発生源にして、一番の質量を持つもの。|The source of the power, and the largest object of mass around.
+seen05001:3521||それは、先生自身。|It's her own body.
+seen05001:3522||先生は、一筋の光に変わって……。|She turns into a streak of light...
+seen05001:3523||…その光は鍵へ、向かっていった。|...and heads straight for the Key.
+seen05001:3525|Kotarou|「あ…」|"Ah..."
+seen05001:3527|Kotarou|「あぁ…」|"Aah..."
+seen05001:3528||…多分、|I'm pretty sure...
+seen05001:3529||一番在ってほしくない光景を目にしたんだ、俺は。| I'm seeing the one sight I never wanted to come true.
+seen05001:3534|Kotarou|「せ……」|"Tea..."
+seen05001:3536|Kotarou|「先生…」|"Teach..."
+seen05001:3537||…鍵の姿は消えていた。|The Key has disappeared.
+seen05001:3538||やったんだろうか。|Did she do it?
+seen05001:3539||でも…。|But...
+seen05001:3540||例えそうだとしても…。|Even if she did...
+seen05001:3542|Kotarou|「あんた、いなくなっていい人じゃなかったろう…」|"You weren't expendable..."
+seen05001:3544|Kotarou|「死んじまったら、何にもなれないじゃんか…！」|"If you die, you can't become ANYTHING...!"
+seen05001:3545||絶対、いい先生になれたのに。|I know she could've been a great teacher.
+seen05001:3546||なんで…。|So, why?
+seen05001:3547||何で、こう…。|Why like this...?
+seen05001:3549|Kotarou|（人の夢ってのは叶わないものばっかりなんだよ…！）|(Why are people's dreams destined to never come true...?!)
+seen05001:3551|Sizuru|「………」|"......"
+seen05001:3553|Kotarou|「な…」|"What the...?"
+seen05001:3554||止まってない…！|It hasn't stopped!
+seen05001:3556|Kotarou|「くそおッ！」|"Goddammit!"
+seen05001:3558|Kotarou|「なんだよ、何すりゃいいんだよ！」|"What the hell? What are we supposed to do?!"
+seen05001:3560|Kotarou|「あんだろ、こういうときにこれ壊せば止まるとか…」|"There's gotta be something, right? Like, if we destroy this, it'll stop?"
+seen05001:3562|Kotarou|「操ってるやつがいてそいつ倒せば終わりとか…！」|"Or there's someone controlling it, and if we beat them, it'll end it? Something like that?!"
+seen05001:3564|Kotarou|「なんか、抜け道があんだろおおおぉぉぉおぉーッ！！！！」|"There has to be some way out of thiiiiiis!!"
+seen05001:3565||俺は吼えた。|I scream as loud as I can.
+seen05001:3566||ただ…そうするしかない、それだけで、吼え続けた。|I... have no other option. I just keep screaming.
+seen05001:3568|Kotarou|「うわあああああああああああぁあぁぁーーッ！！！」|"Gaaaaaaaaaaaaaaaaaaah!!"
+seen05001:3569||…けれど、そんな都合のいいシナリオは、どこにも用意されていなくて…。|But there's no convenient plot twist to help us out...
+seen05001:3570||日が昇り始める。|The sun starts to rise.
+seen05001:3571||その光と共に、世界は、無くなりはじめていた。|With the light of day, the world begins its path toward the end.
+seen05001:3574|Akane|「…始まったわね」|"It has begun."
+seen05001:3576|Akane|「…いえ、終わるのね」|"No, it's the end."
+seen05001:3578|Akane|「やっと、解放される…」|"We're finally free..."
+seen05001:3579||…わずらわしいだけの、世界から…。|Free from this world filled with hardships...
+seen05001:3581||…わずらわしいだけの、世界から…。|Free from this world filled with hardships...
+seen05001:3584|Chihaya|「あ…」|"Oh..."
+seen05001:3586|Sakuya|「…駄目だった様ですね、瑚太朗君達は…」|"Seems that Tennouji and the others failed."
+seen05001:3588|Chihaya|「そうですか…」|"I see."
+seen05001:3590|Chihaya|「咲夜、今までありがとうございました」|"Sakuya, thank you for everything."
+seen05001:3592|Sakuya|「いえ…」|"No..."
+seen05001:3594|Sakuya|「私には、やはり…もっと何かやるべきことが在った様に思います」|"I feel that there was really... more that I should have done."
+seen05001:3596|Chihaya|「いいんですよ。もう、できなかったんですから」|"It's fine. We couldn't have done any more."
+seen05001:3597||…それに、私は結構、楽しかったですよ…？|...Besides, it was all fun while it lasted.
+seen05001:3599||…それに、私は結構、楽しかったですよ…？|...Besides, it was all fun while it lasted.
+seen05001:3602|Lucia|「……！」|"...!"
+seen05001:3604|Lucia|「間に合わなかったのか…」|"They didn't make it in time..."
+seen05001:3606|Lucia|「どうして…」|"Why?"
+seen05001:3607||…いったい誰が、こんなことを望むって言うんだ……。|...Who in the hell asked for this to happen?
+seen05001:3609||…いったい誰が、こんなことを望むって言うんだ……。|...Who in the hell asked for this to happen?
+seen05001:3611||…なあ、 / 天王寺。|...Say, Tennouji.
+seen05001:3612||テメエは結局、リアルを俺の前に晒すこともなく、ここまで来ちまったな。|You came this far without ever showing the truth to me.
+seen05001:3613||極めちまったぜ。このオレの最強格闘術。|I've perfected my strongest combat technique.
+seen05001:3614||こいつがありゃ、テメエなんざスリーミニッツでアンダー・ドッグよ。|With this, I'll make you the underdog in three minutes.
+seen05001:3615||楽しみだぜ。|Looking forward to that day.
+seen05001:3616||…ああ、楽しみだとも。|...Yeah, I really am.
+seen05001:3617||テメエと殴りあうのがよ。|When I get to slug it out with you.
+seen05001:3618||笑えるぜ。|What a joke.
+seen05001:3619||オレは結局、テメエとやりあうことを、楽しみにしてるんだぜ。|In the end, I'm here waiting for the chance to duke it out with you.
+seen05001:3620||…ムカつくだけだったお前とよ。|With you, someone who's only pissed me off.
+seen05001:3621||殴りあった後よ。|You know, after we fight it out...
+seen05001:3622||もしかしたら、素直にテメエと手を握ることだって出来るかもしれねえ。|Maybe I'll be able to straight up shake your hand.
+seen05001:3623||…ガチバトルってのは、そういうもんだよな。|That's what you do after a long-fought battle.
+seen05001:3624||テメエのくだらねえ騒動に巻き込まれるのだってそうさ。|Same goes for getting wrapped up in whatever stupid trouble you're in.
+seen05001:3625||楽しみに待っててやる。|I'm gonna wait in anticipation.
+seen05001:3626||^|So...
+seen05001:3627||だからよ…。|We gotta settle things first.
+seen05001:3629|Yoshino|「なあ…」|"You know?"
+seen05001:3631|Yoshino|「そうだろうよ、天王寺…」|"Isn't that right, Tennouji?"
+seen05001:3632||「そうだろうよ、天王寺…」|Yoshino
+seen05001:3633||^|"Isn't that right, Tennouji?"
+seen05001:3635||無くなっていく。|It's all disappearing.
+seen05001:3636||…街が。|The town...
+seen05001:3637||風祭が。|Kazamatsuri...
+seen05001:3638||世界が。|The world...
+seen05001:3639||全て、消えてしまう。|Everything is disappearing.
+seen05001:3641|Kotarou|「くそ…」|"Dammit..."
+seen05001:3643|Kotarou|「くそおおおおおおぉおぉおおぉぉぉーーっ！！」|"Goddammiiiiiiiit!!"
+seen05001:3645|Kotarou|「ふざけんじゃねえ！　認めねえぞこんな理不尽！！」|"Enough of this! I can't take this unfair bullshit lying down!!"
+seen05001:3647|Kotarou|「あんだろう…」|"There's gotta be a way..."
+seen05001:3649|Kotarou|「…どっかに、あんだろう…」|"Some kind of way..."
+seen05001:3651|Kotarou|「今からでも、これが全部直るような…」|"Something that'll fix everything..."
+seen05001:3653|Sizuru|「………」|"......"
+seen05001:3655|Key|「………」|"......"
+seen05001:3657|Kotarou|「！？」|"...?!"
+seen05001:3658||こいつ…。|She's...
+seen05001:3660|Key|「残念ですが…この世界はすでに再変換に入っています」|"Unfortunately... this world is already being reconverted."
+seen05001:3662|Key|「同様のものは二度と再現されません」|"The same world can never again be reproduced."
+seen05001:3664|Kotarou|「…何言ってんだ」|"What are you talking about...?"
+seen05001:3666|Kotarou|「何すました顔で解説してんだよてめえ！」|"How are you explaining that so calmly?!"
+seen05001:3668|Kotarou|「許さねえぞ！　俺は絶対に許さない！」|"I won't let this happen! Not on your life!"
+seen05001:3670|Key|「…哀れな子羊」|"Sad little lamb..."
+seen05001:3672|Kotarou|「うるせえ！　答えろ！　なんか、なんかあんだろう！　せめて今からでもこれを止められるような…！」|"Shut up and answer me! There's gotta be a way! Right?! Some way to stop this now before it's too late, or something like that!"
+seen05001:3674|Key|「ありません」|"There is not."
+seen05001:3676|Key|「何一つありません」|"There is no way."
+seen05001:3678|Key|「滅びの詩は止まることは在り得ません」|"The Song of Destruction cannot be stopped."
+seen05001:3680|Kotarou|「………」|"......"
+seen05001:3682|Key|「…あなた方の記憶は読ませて貰いました」|"I have read both of your memories."
+seen05001:3684|Key|「せめて、終わる世界を最後まで眺めていられますように」|"I will at least allow you to see the world's final moments to the very end."
+seen05001:3685||…言い終ると。|After saying that...
+seen05001:3686||影のように、少女の姿をした、この終末を呼ぶものは消えていった。|Like a shadow, the thing in a girl's form―the bringer of this end―vanishes.
+seen05001:3688|Kotarou|「………」|"......"
+seen05001:3690|Kotarou|「なんだよ…」|"What the hell...?"
+seen05001:3692|Kotarou|「もうどうしようもなくて、せめてこの世界を眺めていろだ？」|"You're telling me there's nothing we can do but sit back and watch?"
+seen05001:3694|Kotarou|「このふざけた風景をか？」|"Watch this madness ensue?"
+seen05001:3696|Kotarou|「どこまで残酷なんだよてめえは…！！」|"How goddamn cruel are you...?!"
+seen05001:3697||…人の心ではない。|Her heart is inhuman. 
+seen05001:3698||人の心ではなかったんだ。|Simply inhuman.
+seen05001:3699||土を握り、地面を叩く。|I grab the soil and pound the ground.
+seen05001:3700||その間にも、街は…。|And as I do, the town...
+seen05001:3701||街は、少しずつ消滅していく。|The town proceeds to be destroyed little by little.
+seen05001:3702||…氷が、雪が…溶けて、河へ流れて行くように。|Like ice, like snow melting and washing away into a river.
+seen05001:3703||流れて、消えていく…。|It washes away into nothingness...
+seen05001:3705|Sizuru|「………」|"......"
+seen05001:3706||静流は、ただそれを眺めていた。|Sizuru just stares at it happening.
+seen05001:3707||俺は、それを見ていることもできず、ただ地面に伏していた。|I can't bring myself to look at it. I just keep staring at the ground.
+seen05001:3708||ふと、気付く。|Suddenly, I realize.
+seen05001:3709||静流の服の裾に、僅かな点滅。|There's a faint blinking coming from Sizuru's coat.
+seen05001:3711|Kotarou|「……それ」|"Is that..."
+seen05001:3712||携帯の着信だった。|It's a call on her cell phone.
+seen05001:3713||気付いた静流が手に取る。|Sizuru realizes it and takes it out.
+seen05001:3715|Sizuru|「………」|"......"
+seen05001:3717|Kotarou|「だれだ？」|"Who is it?"
+seen05001:3719|Sizuru|「………」|"......"
+seen05001:3721|Kotarou|「…耳、聞こえないんだもんな」|"Right, you can't hear."
+seen05001:3722||代わりに出ることにする。|I answer it for her.
+seen05001:3724|Kotarou|「もしもし…」|"Hello...?"
+seen05001:3726|Esaka|『私だ』|"It's me."
+seen05001:3728|Kotarou|「……江坂さん」|"Mr. Esaka..."
+seen05001:3730|Esaka|『まだ回線が通じているのは助かるな…。すまない。私たちの力不足でこのような結果になってしまった』|"I'm glad that the line is still holding up. I'm sorry. Our lack of power has caused this to happen."
+seen05001:3732|Kotarou|「…止められなかったのは俺です」|"No, I'm the one who couldn't stop it."
+seen05001:3734|Esaka|『君が関わったときにはすでにどうしようもなかったことだろう』|"By the time you were involved, it was already hopeless."
+seen05001:3736|Esaka|『だが、そんなことを話している場合ではない』|"But now isn't the time to talk about that."
+seen05001:3738|Esaka|『…このまま世界は滅ぶ。だが、黙って絶滅を迎えるのは不本意だ』|"The world will continue on its path to ruin. However, I will not sit idly by and wait for extinction."
+seen05001:3740|Esaka|『私は人が滅びてよい存在などとは思わん。最後まで抵抗して見せる』|"I do not think that people deserve to be wiped out. I will fight back till the bitter end."
+seen05001:3742|Kotarou|「でも…でも、もうどうしたらいいのか…」|"But... But what are we supposed to do?"
+seen05001:3744|Esaka|『馬鹿者！　諦めるな！　貴様がそういうつもりならば、そこで終わりを手薬煉引いて待っているがいい！』|"You fool! Never give up! If you plan on giving up, then sit there and wait for the end to come!"
+seen05001:3746|Kotarou|「………」|"......"

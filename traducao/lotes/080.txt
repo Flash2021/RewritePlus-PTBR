@@ -1,0 +1,300 @@
+seen01027:1783||慎重に辺りを探りながら、歩を進める。|I slowly begin moving forward, scrutinizing my surroundings.
+seen01027:1785|Kotarou|「………」|"......"
+seen01027:1786||壁にはこういう地下独特の薄汚れた雰囲気は全く無い。|The walls are spotless despite this being an underground tunnel.
+seen01027:1787||床にいたるまでチリ一つ無い、新品同様だ。|The same applies to the floor. This whole area feels like it was newly built.
+seen01027:1788||壁に指を這わせてみる。|I touch the wall.
+seen01027:1789||コンクリートというにはざらついた感じがしない。|It's not rough to the touch like you'd expect from concrete.
+seen01027:1790||なにか別の物質で出来ているかのようだった。|Maybe it's made of something else?
+seen01027:1791||ひとまず写真に収めておこう。|I decide to take a picture to start.
+seen01027:1793|Kotarou|「………」|"......"
+seen01027:1794||急に周囲の静寂が深くなったように思う。|The silence suddenly feels more imposing.
+seen01027:1795||風の音…空気の流れる音すら、耳に入ってくる。|The sound of wind... I can make out the faintest vibrations in the air from here.
+seen01027:1796||ぼおお、という耳鳴りにも似た音。|It feels like a subtle ringing in my ears.
+seen01027:1798|Kotarou|「やばい…」|"Crap..."
+seen01027:1799||こういう状況で一人になること。それだけは避けるべきだった。|This is precisely why I wanted to avoid being alone.
+seen01027:1800||ホラー映画とかであるじゃん。一人で行動して行方不明になったと思ったら、翌日死体で見つかる、みたいなの。|You always end up dead after splitting up in horror movies.
+seen01027:1801||サスペンス調の人間が物理的に犯行に及んだものでも、不思議現象が原因のオカルト的なものでも、どちらでもそれは適用される。|It doesn't matter if the culprit is human or a supernatural force.
+seen01027:1802||もしそれが現実的な何かだったとしたら、当然『一人は狙いやすいから』に他ならない。|And of course, it's a lot easier to target a single person instead of a group.
+seen01027:1803||集団っていうのは、それだけで思いのほか強い。|There's strength in numbers.
+seen01027:1804||ソロじゃ食われるだけの牛でも、群れとなれば、狼が踏み潰されることだってあるのだ。|Cows might just be food by themselves, but when they band together, they can trample a starving wolf any day.
+seen01027:1805||そして一人で居るということは、その人間の恐怖を増幅させる。|Not to mention that being alone amplifies a person's fears.
+seen01027:1806||増幅された恐怖は、行動のあらゆる面で最大の障害となりうるものだ。|That becomes the main obstacle to survival.
+seen01027:1807||…要するに、俺は今怖くてびびってるってことです。|...In short, I'm scared out of my wits.
+seen01027:1809|Kotarou|「やべえ、もどろう…」|"Awww craaap, I better go back..."
+seen01027:1810||と。|But.
+seen01027:1811||ばたばたばたばたっ！！|*flap* *flap* *flap* *flap* *flap*
+seen01027:1813|Kotarou|「！？」|"...?!"
+seen01027:1814||奇妙な羽音。|A weird sound.
+seen01027:1815||こうもりか…？|Is it a bat...?
+seen01027:1816||いや、それならここまで大きな音はしないはずだ。|No, a small animal couldn't make that loud of a noise.
+seen01027:1817||よく把握できてはいないが、カラスの羽音がこんな感じだったと思う。|It reminds me of how crows sound when they fly.
+seen01027:1818||至近距離であの音を聞くと意外なほどの迫力があり、印象に残っている。|The flapping of their wings is way louder than you'd expect up close.
+seen01027:1819||羽音は遠ざかり…また近づいてくる。|The sound keeps fading out and then returning.
+seen01027:1821|Kotarou|「………」|"......"
+seen01027:1822||やばい雰囲気だ。|I don't like this.
+seen01027:1823||だいぶ近くまで飛んできていたはずだが、視認できないほどの速さ。|It must be close, but it's too fast for me to make out.
+seen01027:1824||普通の鳥やなんかだって相当速いはずだけど、なぜまた向かってくるのか？|Average birds are already pretty fast, so what am I facing here?
+seen01027:1826|Kotarou|「…参ったね」|"...This is way out of my league."
+seen01027:1827||本当に化け物か？　そりゃ、スクープだ。|Is it really a monster? That'd be quite the scoop.
+seen01027:1828||けど。|But...
+seen01027:1830|Kotarou|（襲い掛かってきたら…ひとたまりもないかもしれん）|(But I'll be pretty screwed if it attacks me for real.)
+seen01027:1831||…アクセル、踏んでおくか？|...Is it time to step on the accelerator?
+seen01027:1832||腕っ節を上げておくことも出来るし、脚力を増強すれば、案外容易く逃げられるかもしれない。|I can boost my muscular strength, so if I boost my legs, I can probably escape from anything.
+seen01027:1834|Kotarou|「…ホントに化け物がいんなら、逆に好都合か」|"...I guess it's convenient that it's just me here, if it really is a monster."
+seen01027:1835||他のメンバーは女の子ばっかり。それなら、足手まといにだってなりかねない。|All of our other members are girls. They'd probably just end up getting in the way if things turned dangerous.
+seen01027:1836||…いや、ちはやとかは戦闘の役にも立つかもしれないけど。|...Well, except for Chihaya, if it came to brute strength.
+seen01027:1838|??|「………」|"......"
+seen01027:1840|Kotarou|「………」|"......"
+seen01027:1841||聴こえる…。|I can hear it.
+seen01027:1842||なんかもう、怪異確定。|Oh, it's a monster. I knew it.
+seen01027:1844|??|「げひゃひゃひゃひゃッ…」|"Gehyahyahya..."
+seen01027:1845||笑ってる…。|It's laughing at me...
+seen01027:1846||ああ、もうなんか…ハトを出すのと暗闇で人を驚かせるのが趣味な、愉快おじさんの仕業とかであって欲しい…。|The thing probably has a penchant for lurking out of sight and then scaring the crap out of people by popping up out of nowhere. God, just let it be some mentally unstable homeless person or something for once.
+seen01027:1847||―――否、それはそれで怖いに相違ない。|...Wait, that's actually pretty scary, too.
+seen01027:1848||やばい…思考までバトルものみたいになってる…。|This situation is starting to melt my brain.
+seen01027:1850|??|「血を…」|"Blood..."
+seen01027:1851||声が…。|Its voice...
+seen01027:1853|??|「血を寄越せ…！！」|"Give me blood...!!"
+seen01027:1854||あぁ…。|Ahh...
+seen01027:1855||どう贔屓目（耳？）に聞いても愉快おじさんの声には聞こえない…。|No matter how I strain my ears, it doesn't sound like a homeless person... or a person at all, for that matter.
+seen01027:1856||もう化けもん確定だ…。|This is definitely a monster.
+seen01027:1857||くそ…判断を早めておけばよかった。最速で逃げるべきだったかもしれない。|Damn... I should've acted quicker. Should've run as soon as I heard the sound.
+seen01027:1858||とにかく、臨戦態勢だ。|Anyway, I better prepare for battle.
+seen01027:1859||現状でアクセル踏み込んでおく余裕はない。その隙にやられてしまう可能性だってある。|I have no time to step on the accelerator right now. I'll probably end up dead the moment I let my guard down.
+seen01027:1860||ならば、現状で出来うる限りのことをするしかない。|As such, I have to make the best of what I have at my disposal.
+seen01027:1861||恐怖心は捨てよう。反応は素早く。一瞬の油断が命取り…！|I have to discard fear, sharpening my reflexes to their limit. A moment's hesitation will mean certain death.
+seen01027:1862||耳を澄ませろ…羽音を聞け。方向さえ判れば、ある程度なら対処も出来るはず…！|I strain my ears and listen for the flapping sound. I can probably come up with something if I manage to pinpoint its location.
+seen01027:1863||冷静に考えろ。相手はそれほど巨大なものじゃない。一撃を加えれば、多少は怯んでその隙に逃げられるかもしれない。|Calm down. My foe doesn't sound too large. I should be able to surprise it by landing a single attack, and then I can use that time to escape.
+seen01027:1864||俺はこぶしを硬く握る。手のひらが汗ばんでいる。|I clench my fists, feeling sweat on my palms.
+seen01027:1865||ばさ…ばさ…。|*...flap...* *flap...*
+seen01027:1866||ばさばさばさばさばばばばばばっ！！|*flap* *flap* *flap* *flap* *flap* *flap* *flap* *flap*
+seen01027:1868|??|「げひゃひゃひゃひゃひゃひゃ！！！！　血ぃよこせぇえぇえぇえぇぇぇーっ！！！！！」|"Gehyahyahya...!! Give me blooooood!!"
+seen01027:1870|Kotarou|「うおらぁあぁぁああぁぁあぁぁぁーーっ！！！」|"UOOOOOOHHH!!!"
+seen01027:1871||掛け声で恐怖を振り切り、笑い声の主へ全力で拳を振るう…ッ！！！|I cast my fear aside with a mighty roar and throw a fist towards the mysterious attacker.
+seen01027:1873|??|「へぶぅっ！！」|"Hebwh!"
+seen01027:1874||ばさぁっ！！|*flap*
+seen01027:1876|Kotarou|「………」|"......"
+seen01027:1878|??|「い、いだだだだ…」|"Awww..."
+seen01027:1880|Kotarou|「………」|"......"
+seen01027:1881||なんかやったっぽい。|Looks like I accidentally defeated it.
+seen01027:1883|??|「ぎ…ぎざまぁ…」|"Y...You bastard..."
+seen01027:1885|Kotarou|「な、なんだこいつは…」|"Wh-What the hell is this thing?"
+seen01027:1886||植物…のようにも見えるが、動いてしゃべってる…。|It looks like a plant, but it moves and talks.
+seen01027:1887||サイズは赤ん坊に毛の生えたような程度。|It's no bigger than a human baby.
+seen01027:1888||背中の羽（葉っぱのようにも見える）で飛行していたらしい。|He probably used those wings on his back to fly, though they look more like leaves from up close.
+seen01027:1890|Strange Thing|「あぐああぁ…ま、マジでいたいっス…」|"Aghh... I-It really hurts..."
+seen01027:1892|Strange Thing|「うわぁーんっ！！　超痛いーっ！！」|"Waaahh!! It hurts!!"
+seen01027:1893||全力で苦しんでいた。|It looks like it's in pain.
+seen01027:1894||…俺、なんか悪いことした？|...Did I mess up?
+seen01027:1896|Kotarou|「おい、大丈夫か…」|"Hey, are you okay?"
+seen01027:1898|Strange Thing|「と見せかけてうりゃあぁあぁぁぁっ！！！」|"You fell for it, fool! Uryaaaahh!"
+seen01027:1899||起き上がり再び俺の首筋を目掛け飛び立ってくる！！|It springs up and darts for my neck...!
+seen01027:1901|Kotarou|「おっと」|"Whoa."
+seen01027:1902||べし。|*THUD*
+seen01027:1904|Strange Thing|「へぶしっ！！」|"Hebwsh!!"
+seen01027:1905||簡単に叩き落とせた。|I swat it down like a fly.
+seen01027:1907|Kotarou|「心の声が漏れとるぞ」|"I can hear you, you know."
+seen01027:1908||弱い。|It's weak as hell.
+seen01027:1910|Strange Thing|「ぐわあぁぁ…このオレ様の策がぁ…」|"Guah... My master plan..."
+seen01027:1912|Kotarou|「…喋ってるよな…」|"...So you can talk."
+seen01027:1913||なんなんだ、こいつ…。|What is this thing?
+seen01027:1914||とにかく、危険はなさそうだ。|At least it doesn't look dangerous.
+seen01027:1916|Strange Thing|「ううぅ…なぜだぁ…」|"Uahh... Why..."
+seen01027:1918|Kotarou|「なにもんだお前」|"What manner of beast are you?"
+seen01027:1920|Strange Thing|「うるせー！　気安く話しかけんなバーカ！！」|"Shut up! Don't speak to me, idiot!"
+seen01027:1922|Kotarou|「お前自分の立場理解してないだろ」|"You don't seem to realize your position, do you?"
+seen01027:1923||ぐに、と背中を踏みつけてやる。|I place my boot on its back.
+seen01027:1925|Strange Thing|「のーっ！！　ぎぶぎぶぎぶっ！！」|"Nugh! I give up! I give up!!"
+seen01027:1927|Kotarou|「まずは謝ってみようか」|"You can try apologizing first."
+seen01027:1929|Strange Thing|「ぎぎぶっ…ぎぶんなさいっ」|"I give up... Ghhsorry."
+seen01027:1930||必死さは伝わってきた。|It's a start, so I'll forgive him.
+seen01027:1932|Kotarou|「じゃ、喋ったらどかしてやる。なにもんだお前？」|"I'll let you go if you talk to me. Anyway, what are you?"
+seen01027:1934|Strange Thing|「あうぅ…」|"Agh..."
+seen01027:1936|Strange Thing|「………」|"......"
+seen01027:1937||動かなくなった。|It stops moving.
+seen01027:1939|Kotarou|「ん？　おい」|"Huh? Hey?"
+seen01027:1940||ちょんちょんとつついてやる。まったく動かない。|I poke it with the tip of my shoe a few times, but it shows no signs of life.
+seen01027:1942|Kotarou|「あ、ありゃ？」|"U-Uh?"
+seen01027:1943||しゃがみこんで様子を見る。|I crouch down to take a better look.
+seen01027:1944||…死んだ？|...Did I kill it?
+seen01027:1946|Strange Thing|「………」|"......"
+seen01027:1947||いや、ばっちり息はしてる。|No, it's still breathing.
+seen01027:1949|Kotarou|「おーい…」|"Hello?"
+seen01027:1951|Strange Thing|「………」|"......"
+seen01027:1953|Kotarou|「うーん」|"Hmm..."
+seen01027:1954||寝たわけでもなさそう。|I doubt he'd fall asleep in a situation like this.
+seen01027:1955||あ、わかった。こいつ死んだ振りしてるんだ。|Ah, right. It's playing dead. That's it.
+seen01027:1956||隙を見て逃げようって腹だろう。|It's planning to run away the moment I let my guard down.
+seen01027:1958|Kotarou|「起きろってば」|"Get up."
+seen01027:1959||ごろごろとボールのように転がしてやる。|I roll it along the floor like a ball.
+seen01027:1961|Strange Thing|「………」|"......"
+seen01027:1962||耐えていた。|It endures it stoically.
+seen01027:1963||額の辺りに人差し指を近づける。|I place my index finger against its forehead.
+seen01027:1965|Kotarou|「ほーら、おでこがなんか変な感じになーるなーる」|"Look, your forehead is getting kind of weeeeird."
+seen01027:1967|Strange Thing|「………」|"......"
+seen01027:1969|Kotarou|「近づけたーり引いたーり」|"It's getting cloooser... It's getting faaarther..."
+seen01027:1971|Strange Thing|「ぎょおあああぁぁーーっ！！」|"Gyaaaaaaaaa...!!"
+seen01027:1972||耐え切れなくなって額を押さえて暴れだす。|Unable to stand it anymore, the thing clutches its forehead.
+seen01027:1974|Strange Thing|「………」|"......"
+seen01027:1976|Strange Thing|「今のは寝言」|"I was just talking in my sleep."
+seen01027:1978|Strange Thing|「ぐーぐー」|"Zzzz..."
+seen01027:1979||寝た。|It falls asleep.
+seen01027:1980||死んでたんじゃないんかい。|I thought he was playing dead, though.
+seen01027:1981||うーむ、なんだかよくわからんが、こいつがなんなのか気になる。|Hmm. I have no idea what's going on, but I'm too curious about... whatever this thing is.
+seen01027:1982||何とか逃げられないようにしておこう。|I have to make sure it can't escape before answering my questions.
+seen01027:1983||ポケットをあさってみたら、太い輪ゴムが出てきた。|I rummage through my pockets and find a thick rubber band.
+seen01027:1984||足らしきパーツにそれを結び付けておくことにする。|I could use it to bind its... leg-looking protrusions.
+seen01027:1986|Kotarou|「…で、起きろってば」|"...Get up already."
+seen01027:1987||がばっ！！|*whoosh*
+seen01027:1989|Strange Thing|「ふはははっ！！　ひっかかったなっ！！」|"Fwhahaha!! I tricked you!!"
+seen01027:1990||突然起き上がり逃げ出そうとする。|It springs up and tries to escape.
+seen01027:1992|Kotarou|「いやひっかかってねえし」|"No you didn't."
+seen01027:1993||がっし、と頭をつかんでやる。|I catch it by its head.
+seen01027:1995|Strange Thing|「はっ！？」|"Huh?!"
+seen01027:1997|Kotarou|「いいから、逃げんな」|"Stop trying to run away."
+seen01027:1999|Strange Thing|「うわあああんはなせよーう！！」|"Uaaaaaahhh!! Let me go!!"
+seen01027:2001|Kotarou|「ああもう、うざってえなぁ…」|"Geez, you're so annoying..."
+seen01027:2002||放してやる。|I release him.
+seen01027:2004|Strange Thing|「くぅ…このオレ様をここまでコケにしやがってぇ…」|"Khh... I won't forgive you for disrespecting me..."
+seen01027:2006|Kotarou|「コケも何も全面的にお前がヘタレなんじゃないか」|"I barely did anything. You're just a clown tripping over its own feet."
+seen01027:2008|Strange Thing|「許さん！！　もはや実力行使だ！！」|"Unforgivable!! This calls for brute force!!"
+seen01027:2010|Kotarou|「お」|"Oh?"
+seen01027:2011||しゅん、と飛び立つ。|It flies into the air.
+seen01027:2013|Strange Thing|「魅さらせ！！　オレ様の最終美技いいぃぃぃぃぃっ！！」|"Burn this into your retinas! My ultimate attack!!"
+seen01027:2014||しゅばばばばっ！！|*flap* *flap* *flap* *flap* *flap*
+seen01027:2015||高速で飛び回る。|It begins zipping around as fast as lightning.
+seen01027:2017|Kotarou|「うお…」|"Uoh..."
+seen01027:2018||速過ぎて目で追うのが精一杯だ！！|I can barely follow it with my eyes!
+seen01027:2020|Strange Thing|「ふははははっ！！　見えまい！！　幻惑したところで逃げちまうって寸法よ！！」|"Fwhahaha!! You can barely see me!! I'm gonna run away the moment you lose sight of me!!"
+seen01027:2022|Strange Thing|「じゃあな！！　どんくせえサルみてえなやつ！！　ぎゃはははははは！！！」|"Goodbye, clumsy monkey! Gyahahahaha!"
+seen01027:2023||びよーん。|*boing*
+seen01027:2025|Strange Thing|「ん」|"Huh?"
+seen01027:2026||ゴムが伸びた。|The rubber band stretches.
+seen01027:2028|Strange Thing|「ぎゃあああぁぁぁぁーーーっ！！！」|"Gyaaaaaaaaa...!!"
+seen01027:2029||びょいんびょいんびょいんびょいん。|*pwing* *pwong* *pwing* *pwong*
+seen01027:2031|Kotarou|「はい」|"C'mere."
+seen01027:2032||キャッチ。|Got him.
+seen01027:2034|Strange Thing|「…あ」|"...Ah."
+seen01027:2036|Strange Thing|「どうもスミマセン」|"I'm very sorry."
+seen01027:2038|Kotarou|「で、誰がどんくせえサルだ」|"So who'd you call a clumsy monkey?"
+seen01027:2040|Strange Thing|「えぇ～？　ぼくしらなーい！！」|"Eghh? I don't know!"
+seen01027:2042|Kotarou|「お前まだ自分の立場がわかってねえな」|"You still don't seem to realize the position you're in."
+seen01027:2043||びょいんびょいんびょいん、と夏祭りのヨーヨーの要領で横に跳ねさせる。|I swing him around like a yoyo a bit.
+seen01027:2045|Strange Thing|「ぎゃわあーーーーっ！！」|"Gyaaaagh!!"
+seen01027:2046||ちょっと楽しい。|This is actually pretty fun.
+seen01027:2048|Kotarou|「どうだ、観念したか」|"How is it? Thinking about giving up yet?"
+seen01027:2050|Strange Thing|「マジすみませんでしたァー！！」|"I'm really sorry! For real!!"
+seen01027:2051||再びキャッチ。|I catch him again.
+seen01027:2053|Kotarou|「………」|"......"
+seen01027:2055|Strange Thing|「ぎゃわああああーーーっ！！！」|"Gyaaaagh!!"
+seen01027:2056||ばいんばいんばいんばいん。|*bounce* *bounce* *bounce*
+seen01027:2058|Kotarou|「もうなんか最初の緊張感がえらいガッカリ感に変わってきたんだが…」|"Haah... I'm not even tense anymore. I just feel hollow and disappointed."
+seen01027:2059||なんだろう。ＵＭＡ的な存在に出会ったはずなのに、流れているＢＧＭが笑点のオープニング、というくらい緊張感が皆無だ。|I don't know how to put it, but despite meeting a real cryptid, I don't feel any more excited than I would listening to the opening for a comedy show.
+seen01027:2061|Strange Thing|「くそう…オレの半身さえ戻ってくればてめえなんぞ…」|"Damn... You'd be nothing if my other half returned..."
+seen01027:2063|Kotarou|「はんしん？　今年は好調だな」|Your other half? Not sure how a girl would help.
+seen01027:2064||往年ほどではないが。|Maybe he's dating some burly guy?
+seen01027:2066|???|「…ちゃーん…」|"...iiiil!"
+seen01027:2068|Kotarou|「ん…」|"Hm?"
+seen01027:2070|Strange Thing|「あれはっ！！　さすが呼べば答えるわが半身！！」|"That voice! My other half has answered my call!!"
+seen01027:2072|???|「ぎるちゃーん」|"Giiiil!"
+seen01027:2074|Kotarou|「なんだ…？」|"What's going on?"
+seen01027:2075||こいつの仲間か…？|He's not alone?
+seen01027:2077|Pale Creature|「あら？」|"Oh?"
+seen01027:2078||やっぱり緊張感のなさそうなのが飛んできた。|Another of the least intimidating creatures ever shows up.
+seen01027:2080|Strange Thing|「よく来た我が半身よ！！　こいつぶっ殺せ！！」|"You're here at the perfect time! Kill this knave!!"
+seen01027:2082|Pale Creature|「ぶっころ？　こいつってどなた？」|"Do what? Who are you talking about?"
+seen01027:2084|Pale Creature|「………」|"......"
+seen01027:2086|Pale Creature|「まあ！！」|"Oh my!"
+seen01027:2088|Pale Creature|「まあまあまあ！！」|"Oh my! Oh my! Oh my!"
+seen01027:2090|Pale Creature|「ナイスガイじゃありませんこと！！」|"Aren't you a handsome one!"
+seen01027:2092|Kotarou|「いやぁ…照れるな」|"Hey... You're making me blush."
+seen01027:2094|Strange Thing|「惚れるな！！　こいつオレを捕まえてる悪いやつだぞ！！」|"Don't fall for him!! He's an evil monster that captured me!!"
+seen01027:2096|Pale Creature|「なんですの？　あなたはどなた？」|"And who might you be, sweetie?"
+seen01027:2098|Kotarou|「天王寺瑚太朗と申します。こいつが突然血をくれとか言いながら襲い掛かってきたので、とりあえず無力化して話し合おうと思っています」|"My name is Tennouji Kotarou. Your friend attacked me screaming for blood, so I decided to neutralize him and ask a few questions to start."
+seen01027:2100|Pale Creature|「それはそれは、どうもご丁寧に」|"Thank you very much for the succinct explanation."
+seen01027:2102|Kotarou|「そちらは？」|"Who are you?"
+seen01027:2104|Pale Creature|「あたくしはぱにです」|"I'm Pani."
+seen01027:2106|Kotarou|「なるほど。可愛い名前だ」|"I see. That's a cute name."
+seen01027:2108|Pale Creature|「まあっ！！　可愛いだなんてそんなっ！！　ぶっころですわよっ！？」|"Oh my!! I'm not cute at all! What are you saying?! That's so sweet, though!"
+seen01027:2110|Kotarou|「いやいやいや」|"Hahaha."
+seen01027:2112|Strange Thing|「てめえらーっ！！　なに和んだ会話してんだぁーっ！！」|"You idiots!! How can you start bonding at a time like this?!"
+seen01027:2114|Kotarou|「というわけで知り合いならこいつをおとなしくさせて欲しいんだけど」|"Anyway, if he's a friend of yours, I'd really appreciate if you could make him pipe down a notch."
+seen01027:2116|Kotarou|「出来れば危害は加えたくないし」|"I don't want to hurt him, if possible."
+seen01027:2118|Pale Creature|「いい人じゃありませんの」|"You're such a nice person!"
+seen01027:2120|Strange Thing|「だまされんな！！」|"Don't be fooled!!"
+seen01027:2122|Pale Creature|「うーん」|"Hmm..."
+seen01027:2124|Pale Creature|「ぎるちゃんの弁解を聞きましょうかしら」|"Well, I suppose I can hear you out too, Gil."
+seen01027:2126|Strange Thing|「こいつ悪いやつだからつかまえてぶっころせ！！」|"He's evil, so he's got to die!!"
+seen01027:2128|Pale Creature|「………」|"......"
+seen01027:2130|Kotarou|「こちらはさっき言ったとおりです」|"It happened like I said."
+seen01027:2132|Pale Creature|「ぎるちゃん」|"Gil..."
+seen01027:2134|Pale Creature|「正直におっしゃってくださる？」|"Can you be honest with me for a moment?"
+seen01027:2136|Strange Thing|「え」|"Huh?"
+seen01027:2138|Strange Thing|「えーと…」|"Umm..."
+seen01027:2140|Strange Thing|「血が吸いたくなったから突然襲い掛かってとっつかまりました」|"I felt like drinking blood and attacked him, but I got caught instead."
+seen01027:2142|Kotarou|「襲ってきたのでやむなく捕獲しました」|"I was attacked, so I had no choice but to apprehend him."
+seen01027:2144|Pale Creature|「おばかーー！！！！」|"You idiot!!"
+seen01027:2145||ばきっ！！|*THWAP*
+seen01027:2147|Strange Thing|「ぎゃぁーっ！！」|"Gyahh!!"
+seen01027:2149||………。 / びよーん。|*boing*
+seen01027:2151|Pale Creature|「わぁーっ！！」|"Uahh!!"
+seen01027:2152||あ、輪ゴムつけっぱなしだった。|Ah, right... He still has that rubber band around his legs.
+seen01027:2154|Pale Creature|「ふっざけんなですわっ！！　この期に及んで抵抗とは！！」|"What in the blazes?! How dare you fight back!"
+seen01027:2156|Pale Creature|「怒りの右を喰らいやがれですわ！！」|"Eat my right of absolute fury!!"
+seen01027:2157||ばきっ！！|*THWAP*
+seen01027:2158||びよーん。|*boing*
+seen01027:2159||ばきっ！！|*THWAP*
+seen01027:2160||びよーん。|*boing*
+seen01027:2161||サンドバッグ状態になった。|He's turned into a punching bag.
+seen01027:2163|Pale Creature|「だいたいっ！！　あたくしたちはっ！！　人目に触れてはならない存在ですのっ！！」|"Besides!! We're beings that shouldn't show ourselves in front of humans lightly!!"
+seen01027:2165|Kotarou|「そーなの？」|"Is that so?"
+seen01027:2167|Pale Creature|「元来はそうですわっ」|"Under normal circumstances, yes."
+seen01027:2169|Strange Thing|「………」|"......"
+seen01027:2171|Kotarou|「ところで相棒完全にノビてますけど」|"By the way, I think your partner's lost consciousness."
+seen01027:2173|Pale Creature|「これくらいしないとわからないんですわこの子は」|"He doesn't understand unless you go this far."
+seen01027:2175|Kotarou|「あ、そ…」|"I see..."
+seen01027:2176||折檻終了。|Guess that's the end of that.
+seen01027:2178|Pale Creature|「というわけであたくしはぱにとお呼びください」|"As such, please call me Pani."
+seen01027:2180|Strange Thing|「オレ様はぎるだ。ギルティのギル！！　カッコイイだろ！！」|"And I'm Gil! As in guilty! An awesome name, don't ya think?!"
+seen01027:2181||中学生のようなネーミングセンスだ。|This thing seems to possess the mind of a middle schooler.
+seen01027:2183|Kotarou|「で、なんなんだよお前ら」|"So anyway... What manner of beings are you two?"
+seen01027:2185|Pani|「それは言えないのです…」|"That I cannot tell."
+seen01027:2187|Gil|「ふんっ、テメエなんぞに頼まれたって教えてやるかよ」|"Hmph! Like hell I'd ever tell anything to your sorry ass!"
+seen01027:2189|Kotarou|「じゃ、訊かない」|"Okay. I don't care anyway."
+seen01027:2191|Gil|「お、いいのかよ？　ホントに教えてやらねえぞ？」|"Huh? You sure? I really won't tell you."
+seen01027:2193|Kotarou|「言えねえって言われても、普通じゃないよなお前」|"Well, regardless of if you talk or not, I can tell you're not like anything my world has seen."
+seen01027:2195|Pani|「確かに普通じゃありませんわ」|"We are indeed not something you would normally run into in your world."
+seen01027:2197|Gil|「えっ？　ガチで無視かよおい？　冗談きつくね？」|"Huh? You ignored me just like that? That's pretty mean, you know."
+seen01027:2199|Kotarou|「そうか…実は今俺、この街に起きている怪事件を調査中なんだ」|"I see. To tell the truth, I've been investigating supernatural phenomena happening in my town."
+seen01027:2201|Pani|「まあ、そうでしたの」|"Oh my. Really?"
+seen01027:2203|Gil|「おーい、きいてますー？」|"Hey! Can you hear me?!"
+seen01027:2205|Kotarou|「ＵＭＡ的な生物を目撃した、とかいう情報もあってさ」|"I've heard rumors of cryptid sightings, and..."
+seen01027:2207|Pani|「…なるほど、もしかするとあたくしのことかもしれません」|"I see. It is entirely possible that it might be me."
+seen01027:2209|Kotarou|「そうか、お前みたいなのだったら確かにありうる」|"Yeah. You'd definitely fit the criteria."
+seen01027:2211|Gil|「え、なんか扱いが単数形になってね！？」|"Huh? Why is it that I'm starting to feel like you're talking to only one of us?"
+seen01027:2213|Kotarou|「何者か言えないってことは…ここで何をしてるかも言えないのか？」|"If you can't say who you are, I imagine you can't say what you're doing here either?"
+seen01027:2215|Pani|「いいえ、あたくしに目的は特にありませんの。寂しく放浪中の身ですわ」|"Not necessarily. We don't really have an objective. We've just been traveling around by ourselves."
+seen01027:2217|Gil|「うわぁーんっ！！　聞いてくれよぉーっ！！」|"Uahh! Please pay attention to me!!"
+seen01027:2219|Kotarou|「うっるせえなこいつは」|"God, that thing is so loud."
+seen01027:2221|Pani|「もう、しばらく大人のお話ですから黙っててくださる？」|"Geez. Could you please shut up for a minute while the adults are talking?"
+seen01027:2223|Gil|「なんだよ、くそぅ」|"What's your problem? Jerk."
+seen01027:2225|Kotarou|「まあ、とにかく謎生物だということはわかったが」|"Anyway, I can see that you're mysterious life forms for now."
+seen01027:2227|Pani|「あら、物分りがいいんですのね」|"Oh my. You have a good head on your shoulders too, sweetie."
+seen01027:2229|Kotarou|「害はなさそうだし」|"And you don't seem dangerous, either."
+seen01027:2231|Gil|「こっそり後ろから近づいて血い吸うたろか」|"I'm gonna suck his blood dry as soon as he turns his back on me!"
+seen01027:2233|Kotarou|「こいつは害虫だが」|"This one is like a mosquito, though."
+seen01027:2235|Gil|「べふっ！！」|"Hebwh!"
+seen01027:2236||叩き落としてやる。|I swat him out of the air.
+seen01027:2238|Kotarou|「なあ、お前ら血を吸って生きてんのか？」|"Do you receive your sustenance from human blood?"
+seen01027:2240|Pani|「それはただのぎるちゃんの趣味です。水と光で生きていけますわ」|"That's just what he's into. All we need is water and the sun to survive."
+seen01027:2242|Kotarou|「へー」|"Oh?"
+seen01027:2243||植物みたいだ。|They're like plants.
+seen01027:2245|Gil|「うぅ…血ぃくれよぅ…」|"Uhh... Give me blood..."
+seen01027:2247|Gil|「もう鼻血でもいい！！」|"I'd even take a little nosebleed at this point!"
+seen01027:2249|Kotarou|「出ねえよ…」|"It doesn't come out that easily."
+seen01027:2250||ただの趣味にしては哀れだ。|It might just be a hobby of his, but I'm starting to feel pity for the poor thing.
+seen01027:2252|Kotarou|「しかたねえなぁ」|"Guess I've got no choice."
+seen01027:2254|Gil|「え、くれんの！？　鼻血？」|"Huh? You're gonna give yourself a nosebleed?!"
+seen01027:2256|Kotarou|「そいつは出ねえが」|"I can't do something like that."
+seen01027:2257||親指の先を噛み千切ろうとする。|I try biting the tip of my thumb.
+seen01027:2259|Kotarou|「………」|"......"

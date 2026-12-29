@@ -1,0 +1,300 @@
+seen04000:6732||あの腕利きたちが、攻めあぐねている。|These seasoned professionals are having trouble deciding on how to attack.
+seen04000:6733||竜は、体格に頼りきった戦いはしない。|The dragon does not rely on its size advantage in battle.
+seen04000:6734||避けるべき攻撃を素早くよけ、攻撃は鋭く正確だった。|It quickly dodges its enemies' attacks, countering them with speed and precision.
+seen04000:6735||むしろ周囲を飛び回る超人たちの方が、動作にロスが目立った。|If anything, the superhumans jumping around seem to be making more unnecessary movements.
+seen04000:6736||竜は人間と戦い慣れている…|The dragon is obviously used to this kind of battle.
+seen04000:6737||ほとんどそれは武術のレベルに達している。|Its technique reminds me more of martial arts than the thrashing of a beast.
+seen04000:6738||尾が鋭くしなる。|Its flexible tail darts from one side to another.
+seen04000:6739||超人のひとりが不用意に跳躍した、その着地点を狙っての一撃。|One of the superhumans makes a poorly calculated jump, and, predicting it, the tail instantly chases his trajectory.
+seen04000:6740||避けることもできず、首から上が消し飛ぶ。|Unable to respond accordingly, the superhuman lands with his head cleanly lopped off.
+seen04000:6742|Kotarou|（…すげえ）|(...This is incredible.)
+seen04000:6743||大木が無造作になぎ倒された。|The trees around the beast crash and shatter.
+seen04000:6744||闘争の渦が、暴風雨のように周囲の環境をすり潰していく。|The whirlwind of battle is destroying everything around it like a wild storm.
+seen04000:6745||超人たちの動きは目まぐるしい。|Superhumans jump around the beast at a hectic pace.
+seen04000:6746||一時として同じ箇所にはいない。|They can't spend more than a few seconds in a single location.
+seen04000:6747||さしもの竜も、手数の差による被害が目立ち始める。|On the other end, the beast is starting to show damage from having to keep up with multiple opponents.
+seen04000:6748||槍を突き立てられ、皮膚を斬られ、ついに体勢までも崩した。|A stray spear pierces it. Its skin is split. Finally, it begins losing its balance.
+seen04000:6749||今にも倒れそうなほど身を傾け、苦しげに口を開く。|It leans to one side, opening its jaws in exertion, looking like it might fall at any moment.
+seen04000:6750||好機とみて、殺意が渦を巻いて集束する。|Realizing it's their chance, the killing intent of the superhumans explodes.
+seen04000:6751||複数の影が、地竜に打ちかかった。|Multiple silhouettes lunge towards the Earth Dragon in unison.
+seen04000:6753|Kotarou|「ああっ！」|"Ahh!"
+seen04000:6755|Akane|「…大丈夫よ」|"...It's okay."
+seen04000:6756||竜が身をひねる。|The dragon twists its body.
+seen04000:6757||ガーディアン側のひとりが、尾の一打を受け、紙風船のように破裂した。|One of the superhumans collides right into its tail, instantly flattened like a paper balloon.
+seen04000:6758||別のひとりが、巨大な顎に半身を噛み砕かれた。|Another one ends up face-to-face with the giant jaws, losing his upper half before he can react.
+seen04000:6759||狡猾な接近者は、足さばきに容赦なく巻き込まれた。|The rest of the attackers are trapped between the violently thrashing monster's feet.
+seen04000:6760||誰のものか、破壊を免れた斧がくるくると宙に舞う。|An axe that miraculously escaped the wave of destruction flies through the air...
+seen04000:6761||もはや受け止める者もなく、墓標のように地面に突き立った。|...landing and piercing the ground like a gravestone with no hand to catch it.
+seen04000:6763|Kotarou|「…！」|"...!"
+seen04000:6764||一瞬で、数人の攻撃者が消滅していた。|A whole group of attackers was neutralized in a single moment.
+seen04000:6765||竜は周囲の人間たちの驚愕を見下ろしつつ、悠然と尾にこびりついた血肉を払う。|The dragon looks down on the bewildered humans, solemnly brushing blood and pieces of meat off its tail.
+seen04000:6767|Kotarou|「…達人だ」|"...It's like I'm looking at an expert martial artist."
+seen04000:6769|Akane|「あのサイズの魔物は、活動するために複数の命を使い尽くすの」|"It takes multiple lives to make a familiar of that size move."
+seen04000:6771|Kotarou|「使い…尽くす？」|"Multiple... lives...?"
+seen04000:6773|Akane|「だから気軽には使えないし、満足いくだけの契約者が用意できないこともある。歳経た魔物というものは、わずかな命を上手く使うことを学んでいるわ」|"Which is why we cannot use it lightly, and there are times we are unable to find enough volunteers to contract it. Ancient familiars like this have long learned how to utilize the minimal amount of life energy most effectively."
+seen04000:6775|Kotarou|「…」|"......"
+seen04000:6776||攻撃の手がゆるむ。|The attacks are starting to grow weaker and weaker.
+seen04000:6777||地竜を中心に包囲してはいるが、攻めあぐねているのは明らかだ。|The superhumans are still surrounding the beast, but it's obvious they can't figure out how to fight it effectively.
+seen04000:6778||聖女会の魔物たちが、そこに追撃をかけた。|And from there, the rest of the familiars of the Disciples join in to attack them from behind.
+seen04000:6779||超人たちがじりじりと後退していく。|The superhumans are slowly pushed back.
+seen04000:6780||だがまだ撤退の様子はない。|But they still don't seem to be retreating.
+seen04000:6781||踏みとどまって、小康を保つ気配だ。|Rather, it's like they're doing their best to hold out longer, buying time.
+seen04000:6782||何か、狙いがあるのだ。|They must have something else up their sleeves.
+seen04000:6784|Disciple|「朱音様…鍵が…」|"Lady Akane! The Key...!"
+seen04000:6785||青ざめた顔をした聖女がひとり近寄ってきて、朱音に耳打ちした。|A panicked summoner rushes to Akane and begins whispering in her ear.
+seen04000:6787|Akane|「…瑚太朗。鍵が暴れているようなの…お願いできて？」|"...Kotarou. The Key seems to have started struggling. Can I ask you to take a look?"
+seen04000:6788||行くと、鍵はもうほとんど覚醒に近い状態だった。|I find the Key more or less awake by the time I reach its location.
+seen04000:6789||目は閉じているが、自立していて、周囲をリボンが取り巻いている。|It still has its eyes closed, but it's standing on its own, its ribbons dancing with life around it.
+seen04000:6790||足下には自力で切り裂いたか、拘束着などの切れ端が散乱していた。|Its bindings are torn to shreds, covering the ground at its feet.
+seen04000:6792|Kotarou|「あ、こりゃやべーな…」|"Oh, shit..."
+seen04000:6794|Disciple|「同じ麻酔は打ったんです。でも効き目が…」|"We administered another sedative, but it doesn't seem to be working."
+seen04000:6796|Akane|「耐性ができてしまったのでしょう。うかつだったわ。考慮すべきだった」|"It's possible it has developed a resistance. I cannot believe how foolish that was of me. I should have considered that possibility."
+seen04000:6797||ここまで防御本能が働いてると、麻酔を打ち直すのは難しい。|It'll be difficult to re-administer a sedative now that the Key's defensive instincts have resumed working.
+seen04000:6798||あの今宮さん…の腕を、こいつは切り落としている。|These things cleaved Mr. Imamiya's arm off earlier.
+seen04000:6799||人間でも必要なら殺傷するのだ。|They can kill people if they deem it necessary.
+seen04000:6800||これは手間取るな…|Just how much pain will I have to live through today...
+seen04000:6801||全身に漣（さざなみ）のような震えが走った。|A shiver runs down my body like a wave.
+seen04000:6802||本能が絶叫していた。|My instincts scream in desperation.
+seen04000:6803||そこに立っているのはまずい。庇うようにそばにいる朱音に抱きつき、押し倒した。|It's a bad idea to remain standing here. I grab Akane and push her to the ground, covering her.
+seen04000:6805|Akane|「きゃん！」|"Kyah!"
+seen04000:6806||ほとんどコンマの差で、衝撃波が立っていた場所を通り過ぎていく。|At the next moment, a shockwave sweeps through the area where we were just standing.
+seen04000:6807||強化コンパウンドボウを手にしたダークスーツの男が、木立の向こうを駆けていく。|A man in a dark suit with compound bow in his hands flashes through the trees.
+seen04000:6808||地竜が悠然と尻尾を振りかぶり、墓標のように立っていた大斧をしたたかに叩く。|The Earth Dragon raises its tail and sweeps it at the giant axe that stuck in the ground like a gravestone.
+seen04000:6809||斧が回転しながら飛んでいく。|Spinning like a top, the axe launches into the air.
+seen04000:6810||逃げる男が、胴体を斜めに両断されて真っ二つになるのが見えた。|I see the running man diagonally cleaved in two by it in the distance.
+seen04000:6812|Kotarou|「…っ」|"...!"
+seen04000:6813||ずっと俺をつけ狙っていた凄腕。|It's the same guy who was shooting at me before.
+seen04000:6814||できたら俺自身で倒したかった。|I wish I could've beaten him myself.
+seen04000:6815||でもそんな個人の因縁さえ呑み込んで、現実は過酷さを増していく。|But reality has grown so harsh that it won't even allow personal grudges anymore.
+seen04000:6817|Disciple|「鍵が…！」|"The Key...!"
+seen04000:6818||矢は俺たちには当たらなかったが、鍵の胸には大穴をあけていた。|The arrow missed us, but it opened a huge hole in the Key's chest.
+seen04000:6819||向こうにとっても、こちらが本命だったはずだ。|It was probably his main target all along.
+seen04000:6821|Kotarou|「やられた…」|"He got us..."
+seen04000:6822||即死ではない。|It didn't kill the Key on the spot.
+seen04000:6823||鍵が苦悶に身をよじる。|The girl-shaped being staggers in pain.
+seen04000:6824||防衛本能が暴走し、リボンが辺りを埋め尽くす勢いで増殖している。|Its defensive instincts go haywire, its multiplying ribbons filling the entire area surrounding it.
+seen04000:6825||それは周囲一切を区別することなく撫で切りにした。|They thrash indiscriminately at everything within their range.
+seen04000:6827|Kotarou|「それは危険だ。みんな離れた方がいいです」|"This is dangerous. I think everyone should step back."
+seen04000:6828||付近のスタッフが泡を食って後ろに下がる。|Akane's group flees from the destruction in a panic.
+seen04000:6829||破壊の半径に取りこまれた大岩が、ジャガイモのように乱切りにされた。|A giant boulder that's in the vicinity of the attack is sliced into pieces like a potato.
+seen04000:6830||暴走状態。でも…|The Key is on a blind rampage, but...
+seen04000:6831||リボンは突然、荒れ狂うことをやめた。|The ribbons suddenly stop.
+seen04000:6832||多重に投げかけられた波紋のように、中空で固まってしまっている。|They harden in the air, reminiscent of countless ripples of water frozen in time.
+seen04000:6834|Akane|「…どうしたのかしら」|"...What's happening?"
+seen04000:6835||油断なく見張る俺たちの前で、輝きを失い、崩れ始めた。|Eventually, they lose their glow and begin crumbling apart.
+seen04000:6836||それは魔物と同様、輝く粒子へと砕けた。|Turning into the same kind of shimmering particles as dead familiars.
+seen04000:6838|Kotarou|「…そうか」|"...I see."
+seen04000:6839||気怠さとともに事態を受け入れる。|I take in the situation alongside a wave of fatigue.
+seen04000:6841|Kotarou|「…たぶん…枯れてる、これ」|"I think... they're withering..."
+seen04000:6842||朱音が息を呑む。|Akane gasps.
+seen04000:6843||ここまで追ってきたものが、失われようとしているのだ。|We're about to lose what we were fighting for.
+seen04000:6844||崩壊は止まらない。|But the disintegration won't stop.
+seen04000:6845||美しい少女の本体さえ、ねじれるように萎み、硬質化していく。|Even the main body that used to look like nothing more than a beautiful girl has twisted, beginning to slowly harden.
+seen04000:6846||砕けたリボンは粉雪となって、辺り一帯に降りそそぐ。|The crumbling ribbons turn into particles of light, raining on us like snow.
+seen04000:6847||その粒子でさえも束の間の夢だ。|And even those are ephemeral like a dream.
+seen04000:6848||瞬きほどの時間で消滅し、消えてしまう。|More and more of them disappear into nothingness, vanishing with each blink of an eye.
+seen04000:6849||このことは観測されていたのか、ガーディアンも速やかに撤退していく。|Realizing that, Guardian begins to retreat.
+seen04000:6850||彼らは目的をかなえたのだ。|They have achieved their objective.
+seen04000:6851||両の肺から失意のすべてを吐き出して、|I let out a slow, deep breath of defeat from the very bottom of my lungs.
+seen04000:6852||花弁を失った少女の骸に近寄った。|I walk to the body of the girl, like a flower that's lost all its petals.
+seen04000:6854|Akane|「瑚太朗！」|"Kotarou!"
+seen04000:6856|Kotarou|「大丈夫です」|"It's okay..."
+seen04000:6858|Kotarou|「もうほとんど命を感じないから」|"I don't feel much life from her anymore."
+seen04000:6859||遠巻きに見ている聖女たちから、朱音だけが進み出た。|Akane is the only one to step forward from the Disciples surrounding the scene.
+seen04000:6861|Kotarou|「ごめんなさい…力不足でした」|"I'm sorry. I wasn't strong enough."
+seen04000:6863|Akane|「そんなことはないわ」|"That's not true."
+seen04000:6864||自嘲するように首を振る。|Akane shakes her head in denial.
+seen04000:6866|Akane|「…本当よ。最善以上の結果を出してくれた」|"...I'm not just saying it. You have exceeded all of my expectations many times over."
+seen04000:6868|Akane|「正直、こんなに動いてくれるとは期待していなかったもの」|"To be honest, I would never have thought you'd go so far for me."
+seen04000:6870|Akane|「力を尽くしたのだから、結果は関係ない…なんて、皆の前では言えないけど」|"I cannot say that the result doesn't matter as long as you gave it your all, but..."
+seen04000:6872|Akane|「私個人としては、感謝しているわ」|"I am deeply grateful to you on a personal level, Kotarou."
+seen04001:0||魔物使いの女性たちが、シートの上に何人も寝かせられていた。|I stare at the bodies of summoner women lined up on the sheets.
+seen04001:1||それを担架でひとりずつ、静かに運び出しているのだ。|One by one, they're transported away on a stretcher.
+seen04001:3|Kotarou|「あれは…亡くなった人？」|"Are those... our casualties...?"
+seen04001:5|Akane|「魔物を操って、命を使い果たした女たちよ」|"They're the women who used up their life controlling familiars."
+seen04001:7|Kotarou|「やっぱり…死ぬんですね」|"So... you do die if you go too far."
+seen04001:9|Kotarou|「それじゃ、しまこも…？」|"What about Shimako?"
+seen04001:11|Akane|「あの子はまだ平気だわ。突出した才能を持っているもの」|"She's still okay. She possesses unprecedented talent for this kind of thing."
+seen04001:13|Akane|「数日も養生すれば、回復するでしょうね」|"I'm sure she'll recover after a few days in bed."
+seen04001:15|Kotarou|「…」|"......"
+seen04001:17|Akane|「瑚太朗は、最低限の守るべき倫理はないのかと言ったわね」|"You said there was a minimal amount of human decency anyone should try to retain."
+seen04001:19|Akane|「私たちにとって、倫理とは星の摂理のことだわ」|"But nourishing this planet is what decency means to us."
+seen04001:21|Kotarou|「星の摂理？」|"What's that supposed to mean?"
+seen04001:23|Akane|「人が正しいのか、誤っているのか」|"Whether humans are in the right or in the wrong..."
+seen04001:25|Akane|「鍵だけがその判定を下してくれる…星の摂理である鍵だけが」|"Only the Key ― the will of the planet ― can make that judgment."
+seen04001:27|Kotarou|「…やっぱり鍵は、人を滅ぼすんですね」|"...The Key was here to eradicate mankind, wasn't it?"
+seen04001:28||朱音は俺の目を正面から見据えた。|Akane looks me straight in the eyes.
+seen04001:30|Akane|「人が誤っているならね」|"If humans are in the wrong, then that is its purpose."
+seen04001:32|Kotarou|「そんなの…納得できないでしょ」|"...There's no way anyone would be okay with that."
+seen04001:34|Akane|「じゃあ生き残るために罪のない鍵を、あらかじめ殺しておく？」|"Then do you think it's right to kill the blameless Key before the judgment just so you can guarantee your survival?"
+seen04001:36|Kotarou|「…」|"......"
+seen04001:38|Akane|「それを正当化したのが、ガーディアンよ」|"Guardian's members justify it to themselves."
+seen04001:40|Akane|「今の人類は正しい。自分たちが成功者として存在していけるのだから、正しい。だからそれを揺るがすものは存在も認めない」|"Mankind is right whatever it does. It has lived too long as the master of this planet for it to be any other way, and so it cannot permit the existence of anything that might upset that group."
+seen04001:42|Akane|「彼らと、彼らを崇める者たちの理屈よ」|"That's what they and those that worship them believe."
+seen04001:44|Kotarou|「ガイアはどうなんです？　むざむざ滅ぼされるのを黙って見ていると？」|"What about Gaia? You're okay with just standing and watching as the world ends?"
+seen04001:46|Akane|「そうならないよう、歩んでいけばいい…というのが私たちの考えね」|"Our philosophy is to adapt to a lifestyle where it wouldn't come to that."
+seen04001:48|Akane|「人は変われると思う？」|"Do you think humans can change?"
+seen04001:50|Kotarou|「それは努力すれば…変われますよ」|"Well... if they try hard enough, then why not."
+seen04001:52|Akane|「今はまだ未熟だけど、人は少しずつより良く変わっていけると？」|"You believe that they're still immature and will slowly change for the better in the long run?"
+seen04001:54|Kotarou|「そりゃ、そう信じないとはじまらないから…」|"There's no getting anywhere if you don't believe that."
+seen04001:56|Akane|「だったら、鍵を排除する必要はあって？」|"In that case, what is the necessity of hunting down and slaughtering the Key?"
+seen04001:58|Kotarou|「………」|"......"
+seen04001:60|Akane|「…こんな論議も、もう意味がないわね」|"There's no meaning in this kind of discussion anymore."
+seen04001:61||力無く笑う。|Akane forms a resigned smile.
+seen04001:63|Kotarou|「結果的には、これで滅びの芽は摘まれた形ですか」|"I guess the ultimate result ended up with the seed of destruction being plucked."
+seen04001:65|Akane|「そうね…また何十年か、何百年かすれば、再び鍵が生まれることもあるでしょうけど」|"Yes... Another Key will probably appear in some future decade or century."
+seen04001:67|Akane|「その頃には…この星はもう…」|"But by that time... it'll be too late for this planet..."
+seen04001:68||もう夕刻だった。|It's already evening.
+seen04001:69||薄暮れの成分と燃え立つ森が、世界を荒涼とした風景に照らしていた。|The twilight, illuminating the forest in the hue of flames, unveils the world as the dreary and desolate place it is.
+seen04001:70||部屋に戻るなり、朱音が俺の胸板に頭を預けてきた。|Akane presses her face against my chest as soon as we return to her room.
+seen04001:72|Kotarou|「あ、朱音さん…？」|"A-Akane...?"
+seen04001:73||抱き留めた肩が、小刻みに震える。|The small shoulders I embrace are slightly shaking.
+seen04001:75|Akane|「…これから、どうしたらいいのかしら」|"I don't know... what I should do anymore..."
+seen04001:77|Akane|「私たちは弱いのに」|"We're too weak..."
+seen04001:79|Akane|「聖なる仕事なしに、どうやってみんなを救ったらいいのよ…」|"How am I supposed to protect everyone now that our role has been taken away?"
+seen04001:81|Kotarou|「………」|"......"
+seen04001:83|Akane|「みんな世の中では、生きていけない者ばかりよ」|"None of us can survive in the real world."
+seen04001:85|Akane|「だけど救いがあると思えば、まだ生きていけた…」|"But we could still cling to life believing in the promise of Salvation."
+seen04001:87|Akane|「鍵による審判という、救いがあると思えばこそ」|"In the final judgment of the Key."
+seen04001:89|Akane|「わからない…彼女たちをどう導いていけばいいのか…」|"I don't know... How and where am I supposed to lead them now?"
+seen04001:91|Kotarou|「そうとなれば、みんな変わっていけるはずです」|"Everyone will have to learn how to change."
+seen04001:93|Akane|「変わる？」|"Are you serious?"
+seen04001:95|Kotarou|「全員じゃないにしろ…やろうと思えば、できちゃうもんですよ」|"It may not be possible for everyone in the end, but I'm sure those who want to can do it as long as they put in enough effort."
+seen04001:97|Kotarou|「それで変われない人がいるなら、そのときは朱音さんが助けてあければいい」|"And if anyone fails, you'll be there to save them."
+seen04001:99|Kotarou|「そんなんじゃ、だめですか？」|"How about it?"
+seen04001:101|Akane|「…」|"......"
+seen04001:103|Kotarou|「聖女会の人たちに、それぞれどんな事情があるのかは知らないですけど」|"I don't know what the circumstances are for most of the people in your faction, but..."
+seen04001:105|Kotarou|「これだけの組織なんだから、いろんなことができるはずです」|"I'm sure there are many things one could do with such a large organization."
+seen04001:107|Kotarou|「やりがいのあることを…鍵を守る以外の、大きな仕事を作っていけばいいんです」|"You just have to come up with another rewarding job that doesn't pertain to the Key."
+seen04001:109|Akane|「…皆はそれで良くても、私には自信がないわ」|"...Even if the others are okay with that, I'm not confident in myself."
+seen04001:111|Akane|「自分を支えることはできそうにない…」|"I lack the strength to support myself."
+seen04001:113|Kotarou|「俺が支えますよ」|"I'll support you."
+seen04001:115|Akane|「…そんな、人間の支えなんて…何になるのよ」|"What's the point... of strength gained from another..."
+seen04001:117|Kotarou|「一緒に…」|"Let's do it together."
+seen04001:119|Kotarou|「朱音さんの責任を、俺が半分背負ってあげます」|"I'll shoulder half of your responsibilities."
+seen04001:121|Akane|「私の罪を、おまえが背負う？」|"You're planning to bear my crimes?"
+seen04001:123|Akane|「…罪人の道なのに？」|"...Even though it's the path of a vile sinner?"
+seen04001:125|Kotarou|「…ええ？」|"...Huh?"
+seen04001:127|Akane|「鍵が生まれるのは、人類の存在が星にとって大きな負担となったから」|"The Key was born because humans have become a huge burden on the planet."
+seen04001:129|Akane|「あれは監視者なのよ。鍵が生まれたということは、大地が枯れかかっていることの証」|"It's an observer. Its birth proves that the planet is in a critical state."
+seen04001:131|Akane|「星の悲鳴なのよ」|"It's the scream of Earth itself."
+seen04001:133|Kotarou|「でも鍵は死んでも数十年でまた蘇るってさっき…」|"But you said the Key should resurrect in a couple of decades."
+seen04001:135|Akane|「そのたったの数十年で、この星は二度と回復不能となる一線を超えるの」|"That'll be enough for the planet to reach a point of no return."
+seen04001:137|Akane|「環境汚染だけの話じゃないわ。命そのものが枯渇しつつある…」|"I'm not talking just about pollution. Its life itself is withering away..."
+seen04001:139|Akane|「今や私たちにできるのは、残された時間、目を背けて生きることだけ」|"All that's left for us now is to avert our eyes from the truth and live out our remaining days waiting for the unavoidable end."
+seen04001:141|Akane|「皆の目を、そらしていかないといけないのよ？」|"I have to make everyone willfully ignore the truth."
+seen04001:143|Akane|「希望はあると嘘をついてまで、弱者たちの教祖でいられると思うの？」|"You think I can be a messiah for the weak when it means lying to their faces about false hope?"
+seen04001:144||ああ、そうだったのか…|Ah, that explains it...
+seen04001:145||この人の諦念の正体がわかった。|I've finally figured out where her resignation is coming from.
+seen04001:146||鍵は生きていれば、ほぼ確実に人を滅ぼす。|Humans would most likely be wiped out if the Key survived.
+seen04001:147||だけどそれは星の摂理だ。|However, that only means that it was the will of the planet.
+seen04001:148||世の中で生きられないと感じるような人にとっては、最後にすがれる存在意義なんだ。|It was the last vocation that those who could not survive in this world could cling to.
+seen04001:149||自分でも母なる星のために力になれるという…|They found a way to be useful to their mother Earth.
+seen04001:150||鍵を守るため、魔物に命を捧げることだって、意味があると思える。|For them, there was grand meaning in sacrificing their lives to protect the Key and control the familiars.
+seen04001:151||救いとは、そういうことだったのだ。|That's the kind of thing Salvation is.
+seen04001:153|Kotarou|「…星の問題は、よくわからないですよ。けど…」|"I'm not too knowledgeable about the planet, but..."
+seen04001:155|Kotarou|「たとえ残りの時間が少なくたって、俺には欲しいものがあって、それは朱音さんのそばにいないと手に入らないものだから」|"Even if there isn't much time, there are things I want, and I can't get them unless I'm by your side."
+seen04001:157|Kotarou|「だから、つらいことの半分、受け持たせてください」|"As such, let me share at least half of your pain."
+seen04001:159|Kotarou|「俺のいい加減さが、朱音さんを助けることができる。そう思います」|"I believe my general frivolousness will prove to be a good tool to ease your mind."
+seen04001:161|Akane|「………」|"......"
+seen04001:162||見上げた顔の中、瞳が潤んだように見えた。|Akane raises her face and gazes at me with moistening eyes.
+seen04001:163||それを隠すように、顔を押しつけてくる。|Then, she buries her face in my chest as though to hide it.
+seen04001:164||そっと背中に手を回す。|I wrap my arms around her back.
+seen04001:165||…拒まれなかった。|...She doesn't resist.
+seen04001:166||少しずつ力を入れて、ちゃんと抱きしめる。|I put more strength into them, embracing her properly.
+seen04001:167||しばらくして身を離した時には、いつもの顔つきに戻っていた。|Her face has returned to normal by the time she pulls away a short while later.
+seen04001:169|Kotarou|「ちゃんと泣いた方がいいですよ」|"You should let yourself cry from time to time..."
+seen04001:171|Akane|「…泣くものですか。このくらい」|"...I won't cry... over something like this!"
+seen04001:172||少し目尻に浮かんだものを、手で拭ってしまった。|She quickly brushes the traces of tears from the corners of her eyes.
+seen04001:174|Akane|「もし泣くのなら、誰も見ていないところでひとりで泣くわ」|"And if I have to do it, I'll find a place where no one can see me."
+seen04001:176|Kotarou|「…そうですか」|"...I see."
+seen04001:178|Akane|「もし瑚太朗が私の支えになれると言うなら…決してそうならないように注意して」|"If you truly want to become my support, be sure not to let me become like that."
+seen04001:179||朱音をじっと見る。|I give her a hard look.
+seen04001:180||今、どういう意味のことを言ったのだろう？|What does she mean by that?
+seen04001:182|Akane|「それがおまえの仕事よ…」|"That's going to be your job."
+seen04001:183||鍵を握らされる。|Akane hands me a key.
+seen04001:184||それは空想めいた超越的存在ではない、現実の鍵だ。|Not the supernatural, god-like kind...
+seen04001:185||どこにでもある金属の鍵。|...but an old, regular key to a simple door.
+seen04001:186||背筋のあたりに、総毛立つものがあった。|I feel the hair stand up on the back of my neck.
+seen04001:187||これからだ。|This is only the beginning.
+seen04001:188||これからが真実、支えの仕事だ。|Only now will I begin working as her true support.
+seen04001:189||朱音は希望はないと言うが、俺の意見は少し異なる。|Akane said there was no hope, but I have a different opinion.
+seen04001:190||誰かを支えられるのは、言葉に尽くせない充実がある。|There's an indescribable sense of fulfillment in supporting another person.
+seen04001:191||お使いを繰り返す日々よりも、ずっと。|Far more potent than the days I spent merely as her errand boy.
+seen04001:192||朱音の部屋の鍵。|The key to Akane's room.
+seen04001:193||だけど俺にとって、超自然の鍵よりずっと大事なものに思えた。|To me, it feels far important than the other being that shared its name.
+seen04001:195|Kotarou|「そうだ…朱音さん」|"Right... Akane."
+seen04001:197|Kotarou|「明日の晩あたり、ちょっと抜け出しません？」|"Could you momentarily escape from your duties around dinnertime tomorrow?"
+seen04001:199|Akane|「抜け出す？」|"Excuse me?"
+seen04001:201|Kotarou|「こんなことがあったあとだけど…収穫祭…見に行きません？」|"I'm not sure if it's appropriate after everything that's happened, but... Would you like to go to the Harvest Festival with me?"
+seen04001:203|Akane|「い、いいけど…」|"Th-That's fine, but..."
+seen04001:205|Kotarou|「やった。そのアポ、バイト代がわりっすからね」|"Yay. I'll take it as payment for my job the other day."
+seen04001:206||朱音は小さく吹き出す。|Akane chuckles.
+seen04001:208|Akane|「仕事のお小遣いはちゃんと別にあげるわよ」|"Don't worry. I've got your proper allowance somewhere else."
+seen04001:210|Kotarou|「…あれ？　この命がけの仕事って…給料お小遣い制なんですかね…？」|"Huh? Wait. You mean this job where I've got to literally risk my life and stuff doesn't even have a steady salary? I just get an allowance?"
+seen04001:211||日常の中にも、幸せはある。|There's plenty of happiness in the ordinary, as well.
+seen04001:212||その喜びを、ふたりで探していけばいいんだと思った。|And I think it might be nice to spend the rest of our lives looking for it together.
+seen04001:213||その夜、施設内はにわかに騒々しくなった。|The facility is unusually hectic that night.
+seen04001:214||本日の夕方近く、建物内の電気系統にトラブルが生じた。|There's some sudden trouble with the electricity in the building.
+seen04001:215||短時間で復旧することができたが、その時には全て終わっていたという。|It's fixed relatively quickly, but it's already too late for one specific person.
+seen04001:216||騒然とした雰囲気の中、朱音は呼び出され、故人と対面することとなった。|Under that solemn air, Akane is summoned to face the deceased.
+seen04001:218|Akane|「………………」|"......"
+seen04001:219||蒼白な、しかし感情の消えた表情で、朱音は事態を受け止めた。|Akane takes in the situation with a pale but emotionless face.
+seen04001:220||その日、先代聖女にして日本マーテル会の象徴である、加島桜が死んだ。|Kashima Sakura, the Holy Woman and symbol of the Martel Group, has passed away.
+seen04001:221||通夜の準備には、俺の出番はなかった。|I had no role assigned to me during the preparations for the funeral wake.
+seen04001:222||邪魔にならぬよう部室に戻っていると、憔悴した朱音がやってきた。|While I'm spending time in the club room to stay out of the way, Akane emerges from the secret passage with a dispirited expression.
+seen04001:224|Akane|「邪魔するわ…」|"I'm sorry for bothering you..."
+seen04001:226|Kotarou|「もともとあんたの書斎でしょ」|"I thought this was supposed to be your study."
+seen04001:227||ぐったりと、チェアーに腰掛ける。|Akane slumps in a chair.
+seen04001:228||精神がどん底まで落ち込んで、失意が顔つきにまであらわれていた。|It seems like her mental state has hit rock bottom; dejection emanates from her every move.
+seen04001:230|Kotarou|「…」|"......"
+seen04001:231||声がかけにくい。|I don't know what to say.
+seen04001:232||加島桜は、朱音にとって身内に等しい相手のはずだ。|Kashima Sakura was probably akin to a mother to her.
+seen04001:233||ふざける気分でもなく、安易に慰めていいものかもわからない。|It's not a mood that allows for my usual goofing around, and I don't know if superficial words of consolation feel right either.
+seen04001:235|Akane|「怪我の方はもういいの？」|"Are your wounds all right?"
+seen04001:237|Kotarou|「はい、今朝になったら苦痛もアザも全部消えてました」|"Yes. All of my pain and bruises were gone without a trace by morning."
+seen04001:238||高砂に撃たれ、体内に残っていたはずの弾丸まで自然に摘出されていた。|Even Takasago's bullet in my leg worked its way out on its own.
+seen04001:239||身体の治癒力が大幅に向上しているらしい。|It seems like my natural healing abilities have been enhanced tremendously.
+seen04001:241|Kotarou|「新陳代謝が昂進してるらしくて…すぐアカが出ちゃって。シャワー何度も借りてます」|"My metabolism's accelerated so much that I keep getting spots. I'm almost showering constantly at this point."
+seen04001:243|Akane|「そう…」|"I see..."
+seen04001:245|Akane|「…そういえば約束、ごめんなさいね」|"...Ah, that's right. I'm sorry about the promise the other day."
+seen04001:247|Kotarou|「いえ」|"It's nothing."
+seen04001:249|Akane|「今夜、通夜だわ。身内だけで」|"Her wake is going to be tonight. For relatives only."
+seen04001:251|Kotarou|「俺は」|"I..."
+seen04001:253|Akane|「護衛なんだから、そばにいてもらうわ。周知しないと、今後が動きにくいでしょ」|"You're my bodyguard, so you'll be with me. It's going to be difficult for you to act if I don't make others aware of you."
+seen04001:255|Akane|「ただ通夜自体は身内だけでやるそうだから、おまえは別室待機になってしまうかも」|"But the actual wake is for relatives only from what I've heard, so you might have to wait in another room."
+seen04001:257|Kotarou|「はい、了解です」|"Okay. I understand."
+seen04001:258||そしてまた沈黙。|The silence returns.
+seen04001:260|Kotarou|「あ、このたびは、お悔やみ申しあげます」|"Ah, um... You have my deepest condolences."
+seen04001:261||朱音はきょとんとする。|Akane gives me a bewildered look.
+seen04001:263|Akane|「…いまさら？　いいのよ、どの道、容態も良くなかったのだから、覚悟はできていたもの」|"...You're saying that now? I'm fine. I knew about her health, in any case. I was prepared for this."
+seen04001:265|Kotarou|「加島さんとは、その、長いんですよね？」|"Did you know Ms. Kashima for long?"
+seen04001:267|Akane|「子どもの頃に加島に引き取られてからだから…十年も経ってないわね」|"Kashima adopted me when I was a child. It hasn't even been ten years yet."
+seen04001:269|Kotarou|「それでも長いですよ」|"That sounds long enough to me."
+seen04001:271|Kotarou|「一緒に暮らしていたんですか？」|"Did you live together?"
+seen04001:273|Akane|「そうね…何年かは。それで聖女としての教育を受けたわ」|"Yes, for a few years. I received my education about what it meant to be a Holy Woman from her."
+seen04001:275|Akane|「でも、家族ではなかったわね…」|"But... I wouldn't call her my family."
+seen04001:277|Kotarou|「本当に？」|"You sure?"
+seen04001:278||彼女の椅子の横に立って問う。|I stand by her chair while I ask my question.
+seen04001:279||意味はない。そばで話したかっただけだ。|There's no deeper meaning in it. I just want to be by her side.
+seen04001:281|Akane|「どうして？」|"Why are you asking?"
+seen04001:283|Kotarou|「朱音さん、ちょっと我慢しちゃうところあるみたいだから…心配で」|"You have a tendency to hide your emotions, so I'm a bit worried."
+seen04001:285|Akane|「悲しんでいるようには見えないと？」|"You mean... I don't look like I'm sad to you right now?"
+seen04001:287|Kotarou|「あ、いえ、そこは人それぞれで…自分はソンチョーしたいところでありますが」|"Ah, no... That's not what I meant. Everyone has a way to cope with their emotions, and I respect yours, just..."
+seen04001:288||気を遣おうとして、しどろもどろになってしまう。|I'm just trying to be polite, but I ended up completely losing track of what I wanted to say.
+seen04001:289||朱音はそんな俺を見てくすりと笑う。|Akane chuckles.
+seen04001:291|Akane|「…悲しいのは悲しいわよ？　別に押し殺しているわけじゃないから、安心して」|"...I am sad. I'm not keeping it all in, so relax."
+seen04001:293|Akane|「ただね…この感情はあまり野放しにしたくなくて…」|"It's just... I don't like letting these emotions run unchecked..."
+seen04001:295|Kotarou|「朱音さんらしい考えです」|"That sounds like you."
+seen04001:297|Kotarou|「なら、俺はあまり土足で踏み入らない方がいいですね…」|"In that case, I guess I shouldn't pry too far."
+seen04001:298||そばを離れようとして、袖をつかまれる。|But as I'm about to step back, Akane clasps my sleeve.
+seen04001:300|Kotarou|「朱音さん？」|"Akane?"
+seen04001:302|Akane|「え？」|"Hm?"
+seen04001:304|Kotarou|「…そで」|"My sleeve..."
+seen04001:306|Akane|「………。…ああ、ごめんなさい」|"Ahh... I'm sorry."
+seen04001:307||幼子のような仕草で、ぱっと拳を開く。|Akane opens her fist, looking like a little girl for a moment.
+seen04001:308||定位置に戻った。|We return to our previous positions.
+seen04001:309||目が合う。|Our eyes meet.
+seen04001:310||いつも通りの彼女だったが、見えないところでバランスを欠いているような危うさが見とれた。|Akane looks like she always does, but, though well hidden, I can tell her inner balance is off, making her seem fragile.
+seen04001:312|Akane|「…憎かったの」|"...I hated her."
+seen04001:313||唐突に、話し始めた。|She suddenly begins talking.

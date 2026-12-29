@@ -1,0 +1,300 @@
+seen03001:5226|Kotarou|「待てよ…じゃああいつ」|"Wait, so..."
+seen03001:5228|Gil|「うん、もういない」|"She's gone."
+seen03001:5230|Kotarou|「そんな…！」|"No...!"
+seen03001:5232|Pani|『私だって、瑚太朗さんの役に立ちたいんですのよ』|"I want to be of use to you too, Kotarou."
+seen03001:5234|Kotarou|『ああ、ありがとな』|"Thanks. I appreciate it."
+seen03001:5236|Pani|『…ええ』|"...You are very welcome."
+seen03001:5238|Pani|『では…』|"Well then..."
+seen03001:5240|Pani|『瑚太朗さん、負けないでくださいましね』|"You have to win, Kotarou..."
+seen03001:5242|Kotarou|『ん…』|"You got it."
+seen03001:5244|Pani|『じゃ、行ってきますわーー！！』|"Here I go!"
+seen03001:5245||そんなのが最後の言葉かよ…！|Those were her last words...!
+seen03001:5247|Kotarou|「ふざけんなよ！　何でそんな大事なこと黙ってたんだよ！！」|"What the hell was she thinking?! Why didn't she tell me?!"
+seen03001:5249|Gil|「あんときゃ急いでたんだよ。それにさ、お前らに止められたらさぁ、行きづらくなるしさ…」|"Because we were pressed for time. Besides, you would've tried to stop her, would've made it harder for her to go..."
+seen03001:5251|Kotarou|「だからって…」|"But still..."
+seen03001:5253|Kotarou|「………」|"......"
+seen03001:5255|Kotarou|「ぎる…？」|"Gil...?"
+seen03001:5256||見れば。|I see it happening.
+seen03001:5257||ぎるの羽が光に解け始めていた。|Gil's wings are dissolving into light.
+seen03001:5259|Kotarou|「お前…」|"You're..."
+seen03001:5261|Gil|「そんな顔すんなって。いいんだ。オレたちがそうしたくてやってんだ」|"Oh, don't be like that. It's all right. We're doing this because we want to."
+seen03001:5263|Gil|「オレたちさ、ゴミから生まれて…なんもなかったんだ」|"We're creatures born from a trash heap... That's where we came from."
+seen03001:5265|Gil|「けど、オレたちみたいなのがいて、こんなことが出来ちまうってわかったら…星自体がとんでもないことになっちまうだろ」|"But if people knew about our existence and what we did... the very stars would be thrown into an uproar."
+seen03001:5267|Gil|「だから、誰にも知られちゃいけなかったし、出来ることならオレたちそのものの存在を消そうって話もしたんだ」|"That's why we didn't want anyone to know. That's why we tried to erase our own existence."
+seen03001:5269|Gil|「けど、オレら…死なないんだよな」|"But... we can't die."
+seen03001:5271|Gil|「だからさ、何も無かったんだよ」|"Nothing happened."
+seen03001:5273|Gil|「でも、なんかの役に立ちたかったんだ」|"But then, we finally found something we could do."
+seen03001:5275|Gil|「お前の役、立ってたよな」|"We could help you."
+seen03001:5277|Kotarou|「………」|"......"
+seen03001:5279|Gil|「だからさ…」|"So..."
+seen03001:5281|Gil|「オレたちにしか出来ないことで、ゴミみたいな厄介者の命が役に立つんだ」|"The fact that the lives of things that came out of the garbage heap can be useful..."
+seen03001:5283|Gil|「そんなのに存在意義が生まれるんだぜ…こんなに最高の役に立ち方はねえよな」|"We can't ask for a better end to our lives... They're finally worth something."
+seen03001:5285|Kotarou|「お前…」|"Gil..."
+seen03001:5287|Gil|「ああ、わりい。見てのとおりもう後戻りできねえんだ」|"Sorry. As you can see, there's no going back now."
+seen03001:5289|Gil|「近づくなよな。お前まで飲み込まれちまったら、それこそ無駄死にになっちまうからさ」|"Don't come any closer now. Don't want you getting caught up in it and dying. That would be a waste."
+seen03001:5291|Kotarou|「………」|"......"
+seen03001:5293|Gil|「それに、死ぬ死ぬって言っても、オレたちは元々生きちゃいないんだ」|"For all this talk of dying, we were never really alive to begin with."
+seen03001:5295|Gil|「道具みたいなもんさ」|"We're tools, after all."
+seen03001:5297|Gil|「…魔物ってな、そういうもんだからさ」|"...That's what familiars are."
+seen03001:5299|Gil|「嬉しいんだよな。役に立つってのは」|"So I'm really happy I got to be of use to you."
+seen03001:5300||そうだ。|I see.
+seen03001:5301||こいつはいつも言ってた。|He's always said that.
+seen03001:5302||『オレ役に立ったか？』|"Was I useful?"
+seen03001:5303||そんなことに存在意義を求めてて…。 / いやだ。|He really wanted his life to mean something...
+seen03001:5304||こいつ、いいやつだ。|No.
+seen03001:5305||^|He's a good person.
+seen03001:5306||いなくなるのはいやだ。|I don't want him to go.
+seen03001:5307||どうにかならないか？|Isn't there anything I can do?
+seen03001:5309|Kotarou|「………」|"......"
+seen03001:5310||手を伸ばす。|I stretch out my hand.
+seen03001:5312|Gil|「…無理だって。それに、オレだけ助かっちまっても、ぱにが無駄になっちまうよ」|"...It's no use. Besides, Pani's sacrifice would be in vain if you saved me now."
+seen03001:5314|Gil|「あいつ、半身だからさ、オレだけってわけにはいかねえ」|"Plus, she's my other half. She can't be without me."
+seen03001:5316|Kotarou|「………」|"......"
+seen03001:5318|Kotarou|「ずりいよ…」|"It's not fair..."
+seen03001:5320|Kotarou|「じゃあもう、何も出来ねえじゃん…」|"There's nothing I can do now..."
+seen03001:5322|Gil|「そうでもしないと、何が何でも止めるだろ、お前…」|"You would've stopped me if I didn't do this..."
+seen03001:5324|Kotarou|「にしたって、ぱにとかさ…俺、何も言えてねえよ…」|"But Pani... I couldn't tell her anything..."
+seen03001:5326|Gil|「伝えといてやるよ」|"I'll tell her for you."
+seen03001:5328|Kotarou|「………」|"......"
+seen03001:5330|Kotarou|「…なあ」|"...Hey."
+seen03001:5332|Gil|「ん」|"Yeah?"
+seen03001:5334|Kotarou|「俺さ…大人になんかなりたくねえってずっと思ってたんだよな」|"I... really don't want to grow up and be an adult."
+seen03001:5336|Kotarou|「けど、今思うんだよ」|"I mean, think about it."
+seen03001:5338|Kotarou|「どうにもならない事をしょうがねえって思ったりさ、やりきれない事とかをそういうもんだって納得したりさ」|"Saying things like 'there's nothing I can do' in tough situations. Just giving up because 'that's just how it is'."
+seen03001:5340|Kotarou|「…そんなのになりたくねえってさ」|"...I want no part of that."
+seen03001:5342|Kotarou|「でもさ、大人になるってのはそういうことなんだよな」|"But that's what being a grownup is like, right?"
+seen03001:5344|Kotarou|「…そうするのが一番いいってみんな思うから、納得しちゃうんだよな」|"...Everyone says that's the best way to go forward, and I have to agree with them."
+seen03001:5346|Kotarou|「絶対そのほうが楽なんだよ…」|"It's definitely easier..."
+seen03001:5348|Kotarou|「結局一人じゃ何もできねえし、お前とかぱにとか咲夜とか、みんなに色々やってもらってさ…」|"I can't do a single thing by myself. You, Pani, Sakuya... You're the ones who do the heavy lifting..."
+seen03001:5350|Kotarou|「………」|"......"
+seen03001:5352|Kotarou|「俺…しょうがねえって割り切れるようになりたいって、ちょっと思ってんだよ、今…」|"For a second there... I wanted to become someone who can genuinely say 'there's nothing I can do'."
+seen03001:5353||どうにもならないことへのわだかまり。|To have no reservations about hopeless situations.
+seen03001:5354||しょうがないなんて言葉で一言、それだけで片付けられるなら。|To solve every problem by saying "I can't do anything about it".
+seen03001:5355||…こんなにぼろぼろ涙を流したりはしない。|If I could do that... I wouldn't have to cry so hard.
+seen03001:5357|Gil|「違うね。そーいうのは子供とか大人とか、二元論で片付けるもんじゃねえ」|"That's where you're wrong. You can't classify people into two camps: children and adults."
+seen03001:5359|Gil|「しょうがねえだの、そういうもんだの、そういう事を言っちまうやつは、夢をなくしたクズヤローってんだ」|"The only people who default to 'it's hopeless' are assholes who've given up on their dreams."
+seen03001:5361|Gil|「おめえは違うだろ？　ここまでずっとむちゃくちゃな理論でわがまま貫き通してきたんだ」|"But you're not one such asshole, are you? You've done all you can to stick to your selfish ideals."
+seen03001:5363|Gil|「最後まで行けよな」|"So you better see it all the way through."
+seen03001:5365|Gil|「オレは好きだぜ、お前の誰も殺したくねえっての」|"I kinda like it, you know. Your insistence on not killing anyone."
+seen03001:5367|Gil|「本当に命かけて実行しちまうようなやつ、なかなかいるもんじゃねえしさ」|"Not a lot of people actually put their lives on the line in the name of their ideals."
+seen03001:5369|Kotarou|「…お前も大概だよ。フツーどっかで止めるわ」|"...I can say the same for you. Anyone else would've stopped by now."
+seen03001:5371|Gil|「止めろったってお前聞かないじゃん」|"You wouldn't stop if someone told you to, would you?"
+seen03001:5373|Kotarou|「そうだな」|"That's right."
+seen03001:5375|Kotarou|「…止めたくない」|"...I wouldn't stop for the world."
+seen03001:5376||だから俺はここまで来ているのだ。|That's why I'm here.
+seen03001:5377||みんなに言われてきた。|Everyone keeps telling me.
+seen03001:5378||…もっと楽な道。|...The easy road.
+seen03001:5379||合理的な道。|The reasonable path.
+seen03001:5380||でも、俺が行きたくねえって、そう思った道ばっかりだ。|But I keep living my own way because I don't want to go down those other roads.
+seen03001:5382|Gil|「だからさー、最後まで聞かないお前で行けって言ってんだよ」|"I'm telling you to go for it because I know you won't listen to anyone."
+seen03001:5384|Gil|「テメエは敵も味方もなくてさ、要は最後にみんな生きて笑ってんのが最良だって思うだろ」|"You don't really have friends or enemies. You just want a world where everyone can be happy."
+seen03001:5386|Gil|「そのとおりにすんのは無理でもさ…」|"I mean, sure, that might be impossible..."
+seen03001:5388|Gil|「お前、それで行けばいいと思うぜ」|"But you should go for it anyway."
+seen03001:5390|Gil|「な？」|"Deal?"
+seen03001:5392|Kotarou|「ああ…」|"Yeah..."
+seen03001:5393||ぐい、と俺の右の袖が目を擦った。|I rub my eyes with my sleeve.
+seen03001:5395|Kotarou|「ガキでいいか。クズヤローとかお前に言われたくねえ」|"Call me a kid all you want. Just don't call me an asshole."
+seen03001:5397|Gil|「おうよ」|"That's what I'm talking about."
+seen03001:5399|Gil|「だからよ、オレは笑っていくぜ」|"Now I can go out with a smile."
+seen03001:5401|Kotarou|「…わり、ちょっと泣いてる」|"...Sorry if I'm crying."
+seen03001:5403|Gil|「なあ、オレ、楽しかったか？」|"Say, did you have fun with me around?"
+seen03001:5405|Kotarou|「………」|"......"
+seen03001:5406||思い出す。|I think back.
+seen03001:5407||くだらないこと。|To all the stupid things.
+seen03001:5408||本当に、こいつと一緒の時間はくだらないことばっかりで。|Every moment with him has been dumb in one way or another.
+seen03001:5409||でも、楽しかった。|But it was fun.
+seen03001:5410||今ならそう思う。|Definitely.
+seen03001:5411||呆れる事も、怒る事も、全部、全部。|Even when I got annoyed at him, it was fun.
+seen03001:5412||色んな事、きっと楽しかった。|Every moment together was cheerful.
+seen03001:5414|Gil|「じゃ、行ってくるわ」|"I'll be going now."
+seen03001:5416|Kotarou|「ああ。俺だって行く」|"Yeah, me too."
+seen03001:5418|Gil|「行けよな！！」|"Go for it!"
+seen03001:5420|Kotarou|「おう！　お前も行ってこい！！」|"Yeah! You better go for it, too!"
+seen03001:5422|Gil|「じゃあな！」|"See ya!"
+seen03001:5424|Kotarou|「じゃあな！」|"See ya!"
+seen03001:5428||…相棒っ。 / ………。 / …………。 / 光が増していく。|A flood of light.
+seen03001:5430|Kotarou|「…やったのか」|"...He did it."
+seen03001:5431||眩しさに目を細める。|I squint my eyes against the brightness.
+seen03001:5432||そういや、伝える言葉、言ってなかった。|I forgot to tell him what I wanted to say.
+seen03001:5433||…ありがとうな。|...Thank you.
+seen03001:5434||そう、もう伝わらない言葉を思った。|That was my last chance to tell him that.
+seen03001:5437|Chihaya|「………」|"......"
+seen03001:5438||お父さんが残したという魔物。|The familiar that my father left me is on the table.
+seen03001:5439||テーブルの上に置いて、じっと見つめる。|And I can only stare at it.
+seen03001:5440||二人はどこかへ行ってしまった。今、ここにいるのは私一人。|I'm alone now. Kotarou and Gil are somewhere else.
+seen03001:5441||…誰にも気兼ねなんてすることは無いんだけど。|...I really don't want to worry them.
+seen03001:5442||なんだろう。|But it's strange.
+seen03001:5443||見たいような、見たくないような…。|I want to see it, but at the same time, I don't...
+seen03001:5444||よくわからない感覚だった。|It's an odd feeling.
+seen03001:5445||瑚太朗かぎるか、どっちかこれを見てないだろうか？|Has Kotarou or Gil watched this?
+seen03001:5446||どんな内容だったか、聞いてみたい。|I want to ask them what it's about.
+seen03001:5448|Chihaya|「………」|"......"
+seen03001:5449||なんとなく、わかった。|I think I get it now.
+seen03001:5450||単純だ。|It's simple.
+seen03001:5451||…どんな内容か、怖いんだ。|...I'm afraid of what's inside.
+seen03001:5452||ずっと、両親のことなんか思い出すことは無かった。|I've never really thought about my parents.
+seen03001:5453||思い出さないように生きてきた。|I lived my life trying my best not to remember.
+seen03001:5454||何故か。|Because...
+seen03001:5455||思い出すと悲しいからだ、と気付く。|I noticed that it hurt to remember them.
+seen03001:5457|Chihaya|（それじゃ、弱っちいままじゃないですか…）|(But I'm just being weak...)
+seen03001:5458||…そうだ。|...All right.
+seen03001:5459||受け止めてみよう。|I have to do this.
+seen03001:5460||手を、その小さな魔物に触れた。|I touch the small famililar with my hand.
+seen03001:5461||急によみがえる、暖かい感覚。|A sudden warmth fills me.
+seen03001:5462||脳裏に言葉が浮かぶ。|Words spring into the back of my mind.
+seen03001:5463||お父さんの言葉だ。|My father's words.
+seen03001:5464||記憶を辿る。|My father's memories.
+seen03001:5465||お父さんは、どんな風に語っていただろう。|How did he talk back then?
+seen03001:5466||もう、声が思い出せなかった。|I can't remember his voice anymore.
+seen03001:5467||^|So...
+seen03001:5468||だから…。 / …もし。|...To whoever is seeing this.
+seen03001:5469||これを見ている人間が、娘…ちはやじゃなければ。|If the one who found this isn't my daughter Chihaya...
+seen03001:5470||可能なら、娘に渡してやってほしい。|I would like you to pass this on to her somehow.
+seen03001:5471||それが叶わない場合、これを焼却処分してしまってほしい。|And if that is not possible, then please burn it.
+seen03001:5472||…ちはやへ。|...Dear Chihaya.
+seen03001:5473||この記憶も、ただ文章としてしか響かない。|The memories echo like words on a page.
+seen03001:5474||それはただ、私の嫌がっていた感情を呼び起こすだけで。|And yet, it brings back some unsavory feelings I used to have.
+seen03001:5475||学校、あまり好きじゃなかった。|I didn't really like school.
+seen03001:5476||何度か転入、って言う形で忍び込むことがあった。|I transferred multiple times in the name of security.
+seen03001:5477||私にはないものを持っている人がいっぱい。|And there were a lot of people who had what I didn't have.
+seen03001:5478||だから、そういう人たちには嫌いだって言った。|I ended up hating those kinds of people.
+seen03001:5479||大抵それで、もう誰も近寄ってこなくなった。|I think that was why I kept my distance from everybody.
+seen03001:5480||そんな風になったのは、私の生まれが原因で…。|And things were only bad because I was born...
+seen03001:5481||できるだけ、そんなことを考えないで生きていけるように努めた。|So I tried my best not to think about such things.
+seen03001:5482||事実、そうなった。|But I know the truth.
+seen03001:5483||お父さん、お母さんを悪く思いたくはなかったけど。|As much as I try not to hate Mom and Dad.
+seen03001:5484||…いくつかの日には、そう思っていた。|...Some days, I ended up doing just that.
+seen03001:5485||…ちはやへ。|...Dear Chihaya.
+seen03001:5486||これを見てるっていうことは、多分お父さんもう居ないんだな。|I'm probably no longer around by the time you're reading this.
+seen03001:5487||もし、お父さんが元気なのにこれ見てたら、えーと…。|And if I am... uh...
+seen03001:5488||恥ずかしいから見たこと言わないでほしい。|Don't tell me you read this, because it's terribly embarrassing.
+seen03001:5489||あの、おかーさんとかにも言うの絶対止めてくれよな。|Oh, and don't tell your mother, either. Promise me that.
+seen03001:5490||うわっ、なんか急に本当に恥ずかしくなってきた…。|Okay, why am I getting flustered all of a sudden...
+seen03001:5492|Chihaya|「………」|"......"
+seen03001:5493||そうだ。|That's right.
+seen03001:5494||お父さん、こんな茶目っ気のある人だった。|Dad was a playful person.
+seen03001:5495||だんだん甦って来る記憶。|My memories are slowly returning to me.
+seen03001:5496||お母さんにからかわれて、照れてた姿。|How he blushed when Mom teased him.
+seen03001:5497||…そんな人だった。|...That's what he was like.
+seen03001:5498||とにかく…もし、お父さんが居ないなら、その時は…。|Anyway... In the event that I am gone.
+seen03001:5499||本当にすまなかった。|I'm sorry for everything.
+seen03001:5500||風祭近辺で、ガーディアンとの小競り合いがずっと続いている。|We're engaged in skirmishes with Guardian around Kazamatsuri.
+seen03001:5501||僕がそんなところで働いているわけだから。|This just happens to be the line of work I'm in.
+seen03001:5502||何事もないって思うんだけど、やっぱり危険は危険だから…。|I don't think anything will happen, but it's still a dangerous profession...
+seen03001:5503||だから、恨んでくれてかまわない。|You can resent me all you want.
+seen03001:5504||憎んでくれてもかまわない。|You can hate me all you want.
+seen03001:5505||そうしてちはやが生きていけるなら、それでいいと思う。|I don't care, as long as you make it.
+seen03001:5506||ただ、お前が生まれて、おかーさんとここで暮らして、僕はとても幸せだった。|But having you was the best thing that happened to your mother and I.
+seen03001:5507||ちはやが居て、僕はとても幸せでした。|We were really happy when you came around.
+seen03001:5509|Chihaya|「…おとーさん…」|"Dad..."
+seen03001:5510||遊んでもらったこと。|They played with me.
+seen03001:5511||一緒にご飯を食べたこと。|We ate together.
+seen03001:5512||叱られた事。|They scolded me.
+seen03001:5513||褒められた事。|They praised me.
+seen03001:5514||考えないようにしてた、灰色に塗りつぶしていたものが、一気に色を持つ。|The gray landscape of my memories is suddenly filled with color.
+seen03001:5515||同時に思う。|And at the same time.
+seen03001:5516||一番、嫌だったこと。|The thing that I hated most...
+seen03001:5517||一番、そう思いたくなくて、塗りつぶしていたこと。|The thing I never wanted to think about is also filled with color.
+seen03001:5518||どうしてこの人と私はもう二度と会うことができないのか。|Why can I never see him again?
+seen03001:5519||それはきっと、もう二度と埋められないことで。|This hole will never be filled.
+seen03001:5520||その時にはそれしかなくて。|This time will never return.
+seen03001:5521||ちはや。|Chihaya.
+seen03001:5522||ちはやともう会えないって想像するだけで、おとーさんもう泣きそうです。|I feel like crying when I think about the possibility of never seeing you again.
+seen03001:5523||きっとそうなったとき、僕はこう言うと思う。|But when that day comes, this is what I will say.
+seen03001:5524||本当はもっと一緒にいたかったんだけど。|I really wanted to be with you for longer.
+seen03001:5525||でも、僕とは違う何か…。|But you have to find someone different than me...
+seen03001:5526||友達とか、恋人とか。|Friend, boyfriend, it doesn't matter.
+seen03001:5527||一緒に歩いていく人、見つけてください。|Find someone who will walk together with you.
+seen03001:5528||一緒に自分の道をしっかり歩いていける人、見つけてください。|Find someone who will walk your path with you.
+seen03001:5529||僕にとっては、おかーさんがそうでした。|That's what your mother is to me.
+seen03001:5530||…僕も、ちはやも、多分…はじめからそういうのが難しい生まれみたいで。|I... and you, probably have a problem in that area of life.
+seen03001:5531||でも、きっとできるはずです。|But I know you can do it.
+seen03001:5532||だから。|So promise me.
+seen03001:5533||きっと、見つけてください。|Promise me you'll find such a person.
+seen03001:5535|Chihaya|「………」|"......"
+seen03001:5536||涙が出てきた。|Tears stream down my face.
+seen03001:5537||我慢してたのに…。|Despite my best efforts to hold them back...
+seen03001:5538||そのために、思い出を閉じ込めて、今だけを見てたのに。|I sealed away my memories and looked to the present to keep from crying.
+seen03001:5539||誰かと一緒に、ちはやが歩いて行ける事。|Find someone who can walk with you.
+seen03001:5540||それが、おとーさんの願いです。|That is my final wish.
+seen03001:5541||あ、ご飯できたみたい…。|Oh, looks like the food's done...
+seen03001:5542||わ、こんなの入っちゃった…。|Oh wow, there's so much...
+seen03001:5544|Chihaya|「…台無しですよ、おとーさん」|"Way to ruin it, Dad..."
+seen03001:5545||こんな人だった。|That's what he was like.
+seen03001:5546||私、大好きだったんだ。|I loved them both.
+seen03001:5547||お父さんも、お母さんも。|Both Mom and Dad.
+seen03001:5548||今なら、受け止められる。|I can accept them now.
+seen03001:5549||それは大事なもので、大事な記憶で、大事な思い出。|My precious memories of a time that I'll never have again.
+seen03001:5550||それをいらないなんて、言わない。|I'll never say I don't need them ever again.
+seen03001:5552|Chihaya|「………」|"......"
+seen03001:5553||ドアの前に立つ。|I stand in front of the door.
+seen03001:5555|Chihaya|「ただいま、でした」|"I'm home."
+seen03001:5557|Chihaya|「それと…」|"And..."
+seen03001:5559|Chihaya|「行ってきます」|"I'll be going now."
+seen03001:5560||その言葉を、思い出へ。|I address those words to my memories.
+seen03001:5562|Kotarou|「あ」|"Ah."
+seen03001:5564|Chihaya|「こ、瑚太朗」|"K-Kotarou."
+seen03001:5566|Kotarou|「さっきのあれ、見たんか」|"Did you finish watching it?"
+seen03001:5568|Chihaya|「ええ…」|"Yes..."
+seen03001:5570|Kotarou|「そっか」|"I see."
+seen03001:5571||瑚太朗は頭をぼりぼりかきながら、何度も頷いた。|Kotarou nods while scratching his head.
+seen03001:5573|Kotarou|「俺、最後まで見てないから、何も言えないんだけどさ、何言ってた？」|"I can't really discuss it with you, since I didn't watch the whole thing. Mind if I ask you what it said?"
+seen03001:5575|Chihaya|「………」|"......"
+seen03001:5577|Chihaya|「秘密です」|"That's for me to know."
+seen03001:5579|Kotarou|「…そっか」|"...Okay."
+seen03001:5581|Chihaya|「あの、ぎるは？　姿が見えないんですけど」|"Um, where's Gil? He's not with you."
+seen03001:5583|Kotarou|「あいつな…」|"About that..."
+seen03001:5585|Kotarou|「どっかいっちまった」|"He's... gone off somewhere."
+seen03001:5587|Chihaya|「は、はい？　どっかって」|"Wh-What? Gone where?"
+seen03001:5589|Kotarou|「多分、もう会えない」|"We probably won't be seeing him anymore."
+seen03001:5591|Kotarou|「パワースポットの流れさ、あいつが集めんの止めるって」|"He said he was going to disrupt the flow of the power spots."
+seen03001:5593|Kotarou|「会長今頃面食らってるかもな」|"Prez should be having trouble focusing the energy now."
+seen03001:5595|Kotarou|「まあ、そういうことやってくれたって」|"Anyway, that's what he's gone to do."
+seen03001:5597|Chihaya|「………」|"......"
+seen03001:5598||何が起こったかはわからないけど、そういう瑚太朗の目が少し潤んでいるのがわかった。|I don't know what happened, but I can tell Kotarou's tearing up.
+seen03001:5600|Chihaya|「…瑚太朗」|"...Kotarou."
+seen03001:5602|Kotarou|「行けって言ったんだよ、あいつも、ぱにも」|"He told me to go. Both him and Pani."
+seen03001:5604|Kotarou|「だから、行かなきゃ」|"So I have to keep going."
+seen03001:5606|Chihaya|「みんな、言うんですね」|"Everyone's saying the same thing."
+seen03001:5608|Kotarou|「おとうさん、そう言ったんだな」|"I guess your dad said that, too."
+seen03001:5610|Chihaya|「………」|"......"
+seen03001:5611||頷いて返した。|I end up nodding.
+seen03001:5613|Kotarou|「………」|"......"
+seen03001:5615|Kotarou|「なあ、ちはや」|"Chihaya?"
+seen03001:5617|Chihaya|「はい？」|"Yes?"
+seen03001:5619|Kotarou|「結婚しようぜ」|"Marry me."
+seen03001:5621|Chihaya|「………」|"......"
+seen03001:5623|Kotarou|「この戦いが終わったら結婚しよう」|"Let's get married when all this is over."
+seen03001:5625|Chihaya|「な、なな何を突然…」|"Wh-What are you..."
+seen03001:5627|Kotarou|「あー、でもガイアにもガーディアンにもケンカ売ってっからな、俺ら」|"Then again, Gaia and Guardian are probably going to be on our tail after what we did."
+seen03001:5629|Kotarou|「駆け落ちかね」|"So we'll have to elope."
+seen03001:5631|Chihaya|「…だ、だから、その」|"Y-You're going too fast."
+seen03001:5633|Kotarou|「どこまでも二人で逃避行ってやつになっかもな」|"We'll probably be on the run our whole lives."
+seen03001:5635|Kotarou|「嫌か」|"Too much?"
+seen03001:5637|Chihaya|「…嫌じゃないですけど、なんかこう、もっとあるじゃないですかほらっ」|"No, but... don't you have a better way of proposing to me? A better time?"
+seen03001:5639|Kotarou|「今ってベストのタイミングだと思うけどなあ」|"I just think this is the best time to do it."
+seen03001:5641|Kotarou|「死亡フラグっぽいけど」|"Although it does feel like I'm gonna die in the next chapter."
+seen03001:5643|Kotarou|「俺、絶対死なないから」|"But I promise you I won't."
+seen03001:5645|Kotarou|「歩くんだったら、どこまでだって歩いてやる。逃げるんだったら、どこまでだって逃げてやる」|"I'll walk with you wherever you go. If we have to run, I'll run wherever you go, too."
+seen03001:5647|Kotarou|「俺は足掻くんだ、どこまでだってさ」|"I'll make every effort. I promise you that."
+seen03001:5649|Chihaya|「………」|"......"
+seen03001:5651|Chihaya|「…瑚太朗はばかですね」|"...You really are stupid, Kotarou."
+seen03001:5653|Kotarou|「割と馬鹿さ」|"I hear that a lot."
+seen03001:5655|Chihaya|「でもなんか、頷いちゃう私も馬鹿みたいじゃないですか…」|"But I feel just as stupid for wanting to say yes..."
+seen03001:5657|Kotarou|「………」|"......"
+seen03001:5659|Chihaya|「な、何です」|"Wh-What?"
+seen03001:5661|Kotarou|「頷いてくれますか」|"So is that a yes?"
+seen03001:5663|Chihaya|「だ、だから…」|"L-Look..."
+seen03001:5664||頷いた。|I nod.
+seen03001:5666|Kotarou|「うん」|"Great."
+seen03001:5667||瑚太朗も頷き返す。|And Kotarou nods back.
+seen03001:5669|Kotarou|「いよっしゃあああああーーー！！！」|"ALL RIGHT!"
+seen03001:5670||瑚太朗は拳を高く上げる。|He pumps his fist in the air.
+seen03001:5672|Kotarou|「行くぜ！」|"Let's get going!"
+seen03001:5674|Kotarou|「そんで…」|"Also..."
+seen03001:5676|Kotarou|「天王寺瑚太朗、鳳ちはやと結婚して一生添い遂げることを誓いまぁーーーす！」|"I, Tennouji Kotarou, take Ohtori Chihaya to be my wife and promise to love her all my life!"
+seen03001:5678|Chihaya|「だからそんな恥ずかしい事を叫ばないでくださいっ！」|"Can you not say these embarrassing things, please!"
+seen03001:5680|Kotarou|「なんか半分くらいはちはやのそういう反応見たくてやってる」|"Half of it was just me wanting to see how you'd react."
+seen03001:5682|Chihaya|「…意地悪いです」|"...Jerk."
+seen03001:5684|Kotarou|「もう半分、気合入れたかった」|"But the other half of it was I wanted to make a solemn statement."
+seen03001:5686|Kotarou|「…正念場っすから」|"...It's do or die from here on out."

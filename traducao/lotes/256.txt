@@ -1,0 +1,300 @@
+seen06000:109|Kotarou|「……何々？　これを開けば呪われるかもしれません、だって？」|"Let's see here. 'If you break this seal, you may be cursed'?"
+seen06000:111|Kotarou|「今さら脅すなってんだ。開けてやるぜ。ビリビリ」|"A little too late to try and scare me. Let's pop this thing apart."
+seen06000:112||その孤児院の生き残りで、アサヒハルカのことを教えてくれ、その数日後に奇病で死んだ少年の名は、岸田隆吾君。|The survivor from the orphanage―the boy who told people about Asahi Haruka and then died a few days later from a mysterious sickness―his name was Kishida Ryuugo.
+seen06000:113||今から７年前に、風祭市立第七小学校、４年１組に転校してきました。|Seven years ago from today, he transferred into Kazamatsuri's 7th Elementary School, into class 4-1.
+seen06000:114||私に話せるのは、これで全てです。|This is all I can say.
+seen06000:115||きっと私は呪われるでしょう。|Perhaps a curse will befall me, too.
+seen06000:116||そしてこれを読んだ以上、オカルト研究会の皆さんも呪われたものと思います。|And now that you have read this letter, all of you in the Occult Research Society will be cursed as well.
+seen06000:117||どうか全てを暴き、呪いを解いて下さい。|Please discover the truth and break this curse.
+seen06000:118||どうかどうか、よろしくお願いいたします。|Please, I beg of you.
+seen06000:120|Kotarou|「…最後の最後に、ずいぶんと具体的な情報を入れてきたな」|"Huh. They gave me some proper info to work with at the very end."
+seen06000:122|Kotarou|「七小ってぇと、あれ？　確か吉野の出た小学校が七小じゃなかったっけか」|"7th Elem... Wait. Isn't that where Yoshino came from?"
+seen06000:124|Kotarou|「７年前に４年１組？　……あれ？　おいおい、俺たちと同学年じゃねぇか」|"Class 4-1, seven years ago? Huh? Wait, he's the same age as us, then."
+seen06000:125||吉野に聞くだけでも、ずいぶんと裏の取れそうな話だ。|Just asking Yoshino about it should help me dig into the truth of this story.
+seen06000:126||仮に知らなくても、卒業アルバムを見せてもらえるだけで充分だ。|Even if he doesn't know a thing about what happened, I can just have him show me his yearbook, and that'll be enough.
+seen06000:127||それで簡単に、呪われて死んだとかいう岸田隆吾なる少年が実在したかを調べることは出来る。|That should be the easiest way to learn about a boy named Kishida Ryuugo who was potentially cursed and then died.
+seen06000:128||話自体は、どこにでもある胡散臭いものだし、呪いとやらも、何ともチープな響きだ。|The story itself sounds awfully fishy, and all this talk of "curses" makes it all sound awfully cheap.
+seen06000:129||だが、大抵この手の話の関係者というのは、いつも抽象的で特定できないものだ。|Except, normally the people who appear in stories like these are abstract. They avoid mentioning any specific names.
+seen06000:130||なのに、学校名や個人名までもが特定されてるとは。…ここまで具体的な怪談は珍しい。|In this case, though, not only is there the name of a particular school, but of a particular person. It's not often that stories like these give such exact details.
+seen06000:132|Kotarou|「まぁ、どうせ。４年１組にそんな生徒は実在しないんだろうな」|"Well, I bet someone with that name never existed in the first place anyway."
+seen06000:134|Kotarou|「で、オチは、本当はいたんだけど、いないことにされて、卒業アルバムからは抹消された云々」|"And then the crux of this story becomes that he actually DID exist, but was treated like a non-person and was removed from the yearbook, and so on."
+seen06000:136|Kotarou|「当時のクラスメイトが知らないというのは、呪われたくないから嘘を吐いてるに過ぎない、云々って。そういうオチになるんだろうな」|"The whole spiel about his classmates saying they don't know anything just to avoid being cursed is all a lie. Stuff like that. That's usually how these stories end."
+seen06000:137||この手の話は、ゴシップ誌によくある芸能人の浮気ネタと大して変わらないもんさ。|These sorts of stories aren't all that different from typical tabloids spreading gossip about celebrities and their sex scandals.
+seen06000:138||何しろ、当の本人がいくら、浮気はしてない、愛人はいないと否定したって、本当はいるのに嘘を吐いているって言われたらそれまでだもんな。|With cases like theirs, they'll keep on denying that they're cheating on someone, that there's no funny business. And if they are lying, even if someone calls them out, that's all it'll ever come to.
+seen06000:139||誰がそんなことを言い出したのかと逆に問い詰めれば、情報提供者は明かせないの一点張りで逃げられる。|If they retaliate and try to figure out who said it, the accuser predictably stays silent and continues to heap on the attacks while running away.
+seen06000:140||…ゴシップ誌ってのはつくづくうまいもんだぜ。否定不能なデマはいくらでも捏造できるってわけだ。|Man, tabloids sure have it easy, huh? They can make up whatever BS they want, and no one can even refute them.
+seen06000:141||それは浮気ネタだけじゃない。怪談も同じってわけだ。|And it's not just sex scandals... Why not ghost stories, too?
+seen06000:143|Kotarou|「ではあるものの。そんな下らないデマ怪談に今も怯え、こうして頼ってくる生徒がいるのは事実だからな」|"That said, there are still students who are actually scared of rumors like these and ask us for help."
+seen06000:145|Kotarou|「オカ研としては、きっちりと調査の上、真相を暴いてもよいのではないか。ふむ」|"Is it not fitting for the Occult Research Society to investigate the matter and uncover the truth? Indeed."
+seen06000:146||……ちょっと調べて、本当に面白そうな話だったら、少し首を突っ込んでみるか。|Let's poke around and see if it's any good. If it is, I can check it out.
+seen06000:147||どうせ裏なんてすぐ取れる。教室で吉野にちょっと聞くだけだ。|I bet I can get to the bottom of it in no time. I just have to ask Yoshino back in class.
+seen06000:148||その手紙を畳むと、自分のポケットに突っ込む。|I fold up the letter and pocket it.
+seen06000:149||よし、今からこれは俺のネタだ。しばらく付き合ってみよう。|All right, this is my clue now. Let's see where this goes.
+seen06000:150||収穫祭の新聞に載せるだけの価値のあるネタであることを祈るばかりだ。|I just hope the only thing that comes out of it is a publishable article for the Harvest Festival's newsletter.
+seen06000:151||呪われた少女、アサヒハルカ。|The cursed girl, Asahi Haruka.
+seen06000:152||そして、同じ孤児院にいて、呪われて死んだ生徒、岸田隆吾…。|With her, the student who was from the same orphanage as her and died of the curse, Kishida Ryuugo.
+seen06000:153||それは、どこにでも転がってそうな、平凡な怪談に感じられた……。|This all seems to be the sort of scary story that you'd find floating about anywhere.
+seen06000:156|Yoshino|「あぁ、そうだぜ。七小の出身だが、…それが何だってんだ」|"Yeah, I'm from the 7th. What about it?"
+seen06000:158|Kotarou|「やはりな。なら話が早ぇぜ。４年の時、何組だった？」|"Knew it. That makes things easier. When you were in fourth grade, what class were you in?"
+seen06000:160|Yoshino|「……何でそんなことを聞く？」|"...Why're you asking me?"
+seen06000:162|Kotarou|「理由がなくちゃ話せねぇほどのことでもなかろうが」|"It's not like I NEED a reason to ask you, do I?"
+seen06000:164|Yoshino|「へっ。大方、どこぞの下らねぇ怪談でも聞きつけたんだろ」|"Heh. Lemme guess. You're asking because of some stupid scary story, aren't you?"
+seen06000:166|Kotarou|「ぎく」|"Urk."
+seen06000:167||へっ、そんなことだろうと思ったぜ。吉野はそう言いながら肩を竦める。|Yoshino shrugs his shoulders like a hotshot. He clearly has my motives figured out.
+seen06000:169|Yoshino|「悪ぃが、その話には付き合わねぇぜ。オレに死者の眠りを冒涜する趣味はねぇんでな」|"Sorry, but you're gonna have to ask someone else. I don't spit on people's graves, just so you know."
+seen06000:171|Kotarou|「ってことは、何だよ…。マジな話なのか？」|"Wait, what? You mean... it's real?"
+seen06000:173|Yoshino|「誤解すんな。アサヒハルカなんて女に心当たりはねぇぜ」|"Don't get the wrong idea. I don't know a damn thing about that 'Asahi Haruka' chick."
+seen06000:175|Yoshino|「だが、岸田隆吾がクラスメイトにいたのだけは事実だ」|"But there WAS a Kishida Ryuugo, and he was my classmate. That's the truth."
+seen06000:177|Kotarou|「ってことは、……お前、４年１組だったのか！？」|"Wait... You were in class 4-1?!"
+seen06000:179|Yoshino|「だから何だ。テメェには関係ねぇだろ」|"So what if I was? What's it got to do with you?"
+seen06000:181|Kotarou|「岸田隆吾ってヤツは、本当に死んだのか…？」|"Did that Kishida Ryuugo guy... Did he really die...?"
+seen06000:183|Yoshino|「……転校してきた時から、顔色の悪いヤツだったぜ。長いこと病院で寝込んでたって話だ」|"He looked goddamn terrible the moment he transferred in. They said he was in the hospital for a real long time."
+seen06000:185|Yoshino|「転校当初から休みがちでな。結局、ろくろくクラスにも馴染まねぇ内に死んじまったぜ」|"He called in sick pretty often after transferring. Eventually, he just kicked the bucket without ever getting close with the rest of the class."
+seen06000:187|Kotarou|「原因不明の奇病でか？」|"Was it some mysterious disease?"
+seen06000:189|Yoshino|「んなこと、オレらが知るかよ。病気で亡くなったと、後に先生から聞かされただけさ」|"Hell if I know. I only found out because the teacher told us he died from sickness afterwards."
+seen06000:191|Yoshino|「言っとくが、オレは岸田と話をしたことはねぇぜ。だからヤツのことを聞かれても、何も話すことなんか出来ねぇ」|"Just for the record, I never even spoke with Kishida. I don't have anything to tell you even if you ask."
+seen06000:193|Yoshino|「それに、知ってたって、話すつもりもねぇな」|"And you know what? Even if I did, I wouldn't tell the likes of you."
+seen06000:195|Yoshino|「一度も口を聞いたことがなくても、そして登校したのが数日間だったにせよ、ヤツはオレのクラスメイトでありフレンドなのさ」|"We never spoke once, and he only went to school a few days, but he's my classmate and my friend."
+seen06000:197|Yoshino|「そのフレンドの死を、ふざけた怪談で面白おかしく話すヤツらに、オレが話をすると思うのか」|"Do you think I'd ever say anything about a friend like him to someone who's only asking because of a ghost story that used him as nothing but entertainment?"
+seen06000:198||やれやれ。こいつは妙なところでひねくれ出すと頑固だからな。|Ahh, crap. He can get hung up over the weirdest things, and when he digs his heels in, he gets real stubborn.
+seen06000:199||話せとこれ以上迫っても、何も話しはしないだろう。|Even if I press the issue, he isn't going to say any more.
+seen06000:200||しかしそれでも、岸田隆吾が実在し、そして本当に病気で死んだらしいというのが、事実だったとわかっただけでも大きい。|In any case, I've confirmed that Kishida Ryuugo existed, and that he died of some kind of sickness. That's already big progress.
+seen06000:201||どうやら、このネタは頭っからガセってわけでもなさそうだ。|Looks like this clue isn't just a pure fabrication.
+seen06000:202||七小に実在した生徒とわかりさえすれば、他にも七小に通っていたヤツの心当たりはある。そっちを当たればいいだけの話だ…。|Now that I know for a fact that he was an actual student from 7th Elementary, there must be others who know him. I just have to hit them up instead.
+seen06000:204|Kotarou|「悪かったな、もう聞かねぇよ。ありがとな」|"My bad, I won't ask again. Thanks for the help."
+seen06000:206|Yoshino|「待てよ。なぜこの話を嗅ぎ回る」|"Hold up. What got you asking in the first place?"
+seen06000:207||吉野が、絡む。|Yoshino prods.
+seen06000:208||…こいつとの付き合いが決して短くない俺には、少し違和感を覚えた。|I've known this guy for some time. Something feels off.
+seen06000:209||吉野にとって、この話題は面白いものではないらしい。にもかかわらず、立ち去ろうとする俺をわざわざ呼び止める。|This seems to be a pretty sensitive topic for Yoshino. Despite that, he stops to ask me right as I try to walk off.
+seen06000:211|Kotarou|「実はな。オカ研のポストに、“呪われた少女、アサヒハルカの話を調べて下さい”って投書があってよ」|"Actually, the ORS got a letter in the post. It asked if we could investigate 'the cursed girl, Asahi Haruka'."
+seen06000:213|Yoshino|「……オカ研ってのは、デマの投書があると、いちいち裏を取るのか」|"Occult Research Society... You guys go out of your way to investigate those fake stories?"
+seen06000:215|Kotarou|「いいやぁ、こいつは俺のちょっとした興味本位さ。面白そうなネタだったら、記事のネタにしようと思ってな」|"Nah, this is mostly just for my own curiosity. I thought I could use any interesting clues as something to write an article about."
+seen06000:217|Kotarou|「あ、もちろん、岸田隆吾のプライバシーは配慮するぜ。実名とかは晒さないから安心しろよ」|"Oh, but I'll be sure to maintain his privacy, though. I won't mention his actual name, so don't worry."
+seen06000:219|Yoshino|「…………」|"......"
+seen06000:220||多分、吉野は不快感を覚えているのだろう。|Yoshino probably feels pretty uncomfortable talking about it.
+seen06000:221||面白半分に怪談を記事にされ、病死したクラスメイトが、呪いで死んだなんて書かれるのが気に入らないのだ。|His classmate who passed away from sickness was used as fodder for some silly ghost story. He must be particularly upset about how it claims he died due to some curse.
+seen06000:222||…そうだな、ちょっと反省するべきか。言い方を変えよう。|Yeah... I should've been more sensitive with my wording.
+seen06000:224|Kotarou|「だからさ。むしろ俺はこの呪われた少女とやらの怪談が、デマであると暴くつもりだぜ？」|"Actually, that's why I wanna check this whole 'cursed girl' story out. I wanna prove it wrong."
+seen06000:226|Kotarou|「岸田隆吾は呪いで死んだなんて、そんな不謹慎なデマを払拭してやるさ」|"I'll get rid of that stupid rumor that Kishida Ryuugo died to some stupid curse."
+seen06000:228|Yoshino|「…………」|"......"
+seen06000:230|Kotarou|「このネタを投函してくれた生徒は、今も呪いとやらに怯えてるんだとさ」|"I bet whoever sent this clue in is still afraid of that curse thing."
+seen06000:232|Kotarou|「でも、こいつが下らないデマだとわかれば、二度とこの話は拡散しないだろうし、投函した生徒も枕を高くして眠れて一石二鳥」|"If I can prove that this is all fake, then the rumor will stop spreading, and the student who dropped this in the post can finally rest easy. Two birds with one stone."
+seen06000:234|Kotarou|「それで下らない怪談は消滅ってわけさ。これなら、文句はねぇだろ？　天国の岸田君だって、肩の荷が下りるはずさ」|"That's how I'll root out these dumb ghost stories. That ought to work for you, right? It'll help Kishida up in heaven feel a bit better, at least."
+seen06000:236|Yoshino|「……岸田に義理はねぇ。お前がそうしたいなら、勝手にそうすればいいさ」|"I got nothing on him anyway. If that's what you wanna do, then whatever, go ahead."
+seen06000:238|Yoshino|「だがな、お前との腐れ縁で忠告してやる」|"Just a warning, though, since I've always been stuck with you."
+seen06000:240|Kotarou|「忠告と老婆心って言葉が出てきた後で、面白いことを言われた試しはねぇぞ」|"I hope it's not something funny, now that you're giving me a warning―or advice, I suppose."
+seen06000:242|Yoshino|「新聞のネタ探しなら、他にいくらでも心当たりがあるだろ。他を当たれ」|"If you just wanna come up with an article, then stick your nose into something else. There's plenty to go around."
+seen06000:243||…俺はてっきり、死んだ岸田隆吾を冒涜されたくなくて吉野は不機嫌なんだと思っていたが。何だかちょっと違う感じだ。|I thought that Yoshino was pissed and didn't want me to write badly of the late Kishida Ryuugo, but maybe my instincts were off.
+seen06000:244||岸田に義理はないが、この話題は避けろという……。|He doesn't owe Kishida anything, but he still wants me to avoid this topic altogether.
+seen06000:246|Kotarou|「まさかお前、アサヒハルカのことを調べようとすると呪われるって噂、信じてるのかー？」|"Wait. Don't tell me you ACTUALLY believe the rumor that you're cursed if you look into Asahi Haruka...?"
+seen06000:248|Yoshino|「…………」|"......"
+seen06000:249||そんなわけあるか。…そう言って、吉野が胸倉を掴んでくるタイミングのはずだ。|This is where Yoshino would normally grab me by the collar and yell, "As if!"
+seen06000:250||しかし吉野は、何の反応も見せず、ただ沈黙するだけだった。|Except... there's no reaction. He's just dead silent.
+seen06000:251||……おいおい、何だか勝手が違ってやりにくい。|Hey now, this isn't in your usual script!
+seen06000:253|Yoshino|「オレだって、今は信じちゃいねぇ」|"I don't believe it either now."
+seen06000:255|Kotarou|「気弱な言い方だな。…じゃあ、以前は信じてたってのか？　暗黒街の一匹狼、吉野サマともあろう者が」|"Not very assertive of you. What, you used to believe it? The Lone Wolf of the Underworld, THE one and only Yoshino?"
+seen06000:257|Yoshino|「…………。だな。ザマぁねぇ話だぜ」|"...Really. Pathetic, huh?"
+seen06000:259|Kotarou|「……吉野…」|"Yoshino..."
+seen06000:260||信じられない。…吉野ともあろう者が、まさか本当にこの「呪われた少女」の話に怯えた日があったというのか…？|Unbelievable. Yoshino, of all people, actually cowered in fear from the whole "Cursed Girl" schtick?
+seen06000:261||おいおい、こりゃ面白くなってきたぞ。吉野にゃ悪いが、俺の好奇心に火が付いちまうぜ。|What the hell. Now things are getting good. Consider my curiosity well and truly piqued.
+seen06000:263|Yoshino|「理屈じゃわかってる。呪いなんてあるわけがねぇ」|"In my head, I already know. There's no such thing as a curse."
+seen06000:265|Yoshino|「そいつを認めるってことは、フレンド岸田の死を冒涜するってことだ」|"Admitting they exist means I'd be spitting on my friend's―Kishida's grave."
+seen06000:267|Yoshino|「ヤツは運がなかった。病気で死んだ。だがそいつは、ヤツと病気と病院の問題さ」|"He had some shitty luck. He died from being sick. But that's just between him, his sickness, and the hospital."
+seen06000:269|Yoshino|「それを呪いだの祟りだのなんて話を後付けにされたら、ヤツも天国で浮かばれねぇってもんだぜ」|"He'd be rolling in his grave if he found out that someone pinned his death on some stupid curse."
+seen06000:271|Kotarou|「…………」|"......"
+seen06000:273|Yoshino|「岸田がいた孤児院を知ることが出来れば、噂の真相もわかるだろうよ」|"If I'd known him since his days at the orphanage, I'd be able to get to the bottom of all this."
+seen06000:275|Yoshino|「転校生ってのは、どんなに根暗なヤツでも、最初の数日はちやほやしてもらえるもんだ」|"Even if it was the most antisocial guy out there, any transfer student would be in the spotlight for at least a few days."
+seen06000:277|Yoshino|「その時に話して、岸田からその孤児院の名前を聞いたヤツも、クラスメイトにはいたかもな」|"There's gotta be some other classmates out there who spoke with him and heard the name of the orphanage."
+seen06000:279|Kotarou|「心当たりはあるのか」|"Any ideas?"
+seen06000:281|Yoshino|「オレにはねぇし、悪いが調べる気もねぇ」|"No... and I don't plan on looking into it."
+seen06000:283|Yoshino|「……くそったれ。呪いなんてあるわけがねぇと、理屈じゃわかってんのにな」|"Shit. I KNOW there's no such thing as curses. My head gets it, but..."
+seen06000:285|Kotarou|「笑わねぇよ。そいつは俺が調べるぜ。このオカルト研究会のホープ、天王寺瑚太朗様がよ」|"I'm not gonna point and laugh; I'll investigate myself. Leave it to the ORS's last hope, Tennouji Kotarou."
+seen06000:287|Yoshino|「テメェが勝手に調べるってんなら、オレは止めねぇ」|"If you're looking into it, I ain't stoppin' ya."
+seen06000:289|Yoshino|「ちっ。……家を漁れば、当時のクラスの連絡網を見つけられるだろう。どうしてもってんなら、明日持って来てやるぜ」|"Damn... I'll comb through my stuff. I probably have a class directory from back then. I'll bring it if you just HAVE to know."
+seen06000:291|Kotarou|「お、おぉっ、助かるぜっ」|"S-Sure. That'd be great!"
+seen06000:292||吉野は協力してくれることを約束してくれた。|Yoshino pledged to help with the investigation.
+seen06000:293||…だが、信じ難いことだが、……七小の出身で、そして岸田隆吾と同じクラスにいた吉野は、…「呪われた少女」の怪談を、恐れている。|But Yoshino, who isn't just from the same school, but was classmates with Kishida Ryuugo himself, is actually afraid of the "Cursed Girl" story ― unbelievable as it may seem.
+seen06000:294||あの吉野が、呪いを信じるほどの何かが、当時にあったのだ。|This is Yoshino we're talking about. There must have been something that happened for him to actually believe in that so-called curse.
+seen06000:295||７年を経て、吉野はそれが呪いでも何でもなかったとようやく思えるようになった。|After seven years, he finally managed to get over the idea that it was a curse.
+seen06000:296||しかしそれでも、吉野は今なお、呪いかもしれない何かを、怯えている…。|Despite that, he still fears it... be it a curse, or something else entirely.
+seen06000:297||怪談は、真相を探ろうとする者にも呪いがあると警告している。|It's to the point that he even warns people of the supposed curse whenever they try to look into it.
+seen06000:298||投書を書いた生徒も、オカ研に調査依頼することで自分に呪いがかかるのではないかと怯えていた。|Even the student who sent in the submission asking for the ORS to look into it was afraid that they themselves would get cursed.
+seen06000:299||……何なんだ、この怪談は。|What is up with this story?
+seen06000:300||どこにでもよくある、下らない都市伝説の類じゃないのか…？|Is it not just some cheap urban legend or something...?
+seen06000:303|Yoshino|「天王寺」|"Tennouji."
+seen06000:305|Kotarou|「何だよ」|"What?"
+seen06000:306||バカだなオメェは。こんな下らない怪談に振り回されてんじゃねーよ。|He's probably going to call me an idiot for being so swayed by a silly ghost story.
+seen06000:307||そう言ってくれたなら、きっと俺の心はもっと楽になった……。|Alas, the words he utters only compound my fears...
+seen06000:309|Yoshino|「ヤバイと感じたら。すぐに手を引け」|"If it ever gets too dangerous, pull out as soon as you can."
+seen06000:311|Kotarou|「ヤバイって、…何だよ」|"Dangerous? What do you mean?"
+seen06000:313|Yoshino|「お前がそう感じた時だ」|"Just, if you ever feel that way."
+seen06000:315|Kotarou|「…………。よせよ、そういう脅し方、お前のセンスじゃないぜ？」|"...Come on, man. It's not like you to scare me like that."
+seen06000:317|Yoshino|「……だな。すまなかったぜ。今のは忘れろ」|"I know. My bad... Forget I said that."
+seen06000:319|Kotarou|「なぁ、吉野。…本当のことを言ってくれ」|"Tell me, Yoshino... No BSing here."
+seen06000:321|Yoshino|「……何も話したくねぇ」|"...I ain't talking."
+seen06000:323|Kotarou|「そうじゃなくて。……この話って。本当にヤバイのか」|"Not that. Is this whole thing... really THAT dangerous?"
+seen06000:326|Yoshino|「あぁ」|"Yeah."
+seen06000:328|Kotori|「どうしたのかね、瑚太朗君や。ずっと元気がないさねぇ」|"What's wrong, Kotarou? You don't look too well."
+seen06000:330|Kotarou|「ん、…そうか？　くそ、吉野のヤツに脅されすぎたせいだな」|"Hm? Really? Damn, it's cause Yoshino scared me like that."
+seen06000:331||吉野みたいなヤツが、たまにマジになってあんな警告じみたことを言ってくると、何だか無性におっかなくなってくる。|When someone like Yoshino actually gets dead serious and talks so ominously like that, it gets me really anxious.
+seen06000:332||ダメだな。こんな調子じゃ、犬のフンを踏んづけてもやっぱり呪いだーってなっちまうぜ。|Man, I can't get hung up over this. At this rate, I'm probably gonna pin it on the curse if I so much as step in a pile of dog poop.
+seen06000:333||呪いなんて実在するわけがない。|There's no such thing as curses.
+seen06000:334||呪われたと自覚した期間中に起こった偶然の不幸を、人はそう認識しちまうだけなんだ。|If they think they're cursed, people tend to attribute misfortunes or a streak of bad luck to the curse instead.
+seen06000:335||こんな気弱じゃ、俺は本当に“呪われちまう”かもしれねぇな。やれやれ。|Man, I might actually get "cursed" if I'm being this fearful.
+seen06000:336||しかし、ポジティブに考えれば、このネタは断じてガセではなさそうだ。|Thinking positively, this story isn't a pure fabrication, at least.
+seen06000:337||あの吉野もビビるほどの、かなり本格派の怪談だ。オカ研に相応しいネタかもしれない。|Even Yoshino's quaking in his boots. It's a bona fide ghost story―the perfect clue for the ORS.
+seen06000:339|Kotarou|「小鳥は、呪われた少女、アサヒハルカって怪談は知ってるか？」|"Kotori, do you know about the story of the 'cursed girl, Asahi Haruka'?"
+seen06000:341|Kotori|「知らないねぇ。どんな話？」|"Not at all. What's it about?"
+seen06000:343|Kotarou|「呪われた少女でさ。そいつが来てから、みんなどんどん元気がなくなって、みんなバタバタ死んじゃうんだよ」|"There's this cursed girl. Once she appears, everyone around her slowly gets weaker and dies."
+seen06000:345|Kotori|「それで？」|"And then?"
+seen06000:347|Kotarou|「いや、それでって。…おしまい」|"And then... that's it?"
+seen06000:349|Kotori|「オチは？」|"Where's the punchline?"
+seen06000:351|Kotarou|「いや、ねぇよ…」|"Uhh, there is none."
+seen06000:353|Kotori|「イマイチな話だねぇ。カシマレイコさんの話とかの方が面白いよ」|"It sounds pretty half-baked. The story about Kashima Reiko is more interesting than that."
+seen06000:355|Kotarou|「あぁ、片足をなくした幽霊が現れて、カシマレイコに聞きましたって言わないと足をもぎ取られるヤツだろ？」|"Ahh yeah, the one about the ghost with missing legs; you have to answer you 'heard about it from Kashima', or else she'll take your legs away, right?"
+seen06000:357|Kotori|「あの幽霊はトイレに出るんだってね」|"I heard that ghost appears in the bathroom."
+seen06000:359|Kotori|「私、今でも夕方にひとりでトイレに入る時は、カシマレイコさんって即答できるように心の中で復唱してるよ～」|"Whenever I go to the bathroom all by myself at night, I mentally repeat the words 'Kashima Reiko' so I can answer at a moment's notice～!"
+seen06000:361|Kotarou|「そういう怪談って、うまいよな。免罪符になるキーワードを暗記させるから、鮮明に記憶に残る。怪談の仕掛けとして巧妙だな」|"Stories like that are pretty good. They force you to remember some keywords that stick in your head and keep the details fresh in your memory. It's a clever trick."
+seen06000:363|Kotori|「ムラサキカガミは知ってる？」|"Do you know the Purple Mirror?"
+seen06000:365|Kotarou|「あー、知ってる知ってる。ってことは、このままじゃ俺たちは二十歳になったら死んじまうなー」|"Ahh, yeah, I know that one. Oh, but I guess we're gonna die when we hit twenty, huh?"
+seen06000:366||ムラサキカガミって単語を、二十歳までに忘れていないと、呪われて死んでしまうという怪談だ。|If you still remember the phrase "purple mirror" by the time you hit twenty, then you die from a curse... or so the urban legend goes.
+seen06000:367||この怪談を聞いた時点で、ムラサキカガミという単語は頭に刷り込まれる。|Once you hear the story, the phrase "purple mirror" will be stuck in your mind.
+seen06000:368||そしてそれを二十歳までに忘れろと強制されると、かえって強く意識してしまって忘れられないものだ。|The only escape is to forget it before you're twenty... except it makes you more liable to remember the phrase instead.
+seen06000:370|Kotori|「私、がんばって忘れようとしてるんだけどねぇ」|"I was trying so hard to forget about it, though..."
+seen06000:372|Kotori|「英単語はぽんぽん忘れられるのに、ムラサキカガミだけは駄目なんだよ～」|"I forget all sorts of English words all the time, but 'purple mirror' just sticks in my mind～"
+seen06000:374|Kotarou|「頑張れ。お前の二十歳の誕生日の前日に、そう書いた手紙を送ってやるぜ。約束する」|"Good luck. I'll remember to write you a letter with those words the day before your twentieth birthday, I promise."
+seen06000:376|Kotori|「えー、何でそんなことするのーっ、ひどいよ～」|"Hey, why would you do that? You're so mean～"
+seen06000:377||そんな馬鹿馬鹿しいやり取りが、ようやく陰鬱な気分を吹き飛ばしてくれた。|Our silly exchange helps to blow away my feelings of unease.
+seen06000:378||記憶に残る怪談ってのはそういうものだ。人々の心の中にキーワードを植え付け、長く意識させようとする。|Memorable ghost stories are like that. They plant certain keywords into your head so they stick around for a long time.
+seen06000:379||しかし、だとしたら、例のアサヒハルカの怪談はどうだ？　まったく正反対ではないか。|If that's the case, then what about the Asahi Haruka story? It's structured to be the complete opposite.
+seen06000:380||暴こうとすれば呪われる。かかわろうとすれば呪われる。|If you ever try to find out about her or get involved in any way, you get cursed.
+seen06000:381||つまり、そっとしておいたり、忘れた方がお得というタイプの怪談だ。|In other words, it's the kind that demands you forget about it instead.
+seen06000:382||誰だって呪われたくない。|I mean, who'd WANT to get cursed?
+seen06000:383||俺みたいに、新聞のネタにしようという奇特なヤツが現れない限り、わざわざこんな話を調べようとはしないだろう。|Until someone admirable like me shows up to uncover the truth, no one will actually go out of their way to learn more about it.
+seen06000:384||……どうやら、このアサヒハルカの怪談が、末永く学校怪談に残るということはなさそうだな。|I suppose this Asahi Haruka ghost story is destined for a fairly short life in this school.
+seen06000:386|Kotori|「へー。あの吉野君が怖がるほどのねぇ」|"Huh, even Yoshino's scared of it?"
+seen06000:388|Kotarou|「案外、これはこれで面白い話かもしれねぇな。吉野のアキレス腱を握るチャンスかもしれない」|"This might be a lot more interesting than it seems. Plus, it seems to be Yoshino's Achilles heel."
+seen06000:390|Kotarou|「おう、それは面白そうだっ。俄然、やる気が出てきたっ」|"Boy, that sounds real juicy all right. NOW I'm really fired up!"
+seen06000:392|Kotori|「しかし、珍しいねぇ。普通、怪談の当事者ってのは特定できないもんだけどねぇ」|"It's pretty weird, though. Normally, the people involved in ghost stories aren't specified by name."
+seen06000:394|Kotarou|「実在の人物を勝手に怪談に取り込んだだけかもな。だとしたら、その死んだ生徒はたまったもんじゃねぇだろ？」|"Maybe they just threw real people's names in there. If that's the case, I'd feel terrible for the dead that got involved."
+seen06000:396|Kotori|「そうだねぇ。勝手に呪われて死んだことにされちゃ、気の毒だねぇ」|"You're right, being written off as someone who died to a curse must leave a bad taste in your mouth."
+seen06000:398|Kotarou|「だろう？　だから、そいつを俺が暴くってわけさ」|"Right? All the more reason to bust this wide open."
+seen06000:400|Kotarou|「オカルト現象を探すだけじゃない。迷信を暴くのだって、立派にオカ研の仕事だと思うぜ？　な？　なかなか面白いネタだろ？」|"This isn't just about looking into the occult. I think taking down false superstitions is also part of the ORS's work. Pretty interesting stuff, right?"
+seen06000:402|Kotori|「ふーん。頑張ってねぇ。でも、気をつけてね？」|"Hmmm, well, good luck. But do be careful, okay?"
+seen06000:404|Kotarou|「気をつけてって、何をだよ」|"Careful? Of what?"
+seen06000:406|Kotori|「いろいろ」|"Things."
+seen06000:407||翌日。|The next day.
+seen06000:408||吉野は約束通り、私立第七小学校の、当時の４年１組の連絡網を持ってきてくれた。|Just as promised, Yoshino brings his old class directory from his time at 7th Elementary, class 4-1.
+seen06000:409||全員の電話番号と住所の記されている貴重なものだった。|It's a vital record containing the numbers and addresses of all his old classmates.
+seen06000:411|Yoshino|「オレに出来る協力はここまでだぜ。後はお前のラックを祈る他ねぇ」|"That's as much as I can do. Good luck, because that's all the help you're getting from me."
+seen06000:413|Kotarou|「ありがとよ。迷惑は掛けねぇぜ」|"Thanks, man. I don't wanna be too much trouble."
+seen06000:415|Yoshino|「そうであってほしいぜ」|"Let's hope you're not."
+seen06000:417|Kotarou|「…………」|"......"
+seen06000:419|Yoshino|「もうビビっちゃいねぇ。オレの下らねぇタイガーホースとも、そろそろ決別する時ってことさ」|"I'm not scared anymore. It's about time I cut ties with my trauma... It's given me a raw deal."
+seen06000:421|Kotarou|「タイガーホース？」|"Raw deal?"
+seen06000:423|Yoshino|「トラウマとも言うな」|"A raw deal, from an ordeal."
+seen06000:425|Kotarou|「ぷっ」|"Pfft."
+seen06000:426||吉野は下らないことを言って、おどけて見せた。|Yoshino throws in a dumb pun to lighten the mood.
+seen06000:427||ヤツもまた、「呪われた少女」の話を投函した人間と同じなのだ。|I guess he's the same as whoever sent in the story about the "cursed girl".
+seen06000:428||俺に、これが呪いじゃないことを証明してほしいと願う一人に他ならない。|He's just another person who wants me to prove there isn't any kind of curse involved.
+seen06000:430|Kotarou|「……この連絡網、岸田隆吾の名がねぇぜ？」|"...This directory doesn't have the name 'Kishida Ryuugo' on it."
+seen06000:432|Yoshino|「そりゃ、ねぇだろうさ。連絡網を作ろうって話よりも早く死んじまった」|"Well, of course it doesn't. He died before we ever thought to make it."
+seen06000:434|Yoshino|「ヤツが通ったのは、多分、２週間もなかったはずだ」|"I don't think he even lasted two weeks there."
+seen06000:436|Kotarou|「岸田君ってのは、ずいぶんと体調が悪いのに、無理に復学したんだな」|"Kishida must have been in terrible shape, but he still forced himself to go back to school?"
+seen06000:438|Yoshino|「元々、余命幾ばくもなく、死ぬ前にもう一度学校に通いたいってわがままで転校してきたんじゃないかって噂もある」|"He never had long to live in the first place. Before he died, he wanted to spend the rest of his days going to school, so they granted his request. That's what I heard, anyway."
+seen06000:441|Yoshino|「確かに、転校生の挨拶の時から、死相が出てる男だったぜ」|"When he introduced himself after transferring, he looked like the shadow of death was looming over him."
+seen06000:443|Kotarou|「岸田君と仲の良かったクラスメイトはわかるか？」|"Are there any classmates that he was close with?"
+seen06000:445|Yoshino|「……オレは知らん。済まんが、それ以上の協力はしねぇ約束だぜ」|"I wouldn't know. Like I said... I'm not helping you past that directory."
+seen06000:447|Kotarou|「そうだったな。ありがとう」|"Right. Thanks."
+seen06000:449|Yoshino|「その連絡網は、一応、オレの思い出のヒストリーってヤツさ。なくされちゃ堪らねぇ。コピーでも取って、すぐ返せ」|"That directory is a historical piece of my memories. I won't stand to lose it. You better make a copy and give it back ASAP."
+seen06000:451|Kotarou|「ん、そうだな。吉野の連絡網を、俺が勝手にコピーした。だから、お前には何も責任がない。…これなら呪いも及ばねぇってんだろ？」|"Yeah, you're right. I just made a copy of your directory. You had nothing to do with this. That way, the curse won't have anything on you, right?"
+seen06000:453|Yoshino|「…うるせぇ。なくされたくねぇだけだ」|"Oh, shut it. I just don't want to lose it."
+seen06000:454||帰りに、コンビニ辺りに寄ってコピーを取ればいいだろう。|I just have to make a copy of it on the way back home, right?
+seen06000:455||いや、待てよ？　校内の印刷室にコピー機ってあったよな？|No, wait a minute... There should be a copier in the school's printing room, right?
+seen06000:457|Teacher|「委員長、ちょっといいか～」|"Class Representative, do you have a minute?"
+seen06000:459|Lucia|「はいっ。何ですか」|"Yes, what is it?"
+seen06000:461|Teacher|「すまないが、こいつをクラス全員にコピーして配ってくれんか。これ、原稿。あとコピーカードな」|"Sorry for the trouble, but I need you to make copies and distribute these to everyone in class. Here's the sheet, and the card for the copier, as well."
+seen06000:462||おう、渡りに船とはまさにこのこと。|Oh? Could the timing be any more perfect?
+seen06000:463||そういや、学校のコピー機は、コピーカードを差さないと使えないんだった。|Actually, now that I think about it, the school's copier does need a card to work, doesn't it?
+seen06000:465|Lucia|「ん？　何か用か、天王寺瑚太朗」|"Mm? Do you need something, Tennouji Kotarou?"
+seen06000:467|Kotarou|「いやいや、先生のお使い、大変だな～と思って。手伝って差し上げようと思ったのさ」|"No, it's nothing. I was just thinking that you must have it rough helping the teacher out, so I thought you might need some help."
+seen06000:469|Lucia|「あ、ありがとう…。気持ちは嬉しいが、このプリント１枚を人数分コピーしてくるだけだ。大した仕事じゃない」|"Th-Thank you. I appreciate the thought, but it's just one sheet and a class's worth of copies. It's a trivial task."
+seen06000:471|Lucia|「……ん？　そのわら半紙は何だ？」|"Hm? What is that piece of paper?"
+seen06000:472||ははぁん…。そう溜息をついてから、委員長はどうして俺が手伝おうなんて声を掛けてきたのか理解した。|Class Rep sighs. Looks like she's figured out why I offered to help in the first place.
+seen06000:474|Lucia|「学校のコピー機は私用厳禁だぞっ。ダメだダメだっ」|"The school's copier is not for personal use. Absolutely not."
+seen06000:476|Kotarou|「１枚だけっ。なぁ、意地悪しないで頼むよ～。ちはやとの仲直りの件で、貸しがあるはずだろ～？」|"Just ONE copy, please! C'mon, I'm beggin' ya! I helped you make up with Chihaya, didn't I?"
+seen06000:478|Lucia|「そ、そういうのは、借りのある私が恩義を感じて言い出すものだ。恩着せがましいっ」|"I-I only said I owed you out of gratitude! How Machiavellian of you!"
+seen06000:480|Kotarou|「じゃあ、委員長は恩義を感じてないと」|"What, so your gratitude is worth nothing but words, then?"
+seen06000:482|Lucia|「ん、……んんん。…今回だけだぞ。付いて来いっ」|"Urgh... Nhghhh. Just this once! Come with me!"
+seen06000:483||ラッキーだな。コピー代１０円が浮いたってもんだ。|Lucky me! Saved ten yen on a copy!
+seen06000:484||委員長にくっ付いて、俺も印刷室へお供する。印刷室は、職員室の並びだ。|I stick real close to Class Rep as we head to the printing room, which is just beside the staff room. We step inside.
+seen06000:485||私用禁止の上、職員室でコピーカードを借りないと使用できないので、俺も使うのは初めてだ。|We're not allowed to use the copier for personal reasons AND you need to borrow the card from the staff room to use it in the first place, so this is the first time I'm using it.
+seen06000:486||まぁ、コピー機自体はコンビニで何度か使ったことがあるから、問題はない。|Well, I've used copiers in convenience stores countless times, so I should have no problem operating this thing.
+seen06000:487||１枚だけのコピーなら、スタートを押すだけでＯＫなんだから。|It's only one copy of one sheet, anyway. I just have to press start and it'll be okay.
+seen06000:488||委員長は手馴れた様子でコピーカードを差すと、先に使っていいと譲ってくれた。|Class Rep slides the card in with a smooth, practiced motion. She steps aside, gesturing that I can go first.
+seen06000:490|Kotarou|「おう、サンキュー。１枚だからすぐ終わるぜ」|"Oh, thanks. It's just one sheet, so I'll be done fast."
+seen06000:492|Lucia|「何のコピーだ？」|"What are you copying?"
+seen06000:494|Kotarou|「悪ぃが内緒だ。知ると呪われるかもしれないシロモノだからな」|"Sorry, but it's a secret. If you found out, you might get cursed."
+seen06000:496|Lucia|「何の悪戯を始めたやら…。早く済ませろ。今回だけだぞ」|"What are you up to now...? Just get it over with. And remember: just this once."
+seen06000:497||背を向けて、小馬鹿にしたように肩を竦める。|Lucia turns her back to me. She's clearly miffed. I shrug.
+seen06000:498||彼女が見ていない内に、ポケットから連絡網を取り出し、ささっとコピーした。|While she's looking away, I grab the directory from my pocket and make a quick copy.
+seen06000:499||…本当に呪われるような物騒なシロモノなら、かかわる人間は少ない方がいいからな。|If this is ACTUALLY going to get people cursed, then it's better to limit how many people I get involved.
+seen06000:500||ガー、ガガー。１枚のコピーだから、あっという間だ。|The copier buzzes to life. It's just one sheet, so it's done in a flash.
+seen06000:501||うん、鮮明にコピーできてる。問題ない。|All right, the copy came out nice and clean. No problems.
+seen06000:503|Kotarou|「ありがとな、委員長！」|"Thanks again, Class Rep!"
+seen06000:505|Lucia|「これで借りは返したぞっ」|"I believe that makes us even now."
+seen06000:507|Kotarou|「おいおい、ちはやとの仲直りの手間賃は１０円ぽっちかよ。安っ」|"C'mon, was making up with Chihaya worth a measly ten yen? So cheap!"
+seen06000:508||まぁいいや。俺は教室に駆け戻っていくのだった…。|Well, whatever. I dash back to the classroom immediately.
+seen06000:511|Lucia|「あ、あの件はもっと感謝しているというのに……。……ん？」|"H-He still wants more repayment for what happened then― Oh?"
+seen06000:512||コピー機がまだ動いている。|The copier's still running.
+seen06000:513||天王寺め、コピー設定を間違えて、２枚コピーしてしまったのか？|Tennouji, you fool. Did you set it to print two copies?
+seen06000:514||人の私物を勝手に見るのはとても失礼なことだが、ちょっぴりの興味を感じて、その出力されてきたコピーを手に取る。|I know I shouldn't look at people's personal things, but it did pique my interest. I take the sheet that comes out of the copier.
+seen06000:516|Lucia|「……何だこれは」|"...What is this?"
+seen06000:517||それは、……おかしなコピーだった。|On it is printed... something rather strange.
+seen06000:518||こんな妙なもののコピーのために、天王寺はわざわざ印刷室まで来たのか…？|Did Tennouji really go through all that trouble just to photocopy this?
+seen06000:520|Lucia|「あいつの考えることはわからん」|"I simply cannot comprehend that boy."
+seen06000:521||コピーをわざわざ取る必要があるものには、到底見えなかった。|I don't see why he went through all the trouble just for this.
+seen06000:522||一応、届けるか。ミスコピーとは言え、ここに置いていくわけにも行くまい。|In any case, I should hand this to him. Even though it's an extra copy, I can't just leave it here.
+seen06000:524||俺は教室に戻り、吉野に連絡網を返した。|I head back to the classroom and pass the directory back to Yoshino.
+seen06000:526|Kotarou|「サンキューな」|"Thanks again."
+seen06000:528|Yoshino|「せいぜい用心しろよ」|"You better watch your back."
+seen06000:530|Kotarou|「……お前をそこまで怖がらすほどの、一体何があったってんだ」|"Seriously, what happened that's got you THIS spooked?"
+seen06000:532|Yoshino|「テメェの身に何も起こらなかったら、その時、何でも話してやるさ。オレを笑い飛ばしてくれ」|"I'll tell you anything you want— IF nothing happens to you first. Just laugh me off till then."
+seen06000:534|Yoshino|「それでオレは、悪夢の一つから解放される……」|"By then, I'll finally be free of this nightmare..."
+seen06000:536|Kotarou|「もったいぶらずに話せよ。俺の身にいつまで、何も起こらなかったら話してくれるんだ」|"Quit messing around and just tell me. How long do I have to wait until you feel like talking?"
+seen06000:538|Yoshino|「…………」|"......"
+seen06000:540|Kotarou|「三日でどうだ。三日間、俺にもお前にも何も起こらなかったら、何があったか話してくれねぇか」|"How 'bout three days from now? If nothing happens to us after three days, you tell me just what happened."
+seen06000:542|Yoshino|「……そん時、考えてやるさ」|"...I'll think about it."
+seen06000:543||吉野はそれだけを言い捨てると、素っ気無く背中を向けた。|Leaving me with those words, Yoshino turns his back on me.
+seen06000:544||７年前に、一体何があったってんだ。|Just what happened seven years ago?
+seen06000:545||アサヒハルカに呪われて死んだ、岸田隆吾。|Kishida Ryuugo died after being cursed by Asahi Haruka.
+seen06000:546||特に親しかったわけではないという吉野でさえ、その最期に何かの恐怖を感じているのだ。|Yoshino wasn't even particularly close with him, either. Something must have happened in his last moments that frightened Yoshino.
+seen06000:548|Kotarou|「面白ぇじゃねぇか。季節外れの肝試し、楽しませてもらうぜ」|"This is looking REAL interesting now. A bit out of season, but let's do a test of courage."
+seen06000:550|Yoshino|「――れたら、気をつけろ」|"You better watch out, if..."
+seen06000:552|Kotarou|「え？　今、何て言った？」|"Huh? What'd you say?"
+seen06000:553||吉野が背を向けたまま、何か警告めいたことを言った。|Sounds like Yoshino tried to warn me about something with his back turned.
+seen06000:554||…聞き取れなかったので、もう一度聞く。|I couldn't quite hear him, though.
+seen06000:556|Kotarou|「吉野。今、何て言った？」|"What'd you say, Yoshino?"
+seen06000:557||吉野がゆっくりと振り返る。|He slowly turns around.
+seen06000:558||そして、もう一度それを言った。|And then, he repeats what he said.
+seen06000:560|Yoshino|「ガラスが割れたら、気をつけろ」|"You better watch out if glass breaks."
+seen06000:562|Kotarou|「ガラス……？」|"Glass...?"
+seen06000:564|Yoshino|「…ガラスが割れたら、それが警告だ」|"If glass breaks, that's a warning."
+seen06000:566|Kotarou|「それはどういう意味だよ」|"What do you mean?"
+seen06000:568|Yoshino|「そのままの意味さ。……嗅ぎ回った男は、そいつを無視して大怪我をした」|"Exactly what I said. There was another guy... He ignored it and ended up getting hurt real bad."
+seen06000:570|Kotarou|「ってことは何だよ。過去にも俺みたいに首を突っ込んだヤツがいて。呪いにやられたってのかよ」|"Wait, so are you telling me that someone else like me showed up, sniffed around, and ended up getting whacked by the curse?"
+seen06000:572|Yoshino|「あれを呪いだと思ったヤツは助かった。そうだと思わなかった男は一歩間違ったら死んでただろうぜ」|"One guy who took it seriously made it out okay. Another guy who didn't was one step away from dying."
+seen06000:574|Kotarou|「偶然だろ？　呪い呪いって言ってたら、小指をタンスにぶつけたって呪いのせいだってことになっちまうぜ」|"All just a coincidence, right? If you're all curse this, curse that, then you're gonna end up blaming the curse for stubbing your pinky toe on a cabinet."
+seen06000:576|Yoshino|「……もうそれ以上は話したくねぇ」|"...I'm done talkin' here."
+seen06000:578|Kotarou|「って割には、色々と教えてくれるよな。サンキュー」|"You sure told me a lot, all things considered. Thanks."
+seen06000:580|Yoshino|「テメェに何かあったら、寝覚めが悪ぃからだよ」|"'Cause if some shit happened to you, I wouldn't rest easy at night."
+seen06000:582|Yoshino|「勝手に呪われて大怪我しやがれっ。そしたらテメェの末路も新しい怪談に加えてやらぁ」|"You know what? Go get cursed and hurt. Then I'll turn that into another ghost story."
+seen06000:583||吉野は、……マジだった。|Yoshino is... dead serious.
+seen06000:584||確かにこいつとは、大昔からの幼馴染ってわけじゃない。だがそれでも、付き合いは短くはない。|We don't go back far enough to be considered childhood friends, but we've known each other for a while.
+seen06000:585||だからこそわかるし、それが何よりの警告。|That's exactly why I can tell. This is a serious warning from him.
+seen06000:586||吉野の目は、これが何かのふざけでも冗談でもなく、…本音で警告していることを、これ以上なく物語っていた。|His eyes... There isn't a single hint of joking around in them. Yoshino is seriously telling me to be careful; those eyes alone tell me that much.
+seen06000:587||そう、…警告はもう、始まっていた。|Yes... He's already warning me.
+seen06000:590|Lucia|「待ってくれ、天王寺。すまない、うっかり忘れていた」|"Wait, Tennouji. Excuse me, but you left this."
+seen06000:592|Kotarou|「はて。何かあったっけ？」|"Oh, what could it be?"
+seen06000:593||今日は朝から天気が冴えなかった。|The weather has been pretty bad since this morning.
+seen06000:594||風がずいぶんと強くなり、その唸り声は、まるで俺に何かを警告するかに感じられた。|The winds have been getting stronger. It's as if the howling gusts themselves are warning me.

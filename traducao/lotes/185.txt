@@ -1,0 +1,300 @@
+seen03001:2229|Chihaya|「どうして…」|"Why...?"
+seen03001:2231|Kotarou|「ちはや…西九条さん、あの人相当やばい。咲夜呼べないかな」|"Chihaya... Nishikujou's a dangerous opponent. Do you think you can call Sakuya in?"
+seen03001:2233|Chihaya|「多分…」|"I think..."
+seen03001:2235|Kotarou|「悔しいけどさ…」|"We... need him..."
+seen03001:2236||悔しい。|As much as I hate to admit it.
+seen03001:2237||…俺はなぜそんなことを思うのか。|...But why do I hate to admit it?
+seen03001:2239|Kotarou|「あいつがいなきゃ、俺たち…」|"Without him, we're as good as dead..."
+seen03001:2240||冷静にそう判断してしまうからだ。|I suppose it's because I came to that conclusion with a calm mind.
+seen03001:2242|Chihaya|「…咲夜っ」|"...Sakuya."
+seen03001:2244|Sakuya|「………」|"......"
+seen03001:2246|Nishikujou|「来たか…」|"There you are..."
+seen03001:2248|Sizuru|「………」|"......"
+seen03001:2250|Sakuya|「嫌な場面ですね。誰もがそれを望んでいない争いの場」|"A battle whose participants are reluctant to fight. What an awful place to be."
+seen03001:2252|Kotarou|「どうせだったらさ…」|"No avoiding it now..."
+seen03001:2254|Kotarou|「本当に悪いやつらとか、許せないやつら相手に戦いたいよな…」|"Though I'd rather be fighting heartless villains and wicked monsters..."
+seen03001:2256|Sakuya|「戦闘を回避するのであれば、逃げるしかありませんね」|"We have to escape, if you wish to avoid fighting."
+seen03001:2258|Kotarou|「これがまた、包囲されてるんだよな」|"Well, we've been surrounded."
+seen03001:2260|Chihaya|「でも、今はそうするしかないかもです」|"But it might be our only way out of this situation."
+seen03001:2261||正面には静流と西九条さん。|Sizuru and Nishikujou are directly in front of us.
+seen03001:2262||おそらく、この建物の各所にガーディアンの部隊が配置されているはず。|Meanwhile, there are probably Guardian troops posted inside and outside of the building.
+seen03001:2264|Nishikujou|「…逃がしはしない。もうすでに私の能力はお前たちを捉えている」|"...You won't leave this place alive. You're already within the clutches of my power."
+seen03001:2266|Kotarou|「！？」|"...?!"
+seen03001:2267||俺の胸元に赤い丸が浮かび上がる。|The red circle hovers over my chest.
+seen03001:2269|Nishikujou|「部隊の配備はあくまで緊急時の保険だ。元々、私一人いればお前らを逃がしはしない」|"The Guardian squads are really a contingency plan, but I can take you out by myself."
+seen03001:2271|Kotarou|「つまり…」|"So..."
+seen03001:2273|Kotarou|「あんたらを叩きのめさないとここから出られないわけだ…」|"We can't get out of here without beating the crap out of you..."
+seen03001:2275|Nishikujou|「叩きのめすか。本当にあなたは物を知らないのね」|"Beat the crap out of us. You really don't know what you're in for, do you?"
+seen03001:2277|Sizuru|「………」|"......"
+seen03001:2278||静流の周りに、何か青い霧状のものが漂い始める。|A blue mist starts surrounding Sizuru.
+seen03001:2279||なんだ、あれ…。|What is that...?
+seen03001:2281|Sakuya|「あれは…」|"That's..."
+seen03001:2283|Kotarou|「わかるのか」|"Seen it before?"
+seen03001:2285|Sakuya|「わかりません」|"No."
+seen03001:2287|Kotarou|「………」|"......"
+seen03001:2289|Sakuya|「ですが、何か…脅威的なものを感じます」|"But... I can sense danger coming from it."
+seen03001:2291|Sizuru|「おとなしくして欲しい…」|"Just come quietly..."
+seen03001:2293|Sizuru|「私は…」|"I..."
+seen03001:2295|Chihaya|「咲夜、西九条先生を頼みます」|"Sakuya, keep Nishikujou occupied."
+seen03001:2297|Chihaya|「何か、あれは近寄ったらまずいものに見えます…」|"Nothing good can come from getting near that..."
+seen03001:2299|Kotarou|「俺はいいのかよ」|"You're telling me to approach it, then?"
+seen03001:2301|Chihaya|「魔物じゃないですから、瑚太朗は」|"You're not a familiar, Kotarou."
+seen03001:2303|Kotarou|「まあ、そうね」|"That is true."
+seen03001:2304||魔物が近寄ったらやばいものってことか。|I guess that stuff is harmful to familiars.
+seen03001:2306|Sizuru|「………」|"......"
+seen03001:2307||言ってる間に来た。|She comes at us while we're talking.
+seen03001:2309|Kotarou|「やべっ…」|"Crap..."
+seen03001:2311|Sakuya|「………」|"......"
+seen03001:2312||速い。間合いが一気に詰められる。|She's fast. She closed the distance between us in mere moments.
+seen03001:2314|Sakuya|「…仕方ありませんね」|"...I suppose that's just how it is."
+seen03001:2316|Sizuru|「！？」|"...?!"
+seen03001:2317||咲夜はその突進の裏に回りこみ。|Sakuya circles behind her charging form.
+seen03001:2319|Sakuya|「しばらく寝ていてください」|"Lights out for you."
+seen03001:2321|Sizuru|「…！！」|"...!"
+seen03001:2322||首筋に一撃。|A quick strike to the neck.
+seen03001:2323||そして、軽々と静流の身体を両手で掴み上げ、壁へ放り投げた。|He easily picks up Sizuru and flings her at the wall.
+seen03001:2325|Sizuru|「ぐ…！！」|"Urgh...!"
+seen03001:2327|Nishikujou|「この…！！」|"You...!"
+seen03001:2328||西九条さんは両手にナイフを構え、それを咲夜へ投げつける。|Nishikujou readies her knives in both hands and flings them at Sakuya.
+seen03001:2330|Sakuya|「そんな大道芸は見飽きましたよ」|"Your parlor trick is getting a bit dull."
+seen03001:2331||咲夜はターゲットへの着弾直前に避け、西九条さんへ迫る。|Sakuya narrowly avoids the bullseye and closes in on her.
+seen03001:2333|Kotarou|「………」|"......"
+seen03001:2334||圧倒的だった。|This battle is one-sided.
+seen03001:2335||静流の動きは速い。|Sizuru was very fast.
+seen03001:2336||西九条さんの能力だって、十分にやばい。|And Nishikujou's powers are very dangerous.
+seen03001:2337||…それ以上に咲夜が強過ぎるだけだ。|...But Sakuya will overwhelm them like they're nothing.
+seen03001:2338||むしろ、俺なんかが前に出たところで、邪魔にしかならないんじゃないか…？|If anything, I'll probably get in the way if I try to help...
+seen03001:2340|Sizuru|「……！！」|"...!"
+seen03001:2342|Kotarou|「咲夜ッ！！」|"Sakuya!"
+seen03001:2343||静流が起き上がり、再び咲夜へ向かう。|Sizuru has gotten back up and is rushing Sakuya again.
+seen03001:2345|Sakuya|「……！！」|"...!"
+seen03001:2347|Sakuya|「完全に昏倒させたはずですが…！！」|"You should be unconscious right now...!"
+seen03001:2349|Sizuru|「………」|"......"
+seen03001:2350||静流の刃物を咲夜の指先が受ける。|Sakuya blocks Sizuru's knife with his fingers.
+seen03001:2352|Kotarou|「静流、よせっ」|"Stop it, Sizuru!"
+seen03001:2354|Sizuru|「………」|"......"
+seen03001:2356|Sakuya|「…おとなしくしていてくれませんか」|"...Will you give up?"
+seen03001:2357||人差し指と親指で刃を抓むと、ぱき、とナイフが折れる。|He pinches the blade with his index finger and thumb, breaking it.
+seen03001:2359|Nishikujou|「食らえ、化け物…！！」|"Die, monster...!"
+seen03001:2361|Sakuya|「何度も…」|"How many times..."
+seen03001:2363|Sakuya|「……！！」|"...!"
+seen03001:2365|Chihaya|「咲夜ッ！？」|"Sakuya?!"
+seen03001:2366||咲夜の右肩にナイフが突き刺さる。|A knife is driven into Sakuya's right shoulder.
+seen03001:2368|Nishikujou|「ようやく効いてきたか…静流、よくやった」|"That did it... Good job, Sizuru."
+seen03001:2370|Sakuya|「…これは…」|"This is..."
+seen03001:2372|Chihaya|「咲夜！！」|"Sakuya!"
+seen03001:2374|Kotarou|「咲夜ッ！　大丈夫かよ！」|"Sakuya, are you all right?!"
+seen03001:2376|Nishikujou|「どいていろ」|"Move."
+seen03001:2378|Kotarou|「ぐああっ！」|"Guaaaah!"
+seen03001:2379||光線に腕を撃ち抜かれる。|A ray of light pierces my arm.
+seen03001:2381|Chihaya|「この…！！」|"You...!"
+seen03001:2382||ちはやは傍らにあった瓦礫を抱え上げ、西九条さんへ向けて投げつける。|Chihaya takes a piece of rubble next to her and throws it at Nishikujou.
+seen03001:2384|Nishikujou|「………」|"......"
+seen03001:2385||数本のナイフが瓦礫を貫き、粉砕する。|Knives assault the block of rubble, shattering it to pieces.
+seen03001:2387|Chihaya|「！？」|"...?!"
+seen03001:2388||一本、まっすぐこっちに飛んでくる…！|One flies right at us...!
+seen03001:2390|Kotarou|「あぶねえっ」|"Too close!"
+seen03001:2391||ちはやを突き飛ばす。|I push Chihaya away in time.
+seen03001:2393|Kotarou|「ぐ……う……」|"Urgh..."
+seen03001:2394||…今度は、俺の肩にナイフが突き刺さった。|...And now it's my turn to get a knife lodged in my shoulder.
+seen03001:2396|Chihaya|「瑚太朗…！！」|"Kotarou...!"
+seen03001:2398|Kotarou|「なんだよ…咲夜に何したんだよ」|"What did you do... to Sakuya?"
+seen03001:2400|Sizuru|「もう動けない」|"He won't be able to move now."
+seen03001:2402|Sizuru|「…私の能力だ…」|"This is my power..."
+seen03001:2404|Sakuya|「…どうやら、身体に影響を及ぼす神経毒のようです…」|"It appears... that my body is being wracked by a neurotoxin..."
+seen03001:2406|Chihaya|「咲夜っ！！」|"Sakuya!"
+seen03001:2408|Sizuru|「魔物専用の物だ。コタローにも、私達にも影響は無い…」|"One made specifically for familiars. It shouldn't have any effect on you or us, Kotarou..."
+seen03001:2410|Sakuya|「なるほど…調子に乗り過ぎましたか…」|"I see... I suppose I was overconfident..."
+seen03001:2412|Nishikujou|「さて、要求する。この化け物と鍵を置いてこの場から立ち去ってもらおうか」|"I'll give you another chance. Leave this monster and the Key to us."
+seen03001:2414|Nishikujou|「以後我々の前に姿を見せないなら、我々もお前たちには干渉しない」|"Stay out of our way, and we promise to never bother you."
+seen03001:2416|Kotarou|「………」|"......"
+seen03001:2417||ふざけた提案だった。|Absurd conditions.
+seen03001:2419|Chihaya|「………」|"......"
+seen03001:2421|Kotarou|「心配すんな…」|"Don't worry..."
+seen03001:2423|Kotarou|「答えはノー！　そいつはちはやの家族だ！！」|"Our answer is NO! That 'monster' is Chihaya's family!"
+seen03001:2425|Kotarou|「それを見捨てて、俺たちだけがのうのうと逃げ延びられるわけがねえだろうっ！！」|"We're not leaving him behind just so we can secure our escape!"
+seen03001:2427|Nishikujou|「………」|"......"
+seen03001:2429|Sakuya|「ぐああっ」|"Argh..."
+seen03001:2431|Chihaya|「さ、咲夜っ！！」|"S-Sakuya!"
+seen03001:2433|Sakuya|「いえ、平気です…これくらい…」|"It's all right... I'm fine..."
+seen03001:2435|Nishikujou|「大層な茶番だ」|"Such foolish talk."
+seen03001:2437|Nishikujou|「魔物が家族だと？　反吐が出る」|"You think this monster is your family? What a bad joke."
+seen03001:2439|Nishikujou|「道具として扱われるこいつらに、何人の我々の同胞が命を落としたことか…！！」|"You don't know how many lives we've lost to your living weapons...!"
+seen03001:2441|Kotarou|「そんなの、そいつと俺たちには関係ないだろ…！！」|"But that has nothing to do with us...!"
+seen03001:2443|Nishikujou|「くだらん問答は良い。さっさと決めろ」|"I won't humor your arguments. Hurry up and decide."
+seen03001:2445|Chihaya|「勝手なことばかり…！！」|"Decide...?!"
+seen03001:2447|Chihaya|「どっちも選ぶわけないじゃないですか…！！」|"You're not giving us a choice...!"
+seen03001:2448||さっきよりも数段大きい瓦礫を掴み、両手で持ち上げる。|Chihaya grabs a bigger piece of rubble and lifts it overhead.
+seen03001:2450|Chihaya|「咲夜を…返してくださいっ」|"Give me back... Sakuya!"
+seen03001:2451||ぶおん、と音を立て、瓦礫がガーディアンの二人へ向かう。|The large rock hurtles toward the two Guardians.
+seen03001:2453|Nishikujou|「フン…」|"Hmph..."
+seen03001:2454||瓦礫は光線に打ち抜かれ、あっという間に四散した。|Beams of light assault the rubble, quartering it instantly.
+seen03001:2456|Chihaya|「きゃっ…」|"Kya..."
+seen03001:2457||破片が俺たちを襲う。|Shrapnel flies in our direction.
+seen03001:2459|Nishikujou|「…魔物使いなら、本体を叩いたほうが早いか」|"...Familiars are best dealt with by attacking their summoner."
+seen03001:2461|Kotarou|「ちはやに手ぇ出すなよ…」|"Don't you hurt Chihaya..."
+seen03001:2463|Nishikujou|「うるさい」|"Quiet."
+seen03001:2465|Kotarou|「ぐああぁっ」|"Guaaah!"
+seen03001:2467|Chihaya|「瑚太朗っ！！」|"Kotarou!"
+seen03001:2469|Kotarou|「ざけんなよ…こんなんでいいのかよ…」|"Dammit... Sizuru..."
+seen03001:2471|Kotarou|「静流…お前、何で黙って見てんだよ…」|"How can you just stand there and watch...?"
+seen03001:2473|Kotarou|「友達だったろ！？　お前、こんな光景を目の前にして…冷血過ぎやしないか！？」|"I thought we were friends...! How can you stay calm when your friends are being attacked like this?!"
+seen03001:2475|Sizuru|「コタロー…」|"Kotarou..."
+seen03001:2477|Sizuru|「私は、ガーディアンの行く先に、きっと幸福な未来があると信じている」|"I believe that Guardian can secure a happy future for us all."
+seen03001:2479|Sizuru|「…ガイアがなくなれば、確かにそれは存在するんだ…」|"And that future is guaranteed... if Gaia is eliminated."
+seen03001:2481|Sizuru|「それまで、私はあらゆる不幸を背負おうと思う」|"I'm willing to take on any kind of pain for that to happen."
+seen03001:2483|Sizuru|「…辛い事でも、私が耐えれば…きっとそれは未来には残らないから」|"Take all the suffering I can now... and there won't be any pain left in the future."
+seen03001:2485|Kotarou|「わかんねえな…」|"Yeah, I don't get it..."
+seen03001:2487|Kotarou|「今いるお前はどうなんだよ！　おまえにその幸福な未来ってヤツが来るのか！？　それでいいのかよ！！」|"What about the you right now?! Will that happy future of yours really come?! Are you seriously okay with all of this?!"
+seen03001:2489|Sizuru|「良くはない…」|"No..."
+seen03001:2491|Sizuru|「よくなんてないっ！！」|"Of course not!"
+seen03001:2493|Sizuru|「私がそんなことを思っているって言うのかっ！！」|"Is that what you want me to say?!"
+seen03001:2495|Sizuru|「………」|"......"
+seen03001:2497|Sizuru|「好きだった…」|"I liked you..."
+seen03001:2499|Sizuru|「本当に好きだった…」|"I really did..."
+seen03001:2501|Sizuru|「でも、もうこうなってしまったんだ」|"But things are too far gone now..."
+seen03001:2503|Sizuru|「それはきっと、もうどうしようもなくて…」|"There's no coming back from this..."
+seen03001:2505|Sizuru|「だが、私以外の誰かがそれで…」|"But if someone else can benefit..."
+seen03001:2507|Kotarou|「幸せになればいいってか！？　違うだろう！！　お前が嫌ならお前はそれを拒否するべきじゃないのかよ！！」|"Then it's all worth it?! No! You're free to refuse something if you don't like it!"
+seen03001:2509|Sizuru|「…コタローほど私は自由にはなれない…」|"...I can't be as free as you are, Kotarou."
+seen03001:2511|Kotarou|「…くそっ」|"...Dammit."
+seen03001:2513|Kotarou|「ちくしょう…！！」|"Damn it all...!"
+seen03001:2514||納得が行かない…。|This isn't right...
+seen03001:2516|Nishikujou|「私達の行く先には明確な目的地が見えている。お前ごときに惑わされはしない」|"Unlike you, we have a clear goal. You won't tempt us away from it."
+seen03001:2518|Nishikujou|「所詮子供一人の考えなどその程度だ」|"In the end, your ideals are nothing but the fancies of a child."
+seen03001:2520|Nishikujou|「おとなしく逃げろ。何もかも忘れて逃げ続けろ」|"Just forget everything, keep your head down, and run away."
+seen03001:2522|Nishikujou|「私はそれが最善の道だと思うが」|"I think that is your best option."
+seen03001:2524|Chihaya|「出来るわけないじゃないですかっ！！」|"How do you expect me to do that?!"
+seen03001:2526|Chihaya|「あなたにはわからないんです！　咲夜は家族なんです！　誰がなんて言ってもそうなんですっ！！」|"You don't understand anything! Sakuya is my family no matter what anyone says!"
+seen03001:2528|Chihaya|「それを見捨てたりしたら、もうどこにも『良い道』なんてないんですっ！！」|"Abandoning my family can never be the best option!"
+seen03001:2530|Nishikujou|「…そうか」|"...I see."
+seen03001:2532|Nishikujou|「静流は眼を背けていた方が良い。残酷な場面になる」|"You can turn away, Sizuru. This won't be pretty."
+seen03001:2534|Chihaya|「……！！」|"...!"
+seen03001:2536|Kotarou|「ちはやっ…」|"Chihaya..."
+seen03001:2537||^|I move.
+seen03001:2538||身体が、動いた。 / ちはやの前に…。|And place my body in front of Chihaya...
+seen03001:2540|Chihaya|「………」|"......"
+seen03001:2542|Kotarou|「………！！」|"...!"
+seen03001:2544|Nishikujou|「………」|"......"
+seen03001:2546|Sizuru|「コ…コタロー…」|"K-Kotarou..."
+seen03001:2548|Sakuya|「………」|"......"
+seen03001:2549||ぽたり、と、雫が一つ。|Dripping.
+seen03001:2550||足元に垂れた。|Red liquid pools at my feet.
+seen03001:2552|Chihaya|「こ、瑚太朗…」|"K-Kotarou..."
+seen03001:2554|Kotarou|「言ったろ、こういうときは守るって…」|"Told you I'd protect you..."
+seen03001:2555||胸板に一本、ナイフが生えていた。|The point of a knife is sticking out of my chest.
+seen03001:2557|Kotarou|「ぐ…がはっ」|"Gah..."
+seen03001:2558||口から血が噴出す。|Blood gushes out of my mouth.
+seen03001:2559||…内臓、やられたな、これ。|She got me... right in the heart.
+seen03001:2560||でも、ちはや…守れた。|But Chihaya... is safe.
+seen03001:2562|Chihaya|「瑚太朗ーーーーっ！！！」|"Kotarou!"
+seen03001:2564|Nishikujou|「そうか…」|"Is that your plan?"
+seen03001:2566|Nishikujou|「だがそんなことで情に流されると思うな。魔物は全て消す。お前の危機はまだ続く」|"Pretty good, but don't expect me to show any sympathy. I shall exterminate all familiars. Yours included."
+seen03001:2568|Chihaya|「あ、あなたって人は…！！」|"How could you...!"
+seen03001:2570|Chihaya|「ああっ！！」|"Aaah!"
+seen03001:2571||ちはやの足元に光が伸びた。|A beam of light hovers over Chihaya's feet.
+seen03001:2573|Nishikujou|「これでもう動けまい」|"You won't be able to move now."
+seen03001:2575|Chihaya|「う、う…」|"Urgh..."
+seen03001:2576||ちはやの左足に、ナイフが刺さった。|A knife embeds itself in her left foot.
+seen03001:2578|Sizuru|「もう嫌だっ！！　やめてくれっ！！」|"That's enough! Stop it!"
+seen03001:2580|Sizuru|「もう…おかしい…！！」|"This... This isn't right!"
+seen03001:2582|Sizuru|「絶対におかしい…！！」|"This is crazy...!"
+seen03001:2584|Nishikujou|「…あなたの望みは、こんな目先のことに囚われて投げ出してしまうようなものだったのかしら？」|"...Will you abandon your hope because you are faced with such a sight?"
+seen03001:2586|Sizuru|「………」|"......"
+seen03001:2587||静流は首を横に振る。|Sizuru shakes her head.
+seen03001:2589|Kotarou|「………」|"......"
+seen03001:2590||あぁ、もうなんか声がでねえや…。|I can't speak anymore...
+seen03001:2591||胸が熱い…。|My chest is burning...
+seen03001:2593|Chihaya|「何で、何でこんなことに…」|"How could this happen...?"
+seen03001:2595|Sakuya|「いい加減にしてくれませんか…」|"I insist that you stop..."
+seen03001:2597|Sakuya|「ちはやさんを傷つける人は、この私が許しませんよ…」|"I will not forgive anyone who hurts Lady Chihaya..."
+seen03001:2599|Nishikujou|「その身体で何を…」|"And what do you plan on doing with your body in that state?"
+seen03001:2601|Nishikujou|「あなたが死んでくれれば、私達はこの場を去るけど」|"Die now, and we'll leave her alone."
+seen03001:2603|Sakuya|「…ぐ…」|"Urgh..."
+seen03001:2605|Sizuru|「………」|"......"
+seen03001:2607|Sakuya|「ぐあぁっ…」|"Aaaargh..."
+seen03001:2609|Nishikujou|「そうだ。それでいい」|"Good. That's all you needed to do."
+seen03001:2611|Sizuru|「あ…あぁ…」|"Aah..."
+seen03001:2613|Nishikujou|「………」|"......"
+seen03001:2615|Nishikujou|「静流…あなたを、あの学校に入れるべきではなかったのかもしれない」|"Sizuru... You never should've gone to that school."
+seen03001:2617|Nishikujou|「とどめは私が刺す。……怨んでも構わない」|"I'll finish them off... You are free to hate me if you want."
+seen03001:2619|Nishikujou|「それが、ガーディアンで戦うと言う事」|"This is what it means to fight for Guardian."
+seen03001:2621|Chihaya|「………」|"......"
+seen03001:2623|Sakuya|「ちはやさん…逃げて…ください…」|"Lady Chihaya... Please... Run..."
+seen03001:2625|Chihaya|「………」|"......"
+seen03001:2627|Kotarou|「………」|"......"
+seen03001:2628||俺が…行かなきゃ…。|I have to go...
+seen03001:2629||けど、|But...
+seen03001:2630||膝が崩れ落ちた。|My legs fold under me.
+seen03001:2632|Kotarou|（くそぉ…）|(Dammit...)
+seen03001:2634|Kotarou|（動かねぇ…）|(I can't move...)
+seen03001:2635||そうだよ…。|He's right...
+seen03001:2636||逃げろって…。|Just run...
+seen03001:2637||男二人が役にたたねえんだから…。|The two guys protecting you ended up being useless...
+seen03001:2638||逃げろって…。|So just run...
+seen03001:2640|Chihaya|「いやです…っ！！」|"I don't want to...!"
+seen03001:2642|Chihaya|「何もなくなっちゃう…」|"If I lose the two of you here..."
+seen03001:2644|Chihaya|「二人がいなかったら何もなくなっちゃう…！！」|"I'll lose everything I have...!"
+seen03001:2646|Kotarou|「………」|"......"
+seen03001:2647||ちはや…。|Chihaya...
+seen03001:2648||そうだよな…。|That's right...
+seen03001:2649||小さいころに、親、二人とも、死んでるんだもんな…。|Her parents died when she was little...
+seen03001:2650||…ちはやの心には、すげえ大きな穴が開いてたと思うんだ。|...A gaping hole has existed in her heart ever since.
+seen03001:2651||俺も、それ…埋められてたのかな…。|I guess... I was trying to fill that up...
+seen03001:2652||咲夜ほどじゃないかもしれないけどさ…。|Although I could never fill it as much as Sakuya did...
+seen03001:2655|Voice|『…だったら』|"In that case..."
+seen03001:2657|Voice|『目の前のヤツら、全部ブチ殺してやればいいだろう…』|"You just have to kill all the bastards here..."
+seen03001:2659|Voice|『てめえの守るもんってなぁ、そうしねえと壊されちまうもんなんだよ…』|"They'll destroy that thing you wanna protect if you don't..."
+seen03001:2661|Voice|『守るってこたあ、そういうことだろう…！！』|"Because that's what it means to protect something...!"
+seen03001:2663||……いやだ。 / それは違う…。|That's not what it means...
+seen03001:2664||ただ…。|But...
+seen03001:2665||力が欲しい。|I want power.
+seen03001:2667|Voice|『それが壊すってことだ…！！』|"Power so you can destroy them...!"
+seen03001:2669|Voice|『守るってこたあ、そうなんだよ…！！』|"That's what it means to protect something...!"
+seen03001:2671|Voice|『てめえも、俺になれ…』|"All you have to do is be like me...!"
+seen03001:2673|Voice|『あるだろうが、力が…』|"You have more than enough power..."
+seen03001:2675|Voice|『それがてめえのいちばんのみちなんだよ・・・！！！』|"This is your only path...!"
+seen03001:2676||どくん。|*thump*
+seen03001:2677||…心臓が高く鳴った。|...My heart beats loudly.
+seen03001:2678||俺、生きてる。|I'm alive.
+seen03001:2679||多分、この程度じゃ死なない。|Something like this won't kill me.
+seen03001:2680||俺、生きなきゃ…。|I have to live...
+seen03001:2681||生きて…ちはや、守らなきゃ…。|Live... Protect Chihaya...
+seen03001:2682||力が…。|Power...
+seen03001:2683||そこに力があった。|An overflowing source of power.
+seen03001:2686|Chihaya|「瑚太朗…？」|"Kotarou...?"
+seen03001:2688|Kotarou|「………」|"......"
+seen03001:2689||ゆらり、と瑚太朗が立ち上がる。|Kotarou struggles to his feet.
+seen03001:2690||私の前にたちはだかる様に。|And stands in front of me once more.
+seen03001:2692|Kotarou|「う…」|"Urgh..."
+seen03001:2694|Kotarou|「うあああああああああああぁッ！！！！」|"Raaaaaagh!"
+seen03001:2696|Chihaya|「こ、瑚太朗ッ！？」|"K-Kotarou?!"
+seen03001:2698|Nishikujou|「なんだ…！？」|"What...?!"
+seen03001:2700|Sakuya|「いけない、あれは…」|"No..."
+seen03001:2702|Nishikujou|「ええい、うっとうしい…！！！」|"Why won't you stay dead...!"
+seen03001:2704|Kotarou|「守るんだ…！！」|"Protect...!"
+seen03001:2706|Kotarou|「マ・モ・ル・ン・ダァァァァッ！！！」|"PROTECT!"
+seen03001:2707||^|The Aurora destroys the beams of light.
+seen03001:2708||オーロラが光線を叩き落としていく。 / 瑚太朗は、強化のときの光を身にまとったまま、激しく…戦い始めていた。|Kotarou's body glows with the light of his enhancement... and a violent battle begins.
+seen03001:2710|Sizuru|「危ないッ！！」|"Look out!"
+seen03001:2712|Nishikujou|「………！！」|"...!"
+seen03001:2713||…瑚太朗が剣を振り回す。|Kotarou swings his sword...
+seen03001:2715|Sizuru|「…速過ぎる…！！！」|"So fast...!"
+seen03001:2717|Sizuru|「！！」|"...!"
+seen03001:2718||瑚太朗の剣が静流の腹部を薙いだ。|...and slashes it across Sizuru's stomach.
+seen03001:2720|Sizuru|「コ…タロ……」|"Ko...tarou..."
+seen03001:2722|Nishikujou|「静流ちゃん！？」|"Sizuru?!"
+seen03001:2724|Nishikujou|「…見境ないのかッ！！」|"...He's lost his mind!"
+seen03001:2725||幾重にも光線が連なり、瑚太朗目掛けて一閃する。|Multiple beams flash at Kotarou.
+seen03001:2727|Kotarou|「うああああああッッ！！！」|"Aaaaaargh!"
+seen03001:2728||その全てを叩き落す。|But he beats all of them down.
+seen03001:2730|Sakuya|「バカなことを…！！」|"You fool...!"
+seen03001:2731||咲夜が起き上がる。|Sakuya gets up.
+seen03001:2732||静流が傷を負ったからか、術が解けたみたいだった。|The spell holding him in place seems to have weakened, probably because of Sizuru's injury.
+seen03001:2734|Chihaya|「大丈夫ですか、咲夜っ」|"Are you all right, Sakuya?"
+seen03001:2736|Sakuya|「それより、瑚太朗君を止めなければ…」|"Never mind me. We have to find a way to stop Kotarou..."
+seen03001:2738|Chihaya|「瑚太朗、どうしたんです！？　どうなったんです！？」|"Kotarou, what's wrong?! What is happening?!"
+seen03001:2740|Sakuya|「強化の限界点…」|"The limits of enhancement..."
+seen03001:2742|Sakuya|「理性まで書き換えてしまおうとしています…」|"He has overwritten his reason..."
+seen03001:2744|Chihaya|「…じゃあ、瑚太朗は…」|"So Kotarou..."
+seen03001:2746|Sakuya|「魔物化してしまう…」|"Without his reason..."

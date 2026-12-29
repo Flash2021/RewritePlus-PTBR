@@ -1,0 +1,300 @@
+seen01029:645|Sizuru|「フーキを乱す行為です」|"It's an act that upsets the order of the school."
+seen01029:647|Kotarou|「で、その場合どんな罰則なんだ」|"So what's the punishment for that?"
+seen01029:649|Sizuru|「………」|"......"
+seen01029:651|Sizuru|「…あれだ」|"...It's that."
+seen01029:653|Kotarou|「どれさ」|"What?"
+seen01029:655|Sizuru|「…その」|"...Um."
+seen01029:659|Sizuru|「………」|"......"
+seen01029:661||俺が知ってるのだと、人の字だが。|Sizuru instantly heeds the advice.
+seen01029:662||静流は素直に実行した。 / ごっくんと飲み込んでから向き直る。|She faces me again after swallowing the invisible character.
+seen01029:664|Sizuru|「コタロー」|"Kotarou."
+seen01029:666|Kotarou|「うん？」|"Yes?"
+seen01029:668|Sizuru|「………」|"......"
+seen01029:670|Sizuru|「あれで…」|"I..."
+seen01029:672|Sizuru|「それで…」|"It's..."
+seen01029:674|Kotarou|「なんだい」|"What is it?"
+seen01029:676|Sizuru|「…お買い物に一緒に行って欲しい」|"...I want you to go shopping with me."
+seen01029:678|Sizuru|「………！！！」|"...!!!"
+seen01029:679||とてとてと逃げていった。|Sizuru trots away with hurried steps.
+seen01029:681|Kotarou|「………」|"......"
+seen01029:683|Kotarou|「…今の彼女の行動はどう見ますかね、小鳥子さん」|"How would you evaluate her current condition, Doctor Kotori?"
+seen01029:685|Kotori|「子、曰く彼女は恥ずかしがっておる」|"It's a lethal case of embarrassment, I'm afraid."
+seen01029:687|Kotarou|「マジで」|"Seriously?"
+seen01029:688||そこまでか。別に買い物くらい、言ってくれりゃいつでも行くのに。|I could've helped her with shopping any time. She just needed to ask.
+seen01029:690|Kotori|「しずちゃんから普通にああいう誘い来たことってある？」|"Have you ever been directly invited by her to something like this before?"
+seen01029:691||そういや、いつも無理な理由付けて連れて行かれていた。|Now that I think about it, she always had some sort of a forced-sounding reason to pull me somewhere.
+seen01029:693|Kotarou|「なるほど」|"I see."
+seen01029:694||ってことは。|In other words...
+seen01029:696|Kotarou|「追い駆けるべきですか」|"I believe I've got to go after her."
+seen01029:698|Kotori|「追い駆けるべきです」|"That is indeed true."
+seen01029:700|Kotarou|「んじゃ、行ってくる」|"I'll be on my way then."
+seen01029:702|Kotori|「こっちは何とかしとくわー」|"I'll handle the situation here."
+seen01029:704|Kotori|「わかいもんにゃ付いてけませんよあたしゃ」|"I'm too old to keep up with ye' young'uns."
+seen01029:706|Kotarou|「おう。小鳥もまだ若い。くじけず生きるがいい」|"You're still young, Kotori. Don't give up on your youth just yet."
+seen01029:708|Kotori|「はーい」|"If you say so."
+seen01029:709||小鳥を置いて教室を飛び出す。|I rush out of the classroom, leaving Kotori behind.
+seen01029:710||…と思ったらドアのすぐ横にいた。|Or so I thought, but Sizuru is standing right by the door.
+seen01029:712|Sizuru|「………」|"......"
+seen01029:713||しょぼーんとしていた。|She looks depressed.
+seen01029:715|Kotarou|「よしよし」|"Everything's going to be okay, little lady."
+seen01029:716||頭をなでてやる。|I pat her head.
+seen01029:718|Kotarou|「買い物な。お兄ちゃんが一緒に行ってやるぞ」|"You want to go shopping? Big bro here will come with you."
+seen01029:720|Sizuru|「………」|"......"
+seen01029:722|Sizuru|「ん」|"Mm."
+seen01029:723||くいくいと袖を引っ張られる。|Sizuru tugs on my sleeve.
+seen01029:724||レッツゴーダチ公という事だろう。|"Let's not waste any more time then, Bro."... or something like that, anyway.
+seen01029:726|Kotarou|「行くか」|"Let's go, I guess?"
+seen01029:727||なんかよくわからないが、静流の買い物に付き合うことになったようだ…。|I'm not entirely sure how it happened, but I ended up accompanying Sizuru into town.
+seen01029:729|Kotarou|「んで、どこに行くんだ」|"So where are we going, exactly?"
+seen01029:731|Sizuru|「ちゅうこや」|"Used goods store."
+seen01029:733|Kotarou|「昼に言ってた？」|"The one I mentioned during our lunch break?"
+seen01029:735|Sizuru|「うん」|"Yep!"
+seen01029:737|Kotarou|「そんなに気になってたのか」|"Just how curious are you about that song?"
+seen01029:739|Sizuru|「聴きたいから…」|"I want to hear it."
+seen01029:741|Kotarou|「なるほど」|"I see."
+seen01029:742||俺も別にＣＤ屋を回るのは嫌いじゃない。|I don't mind checking out a few CD stores myself.
+seen01029:744|Kotarou|「よし、じゃあ商店街だな」|"Okay, let's go to the shopping district then."
+seen01029:746|Sizuru|「………」|"......"
+seen01029:747||こくこくと頷く。|Sizuru gives me a vigorous nod.
+seen01029:749|Kotarou|「んじゃ、レッツゴー」|"Then, without further ado... Let's go!"
+seen01029:751|Sizuru|「おー」|"Go!"
+seen01029:752||俺の後ろについてくる。|She follows me from some distance behind.
+seen01029:754|Kotarou|「静流」|"Sizuru."
+seen01029:756|Sizuru|「？」|"...?"
+seen01029:758|Kotarou|「…出来れば並んで歩いてくれると話しやすいんだが」|"...It'd be easier to talk if you walked next to me."
+seen01029:760|Sizuru|「………」|"......"
+seen01029:761||とてとてと俺の横に来る。|Sizuru trots to my right.
+seen01029:763|Kotarou|「行くか」|"Let's go."
+seen01029:765|Sizuru|「うん」|"Mm."
+seen01029:766||そういやこれデートかなぁ、とか考えながら、俺たちは商店街に向かうのだった。|Does this qualify as a date? We continue to the shopping district while I consider the possibility.
+seen01029:767||商店街の通りから、一本外れたところにある中古ＣＤ屋。|We reach a used CD store on the outskirts of the shopping district.
+seen01029:768||ここの品揃えは、最近のものを探そうとするなら悪いが、多少古めのものならかなりの枚数が揃っている。|It doesn't offer much of a selection for newer stuff, but it's the place to go if you're looking for something old.
+seen01029:769||昔からある、街のＣＤ屋さんといった風体だ。|The place pretty much emanates history; it's probably the oldest CD store in town.
+seen01029:771|Kotarou|「んで、えーと…」|"Okay, let's see..."
+seen01029:772||Ｊ－ＰＯＰと書かれたアルバムの棚を探していく。|I look for a shelf marked as J-POP.
+seen01029:773||アーティスト名で区切られた場所ではなくて、五十音で雑多に分けられた側に置いてあった。|After I find it, I quickly realize that all the albums are arranged not by the artist, but by the titles.
+seen01029:775|Kotarou|「…４８０円」|"...480 yen."
+seen01029:776||安い。|That's cheap.
+seen01029:778|Kotarou|「静流、あったぞ」|"I found it, Sizuru."
+seen01029:780|Kotarou|「静流？」|"Sizuru?"
+seen01029:781||見れば、外のワゴンのほうを見ていた。|I turn to see her looking at the wagon outside.
+seen01029:783|Sizuru|「…こっちにもあった」|"I found one here, too."
+seen01029:784||静流が持ってきたのは８ｃｍシングルだった。|She's carrying an 8 cm mini CD single of the song.
+seen01029:786|Kotarou|「また懐かしいもん持ってくるなあ」|"Ah, that brings back memories."
+seen01029:787||この形式のＣＤが、店頭に並ばなくなってから久しい。|It's been a while since those kinds of CDs disappeared from stores.
+seen01029:788||俺だって小学校の頃くらいに、わずかに残っているのしか見たことなかった。|I must've still been in elementary school last time I saw one.
+seen01029:790|Sizuru|「…これじゃないのか？」|"...This is not it?"
+seen01029:792|Kotarou|「まあそれっちゃそれだけど」|"That's it, but..."
+seen01029:793||８ｃｍのＣＤを見なくなった今でも、一応機材のほうは対応し続けてくれている。|Nobody really uses 8 cm CDs anymore, but most of the modern players should still support them.
+seen01029:794||もちろん問題なく使えるんだが。|There's no problem on that end, at least.
+seen01029:796|Kotarou|「…他の曲が入って２８０円プラス、ってのを高いと見るかどうかだな」|"It depends whether you think other songs are worth the extra 280 yen."
+seen01029:797||シングルは２００円だ。安いと言えば安い。|The single CD is 200 yen. Definitely a steal.
+seen01029:799|Sizuru|「…うーん」|"Hmm..."
+seen01029:800||自分の手にあるシングルと、俺の手にあるアルバムを交互に見比べる。|Sizuru's gaze travels between the single in her hands and the album in mine.
+seen01029:802|Kotarou|「ほい」|"Here."
+seen01029:803||見やすいように両手で差し出してやる。|I hold it out so she can have a better look.
+seen01029:805|Sizuru|「うむ～…」|"Hmm..."
+seen01029:806||お悩みの様子。|She looks even more torn.
+seen01029:808|Kotarou|「２８０円プラスは高いか…」|"Is 280 yen a lot for you?"
+seen01029:810|Sizuru|「高い…」|"Yes."
+seen01029:812|Sizuru|「さんま缶二個…２０円足して三個…」|"That's two cans worth of saury... Three if you add another 20 yen..."
+seen01029:813||苦学生の悩みだった…。|She sounds like a starving university student.
+seen01029:814||しかし静流経済の貨幣単位はさんま缶らしい。|She also apparently weighs the value of things in saury cans.
+seen01029:816|Kotarou|「静流財政がきついか」|"I guess the financials of the Sizuru Nation aren't in the best shape."
+seen01029:818|Sizuru|「お金、無駄遣いは出来ない…」|"I cannot waste money..."
+seen01029:820|Kotarou|「…なんか欲しいもんでもあるのか？」|"...Are you saving for something?"
+seen01029:822|Sizuru|「………」|"......"
+seen01029:824|Sizuru|「秘密」|"It's a secret."
+seen01029:826|Kotarou|「あら、そう」|"Oh..."
+seen01029:827||静流財政は少なくとも資金潤沢ではないようだ。|It sounds like Sizuru's finances aren't doing so hot this year.
+seen01029:829|Kotarou|「静流、誕生日いつ？」|"When's your birthday, Sizuru?"
+seen01029:831|Sizuru|「？」|"...?"
+seen01029:832||なんだいそりゃあ？　と頭に疑問符を浮かべながら。|She gives me a puzzled look.
+seen01029:834|Sizuru|「６月１８日」|"It's the 18th of June."
+seen01029:836|Kotarou|「じゃあ４ヶ月遅れだが誕生日プレゼントね」|"Then let's say this is a late birthday present."
+seen01029:838|Sizuru|「！？」|"...?!"
+seen01029:840|Kotarou|「まあ安いもんだ」|"A bit cheap for that kind of thing, but I'm not exactly loaded, either."
+seen01029:842|Sizuru|「………」|"......"
+seen01029:844|Sizuru|「コタローは大人だ…」|"You're like a grown-up, Kotarou."
+seen01029:846|Kotarou|「小遣い貰ってる身だけどな」|"I'm still living on my parents' allowance though."
+seen01029:847||早いとこバイト代が入ってくれると、もっと裕福なんだが。|I'll be able to afford more once I get paid for my part-time job.
+seen01029:848||それでも５００円くらいなら昼飯代削る程度で、いくらでも捻出できる。|That said, I can save 500 yen by skipping lunch once, so it's definitely not a big deal.
+seen01029:849||キュイジーヌとか行くのを我慢すればいいだけだし。|Just have to control myself and not go to Quisine or something like that. Should be fine.
+seen01029:851|Kotarou|「んじゃこれください」|"I'd like this one, please."
+seen01029:852||新聞を読んでいたおっちゃんに５００円渡し、購入完了。|I hand the old guy reading a newspaper behind the counter five hundred yen. The CD is now mine.
+seen01029:854|Kotarou|「はい」|"Here."
+seen01029:855||買ったＣＤを静流に渡す。|I hand it to Sizuru.
+seen01029:857|Sizuru|「………」|"......"
+seen01029:859|Sizuru|「…ありがとう」|"...Thanks."
+seen01029:861|Kotarou|「ん」|"Mm."
+seen01029:863|Sizuru|「………？」|"...?"
+seen01029:865|Kotarou|「い、いや…照れるじゃねえか」|"No, it's uh... surprisingly embarrassing."
+seen01029:867|Sizuru|「むう」|"Mh..."
+seen01029:868||なにうろたえてんだ俺は。|What the hell am I getting worked up for?
+seen01029:870|Kotarou|「………」|"......"
+seen01029:872|Sizuru|「………？」|"...?"
+seen01029:874|Kotarou|「静流さん、もう一度『ありがとう』どうぞ」|"Ms. Sizuru, could you say 'thanks' one more time for me?"
+seen01029:875||促す。|I try again.
+seen01029:877|Sizuru|「ありがとう」|"Thanks."
+seen01029:878||別に普通だった。|Okay, it didn't make me feel weird this time.
+seen01029:880|Kotarou|「ふむ」|"Hmm."
+seen01029:882|Sizuru|「………」|"......"
+seen01029:883||釈然としないご様子。|Sizuru seems a bit confused.
+seen01029:885|Kotarou|「感謝されるってステキよねって話」|"It feels nice to be thanked for something."
+seen01029:887|Sizuru|「うん、ステキなことだ」|"Yes, I agree."
+seen01029:888||まあきっと、そういうことなんだろう。|Yeah, that's probably what happened earlier.
+seen01030:3||１０月３０日(土)|Saturday, October 30th
+seen01030:4||待ちに待った日が来た。|I've been waiting for this day!
+seen01030:6|Kotarou|「今日は…クエストの日だー！」|"The time for my quest is nigh!!"
+seen01030:8|Kotarou|「ダリい！　学校ダリい！」|"I don't want to go to school today!!"
+seen01030:10|Kotarou|「はよう放課後になれー！」|"Why can't it be after school already?!"
+seen01030:11||無駄にテンションを上げてくことにした。|I'm pumping myself up before the grand adventure.
+seen01030:12||放課後になった。|And so, school is over.
+seen01030:13||各自昼飯をすませてからの活動となる。|We'll make our move after filling our stomachs.
+seen01030:15|Kotarou|「うむ…」|"Hmm..."
+seen01030:16||今日に限ってはコンビニ弁当持参だ。|I brought a convenience store lunch today.
+seen01030:17||早速部室に行って、今日のネタを決めなくては…。|I need to hurry to the club room and decide on today's lead.
+seen01030:19|Kotarou|「…しっつれーしゃーす」|"Greetings and salutations, my beautiful people!"
+seen01030:21|Kotarou|「あれ」|"Huh."
+seen01030:22||会長の姿もない。昼飯に出てるみたいだ。|Nobody's here. Not even Akane.
+seen01030:24|Kotarou|「まあいいか…」|"Well, whatever."
+seen01030:25||今まで集めたネタで、大掛かりなものを探してみる。 / どれにしようか…。|I check over all the leads I've collected to try and pick the most interesting one.
+seen01030:26||ネタ『街に漂う謎の飛来物！？』|Hmm...
+seen01030:27||^|Unidentified Flying Objects hovering over town?!
+seen01030:28||ネタ『敷金礼金なし、幽霊同居物件案内』|Haunted house on lease with no money down
+seen01030:29||ネタ『森に住む怪人！？　木人伝説を追う！』|Monster in the Forest?! The Legend of a Wooden Man!
+seen01030:30||ネタ『街中に謎の建造物・心霊スポットの噂』|Mysterious structure in town / ghost location
+seen01030:31||ネタ『Ｔレックスは二世紀まで生きていた！』|T-Rex lived in 2nd century AD
+seen01030:34|Pani|「おかえりなさいませ～」|"Welcome home."
+seen01030:35||寝っ転がりながらゲームをプレイしているぱにに出迎えられる。|I find Pani playing video games in my room.
+seen01030:36||軽く飯を済ませて戻ると、ぱにが寝っ転がりながらゲームをプレイしていた。|I find Pani playing video games in my room when I return after filling myself up.
+seen01030:37||大絶賛引きこもり生活をエンジョイ中だった。|It seems like the two fairies (or whatever they are) are making the best of the shut-in life.
+seen01030:39|Gil|「ばっかお前なんで逃げとかねえんだよ！　これあれじゃね、この後死んだと思わせといて実は生きててってやつじゃね？」|"Why don't you ever run from battles, idiot? Ah, look at that. I think it's trying to make you think it's dead, but it's actually alive!"
+seen01030:40||こっちはこっちで、ゲームのキャラにツッコミを入れたり、先を安易に予想したりとうざいギャラリーをエンジョイしていた。|The second half is being as annoyingly loud as ever, predicting things that are obvious or complaining about the actions of the characters.
+seen01030:42|Gil|「お前これクリアしたんだろ？　どうなんの？」|"Did you beat this game? How is it?"
+seen01030:44|Pani|「ネタバレ厳禁ですわー！！！」|"SPOILERS ARE FORBIDDEN IN THIS HOUSE!!"
+seen01030:45||ばきいっ。|*thwap*
+seen01030:47|Gil|「ぎゃぁあーーっ！！」|"Gyaaa...!!"
+seen01030:49|Pani|「さっきからぎるちゃんがいるとイライラしてプレイに集中できませんわ！　どっかに行って遊んでらっしゃい！！」|"I can't concentrate on the game because you keep irritating me, Gil! Please go find something to occupy yourself with!"
+seen01030:51|Gil|「そ、そんなぁ！　先が気になるだろ！！」|"Wh-What? But I'm curious where it'll go!"
+seen01030:53|Pani|「自分でプレイなさいな！」|"Then play it yourself later!"
+seen01030:55|Gil|「めんどくせえ！」|"It's too much of a pain."
+seen01030:57|Pani|「そんな人にきちんと作りこんだゲームを楽しむ資格はございませんわ！　話だけ見たいならそういうゲームか映画でも観てらっしゃい！」|"You insulted the developers who poured their souls into this game! You don't have the right to enjoy it! You should go watch movies or play games with no gameplay or something!!"
+seen01030:59|Kotarou|「なにそのヘヴィゲーマー的意見…」|"Spoken like a true gamer."
+seen01030:61|Pani|「だってこんなに面白いんですもの。ちゃんと最後まで、純粋に楽しんでおかないともったいないですわ」|"I mean, just look at how fun it is. It'd be a waste not to enjoy it to the very end."
+seen01030:63|Kotarou|「まあわからんでもないが」|"Yeah, I get what you're saying."
+seen01030:64||買うのはＲＰＧがほとんどだが、たいてい最後のやりこみ要素までしゃぶりつくしてからプレイ終了とするのが俺の信条だ。|I mostly buy JRPGs, and I always like to complete everything I can find in them.
+seen01030:65||当然時間の消費が半端じゃないもんで、時間かかるゲームは最近買い控えている。|That, of course, makes it very time consuming, so I've been avoiding buying long games lately.
+seen01030:67|Pani|「セーブデータを見ると、瑚太朗さんはちゃんと最後までプレイしてるのが多いですわねえ」|"Judging from the save data, you seem to have played most of your games to the very end."
+seen01030:69|Kotarou|「ん、クリアしてないのなんてあったっけ？」|"Hm? Were there any games that I didn't beat?"
+seen01030:71|Pani|「これですわー」|"This one."
+seen01030:72||プレイ中の画面を指差す。|She points at the screen.
+seen01030:74|Kotarou|「ああ…そうだった」|"Ah... Right."
+seen01030:75||俺が唯一投げたゲームだ。|That's the only game I quit without finishing.
+seen01030:76||…いや、投げたっても、つまらなかったり飽きて止めたわけじゃない。|...But not because it was boring or anything like that.
+seen01030:78|Kotarou|「これさ、最後のほうで選択があってさ」|"This game has a choice at the very end."
+seen01030:80|Kotarou|「ずっと一緒に旅してきた仲間と、主人公の親父のどっちかしか助けられないんだよ」|"You've got to choose between saving one of your comrades or your father."
+seen01030:82|Kotarou|「仲間のほうはさ、実際大して強くもなくて…ただ、最初から一緒だから、自分で育成方針とかも決めててさ。愛着あんだ」|"The comrade guy isn't that tough. He just stays with you from the start, so... I kinda felt like I raised him. He was important to me."
+seen01030:84|Kotarou|「主人公の親父のほうは最強キャラで、装備とかも専用のがあったりとか、超優遇されてんのね」|"Meanwhile, the protagonist's father is the toughest character in the game, with special equipment and all that."
+seen01030:86|Pani|「はぁ…悩みますわねそれは」|"I see. That's a difficult choice."
+seen01030:88|Kotarou|「…ストーリー的にも親父を助けないとさ、ラストとかしっくり来ないストーリーになっちゃうみたいなんよ」|"...And I've heard that if you don't save your father, the story kind of doesn't work in the end."
+seen01030:90|Kotarou|「で、仲間のほうは死んで、それで泣けるシナリオがあるらしくてさ…攻略とか見ても、やっぱりその仲間キャラは使うなって言われてる」|"But if you let your comrade die, then it becomes real emotional or whatever... All the guides I checked recommended against using him and urged you to sacrifice him in the end."
+seen01030:92|Kotarou|「製作者的にも親父推奨だったんじゃないか」|"The developers kinda pushed for the father narrative, too."
+seen01030:94|Pani|「…だったらなんでそんなところに選択肢付けたのかしら？」|"Then why did they give you that choice to begin with?"
+seen01030:96|Kotarou|「わかんねえ」|"No idea."
+seen01030:98|Kotarou|「わかんねえけどさ…」|"No idea, but..."
+seen01030:100|Kotarou|「選べないんだよね、なんかそれ」|"I couldn't choose in the end."
+seen01030:102|Pani|「瑚太朗さんは複雑ですわねえ」|"You're so complicated, Mr. Kotarou."
+seen01030:104|Kotarou|「なんかね、ストーリーの流れでそういうのがあるのはいいんだよ」|"I don't mind when it's a part of the story, but..."
+seen01030:106|Kotarou|「ただ、それを自分で選べってのがさ…」|"It just doesn't sit well with me to choose it myself."
+seen01030:108|Kotarou|「あ、いや。ゲーム自体はすげえ面白いし、評価も高いんだよ」|"Ah, the game itself is great, and it's got high ratings, but..."
+seen01030:110|Pani|「そこだけ聞いてしまうと、プレイする気があんまりしなくなりますわね…」|"Hearing that kind of takes your motivation to play away..."
+seen01030:112|Kotarou|「だろ？　俺もそのネタバレ聞いてから止まったんだ」|"Right? I stopped after learning that spoiler, too."
+seen01030:114|Gil|「悩む必要ねえだろ？　最強なら親父でいいじゃねえか！　親父キャラ最高！」|"What's there to worry about? You should save the toughest character! Father all the way!!"
+seen01030:116|Kotarou|「考え過ぎなのは俺だが、悩みゼロなお前がある意味羨ましい」|"I guess it's not good to overthink things either, but I'd rather do that than be empty-headed like you."
+seen01030:118|Pani|「瑚太朗さんは感受性豊かですわねぇー」|"You are a very sensitive person, Mr. Kotarou."
+seen01030:120|Kotarou|「これ多分ヒロインと親父だったらフルボッコだったと思うんだよな」|"Now if it was a choice between the heroine and the father, the fans would've raised hell."
+seen01030:122|Pani|「仲間が死ぬ泣けるシーンは思いついたけど、その辺で苦肉の策だったのかもしれませんわねえ」|"They probably wanted to add more emotion to the story, but it backfired."
+seen01030:123||別に、考えてみたら、そんなに感傷的になるほどこのゲームに思い入れがあるわけでもない。|Now that I thought about it, I wasn't really that emotionally invested in the game up to that point.
+seen01030:125|Kotarou|「とりあえずさ、そういうわけで今更やり直す気にもならんのだよ」|"But yeah, I put it off forever... and now I don't feel like starting over."
+seen01030:127|Kotarou|「細かい話とか覚えてないし、結構かったるいし」|"I don't remember half of the plot at this point, anyway."
+seen01030:129|Pani|「そうですのー。じゃあ、あたくしがプレイしますわー」|"I see. Then I shall beat it for you."
+seen01030:131|Kotarou|「最後どうすんの？」|"What are you going to do in the end?"
+seen01030:133|Pani|「瑚太朗さんが選んでみます？」|"Would you like to make the choice for me, Mr. Kotarou?"
+seen01030:135|Kotarou|「…いいや。選びたくないし」|"...No. No, thanks."
+seen01030:136||決断主義は嫌いなのだ、多分。|I suppose I don't like making tough decisions.
+seen01030:138|Kotarou|「………」|"......"
+seen01030:139||一人、今回の記事をまとめながら思う。|I fall deep into thought as I finish up my article.
+seen01030:141|Kotarou|「変わっていく町か…」|"The ever-changing town..."
+seen01030:142||題材としてはいい感じだと思う。一昔前のＣＭが無い放送局のドキュメンタリーでありそうだ。|It feels like a nice theme... Something you'd be able to find amongst old documentary radio records.
+seen01030:143||しかし、今時の若いもんが、そんなことを記事にして喜ぶもんだろうか。|But would it appeal to the youths of the modern age?
+seen01030:145|Kotarou|（…どうだろう）|(...I wonder.)
+seen01030:146||なんかこう、エンターテイメントはもうちょっと…明るいものであって欲しい。|Entertainment needs to contain something fun to catch attention these days.
+seen01030:147||こんなちょっとした記事ならなおさらだ。|Especially when it comes to small articles like this.
+seen01030:149|Kotarou|「うーん」|"Hmm..."
+seen01030:150||一つ思いついたことはある。|I have one idea.
+seen01030:151||ガキの頃、あの駄菓子屋に通った…それこそ吉野のような人間は結構いるはずなんだ。|There has to be a bunch of people around―like Yoshino―that used to frequent that old candy shop.
+seen01030:152||そういう人たちを呼び集めてみたらどうだろう。|What if I tried to find and interview them?
+seen01030:154|Kotarou|（でもなあ…）|(But...)
+seen01030:155||俺、部外者なんだよな。|I'm an outsider.
+seen01030:156||そんな人間が声を掛けたところで、人はわざわざ来るものだろうか。|They probably wouldn't open up to someone like me.
+seen01030:157||ついでに、掛ける宛てもなし…。|Besides, I have no leads on who to contact either.
+seen01030:158||なんか、余計なこと考えてるな、俺。|Haah. I'm letting useless thoughts overtake me.
+seen01030:159||俺なんかの出る幕じゃない|It's not my place to meddle
+seen01030:160||余計なことをする / そりゃそうだ。|Might as well do something useless
+seen01030:161||逆に変な事したら、あのばあちゃんに無理をさせる結果になりかねないし。|Duh.
+seen01030:162||^|(Besides, if I mess up, I might cause trouble for that old lady.)
+seen01030:163||閉める日聞いて、挨拶にでも行こうかな。|(Might as well ask for the date when they're planning to close and go see them.)
+seen01030:164||吉野も誘えば来てくれるかもしれない。|(Maybe Yoshino would join me if I asked him?)
+seen01030:166|Kotarou|「…そうじゃん」|"...Right."
+seen01030:167||むしろ、それだけで十分じゃないだろうか。|That sounds like more than enough already.
+seen01030:169|Kotarou|（俺、そんなハートウォーミングマンだったっけかねぇ…）|(Was I always such a warm-hearted man?)
+seen01030:170||そうだ、世代的にドンピシャな知り合いが一人いた。|Oh, right. I actually know someone just right for the job.
+seen01030:171||早速連絡をとってみることにする。|I contact them immediately.
+seen01030:173|Phone Call|『もしもし』|"Hello."
+seen01030:175|Kotarou|「こんばんは、ソロール・ソーラン。今宵はエーテルに満ちた瞬く星が魔学的に美しい夜ですね」|"Good evening, Soroll Soran. The ether-filled stars blinking in the night sky are positively bewitching tonight, wouldn't you agree?"
+seen01030:177|Former President|『…お前か…』|"...It's you."
+seen01030:178||呪詛に満ちた黒い声を向けられる。|The strained reply feels like it's cursing my very existence.
+seen01030:180|Former President|『…本気で止めて。今なんか胃のあたりがきゅってなった』|"...Seriously, knock it off. Hearing that made my stomach churn."
+seen01030:182|Kotarou|「あ、これは失敬」|"Ah, pardon my lack of tact."
+seen01030:184|Former President|『あれからちょっと食欲が失せてね…少々体重が落ちたの』|"My appetite has been ruined ever since you called, so I actually lost a bit of weight."
+seen01030:186|Former President|『あんたのおかげよ愛してる』|"It's all thanks you, my love."
+seen01030:188|Kotarou|「は…怨嗟に満ちた愛の言葉をありがとうございます」|"Uh... I appreciate your resentment-packed words of love."
+seen01030:190|Former President|『まあ、それはいい…魔女って見つかった？』|"Well, that doesn't matter. Did you find your witch?"
+seen01030:192|Kotarou|「ええ、無事に」|"Yes, very successfully."
+seen01030:194|Former President|『そ、よかったね。それと、例のものは焼き払ってくれた？』|"I see. Good for you. And... did you burn the thing like I asked?"
+seen01030:196|Kotarou|「最近の学校は焼却炉も使われてなくて、なかなかそういう機会が」|"The incinerator in the school has been out of order for a while, so I didn't have the opportunity yet."
+seen01030:198|Former President|『…処分してくれればどっちだっていいんだけど』|"...I don't care about the method. Just get rid of it."
+seen01030:200|Kotarou|「はい、そう思って地中深く埋める事に」|"That's what I figured, so I buried it underground."
+seen01030:202|Former President|『ふうん？』|"Hmm?"
+seen01030:204|Kotarou|「ペットボトルに詰めて、桜の木の下へ…」|"I stuck it in a plastic bottle and buried it under the cherry blosso―"
+seen01030:206|Former President|『掘り返して、今すぐ焼けぇええぇぇーーっ！！』|"Dig it up and burn it right away!!"
+seen01030:208|Kotarou|「え、なぜ？　絶対人目につかないですよ」|"Huh? Why? No one will find it there."
+seen01030:210|Former President|『ペットボトルは分解されない！　タイムカプセルにするなぁーっ！』|"Plastic bottles don't decompose! You turned it into a time capsule!"
+seen01030:212|Former President|『数千年後に発掘されて読まれたら、あたしの恥さらしが未来の歴史に刻まれるでしょうがっ！』|"My shame will be embedded into history forever if they dig it up in a few thousand years!"
+seen01030:214|Kotarou|「いいじゃないですか。当時の女子高生はみなこうやって成人への通過儀礼を…」|"Oh, what's so bad about that? Let the people of the future know how our period's schoolgirls traversed the path to adulthood."
+seen01030:216|Former President|『天王寺君』|"Tennouji."
+seen01030:218|Kotarou|「は、はい」|"Y-Yes?"
+seen01030:220|Former President|『あんまり調子ぶっこいてるとＫＯ・ＲＯ・ＳＵ☆』|"Don't go there. I'll murder your ass if you keep this up for any longer."
+seen01030:221||まだ見ぬ元会長の笑顔と底知れぬ殺意と９０年代初頭のセンスを感じた。|I feel limitless killing intent alongside an undeniable flash of the nineties within those words.
+seen01030:223|Kotarou|「…冗談です。普通にゴミ捨て場にポイしてきました」|"...I'm just kidding. I threw it in the garbage a while ago."
+seen01030:225|Former President|『よかろう』|"Good."
+seen01030:227|Kotarou|「まあ、それは置いておきまして」|"Anyway, that aside..."
+seen01030:229|Former President|『なに？　また昔の事？』|"What? Do you want to know something else about the past again?"
+seen01030:231|Kotarou|「実は…」|"To tell you the truth..."
+seen01030:232||事情を話した。|I tell her about my situation.
+seen01030:234|Former President|『昔の男子の連絡先ね…』|"You want to contact other male graduates from your school...?"
+seen01030:236|Kotarou|「はい、世代的にちょうどいいと思うんです」|"Yeah. I thought your acquaintances would be just right, generation-wise."
+seen01030:238|Former President|『またハードル高い依頼だね。今更小学校の頃の、特に親しくもない男に突然連絡なんてしてもね…』|"Well, that's not exactly an easy request. I don't even know how I'd start reaching out to people I only barely knew in elementary school."
+seen01030:240|Kotarou|「そこはほら、同窓会と思って」|"Just think of it like a class reunion!"
+seen01030:242|Former President|『…先日そういった会が開かれたの』|"...I actually participated in one of those just the other day."
+seen01030:244|Kotarou|「ありゃ、じゃあちょうどいいじゃないですか」|"Oh? That's perfect, then!"
+seen01030:246|Former President|『当時のあたしを殺してやりたくなったわ、色々とね。ふふ…』|"I wanted to kill my old self so much. Heh..."
+seen01030:248|Kotarou|「………」|"......"
+seen01030:250|Former President|『というわけで、ちょっとその辺はパスかな…』|"As such, I don't think I'll be able to help you."
+seen01030:252|Kotarou|「えー、たのんますよ」|"Ehh? Seriously? I'm really counting on you here!"
+seen01030:254|Former President|『うーん…』|"Hmm..."
+seen01030:256|Former President|『あ、そうだ。会社の後輩に風祭出身の男子がいたかな』|"Ah, right. One of my juniors in the company actually comes from Kazamatsuri."
+seen01030:258|Former President|『その子にちょっと話してみるくらいならできるかも』|"I can try talking to him, I suppose."
+seen01030:260|Kotarou|「お、ぜひお願いします」|"Thank you very much!"
+seen01030:262|Former President|『それっぽい子に連絡回してってもらえばいいんだよね？　それくらいだったら、まあ』|"Those are the kinds of guys you want to get into contact with, right? I'll... see if I can find any others, at least."

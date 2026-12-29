@@ -1,0 +1,300 @@
+seen01108:790|Kotarou|「…吉野かよ」|"...Yoshino, of all people."
+seen01108:791||あいつもなんかやばい過去でも持ってるのか…？|Does he actually have a dangerous past?
+seen01108:792||Ｅ…。|E...
+seen01108:793||わかんね。 / Ｂ、Ｃ、Ｄと続いてＥなのかもしれない。|The letter doesn't make much sense to me.
+seen01108:794||そうすると、Ａは危険度エースクラスってところか？|Perhaps it's nothing more than just following B, C, and D.
+seen01108:795||ひとまずもっと探してみた。|Does that mean that A is the most dangerous?
+seen01108:796||^|I look for more.
+seen01108:798|Kotarou|「お」|"Oh."
+seen01108:799||他クラスの女子に『Ｎ項に属する入院経験』。|A girl in another class has a suspicion of being hospitalized under classification N.
+seen01108:801|Kotarou|「超飛んだし！！！」|"That skipped way too many letters!!"
+seen01108:802||どうもランク分けではなさそうだ。|These don't look like ranks at all, I guess.
+seen01108:804|Kotarou|「こればっかは考えたってわかんねえな」|"I'm just wasting my time trying to figure those out by myself."
+seen01108:805||どっかに各項の解説とかないか？|Maybe they have an explanation somewhere.
+seen01108:806||…探してみるが、解説書とかは一切ない。|I check around, but I can't find anything of that nature.
+seen01108:807||要するにこれは『わかってる人向けの資料』なわけだ。|In other words, these records are aimed at people who already know what's going on.
+seen01108:809|Kotarou|「そうだ、静流は？」|"Right. What about Sizuru?"
+seen01108:810||過去の経歴についてなら、あいつだって似たようなことが書いてあるに違いない。|She, of all people, would no doubt have lots of weird remarks about her past.
+seen01108:812|Kotarou|「俺の次の年度…えーと」|"A year before me..."
+seen01108:813||あった。|Here she is.
+seen01108:816|Kotarou|「なんも記されてない…」|"There's... nothing?"
+seen01108:817||特別な項目は特にない。|Her remarks column is blank.
+seen01108:818||備考欄はもっともポピュラーな記述。『無し』。|Just empty space.
+seen01108:820|Kotarou|「会長様の黒魔術程度じゃ明かせない真実ってところか」|"Perhaps she has a history that not even Prez's black magic can penetrate."
+seen01108:821||…ん。|Hm?
+seen01108:822||経歴をよく見てみると。|I check other stuff on her record.
+seen01108:824|Kotarou|「…あいつ、実家の場所から近くの学校に通ってるはずだよな」|"...Didn't she say she attended an elementary school close by her home?"
+seen01108:825||経歴を見れば、県外の名前も知らないような土地の小学校に通っていたことになっていた。|Her history says she attended some sort of faraway school outside of our prefecture.
+seen01108:827|Kotarou|「………」|"......"
+seen01108:828||経歴詐称っすか。|That record is falsified beyond a shadow of a doubt.
+seen01108:829||見た限りこれ、かなり正式な調査報告のはず。|This looks like a pretty official investigation report.
+seen01108:830||そんなもんまで誤魔化してしまう様なバックが付いてるってわけか…。|In other words, whoever is backing her has enough power to mess with this kind of stuff.
+seen01108:832|Kotarou|「うわー、俺相当やばいヤツ好きになったかもしれん…」|"Whoa... I hope I'm not just some hothead falling for a girl like her without thinking it over."
+seen01108:834|Gil|「んだ？　ヤバいヤクが好き？　牛か？」|"What? Pothead? Is that a pot you wear like a cap?"
+seen01108:836|Kotarou|「ドラッグに行かない辺り、お前は割りと健全だな」|"You know, I'm surprised you didn't make a drug joke. You're pretty innocent, huh?"
+seen01108:837||ヤク＝チベットとかヒマラヤのほうの牛っぽい生物である。|Pot: a round vessel used for purposes such as cooking food.
+seen01108:838||いつか現地に行って食べた後、土産話で『へへ…現地でヤクをたらふくやってきたぜ…』というネタを仕込んでやろうと思っている。|Gil is living proof that empty vessels make the most noise.
+seen01108:840|Gil|「………」|"......"
+seen01108:842|Gil|「げえっ！　そっちで発想するべきだった！！　オレサマのアウトローでアンダーグラウンドなイメージがぁー！！！」|"Gah! That's the joke I should've made!! My underground outlaw image is in danger!!"
+seen01108:843||残念ながらゲームの山を見てときめいてる様なやつはすでに親しみ深い。|Unfortunately, I already know a character that tries too hard to be an outlaw.
+seen01108:845|Kotarou|「あとは、西九条先生か…」|"I should check Ms. Nishikujou, too..."
+seen01108:846||再びファイルを探ってみる。|I begin looking through the files again.
+seen01108:848|Kotarou|「………」|"......"
+seen01108:850|Kotarou|「これか…」|"Here it is..."
+seen01108:851||教師のファイルだ。ぱらぱらとめくってみる。|The teacher file. I flip through a few pages.
+seen01108:853|Kotarou|「ふむふむ…」|"Hm, hm..."
+seen01108:855|Kotarou|「うお…」|"Oh."
+seen01108:856||教頭のところで手が止まる。|I pause on the entry for our vice-principal.
+seen01108:858|Kotarou|「元革なんちゃらの闘士…学生運動の関係でムショ行った事もある…」|"He belonged to an anti-governmental organization as a student... and was sentenced to prison...?"
+seen01108:859||すげえやつが教頭やってるもんだ…。|Wow. Our vice-principal probably isn't someone to mess with.
+seen01108:861|Kotarou|「なんだ、色々キナくせえな…その辺抹消済みっぽい」|"This is suspicious... I feel like some of the record is missing..."
+seen01108:863|Gil|「なんじゃいそりゃあ」|"What?"
+seen01108:865|Kotarou|「いいとこのお坊ちゃんだったんだな。当時もみ消して終わりだったんだろ」|"He comes from a rich family. I bet they managed to erase some of his less favorable history."
+seen01108:867|Kotarou|「…そんなのも掘り返してるって事か」|"...And that's what we're digging up right now."
+seen01108:868||これ、オカ研って立場じゃなかったらある意味じゃスクープかもしれん。|This could be a scoop, though of a different genre than what the ORS normally dabbles in.
+seen01108:870|Kotarou|「で、肝心の西九条先生のがないぞ」|"Wait, I can't find Ms. Nishikujou at all."
+seen01108:871||新任だから別のファイルなのかもしれない。|Maybe they have new teachers in a different file.
+seen01108:873|Gil|「それっぽいのならこっちにもあるぜ」|"There's something like that over here."
+seen01108:874||棚の上のダンボールを引っ張る。|Gil pulls on a cardboard box on top of the shelf.
+seen01108:876|Kotarou|「お、じゃあそっちかも」|"Ah, maybe it's there then."
+seen01108:878|Gil|「…んぐぐぐ…」|"...Nghhh."
+seen01108:879||引っ張ろうとするが、箱はぴくりとも動かない。|He pulls with all of his strength, but the box doesn't budge.
+seen01108:881|Gil|「やばいこれ重い！！」|"This thing is heavy!!"
+seen01108:883|Kotarou|「どれ、手伝ってやる…」|"Lemme see. I'll help you."
+seen01108:884||近くから足場になりそうな椅子を用意し、箱に手を掛ける。|I find a chair to step on and reach out to the box.
+seen01108:886|Kotarou|「んぐっ、重いな…」|"Ngh... This is heavy..."
+seen01108:887||斜めに傾け、少しずつ下へ下ろそうと試みる。|I tilt it diagonally and begin lowering it little by little.
+seen01108:889|Kotarou|「げっ…」|"Gh..."
+seen01108:890||ずる、と落ちかけたところを支える。|My hand slips, but I manage to support the box before it comes crashing down on the floor.
+seen01108:892|Kotarou|「んぎぎぎぎ…これ、おもっ」|"Nggghghg... This is... heavy..."
+seen01108:894|Gil|「はっ」|"Huh?!"
+seen01108:896|Gil|「やべえ！！　ぱにがさっきの女が戻ってくるって！！」|"Damn! Pani just let me know that the woman is coming back!!"
+seen01108:898|Kotarou|「は、はぁ！？」|"S-Seriously?!"
+seen01108:900|Kotarou|「やべえ！　これ元に戻せ！！」|"Oh shit! Help me get it back on the shelf!!"
+seen01108:902|Gil|「んがぁーーっ！！　だがオレの力ではどうしようもない！！」|"Nghhh!! I'm not strong enough to do anything!"
+seen01108:904|Kotarou|「俺一人でも支えるので手一杯なんだよ！　お前のプラスアルファの力が必要だ！！　せーので押し戻すぞ！！」|"I'm using all of my strength just to hold it in place! I need your measly power to make a difference!! I'll count to three, and then we push!!"
+seen01108:906|Gil|「いよっしゃぁーーっ！！」|"OKAY!!"
+seen01108:908|Kotarou|「いくぞぉっ！！　せーのッッ！！！」|"Let's go!! One, two...!!"
+seen01108:909||ぷすー。|*pfffffffffff*
+seen01108:911|Gil|「あ、やべ」|"Whoops."
+seen01108:913|Kotarou|「ふぶすーーーっ！！！」|"Pwbh...!!"
+seen01108:914||ばさささずんがらばっしゃーーん！！！|*clatter* *clatter* *clatter*
+seen01108:915||盛大に落下した…。|Everything falls.
+seen01108:917|Kotarou|「テメエこんなときにわらかすなぁー！！」|"Don't fart at a time like this!!"
+seen01108:919|Gil|「なんだよ！　お前オレのギャグで一回も笑ったことねえだろ！！」|"What is your problem?! You never laughed at my gags before!!"
+seen01108:921|Kotarou|「今回は面白かったよ！　お前の人生最大のギャグになるよ！！」|"This one was funny! I bet it was one of the best gags you've made in your entire life!"
+seen01108:923|Gil|「や、やべえやべえっ！　もう入ってくるぞ！！」|"O-Oh crap, she's coming in!!"
+seen01108:925|Kotarou|「しょうがねえ！　中身ちょっとその辺に移して箱だけでも上に戻せ！！」|"We've got no choice. Hide the papers somewhere while I return the box to its spot, at least!"
+seen01108:926||テーブルの下にファイルを詰め込み、箱を担ぎ上げる。|Gil pushes the files under the table while I heave the box up.
+seen01108:928|Kotarou|「今度は多少軽いな！　行くぞっ！！」|"It's a bit lighter now! Let's go!!"
+seen01108:930|Gil|「合点！！」|"Roger!!"
+seen01108:932|Kotarou|「せーのッッ！！」|"One, two...!!"
+seen01108:933||ぷすー。|*pfffffffffff*
+seen01108:935|Gil|「あ、やべ」|"Whoops."
+seen01108:937|Kotarou|「ぶふすーーーっ！！！」|"Pwbh...!!"
+seen01108:938||ばさささずんがらばっしゃーーん！！！|*clatter* *clatter* *clatter*
+seen01108:941|Akane|「…で、楽しそうね」|"...You seem to be having fun."
+seen01108:943|Kotarou|「ハハハハ…」|"Hahahaha..."
+seen01108:944||結局見つかってしまいましたとさ。|I end up getting discovered.
+seen01108:945||ぎるはファイルの下でのびているようだ…。|Meanwhile, Gil has been buried under the mountain of files.
+seen01108:947|Akane|「何の用？　愉快なことなら私も混ぜていただきたいわ」|"What are you doing here? If it's something fun, then by all means, let me join you."
+seen01108:949|Kotarou|「いや、えーと」|"No, uh..."
+seen01108:950||^|School report
+seen01108:951||内申書 / 探検|Investigation
+seen01108:952||夜這い|Night tryst
+seen01108:954|Kotarou|「…やっぱりその、アレが気になりまして」|"I couldn't get the... uh... that thing we discussed out of my mind."
+seen01108:956|Akane|「内申書？」|"The school report?"
+seen01108:958|Kotarou|「さすが察しがいい」|"You read my mind."
+seen01108:960|Akane|「あぁ…その辺の資料なんかここに残ってないわよ」|"Oh... There's no records like that in here."
+seen01108:962|Kotarou|「なにい」|"What?!"
+seen01108:964|Akane|「ヤバいのはもっと厳重に。ある意味あれはダミー」|"All important files are elsewhere. You could say this place is a dummy for potential moles."
+seen01108:965||…教頭先生とか結構やばい気がするんだが、そんな事もないんだろうか？|...And here I thought the stuff in the vice-principal's file was already pretty bad.
+seen01108:967|Kotarou|「探検」|"Just investigatin'..."
+seen01108:969|Akane|「その探究心で命を落とすがいいわ」|"Your curiosity will cost you your life one day."
+seen01108:971|Kotarou|「ひいっ！　魔法パワー！？」|"Zounds! What sorcery is this?!"
+seen01108:973|Akane|「冒涜者への断罪…堕ちたる智天使の廻る剣の炎」|"Adventurer, know that you are condemned! The blazing blade of the fallen cherub!"
+seen01108:975|Akane|「後悔のうちに焼き尽くされるがいいわ」|"May the flames of your regret consume you!"
+seen01108:977|Kotarou|「………」|"......"
+seen01108:979|Akane|「…なに？」|"...What?"
+seen01108:981|Kotarou|「いや、ヘアスプレーとチャッカマンが手の裾から」|"I couldn't help but spot hairspray and a lighter peeking out of your sleeve."
+seen01108:983|Akane|「断罪ーー！！！！」|"Repent!!!"
+seen01108:985|Kotarou|「ぎゃあぁー！！　髪焼ける！！　ストップ！！」|"Gyaaaaaaah!! My hair is on fire!! Stop!!"
+seen01108:987|Akane|「まあ、そう大げさにすることもないけど…別に大した物は置いてないし」|"Well, no use in overreacting anyway. It's not like there's anything important in this room."
+seen01108:989|Kotarou|「あんた大げさにすることでもないのに人焼こうとするのか！！」|"Almost burning me alive wasn't overreacting in your book, then?!"
+seen01108:991|Akane|「牽制よ」|"I just put on a show to scare you a little."
+seen01108:993|Kotarou|「こええ…魔女様こええ…」|"Ugh... I won't underestimate witches ever again..."
+seen01108:994||…てか、大したものじゃない？|...Wait, did she say there wasn't anything important?
+seen01108:996|Kotarou|「…夜這い」|"...I came to... meet you for our nightly tryst."
+seen01108:998|Akane|「………」|"......"
+seen01108:999||無言でなんかの棒を懐から取り出すと。|Akane silently takes a stick from her chest pocket.
+seen01108:1000||ジャキン！|*bzzzt*
+seen01108:1002|Kotarou|「あ、いや、冗談で…」 / カチ。|"No, uh, I was... kidding..."
+seen01108:1003||バチイッ！！|*bzzzt*
+seen01108:1004||^|*ZAP*
+seen01108:1006|Kotarou|「ぎゃぁーーっ！！！」|"Gyaaaaa...!!"
+seen01108:1007||とっさに回避。|I instinctively dodge the attack.
+seen01108:1009|Akane|「ちっ、はずした」|"Tch. I missed."
+seen01108:1011|Kotarou|「電磁棒（スタンガン）！？」|"A stun gun?!"
+seen01108:1013|Akane|「精霊魔法」|"It's elemental magic."
+seen01108:1015|Kotarou|「雷系魔法とかじゃないだろ！　明らかにカチッとか科学的な音がした！！」|"That's no lightning spell! It has a distinct scientific sound!!"
+seen01108:1017|Akane|「天かける激しき光を司りし精霊よ…」|"Oh, the vigorous spirits of the skies..."
+seen01108:1019|Kotarou|「やってから詠唱すんな！　動力とか精霊じゃなくて電池だろ！！」|"Don't chant after already using it! It's got nothing to do with spirits! It's filled with batteries!!"
+seen01108:1021|Akane|「ち、侵入者…いえ、犯罪者の分際でぐだぐだと…」|"Tch... You talk too much for an invader... or rather, a criminal."
+seen01108:1023|Kotarou|「過剰防衛って知ってますか」|"Have you ever heard of excessive self-defense?"
+seen01108:1025|Akane|「…で、何用？　あなたがそんなくだらない事で、こんな真似をする人間じゃないのは知ってるわ」|"...So, what are you really doing here? I know you're not the kind of person to do this for something that stupid."
+seen01108:1027|Akane|「中津さんラブラブだし」|"Besides, you're being all lovey-dovey with Nakatsu these days."
+seen01108:1029|Kotarou|「あの、大層物分りがいいのは助かるんですが、それにしては今の行動は」|"Um, I really appreciate your understanding, but how do you explain your reaction just now?"
+seen01108:1031|Akane|「冗談」|"I was just playing around with you."
+seen01108:1033|Kotarou|「ヒデエッ！　冗談で後輩ビリビリに痺れさせるんかあんたは！」|"Geez! Were you actually planning to zap an underclassman for a joke?!"
+seen01108:1035|Akane|「平気だったでしょ」|"You're okay, aren't you?"
+seen01108:1037|Kotarou|「まあそうっすけど…」|"Well, that's true, but..."
+seen01108:1039|Akane|「で、お目当てのものはあった？　ここは大したものは置いてないと思うけど」|"Well, did you find what you were really looking for? I don't think I have anything important in this room."
+seen01108:1041|Kotarou|「はい？」|"Excuse me?"
+seen01108:1042||大した物は置いてない…？|She doesn't have anything important here?
+seen01108:1044|Kotarou|「ってーと、ここにあるのは氷山の一角」|"Are you telling me that this place is just the tip of the iceberg?"
+seen01108:1046|Akane|「そうなるわね」|"Perhaps you could say that."
+seen01108:1048|Kotarou|「…なんか教頭先生とか、怪しげな経歴を書いたのがあったけど」|"...There was a file about the vice-principal's messed-up past or whatnot."
+seen01108:1050|Akane|「あぁ」|"Oh."
+seen01108:1051||事も無げにファイルを取り出す。|Akane unceremoniously pulls out the file.
+seen01108:1053|Akane|「別にこんなの調べればすぐにわかる事。これで人を動かす種にも成りはしないわ」|"It only requires a little bit of investigation to find this out. It wouldn't be enough to influence anyone."
+seen01108:1055|Kotarou|「え、そうなの？」|"Huh? Really?"
+seen01108:1057|Akane|「昔はわりと当たり前だったものよ」|"That kind of stuff wasn't too unusual in their days."
+seen01108:1059|Kotarou|「…でも昔ってえらくブッソーだったとか聞いたけど」|"...I did hear that Japan was pretty messed up a while ago."
+seen01108:1061|Akane|「そうね。暴力の肯定はしない」|"Yes. A record of violence is not good, but..."
+seen01108:1063|Akane|「でも社会の変革を若者が求めるのはむしろ健全な活動だわ。例えそれが叩き潰されるだけの運動だったとしてもね」|"...participating in a movement striving for a revolution isn't that damning, even if it fails in the end."
+seen01108:1065|Akane|「大切なのは、そうした活動を起こす活気ある若者が『オトナ』として社会に出る事なのだわ」|"The important part is that the youths that tried to overturn society ended up reforming and joining it as full-fledged members."
+seen01108:1067|Kotarou|「………」|"......"
+seen01108:1069|Akane|「大事よ、シソーを持つって言う事は」|"It's important to show that you have the will to work for a goal."
+seen01108:1071|Kotarou|「シソーは良くてブッソーは良くないんですね」|"So showing your will is good, but not the violence part."
+seen01108:1073|Akane|「繰り返すけど、暴力行為は肯定しない」|"As I said, violence never looks good on your record."
+seen01108:1075|Akane|「何も考えず、何も起こさずに日々を生きていく人間には何も成す事が出来ないわ。そこの肯定」|"But neither does being a brainless fool that wastes their lives without achieving anything."
+seen01108:1077|Kotarou|「…おねーさん難しいこと語りますね」|"...You're starting to sound pretty deep."
+seen01108:1078||しかもなんか見てきたような。|It almost sounds like she witnessed it firsthand.
+seen01108:1080|Akane|「ま、ね。暇だし」|"Well, I've got nothing better to do at the moment."
+seen01108:1082|Akane|「というわけで身内なら閲覧自由」|"Anyway, my associates are free to use this library if they want."
+seen01108:1084|Akane|「ゆすりの種なら、私ならもっと致命的なものを探るわね。参考までに」|"Though I'd look for something more damning if I wanted to blackmail someone."
+seen01108:1086|Kotarou|「会長どんだけ種抱えてるんすか？　てか、やっぱりアレっすか」|"What about you? What are you hiding, Prez? Or is it really THAT?"
+seen01108:1088|Akane|「ええ、アレよ。当然でしょ？　今更可笑しいわね、天王寺瑚太朗」|"Of course it's THAT. What are you saying after all this time, Tennouji Kotarou?"
+seen01108:1089||笑われた…。|I'm being laughed at.
+seen01108:1090||会長は事も無げにファイルを棚に戻した。|Akane returns the file to the shelf.
+seen01108:1092|Akane|「ん」|"Hm?"
+seen01108:1093||足元のファイルの山に気付く。|She finally notices the mountain of files at her feet.
+seen01108:1095|Kotarou|「あ」|"Ah."
+seen01108:1096||やべ、あの辺ぎるが寝てるんじゃ…。|Oh crap. Gil is sleeping under there.
+seen01108:1098|Akane|「………」|"......"
+seen01108:1100|Akane|「これ、片付けてもらえる？」|"Will you clean this up for me?"
+seen01108:1102|Kotarou|「あ、はい。ただいま」|"Ah, yes. Right away."
+seen01108:1103||と、朱音がこっそりなんかを拾い上げる。|Akane covertly picks something up.
+seen01108:1104||やばい、ぎるが捕まった…。|Oh crap... Gil has been captured.
+seen01108:1105||急いで回収…。|I need to retrieve him quickly.
+seen01108:1107|Kotarou|「………」|"......"
+seen01108:1108||…いねえ。|...He's not there.
+seen01108:1110|Akane|「ああ、ところで私のぬいぐるみは見なかった？」|"Oh, by the way. Have you seen my stuffed animal anywhere?"
+seen01108:1112|Kotarou|「はい？　ぬいぐるみ？」|"Excuse me? A stuffed animal?"
+seen01108:1114|Akane|「ええ。ＵＦＯキャッチャーに入ってるより一回り大きいサイズの」|"Yeah. It's a bit bigger than what you'd normally see in UFO catchers."
+seen01108:1116|Kotarou|「…いや、見てないっす」|"...No, I can't say that I have."
+seen01108:1118|Akane|「そ」|"I see."
+seen01108:1119||朱音は机のいつもの席に戻ると、引き出しになんかを仕舞い込んだ。|Akane returns to her usual seat at the desk and stuffs something in her drawer.
+seen01108:1121|Kotarou|（やっべえ、あいつ囚われた…）|(Oh crap, he's been incarcerated.)
+seen01108:1123|Akane|「で、内申書でも見に来たんだったかしら」|"So, was it your school report that you wanted to see?"
+seen01108:1125|Kotarou|「いや、もういいや…」|"Nah, I think I'm good at this point."
+seen01108:1127|Akane|「そう。賢明ね」|"I see. That's a wise decision."
+seen01108:1129|Kotarou|「あ、じゃあ大したもんじゃないなら西九条先生のって見ていい？」|"Oh, right. If it's not a big deal, can I see Ms. Nishikujou's file?"
+seen01108:1130||こうなればもう堂々としてたほうがいいや。|Might as well be more direct if she really doesn't care.
+seen01108:1132|Akane|「いいけど。あの人のなんか普通過ぎて面白くもないわよ」|"Sure, but there's nothing that interesting in her file."
+seen01108:1134|Kotarou|「いいんですいいんです。敵を知り己を知れば百戦危うからずなんです」|"That's fine. You know how they say: if you know your enemy and know yourself, you need not fear the result of a hundred battles."
+seen01108:1136|Akane|「…ま、いいわ」|"...Sure. Whatever you say."
+seen01108:1137||立ち上がり、ファイルのほうへ。|I stand up and walk back to the file shelf.
+seen01108:1139|Gil|「………」|"......"
+seen01108:1140||こそっと引き出しから出てきた。|Gil slowly creeps out of the drawer.
+seen01108:1142|Gil|「………」|"......"
+seen01108:1143||ぱたん、と引き出しを閉め。|He closes it.
+seen01108:1145|Gil|「ぴっ」|"Pff."
+seen01108:1146||あばよ！　とオレに合図を一つ、通気口から飛び出して行った。|He gives me a "so long" sign and flees through the air vent.
+seen01108:1148|Akane|「？」|"...?"
+seen01108:1149||気付かれてる。|Akane totally saw that.
+seen01108:1151|Akane|「今天井のほうで物音がしなかった？」|"Did you hear anything near the ceiling?"
+seen01108:1153|Kotarou|「…さ、さあ」|"...Wh-What?"
+seen01108:1155|Akane|「…通気口…？」|"...What about the air vent?"
+seen01108:1157|Kotarou|「ねずみだったり」|"Don't tell me you've got rats here."
+seen01108:1159|Akane|「天王寺瑚太朗。確認なさい」|"Tennouji Kotarou. Inspect it."
+seen01108:1161|Kotarou|「俺っすか」|"Me?"
+seen01108:1163|Akane|「不法侵入の咎人でしょう」|"I can still present you to the police for trespassing, if you've forgotten."
+seen01108:1165|Kotarou|「怖いんだ」|"Ooh, scary."
+seen01108:1167|Akane|「黙りなさい」|"Shut up."
+seen01108:1168||そもそもここは学校の所有地であるわけだが…。|Besides, this area belongs to the school, not her.
+seen01108:1169||まあ、どうせぎるも出て行っちゃったし、何も無いだろうけど、一応確認。|In any case, Gil is already gone, so I might as well put on a show of checking it.
+seen01108:1171|Kotarou|「何もないっす」|"There's nothing there."
+seen01108:1173|Akane|「そ…何かしら」|"I see. I wonder what that sound was."
+seen01108:1174||注意を逸らしたほうがいいかも…。|(I should probably try to divert her attention.)
+seen01108:1176|Kotarou|「あー、そうそう。もう一ついい？」|"Oh, right. Can I ask something?"
+seen01108:1178|Akane|「何？」|"What is it?"
+seen01108:1180|Kotarou|「あれだ、生徒のファイルなんだけどさ」|"It's about the student files..."
+seen01108:1182|Kotarou|「Ｎ項とかＥ項とかって何さ」|"What do these N or E labels mean?"
+seen01108:1184|Akane|「ああ、あれはお遊びみたいなものよ。それっぽい資料にするための」|"Ah, it's just a little game to make those records look like the real deal."
+seen01108:1186|Kotarou|「へ」|"Oh?"
+seen01108:1188|Akane|「Ｎはノーマル。特に特記すべきではないが、一応特別な事項。入院した人とか、病歴の有ったりする人に対して注意を喚起するためのもの」|"N stands for normal. It's for people who are marked just as a precaution, like for those who've been hospitalized or have a history of unusual illnesses."
+seen01108:1190|Akane|「Ｅは…問題児」|"E stands for potential problematic students."
+seen01108:1192|Kotarou|「エマージェンシーっすか」|"As in Emergency?"
+seen01108:1194|Akane|「そんなもんね」|"I suppose so."
+seen01108:1195||言いながら、がさごそと棚を探る。|Akane runs her hand along the shelf as she talks.
+seen01108:1197|Kotarou|「じゃあ、Ａは」|"Then what about A?"
+seen01108:1199|Akane|「…Ａは、アナザー」|"A stands for... Another."
+seen01108:1201|Akane|「特殊事項」|"It's for special cases."
+seen01108:1203|Kotarou|「………」|"......"
+seen01108:1205|Akane|「なんだかんだで自分のファイル見てるんじゃない」|"So you did look at your own file."
+seen01108:1207|Kotarou|「へ」|"Mm."
+seen01108:1209|Akane|「それ、あなただけだから」|"You're the only one who's marked like that."
+seen01108:1210||西九条先生のファイルを見せてもらった後、俺はそそくさと部室を後にした。|I leave the club room after checking Ms. Nishikujou's file.
+seen01108:1211||当然のように西九条先生に疑えるような記述はなし。これも偽造の可能性がある。|There was nothing suspicious in it. It was most likely falsified, as well.
+seen01108:1212||…でも、そんなことより。|...More importantly, though.
+seen01108:1214|Kotarou|「もしかして、俺の能力ってバレてるんかなぁ…」|"I wonder if they found out about my powers."
+seen01108:1215||複雑な気分だった。|I don't know how to feel.
+seen01108:1218|Voice|「…いいのですか？」|"...Are you certain it is wise?"
+seen01108:1220|Akane|「そうね。出鱈目ばかりを教えたのはちょっとまずかったかしら？」|"Hmm. I suppose it may be bad to keep making things up for him."
+seen01108:1222|Voice|「そうではなく」|"That's not what I meant."
+seen01108:1224|Akane|「…冗談」|"...I'm just kidding."
+seen01108:1226|Akane|「面白いのよ」|"It pleases me..."
+seen01108:1228|Voice|「は？」|"Huh?"
+seen01108:1230|Akane|「…からかうの」|"...to make fun of him."
+seen01108:1232|Voice|「お遊びが過ぎませんように」|"Just make sure your games don't go too far."
+seen01108:1234|Akane|「願っててちょうだい」|"Pray for me."
+seen01108:1236|Akane|「…で、ちょっと頼みがあるんだけど」|"...Oh yes, I have something to ask of you."
+seen01108:1238|Voice|「はい」|"Yes?"
+seen01108:1240|Akane|「…この人、洗いなおして」|"...Look this person over again."
+seen01108:1242|Akane|「徹底的に。おかしな綻びがあれば必ず最後まで解くように」|"And make sure to do a very meticulous job. Don't let a single detail slide."
+seen01108:1244|Voice|「…わかりました」|"...I understand."
+seen01108:1246|Akane|「あと…天王寺瑚太朗の周りに蝿が飛んでるわ。これくらいの」|"Besides that, there seems to be a fly following Tennouji Kotarou. That's all."
+seen01108:1248|Voice|「そちらも気をつけましょう」|"We should be careful of that, as well."
+seen01108:1250|Akane|「そうね、そんな感じ」|"Yes, I would say so."
+seen01108:1252|Voice|「では」|"Well then."
+seen01108:1254|Akane|「…ふう」|"...Phew."
+seen01108:1256|Akane|「…色々と…めんどくさいわね…」|"It's gotten complicated."
+seen01110:3||１１月１０日(水)|Wednesday, November 10th
+seen01110:5||休み時間、知らない女生徒に声をかけられる。|A girl I don't know approaches me during lunch break.
+seen01110:7|Female Sophomore|「天王寺君って君だよね？」|"You're Tennouji, right?"
+seen01110:9|Kotarou|「そうだけど」|"That I am."
+seen01110:11|Female Sophomore|「新聞部の者なんだけど」|"I'm from the Newspaper Club..."
+seen01110:13|Kotarou|「井上さんのお仲間だ」|"A friend of Inoue's, I assume?"
+seen01110:14||女の子の顔は、さっと青ざめた。|The girl's face grows pale.
+seen01110:16|Female Sophomore|「井上、欠席してるの」|"Inoue's absent."
+seen01110:18|Kotarou|「欠席」|"Absent?"
+seen01110:19||何日か前、取材で森に行くと言っていた。|I recall she told me she was going to the forest a few days ago.
+seen01110:20||どうなったのだろう、結果はまだ聞いていない。|I wonder how that ended up. I haven't heard from her since.
+seen01110:22|Kotarou|「ふーん、風邪かなんか？」|"Is that so? Did she catch a cold or something?"
+seen01110:23||なぜそれを俺に報告する、と思いつつリターン。|I answer half-heartedly, wondering why she's going out of her way to report that to me.
+seen01110:25|Female Sophomore|「天王寺君、井上と仲良かったんだよね？」|"You were friends with her, right?"
+seen01110:27|Kotarou|「待てや」|"Hold it."
+seen01110:29|Female Sophomore|「…え？」|"...Eh?"
+seen01110:31|Kotarou|「仲…良かった…どっからそういう話に？」|"Friends? Where'd you hear that?"
+seen01110:33|Female Sophomore|「井上がそう言ってて…天王寺ってのになつかれたーって」|"From Inoue... She kept saying how this Tennouji person had gotten attached to her."
+seen01110:35|Female Sophomore|「顔は６０点くらいの男子だけど…」|"A guy with a 6/10 face, but..."
+seen01110:37|Female Sophomore|「井上が将来発行する予定の、真実を分配する誇り高きペーパーメディア『ディストリビューター』の同志としてはまずまずだって」|"...that you were pretty okay as a comrade for her exalted future journal of truth, 'Distributor'."
+seen01110:39|Kotarou|「ギリギリの点数だ！」|"That's barely a passing grade!"
+seen01110:40||俺はギリメンだったのかよ…|Do I really have that average of a face...?
+seen01110:41||井上…そのうち精神的にシメてやる…|Hmph. One day, I'll exact my mental revenge for all of her transgressions against me.
+seen01110:43|Kotarou|「だいたい何よ、その雑誌…俺関わらないよそんなヘンなの」|"What's up with that journal anyway? I don't want anything to do with a weird paper like that."
+seen01110:45|Female Sophomore|「………」|"......"
+seen01110:47|Kotarou|「とにかく井上とは知り合いだったよ、でもなついてたってのは、ちょっと誤解あるかな」|"Anyway, I'd agree that she's an acquaintance of mine, but that part about being attached to her is probably some misunderstanding, okay?"
+seen01110:49|Kotarou|「だからその話、君らの新聞に掲載しないでよ。俺のファンが悲しむから、ＨＡＨＡＨＡ」|"As such, I'd appreciate if you didn't publish that information. I'd hate to disappoint my fans, hahaha!"
+seen01110:50||女の子は泣きそうな顔をした。|The girl looks like she's about to cry.

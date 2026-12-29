@@ -1,0 +1,300 @@
+seen02000:9092||あいつの苦しみは、じゅうぶんにギブアップを許すはずだ。|The pain she's going through definitely makes giving up an option.
+seen02000:9093||すんと鼻をすすり、それっきり小鳥は独白することはなかった。|Despite sniffling a few times, Kotori doesn't grace me with any further monologues.
+seen02000:9094||昼近くになって、小鳥が戻ってきた。|Kotori returns in the early afternoon.
+seen02000:9096|Kotori|「休憩たーいむ」|"Break time!"
+seen02000:9098|Kotarou|「おつかれさんです」|"Good work."
+seen02000:9100|Kotori|「チョコレートあまってる？」|"Do we still have chocolate?"
+seen02000:9102|Kotarou|「ああ、まだちょっとだけ。全部食べていいから」|"Yeah, just a little... You can have it all, if you want."
+seen02000:9103||最後のひとかけらだ。|It's the last piece.
+seen02000:9104||銀紙に包んだまま保存してある。|I've been keeping it saved in the foil.
+seen02000:9106|Kotori|「ありがと。もらう」|"Thanks. I'll take it, then."
+seen02000:9107||と言いつつ、口にもせずにぼんやりと放心している。|But despite her words, she just melancholically stares at it instead of putting it in her mouth.
+seen02000:9109|Kotarou|「昼飯を先にするかね」|"Maybe we should eat lunch first."
+seen02000:9111|Kotori|「…」|"......"
+seen02000:9113|Kotarou|「小鳥、昼飯どうする？」|"Kotori, what would you like for lunch?"
+seen02000:9115|Kotori|「ん？　うーん…」|"Hm? Hmmm..."
+seen02000:9117|Kotarou|「何食いたい？」|"What would you like?"
+seen02000:9119|Kotori|「ケーキ定食」|"A cake set."
+seen02000:9121|Kotarou|「スイーツ新世紀の幕開けだぜ」|"And thus, the curtains rise on a new age of sugar."
+seen02000:9123|Kotarou|「最高級黒毛和牛で作るケーキ定食をごちそうしてやるよ」|"I'll treat you to a cake set made from the highest-grade Japanese black beef."
+seen02000:9125|Kotori|「うん、作って。作れるものなら」|"Okay. Do it, if you can."
+seen02000:9127|Kotarou|「チョコって牛の血に砂糖混ぜて作ってんだからな」|"Chocolate is made from mixing cattle blood with sugar anyway."
+seen02000:9129|Kotori|「あはは、うっそだー」|"Ahaha, that's not true!"
+seen02000:9130||俺たちは顔を合わせて笑った。|We exchange looks and chuckle.
+seen02000:9132|Kotori|「茶しばこうか」|"Let's have some tea."
+seen02000:9134|Kotarou|「いいね」|"That sounds great."
+seen02000:9136|Kotori|「あ、緑茶パックひとつしかないや」|"Ah, I only have one bag of green tea left."
+seen02000:9138|Kotori|「おゆずりする」|"You can have it."
+seen02000:9140|Kotarou|「いや、頑張れば二杯分だぞ」|"Nah, we can make enough for two if we try."
+seen02000:9142|Kotori|「…頑張っちゃう？」|"...You want to?"
+seen02000:9143||最後の緑茶パックは、二杯の薄茶となった。|The last green tea bag turns into two cups of weak tea.
+seen02000:9145|Kotori|「うすい」|"It's weak."
+seen02000:9147|Kotarou|「うすい」|"Yeah."
+seen02000:9148||それでも美味いと思えたのは、ふたりで同じものを飲んでいるからだ。|But it still tastes good since we're drinking it together.
+seen02000:9150|Kotori|「…お祭り、見に行きたいね」|"...I'd like to go see the festival."
+seen02000:9151||……へたくそな切り出し方だった。|That's an awful way to start a conversation.
+seen02000:9152||小鳥のさきの発言と、今の提案。|Kotori's earlier statement, and her current proposal...
+seen02000:9153||意味するところはひとつだろう。|They both add up to one thing.
+seen02000:9155|Kotarou|「いいね。今かなり盛り上がってるんじゃない？」|"Yeah, now's the time when everyone must be having the most fun."
+seen02000:9157|Kotori|「うん。楽しいと思う」|"Mm. I think so, too."
+seen02000:9159|Kotori|「約束してた取材には間に合わないかもしんないけど」|"It might already be too late for your article, but..."
+seen02000:9161|Kotarou|「いいって、楽しけりゃ」|"I don't care as long as it's fun."
+seen02000:9163|Kotori|「じゃあ、行っちゃう？」|"Wanna go, then?"
+seen02000:9165|Kotarou|「行っちゃおうぜ！」|"Yeah!"
+seen02000:9167|Kotori|「行っちまうかーっ」|"Might as well!"
+seen02000:9168||無意味な会話でぐっとテンションを弾けさせようとした時、森が揺れた。|The forest trembles while we're trying to lift our spirits with pointless conversation.
+seen02000:9170|Kotori|「！」|"...!"
+seen02000:9172|Kotarou|「…なんだ今の？」|"...What was that?"
+seen02000:9173||地震とは違う。|That wasn't an earthquake.
+seen02000:9174||巨大なものが暴れているような…。|It's like something huge is rampaging...
+seen02000:9176|Kotori|「…争ってる」|"...They're fighting."
+seen02000:9177||夢から醒めたような顔で、小鳥は視線を頭上に持ちあげた。|Kotori looks up with an expression as if she's woken from a dream.
+seen02000:9178||結界においても、空だけは開けている。|Our barrier has a hole facing the sky.
+seen02000:9179||そこを鋭くよぎる小さな影。|A small shadow whisks above us.
+seen02000:9180||鳥の速度ではない。|That's not the kind of speed a bird can maintain.
+seen02000:9181||魔物の一体だろう。|Was it one of the beasts?
+seen02000:9183|Kotarou|「今の見つかったと思うか？」|"Do you think it noticed us?"
+seen02000:9185|Kotori|「ううん、上からでもここは見つからない」|"No, you can't see us from above, either."
+seen02000:9187|Kotori|「なんだろう…どういう状況になってるんだろう…」|"But... I wonder what's happening over there..."
+seen02000:9188||がじっと指を噛む。|Kotori bites her finger.
+seen02000:9189||最近できた癖だ。|It's a habit she developed recently.
+seen02000:9190||原因はストレス、だと思われる。|I'm sure it's stress-related.
+seen02000:9192|Kotori|「…偵察、出さなきゃ」|"...I should send out a scout."
+seen02000:9194|Kotarou|「見つかるんじゃないのか？」|"You sure it won't attract any attention?"
+seen02000:9196|Kotori|「このままじゃ把握できないままだもん」|"We won't know what's happening otherwise."
+seen02000:9198|Kotori|「あれ、小競り合いじゃない気がするの」|"That doesn't sound like just an average skirmish."
+seen02000:9200|Kotori|「…ねえ、〈鍵〉は？」|"...Um, where's the Key?"
+seen02000:9202|Kotarou|「え？」|"Huh?"
+seen02000:9203||そういえばいない。|Now that she mentions it, it's not anywhere in sight.
+seen02000:9204||だが工房は広く、隠れる場所も多い。|But the workshop is large, so there's a ton of places to hide.
+seen02000:9206|Kotarou|「そこらにいないか？」|"It must be around somewhere, right?"
+seen02000:9208|Kotori|「ちびっ」|"Chibi!"
+seen02000:9210|Chibimoth|「もすっ」|"Moth!"
+seen02000:9212|Kotori|「〈鍵〉さがして！」|"Look for the Key!"
+seen02000:9213||すっとんできたちびもすは、同じ勢いでＵターン。|Chibimoth was charging at us, but it makes a U-turn without wasting any momentum.
+seen02000:9215|Kotarou|「…悪い、俺の不行き届き」|"...I'm sorry. It's my responsibility."
+seen02000:9217|Kotori|「そういうんじゃない気がする…これ…」|"No... I feel like this is different..."
+seen02000:9219|Kotori|「瑚太朗君、自分で掘り起こした結界の位置ってわかる？　覚えてる？」|"Kotarou, do you remember the locations of the barrier slabs you dug up?"
+seen02000:9221|Kotarou|「あ、ああ…板っきれのあった場所な」|"Y-Yeah... If you mean the wooden carvings buried in the ground, anyway."
+seen02000:9223|Kotori|「確認したいの。あたし時計回り。瑚太朗君は反対から。いい？」|"I want to confirm if they're okay. I'll go clockwise, and you go in the opposite direction, okay?"
+seen02000:9225|Kotarou|「わかった」|"Roger."
+seen02000:9226||地面に設置された動物盤をチェックしていく。|I walk, confirming the state of the animal carvings in the ground.
+seen02000:9228|Kotarou|「クマＯＫ」|"The bear looks fine."
+seen02000:9230|Kotarou|「ライオンＯＫ」|"Lion's looking good."
+seen02000:9232|Kotarou|「イヌよし」|"No problem with the dog."
+seen02000:9234|Kotarou|「キツネ…」|"Fox..."
+seen02000:9235||四枚目のキツネが割れていた。|The fourth one, the fox, has been shattered.
+seen02000:9236||さらに確認を進めると、ネコも無惨に裂けていた。|As I continue further, I also find the cat's carving shattered, as well.
+seen02000:9237||合流地点で報告する。|I report my findings the moment I spot Kotori walking from the opposite direction.
+seen02000:9239|Kotarou|「２枚割れてたぞ！　キツネとネコ！」|"Two of your carvings are shattered! The fox and the cat!"
+seen02000:9241|Kotori|「わあっ」|"Wah!"
+seen02000:9242||血相を変えて作業場に走る。|Growing pale, Kotori rushes in the direction of her working area.
+seen02000:9245|Kotori|「ネコは予備がある…けどキツネがない」|"I have a spare for the cat, but... not for the fox."
+seen02000:9247|Kotarou|「ってことは？」|"What does that mean?"
+seen02000:9249|Kotori|「結界、破けちゃった」|"Our barrier has been breached."
+seen02000:9250||式神と同様、負荷がかかると破損するのか。|Apparently, these shatter in response to stress, just like the shikigami.
+seen02000:9252|Kotarou|「予備もない、と。作るのにかかる時間は？」|"If you don't have a spare, then... how long will it take to make another one?"
+seen02000:9254|Kotori|「１時間くらい…でも特別な材料がいる」|"About one hour... but I need some special materials that I don't have."
+seen02000:9256|Kotarou|「材料って？」|"What materials?"
+seen02000:9258|Kotori|「特殊な、神通力を吸収しやすい樹木が…けど…ないの…」|"You need special wood that's good at absorbing magical energy, but... I don't have any..."
+seen02000:9260|Kotori|「捜してたけど…見つからなかったの…」|"I looked for some, but couldn't find any..."
+seen02000:9261||小鳥がへたりこむ。|Kotori sinks to the ground.
+seen02000:9263|Kotarou|「応急処置でできることは？」|"Is there anything else we can do to patch it up?"
+seen02000:9265|Kotori|「とりあえずこのネコまぜて、等間隔で並べ直せば…」|"Maybe we can swap the cat and then shorten the distance between the rest..."
+seen02000:9266||一周配置しなおしか。|We have to change the position of all of them?
+seen02000:9267||それはきついな。|That's... pretty bad.
+seen02000:9268||最短でも２０分かそこら…。|It'll take at least twenty minutes no matter how much we hurry.
+seen02000:9269||敵がうようよ動いている中では危険な行為。|And we have enemies wandering the area at this very moment.
+seen02000:9271|Kotarou|「…でもやろう。時間がない」|"...Let's do it. We don't have time to waste."
+seen02000:9273|Kotori|「すぐ見つかる…逃げた方が…」|"They'll find us right away... Maybe we should just run..."
+seen02000:9275|Kotarou|「まだ見つかってないだろ。それに守りもあるんじゃないか？」|"They haven't found us yet, and you've got other defenses, don't you?"
+seen02000:9277|Kotarou|「完全に見つかってから逃げればいい。今は対処だ」|"We can run when it actually happens. For now, we should just deal with the situation at hand."
+seen02000:9279|Kotarou|「さあ、結界張り直そうぜ！」|"C'mon, we've got to patch up your barrier!"
+seen02000:9281|Kotori|「…ひとつ足りないと…すぐまた負荷で壊れちゃうよ」|"...There'll be too much stress on the slabs with one missing. The others will shatter sooner or later."
+seen02000:9282||足りない盤。閃く。|I suddenly have an idea.
+seen02000:9284|Kotarou|「俺にくれたマンモスは？　あれは使えないの？」|"What about the mammoth that you gave me? Can't you use it?"
+seen02000:9286|Kotori|「今あるの？」|"You have it with you?"
+seen02000:9288|Kotarou|「肌身離さず持ってたよ！」|"I've been carrying it around constantly!"
+seen02000:9289||胸元から取り出す。|I pull it out of my chest pocket.
+seen02000:9290||少し焦げているが、割れてはいない。|It has some burns, but it hasn't cracked or anything.
+seen02000:9291||小鳥の目に、みるみる生気が戻る。|Life slowly returns to Kotori's eyes.
+seen02000:9294|Kotori|「キツネの位置に埋めてきて！　向きに注意して、プラスの側が外に向くように！」|"Bury it where the fox used to be! And be careful about the direction. The plus side must face outwards!"
+seen02000:9296|Kotarou|「プラス？　どっち？」|"...Which one is the plus side?"
+seen02000:9298|Kotori|「小さくプラスとマイナスって書いてある」|"It should have small marks on both sides."
+seen02000:9300|Kotarou|「…あ、マジだ。電池かよ。わかった！」|"...Ah. It does. You sure this isn't a battery? Anyway, I got it!"
+seen02000:9301||ダッシュで埋めに行った。|I dash away to bury it.
+seen02000:9304|Kotori|「…みなぎってきた」|"...I feel alive again."
+seen02000:9306|Kotori|「処置は成功したみたい」|"I think it worked."
+seen02000:9307||結界が成立したことを確認すると、小鳥は落ち着きを取り戻した。|Kotori calms down once she confirms the barrier is back up.
+seen02000:9309|Kotori|「…結界といっても無敵じゃないから、負荷がかかりすぎると綻びちゃう」|"...The barrier isn't exactly invincible, so it can break if there's too much stress."
+seen02000:9311|Kotori|「予備は本当ならもっと用意するものなんだけど、あたしはサボってたから定数プラス３枚しか用意できてなかったの」|"I should have prepared more spares, but I only made three of each since I was skimping on my duties for so long..."
+seen02000:9313|Kotori|「…特殊な素材がいるから、こういうの」|"...They need special materials."
+seen02000:9315|Kotarou|「マンモス持ってきといてよかったよ。ちょい焦げてたけど」|"I'm really glad I brought that mammoth with me. It was kind of burnt, though."
+seen02000:9317|Kotarou|「これでどんくらいもつ？」|"How long do you think it'll last?"
+seen02000:9319|Kotori|「わからない…強い魔物なりが外から結界に何度も触れてたら、すぐにどっか壊れちゃうと思う」|"I don't know... Any one of the slabs can shatter if a particularly strong familiar tries to pass through a couple of times."
+seen02000:9321|Kotarou|「…やばいな」|"...That doesn't sound good."
+seen02000:9323|Kotarou|「材料ってこの森の中にあるもので賄えるのか？」|"Do these materials grow in the forest?"
+seen02000:9325|Kotori|「もう全部採り尽くしたかも」|"I think I already picked them all."
+seen02000:9327|Kotori|「でもわかんない。もっとちゃんと探せば、へろっと見つかることもあるかもだし」|"But I'm not sure. I haven't checked the entire forest."
+seen02000:9329|Kotori|「…本当ならもっと時間をかけて探すべきものなんだ」|"If only I spent more time on it..."
+seen02000:9331|Kotarou|「学生にそんなのできないだろ。仕方ないことだ」|"There's a limit to what a student can do. It's not your fault."
+seen02000:9332||ドルイドって、どんだけ犠牲を強いる仕事なんだよ。 / 人生の全てを要求するとでも言うのか？|Just how much of your life do you need to sacrifice to be a druid?
+seen02000:9333||確かに昔だったらドルイドになれば、時の権力者にだってなれたろう。|All of it?
+seen02000:9334||^|In the past, the role might have come with a lot of power and prestige, but...
+seen02000:9335||けど今となっては、虚しいことでしかない。|In the modern age, it's nothing but an empty title.
+seen02000:9336||ちびもすが戻ってきた。|Chibimoth returns.
+seen02000:9338|Kotori|「…〈鍵〉、いないみたい」|"...The Key isn't here."
+seen02000:9339||ちびもすに触れた小鳥が、蓄積情報を読み取って告げた。|Kotori relays her findings after touching the little mammoth.
+seen02000:9341|Kotarou|「いないってのは？」|"What... do you mean?"
+seen02000:9343|Kotori|「たぶん結界が破けた隙に、外に…」|"I think it slipped outside when the barrier was breached..."
+seen02000:9344||へたり、と小鳥は地面にしゃがみこんだ。|Kotori slides down to the ground.
+seen02000:9345||心を支えていた最後の糸が、切れたかのように。|The last thread that was holding her together finally snapped.
+seen02000:9347|Kotarou|「おい？」|"Hey?"
+seen02000:9349|Kotori|「…終わったかな」|"...I wonder if it's already over."
+seen02000:9351|Kotarou|「何が」|"What's over?"
+seen02000:9353|Kotori|「ぜんぶ」|"Everything."
+seen02000:9354||他人事のように言う。|She replies as though she doesn't have anything to do with it.
+seen02000:9356|Kotori|「…任せちゃおうかな」|"...Maybe I should just leave it to them."
+seen02000:9358|Kotarou|「任せる？」|"Leave what?"
+seen02000:9360|Kotori|「〈鍵〉のこと。その筋の人達に」|"The Key. To the people that know what they're doing."
+seen02000:9362|Kotarou|「…」|"......"
+seen02000:9364|Kotarou|「そうならないように守ってきたんじゃないのか？」|"Weren't you protecting it precisely so that wouldn't happen?"
+seen02000:9366|Kotarou|「ドルイドの役目だって」|"You said that was the druids' role."
+seen02000:9368|Kotori|「ドルイドだって、人間が勝手に〈鍵〉を崇拝して、それではじまったことだよ」|"The druids only came into being because some random people decided to worship the Key."
+seen02000:9370|Kotori|「別に神様からそうしろって命じられたわけじゃない」|"I wasn't entrusted with this role by God or anything."
+seen02000:9372|Kotarou|「でも〈鍵〉って狙われてるんだろ？　殺されるって話が」|"But... I thought people were after it. That it might get killed."
+seen02000:9374|Kotori|「殺されるというか…」|"Rather than its life..."
+seen02000:9376|Kotori|「救済を、止めるか実行させるか…」|"People care about either letting her initiate Salvation or not..."
+seen02000:9378|Kotori|「その争いが、今まで〈鍵〉があらわれるたびに起きてきたんだよ」|"These battles keep occurring whenever the Key appears."
+seen02000:9380|Kotarou|「…救済というのは？」|"...What is this Salvation, exactly?"
+seen02000:9382|Kotori|「救済っていうのは…」|"That's..."
+seen02000:9384|Kotori|「社会に大きな影響を及ぼすもの」|"...something that'll irrevocably affect our society."
+seen02000:9386|Kotori|「激変」|"It'll change everything."
+seen02000:9388|Kotori|「昔、ひとはひとつの土地に集まって暮らしていた」|"In the past, people all used to live together."
+seen02000:9390|Kotori|「そしてしばらくは栄えたんだけど、同じ場所にとどまって、木を伐採して動物を狩り尽くしてしまったって」|"And they prospered for a while, but after staying in the same place, they cut down all the forests and hunted all of the animals."
+seen02000:9392|Kotori|「そういう時代にも、その時代なりの〈鍵〉があらわれて…そして」|"At times like that... the Key appeared too, and..."
+seen02000:9394|Kotori|「人々は世界中に広がっていったんだって」|"...dispersed humans all across the globe."
+seen02000:9396|Kotori|「救済の内容については禁忌…伝えてはいけないこと」|"The exact details of Salvation are forbidden knowledge. Something never to be shared."
+seen02000:9398|Kotori|「宿り木の記録にも、そのことについては残されていないの」|"Not even the epiphyte I touched contained the information."
+seen02000:9400|Kotori|「想像することくらいしかできないの」|"I can only make educated guesses..."
+seen02000:9402|Kotarou|「激変…」|"A change..."
+seen02000:9403||たとえ救済がどのようなものであっても、世界中に人が住む現代社会では、大きな影響を与えてしまう。|No matter what it might be, it's sure to have a great effect on our global society.
+seen02000:9405|Kotarou|「思ってたんだけど、〈鍵〉って環境破壊を視察に来てるのかな？」|"I was wondering, but do you think the Key was sent here to check the state of our environment?"
+seen02000:9407|Kotori|「…かもねぇ」|"...Maybe."
+seen02000:9408||チェルノブイリの話を思い出す。|I remember the story of Chernobyl.
+seen02000:9409||原発事故の後、人間が土地を離れた途端、自然は再生をはじめたという。|Apparently, nature started prospering there as soon as humans abandoned the area after the nuclear disaster.
+seen02000:9410||人が散れば。いなくなれば。|If humans disappear...
+seen02000:9411||環境は回復する。|...the environment recovers.
+seen02000:9412||〈鍵〉。大地の意思。大地の目であり、鼻であり、指先であり…。|The Key is the planet's eyes, nose, and limbs... Its very will.
+seen02000:9414|Kotarou|「でも風祭はエコシティだぜ？」|"But Kazamatsuri's an ecological city, isn't it?"
+seen02000:9416|Kotori|「うん」|"Yeah."
+seen02000:9417||小鳥はさっきやったチョコを、幼子のような手つきで囓っていた。|Kotori is munching on the last remaining chocolate with unsteady hands like those of a small child.
+seen02000:9418||不安になる。|I grow anxious.
+seen02000:9420|Kotarou|「だから〈鍵〉は安心できるはずだ。人間頑張ってるじゃんって」|"Then the Key should be happy. Humans are doing the right thing."
+seen02000:9422|Kotori|「………」|"......"
+seen02000:9424|Kotarou|「収穫祭だってそうだろ？　環境問題に対する最新研究のお披露目の場だ」|"I mean, what about the Harvest Festival? It's where we announce new discoveries about environmental preservation."
+seen02000:9426|Kotarou|「市内の大学や研究者、企業…みんなで頑張って、新しい技術をよそに提供したりして世界に貢献してる」|"The universities, scientists, and even the corporations of this city are doing their best to develop new technology and provide it to the world."
+seen02000:9428|Kotarou|「〈鍵〉だって救済は必要ないって思うはずだ」|"The Key must think this Salvation is unnecessary at this point, too."
+seen02000:9430|Kotori|「………」|"......"
+seen02000:9431||話を聞いているのかいないのか。|I can't tell if she's even listening to me.
+seen02000:9432||小鳥はチョコのかけらを噛み砕いている。|Kotori continues to munch on the chocolate.
+seen02000:9434|Kotarou|「政府の人間…まあ実際はどういう連中か知らないけど。その激変を回避するために人を送りこんできてんじゃないのか？」|"I imagine the government sent its people... whoever or whatever they are... to stop the possibility of this unwanted change."
+seen02000:9436|Kotori|「………」|"......"
+seen02000:9438|Kotarou|「〈鍵〉が殺されるって、つまりそういうことで…」|"That's basically what killing the Key means."
+seen02000:9439||ある種の口封じだ。|In a way, it's just like silencing someone to protect a state secret.
+seen02000:9440||万が一にも救済が起こらないようするため、使者を殺害する。|They kill the messenger to make sure this Salvation has no chance of occurring.
+seen02000:9441||誰だって、暮らしを掻き乱されたくはない。|No one wants to have their lives suddenly turned upside down.
+seen02000:9442||現代はそういう時代だ。|That's just the kind of age we're living in right now.
+seen02000:9443||地球に〈鍵〉はもう必要ない。|The planet has no practical use for the Key anymore.
+seen02000:9444||人は英知で、問題を乗りこえていくに違いない。|Humans are intelligent enough to solve their problems themselves.
+seen02000:9445||〈鍵〉はだから、使者としてではなく、ひとりの人として生きることだってできる。|In which case, the Key could just choose to live as another person, too, instead of obsessing over its obsolete role.
+seen02000:9446||俺たちの行動次第で。|And it all depends on us.
+seen02000:9448|Kotarou|「小鳥…」|"Kotori..."
+seen02000:9450|Kotarou|「疲れたのはわかるし、俺はいつだっておまえの味方だ」|"I know you're tired, and I'll remain on your side no matter what."
+seen02000:9452|Kotarou|「でも、このタイミングで平気か？」|"But... do you think this is the right time?"
+seen02000:9454|Kotori|「タイミングって？」|"The right time for what?"
+seen02000:9456|Kotarou|「ギブのタイミング」|"For giving up."
+seen02000:9458|Kotori|「………」|"......"
+seen02000:9459||瞳が潤む。|Her eyes moisten.
+seen02000:9460||逡巡が夢幻のように浮かんでは消える、小さなふたつの水面。|Two small drops of water appear and promptly evaporate like phantasms.
+seen02000:9462|Kotarou|「やめるか？　それとも、もう少し続けるか？」|"You wanna stop now? Or do you want to try for just a little bit longer?"
+seen02000:9464|Kotori|「続ける…どうやって？」|"What do you mean, try? What is there for me to do at this point?"
+seen02000:9466|Kotarou|「〈鍵〉は大多数の目には見えない。これってアドバンテージだろ？」|"The Key can't be seen by most people. That's one of its main advantages, isn't it?"
+seen02000:9467||小鳥は首を振る。|Kotori shakes her head.
+seen02000:9469|Kotori|「〈鍵〉とはいえ魔物には検知できるよ」|"The beasts―familiars―can sense it."
+seen02000:9471|Kotarou|「…引いては魔物使い連中にもわかるわけか」|"...But the summoners can't."
+seen02000:9473|Kotori|「そう」|"I suppose so."
+seen02000:9474||〈鍵〉はそれほどの存在だってことだ。|That's the extent of the Key's concealment.
+seen02000:9475||絶望が重くのしかかってくる。|Despair weighs heavily on our shoulders.
+seen02000:9476||小鳥の諦念は非難できない。|I can't blame Kotori for wanting to give up.
+seen02000:9478|Kotarou|「…おまえは頑張った。いつでもギブしていい」|"...You did your best. You can give up whenever you want."
+seen02000:9480|Kotarou|「でもそういうスタンスなら、いくらか気楽にやれないか？」|"But... once you know that, doesn't it feel like you can push for just a little bit longer?"
+seen02000:9482|Kotori|「…続けろってこと？」|"...You want me to keep this up?"
+seen02000:9484|Kotarou|「いいや、命じろよ」|"No, I want you to order me."
+seen02000:9485||ぱちくり、と疑問に瞳がまばたく。|Kotori gives me a puzzled look.
+seen02000:9487|Kotarou|「俺に命じろ。行ってこいって」|"Order me to go."
+seen02000:9489|Kotori|「どうして瑚太朗君がそんなに頑張るの？」|"Why are you trying so hard?"
+seen02000:9491|Kotori|「瑚太朗君には、本来関係ないんだよ？」|"You're not even a part of this."
+seen02000:9493|Kotarou|「知らなかったのか？」|"Didn't you know?"
+seen02000:9495|Kotarou|「俺が、おまえの言うことは何だって聞いてやりたいって思ってるからだ」|"There's nothing I wouldn't do for you."
+seen02000:9496||小鳥が目を見張る。|Kotori's eyes grow wide.
+seen02000:9498|Kotarou|「おまえの望みをかなえてやる。一言、オーダーをくれればな」|"I'll grant every wish you want. You just have to ask."
+seen02000:9500|Kotori|「………」|"......"
+seen02000:9502|Kotori|「…はは」|"...Haha."
+seen02000:9504|Kotori|「ははは」|"Hahaha."
+seen02000:9506|Kotori|「あはははは…」|"Ahahahaha..."
+seen02000:9508|Kotori|「…ひぃん」|"...Khh."
+seen02000:9509||笑い声は途中からひしゃげて、しゃくり泣きに変わる。|Kotori's laugh almost seamlessly turns into sobbing.
+seen02000:9511|Kotarou|「…小鳥？」|"...Kotori?"
+seen02000:9512||感動して泣いているのではない。|It doesn't look like she's crying because she's moved by my words.
+seen02000:9513||心の底から、悲嘆しているのだった。|There's deep grief in her voice.
+seen02000:9514||その理由が俺にはわからない。|I don't understand.
+seen02000:9516|Kotarou|「どうして泣くんだよ…」|"Why are you crying...?"
+seen02000:9518|Kotarou|「小鳥だって、〈鍵〉を見捨てたくはないだろう？」|"You don't want to abandon the Key either, do you?"
+seen02000:9520|Kotarou|「寝覚めが悪いじゃないか」|"I mean, knowing we didn't do anything to save her life will make us feel guilty for the rest of our lives."
+seen02000:9522|Kotarou|「救えるものなら、救ってやりたいんだろ？」|"If there's a chance, we should at least try to see what we can do, right?"
+seen02000:9524|Kotarou|「…もしどうにもならないことだとしても…」|"...Even if it doesn't work out."
+seen02000:9526|Kotarou|「最後まで、全力でいればいい」|"At least we'll know we did everything we could."
+seen02000:9528|Kotarou|「悲しみも後悔も尽きないだろうけど」|"Not like that'll make all the sorrow and regrets go away, but..."
+seen02000:9530|Kotarou|「手を尽くせば、いつかは癒されるはずだ」|"I'm sure it'll make them a lot easier to accept in the long run."
+seen02000:9532|Kotarou|「待ってろ」|"I'll be back."
+seen02000:9533||小鳥に背を向ける。|I turn around.
+seen02000:9534||こんな結末は、後悔を残すだけだ。|This kind of end will leave nothing but regrets.
+seen02000:9535||小鳥の笑顔は、永遠に曇ったままになる。|Kotori's smile will remain clouded forever.
+seen02000:9536||森にはおそろしい魔物がいる。|There are terrifying monsters roaming the forest.
+seen02000:9537||とんでもない戦闘技能者たちもいる。|And combat professionals on some unimaginable level, too.
+seen02000:9538||俺には力がない。|Meanwhile, I don't possess that much strength.
+seen02000:9539||一般人に毛が生えた程度の力しか。|I'm only slightly better than a complete amateur.
+seen02000:9540||でも、行くんだ。|But... I'll go.
+seen02000:9541||結界に向かう。|I head towards the barrier.
+seen02000:9542||境界線に近づくにつれ、強い圧力を感じた。|I feel intense pressure the closer I get to it.
+seen02000:9543||結界の存在を認識している俺でさえ、避けたいと感じた。|It makes me feel like turning back despite being aware of its effect.
+seen02000:9544||棒きれを拾って、設置した板きれを逆位置にする。|I pick up a twig and turn one of the slabs buried in the ground in the opposite direction.
+seen02000:9545||ふっとプレッシャーは消える。結界が開いた。|The pressure disappears. The barrier opens.
+seen02000:9548|Kotori|「待って！」|"Wait!"
+seen02000:9550|Kotarou|「小鳥、結界の張り直し、忘れるなよ」|"Kotori, don't forget to close the barrier after I leave."
+seen02000:9552|Kotori|「どうして！？」|"Why?!"
+seen02000:9553||わかりきったことを訊いてくる。|What kind of senseless question is that?
+seen02000:9555|Kotarou|「知らなかったのか？」|"Didn't you know?"
+seen02000:9557|Kotarou|「好きな女のためなら、男子はけっこう頑張れちゃうんだよ」|"Men can do pretty much anything for the woman they love."
+seen02000:9558||ひく、と息を呑む小鳥を後にして、俺は走り出した。|I dash away, hearing Kotori gasp behind me.
+seen02000:9559||しばらく歩くと、背後から何者かが接近してきた。|I suddenly feel someone approaching me from behind.
+seen02000:9561|Kotarou|（て、敵か？）|(Is that one of them?)
+seen02000:9562||草むらが揺れ、追跡者が姿を見せる。|The grass rustles as my pursuer appears.
+seen02000:9564|Chibimoth|「…も」|"...Moph."
+seen02000:9566|Kotarou|「おまえか…」|"Oh, it's you..."
+seen02000:9568|Kotarou|「来てくれたのか」|"You came to cover my back?"
+seen02000:9570|Chibimoth|「もす」|"Moth."
+seen02000:9571||小鳥の命令だろうか。|Kotori probably ordered him to do so.
+seen02000:9572||心強い味方だ。|In any case, I'm really glad to have him on my side.
+seen02000:9574|Kotarou|「〈鍵〉を探すんだ。他の誰かに見つからないうちに」|"We've got to find the Key before anyone else does."
+seen02000:9575||悠長に歩いている時間はない。|We don't have time to stroll around.
+seen02000:9576||日も傾き始める時間だ。俺は夜目が利くほうだが、それでも勝手は変わる。|The sun is about to set. I can see pretty well in the dark, but it'll still make the job harder.
+seen02000:9577||小走りで森を進んだ。|I advance through the forest at a light jog.
+seen02000:9578||魔物が多数存在するためか、雰囲気が今までとはまったく異なっていた。|Its energy feels completely different from before, probably because of all the beasts prowling around.
+seen02000:9579||そこかしこに人ではないものの足跡があった。|I find footprints from something that's obviously not human.
+seen02000:9580||破裂した幹や折れた枝なども目立つ。|Broken branches and lopped-off trees stand out here and there.
+seen02000:9581||ただ歩いているだけでは、こうはならない。|That wouldn't happen just from walking carelessly.
+seen02000:9582||闘争の結果と判断するべきだった。|I should probably assume those are signs of battle.
+seen02000:9584|Kotarou|（…血のにおいだぞ、これ）|(...I can smell blood.)
+seen02000:9585||死体に遭遇した時の体験が蘇る。|The memory of the bodies I discovered the other day resurfaces in my mind.

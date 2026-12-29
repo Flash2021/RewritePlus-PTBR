@@ -1,0 +1,300 @@
+seen01017:262||俺だって、こんな状況じゃなきゃ、月の光の強さなんて気にも留めなかっただろう。|I probably wouldn't have noticed either, if not for the blackout.
+seen01017:264|Kotarou|「ん…」|"Hm?"
+seen01017:265||ビルの屋上、給水塔に動くものが。|Something moves on top of the water tower.
+seen01017:266||あれは…犬？|A... dog?
+seen01017:268|Kotarou|「………」|"......"
+seen01017:269||いや…なんでそんなところに犬がいるんだ。|Why would a dog be up there?
+seen01017:270||幾度か瞬きをして、もう一度給水塔を睨む。|I blink a few times and give the water tower another look.
+seen01017:271||…いない。|...There's nothing there.
+seen01017:273|Kotarou|「気のせいか…」|"I guess it was just my imagination."
+seen01017:275|Kotarou|「！？」|"...?!"
+seen01017:276||人影…？|A human-shaped silhouette?
+seen01017:278|Kotarou|「………」|"......"
+seen01017:279||目を擦り、もう一度目を凝らす。|I rub my eyes and look again.
+seen01017:280||…少女だ。|...It's a girl.
+seen01017:281||シルエットは、膝ほどのスカートをはいた少女の形。|A silhouette of a girl, with a skirt going past her knees.
+seen01017:282||…それはすぐ、闇に融けるように消えてなくなった。|...In a few moments, it melts into the darkness and vanishes.
+seen01017:284|Kotarou|「なんだよ…」|"What the hell...?"
+seen01017:285||俺の眼がおかしいんだろうか。|Is there something wrong with my eyes?
+seen01017:286||見間違え…？|Did I mistake some random shape for that of a person?
+seen01017:288|Kotarou|「あっ」|"Ah."
+seen01017:289||違う。|That's not it at all.
+seen01017:290||ビルとビルの間…人影が、飛び降りていった。|The shadow jumps from one building to another.
+seen01017:292|Kotarou|「なんだありゃ…！？」|"What the hell?!"
+seen01017:293||…追いかけるか？|(...Should I go after it?)
+seen01017:294||ただ、足はすぐには動き出さない。|But my legs are refusing to move right now.
+seen01017:295||『あれは本当に追いかけて大丈夫なものなんだろうか？』|"Is that thing even safe to pursue?"
+seen01017:296||この毎晩謎のオカルト的な現象に襲われている俺が、だ。|I've been tormented by weird occult things on a daily basis lately.
+seen01017:297||あんな謎現象もいいところなものを追い駆けたとして…それは自分で自分にトドメを刺すことになりかねない。|Chasing mysterious shadows in the dead of night might as well be a death wish.
+seen01017:299|Kotarou|「………」|"......"
+seen01017:300||実際問題、よく考えてみたら相当怖い状況。|Come to think of it, I've ended up in a pretty terrifying situation.
+seen01017:301||…かといって、このまま家に帰って床についたとして。|That said, even if I chicken out and head home instead...
+seen01017:302||例のアレが出てきて『見たなぁあぁぁ…』みたいなことになったらどうしよう。|...What would I do if that thing suddenly appeared in my room and started shouting at me for seeing it just now?
+seen01017:304|Kotarou|「うわ、やべ…こええー」|"Ugh... Why does this keep happening to me...?"
+seen01017:305||やはり…確かめねばなるまい。|I'll have to check this out after all.
+seen01017:306||何もなかったら、その時はその時。|If it turns out to be nothing, everything will be well and good.
+seen01017:307||もしかしたらヘリウム入りの人形が飛んでただけ、とか…そんな安易な状況もあるかもしれないし。|Maybe it'll turn out to be something ridiculous, like a human-shaped helium balloon tossed around in the wind.
+seen01017:309|Kotarou|「………」|"......"
+seen01017:310||すでに完全に見失っているが…。|I've already lost sight of it.
+seen01017:311||今から追い駆けるなら、何か準備をしておく必要があるかもしれない…。|(Maybe I should prepare myself before going after it.)
+seen01017:312||力を使う|Use the power
+seen01017:313||何もしない|Do nothing
+seen01017:314||そうだな…この状況なら、必要だろう。|Yeah... After all, this is no average situation I've found myself in.
+seen01017:315||^|I...
+seen01017:316||俺は…。|Enhance my eyes
+seen01017:317||眼を / 逃げ足を|Enhance my legs
+seen01017:318||やっぱりやめる|On second thought...
+seen01017:319||見失ってしまうのが一番まずい。|Losing sight of it is my biggest problem.
+seen01017:320||眼を…。 / 夜目を利くように。|I'll have to tweak my eyes...
+seen01017:321||出来るのか、そんなこと…？|...so I can see in the dark.
+seen01017:322||身体能力については割とイメージしやすい。筋力をアップさせればいい。|But... can I really do such a thing?
+seen01017:323||^|It's easy to imagine boosting my physical abilities.
+seen01017:324||それによる結果まで、容易にイメージすることが出来る。|All I ever had to do was increase my muscle mass.
+seen01017:325||前に一度、この力で頭が良くならないか、と試してみたことがあった。|One time, I tried boosting my intelligence.
+seen01017:326||結果は、失敗。|But I failed.
+seen01017:327||具体的にイメージがまとまらないせいだった、と自分では思っている。|Probably because I didn't really have a concrete idea of what being "more intelligent" meant.
+seen01017:328||頭が良くなるって言うのは、一体なんだ？　記憶力アップ？|What is intelligence? Memory?
+seen01017:329||要するに、脳みそを加速だ。|In short, acceleration of the brain?
+seen01017:330||脳を鍛える…。|Training my brain...
+seen01017:332|Kotarou|「…携帯ゲームのアレが早く解けるようになる」|"...So I can solve those annoying mobile games faster."
+seen01017:333||具体性はまったく無い。|I had nothing concrete to go on.
+seen01017:334||故に、その時は頭がおかしくなりそうになっただけだった。|So all I achieved was making my head feel funny.
+seen01017:335||フィジカルなものじゃなく、もっとこう、フィーリングなものだったせいだと思う。|The image I was focusing on wasn't something concrete, instead relying on an abstract feeling.
+seen01017:336||で、眼だ。|And this boost to my eyes...
+seen01017:337||かなりの勢いでフィーリングです。|...is mostly an abstract feeling, too.
+seen01017:338||感覚の拡大は何度もやってはいるが…。|I've been amplifying my senses a lot so far, but...
+seen01017:339||状況によってはただ眼球運動が高速化する、というなんとも意味のない強化になりかねない。|I feel like I might end up increasing the movement speed of my eyeballs or something; a boost that would, in a situation like this, be of no use.
+seen01017:340||夜目を利くように。|I want to see in the darkness.
+seen01017:341||鷹の目のように遠目が利くように。|I want to see far like a hawk.
+seen01017:343|Kotarou|「………」|"......"
+seen01017:344||いけるか…？|I wonder if I can really do it.
+seen01017:345||集中。|Concentrate.
+seen01017:346||…眼に、集中。|...Focus on your eyes.
+seen01017:347||身体の内部の汗腺から、輝く液体が迸る感覚。|I feel a shimmering fluid spread through my body from within my sweat glands.
+seen01017:348||煮えたぎったエンジンオイルだ。|My sizzling engine oil.
+seen01017:349||それを、眼の奥へ注ぎ込む。|I direct it to my eyes.
+seen01017:350||身体の内から、眼の裏へ。|From inside my body, to behind my eyes.
+seen01017:351||あらゆる構成要素が…細胞から、塩基配列そのものから脈動する。|I can almost feel the base sequences of my DNA pulsating.
+seen01017:352||駆け巡り、迸るそれを、ただ一点へ。|I concentrate the raging fluid to one area.
+seen01017:355||………。|Well?
+seen01017:356||…………。 / …どうだ。 / 眼を開く。|I open my eyes.
+seen01017:358|Kotarou|「う…」|"Ugh..."
+seen01017:359||目眩がした。|I feel dizzy.
+seen01017:361|Kotarou|「やべえ…」|"Oh crap..."
+seen01017:362||あれだ。度のキツイ眼鏡を掛けたような視界。|It feels like I'm wearing glasses a few dozen times too strong for me.
+seen01017:364|Kotarou|「これは…」|"This is..."
+seen01017:365||ほんの少しのつもりだった。|I only intended to boost it a little bit...
+seen01017:366||事実、これでほんの少しなんだろう。|Or perhaps this really is only a little bit, speaking in relative terms.
+seen01017:367||けど…。|That said...
+seen01017:369|Kotarou|「やべえ…気持ちわる…」|"Aw crap... I feel like I'm going to puke..."
+seen01017:370||足元がふわふわする。眼の奥が痛い。|My body feels light on its feet. It hurts behind my eyes.
+seen01017:372|Kotarou|「やっぱりやるもんじゃねえや…」|"I shouldn't attempt shit I come up with on the spot."
+seen01017:373||目をごしごし擦る。|I rub my eyes.
+seen01017:375|Kotarou|「………」|"......"
+seen01017:376||けど、ほんの少し夜の街が明るく見えるようになった気がする。|That said, I do feel like the dark town has become slightly brighter.
+seen01017:378|Kotarou|「…気のせい？」|"...Or is that just my imagination?"
+seen01017:379||そんなレベルだけど。|It very well could be. That's just how little it has changed.
+seen01017:381|Kotarou|「…よし」 / 逃げ足…。|"...Okay."
+seen01017:382||俺が見たものが事実だとしたら…スパイダー的にビルを飛び去っていくようなやつ相手に逃げられるほどの強化？|I have to boost my legs so I can run away if it comes down to it.
+seen01017:383||^|That said, what I've just witnessed is some kind of insane superpower that allows a person to jump from building to building like a spider.
+seen01017:384||とすると…俺もスパイダー的に強化せねばならない。|I have to boost my legs in a way that can counteract that. The best I can come up with is something similar... In short, a Spiderman boost.
+seen01017:386|Kotarou|「………」|"......"
+seen01017:387||無理だ。|Not like I can do such a thing.
+seen01017:388||そんなのは完全に超人の域。|That's already in superhuman territory.
+seen01017:389||戻ることが出来ないのに、そこまでやってしまったら…。|I can't turn my changes back, so if I ever go that far...
+seen01017:391|Kotarou|「…全身タイツで飛び回らなきゃいけなくなんじゃん」|"I'd have to dress in a silly costume and hide my identity from the public."
+seen01017:392||糸は出ませんけどね。|Not to mention, I can't make myself shoot webs anyway.
+seen01017:393||だから、ほんの少しでいい。|As such, I decide to boost my legs only a little bit.
+seen01017:394||地面を今より速く走れる、その程度でいい。|All I need is the ability to run on the ground a little bit faster.
+seen01017:396|Kotarou|「………」|"......"
+seen01017:397||身体の内部の汗腺から、輝く液体が迸る感覚。|I feel a shimmering fluid spread through my body from within my sweat glands.
+seen01017:398||煮えたぎったエンジンオイルだ。|My sizzling engine oil.
+seen01017:399||それを、脚へと注ぎ込む。|I direct it into my legs.
+seen01017:400||肉体の強化は時間がかかる。|It takes time to strengthen my body.
+seen01017:401||ゆっくりと、だが力強く…全身を駆け巡り、迸るそれを、ただ一点へ。|Slowly, but surely... I focus the raging fluid towards a single location.
+seen01017:402||よし。|Okay.
+seen01017:403||もう一度考え直してみる。|I decide not to do anything after all.
+seen01017:405|Kotarou|「さて…」|"Well then..."
+seen01017:406||役に立つかね…今の強化。|(I wonder if this boost will help me out at all.)
+seen01017:407||影は、公園のほうへ向かっていった。|The shadow was moving in the direction of the park when I last saw it.
+seen01017:408||行こう…。|(Let's go.)
+seen01017:410|Kotarou|「…いや」|"...No."
+seen01017:411||むやみに使うもんじゃない。|(I shouldn't use my powers without a good reason to.)
+seen01017:412||こんなことで気軽に使ってたら、後できっと、戻れなくなったときに後悔することだろう。|I already know the sense of despair I feel at not being able to go back.
+seen01017:414|Kotarou|「悲しいねぇ…」|"Too bad..."
+seen01017:415||この力も、自由にＯＮ／ＯＦＦ出来たら、もっと使い勝手が良かったろうに。|It would be great if I could only just... turn it on and off.
+seen01017:416||夜の街を走る。|I run through the dark streets...
+seen01017:417||時折空を見上げながら。|...glancing at the sky whenever I can.
+seen01017:418||…なんか、健康的じゃね？|Isn't this a really healthy way to spend the evening, though?
+seen01017:419||鍛える必要もないわけだが…なんか、スポーツやってる人とかは、こんな感じのジョギングするもんなんだろうか。|I don't need to train anymore, but... I wonder if this is how sportsmen typically work out at night.
+seen01017:421|Kotarou|「う…」|"Ugh..."
+seen01017:423|Kotarou|「うぼぇ…」|"Bwah..."
+seen01017:424||…気持ちわりい…。|I feel sick.
+seen01017:425||もう絶対眼の強化なんてやらねえぞ…。|That's the last time I'll ever try boosting my eyes.
+seen01017:426||足取りは軽い。|I feel light on my feet.
+seen01017:427||フツーの人がここまでになるのに、どれくらいの労力を要するものだろう。|How long would I need to train to reach this stage if I was a normal person?
+seen01017:429|Kotarou|「いや…」|"No..."
+seen01017:430||そういうのは、なんか考えないほうがいい気がする。|It's probably better if I don't think about that.
+seen01017:431||どんどんずるいことしてる気になってくるから…。|The more I do, the more it makes me feel like a cheater.
+seen01017:432||そのまま公園まで走りきった。|I end up running all the way to the park.
+seen01017:434|Kotarou|「ふう…」|"Phew..."
+seen01017:435||ちょっと疲れた。|I'm a little tired.
+seen01017:436||こりゃあなかなかいい運動になるなぁ…。|It really was a nice workout.
+seen01017:437||こう、さわやかにスポーツ少年してたら、オカルト的なものと無縁になったりしないかなぁ…。|Maybe the evil spirits would leave me alone if I turned into a breezy sportsman kind of character...
+seen01017:438||だってなんか、松岡が幽霊に襲われるとか想像出来ないじゃん…。|(I mean, I can't imagine Matsuoka getting attacked by ghosts, at least.)
+seen01017:440|Kotarou|「さて」|"Well then."
+seen01017:441||道中、怪しいものは見かけなかった。|I didn't spot anything suspicious on the way.
+seen01017:442||ここを探して何もなかったら、多分もう俺には追いつけないだろう。|If I don't find anything here either, that'll be it for today.
+seen01017:443||何で公園で止まったかといえば、単純な理由。|As for why I stopped in the park...
+seen01017:444||こういう区切りのいいところで止まったりするものじゃない、普通。|It just makes sense to finish things at a memorable landmark, right?
+seen01017:445||人形だったら木に引っかかったりしてそうだし…。|And it's the number one spot where a balloon could get stuck in the tree branches.
+seen01017:446||さっきの影が、なんかそんな人間的な感覚で捉えられる物であることを祈りつつ、公園の奥へ向かう。|Praying that the silhouette from before shares my aesthetic sensitivities, I continue deeper into the park.
+seen01017:448|Kotarou|「………」|"......"
+seen01017:449||怪しい。|I start feeling anxious.
+seen01017:450||夜の公園って言うのは、想像以上に怪しい。|The park comes off as surprisingly creepy in the black of night.
+seen01017:452|Kotarou|「怪談に良くあるんだよなぁ…」|"In ghost stories, weird things usually happen around..."
+seen01017:454|Kotarou|「池とか…」|"...ponds..."
+seen01017:456|Kotarou|「砂場とか…」|"...or sandboxes."
+seen01017:457||うわー、こんなとこ調べなきゃいけないんだ…。|(Ugh, I have to check creepy places like that?)
+seen01017:459|Kotarou|「…帰っていい？」|"...Can I go home?"
+seen01017:461|Kotarou|「ダメだよねぇ…」|"I can't, right?"
+seen01017:462||帰ったら帰ったで怖いし…。|It's not like my home is any less scary at the moment anyway.
+seen01017:464|Kotarou|「………」|"......"
+seen01017:466|Kotarou|「うえぇ…」|"Bwah..."
+seen01017:467||眼を凝らすとまだ気持ち悪い…。|Straining my eyes still makes me sick.
+seen01017:468||俺、パワーダウンしてない…？|It feels like I just made myself weaker.
+seen01017:469||ともかく、眼を凝らす。|Anyway, I continue to strain my eyes regardless.
+seen01017:471|Kotarou|「………」|"......"
+seen01017:472||影…。|The shadow...
+seen01017:473||やっぱり、もういない…。|...is no longer in the area, just like I thought.
+seen01017:474||ここまで人っ子一人いなかったし、目撃証言を得ることも出来ないだろう。|And with not a single soul here, I can't even go around asking for witnesses.
+seen01017:476|Kotarou|「ん…」|"Hm?"
+seen01017:477||なんだろう、街明かりに混じって赤い光が。|Suddenly, I spot a red light in the distance, standing out among the yellow lights of the city.
+seen01017:478||公園にそんな光を発するものなんてあったっけ。|What could even let off a light like that in this park?
+seen01017:480|Kotarou|「あれは…ラーメンだ！！」|"That's... ramen!"
+seen01017:481||眼の強化のおかげで提灯の文字までくっきり見えた。|Thanks to my augmented eyes, I'm able to make out the letters the light spells out.
+seen01017:482||…これ、無駄だったんじゃね…？|...I really wasted my power tonight, didn't I?
+seen01017:483||やっぱ、気軽に使うべきじゃないんだ、この力…。|(I shouldn't rely on it this lightly.)
+seen01017:484||とにかく行ってみるか…。|Well, might as well go closer and check it out.
+seen01017:486|Kotarou|「あ、ラーメン屋か」|"Ah, it's a ramen stand."
+seen01017:487||何の変哲もない赤提灯のぶら下がったラーメン屋だった。|A perfectly normal ramen establishment stands under the neon letters advertising its name.
+seen01017:488||屋台の明かりはちょうど陰になって見えなかったみたいだ。|The light it casts on the surroundings was at a blind angle for me, so I hadn't noticed.
+seen01017:490|Kotarou|「うーむ」|"Hmm..."
+seen01017:491||判ってしまえばごく普通の風景だ。|I can't find anything strange about it.
+seen01017:492||適度に距離を取って、改めて屋台を観察。|I step a little closer to the ramen stand and give it another look.
+seen01017:494|Kotarou|「ふむ…」|"Hmm..."
+seen01017:495||とりあえず店主が骸骨とか人魂が浮いてたりとかは無し。|For starters... it doesn't seem like the stand is run by a skeleton or a will-o'-the-wisp.
+seen01017:496||客は大人たちが４～５人。繁盛しているようだ。当然、怪しい感じも無い。|A group of four or five adults is sitting there, helping themselves to ramen. It doesn't look unusual in any sense of the word.
+seen01017:497||むしろなんか馬鹿笑いがここまで聞こえてくる、明るい光景だ。|I can hear their merry laughs from here. It's a relief to see a sight from the ordinary world, if anything.
+seen01017:499|Kotarou|「…むう」|"...Mhm."
+seen01017:500||不審な点は全くなし。|Nothing strange about it at all.
+seen01017:501||聞き込みでもしてみようか？|(Should I try asking if they saw anything?)
+seen01017:502||いや、なんか変なのとか目撃してたら、あんなふうに談笑してたりしないか。|(No. If they did, they wouldn't be laughing like that.)
+seen01017:503||別のところを探したほうがいいかも。|It's probably wiser to go looking elsewhere.
+seen01017:505|??|「おい」|"Oi."
+seen01017:507|Kotarou|「！？」|"...?!"
+seen01017:508||肩をつかまれた！|Someone seizes me by the shoulder.
+seen01017:509||俺は思わず飛びのき…。|I instinctively jump away...
+seen01017:511|Kotarou|「い、いってぇっ」|"A-Agh!"
+seen01017:512||肩から手が離れない…！！　完全に押さえつけられてる…！！|But the hand doesn't let go, gripping me like a pair of pliers.
+seen01017:514|??|「おっと、すまねえ」|"Oh, sorry."
+seen01017:515||と思ったら離れる。|...But I'm released right after.
+seen01017:516||後ろには、かなりデカい壮年の男が立っていた。|A huge gray-haired man is standing behind me.
+seen01017:518|Uncle|「ハロウ若造、どうしたんでえこんなとこでよ」|"Hello, young'un. What are you doin' here?"
+seen01017:519||軽いノリで言われる。|He addresses me in a laid-back manner.
+seen01017:521|Kotarou|「………」|"......"
+seen01017:523|Uncle|「んん？　なに警戒してんだ、んったくよお…最近はてめーみてえな若造の方がよっぽど危険だっての」|"Hm? What are you so alarmed for? It's young'uns like you that are far more dangerous to common folk these days."
+seen01017:525|Kotarou|「ん…」|"Uh-huh."
+seen01017:526||よくよく考えてみよう。|I think through the current situation.
+seen01017:527||このおっさん、多分あの屋台の人だ。|This old guy is probably related to that ramen stand somehow.
+seen01017:529|Kotarou|「す、すみません…ちょっと色々あって」|"I-I'm sorry... Something happened on my way here, so..."
+seen01017:531|Uncle|「ふむ」|"Hm."
+seen01017:532||おっさんはじろじろと俺の顔を眺め回す。|The old man gives me a long, hard look.
+seen01017:534|Uncle|「…ま、いいだろ」|"...Well, that's fine."
+seen01017:536|Uncle|「よっしゃ！！　来店第一回目だ！！　ワシの屋台でラーメンでも食ってけや！！」|"All right!! Welcome to my meager establishment, first-timer!! I'll get you the best ramen you've ever had in your life!"
+seen01017:538|Kotarou|「は、はい！？」|"E-Excuse me?!"
+seen01017:540|Uncle|「遠慮すんな若造！！」|"Don't be shy, young'un."
+seen01017:541||強引に手を引っ張られていく。|He pulls me by the hand towards the ramen establishment.
+seen01017:543|Kotarou|「いや、俺は…」|"No, I, uh..."
+seen01017:544||だから…このおっさん、すげえ力だ…。|Just how strong is this guy?
+seen01017:545||結局屋台まで引っ張って行かれる。|I end up being pulled the whole way.
+seen01017:547|Uncle|「おう！！　ワケありの若造一匹追加だ！！」|"Oi!! I got meself one more troubled young'un!!"
+seen01017:549|Man|「おっ、なんでえそいつぁ？」|"Oh? Who's this kid?"
+seen01017:551|Uncle|「がはははは！！　たったひとりでこんなとこまで旅をしてくる勇者様よ！！」|"Gahahahaha!! A li'l hero wandering about this place all on his own!!"
+seen01017:553|Glasses Man|「そいつぁすげえ！！　にいちゃん、一緒にいっぱいやってけや！！」|"Fantastic!! Let's have a toast together, little bro!!"
+seen01017:555|Kotarou|「い、いや…酒なんて呑めねえし…」|"N-No... I, uh... don't drink..."
+seen01017:557|Gentleman|「その小僧は…」|"This young man..."
+seen01017:558||奥にいた紳士然とした人が、俺に目をとめた。|An old gentleman in the back fixes his gaze on me.
+seen01017:560|Uncle|「なんでぇ？　顔見知りかい？」|"Hm? You know 'im?"
+seen01017:562|Gentleman|「いや…」|"No..."
+seen01017:564|Uncle|「待ってな、今メンラーの一杯でも作ってやっからよ！！　オラどけ、ご苦労だったな！！」|"Gimme a moment and I'll make you the best menra you've ever had!! You can stand down, pal!! And thanks for looking after the shop!!"
+seen01017:566|Beak-Nosed Man|「ったく、ゲンさんは人使いが荒いんだからー」|"Haah... You're one rough employer, Mr. Gen."
+seen01017:567||屋台にいた男が上に着ていた調理服を脱ぐ。|The man who'd been managing the ramen stand till now steps out and takes off his apron.
+seen01017:568||…下はスーツだった。いいのか、客にこんなこと任せて…？|...He's wearing a suit underneath. Did that old guy actually leave a customer to run the place in his absence?
+seen01017:570|Uncle|「おう、その辺掛けな」|"Sit down o'er there."
+seen01017:572|Kotarou|「は、はあ…」|"O-Okay..."
+seen01017:573||おっさんの目の前に座る。|I sit down right in front of him.
+seen01017:574||…いや、俺ラーメンなんか食いにきたわけじゃないんだけど。|...I didn't come here to eat ramen, you know.
+seen01017:575||さっきの影、こんなことしてたらもうどっか行っちまったよなぁ…。|No way I'll be catching up to that silhouette now.
+seen01017:577|Uncle|「で、どうしたよ。話せることなら相談してみな」|"So, what's up? I can hear you out."
+seen01017:579|Kotarou|「え？」|"Huh?"
+seen01017:581|Uncle|「こんな時間に一人でうろつくなんざ、なんかワケありだろ？　言いたくなきゃ言わんでいい。ただよ、しゃべっちまえば楽になることもあるだろうよ」|"You were wanderin' around a place like this in the middle of the night. Methinks you're in trouble or somethin'. Ah, you don't need to tell me anythin' if you don't want to... I just think it feels better to let that stuff out."
+seen01017:583|Kotarou|「…はあ」|"...Uh-huh."
+seen01017:584||あ、俺…なんか本当にワケあり少年と勘違いされてる？|Did he mistake me for a runaway teen or something?
+seen01017:586|Kotarou|「い、いや、違う違う。俺はただちょっと」|"N-No, uh, that's not it at all... I was just..."
+seen01017:588|Uncle|「なんだ？」|"You were just what?"
+seen01017:590|Kotarou|「…幽霊に悩まされてます」|"...I've got trouble with ghosts."
+seen01017:592|Uncle|「ゆうれいだあ？」|"Ghosts, you say?"
+seen01017:594|Kotarou|「それもここ最近。夜の間だけ」|"It started quite recently, and it only happens at night."
+seen01017:596|Gentleman|「………」|"......"
+seen01017:597||カタン。|*clank*
+seen01017:598||奥にいた紳士が、テーブルにグラスを置く音。|The gentleman in the back places his glass on the table.
+seen01017:600|Kotarou|「…あ、いや…」|"No, uh..."
+seen01017:601||一瞬、なんか静かになった。|The place falls dead silent.
+seen01017:603|Beak-Nosed Man|「魔物、かもな…」|"It might be a familiar."
+seen01017:605|Kotarou|「え、なんすか、マモノ？」|"Huh? What did you just say?"
+seen01017:606||後ろのおっさんがポツリと呟いたのを聞く。|The old guy behind me is mumbling something.
+seen01017:608|Gentleman|「いや…」|"No..."
+seen01017:610|Uncle|「………」|"......"
+seen01017:611||紳士とおっさんが顔を見合わせた。|The gentleman and the old guy exchange looks.
+seen01017:613|Gentleman|「いつ見たのかね」|"When did you see it?"
+seen01017:615|Kotarou|「はい？」|"Huh?"
+seen01017:617|Gentleman|「…それをだ。最近か？」|"Was it recently?"
+seen01017:619|Kotarou|「いや、見たって言うか…」|"No, uh... Rather than 'see' it, I..."
+seen01017:620||遭遇はした。|It attacked me.
+seen01017:621||でも姿は見ていない。|But I didn't see it at all.
+seen01017:623|Kotarou|「いえ、出くわしたかとは思うんですけど、一瞬でやられまして」|"I didn't have time to look. It just knocked me out before I could react."
+seen01017:624||精神が。|Mentally, that is.
+seen01017:626|Glasses Man|「なんだ、どこに出やがった？　俺らが討伐してやるよ」|"Where'd it happen?! We'll exterminate it for ya, boy!"
+seen01017:628|Kotarou|「討伐て」|"Exterminate...?"
+seen01017:630|Man|「魔物相手なら俺らはプロみたいなもんさ！　さあどこだ」|"We're pros at dealing with familiars, so don't you worry. Tell us where it all happened."
+seen01017:631||また出た。魔物、って単語…。|He said "familiar" again.
+seen01017:633|Gentleman|「静まれ」|"Silence."
+seen01017:634||凛とした声。|A dignified, all-penetrating voice...
+seen01017:635||貫禄と重厚感のある、腹に直接響くような声だった。|...reverberates through the night like a punch to the stomach.
+seen01017:637|Gentleman|「君、所属は」|"What faction do you belong to?"
+seen01017:639|Kotarou|「はい？　しょぞく？」|"F-Faction?"
+seen01017:641|Kotarou|「風祭の…」|"Um... Kazamatsuri...?"
+seen01017:643|Kotarou|「えーと、オカルト研究会かな、所属って言うと」|"Ah, right. I'm in the Occult Research Society, if that's what you mean."
+seen01017:645|Uncle|「なるほどな」|"Uh-huh."
+seen01017:647|Kotarou|「あの、さっき魔物って…」|"So, uh... Did you say you were fighting... familiars?"
+seen01017:649|Gentleman|「あれはゲームの話だ」|"They were talking about a video game."
+seen01017:650||ゲームかい…。|A video game?
+seen01017:652|Gentleman|「我々はゲームをたしなむ。特にネットゲームを得意とする」|"We are gamers. This is our offline meeting, you see."
+seen01017:653||駄目な大人である可能性が出てきた。|I'm suddenly wondering if I'm really surrounded by responsible adults or not.
+seen01017:655|Kotarou|「でもさっきは実際の話みたいに言ってませんでしたか？」|"But that person sounded like he was talking about the real world to me."
+seen01017:657|Gentleman|「我々は没頭するあまり、しばしばゲームと現実を混同してしまうのだ」|"From time to time, we have difficulty separating fantasy from reality."
+seen01017:658||本当に駄目な大人だ。|They're definitely not dependable adults at all.
+seen01017:659||記事にしてはいけない部類の大人だ。|I can't possibly write about this group in any of my articles.
+seen01017:660||日本の暗部とか、そういう次元だ。|They're on the same level as the Japanese secret service.
+seen01017:662|Gentleman|「我々は魔物を狩るモノ。いわばプロだ。相談に乗ってやろう」|"We're professional monster hunters. You're welcome to talk to us if you require advice."
+seen01017:664|Kotarou|「いえ、是非とも結構です」|"No, uh... I think I'm good."
+seen01017:666|Gentleman|「幽霊のことはよく知らないが、もし本当にそのようなものに遭遇したなら、近づかないことをお勧めする」|"I'm not overly familiar with ghosts, but if you happen to run into one, I would recommend you stay as far away from it as possible."
+seen01017:667||全力で拒否ったのに無視されたぞ…。|I refused, but he doesn't seem to be listening...
+seen01017:669|Kotarou|「いや、近づくなって言われても」|"Yeah, well... That might not be as easy as it sounds..."
+seen01017:671|Gentleman|「遭遇するとしたら、廃墟や墓地だろう。面白半分にそのような場所に足を踏み入れた若者が、呪い殺されるのは映画ではよくあることだ」|"I doubt you'll run into any as long as you stay away from abandoned ruins and graveyards. Young people always end up cursed or dead after wandering in places like that in movies, anyway."
+seen01017:673|Kotarou|「そうですね」|"Right."
+seen01017:675|Gentleman|「心当たりはあるかね？」|"You have any idea where it happened?"
+seen01017:677|Kotarou|「…そういうの、キライじゃないですから」|"Well, I kinda like those kind of places, so..."
+seen01017:679|Gentleman|「ならば今後は慎むことだ。平穏な生活のために」|"In that case, contain your passions from now on. For your own safety."
+seen01017:681|Kotarou|「…」|"......"

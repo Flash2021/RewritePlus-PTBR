@@ -1,0 +1,300 @@
+seen01024:104|Kotori|「森でひろうた」|"I found him in the forest."
+seen01024:106|Kotarou|「やっぱり犬なのかな…肥満した猪っぽい体格だけど」|"You sure it's a dog? It kinda reminds me more of a fat boar."
+seen01024:107||毛が長すぎて、判断できない。|Its fur is too thick to judge.
+seen01024:109|Kotori|「たぶんセントバーナード」|"It's probably a St. Bernard."
+seen01024:111|Kotarou|「それはない」|"Yeah, right."
+seen01024:113|Kotarou|「これだけ強いんだから、上位種のキラーバーナードとかだろ」|"With that kind of strength, I bet it's a higher class, Killer Bernard."
+seen01024:115|Kotarou|「グラフィックは色違いでな」|"It's already a different color palette and everything."
+seen01024:117|Kotori|「ゲーム感覚」|"We were in a video game all along!"
+seen01024:119|Kotarou|「気に入ったぞ、ちびもすとやら」|"I like him. Nice to meet ya, Chibimoth."
+seen01024:121|Chibimoth|「ぎゅっ、ぶっ」|"Gyonh! Booh!"
+seen01024:123|Kotarou|「あれ？」|"Huh?"
+seen01024:124||頭を撫で回していて、妙なもの見つけた。|I find something weird while petting its head.
+seen01024:126|Kotarou|「今、やたら長い鼻がチラリと見えた気が…」|"I think I just saw a long nose peek out of its fur."
+seen01024:128|Kotori|「まさかあ」|"You must be seeing things."
+seen01024:130|Kotarou|「いや、今確かに…おい、見せてみ」|"No, I'm pretty sure... Hey, come over here."
+seen01024:131||無理やり毛をかきわける。|I try pushing the fur away from its face.
+seen01024:133|Chibimoth|「ぶもふっ！」|"Boohmoth!"
+seen01024:134||ぎゅががががががっ|*ROLL* *ROLL* *ROLL*
+seen01024:135||回転体当たり（３ｈｉｔ）→対空回転体当たり（６ｈｉｔ）みたいな連続技を食らって、俺はまたもや舞った。|I receive three rolling lunges and six mid-air rolling lunges, sending my body flying into the sky once again.
+seen01024:137|Kotarou|「………ッ………ッッ」|"...Ggh... A..."
+seen01024:138||ちなみに呼吸が詰まるから悲鳴が出ないだけで、死ぬほど苦しんだ。|The only thing stopping me from screaming is the fact that it punched the air out of me. It hurts like hell.
+seen01024:139||…人は無力だ。|...Humans are powerless.
+seen01024:141|Kotarou|「こいつ危ないぞ、危険な怪獣だ！」|"This thing's dangerous! It's a dangerous beast, Kotori!"
+seen01024:143|Kotori|「いじめるからだよ」|"It's because you're picking on him."
+seen01024:145|Kotori|「尊重したげて」|"Respect his wishes."
+seen01024:147|Chibimoth|「もすっ」|"Moth."
+seen01024:148||戦いに勝利して、満足げだ。|It looks satisfied with its victory.
+seen01024:149||気になることがあったはずだが、記憶が吹っ飛んでしまった。|I feel like I learned something interesting about it, but the shock to my brain seems to have caused me short-term memory loss.
+seen01024:151|Kotarou|「強いのはいい。けどこいつ女の子襲ったりしないかな？」|"It's definitely tough, but can you guarantee it won't attack the other girls?"
+seen01024:153|Kotori|「あたしには大丈夫だけど」|"He never attacked me."
+seen01024:155|Kotarou|「元は野犬だろ？　しつけないとヤバいぞ」|"It used to be a stray dog, right? It might be dangerous if you don't tame it properly."
+seen01024:157|Kotori|「一応、しつけてはあるよ。今日もこれからちょっとテストしてみるつもり」|"I did tame him, and I'm planning to test that today."
+seen01024:159|Kotarou|「テスト？」|"Test it?"
+seen01024:161|Kotori|「連れ歩いて、安全かどうか確かめるの」|"I'll bring him with me and see if he can behave."
+seen01024:163|Kotori|「暇だったらつきあっとくれ」|"You can tag along if you have nothing to do."
+seen01024:165|Kotarou|「犬の散歩を装って、ボディガードとして使えるか見極めるのか」|"You'll make it look like you're walking a dog, but in truth, you'll be testing its abilities as a bodyguard?"
+seen01024:167|Kotarou|「いいぞ、行こう」|"That sounds cool. I'm in."
+seen01024:169|Kotori|「あんがとう」|"Thankies."
+seen01024:171|Kotori|「適度に敵とエンカウントするような場所がいいと思う」|"I think an area with a high encounter rate would be good."
+seen01024:173|Kotarou|「無茶振り娘よのぅ…」|"You're so rash, Kotori..."
+seen01024:174||敵って何だ。スライムとかか。|Encounter rate of what? Slimes?
+seen01024:175||しばらく考えていると、閃くものがあった。|Suddenly, I have a revelation.
+seen01024:177|Kotarou|「じゃスラム行くか」|"Let's go to the slum."
+seen01024:179|Kotori|「…スラム？」|"Uh... Where?"
+seen01024:181|Winter Fang|「イキがるコゾーどものパラダイス、Ｋ－スラムにようこそ！」|"Welcome to the K slum, a paradise of KIDS for whom the peaceful common world is not enough!"
+seen01024:183|Kotarou|「こいつ冬牙。吉野の舎弟だから、俺らにとっても弟分みたいなもんだな」|"This is Winter Fang. He's Yoshino's lackey, which basically means he's our lackey, too."
+seen01024:184||冬牙を見て、小鳥がわなわなと震えはじめた。|Kotori begins trembling.
+seen01024:186|Kotarou|「どしたん？」|"What's wrong?"
+seen01024:188|Kotori|「お…」|"It's an..."
+seen01024:190|Winter Fang|「お？」|"Hm?"
+seen01024:192|Kotori|「お　っ　さ　ん！？」|"It's an old man!"
+seen01024:194|Kotarou|「俺らの一個下だから、これで」|"He might look like that, but he's actually a year younger than us."
+seen01024:196|Kotori|「うそぉ、うちとこのおとーちゃんより年上に見えるよ…」|"No way. He looks older than my dad."
+seen01024:198|Winter Fang|「………」|"......"
+seen01024:200|Kotarou|「見ろ、冬牙のやつ、年齢を証明するための原付免許を無言提示しながら深く落ち込んでるぞ」|"Look, he's showing you his moped license to prove his age. He's looking pretty dejected, though...."
+seen01024:202|Kotori|「ほんとうにひとつ下だ…でもどう見てもおっさん…」|"He really is younger than us... He looks like an old man no matter how I squint, though."
+seen01024:204|Kotarou|「俺も思ったけど…そこまでストレートには叫ばなかったよ小鳥…」|"I thought the same thing, though I didn't rub it in his face like you are, Kotori."
+seen01024:206|Winter Fang|「…タイトだ」|"...I gotta take this like a man."
+seen01024:208|Kotori|「おっさま扱いしてごめんなさい」|"Sorry for treating you like a senior citizen."
+seen01024:210|Winter Fang|「いいさ…俺の顔年齢のことなんて…それより用件は何だい？」|"That's fine. I own a mirror. Anyway, what'd you want from me?"
+seen01024:212|Kotarou|「あー、この犬をだな、ちょっと散歩させたいんだが」|"Ah, we want to walk this dog around here."
+seen01024:214|Winter Fang|「…犬かい、これ？」|"...Is that really a dog?"
+seen01024:216|Chibimoth|「もっ」|"Moph."
+seen01024:218|Kotarou|「一応、政治的には犬ってことになってる」|"He's officially a dog for the time being."
+seen01024:220|Winter Fang|「政治？　…いや、散歩くらいいいけどよ別に」|"Officially? You can walk it, sure, but..."
+seen01024:222|Kotarou|「問題でもあるのか？」|"Is there a problem?"
+seen01024:224|Winter Fang|「…Ｋ－スラムは治安が悪い」|"K slum isn't exactly safe, if you catch my drift."
+seen01024:226|Kotarou|「丁度良いな」|"That's perfect."
+seen01024:228|Winter Fang|「は？」|"Huh?"
+seen01024:230|Kotarou|「こっちの話だ」|"Don't think too much about it."
+seen01024:232|Kotori|「まさか瑚太朗君…」|"Kotarou, you're not telling me..."
+seen01024:234|Kotarou|「こら、黙ってなさい」|"Hey, don't spill the beans!"
+seen01024:236|Kotori|「人体実験を…」|"Human experiments...!"
+seen01024:238|Kotarou|「お静かに！」|"Silence!"
+seen01024:240|Winter Fang|「何の話だい？」|"What're you guys talking about?"
+seen01024:242|Kotarou|「ケンカに巻きこまれないよう注意しなくちゃって話してたとこだ」|"I just warned her to stay away from any scary dudes."
+seen01024:244|Winter Fang|「クールな判断だと思うぜ、それ？」|"I think that's a wise decision."
+seen01024:246|Kotarou|「しかし露店が多いんだな。治安が悪いってより、雑然としてる」|"There's lots of street stalls here, though. How do they do business if it's so dangerous?"
+seen01024:248|Winter Fang|「ああ、もとはコゾーどもの小遣い稼ぎ程度のものだったんだが、何時の間にやら一大バザールって有様になってるな」|"Ah, they used to be a noisy bunch of kids looking to make some extra yen, but it eventually grew and turned into a legit bazaar."
+seen01024:250|Kotarou|「昔はここでドラッグとか売られてたんだろ？」|"Gangs used to sell drugs here, didn't they?"
+seen01024:252|Winter Fang|「ああ、キングがぶっ潰したって話はしたよな？　まさにだよ」|"Yeah, but like I told you before, King chased them out."
+seen01024:254|Winter Fang|「今はまあ…そこそこは健全だぜ」|"Now it's... relatively legal."
+seen01024:256|Kotarou|「そこそこね」|"Relatively, huh."
+seen01024:258|Kotarou|「犬連れなら、そうは襲われないか？」|"Think there'll be guys picking a fight with us if we've got a dog?"
+seen01024:260|Winter Fang|「昼日中から襲撃するバカはいないと思うが…」|"I don't think there's that many fools here at noon, but..."
+seen01024:262|Winter Fang|「でも、あんたの方が性格きっついからなぁ…」|"You ain't exactly the most diplomatic guy around, so..."
+seen01024:263||俺が火種みたいな言い方をされてしまった。|Is he implying that I instigate trouble? How rude.
+seen01024:265|Winter Fang|「まあ平気だとは思うが、気をつけてくれよ」|"I think it should be fine, but it doesn't hurt to be careful."
+seen01024:267|Winter Fang|「いくらバザールだからって、ケンカ買ったりしないでくれよ、ハッハッ」|"It might be a bazaar, but that doesn't mean you have to buy a ticket to the hospital here. Hah hah."
+seen01024:269|Kotarou|「そのギャグ、犬臭ぇぞ」|"You can feed that gag to the dogs."
+seen01024:271|Winter Fang|「………………」|"......"
+seen01024:272||予想以上のダメージを与えたらしかった。|Looks like I hurt him more than I intended.
+seen01024:274|Kotori|「犬臭いの？」|"What's that mean?"
+seen01024:276|Kotarou|「ここらじゃダサいって意味らしいよ」|"It's local slang for 'that joke was bad'."
+seen01024:278|Kotori|「ふーん、変わってるね」|"Hmm... Interesting."
+seen01024:280|Kotarou|「悪そうなやつならいっぱいいるとこ知ってる」|"I know of a place full of evil characters."
+seen01024:282|Kotori|「どこ？」|"Where's that?"
+seen01024:284|Kotarou|「スラムさ」|"The slum."
+seen01024:286|Kotori|「…スラム？」|"...The slum?"
+seen01024:287||やんちゃ坊主が集まっていたただの路地裏だが。|Well, it's actually just a back alley where delinquent teenagers hang out, but...
+seen01024:290|Kotori|「おお、スラムっぽい」|"Ohh, it does feel like a slum!"
+seen01024:291||相変わらず怪しい露店や鉄パイプを持って血走った目でこちらを睨む輩などがたむろしていた。|We find a bunch of suspicious stands and steel-pipe-armed characters staring at us with bloodshot eyes like last time.
+seen01024:293|Kotori|「でも危なそう…」|"But it looks dangerous, too..."
+seen01024:295|Kotarou|「そのほうが実験には手ごろじゃん。正当防衛しかしなければいい」|"Doesn't that make this a perfect place for the test? We'll only need to defend ourselves."
+seen01024:297|Kotori|「まあ、そうだけどねえ」|"Well, I suppose so."
+seen01024:299|Kotarou|「さ、スラム探索に行こうぜ」|"Alrighty then! Let's go explore this den of debauchery."
+seen01024:301|Kotori|「おー」|"Aye!"
+seen01024:303|Chibimoth|「もすっ」|"Moth!"
+seen01024:304||冒険開始だ。|It's time to start the adventure.
+seen01024:306|Kotarou|「見ろ小鳥、わるもんだ」|"Look, Kotori. A bad guy."
+seen01024:308|Kotori|「おお、わるそう」|"Whoa. He looks pretty bad."
+seen01024:309||スラムの一画に、それっぽい小僧が立っていた。|An evil-looking kid stands at the corner of the alleyway.
+seen01024:310||どぎつい茶髪、金アクセ、紫色のスエット上下、サンダルという装備。|He's equipped with dyed orange hair, golden accessories, a purple sweatsuit, and sandals.
+seen01024:311||これみよがしなガニ股で、威嚇するように通りを睨みつけている。|Standing with his legs wide apart, he makes sure to intimidate everyone that passes by him with a glare.
+seen01024:312||今はヤンキーでもＢ系と昔ながらのクラシック系がいるが、ヤツは後者だ。|The streets are teeming with all sorts of fancy punks nowadays, but this guy seems to be going for an old-school vibe.
+seen01024:313||少しでも気合いが入った輩が通れば、たちまち絡むつもりなんだろう。|He's probably planning to pick a fight with anyone that bothers to pay him any attention.
+seen01024:315|Kotarou|「ちょっと前を通ってみる」|"I'll try to pass by him."
+seen01024:317|Kotori|「あたしは？」|"What should I do?"
+seen01024:319|Kotarou|「顔を覚えられても面倒だし。待機していなさい」|"It'd be bad if he memorized your face. Just stay here for now."
+seen01024:321|Kotori|「うん。でももし絡まれたら？」|"Okay. What will you do if he picks a fight with you, though?"
+seen01024:323|Kotarou|「そん時は、小鳥判断でこいつをけしかけてくれればいい」|"If that happens, use your judgment on whether to send your pet to rescue me."
+seen01024:325|Kotori|「でもこれ暴力…」|"But... That's violent..."
+seen01024:327|Kotarou|「いいか小鳥、聞くんだ。こいつは暴力じゃないんだ。アドバイスなんだ」|"Listen closely, Kotori. This isn't violence. It's advice."
+seen01024:329|Kotori|「アドバイスねぇ」|"Advice...?"
+seen01024:331|Kotarou|「悪いことしたらバチが当たるよっていう、愛ある痛み…そうボディ・アドバイスとでも言うべき行為なんだよ」|"You'll get punished sooner or later if you do bad things. We might inflict pain, but it's only because we care for them and their future. You can call it physical advice, if you wish."
+seen01024:333|Kotori|「わお」|"Wow."
+seen01024:335|Kotori|「でも確かにちびもすを試すのに、他にいい手もないんだよね」|"I suppose it's not like we have a better way to test Chibimoth anyway."
+seen01024:337|Kotarou|「そうそう」|"Yep."
+seen01024:339|Kotori|「自分から手を出さないようにしてね」|"Just don't attack him first, okay?"
+seen01024:341|Kotarou|「もちろんだよ～」|"I wouldn't do that!"
+seen01024:343|Kotarou|「じゃ行ってくる」|"Okay, I'll go check him out."
+seen01024:344||わるもんに近づいた。|I approach the bad guy...
+seen01024:345||できるだけ目つきを悪くして、喧嘩上等オーラを出してみる。|...and narrow my eyes, trying my best to emanate a "go to hell" aura.
+seen01024:347|Punk|「！！」|"...!!"
+seen01024:348||やつの意識が、俺に引きつけられるのがわかった。|His attention focuses on me.
+seen01024:349||ヤンキーが動く。|He moves.
+seen01024:350||あからさまに肩をぶつけてきた。|Our shoulders bump into each other.
+seen01024:352|Kotarou|「あっ…」|"Ah..."
+seen01024:354|Punk|「あーイッテー。ハイ過失ー。ハイ君止まろうねー」|"Aww... That hurt. Stop 'ere, boy. Ya messed my arm up."
+seen01024:356|Punk|「やべゼッテーこれ骨折。オイオイ、どーしてくれちゃうのかなー？」|"Shit... Think it's broken. How're ya gonna make up for 'is now?"
+seen01024:358|Punk|「さあテレビをご覧の皆さんここでオトシマエターイムのお時間です。オトシマエタイムでは？　慰謝料が？　特別に？　２倍になりま～す！」|"Greetings, everyone on the other side of the screen. It's showtime ― the compensation hour. And just for tonight, the consolation money will be... doubled!"
+seen01024:359||こんなわかりやすい因縁、見たことねぇよ。|Talk about obvious.
+seen01024:360||自力で弾きたくなる。|I feel like breaking his face here and now.
+seen01024:361||でもここは我慢だ。|But I have to control myself.
+seen01024:363|Kotarou|「え…慰謝料って何ですかぁ…そっちがぶつかってきたんじゃ…」|"Huh? Consolation money? You bumped into me!"
+seen01024:364||弱気な演技に、ヤツはさらに調子づく。|I act like a weakling, which only incites him further.
+seen01024:366|Punk|「はーい聞こえませーん。黙って慰謝料払おうねー。良い子だからねー。痛い目見ないうちに支払うと成績アップだよー」|"I can't 'ear ya. Be a nice boy and pay up. What's more important to ya, your money or your life?"
+seen01024:367||もういいか…|That's probably good enough.
+seen01024:369|Kotarou|「誰が払うかこの非一般パープル」|"I'm not gonna give you a cent, you purple loser!"
+seen01024:371|Punk|「は…？」|"Huh?"
+seen01024:373|Kotarou|「社会のダニが。掃除されてーか」|"You're a goddamn mite on the skin of society! You want me to clean you up?! Is that it?!"
+seen01024:375|Kotarou|「むしろ貴様が俺に支払えよ。その紫色のスエットにたいそう不愉快にさせられたんだ。思い出し笑いで社会生活が営めなくなったらどうしてくれんだよ」|"You should be the one paying me for the damage you caused to my eyes with your purple rags! What're you gonna do if I ruin my future opportunities by laughing out loud at an inappropriate place remembering you?"
+seen01024:377|Punk|「ちょ、テメ…あ？」|"Wha...? Huh?"
+seen01024:378||まさか反撃されるとは思ってなかったのか、やけに戸惑っていた。|I don't think he expected a counterattack.
+seen01024:380|Punk|「な、舐めてんのかぁテメェ！」|"Y-You mocking me?!"
+seen01024:381||よし、成立。|Okay, I've achieved my goal.
+seen01024:383|Kotori|「やっぱり挑発したぁ…」|"You provoked him..."
+seen01024:385|Kotarou|「げ、来てたの？」|"Huh? Why're you here?!"
+seen01024:386||小鳥はすぐ背後に立っていた。|Kotori is standing right behind my back.
+seen01024:388|Kotori|「絶対やると思ってたよ、もう…」|"I knew you'd do this. Geez."
+seen01024:389||小鳥は怖じることなくヤンキーに詫びる。|Kotori apologizes to the punk, showing no fear at all.
+seen01024:391|Kotori|「あの、そこの人ごめんなさい。お金は払えないけど、ヅャスコのカエルスタンプあげます」|"Um, I'm terribly sorry for this. I'm afraid I can't pay you, but I can give you JASCO's frog sticker in exchange."
+seen01024:393|Kotori|「うーんと…」|"Mm..."
+seen01024:395|Kotori|「大盤振る舞い。おもいきって１シート３６枚、丸々進呈」|"I feel generous today! Here, you can have the whole sheet! There's thirty-six stickers!"
+seen01024:397|Kotori|「これ持ってヅャスコ行ったら、箱ティッシュもらえる」|"If you bring this to JASCO, you'll get a free box of tissues."
+seen01024:399|Kotori|「鼻いっぱいかめるー」|"You'll be able to blow your nose to your heart's content!"
+seen01024:401|Punk|「………」|"......"
+seen01024:403|Punk|「なんだこのおむすびみたいな女はぁ！」|"Where the hell did this fat chick come from?!"
+seen01024:405|Kotori|「おむ…すび…？」|"What... did you just..."
+seen01024:407|Punk|「マジで半殺すぞアアァ！？」|"I'm gonna break your arms if you don't shut the hell up!!"
+seen01024:409|Kotori|「………」|"......"
+seen01024:410||小鳥はにっこりと微笑んだ。|Kotori smiles.
+seen01024:412|Kotori|「ちびもす、元気にがんばる」|"Chibimoth, high power."
+seen01024:414|Chibimoth|「もっ！」|"Moph!"
+seen01024:415||ひゅっ|*WHOOSH*
+seen01024:416||ちびもすの顔面あたり（毛に覆われていて見えない）から、蛇のようなものが射出された。|A snake-like protrusion springs forth from Chibimoth's face area (it's covered with so much fur that I have trouble making out the exact source).
+seen01024:418|Punk|「何っ？」|"What?"
+seen01024:419||鞭のように足首に巻きつき、そして…|It coils around the punk's legs like a rope, and...
+seen01024:420||ぽいっ|*WHOOSH*
+seen01024:422|Punk|「…へ？」|"...Hueh?"
+seen01024:424|Kotarou|「…へ？」|"...Huh?"
+seen01024:425||軽々と上空に投げ上げた。|He flies into the air.
+seen01024:426||７～８メートルくらい。|About seven or eight meters high.
+seen01024:427||あまりの出来事に、ぽかんとしてしまった。|I forget to blink for a moment.
+seen01024:428||単純かつ凶悪な攻撃だ。|A simple but lethal attack.
+seen01024:430|Kotarou|「…ヤバ」|"...Oh shit!"
+seen01024:431||脳天から落下したら大惨事になる。|It won't be funny if he lands on his head.
+seen01024:432||小鳥の経歴を汚すわけにはいかない。|I can't let Kotori go to prison.
+seen01024:434|Kotarou|「今助けるぞヤンキー！」|"I'll save you, Mr. Punk!"
+seen01024:435||コンクリにぶつかる寸前、土手っ腹に蹴りをぶちあててやった。|I kick his stomach before he hits the concrete.
+seen01024:437|Punk|「ぴぎゃっ！」|"Pghwh!"
+seen01024:438||ヤンキーは墜落を免れ、水平に吹っ飛んで壁に激突。|The punk avoids crashing into the ground by the skin of his teeth as my kick redirects him into the wall of a nearby building.
+seen01024:440|Kotarou|「良かったなヤンキー、助かって！」|"I'm glad I managed to save you in time, Mr. Punk!"
+seen01024:442|Kotori|「…鬼だ、鬼がおる」|"A monster. We've got a real monster here."
+seen01024:443||いいことをすると気持ちが良い。|Doing good deeds feels good.
+seen01024:444||にしても、あのにょろっとしたのは一体何なんだ…？|That said, what the heck was that rope thing anyway?
+seen01024:446|Punk|「…すんませんした。これで勘弁してください」|"...I'm terribly sorry. This is all I've got."
+seen01024:447||４７０円を手に入れた！|You've received 470 yen!
+seen01024:449|Kotarou|「よし。いいか、今後は紫のスエットじゃなくて、村さ帰のスタッフＴシャツを着ろよ」|"Okay, listen. You're gonna take off that purple sweatsuit and wear T-shirts with cute animal designs from now on."
+seen01024:451|Punk|「…はい」|"...Okay."
+seen01024:453|Kotarou|「あとヤンキーじゃなくてチンケなヤンキーすなわちチンキーだから、今後のおまえ」|"And you're also no longer punk. You're bunk now. Got it?"
+seen01024:455|Bunk|「…はい」|"...Yes."
+seen01024:457|Kotori|「ねえちょっと、お金取るのはまずいよ。恐喝になるよ」|"Hey, you shouldn't take money. That's extortion."
+seen01024:459|Kotarou|「恐喝じゃない。ゴールド稼ぎだよ」|"I'm not extorting anything. I'm just farming gold."
+seen01024:460||優しい声音で諭すように説明した。|I explain myself in a gentle voice.
+seen01024:462|Kotori|「屁理屈だよーっ」|"That doesn't even make sense!"
+seen01024:464|Kotarou|「さ、次行こう。どんどん行こう」|"All right, let's go. We're gonna catch them all!"
+seen01024:466|Kotori|「…もう、学校にバレて停学になっても知らないよ」|"Geez. It's not my fault if you get suspended."
+seen01024:468|Punk|「んだコラァ！」|"Who're ya, brat?!"
+seen01024:470|Kotarou|「小鳥さんや、こらしめておやりなさい」|"Ms. Kotori, please teach this gentleman a lesson."
+seen01024:472|Kotori|「ちびもす、プチっとがんばる」|"Be gentle, Chibimoth."
+seen01024:474|Chibimoth|「もっ！」|"Moph."
+seen01024:475||ぎゅどががががっ|*BANG* *BANG*
+seen01024:477|Punk|「ぎゃあああああっ！」|"Gyaaaaaaaaaa...!!"
+seen01024:479|Punk|「…すんませんした。これで勘弁してください」|"...I'm terribly sorry. This is all I've got."
+seen01024:480||８７０円を手に入れた！|You've received 870 yen!
+seen01024:482|Kotarou|「よし。今後はヤンキーじゃなくてチンキーと名乗れよ」|"Good. Your class isn't punk anymore. You're bunk now."
+seen01024:484|Bunk|「…はい」|"...I understand."
+seen01024:486|Punk|「やんのかオラァ！」|"You wanna fight?!"
+seen01024:488|Kotarou|「小鳥さんや、とっちめておやりなさい」|"Ms. Kotori, please teach this gentleman a lesson."
+seen01024:490|Kotori|「ちびもす、ぼちぼちがんばる」|"Medium power, Chibimoth."
+seen01024:492|Chibimoth|「もっ！」|"Moph."
+seen01024:493||ぎゅどががががっ|*BANG* *BANG* *BANG*
+seen01024:495|Punk|「おぎゃぁぁぁぁっ！」|"Gyaaaaaaaaaa...!!"
+seen01024:497|Punk|「…すんませんした。これで勘弁してください」|"...I'm terribly sorry. This is all I've got."
+seen01024:498||３４０円を手に入れた！|You've received 340 yen!
+seen01024:500|Kotarou|「よし。今後はヤンキーじゃなくてチンキーと名乗れよ」|"Good. You're not a punk anymore. You're a bunk now."
+seen01024:502|Bunk|「…はい」|"...Okay."
+seen01024:504|Punk|「兄ちゃんエエとこの服着とるのぅ？」|"Heya, you're wearin' nice clothes, bro."
+seen01024:506|Punk|「金持ちの証や。お小遣い、もらおか」|"I can tell you're packing a fortune. Care to share it with li'l ol' me?"
+seen01024:508|Kotori|「ちびもす、一瞬がんばる」|"Make it quick, Chibimoth."
+seen01024:510|Chibimoth|「もっ」|"Moph."
+seen01024:511||ぎゅどむっ|*BANG*
+seen01024:513|Punk|「ぐぶふっ」|"Gwhh...!"
+seen01024:515|Punk|「…すんません。これで堪忍な」|"...I'm terribly sorry. This is all I've got."
+seen01024:516||７８０円を手に入れた！|You've received 780 yen!
+seen01024:518|Punk|「えらいイキがってんじゃねーかガキィ、ああ？」|"You don't know your place, kid!"
+seen01024:520|Punk|「ちょっと顔貸せや。青タンひとつで許してやる」|"C'mere. I'll let you off with a li'l bruise."
+seen01024:522|Kotori|「ちびもす、ひとしきりがんばる」|"Chibimoth, medium-low."
+seen01024:524|Chibimoth|「ぶっ」|"Booh."
+seen01024:525||だむんっ|*BAAANG*
+seen01024:527|Punk|「ぐはぁぁっ！」|"Guahh!"
+seen01024:529|Punk|「…許してくれ…俺が悪かった…」|"Forgive me... I was wrong..."
+seen01024:530||９９０円を手に入れた！|You've received 990 yen!
+seen01024:532|Punk|「ぎゃああああああっ」|"Gyaaaaaaaaaa...!!"
+seen01024:533||１００円を手に入れた！|You've received 100 yen!
+seen01024:535|Kotarou|「おまえ今日からチンキーな」|"You're a bunk from now on."
+seen01024:537|Bunk|「…はい」|"...Yes."
+seen01024:538||またひとりチンキーが生まれた。|And so, another bunk is born into the world.
+seen01024:541|Kotori|「ちびもす、ぼちぼちがんばる」|"Chibimoth, medium-high."
+seen01024:543|Chibimoth|「もっ！」|"Moph."
+seen01024:544||ばっふんばっふんっ|*BANG* *BANG* *BANG*
+seen01024:546|Punk|「ひぎーーーーっ」|"Hgyaaaaaaaaa...!!"
+seen01024:548|Punk|「…すんませんした。これで勘弁してください」|"...I'm sorry! This is all I've got!"
+seen01024:549||１１５０円を手に入れた！|You've received 1150 yen!
+seen01024:551|Kotarou|「ところで、ちびっとがんばるとか、ぼちぼちがんばるとかってのは、命令コマンドなわけ？」|"By the way, is that medium-low and medium-high stuff commands you've taught it?"
+seen01024:553|Kotori|「そう。ちゃんとしつけてあるの」|"Yep. I told you I tamed him."
+seen01024:555|Kotarou|「なんかこう、命令が本気じゃない気がするんだよな」|"It doesn't sound like you're letting him go all out."
+seen01024:557|Kotori|「だって本気は危ないもの」|"It'd be dangerous if I did."
+seen01024:559|Kotori|「今はまだ３０％くらいしか力を出してないと思う」|"I think he's only using about 30% of his real power for now."
+seen01024:561|Kotori|「３０％ちびもす＝３ヨシノが目安」|"And according to my calculations, 30% of Chibimoth is equal to three Yoshinos."
+seen01024:563|Kotarou|「…吉野形無しだな」|"I'm starting to feel sorry for the guy."
+seen01024:564||というか、人間でこいつに勝てるヤツなんているのか？|That said, I've already personally learned that no human can possibly compete with that monster.
+seen01024:566|Kotarou|「おい、貴様ヤンキーか？　ヤンキーだろぉぉぉぉ！？」|"HEY! YOU'RE A DELINQUENT PUNK, AREN'T YOU?!?!"
+seen01024:568|Passerby|「ひぃぃっ、何ですかあんた、違いますよっ」|"Eek!! What's wrong with you people? I'm nothing of the sort!"
+seen01024:570|Kotarou|「このヤンキーめが…いつもいつも絡んできやがって…」|"You damn punks, always picking fights with me..."
+seen01024:572|Kotarou|「俺とエンカウントしたからには、こらしめるぞコラァ！」|"I think you need to be taught a lesson!"
+seen01024:574|Passerby|「うわぁ、ごめんなさいっ」|"Uah! I'm sorry!"
+seen01024:576|Kotarou|「死体にして持ち物剥ぎ取るぞクラァ！」|"I'm gonna skin you alive, you little shit!!"
+seen01024:578|Passerby|「そんな外国のゲームみたいなことしないで！」|"I don't want to be part of a foreign horror movie!"
+seen01024:580|Kotarou|「へへ、泣いても無駄だ…ゴールドになってもらうぜぇ…」|"Hehe... It's a bit too late to cry now... I'm gonna turn you into gold real soon."
+seen01024:582|Kotarou|「小鳥、いつものやつ頼む！」|"Kotori, go ahead!"
+seen01024:584|Kotori|「ちびもす、こころもちがんばる」|"Chibimoth, get kinda serious."
+seen01024:586|Chibimoth|「もっ！」|"Moph!"
+seen01024:587||ぎゅがががががっ|*BANG* *BANG* *BANG* BANG*
+seen01024:589|Kotarou|「おぼぼぼぼぼぼぼっ」|"Obwhbwhbwhbwh!"
+seen01024:590||回転体当たりを当たり判定の根元に埋められ、俺は３４ＨＩＴも食らってしまった。|My body receives thirty-four spinning slams before I can even react.
+seen01024:592|Kotarou|「小鳥…ひどいよ…」|"Kotori... How could you..."
+seen01024:594|Kotori|「その人、一般人」|"This person was just passing by."
+seen01024:596|Kotarou|「あう…」|"Oh..."
+seen01024:598|Kotori|「目ぇ醒めた？」|"Did that wake you up a little?"
+seen01024:600|Kotarou|「…はい」|"...Yeah."
+seen01024:602|Kotarou|「ショップか…」|"This looks like a shop."
+seen01024:604|Kotori|「ここらへんって、お祭りの時みたいに露店ばっかり」|"This place is full of street stalls. It's like a festival."
+seen01024:605||道ばたには様々な露店が軒を連ねていた。|All sorts of merchandise stands line the alleyway.
+seen01024:606||そのひとつに、スキンヘッドが番をする金魚すくいみたいな露店があった。|A skinhead is running a goldfish-catching business at one.
+seen01024:608|Hawker|「らっしぇーい。釣りのミニゲームいかぁっすかー」|"Welcome! How 'bout a li'l fishin' minigame?"
+seen01024:610|Kotarou|「釣りのミニゲーム？」|"A fishing minigame?"
+seen01024:612|Hawker|「ゲームとかでよくあるでしょ、釣りのミニゲーム」|"You see them a lot in video games, don't you?"
+seen01024:614|Kotarou|「あるある」|"Ah, yeah."
+seen01024:616|Hawker|「あれのリアル版」|"This is the real-life version of that."
+seen01024:618|Kotarou|「つまらなさそう」|"Sounds boring."
+seen01024:620|Hawker|「へへへ…まあそんなこと言わずに」|"Heh heh heh... Don't say that before trying."
+seen01024:622|Hawker|「一回１０円」|"It's 10 yen per game."
+seen01024:624|Kotarou|「安」|"That's cheap!"
+seen01024:625||商売として成立しないだろうに。|They can't possibly turn a profit.
+seen01024:627|Kotori|「これ、どうして板のせてプール隠してるんだろう」|"Why're you hiding the pool under those planks?"
+seen01024:628||テキ屋の前に置かれたプール（金魚すくいのと同じものだ）には、無数に丸のあいた板がのせられていた。|The pool in front of the stand―the same kind that the regular goldfish catching establishments use―is covered with a bunch of small planks with little round holes in the center of each.
+seen01024:629||プールの中身が見えないようになっている。|It makes it impossible to see inside.
+seen01024:631|Hawker|「釣る魚が見えない方が気分でるでしょ」|"It's more realistic when you can't see the fish you're tryin' to catch."

@@ -1,0 +1,300 @@
+seen08001:1775||洲崎を知らないと言い張る|Insist I don't know Suzaki
+seen08001:1776||洲崎との接触を隠さない|Don't hide my contact with Suzaki
+seen08001:1777||あえて、そういうことでいいだろう。|Whatever feels right
+seen08001:1778||^|That should actually work.
+seen08001:1779||もし思想面への言及があった場合…|If she happens to ask about my ideology...
+seen08001:1780||ガイア主義を演じる|Pretend I'm a Gaian
+seen08001:1781||狩猟本能を見せつける|Flaunt my hunting instincts
+seen08001:1782||洲崎を擁護する|Advocate for Suzaki
+seen08001:1783||やっぱりＣＢＣ|Gotta go with whatever feels right
+seen08001:1784||こう対応してみせるしかない…|That's the only way I can react...
+seen08001:1785||相手は守旧派の象徴。もし忠誠を求められたら…|She's a conservative symbol. If she asks for my loyalty...
+seen08001:1786||加島派になる|Join the Kashima faction
+seen08001:1787||洲崎派でいる|Stick with the Suzaki faction
+seen08001:1788||加島派になるフリをする|Pretend to join the Kashima faction
+seen08001:1789||おなじみＣＢＣ|Good ol' whatever feels right
+seen08001:1790||いざとなったら、そういう態度も取るつもりだ。|Should the need arise, that's the attitude I plan to take.
+seen08001:1791||あと注意することとして…|Also, something to be very careful about...
+seen08001:1792||鍵について話す|Bring up the Key
+seen08001:1793||鍵については触れない|Don't bring up the Key
+seen08001:1794||近接話術ＣＢＣ|Talk smooth and do whatever feels right
+seen08001:1795||これはこういうことで行くべきだ。|That's what I should do.
+seen08001:1796||もし言葉に詰まってしまった場合は…|If the conversation stalls out...
+seen08001:1797||無理にでも喋る|Just keep talking
+seen08001:1798||錯乱してみせる|Act confused
+seen08001:1799||笑う|Smile
+seen08001:1800||黙ったままでいる|Say nothing
+seen08001:1801||人生全てがＣＢＣ|Whatever feels right for life
+seen08001:1802||…そうやって冷静さを取り戻してみよう。|Yep, that's how I'll recover my presence of mind.
+seen08001:1804|Kotarou|（こんなところか…）|(Here we are...)
+seen08001:1805||内ポケットに手を入れ、機器を動作させる。|Reaching into my inside pocket, I switch a device on.
+seen08001:1806||…これでいい。|That should be good.
+seen08001:1807||そして俺は、加島桜のために用意された控え室の扉をノックした。|Then, I knock on the door of the waiting room prepared for Kashima Sakura.
+seen08001:1809|Sakura|「お入りなさい」|"Come in."
+seen08001:1810||一礼して入室する。|With a bow, I enter the room.
+seen08001:1811||加島桜の力を込めた視線が、俺を遠慮なく貫いた。|Her powerful gaze pierces through me with no reservation.
+seen08001:1813|Sakura|「…どこかで会ったかしらね？」|"...Have we met somewhere before?"
+seen08001:1814||いきなりの質問に、ぎくりと身が固まる。|Her sudden question catches me by surprise.
+seen08001:1816|Kotarou|（…鋭い婆さんだ）|(She's a sharp old bat.)
+seen08001:1817||対話を想定しておいて良かった。|I'm glad I ran through our conversation in my head.
+seen08001:1818||緊張の時間がはじまる――|One very tense moment of my life begins...
+seen08001:1819||そして、話し合いが終わった。|And the discussion is over.
+seen08001:1821|Sakura|「…そう、そういう考えなのね、おまえは」|"I see. So that's your way of thinking."
+seen08001:1823|Kotarou|「はい」|"Yes."
+seen08001:1824||加島桜は目を閉じ、瞑想するように考えをまとめた。|She closes her eyes, putting her thoughts in order meditatively.
+seen08001:1826|Sakura|「よくわかったわ」|"I understand."
+seen08001:1828|Sakura|「確かにおまえは、洲崎のもとで働くのが良いでしょうね」|"Indeed, it's better for you to work for Suzaki."
+seen08001:1830|Kotarou|「…すみません」|"...Sorry."
+seen08001:1832|Sakura|「いいのよ。これでも洲崎の功績は認めていてよ」|"Quite all right. Despite appearances, I acknowledge what he's accomplished."
+seen08001:1834|Sakura|「あれが私の付き人を退いてから、資金で困ったことがないのが良い証拠ね」|"That's well-evident in the fact that we've had no financial issues since he dismissed my attendants."
+seen08001:1836|Sakura|「昔からの支持者の中には、洲崎たちを嫌う者がいるのも事実だけれど…」|"Although it's true that some of the longtime believers hate Suzaki and his followers..."
+seen08001:1838|Sakura|「おまえはそれなりに世俗的なようだけど、まがりなりにも魔物を扱えるのだからわかるでしょう？」|"Despite your worldly ways, you can wield familiars somewhat well, so you must understand, don't you?"
+seen08001:1840|Sakura|「このまま静かに消えていけるなら、それで本望なのよ」|"My fondest wish is for us to continue to fade out of sight quietly."
+seen08001:1841||加島桜は長々と、何も語らなかった。|Kashima speaks in a drawn-out way, telling me nothing at all.
+seen08001:1842||本音など何一つ口にしなかった。|She doesn't voice a single true opinion.
+seen08001:1843||並べられたのは、薄っぺらい綺麗事だけだ。|It's all just cheap lip service.
+seen08001:1845|Kotarou|（…対立は、根深く決定的だ）|(...This conflict is deep-rooted and unresolvable.)
+seen08001:1846||この老人から情報を引き出すことは不可能だ。|It's impossible to extract any info from this old lady.
+seen08001:1847||取り入ろうとすればかえって見透かされる。|I tried to butter her up, but I ended up getting seen right through.
+seen08001:1848||危険だった。触れるべきではない。|It's dangerous. I shouldn't have engaged her.
+seen08001:1849||やはり洲崎派に与することで正解だ。連中はまだ、わかりやすい。|It really was the right decision to side with Suzaki's faction. They're still easy to understand.
+seen08001:1850||加島桜のことを、俺はとうてい理解できそうにない。|I'm never going to be able to comprehend Kashima Sakura.
+seen08001:1852|Sakura|「そうそう、これはアドバイス」|"Ah yes, some advice for you."
+seen08001:1853||挨拶して退出しようとする俺、加島は呼び止めた。|As I'm about to say goodbye and take my leave, she stops me.
+seen08001:1855|Sakura|「もし洲崎側として出世を所望なら、鍵に近づくことよ」|"If it is your desire to rise in the ranks of Suzaki's faction, get close to the Key."
+seen08001:1857|Kotarou|「…鍵？」|"...The Key?"
+seen08001:1859|Sakura|「彼らが、密かに追い求めているもの」|"They are in secret pursuit of it."
+seen08001:1861|Sakura|「…たとえ人を殺めてでも」|"Even if that means people get killed."
+seen08001:1863|Kotarou|「…そういう流れだ」|"...And that's how our conversation went."
+seen08001:1865|Kagari|「そうですか」|"I see."
+seen08001:1866||篝の対応は冷たい。|Kagari's reaction is ice cold.
+seen08001:1868|Kotarou|「文句があるなら聞くぞ？」|"Do you have a complaint to share?"
+seen08001:1870|Kagari|「ありますが、言ってもあなたは聞き入れないでしょう」|"Yes, but you won't change anything even if I tell you."
+seen08001:1872|Kotarou|「無理難題じゃなけりゃ聞くさ」|"As long as it's not an unreasonable demand, I'll hear you out."
+seen08001:1874|Kagari|「話にならないです」|"No need. It's pointless."
+seen08001:1876|Kotarou|「あまり拗ねないでくれ」|"Oh, don't sulk so much."
+seen08001:1878|Kotarou|「ちゃんと動いてるよ。派手じゃないけどな」|"I promise my plan is underway. It's just nothing that flashy."
+seen08001:1880|Kotarou|「慣れない作文ばかりで、いやになりそうだけどな」|"It does involve a lot of formal writing, though, which I suck at. Hell, I'm getting sick of it already."
+seen08001:1882|Kagari|「今はもう、その言葉を信じる他ありませんね」|"At the moment, I have no choice but to believe you."
+seen08001:1884|Kotarou|「…あれ、小鳥か」|"...Oh, Kotori's here."
+seen08001:1885||小鳥は巨大な葉にくるまれて眠っている。|Kotori is asleep, covered with a gigantic leaf.
+seen08001:1886||髪の毛だけが垂れて外にこぼれていて、それでわかった。|Her hair is the only part of her peeking out of it, which is how I knew.
+seen08001:1888|Kotarou|「食虫植物に食われたみたいだな、あれ」|"It looks like she's been eaten by a Venus flytrap."
+seen08001:1890|Kagari|「コトリは良い働きをしています」|"Kotori is doing good work."
+seen08001:1892|Kotarou|「…夜中なんだけどな」|"...But it's the middle of the night."
+seen08001:1893||あれ以来、小鳥は俺と論議をしようとしない。|Kotori hasn't tried to debate with me since then.
+seen08001:1894||自宅にはたまに戻っているようだが、いる時は真夜中でもいた。|She apparently goes home sometimes, but she's even here late at night at times.
+seen08001:1896|Kotarou|「これ、魔物か」|"Is this a familiar?"
+seen08001:1897||小鳥の作業場みたいな場所があって、そこに作りかけの魔物が横たわっていた。|A half-made familiar is laid out somewhere that must be Kotori's workshop.
+seen08001:1898||木を削りだして再現された骨格は、中型犬ほどの動物を模している。|She's replicating some sort of animal that looks like a medium-sized dog by making a skeleton out of wood.
+seen08001:1899||横には園芸用の土や、カニの甲羅などが大量に。カニ？|Next to it sits potting soil and a huge quantity of crab shells. Crab?
+seen08001:1900||魔物の素材に使用するんだろう。|She's clearly going to use those to make the familiar.
+seen08001:1901||古代の知恵を植え付けられた小鳥は、俺よりよほどこの道に精通している。|Kotori is much more of an expert than I am at this, having ancient wisdom instilled in her.
+seen08001:1903|Kotarou|「このタイプははじめて見るな」|"I haven't seen this type before."
+seen08001:1905|Kagari|「強力なしもべだそうです」|"She says it will be a powerful servant."
+seen08001:1907|Kagari|「これが完成した暁には、地球を支配します」|"Once this is complete, I will control the Earth."
+seen08001:1909|Kotarou|「…だんだん頭悪くなってないか、あんた？」|"...Are you slowly losing your wits?"
+seen08001:1911|Kagari|「…そのようなことはありません」|"...Absolutely not."
+seen08001:1913|Kagari|「最近は人の集落から離れているため、学習が停止しているということはあります」|"My studies have paused because I've been apart from human communities recently."
+seen08001:1915|Kotarou|「どんな強い魔物でも、一匹じゃどうにもなんない」|"No matter how strong the familiar, one alone won't change a thing."
+seen08001:1917|Kotarou|「どんな強い超人でも、戦車は破壊できないようにな」|"Even the most powerful superhuman can't destroy a tank."
+seen08001:1919|Kagari|「戦車。ホモ・サピエンスの作る兵器ですね」|"A tank. That's a military vehicle made by humans, isn't it?"
+seen08001:1921|Kotarou|「個人の体の強さなんてたかが知れてる。大事なのは、勝てる状況を作る力だ」|"The strength of one individual makes no difference. What's important is the power to create circumstances that allow you to win."
+seen08001:1923|Kotarou|「これは目には見えにくい。あんた同様のものさ」|"That's not something that's easy to see. Just like you."
+seen08001:1925|Kagari|「篝に良い考えがあります」|"I have a good idea."
+seen08001:1927|Kagari|「超人より戦車が圧倒的に強いというなら、それを入手すべきでは？」|"If a tank is so much more overwhelmingly strong than a superhuman, shouldn't we get one?"
+seen08001:1929|Kotarou|「…」|"......"
+seen08001:1930||いつものこととはいえ…|She's always like this, but still...
+seen08001:1932|Kagari|「戦車を用いて、地球を支配するのです」|"I'll use a tank to control the Earth."
+seen08001:1934|Kotarou|「この国では、戦車の個人所有は法律で認められてはおりません」|"It is illegal in this country for civilians to own tanks for private use."
+seen08001:1936|Kagari|「では法律を変える作戦ではどうでしょう？」|"Then what about changing the laws?"
+seen08001:1938|Kagari|「これはかなりの盲点では？　愚民には及びもつかない絡め手と言えましょう」|"Isn't that a pretty big loophole? If we take advantage of that weak spot, the foolish masses more than likely couldn't do a thing about it."
+seen08001:1940|Kotarou|「篝…」|"Kagari..."
+seen08001:1942|Kagari|「なぜ頭を撫でるのです」|"Why are you patting my head?"
+seen08001:1944|Kotarou|「同情だ。あまりに思考が可哀想な人みたいだったからな」|"In sympathy, because your way of thinking makes me feel sorry for you."
+seen08001:1946|Kagari|「侮辱はやめなさい」|"Stop insulting me."
+seen08001:1947||リボンにぱしっと手を払われた。|Her ribbons slap me away.
+seen08001:1949|Kotarou|「まあ、いざって時に使える戦闘用魔物があるのはいいとしても…」|"Well, I guess it's good to have a war familiar to use in case of emergency, although..."
+seen08001:1950||そんな状況は、ほとんど詰みだろう。|If things came to that, we'd basically be up a creek anyway.
+seen08001:1951||篝を見つめる。|I stare at Kagari.
+seen08001:1952||こいつのために、命だって賭けてもいい…と思った。|I thought that I would lay my life on the line for her.
+seen08001:1953||たまに疑問に思う。|Sometimes I'm not so sure, though.
+seen08001:1954||いろんな人を裏切ってまで、やることだろうかと。|I wonder if it's worth betraying so many people.
+seen08001:1956|Kotarou|「…なあ篝」|"Hey, Kagari."
+seen08001:1958|Kagari|「なんです？」|"What?"
+seen08001:1960|Kotarou|「俺は、尊い仕事がしたい」|"I want to do important, noble work."
+seen08001:1962|Kotarou|「誰かがやらねばならないことがしたい」|"I want to do the thing that someone needs to do."
+seen08001:1964|Kotarou|「それがせめてもの、俺に与えられる褒美なんだ」|"My only consolation is the reward I'll be granted."
+seen08001:1966|Kagari|「褒美はすでに約束したはずです」|"Your reward has already been promised to you."
+seen08001:1968|Kotarou|「…いや、ああいうのじゃなくてさあ」|"...No, that's not what I mean."
+seen08001:1970|Kotarou|「なんつうのかな、俺をうまく乗せてくれるくらいの…」|"I'm talking about something that will really get me on board."
+seen08001:1971||背後で草の音がした。|I hear grass rustling behind me.
+seen08001:1972||聞き間違いでも小動物でもない。|It's not my imagination or some small animal.
+seen08001:1973||人間、それも素人が立てる物音だ。|Those are human sounds, and those of an amateur to boot.
+seen08001:1974||動物はあんな騒音の出し方はしない。|An animal wouldn't make so much noise.
+seen08001:1975||篝を幹の裏に押しやる。|I push Kagari behind a tree trunk.
+seen08001:1976||同時に右手首のスリットの癒着をほどき、いつでも能力を放てるようにした。|Simultaneously, I open the scar on my right wrist so I can use my power at any time.
+seen08001:1977||…射撃はない。脅威も感じない。|...No one shoots at me. I also don't sense any threats.
+seen08001:1978||ゆっくりと茂みに近づいていく。|Slowly, I approach the undergrowth.
+seen08001:1979||何者かが緑の奥で震えている。|Someone is shivering far back in the bushes.
+seen08001:1980||そいつを掴んで引っ張り上げた。|I grab them and pull them out.
+seen08001:1982|Akane|「やぁ…」|"Eep..."
+seen08001:1984|Kotarou|「おまえ…」|"It's you..."
+seen08001:1986|Kagari|「それは何です？」|"What's this?"
+seen08001:1987||手を離すと、朱音は亀みたいにうずくまった。|I release Akane, and she shrinks her head in like a turtle.
+seen08001:1989|Kotarou|「…迷子だ。俺のあとをついてきたのかもしれんが」|"...A lost girl. Possibly one who followed me."
+seen08001:1991|Akane|「うぅ…う…」|"Ngh... Uahh..."
+seen08001:1992||朱音は篝を見上げて、再び目をそむけた。|Akane looks up at Kagari, then averts her eyes again.
+seen08001:1994|Kagari|「その個体、篝を認識しているようです」|"This one seems to recognize me."
+seen08001:1996|Kotarou|「…本当か？」|"...Really?"
+seen08001:1998|Kagari|「はい。そう感じます」|"Yes. I get that sense."
+seen08001:2000|Kotarou|「おい、おまえ篝が見えるのか？」|"Hey, can you see Kagari?"
+seen08001:2001||朱音は怯えるばかりで、俺の言葉に応じようとしない。|Akane is too frightened to respond to me.
+seen08001:2002||そうだ…こいつは、こういう感じだった。|Right... This is how she was.
+seen08001:2003||だいぶ育ったようだが、難しい状況は続いているようだ。|She seems to have grown up quite a bit, but she's still struggling.
+seen08001:2005|Kagari|「危険ですね」|"That's dangerous."
+seen08001:2007|Kotarou|「…何がだ？」|"...What is?"
+seen08001:2009|Kagari|「顔を見られました」|"She saw my face."
+seen08001:2011|Kagari|「そういうことに注意しなければならないんでしたね？」|"Aren't I supposed to be careful of that?"
+seen08001:2013|Kotarou|「言ったが…待て、こいつは子供だ」|"I did say that, but... Wait, she's just a child."
+seen08001:2015|Kotarou|「それに見ての通り、いろいろと難しいものを抱えていて…」|"And as you can see, she's struggling with quite a few issues..."
+seen08001:2017|Kagari|「密告しないとは限らないはず」|"That doesn't mean she won't send in an anonymous tip."
+seen08001:2018||否定しかけたが、朱音から何らかの形で、井子さんに話が繋がる可能性は０ではない。|I'm about to deny that, but the chances of Akane leaking some word of this to Miss Iko are not zero.
+seen08001:2020|Kotarou|「…そうかもな」|"You may be right."
+seen08001:2022|Kagari|「では殺しましょう」|"Then let's kill her."
+seen08001:2023||とんでもないことを言った。|She says something unthinkable.
+seen08001:2024||リボンがひとひら、鋭く舞った。|One ribbon sharpens to a point as it flutters down.
+seen08001:2026|Kotarou|「バカ待…ッ！」|"Stupid! Wait!"
+seen08001:2027||朱音に向かって飛んだ一振りを、直前で腕で止めた。|Just before the ribbon can hit her, I block it with my arm.
+seen08001:2028||リボンが数センチも食い込む。熱さに似た激痛。|Several inches of it eats into my skin, the pain searing.
+seen08001:2029||腕に流れる血管に抵抗力を張り巡らせ、切断だけは免れた。|It's only due to the power of resistance from my blood vessels that my arm isn't cut off.
+seen08001:2031|Kotarou|「…っ」|"...Ngh."
+seen08001:2032||痛い…さすがに、死ぬほど痛い。|It hurts... Naturally, it hurts so bad I could die.
+seen08001:2033||が、たいして親しくもないとはいえ、知り合いが目の前で刻まれるよりはマシな痛みだった。|But this pain is much better than watching an acquaintance, albeit not a close one, get torn to shreds right in front of me.
+seen08001:2035|Kagari|「…なぜ邪魔をするのです？」|"Why are you getting in my way?"
+seen08001:2037|Kotarou|「こいつは、顔見知りなんだ…」|"She's someone I know..."
+seen08001:2039|Kagari|「顔見知り…あなたは敵に通じているのですか？」|"You know her... You're in touch with the enemy?"
+seen08001:2041|Kotarou|「そうじゃない。こいつは無害だ。だから殺すことはない」|"No. She's just harmless. So don't kill her."
+seen08001:2043|Kagari|「意味がわかりかねます」|"I do not understand."
+seen08001:2045|Kagari|「姿を見られました。野放しにはできません」|"She's seen me. I cannot let her go."
+seen08001:2047|Kotarou|「そういうところだけ、知恵をつけてんだな…」|"You just had to remember that one thing..."
+seen08001:2049|Kagari|「あなたの影響ですよ、ホモ・サピエンス」|"It is your influence, Homo sapiens."
+seen08001:2051|Kotarou|「なら影響ついでにこいつを見逃してくれ。うまく対処する」|"Then let me also influence you to let her go. I'll handle things."
+seen08001:2053|Kagari|「なりません。処分しておくべきです」|"No. I must put her down."
+seen08001:2055|Kotarou|「人間を処分するなんて言うな！」|"Don't talk about putting down humans!"
+seen08001:2056||強引にリボンを振り払う。|I shake her ribbons off by force.
+seen08001:2057||傷口を体液で癒着させ、出血を防いだ。|I use my body fluids to seal the wound and staunch the bleeding.
+seen08001:2058||怪我が治るわけではないが、多少ましだ。|It's far from healed, but it's better than leaving it open.
+seen08001:2060|Kagari|「個体に入れ込みすぎではありませんか」|"Aren't you placing too much on one individual?"
+seen08001:2062|Kotarou|「何？」|"What?"
+seen08001:2064|Kagari|「あなたの判断には疑わしい部分が多すぎます」|"I find too much of your judgment to be suspicious."
+seen08001:2066|Kagari|「事の重大性を考慮すれば、あなたはより攻撃的になるべきなのです」|"Considering the gravity of the situation, you should be taking more of an offensive stance."
+seen08001:2068|Kotarou|「…今はそのフェイズじゃないから、慎重に振る舞ってる」|"...It's not time for that phase yet, which is why I'm behaving very carefully."
+seen08001:2070|Kotarou|「これはプロとしての判断なんだぞ」|"That's my judgment as a professional."
+seen08001:2072|Kagari|「その理屈も多少は理解していますが、排除すべき個体を擁護することには繋がらないはず」|"I can somewhat understand that logic, but that has nothing to do with protecting one person who should be eliminated."
+seen08001:2074|Kagari|「よもや、この個体をかばい立てしているのではありませんね？」|"Surely you're not covering for her?"
+seen08001:2076|Kotarou|「…それは」|"Well..."
+seen08001:2077||篝の顔が、どこまでも無感情に透けている。|Kagari's apathy is more than evident on her face.
+seen08001:2078||ああ、人間に似てはいるが、本質において違うことがよくわかる。|Ah, you can really tell that while she may look human, at her core, she is very much not.
+seen08001:2079||俺はいったい、こいつのどこに惹かれたんだろうか。|What was I even attracted to about her?
+seen08001:2081|Kagari|「あなたの行動は、篝の意志に叶うものではない」|"Your actions do not comply with what I want."
+seen08001:2082||大量に分裂したリボンが、ざわざわと不気味な環形動物みたいにうねっている。|Her ribbons, originally separated into many strips, surge up and wind together to form a creepy, writhing worm.
+seen08001:2083||あの一本一本が、いつでも命を刻む刃となる。|Each and every one is a blade that could kill at any minute.
+seen08001:2085|Kotarou|「…なら俺ごと斬るか」|"Are you going to kill me too, then?"
+seen08001:2086||朱音を抱え込む。|I wrap my arms around Akane.
+seen08001:2088|Kotarou|「そしたらあんたもおしまいだな。組織の連中に狩り出されてゲームセットだ」|"If you do, you'll be done for, as well. The organizations will hunt you down. Game over."
+seen08001:2090|Kagari|「コトリがそのようなことを許しません」|"Kotori won't allow that."
+seen08001:2092|Kotarou|「…そんなに愚かなのは、人に触れた時間が短いせいなのか」|"Is it because you've only spent a short amount of time with humans that you're this stupid?"
+seen08001:2094|Kagari|「…この篝が愚かと？」|"Are you calling me stupid?"
+seen08001:2096|Kotarou|「戦力差を考えろ！　ひとりふたりがいくら特攻したって、大勢は変わんねーよ！」|"Think about the difference in numbers and firepower! One or two people can launch a suicide attack, but that does nothing in the face of sheer numbers!"
+seen08001:2098|Kotarou|「本気でそんなこともわからないのか！？」|"Do you SERIOUSLY not understand things like that?!"
+seen08001:2100|Kagari|「…難業であることはわかっています」|"...I understand that it will be difficult work."
+seen08001:2102|Kagari|「だからこそ、手段を選ばずに邁進する必要があるはず」|"That is exactly why I need to push forward by any means."
+seen08001:2104|Kagari|「しかしあなたの行動には、自ら課した多くの制限があるように思えてなりません」|"But what you're doing seems to have a large number of self-imposed restrictions. It won't work."
+seen08001:2106|Kotarou|「それが人間ってもんなんだよ」|"That's what being human is."
+seen08001:2108|Kagari|「あなたはヒトである前に篝のしもべです」|"Before you are a human, you are my servant."
+seen08001:2109||笑ってしまった。|I have to laugh.
+seen08001:2110||篝は人ではない。わかっている。|Kagari isn't human. I get that.
+seen08001:2111||けど理解していた以上に、かけ離れている。|But she's so much further removed from humanity than I realized.
+seen08001:2112||尊いはずなのに、そうは思えない。|She's supposed to be a noble being, but she doesn't appear that way at all.
+seen08001:2114|Kotarou|「…はは」|"...Haha."
+seen08001:2116|Kotarou|「あんたに、こんな人情話なんて通じないんだな」|"It's impossible to appeal to your humanity."
+seen08001:2118|Kotarou|「わかってるさ…わかってた…」|"I know that... I thought I did..."
+seen08001:2119||朱音を抱えて歩き出す。|I start to walk away, Akane in my arms.
+seen08001:2121|Kagari|「待ちなさい。その個体は…」|"Stop right there. That individual is..."
+seen08001:2123|Kotarou|「こいつは言葉が使えない個体なんだよ」|"She is an individual who can't use words."
+seen08001:2125|Kotarou|「それに子供が死ぬと、世間が騒ぐ。今、注目を集めるわけにはいかない」|"And if a child dies, there will be a huge fuss. Right now, you can't afford to attract attention."
+seen08001:2126||篝はまだ何か言っていたが、無視して隠れ家を出た。|Kagari's saying something, but I ignore it and leave her hideaway.
+seen08001:2127||背後から斬りつけられることはなかった。|She doesn't send any of her ribbons at me as I go.
+seen08001:2128||朱音を連れ、えにしの家に向かう。|I head for the Enishi House with Akane.
+seen08001:2129||気力は萎えていたが、忘れずに顔だけは鈴木凡人にしておく。|I'm sapped of energy, but I don't forget to keep my Suzuki Bond face on.
+seen08001:2131|Kotarou|（この朱音って、小鳥より年上だったよな）|(This Akane is older than Kotori.)
+seen08001:2132||人よりたくさんの負担を背負って生きていかねばならない少女。|A little girl who must live with a heavier burden than others.
+seen08001:2133||その労苦を、五体満足の俺は想像もできない。|Someone who's fully abled like me can't possibly imagine her suffering.
+seen08001:2134||えにしの家。|The Enishi House.
+seen08001:2135||ベルを押すと、職員らしき女性が出てきた。|I ring the bell, and a woman who seems to work there answers the door.
+seen08001:2136||背負った朱音を見るなり、|As soon as she sees Akane on my back...
+seen08001:2138|Staff|「…ああ、良かった」|"Oh, thank goodness."
+seen08001:2139||その顔には、見覚えがありすぎた。|Her face is too familiar to me.
+seen08001:2141|Kotarou|（長居…？）|(Nagai?)
+seen08001:2142||組織を抜けたはずの長居だった。|It's Nagai, who I thought left the organization.
+seen08001:2144|Kotarou|「森で見つけたので、迷子かと思いまして」|"I found her in the forest and thought she must be lost."
+seen08001:2146|Staff|「ありがとうございます。目を離した隙に、家を飛び出してしまい…助かりました」|"Thank you very much. I took my eyes off her for one second, and she ran out of the house... You've been an enormous help to us."
+seen08001:2147||丁寧な物腰。以前ほどのよそよそしさはない。|Her demeanor is polite and cordial, nowhere near as distant and cold as it was before.
+seen08001:2148||人生を折るということは、別の人間になるということなのか。|Does giving up on your life mean turning into a completely different person?
+seen08001:2150|Kotarou|「失礼ですが、こちらはマーテルの？」|"I'm sorry, but are you with the Martel Group?"
+seen08001:2152|Staff|「ああ、ではそちらも？」|"Yes. Are you as well?"
+seen08001:2154|Kotarou|「第三グループの鈴木と申します」|"I'm Suzuki. I'm in group 3."
+seen08001:2156|Staff|「えにしの家で働いております、職員の津久野と申します」|"I am a staff member at the Enishi House. My name is Tsukuno."
+seen08001:2158|Kotarou|「津久野、さん？」|"Ms... Tsukuno?"
+seen08001:2160|Tsukuno|「はい。私は第一グループです」|"Yes. I am in group 1."
+seen08001:2161||風祭にとどまるため、名前を変えたのだ。|She changed her name to stay in Kazamatsuri.
+seen08001:2162||そしておそらく、能力も失っている。|And in all likelihood, she's lost her powers.
+seen08001:2163||超人としての資質を失い、ガーディアンの監視もなくなったか。|Is Guardian no longer monitoring her now that she's lost her superhuman talents?
+seen08001:2164||でなければマーテル関連の施設には入所できまい。|If she were still under their surveillance, she couldn't enter any Martel Group-affiliated facilities.
+seen08001:2166|Kotarou|「では、私はこれで」|"I believe my job here is done, then."
+seen08001:2168|Tsukuno|「お礼はまた今度改めて」|"I'll be sure to repay my gratitude the next time we meet."
+seen08001:2170|Kotarou|「お気になさらず。では」|"Don't worry about that. Goodbye."
+seen08001:2171||帰ろうとする俺の袖を、小さな手が掴んだ。|I turn to go, but a tiny hand grabs onto my sleeve.
+seen08001:2172||朱音だった。|It's Akane.
+seen08001:2174|Tsukuno|「あら、どうしましたか、朱音さん」|"Oh? What is it, Akane?"
+seen08001:2176|Akane|「………」|"......"
+seen08001:2178|Kotarou|（この目…）|(This look in her eyes...)
+seen08001:2179||わずかだが、知性のきらめきが見える。|It's barely there, but there's a glimmer of intelligence in her gaze.
+seen08001:2180||言葉が扱えないだけで、考える力はゆるやかに発達しているのか。|Is it just that she lacks language skills, but her cognitive skills are slowly developing?
+seen08001:2182|Kotarou|「お嬢ちゃん、もう森に遊びに来るんじゃないよ、危ないから」|"Now don't go off into the woods to play again. It's dangerous."
+seen08001:2184|Tsukuno|「…あの、この子と知り合いでしたか？」|"Er... Do you know her?"
+seen08001:2186|Kotarou|「いいえ、初対面ですよ」|"No, we only just met."
+seen08001:2188|Tsukuno|「こんなに懐くなんて…」|"She's not shy with you at all..."
+seen08001:2190|Tsukuno|「この子、まだ話すこともできないんです…」|"Akane... She can't speak yet."
+seen08001:2192|Kotarou|「そうでしたか」|"Is that right?"
+seen08001:2193||朱音の頭を撫でる。|I pat Akane's head.
+seen08001:2195|Kotarou|「言葉が使えても、わかりあえないことばかりだ」|"People often misunderstand one another even if we CAN communicate with words."
+seen08001:2197|Kotarou|「気持ちを伝えるためのもっといい方法が、他にあるかも知れない」|"There may be an even better way to convey emotions."
+seen08001:2199|Kotarou|「朱音ちゃんは、それを探してみるといい」|"Akane, you should search for one."
+seen08001:2201|Akane|「………」|"......"
+seen08001:2203|Kotarou|「ハンデがあったとしても、努力する権利は無傷で残る。それを手放しちゃいけない」|"You may have a handicap, but you have every right in the world to put in effort of your own. You shouldn't let go of that."
+seen08001:2204||森で見聞きしたことは忘れがたいものだろう。|It will be hard for her to forget what she saw and heard in the forest.
+seen08001:2205||篝の第一印象は、それほど神々しい。|That's how awe-inspiring Kagari is upon first impression.
+seen08001:2206||何らかの方法で、それを人に伝えることも可能になるかも知れない。|It may eventually be possible for her to tell people what she witnessed via some method.
+seen08001:2208|Kotarou|（…それで、全てが無に帰したとしても）|(Even if that puts everything back at square one...)
+seen08001:2209||構わないと思った。|I don't care.
+seen08001:2210||目的達成のための機械にはなれない。|I can't become a machine that exists only to fulfill my mission.
+seen08001:2211||朱音はせいいっぱい生きている。|Akane's living her life with everything she has.
+seen08001:2212||俺はこいつの人生に関わるつもりはないが、邪魔だけはすまいと誓った。|I'm not going to get involved in her life, but I vowed that I wouldn't get in her way, at the very least.
+seen08001:2213||それは篝に対する小さな、しかし明らかな裏切りでもあった。|That also means a small but clear betrayal of Kagari.
+seen08001:2214||調査結果をレポートにまとめ、洲崎に提出した。|I compile the results of my investigation into a report and submit it to Suzaki.
+seen08001:2215||すぐに呼び出された。|He summons me immediately.
+seen08001:2217|Suzaki|「読ませてもらったよ」|"I've taken a look at this."
+seen08001:2219|Suzaki|「なかなか興味深い内容だった」|"Very, very intriguing stuff."
+seen08001:2221|Suzaki|「実務続きだと、こういうことが新鮮でね。楽しく読んだ」|"This sort of thing is very innovative in terms of continuing field work. I enjoyed reading it."
+seen08001:2223|Kotarou|「恐縮です」|"I'm glad to hear that."
+seen08001:2225|Suzaki|「講評だが…悪くない切り口だ。君は若いわりには大人びた、節度ある文章を書く。正直、もう少し踏み込んでもいいくらいだよ」|"Here's my critique... It's not a bad approach. For someone so young, you write in an adult-like, restrained way. To be honest, you could stand to go a little further."
+seen08001:2227|Suzaki|「保守的な組織のありかたは、急速な近代化にはついていけず、結果として防諜意識の低さを浮き彫りにした…か」|"For example, 'Unable to keep pace with modernization, the conservative organization's low awareness of counterintelligence was brought to the fore'."
+seen08001:2228||そういうことを書いた。|That's what I wrote.
+seen08001:2230|Suzaki|「責任の所在を問わない書き方だね」|"You've written it in a very neutral way, avoiding assigning responsibility."
+seen08001:2232|Kotarou|「自分の浅い理解では、状況を把握するだけで精一杯でして」|"My understanding was so shallow that it was all I could do just to understand what was happening."
+seen08001:2234|Suzaki|「それはむしろ賢明さというものだがね」|"I'd call that more of a sense of discretion."
+seen08001:2236|Suzaki|「危機意識というものはね君、問題が切実なレベルで眼前をちらついて、はじめて周知されるものなんだ」|"The thing about a sense of impending doom, son, is that you don't recognize it until the problem has reached a critical level and it's now right before your eyes."
+seen08001:2238|Kotarou|「はい」|"Right."
+seen08001:2240|Suzaki|「そういう焦りの力が、体制を改める原動力にもなる」|"That sort of panic can also be the driving force for changing the system."

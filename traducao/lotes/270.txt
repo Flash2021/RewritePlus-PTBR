@@ -1,0 +1,300 @@
+seen06001:1661|Sizuru|「焼肉も」|"And yakiniku."
+seen06001:1663|Nishikujou|「後出しで勝てるのは？」|"When's the only time you can win after your opponent makes a move?"
+seen06001:1665|Sizuru|「ジャンケンだけ」|"In rock-paper-scissors."
+seen06001:1667|Nishikujou|「よく出来ました。ところでルチアちゃんは？　今日は一緒じゃないの？」|"Good girl. By the way, where's Lucia? She didn't come with you today?"
+seen06001:1669|Sizuru|「先んじられた」|"She made the first move."
+seen06001:1671|Nishikujou|「え？　何？」|"Eh? What?"
+seen06001:1673||もしデートってのが、女の子と二人でどこかへ出掛けることってんなら、それは決して初めてじゃない。|If going someplace together with a girl is considered a date, this certainly wouldn't be my first.
+seen06001:1674||小鳥と二人でほっつき歩いたことなんて何度もある。|I've taken strolls with Kotori countless times.
+seen06001:1675||しかし、あれをデートと呼んでいいのかと言われたら、少々苦しいところはあるな…。|But if you ask me whether those could be treated as dates, it's kind of difficult.
+seen06001:1676||何しろ、本当にご近所までぶらりと買い物に行った程度だ。|I mean, really, all we did was do some shopping around the neighborhood.
+seen06001:1677||何て言うのか、緊張感みたいなものは一切なかった。|There wasn't a trace of tension between us.
+seen06001:1678||なら、その緊張感がデートの定義だとしたら、……確かにこいつは、デートだった。|Now, if we're using tension as a standard... then this would most certainly be a date.
+seen06001:1680|Kotarou|「…………」|"......"
+seen06001:1682|Lucia|「………………」|"........."
+seen06001:1683||デートってのはもっと、ロマンチックなもんだと思ってたんだが…。|I thought dates were a little more... romantic?
+seen06001:1684||俺たちは駅前の人ごみだらけの通りを、睨みつけるような形相で、踵を鳴らしながら足早に歩いている。|The two of us are just glaring down the crowds as we briskly trot through the street.
+seen06001:1685||仲良くのんびりお散歩……、という風には、断じて見えない。|In no way does this even remotely look like a "friendly stroll"...
+seen06001:1687|Lucia|「きょろきょろ周りを見るなっ。自然を装え。気取られたら意味は無いぞっ」|"Stop looking around so restlessly! Act natural! There's no point if we're suspected!"
+seen06001:1689|Kotarou|「お、おう、了解……」|"R-Roger that..."
+seen06001:1691|Lucia|「この人ごみの中から我らを注視する気配を探り出せ。無数の雑踏の足音から、私たちに同調しようとするものを聞き分けろっ」|"Sniff out any presences focusing on us in this crowd. Track down whoever is trying to follow us from the droning of all the countless footsteps."
+seen06001:1693|Lucia|「よし、もう一度、左の路地に入るぞ。そこを抜けたらもう一度、バス停に戻って乗車するっ！」|"All right, we're hanging a left again, into this alley. Once we step out, we'll reach back the bus stop and get on the bus!"
+seen06001:1694||左折や往復などを繰り返しての尾行警戒。|We've been hanging lefts for a while now to make sure no one's tailing us.
+seen06001:1695||一瞬の気の緩みが命取りになる、とでも言わんばかりだ。|She's acting as if even a simple slip-up will cost us our lives.
+seen06001:1696||さすがはルチア。ガーディアン仕込みの技に違いない。|I'd expect no less from Lucia. This must be her training from Guardian at work.
+seen06001:1697||……なあ。俺たちはデートしてるんだよな……？|...We ARE on a date, right...?
+seen06001:1699|Kotarou|「……なぁ。本当にここまでする必要があるのか…？」|"Hey, do we really have to go THIS far...?"
+seen06001:1701|Lucia|「当然だっ」|"Absolutely!"
+seen06001:1703|Lucia|「きっと静流は尾行しているっ。そして西九条さんに報告して、後日、面白おかしく笑うに違いないんだっ」|"Sizuru is tailing us, I'm sure of it! Then she'll tattle on us to Nishikujou, and they'll be joking about us by tomorrow!"
+seen06001:1705|Kotarou|「確かに先日の静流の件はびっくりしたが、もうあぁいうことは二度としねぇだろうよ…」|"Her showing up the other day was a real surprise, but I don't think it'll happen again."
+seen06001:1707|Kotarou|「ストーキング禁止と、ちゃんと釘も刺したしな…。お前も親友のこと、少しは信用しろよ」|"I drove the point home that stalking us is absolutely off limits. Have some faith in her. She's your best friend, isn't she?"
+seen06001:1709|Lucia|「それでも尾行するかもしれないっ、尾行するかもしれないっ！」|"She still might follow us regardless! You never know!"
+seen06001:1711|Lucia|「いいから大人しく私に従えっ。それ、そこで左折だっ！　鋭角に素早く曲がって、尾行者の虚を突くのだっ！」|"Look, just pipe down and do what I say! There! Turn left there! We're taking a sharp turn to catch the enemy by surprise!"
+seen06001:1712||はぁ。……つまりこれは、あれだ。|Hahh... To sum the situation up...
+seen06001:1713||この、ルチア一人で勝手に緊迫感を張り詰めての尾行確認ごっこは全て…、|Lucia is intentionally creating a sense of tension and urgency by thinking that we're being tailed. This entire thing is all just...
+seen06001:1715|Kotarou|「照れ隠しだろ」|"Just hiding your embarrassment, aren't you?"
+seen06001:1717|Lucia|「て、てて、照れてない、照れてない……っ」|"E―Embarrassed? Me?! Of course not...!"
+seen06001:1719|Kotarou|「カオ真っ赤で言ってもなぁ」|"You're as red as a beet."
+seen06001:1721|Lucia|「ううううううううー！　照れてない、照れてないっ…！！　静流なら尾行する、絶対尾行するーーっ！！」|"Uuurghhh! I'm not! I'm not embarrassed in the slightest...!! I KNOW Sizuru! She's tailing us for sure!!"
+seen06001:1723|Kotarou|「うん、わかったから、わかったから」|"All right already, I got it."
+seen06001:1725|Kotarou|「次にバス停に戻ったら、今度こそちゃんと目的地に行こう。もう、尾行確認と称して、反対方向のバスに乗るのはナシだぞ！？」|"When we get to the bus stop, we're ACTUALLY gonna get going, okay? No faking anyone out by taking a bus that goes the other way, all right?!"
+seen06001:1727|Lucia|「う、うううう、うーーっ！！　もう一度、もう一度！　静流の尾行はこんなんじゃ撒けないー！！」|"Ughh... Urrghhhhh!! Once more! Just one more time! This isn't enough to shake Sizuru off!!"
+seen06001:1729|Kotarou|「…はいはい。静流のせいにしないしない」|"Okay now, let's stop pinning everything on Sizuru."
+seen06001:1730||待ち合わせてから、３０分ほどもこのおかしな騒ぎで時間を費やしてしまった…。|I've been wasting time putting up with this farce for almost 30 minutes since meeting up...
+seen06001:1731||本当は今日、俺も緊張していたはずなんだ。|I should have been anxious for today.
+seen06001:1732||だが、ルチアの度を超した緊張のお陰で、俺は自分が緊張していたことさえ、けろりと忘れることが出来た。|Thanks to Lucia's overblown nervousness, though, I've completely forgotten about my own anxiety.
+seen06001:1734|Kotarou|「このバスで３つ目の停留所だからな」|"We're three stops away from our destination."
+seen06001:1736|Lucia|「と見せ掛けて２つ目で降りて、静流の裏を掻こうっ」|"Or so Sizuru will think, as we get off at the second stop to throw her off!"
+seen06001:1738|Kotarou|「だからもー、そーゆうのはなしっ」|"God, enough of that already!"
+seen06001:1740|Lucia|「んんんんんー！！　むむむむむむぅっ」|"Ngrrrrhhhh!! Mmmngghhhhh!"
+seen06001:1741||さすがにバスの中では騒がないでくれたため、ようやくルチアは、多少のクールダウンをすることが出来る。|Lucia, of course, can't quite bring herself to cause a ruckus on the bus. She finally manages to cool herself down.
+seen06001:1742||今日の目的地は、オープンしてまだ日の浅い大型ショッピングモール、ＫＡＺＡＭＯ。|Our destination is the newly opened mega shopping mall, Kazamo.
+seen06001:1743||デートって言うと、男の俺からすれば、遊園地とか映画館とかそういう印象だったんだが。|For a guy like me, a date conjures up images of the amusement park or the movies.
+seen06001:1744||静流の話によると、ルチアが憧れるデートというのは、そういうところではないらしい。|But according to Sizuru, Lucia's ideal date doesn't take place in either of those.
+seen06001:1745||何でも、平凡な商店街をのんびりウィンドウショッピングするだけで、充分、楽しいデートなんだそうだ。|Apparently, she would be more than happy just strolling around the stores and window shopping instead.
+seen06001:1746||ま、ただ駅前商店街をぶらぶらじゃ面白くない。お互いが楽しめる場所の方がいいに決まってる。|Well, just walking around the stores by the station wouldn't be any fun. We should go someplace where both of us can enjoy ourselves... is what I thought.
+seen06001:1747||そこで、行こうとなったのが、今日の目的地ってわけだ。|It's that train of thought that led me to choose our spot for today.
+seen06001:1748||ＫＡＺＡＭＯは俺の生活圏にないため、実は一度も行ったことはない。|Since Kazamo isn't somewhere I normally pass by in my daily routine, I've never actually gone there before.
+seen06001:1749||だから俺も関心があるし、ルチアの理想通りでもあって、一石二鳥なわけだった。|I've been curious about the place, and it fits Lucia's dream date to a tee. Two birds with one stone.
+seen06001:1751|Kotarou|「抜け駆け防止協定ぇえぇ？　何だそりゃあああ」|"A getting-ahead prevention agreement?! What the heck is that?!"
+seen06001:1753|Lucia|「ばっ、ばかっ、こっ、ここっ声が大きい…！」|"Y-You fool! Keep your voice down...!"
+seen06001:1754||他にも乗客がいるというのに、俺は素っ頓狂な声をあげてしまう。|Despite the other passengers around us, I raise my voice in disbelief.
+seen06001:1755||ルチアは再び、耳まで真っ赤になって俯いた。|Lucia again casts her head down, red all the way to her ears.
+seen06001:1756||これ以上をあからさまに驚くと、照れ隠しに鉄拳を振り回し始めるので、ここでギリギリ止めておく。|If I get any more riled up about this, she'll probably start getting violent to hide her embarrassment, so I leave it at that.
+seen06001:1758|Kotarou|「ぬ、抜け駆け防止協定ねぇ…。今時、そんなことしてる連中なんて、本当にいるんだなぁ…」|"Agreeing that neither of you two would get ahead... I can't believe there's people who would do that kinda stuff these days."
+seen06001:1760|Lucia|「静流といつも話してたんだ…。も、もしも男の子とっ、…その、………そにょ、にょにょにょ……」|"Sizuru and I always talked about it... I-If we were to... umm... with a b-b-b-boy..."
+seen06001:1762|Kotarou|「……彼氏は二人で一緒に作ろうねー、抜け駆けは禁止ねーってヤツか」|"You agreed to find boyfriends together, and that neither of you are to get ahead of the other, huh?"
+seen06001:1764|Lucia|「うううぅぅぅぅぅぅ…。だからきっと静流は私に裏切られたと思ってるに違いないんだぁぁ…」|"Uuugghhhhh... That's why I'm sure that Sizuru thinks I've betrayed her..."
+seen06001:1766|Lucia|「ううぅぅぅ、静流ぅぅぅぅ、ごめんんんんんっ」|"Urgghh... Sizuruuu, I'm sorryyyyy!"
+seen06001:1767||女同士の義理ってヤツらしいなぁ。なるほど、それを気にしてたのか。|Is this a girl's honor sort of thing? Huh, so that's been on her mind...
+seen06001:1768||まぁ、どうせ、それを騒ぐのすらも照れ隠しに過ぎないんだろーが。|Well, she's probably making a big deal of this just as part of an effort to hide her embarrassment.
+seen06001:1770|Kotarou|「静流は裏切られたなんて、これっぽっちも思ってなかったぜ」|"Sizuru doesn't feel betrayed at all. Not a bit."
+seen06001:1772|Lucia|「どうしてわかるっ！？」|"How do you know that?!"
+seen06001:1774|Kotarou|「話したし」|"She told me."
+seen06001:1776|Lucia|「な、何をっ！？」|"Sh-She told you what?!"
+seen06001:1778|Kotarou|「安心しろよ、おかしな話じゃねぇよ…。お前のことを、親友として心の底から心配してたんだぜ」|"Nothing weird, relax. She's genuinely concerned for you from the bottom of her heart, as your best friend."
+seen06001:1779||あの日、静流に気付かされなければ。|That day, if Sizuru hadn't helped me to realize it...
+seen06001:1780||俺は再び、より深く。ルチアを傷つけていたかもしれない。|I might have hurt Lucia again, with an even deeper wound.
+seen06001:1781||だから、今は理解している。|That's why I understand now.
+seen06001:1783|Kotarou|「コタローは生涯、ルチアを支えられるのかって。真剣に聞かれたぜ」|"She asked me in all seriousness if I could support you for the rest of my life."
+seen06001:1785|Lucia|「ん、んんんん…、……そ、…それで？」|"Mnnghhh... And... And then what?"
+seen06001:1787|Kotarou|「そんだけだよ。協定を破ったとか、裏切られたとか、そんな馬鹿なことは一言も言ってなかったぜ」|"That's it. There wasn't anything about some agreement, or how you betrayed her. She didn't mention any of that nonsense."
+seen06001:1789|Lucia|「ち、違うっ、……そ、それでその、………んんんんっ」|"N-No...! I-I mean... what did you... Mmnnnghh!"
+seen06001:1790||真っ赤なルチアは、自分の言葉を喉に詰めて、窒息してしまいそうな顔をしている。|Lucia's whole face is crimson red. She's practically choking on her own words.
+seen06001:1791||お陰で俺はもう本当に、緊張どころか、微笑ましいくらいにリラックスしてきたぜ。|Thanks to that, all my anxiety has left me. Heck, I've relaxed enough to the point where I have a smile on my face.
+seen06001:1792||ルチアほど、何を考え、何を求めているのか顔に出やすい子もいないだろう。|There isn't anyone else in the world who's as easy to read as Lucia when it comes to what she's thinking and what she wants.
+seen06001:1793||だから俺は、彼女の求める答えを、茶化さずにストレートに教えてやる。|And that's why I give the answer she wants straight to her, no mind games.
+seen06001:1795|Kotarou|「その静流の問いに、俺はこう答えたぜ」|"I gave her an answer, of course."
+seen06001:1797|Lucia|「ん、……うん…。…それで……？」|"Mmm, okay... And...?"
+seen06001:1798||真っ赤な顔のまま、……判決を待つかのような表情で、俺をじっと見ている。|Face still flushed, she stares at me... as if waiting for me to pass judgment.
+seen06001:1799||まるで手の平の上でぷるぷる震える、ハムスターみたいな表情だった。|Lucia's expression is like a hamster's, trembling atop my palm.
+seen06001:1800||今までの俺だったら、その表情を見て、茶化したい、ふざけたいと思っただろう。|If it were the old me, I would have quickly jumped on the chance to tease her.
+seen06001:1801||しかし、今の俺は違う。…そんな彼女の表情を、率直に可愛いと思えた。|But it's different now... Honestly, she looks absolutely adorable.
+seen06001:1802||だから、素直に言ってやる。|That's why I'm telling it to her straight.
+seen06001:1804|Kotarou|「此花ルチアを」|"I swore to her."
+seen06001:1806|Lucia|「う、……うん…」|"U-Uh huh..."
+seen06001:1808|Kotarou|「此花ルチアを、永遠にひとりぼっちにしない。そう、静流に誓ったぜ」|"I swore to Sizuru that I would never let Konohana Lucia be alone, for all eternity."
+seen06001:1810|Lucia|「……ん、……ぁ……」|"Nnh... Ahh..."
+seen06001:1811||素直に言えば、彼女だって素直に聞いてくれるはずだ。|If I'm being forthright with her, then surely she'll listen earnestly, as well.
+seen06001:1812||彼女だって、鉄拳で自分の感情を誤魔化したりはしないんだ…。|She wouldn't try to throw a punch or two out of bashfulness, surely.
+seen06001:1814|Lucia|「そッ、そそ、そんなことをバスの中で言うやつがあるかぁああああああぁっ…ぁぁぁ…っ、ぁぁ、ぁぁ……っ」|"H-H... How could you possibly say something THAT embarrassing on a bus, you fooooool...!"
+seen06001:1816|Kotarou|「だぁかぁらぁあああ、照れ隠しに人を殴るのはやめろってのー！！　たまにゃ俺も殴り返すぞ…、……っと……」|"Like I said... Quit punching people just because you're feeling embarrassed!! Maybe I oughta punch back sometime...! ...Ahem."
+seen06001:1818|Lucia|「………ぁぁ……ぅぅぅ……」|"Ack... Urgh..."
+seen06001:1819||ルチアは、真っ赤な顔のまま歯を食い縛り、両目をぎゅっと閉じて、……まるで何かの激情に耐えるかのような表情をしていた。|With her face still beet red, Lucia clenches down on her teeth and squeezes her eyes shut as hard as possible, as if she's holding back a violent torrent of emotions.
+seen06001:1820||その固く閉じた瞼に、一粒の涙が浮かぶ。|From those tightly shut eyes... falls a single tear.
+seen06001:1822|Kotarou|「……ルチア」|"Lucia..."
+seen06001:1824|Lucia|「ご……、…………」|"I..."
+seen06001:1826|Kotarou|「…………」|"......"
+seen06001:1828|Lucia|「…ごめん……なさい…。……もう、…照れ隠しで、……殴ったりしないから……」|"I'm sorry... I won't... punch you anymore... to hide my embarrassment..."
+seen06001:1829||信念を絶対に曲げないが、逆に、自らの過ちも決して認めなさそうな彼女が、……しおらしく謝るので、面食らう。|She's as unlikely to admit her mistakes as she is to go against her principles... but when she apologizes this meekly... it hits reaaal hard.
+seen06001:1830||そして、彼女は憑き物が落ちたような表情で、もう一度、……求めた。|She's looking at me as if the demon possessing her has just vanished, before speaking once more.
+seen06001:1832|Lucia|「もう、……殴らないから……。だから、……お、……お願……い…」|"I won't... punch you anymore... so... so... please..."
+seen06001:1833||ルチアは、生涯において、二度とこれ以上のことは願わないとでも言うような、悲壮な決意の表情で…。|Lucia implores me with a grim, pained expression. I doubt she'll ever plead this sincerely again for the rest of her life.
+seen06001:1834||……絞り出すように言う。|She's wringing out the words.
+seen06001:1836|Lucia|「……っかい、……って……」|"...-on't... go..."
+seen06001:1838|Kotarou|「え？　悪い、もう一度」|"Eh? Sorry, could you repeat that?"
+seen06001:1840|Lucia|「………っかい、…って……。……んんん……」|"...-on't... go... Ngghhh...!"
+seen06001:1841||たどたどしくて、聞き取り難い。|She's stuttering so badly, I can barely make out what she's saying.
+seen06001:1842||しかし、彼女が何を求めたのか、理解できた。|But I can tell what she's asking of me.
+seen06001:1843||そしてそれが理解できた時。俺は彼女のことが、……どうしようもないくらい、愛おしくなるのを感じる…。|The moment I understand what she's asking, I find her... ever so endearing.
+seen06001:1845|Kotarou|「いつもの俺なら。……ここは茶化すところなんだよなー」|"If this were the usual me, this is where I'd start screwing with you..."
+seen06001:1846||ルチアは、照れ隠しにもう二度と殴らないと約束した。|Lucia promised to never punch me out of embarrassment.
+seen06001:1847||じゃあ俺もだな。|I better do my part then, too.
+seen06001:1848||俺も、もう二度と。照れ隠しにふざけたり茶化したりしない。|I won't tease her whenever she starts getting flustered anymore.
+seen06001:1850|Kotarou|「じゃあ。もう一回言うぞ。俺は静流の前で、……静流とルチアに誓ったぜ」|"Okay, I'll say it again: I told Sizuru... that I promise both you and her―"
+seen06001:1852|Lucia|「……うん……」|"Mm..."
+seen06001:1854|Kotarou|「天王寺瑚太朗は此花ルチアを。永遠にひとりぼっちにしないってな」|"That I, Tennouji Kotarou, swear forevermore to never let Konohana Lucia be alone."
+seen06001:1856|Lucia|「も、……もう一回……」|"O-Once more..."
+seen06001:1858|Kotarou|「今ちゃんと言ったからもうダメー」|"I already said it loud and clear, so nope."
+seen06001:1860|Lucia|「…ちゃ、ちゃんと聞こえなかったからもう一回…！」|"I-I didn't hear you properly, so say it again...!"
+seen06001:1862|Kotarou|「うーん、どーしよーかなぁ。今度は家に来て食事を作ってもらおうかなぁ」|"Hmm... I dunno... It'd be nice if I could have dinner over at your place again sometime..."
+seen06001:1864|Lucia|「…う、…うん…。作るから。またあの服でご飯作るから…」|"O-Okay... I'll cook for you. I'll even wear that outfit..."
+seen06001:1866|Kotarou|「うおあ、そこまでは頼んでませんが、大いに歓迎です万々歳ですっ」|"Whoa! I didn't ask for THAT much, but hey, I'll take it!"
+seen06001:1868|Lucia|「だから、……もう一回だけ、……聞かせ…て…？」|"So could you... say it to me... one more time?"
+seen06001:1869||よく聞く、潤んだ瞳で見上げて…、という表現。|She pleads with me, with teary, upturned eyes... That hits REEEAL hard.
+seen06001:1870||言葉としては知っているが、本当に目が潤むわけないと思ってた。……目に埃が入ったわけじゃあるまいし。|I know of the expression, but I didn't know that eyes could really overflow with tears... and I doubt dust got in her eye, either.
+seen06001:1871||……でも。|But...
+seen06001:1872||先人の残したその表現は、何の誇張もなく、…本当に素直な表現だったことを、初めて知る。|This expression that our ancestors have left us is, without any hyperbole, truly heartfelt.
+seen06001:1874|Kotarou|「悪ぃ。もう茶化さねぇって決めたのにな」|"My bad. I just promised that I wouldn't mess with you, too."
+seen06001:1876|Lucia|「…………」|"......"
+seen06001:1878|Kotarou|「あぁ、もう一回言ってやるぜ。天王寺瑚太朗は誓ったぜ。此花ルチアを、永遠にひとりぼっちにしない、ってな」|"Sure, I'll say it again: I, Tennouji Kotarou, swear that I will never let Konohana Lucia be alone, for all eternity."
+seen06001:1880|Lucia|「もう一回」|"One more time."
+seen06001:1882|Kotarou|「ダメ」|"No way."
+seen06001:1884|Lucia|「へ、減るもんじゃないだろうにっ」|"Is there even anything to lose from telling me again?!"
+seen06001:1886|Kotarou|「減るの。言葉の価値ってのは。携帯と同じで充電が必要なのっ」|"As a matter of fact, there is. The weight of the words. It needs some time to recharge, like a phone."
+seen06001:1888|Lucia|「じゃあ充電が終わるまで待ってる」|"Then I will wait until it finishes charging!"
+seen06001:1890|Kotarou|「け、携帯の充電みたいにほんの数時間で終わるもんじゃねぇよ」|"It doesn't just take an hour or two like an actual phone!"
+seen06001:1892|Kotarou|「……また充電が終わったら。その都度、ちゃんと言ってやるから」|"When it's done charging, then I'll make sure to tell you again."
+seen06001:1894|Lucia|「待ってる。ずっと待ってるから。近くにいなかったら電話でもいいから」|"I'll wait. I'll wait as long as I have to. If I'm not close by, then you can call me."
+seen06001:1896|Kotarou|「へいへい。深夜だったらメールで言ってやる」|"Yeah, yeah... If it's late at night, I'll send you a text."
+seen06001:1898|Lucia|「だ、駄目っ…。……電話でもいいから、……声が、…いい…」|"N-No! Even a call is fine... I want to hear it... in your voice..."
+seen06001:1900|Kotarou|「…お、……お前ってさ」|"C-C'mon, now..."
+seen06001:1902|Lucia|「う、うん。……何……？」|"Y-Yes? What is it...?"
+seen06001:1903||お前ってさ。こんな、……可愛いヤツだったっけ。|Seriously. Was Lucia ever this... cute?
+seen06001:1904||それまでの学校では、ことあるごとに痴漢だの女の敵だのと、ドッカンバッカンぶん殴られた。|At school, she's taken every opportunity to accuse me of being a pervert or an enemy of all women, beating me silly afterwards.
+seen06001:1905||性格も、女の子らしい性格というよりは、正義の委員長そのもので。喋り方も含めてサムライみたいな子だと思ってた。|Even her personality... It's less of a girl's, and more the ultimate class representative of justice. She even speaks like one of those super formal samurai.
+seen06001:1906||しかも、ついさっきまでは、緊張でガッチガチで。わけのわからん尾行確認ごっこに延々と付き合わされたんだ。|On top of that, she's been so racked with anxiety that she made me play along with her tailing game for the better part of an hour.
+seen06001:1907||それから、まだほんの１０分しか経ってないってのに、……これだけしおらしく、可愛らしくなりやがる。|Yet somehow, in less than ten minutes, she's become so... endearingly adorable.
+seen06001:1908||バスに乗る時もまだ、静流がきっと尾行してる云々っ、と騒いでいた少女は…。|This girl was just going on and on about how Sizuru was tailing us, even here on the bus.
+seen06001:1909||降りる頃には、しおらしく俯いて、瞳を潤ませる可憐な少女になっているのだ。|But before we've even reached our destination, she's turned into a sweet, docile girl... Her head is cast down, and her eyes are slightly teary.
+seen06001:1911|Lucia|「約束だぞ…？　充電が終わったら、きっとまた言うんだぞ……？」|"It's a promise, understand? Once you finish charging up, you are to tell me immediately..."
+seen06001:1913|Kotarou|「あぁ、男と男の、…じゃねぇっ、男と女の約束だ。約束は絶対守るぜ」|"Yeah. It's a promise between bros― Err, I mean, a guy and a girl. I keep my word."
+seen06001:1915|Lucia|「うん。……わ、私も、……や、約束守ってちゃんと、……あの格好で食事を作りに行く……から……」|"Yeah... I-I'll keep my promise, too. I'll come over and make dinner for you... in that... outfit..."
+seen06001:1917|Kotarou|「行くからって、………ルチアさん。あの格好でウチまで来なくていいんですからね？」|"Come over...? Lucia, you REALLY don't have to wear that costume coming over to my place, all right?"
+seen06001:1919|Lucia|「そ、そうなのかっ…！？　て、てっきり…、」|"R-Really?! And here I thought..."
+seen06001:1920||ルチアは茹でられたみたいに、さらに顔を真っ赤にして、ぷるぷる震えながら俯く。|Lucia is absolutely shaking as her face turns an even brighter shade of red, as if she's being boiled in hot water.
+seen06001:1921||……危ない危ない…。もうすぐでルチアは、あのコスプレ姿のままでウチまでやって来るところだったぜ…。|Oh man... Lucia was THIS close to coming to my place wearing that cosplay outfit.
+seen06001:1922||みんな、コスプレは許可されたスペースだけでだぜ。マナーは守ろうなっ。|PSA: Only do public cosplay in designated spaces. Let's follow the rules!
+seen06001:1924|Lucia|「で、でも、……て、…天王寺の家で、……き、………着替えるの、…恥ずかしい…ぃ…」|"B-But... C-Changing in your house would be... rather... embarrassing..."
+seen06001:1926|Kotarou|「あの格好で表を歩く方がよっぽど恥ずかしいっ」|"Walking around in public with that outfit would be even more embarrassing!"
+seen06001:1928|Lucia|「お、……男の家で…き、着替え……、…服を脱ぐ方が、……よ、よっぽど恥ずかしいっ……」|"Ch-Changing in a boy's house... Undressing myself... would be more embarrassing for me...!"
+seen06001:1930|Lucia|「……きゅぅぅぅぅぅぅ……」|"Uuuu..."
+seen06001:1932|Kotarou|「…恥辱に悶えるルチアさん、マジでパネェっす。鼻血出るっす。ズズズズ」|"God, Lucia squirming in shyness is gonna kill me. Getting a nosebleed now... Pshhew..."
+seen06001:1934|Lucia|「そ、……そうだ。…あのメイドの服。どきどき♪メイドパーティーというゲームに出てくるそうだな」|"O-Oh, yeah! That maid outfit... It appears in this video game called 'Doki Doki ♪ Maid Party'."
+seen06001:1936|Kotarou|「うえッ？　あ？　そ、そうでしたっけ？　あ、あまりお奨め出来るゲームではありませんので……」|"Huhwhah? O-Oh, really now! I dunno, I uhh... I can't really recommend that game..."
+seen06001:1937||な、何しろ、１８歳未満のお友達には推奨されてないゲームだからな……。|For starters, it's not something I've ever recommended to any friends below 18 years old.
+seen06001:1939|Lucia|「ヤプオクで落札してみた。昨日振り込んだので、もうすぐ届くと思う」|"I just purchased a copy off Yafoo Auctions and paid for it yesterday. It should arrive soon enough."
+seen06001:1941|Kotarou|「げえええええぇぇぇ！！　だ、だめぇえええええ、買っちゃらめぇえええええ！！」|"Gueerghhhhh!! N-Noooooo! You shouldn't buy iiiit!!"
+seen06001:1943|Lucia|「どうやら、パソコンのゲームらしい。楽しみだっ」|"I believe it's a PC video game. I'm looking forward to it."
+seen06001:1944||いいや、ダメですダメですっ、楽しみにしないで下さいっ！|No, seriously, please do not! DON'T look forward to it!
+seen06001:1945||一見、純愛ゲームっぽいビジュアルですが、中身はとんでもない鬼畜ゲーですっ。|At first glance, it looks like one of those pure-hearted games, but it gets pretty dang raunchy!
+seen06001:1947|Kotarou|「ぜッ、全然ダメなゲームです、よい子にはお奨めできませんッ、っていうか殴られる、殺されるうう！！」|"I-It's absolutely off limits! Good boys and girls shouldn't be playing it! And honestly, I'm gonna get socked in the face for it! I'm gonna get killed!!"
+seen06001:1949|Lucia|「……ね、年齢制限のあるゲームだというのは、……し、知ってる」|"I-I know the game has... an age restriction..."
+seen06001:1951|Kotarou|「ど、どうして年齢制限があるか、ご、ご存知で……？」|"H-How do you know about... the age restriction...?"
+seen06001:1953|Lucia|「…が、……画像検索したらその、……そういう…、が、画像がいっぱい出てきた…」|"When I... I searched for pictures of it, I umm... saw... quite a few of... those images."
+seen06001:1955|Kotarou|「ひ、ひぃいいいいいいいいいい…！！」|"Eeeeep...!"
+seen06001:1957|Lucia|「で、でも、……やってみたい」|"B-But... I want to try it."
+seen06001:1959|Kotarou|「どッ、どうしてっ！？」|"Wh-Why?!"
+seen06001:1961|Lucia|「天王寺が知ってるゲームなら、私も知りたいと思う」|"If you're familiar with the game... then I want to be familiar with it, too."
+seen06001:1962||ルチアは、どういうゲームなのかを一応は察してるのに、……無邪気そうに、はにかみながら、そう言う。|Even though Lucia has already figured out the sort of game it is, she still says that, equal parts innocent and bashful.
+seen06001:1964|Lucia|「天王寺は、……私のことを知ろうとしてくれた」|"Tennouji, you did your best to learn more about me."
+seen06001:1966|Lucia|「…誰かに理解してほしいと願いながら、私自らが遠ざけてきたのに、……それでもなお、私のことを知ろうとしてくれた」|"There I was, hoping for someone to understand me, yet I pushed everyone away. Despite that, you still tried to learn as much as you could."
+seen06001:1968|Lucia|「……だから今度は、…私が知りたいんだ。天王寺の知ってることを」|"This time... I want to learn. I want to know of the things you know of."
+seen06001:1970|Kotarou|「ルチア……」|"Lucia..."
+seen06001:1972|Lucia|「……天王寺の知っていることは何でも知りたいし…」|"I want to know all the things that you know..."
+seen06001:1974|Lucia|「……天王寺のことは、何でも知りたい。……何でも…」|"And I want to know everything about you... Everything."
+seen06001:1976|Kotarou|「…………」|"......"
+seen06001:1977||恍惚で胸がいっぱいになる。|My heart feels ecstatic.
+seen06001:1978||それは時間の経ち方も日差しも穏やかになったかのように感じる、不思議な気持ちだった。|It's as if the passing of time and the sun's rays have all mellowed out... It's a strange feeling.
+seen06001:1979||いやいや！　そんなまったりした感情で誤魔化しちゃダメだろ、あのゲームはまずいぃいいい！　殺されるぅううう！！|Hold up here! I can't get distracted by such laid-back sentiments! That game is absolutely no good! I'm gonna get kiiilled!!
+seen06001:1981|Lucia|「…………」|"......"
+seen06001:1982||しかし、そんな訳のわからん焦りも、……彼女のこんな表情を見ていると、すーっと消えていってしまうのだ。|Just from gazing at her expression, though, even my irrational panic quickly fades into nothing.
+seen06001:1983||女の子と付き合って、最初の共通の話題が、年齢制限のギャルゲーとは……。|I can't believe I'm finally going out with a girl, and the very first thing we share a conversation about is an adults-only game.
+seen06001:1984||俺は今日までの行いを、少し悔いた方がいいな…。|I should probably be a little more remorseful over the events leading up to today...
+seen06001:1986|Lucia|「天王寺、あれじゃないか？　ショッピングモール。ビルみたいだ」|"Tennouji, is that it? Is that the shopping mall? It's quite an impressive building."
+seen06001:1988|Kotarou|「ん？　おお、なかなかじゃないか」|"Hm? Ohhh, pretty impressive all right."
+seen06001:1989||窓から、今日の目的地が見えてくる。|From the bus's window, today's destination comes into view.
+seen06001:1990||ショッピングモール、ＫＡＺＡＭＯ。|The shopping mall, Kazamo.
+seen06001:1991||いや、正式名称はショッピングタワー、ＫＡＺＡＭＯだ。|Well, its official name is the Kazamo Shopping Tower.
+seen06001:1992||公式サイトによると、地上２０階建て、１０の大型店と１００以上の専門店が入っているらしい。|According to their website, it's a 20-story building with ten huge stores and over 100 smaller boutiques.
+seen06001:1993||賑やかな色彩と煌びやかな装飾はとても楽しげで、幼い頃に両親に遊園地に連れていってもらったことを想起させてくれた。|Brilliant hues and dazzling ornaments liven up the space. It reminds me of when I had my parents bring me to the amusement park when I was a little kid.
+seen06001:1994||バスを降りて改めて見上げると、本当になかなか立派だった。|After we get off the bus, we take a good look from bottom to top, and yep... It's mighty impressive.
+seen06001:1995||ショッピングモールを名乗るには、少々狭い敷地面積をフロア数でカバーした為、なるほど、モールというよりタワーって感じだった。|The place is a little cramped in terms of land area to be really called a mall. They instead make up for it with the sheer number of floors. Yeah, this is definitely more of a "tower" than a "mall".
+seen06001:1996||サイトによると、内部は２０階までの壮大な、鏡張りの吹き抜けになっている。|According to the website, the inside of the tower has a grand 20-floor-high mirrored atrium.
+seen06001:1997||口コミによると、その美しい吹き抜けをエスカレーターで昇るのが、とても楽しいそうだ。|Word has it that the trip up the atrium via the escalators is a real blast.
+seen06001:1999|Kotarou|「ルチアはよくこういうところへは来るのか？」|"Do you come to places like these often?"
+seen06001:2001|Lucia|「いいや。買い物はいつも近所だ」|"Not at all. I do all my shopping around the neighborhood."
+seen06001:2003|Kotarou|「ずいぶん、色んな店があるみたいだな。とにかく入って、適当にぶらついてみようぜ」|"There's a lot of shops here, huh? Want to just head in and check it out?"
+seen06001:2005|Lucia|「……あ、天王寺…」|"Ah, Tennouji..."
+seen06001:2007|Kotarou|「ん？　何だよ」|"Hmm? Yeah?"
+seen06001:2009|Lucia|「て、…天王寺は私のことを名前で呼んでるのに、その……」|"Y-You call me by my name but I... Umm..."
+seen06001:2011|Lucia|「…わ、私だけ苗字で呼んでるのは、その、……おかしい」|"I'm the only one calling you by your surname... It's rather strange."
+seen06001:2013|Kotarou|「別におかしくなんかねぇだろ。好きな呼び方をしたらいいじゃねぇか」|"Nothing strange about that. Just call me whatever you like."
+seen06001:2015|Lucia|「え、……ぁぅ…」|"Wha...? Auuh..."
+seen06001:2016||さっきからずっと真っ赤なままだが、それでもなお赤くなる。|She's been blushing this entire time, but her face is still somehow managing to turn even redder.
+seen06001:2017||……何でこいつは、この可愛い一面が素直に学校で出ねぇんだろうなぁ。|...Why doesn't she ever show this cute side of her at school?
+seen06001:2018||えぇい、手間の掛かるヤツめっ。|I swear, you can be such a handful!
+seen06001:2020|Kotarou|「そうだな。俺は苗字で呼ばれてるのに、ルチアのことは一方的に名前で呼んでるのはおかしいよな」|"You're right. You've been calling me by my last name, but I've been calling you Lucia all this time. It is kinda weird."
+seen06001:2022|Kotarou|「よし、俺も合わせて、これからは此花と呼ぶことにしよう」|"All right. I'll match your pace and call you Konohana instead."
+seen06001:2024|Lucia|「え、……あ、…じゃなく……」|"Huh? Ah... That's not what I..."
+seen06001:2026|Kotarou|「苗字じゃ不満か？　じゃあ、名前の方で揃えることにするか」|"You don't like last names? How 'bout we call each other our first names then?"
+seen06001:2028|Lucia|「ん、……う…ん」|"Mm... Y-Yes..."
+seen06001:2030|Kotarou|「俺はルチアのことをルチアって呼ぶ。ルチアは俺を？」|"I'll call you Lucia. And you'll call me...?"
+seen06001:2032|Lucia|「こ、……こたろー…」|"K... Kotarou..."
+seen06001:2034|Kotarou|「おお、ルチアに瑚太朗と呼ばれると新鮮だな」|"Ohhh, it's kinda refreshing to hear you call me Kotarou."
+seen06001:2036|Kotarou|「そういえば、静流は俺のこと、気さくにコタローコタローって呼んでたよな」|"Now that I think about it, Sizuru was going all 'Kotarou, Kotarou' with me all friendly-like."
+seen06001:2038|Lucia|「し、静流の話は今日は無しだっ。今日は静流のことは忘れるっ」|"E-Enough talk about Sizuru! We are forgetting about her for today!"
+seen06001:2040|Kotarou|「何だよ、さっきまでは静流が尾行尾行って騒いでたくせに」|"What the heck. You were making such a fuss about Sizuru tailing us just earlier, weren't you?"
+seen06001:2042|Lucia|「ううううううぅ」|"Uuurghhhhhh..."
+seen06001:2044|Kotarou|「何をむくれてんだよ。不機嫌な犬みたいな顔で」|"Why're you all mad now? You kind of look like an angry puppy."
+seen06001:2046|Kotarou|「せっかく遊びに来たんだから、もう少し機嫌よくしろよ」|"We're here to have fun, aren't we? Why not get in the mood to enjoy yourself?"
+seen06001:2048|Lucia|「こ、瑚太朗が悪い…」|"Th-This is your fault, Kotarou..."
+seen06001:2050|Kotarou|「悪かったよ、謝るから機嫌直せ。な？」|"My bad, I'm sorry. Please cheer up, okay?"
+seen06001:2052|Lucia|「……ん、……んん。……じゃ、じゃあ、て、……て」|"Mm― Mnn... Th-Then... Uhh... If..."
+seen06001:2054|Kotarou|「て？」|"If?"
+seen06001:2056|Lucia|「……今日一日、……て、…手を繋いでくれたら、……ゆ、ゆゆ、許す」|"...If you... hold my hand for... the whole day... th-then I'll forgive you."
+seen06001:2058|Kotarou|「お前、それを切り出すためにむくれただろ」|"I bet you got all upset so you could use that as an excuse to bring it up, didn't you?"
+seen06001:2060|Lucia|「え、あッ、そんなことないッ、そんなことないっ」|"Huh? Ahh! Not at all, absolutely not!"
+seen06001:2062|Kotarou|「素直に、手を繋ごうぜって言えばいいのに。言えたらしてやるぜ。……ほれ」|"If you could just be honest and tell me you wanted to hold hands, I'd be more than willing to... Here."
+seen06001:2063||ほら早くと言わんばかりに、そして当たり前な仕草で、彼女に腕を差し出す。|I naturally extend my arm towards her, gesturing to her to hurry up and grab it.
+seen06001:2064||ルチアは、その手と俺の顔を何度も見比べてから、……俯いて、絞り出すような声で言う。|Lucia looks at my face and then at my hand several times... Then, she looks down at the ground and wrings out a few words.
+seen06001:2066|Lucia|「……て、………手…。…繋いで、……下さい…」|"C-Could we... hold... hands...?"
+seen06001:2068|Kotarou|「素直に言えるじゃないか。ほら、行こうぜ。手を繋いで」|"So you CAN be honest with yourself! C'mon, let's go. Gimme your hand."
+seen06001:2069||ルチアの真っ白な手が、おずおずと伸びる。|Lucia takes her pure white hand and gingerly reaches out.
+seen06001:2070||そして、俺はようやく気付く。|It's only then that I realize...
+seen06001:2072|Kotarou|「ルチア、……それ」|"Lucia, you..."
+seen06001:2075|Lucia|「……きょ、…今日は、………いらないと思った」|"I... decided... today... that I don't need them."
+seen06001:2076||彼女の手をいつも覆い、全てからの拒絶を表す象徴の、……あの白い手袋が、なかった。|The white gloves that she always wore; the very symbol of her rejection... They're not on her.
+seen06001:2078|Lucia|「…瑚太朗となら、……被せ物、…いらない」|"Because with you, Kotarou... I won't need to cover them."
+seen06001:2080|Kotarou|「いいのか…？　生で、握っちまっても」|"You sure? You're okay with me holding you... without protection?"
+seen06001:2081||無垢な、透き通るような白い手。|Her hand is a pristine, clear white.
+seen06001:2082||その手を、俺みたいな男が握ってもいいものか、戸惑いさえ覚えた。|Is it okay for some guy like me to hold her hand? I can't help but hesitate.
+seen06001:2083||いや、その戸惑いは不要だ。|But perhaps, that hesitation is unnecessary.
+seen06001:2084||俺の無骨な手が、新雪のような彼女の手を握る。|I take my rough, brusque hand and take hold of her hand that's as white as powder snow.
+seen06001:2085||思った以上に小さくて、柔らかい手だった…。|It's a lot smaller than I thought... and really soft.
+seen06001:2087|Kotarou|「よく、手袋を外せたな」|"It's great that you could take the gloves off."
+seen06001:2089|Lucia|「多分、今日だけだ。……学校ではまだ、外したくない」|"Only for today, I think... I don't want to take them off at school just yet."
+seen06001:2091|Kotarou|「外せるさ。きっといつか」|"I'm sure you can, one of these days."
+seen06001:2093|Lucia|「いやだ。……瑚太朗に触れる以外は、手袋でいい」|"No. Outside of touching you, Kotarou, having gloves on will be just fine."
+seen06001:2095|Kotarou|「それもそうだな。俺も実は。この手に触れるのは、俺一人だけってのも悪くない気がしてきた」|"I suppose... Actually, I was just thinking how nice it'd be that I'm the only person allowed to touch these hands of yours."
+seen06001:2097|Lucia|「瑚太朗だけの、……独り占めでいい」|"These are only for you... That is fine with me."
+seen06001:2098||ダメだ、シリアスに決めるべきシーンなのに鼻血出そうだ…。|Aww, crap. This is when I should be all serious, but I'm about to get another nosebleed here...
+seen06001:2099||もうそれ以上は勘弁して下さい、ルチアさん。鼻だけじゃなく、耳からまで血が噴出しそうデス…。|I'm beggin' you, Lucia, that's enough. I might start hemorrhaging blood not just out my nose, but maybe even my ears...
+seen06001:2101|Kotarou|「じゃ、じゃあ、行こうぜっ」|"O-Okay, let's go!"
+seen06001:2104|Lucia|「瑚太朗、すごいな。顔が真っ赤だ」|"Wow, Kotarou, your face is bright red."
+seen06001:2106|Kotarou|「お前に言われたくないっ」|"I don't wanna hear that from you!"
+seen06001:2109|Lucia|「わ、私のどこが真っ赤だというんだっ」|"A-And just what part of me is red?!"
+seen06001:2110||一番、顔を真っ赤にしている彼女に、そう言われる。|She's telling me this, despite being the one blushing hardest between the two of us.
+seen06001:2111||思わず吹き出してしまう。その笑いに彼女は憮然とするかと思ったが、それが俺の照れ隠しに見えたのかもしれない。|I can't help but chuckle. Though I'm a bit worried that my laughter might hurt her, maybe she'll think I'm just covering up my own shyness here.
+seen06001:2112||ルチアも一緒になって、俺たちは互いが真っ赤だとしばらく笑い合うのだった。|Lucia chuckles with me, and the two of us share a laugh about how flushed we both are.
+seen06001:2113||評判どおり、内部の吹き抜けはすごい迫力だった。|Just like everyone said, the atrium inside the building is breathtaking.
+seen06001:2114||これはついついエスカレーターで、どこまでも昇っていってしまいそうになる。|We continue moving up the escalators.
+seen06001:2115||なるほどな、それこそ、向こうの思う壺ってわけだ。２０階の展望フロアまで連れて行かれちまったら、あとは降りる度に、魅力的な店に誘惑されるわけだ。|Aha, I see where they were going with this. They hook you in by taking the escalators to the viewing deck up top, and then you get reeled into each store you pass by as you go down.
+seen06001:2116||さぞや、財布の紐を守りきるのは難しいだろう。しかし、それはカネのある大人の話だ。|Looks like it'll be hard to keep your drawstrings tight in a place like this... but that only applies to the grown-ups that have a lot of money.
+seen06001:2117||俺たちは元からカネのない、ウィンドウショッピング専門だから、何も気にせず好き勝手な店に入れる。|We don't have money in the first place, and we're just window shopping, so we can head into whatever store we like without any reservations.
+seen06001:2119|Kotarou|「女の子って、こういう化粧品、好きだよな。やっぱりルチアもか？」|"Girls like makeup like this, huh? I take it you do too, Lucia?"
+seen06001:2121|Lucia|「それほど好きではなかったが、……最近は、そう悪いものでもないかなと思い始めた」|"I'm not particularly fond of it, but... lately, I've thought it might not be so bad."
+seen06001:2122||最初に入ったのは、高級感溢れる化粧品店だった。|The first place we head into is a luxury cosmetics store.
+seen06001:2123||薬局の化粧品売り場になら出入りすることはあるが、こういう類の店はいつも素通りだった。|I've been in and out of the cosmetics sections in drugstores before, but I've always just passed by stores like these.
+seen06001:2124||女の子と一緒じゃないとなかなか縁のない店の一つだ。|This is the sort of place that I'd never find myself in, unless I'm with a girl.
+seen06001:2126|Kotarou|「た、……高ぇっ…」|"That... is a lot of money."
+seen06001:2128|Kotarou|「風呂上りの顔を湿らせるだけの液体が、何でこんなに高いんだ…！？」|"This is just some cream to keep your face moisturized after a bath! Why is it THIS expensive...?!"
+seen06001:2130|Lucia|「自分の顔に毎日塗るものだぞ。安物のおかしな化粧水を使ってかぶれたりしたら怖いだろうが」|"It's something you use on your face every day. Is the prospect of slathering on some cheap, dubious moisturizer not unnerving to you?"
+seen06001:2132|Kotarou|「なるほどな。カップラーメンじゃあるまいし、薬と化粧品だけは、安さより、しっかりしたものを選びたいな…」|"You have a point. This isn't just some cup ramen. You'd definitely want to pick medicines and cosmetics for their quality, not price."
+seen06001:2134|Lucia|「肌との相性もある。値段だけの問題でもない。色々と試し、自分によく合ったものを探すべきだそうだ」|"It's not just about price, either. There is such a thing as skin compatibility as well. You need to try various products to find something that works well on your skin."
+seen06001:2136|Kotarou|「まぁ、自分への投資だと思えば、この小洒落た瓶の、１万２千円する化粧水も買えないわけじゃないか…」|"I mean, I guess if I think of it as investing in myself, then it's not like I can't blow 12,000 yen on this fancy little bottle of lotion..."
+seen06001:2138|Kotarou|「しかし化粧って、化粧水だけじゃ済まないんだろ…？　他にも色々あるわけだろ…？」|"But this skincare stuff doesn't just stop at lotion, does it? There's probably a bunch of other stuff, too."
+seen06001:2140|Lucia|「人にもよるだろうが、……化粧水に、乳液。美容液に美白液、さらに化粧下地といったところか」|"It varies from person to person, of course... There's lotion and milk, serum and brightening essence... and then, of course, there's foundation."
+seen06001:2142|Lucia|「他にも、リキッドファンデーション、パウダーファンデーション、フェイスパウダー」|"Not to mention the many types. Liquid foundation, powder foundation, face powder..."
+seen06001:2144|Lucia|「アイシャドーにアイブロウ、アイラインにマスカラ。チーク、ハイライト。最後にグロスというところか」|"There's eyeshadow, brow liner, eye liner, and mascara. Blush, and highlighter... and finally glosses."
+seen06001:2146|Kotarou|「……何言ってるか、全然ワカリマセン」|"...I have absolutely no idea what you just said."

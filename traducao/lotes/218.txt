@@ -1,0 +1,300 @@
+seen04002:725||朱音の手帳によると、そこは最初、真空に近い死の空間だったという。|According to Akane's notebook, this place used to be a dead space akin to a vacuum when they first discovered it.
+seen04002:726||不毛の土地を人が住めるようにしたものこそ、ガイアの秘儀だ。|Turning it inhabitable is actually one of Gaia's greatest achievements.
+seen04002:727||朱音は、石の町は一種の魔物のようなものだと書いてある。|The notebook says the space is something akin to a giant familiar itself.
+seen04002:728||魔物使いの秘儀は、それだけの応用が利くということだ。|It seems like the talents of the summoners have a wider application than I thought.
+seen04002:729||暗闇を進む。|I continue into the darkness.
+seen04002:730||１０分も歩くと…|And after about ten minutes of walking...
+seen04002:732|Kotarou|「………」|"......"
+seen04002:733||やはり…ここだった。|I knew it was gonna be this place...
+seen04002:734||粘土で再現したような、どこか不格好な街並み。|An awkward, plastic-like model of the town.
+seen04002:735||太陽ではなく、空全体からぼんやりと発せられる光。|Dim light that comes not from the sun, but somehow feels like it's emanating from the air itself.
+seen04002:736||そして無人の世界。|An empty world.
+seen04002:737||空を魔物が飛んでいた。|There's a familiar drifting in the sky above.
+seen04002:738||…ここには、町を管理する魔物使いたちが住んでいる。|The summoners that look after the town live here.
+seen04002:739||古めかしいローブを着た魔物使いたちが。|The same ones who are into the whole ancient robe getup.
+seen04002:741|Kotarou|「石の町へのアクセスは確保できます」|"I've secured access to the City of Stone."
+seen04002:743|Kotarou|「ゲートは市内一八カ所、すべてここから制御できそうです」|"There are eight gates in the town. I can control them from here."
+seen04002:745|Suzaki|『ならすぐに避難誘導の計画を立てる必要がある』|"In that case, we should begin devising a plan for evacuation immediately."
+seen04002:747|Kotarou|「…みんなに、どうやって説明したらいいのか」|"How do I explain it to everyone?"
+seen04002:749|Suzaki|『私が呼びかけよう』|"I'll do it myself."
+seen04002:751|Suzaki|『聖女ほどではないが、各方面からの信任は得ているつもりだ』|"I may not be as influential as the Disciples, but people should still trust me to an extent."
+seen04002:752||その条件を呑む。|I can agree with that.
+seen04002:753||スピーカーを通して流れた洲崎の言葉に、皆は救われたような顔をした。|Everyone looks like they've been saved when they hear Suzaki's voice suddenly pouring forth from the indoor speakers.
+seen04002:755|Kotarou|（…まあ、キャリア違うし、当然か）|(Well, the guy's got a long history in this place. That shouldn't surprise me.)
+seen04002:756||洲崎はガイアの秘儀について、明言はしなかった。|Suzaki doesn't touch upon the secrets of Gaia.
+seen04002:757||魔物のことや、救済のことを語らなかった。|He doesn't mention the familiars or Salvation.
+seen04002:758||ただ天変地異が起こる可能性があり、マーテルはそれに立ち向かう必要があると説いた。|He just says that there's a possibility of a natural disaster, and that the Martel Group is planning to fight against it.
+seen04002:759||さすがに皆、半信半疑ではあったが、不安は薄れたようだ。|It doesn't appear that everyone believes him, but it's definitely diminished some of the anxiety.
+seen04002:760||残存スタッフを班分けした。|The remaining staff split into teams.
+seen04002:761||緊急時の避難誘導手順を検討する。|They'll be guiding the evacuees during the state of emergency.
+seen04002:762||洲崎がこの時のために用意していた誘導計画を、そのまま引き継ぐ形になった。|We pretty much end up using the plan Suzaki came up with.
+seen04002:763||俺はこの避難計画に、洲崎は手駒を突っ込んでくるのではないかと警戒していたので、拍子抜けしてしまった。|I was worried he'd try to lay a trap for us or something, so its simplicity really threw me off.
+seen04002:765|Kotarou|「どうしてまた、こんな協力をしようと思ったんです」|"Why are you suddenly so cooperative with us?"
+seen04002:767|Suzaki|『破滅を望んでいるわけではないのでね』|"I do not wish for anyone's destruction."
+seen04002:769|Kotarou|「権力闘争にしか興味がないんだと思ってましたよ」|"I thought you were only interested in playing politics."
+seen04002:771|Suzaki|『…権限は必要だ。でなければ、必要なこともできん』|"...I need influence. Otherwise, I'd be totally powerless."
+seen04002:773|Suzaki|『だが千里が聖女を継いだのなら、あのカリスマを私程度が抑えることはできまい』|"But there was no way I could compare to Senri's charisma after she inherited the essence of the Holy Woman."
+seen04002:775|Suzaki|『こちらの人工来世まで奪われては、なすすべもなくなった』|"I ran out of options when she finally stole the artificial future from us."
+seen04002:777|Kotarou|「あんたたちが施設を出て行ったから、そんな隙を生むんだ」|"You gave her an opening when you left the building."
+seen04002:778||俺は笑った。|I smile.
+seen04002:780|Suzaki|『ふん、起死回生のつもりだったんだがな…タイミングが悪かったのさ』|"Hmph. I thought I was saving the organization from death. The timing was bad on my part."
+seen04002:782|Suzaki|『それに、納得できないのだよ私は』|"And I simply can't accept this."
+seen04002:784|Suzaki|『人は過酷な生存競争を勝ち抜き、原始的な姿から脱し、知性を得て食物連鎖の頂点に立った』|"Humans have survived and triumphed over the cruelty of natural selection, escaped their primitive forms, and with their acumen, taken the top spot on the planet's food chain."
+seen04002:786|Suzaki|『たやすく滅ぼされるなど、知性の名折れではないか』|"It'd be an insult to our intellect to let ourselves be destroyed so easily."
+seen04002:788|Kotarou|「…へえ」|"Hmm..."
+seen04002:790|Suzaki|『もはや勢力闘争の段階は終わった。だからこの提案も、私怨めいたものに過ぎんよ。信じられないなら、君の判断で退ければ良い』|"The time for power struggles has passed. This proposition is just a little something I can do to get back at her, as well. If you can't trust me, you can find your own way to deal with this."
+seen04002:792|Kotarou|「………」|"......"
+seen04002:794|Suzaki|『君は当面、避難計画を仕切るべきだな。千里のことは、こちらで全力をあげて調べる』|"You should focus on guiding the evacuation efforts for now. We'll do our best to find Senri's location on our end."
+seen04002:796|Kotarou|「いや俺は…」|"No, I..."
+seen04002:798|Suzaki|『見つけたら知らせる。約束する』|"You'll be the first one I inform once we find her. I promise you that."
+seen04002:800|Kotarou|「………」|"......"
+seen04002:802|Suzaki|『どうしても信じられないか』|"You can't bring yourself to trust me no matter what?"
+seen04002:804|Kotarou|「いや…任せます。当面は」|"No... I leave the search to you. For now."
+seen04002:805||洲崎の言葉にほだされたわけじゃない。|Suzaki's words aren't what convinced me.
+seen04002:806||『あなたと、あなたの選んだ人々に、穏やかな余生がありますように』|"May you and the people you have chosen live the remainder of their lives in peace."
+seen04002:807||夜のニュースは、収穫祭について紹介していた。|The evening news introduces the Harvest Festival.
+seen04002:808||神殿前からの中継放送も入った。|They even broadcast live from right outside of our building.
+seen04002:809||一時ほどの勢いはないが、相変わらずマーテルは反社会団体扱いだ。|The ferocity of the protest has died down, but they're still treating the Martel Group as a malicious organization.
+seen04002:810||実際、聖女会のしようとしていることは、反社会なんて生やさしいものじゃない。|And in truth, even the word "malicious" pales in comparison to what the Disciples are actually intending to do.
+seen04002:811||彼らの振り上げた拳も、おろす場所に困ることはないはずだった。|Their raised fists won't be short on places to descend on.
+seen04002:812||その時、世界が残っていればだが…|...If the world is still around at that point.
+seen04002:813||当事者のひとりである俺の心には、不思議と恐怖はない。|Oddly enough, despite being directly involved in this whole thing, there's little fear in my heart.
+seen04002:814||凪いだ海面のように落ち着いている。|My mind is tranquil like a calm lake.
+seen04002:816|Kotarou|「できた…」|"I did it..."
+seen04002:817||偵察用にリーフバードを自作してみた。|I tried making a leaf bird for scouting duty.
+seen04002:818||契約はできたが、果たして動くかどうか。|I managed to make a contract, but I'm not sure if I can move it properly.
+seen04002:819||初フライトを試みる。|Let's give it a shot.
+seen04002:820||魔鳥は勢いよく跳ね上がり、急速にカーブして床に墜落した。|The bird energetically jumps from the desk, and, after making a swift curve around the room, crashes into the floor.
+seen04002:821||…魔物化して間もないためか、ほとんど塵化もしなかった。|Thanks to being fresh, it doesn't collapse into dust immediately.
+seen04002:823|Kotarou|「…くそ、飛ぶものはやっぱり難しいな」|"...Darn, flying is pretty hard after all."
+seen04002:824||魔物創出もセンスがいる。|It takes talent to build familiars.
+seen04002:825||洲崎から魔物使いを借りようかとさえ思う。|I even considered borrowing a familiar from Suzaki's people.
+seen04002:826||潜伏した朱音を捜すには、魔物の力が必要だ。|There's no way I can find Akane's hiding place without one.
+seen04002:828|Newscaster|『次は、奇妙な自然現象に関するニュースです』|"Next, we have news on a peculiar natural phenomenon."
+seen04002:829||テレビに目をやる。|I glance at the TV.
+seen04002:830||ニュースは、小さな異変についても伝えていた。|It's talking about a recently discovered minor aberration.
+seen04002:831||アメリカの片田舎で、文明から離れ、電気を用いず自給自足の暮らしを営む集団がいる。|Apparently, a certain group has been living separate from civilization with no electricity or anything in one of the USA's more rural states.
+seen04002:832||その連中が、奇妙な歌が聞こえると騒いでいるというもの。|And recently, they've started reporting the sounds of a strange song only they could hear.
+seen04002:833||歌は空全体から響くように聞こえるため、住人は不気味がっているという。|It's like the sound is coming directly from the heavens, which is naturally unnerving to them.
+seen04002:835|Kotarou|「…」|"......"
+seen04002:836||気になるニュースだった。|Well, that's surprisingly relevant.
+seen04002:837||聖歌は、救済の呼び水。|The Song of Destruction will bring about Salvation.
+seen04002:838||聖歌が大自然を揺さぶり、そして最後には鍵を動かす。|It will upset the balance of nature and ultimately wake up the Key.
+seen04002:839||遠い外国でその影響があらわれたというのは、事態が着実に進行中であることを示す。|If the other side of the world is seeing its effects, that's proof of how far the situation has advanced.
+seen04002:840||早く朱音を見つける。|I have to find Akane as soon as possible.
+seen04002:841||時間は無駄にはできない。|I can't waste any more time.
+seen04002:842||建物内にいなければ、町中を駆けめぐるだけだった。|If she isn't in the building, I'll have to investigate the city.
+seen04002:843||上着を羽織った時、中継映像が激しく乱れた。|While I'm putting on my jacket, the live broadcast on the TV screen suddenly begins shaking wildly.
+seen04002:844||画像が揺れているのは、カメラが何かを探しているせいだ。|It looks like the camera is looking for something.
+seen04002:845||レポーターが叫んでいる。|The reporter is shouting.
+seen04002:846||マイクトラブル。聞こえない。|However, the microphones have failed.
+seen04002:848|Kotarou|「ヘリが…落ちたんだ…」|"It fell..."
+seen04002:849||神殿付近で、報道の飛ばしていたヘリが落ちた。|The helicopter circling around the temple transmitting the broadcast has suddenly fallen.
+seen04002:850||大騒ぎになっている。|There's an uproar outside.
+seen04002:851||誰も状況を掴めていない。|No one has any idea what happened.
+seen04002:852||カメラの向いた先で、黒煙がもうもうと立ち昇っていた。|Black smoke billows into the sky in the center of the TV screen.
+seen04002:853||ヘリは幸い、ビルの隙間に落ちた。|Luckily, the helicopter got stuck among the buildings instead of crashing to the ground.
+seen04002:854||通行人の犠牲者はないようだ。|There are no casualties on the ground.
+seen04002:855||乗員は死亡だろう。|The crew is most likely dead, though.
+seen04002:856||現場はパニックになっていた。|Panic seizes the crowd.
+seen04002:857||画面のはしに黒い影がよぎるのを、俺は見逃さなかった。|I didn't miss the black shadow momentarily flickering at the corner of the screen, either.
+seen04002:858||影には、現場では誰も気付かない。|No one on the scene seems to have noticed, though.
+seen04002:859||夜に飛ぶ影だ。よほど注意していなければ、気付けなくても不思議はない。|A shadow flying in the sky. It was hard to make out unless you concentrated.
+seen04002:860||鳥だろうか？|Was it a bird?
+seen04002:861||いや、違う。|No way.
+seen04002:862||翼開長は１２メートルにも達していた。|Its wingspan is at least 12 meters long.
+seen04002:863||…そいつを、知っている。|...I know that thing.
+seen04002:864||戦ったことさえある。|I fought it once before.
+seen04002:866|Kotarou|「…リーフドラゴン」|"...A leaf dragon."
+seen04002:867||強力な空の魔物だ。|An intimidating aerial familiar.
+seen04002:868||体重は２５キロ少々しかない。|It only weighs about 25 kilograms.
+seen04002:869||気球か飛行船めいた構造の魔物で、大型だがスカスカの体構造をしている。|Designed to function like a hot air balloon, they're huge, although mostly filled with air.
+seen04002:870||あれで、ウツボカズラを設計のベースにしているという。|Akane mentioned they were designed after Raffles' Pitcher-Plant.
+seen04002:871||体内に好気性の消化液を貯め、外気を取り入れることで浮力ガスを作り、それで浮く。|They store liquid produced by aerobic digestion within their bodies and mix it with air to synthesize gas that allows them to fly in the air.
+seen04002:872||羽ばたき飛翔はできないが、ガスを噴射したり気流に乗ったりとかなりトリッキーな機動を行うし、ヘリのように空中浮遊もできる。|They can't use wings to fly swiftly whenever they want, but by controlling the emission of gas, they can catch air currents to travel or circle around the same area like a helicopter.
+seen04002:873||武器は頸部の先にある鋭い口吻で、ガスを用いてこれを高速射出する。|Their main weapon is a butterfly-like proboscis that they can launch at a high speed by utilizing the same gas.
+seen04002:874||最大の利点は、畳むとトランクに収納できることと、燃費の良さだ。|The best thing about them is that they're compact enough to stuff into the trunk of a car when folded and run on relatively low energy.
+seen04002:875||植物型の魔物は、動作が鈍い反面、魔物使いへの負担も少ない。|Familiars made from plants are less agile than the animal-types, but they also put less strain on their masters.
+seen04002:876||…あれは今の俺でも苦戦する。|...I'd have trouble fighting that thing even now.
+seen04002:877||胴体が弱点だが、体内は小部屋で区切られていて、ダメージコントロール能力が高いのだ。|Its body is its weak point, but it's separated into multiple semi-independent sections, so it's good at managing damage.
+seen04002:879|Kotarou|（操ってるのは…）|(But who's controlling it over there?)
+seen04002:880||電話がかかってきた。|My phone rings.
+seen04002:882|Suzaki|『私だ。見ていたか？』|"It's me. Have you seen it?"
+seen04002:884|Kotarou|「はい…」|"Yeah..."
+seen04002:886|Suzaki|『言っておくが、あれは私たちでないぞ』|"First, you should know that it's not one of ours."
+seen04002:888|Kotarou|「…そうだとは思ってましたけど」|"...I didn't think it was."
+seen04002:890|Suzaki|『ヘリを落としたことには、理由があると考えるべきだな』|"There must be a reason why it brought down that helicopter."
+seen04002:892|Kotarou|「…しかし、屋上は調べましたよ」|"But I've already investigated the roof."
+seen04002:894|Suzaki|『あそこはコンクリを入れて、出られないようにしてある』|"The doors to it should have been covered by concrete."
+seen04002:896|Suzaki|『加島の指示だ。危険だからということで…調べたのか？』|"As per Kashima's orders. It was dangerous... allegedly. Have you been to it?"
+seen04002:898|Kotarou|「ええ、よじのぼってね」|"Yeah. I climbed the wall."
+seen04002:900|Suzaki|『なるほどな…』|"I see..."
+seen04002:902|Suzaki|『とにかくこれだけのことが起きてしまった以上、報道もまた加熱するし、まずマーテルの関与は疑われるはずだ』|"In any case, now that that's happened, the media will go out of control again, suspecting the Martel Group's involvement first and foremost."
+seen04002:904|Suzaki|『こちらにも、さっそく連絡や問い合わせがひっきりなしだ』|"All of our phones are already ringing."
+seen04002:906|Kotarou|「魔物の姿がモロに映らなくて幸いでした」|"Good thing the familiar didn't make it on TV."
+seen04002:908|Suzaki|『…時間の問題だぞ、それも』|"...It's just a matter of time, from the looks of it."
+seen04002:909||時間の経過とともに、状況は悪化の一途だ。|The situation is growing worse by the minute.
+seen04002:911|Kotarou|（急げということなのか、朱音さん…）|(Are you urging me to hurry, Akane?)
+seen04002:913|Suzaki|『今後、警察もどう動くかわからん。彼らも威信がかかっているからな』|"I don't know how the police will move after this. Their prestige is on the line."
+seen04002:915|Kotarou|「ところで、あんたたちはそろそろ風祭入りしないとまずいんじゃないですか」|"Speaking of which, you guys should hurry and relocate to the City of Stone before it's too late."
+seen04002:917|Suzaki|『私たちか？　私は現世に残るつもりだ』|"Hm? I'm planning to remain in this world."
+seen04002:919|Kotarou|「万が一の際には、向こう側での指導者が必要なのでは？」|"Don't you think they need a leader on that side, if worst comes to worst?"
+seen04002:921|Suzaki|『万が一の際には、筋を通すべき者も必要だ』|"If worst comes to worst, we will also need someone to see everything through to the end."
+seen04002:923|Suzaki|『指導者は君がやればいい』|"You can lead them."
+seen04002:925|Kotarou|「ご冗談を…」|"You're joking..."
+seen04002:927|Suzaki|『それに救済が完成すると決まったわけでもなかろう。君が千里を止めることができれば』|"Besides, it hasn't yet been decided that Salvation will occur. All you've got to do is stop Senri in time."
+seen04002:929|Kotarou|「そのつもりですけどね…」|"That's my top priority, but..."
+seen04002:931|Kotarou|「本当にいいんですか？」|"Are you sure?"
+seen04002:933|Suzaki|『今、ここを空けることはできんよ』|"I can't leave the command post, in any case."
+seen04002:935|Kotarou|「…わかりました。まあ、気が変わったらいつでもどうぞ」|"...Understood. Well, you can always join us if you ever change your mind."
+seen04002:937|Kotarou|「おはようございます」|"Good morning."
+seen04002:939|Male Member|「おはよう」|"Morning."
+seen04002:940||今朝は、緊急時の避難計画についての確認ミーティングだ。|We have a meeting on the emergency evacuation plan early in the morning.
+seen04002:942|Kotarou|「ヘリの件、どうなりました？」|"What happened to that helicopter?"
+seen04002:944|Female Member|「…それが」|"That's..."
+seen04002:945||テレビを示す。|She points at the TV.
+seen04002:947|Kotarou|「げ」|"Ugh."
+seen04002:948||うめき声も出る。|I can't suppress my groan.
+seen04002:949||朝っぱらから本部ビルが中継されている。|The headquarters building is on the morning news.
+seen04002:950||建物の正門付近を、機動隊が堂々と封鎖していた。|Riot police are blocking all of the entrances to its grounds.
+seen04002:952|Male Member|「昨夜、マーテル会が拳銃を秘匿しているという通報があって、それでらしい」|"The police seem to have received an anonymous tip that the Martel Group has been hoarding firearms, and this is what followed."
+seen04002:953||おげえぇ…と血の気がひいた。|Ugh... I can feel the blood draining from my face.
+seen04002:954||それは、なんというかチョーまずい。|This is bad. Really bad.
+seen04002:955||機動隊は今すぐどういうという風ではない。|It doesn't look like they're planning to storm the building anytime soon, though.
+seen04002:956||盾を構えた完全装備、巌の隊列をこちら側に向け、威圧的に立っていた。|They're just standing in formation, intimidating us with their full gear and huge shields.
+seen04002:958|Kotarou|「出動に法的根拠はあんのかコラァ！」|"'Ey, d'those coppers 'ave any proof o' this bullshit?!"
+seen04002:959||いちゃもんをつけてみる。|I try my best Yakuza impression.
+seen04002:961|Male Member|「世論が向こうの味方についているからね…」|"They've got the people on their side."
+seen04002:963|Female Member|「ピケットラインなんて張っちゃって、いやぁね」|"They've got us surrounded in a riot formation. Just who do they think we are?"
+seen04002:965|Male Member|「県警のポーズだろ。踏み込んでくることはないって。捜査班のメンツだってあるんだ」|"They're just posing in front of the camera. They won't storm us. I can see people from the investigation branch out there."
+seen04002:967|Kotarou|「これ、誰か出て行って歩いていったら、不当に拘束されんじゃないの？」|"You think they'd illegally detain us if we went outside for a walk?"
+seen04002:968||会議室はシンと静まりかえった。|The meeting room falls silent.
+seen04002:969||もちろん正門が封鎖なら、他の出入り口もアウトだろう。|I doubt they're only blocking the front entrance.
+seen04002:970||世間が、いよいよ結論を求めているのか。|The public is demanding a conclusion.
+seen04002:972|Kotarou|「実際…言い訳できないんだよな…」|"Honestly... I can't make any excuses for this..."
+seen04002:973||この事態を構築したのは洲崎だが、元凶は朱音さんだ。|Suzaki designed this situation, but Akane's actions are fueling it.
+seen04002:975|Kotarou|（恨むぜ、朱音さん…）|(You're gonna hear about this from me, Akane... You can bet on it.)
+seen04002:976||画像が途切れた。|The scene on the TV suddenly switches.
+seen04002:977||再び映し出された時には、アナウンサーが立っていた。|Now, it's an announcer standing in the center of the screen.
+seen04002:978||せっぱ詰まった表情をしている。|They seem pretty stressed out.
+seen04002:980|Male Member|「なんだこれ」|"What is this?"
+seen04002:981||何かが起こっていた。|Something is going on.
+seen04002:982||番組を中断してのそれは、緊急地震速報だとわかる。|I can tell it's an emergency broadcast that interrupted the program.
+seen04002:983||伊勢湾沖を中心とした大型地震が発生。|Apparently, a large-scale earthquake has occurred at Ise Bay.
+seen04002:984||強い揺れが予想される地域を、無機的に告げていく。|They list off areas that should feel particularly strong tremors in the next few minutes.
+seen04002:985||速報が繰り返される。|The announcement begins again from the start.
+seen04002:986||神殿ビルが揺れ始めた。|Then, the temple building begins shaking.
+seen04002:987||かすかな揺れ。|It's just a light earthquake.
+seen04002:988||風祭は、該当する地域からは遠い。|Kazamatsuri is pretty far from the areas mentioned.
+seen04002:989||それでも微震程度には揺れた。|Yet, despite that, we can still feel a perceptible tremor.
+seen04002:991|Male Member|「地震か…」|"An earthquake...?"
+seen04002:993|Female Member|「もう、どうだってのよ」|"Just what is going on?"
+seen04002:995|Female Member|「ねえ、今のうちに窓あけない？　空気を入れ換えたいわ」|"Can I open the windows? I want to air out the room while we still have time."
+seen04002:996||大型地震に報道の気が向いているうちに、建物の澱んだ空気を入れ換えようということになった。|They agree to let in some fresh air while I'm absorbed in the broadcast.
+seen04002:998|Female Member|「…あら、これ何の歌？」|"Huh? Is someone singing outside?"
+seen04002:1000|Kotarou|「え？」|"Eh?"
+seen04002:1002|Female Member|「聞こえない？　どこかで聞いたような…」|"Can't you hear it? I think I've heard it somewhere before..."
+seen04002:1004|Male Member|「聞こえないよ。風じゃないの？」|"I don't. Isn't it just the wind?"
+seen04002:1006|Female Member|「…そう？」|"...You really think so?"
+seen04002:1007||…もうそろそろ、聖歌は一般人にまで感知できるレベルになってきたということだった。|It seems like the Song of Destruction has become strong enough for average people to start perceiving it.
+seen04002:1008||聖歌は大自然を伝搬する。|The Song of Destruction speaks to nature.
+seen04002:1009||起点となるのは声楽だが、それは引き金に過ぎない。|Its source is voices, but they function as no more than the trigger of a gun.
+seen04002:1010||自然に働きかけ、揺さぶる。|It works on nature, upsetting its balance.
+seen04002:1011||風が、大地が、土が、命が。|Wind. Land. Soil. Life.
+seen04002:1012||自ら崩壊に身を委ねる。|All give themselves to destruction.
+seen04002:1013||やがて崩壊する大地は自らも力ある鳴動を発し、波紋を広げていく。|The crumbling planet will soon answer, and the countless ripples will spread across the world.
+seen04002:1014||これだけではまだ世界は崩れないが、ここに鍵の歌声が加われば、話は違う。|That won't be enough for the world to fall apart, but once the Key joins in the chorus... it really will be the end.
+seen04002:1015||ベランダに置かれた鉢植えが、溢れるほどに育っている。|The plants on the balcony have overgrown into a jungle during a short period of time.
+seen04002:1016||シダ植物だ。|They're mainly ferns.
+seen04002:1017||たとえば花粉を媒介してくれる虫がいなくなれば、被子植物は生きては行けない。|Angiosperms ― flowering plants ― cannot survive if the insects that carry their pollen go extinct.
+seen04002:1018||そのことを知っているかのような、選択的過成長が起きていた。|It looks as though nature knows that, selecting only the plants that use alternative methods of proliferation.
+seen04002:1019||胞子により増殖する植物、コケ類、地衣類が、終わりの日には勢力を拡大する。|Spore plants, moss, and lichens are covering the world around us in preparation for judgment day.
+seen04002:1020||環境が許すなら、時には風媒の木々も隊列に加わる。|If the environment permits, a few anemophilous plants might also join the stretching army of greenery.
+seen04002:1021||滅びの予兆だ。|It's a sign of upcoming devastation.
+seen04002:1022||だが、まだ弱い。|But it's still weak.
+seen04002:1023||こんなものではないはずだ。|The real thing won't be anything as tepid as this.
+seen04002:1025|Kotarou|「…」|"......"
+seen04002:1026||俺の耳には、絶えぬ歌声が雨音のように響いていた。|The endless song echoes in my ears like rain.
+seen04002:1027||最終のミーティングを終えた。|The last meeting comes to an end.
+seen04002:1028||配置と誘導の確認を行った。|I've confirmed all of the positions and the routes to guide the refugees.
+seen04002:1029||これでもう、決めなければならないことはなくなった。|There's nothing left we need to discuss.
+seen04002:1030||かなりの混乱と困難がともなうことが予想された。|I imagine we'll be sweating blood in an effort to manage all of the panicked people.
+seen04002:1031||だが、やらねばならなかった。|But there's no one else to do it for us.
+seen04002:1032||それで俺たちの連帯責任が軽減されることはない。|And having no choice doesn't lessen our collective responsibility in any way.
+seen04002:1033||皆わかっている。|Everyone understands that.
+seen04002:1034||だけど愛着ある組織のため、関係者でいることを選んでくれた。|They've all chosen to help the organization they've come to love over their long years of service.
+seen04002:1035||あとは…時を待つばかりだ。|Now, we only have to wait for the time to come.
+seen04002:1036||なんとか最後まで面倒みれた。よかった。|I'm glad to have been able to see to their troubles to the very end.
+seen04002:1037||そしてようやく、まともな自由時間だ。|And now, I can finally use some time for myself.
+seen04002:1038||ここから先は、自由にやっていいことになっている。|I devised a schedule so I could do whatever I wanted from now on.
+seen04002:1039||やることは一つだった。|Which only amounts to a single thing.
+seen04002:1041|Kotarou|「…行け」|"...Go."
+seen04002:1042||石の町に住む魔物使いが、洲崎からの要請に応じ、魔物を届けてくれた。|One of the summoners from the City of Stone delivered some familiars to me on Suzaki's request.
+seen04002:1043||試してみたところ、上書きが過ぎたのか、もうほとんどの魔物と契約できなくなっていた。|But despite trying to bind them to myself, I can't really seem to control most of them anymore. It's probably because I've overwritten myself so many times.
+seen04002:1044||かろうじてリーフバードだけはまだ扱えた。|All I manage in the end is a single leaf bird.
+seen04002:1047||七羽の草鳥を、大空に放つ。|The colorful familiar launches into the air.
+seen04002:1048||伝わる感覚は、あまりにも微弱だ。|I can barely sense anything from it.
+seen04002:1049||洲崎たちも総出で調査したらしいが、手がかりひとつ得られなかった。|Suzaki mobilized all of his people for the search, but they failed to discover a single clue.
+seen04002:1051|Kotarou|（こんなんで見つかるはずもない…でも捜すなら、空だ）|(No way I'll find them with this, but if there's a place to look, it's the sky.)
+seen04002:1052||竜はヘリを落とした。|The dragon destroyed the helicopter earlier.
+seen04002:1053||なら朱音は、空のどこかにいそうな気がした。|It'd make sense if Akane was somewhere in the sky.
+seen04002:1055|Kotarou|「…いねー」|"Nope..."
+seen04002:1056||しまこも、見つからないまま。|I never found Shimako, either.
+seen04002:1057||学校、本部、町…あいつが行きそうな場所は、残らず調べた。|The school, headquarters, the town... I investigated every single place she could have escaped to.
+seen04002:1058||これだけ長いこと捜して見つからないのだ。|I didn't find a single sign of her despite searching everywhere.
+seen04002:1059||どこかでに人知れず死んでしまった…そんなことも考えた。|The thought of her dying somewhere without anyone's knowledge crossed my mind.
+seen04002:1060||警察にも相談できない。|I couldn't even consult the police.
+seen04002:1061||届け出ても、まともに取り合ってはもらえないだろう。|They probably wouldn't have helped even if I reported a missing person.
+seen04002:1062||津久野さんはいないと言っていたが、きっと聖女会の皆と合流したのだと思うしかない。|I still haven't heard anything from Ms. Tsukuno. I have to assume she's wherever the rest of the Disciples are.
+seen04002:1064|Kotarou|（朱音も…見つからなかったし）|(In the end... I couldn't find Akane.)
+seen04002:1065||リーフバードも、すぐに音信不通になってしまった。|I lose contact with my leaf bird shortly after sending it away.
+seen04002:1066||俺の魔物使いの力が落ちているのか、竜にたたき落とされたか。|Either my summoner powers have faded into uselessness, or it was killed by the dragon somewhere up there.
+seen04002:1067||無念すぎて泣きそうな気分だ。|I feel like crying.
+seen04002:1068||朱音の手帳を何度も読み返している。|I've read through Akane's notebook countless times.
+seen04002:1069||いくら読んでも、諦めることはできない。|No matter how many times I go through it, I can't give up.
+seen04002:1070||だけど時間が経ちすぎて、がむしゃらに走るタイミングは逸した。|And yet, time has passed, but I'm still none the wiser.
+seen04002:1072|Kotarou|（…避難を…手伝うべきかもな）|(Maybe... I should help with the evacuation after all.)
+seen04002:1073||そして否応もなく、運命は移ろう。|But fate is a fickle mistress that always acts regardless of one's resolve.
+seen04002:1075|Announcer|『番組の途中ですが予定を変更し、緊急速報をお伝えします』|"We interrupt this program for a special news bulletin."
+seen04002:1077|Announcer|『午後八時五十分頃、駿河湾を中心にした、強い規模の――』|"A large-scale earthquake has occurred in the area of Suruga Bay at 8:50 in the evening."
+seen04002:1079|Announcer|『国内だけではなく、国外でも多数の――』|"And it appears that a number of other disasters have been reported from all over the globe at a similar time."
+seen04002:1080||会議室は、立て続けに入る速報に凍り付いた。|The meeting room freezes at the report coming from the TV screen.
+seen04002:1081||アナウンサーが震える声で告げている。|The announcer continues in a shaking voice.
+seen04002:1082||どれもが、天変地異を告げている。|All of the reports are about natural disasters of unprecedented scale.
+seen04002:1083||チャンネルを変える。|I flip through the channels.
+seen04002:1084||どのチャンネルも、天災について報じていた。|All of them are talking about the same thing.
+seen04002:1085||被害状況不明、死傷者多数。|The scale of the damage is unknown; countless dead and wounded.
+seen04002:1086||災害による施設損壊は内陸部にも及び、道路などの破損著しく、交通網は完全に分断。|The effects of the earthquake stretched all the way to the mainland, destroying roads and isolating certain areas from each other.
+seen04002:1087||鉄道をはじめとする公共交通機関の全線が運行停止。|No subways or any other public transportation are operating at the moment.
+seen04002:1088||被害は今なお増加中。|And the damages are only increasing with the passage of time.
+seen04002:1089||静岡県下は全域に渡り通話規制。|We've lost all contact with Shizuoka Prefecture.
+seen04002:1090||他、日本各地で間断的に災害発生。|And all sorts of other area-severing disasters are occurring all over Japan, one after another.
+seen04002:1092|Announcer|『只今新たなニュースが入りました！　鹿児島県南方沖で――！』|"We have just received a new report! A strong earthquake has occurred in the southern area of Kagoshima Pre―"
+seen04002:1093||ほとんど悲鳴のように読み上げている。|The reporter is pretty much screaming at this point.
+seen04002:1094||全員が顔面を蒼白にして、画面に見入っていた。|All the people in the room are staring at the TV with white faces.
+seen04002:1096|Kotarou|（………朱音ぇぇ…）|(Akaneeee...)
+seen04002:1098|Kotarou|（あんたの、仕業なんだな…これが…）|(You're doing this... aren't you...)
+seen04002:1100|Kotarou|「………畜生…あの女…っ」|"Goddamn that woman...!"
+seen04002:1101||朱音という存在が、心からはがれていくのを感じていた。|I feel Akane's existence ― the girl I knew ― slowly crumble in my heart.
+seen04002:1103|Announcer|『…どうか冷静にお聞きください』|"...Please remain calm as you listen to the following news."
+seen04002:1105|Announcer|『本日午後１０時頃、静岡県と山梨県の県境にある富士山で、大規模な噴火が発生しました。繰り返します。本日午後１０時…』|"Mt. Fuji, located between the Shizuoka and Yamanashi prefectures, has been reported to have erupted at 10 o'clock in the evening. I repeat. Mt. Fuji, lo―"
+seen04002:1106||誰かが倒れた。|Someone collapses.
+seen04002:1108|Male Member|「第一班、行け！　ここもいつ何が起こるかわからんぞ！　急げ！」|"Team 1, get a move on! There's no telling when something happens here!"
+seen04002:1109||誘導スタッフは一斉に動き始めた。|The evacuation staff proceeds with their operation.
+seen04002:1110||小型の無蓋貨物車に乗り、市内で配置につくために。|They board the small locomotive to quickly relocate to their positions all over the town.
+seen04002:1112|Male Member|「次は三班と四班、六班だ！」|"Next: Team 3, Team 4, and Team 6!"
+seen04002:1113||数十万人という人間を、地下に誘導し、搬送する。|We have to guide several hundred thousand people underground and have them board the trains.
+seen04002:1114||途轍もない仕事だ。|That isn't an easy task by any means.
+seen04002:1115||パニックや暴動も起こるはずだ。|We brace ourselves for panic and riots.
+seen04002:1116||それだけの苦労をして、避難させられるのは市内にいる人々のみ。|And despite all of our efforts, we can only evacuate the people in this one city.
+seen04002:1117||意味などない。|Meaningless.
+seen04002:1118||今となってはそう思う。|Those are my feelings right now.
+seen04002:1119||仮に少数の人類を、閉じた箱庭世界で千年生き延びさせたとして、どうだというのか。|What good will come out of having a fraction of mankind survive in an isolated miniature world anyway?
+seen04002:1120||^|We're saving them only to lead empty lives...
+seen04002:1121||虚しい救い… / 考えれば動けなくなる。|But thinking too hard about it only leads to inaction. Defeat.
+seen04002:1122||理屈にがんじ搦めにされてしまう。|We can't let ourselves be overcome by our own capacity for logic.
+seen04002:1123||だから動いた。皆も俺も。|As such, I move. And so do the others.
+seen04002:1124||夜１１時。|Eleven o'clock at night.
+seen04002:1125||神殿から人気がなくなった。|All human presence has vanished from the temple.
+seen04002:1126||もう残っているのは、俺だけだろう。|I'm probably the last one here.
+seen04002:1127||人がいなくなり、温度まで下がってしまったようだ。|It feels as though the temperature has decreased with nobody here.

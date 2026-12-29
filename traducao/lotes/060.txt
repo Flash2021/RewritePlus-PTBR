@@ -1,0 +1,300 @@
+seen01021_m00:727||ヤンキー、とりあえずばかうけ。|They seem to be having fun.
+seen01021_m00:729|Kotarou|「だから人捜し」|"I'm looking for someone."
+seen01021_m00:732|Punk A|「だだだかかからららら人捜しししししっ」|"I-I-I'm l-l-looking f-f-for s-s-someone!"
+seen01021_m00:734|Punk B|「ギャハハハ、似すぎだろそれ！」|"Gyahaha, you sound just like 'im!"
+seen01021_m00:736|Kotarou|「おまえら知らないか？　ここらで酒盛りしてた…」|"I'm looking for a certain group of middle-aged men that supposedly drink around this area. Have you guys seen them?"
+seen01021_m00:738||ふたりの顔つきが一変した。|Their faces change in an instant.
+seen01021_m00:740|Punk A|「あ？　今なんつったオメ？」|"Huh? What'd you just call us?"
+seen01021_m00:742|Punk B|「目上の人間に対しておまえ呼ばわりって、殴られてぇの？」|"How dare ya act so casual with your elders? Ya wanna get punched?"
+seen01021_m00:744|Kotarou|「…目上って、おまえら何歳だよ」|"...Elders? How old are you?"
+seen01021_m00:747|Punk A|「俺らがぁぁぁ、何歳かといいますとぉぉぉぉ」|"How old are we?! Welll...!"
+seen01021_m00:748||ヤンキー特有の動きで、顔を下方から接近させてくる。|He closes in on me, sticking his face out at a lower angle like punks typically do.
+seen01021_m00:749||歪んだ唇が、間近で開いた。|His twisted lips slowly part.
+seen01021_m00:751|Punk A|「…千歳」|"...A thousand years old."
+seen01021_m00:753|Kotarou|「………」|"......"
+seen01021_m00:756|Punk B|「ギャハハ、まじチトセ！　チトセ一遇のチャンス！」|"Gyahaha, ya don't meet someone like that every day, boy!"
+seen01021_m00:758|Punk A|「っつーことで、５万出せやＡＴＭ君よぉ！」|"The honor will cost you five thousand yen, li'l ATM. Pay up."
+seen01021_m00:760|Punk B|「来った～、出せ出せ詐欺！　哀れおぼっちゃま！　出金確実！」|"Here it comes! The pay up scam! Too bad, rich boy! Yer not getting away now!"
+seen01021_m00:762|Punk A|「金引き出したら、軽く殴るだけで解放してやるよん」|"I won't punch you too hard if you cough up the cash right away."
+seen01021_m00:764|Punk A|「ギャハハ、結局殴るし！　カワイソー！」|"Gyahaha, but yer still gonna punch him either way. Poor kid."
+seen01021_m00:766|Punk B|「おぼっちゃま君の社会勉強はじまりはじまりー！」|"Time to teach ya a thing or two about the outside world, rich boy."
+seen01021_m00:768|Kotarou|「………」|"......"
+seen01021_m00:771|Kotarou|「社会勉強のお味はどうですよ？　あ？」|"How'd you like the taste of the outside world? Huh?"
+seen01021_m00:774|Punk A|「…おいしゅうございました」（顔面打撲）|"...It wash delishioush." (frontal sinus fracture)
+seen01021_m00:776|Punk B|「…貴重な体験ができました」（前歯欠損）|"...It wash a vhery vhaluable experienshe." (front tooth loss)
+seen01021_m00:778||暴力じゃない。ボクシングごっこだよ。（優しい声色で）|This isn't violence. We just did a little boxing practice.
+seen01021_m00:779||こういうタチ悪いのを殴ることには何の抵抗もない。|I feel no hesitation punching assholes like these.
+seen01021_m00:781|Kotarou|「一応質問させてもらうか」|"Anyway, I'll ask again."
+seen01021_m00:783|Kotarou|「このあたりによくいる酔っぱらい、知らないか？」|"Do you know any drunks that hang around this area?"
+seen01021_m00:785||ふたりは首を振った。|Both of them shake their heads.
+seen01021_m00:787|Kotarou|「…だろうな」|"...Figures."
+seen01021_m00:789|Kotarou|「とりあえずおまえら、今後はヤンキーじゃなくてチンキーって名乗れよ。いいな」|"Anyway, from now on, you'll call yourselves 'bunks' instead of 'punks'. Got it?"
+seen01021_m00:792|Punk A|「…はい」|"...Yes."
+seen01021_m00:794|Punk B|「…はい」|"...Yeah."
+seen01021_m00:796|Kotarou|「どうせおまえらアレだろ。深夜には気合いの殿堂、ヤン・キホーテとか行ってんだろ？」|"You're a part of those losers who go to the fighting shrine Punk Quijote at midnight, right?"
+seen01021_m00:799|Punk A|「…行ってます」|"...We do."
+seen01021_m00:801|Punk B|「…行ってます」|"...Yeah, we do."
+seen01021_m00:803|Kotarou|「いいか、うちの学校の連中に手ぇ出すなよ」|"Okay. Don't lay a finger on anyone from our school ever again."
+seen01021_m00:805||いいことをした。|I did a good thing.
+seen01021_m00:806||が、手懸かりはなかった。|But I didn't learn anything.
+seen01021_m00:808||■マッピー／既読■　ID:| (Z
+seen01021_m00:812|Passerby|「酔っぱらいか、見たことあるよ。たまにやってるみたいね」|"Drunks? Yeah, I know. I see them here from time to time."
+seen01021_m00:814|Kotarou|「その人たちを捜しているんですけど」|"I'm looking for them."
+seen01021_m00:817|Passerby|「うーん、どこの誰かまではわからないよ」|"I only know them by sight."
+seen01021_m00:818||またも手懸かりなし。|Nothing again.
+seen01021_m00:820|Passerby|「力になれなくてごめんね。かわりにこいつをあげよう」|"I'm sorry for being no help. I'll give you this in exchange."
+seen01021_m00:821||ネタ『森に住む怪人！？　木人伝説を追う！』を入手した！|You've received lead "Monster in the Forest?! The Legend of a Wooden Man!"
+seen01021_m00:823|Kotarou|「ど、どうも…」|"Th-Thanks..."
+seen01021_m00:826||■マッピー／既読■　ID:| (Z
+seen01021_m00:830|Kotarou|（そういや、小鳥から種まきの依頼をされてた…）|(Right, Kotori asked me to plant those seeds.)
+seen01021_m00:832|Kotarou|「この建物から緑の波動を感じる…」|"I can feel green waves emanating from this building."
+seen01021_m00:834|Kotarou|「だが、入り口に鍵が掛かっている。壁をよじ登ろう」|"It's locked, though. Guess I'll have to climb the wall."
+seen01021_m00:836|Kotarou|「なぜ俺がここまでやるのかわからないが、全力でやるのだ」|"I've got no idea why I'm so into this, but I can't leave a job half-finished."
+seen01021_m00:840|Kotarou|「やった…」|"Phew."
+seen01021_m00:842||もらった種を、その屋上にまいた。|I plant the seeds on the roof.
+seen01021_m00:844||■マッピー／既読■　ID:| (Z
+seen01021_m00:847||■マッピー／コンプリート■ / ゴスロリがいた。|I find a girl in gothic lolita attire.
+seen01021_m00:848||スキットルから洋酒をちびちび舐めるようにやっている。|She's sipping alcohol from a tin flask.
+seen01021_m00:849||若そうなわりには、やたら哀愁漂う飲み方だった。|Her drinking has an odd air of melancholy for someone her age.
+seen01021_m00:851|Kotarou|「あのさ、未成年が酒飲むってのは…」|"Um, underage drinking is..."
+seen01021_m00:854|Gothic Lolita|「…悪いねボウヤ、これでも２９よ」|"...I'm sorry, boy, but I'm twenty-nine. Even if I don't look it."
+seen01021_m00:856|Kotarou|「み、見えない…！」|"Y-You really don't!"
+seen01021_m00:858||１４歳くらいにしか見えない。|She looks fourteen at most.
+seen01021_m00:859||いや、よく見ると、確かに凄まじい化粧テクの痕跡がちらほら……|No, wait. Now that I have a better look, I can see traces of makeup on her face.
+seen01021_m00:861|Gothic Lolita|「アンタ、嬉しいこと言ってくれるじゃん。声かけてきたってことは何、ナンパ？」|"That's a nice thing to say to a lady. Why'd you start talking to me anyway? Could it be that you're trying to pick me up?"
+seen01021_m00:863|Kotarou|「いえ、人捜しをしていて…」|"No, uh... I'm looking for someone."
+seen01021_m00:866|Gothic Lolita|「なんだ。でもちょっと座んなよ。話聞いてくれたらゴッスリ情報をあげるわ」|"Oh. Pft. But hey, take a seat anyway. I'll help you out if you listen to my story."
+seen01021_m00:868|Kotarou|「はあ…」|"Okay..."
+seen01021_m00:871|Gothic Lolita|「ゴスを引退しようかと思ってんのよ…あたしももうトシでさ…」|"I was thinking on giving up on being a gothic lolita. I mean, I'm not that young anymore."
+seen01021_m00:873|Gothic Lolita|「もともとは１３歳の時、平凡な人生に嫌気がさして、少しでも変わった自分を演出しようと思ったのがはじまりでね…」|"I started out when I was thirteen. I'd grown tired of my dull life and was looking for something to add flavor to it."
+seen01021_m00:875|Gothic Lolita|「インターネットに画像アップしたらすぐにファンがついて…」|"The moment I uploaded a few pics of myself on the Internet, a bunch of people started following my blog."
+seen01021_m00:876||ディープな告白が長く長く続いた。|Her confession continues for a long, long time.
+seen01021_m00:878|Gothic Lolita|「…今じゃサイトの掲示板にも常連客ばかりで、みんな結婚して前ほどあたいを崇拝してくれてる感じもなくなってさ…」|"But now, it's pretty much just the old crowd that's still hanging around on my boards, not to mention most of them got married at this point. It doesn't feel like they worship me like they used to."
+seen01021_m00:880|Gothic Lolita|「何つうの？　友達感覚っつうの？　それはそれでいいんだけどね…したら、もうゴスる必要ないじゃんって思って…」|"It's like... we're almost friends at this point or something... and there's nothing wrong with that, but then what's the point of me being a gothic lolita anymore, right...?"
+seen01021_m00:882|Gothic Lolita|「最近、いきなり疑問に思うようになっちゃったんだよね…個人販売してる写真集も売れなくなったし…」|"I started thinking about that lately... And my picture albums aren't selling like they used to..."
+seen01021_m00:884|Gothic Lolita|「もう頑張らないとゴスいの着れなくなってる自分に気づいちゃったわけだ。だけど今さらどうやって生活を変えたらいいのか迷ってる…ま、ちょうどそんなとこ」|"Then, I realized I cannot wear my gothic lolita clothes without putting in extra effort anymore, either. Still, how do I change my lifestyle at this point, right? Anyway, that's where I'm at right now."
+seen01021_m00:885||トークは一時間も続いた。|She's been talking for about an hour now.
+seen01021_m00:887|Kotarou|「…そ、そうだったんですか、大変でしたね」|"...I-I see. It sounds complicated."
+seen01021_m00:890|Gothic Lolita|「あたいはどうしたらいいと思う、坊？　これからもゴスを続けるべきかな」|"What do you think I should do, boy? Should I continue being a gothic lolita?"
+seen01021_m00:892|Kotarou|「どうしたらいいか。それはお姉さんが一番よく知ってるはずです」|"I believe you know the answer to that better than anyone."
+seen01021_m00:895|Gothic Lolita|「どういうことだい？」|"What do you mean?"
+seen01021_m00:897|Kotarou|「たぶん、酒を飲みたくならない格好が正解かと」|"I think you should wear clothes that don't make you want to take up drinking."
+seen01021_m00:900|Gothic Lolita|「酒を…？」|"Drinking?"
+seen01021_m00:902|Kotarou|「それを知るためには、いろいろな服を着てみればいいんじゃないですか」|"You should try all sorts of clothes and see what works best for you."
+seen01021_m00:904||ゴスロリは少し考えて、大きくうなずいた。|The gothic lolita sinks into thought for a few moments before nodding.
+seen01021_m00:906|Gothic Lolita|「…なるほどね。参考になったわ」|"...I see. Thanks for your help."
+seen01021_m00:908|Kotarou|「がんばってください」|"Good luck."
+seen01021_m00:911|Gothic Lolita|「ああ、ゴッスリ頑張るつもりだよ。あんがとさん」|"Yeah, I'm gonna be all right, don't you worry. Thanks."
+seen01021_m00:913|Kotarou|「応援してます、ゴッスリさん…」|"I'll be cheering for you, Ms. Gothic Lolita."
+seen01021_m00:916|Ms. Gothic Lolita|「聞いてもらって良かったよ。情報をやる約束だったね」|"I'm glad I finally got the chance to let that out. Right, I promised to give you information in return."
+seen01021_m00:918|Ms. Gothic Lolita|「このあたりは酔っぱらいのメッカなんで複数のグループがいるんだ…」|"This area's basically a drunkard mecca, so there's many groups that drink here on a daily basis."
+seen01021_m00:920|Ms. Gothic Lolita|「中年集団ってことだとあいつらだな。詳しくは知らないが、そいつらのひとりが経営してる店を知ってる」|"However, I suspect I know who you're talking about if they're all middle-aged. I don't know them that well, but one of their members runs a shop in the area."
+seen01021_m00:922|Ms. Gothic Lolita|「この場所だ。行ってみな」|"It's over there. Try checking it out."
+seen01021_m00:924|Kotarou|「やった！　ありがとうございますっ！」|"Great! Thank you very much!"
+seen01021_m00:926||アンティークショップ『フォレスト』の居場所を入手した！|You've obtained the location of Antique Shop "Forest"!
+seen01021_m00:930||■マッピー／既読■　ID:| (Z
+seen01021_m00:933||■マッピー／コンプリート■ / 情報通り、酔っぱらいがいた。|I find a drunk, as per my information.
+seen01021_m00:935|Kotarou|「ヨッパの人ですか？」|"Are you a drunk?"
+seen01021_m00:938|Drunk|「イェ～ス」|"Ayeee."
+seen01021_m00:939||知った顔ではなかった。|It's not anyone I know.
+seen01021_m00:940||一応、聴取してみる。|I might as well use the opportunity to ask some questions, though.
+seen01021_m00:942|Kotarou|「最近、このあたりで宴会をしている中年集団が…」|"I have information that a group of middle-aged men organizes drinking parties around this area."
+seen01021_m00:945|Drunk|「俺ァ酔っぱらってねぇよぉぉっ！」|"I'm not drunkzzz!"
+seen01021_m00:947|Kotarou|「…失礼しました」|"...Thank you."
+seen01021_m00:949||話になりそうにないので撤退することにした。|Don't think I'll be getting anything out of this guy, so I'll take my leave.
+seen01021_m00:951||■マッピー／既読■　ID:| (Z
+seen01021_m00:954||■マッピー／コンプリート■ / 情報通り、酔っぱらいがいた。|I find a drunk, as per my information.
+seen01021_m00:956|Kotarou|「ヨッパの人ですか？」|"Are you drunk?"
+seen01021_m00:959|Young Drunk|「酒は飲んだら呑まれるぅ～！」|"Alcohol drinkzh me!"
+seen01021_m00:960||いきなりダメだってわかった。|It doesn't take long to tell this one is a lost cause.
+seen01021_m00:962|Kotarou|「最近、このあたりで宴会をしている中年集団が…」|"I have information that a group of middle-aged men organizes drinking parties around this area."
+seen01021_m00:965|Young Drunk|「実は昨夜からずっと飲んでます」|"To tell the truzh, I've been drinkingzh nooooonstopz since last nightz."
+seen01021_m00:967|Kotarou|「…危ない飲み方だなー」|"...That sounds dangerous."
+seen01021_m00:969||手には酒瓶。|He has a bottle of sake in one hand.
+seen01021_m00:970||連続飲酒状態ってやつすか。|He might actually have been drunk for hours now.
+seen01021_m00:972|Kotarou|「アル中になりますよ」|"You might develop an addiction."
+seen01021_m00:975|Young Drunk|「ブログのネタになるからＯＫ～」|"It givezh me something to writezh for my blogz, so it's okey-dokey!"
+seen01021_m00:977|Young Drunk|「こんな明日をも知れぬ俺って、カッコイイ～」|"Aren't I amazingzh, not giving a single thought for tomorrowz!"
+seen01021_m00:979|Kotarou|「口に出してる時点であんまかっこよくないっすけどね…」|"It stops sounding cool once you say it out loud, though."
+seen01021_m00:982|Young Drunk|「俺って刹那的に生きるタイプだからぁ～、マジで守り入ってねぇっつぅかぁぁ、攻めの人生しかねえって感じ？」|"I livezh in the moment. I've got no time to wastez on protecting and whatnotz. I justz attack and take everythingz, perpetually on the ofeensivez."
+seen01021_m00:983||ヤングの懐から、年金手帳が落ちた。|His pension insurance book falls out of his pocket.
+seen01021_m00:985|Young Drunk|「ヤベ、俺の安心ミニブックが…」|"Ah, no! My mini bank that letz me sleep at nightz!"
+seen01021_m00:986||若い酔っぱらいは慌てて、素面の機敏さでそれを拾い上げた。|The young drunk snatches the book off the ground so fast that it's almost like he's sober.
+seen01021_m00:988|Kotarou|「キッチリ未来の自分に送金してんじゃねぇか！」|"You're already working on your pension fund, you fraud!"
+seen01021_m00:990|Kotarou|「この人生設計野郎が！　何が明日をも知れないだ！」|"What the hell was all that 'I live in the moment' bullcrap about?!"
+seen01021_m00:993|Young Drunk|「…くぅぅぅっ」|"...Khuaaaah!"
+seen01021_m00:994||とんだヘタレだ。時間の無駄だった。|What a loser. I totally wasted my time on this guy.
+seen01021_m00:995||立ち去ることにする。|I take my leave.
+seen01021_m00:997||■マッピー／既読■　ID:| (Z
+seen01021_m00:1000||■マッピー／コンプリート■ / 情報通り、酔っぱらいがいた。|I find a drunk, as per my information.
+seen01021_m00:1001||だがヨッパは、たくさんの若者に囲まれていた。|But he's surrounded by a bunch of teenagers.
+seen01021_m00:1003|Kotarou|「これ何の騒ぎ？」|"What's going on here?"
+seen01021_m00:1006|Youth|「知らねーのかよ！　カリスマライブだよ、カリスマ！」|"Don't you know?! It's a charismatic live performance!"
+seen01021_m00:1008|Kotarou|「カリスマ美容師？」|"What, a barbershop quartet?"
+seen01021_m00:1011|Youth|「古いなおまえも…」|"Wow... Haven't heard that in a while."
+seen01021_m00:1013|Kotarou|「流行に疎くてね」|"I don't follow the trends."
+seen01021_m00:1016|Youth|「今のカリスマったらよぉ…ヨッパだろぉ！」|"Drunks are all the rage right now!!"
+seen01021_m00:1018|Kotarou|「むしろ有り得ないんだが…」|"I have a hard time believing that."
+seen01021_m00:1021|Youth|「わかってねぇよおまえ！　みんなカリスマを撮りに来てんだよぉ！」|"You don't understand anything! Everyone's here to take photos of our idol!"
+seen01021_m00:1023|Kotarou|「そんなすげえ酔っぱらいなのか？」|"Is he really that impressive of a drunk?"
+seen01021_m00:1026|Youth|「５０代のくたびれたホームレス風のオッサンさ」|"He's a ragged-looking homeless guy in his fifties."
+seen01021_m00:1028|Kotarou|「どこにでもいそうだなぁ…」|"Sounds like someone you could find at any major train station at night."
+seen01021_m00:1031|Youth|「バカ、それが完璧ってことだろ。あ、やべ、出遅れちまう！」|"Fool! That's what makes it perfect! Aw, crap! He's starting!!"
+seen01021_m00:1033|Youth|「ゲリラ痛飲パフォーマンス、今度こそ見逃さないぜ！」|"I'm not missing his guerilla heavy drinking performance again!"
+seen01021_m00:1034||ヤングは携帯を突き上げたまま、人混みにダイブしていった。|The guy dives into the crowd, readying his phone.
+seen01021_m00:1036|Youth|「飲んでくれぇぇっ！」|"DRINK!!"
+seen01021_m00:1038|Youth|「こっち目線ちょーだい！」|"Look here!"
+seen01021_m00:1040|Youth|「やった、俺のこと見た！　見てくれた！」|"Yeah! He looked at me! He gave me a look!!"
+seen01021_m00:1042|Youth|「酒臭ブレス、吐いてー！」|"Breathe your alcoholic breath!!"
+seen01021_m00:1044|Youth|「リバース！　リバース！」|"Reverse! Reverse!"
+seen01021_m00:1046|Manager|「いけません！　手は触れないでください！　プロ泥酔者に手は触れないようにしてください！」|"Back down! Touching isn't allowed! Don't touch the professional drunk, please!"
+seen01021_m00:1048|Youth|「飲んでる、あたしがあげたお酒飲んでるぅぅ！」|"He's drinking! He's drinking the alcohol I brought!!"
+seen01021_m00:1050|Kotarou|「………」|"......"
+seen01021_m00:1052||だめだ、ついていけない…|I'm either really behind the times, or all of these people are crazy.
+seen01021_m00:1053||顔も見えないが、これじゃ確認できないしどうせ違うだろう。|I can't see the guy's face from where I'm standing, but I highly doubt he's the person I'm looking for.
+seen01021_m00:1054||立ち去ることにした。|I take my leave.
+seen01021_m00:1056||■マッピー／既読■　ID:| (Z
+seen01021_m00:1059||■マッピー／コンプリート■|I find a drunk, as per my information.
+seen01021_m00:1060||情報通り、酔っぱらいが…いなかった。|Wait, no... Something's weird.
+seen01021_m00:1061||黒縁眼鏡をかけた凛々しげなサラリーマンがいた。 / 背筋を伸ばしてベンチに座っている。|A sharp-looking businessman with black glasses is sitting on a bench by the road.
+seen01021_m00:1063|Kotarou|（酔っぱらい…なのか？）|(Is he a drunk...?)
+seen01021_m00:1065||素面にしか見えない。|No matter how I look at him, he seems sober.
+seen01021_m00:1066||見ていると、サラリーマンが俺の方を見た。|Noticing me staring, the man directs his gaze at me.
+seen01021_m00:1068|Office Worker|「君、私に何か用かね？」|"Is there anything I can help you with?"
+seen01021_m00:1070|Kotarou|「あの…ヨッパの人ですか？」|"Umm... Are you a drunk?"
+seen01021_m00:1073|Office Worker|「ナァンセンス！」|"Nonsense!"
+seen01021_m00:1075|Kotarou|「そ、そうですよね…お仕事中ですもんね…」|"R-Right... You're in the middle of work and all..."
+seen01021_m00:1078|Office Worker|「外回りをみくびるなよ」|"Don't underestimate the difficulty of making the rounds."
+seen01021_m00:1079||一応、聴取してみる。|I decide to use the opportunity to gather some information.
+seen01021_m00:1081|Kotarou|「最近、このあたりで宴会をしている中年集団が…」|"I have information that a group of middle-aged men organizes drinking parties around this area."
+seen01021_m00:1084|Office Worker|「ジャスモメン」|"Just a moment!"
+seen01021_m00:1085||リーマンは鞄からおもむろにポケットウイスキー瓶を引き抜き、ぐいっと直飲みする。|The businessman-looking fellow pulls out a whiskey bottle from his bag and takes a few hearty gulps.
+seen01021_m00:1087|Kotarou|「あの、仕事中なんじゃ…」|"I... thought you were working."
+seen01021_m00:1090|Office Worker|「リフレェェェェッシュ！」|"REFRESHHHED!"
+seen01021_m00:1092|Kotarou|「…すいません」|"...My apologies."
+seen01021_m00:1094||たちまちウイスキーは空になった。|He ends up drinking the entire bottle.
+seen01021_m00:1095||リーマンはすかさず鞄からワンカップを取り出すと、これも景気よくあおる。|The businessman takes out a can of sake from his bag and begins gulping it down, too.
+seen01021_m00:1096||圧倒的な光景である。|That's... quite an awe-inspiring sight.
+seen01021_m00:1098|Kotarou|「…うまいですか」|"...Was it good?"
+seen01021_m00:1101|Office Worker|「エクセレンッ！」|"Excellent!"
+seen01021_m00:1102||外回り営業って、何でもありなんだな。|It seems like you can get away with anything while doing the rounds.
+seen01021_m00:1103||就職先の候補にくわえておこう。|I make a mental note to write it down as one of my career choices.
+seen01021_m00:1105||■マッピー／既読■　ID:| (Z
+seen01021_m00:1109|Kazamatsuri Student|「ねえ、君！」|"Hey, you!"
+seen01021_m00:1111|Kotarou|「あれ、うちの生徒？　何でこんなところに…」|"Huh? You're from our school? What are you doing here?"
+seen01021_m00:1114|Kazamatsuri Student|「さっきゴス服来た背の小さい女の人と話してたよね！？」|"You were speaking to a short girl in gothic lolita clothes just now, right?"
+seen01021_m00:1116|Kotarou|「ゴッスリさんのことか…」|"Ah, Ms. Gothic Lolita."
+seen01021_m00:1119|Kazamatsuri Student|「実はボク、あの人にあこがれてるんだ…」|"To tell you the truth... I'm in love with her..."
+seen01021_m00:1121|Kotarou|「え…完全に年増で見ての通りの退廃的な生活を送ってる人だぞ？」|"Seriously? Ignoring her clothes, she's leading a pretty lazy, decadent life from the sound of it."
+seen01021_m00:1124|Kazamatsuri Student|「そのギャップに萌えるんじゃないか！」|"That contrast is what stole my heart!"
+seen01021_m00:1126|Kotarou|「わからん世界だ…」|"You live in a different world from me."
+seen01021_m00:1129|Kazamatsuri Student|「よかったら話を聞かせてよ」|"Can you tell me about her?"
+seen01021_m00:1130||…色々とさっきのディープな話を聞かせた。|...I tell him everything I've heard.
+seen01021_m00:1132|Kazamatsuri Student|「そうなんだ…」|"I see..."
+seen01021_m00:1134|Kotarou|「君の大好きなゴッスリさんはゴッスリさんではなくなるかもしれないぞ」|"Your beloved gothic lolita might stop being a gothic lolita soon."
+seen01021_m00:1137|Kazamatsuri Student|「かまうもんか！　どんな姿になってもあの人はあの人さ！」|"I don't care! She's herself, no matter how she looks!"
+seen01021_m00:1139|Kotarou|「そうか…頑張ってくれ」|"I see. Well, good luck."
+seen01021_m00:1142|Kazamatsuri Student|「ありがとう。君、オカルト研究会の人だよね？　ネタを提供するよ！」|"Thanks. You're from the Occult Research Society, right? I'll give you a lead as thanks."
+seen01021_m00:1143||ネタ『超＆霊能力者詰め合わせパック』を入手した！|You've received Clue "I've got superpowers AND I can see ghosts"!
+seen01021_m00:1145|Kotarou|「サンキュー！」|"Thanks!"
+seen01021_m00:1148||■マッピー／既読■　ID:| (Z
+seen01021_m00:1152|Kotarou|（そういや、小鳥から種まきの依頼をされてた…）|(Right. Kotori asked me to plant those seeds.)
+seen01021_m00:1154|Kotarou|「この建物に行ってみよう」|"Let's try this building."
+seen01021_m00:1156||中は怪しげな男たちがたむろするバーだった。|Inside, I find a bar full of shady characters.
+seen01021_m00:1157||紫煙を燻（くゆ）らせる男たちの鋭い目が、俺を一斉に射抜く。|Their hyena-sharp eyes pierce me simultaneously.
+seen01021_m00:1159|Man|「んだてめぇは！？」|"Who the hell are you?!"
+seen01021_m00:1161|Kotarou|「ここに種をまかせてもらいに来た」|"Begone. I'm taking over this turf to plant some seeds."
+seen01021_m00:1163||ニヒルに言い放った。|I answer in the most nihilistic way I can muster.
+seen01021_m00:1165|Man|「んだとガキがぁ！　ヤッチマエエエェェー！」|"What'd you just say, brat?! Get him!!"
+seen01021_m00:1166||激しいバトルだった。|It escalates into an epic battle.
+seen01021_m00:1167||そして…|And...
+seen01021_m00:1169|Kotarou|「まかせてもらうぜ」|"Hmph. Time to plant."
+seen01021_m00:1171||もらった種を、その土地にまいた。|I plant the seeds in the soil inside.
+seen01021_m00:1173||■マッピー／既読■　ID:| (Z
+seen01021_m00:1177|Kotarou|（そういや、小鳥から種まきの依頼をされてた…）|(Right. Kotori asked me to plant those seeds.)
+seen01021_m00:1179|Kotarou|（この建物の隙間にまかなければ…）|(I can put some in that gap between these buildings...)
+seen01021_m00:1181||身を潜り込ませる。|I slip inside.
+seen01021_m00:1182||こんな日も差さないようなところにまいて育つのか…？|Can they even grow in a murky place like that?
+seen01021_m00:1184|Kotarou|「ああっ」|"Ah."
+seen01021_m00:1186||なんと、その中にガラスの反射が集まり、神々しく輝く一角があった。|I find a small area that's illuminated by light reflected from the surrounding windows. Quite a divine sight indeed.
+seen01021_m00:1188|Kotarou|「都会の中の神秘だ…」|"It's like a secret temple in the middle of the city..."
+seen01021_m00:1190||もらった種を、その土地にまいた。|I plant the seeds in the soil there.
+seen01021_m00:1191||きっとここの植物は神々しく育つだろう。|They'll grow into some holy plants for sure.
+seen01021_m00:1193||■マッピー／既読■　ID:| (Z
+seen01022:3||１０月２２日(金)|Friday, October 22nd
+seen01022:4||目覚めた。|I wake up.
+seen01022:6|Kotarou|「金曜日か…」|"It's Friday already."
+seen01022:7||聞き及ぶところによると、他の地区の学校では土曜が完全に休日、というところも多いらしい。|According to what I heard, Saturdays are a day off for most schools.
+seen01022:9|Kotarou|「…うらやましい話ね…」|"...I'm so dang jealous."
+seen01022:10||残念ながらわが風祭学院の生徒は金曜日に浮かれた気持ちなど微塵も感じないのだ。|Unfortunately, there's little joy for the word "Friday" instilled in the hearts of Kazamatsuri students.
+seen01022:12|Kotarou|（何はともあれ）|(Anyway...)
+seen01022:13||学校があるってことは、校内のネタ探しもできるって事だ。|Since there are classes today, I can investigate the school.
+seen01022:14||どっかのタイミングで、ウワサ集めでもやってみるのも良いだろう。|(I should dedicate some time to collecting rumors.)
+seen01022:15||怪談話、都市伝説の類は、俺たち学生のほうが詳しいことも多いだろうし。|Students should be the most knowledgeable source for urban legends and ghost stories.
+seen01022:17|Kotarou|「吉野ぉおおおおおおおおおおおおおお！」|"YOSHINOOOOOOOOOOO!!!!!!"
+seen01022:19|Yoshino|「うぉおおおおおおおおおおおおおおおお！」|"UOOOOOOOOOOOOOOOOOOH!"
+seen01022:20||ガシィ！|*THUD*
+seen01022:21||…はぁはぁっ、どうだよ、こいつはっ！？|Haah... How'd he like that...? Eh?!
+seen01022:23|Yoshino|「くぅううううう…。なかなかじゃねぇか」|"Khhh... You're pretty good."
+seen01022:25|Kotarou|「来いよ、次はお前の番だぜ！」|"Come on, it's your turn!"
+seen01022:27|Yoshino|「行くぞ天王寺、オレのこいつを受け止めてみろおおおおおお！」|"Brace yourself, Tennouji! And see if you can stop THIS!"
+seen01022:28||ズガシィ！|*THWACK*
+seen01022:29||　…ぬ、おおおおおおお、効くぜ熱いぜ…。| ...Nghuohhh. That got me pretty bad. I can feel the passion in it.
+seen01022:31|Kotarou|「やるな…。だが、お前の思い切りはまだこんなものじゃねぇだろ…」|"You're good, but this still isn't your all, is it?"
+seen01022:33|Yoshino|「テメェこそっ！　全力の限りを込めてみろよ。オレが全て受け止めてやるぜ！」|"Right back at you! Give me your all! I can take it!"
+seen01022:35|Kotarou|「全てを込める！　俺を受け止めてみろおおおおおおおおお！」|"And so I shall! Prepare to meet your maker!"
+seen01022:36||ズシィ！|*THUD*
+seen01022:37||ガシィ！| *THWACK*
+seen01022:38||ぬおりゃあっ、ドシィン！| *BANG*
+seen01022:39||^|Two men clash together, beads of sweat flying between us.
+seen01022:40||男二人が汗の雫を飛ばしながら、互いの熱い思いをぶつけ合う！ / くぅううううう…、効くぜ、吉野っ。それでこそ俺の相棒だぜ！　今度は俺の番だ、受け止めてみろおおおおおおお！|Khhh... I can feel the impact on my skin. As expected of my sworn friend! And now, it's my turn to return the favor!
+seen01022:41||バシィ！　ドシィン！　ぬはっ！　まだまだぁ！|*THUD* *THWACK* *BANG*
+seen01022:42||男の肉が生み出す、汗の雫と熱い情熱！　魂と炎！|Burning passion emanates from the very depths of my seething soul!
+seen01022:43||それら全てを一点に集中…。うおおおおおおおおお、吉野ぉおおおおおおおおおお！|I focus it all on one point. Yoshino!
+seen01022:45|Kotori|「相変わらず仲がいい二人だね～。偏った属性の人が聞くと、誤解しちゃいそうな会話だけれど～」|"You'd almost think they're in love. This conversation could totally be misunderstood by someone with particular tastes."
+seen01022:47|Chihaya|「い、意味わかりません。わけわかんないですっ」|"Wh-What? I have no idea what you're talking about!"
+seen01022:48||昼休み。外は、誘われるような良いお日和だった。|Clear, blue sky and yellow sun warming our skin... The beautiful weather begs for an outing during lunch break.
+seen01022:49||校庭では、大勢が犬のように駆け回って、それぞれに遊んでいた。|Students pace around the school grounds, playing various games with each other.
+seen01022:50||昼休みのはしゃぎ様というのは、小学校から高校まで、ずーっと変わらないものだ。|The special kind of ruckus that lunch break brings doesn't change between elementary and high school.
+seen01022:51||そして、のどかな日和に誘われて校庭に出てきた俺と吉野は、ここでも突っかかりあわずにはいられない。|And so, lured outside by the beautiful weather, Yoshino and I couldn't avoid clashing against each other.
+seen01022:52||最初はドッジボールでもやろうという話だったが、全然メンバーが集まらない。|At first, we wanted to play some dodgeball, but we couldn't find enough people.
+seen01022:53||だが手元にはボールがある。|All we managed to find was a ball.
+seen01022:54||なら二人でもドッジボールは可能だろう、ということになったわけだ。|In the end, we figured there was no need for others and went for it anyway: a special one-on-one variant of dodgeball.
+seen01022:55||まぁ、ボールのぶつけっこなど、男の世界では珍しいことでも何でもない。|Well, perhaps throwing a ball at each other is nothing new in the world of men.
+seen01022:56||俺たちほどの激しさは伴わずとも、他の男子たちも同じようにボールで遊んでいた。|There's other guys playing with balls in the area, but they're nothing in the face of our passion.
+seen01022:57||あっちの連中はサッカーをしてるようだな。|A group over there seems to be playing soccer.
+seen01022:59|Kotarou|「吉野はサッカーはやらねぇのか」|"Yoshino, wanna play some soccer?"
+seen01022:61|Yoshino|「相手を攻撃できんスポーツはつまらねぇ。殺るか殺られるか。その刹那がオレを最高に酔わせるのさ…」|"I don't like sports where you can't attack your opponent. I live for the moments of life and death one can only find in mortal battles."
+seen01022:63|Kotarou|「スリルジャンキーめ。お前には日本は退屈すぎるかもな」|"You adrenaline junkie. I bet Japan is boring to you."
+seen01022:65|Yoshino|「日本は狭くて下らねぇ。オレは早く世界に飛び出して、その名を轟かせてぇんだ」|"Japan is small and mundane. I can't wait for the day I can take off and cause tremors throughout the world."
+seen01022:67|Kotarou|「言うじゃねぇか。日本を飛び出して、何をするんだよ」|"Oh yeah? And where are you going to go?"
+seen01022:69|Yoshino|「知るかよ。それを知るために飛び出すんじゃねぇか」|"Hell if I know. I'm taking off to figure that out."
+seen01022:71|Kotarou|「とりあえず飛び出したいわけか」|"Basically, you just want to take off?"
+seen01022:73|Yoshino|「オレに言わせりゃ、どいつもこいつも殻の中で生涯を終える腐ったヒヨコさ。よくもこんな狭いリザベーションで我慢が出来るもんだぜ」|"From where I stand, everyone looks like chickens letting their lives rot within their shells. I'm impressed you can stand being locked in a prison."
+seen01022:75|Kotarou|「郷土愛と無縁なヤツだな」|"I see you're not a patriot."
+seen01022:77|Yoshino|「オレは必ず町を出る。国を出る。そして、ゆくゆくは宇宙へ出る男になる。地球すらも狭くなるほどのビッグな男になりてぇのさ」|"I'll leave this town. And this country. I'll go all the way to space! I want to become a man so big that even this planet will start feeling too small for me!"
+seen01022:78||はーっ…。そこまで言えりゃ大したもんだぜ。|I'm impressed he can even say that out loud.
+seen01022:79||ビッグマウスも度を超えると尊敬の域にまで達するもんだ。|Even a mouse can reach a threshold where you can't help but respect it.
+seen01022:80||俺はよっぽどのことがない限り、住み慣れた町から引っ越そうとは思わないし、どこかへ旅に出ようとも思わない。|As for myself, I don't really feel like leaving the town I'm used to as long as nothing life-changing or dramatic occurs.
+seen01022:81||今の町で、世界で、そこそこに満足しているからだ。|My current world is satisfying enough, more or less.
+seen01022:82||しかし、吉野の価値観では、それは殻から出ない腐ったヒヨコだという。|But according to Yoshino's philosophy, that means I'm a chicken too afraid to break out of my shell.
+seen01022:84|Kotarou|「お前、将来は大物になって、きっと俺に自慢させろよ」|"All right, then. I'll listen to your boasting when you become big in the future."
+seen01022:86|Yoshino|「当然だ」|"Of course."
+seen01022:88|Yoshino|「天王寺こそ狭ぇ世界で満足するような、小さい男になってオレを失望させるんじゃねぇぜ」|"And you, too, Tennouji. Don't disappoint me by becoming a small man."
+seen01022:89||キザったらしい吉野の言葉に、なぜかこの時だけはグッと来る。|Yoshino's usual embellished line strikes a cord with me for once.
+seen01022:90||こいつのビッグマウスの９割９分９厘は妄言だ。だが、稀に聞き逃せないことを言いやがる。|Over 99% of his drivel stems from delusions, but he sometimes says something that resonates with the real world.
+seen01022:91||だから俺はこいつの大口を嫌いになれない。|That's the reason I can never make myself hate his loud mouth.
+seen01022:92||その時、凄まじいロングシュートが見事に外れ、こちらに飛んでくるのが見えた。|Suddenly, I spot someone misdirecting a powerful long kick toward us.
+seen01022:93||俺たちの頭上を軽々と越えて行き、ボスンボスンと跳ねて、向こうのパンジーの花壇に突っ込む。|The ball whooshes above our heads, and after bouncing a few times, it disappears into the flowerbed of pansies.
+seen01022:94||おおぅ、危ない。そこには委員長が歩いていて、まさにその眼前にボールが飛び込んだのだった。|Wow, that was a close one. Class Rep was nearby, and that ball flew right by her face.
+seen01022:95||…うわ、委員長、怒ってる怒ってる。|...Ah, she looks pretty angry.
+seen01022:97|Lucia|「こっ、こらあああああっ！！　危ないぞ男子！　気をつけろ！」|"H-HEY!! You almost hit me in the face! Be careful over there!"
+seen01022:99|Student A|「悪い悪ぃ、委員長～、ボール取ってくんなーい！？」|"Ah. Sorry, Class Rep. Can you get the ball for us?"
+seen01022:100||そのボールを蹴った本人が舌を出しながら遠くから謝っている。|The guy who kicked the ball sticks out his tongue and apologizes in a light-hearted manner.
+seen01022:101||ボールは、実に見事にパンジーの茂みの中に飛び込んでいた。|The ball is still somewhere in the middle of the forest of pansies.
+seen01022:102||委員長は怒ったような困ったような顔で、パンジーの茂みと蹴った本人を何度も見比べる。|Class Rep's eyes roam between the culprit and the flowerbed with a half-angry, half-troubled expression.
+seen01022:104|Lucia|「し、知らん。お前らのボールだ。お前らが取れ」|"Th-That's none of my business! If it's your ball, get it yourself!"
+seen01022:106|Student A|「怒るなよ～っ。ボールボール、早く早く！」|"Don't be so angry! We can't play without it! Just throw it back real quick!"
+seen01022:108|Lucia|「嫌だ。不潔だっ、触りたくない」|"No! It's unclean! I don't want to touch it!"
+seen01022:110|Yoshino|「…また始まったな」|"...This again."
+seen01022:111||吉野がチッと舌打ちする。|Yoshino clicks his tongue.

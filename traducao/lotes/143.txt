@@ -1,0 +1,300 @@
+seen02000:5811||背中をまさぐる。|I trail my hand over my back.
+seen02000:5812||脇腹のうしろあたりから、長い茎のような吸収管が突き出ていた。|A long stinger extends from just above my hip.
+seen02000:5813||…冗談じゃないぞ。|...Are you kidding me?
+seen02000:5814||絶望しかかる心を必死に叱咤する。|I desperately attempt to calm my panicking mind.
+seen02000:5815||大丈夫、脇腹なら死なない…たぶん。|It's all right. Having your side pierced doesn't mean you'll die... hopefully.
+seen02000:5816||咄嗟に一枚刃で固めたオーロラを、体と幹の間に差し入れる。切断を試みた。|I instantly form a single-bladed Aurora so I can cut the object currently piercing through me.
+seen02000:5817||反撃を感知したのかすぐに吸収管は引き抜かれた。|But, probably sensing my intent, the stinger instantly retracts.
+seen02000:5819|Kotarou|「…いったぁぁっ」|"...AGHHH!"
+seen02000:5820||抜かれる時がもっとも痛かった。|It hurts more coming out.
+seen02000:5821||でも解放された。|But now I can move again.
+seen02000:5822||逃げよう。|I have to run.
+seen02000:5824|?|「………？」|"...?"
+seen02000:5825||すぐ隣に、あの女が立っていた。|The spirit woman is standing right beside me.
+seen02000:5826||小首をかしげて、俺のブレードを見つめている。|She's looking at my blade, cocking her head.
+seen02000:5827||その位置は、竜からは丸見えだった。|Her position leaves her completely open to the dragon.
+seen02000:5829|Kotarou|「逃げろっ」|"RUN!"
+seen02000:5830||鋭い圧搾音とともに、吸収管が迸る。|The stinger launches at us with an explosive sound.
+seen02000:5831||今度こそ間違いなく、俺を貫くはずの攻撃。|This time, it'll definitely prove to be deadly.
+seen02000:5834|?|「………？」|"...?"
+seen02000:5835||…信じがたい光景を見た。|But something unimaginable happens.
+seen02000:5836||女の手首を繋ぐリボンが鋭くしなったかと思うと、撃ち出された先端を弾いていた。|The ribbon binding the woman's hands suddenly flutters to parry the attack.
+seen02000:5837||何だ今のは…？|What just happened...?
+seen02000:5838||リボンの閃きは、竜の一撃よりも速かった。|That ribbon moved even faster than the dragon.
+seen02000:5839||二度目の攻撃。これも弾く。|A second attack comes, but it's parried as well.
+seen02000:5841|Kotarou|（助けてくれた…のか？）|(Is she... trying to save me...?)
+seen02000:5842||リボン女は平然としている。|The ribbon woman is standing there like nothing's happening.
+seen02000:5843||人間的な感情が欠けているなら、恐怖もないのか。|Having no human emotions, she possesses no fear, either.
+seen02000:5844||いかなる心情も読み取ることはできなかった。|I can't read what she's thinking whatsoever.
+seen02000:5845||迫り来る針先と、それを打ち払うリボンの閃き。|Her ribbon continues to fend off the sharp stinger.
+seen02000:5846||繰り返される攻防を、ぼんやりと眺めた。|I watch the spectacle absentmindedly.
+seen02000:5847||他人事。|Like it doesn't concern me.
+seen02000:5848||リボンは、夥しいほどに増殖していた。|The ribbons seem to have multiplied.
+seen02000:5849||いつそうなったのか視認できなかった。|I didn't even see when it happened.
+seen02000:5850||両手首を繋ぐ一本だけの帯だったはず。|I thought there was only one tying both her hands together.
+seen02000:5851||今や数十本に分裂し、辺り一帯を埋め尽くす勢いだ。|But it's now split into over a dozen, filling the whole area with undulating red.
+seen02000:5852||ほとんどそれは壁に等しい。|It's pretty much a wall, at this point.
+seen02000:5853||緑竜の攻撃は、壁を突き通すことができない。|And the dragon's attacks can't pierce it.
+seen02000:5855|Kotarou|（…すげぇ…）|(...Wow.)
+seen02000:5857|Kotarou|（ちょっと気持ち悪い気もするけど…キレイだな…）|(They look a bit creepy, but... at the same time, they're really beautiful...)
+seen02000:5858||霧が視野を覆うように、リボンが漂い溢れる。|The waving ribbons fill my vision, like a red mist.
+seen02000:5860|Kotarou|（…そうだ、これって、俺のオーロラと同じものだ）|(...I see. They're just like my Aurora.)
+seen02000:5862|Kotarou|（ああやって防げばいいのか…でも、俺のじゃ同じ芸当はできんよなぁ）|(You can parry anything like that, but... that's far beyond my ability.)
+seen02000:5863||のんきなことを考えていると、視界に暗幕がかかる。|My vision darkens as my thoughts stray.
+seen02000:5864||血が流れすぎた。|I've lost too much blood.
+seen02000:5865||そろそろ気を失いそうだ。|My consciousness won't hold for long.
+seen02000:5867|Kotarou|（まったくわけわかんないうちに、終わっちまったな…）|(Everything ended before I could figure anything out...)
+seen02000:5868||目的は何も達成できずだ。|I didn't achieve a single one of my goals.
+seen02000:5869||情けないったら。|How pathetic is that?
+seen02000:5870||失神する寸前、俺の体はぐっと上に引きあげられた。|I feel my body float upwards before losing consciousness.
+seen02000:5871||…昇天ってやつ？|...Am I rising into heaven already?
+seen02000:5873|?|「…もすっ」|"...Moth."
+seen02000:5874||爽快な目覚めだった。|I wake up feeling refreshed.
+seen02000:5876|?|「もす」|"Moth."
+seen02000:5877||一匹の獣が俺の顔をのぞきこんでいた。|A certain beast is staring at my face.
+seen02000:5879|Kotarou|「…よお、ペロじゃないか。久しぶりだな」|"...Yo, if it isn't Pero. It's been a while."
+seen02000:5881|Kotarou|「ご主人様のこと、ちゃんと守ってるか？」|"Have you been protecting your master?"
+seen02000:5883|Chibimoth|「もっ」|"Moph!"
+seen02000:5885|Kotarou|「そうか。よし」|"I see. That's good."
+seen02000:5886||頭を撫でてやる。|I pat its head.
+seen02000:5887||ペロは嬉しそうに尻尾を振って…尻尾…ではなく、長い鼻を振った。|Pero happily wiggles his ta― uh, his trunk.
+seen02000:5889|Kotarou|「………ええと」|"...Um."
+seen02000:5890||今、変なこと言ってなかった俺？|What was I just saying?
+seen02000:5891||ペロ？|Pero?
+seen02000:5892||小鳥が昔飼っていた犬の名前だぞ。|That was the name of Kotori's dog from ages ago.
+seen02000:5893||こいつはちびもす。|This is Chibimoth.
+seen02000:5894||ピグミーマンモスのちびもすだろう。|The pygmy mammoth.
+seen02000:5895||ピグミーマンモスというのは、遠い昔に絶滅した矮小化したマンモスの一種で、島などの閉じた環境に適応した結果、体格が小さく…|Pygmy mammoths were an unusual strain of mammoths that developed relatively small bodies to adapt to the isolated environment of a certain island, but they went extinct thousands of years ago.
+seen02000:5896||いや、待て待て、そうじゃないだろ。|Wait, that doesn't make sense.
+seen02000:5897||絶滅？|They went extinct?
+seen02000:5898||絶滅したちびもす？|Is Chibimoth extinct?
+seen02000:5899||ん？　あ？|Hm? Ah?
+seen02000:5900||混乱が一巡りして、ようやく理解する。|After a few moments of confusion, reality finally hits me.
+seen02000:5903|Kotarou|「！」|"...!"
+seen02000:5904||飛び起きた。|I jump to my feet.
+seen02000:5906|Kotarou|「あれ…俺…」|"Huh? I..."
+seen02000:5907||緑竜にやられて死んだはず。|I can recall the green dragon killing me.
+seen02000:5908||生きてるのか？|Am I alive?
+seen02000:5909||すでに死後か？|Or is this life after death?
+seen02000:5910||シャツをたくしあげて脇腹の傷を…ああ、なんか治癒してるな。|I raise the hem of my shirt and check my side... and find a treated wound.
+seen02000:5911||多少アザみたいになってる。|It's surrounded by a few bruises, but it doesn't even look that bad.
+seen02000:5912||だから怪我したのは夢でも幻でもない。|That proves it wasn't just a dream.
+seen02000:5913||寝てる間に治ってしまった。|It healed while I was asleep.
+seen02000:5915|Kotarou|「いや、治らないと思うが…」|"No way. That's not how it works..."
+seen02000:5916||貫通してたんだぞ？|I was impaled.
+seen02000:5918|Chibimoth|「ぱお」|"Paoh!"
+seen02000:5920|Kotarou|「ちびもす…なんか久しぶりに会うな、おまえとは」|"Chibimoth... Come to think of it, it's been a while, hasn't it?"
+seen02000:5922|Kotarou|「こないだおまえ追っかけて大変だったんだぞ」|"Remember how I tried to catch you the other day? Yeah..."
+seen02000:5924|Chibimoth|「ぱお」|"Paoh!"
+seen02000:5925||すまなそうに返事をした。|Chibimoth looks sorry.
+seen02000:5927|Kotarou|「どこ行ってたんだ？」|"Where were you?"
+seen02000:5929|Chibimoth|「ぱおん」|"Paonh!"
+seen02000:5931|Kotarou|「へー、そうなのか」|"Hmm, I see."
+seen02000:5933|Kotarou|「マンモス語はわからんな」|"Sorry, I don't speak mammoth."
+seen02000:5935|Chibimoth|「もすっももすっ」|"Moth! Momoth!"
+seen02000:5936||鼻を俺の腕に巻きつけて引っ張る。|His trunk wraps around my arm and pulls me.
+seen02000:5938|Kotarou|「どうした、来いってーの？」|"What's up? You want me to follow you?"
+seen02000:5939||引き立てられる。|Chibimoth pulls me to my feet.
+seen02000:5940||まあいいか…。|Well, fine...
+seen02000:5942|Kotarou|「変わった場所だな」|"This is a pretty weird place, though."
+seen02000:5943||ちびもすのあとを歩きながら、周囲を観察した。|I glance around while I follow my mammoth friend.
+seen02000:5944||森のどこかなのは間違いないが、ここまで風変わりな植生は見たことがない。|This must be somewhere in the forest, but I've never seen most of these plants before.
+seen02000:5945||別の惑星ですって言われても信じられそうだ。|Forget about a different ecosystem. I'd believe it if someone told me this was another planet at this point.
+seen02000:5947|Kotarou|「あったかいな。地球の裏側だったりして」|"It's warm here. We haven't warped to the other side of the planet by chance, have we?"
+seen02000:5949|Chibimoth|「もっ」|"Moph!"
+seen02000:5950||そのエリアは変わった植物ばかりだった。|All of these plants look weird.
+seen02000:5951||^|Is that a fern?
+seen02000:5952||なんだこれ、シダ植物か？ / でかいな…原始地球じゃあるまいし。|Why is it so big, though? They must have grown like that back during the time of dinosaurs.
+seen02000:5953||こっちは椰子の木に似ている。|That one looks like a palm tree.
+seen02000:5954||実もなっているぞ。|It even has some kind of fruit.
+seen02000:5955||巨大な葉がカーテンのように仕切となっていた。|Its large leaves are covering the area like a curtain.
+seen02000:5956||めくってみると、妙に個室っぽい空間に、水のたまったウツボカズラみたいな植物が植わっていた。|I lift one and find something that looks surprisingly like a small room. Something like a tropical pitcher plant full of water is growing inside.
+seen02000:5957||…なんというか、トイレっぽいな。|...It reminds me of a toilet.
+seen02000:5958||ウツボカズラには殺されかけたりしていい思い出がない。|I don't have many good memories relating to tropical pitcher plants, though. Most of them consist of that dragon thing trying to kill me.
+seen02000:5959||持ちあげていた葉っぱを手放す。|I release the leaf.
+seen02000:5961|Chibimoth|「もすっ」|"Moth!"
+seen02000:5963|Kotarou|「はいはい、行くよ」|"Okay, okay. I'm coming."
+seen02000:5964||少し先で待機しているちびもすのもとに向かう。|I catch up to Chibimoth, who's waiting for me a bit further away.
+seen02000:5965||どうも、奇妙な場所だ、ここ。|This place is seriously weird.
+seen02000:5966||生活臭みたいなものがあるんだが…。|It almost feels like someone's home, even though it's outside.
+seen02000:5968|Chibimoth|「ぱおぱお」|"Paoh! Paoh!"
+seen02000:5969||やがてちびもすは、畳ほどもある葉っぱが群生する場所で立ち止まった。|Chibimoth finally stops in front of a large cluster of leaves the size of tatami mats.
+seen02000:5971|Kotarou|「…向こうに行けって？」|"...You want me to go in there?"
+seen02000:5973|Chibimoth|「もすっ」|"Moth!"
+seen02000:5975|Kotarou|「何がしたいんだよ…」|"What are you up to...?"
+seen02000:5976||葉っぱをめくってみた。|I raise one of the leaves.
+seen02000:5978|Kotarou|「あ、小鳥だ」|"Ah, it's Kotori."
+seen02000:5980|Kotori|「………」|"......"
+seen02000:5982|Kotarou|「なあ、俺、おまえの印象って薄まってたみたいなんだけど…なんか元に戻ってるみたいな」|"Hey, you know, there was this weird thing where I almost forgot about you at one point, but now I'm back to normal."
+seen02000:5984|Kotarou|「不思議なこともあればあったもんだけど、そもそも何もかもがおかしかったんだよな？」|"I thought that was pretty mystifying, but now I'm starting to wonder what's not mystifying here."
+seen02000:5986|Kotarou|「まあ、俺の方もあのあといろいろあったんで、ちょっと話し合いをだな」|"In any case, a lot of stuff happened to me over the past few days. I'd like to talk."
+seen02000:5988|Kotarou|「携帯って見た？　メールしたんだけど？」|"Did you see my text? I've been trying to get in touch with you."
+seen02000:5990|Kotori|「見てないけど」|"No..."
+seen02000:5992|Kotarou|「そか。森だと使えないもんな」|"I see. I guess you don't get any texts in the forest."
+seen02000:5994|Kotarou|「まあ合流できてよかったよかった」|"Well, at least I finally managed to find you."
+seen02000:5995||かんらかんらと笑った。|I let out a hearty laugh.
+seen02000:5997|Kotarou|「めでてー」|"This calls for a celebration!"
+seen02000:5998||椰子の実を割って作った洗面器みたいなのが飛んできた。|Something that looks like a basin made from a coconut flies my way.
+seen02000:5999||俺は逃げた。|I run.
+seen02000:6001|Kotarou|「すんません、すんませんっ！」|"I'm sorry! I'm sorry!"
+seen02000:6004|Kotori|「…こほん」|"...Ahem."
+seen02000:6005||正座させられていた。|I'm made to sit in a traditional Japanese style.
+seen02000:6006||小鳥は俺の前に仁王立ちして。|Kotori is towering in front of me.
+seen02000:6008|Kotori|「かっ」|"Kah!"
+seen02000:6009||抗議の威嚇だった。|She starts by intimidating me.
+seen02000:6010||すでに言葉などいらないということだ。|It seems like there's no need for words anymore.
+seen02000:6011||ただただ、頭を下げた。|I bow my head.
+seen02000:6013|Kotarou|「ごめん、ふしだらで」|"I'm sorry for my indecent behavior."
+seen02000:6015|Kotori|「本当だよっ」|"Seriously!"
+seen02000:6017|Kotori|「舌を噛んで死のうかと思ったよ！」|"I considered biting my tongue and bleeding to death there and then!"
+seen02000:6019|Kotarou|「…たいへんな貞操観念だ」|"...Your sense of virtue might be slightly exaggerated."
+seen02000:6021|Kotori|「あに？」|"HUH?"
+seen02000:6023|Kotarou|「いえ…」|"It's nothing."
+seen02000:6025|Kotori|「せっかく治療してあげたのに。ひどい。小鳥さん失望した」|"I went out of my way to heal you, and this is how you pay me back. I'm beyond disappointed."
+seen02000:6027|Kotarou|「そうプリプリせんと…」|"I think you're overreacting..."
+seen02000:6029|Kotori|「誰のお尻がぷりぷりしてるって？」|"What'd you just say about my ovaries?!"
+seen02000:6031|Kotarou|「…そんなこと言ってないですよ」|"...I didn't say anything of the sort."
+seen02000:6033|Kotori|「まったくもう」|"Good grief!"
+seen02000:6034||ふと悲しい顔をした。|Her expression suddenly grows sad.
+seen02000:6036|Kotori|「…来ちゃったね」|"...You came."
+seen02000:6038|Kotarou|「うん」|"Yeah."
+seen02000:6040|Kotori|「どこまで、気付いてる？」|"How much do you know?"
+seen02000:6042|Kotarou|「全容はまったくだけどさ」|"Not everything, that's for sure."
+seen02000:6044|Kotarou|「まあ、かなり不思議なことに、小鳥が関わってるってことは…わかったよ」|"But... I figured out you're involved in something... weird."
+seen02000:6046|Kotori|「そう」|"I see."
+seen02000:6047||小鳥は憂いの宿った瞳を、さっと伏せて隠した。|Kotori looks away to hide the sorrow dawning in her eyes.
+seen02000:6049|Kotarou|「ここ、どこ？」|"Where are we?"
+seen02000:6051|Kotori|「…小鳥さんの工房」|"...My workshop."
+seen02000:6053|Kotarou|「は？」|"What?"
+seen02000:6055|Kotori|「見えないかもだけど、そういう感じの場所」|"It may not look like much, but that's basically what it is."
+seen02000:6057|Kotori|「で、あれがパワースポット」|"And that's a power spot."
+seen02000:6058||指さした先に、湧き水の池みたいな場所がある。|Kotori points at something that looks like a fountain.
+seen02000:6059||湧いているのは水ではなかった。|It's not spraying water, though.
+seen02000:6060||液状化したオーロラか？|It looks more like... a gel-like Aurora.
+seen02000:6062|Kotarou|「これって…」|"That's..."
+seen02000:6065|Kotori|「もし液体みたいなものが見えてるなら、絶対に触れたら駄目だよ」|"If you can see something like a liquid there, don't touch it."
+seen02000:6067|Kotori|「溶けるから」|"Or else it'll melt you alive."
+seen02000:6069|Kotarou|「ひぃっ」|"Yikes!"
+seen02000:6070||触れる直前で言わないでほしい。|I wish she told me that before I started extending my hand towards it.
+seen02000:6072|Kotori|「それが見えてないなら、影響もあまりないんだけど」|"It has little to no effect if you can't see it, though."
+seen02000:6074|Kotori|「見えてるということは、波長が合うということだから、危険」|"But if you can, it means you're on the same wavelength, so that's dangerous."
+seen02000:6076|Kotarou|「えっと…なんだろう、疑問は山ほどあるのにな…」|"Um... Okay. I have a few hundred questions I'd like to ask."
+seen02000:6078|Kotarou|「何から聞いたらいいものやら」|"I don't even know where to start."
+seen02000:6080|Kotori|「そうだろうね」|"I can imagine."
+seen02000:6082|Kotori|「…瑚太朗君にだけは、知られたくなかったよ」|"...I didn't want you, of all people, to find out about this."
+seen02000:6084|Kotarou|「いなくなり方が不自然すぎるんだよ」|"The way you disappeared was just too unnatural."
+seen02000:6086|Kotarou|「俺みたいな敏腕デリバティブを残して…」|"You didn't take into account that you were leaving a genius directive like me behind..."
+seen02000:6088|Kotarou|「敏腕ディテクティブな」|"...Genius detective, I mean."
+seen02000:6090|Kotori|「うん」|"Yeah."
+seen02000:6092|Kotarou|「だって月曜からデートの約束だってしてたし」|"I mean, we were supposed to have a date on Monday!"
+seen02000:6094|Kotori|「デートじゃなくて取材」|"Not a date, but an investigation... for your article."
+seen02000:6096|Kotarou|「…ああ？　うん」|"...Huh? Oh."
+seen02000:6098|Kotarou|「いや、確かデー…」|"No, wait, I'm pretty sure―"
+seen02000:6100|Kotori|「シュザイ」|"It was an investigation."
+seen02000:6102|Kotori|「シュザイの約束はしてた」|"We were supposed to go out and investigate."
+seen02000:6104|Kotarou|「そうなんだよ」|"That's right."
+seen02000:6106|Kotarou|「シュザィートの約束な」|"Investidate."
+seen02000:6108|Kotori|「うまく混ざりきってないよ…」|"That's not a real word."
+seen02000:6110|Kotori|「…ごめんね。緊急事態になっちゃって」|"...I'm sorry. There was an emergency."
+seen02000:6112|Kotori|「こうやって引き籠もらないといけなくなったの」|"I had to shut myself away here."
+seen02000:6114|Kotarou|「緊急事態？　にしてはこう…南国の楽園みたいな感じのロケーションなんだけど？」|"An emergency? This looks more like some southern paradise to me, though."
+seen02000:6116|Kotori|「基地だから、ここ」|"This is my base."
+seen02000:6118|Kotarou|「？？？」|"...???"
+seen02000:6119||小鳥はため息をつく。|Kotori lets out a sigh.
+seen02000:6121|Kotori|「ちゃんと話すよ。飲み物でも用意するから」|"I'll explain, but let me prepare something to drink first."
+seen02000:6123|Kotori|「お母さーん」|"Mom!"
+seen02000:6125|Rikako|「………」|"......"
+seen02000:6127|Kotarou|「わっ、びっくりした」|"Wah! That startled me."
+seen02000:6128||貴婦人、神戸理香子登場。|The refined Kanbe Rikako suddenly appears.
+seen02000:6130|Kotori|「飲み物。甘いの。ふたつ」|"Drinks. Sweet. Two."
+seen02000:6132|Rikako|「………」|"......"
+seen02000:6133||マダムは無言でどこかに消えた。|The madam disappears without a word.
+seen02000:6135|Kotori|「じゃ、あっちで話そう。机とかあるから」|"Okay, let's talk over there. I've got a table."
+seen02000:6136||机なんてなかった。|There's no table.
+seen02000:6138|Kotarou|「ないよ？　地べたに座っていいかね？」|"There's nothing here, though? Do I sit on the ground?"
+seen02000:6140|Kotori|「今呼ぶから待ってて」|"I'll call them now. Just give me a moment."
+seen02000:6141||器用に指を鳴らすと、テーブルと椅子が歩いてきた。|Kotori snaps her fingers, and a table and a pair of chairs walk over.
+seen02000:6142||テーブルたちは、サイズの異なる木の切り株だ。|They're made from different sized stumps.
+seen02000:6143||かつて根っこだった四肢（実際は六肢や七肢だったが）を動かし、俺たちの前で脚を折る。|Moving their roots, they take the form of our furniture.
+seen02000:6144||それっきり、テーブルと椅子はぴたりと動かなくなった。|And then they stop moving completely.
+seen02000:6146|Kotori|「座って」|"Sit down."
+seen02000:6148|Kotarou|「…噛みつかれないかな」|"...They won't bite me, will they?"
+seen02000:6150|Kotori|「平気だよ」|"Don't worry."
+seen02000:6151||さらに切り株がマグカップを頭に載せ、こちらへ歩いてきた。|Another stump walks over with a pair of mugs on top of it.
+seen02000:6152||マグカップには甘い水が満たされていた。|They contain sweet water.
+seen02000:6154|Kotarou|「うまい…なんだろう、これ」|"This is delicious... What is it...?"
+seen02000:6156|Kotori|「植物から抽出した水分。甘いの」|"It's water from plants. It's sweet."
+seen02000:6158|Kotarou|「へえ…」|"Hoh..."
+seen02000:6160|Kotarou|「何もかもが魔法みたいなんだな」|"Everything is like magic here."
+seen02000:6161||いちいち疑問を口にするより、受け入れる方が楽な気がしてきた。|I feel like it'd be easier to just accept everything here for what it is than ask questions, at this point.
+seen02000:6163|Kotori|「長い話だから、巻きで話すね。質問タイムはそのあと」|"It's a long story, so I want to get the whole thing out of the way at once. You can ask questions later."
+seen02000:6165|Kotarou|「そうしてくれるか」|"All right."
+seen02000:6167|Kotori|「この世には、魔物使いって人達がいるの。魔物ってのは操れるモンスターみたいなもの」|"There exist people called summoners in this world. They control the beasts that you've seen."
+seen02000:6169|Kotori|「魔物使いはずっと昔から、たくさんいてね」|"They've existed since long ago."
+seen02000:6171|Kotori|「集まって自分たちの存在を秘密にしてる。ばれたら大変だから。そんな魔物使いたちの本拠地が、この風祭市」|"They flocked together and kept their existence secret, since there'd be lots of trouble if they were discovered. Their main base of operations is actually Kazamatsuri."
+seen02000:6173|Kotori|「その組織は、ガイアとか呼ばれてる。宗教とか、秘密結社とか、隠れ蓑を利用しながら発展してきて、ついに街を丸ごと構えたってわけ」|"Their organization is called Gaia. They're like a cult or a secret society. They used this area for cover until they slowly took control of the entire town, little by little."
+seen02000:6175|Kotarou|「超ドラマティック・ストゥーリーだな」|"That sounds like a good movie plot."
+seen02000:6177|Kotori|「ばかにしてるでしょ」|"You're making light of this."
+seen02000:6179|Kotarou|「…ちょっとだけ」|"...Just a little."
+seen02000:6181|Kotori|「マグナ・マーテル会って有名な環境保全団体がナポリにあるんだけど、それガイア母体なんだよ」|"You might have heard of an environmental preservation group called the Magna Martel Group. That's Gaia's HQ."
+seen02000:6183|Kotori|「日本支部は日本マーテル会として練馬に事務所を構えてて、林業支援のＮＰＯ法人を運営してたりする」|"Their Japanese branch is known as the Japanese Martel Group, and they have an office in Nerima, focusing on forest preservation as a non-profit organization."
+seen02000:6185|Kotarou|「いきなりしみったれた話になったな…」|"It's suddenly starting to sound very realistic."
+seen02000:6187|Kotori|「そういうの、いっぱいある」|"There's lots of stories like that."
+seen02000:6189|Kotarou|「悪の秘密組織じゃないのか？」|"Aren't they a secret evil organization?"
+seen02000:6191|Kotori|「簡単には割り切れないかも。ガイアの目的は地球を救うこと。これだけ見ると正義みたいだね」|"I don't think it's that simple. Gaia's main objective is to save the planet. If you look at them from that angle, then they're undoubtedly on the side of justice."
+seen02000:6193|Kotarou|「知らなかった…」|"I had no idea..."
+seen02000:6194||ガイアの目的は、地球を救うこと。|Gaia's objective is to save the planet.
+seen02000:6195||どちらかというと人類よりも地球環境を守るというニュアンスらしい。|But from the way Kotori is talking about them, it sounds like they prioritize the planet even over the survival of humanity.
+seen02000:6197|Kotarou|「なるほど、エコなわけだ」|"I see. In short, they're very eco-oriented."
+seen02000:6199|Kotarou|「じゃ今の地球って、温暖化とかでガイア的にはＮＧなんじゃないの？」|"Then... this whole global warming business that everyone's up in arms about is something they're concerned with, I assume?"
+seen02000:6201|Kotori|「ガイアには宗教的側面もあって、判断は星自身がするって教えがあるの」|"Gaia is very much a religion, and their teachings say that the planet makes its own decisions."
+seen02000:6203|Kotori|「だからガイアが率先して人類をどうこうってのはないよ」|"As such, they don't really care what becomes of humans."
+seen02000:6205|Kotarou|「そういう設定のゲーム、たまにあるぞ」|"I've seen that kind of stuff in games sometimes."
+seen02000:6207|Kotarou|「あれだろ？　人間の活動によって地球が受ける恩恵なんて何もない、だから地球にとっての悪である人類を滅ぼすみたいなノリ」|"Like, whatever humans do is always to the detriment to the planet, so from its perspective, we're an evil to be vanquished."
+seen02000:6209|Kotarou|「で、そういう悪しき人を滅ぼす存在がラスボスだったりするしな」|"And the last boss is some super being created to destroy mankind."
+seen02000:6211|Kotori|「ボスかどうかはともかく、たまに地球は人の世界に使者を送りこんでくるんだ」|"I don't know if I'd call it a boss, but sometimes the planet sends a messenger to human society."
+seen02000:6213|Kotori|「その使者が〈鍵〉って呼ばれてる」|"That messenger is called the 'Key'."
+seen02000:6215|Kotori|「ガイアの内情ってあまり詳しくはないけど、そんな感じ」|"I don't know too much about Gaia's inner workings, but I think that's about it."
+seen02000:6217|Kotarou|「え、おまえってガイアの一員なんじゃないの？」|"Huh? I thought you were one of them."
+seen02000:6219|Kotori|「違うよ」|"Nope."
+seen02000:6221|Kotarou|「だって…おまえも魔物使いなんだろ？」|"But... you're a summoner, aren't you?"
+seen02000:6223|Kotori|「そうだよ」|"That's right."
+seen02000:6225|Kotarou|「えっと、俺なんか聞き逃してた？」|"Um... Did I miss something?"
+seen02000:6227|Kotori|「ううん。あのね、あたしガイアじゃない魔物使いだから」|"Nope. Um, I'm a summoner, but I don't belong to Gaia."
+seen02000:6229|Kotori|「無所属なの」|"I'm independent."
+seen02000:6231|Kotarou|「そういうのもアリなんだ」|"Oh, so that's possible, too."
+seen02000:6233|Kotori|「正確にはドルイド」|"To be more exact, I'm a druid."
+seen02000:6235|Kotarou|「聞いたことある。魔法使いの一種だ。ケルト関係だっけ？」|"I've heard of those before. They're like a type of wizard from... Celtic lore, right?"
+seen02000:6237|Kotori|「勝手にそう言ってるだけだよ」|"You're thinking of the ones from video games."
+seen02000:6239|Kotori|「ケルト社会のドルイドって、宗教的指導者のことなんだけど、知識を持っているのにそれを文字には残さなかったんだ」|"Druids were religious leaders in Celtic culture, but they didn't leave any records of their knowledge."
+seen02000:6241|Kotori|「秘密主義だったんだね」|"They were very secretive."
+seen02000:6243|Kotarou|「秘伝書のない一子相伝みたいな感じか」|"Ah, so it's like they imparted their teachings verbally to their closest kin or something."
+seen02000:6245|Kotori|「うん、口伝ね」|"That's right."
+seen02000:6247|Kotori|「魔物使いにもあるの、文字でも言葉でもない、情報の残し方が」|"Summoners actually have a way to preserve information without words or letters."
+seen02000:6248||小鳥は樹上を指さした。|Kotori points to the trees.
+seen02000:6250|Kotori|「宿り木って知ってる？」|"Do you know what an epiphyte is?"
+seen02000:6252|Kotarou|「木とかに寄生する植物だっけ？」|"Plants that live on and take nutrition from other trees, right?"
+seen02000:6254|Kotori|「そう。そこに教えを封じ込めて、読み取らせることができるようにするの」|"Yes. There's a way to store information in them."
+seen02000:6256|Kotarou|「ドルイドって感じね」|"That sounds very druid-like."
+seen02000:6258|Kotori|「あたしもそう思った」|"That's what I thought, too."
+seen02000:6260|Kotarou|「俺も触ったらドルイドになれるかな？」|"Would I become a druid if I touched one?"
+seen02000:6262|Kotori|「資質がないと無理。そういう人にとってはただの草」|"It won't work unless you have the aptitude for it. To a normal person, it's just a regular plant."
+seen02000:6264|Kotarou|「…よくできてる」|"...That's convenient."
+seen02000:6266|Kotarou|「ちびもすは、おまえの作った魔物か」|"Is Chibimoth a beast you made?"
+seen02000:6268|Kotori|「…ペロって覚えてる？」|"...Do you remember Pero?"
+seen02000:6270|Kotarou|「小鳥が昔飼ってた犬だ。ちびもすには、たまにペロっぽさを感じる」|"He was a dog you used to have when you were little. Chibimoth kind of reminds me of him sometimes."
+seen02000:6272|Kotori|「ちびもすは、死んだペロなんだ」|"Pero died and became Chibimoth."
+seen02000:6274|Kotarou|「え…？」|"Huh...?"
+seen02000:6276|Kotarou|「蘇生させたってのか？」|"You brought him back to life?"
+seen02000:6278|Kotori|「そう、魔物として」|"Yes, as a familiar."
+seen02000:6280|Kotori|「でもうまくできなかった…」|"But it didn't work properly..."
+seen02000:6282|Kotori|「最終的にマンモスの牙を素材に加えたら安定したの」|"It only stabilized when I added mammoth tusks to the mix."
+seen02000:6284|Kotarou|「マンモスの牙ってなんだよ」|"Where on earth did you get such a thing?"
+seen02000:6286|Kotori|「お父さんのハンコ。マンモスの牙でできてた」|"My dad's stamp was made from them."
+seen02000:6288|Kotarou|「ああ…確かに…」|"Ahh... I see..."
+seen02000:6289||高級ハンコはよく象牙とかで作られてるな、そういや。|I've heard how some luxury stamps are made of elephant tusks.
+seen02000:6293|Kotarou|「俺はよくちびもすを怪しまなかったもんだな」|"It's pretty crazy how I didn't suspect him."
+seen02000:6295|Kotarou|「こうして見ると、もろにモンスターだが」|"He looks like a full-fledged monster no matter how you cut it."
+seen02000:6297|Kotori|「ちびもすはね、人の目に触れても怪しまれないようになってるの」|"Um, I made Chibimoth so it can fool human eyes."
+seen02000:6299|Kotarou|「そんなことができるのか…？」|"You can do that...?"
+seen02000:6301|Kotori|「ドルイドの秘伝にレシピがあって。すごく難しいけど、認識されにくい魔物の作り方ってのがあるの」|"I found a secret recipe. It's very difficult, but there's a way to create beasts that go unnoticed."

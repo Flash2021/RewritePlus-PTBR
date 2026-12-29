@@ -1,0 +1,300 @@
+seen01305:24|Abro o mapa de Kazamatsuri.
+seen01305:26|"Olhem. Em Kazamatsuri tem até bairro com o kanji de 'dragão' no nome."
+seen01305:28|"E essa Avenida Ryuukawa: hoje o 'ryuu' é escrito com o kanji de 'correnteza', mas será que originalmente não era o de 'dragão'?"
+seen01305:30|"Dizem que é 'rio que corre', mas nesta cidade nem passa rio nenhum. É um nome cheio de mistério."
+seen01305:32|"...Dizem que o kanji de 'dragão' era dado a regiões onde houve desastres, com o sentido de controlar as águas."
+seen01305:34|"É possível que tenha existido um rio que transbordava com frequência e que hoje, por algum motivo, não corre mais."
+seen01305:36|"Ugh... ou seja?"
+seen01305:38|"Não vou embarcar nesse superpensamento que liga dinossauros só pela escrita."
+seen01305:40|"Aliás, a história antiga de Kazamatsuri é envolta em mistério. Parece que todos os registros se perderam num incêndio durante a guerra."
+seen01305:42|"Eu já contava que a senhora fosse cutucar isso..."
+seen01305:44|"Olhem esta foto!"
+seen01305:45|Abro no notebook a imagem da estatueta haniwa de dinossauro que o Esaka-san tinha.
+seen01305:47|"...Massinha de criança?"
+seen01305:49|"Massinha de criança."
+seen01305:51|"Só parece massinha de criança..."
+seen01305:53|"Aaah! É haniwa! Haniwa!"
+seen01305:55|"Disseram que foi desenterrado de umas ruínas desta cidade!"
+seen01305:57|"A história está ficando cada vez mais estranha. Por que uma descoberta histórica dessas não saiu na imprensa?"
+seen01305:59|"I-isso é..."
+seen01305:61|"Simples. Porque é balela."
+seen01305:63|"Nãããão! É só que ninguém conseguiu o furo ainda!"
+seen01305:65|"Enfim, vamos investigar o terreno onde isso foi desenterrado!"
+seen01305:67|"Sem permissão?"
+seen01305:69|"Sinto muito! Eu já falei com o dono do terreno!"
+seen01305:71|"......"
+seen01305:73|"Não adianta tentar impedir, né."
+seen01305:75|"Parece divertido."
+seen01305:76|Enquanto fala, a Sizuru começa a juntar picareta, pincel e outros apetrechos de professor de arqueologia.
+seen01305:78|"Olhem, sigam o exemplo! A Sizuru tá cheia de vontade!"
+seen01305:80|"Bem, se é assim, eu também vou. Seria bom achar pelo menos um fóssil de concha."
+seen01305:82|"...Não tenho escolha a não ser ir junto."
+seen01305:84|"Sério, a presidente vai?"
+seen01305:86|"Não é nada... só um capricho."
+seen01305:88|"Então eu também vou."
+seen01305:90|"Bom, eu só vou."
+seen01305:92|"Beleza, tá decidido!"
+seen01305:94|"Ôôô."
+seen01305:95|No meio da cidade de Kazamatsuri, há várias áreas de árvores fechadas como uma floresta densa.
+seen01305:96|Esta é uma delas.
+seen01305:98|"...Parece que, na época da urbanização, não chegaram a mexer aqui, e o Esaka-san arrematou o terreno num leilão por acaso."
+seen01305:100|"Quem é esse?"
+seen01305:102|"Ah, vocês não conhecem. É um antiquário conhecido meu."
+seen01305:104|"O vozinho."
+seen01305:106|"A Sizuru conhece, né. O Esaka-san até deixou recado: se a Sizuru vier junto, é pra eu cuidar bem dela."
+seen01305:107|A conversa com o Esaka-san foi por e-mail.
+seen01305:108|Nela, recebi imagens com o mapa e as informações do terreno.
+seen01305:109|Converti tudo pra um formato que abre no celular e trouxe.
+seen01305:111|"Hm... há uma corda de acesso proibido esticada."
+seen01305:113|"Tudo bem, vamos passar por cima."
+seen01305:114|Temos permissão do dono. Não há nada com que se preocupar.
+seen01305:116|"Deve ser... por aqui...?"
+seen01305:117|Chegamos a uma área de chão pedregoso, com a rocha exposta.
+seen01305:119|"Não tem nada, hein."
+seen01305:121|"Mesmo sendo por aqui, o que exatamente vamos procurar?"
+seen01305:123|"Ora, a gente cava o chão e..."
+seen01305:125|"A gente não trouxe ferramenta pra isso!"
+seen01305:127|"Primeiro, vamos queimar as árvores em volta com o Fogo Chihaya."
+seen01305:129|"Não tenho nada disso."
+seen01305:131|"Sem o Fogo Chihaya, não dá nem para vasculhar um lugar destes."
+seen01305:133|"Chii, por favor."
+seen01305:135|"Eu já disse que não consigo, pra começo de conversa!"
+seen01305:137|"......"
+seen01305:138|A Kotori está olhando para o paredão de rocha exposta.
+seen01305:140|"Que foi?"
+seen01305:142|"Isso aqui não tá meio estranho?"
+seen01305:144|"Hm?"
+seen01305:145|Ao olhar com atenção a rocha, vejo surgir um padrão de listras, cada uma de comprimento diferente.
+seen01305:147|"...Isso é uma camada de terra?"
+seen01305:148|Uma falha geológica num lugar desses?
+seen01305:149|Nunca ouvi falar...
+seen01305:151|"Parece algo que foi se elevando aos poucos com os terremotos. Veja, a parte de cima foi arredondada pelo vento e pela chuva, mas a de baixo ainda tem muitas saliências."
+seen01305:153|"Hee... é a força da natureza."
+seen01305:154|Uma rocha desse tamanho pode ser empurrada pra cima, mesmo que aos poucos?
+seen01305:156|"......"
+seen01305:157|A Sizuru bate, toc-toc, na rocha aos pés dela com a picareta.
+seen01305:159|"Que foi, achou um fóssil?"
+seen01305:161|"......"
+seen01305:162|Parece totalmente concentrada nas batidas.
+seen01305:164|"Deixa eu ver..."
+seen01305:165|Dou uma espiada.
+seen01305:167|"...Quebrou."
+seen01305:169|"......"
+seen01305:170|Não, espera, isso é...
+seen01305:172|"Um caco de argila..."
+seen01305:173|A textura é completamente diferente da rocha.
+seen01305:175|"Isso saiu agora há pouco."
+seen01305:176|A Sizuru me entrega um bloco de argila.
+seen01305:178|"...Isso é..."
+seen01305:179|Já vi isso.
+seen01305:180|Na loja do Esaka-san.
+seen01305:181|Tem um formato de berinjela, mas a superfície tem entalhes...
+seen01305:183|"Isso é haniwa?!"
+seen01305:185|"Kotarou, haniwa é mais assim, um rosto com buracos..."
+seen01305:187|"Não, não, não, isso é só o mais típico! Não tem erro, isso é cerâmica antiga!"
+seen01305:189|"Hmm."
+seen01305:191|"Kotarou, vem cá um pouquinho!"
+seen01305:193|"Que foi, a Sizuru tá fazendo a descoberta do século agora..."
+seen01305:195|"Olha, aqui."
+seen01305:197|"Hm...?"
+seen01305:198|Para onde a Chihaya aponta, há uma rocha com uma linha vertical.
+seen01305:200|"Não tem nada de estranho..."
+seen01305:201|Não, espera.
+seen01305:202|A cor muda à esquerda e à direita da linha.
+seen01305:203|Uma camada de terra enterrada que se elevou nunca ficaria assim.
+seen01305:205|"Não me diga que essas pedras foram empilhadas por mãos humanas...?"
+seen01305:206|Mas, que se elevou do chão, não há dúvida.
+seen01305:207|...Vamos a uma hipótese.
+seen01305:208|Digamos que isso foi feito por humanos.
+seen01305:209|Pedras empilhadas assim normalmente vão sendo empilhadas pra cima, como uma pirâmide...
+seen01305:211|(Mas também tem construções que precisam ser enterradas.)
+seen01305:212|Isso é... um túmulo.
+seen01305:213|A câmara funerária onde se guarda o caixão de um kofun, por exemplo, às vezes é enterrada num buraco cavado no chão.
+seen01305:214|E acho que havia kofun em que se amontoava terra por cima, como uma colina.
+seen01305:215|Até as pirâmides têm câmara subterrânea. Elas são feitas empilhando pedras por cima, como uma montanha.
+seen01305:216|Por algum motivo, a montanha desmoronou, só a câmara subterrânea ficou e voltou a se elevar aqui...
+seen01305:217|Ou seja, isso é...
+seen01305:219|"Um túmulo... um túmulo antigo!"
+seen01305:221|"Pode ser o que chamam de túmulo com montículo."
+seen01305:223|"O que é isso?"
+seen01305:225|"Parece que é um tipo comum de túmulo do período Yayoi. Bem antes de aparecerem os grandes, como os kofun em forma de buraco de fechadura."
+seen01305:227|"...De fato, dinossauros à parte, a hipótese de ruínas ainda não escavadas já não parece impossível."
+seen01305:229|"Que incrível! Grande descoberta!"
+seen01305:231|"......"
+seen01305:232|A presidente mexia no celular, sem interesse nenhum.
+seen01305:234|"Presideeeente... a gente achou uma coisa dessas, anima um pouco, vai..."
+seen01305:236|"......"
+seen01305:237|Me ignorou, é?
+seen01305:239|"Tudo bem... com certeza tem osso de dinossauro e essas coisas dormindo aqui dentro..."
+seen01305:241|"Achei a entrada!"
+seen01305:242|Ouço a voz do outro lado da moita.
+seen01305:244|"Boa, menina da floresta! Obstáculo de planta não é nada pra você!"
+seen01305:245|Abro caminho pelo mato e vou até a Kotori.
+seen01305:246|Ao tirar o mato e o capim seco em volta da pedra que mal aparecia...
+seen01305:248|"É isso..."
+seen01305:249|Uma entrada feita de pedras enormes empilhadas como um portão.
+seen01305:250|Cerca de um terço está enterrado na terra, mas dá pra entrar sem problema.
+seen01305:251|Kotori, como você foi notar uma coisa dessas...
+seen01305:253|"Beleza, vamos lá."
+seen01305:254|Pra ocasiões assim, sempre levo uma lanterninha escondida no bolso.
+seen01305:256|"Escuro mesmo, hein."
+seen01305:258|"......"
+seen01305:259|Parece que a Sizuru também trouxe lanterna.
+seen01305:261|"Cuidado onde pisam."
+seen01305:263|"Parece escorregadio, vou com cuidado..."
+seen01305:264|Hoje, coisa rara, a Chihaya está do time dos cuidadosos.
+seen01305:265|Ela avança com a mão na parede.
+seen01305:267|"Então, vamos aos poucos, pra ninguém se perder."
+seen01305:268|Ploft-ploft-ploft-ploft.
+seen01305:270|"UAAAAAAH!!"
+seen01305:272|"......"
+seen01305:274|"Parece que a terra que tinha entrado aqui desmoronou."
+seen01305:276|"Deixa a explicação pra depois e me ajuda logo!"
+seen01305:278|"Você nasceu mesmo sob essa estrela..."
+seen01305:279|Desenterro a Chihaya, que estava enterrada com só a cabeça para fora.
+seen01305:281|"Uuuh, valeu..."
+seen01305:283|"E dentro da roupa, tudo bem? Não tá cheio de terra?"
+seen01305:285|"Tá meio áspero..."
+seen01305:287|"Não tem jeito. Eu te ajudo, tira um pouco a roupa."
+seen01305:289|"Tá, hã..."
+seen01305:291|"Ei, por que eu ia tirar a roupa na frente do Kotarou?!"
+seen01305:293|"Por bondade, ué."
+seen01305:295|"Não fala com essa voz séria... eu aguento assim mesmo!"
+seen01305:297|"Mas, se a gente for soterrado vivo, vai ser ruim... vamos evitar vibração ao máximo."
+seen01305:299|"......"
+seen01305:300|A Sizuru volta a bater na parede com a picareta.
+seen01305:302|"Isso é vibração!"
+seen01305:304|"Tem um desenho."
+seen01305:306|"O quê......?"
+seen01305:307|Onde a terra que cobria a parede se soltou, há um desenho que parece ser um entalhe.
+seen01305:309|"Isso é..."
+seen01305:310|Vou tirando a terra com a mão, com cuidado.
+seen01305:312|"...Isso é um dinossauro, não é?"
+seen01305:313|É um desenho imitando um tiranossauro, igual ao haniwa que o Esaka-san me mostrou.
+seen01305:314|Aos pés do dinossauro, tem até pessoinhas desenhadas.
+seen01305:316|"F-foto...!"
+seen01305:317|Tiro a câmera digital do bolso e fotografo o mural.
+seen01305:319|"......"
+seen01305:320|A mão que segura a câmera... não, o corpo inteiro começa a tremer.
+seen01305:321|Isso é incrível.
+seen01305:322|Não sei a época exata, mas viram um dinossauro lá pelo período Yayoi.
+seen01305:323|...Afinal, pensando realisticamente, se tivessem só encontrado um fóssil, conseguiriam imaginar essa aparência?
+seen01305:324|Até o iguanodonte, o primeiro descoberto no mundo, tinha uma reconstituição muito diferente da de hoje.
+seen01305:325|E tem mais: não existe nenhum animal parecido com isso no Japão.
+seen01305:326|Achar que bateu com o tiranossauro de hoje só por imaginação é que seria muito mais estranho.
+seen01305:328|(Uma descoberta que vai abalar a história do Japão... não, do mundo...)
+seen01305:329|A imaginação sobre o futuro vai crescendo.
+seen01305:330|Já consigo nos ver numa coletiva de imprensa, no palanque.
+seen01305:331|A TV também disputa a gente.
+seen01305:332|Graças a essa descoberta, fico famoso no mundo todo como aventureiro.
+seen01305:333|Uma vida de aventura, cheia de emoção e espetáculo, sem nada a ver com uma vidinha chata de assalariado.
+seen01305:334|Minha autobiografia vira best-seller mundial, vende que nem água.
+seen01305:335|Traduzida, com uns cem milhões de exemplares impressos no total.
+seen01305:336|Vai ficar na biblioteca das escolas primárias, ao lado de Marie Curie e dos irmãos Wright.
+seen01305:337|Minha autobiografia vai virar filme.
+seen01305:338|E com esse dinheiro, parto pra uma nova aventura...
+seen01305:340|(Que demais! Essa vida vai ser demais, com certeza!)
+seen01305:342|"Então é isso, presidente!"
+seen01305:344|"......"
+seen01305:345|Ela dava um bocejo enorme.
+seen01305:347|"Presidente..."
+seen01305:348|Não tem jeito com essa mulher.
+seen01305:349|Com certeza falta nela a própria emoção de se comover.
+seen01305:350|Mesmo quando eu for um aventureiro que corre o mundo e vive de direitos autorais, eu não vou namorar essa garota de jeito nenhum!
+seen01305:352|"Tudo bem... então vamos ver o fato ainda mais chocante que deve estar lá no fundo..."
+seen01305:354|"Tem isso?"
+seen01305:356|"O tesouro sempre fica na parte mais profunda."
+seen01305:358|"Cérebro de videogame..."
+seen01305:360|"Beleza, vamos!"
+seen01305:361|Decido seguir em frente, mais empolgado ainda.
+seen01305:362|Chegamos a uma sala.
+seen01305:363|Tem um cheiro estranho lá dentro.
+seen01305:364|Não é cheiro de mofo. Pelo contrário, quase não tem umidade.
+seen01305:365|Pensando bem, apesar de ser subterrâneo, não tinha umidade nenhuma; parecia tudo completamente seco.
+seen01305:366|Talvez tenha ficado de pé sem desmoronar justamente porque não tinha água subterrânea.
+seen01305:368|"Não é tão grande..."
+seen01305:369|Tirando fotos e iluminando com a lanterna, vejo vários potes enfileirados.
+seen01305:371|"O que será..."
+seen01305:373|"Vamos ver."
+seen01305:375|"Se forem olhar, é melhor se prepararem."
+seen01305:377|"Hã? Por quê?"
+seen01305:378|Antes que ela terminasse, eu já tinha enfiado a cabeça.
+seen01305:380|"......"
+seen01305:381|Tinha uma pessoa lá dentro.
+seen01305:382|Meio marrom.
+seen01305:383|Magrinha.
+seen01305:384|Tipo, esquelética, ou melhor, sem carne nenhuma, tipo um rock dos ossinhos
+seen01305:386|"GYAAAAAAAAAAH!!!"
+seen01305:387|É osso!
+seen01305:388|Osso humano!
+seen01305:390|"P-p-p-políciaaa!!"
+seen01305:392|"GYAAAAAH!"
+seen01305:393|Eu e a Chihaya, que parece ter visto o conteúdo também, corremos em círculos pela sala.
+seen01305:394|Com tanta força que quase viramos manteiga.
+seen01305:396|"I-isto é..."
+seen01305:398|"Assassinato nas ruínas...!"
+seen01305:400|"Acho que, depois de mais de mil anos, já prescreveu."
+seen01305:402|"Uehh... que nojo..."
+seen01305:403|Finalmente me acalmei.
+seen01305:405|"Foram enterrados em posição fetal dentro dos potes."
+seen01305:407|"Posição fatal?"
+seen01305:409|"Fatal mesmo?"
+seen01305:411|"Acho que não é 'fatal' de matar, mas..."
+seen01305:413|"Foram enterrados abraçando os joelhos dentro do pote. Em religiões antigas, às vezes se usava essa posição com o sentido de selar a alma."
+seen01305:415|"No verão, devia feder bastante."
+seen01305:417|"Uooooh... que realista..."
+seen01305:418|História antiga dá medo...
+seen01305:420|"Mais importante, tudo bem vocês terem corrido daquele jeito num lugar destes? Se tivessem destruído algum objeto valioso..."
+seen01305:422|"Tudo bem. Parece que não sobrou nada. Já foi saqueado."
+seen01305:424|"Ehhh?!"
+seen01305:425|Pensando bem, não tem nada que chame a atenção na sala além dos potes.
+seen01305:427|"E a máscara de ouro, o castiçal de ouro, as joias de ouro?!"
+seen01305:429|"Mesmo que existissem, já foram levados."
+seen01305:431|"Uooh... sério..."
+seen01305:433|"......"
+seen01305:435|"Ué, mas se já fizeram isso aqui, por que ninguém ficou sabendo?"
+seen01305:437|"Se foi na Idade Média, por exemplo, roubaram os objetos e pronto. Deve ter havido épocas em que túmulos assim não tinham valor reconhecido."
+seen01305:439|"...É assim, é..."
+seen01305:441|"Tem um andar de baixo..."
+seen01305:443|"Hm? Sério?"
+seen01305:445|"......"
+seen01305:446|A Sizuru já foi direto pra lá.
+seen01305:448|"Ah, espera! Se chegar perto sem cuidado, a maldição da civilização antiga..."
+seen01305:450|"Isso não existe..."
+seen01305:451|Enfim, eu também vou para a escada.
+seen01305:453|"U-ué?"
+seen01305:454|A lanterninha começa a piscar.
+seen01305:455|E apaga.
+seen01305:457|"D-droga... acabou a pilha."
+seen01305:459|"Sizuru, espera! Agora a única luz é a sua!"
+seen01305:461|"......"
+seen01305:463|"Sizuru?"
+seen01305:464|Nenhuma resposta.
+seen01305:466|"Não me diga que... a maldição da civilização antiga já causou uma febre misteriosa...?!"
+seen01305:467|No instante em que murmuro isso,
+seen01305:468|levo um tapinha de bronca na cabeça.
+seen01305:470|"Ai."
+seen01305:472|"Quer dizer 'claro que não', é, Kotori-san?"
+seen01305:474|"......"
+seen01305:476|"Hm?"
+seen01305:477|Quem estava mais perto era a Kotori, mas ela está uns degraus acima, longe demais para a mão alcançar.
+seen01305:478|Então quem me deu a bronca?
+seen01305:480|"......"
+seen01305:481|A Sizuru voltou.
+seen01305:482|A lanterna ilumina o meu lado.
+seen01305:484|"......"
+seen01305:485|O autor da bronca estava do meu lado.
+seen01305:486|Ossos.
+seen01305:487|Em close.
+seen01305:488|A bronca de agora há pouco foi o braço erguido que se soltou, ou algo assim.
+seen01305:490|"......Está cheio."
+seen01305:491|A Sizuru ilumina o pé da escada.
+seen01305:492|Lá tinha osso e osso e osso e mais osso, osso osso osso osso osso osso osso
+seen01305:494|"■×○☆!!!!!"
+seen01305:495|Eu corri.
+seen01305:496|A Kotori também correu.
+seen01305:497|A Chihaya também correu.
+seen01305:498|Todo mundo soltou o grito esquisito que deu na telha.
+seen01305:499|A Sizuru não devia estar com medo, mas gritou junto.
+seen01305:500|O Clube do Oculto se uniu pelo medo.
+seen01305:502|"O-o-o-o-ossooo!"

@@ -1,0 +1,300 @@
+seen06001:2665||その夢は確か、今年の元旦に静流に打ち明けたんじゃなかったっけ……。|Didn't I tell Sizuru that dream of mine this past New Year's morning?
+seen06001:2666||いつか素敵な王子様が現れたら、……理想のデートに誘ってもらいたいって……。|When a wonderful prince appears, I would love for him to ask me out on my ideal date...
+seen06001:2667||……信じられないくらいに、瑚太朗はそれを全てなぞってくれていた。|It's almost unbelievable how Kotarou has followed my ideal date to a tee.
+seen06001:2668||彼が、本当に運命の人なんじゃないかって、信じかけていた。|It's enough to make me believe that he's my destined one.
+seen06001:2669||もし、私の話した夢の通りなら、展望レストランは「予約」されていることになってる。|If this goes just like how I dreamed it, he'll have already made a reservation at that restaurant.
+seen06001:2670||素敵なレストランをリザーブで入るのも夢だったのだ。|Going into a lovely restaurant with a reservation has been another dream of mine.
+seen06001:2671||もしも、本当に「予約」されていたなら……。|If he really has made a reservation, then...
+seen06001:2674|Lucia|「とても素敵そうなレストランだが、……ず、ずいぶん並んでるぞ…？」|"This restaurant looks wonderful, but... th-that is quite a line..."
+seen06001:2676|Kotarou|「あぁ、大丈夫だぜ。……あの、すみません。予約してる天王寺ですけど」|"Ahh, we'll be okay. Uhh, excuse me, I have a reservation under Tennouji."
+seen06001:2678|Waiter|「失礼いたしました。天王寺瑚太朗様」|"Yes, of course. Mister Tennouji Kotarou?"
+seen06001:2680|Waiter|「お二人様ですね。お待ち申し上げておりました。どうぞこちらへ」|"We're sorry for the wait, sir. Reservation for two, right this way."
+seen06001:2682|Kotarou|「な？　こんなこともあろうかと、予約してあったというわけだぜ」|"See? I figured this'd happen, so I made sure to book us a table."
+seen06001:2684|Lucia|「こ、……瑚太朗……」|"Ko... Kotarou..."
+seen06001:2685||……これで、はっきりした。|...This has made it clear as day.
+seen06001:2686||きっと静流は、私の夢を、瑚太朗に話していたのだ。|Sizuru must have told Kotarou about my dreams.
+seen06001:2687||そして瑚太朗は、私の夢を叶えるために、……今日という日を作り上げてくれた…。|And Kotarou went out of his way to plan a day like this to make my dreams come true.
+seen06001:2688||私は今日。あまりに楽しくて、ずっと浮かれていながらも、……ひとつだけ、怯えていた。|I had the time of my life today, but in the middle of my excitement, there was something I was afraid of...
+seen06001:2689||私にとっては「デート」でも、……瑚太朗にとっては、私の不遇な体質に同情しての、ちょっとした「お付き合い」かもしれないと、心のどこかで怯えていた。|This, to me, is a "date"... But for Kotarou, maybe this was nothing more than an "outing" out of pity for my unfortunate constitution. That's what I'm terrified of.
+seen06001:2690||瑚太朗は確かに私をデートに誘ってくれたが、……散歩みたいなものだから気楽に、とも言っていた。|Kotarou certainly did invite me on a date... but he also told me that it would be something easy-going, like a stroll.
+seen06001:2691||行ったことのないショッピングモールがあるから、散歩に行ってみようと誘われた…。|There is a shopping mall that he's never been to, so he asked me to join him on a walk around it.
+seen06001:2692||そう。これは瑚太朗にとって、ちょっとした「散歩」だったかもしれないのだ。|Indeed, that may be just a simple "stroll" to Kotarou.
+seen06001:2693||でも、彼にとってもこれが、……「デート」であって欲しいと願い、……怯えていた…。|But perhaps he might also consider this a date? That is what I'm fearfully hoping for...
+seen06001:2695|Lucia|「こ、……こんな素敵なレストランを予約してくれて……、ありがとう……」|"Th-Thank you... for making a reservation... at such a lovely restaurant."
+seen06001:2697|Kotarou|「これでシメがラーメン屋だったら、さすがにがっかりだろ？」|"It'd be such a let-down if we capped things off at a ramen joint, right?"
+seen06001:2699|Kotarou|「何しろ、記念すべき初めてなんだから、これくらいの奮発があってもいいはずだぜ」|"Besides, this is the first time for the both of us. It should be fine for us to splurge at least a bit to celebrate, right?"
+seen06001:2701|Lucia|「は、初めてって、……何の……？」|"O-Our first time...? What first...?"
+seen06001:2703|Kotarou|「俺たちの、デートの」|"Our first... date."
+seen06001:2705|Lucia|「………瑚太朗…」|"Kotarou..."
+seen06001:2706||今日のデートは静流が入れ知恵をしたのかもしれない。|Today's date may have been something that Sizuru suggested to him.
+seen06001:2707||しかし、瑚太朗にそれを受け入れる義務はなかった。|But Kotarou certainly had no obligation to follow through on it.
+seen06001:2708||ましてや、こんな上品なレストランの予約を取るなんて、きっとかなり面倒なことだったはずだ。|What's more, securing a reservation at such an elegant restaurant as this must have been quite a bother.
+seen06001:2709||しかし彼は、……私の夢の全てを叶えてくれた。|Despite that... he's made all my dreams come true.
+seen06001:2710||その夢を叶えるべき人物が、……「白馬の王子様」という名の、運命の人であることも、知っていて。|I would consider whoever makes my dreams come true my "knight in shining armor"... The person destined for me. And he knows that.
+seen06001:2711||瑚太朗は、………彼が運命の人であってほしいという私の願いに、…今日一日をかけて、真っ向から返事をしてくれたのだ……。|I hoped that Kotarou was my destined person... and he spent all of today giving me a straightforward response to those hopes of mine.
+seen06001:2713|Kotarou|「ル、ルチア……？」|"L-Lucia...?"
+seen06001:2714||リザーブの席へ向かう途中で、私はよろめいたふりをしながら、彼の胸にしがみ付く。|As we're walking to our reserved table, I pretend to stumble and cling onto his chest.
+seen06001:2716|Lucia|「す、…すまん。……よろめいた」|"S-Sorry. I'm feeling a little lightheaded."
+seen06001:2718|Kotarou|「ああ。よろめいたら、いつでもしがみついてくれ」|"Ahh, if you're having a dizzy spell, you can hold onto me as long as you want."
+seen06001:2720|Lucia|「いつでも、か……？」|"As long as I want...?"
+seen06001:2722|Kotarou|「まだ充電中だから言わねぇぜ。今日、何度も言ってる」|"I'm recharging, so I'm not gonna say it again, all right? I already told you so many times today."
+seen06001:2724|Lucia|「そうだな……。知ってる」|"Yes... I know."
+seen06001:2726|Lucia|「……天王寺瑚太朗は、生涯、……わ、私と一緒にいてくれるって…」|"...Tennouji Kotarou will be with me... for the rest of his life..."
+seen06001:2728|Kotarou|「だから。よろめいたらいつでもしがみつきな」|"Yeah. So if you ever don't feel well, just cling onto me anytime you want."
+seen06001:2730|Kotarou|「……俺は、あの礼拝堂での誓いを、茶化したり誤魔化したりするつもりなんて、絶対にないからな」|"I don't have any intention of dismissing or laughing off the vow I made back in the chapel. Absolutely none."
+seen06001:2732|Lucia|「………うん」|"...Yeah."
+seen06001:2733||ありがとう、……瑚太朗………。|Thank you, Kotarou...
+seen06001:2734||その後はもう、……ふわふわと雲の上を歩くような気持ちになってしまって…。全てが夢の中のようだった。|After that, everything felt like I was walking on a bed of clouds... As if I was in a dream.
+seen06001:2735||二人きりでの素敵なディナーも、確かについさっき経験したはずなのに、もう何年も前のことのように思える。|Our dinner together was wonderful. Even though it was only earlier tonight, I could look back on it as if it happened years ago.
+seen06001:2736||美味しかった？　と聞かれ、美味しかった、と答えた。|When he asked me if it was delicious, I replied that it was.
+seen06001:2737||実際には、どんな味だったかなんて、どうでもいい。|But in reality, I couldn't have cared less about how it tasted.
+seen06001:2738||ただただ、嬉しくて、幸せだった……。|I was simply so happy, so overcome with joy...
+seen06001:2739||今、私は、……食後の余韻を楽しみながら、瑚太朗と手を繋いで眼下の夜景を見ている。|Right now, I'm simply basking in the afterglow of our dinner, my hand joined with Kotarou's, as we gaze upon the night skyline before us.
+seen06001:2740||このショッピングモール、……いや、タワーか…。|This shopping mall... Rather, this tower...
+seen06001:2741||このタワーは、こんなにも見晴らしのよいところを立地としていたのだ。|This tower was built on an excellent spot with a wonderful view.
+seen06001:2742||眼下の美しい夜景は、ここが風祭市であることさえ忘れさせる。|The view of the city at night is so beautiful that I could even forget that this was Kazamatsuri.
+seen06001:2743||私は瑚太朗と一緒に、全てから逃れるために外国へ逃げ、……異国の夜景を見下ろしていると信じることさえ、出来そうだった…。|If someone told me that Kotarou and I had run away to another country to escape everything, and this scenery is the view of an entirely different city... I might actually believe them.
+seen06001:2746|Lucia|「……風祭市は緑の美しい町だと思っていたが…、夜はまるで星の海だ」|"Kazamatsuri is filled with beautiful greenery, but it looks like a sea of stars at night."
+seen06001:2748|Kotarou|「最高の贅沢をしている気持ちになるな」|"Really feels like we're living the life up here."
+seen06001:2750|Lucia|「瑚太朗…。今日一日、ありがとう」|"Kotarou... Thank you for everything today."
+seen06001:2752|Kotarou|「今日だけのつもりはないぜ？」|"I'm not letting it end at just today."
+seen06001:2754|Lucia|「も、もちろんだともっ。でもそのっ」|"O-Of course! It's just..."
+seen06001:2756|Lucia|「……とにかく今日をっ…。……か、…感謝したくて……」|"...Anyway, I wanted to... To thank you for today..."
+seen06001:2758|Kotarou|「最後の限定パフェがちゃんと食べられりゃ、最高だったんだけどなぁ」|"If only we could've had that limited parfait to finish off the meal, it'd have been perfect."
+seen06001:2760|Kotarou|「……すまんすまん。席を予約してれば大丈夫だろうと、勝手に思い込んでたんだ」|"My bad... I figured it'd be fine since we had a table reserved."
+seen06001:2762|Kotarou|「期待させちゃってごめんな…」|"Sorry I got your hopes up back there..."
+seen06001:2763||私がパフェが大好きだということも知っていてくれた。|He even knows of my fondness for parfaits.
+seen06001:2764||どうも数量限定のパフェをデザートにしてくれるつもりだったらしい。|It looks like he planned for us to have a limited parfait for dessert.
+seen06001:2765||しかし、予約の手違いで、そのデザートは出てこなかった。|However, because of a mistake with the reservation, we weren't able to have it served.
+seen06001:2766||食事の最中に、ここのパフェは限定ですごい評判なんだとさんざん聞かされてた分だけ、確かにがっかりはしたが。|I was told again and again during our meal about how highly rated the limited parfait here is, so I certainly was let down.
+seen06001:2767||この夢のような気持ちを掻き消すには、そんなの、まったく遠く及ばない。|But that was nowhere near enough to overcome the dream-like feeling I had all throughout.
+seen06001:2768||それすらも、ディナーのちょっとした余興のように感じられるのだった。|Even that in itself simply felt like a bit of side entertainment to go along with my dinner.
+seen06001:2770|Lucia|「次の機会には必ず、一緒にパフェを食べよう」|"Next chance we get, we're going to have that parfait together."
+seen06001:2772|Kotarou|「あの駅前の、パフェ専門店でも行くか？」|"You wanna drop by the parfait specialty café by the station?"
+seen06001:2774|Lucia|「そうだな。あの最高に美味しかったパフェを、ぜひ瑚太朗と一緒に食べたい」|"Oh yes, I would love to share that oh-so-delicious parfait with you, Kotarou."
+seen06001:2776|Kotarou|「あ、あれはさすがに俺でもっ」|"I-I don't think I could..."
+seen06001:2778|Lucia|「あはははは。今度は早食いはなしだ」|"Ahahaha! No speed eating competitions next time."
+seen06001:2780|Lucia|「別の小さいパフェでもいいから。……一緒に食べっこがしたい」|"Just a small parfait would do... I'd like to try feeding each other."
+seen06001:2782|Kotarou|「よし。それを次回のデートの目的にしよう」|"All right. Let's head there on our next date then."
+seen06001:2784|Lucia|「うん。約束……」|"Yes, it's a promise..."
+seen06001:2786|Kotarou|「楽しかったな、今日」|"Today was a real blast."
+seen06001:2788|Lucia|「うん。楽しかった…」|"Yeah, it was so much fun..."
+seen06001:2789||夜景を眺めながらのんびりしたら。……肩を冷やす前に引き上げるべきだろう。|We relax and gaze at the nightscape before us... but we should probably head back indoors before we get too chilled.
+seen06001:2790||あとは家路を帰るだけだ。|After that, all that remains is for us to go back home.
+seen06001:2791||一日楽しく遊んで、ディナーに夜景の展望までしたら、デートとしては充分なはず。|After a whole day of frolicking, we had dinner and gazed out into the city at night... This was a fulfilling date indeed.
+seen06001:2792||……でも、……私の夢では、……最後に一つだけ、……まだすることが。|But... in my dreams, there is still... one last thing to do.
+seen06001:2793||それは多分、何も知らなかったら、絶対に気付くことの出来ないサイン。|I have to give him a sign, one that he would never notice if he isn't aware of it.
+seen06001:2794||……でも、瑚太朗は私の夢を全て知っている。|However... Kotarou knows all of my dreams.
+seen06001:2795||だから、……きっと、…気付く……。|So I'm sure... he will recognize it.
+seen06001:2796||そのサインがなければ、これで今日はおしまい。|Without this sign, today will end without incident.
+seen06001:2797||私は最後の最後に自分の意思で、……そのサインを送らなければならない…。|At the very end, I have to give him this sign out of my own volition.
+seen06001:2800|Lucia|「…………」|"......"
+seen06001:2802|Kotarou|「……………」|"......"
+seen06001:2803||瑚太朗を見る。夜景を眺めながら、一日の余韻に浸り、幸せそうに微笑んでいる。|I glance at Kotarou. As I gaze at the night scenery, soaking in the lingering feelings from today's events, I smile a little bit.
+seen06001:2804||私が見ているのに気付くと、にっこりと微笑み返してくれた…。|He notices me looking at him... and he smiles back at me.
+seen06001:2805||……今日一日、瑚太朗が全てリードしてくれた。|Kotarou took the lead for the entire day.
+seen06001:2806||私の望む夢を、全て叶えてくれた。|He made all of my dreams come true.
+seen06001:2807||だから。最後の夢くらいは、……私自らが叶えなくちゃ……。|I ought to grant this last dream of mine... through my own effort.
+seen06001:2808||そのサインは、簡単。|This sign... is quite simple.
+seen06001:2809||言葉にする必要さえない……。|Not even words are needed.
+seen06001:2811|Lucia|「こ、…………」|"Ko..."
+seen06001:2813|Kotarou|「ん？」|"Hm?"
+seen06001:2815|Lucia|「………瑚太朗……」|"Kotarou..."
+seen06001:2817|Kotarou|「あぁ」|"Yeah."
+seen06001:2818||今この瞬間の私こそが、世界で一番幸せな女の子だと、断言できる。|I can declare with absolute confidence that at this very moment, I am the happiest girl in the world.
+seen06001:2819||その幸せが、ダイヤの輝きとなって一粒、瞳の下に輝く…。|That happiness is like the sparkling of a diamond, shining before my eyes.
+seen06001:2820||瑚太朗の瞳の中に映る、世界で一番幸せな女の子。|The world's happiest girl is reflected in Kotarou's eyes.
+seen06001:2821||……その女の子が、……ゆっくりと、……まぶたを閉じる。|That girl... slowly, gingerly closes her eyes.
+seen06001:2822||これが、サイン……。|This... is the sign...
+seen06001:2825||……………。 / …………………。|...Did I dream too big, perhaps...?
+seen06001:2826||……やっぱり、夢、見過ぎたかな……。|If I want a kiss, then... I'll have to tell him directly.
+seen06001:2827||キスが欲しいなら、欲しいって、…やっぱり口で言わなきゃ。|Up until now, I've been punching him to hide my embarrassment.
+seen06001:2828||照れ隠しで彼を殴ってばかりだった。 / そういうのはもう、止めにするって今日、誓ったばかり。|But I swore that I would put a stop to that just earlier today.
+seen06001:2829||これからはもっと、自分にも彼にも素直になろう。|It's time that both he and I became more honest with each other.
+seen06001:2830||だから彼に伝えよう。|So, I'll ask him.
+seen06001:2831||私の胸の中でいっぱいになってる幸せが逃げていかないよう、……唇で、蓋をして欲しいって……。|"I don't want the happiness filling my heart to escape, so... could you use your lips to cover my own...?"
+seen06001:2833|Lucia|「瑚太、……っ」|"Kota―!"
+seen06001:2834||まぶたを開けようとした時。|Just as I open my eyes...
+seen06001:2835||……私の唇を、温かくてやわらかいものが押し包んだ。|Something soft and warm envelops my lips.
+seen06001:2836||そしてゆっくりと、……彼の腕が、私を抱く。|And then, slowly... he wraps his arms around me.
+seen06001:2837||私を逃がさないための抱擁ではない。|It isn't an embrace to keep me from running away.
+seen06001:2838||私が、……二度と孤独だなどと勘違いしないようにと、……力強く。|So that I will never again mistakenly think that I am alone, he tightens his hug.
+seen06001:2841|Lucia|「…ん、……ぁ………、……、」|"Mnh... Haah..."
+seen06001:2842||私は思わず、……彼の下唇を、……甘えるように、吸ってしまう。|Without thinking, I suck on his lower lip... begging for more.
+seen06001:2843||は、初めてのキスで、することじゃないはず……。|That... That isn't something I should do for my first kiss...
+seen06001:2844||でも、……してしまった。|But... I did it anyway.
+seen06001:2845||もう、ふわふわとした雲の上を歩くような気持ちじゃない。|This... doesn't even feel like I'm walking on a bed of clouds anymore...
+seen06001:2846||……だって、私の頭の中が、雲そのもののようにふわふわになってしまって、……何も考えられない……。|It's because my mind itself has already turned into a fluffy bed of clouds... I can't even think...
+seen06001:2848|Kotarou|「……………」|"......"
+seen06001:2850|Lucia|「…ふぁ………」|"Fwah..."
+seen06001:2851||ようやく、私の唇が解放される。|Finally, my lips find release.
+seen06001:2852||ようやく？　それほどにも永遠の時間だっただろうか…？|Finally...? Did it truly feel like an eternity...?
+seen06001:2853||きっと、初めてのキスに相応しい、ささやかな時間だったろう。|It must have been a short, fleeting moment, fitting for a first kiss.
+seen06001:2854||しかし、そのささやかな時間こそが、私には、永遠……。|But that fleeting moment felt like an eternity.
+seen06001:2855||見れば瑚太朗は真っ赤だった。|Looking at Kotarou, I can see his face is flushed red.
+seen06001:2856||悟られまいと、無理に目線を外している。|He forcefully averts his gaze, in the hopes that I don't notice.
+seen06001:2857||……瑚太朗は照れ隠しに、わざと茶化すくせがあるみたいだ。|Whenever someone gets embarrassed, Kotarou has a tendency to play it off as a joke.
+seen06001:2858||しかし、それをしたら、……私のファーストキスが台無しになってしまうと知っていて。|But he knows that if he does that, he would be ruining the moment of my first kiss.
+seen06001:2859||……私のために、…彼は今、気恥ずかしさと戦ってくれている…。|...Kotarou is fighting against his own embarrassment... for my sake...
+seen06001:2860||だから私が、彼をそれから解放してあげることにする。|That's why I decide to grant him release myself.
+seen06001:2861||くす。|Heh.
+seen06001:2864|Lucia|「……瑚太朗、顔が真っ赤だ」|"...Kotarou, you're beet red."
+seen06001:2866|Kotarou|「う、うるせえっ、ちょっと熱かったんでその、火照っただけだっ」|"O-Oh, shaddap! I just felt kinda hot, so I'm a little red!"
+seen06001:2868|Lucia|「ふ、うふふふふふふふふ」|"Heh, hehehehe..."
+seen06001:2870|Kotarou|「人が照れ隠しに茶化さないように、必死に堪えてたってのに」|"And here I was trying SO hard to keep myself from cracking a joke after feeling all embarrassed!"
+seen06001:2872|Lucia|「うん。知ってた。………ありがとう」|"Yeah, I know... Thank you."
+seen06001:2873||今度はよろめいたふりなどしない。|This time, I don't feign a stumble.
+seen06001:2874||彼の胸に顔を埋めるように、……きつく抱き締めた。|I embrace him tightly, burying my face deep into his chest...
+seen06001:2875||彼も同じように、私の背中を抱き締めてくれた。|Just as tightly as he embraced my back earlier.
+seen06001:2877|Kotarou|「これには、充電も何もねぇ。だから一度しか言わねぇ」|"This isn't gonna get recharged or anything, so I'm only going to say this once."
+seen06001:2879|Lucia|「……うん」|"...Yeah."
+seen06001:2881|Kotarou|「確かに一番最初は、何となく縁があった堅物委員長をからかってるだけだった」|"At the start, I really was just teasing the 'strait-laced class representative' that I somehow kept running into."
+seen06001:2883|Lucia|「そうだな」|"I know."
+seen06001:2885|Kotarou|「そして、アサヒハルカの話からルチアに繋がり、……俺は無視が出来なくなった」|"With the whole Asahi Haruka affair, I grew more connected to you... and eventually, I couldn't just let you go."
+seen06001:2887|Lucia|「そうだな」|"I know."
+seen06001:2889|Kotarou|「だから礼拝堂でお前を抱き締めた時。俺の胸中にあるのは、同情だった。……それを素直に白状する」|"That's why, back in the church, when I hugged you... What I felt at the time was sympathy... I'll be perfectly honest."
+seen06001:2891|Lucia|「……だろうな」|"...I thought as much."
+seen06001:2893|Kotarou|「だが、今日一日。お前とデートしてその気持ちは全て吹っ飛んだ」|"But after our date today, all those feelings have gone right out the window."
+seen06001:2895|Lucia|「もう同情はなしなのか…」|"Not a trace of pity anymore...?"
+seen06001:2897|Kotarou|「そうだ。もう同情はなしだ」|"Nope, not a bit."
+seen06001:2899|Lucia|「……うん」|"...Yeah."
+seen06001:2901|Kotarou|「だから今。こうして俺、天王寺瑚太朗が此花ルチアを抱いているのは」|"The reason why I, Tennouji Kotarou, am embracing Konohana Lucia right now..."
+seen06001:2903|Kotarou|「断じて、……憐れみでも同情でもねぇ」|"Is absolutely not out of pity, or sympathy."
+seen06001:2905|Lucia|「……うん」|"...Yeah."
+seen06001:2907|Kotarou|「二度と言わねぇぞ。だからよく聞けよ」|"I'm not saying this again, so listen up."
+seen06001:2908||……うん。|...I will.
+seen06001:2910|Kotarou|「天王寺瑚太朗は此花ルチアのこと。……好きだ」|"I, Tennouji Kotarou... love you, Konohana Lucia."
+seen06001:2912|Lucia|「………うん……」|"...Yeah."
+seen06001:2914|Kotarou|「終わり。もう言わねぇっ」|"That's it. Not saying it again!"
+seen06001:2915||瑚太朗は顔をさらに真っ赤にし、ぷいっと横を向く。|Kotarou's face grows even redder as he quickly looks away.
+seen06001:2916||でも、決して私を放さないでくれた。|However, he isn't letting me go.
+seen06001:2918|Lucia|「うん。その言葉を、私はいつまでも忘れない。だから、二度と聞かない」|"Yeah. I will never, ever forget those words... so I won't ask to hear them again."
+seen06001:2920|Kotarou|「あぁ。二度と聞くな。そして忘れるな」|"Yeah. Don't ask me to say 'em again. And don't forget 'em either."
+seen06001:2922|Lucia|「二度は聞かないけど。……キスは二度したい」|"I won't, but... I would like to kiss once more."
+seen06001:2924|Kotarou|「俺のキスも、充電が必要なんだけどな」|"My kisses... also need to be recharged."
+seen06001:2926|Lucia|「瑚太朗は色々と電池切れが多いっ」|"Your charge keeps on running out!"
+seen06001:2928|Lucia|「……じゃあ、私が充電してあげるから」|"Then... I'll recharge it for you."
+seen06001:2930|Lucia|「…………んっ」|"...Mnhh."
+seen06001:2931||今度は私から、……彼の唇を塞ぐ。|This time, I press my lips against his.
+seen06001:2932||告白には、返事がなくっちゃ。|A confession should be answered accordingly.
+seen06001:2933||私はもう一度、……そして今夜の心残りがなくなるくらいに、……いっぱい。|I kiss him once more... and again and again... until I have no more regrets left for tonight.
+seen06001:2934||……彼が、喘ぐように吐息を漏らすまで…、下唇を甘く噛み締めてから……、解放して告げる…。|He sighs, almost panting. After playfully biting on his lower lip, I pull away.
+seen06001:2937|Lucia|「此花ルチアも天王寺瑚太朗のこと、……好き」|"And I, Konohana Lucia... love you too, Tennouji Kotarou."
+seen06001:2939|Kotarou|「お、………おう…」|"Y-Yeah..."
+seen06001:2941|Lucia|「今夜もらった幸せで、私は千年生きていける」|"The happiness that I've received tonight will keep me alive for another thousand years."
+seen06001:2943|Lucia|「でも、……幸せが私の肺から、溢れ出して逃げていくかもしれない」|"But... that happiness might just escape through my breath."
+seen06001:2945|Kotarou|「じゃあ、たまに蓋をしないとな」|"Well then, we'd better cover it up, huh?"
+seen06001:2947|Lucia|「た、……たまに、……お…」|"O-Once... in a while..."
+seen06001:2949|Lucia|「………おねだりしても、……いい…？」|"C-Could I... ask you to...?"
+seen06001:2951|Kotarou|「ああ。幸せが溢れて逃げそうになったらいつでも言いな」|"Yeah. Anytime you think the happiness is about to come out, just let me know."
+seen06001:2953|Lucia|「……いつでも？　…ど、どこでも……？」|"Anytime? A-And... anywhere...?"
+seen06001:2955|Kotarou|「善処する」|"I'll try."
+seen06001:2957|Lucia|「学校でも…？」|"Even at school...?"
+seen06001:2959|Kotarou|「教室じゃ駄目だぞ」|"Not in the classroom."
+seen06001:2961|Lucia|「あ、空き教室に呼ぶから」|"I-I'll bring us to an empty one!"
+seen06001:2963|Kotarou|「なら大丈夫だ」|"That's fine, then."
+seen06001:2965|Lucia|「休み時間でも…？」|"Even during breaks...?"
+seen06001:2967|Kotarou|「あぁ、いいぜ」|"Yeah, sure."
+seen06001:2969|Lucia|「ひ、昼休み中でも…？」|"E-Even during lunch...?"
+seen06001:2971|Kotarou|「メシ食ってからな」|"After I've had lunch."
+seen06001:2973|Lucia|「ほ、放課後でも…？」|"H-How about after school...?"
+seen06001:2975|Kotarou|「あぁ、いいぜ」|"Uh-huh."
+seen06001:2977|Lucia|「く、……暗くなるまででも……？」|"E-Even until dark...?"
+seen06001:2979|Kotarou|「もちろん」|"Of course."
+seen06001:2981|Lucia|「…く、…暗くなってからも、……ずっと…？」|"C-Can we keep going... even after dark...?"
+seen06001:2983|Kotarou|「今夜、ルチアの中に詰め込んだ幸せ。逃がすわけには行かねぇからな」|"We can't let all the happiness we put inside you tonight escape, can we?"
+seen06001:2985|Kotarou|「そんなにもすぐ幸せが逃げ出しちまう悪い唇は、……どうも休み時間の度に、そして昼休み中もずっと」|"We'll have to plug up those naughty lips of yours from letting that happiness out... even if it takes all of our breaks and all of lunch..."
+seen06001:2987|Kotarou|「さらに放課後もずっと、塞いでないと駄目みてぇだからな」|"Guess we'll have to cover them even after school."
+seen06001:2990|Lucia|「うん…。私の唇、……悪い唇……。……ずっと、……塞いでて……」|"Yeah. My lips... are naughty. You need to cover them... forever..."
+seen06001:2992|Lucia|「…休み時間にも昼休みにも放課後にもっ。……あ、空き教室で…ま、待ってるから……」|"During breaks, lunch, and after school... I-I'll be waiting for you... in an empty classroom..."
+seen06001:2994|Kotarou|「……お、お前、少し盛り過ぎ…」|"Dang... You're really asking for it..."
+seen06001:2996|Lucia|「ん、……ぅん。わ、悪ふざけしてたら……と、止まらなくなっちゃった…」|"Mm... Mnn. I was just playing around, but... I―I couldn't stop."
+seen06001:2998|Lucia|「ごめん……。てへへ……」|"Sorry... Tehehe..."
+seen06001:2999||瑚太朗が止めてくれて良かった…。自分で自分がもう、止められなかったから。|Thank goodness Kotarou stopped me... I don't think I could have stopped myself.
+seen06001:3000||でも、口にしたことは全部、偽らない本音。|But every single thing I told him is the truth; what I honestly feel.
+seen06001:3001||…学校で……休み時間の度にキスをねだる為に、…あ、…空き教室に誘っちゃうなんて……、私…。|Inviting him to an empty classroom... during all of our breaks at school... to ask for kisses? I...
+seen06001:3002||……もう、委員長失格かもしれない。|I might be... a failure of a class representative.
+seen06001:3004|Kotarou|「何を焦ってんだ。誓ったろ？」|"Why're you getting all worked up? Didn't I already promise?"
+seen06001:3006|Lucia|「……うん」|"...Mm."
+seen06001:3008|Kotarou|「俺は逃げねぇし、いなくならねぇから」|"I'm not gonna run away, and I'm not gonna leave you."
+seen06001:3010|Kotarou|「欲しけりゃいつでもいくらでもくれてやる。だから、がっつくな」|"If you ask for it, I'd be more than happy to do it anytime and as much as you want. There's no need to get all thirsty."
+seen06001:3012|Lucia|「うん…」|"Yeah..."
+seen06001:3013||私はようやく、貪り尽くさなきゃ気が済まない、若々し過ぎる焦燥感から解放される。|Finally, I've found release from this immature desire to monopolize... This urge to have it all for myself.
+seen06001:3014||そして、自分がとんでもなく恥ずかしいことを、堰を切るかのように口走ってしまったことに気付く。|It's only now that I realize that I've let burst forth a veritable dam of the most embarrassing words.
+seen06001:3015||そんな、火照るような茹で上がるような私には、夜景の冷たい風は、とても心地良かった。|I feel so incredibly flushed, I'm practically boiling hot. The cool breeze from the night view feels refreshing.
+seen06001:3016||ぎゅうぎゅうの最終バスに乗り、私たちは帰ってくる。|Riding in the cramped last bus of the night, the two of us return home.
+seen06001:3017||瑚太朗は私を家まで送ってくれた。|Kotarou accompanied me the entire way.
+seen06001:3018||今日という日が２４時で終わる最後の瞬間まで、瑚太朗は私と一緒にいてくれたのだ…。|Up until the very last moment when the clock passed midnight, Kotarou has been with me all of today.
+seen06001:3020|Kotarou|「じゃあな、今日はお疲れさん」|"All right, see ya. Today was great."
+seen06001:3022|Kotarou|「結構、歩き回ったから、きっと疲れてると思うぜ」|"I'm sure you're feeling tired after all the walking we did."
+seen06001:3024|Lucia|「いや、全然疲れてなんかいない」|"No, I'm not tired in the slightest."
+seen06001:3026|Kotarou|「まだ体が興奮してるんだよ。湯船に浸かりゃ、どっと出てくるぜ」|"You're still feeling the excitement. Once you soak in the bath, it'll hit you all at once."
+seen06001:3028|Lucia|「そ、そうかもしれない」|"P-Perhaps..."
+seen06001:3030|Lucia|「……お風呂で、余韻を噛み締めることにする」|"I will... mull over and relish in today's events in the bath."
+seen06001:3032|Kotarou|「今日はお手製のバスボムは止めとけよ」|"Don't go using your homemade bath bombs for today, all right?"
+seen06001:3034|Lucia|「し、失敗したのは静流の時だけだっ」|"Th-The only ones I've failed at were the ones I gave to Sizuru!"
+seen06001:3036|Lucia|「本当に疲れが取れるんだぞ？　今度、プレゼントするからぜひ試してくれっ」|"They really do help for relieving your fatigue. I'll give you one next time, so you should try it out."
+seen06001:3037||楽しみにしてるよと言い残し、瑚太朗は帰って行った……。|Kotarou tells me he's looking forward to it, then leaves for home.
+seen06001:3038||そしてその姿が見えなくなると同時に、心地良さを含んだ疲労感が、どっと押し寄せてきた。|Just as he disappears from sight, a sense of fatigue and comfort immediately overwhelm me.
+seen06001:3039||早くお化粧を落として、楽な服に着替えたい。|I want to remove my makeup and change into more relaxing clothes as soon as I can.
+seen06001:3040||のんびりお風呂に入って、お布団の中で今日一日を噛み締めたい。|I'll take a long, slow soak in the bath, and then savor everything that happened today while in bed.
+seen06001:3041||靴を脱ぎ、ハンドバッグを置く。携帯も充電器へ。|I take my shoes off, put my handbag away, and charge my phone.
+seen06001:3042||そうだ、携帯は電源を切っていたんだった。|Oh, that's right, I turned my phone off.
+seen06001:3043||……本当はいつも電源を入れていなくてはならない。|Normally I always leave my phone on.
+seen06001:3044||でも、……今日だけは。私と瑚太朗の二人きりの世界から、何もかも切り離したかったのだ。|But... just for today, I wanted to be with Kotarou in our own little world and cut myself off from everything.
+seen06001:3045||電源を入れると、すぐにメールが受信中になる。|Right as I turn my phone on, I immediately get text notifications.
+seen06001:3046||静流だろう。……理想のデートは出来たかと、にやにや聞かれそうだ。|They must be from Sizuru. I can imagine her asking with a smile if I was able to have my ideal date.
+seen06001:3047||うああああああ………、今さらのように恥ずかしさが。|Uwaaahh... A bit late, but it finally hits me how embarrassing everything was.
+seen06001:3048||でも、いっか。私、裏切り者だし。……正直に白状しなくちゃ。|But well, whatever. I betrayed her anyway... I should confess that to her, as well.
+seen06001:3049||ありがと、……静流。|Thank you, Sizuru.
+seen06001:3050||ディスプレイに表示が出る。|The notifications appear on screen.
+seen06001:3051||メールの受信は３件。不在着信が、１２件。|There are three messages... and twelve missed calls.
+seen06001:3052||静流、かけ過ぎだっ。|Sizuru, this is way too much!
+seen06001:3053||恐らく、絶妙なタイミングで水を差してやろうと思って、色々ちょっかいを出してきたに違いない。|I can imagine her wanting to meddle with us, trying to call at just the right time to ruin the moment.
+seen06001:3054||お、お泊りまでしたと思われちゃたまらない…。……一応、電話するか。|I-I can't have her thinking that either of us is staying the night... I should at least call her.
+seen06001:3056|Lucia|「……あれ、……西九条…さん…？」|"...Huh? It's Ms. Nishikujou...?"
+seen06001:3057||不在着信１２件は全て、……西九条さんからだった。|All 12 missed calls here... are from Ms. Nishikujou.
+seen06001:3058||着信時間を見ると、今日の夕方頃に、５度も連続で掛けてから、その後、１時間と間を空けずに電話を繰り返している。|Looking at the call history, it seems like she tried to reach me five times in a row around early evening. After that, she's tried to call at least once an hour.
+seen06001:3059||メ、メールは……？|Wh-What about the messages...?
+seen06001:3060||メールは３件。１件は静流でお昼過ぎ。件名は「裏切り者～」。|There are three messages. One is from Sizuru just after lunch. The subject reads "You traitor～".
+seen06001:3061||内容は、照れ隠しで誤魔化したりせず、素直になって今日を楽しむようにとの助言だった。|It's words of encouragement, and telling me that I shouldn't hide behind a facade and to be honest and enjoy myself for the day.
+seen06001:3062||………ありがとう、静流。|...Thank you, Sizuru.
+seen06001:3063||今日のデート、……静流のお陰で、…本当に楽しかったよ…。|It's thanks to you... that our date today was ever so wonderful.
+seen06001:3064||次の１件は、西九条さん。件名は「至急」。|The next one is from Ms. Nishikujou: "Urgent".
+seen06001:3065||内容は短い。すぐに電話を、とだけ書かれていた。|All the message says is that I have to call her as soon as possible.
+seen06001:3066||送信時刻は、……これも夕方頃。|The message came... around early evening.
+seen06001:3067||最後の１件も西九条さん。送信時刻はついさっきだ。|The last one is also from Ms. Nishikujou. It was sent just moments ago.
+seen06001:3068||件名は、「静流ちゃんが倒れました」。|The subject reads: "Sizuru collapsed".
+seen06001:3069||目の前が真っ白になったのと同時に、携帯のディスプレイがちかちか輝き出し、着メロを奏で出す。|Just as my vision goes white, the screen blinks, playing a certain ringtone.
+seen06001:3070||……西九条さんの着メロだった。|It's the ringtone I have set for Ms. Nishikujou.
+seen06002:1||静流が倒れて病院に担ぎ込まれたと、ルチアから連絡があった。|Lucia tells me that Sizuru collapsed and was taken to the hospital.
+seen06002:2||風呂から出ていきなりの電話が、それだった。|That's what I understood from her phone call at least, which came just moments after I got out of the bath.
+seen06002:3||……きっと今頃、ルチアは自分を責めているだろう。|...Lucia is probably blaming herself right now.
+seen06002:4||恋愛について打ち明け合うくらい、気心の知れた二人だ。|The two are close enough to confide in each other about love.
+seen06002:5||今頃、自分が幸せになったから、静流はそのしわ寄せで、不幸になってしまったのだろうと自分を責めているに違いない。|I bet Lucia considers herself responsible, thinking that because she found happiness, Sizuru received the opposite in exchange, having bad luck fall upon her instead.
+seen06002:6||……静流も気がかりだが、同じくらいに、ルチアも気がかりだった。|As worried as I am for Sizuru, I'm just as worried for Lucia.
+seen06002:7||担ぎ込まれたのは、例のガーディアンの病院だった。|She was brought into that Guardian hospital I was in before.
+seen06002:8||表向きは普通の市民病院で、とても世界規模の秘密結社の息がかかってるとは思えない。|It looks like a typical municipal hospital. You wouldn't even imagine that it was actually backed by a worldwide secret organization.
+seen06002:9||ここには、例のサンタブローシアの一件以来、何度か検査とやらに呼び出されていた。|This is also the same place that I've had to visit countless times for checkups after that incident at Santa Brosia.
+seen06002:11|Nishikujou|「天王寺君、こっちよ」|"Tennouji, over here."
+seen06002:13|Kotarou|「西九条先生っ、静流はどうですか！」|"Ms. Nishikujou! How is Sizuru?!"
+seen06002:15|Nishikujou|「安心して。とても幸運だったわ。彼女じゃなかったら死んでいた」|"Relax, she's lucky. If she wasn't who she is, she'd have died for sure."
+seen06002:16||静流は、ガラスの向こうの機械だらけの治療室のベッドで横になっていた。|Beyond the glass window, Sizuru is lying on a hospital bed, surrounded by an assortment of medical instruments.
+seen06002:17||体に真っ赤な管が挿入され、物々しい機械と繋がっている。|A deep red tube is inserted inside her, connected to an ominous-looking machine.
+seen06002:18||どう見ても、幸いな患者の処遇には見えなかった。|No matter how you spin it, her condition doesn't look optimistic.
+seen06002:20|Kotarou|「一体、静流に何があったんですか」|"Just what happened to her?"
+seen06002:22|Nishikujou|「急に真っ青になって意識を失ったの」|"She suddenly turned pale and lost consciousness."
+seen06002:24|Nishikujou|「私の前で倒れてくれて良かったわ。もし誰もいない場所でだったら、死んでいたかもしれない」|"It's a good thing she collapsed right when I was there. If it happened when no one else was around, she might have died on the spot."
+seen06002:26|Kotarou|「急に倒れるなんて、普通じゃない」|"She just collapsed? That's not right."
+seen06002:28|Kotarou|「でも、静流は最近も元気で、何かの病気を患ってるようには見えなかったし…」|"Sizuru seems like she's been doing just fine, though. No signs of any sickness or anything..."
+seen06002:30|Nishikujou|「さぁ、天王寺君、こっちよ」|"Come with me, Tennouji."
+seen06002:32|Nishikujou|「君にも大至急、検査を受けてもらうわ。今夜は帰れないかもしれないから、そのつもりで」|"We need to have you undergo a checkup too, ASAP. You might not get to go back home, so prepare yourself."
+seen06002:34|Kotarou|「え？　どうして俺まで…？」|"Huh? Why me, too?"
+seen06002:35||わけのわからないまま、別の検査室に通され、医師たちに促されるまま、採血や採尿をされる。|Still completely in the dark about what's going on, I'm brought to a different room. Urged by the doctors, I undergo a blood test and urinalysis.
+seen06002:36||その頃には、おぼろげながら、嫌な想像が首をもたげ始めていた…。|It's around then that my imagination takes a turn in a darker direction.
+seen06002:38|Kotarou|「先生、ルチアはどこに？」|"Ms. Nishikujou, where is Lucia?"
+seen06002:40|Nishikujou|「無事よ。別の施設で検査を受けてるわ」|"She's fine. We're doing a checkup on her in a different facility."
+seen06002:41||電話のルチアは、病院で会おうという感じだった。|When Lucia called, it sounded like we would be meeting in the hospital.
+seen06002:42||しかし彼女の姿は、もうここにはないと言う。|However, it looks like she isn't here anymore.
+seen06002:43||携帯を見ると、メールが着信していた。ルチアからだ。|I check my phone, finding a message from Lucia.
+seen06002:44||自分は別の病院で検査を受けることになった。|Apparently, she'll be having a checkup at a different hospital.

@@ -1,0 +1,300 @@
+seen03001:2748|Sakuya|「理性まで、失って…！！」|"He might turn into a familiar...!"
+seen03001:2750|Chihaya|「そんな…」|"No..."
+seen03001:2752|Sakuya|「私が、止めなければ…」|"I have to stop him..."
+seen03001:2754|Nishikujou|「この、化け物がッ！！」|"You monster!"
+seen03001:2756|Kotarou|「………！！」|"...!"
+seen03001:2757||瑚太朗の身体を、一本の光線が貫く。|A ray of light pierces Kotarou's body.
+seen03001:2759|Kotarou|「がああァァァーーッ！！！」|"Gaaaah!"
+seen03001:2760||^|A blood-curdling scream.
+seen03001:2761||苦悶の声を上げる。 / が、そのまま西九条さんのほうへ駆けて行く。|But he rushes towards Nishikujou anyway.
+seen03001:2763|Nishikujou|「止まらない…！！」|"He isn't stopping...!"
+seen03001:2764||牽制に数本のナイフを瑚太朗の足元へ投げ、距離をとる。|She throws a handful of knives at Kotarou's feet to keep him at bay.
+seen03001:2766|Nishikujou|「まずい…この化け物はまずい…！！」|"This monster... is far too dangerous...!"
+seen03001:2768|Nishikujou|「総員撤退！！　我々の戦力では手に負えない！！」|"All hands, retreat! We lack the firepower to subdue this monster!"
+seen03001:2770|Sizuru|「と、とーか…」|"Touka..."
+seen03001:2772|Nishikujou|「…静流ちゃん…！！」|"Sizuru...!"
+seen03001:2774|Nishikujou|「私が食い止める…」|"I'll stop you..."
+seen03001:2776|Kotarou|「守る、ん、だ…」|"Protect..."
+seen03001:2778|Nishikujou|「………この」|"You..."
+seen03001:2780|Sakuya|「化け物とでも言うつもりですか」|"Are you going to call him a monster again?"
+seen03001:2782|Sakuya|「…瑚太朗君は、あなた方などより余程人間的だ」|"...Kotarou has showed far more humanity than you."
+seen03001:2784|Nishikujou|「うるさいッ！　貴様は真の化け物だろうッ！！」|"Shut up! You're the real monster here!"
+seen03001:2786|Sakuya|「悲しいですね」|"How sad."
+seen03001:2788|Nishikujou|「………」|"......"
+seen03001:2790|Sakuya|「ひとまず休戦と行きませんか。瑚太朗君をここで止めなければ、あなた方だけでなく、私達にも被害が甚大だ」|"Let us call a truce. If we do not stop Kotarou now, you won't be the only ones he injures."
+seen03001:2792|Nishikujou|「誰がお前などと…！！！」|"Like I would ever...!"
+seen03001:2794|Kotarou|「があああぁぁぁーーーっ！！！」|"Gaaaargh!"
+seen03001:2795||瑚太朗は手にした剣を槍状に変え、西九条先生へ投げつける。|Kotarou turns the blade in his hand into a spear and launches it at Nishikujou.
+seen03001:2797|Nishikujou|「！！」|"...!"
+seen03001:2799|Sakuya|「………」|"......"
+seen03001:2800||咲夜は西九条先生を抱え、瑚太朗と距離を取る。|Sakuya snatches her and moves her to safety.
+seen03001:2802|Sakuya|「…私は、瑚太朗君を人殺しにしたくないんですよ」|"...I do not want to let Kotarou become a murderer."
+seen03001:2803||西九条先生を下ろしながら、そうつぶやく。|He whispers while setting her down.
+seen03001:2805|Nishikujou|「……なぜ」|"...Why?"
+seen03001:2807|Sakuya|「ちはやさんがそう望むからです」|"Because that is what Lady Chihaya wants."
+seen03001:2809|Chihaya|「咲夜…」|"Sakuya..."
+seen03001:2811|Sakuya|「殺すな、といっても、そもそもそれが難しいでしょうが…」|"Not killing him will be very difficult..."
+seen03001:2813|Sakuya|「…あなたにサポートしていただけると助かります」|"...so I would really appreciate your help."
+seen03001:2815|Nishikujou|「………」|"......"
+seen03001:2817|Kagari|「………」|"......"
+seen03001:2818||篝さんが歩み寄ってきた。|Kagari moves closer to us.
+seen03001:2820|Chihaya|「危ないです。篝さんは下がっていてください」|"Kagari, stand back. It's too dangerous for you."
+seen03001:2822|Kagari|「………」|"......"
+seen03001:2823||なんだろう？　何かを気にしている…。|Something seems to have caught her eye...
+seen03001:2825|Sakuya|「瑚太朗君、本気でやりあうのは初めてですね」|"This will be the first time I've fought you seriously, Kotarou."
+seen03001:2827|Sakuya|「…眼を覚ましてあげましょう」|"...I only hope it will be enough to awaken you."
+seen03001:2829|Kotarou|「うがああああぁぁぁーーっ！！」|"Aaaaaargh!"
+seen03001:2831|Sakuya|「…もう、敵も味方も区別がつかないのですか…！！」|"Can you no longer distinguish friend from foe...?!"
+seen03001:2832||がし、と咲夜の手が瑚太朗の頭を掴む。|Sakuya grabs Kotarou's head.
+seen03001:2834|Sakuya|「強く行きますよ！！」|"This will be a strong blow!"
+seen03001:2835||瑚太朗の後頭部へ目掛け、拳を打ち下ろす。|He brings his fist down on the back of Kotarou's neck.
+seen03001:2837|Kotarou|「邪魔を…」|"Don't..."
+seen03001:2839|Kotarou|「するなああぁぁぁーーーッ！！！」|"INTERFERE!"
+seen03001:2840||オーロラの剣を二刀流に構え、咲夜へ切りつける。|The Aurora splits into two blades, and he cuts Sakuya.
+seen03001:2842|Sakuya|「くッ」|"Urgh!"
+seen03001:2843||咲夜の手が、瑚太朗の腕を掴んで十字に交差させ、それを受け止めた。|Sakuya crosses his arms to block Kotarou's attack.
+seen03001:2845|Sakuya|「…馬鹿力ですね…！！」|"Such power...!"
+seen03001:2847|Kotarou|「うるさい…うるさい…ッ！！」|"Shut up... Shut up...!"
+seen03001:2849|Kotarou|「オレの邪魔をするなぁぁぁぁーーーッ！！！」|"Don't get in my way!"
+seen03001:2851|Sakuya|「！？」|"...?!"
+seen03001:2854|Sizuru|「やめろ、コタローッ！！」|"Kotarou, stop it!"
+seen03001:2855||静流が瑚太朗の背中に組み付き、抑えていた。|Sizuru grabs Kotarou from behind.
+seen03001:2857|Chihaya|「静流！？」|"Sizuru?!"
+seen03001:2858||瑚太朗が振りほどこうと剣を振るった瞬間、背中から離れる。|He swings his blades to shake her off.
+seen03001:2860|Sizuru|「わからない…」|"I don't know what to do..."
+seen03001:2862|Sizuru|「わからないけど、今こうしなければ、そのほうが間違ってる気がする…」|"But I think things will end up worse if I don't do anything..."
+seen03001:2864|Sakuya|「離れていてください、命を落としかねませんよ…」|"Stand back. You might lose your life..."
+seen03001:2866|Sakuya|「あなたのような子供の死は見たくない…！」|"I do not wish to see a child like you die...!"
+seen03001:2868|Sizuru|「…いいやつなんだ、結局、コタローも、みんな」|"...You're a nice guy. You and Kotarou both."
+seen03001:2870|Sizuru|「だから、こうするっ！！」|"Which is why I have to do this!"
+seen03001:2872|Chihaya|「静流…！！」|"Sizuru...!"
+seen03001:2874|Sizuru|「……！！！」|"...!"
+seen03001:2875||静流の身体から、白い霧が発生する。|White mist comes out of Sizuru's body.
+seen03001:2877|Kotarou|「うああああああぁぁーーーっ！！」|"Uaaaaargh!"
+seen03001:2879|Sizuru|「！！」|"...!"
+seen03001:2880||静流は瑚太朗の剣に弾きとばされ、床に叩きつけられる。|Kotarou knocks her away with his sword and slams her to the floor.
+seen03001:2882|Sizuru|「…霧が、効かない…」|"The mist... didn't work..."
+seen03001:2884|Sakuya|「…っ！！」|"...!"
+seen03001:2885||咲夜は頭突きで瑚太朗を引き剥がす。|Sakuya fends off Kotarou with a headbutt and moves away.
+seen03001:2887|Sakuya|「…効くようには出来ませんか」|"...Can you do something to make it work?"
+seen03001:2889|Sizuru|「いまのコタローはなんなんだ…」|"What is Kotarou right now...?"
+seen03001:2891|Sizuru|「人なのか、魔物なのか…」|"Is he a human or a familiar...?"
+seen03001:2893|Sakuya|「その間でしょう」|"He is something in between."
+seen03001:2895|Sizuru|「…そんなのに効く薬の作り方は、私は知らない…」|"I don't know how to make drugs that affect creatures like him..."
+seen03001:2897|Sakuya|「…厄介な存在だ、今の瑚太朗君は…」|"He is very dangerous the way he is now..."
+seen03001:2899|Chihaya|「…こ、瑚太朗…」|"K-Kotarou..."
+seen03001:2900||足が動けば、止めにいけるのに…。|I can try to stop him if only I could move my legs...
+seen03001:2901||私はずりずりと、這って瑚太朗のところに向かうしかなかった。|I'm forced to drag my body across the floor towards him.
+seen03001:2903|Sakuya|「く…！！」|"Urgh...!"
+seen03001:2904||瑚太朗の剣が、咲夜の肩を貫く。|Kotarou's blade pierces Sakuya's shoulder.
+seen03001:2906|Sakuya|「しまった…！！」|"No...!"
+seen03001:2908|Chihaya|「咲夜…！！」|"Sakuya...!"
+seen03001:2910|Sakuya|「ちはやさん、近寄っては危険です」|"Stay away, Lady Chihaya."
+seen03001:2912|Chihaya|「でも…！！」|"But...!"
+seen03001:2914|Chihaya|「瑚太朗、止めなきゃ…！！」|"I have to stop Kotarou...!"
+seen03001:2916|Chihaya|「止めてください…！！」|"Please, stop this...!"
+seen03001:2918|Chihaya|「もういいじゃないですか…！！」|"You've done enough...!"
+seen03001:2920|Chihaya|「ガーディアンは追っ払ったんですから、もう止めてくださいッ！！」|"You've chased Guardian away. You can stop now!"
+seen03001:2922|Chihaya|「瑚太朗…！！」|"Kotarou...!"
+seen03001:2924|Kotarou|「………」|"......"
+seen03001:2926|Kotarou|「ちはや…」|"Chihaya..."
+seen03001:2928|Kotarou|「ちはやを…」|"Chihaya..."
+seen03001:2930|Chihaya|「瑚太朗…？」|"Kotarou...?"
+seen03001:2932|Kotarou|「守るんだ…！！！」|"Protect... Chihaya...!"
+seen03001:2933||瑚太朗が剣を振りかぶる。|Kotarou swings his sword again.
+seen03001:2935|Sakuya|「くッ！？」|"Ugh!"
+seen03001:2936||咲夜は刃を両手で受け止める。|Sakuya blocks the blade with both hands.
+seen03001:2938|Sakuya|「……！！」|"...!"
+seen03001:2939||咲夜の両手に血が滲む。|Blood seeps from his arms.
+seen03001:2940||…ダメだ。私の声も届かない。|No... He can't hear me.
+seen03001:2942|Kotarou|「！？」|"...?!"
+seen03001:2943||光線が、瑚太朗の剣を弾く。|A beam deflects Kotarou's weapon.
+seen03001:2945|Nishikujou|「………」|"......"
+seen03001:2947|Sakuya|「……ありがとう。助かります」|"...Thank you. I appreciate it."
+seen03001:2949|Nishikujou|「状況を判断して、これが最善の策だと思い至った。それだけだ」|"This is the best course of action given the circumstances. That's all."
+seen03001:2951|Sakuya|「…ですが…」|"Still..."
+seen03001:2953|Sakuya|「剣の威力は変わらないようですが、身体能力では私を上回る可能性があります…」|"His blades remain as strong as ever, and his body might surpass mine in power..."
+seen03001:2955|Sakuya|「私の今の身体は、そこまでの攻撃をそう何度も受け続けることは出来ません」|"I won't be able to defend against his attacks for long in my current state."
+seen03001:2957|Kotarou|「邪魔をするな…」|"Get out of my way..."
+seen03001:2958||相手を探すように、瑚太朗はゆっくりとこちらへ足を進める。|Kotarou approaches us like he's looking for someone to fight.
+seen03001:2959||もう、誰も止めることはできない…？|Can no one stop him...?
+seen03001:2961|Sakuya|「有体に言って…戦局は相当まずいです」|"To put it bluntly... the tide is not in our favor."
+seen03001:2963|Sizuru|「どうすればいいんだ…」|"What do we do...?"
+seen03001:2965|Chihaya|「咲夜…」|"Sakuya..."
+seen03001:2967|Chihaya|「私の力を、咲夜に返します」|"I'll return my power to you."
+seen03001:2969|Sakuya|「…何を」|"...What?"
+seen03001:2971|Chihaya|「出来るんでしょう？　私の力は、咲夜と契約したときから身に付きました」|"I can do that, right? I got my power when I made a contract with you."
+seen03001:2973|Chihaya|「この力があれば…」|"If you have that..."
+seen03001:2975|Sakuya|「………」|"......"
+seen03001:2977|Sakuya|「私の力は、元々膨大です」|"I've always had tremendous power to begin with."
+seen03001:2979|Sakuya|「その一部をちはやさんに預けていたから、これまでのような維持が可能だったんですよ」|"You've been able to maintain your health because I gave a fraction of my power to you."
+seen03001:2981|Sakuya|「それを返すということは…」|"For you to return that power to me..."
+seen03001:2983|Chihaya|「構いません」|"I don't care."
+seen03001:2985|Chihaya|「私の命なんか、多少削られても、構いません！！」|"I don't care if it cuts into my lifespan!"
+seen03001:2987|Chihaya|「瑚太朗を元に戻すんです…！！」|"We have to bring Kotarou back...!"
+seen03001:2989|Sakuya|「…しかし」|"But..."
+seen03001:2991|Chihaya|「咲夜っ！！」|"Sakuya!"
+seen03001:2993|Chihaya|「咲夜は、出来ないんですかっ！！」|"Are you telling me you can't do it?!"
+seen03001:2995|Sakuya|「………」|"......"
+seen03001:2997|Chihaya|「咲夜なら、出来るでしょう…！！」|"I know you can...!"
+seen03001:2999|Sakuya|「………」|"......"
+seen03001:3001|Sakuya|「はい。私なら、出来ます」|"Yes. You're right."
+seen03001:3003|Chihaya|「ええ、だから…任せます」|"Good... I leave him in your hands."
+seen03001:3004||咲夜が、私の手を取る。|Sakuya takes my hand.
+seen03001:3005||…同じように手を取った、契約の時を思い出した。|...It reminds me of the time we first formed our contract.
+seen03001:3006||あの時からずっと、私…。|Thinking about it now...
+seen03001:3007||咲夜を困らせてばかりの気がする…。|I've been nothing but trouble for him since then...
+seen03001:3009|Chihaya|「ごめんなさい、咲夜…」|"I'm sorry, Sakuya..."
+seen03001:3011|Chihaya|「これから、我侭言わない様にしますから…」|"I promise not to be selfish from now on..."
+seen03001:3013|Sakuya|「………」|"......"
+seen03001:3014||…体中の力が抜けていく。|...I feel power leaving me.
+seen03001:3015||強大な魔物を操るには、相応の精神力と、体力を消耗する。|Controlling a powerful familiar consumes both physical and mental strength.
+seen03001:3016||けど…私だって、元ガイアの魔物使いだ。|But... I used to be a summoner for Gaia.
+seen03001:3017||これくらい…。|I can still do this...
+seen03001:3019|Sakuya|「…手にした力は二つ…」|"...I've gained another power."
+seen03001:3021|Sakuya|「これで五分です、瑚太朗君」|"Five minutes, Kotarou."
+seen03001:3022||白い羽毛のように、羽衣のように、白い布の破片が舞う。|Pieces of white fabric dance around him like the feathers of angels.
+seen03001:3023||どこへいても私を守ってくれていた咲夜の力が、今、咲夜に戻った。|Sakuya's power, which has protected me for so long, has now returned to him.
+seen03001:3025|Sakuya|「瑚太朗君…」|"Kotarou..."
+seen03001:3027|Sakuya|「守るということは、時に力を振るう事…」|"Sometimes, power is necessary to protect..."
+seen03001:3029|Sakuya|「けれどそれは、本当に難しいことなんですよ…！！」|"But those situations are the most difficult to overcome...!"
+seen03001:3032||……。|Huh...?
+seen03001:3033||………。 / あれ…。|What am I doing?
+seen03001:3034||俺、何してんだろ。|Right. Chihaya...
+seen03001:3035||そうだ、ちはや…。|Chihaya's in danger...
+seen03001:3036||ちはや、今ピンチなんじゃん…。|I should be protecting her right now...
+seen03001:3037||ピンチのときは、駆けつけてやんなきゃな…。 / んで、カッコよく助けないと…。|And I gotta look cool while doing it...
+seen03001:3038||…あれ。|...Hang on.
+seen03001:3039||おかしくねえか。|Something weird's going on.
+seen03001:3040||俺、咲夜と戦ってる。|I'm fighting Sakuya.
+seen03001:3042|Voice|『力というものは、時にそういうもの』|"That's what power is like at times."
+seen03001:3044|Voice|『お前はこれまで、色々な者を見てきただろう』|"You've seen enough to know that by now."
+seen03001:3046||………。 / 俺、何で自分に説教されてるんだ。|Why am I getting lectured by myself?
+seen03001:3048|Voice|『なら』|"In that case."
+seen03001:3050|Midow|『俺が教えてやるよ…』|"Let me be the one to tell you..."
+seen03001:3051||ミドウ…！！|Midow...!
+seen03001:3053|Midow|『これがてめえの求めるものの末路だ…』|"This is the end of your little path..."
+seen03001:3055|Midow|『力でねじ伏せりゃ、どこかに歪（ひずみ）が生じる』|"Fill yourself with raw power, and something's gonna get twisted."
+seen03001:3057|Midow|『てめえはその歪を抱え続けて生きていけるのか…？』|"Can you keep on the straight path when your heart is crooked...?"
+seen03001:3059|Midow|『いや、その歪は結局、お前自身に返って来るんだよ…』|"No. That crookedness will come back and bite you..."
+seen03001:3061|Midow|『てめえにとっちゃ降りかかる火の粉だろうと、その火の粉を悲しむものは必ずいる…！！』|"You might survive all your conflicts, but each conflict will end in a tragedy...!"
+seen03001:3063||………。|Honestly...
+seen03001:3064||…だから、本当は…。 / 静流や、西九条さんとなんか、戦いたくなかったんだ。|I never wanted to fight Sizuru or Nishikujou.
+seen03001:3065||本当なら、お前とだって…。|If I could've helped it...
+seen03001:3066||仕方なく、戦ってたんだ。|I wouldn't have fought you, either.
+seen03001:3068|Midow|『ヒャハハハハッ！！　だから言っただろう！！　俺みてえになったほうが楽だってなぁ…！！』|"Hyahaha! That's what I've been saying! Just be like me! Make your life a thousand times easier...!"
+seen03001:3070|Midow|『てめえのそのちっぽけな望みは山ほどの屍を積み上げていく道なんだよぉぉぉッ！！』|"Your petty little hope is only going to end in a mountain of corpses!"
+seen03001:3071||でも、そうじゃない道だってあるはずだろ…！！|No! There's a way to prevent that...!
+seen03001:3073|Midow|『だったら俺にそれを見せてみろ…！！』|"Then show me...!"
+seen03001:3075|Midow|『もっとも、今のてめえの体たらくじゃあそんなもん叶いやしねえだろうがなぁああぁぁッ！！』|"Not that your pathetic body can even accomplish that!"
+seen03001:3076||うるせえっ…！！|Shut up...!
+seen03001:3077||…でも…。|But really...
+seen03001:3078||本当に俺、何をやってるんだろう…。|What am I doing...?
+seen03001:3081|Sizuru|「………」|"......"
+seen03001:3082||静流が咲夜の傷口に触れる。|Sizuru touches Sakuya's wound.
+seen03001:3084|Sakuya|「…これは」|"...Oh my."
+seen03001:3086|Sizuru|「魔物の傷なんて治したの、初めてだ…」|"This is the first time I've healed a familiar's wounds..."
+seen03001:3088|Sakuya|「なるほど、薬品…」|"The drugs..."
+seen03001:3090|Sakuya|「あなたの能力ですね」|"So this is your power."
+seen03001:3092|Sizuru|「………」|"......"
+seen03001:3093||頷く。|She nods.
+seen03001:3095|Sizuru|「薬は効くのに時間がかかる。即死は治せないし、治るまでに死んだら終わりだ。無敵には出来ない」|"The drugs take time to work, and they won't make you invincible. They can't bring you back from the dead, so it's over if you die."
+seen03001:3097|Sakuya|「ありがとう。でもこうなった以上、私は瑚太朗君には負けません」|"Thank you. I should be able to defeat Kotarou now, I think."
+seen03001:3099|Sakuya|「…気の遠くなるほど長い時間の、先輩ですから…」|"...I've been around far longer than he has, you see..."
+seen03001:3101|Sizuru|「なんだ、それは…」|"What's that supposed to mean?"
+seen03001:3103|Sakuya|「お気になさらず。…行きます」|"Don't worry about it... Here I go."
+seen03001:3105||…戦っている。|...We're fighting.
+seen03001:3106||俺と咲夜。|Me and Sakuya.
+seen03001:3107||千切れた白い布が花弁のように舞い、咲夜の身を包む。|Torn white fabric wraps around Sakuya like dancing petals.
+seen03001:3108||花弁は剣となり、盾となり、俺の攻撃を防ぎ、また弾く。|The petals shift into blades and shields to deflect my attacks.
+seen03001:3109||俺の剣は、それに対抗するように振り回され続けた。|In fact, the petals are now pushing me back.
+seen03001:3110||咲夜だって手を焼いてる。|Sakuya's hands are on fire.
+seen03001:3111||俺、強いじゃん。|I'm pretty strong right now.
+seen03001:3112||けど…。|But...
+seen03001:3113||…咲夜には、勝てなかった。|...I still can't beat Sakuya.
+seen03001:3114||羽毛のように、白が踊る。|White petals dance like angelic feathers.
+seen03001:3115||俺の光を包み込む。|Engulfing my light completely.
+seen03001:3116||俺は…。|I...
+seen03001:3118|Sakuya|「眼を、覚ませ…」|"Wake up..."
+seen03001:3120|Sakuya|「天王寺瑚太朗ーーーーーッ！！！」|"Tennouji Kotarou!"
+seen03001:3121||咲夜の拳に打ち据えられた。|I receive the full impact of Sakuya's fist.
+seen03001:3122||…あぁ。|Aah...
+seen03001:3123||理性がどうとか、そういうのじゃない。|This isn't what I wanted.
+seen03001:3124||俺は俺の意志で。|Just once.
+seen03001:3125||こいつに勝ちたかったんだなぁ…。 / だって、ちはやのこと…。|I wanted to beat him with my own will...
+seen03001:3126||本当なら、俺が守ってやりたかったんだもん…。|I just...
+seen03001:3127||^|...wanted to be the one to protect Chihaya...
+seen03001:3129|Kotarou|「………？」|"...?"
+seen03001:3130||俺が書き換えられていく。|I'm being overwritten.
+seen03001:3131||…俺の意志じゃない。|...Not by my own will.
+seen03001:3132||これは、咲夜の意思？|Is this Sakuya's will?
+seen03001:3133||雪崩れ込んで来る。|Snow is falling.
+seen03001:3135|Chihaya|「咲夜…」|"Sakuya..."
+seen03001:3137|Sakuya|「ちはやさん、どうされました？」|"What's the matter, Lady Chihaya?"
+seen03001:3139|Chihaya|「さくやー」|"Sakuya."
+seen03001:3141|Sakuya|「ちはやさん、あまり走ると転んでしまいますよ」|"Slow down, Lady Chihaya. You might trip."
+seen03001:3143|Chihaya|「咲夜…私、怖い夢を見ました…」|"Sakuya... I had a scary dream..."
+seen03001:3145|Sakuya|「大丈夫です。私がいます」|"It's all right. I'm with you."
+seen03001:3146||…咲夜の記憶。|...Sakuya's memories.
+seen03001:3147||どこまでも、ちはやを思う咲夜の記憶。|And they're all memories of Chihaya.
+seen03001:3149||………。 / 俺は、その深部を見る。|I look into their depths.
+seen03001:3151|Girl|『……咲夜』|"...Sakuya."
+seen03001:3153|Girl|『咲夜…』|"Sakuya..."
+seen03001:3155|Sakuya|「どうしました、ミナタさん」|"What is it, Lady Minata?"
+seen03001:3156||…誰だ、これ…。|Who... is this?
+seen03001:3157||何の記憶だ。|What memories are these?
+seen03001:3159|Sakuya|「うおおおおぉぉぉーーッ！！！」|"Uoooooh!"
+seen03001:3160||^|...Sakuya is fighting.
+seen03001:3161||…咲夜が戦っている。 / 魔物とだ。|Fighting familiars.
+seen03001:3163|Sakuya|「大丈夫ですか、ミナタさんッ！！」|"Lady Minata, are you all right?!"
+seen03001:3165|Minata|「咲夜…ごめんなさい…」|"I'm sorry, Sakuya..."
+seen03001:3167|Sakuya|「だからあれほど一人で出歩かないでと…」|"I told you not to leave by yourself..."
+seen03001:3169|Minata|「ごめんなさい。ごめんなさい」|"I'm sorry. I'm so sorry."
+seen03001:3170||咲夜はこの女の子を守っている。|Sakuya is protecting this girl.
+seen03001:3171||そして、魔物と戦っている。|And he's fighting familiars for her.
+seen03001:3172||…わかる。|...I get it.
+seen03001:3173||咲夜は、滅びを回避するために戦っている、能力者だ。|Sakuya was an ability user fighting to prevent the apocalypse.
+seen03001:3175|Sakuya|「…強化を…！！」|"Enhance...!"
+seen03001:3176||そう。|That's right.
+seen03001:3177||俺と同じように、身体を書き換えて戦う能力者。|He can rewrite his abilities like me.
+seen03001:3178||それが咲夜だ。|This is Sakuya.
+seen03001:3180|Sakuya|「…鍵が、見つかりました…」|"...I've found the Key..."
+seen03001:3182|Minata|「………」|"......"
+seen03001:3184|Minata|「能力者とはいえ、あなた一人でなんて…」|"I know you're an ability user, but for you to go alone..."
+seen03001:3186|Sakuya|「いいんです。わたしは必ず帰ってきます」|"I'll be fine. I'll return safely."
+seen03001:3188|Sakuya|「私は、誓いました。あなたのことを、いつまでも守り続けると」|"I've sworn to protect you, and it is an oath I will continue to fulfill."
+seen03001:3189||守るべき人がいた。|He had someone he wanted to protect.
+seen03001:3190||…そうだ。|...That's it.
+seen03001:3191||運命線が重なった。|The threads of fate are intertwining.
+seen03001:3192||俺の運命。咲夜の運命。|My fate, and Sakuya's.
+seen03001:3193||…いつかの時代に、俺と同じように誰かを守るために戦っていた男。|...A man like me, fighting to protect something he loves.
+seen03001:3194||その男の記憶。|These are the memories of such a man.
+seen03001:3195||その最後は…。|But in the end...
+seen03001:3197|Sakuya|「そんな…バカな…」|"No... It can't be..."
+seen03001:3198||滅びは止められなかった。|He couldn't stop the apocalypse.
+seen03001:3199||目の前で消滅していく都市。|The city is wiped out in front of his eyes.
+seen03001:3200||建造物。|Buildings.
+seen03001:3201||人々。|People.
+seen03001:3202||樹木だけがそこに残る。|The only thing left is the forest.
+seen03001:3203||そして…。|And then...
+seen03001:3205|Minata|「咲夜…」|"Sakuya..."
+seen03001:3207|Sakuya|「ミナタ！！」|"Lady Minata!"
+seen03001:3208||崩れていく己の体。|His body collapses.
+seen03001:3209||強化の限界は疾うに超えていた。|He has gone beyond the limits of enhancement.
+seen03001:3210||それでもなお、咲夜は…。|And now, Sakuya...
+seen03001:3212|Minata|「ありがとう…」|"Thank you..."
+seen03001:3214|Minata|「最後まで、あなたは…」|"You protected me..."
+seen03001:3216|Minata|「私を守ってくれて…」|"Until the very end..."
+seen03001:3217||一人の少女のために戦い続けていた。|He continued fighting for a single girl.
+seen03001:3219|Sakuya|「最後…！　こんなものが最後だと…！！」|"No...! This can't be the end...!"
+seen03001:3221|Sakuya|「私は…私は…」|"What was the point of all this...?"
+seen03001:3223|Sakuya|「何のために…」|"What have I been fighting for...?"
+seen03001:3225|Sakuya|「何一つ守れてなどいない…！！」|"I couldn't protect even a single person...!"
+seen03001:3226||激しい後悔の情。|A torrent of intense regret.
+seen03001:3227||崩れていく世界の中で、咲夜の存在は揺らぎとなって、その場に留まり続けていた。|Sakuya's existence fluctuates and gathers as the world around him falls apart.
+seen03001:3228||…もう、輪廻の中にすら留まることの出来ない身体に書き換わっていたのかもしれない。|...His body has been rewritten to the point that the wheel of reincarnation rejects him.
+seen03001:3229||咲夜は一本の樹木となっていた。|And so, he becomes a tree.
+seen03001:3230||^|Many years pass.
+seen03001:3231||気の遠くなるような時間が訪れる。|His consciousness has grown diluted over time.
+seen03001:3232||幾星霜。 / ただ自身を責め続けるだけの、無間地獄。|But he is conscious enough to blame himself; a self-induced hell.
+seen03001:3233||何故守れなかったのか、と。|Why couldn't he protect her?

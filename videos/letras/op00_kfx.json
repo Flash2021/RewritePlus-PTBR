@@ -1,0 +1,239 @@
+{
+ "original": "backup/omv_original/op00_kfx.omv",
+ "fades": "videos/letras/op00_kfx_fades.npy",
+ "fonte": "C:/Windows/Fonts/segoeuib.ttf",
+ "tamanho": 29,
+ "borda": 1.875,
+ "base": 95,
+ "centro": 638.5,
+ "linha_cor": 600,
+ "linha_mascara": 840,
+ "fps": "30",
+ "linhas": [
+  {
+   "pt": "Na noite rachada, refletidos no céu de incontáveis eras, somos uma ilusão",
+   "en": "We are but an illusion, reflected upon the fissured evening sky of millennia",
+   "jp": "ひび割れた夜に 幾星霜の空 映る僕たちは幻",
+   "preench": [
+    255,
+    255,
+    255
+   ],
+   "contorno": [
+    22,
+    21,
+    84
+   ]
+  },
+  {
+   "pt": "Se o desejo se realizar, que o meu eu verdadeiro, não o de ontem, esteja nesta terra",
+   "en": "Should all this come true, may the real me, not the one of yesterday, set foot on this land",
+   "jp": "もし叶うのなら 昨日とは違う 本当の僕をこの地に",
+   "preench": [
+    255,
+    255,
+    255
+   ],
+   "contorno": [
+    22,
+    21,
+    84
+   ]
+  },
+  {
+   "pt": "Tudo o que vivemos vai se apagando ao longe",
+   "en": "The fact that we lived fades into the distant horizon",
+   "jp": "僕ら生きてきたこと 彼方へ消えてく",
+   "preench": [
+    255,
+    255,
+    255
+   ],
+   "contorno": [
+    22,
+    21,
+    84
+   ]
+  },
+  {
+   "pt": "Sobre os trilhos enferrujados, você só fica ali, imóvel",
+   "en": "On these rusted rails, you do naught but stand still",
+   "jp": "錆び付いたレール 君はただ立ちつくす",
+   "preench": [
+    255,
+    255,
+    255
+   ],
+   "contorno": [
+    22,
+    21,
+    84
+   ]
+  },
+  {
+   "pt": "Se agora corre por estes braços um fogo cor de jade",
+   "en": "As long as these jade green flames flow through my arms",
+   "jp": "今この腕に流れる 碧い火があるなら",
+   "preench": [
+    255,
+    255,
+    255
+   ],
+   "contorno": [
+    88,
+    45,
+    21
+   ]
+  },
+  {
+   "pt": "Quando você olhar para trás, vou segurar a sua mão",
+   "en": "I will turn around and take your hand",
+   "jp": "振り返る君の手を引いて",
+   "preench": [
+    255,
+    255,
+    255
+   ],
+   "contorno": [
+    88,
+    45,
+    21
+   ]
+  },
+  {
+   "pt": "Juro a este astro de cinzas que nunca mais vou soltar",
+   "en": "And never let it go again, this I swear to these stars made of ash",
+   "jp": "もう二度と離さないと 灰の星へ誓うよ",
+   "preench": [
+    255,
+    255,
+    255
+   ],
+   "contorno": [
+    88,
+    45,
+    21
+   ]
+  },
+  {
+   "pt": "Vou reescrever este poema",
+   "en": "I will rewrite this song",
+   "jp": "書き換える この詩を",
+   "preench": [
+    255,
+    255,
+    255
+   ],
+   "contorno": [
+    88,
+    45,
+    21
+   ]
+  },
+  {
+   "pt": "Despedaçando o muro do lamento, coberta de areia avermelhada,",
+   "en": "Shattering the walls of grief, covering the scorched earth",
+   "jp": "嘆きの壁を砕き 赤茶けた砂覆う",
+   "preench": [
+    255,
+    255,
+    255
+   ],
+   "contorno": [
+    76,
+    94,
+    14
+   ]
+  },
+  {
+   "pt": "a terra com que um dia sonhei",
+   "en": "I will never run",
+   "jp": "いつか夢見た大地",
+   "preench": [
+    255,
+    255,
+    255
+   ],
+   "contorno": [
+    76,
+    94,
+    14
+   ]
+  },
+  {
+   "pt": "Não vou mais fugir para lá",
+   "en": "And hide in the lands that I once saw in my dreams",
+   "jp": "逃げない もう そこへ",
+   "preench": [
+    255,
+    255,
+    255
+   ],
+   "contorno": [
+    76,
+    94,
+    14
+   ]
+  },
+  {
+   "pt": "Se agora corre por estes braços um sangue vermelho",
+   "en": "As long as this red blood flows through my arms",
+   "jp": "今この腕に流れる 赤い血があるなら",
+   "preench": [
+    255,
+    255,
+    255
+   ],
+   "contorno": [
+    88,
+    45,
+    21
+   ]
+  },
+  {
+   "pt": "Quando você olhar para trás, vou segurar a sua mão",
+   "en": "I will turn around and take your hand",
+   "jp": "振り返る君の手を引いて",
+   "preench": [
+    255,
+    255,
+    255
+   ],
+   "contorno": [
+    88,
+    45,
+    21
+   ]
+  },
+  {
+   "pt": "Juro a um astro distante que nunca mais vou me afastar",
+   "en": "And never let it go again, this I swear to those distant stars",
+   "jp": "もう二度と離れないと 遠い星へ誓うよ",
+   "preench": [
+    255,
+    255,
+    255
+   ],
+   "contorno": [
+    88,
+    45,
+    21
+   ]
+  },
+  {
+   "pt": "Vou reescrever tudo isso",
+   "en": "I will rewrite it all",
+   "jp": "書き換える そのすべて",
+   "preench": [
+    255,
+    255,
+    255
+   ],
+   "contorno": [
+    88,
+    45,
+    21
+   ]
+  }
+ ]
+}

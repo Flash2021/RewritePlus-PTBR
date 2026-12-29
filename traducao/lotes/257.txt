@@ -1,0 +1,300 @@
+seen06000:595||そんな中、委員長が俺を呼び止める。|In the middle of all that, Class Rep calls out to me.
+seen06000:596||…呪われた少女の話にかかわるようになってから、吉野に小鳥まで俺に警告してくる。|Ever since I got myself involved with this cursed girl business, not only Yoshino, but even Kotori has warned me.
+seen06000:597||なら、まさか委員長まで俺に、これ以上かかわるなと警告してくるつもりだろうか…？|Don't tell me that Class Rep is gonna caution me not to get in any deeper, too...?
+seen06000:599|Kotarou|「まさか、委員長も……、これ以上、深入りするなって言い出すんじゃないだろうな？」|"Class Rep, you're not gonna tell me to quit meddling in all this too, are you?"
+seen06000:601|Lucia|「深入り？　何の話だ」|"Meddling? In what?"
+seen06000:603|Kotarou|「……ほ」|"...Huh."
+seen06000:604||委員長はきょとんとした表情を浮かべる。|Class Rep looks at me, puzzled.
+seen06000:605||そして折り畳んだ紙を取り出すと、俺に差し出した。|After which, she pulls out a folded piece of paper and hands it to me.
+seen06000:606||そう。……警告というのは、風の音がそう聞こえるとか、友人に注意しろと囁かれるとか、そんな曖昧なものじゃない。|Indeed, omens aren't just limited to the howling of the wind, or even friends cautioning me.
+seen06000:607||もっともっと、……はっきりと告げられるものなのだ……。|Sometimes they can be a lot more... direct.
+seen06000:610|Kotarou|「…な。……何だよ、…これ」|"Wh-What... What is this...?"
+seen06000:611||委員長に渡されたコピー紙を広げると、……そこには、女の子らしい小さな文字が書かれていた。|I unfold the sheet that Class Rep hands me. On it is some small, girly handwriting.
+seen06000:612||その文章の意味するところは…。|As for what this writing means...
+seen06000:613||そう、…これこそが、警告。|This... THIS is a warning.
+seen06000:615|Lucia|「何を驚く？　お前がコピーしたんだろうが」|"Why are you so surprised? Didn't you make a photocopy of this?"
+seen06000:617|Kotarou|「コピー？　俺はこんな変なの知らないぜ…！？」|"A copy? I dunno where the heck this thing came from...!"
+seen06000:619|Kotarou|「大体、この文字、どう見ても女だろうがっ。俺の字に見えるかよ…！」|"Besides, look at the handwriting. It's clearly a girl's! Does it even LOOK like mine?"
+seen06000:621|Lucia|「お前がコピーしたものだろうが。大方、ボタンを押し間違えたのだろう」|"But YOU'RE the one who photocopied it! You must have pressed the copy button twice."
+seen06000:623|Lucia|「お前は２枚コピーしたんだ。お前が印刷室を出て行った後に、これが印刷されてきたんだぞ」|"You ended up making two copies instead. This came out of the copier the moment you left the printing room."
+seen06000:624||２枚コピーなんて取るものか。俺は絶対、１枚しかコピーは取っていない。|Why would I even make two copies? I'm absolutely certain I only made one.
+seen06000:625||そして何より、委員長が手渡すそれは、吉野に借りた例の連絡網とはまったく異なる内容なのだ。|Besides, what's printed on the sheet of paper that Class Rep handed to me is completely different from the directory that I borrowed from Yoshino.
+seen06000:627|Kotarou|「ファ、ＦＡＸでも受信したんじゃねーの…？」|"M-Maybe it's a fax from someone?"
+seen06000:629|Lucia|「学校のコピー機にそんな機能はないぞ」|"The school's copier doesn't have any fax functionality."
+seen06000:631|Kotarou|「……よせよ。俺がこんな変なのコピーするかよ…」|"Come on now... I wouldn't photocopy something this weird."
+seen06000:633|Lucia|「お前のことだから、どうせ何かの悪戯に使うのだろうと思っていたぞ。…もっとも何の悪戯に使うのか、見当も付かんが」|"I thought that you would be up to no good, knowing you. What exactly you're up to, though, I cannot even imagine."
+seen06000:635|Kotarou|「ったく、何だよこれは……」|"I swear, what the heck is this...?"
+seen06000:637|Kotarou|「“私を起こさないで。さもなきゃ、あなたが、”」|"'Do not wake me up, otherwise you will...'"
+seen06000:639|Kotarou|「……あなたが何だよ、脅すなってんだ」|"What the hell, are you threatening me now?"
+seen06000:642|Lucia|「え？」|"Eh?"
+seen06000:643||――私を起こさないで。|―Do not wake me up.
+seen06000:644||“さもなきゃ、あなたが”、って。……何…………？|"Otherwise, you will―"... You will what?
+seen06000:646|Lucia|「ちょ、…ちょっと見せてみろッ、…いいから…！」|"H-Hey, let me see that...! Give it to me!"
+seen06000:648|Kotarou|「な、何だよおい、乱暴な…」|"Wh-Whoa, relax!"
+seen06000:650|Lucia|「………ッ、」|"...!"
+seen06000:652|Lucia|「……ば…か……な………」|"This... can't be..."
+seen06000:653||……一行しか書いてなかったはず……。|There should have only been one line written on it...
+seen06000:654||なのに、どうして、……いつの間に、……もう一行が……。|But how...? There's another line... When did this..?
+seen06000:657|Kotarou|「お、…おい、どうしたよ。…何か問題でもあるのかよ…」|"H-Hey, what's going on? Is there something wrong...?"
+seen06000:658||委員長は俺の手から乱暴に紙を引っ手繰ると、目を皿のようにして、ものすごい形相でコピー紙を睨みつけていた…。|After Class Rep yanks the letter right out of my hands, her eyes grow wider. She's practically glaring at the sheet.
+seen06000:659||何がおかしいってんだ……？　委員長は自分でそいつを持ってきたんだぜ…？|Is there something weird about it...? Didn't she hand it to me herself?
+seen06000:660||そしてすでに中身を見ているはず。なのに、………何がおかしいってんだよ、委員長……？|And she should have already read its contents. Seriously, Class Rep, what's going on here...?
+seen06000:662|Kotarou|「……おい、…委員長……？」|"Hey, Class Rep...?"
+seen06000:664|Lucia|「…………」|"......"
+seen06000:666|Kotarou|「…頼む。黙ってくれるな。…う、薄気味悪くて堪らねぇぜ…」|"I'm beggin' ya, could you say something? This is seriously creeping me out."
+seen06000:667||俺は、へらっと茶化すように苦笑いを浮かべる。|I try to play off my anxiety with an awkward smile.
+seen06000:668||しかし委員長がそれに応えて、表情を和らげてくれることはなかった…。|However, even after seeing my reaction, Class Rep doesn't lighten up her expression at all.
+seen06000:670|Lucia|「…すまん。……私の気のせいか、勘違いだろう」|"...Sorry. It must have been my imagination. Excuse me."
+seen06000:672|Kotarou|「どの辺りがどう勘違いだってんだ…？　笑わねぇから教えてくれねぇか…？」|"What exactly were you imagining...? Just tell me, if it wasn't a joke..."
+seen06000:674|Lucia|「気のせいだったと言っているッ！」|"I SAID I was just seeing things!"
+seen06000:676|Kotarou|「ん…………」|"Ngh..."
+seen06000:677||彼女はぴしゃりとそう言い放つ。|She flat out refuses to tell me.
+seen06000:678||そしてようやく肩を竦めて苦笑いするような仕草を見せてくれた。|Finally, she shrugs and flashes a faint smile.
+seen06000:679||しかしその表情に、納得したようなものはない。|Her expression isn't one of relief, though.
+seen06000:680||……未だに釈然としない何かを、無理やり飲み込もうとしなければ浮かべられない。そんな表情だった。|She's clearly forcing herself to accept something, even if she isn't comfortable with it. That's what her expression is telling me, anyway.
+seen06000:682|Kotarou|「は、ははは…。多分よ。こいつを俺がコピーしたように感じたのも、気のせいなんじゃねぇのか？」|"Ha... Haha... Maybe it was just your imagination that this was something I photocopied, too?"
+seen06000:684|Lucia|「そうなのか…？」|"Really...?"
+seen06000:686|Kotarou|「…あぁ。俺がコピーしたのは、こんなのじゃない。もっと別のものだ」|"Yeah. This isn't what I made a copy of. It's something else."
+seen06000:688|Kotarou|「ほら、たまにコンビニのコピー機でもあるだろ？　前の人がコピーしたのが、受け皿に残ってることって」|"Like, maybe someone left it in the tray. It happens with convenience store copiers too, right?"
+seen06000:690|Kotarou|「きっとこいつはそれだよ。委員長は、それがまるで、俺がコピーして忘れていったように思っちまったんだろう」|"I bet this is a photocopy that someone left behind. You probably thought I accidentally made two copies and left one."
+seen06000:692|Kotarou|「そう考えりゃ、辻褄が合うだろ？　な？」|"If you think about it that way, everything lines up, right?"
+seen06000:694|Lucia|「…………」|"......"
+seen06000:696||天王寺瑚太朗は、そう捲くし立てる。|Tennouji Kotarou continues to reason his way out of this.
+seen06000:697||……しかしそれで、何の辻褄が合うというのか。|But... how does that make any sense?
+seen06000:698||私は、コピー機から出力されてくるところを、まさに目撃しているんだぞ…！？|I saw everything from the moment he operated the copier! With my very own eyes!
+seen06000:699||天王寺瑚太朗がコピー機をいじり、その直後に出てきたんだぞ！？|This sheet came out only after he set it up!
+seen06000:700||天王寺の操作によって印刷された以外に、絶対に考えられないじゃないかッ…！？！？|There can be no other way for this to have been photocopied until Tennouji himself operated the machine!
+seen06000:701||…あぁ、そうじゃなくてそうじゃなくて、そんなことはどうでもいいことなんだ…。私はもっともっと理解できないことから目を逸らそうとしているだけだ…。|Wait, that's not the issue here. Who cares who made a copy of this? This is only distracting me from what I actually cannot comprehend.
+seen06000:702||どうして……、いつの間に一行増えているんだ…！？！？|Just how... How did another line of text appear on the page?!
+seen06000:705|Lucia|「…………」|"......"
+seen06000:707|Kotarou|「も、もうよせよ。委員長が何を疑問に思ってるか知らねぇが。…それに対する極めて合理的な回答を、もう委員長は答えてるぜ？」|"Q-Quit it. I dunno what else is on your mind, but I'm pretty sure I already said you answered your own question."
+seen06000:709|Lucia|「……気のせいだと、言うのか」|"That... it was just my imagination?"
+seen06000:711|Kotarou|「そうさ…。どうして、コピーした覚えのないもんが出てくるんだよ。あり得ねぇだろ」|"Yeah. How could something I never even photocopied come out of the copier? It doesn't make sense."
+seen06000:713|Lucia|「…そう、……だな」|"You're... You're right."
+seen06000:715|Kotarou|「そうさ、そうそうっ。決まってんじゃないか、こんなの。気のせいって、」|"Yeah... Yeah! Totally your imagination! What else could it be?"
+seen06000:716||――ガラスが割れたら、気をつけろ。|―"You better watch out if glass breaks."
+seen06000:717||俺たちのすぐ近くにある、窓ガラス。|There's a glass window right beside us.
+seen06000:718||そのガラスが一枚、一文字に亀裂を走らせていた。|A crack runs right through the pane of glass.
+seen06000:719||そう、一文字にだ。……ボールが当たって、蜘蛛の巣状に割れたのとは違う。|A single, straight line―completely unlike how glass shatters into a web of cracks after a ball crashes into it.
+seen06000:722|Lucia|「何だ…！？　誰か石でも投げたのか！？　けしからんッ」|"What the―?! Did someone throw a rock?! Outrageous!"
+seen06000:723||委員長がそう思うのはとても自然だ。|It's only natural for Class Rep to assume that.
+seen06000:724||…ガラスなんて、勝手に割れるものじゃない。誰かが表から何かを投げてぶつけたと考えるのが自然だ。|Glass doesn't just shatter on its own. Anyone's first thought would be that someone outside threw something against it.
+seen06000:725||しかし、ガラスにひびを入れるほどの物がぶつかったなら、気付かないわけがない。|Of course, there's no way that you wouldn't notice if something hit the glass hard enough to crack it.
+seen06000:726||しかし、俺たちはそんな物には気付いていない……。|And indeed, neither of us noticed anything hitting the glass.
+seen06000:728|Lucia|「くそ、誰もいないぞ…。逃げ足の速いヤツめっ」|"Damn, there's no one outside. They sure can run fast."
+seen06000:729||ガラスを開けて眼下を探すが、校舎裏に人の気配はなかった。|She opens the window and checks, but there isn't anyone outside the building.
+seen06000:730||委員長は、悪戯の犯人が、石を投げてすぐに逃げ去ったものだと信じているようだった。|Looks like Class Rep believes that it was someone who threw a rock at the window and ran off somewhere.
+seen06000:731||……信じている？|..."Believes"?
+seen06000:732||…じゃあ俺は、何だと信じてるってんだ……。|Then, what do I "believe"...?
+seen06000:733||テレビを観てみたり、メシを作ってみたり、食ってみたり。|I switch on the TV, cook up some grub, and chow down.
+seen06000:734||…そんな、当たり前な日常に身を浸すことで、俺はようやく落ち着きを取り戻す。|After immersing myself in my daily routine, I finally manage to calm myself down.
+seen06000:736|Kotarou|「…………。…情けねぇぜ」|"...Damn, I'm pathetic."
+seen06000:737||俺も結構、ビビリなんだな…。|Guess I scare pretty easily, too...
+seen06000:738||おかしなコピーもガラスのひびも。|There's that weird photocopy, and the glass cracking.
+seen06000:739||個別に起きていたなら、偶然さ、下らないと笑い捨てるところだ。|If it was just one or the other happening, I would've laughed it off as mere coincidence.
+seen06000:740||しかし、連続して畳み掛けてくると、…まさかこれが呪いってヤツなのか…？　と信じかけてしまう…。|But for both of them to happen one after the other...? I can't help but wonder if it really IS the curse.
+seen06000:742|Kotarou|「やっぱり、吉野の野郎に脅され過ぎたせいだな」|"Must be because Yoshino kept scaring the crap outta me."
+seen06000:744|Kotarou|「……あいつが、らしくもなくビビった素振りなんか見せやがるもんだから」|"When he talked about it, he kept acting all scared... How often does that even happen?"
+seen06000:746|Yoshino|『あれを呪いだと思ったヤツは助かった。そうだと思わなかった男は一歩間違ったら死んでただろうぜ』|"One guy who took it seriously made it out okay. Another guy who didn't was one step away from dying."
+seen06000:747||そうだと思わなかった男は、…どうなったってんだ。|What happened to the guy who DIDN'T think it was a curse?
+seen06000:748||心の中で、様々な二つの自分が、せめぎ合う。|The two sides in my mind are duking it out.
+seen06000:749||薄気味悪いと怯える自分と、それに負けそうな自分を苦笑いしながらも励ます自分と。|One side finds it creepy and frightening. Another side is laughing, telling the other to relax and cheer up.
+seen06000:750||それでもなお好奇心が尽きない自分と、何か取り返しの付かないことに足を踏み入れつつあることを警告する自分と…。|One side has a curiosity that cannot be sated, while another side cautions the other to be careful before we get in too deep to pull out.
+seen06000:752|Kotarou|「いや、ここでビビるわけには行かねぇな…」|"Damn, I can't just chicken out after coming this far..."
+seen06000:753||ここで俺が、やっぱり薄気味悪いから手を引くと言えば、吉野や、その呪いに今も怯えている人たちは、ますますにその呪いを確信し怯えることになるだろう。|If I step away and say it's getting way too creepy, that'll only reinforce the idea for Yoshino and whoever else believes in the curse that it's real.
+seen06000:754||それはつまり、彼らに迷惑を掛けただけということになる。|In other words, I'll have done nothing but cause them all trouble.
+seen06000:755||俺はもう、「呪われた少女」の話に首を突っ込んでしまった時点で、最後までやり遂げざるを得ないのだ。|The moment I decided to stick my nose into this "cursed girl" business, I took on the duty to see it all the way through.
+seen06000:756||そして、それを承知で吉野を説き伏せ、連絡網を借りたんじゃないか。|Isn't that why I convinced Yoshino to lend me his directory?
+seen06000:757||市立第七小学校、４年１組の連絡網。|7th Elementary, class 4-1.
+seen06000:758||それは畳んだまま、まだ制服のポケットに入っている。|The directory is still folded up in my uniform pocket.
+seen06000:759||それを、……恐る恐る取り出す。|Gingerly, I take it out.
+seen06000:761|Lucia|『何を驚く？　お前がコピーしたんだろうが』|"Why are you so surprised? Didn't you make a photocopy of this?"
+seen06000:762||委員長はそう言って、不気味なメッセージの書かれた紙を手渡した…。|That's what Class Rep told me when she handed me the piece of paper with the creepy message.
+seen06000:763||私を起こさないで。|Do not wake me up.
+seen06000:764||さもなきゃ、あなたが、|Otherwise you will...
+seen06000:766|Kotarou|「……何だってんだよ。その続きが肝心なんだろうが。おかしなところで区切らないで、男らしく最後まで言いやがれってんだ」|"What the hell was that? I need to know the rest of that sentence! Don't just half-ass the thing, be a man and tell me straight!"
+seen06000:767||手の中には、畳まれたままの連絡網のコピーが。|In my hands sits the folded-up photocopy of the directory.
+seen06000:768||……なぜか、……それを広げたくない。|But... I don't want to open it.
+seen06000:769||吉野に借りた連絡網をコピーしたら、…それを追うように出てきたのは、あのメッセージ。|I photocopied Yoshino's directory, and that message came out right after.
+seen06000:770||むしろ、……委員長が持ってきたコピーの方が、“正しい”んじゃないだろうか…？|Maybe the sheet that Class Rep photocopied wasn't the right one...?
+seen06000:771||俺は連絡網を綺麗にコピーし、こうして持ち帰ったつもりでいるが…。……本当にコピーされて出力されたのは、…………。|I made a clean copy of the directory and brought it back home with me, but... what actually got printed on it...?
+seen06000:772||この、四つ折にした「連絡網」を広げて、……もしもそこに、……あのメッセージが書かれていたら。|I just have to open this sheet of paper folded into 
+seen06000:773|||four―the directory. But what if that message was printed on it instead...?
+seen06000:775|Kotarou|「…いいや、…そんなことがあるわけねぇ」|"Oh forget it, as if that'd actually happen."
+seen06000:777|Kotarou|「俺は鮮明にコピーできたのをちゃんとこの目で確認している。それが…、まやかしだったなんて、あり得るわけがねぇ」 / あり得るわけがないんなら。|"I made sure that the photocopy came out right. There's no way I was seeing things. It's not possible."
+seen06000:778||……もしも、この紙を開いて、|It CAN'T be possible.
+seen06000:779||……出　|But what if...
+seen06000:780||て　|it 
+seen06000:781||き　|actually 
+seen06000:782||ち　|does 
+seen06000:783||ゃ　|show 
+seen06000:784||っ　|up 
+seen06000:785||た　|on 
+seen06000:786||ら…？|it...?
+seen06000:788|Kotarou|「んなことあるわけねぇぜ。…あるわけがないッ、うおりゃ！」|"Like hell it will... No way! C'mon, let's go!"
+seen06000:789||自分を鼓舞するように吼えながら。……じゃあ、鼓舞しなかったら開く勇気もなかった？|I give a little battle cry to hype myself up. But... if I didn't, does that mean I wouldn't have the courage to open it?
+seen06000:790||そんなことを考えるより早く、紙が広げられ、その内容が蛍光灯に晒される…。|Before I finish pondering the thought, I just flip the paper open, revealing its contents to the light.
+seen06000:791||…良かった。安堵する。|Oh thank god, what a relief.
+seen06000:792||そこにコピーされているのは、紛れもなく、何の変哲もない連絡網だった。|On the sheet of paper is an honest-to-goodness copy of Yoshino's directory, no funny business.
+seen06000:793||念のため、じろじろと細部を確認し、裏返してみたり、蛍光灯に透かして見たりもしたが、何の異常もなかった。|Just to be sure, I check various parts in detail, the backside, and even shine a light through the paper, but there's nothing weird about it.
+seen06000:794||情けないもんだ。…何の異常もないことがわかったからこそ、何度も確認してそれを噛み締めようとする。|I delight in examining the copy, now that I know there's nothing wrong with it... Seriously, Kotarou?
+seen06000:795||この確認行為に、異常を見つけようなんて目的はない。|There's no reason for me to keep checking the sheet of paper over and over.
+seen06000:796||…異常がないことが確認できたからこそ、何度も繰り返しているだけなのだ。|I'm just going through the motions, and then repeating them obsessively.
+seen06000:797||それに気付き、俺は自分に苦笑いしながら、ようやくそれをやめる。|Once I realize that, I chuckle at myself and stop.
+seen06000:798||市立第七小学校、４年１組。学級連絡網。|This is the class directory of 7th Elementary's class 4-1.
+seen06000:799||クラスの人数は２０人ちょっと。男女は半々。|It's a class of twenty-something, about 50-50 guys to girls.
+seen06000:800||五十音順が出席番号らしく、吉野はかなり後の方の配置となっていた。|The seats are determined by Japanese phonetic order, so Yoshino's pretty far back in the seating arrangement.
+seen06000:802|Kotarou|「普通に考えて、岸田隆吾は男子なんだから、縁があった人間も男子だった可能性が高いだろうな」|"Let's think here: Kishida Ryuuga was a guy. There's a good chance that anyone else he'd be friendly with is also a guy."
+seen06000:803||連絡網の中から、男子をピックアップして、上から順番に聞いていくのがいいだろう。|I take note of the guys listed on the directory. I guess I can just ask them one by one.
+seen06000:804||しかし、７年も前の小学校時代のことを突然、電話で聞かれたら困惑するだろうな。それも、知らない男から急に電話があったりしたら。|It'd be really weird if someone called you out of nowhere asking about what happened seven years ago in elementary school. Even worse if it's some random dude on the other side of the line.
+seen06000:805||吉野のように、口が重いヤツも少なくないかもしれないな…。|And there might be a bunch of tight-lipped guys like Yoshino, too.
+seen06000:807|Kotarou|「さて、どういう風に切り出すかな。７年前に死んだある生徒のことで、お尋ねしたいことがあります、…かな」|"All right, how do I broach the topic? 'Excuse me, but seven years ago, I believe you had a classmate who died; I'd like to ask a few questions, if that's all right?' Does that work?"
+seen06000:808||何でも結構です。話してくださいませんか？　……何だか、探偵にでもなった気分だ。|"Could you tell me about him? Anything at all?"... Now I feel like some kinda detective.
+seen06000:809||ビビってても始まらない。オカルト研究会の人間が、怯えを見せるわけには行かないのだ。|Being afraid isn't going to accomplish anything. As a member of the Occult Research Society, I can't let them see me cowering.
+seen06000:810||真実を暴き、呪いなど存在しないことを証明する。|I'm going to get to the bottom of this and prove this curse doesn't exist.
+seen06000:811||そして、吉野たち４年１組の、未だに呪いの影に怯えている連中を解放するんだ。|That should free Yoshino and the rest of 4-1 from their fear of the curse.
+seen06000:812||…とにかく、電話してみよう。じゃなきゃ、始まらない。|Anyway, musing here isn't doing anything. Let's get to calling.
+seen06000:814|Kotarou|「しかしこのネタ、かなり大物の手応えだよな。現時点でも、記事としては上々だ。このまま行けば、かなりセンセーショナルな記事になるだろうな」|"This clue, though... This has some real substance to it. This is the stuff of a top-class article. If I manage to go all the way, this will be absolutely sensational."
+seen06000:815||携帯はどこだっけ。まだ制服のポケットの中だ。|Where's my phone again? Still in my uniform pocket?
+seen06000:816||ストラップをじゃらじゃら言わせながら、それを取り出す。|The strap clinks against the other stuff in my pocket as I pull it out.
+seen06000:818|Kotarou|「…………。……あれ」|"Wha...?"
+seen06000:819||液晶が真っ暗だ。携帯の電源を切った覚えはないんだが。|The screen is pitch black. I don't remember turning it off, though.
+seen06000:820||電源ボタンを長押しするが、再表示されない。|I hold the power button, but it doesn't turn back on.
+seen06000:822|Kotarou|「あれ、おかしいな。……充電池、そんなに歳食ってたっけ？」|"Huh, that's weird... The battery isn't that old yet, is it?"
+seen06000:823||充電器に差してみるが、充電中を示すランプも点かない。|I plug it into the charger, but the charging LED doesn't even flicker on.
+seen06000:824||裏蓋を開けて、充電池を再セットしてみるが、やっぱりダメだ。|I open the back cover and try fiddling with the battery, but that doesn't work, either.
+seen06000:825||……壊れるようなことをした覚えはないんだが…。|Weird. I don't remember doing anything that'd cause it to break...
+seen06000:827|Kotarou|「やってやろうってタイミングでこれかよ。何だかテンション下がるな…」|"This happens the moment I decide to take action? Way to ruin the mood..."
+seen06000:828||携帯はウンともスンとも言わない。壊れていた。|Absolutely no response from my phone. It's dead.
+seen06000:829||家電話はないから、これでは連絡の取り様もない。|I don't have a landline, so without this, I've got no way to call people.
+seen06000:830||この時間では、もう携帯ショップも閉まっているだろう。|And I doubt any electronics stores are open at this time of night.
+seen06000:831||明日、帰りにでも寄って、新しい機種にチェンジしよう…。|Guess I'll have to pass by one on the way home tomorrow to pick up a new one.
+seen06000:832||新モデルはアプリもサクサクらしいからな。買い換えのいいタイミングだと割り切ることにするか…。|Phones and apps nowadays are all really nice and snappy. It's as good a time as any to get a new phone, I suppose.
+seen06000:833||しかし、……何だか釈然としない。|This is so weird, though.
+seen06000:834||連絡網を借り、いよいよ呪われた少女の謎に迫るという矢先に、この携帯の故障。|After borrowing the class directory, I'm finally on the cusp of making progress investigating the cursed girl... and then THIS happens?
+seen06000:835||やはりこれは……、“何か”からの警告、…なのだろうか。|Could this be another warning from... a certain something?
+seen06000:837|Kotarou|「偶然さ…。とにかく明日、携帯を換えてからもう一度挑戦してみよう。…それでも壊れたら…、」|"Must be a coincidence... I'll get a new phone tomorrow and get right back to it. But if the phone breaks again..."
+seen06000:838||…その時、考えりゃいいさ。|...I'll just think about it when that happens.
+seen06000:839||不幸な偶然がほんのいくつか重なっただけで、みんな呪いになった日には、この世は怪談で溢れかえっちまうんだから…。|If just having a few unlucky coincidences was enough to call yourself cursed, then the whole world would already be full of ghost stories...
+seen06000:841||ジャリ、…ジャリリ。|Screech, screech...
+seen06000:842||その晩。吉野の家では、耳障りな、お世辞にもいいとは言えない音が、鳴り響いていた。|That night at Yoshino's house, there is a ringing sound... It's painful and grating, to put it lightly.
+seen06000:843||ジャリ、ジャリ…。|Screech, screech...
+seen06000:844||ガラスの破片が擦れ合う音。|It's the sound of glass shards, rubbing against each other.
+seen06000:845||吉野は真っ暗な廊下でしゃがみ込んで、ひとり何かをしている…。|In a dark corridor, Yoshino crouches. He's up to something.
+seen06000:846||ジャリジャリ、…ジャリリ。|Screech, screech, screech...
+seen06000:848|Yoshino|「………へっ」|"Heh."
+seen06000:849||吉野は薄く笑う。|He chuckles to himself.
+seen06000:850||その廊下を照らすのは、傍らに置かれた大きな懐中電灯だけ。|The only thing that illuminates the entire corridor is a large flashlight placed beside him.
+seen06000:851||なぜこんな深夜に、電気もつけずに懐中電灯だけで廊下を照らすのか…。|As for why he uses a flashlight instead of turning the lights on in the middle of the night, well...
+seen06000:852||その一条の明かりは眩しく、むしろ周りの闇をより暗く引き立たせた。|The lone ray of light from his flashlight only serves to make the darkness around him seem darker still.
+seen06000:853||床には、煌く白い反射がいっぱいに散らばる。吉野はそれを新聞紙の上に集めているのだ。|Sparkling, prismatic beams of light scatter all around the floor. He gathers the fragments onto a newspaper.
+seen06000:854||一見したらそれは多分、……何かを割ってしまって、その破片を集めているように見えた。|At a glance, it looks as if he'd broken something and is now cleaning up the broken shards.
+seen06000:855||廊下に明かりが点かないなら、せめて他の部屋の明かりを点ければ、少しは明るくなるだろうに。吉野はそれをしない。|If the corridor's lights won't turn on, he could at least turn the lights on in any of the adjacent rooms to brighten the corridor even a little bit more. But Yoshino doesn't do that.
+seen06000:856||できない。|He can't.
+seen06000:857||その暗闇に、電話の音が鳴り響く。|A ringtone echoes in the utter darkness.
+seen06000:858||真っ暗な廊下に小さく赤く灯るそれは、着信を示す電話機の赤ランプだろう。|The small, red flickering in the dark hallway is the phone's LED, flashing to indicate a call.
+seen06000:859||しかし、暗闇に一点だけ灯るその赤い光りは、まるでさらなる暗闇に彼を誘う、深海の肉食生物の疑似餌のようにさえ見えた…。|However, the blinking red light only serves to accentuate the darkness around him. He almost looks like bait ready to be swallowed up by a deep-sea creature.
+seen06000:860||吉野はなり続ける電話機の赤いランプをじっと見る。|Yoshino stares at the bleeping, blinking red LED on his phone.
+seen06000:861||そして立ち上がり、自らの顔を側面からだけ照らす懐中電灯の明かりの中で、不敵に笑い、電話機に向けて言った。|He stands up, only his side profile lit by the flashlight's beam, and chuckles as he speaks into the phone.
+seen06000:863|Yoshino|「久しぶりだな。……４年ぶりか？」|"It's been a long time... Four years?"
+seen06000:866|Yoshino|「よう、クソッタレ。昨夜はどうした。４年１組の連中に電話はしたのか？」|"Yo, you little shit. What happened last night? Did you call the rest of class 4-1?"
+seen06000:868|Kotarou|「はっ、それがツイてねぇ話さ。携帯がぶっ壊れちまってよ。帰りに携帯ショップに寄って、新機種に換えるつもりだよ」|"Heh, about that. Terrible luck, really... My phone kicked the bucket. I'm gonna pass by a store tomorrow to get a new one."
+seen06000:870|Yoshino|「……そうか」|"That so?"
+seen06000:872|Kotarou|「おっと、勘違いすんなよ？　こんなのは呪いでも何でもねぇぜ？」|"Oh, don't get me wrong here. This isn't 'cause of some curse, all right?"
+seen06000:874|Kotarou|「最近の携帯は新機種に買い換えさせようと、わざと壊れやすく作ってるって噂だからな。そーゆうことだろうぜ」|"I heard companies these days make phones liable to break easier so you're forced to buy new ones ― it's probably that."
+seen06000:876|Yoshino|「何もないなら、良かったぜ。せいぜい大火傷するまで調査を続けてみろ」|"If it wasn't anything, that's fine. You keep going then... until you get burned, anyway."
+seen06000:878|Kotarou|「抜かせ、このビビリが」|"Oh screw you, you wuss."
+seen06000:880|Yoshino|「へっ。いつ尻尾を巻いて逃げ出すか、楽しみにしてるぜ」|"Heh. I can't wait to see the moment you turn tail and cry."
+seen06000:882|Kotarou|「お前が未だにビビってるこの呪い、俺が必ず暴いてやるからな。安心して待ってやがれ」|"Just you relax. I'm gonna get to the bottom of this so-called curse that's got you pissing your pants."
+seen06000:884|Yoshino|「そりゃあ、頼もしい限りだぜ」|"Hey man, I'm all for it."
+seen06000:885||…昨日の、不気味なメッセージや、特にガラスの件は伏せておく。|I keep yesterday's events to myself: the creepy message, and especially the glass cracking.
+seen06000:886||例の廊下の窓ガラスは、ガムテープでみっともなく仮補修がしてあった。|The window itself was shoddily taped together with some packaging tape.
+seen06000:887||滅多にはないが、生徒の悪戯でガラスが割れることはある。|It's rare, but there are some students who break windows as a prank.
+seen06000:888||吉野はそのくらいに思ったようで、とりあえずあれを、呪いだとは思わないでくれたようだった。|Yoshino seems to have assumed that's what happened. For the time being, he doesn't think it's because of the curse.
+seen06000:890|Kotarou|「三日、何事もなかったら全部話すって約束。これで後は二日だな」|"We promised that you'd tell me everything after three days. That means there's two days left."
+seen06000:892|Yoshino|「……そうだな」|"...Yeah."
+seen06000:894|Kotarou|「守れよ、約束。そして俺も調べるのを止めないし、へこたれないからな」|"You better keep your end of the deal. I won't stop looking into it either; no slacking off."
+seen06000:896|Lucia|「ははぁ…。なるほど、読めたぞ。そういうわけか、あのコピーは」|"Aha... I see. I see now! So that's what the photocopy was about."
+seen06000:897||突然、後ろから委員長が話し掛けてきた。|All of a sudden, Class Rep chimes in from behind us.
+seen06000:898||腕を組み、ようやく納得したとでも言うような、呆れた表情を浮かべている。|She crosses her arms and speaks as if she's grasped the situation, but she looks exasperated.
+seen06000:900|Kotarou|「読めたぞって、何の話だよ」|"You see? What do you 'see'?"
+seen06000:902|Lucia|「昨日の、あの妙なコピー。吉野を怖がらすための悪戯だな？」|"That strange photocopy you made yesterday. It was all a prank to scare Yoshino, wasn't it?"
+seen06000:904|Yoshino|「妙なコピー？　何の話だ？」|"Strange photocopy? What're you talking about?"
+seen06000:906|Kotarou|「いやいやっ、妙なコピーなんて全然！　実に鮮明にコピーできたぜ…！　委員長、ちょっとちょっとこっちへこっちへっ」|"Strange photocopy? No, no, not at all! It was perfectly fine, nothing wrong with it...! Class Rep, c'mere a minute, could you?"
+seen06000:907||メッセージの件は吉野の耳に入れない方がいい。|It's best Yoshino doesn't hear anything about that creepy message.
+seen06000:908||今だってかなり非協力的なのに、あの不気味な一件を知ってしまったら、今度こそ吉野は口を閉ざしてしまうに違いない。|He's already being belligerent as he is. If he finds out about the message, that would seal his lips tight for good.
+seen06000:909||委員長を廊下に引っ張り出す。|I drag Class Rep into the hallway.
+seen06000:911|Lucia|「担がんぞ。吉野を怖がらす為の悪戯の片棒なんぞっ」|"How dare you! I refuse to be your accomplice in terrorizing Yoshino!"
+seen06000:913|Kotarou|「違う違う、そうじゃない…！　あー、説明するから黙って聞いてくれ…」|"Nonono, you got it all wrong! Argh... Look, I'll explain, so just listen to me..."
+seen06000:914||あらぬ誤解を招いても仕方ない…。|It's inevitable that this would lead to a misunderstanding.
+seen06000:915||でも、委員長に話すことで、彼女まで呪いとやらに巻き込まれてしまいはしないだろうか…。|If I tell Class Rep about it, wouldn't that get her wrapped up in the curse, too?
+seen06000:916||しかし、説明しなかったら、彼女は昨日のことが全て、吉野を怖がらせるための悪戯だと思い込んでしまう。|But... if I DON'T explain it to her, she might think that everything that happened yesterday was all part of a prank to scare Yoshino.
+seen06000:917||そうなればきっと、それを吉野に告げるだろう。…しかし、吉野は悪戯だとは思わないに違いない。|She'd probably spill the beans to Yoshino, too. Except... Yoshino wouldn't think it was a prank at all.
+seen06000:918||……まぁ、天下の堅物委員長だからな。呪いなんてあやふやなものと、もっとも対極にいる存在かもしれない。|Well, this is Class Rep, the most hard-headed person on earth. You couldn't find anything more unlike her than something as vague as a "curse".
+seen06000:919||馬鹿にされるのを覚悟の上で、正直に話してみるか…。|I decide to tell her everything, fully ready to be ridiculed.
+seen06000:921|Lucia|「…………」|"......"
+seen06000:923|Kotarou|「それがオカ研に投函されてた手紙だ」|"That's the letter someone sent to the ORS."
+seen06000:925|Lucia|「…よくある安っぽい、定番の都市伝説にしか見えんな」|"This seems like your standard, run-of-the-mill urban legend."
+seen06000:927|Kotarou|「俺も最初はそう思ったさ。関係者についても具体的に書いてあったんで、裏は簡単に取れそうだった」|"I thought so, too. There's actual names and places in there, so I thought it'd be pretty easy to bust open."
+seen06000:929|Lucia|「見つかったのか。関係者は」|"Did you find who the letter mentions?"
+seen06000:931|Kotarou|「吉野が当時、そのクラスに居たことがわかった。だが、さっきも言った通り、この話をかなりビビってて、ほとんど何も話してくれないんだ」|"I found out that Yoshino was in that exact class. Just like I said earlier, he's pretty scared about it and will barely tell me anything."
+seen06000:933|Lucia|「……ふぅむ…」|"Mhmm..."
+seen06000:935|Kotarou|「例のコピーの件。…あんなのが吉野の耳に入ったら、マズイってこと、理解してくれるだろ…？」|"About that weird photocopy... It'll be a problem if Yoshino hears about it. You understand, right?"
+seen06000:937|Lucia|「じゃあ、あのコピーは一体、何だというんだ。お前の仕業じゃないのか」|"So then, what IS that photocopy? It wasn't your doing?"
+seen06000:939|Kotarou|「違うって！　あれは断じて俺じゃねぇ！　昨日も言ったろ？」|"It's not! Absolutely not me! I said that yesterday, didn't I?"
+seen06000:941|Kotarou|「前の生徒が何か変なものをコピーして、そのまま受け皿に忘れたんだろ。それを委員長が、俺がコピーしたものだと勘違いしただけなんだって…！」|"I'm tellin' ya, some other student made that weird photocopy and just left it in the tray! And then you thought that it was mine instead!"
+seen06000:943|Lucia|「そんなことはないぞ…！　ちゃんとコピー機が動いて、印刷されてくるところをこの目で見たっ」|"That is absolutely not the case! The copier started up and printed it! I saw it with my own two eyes!"
+seen06000:945|Kotarou|「じゃあつまり何だってんだ！？　俺のせいでもなく、委員長の気のせいでもないってんなら！」|"So then, what? If it wasn't me, and it wasn't just your imagination, then what COULD it be?!"
+seen06000:947|Kotarou|「まさか本当に呪われた少女、アサヒハルカちゃんの呪いだ～ってのか？」|"Don't tell me it's ACTUALLY because of Asahi Haruka, that 'cursed girl'?"
+seen06000:949|Lucia|「そ、そんな非科学的なものが、あるわけがないっ…」|"S-Something like that has no roots in science... That's not possible...!"
+seen06000:951|Kotarou|「俺が昨日コピーしたのは、吉野に借りた当時の連絡網なんだ」|"What I photocopied yesterday is a class directory that I borrowed from Yoshino."
+seen06000:953|Kotarou|「ちょっと携帯が壊れちゃってな。昨夜は電話できなかったけど、今日は帰りに携帯を新調して、さっそく電話して、当時のことを洗い出してみるつもりだ」|"My phone died yesterday, so I couldn't make any calls. I'll get a new phone on the way home today and start making calls as soon as I can so I can fish out some info from his classmates, then."
+seen06000:955|Lucia|「……私には何が何だかわからん…」|"I have absolutely no idea what you're talking about..."
+seen06000:957|Lucia|「ただ、吉野に余計なことを言わない方が良いという言い分については、理解した」|"What I DO understand is that I should keep quiet about this to Yoshino."
+seen06000:959|Kotarou|「助かるぜ。……あいつ、マジで怖がってる気がするんだ。この話は、本当にヤバイかもしれない」|"That'd be great... He seems to be genuinely terrified. Talking about any of this is probably a bad idea."
+seen06000:961|Kotarou|「委員長も今、俺が話したことはすっぱり忘れてくれ。|"You should forget everything I told you, too.
+seen06000:962||“さもなきゃ、委員長が”……」|'Otherwise you will...'"
+seen06000:964|Lucia|「つまらん脅しはよせ…」|"Enough with the cheap scares..."
+seen06000:966|Lucia|「まぁ確かに、好んで首を突っ込みたくなる話ではないな」|"You are right, though. I certainly do not want any part of this business."
+seen06000:968|Lucia|「しかし、ならば天王寺はなぜ、ヤバイと繰り返すこの話に首を突っ込む…？」|"Tell me then, Tennouji. Why do you insist on meddling in this even after you've been repeatedly told that it's dangerous?"
+seen06000:970|Kotarou|「まぁ、オカ研だしよ。いいネタにもなるかなーと思って」|"I mean, I'm in the Occult Research Society. And it'll make for a juicy article."
+seen06000:972|Kotarou|「ここまでおかしなことが続くとよ、怖いって気持ち半分と、面白くなってきやがったっていう気持ち半分で、男としちゃ退けねぇんだよな」|"The more crazy stuff that happens, the more I'm equal parts terrified and excited to see even more. As a guy, I just can't back out now."
+seen06000:974|Kotarou|「ここでケツをまくったら、吉野に馬鹿にされちまう」|"If I turn tail and run, Yoshino's going to have a field day with me."
+seen06000:976|Lucia|「男子という生き物はわからん」|"I just don't understand you men."
+seen06000:978|Kotarou|「雲行きは妙だが、だからこそ真相を暴いてやりたいって思うんだよな」|"Things look weird right now, but all the more reason to find out the truth."
+seen06000:980|Kotarou|「意地とも言うぜ。ビビらされればビビらされるほどに、なんつーのか、止め様がなくなると言うか」|"You could call it grit. The more they try to scare me, the more it makes me want to keep going, I guess."
+seen06000:982|Kotarou|「こういうのって、好奇心というか何と言うか、冒険心が湧いてこないか？」|"With these sorts of things, doesn't it stir up your sense of curiosity? Or maybe a sense of adventure?"
+seen06000:984|Lucia|「まったく湧いてこないぞ……」|"Not in the slightest..."
+seen06000:986|Lucia|「ただ、話を聞く限り、そのアサヒハルカという少女が、…何となく可哀想に思う」|"Just... the more I hear about this, the more I start to feel sorry for this Asahi Haruka."
+seen06000:988|Kotarou|「可哀想……？」|"Sorry?"
+seen06000:989||そう口にしてから、…気付く。|After she says that, I realize something.
+seen06000:990||アサヒハルカという少女の境遇は、どこか委員長と似ていたからだ。|The circumstances of Asahi Haruka and Class Rep are somewhat alike.
+seen06000:991||ひまわりが枯れ、飼っていた小動物の死が重なり、その責任を不当に押し付けられた委員長。|Having the sunflowers wilting and the pet dying... and then getting the blame shifted onto her.
+seen06000:992||……そういう目で見れば、アサヒハルカという少女についても、何とも言えない気持ちになってくる。|With that putting things into perspective, she probably finds it difficult to say anything about this Asahi Haruka.
+seen06000:994|Lucia|「この投書にも書かれてるが、…アサヒハルカが誰かを襲ったわけじゃない」|"Nowhere in the letter does it say that she attacked anyone herself."
+seen06000:996|Kotarou|「……そうだな。彼女が孤児院にやってきたら、たまたま鏡が割れたり、病気が流行っただけの話だ」|"Yeah. When she came to the orphanage, the windows just happened to break, and people just happened to get sick."
+seen06000:998|Lucia|「ここに書かれているように、…彼女が本当に吸血鬼で。夜な夜な生徒を襲ったというのなら、一切の同情の余地はない」|"If she truly is a vampire, as the letter says, and attacked students night after night, I wouldn't have any sympathy for her."
+seen06000:1000|Lucia|「しかし彼女は何をした？　ただ、この孤児院にやって来ただけではないか…」|"But what has she done, exactly? All she did was go to the orphanage."
+seen06000:1001||委員長は、自らの辛かった過去を思い出しているのだろう…。|Class Rep is probably recalling her own troubled past.
+seen06000:1002||それらの個々の思い出について、俺にはうかがい知ることは出来ない。|There's no way for me to be certain exactly what she's remembering.
+seen06000:1003||しかしそれでも、…委員長の苦そうで、…そして辛そうな瞳を見ることで、胸中を察することはできる…。|Still, Class Rep looks to be seriously pained. Just looking at her eyes filled with anguish is enough to tell me what she feels.
+seen06000:1004||…何てこった…。俺って大馬鹿野郎は、……アサヒハルカのことを始めから呪われたと決め付けていた。|Damn, I'm such an idiot... From the very start, I assumed that Asahi Haruka was cursed.
+seen06000:1005||岸田隆吾の死は病死で、呪いとは関係ないかもしれない、彼の名誉のために真相を暴くとは豪語した。|Maybe Kishida Ryuugo died from sickness, not because of some curse. Here I was talking big about how I'd figure out the "truth" of his death in his honor.
+seen06000:1006||しかし、ならばなぜ同じ論法で俺は、アサヒハルカの名誉のために真相を暴くと言えなかったのか…。|And yet, by that same logic, I could have just as easily said that I'd figure out the truth in Asahi Haruka's honor. Why didn't I?
+seen06000:1007||その無理解が間接的に委員長を傷つけたかもしれないことに、今さらのように気付き、俺はうな垂れる…。|Only now do I realize that my lack of sympathy and understanding indirectly hurt Class Rep. I hang my head.
+seen06000:1009|Lucia|「この怪談の舞台が孤児院であるならば。…ここに来た以上、アサヒハルカも孤児だったはずだ」|"This story centers around the orphanage. Seeing as she came to the orphanage, that means she was an orphan herself."
+seen06000:1011|Lucia|「…身寄りもなく、ようやく仲間たちに出会えると思ったのに、……吸血鬼呼ばわりされて」|"She had no one else to call family. When she finally thought she had friends, she gets called a vampire."
+seen06000:1013|Kotarou|「…………」|"......"
+seen06000:1014||子どものコロニーは、ある一人を除け者にした時、あまりに冷酷だ。|In a group of children, anyone who gets ostracized is treated with the utmost cruelty.
+seen06000:1015||小学校の頃、汚い物に触れた子がいたら、その子に触られると汚れが移るー、みたいなことになって、クラス中で大騒ぎしてふざけあったっけ。|Back in elementary, if a kid touched something dirty, then the other kids would avoid them and tell them to stay away for fear of getting dirty themselves. It'd throw the class into chaos.
+seen06000:1016||エンガチョとか、エンピーとか、バリヤーとか。|They'd yell about the "yucky cooties", and make "barriers" and all that.
+seen06000:1017||地方によって呼び名や習慣が微妙に異なるが、汚れた子を除け者にする遊びである点は全国共通だ。|I guess the terms change depending on the place and age, but singling someone out for being "dirty" is pretty much universal.
+seen06000:1018||犬の糞を誰かが踏んだ。そしたら回りは一斉に、そのおまじないの呪文を唱えて“絶交”する。|Someone steps on dog poop. All of a sudden, everyone around them utters those phrases like some kind of chant and ostracizes them.
+seen06000:1019||汚れた子は、それを誰かに擦り付けることで汚名を返上しようとするのだが、みんなは次々に呪文を唱えて“絶交”していくので、結局、誰にも汚れを移せない。|Sometimes, they'll try to rub against someone else to share in their "filth", but everyone else will keep chanting the phrase and force them to keep their distance.
+seen06000:1020||そして、汚れた子を汚らしそうに見て囃し立てることで、残りの子たちは一体感を得る…。|By ostracizing the "dirty kid", the other kids in the group gain some sense of unity.
+seen06000:1021||……こうして淡々と説明してみると、ひどい遊びをしていたものだ。…唖然とする。|The more I analyze it, the more I realize how terrible it is as a mere kids' game. I'm honestly dumbfounded.
+seen06000:1022||これは、遊びじゃない。|It's no game.
+seen06000:1023||まだ当時に、いじめという言葉がなかったから、遊びというカテゴリーに入っているだけで。|Kids at that age just don't think of it as a form of bullying, and so they treat it as some kind of game.
+seen06000:1024||……これは立派な、そして断じて看過できない虐めなのだ。|It is, without question, bullying. Something that should never be glossed over.
+seen06000:1026|Kotarou|「……そうだな…。呪いなんてこの世に存在するわけもない。だとしたら、アサヒハルカが呪われてるわけもない」|"...You have a point. 'Curses' don't exist in this world, which means there's no way this Asahi Haruka is cursed."
+seen06000:1027||彼女は気の毒な、……子ども社会の残酷なゲームの敗者で生贄だっただけだ。|I feel bad for her, really. She was merely the one chosen to be sacrificed in those kids' cruel game of odd-one-out.

@@ -1,0 +1,300 @@
+seen01315:377|Kotarou|「そして最後のドア…ん？」|"And the last door... Hm?"
+seen01315:378||ドアの向こうから、人の話し声が聞こえてきた。|I can hear someone talking on the other side.
+seen01315:379||ついに来た…期待を込めてドアを開け放った。|Finally. With expectation filling my heart, I burst through the door.
+seen01315:380||そこにいたのは女子部の皆さんだった。|...And I find an army of women inside.
+seen01315:382|Fortysomething Woman|「あら学生さん？　お邪魔してるわよ」|"Oh, a student? We're borrowing this right now."
+seen01315:384|Thirtysomething Woman|「こんな深夜なのに居残りなんて大変ね」|"You're here this late? School must be pretty hard these days."
+seen01315:386|Sixtysomething Woman|「お借りしてるよ。よかったら夜食のおいなりさん持っていきなよ」|"We're borrowing this room right now, but if you want, you can have this oinari as a late-night snack."
+seen01315:388|Kotarou|「…これは一体」|"...What's going on here?"
+seen01315:390|Akane|「言い忘れていたけど、夜間、とある市民団体に体育館と更衣室をレンタルしているそうよ」|"Oh, I forgot to tell you, but a certain volunteer organization rents our gym as a changing room."
+seen01315:391||袋菓子のえびせんをむさぼり食いながら、会長がそう説明する。|Akane explains while wolfing down potato chips from a snack bag she received.
+seen01315:393|Kotarou|「夜なのに人の出入りが多い学校だなホント…」|"This school sure has lots of people hanging around at night..."
+seen01315:394||もはや残るのは、体育館のみだった。|The gym is the last area we've yet to investigate.
+seen01315:395||最後の扉に手をかける。|I place my hand on the final door.
+seen01315:396||それは女子更衣室だ。|The women's changing room.
+seen01315:398|Kotarou|「これでダメだったら、会長の勝ちだ…」|"If this doesn't work, then it's Prez's victory tonight..."
+seen01315:400|Akane|「最初から私の勝ちは決まっていたのよ」|"My victory was decided before we even started."
+seen01315:401||おいなりさんをむさぼり食いながら、会長は言い切った。|Akane declares her win while stuffing an oinari into her mouth.
+seen01315:403|Kotarou|「…結果は最後までわからない。む！」|"...You can never know how a bet will turn out. Mph!"
+seen01315:404||更衣室には鍵がかかっていた。|The changing room is locked.
+seen01315:405||だが合い鍵は我が手にある。|But I've got a spare key in my hands.
+seen01315:406||鍵をあけて、今度こそ更衣室の扉を開け放った！|I unlock the door and swing it wide open.
+seen01315:408|Kotori|「おわーーーっ！？　なんじゃいっ！？」|"Uwaaaaah?! What's going on?!"
+seen01315:409||私服の小鳥がそこにいた。|Kotori is standing there in plain clothes.
+seen01315:410||ギリギリのところで、服は着ていた。|Looks like she just finished changing.
+seen01315:411||だが一歩間違えたら、痴漢認定が下っていただろう。|If I was only a second earlier, I might have ended up being mistaken for a sexual deviant.
+seen01315:413|Kotarou|「市民団体って…緑を増やそう委員会だったのか！」|"Don't tell me the volunteer organization was actually the Spread the Green Committee!"
+seen01315:415|Kotori|「いけずっ！」|"You monster!"
+seen01315:416||ピシャン、と音を立てて扉は閉められた。|The door slams shut.
+seen01315:418|Kotarou|「…謎が解けました」|"...The mystery has been solved."
+seen01315:420|Akane|「奇遇ね。私も解けたわ」|"What a coincidence. I, too, have solved it."
+seen01315:422|Kotarou|「きっと過去にも、同じことがあったんでしょうね…」|"I imagine something like this has happened in the past."
+seen01315:423||あかずの扉を開けてしまうことで、閉じこめられてしまう出口のない部屋。|You'll end up trapped in a room with no exit if you open the unopenable door.
+seen01315:424||それはきっと、拘置所のことに違いなかった。|They probably meant a prison.
+seen01315:425||またそれは同時に、痴漢というレッテルを貼られたことによる、閉塞したその後の人生をも意味しているのかも知れなかった。|Or perhaps it's a deeper metaphor: you'll be registered as a sex offender and your whole life will be like an inescapable trap.
+seen01315:427|Kotarou|「…こわ」|"...Damn."
+seen01315:429|Kotarou|「音楽室にかかっているベートーベンの目が…夜中に光るそうです」|"Beethoven's eyes on the music room wall shine at night, apparently."
+seen01315:431|Akane|「よく聞く話ね」|"I've heard that somewhere before."
+seen01315:433|Kotarou|「うちの学校の七不思議って、オリジナル色が乏しいんですよ」|"The mysteries in our school lack originality, unfortunately."
+seen01315:435|Kotarou|「幽霊系になっちゃうんで、お守りがわりに式神を一枚わけてあげます」|"This sounds like a ghost-related phenomenon, so I'll give you this shikigami for protection."
+seen01315:437|Kotarou|「名前はまゆみ」|"Her name is Mayumi."
+seen01315:439|Akane|「いらないわ。霊などいないもの」|"I don't need it. Ghosts don't exist."
+seen01315:441|Kotarou|「そういう風に侮る人がまっさきに呪い殺される世界ですよ」|"You should know that people who underestimate these things are always the first to get killed."
+seen01315:442||会長はニタニタ笑いを浮かべた。|Akane's lips curl into a hyena-like smile.
+seen01315:443||ああ、舐めてる…|Ah, she's making fun of me again.
+seen01315:444||呪いを舐めている顔だ…|And underestimating the supernatural, as usual.
+seen01315:446|Kotarou|「幽霊は苦手だけど…今だけは実在して欲しいって思いますよ」|"I'm not good with ghosts, but just for right now, I'd like them to exist."
+seen01315:449||そして俺たちは音楽室を見に行った。|And so, we continue to the music room.
+seen01315:450||ベートーベンの目は光っていた。|Beethoven's eyes shine in the darkness.
+seen01315:452|Kotarou|「きゃああっ！？」|"Kyaaah?!"
+seen01315:454|Akane|「…画鋲じゃないの？」|"...Aren't those pins?"
+seen01315:456|Kotarou|「あ、本当だ…」|"Ah, now that I look closer..."
+seen01315:458|Akane|「当然のように私の勝ちね」|"It seems like it's an easy victory for me."
+seen01315:460|Kotarou|「悔しい…」|"This is so frustrating..."
+seen01315:462|Kotarou|「くそ、画鋲のささったところに、赤ペンで血涙を描き加えてやる…」|"Damn, I'll add bloody tears around the pins with this red pen..."
+seen01315:464|Kotarou|「これなら、どうせ画鋲と高をくくってきた次の肝試し連中を、二段構えに震え上がらせることができる」|"I'll give the bastards who tried to scare people with this a taste of their own medicine."
+seen01315:466|Akane|「…多くの都市伝説や怪談が、そうやって腹いせで補強されていくのかもね」|"I imagine this is exactly how most urban legends spread."
+seen01315:467||有名すぎる学校の怪談。|This urban legend is already too famous.
+seen01315:468||だから説明はしない。|As such, I won't waste time explaining it.
+seen01315:469||その花子が、当校にもいるという。|Hanako exists in our school as well, apparently.
+seen01315:471|Kotarou|「赤いスカートに、おかっぱ頭の女の子…そういうアニメがあったな」|"A girl in a red skirt and a bowl haircut... I saw an anime like that."
+seen01315:473|Akane|「これはトイレの三番目を調べれば、その場で私が勝利できて、お手軽で素敵ね」|"All that I need to do to win is investigate the third stall in the bathroom. I like it when they're easy."
+seen01315:475|Kotarou|「…噂になってんだから、何かあるかもしんないでしょ」|"...You might actually find something in there. I mean, rumors don't appear out of nowhere."
+seen01315:477|Akane|「あるといいわね」|"Oh, I'd very much like to see that."
+seen01315:479|Kotarou|「女子トイレといってもいくつかあるんで、上から順番に行きますよ」|"We've got a bunch of women's bathrooms in this school, so let's try starting from the top."
+seen01315:480||探索がはじまった。|And so, our search begins.
+seen01315:481||五階から開始、二、三カ所にある女子トイレを調べていく。|Starting from the fifth floor...
+seen01315:482||^|Then, the fourth...
+seen01315:483||四階…|Third...
+seen01315:484||三階…|Second...
+seen01315:485||二階… / そして一階…最後の女子トイレに来た。|And finally, we end up on the first floor in front of the last bathroom.
+seen01315:487|Kotarou|「これでダメだったら、会長の勝ちだ…」|"If we don't find anything here, it's your victory, Prez."
+seen01315:489|Akane|「最初から私の勝ちは決まっていたのよ」|"My victory was decided before we even started."
+seen01315:491|Kotarou|「…結果は最後までわからない」|"...You never know what might happen during a bet."
+seen01315:492||そして俺は女子トイレに踏み込んだ。|And so, I step inside the women's bathroom...
+seen01315:493||三番目の個室の前に立つ。|...and stop in front of the third stall.
+seen01315:494||その時だった。|That's when it happens.
+seen01315:495||個室から、奇妙な声が聞こえたのは！|I hear a voice from inside!
+seen01315:497|Hanako|「…汗ばむわぁ…」|"...I'm so sweaty."
+seen01315:499|Kotarou|「………………」|"......"
+seen01315:501|Hanako|「今夜はもう森には行かないで、おうち帰ろう…」|"I think I'll head straight home instead of stopping by the forest tonight."
+seen01315:502||黙ってトイレを出た。|I leave the bathroom in silence.
+seen01315:504|Kotarou|「…花子は花子でも、違う花子でした」|"...It might have been Hanako, but it's not the one we're looking for."
+seen01315:505||いや、そもそも花子でさえない。|Well... I have no way of knowing if Hanako is actually her name, either.
+seen01315:507|Akane|「言い忘れていたけど、夜間、とある市民団体に体育館と更衣室をレンタルしているそうよ」|"Oh yeah, I forgot to tell you, but a certain volunteer organization rents our gym as a changing room at night."
+seen01315:509|Kotarou|「…緑を増やそう委員会か」|"...It wouldn't happen to be the Spread the Green Committee, would it?"
+seen01315:510||ああ、なんてくだらない真相…なん…だ…|Ah, what a... disappointing truth...
+seen01315:512|Kotarou|「噂によるとアレ…人体模型が廊下を歩いている姿が昔から目撃されているようです」|"According to the rumor, the human anatomy model in our science classroom has been seen walking on its own through the corridors since time immemorial."
+seen01315:514|Kotarou|「ま、こいつも定番中の定番ですよ」|"Well, that's a basic rumor that almost every school has."
+seen01315:516|Akane|「歩いているといいわね」|"It'd be nice if it actually walked."
+seen01315:518|Kotarou|「このネタは物理室や化学室の周辺だけを調べればいいから、楽な方ですね」|"We only need to investigate the area around the physics and chemistry classrooms, so it's one of the least demanding clues."
+seen01315:519||会長はニタリと笑った。|Akane smiles malevolently.
+seen01315:520||この不気味な笑顔…|That creepy curl of her lips...
+seen01315:521||これが彼女の、普通の微笑なのだった。|...is actually her natural smile.
+seen01315:523|Kotarou|「じゃ、行きましょう」|"Okay, let's go then."
+seen01315:524||探索を開始した。|We begin our investigation.
+seen01315:525||物理系の部屋が密集している階に来た。|We make it to the floor that mainly contains physics-related classrooms.
+seen01315:526||暗い廊下を歩いていると、誰かと肩がぶつかった。|As I'm making my way through the dark corridor, I bump into someone.
+seen01315:527||それは…人体模型だった。|It's a human anatomy model.
+seen01315:528||半分は全裸の男子、もう半分は生々しいつくりの人体内部。|Half of it is a naked guy, and the other half reveals the insides of his body.
+seen01315:530|Kotarou|「おわあああっ！！」|"Owaaaaahh!!"
+seen01315:531||ついに、怪奇現象が俺たちの前にその姿を現したのだ。|Finally, a supernatural phenomenon has appeared before our eyes in the flesh.
+seen01315:532||さあ戦いだ。|It's time for battle.
+seen01315:533||人体模型　ＨＰ２８０　ＭＰ７５|Anatomy Model: HP280   MP75
+seen01315:534||瑚太朗　ＨＰ１７８０　ＭＰ１８５|Kotarou: HP1780   MP185
+seen01315:536|Kotarou|「ひいぃっ、ひいぃぃぃぃっ！」|"EEEEEEEEEKK!!"
+seen01315:537||人体模型を撃破した。|I destroy the model.
+seen01315:538||弱かった…|It was super weak.
+seen01315:540|Akane|「よくやったわ！　というか、よく戦おうと思ったものね、あんな薄気味悪いものと」|"You did well! Or rather, I'm impressed you even had the presence of mind to fight a creepy thing like that."
+seen01315:542|Kotarou|「俺、ちょっとゲーム脳気味なんで…」|"I've played so many video games that it's starting to affect my life..."
+seen01315:543||倒されて内臓パーツがバラバラに外れてしまった人体模型のそばに、会長が膝をつく。|Akane lowers herself onto one knee in front of the model's corpse. Its insides are scattered across the floor.
+seen01315:545|Akane|「これは…？」|"What's this?"
+seen01315:546||俺も調べようと近寄った時、闇の向こうに遠ざかる足音を聞いた。|As I step closer to take a look, I hear receding footsteps in the distance.
+seen01315:547||人間の足音だ。|They sound like they belong to a human.
+seen01315:549|Kotarou|「待てっ！」|"Wait!"
+seen01315:550||捕らえた一年坊を会長の前に突きだす。|I present the captured first-year student to Akane.
+seen01315:552|Kotarou|「下手人はこの１－Ｃの藤原でしたよ」|"The culprit was Fujiwara here from class 1C."
+seen01315:554|Fujiwara|「お騒がせしてすいませんでした！」|"I'm sorry for causing you trouble!"
+seen01315:556|Akane|「この人体模型を操っていたのはおまえね？」|"You were controlling the anatomy model?"
+seen01315:558|Fujiwara|「はい…」|"Yes..."
+seen01315:560|Kotarou|「理路整然と説明するんだ」|"Explain yourself in detail."
+seen01315:562|Fujiwara|「…僕はぬいぐるみを操る芸を持っているんですが」|"...I was born with the ability to control stuffed animals."
+seen01315:564|Fujiwara|「うまく操れるのは、手持ちのぬいぐるみで…」|"I was only capable of controlling some specific stuffed animals I owned up until now..."
+seen01315:566|Fujiwara|「他に操れるものはないかといろいろ探して…見つかったのがこれでした」|"When I tried looking for more, I discovered that my powers worked on this anatomy model."
+seen01315:568|Kotarou|「どうして夜中の学校に忍び込むような真似を？」|"Why did you trespass into school at night?"
+seen01315:570|Fujiwara|「学校の備品を盗むわけにはいかず…つい、こうして夜な夜な」|"I can't exactly steal the school's property, so I've been practicing at night."
+seen01315:572|Kotarou|「こんな大きなものを、離れた位置から操っていたとはな…」|"I'm impressed you managed to control such a big thing from that distance."
+seen01315:574|Kotarou|「藤原よ、どうやっているんだ？」|"How do you do it, Fujiwara?"
+seen01315:576|Fujiwara|「自分でもどういうことかはわからないんですが…気合いで」|"I'm not really sure. I just concentrate."
+seen01315:578|Kotarou|「この現象、会長はどう思います？」|"What do you think about this phenomenon, Prez?"
+seen01315:580|Akane|「…え、どうとは？」|"...Eh? What do you mean?"
+seen01315:582|Kotarou|「いやだから、トリック」|"I mean, what kind of trick is this?"
+seen01315:584|Akane|「ああ、トリックね…ええと、それは、フレミング右手の法則で説明できるわね」|"O-Ohh... Umm, you can... explain it with Fleming's right-hand rule..."
+seen01315:586|Kotarou|「…でき…るか？」|"You can...?"
+seen01315:587||頭をひねる俺から目をそらし、会長は藤原に話しかける。|Akane averts her gaze from me and addresses Fujiwara as I tilt my head.
+seen01315:589|Akane|「とにかく、こんなことはもうおやめなさい。噂になっているわ」|"You should stop doing this. It's already becoming a rumor."
+seen01315:591|Fujiwara|「…はい」|"...I understand."
+seen01315:592||藤原はうなだれながら帰宅した。|Fujiwara shuffles back home with dejected steps.
+seen01315:596|Kotarou|「あの、さっきの説明じゃわかりにくかったんですけど」|"Um, your explanation was a tad difficult to understand."
+seen01315:598|Kotarou|「小さな人形なら糸とかで操れますけど、このサイズだとさすがに無理っすよね」|"You can control a small puppet with wires and stuff, but this is obviously too big for that."
+seen01315:600|Kotarou|「どんな科学で動いていたんでしょう。会長、答えてください」|"Can you explain the science behind it in detail, Prez?"
+seen01315:602|Akane|「…」|"......"
+seen01315:604|Kotarou|「もしかして、実はけっこう不思議な現象だったり？」|"Is it possible that this is actually an unexplainable phenomenon?"
+seen01315:606|Akane|「…ＮＯ」|"...NO."
+seen01315:608|Kotarou|「じゃ科学的見解を是非」|"Please illuminate me with your wisdom, then."
+seen01315:610|Akane|「…」|"......"
+seen01315:612|Kotarou|「理由は？　ねえ、理由は？」|"What's making it move? How does it work?"
+seen01315:614|Akane|「…ぐぬぅ」|"...Gngh."
+seen01315:616|Kotarou|「ぐぬぅ出た！」|"I got a 'gngh'!"
+seen01315:617||明らかに動揺している。|She's obviously flustered.
+seen01315:619|Kotarou|「まさか、このネタはガセではなく…！？」|"Could it be that this lead was no dud, but actually...?!"
+seen01315:621|Akane|「わかったわ。集団イマジナリー・フレンドよ」|"I've figured it out. It's a mass imaginary friend."
+seen01315:623|Akane|「寂しい坊やのオトモダチ、イマジナリー・フレンドをみんなで見てしまったのよ」|"That lonely boy had an imaginary friend, and we imagined we were also able to see it."
+seen01315:625|Kotarou|「なるほどね！　それは科学的！」|"I see! That sounds scientific!"
+seen01315:627|Kotarou|「…って、さすがに強引すぎるんじゃ…」|"...Not."
+seen01315:629|Akane|「会議の時間なのでこれで失礼させていただくわ！」|"It's time for my meeting, so I shall excuse myself here."
+seen01315:630||すちゃ、と片手をあげて、会長は足早に去った。|Akane waves me goodbye with one hand and hurries away.
+seen01315:631||…というか、逃げた。|Did she just retreat?
+seen01315:633|Kotarou|「…ってことは？」|"Which means..."
+seen01315:635|Kotarou|「あかいひとっすなぁ」|"A red person..."
+seen01315:637|Kotarou|「こわいのが来てしまったっすねぇ」|"This one's a bit scarier than the rest."
+seen01315:639|Akane|「それはどんな七不思議なのかしら？」|"What kind of wonder is that?"
+seen01315:641|Kotarou|「こんな話っす」|"It goes something like this..."
+seen01315:642||少年たちが、怪談話で盛り上がっている。|A group of boys were enjoying telling each other ghost stories.
+seen01315:643||その中のひとりが、入ったら呪われると噂の廃墟に行こうと言い出す。|One of them suggested going to an abandoned factory that was said to be cursed.
+seen01315:644||思慮深い何人かは止めるのだが、少年は無視してひとり廃墟に向かう。|The others got scared and tried to stop him, but the boy ignored them and went alone.
+seen01315:645||そして何時間も戻ってこない。|But no matter how much time passed, he never returned.
+seen01315:646||いよいよ不安を感じ始めた時、廃墟から赤い服を着た少年が戻ってくる。|By the time everyone started getting worried, the boy reappeared from the ruins wearing red clothes.
+seen01315:647||はて、彼は赤い上着など着ていただろうか？|Huh? That wasn't the outfit he was wearing before, was it?
+seen01315:648||近寄ってみて、少年たちはあまりのことに凍り付く。|The others approached him and froze.
+seen01315:649||少年の全身は、ズタズタに引き裂かれて皮膚さえ垂れ下がり、血まみれになっていた。|The boy's skin was shredded all over, painting his clothes crimson.
+seen01315:650||すぐに救急車が呼ばれたが、少年は苦痛のあまり横たわることもできず、|They called an ambulance right away, but the boy couldn't even lie down due to the pain.
+seen01315:651||かといって止まっていることもできず、苦痛に呻きながら町中を歩き回り立ったまま息絶えた…|However, the pain didn't stop him. He ended up wandering around town wailing until his last breath.
+seen01315:653|Kotarou|「ごぁあああっ！」|"Gyaaaaah!!"
+seen01315:655|Akane|「…自分で怖がってどうするの」|"...Don't get scared from your own story."
+seen01315:657|Kotarou|「赤マントの派生伝説でしょうなぁ」|"I think it's derived from the legend of the red mantle."
+seen01315:658||赤マント…都市伝説だ。|It's an urban legend...
+seen01315:659||赤いマントを着た怪人。|A monster wearing a red mantle.
+seen01315:660||遭遇した者を刃物で切り刻み、血まみれにしてしまう…みたいな内容。|It attacks anyone it meets with blades, leaving them a bloody mess.
+seen01315:661||有名な赤紙青紙もこのバリエーションだ。|The famous Akagami-Aogami is a variation of that story, as well.
+seen01315:662||とにかく赤い衣類が、本人の出血であるという点が共通している。|In any case, red clothes in these kind of stories almost always turn out to be related to blood.
+seen01315:664|Akane|「…またガセ率の高そうなネタを選んだものね」|"...You certainly have chosen a sketchy one this time."
+seen01315:666|Kotarou|「たとえガセだとしても、面白半分に徹底的に究明するのが暇人魂」|"Sketchy or not, a man with as much free time as myself cannot let anything slide."
+seen01315:668|Akane|「私、肝試しする大学生って嫌いよ」|"I hate university students who still do tests of courage."
+seen01315:670|Kotarou|「みんな遊びで充実したいんです」|"They get fulfillment from these kinds of games!"
+seen01315:672|Akane|「木っ端微塵にしてさしあげたいわね」|"I'd like to destroy them all."
+seen01315:674|Kotarou|「ちなみにうちの学校バージョンだと、夜中の教室にあかいひとが潜んでいて深夜忘れ物を取りに来たヤツを以下同文…って感じです」|"Ah, in the case of our school, the red person is hiding in a classroom and keeping an eye out for those who come to retrieve things they forgot late at night. The rest is the same as the other stories."
+seen01315:676|Kotarou|「調査は、教室全室チェックってことで」|"We've got to check every classroom to finish this investigation."
+seen01315:678|Akane|「…どうせオチがつくなら一発目で来てくれたらいいのに」|"...We both know there's going to be something silly behind this, so it might as well reveal itself on the first try."
+seen01315:680|Kotarou|「残念すけど、オチがつくのは最後の一枚って相場が決まってる」|"Unfortunately, it's always the last attempt that leads to an answer!"
+seen01315:682|Kotarou|「じゃ一つ目の教室から…オープン！」|"Well, let's check... the first classroom!"
+seen01315:684|Extreme Detention Boy|「うおーっ、どうして俺は赤点ばっかり取っちまうんだぁぁぁ…！」|"Uwah! Why are my grades always in the red?!"
+seen01315:686|Extreme Detention Boy|「こんなに自主勉強してんのにぃぃぃぃ…！」|"Even though I'm studying like crazy!!"
+seen01315:688|Kotarou|「終ーーー了ーーーーーーー！」|"And that's that!"
+seen01315:690|Kotarou|「…この学校アホばっかなんじゃねぇの！？」|"...Is this school full of idiots?"
+seen01315:692|Kotarou|「なんでこんなのが七不思議にエントリーされてんだよ！」|"Why the hell is this one of the seven wonders?!"
+seen01315:694|Akane|「わずらわしいおねだりのひとつが速攻で片づいて、私は大満足よ」|"I'm just glad we managed to solve this thing so quickly."
+seen01315:696|Kotarou|「解せねーーーーーーっ！」|"I don't understand!!"
+seen01315:698|Akane|「ちょっと、七不思議なのに八番目ってどういうこと」|"Wait, aren't there supposed to be seven mysteries? What is the meaning of this?"
+seen01315:700|Kotarou|「あるんだそうですよ、なぜか」|"It exists, apparently. For whatever reason."
+seen01315:701||入手したとき、俺自身も突っ込んだが…。|I said the same thing when I learned about it...
+seen01315:703|Kotarou|「女が深夜の学校を徘徊してるそうです。口が裂けてるとも、高速で移動するとも言われてます」|"There's a woman wandering our school at night. There are separate rumors of her having a mangled mouth and moving at high speeds."
+seen01315:705|Akane|「…あいまいな伝説」|"...That's rather vague."
+seen01315:707|Kotarou|「どうやら、この扉の先に八つ目の謎があるようです」|"The eighth mystery is waiting for us beyond this door."
+seen01315:709|Kotarou|「誰かいる…」|"There's someone there."
+seen01315:711|Inoue|「あら、誰かと思えば」|"Oh, I didn't expect to run into you here."
+seen01315:713|Kotarou|「井上じゃないか」|"It's Inoue."
+seen01315:715|Akane|「新聞部の手の者ね」|"One of the newspaper's goons."
+seen01315:717|Inoue|「これはお珍しい。噂の魔女様。実在しておいでだったとは」|"Oh, how unusual. Who would have thought the witch from the rumors was actually real?"
+seen01315:719|Inoue|「伝説上の存在かと思ってました」|"I thought you were just a legend."
+seen01315:720||会長の眉がムカつき気味にひくと動いた。|Akane's eyebrows twitch angrily.
+seen01315:722|Kotarou|「おい、変な空気作るのよせよ」|"Hey, it's getting kinda tense in here."
+seen01315:723||謎多き女と謎あばき女じゃ、仲良しになれる道理がない。|There's no way a woman who breathed mysteries and a woman who lived by solving them could see eye to eye.
+seen01315:724||このふたりはじかに会話させないようにしないと。|It's probably better to keep them from interacting much.
+seen01315:726|Kotarou|「で、何してたんだ？　こっちは七不思議の調査だよ」|"What are you doing here? I'm investigating one of the seven mysteries."
+seen01315:728|Inoue|「こちらも似たようなものよ。とある謎を追っていてね」|"I'm doing something similar. Chasing after a mystery of sorts."
+seen01315:730|Kotarou|「人のこと言えた義理じゃないけど、深夜の学校に忍び込むのはマジすぎるな」|"Not like I'm one to talk, but you sure are motivated to break into school at night."
+seen01315:732|Kotarou|「おまえさ、七不思議のひとつとして認定されかかってるんだぞ」|"You're on the verge of becoming one of the seven mysteries yourself."
+seen01315:734|Inoue|「そうなの？　ただちょっと、鬼気迫る表情で調査を急いでいただけだったのに…」|"Really? My facial expression can turn a bit grim when I'm investigating in a hurry."
+seen01315:735||口裂け＆ターボ伝説のいわれはそれか。|That's where the mouth and the turbo speed legends came from, no doubt.
+seen01315:737|Akane|「ふっ、滑稽」|"Heh, what a buffoon..."
+seen01315:739|Inoue|「む…」|"Mrgh..."
+seen01315:740||ふたりの女がにらみ合う。|The two women glare at each other.
+seen01315:741||俺は慌てて間に入る。|I hurriedly get in between them.
+seen01315:743|Kotarou|「ちなみにどんな謎なんだよ？」|"What mystery are you chasing, anyway?"
+seen01315:745|Inoue|「そちら風に言うなら…呪われた現役理事長の霊」|"To put it in your words... I'm after the cursed spirit of our current headmaster."
+seen01315:747|Kotarou|「現役なら霊じゃないだろ…バカにしやがって…」|"How can there be a spirit of someone who's still alive? Are you pulling my leg?"
+seen01315:749|Inoue|「呪われた理事長が深夜の校舎をさまよい、お食事券をばらまいている…というものね」|"Apparently, the cursed headmaster wanders the school at night, handing out vouchers."
+seen01315:751|Kotarou|「お食事券？　食券？」|"Like for the cafeteria?"
+seen01315:753|Kotarou|「なんだよその話。全然怖くない」|"The hell's that? It's not scary at all."
+seen01315:755|Inoue|「食券なわけないでしょ。読みが同じなだけ」|"Not for the cafeteria. These are different."
+seen01315:757|Inoue|「怪談ってこうやって尾ひれがつくんでしょ？」|"This is how a lot of horror stories start, don't they?"
+seen01315:759|Kotarou|「…ああ、不正の方の汚職事件か」|"...Ah, I see. You're talking about some kind of corruption he's allegedly involved in."
+seen01315:760||会長が背後でぎくりと身を強ばらせる気配がした。|I can feel Akane tense up behind me.
+seen01315:762|Inoue|「うちの理事長、いろいろお金絡みで噂あるから。賄賂もらってるとか、一部生徒に便宜はかってるとか、とある民間団体と懇意であるとか」|"There are all sorts of rumors about our headmaster, like that he's taking bribes, or that he's offering special treatment to select students, or that he's in bed with a certain organization."
+seen01315:764|Inoue|「そこのところ、どうなんでしょうか魔女様？」|"Do you have an opinion on that, Lady Witch?"
+seen01315:766|Akane|「…ぐぬぅ」|"...Gngh."
+seen01315:768|Kotarou|「ど、どうしたんです会長！？　こんな程度で動揺するなんて！」|"Wh-What's wrong, Prez?! I can't believe you'd let this throw you off balance!"
+seen01315:770|Akane|「ここは空気が悪いようね。引き上げさせていただくわ」|"The air is nasty here. I'm leaving."
+seen01315:772|Inoue|「おや、お逃げになる」|"Oh my, and there she runs like a rabbit."
+seen01315:774|Akane|「ええ、失礼させていただくわ」|"Indeed. I shall excuse myself."
+seen01315:776|Akane|「新聞部さんも取材熱心はいいけれど、個人宅に不法侵入して通報されたりしないよう気をつけることね」|"Being passionate is all well and good, but please be careful not to trespass on private property and get arrested."
+seen01315:778|Akane|「部がお取りつぶしになりかねないわよ」|"Or it might cost the life of your very club."
+seen01315:780|Inoue|「…ぐぬぅ」|"...Gngh."
+seen01315:781||ふたりは至近距離でガンをつけあう。|The two glare at each other from close proximity...
+seen01315:782||そして同時に離れた。|...And then simultaneously step apart.
+seen01315:784|Akane|「行くわ」|"Let's be on our way."
+seen01315:786|Kotarou|「は、はあ」|"O-Okay."
+seen01315:788|Kotarou|「今の攻防は何だったんだ…」|"What was that all about?"
+seen01315:790|Akane|「…なんなのあの女はっ」|"What's up with that nasty woman?!"
+seen01315:791||会長はひとりでぷんすかしていた。|Akane seems to have blown a gasket all on her own over there.
+seen01315:792||しかし、どうやらこの人の権力と井上の指摘とは、浅からぬ関係がありそうだ。|In any case, it sounds like her influence and Inoue's statements are somehow related.
+seen01315:793||これは七不思議の例外、どんな願いでも叶える魔法の食券伝説として後世に残りそうである。|This exists outside of the seven wonders, and it'll probably be spoken of for generations to come... The legend of a witch's vouchers that held the power to grant any wish.
+seen01315:795|Kotarou|（汚職事件なんて、現実味なさすぎて超常現象みたいなもんだからな）|(Corruption is so far above my head that it might as well be a supernatural phenomenon to me.)
+seen01400:0||あれからしばらく…|Kotarou
+seen01400:1||^|Some time afterwards...
+seen01400:2||気がつけば皆、いなくなってしまった。|...everyone has vanished.
+seen01400:3||朱音も、ちはやも。|Akane. Chihaya.
+seen01400:4||静流も、ルチアも。|Sizuru. Lucia.
+seen01400:5||信じられるか？|Can you believe it?
+seen01400:6||あの小鳥さえもいなくなったなんて。|Even Kotori has disappeared.
+seen01400:7||収穫祭が来ても、俺の気分は晴れないままだった。|The Harvest Festival arrived, but my spirits are still low.
+seen01400:8||教室で俺はひとり、胸を傷める。|I remain in the classroom all alone, my heart whimpering in pain.
+seen01400:9||どこからともなく、歌が聞こえてきた。|Suddenly, I hear a song from somewhere.
+seen01400:10||はじめて聞くのに懐かしい、不思議な歌だ。|I'm pretty sure this is my first time hearing it, but it feels oddly nostalgic.
+seen01400:12|Kotarou|（誰が歌っているんだ？）|(Who's singing that?)
+seen01400:13||眠気が俺を包んだ。|Drowsiness envelops me.
+seen01400:14||歌詞もなく、伴奏もない歌は…だけれど優しい調べだった。|The song contains no words or instruments, but it still has an odd air of serenity about it.
+seen01400:15||微睡みの中、最後に感じたのは子を撫でる母親のビジョンだった。|During my last moments of consciousness, I see a vision of a mother stroking the head of a child.
+seen01400:16||そして俺は…俺たちは…|And then... I... We...
+seen02000:3||当たり前の月曜日が来た。|Kotori
+seen02000:4||^|Monday comes like always.
+seen02000:5||あの後、俺は昨日、丸一日寝ていたらしい。|After what had happened, I'd spent all of yesterday sleeping.
+seen02000:6||学校に来たのは、授業を受けるためじゃない。|I didn't come to school today because I wanted to learn.
+seen02000:7||確認をしたかったからだ。|I came because there was something I needed to make sure of.
+seen02000:9|Kotarou|「…」|"......"
+seen02000:10||教室には早めに来た。|I arrive to class early.
+seen02000:11||そして待った。|And wait.
+seen02000:13|Classmate|「なー課題ってやった？」|"Hey, did you finish last week's homework?"
+seen02000:15|Classmate|「収穫祭って来週の月曜からだっけ？」|"The Harvest Festival starts next Monday, right?"
+seen02000:17|Classmate|「おまえメール出したのにスルーしたろ」|"Hey, how come you ignored my text?"
+seen02000:19|Classmate|「あー、昨日は漫画イッキ読みして丸一日潰しちゃったよ」|"Man, I wasted the whole day yesterday reading manga."
+seen02000:21|Kotarou|「…」|"......"
+seen02000:22||とりとめのない会話は、途切れることのないＢＧＭのように耳を抜けていく。|The sounds of my classmates talking to each other meld together into an unending BGM.
+seen02000:23||いつもなら俺を安心感で包んでくれる日常のサウンド。|Normally, these sounds of everyday life would have comforted me.
+seen02000:24||今日ばかりは読解不能な雑音としか思えなかった。|But right now, they feel like nothing more than mere noise.
+seen02000:25||…心がささくれだっている。|...I can feel my heart breaking.
+seen02000:26||良くない傾向だ。|This isn't good.
+seen02000:27||なんとかポジティブな自分を取り戻したい。|I need to return to my usual, optimistic self.
+seen02000:28||が、そうするだけの気力が湧かなかった。|But I can't muster the energy to do it.
+seen02000:29||確認を済ませるまで。|At least not until I'm certain.
+seen02000:30||安心を得るまで。|Not until I can relax again.
+seen02000:31||落ち着くことはできそうにない。|I doubt I'll be able to calm down until then.
+seen02000:32||結局俺は、自分が思うほど根っからポジティブではなかったようだ。|I guess in the end, I'm not as boundlessly optimistic as I thought I was.
+seen02000:33||だってそうだろ？|But I mean, can you blame me?
+seen02000:34||あんなことがあったんだ…|After what I saw...
+seen02000:36|Kotarou|「………」|"......"
+seen02000:37||こうして思い返しても、夢としか思えない。|Thinking back to it now, I can't help but think it was all just a dream.
+seen02000:38||あれは本当に現実の出来事だったのだろうか？|Could something like that actually happen in real life?
+seen02000:39||夢であって欲しい。|I'd like to believe it had all just been a dream.
+seen02000:40||静流やルチアが教室に顔を出してくれれば、すぐにそう確信することができる。|If Lucia or Sizuru shows up to the classroom, I'll be able to believe that.

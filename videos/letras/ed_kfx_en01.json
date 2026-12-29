@@ -1,0 +1,532 @@
+{
+ "original": "backup/omv_original/ed_kfx_en01.omv",
+ "fades": "videos/letras/ed_kfx_en01_fades.npy",
+ "linha_cor": 600,
+ "linha_mascara": 840,
+ "fonte": "videos/fontes/Comfortaa-Bold-v2.003.ttf",
+ "tamanho": 29.75,
+ "espaco": 0,
+ "borda": 2.0,
+ "negrito": 0.25,
+ "escala_x": 1.12,
+ "base": 86,
+ "bases2": [
+  42,
+  86
+ ],
+ "centro": 639.5,
+ "modelo": "reto",
+ "fps": "30",
+ "linhas": [
+  {
+   "pt": "Dizer que foi só uma tentação não tem graça!",
+   "en": "Giving in to temptation is no laughing matter!",
+   "jp": "魔が差したとか笑えない!",
+   "preench": [
+    242,
+    205,
+    240
+   ],
+   "contorno": [
+    74,
+    0,
+    54
+   ]
+  },
+  {
+   "pt": "Mal me quer, bem me quer... bem me quer, mal me quer...",
+   "en": "He likes me not, likes me... Likes me... likes me not",
+   "jp": "嫌い・好き…好き・嫌いよ…",
+   "preench": [
+    210,
+    171,
+    205
+   ],
+   "contorno": [
+    80,
+    2,
+    63
+   ]
+  },
+  {
+   "pt": "Você, que só vive se assustando, e o bem-me-quer que nunca acerta",
+   "en": "It's surprising how my flower divinations about you never go well",
+   "jp": "驚いてばかりの君と、当たらない花占い",
+   "preench": [
+    240,
+    203,
+    241
+   ],
+   "contorno": [
+    83,
+    0,
+    65
+   ]
+  },
+  {
+   "pt": "A doce armadilha que desceu flutuando depois da aula",
+   "en": "After school, an alluring trap gently floats down in front of you",
+   "jp": "放課後にひらりふわりと 舞い降りた甘い罠は",
+   "preench": [
+    241,
+    202,
+    241
+   ],
+   "contorno": [
+    76,
+    1,
+    56
+   ]
+  },
+  {
+   "pt": "é o sinal de uma garota que não vai deixar você escapar",
+   "en": "There's no escaping from a girl's mark",
+   "jp": "逃さない 女の子の合図",
+   "preench": [
+    244,
+    207,
+    242
+   ],
+   "contorno": [
+    79,
+    0,
+    61
+   ]
+  },
+  {
+   "pt": "Estou a uma corrida de distância, mas mesmo assim",
+   "en": "Even if I could close the distance between us in a flash",
+   "jp": "走り出せば届く距離にいるのにまだ",
+   "preench": [
+    207,
+    171,
+    204
+   ],
+   "contorno": [
+    73,
+    0,
+    51
+   ]
+  },
+  {
+   "pt": "será que não consigo nem falar com você?",
+   "en": "I wouldn't be able to bring myself to say those words",
+   "jp": "言葉もかけられないのかな",
+   "preench": [
+    242,
+    204,
+    241
+   ],
+   "contorno": [
+    83,
+    0,
+    65
+   ]
+  },
+  {
+   "pt": "A Alice que se perdeu num mundo misterioso sou eu?",
+   "en": "Is the Alice who strayed into wonderland supposed to be me?",
+   "jp": "不可思議な世界に迷い込んだアリスはワタシのことなの",
+   "preench": [
+    239,
+    203,
+    240
+   ],
+   "contorno": [
+    76,
+    0,
+    56
+   ]
+  },
+  {
+   "pt": "Ou será que...?",
+   "en": "Or perhaps...?",
+   "jp": "それとも…?",
+   "preench": [
+    210,
+    171,
+    205
+   ],
+   "contorno": [
+    80,
+    2,
+    63
+   ]
+  },
+  {
+   "pt": "Quero continuar correndo atrás de você, fingindo que é só brincadeira!",
+   "en": "I want to keep chasing after you while pretending to just be teasing you",
+   "jp": "からかうフリのまま 追い続けたいのっ",
+   "preench": [
+    242,
+    205,
+    242
+   ],
+   "contorno": [
+    83,
+    0,
+    65
+   ]
+  },
+  {
+   "pt": "No instante em que desisti, a gente se encontrou",
+   "en": "As soon as I gave up, our paths crossed",
+   "jp": "諦めた刹那、エンカウンター",
+   "preench": [
+    246,
+    206,
+    244
+   ],
+   "contorno": [
+    81,
+    0,
+    62
+   ]
+  },
+  {
+   "pt": "No meu coração, o sentimento que nasceu já está em chamas",
+   "en": "The feelings that stirred up in my heart are already burning",
+   "jp": "心の中にはもう、生まれた感情 燃えているわ",
+   "preench": [
+    241,
+    205,
+    240
+   ],
+   "contorno": [
+    76,
+    0,
+    54
+   ]
+  },
+  {
+   "pt": "Uma estrela nova e tímida",
+   "en": "Like a shy, muted nova",
+   "jp": "控えめな新星",
+   "preench": [
+    239,
+    204,
+    241
+   ],
+   "contorno": [
+    91,
+    26,
+    74
+   ]
+  },
+  {
+   "pt": "No calor da briga, acabei sem querer",
+   "en": "Influenced by our argument, I did it by mistake",
+   "jp": "ケンカした勢いでつい",
+   "preench": [
+    245,
+    207,
+    243
+   ],
+   "contorno": [
+    73,
+    0,
+    51
+   ]
+  },
+  {
+   "pt": "Não dá para mentir para o coração",
+   "en": "There's no lying to my heart",
+   "jp": "ハートには嘘つけない",
+   "preench": [
+    246,
+    206,
+    243
+   ],
+   "contorno": [
+    80,
+    0,
+    63
+   ]
+  },
+  {
+   "pt": "Teimosa como sou, mais uma vez fico aqui esperando à toa",
+   "en": "In my normal obstinate ways, I am once again standing here, waiting in vain",
+   "jp": "意地っ張りなワタシはまたも、こんな場所で待ちぼうけ",
+   "preench": [
+    244,
+    207,
+    241
+   ],
+   "contorno": [
+    77,
+    0,
+    56
+   ]
+  },
+  {
+   "pt": "Mas não consigo ser sincera, hunf!",
+   "en": "But I just can't seem to be honest with myself, hmph!",
+   "jp": "でも素直になれなくて ぷいっ!",
+   "preench": [
+    240,
+    203,
+    241
+   ],
+   "contorno": [
+    73,
+    0,
+    51
+   ]
+  },
+  {
+   "pt": "Me beija, e me abraça também, tá?",
+   "en": "Be sure to kiss me and hug me too, okay?",
+   "jp": "キスしてよ、ハグもしてね?",
+   "preench": [
+    209,
+    172,
+    204
+   ],
+   "contorno": [
+    74,
+    0,
+    54
+   ]
+  },
+  {
+   "pt": "\"No fim, quero uma prova de que você me ama!!\"",
+   "en": "\"All I really want is proof that you love me!!\"",
+   "jp": "「最後には愛してる証を 頂戴!!」",
+   "preench": [
+    246,
+    207,
+    242
+   ],
+   "contorno": [
+    75,
+    0,
+    56
+   ]
+  },
+  {
+   "pt": "Como quem remenda um rasgo amarrado com força",
+   "en": "In this lost time, which is as likely to be recovered",
+   "jp": "きつく縛ったほころびを埋めるように",
+   "preench": [
+    246,
+    209,
+    245
+   ],
+   "contorno": [
+    81,
+    0,
+    61
+   ]
+  },
+  {
+   "pt": "no tempo que não dá para recuperar",
+   "en": "As it is to restore a firm stitch that has come undone",
+   "jp": "取り戻せない時間の中で",
+   "preench": [
+    243,
+    205,
+    241
+   ],
+   "contorno": [
+    73,
+    0,
+    51
+   ]
+  },
+  {
+   "pt": "Perceba logo, Dorothy dos dias solitários",
+   "en": "Where you live in solitude, you must quickly realize, Dorothy",
+   "jp": "早く気付いて孤独な日々のドロシー",
+   "preench": [
+    241,
+    205,
+    240
+   ],
+   "contorno": [
+    76,
+    0,
+    54
+   ]
+  },
+  {
+   "pt": "o jeito de voltar para casa já está nas suas mãos",
+   "en": "The means to return home is already in your hands",
+   "jp": "帰る術はもう両手に",
+   "preench": [
+    210,
+    171,
+    205
+   ],
+   "contorno": [
+    74,
+    0,
+    54
+   ]
+  },
+  {
+   "pt": "Se você não consegue brilhar como o sol",
+   "en": "If you can't shine brightly like the sun",
+   "jp": "太陽のようには輝けないなら",
+   "preench": [
+    245,
+    207,
+    244
+   ],
+   "contorno": [
+    76,
+    0,
+    54
+   ]
+  },
+  {
+   "pt": "então floresça por todo o campo, girassol!",
+   "en": "Then be a field of blooming sunflowers!",
+   "jp": "一面に咲き誇れ! サンフラワー",
+   "preench": [
+    241,
+    205,
+    240
+   ],
+   "contorno": [
+    103,
+    38,
+    89
+   ]
+  },
+  {
+   "pt": "Um futuro feliz só no sonho? Isso não!",
+   "en": "No, don't just admire that painting of a bright future!",
+   "jp": "幸せな未来図、憧れだけじゃNO?",
+   "preench": [
+    241,
+    205,
+    240
+   ],
+   "contorno": [
+    76,
+    0,
+    54
+   ]
+  },
+  {
+   "pt": "Me conduza, eu ainda sou só uma estudante...!",
+   "en": "You need to guide me, as I am still just a student!",
+   "jp": "リードしてよ、私まだ、学生…!",
+   "preench": [
+    240,
+    200,
+    235
+   ],
+   "contorno": [
+    75,
+    3,
+    54
+   ]
+  },
+  {
+   "pt": "O sino da meia-noite anuncia o fim",
+   "en": "The bells toll midnight, ringing in the nearing end",
+   "jp": "12時の鐘が終幕を告げる",
+   "preench": [
+    244,
+    203,
+    241
+   ],
+   "contorno": [
+    83,
+    0,
+    67
+   ]
+  },
+  {
+   "pt": "Sem conseguir desenhar / nem paixão, nem amor, nem nada...",
+   "en": "Yet I've been unable to draw / the picture of our romance, love, or really anything at all...",
+   "jp": "恋も愛も何も描き出せず…",
+   "preench": [
+    241,
+    204,
+    242
+   ],
+   "contorno": [
+    82,
+    0,
+    65
+   ]
+  },
+  {
+   "pt": "Você, que vive fugindo de mim, / agora eu pego e não solto mais!",
+   "en": "You've been running around, trying to give me the slip, / but you shall escape my grasp no more",
+   "jp": "逃げ廻るキミをもう、捕らえて離さない!",
+   "preench": [
+    244,
+    209,
+    242
+   ],
+   "contorno": [
+    72,
+    0,
+    53
+   ]
+  },
+  {
+   "pt": "Eu sou a caçadora que está de olho em você",
+   "en": "For I am a hunter preying upon you",
+   "jp": "ワタシはあなたを狙うハンター",
+   "preench": [
+    211,
+    174,
+    206
+   ],
+   "contorno": [
+    73,
+    0,
+    51
+   ]
+  },
+  {
+   "pt": "Beba até a última gota das lágrimas do girassol!",
+   "en": "Drink up every last bit of these sunflower tears!",
+   "jp": "ひまわりの涙をめいっぱい飲み干せ!",
+   "preench": [
+    220,
+    178,
+    218
+   ],
+   "contorno": [
+    75,
+    0,
+    53
+   ]
+  },
+  {
+   "pt": "Vamos tocar essa batida",
+   "en": "Let us produce that rhythm together",
+   "jp": "奏でましょう、そのビート",
+   "preench": [
+    213,
+    172,
+    210
+   ],
+   "contorno": [
+    83,
+    2,
+    65
+   ]
+  },
+  {
+   "pt": "Enquanto ainda posso cantar, voo para longe...",
+   "en": "And while we sing, we'll fly to the lands far away...",
+   "jp": "歌えるうちに 彼方へと飛ぶ…",
+   "preench": [
+    242,
+    205,
+    240
+   ],
+   "contorno": [
+    76,
+    0,
+    55
+   ]
+  }
+ ]
+}

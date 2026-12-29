@@ -1,0 +1,300 @@
+seen04000:3324||表面をさっと撫でる。|She strokes its surface.
+seen04000:3325||そこに円形の図形が表示され、水面のように波打った。|A magical circle appears, waving like the sea.
+seen04000:3326||そこから、魚が跳ねるみたいに鳥が飛び出してきた。|And like a fish jumping, a bird flies out of it.
+seen04000:3327||極彩色の鳥は、しなやかにホバリングして腕にとまった。|The colorful beast gracefully hovers above us before landing on Akane's shoulder.
+seen04000:3329|Kotarou|「朱音さんの魔物ですね…」|"That's your familiar, right?"
+seen04000:3331|Akane|「物見鳥（ものみどり）という魔物よ」|"I call it a scout bird."
+seen04000:3333|Kotarou|「本物の鳥とほとんど違いがないんだなぁ」|"It doesn't look that different from a normal bird."
+seen04000:3335|Akane|「素材に、実際の鳥の骨格を用いているからでしょうね」|"It's probably because I used a real bird's skeleton as one of the materials."
+seen04000:3337|Akane|「モチーフの大半は葉や蔓よ。目だけは視力に優れた猛禽類のものを利用しているけれど」|"I mainly used leaves and vines for it, though. Only its highly perceptive eyes come from a raptor."
+seen04000:3338||魔物は機械的に首を巡らせ、俺を見つめた。|The familiar mechanically turns its neck and stares at me.
+seen04000:3339||挙動に無駄がなく、生命の躍動が感じられない。|It makes no needless movements. I can feel no life from it.
+seen04000:3340||ロボットのように落ち着きはらっている。|It's inert like a robot.
+seen04000:3341||この感じが魔物ということなのだ。|I suppose that's how all familiars are, more or less.
+seen04000:3343|Akane|「秘儀は、大きく創出と契約にわかれる」|"The ritual consists mainly of two steps ― design and contract."
+seen04000:3345|Akane|「生み出す行為と、魔物を使うことは別なの」|"Creating the familiar and binding it to your will are two different things."
+seen04000:3347|Akane|「だから誰かが創出した魔物を、他の魔物使いが使役することも可能よ」|"As such, it's possible to control a familiar that another summoner has created."
+seen04000:3349|Kotarou|「へえ」|"Hmm..."
+seen04000:3351|Akane|「実際には、個体差や相性の問題もあって、自分の作ったものを使うのが一番だけどね」|"That said, there is a certain chemistry between the individuals, so it's best to use a familiar you yourself created."
+seen04000:3352||鳥が羽ばたき、室内を旋回する。|The bird flaps its wings and circles around the room.
+seen04000:3353||遠目には普通の鳥と変わりない。|It doesn't look any different from a regular bird from a distance.
+seen04000:3354||そして出てきた時と同様、魔法円にダイブして消えてしまった。|Suddenly, it dives back into the magic circle, disappearing just like it appeared.
+seen04000:3356|Kotarou|「出たり消えたりするのはどんな仕組みなんです？」|"What's the physics of them appearing out of nowhere and then disappearing again?"
+seen04000:3358|Akane|「…一番突拍子もない話になると思うけど」|"...I think that's the part that's hardest to take in."
+seen04000:3360|Akane|「石の町から呼び出しているのよ」|"We are summoning them from the City of Stone."
+seen04000:3362|Kotarou|「石の町というのは？」|"What's that?"
+seen04000:3364|Akane|「おまえの言うところの異次元空間みたいな場所ね」|"I suppose it's what you would call an alternate dimension."
+seen04000:3366|Kotarou|「あ、もしかして俺が迷い込んだ場所…？」|"Ah, could it be the place I got lost in before?"
+seen04000:3368|Akane|「たぶんね」|"Probably."
+seen04000:3370|Akane|「風祭市から漏出した命の力がわだかまった領域、とも言われているわ」|"It's also known as a territory that stores the life energy extracted from Kazamatsuri."
+seen04000:3372|Akane|「つまり都市サイズの魔物みたいなものね」|"I suppose you could say it's like a town-sized familiar."
+seen04000:3374|Akane|「風祭市を複写する性質があるの。もちろんインフラは通っていないけれど」|"It's able to roughly copy Kazamatsuri's design, though the infrastructure is all over the place."
+seen04000:3376|Akane|「今では、魔物たちの牧場として利用されている」|"We are using it as a familiar farm of sorts at the moment."
+seen04000:3378|Akane|「ある種の手順によって働きかければ、石の町に魔物を吐き出してもらえる」|"And as long as you know how, you can summon the familiars you keep in the City of Stone to reality relatively quickly."
+seen04000:3380|Kotarou|「人間も行き来できるんですよね？」|"Can you do that to humans, too?"
+seen04000:3382|Akane|「不安定だけどね」|"It's not impossible, but it's unstable with living beings."
+seen04000:3384|Akane|「向こう側に神隠しが起こることも多いわ。そこは機械のように正確にはいかない」|"People are more likely to get lost on the other side. It's not as trustworthy as a machine."
+seen04000:3386|Kotarou|「風祭伝説は本当だったんだぜ…みんな」|"Those urban legends weren't a lie after all, everyone!"
+seen04000:3388|Akane|「誰」|"Who are you talking to?"
+seen04000:3390|Kotarou|「ＵＦＯとかＵＭＡ大好きな仲間たち…」|"To my UFO and cryptid hunting comrades."
+seen04000:3392|Akane|「ちなみに風祭市の外では、喚起術は使えないわよ？」|"By the way, you cannot use this trick outside of Kazamatsuri."
+seen04000:3394|Akane|「他の土地では、魔物は物理的に運用するしかないわ」|"You have no choice but to transport your familiar physically anywhere else."
+seen04000:3396|Akane|「素材によっては腐敗も起こるから、冷蔵庫に保存するのが最善よ」|"It's best to store them in the fridge due to the fact that the materials used might begin to rot in the sun."
+seen04000:3398|Kotarou|「…なんじゃそりゃ」|"...Are you kidding me?"
+seen04000:3399||そんなの全然、召喚モンスターじゃねぇ。|This pocket monster sounds like a pain in the ass.
+seen04000:3401|Kotarou|「興醒めです」|"It doesn't sound as fun anymore."
+seen04000:3403|Akane|「どうだっていいのよそんなこと」|"That doesn't matter."
+seen04000:3405|Akane|「話を戻すけど、おまえは既存の魔物との契約から試してもらうわ」|"Let's return to the matter at hand. We'll see if you can contract an already created familiar."
+seen04000:3407|Akane|「それで動かせるようなら、相性の良い個体を見繕ってあげる」|"If you're able to move it, I'll build something tailored to your needs later."
+seen04000:3409|Akane|「はじめてちょうだい」|"Try it."
+seen04000:3410||朱音が合図をすると、部屋がさらに暗くなった。|The room grows even darker at Akane's signal.
+seen04000:3411||上映前の映画館みたいなシンとした暗さだ。|It kind of feels like a movie theater before the screen lights up.
+seen04000:3412||扉が開いて、津久野さんが入ってくる。|The doors open, and Ms. Tsukuno enters.
+seen04000:3413||両手に抱えていたものを、台座に置く。|She places something on the stand in the center.
+seen04000:3415|Kotarou|「人形ですか」|"Is that a doll?"
+seen04000:3416||一礼だけして、津久野さんは出て行く。|Ms. Tsukuno gives us a small bow before leaving.
+seen04000:3418|Akane|「…よく見えるのね」|"...I'm impressed you can see it."
+seen04000:3420|Kotarou|「多少の光でもあれば」|"I can manage as long as there's some light."
+seen04000:3422|Akane|「ならよく見ておくことね」|"Take a better look, then."
+seen04000:3424|Akane|「………」|"......"
+seen04000:3425||厳かな儀式も、重苦しい呪文も、特別の道具もなかった。|There's no solemn ritual, nor an overbearing chant, nor any special tools.
+seen04000:3426||ただ両手で人形の表面を撫で回す。|Akane just strokes the surface of the doll with both of her hands.
+seen04000:3427||それは無造作で、シンプルで、呆気なかった。|It doesn't look like anything special.
+seen04000:3428||人形の形を、視力以外で確かめる感じだ。|She's merely trying to confirm the doll's shape without relying on her eyes.
+seen04000:3430|Akane|「指の感覚を通して、対象の中に埋没する感覚を探すの…」|"You use the sensation of your fingers to find an area where you feel you can instill your consciousness into."
+seen04000:3432|Akane|「魔物を扱う資質があれば、必ず見つけられるはずよ」|"As long as you have the aptitude, you'll definitely spot it."
+seen04000:3434|Akane|「…ほら、通った」|"...Here, I got it."
+seen04000:3436|Kotarou|「え？」|"Huh?"
+seen04000:3438|Akane|「繋がりを持ったわ。契約が成立したのよ」|"I connected with it. Our contract is sealed."
+seen04000:3439||傍目にはまったく変化はない。|The doll doesn't look any different to me.
+seen04000:3440||だが朱音はあると言う。|But Akane said it happened.
+seen04000:3441||俺は目を皿のようにして見守る。|I stare at the thing with expectant eyes.
+seen04000:3443|Akane|「いわば神経が通った状態ね。でもこれだけでは魔物は動かない」|"It's somewhat akin to your nerves connecting, but this still isn't enough to make the familiar move."
+seen04000:3445|Akane|「魔物の側に動くための生命力がない」|"It needs life force for that."
+seen04000:3447|Akane|「食事もしないし生きるための臓器もない。魔物は自力では動けないの」|"They don't eat or drink, lacking the vital organs to sustain themselves; they can't live on their own."
+seen04000:3449|Akane|「だから自分の命を少し注ぐ…」|"As such, you have to inject a bit of your own life into them."
+seen04000:3451|Kotarou|「…」|"......"
+seen04000:3452||固唾を呑んで見守る。|I gulp and continue staring.
+seen04000:3453||やがて、それは起こる。|Eventually, it happens.
+seen04000:3455|Kotarou|「動いた…」|"It's moving..."
+seen04000:3456||人形がのっそり立ちあがった。|The doll stands up.
+seen04000:3457||魔物自体は何度も見ているが、驚かされる光景だった。|I've seen familiars multiple times before, but this still startles me.
+seen04000:3458||朱音が手で動かしているわけではない。|Akane didn't even move her hands.
+seen04000:3459||人形が自立している。|The doll is a completely separate being from her.
+seen04000:3460||ひょこ、ひょこ…|*wobble* *wobble*
+seen04000:3461||台の上を歩く。|It begins unsteadily walking on the stand.
+seen04000:3462||出来の悪いゼンマイの玩具のように。|Its movements are like a poorly made wind-up toy.
+seen04000:3464|Kotarou|「お…危ない…」|"Oh... Careful...!"
+seen04000:3465||知恵というものがないのか。|It probably has no real intelligence.
+seen04000:3466||人形はただ歩くだけだ。|It only walks forward.
+seen04000:3467||台のはしまで進んで、転落した。|Until it reaches the edge and falls.
+seen04000:3468||咄嗟に手を伸ばして受け止める。|I reach out and catch it at the last second.
+seen04000:3470|Kotarou|「…動いてる」|"...It's still moving."
+seen04000:3471||てのひらの上で、人形は四肢をばたつかせている。|The doll is struggling in my grip.
+seen04000:3472||台上に戻す。|I put it back on the stand.
+seen04000:3473||人形は自力で立ちあがり、再び歩き出した。|The doll stands back up and begins walking again.
+seen04000:3475|Kotarou|「歩くだけしかできないんですか？」|"Is walking the only thing it can do?"
+seen04000:3477|Akane|「ええ、練習用の魔物だし」|"Yes. It's a familiar made specifically for training, after all."
+seen04000:3478||人形は台の真ん中あたりで、ぱたりと倒れて動かなくなる。|The doll suddenly stops around the center of the platform, falling over.
+seen04000:3480|Kotarou|「死んだ…？」|"Did it die?"
+seen04000:3482|Akane|「契約を切って動けなくなっただけよ」|"I just severed the contract."
+seen04000:3484|Kotarou|「会長…汗すごいですよ？」|"You're sweating, Prez."
+seen04000:3486|Akane|「魔物を使うには…いくらかの命を使うの。それが疲労として出るのね」|"You need to use your own life to control familiars, and that manifests as exhaustion."
+seen04000:3488|Akane|「私は魔物を扱うのが得意ではないし…睡眠不足でね」|"I'm not that good at this, and I haven't been sleeping enough lately."
+seen04000:3490|Kotarou|「大丈夫ですか？」|"Are you okay?"
+seen04000:3492|Akane|「ええ…今夜は眠れる…」|"Yes... I'll finally be able to sleep tonight..."
+seen04000:3494|Akane|「それより瑚太朗、契約を試してみて」|"More importantly, try binding the contract to yourself this time, Kotarou."
+seen04000:3495||人形を指さす。|Akane points at the doll.
+seen04000:3497|Kotarou|「こいつと？」|"With this thing?"
+seen04000:3499|Akane|「触れてみなさい。適正があるか調べましょう」|"Try touching it. Let's see if you have the affinity for this."
+seen04000:3501|Kotarou|「こうっすか？」|"Like this?"
+seen04000:3502||朱音の真似をして触れてみる。|I touch it like Akane did moments before.
+seen04000:3504|Akane|「何か感じない？　繋がる感覚のようなものよ」|"Do you sense anything? It should feel like you're connected."
+seen04000:3506|Kotarou|「…えーと」|"Hmm..."
+seen04000:3508|Akane|「ただの人形に触れているのと異なる感覚が少しでもあったら、そこに意識を向けて」|"Try focusing on any sensation that seems different from just touching an average doll."
+seen04000:3510|Akane|「視覚は邪魔になるから、見えるなら閉じておいた方がいいわ」|"Sight only gets in the way, so if you can still see it in this lighting, I'd recommend closing your eyes."
+seen04000:3511||言われた通りにしてみる。|I do as she says.
+seen04000:3512||…しばらくすると人形と俺の間に、静電気のようなものがもわっと生じた。|...After a while, I feel something like an electric jolt travel between me and the doll.
+seen04000:3513||毛穴が立つようなあの感覚。|The sensation of having your hairs stand on end.
+seen04000:3515|Kotarou|「あ、なんか来た…これ…？」|"Ah, I feel something... Is this it...?"
+seen04000:3517|Akane|「…指先を動かすように、その感覚を操れるか試してみて」|"...Try controlling that sensation like you control the tips of your fingers."
+seen04000:3519|Kotarou|「指先、感覚…」|"Like my fingers..."
+seen04000:3520||集中するともわもわした違和感が収束して、一本のザイルになるのがわかった。|As I focus, the odd sensation seems to collect in a single spot until it takes the shape of a rope.
+seen04000:3521||それは俺と人形を力強く繋いでいた。|Like it's binding me and the doll together.
+seen04000:3523|Kotarou|「…通った」|"...I did it."
+seen04000:3524||唐突に理解した。|I understand the moment it happens.
+seen04000:3525||俺と人形の繋がりを。|A connection between myself and the doll.
+seen04000:3526||命で繋がっている。|Our lives have been tied together.
+seen04000:3527||母親と胎児がヘソの緒で接続されているように。|Like an embryo in its mother's womb.
+seen04000:3528||人形が俺の命を共有している。|The doll and I share the same life.
+seen04000:3530|Kotarou|「よし…立て」|"Okay... Stand."
+seen04000:3531||人形がひく、と身を震わせる。|The doll twitches.
+seen04000:3532||両手を使って、ふらふらと立ちあがった。|It uses both of its hands to raise itself up.
+seen04000:3534|Kotarou|「次は、歩いてみろ…」|"Okay, now walk..."
+seen04000:3535||ひょこ…ひょこ…とスキー板をつけた人みたいに、ぎこちなく歩む。|It begins awkwardly wobbling forward like a person with skis.
+seen04000:3537|Kotarou|「できた…」|"I did it."
+seen04000:3539|Akane|「…予想はしていたけど、驚きだわ」|"...I thought you'd have talent, but this is still incredible."
+seen04000:3540||朱音の言葉もまともには耳に入らない。|Akane's voice doesn't even reach me.
+seen04000:3541||夢中ではじめての感覚を操る。|I'm too taken in by the new sensations while experimenting with the doll.
+seen04000:3542||ただ精密には操れない。|Unfortunately, I can't control it too well.
+seen04000:3543||人形にピンポン玉を蹴飛ばさせることはできそうでも、|I could probably make it kick a ping pong ball or something, but...
+seen04000:3544||ペンを持たせ、文字を書くことはできそうにない。|There's no way I'd be able to make it hold a pen and write something down.
+seen04000:3545||そのことを朱音に話した。|I tell Akane how I'm feeling.
+seen04000:3547|Akane|「…なら瑚太朗の魔物使い適正はＣ＋ってところね」|"...In that case, your affinity is probably somewhere around a C+ level."
+seen04000:3549|Akane|「私がＢ－だから、どっこいどっこいね」|"I'm B-, so we're almost the same."
+seen04000:3551|Kotarou|「カリスマなのに…」|"I thought you were one of the top voices of the organization."
+seen04000:3553|Akane|「先代のカリスマが高すぎる能力を持っていたのよ。私には真似できないわ」|"Our previous voice was far too powerful. I couldn't possibly mimic that."
+seen04000:3555|Akane|「でも私には、親の七光的に皆を惹きつけることができるわ」|"But I can use my parents' influence to dazzle everyone instead."
+seen04000:3557|Kotarou|「今情けないこと言い切った…」|"I'm glad you find joy even in something that sad."
+seen04000:3559|Akane|「仕方ないわ。こればかりは資質次第だもの」|"There's nothing I can do. This completely depends on innate affinity."
+seen04000:3561|Kotarou|「先代ってそんなに凄かったんで？」|"So how powerful was your predecessor, exactly?"
+seen04000:3563|Akane|「ひとりで大型魔物を操ることもできたと聞いているけど」|"I've heard she could control giant familiars all on her own."
+seen04000:3565|Kotarou|「あの森で見たあいつとか？」|"Like the thing we saw in the forest the other day?"
+seen04000:3567|Akane|「リーフドラゴンのことなら、体重２５キロほどしかないから猟犬より軽いわよ」|"Leaf dragons weigh only around 25 kilograms, so they're actually lighter than the hounds."
+seen04000:3569|Kotarou|「そんな軽いのかあれ…」|"It's that light?"
+seen04000:3571|Akane|「既存の生物をほとんど参照せず、ゼロから設計された魔物…架空種と呼ばれるタイプね」|"It's a familiar that has been built with barely any reference to a living animal; a fictitious beast, if you will."
+seen04000:3573|Akane|「ただ軽いからといって、扱いやすいわけではないけれど…」|"Though that doesn't mean it's easy to control just because it's light."
+seen04000:3575|Akane|「魔物使いの世界でも、空軍のパイロットになるのは大変なのよ」|"It's difficult to become an airline pilot even in the world of summoners."
+seen04000:3577|Kotarou|「…俺には無理かなぁ」|"...Guess it'd be impossible for me."
+seen04000:3579|Akane|「私が鳥を飛ばせるまでに何年もかかってるから、きっと無理ね」|"It took me years to get the hang of flying a bird, so I doubt you'll do any better."
+seen04000:3580||くすくすと笑う。|Akane snickers.
+seen04000:3582|Akane|「人形を操ってみてどう？　疲労はある？」|"How did it feel to control the doll? Are you tired at all?"
+seen04000:3584|Kotarou|「ほとんどないっす」|"I don't think so."
+seen04000:3586|Akane|「どうやら生命力ではおまえの圧勝のようね」|"It seems you easily trump me when it comes to vitality, at least."
+seen04000:3588|Akane|「猟犬くらいのサイズになってくると、疲労は顕著になってくると思うけど」|"Exhaustion becomes a problem when you start using something like the hounds."
+seen04000:3589||猟犬ってのはあの黒い犬のことだろう。|Akane is probably talking about those black dogs.
+seen04000:3594||とにかく命のバイパスを繋ぐ作業を、契約と呼ぶことがわかった。|In any case, I understand that binding your life is called a contract or whatever.
+seen04000:3595||どんなものでも作るよりも使う方が簡単だ。|I guess using something instead of making it from scratch is far easier in the familiar world, as well.
+seen04000:3596||俺には携帯は作れないが、使うことはできる。|I can't make a phone, but I'm a pro when it comes to using one.
+seen04000:3597||魔物もそうなのだ。|And familiars are hardly different.
+seen04000:3599|Kotarou|「よっと」|"Huff."
+seen04000:3600||説明を聞きながら、人形にバク宙をさせた。|I make the doll do a backflip while I'm listening to Akane.
+seen04000:3601||最初は失敗ばかりだったが、そのうち成功させられるようになる。|I could only get it to land on its head before, but I finally got it.
+seen04000:3602||この技術にも、習熟がある。|This is obviously a skill that needs some training to become usable.
+seen04000:3604|Akane|「遊びながらでいいから聞きなさい」|"You are free to play around, but make sure to listen to what I say."
+seen04000:3606|Kotarou|「はーい」|"Sure."
+seen04000:3608|Akane|「鍵の保護についてなのだけれど…」|"About securing the Key..."
+seen04000:3610|Akane|「原則として鍵は自分からは人を襲わない。けど、攻撃をすれば反撃されるということが報告されているわ」|"The Key doesn't attack people as a rule, but I have heard reports of it fighting back if attacked."
+seen04000:3612|Akane|「決して攻撃は仕掛けないようにして」|"Make sure not to attack it, no matter what."
+seen04000:3614|Kotarou|「人を恐怖のどん底に叩き込むのは立派なアタックの範疇ですけどね…」|"I think scaring people senseless should count as an attack."
+seen04000:3616|Kotarou|「でも会話も通じないのに、どうやって保護したら？」|"But how am I supposed to get her for you if we can't communicate?"
+seen04000:3618|Akane|「古い記録によると、神として祭るのが一般的ね」|"According to the old records, the most effective way is to worship her like a god."
+seen04000:3620|Akane|「楽しそうにしてると寄ってくることがあるらしいわ」|"It'll follow you if you look like you're doing something fun."
+seen04000:3622|Kotarou|「鍵は強いんですよね？」|"This Key thing is pretty strong, right?"
+seen04000:3624|Akane|「…そうね、決して弱いものではないわ」|"...Yes. It definitely isn't what I'd call weak."
+seen04000:3626|Akane|「けど実際のところ、鍵はガーディアンによって何度も狩られている」|"But Guardian has already killed it multiple times in the past."
+seen04000:3628|Akane|「鍵は人の姿をしていても人ではないわ。人間独特の戦術的思考に対応できないのよ」|"The Key might look human, but it's not. It cannot cope with the unique style of warfare of humanity."
+seen04000:3630|Akane|「高度な絡め手には対抗できないでしょうね」|"I doubt she can fend off a concentrated attack."
+seen04000:3632|Kotarou|「うーん…見つかったらアウトか」|"Hmm... So we're done for if they find her..."
+seen04000:3634|Kotarou|「今の話だと、力づくで連れてくるってのは危険ですよね」|"But from what you said, it sounds like it'd be dangerous to get her to come with us by force."
+seen04000:3636|Akane|「敵意がなければ反撃は受けない…はず。でも保証の限りではないわね」|"I'm... relatively sure she won't attack you as long as you don't show any aggression. Of course, I can't guarantee anything."
+seen04000:3638|Akane|「でも鍵は瑚太朗に執着しているようだから、うまく導いて欲しいの」|"That said, it looks like the Key is interested in you, so I would appreciate if you tried to lead her to us intelligently."
+seen04000:3640|Kotarou|「どうして俺」|"Why me?"
+seen04000:3642|Akane|「わからない…こんなことははじめてよ」|"I don't know. I haven't heard of this happening before."
+seen04000:3644|Akane|「無茶振りで悪いわね」|"I'm sorry for burdening you with unreasonable tasks."
+seen04000:3646|Kotarou|「ああ、いやいや。仕事ができて嬉しいです」|"Ah, no... I'm glad to be useful for something."
+seen04000:3647||人形にぱたぱたと手を振らせる。|The doll waves at Akane.
+seen04000:3649|Akane|「ふふ…」|"Haha..."
+seen04000:3650||優しく微笑む。|Akane smiles gently.
+seen04000:3651||柔らかい表情も可愛い。|She looks plenty cute when she relaxes, too.
+seen04000:3652||でも…|But...
+seen04000:3654|Akane|「…何？」|"...What?"
+seen04000:3656|Kotarou|「いや。顔色悪いなって」|"No, it's just... you look kinda pale."
+seen04000:3658|Akane|「やだ、そんなに見えるの？」|"No way. Is it that obvious?"
+seen04000:3660|Akane|「へいちゃらよ、こんなの」|"This is no big deal for me!"
+seen04000:3662|Akane|「それより鍵よ」|"More importantly, we have to focus on the Key."
+seen04000:3664|Akane|「…大事なことだわ…誰にも見つからずに事を終える必要が…」|"It's extremely important... We have to do this before anyone finds out..."
+seen04000:3665||唐突に、朱音は膝を折って崩れた。|Suddenly, Akane staggers and collapses.
+seen04000:3666||倒れる前に支える。|I catch her before she can hit the ground.
+seen04000:3667||着衣が汗で冷たく湿っていた。|Her clothes are drenched with cold sweat.
+seen04000:3669|Akane|「…大丈夫…ただの貧血…」|"I'm okay... I just felt a bit light-headed..."
+seen04000:3671|Kotarou|「そうなんですか？　体、冷たいんだけど…」|"Really? Your body feels kind of cold."
+seen04000:3673|Kotarou|「津久野さんを呼びます」|"I'll call Ms. Tsukuno."
+seen04000:3675|Akane|「いらないわ。少し休めばすぐに良くなる…」|"No need. I'll recover if I rest a little bit."
+seen04000:3677|Kotarou|「でも」|"But..."
+seen04000:3679|Akane|「津久野は騒ぎすぎるの。いつまでも保護者気取りなんだから…」|"Tsukuno tends to overreact to these things. She still acts like my foster mother."
+seen04000:3681|Akane|「大事な時期に倒れたなんて騒がれたら、今後がいろいろ大変になる。洲崎に口実を与えたくない…」|"It'd be bad if rumors of me collapsing spread at a time like this. I don't want to give Suzaki any more ammunition."
+seen04000:3683|Kotarou|「今日はもう上がりましょう」|"Let's head back for today."
+seen04000:3685|Akane|「だめよ。鍵の…作戦を詰めて…」|"No way. I still have to prepare the strategy for... capturing the Key..."
+seen04000:3687|Akane|「すう」|"Zzz..."
+seen04000:3688||もう寝ていた。|She's already asleep.
+seen04000:3689||よほど疲れてるんだな。|It looks like she's been driving herself too hard after all.
+seen04000:3690||この数日、ろくに眠りもせずに動きっぱなしだったんだろうか。|She's probably been working without sleep for the past few days.
+seen04000:3691||弱みを見せてくれれば、いくらだって助けてやることができる。|I could do something for her if she'd only show a bit of weakness in front of me, but...
+seen04000:3692||俺はこの人の傷口を、まだ知らない。|I still haven't learned anything about her wounds.
+seen04000:3693||でもいつか、目にするときが来るはずだ。|But there will come a day when I'll know.
+seen04000:3694||本当の意味で朱音の助けとなるのは、そのときだろう。|Only then will I be able to support her in the truest sense of the word.
+seen04000:3695||絆を深めるとは、そういうことのはずだ。|That's probably what the phrase "building a relationship" means.
+seen04000:3696||今は一方通行でもいい。|For now, I don't mind continuing to move forward.
+seen04000:3697||暗闇の中、俺だけがあどけない顔を見ることができる。|I gaze at her innocent face in the darkness, a privilege permitted to my eyes alone.
+seen04000:3698||人を呼ぶ前に、１分間だけ寝顔を眺めた。|But for only a minute before calling someone.
+seen04000:3703||翌、早朝。|Early next morning.
+seen04000:3704||部室に朱音がやってきた。|Akane shows herself in the club room.
+seen04000:3706|Kotarou|「わざわざ来ないでも、こっちから行ったのに」|"I can come to your place myself, you know."
+seen04000:3708|Akane|「どこに誰の耳があるかわからないでしょ」|"Even walls have ears over there."
+seen04000:3710|Akane|「…夕べはすまなかったわね」|"...I'm sorry about yesterday."
+seen04000:3712|Kotarou|「いえ」|"Not at all."
+seen04000:3713||よく眠れたのか、顔色は少し良くなっている。|Her complexion looks a bit better after a full night's sleep.
+seen04000:3714||ただ万全とは思えない。|Though I doubt she's already completely recovered.
+seen04000:3715||朱音は肉体的にはもちろん、精神的に張りつめている感じがする。|It feels like Akane has been on edge lately, both physically and mentally.
+seen04000:3716||責任ある立場になりつつあるのはわかるが…|I can understand that due to her position, but...
+seen04000:3717||それだけで、こうもせっぱ詰まるものだろうか？|Is that really enough to wear someone out to this extent?
+seen04000:3719|Akane|「…こちらも朝しか時間がないから、さっさと作戦の段取りを決めないとね」|"...I only have free time in the morning, so let's be quick and decide on how to proceed."
+seen04000:3721|Kotarou|「頭回ります？」|"Are you doing okay?"
+seen04000:3723|Akane|「でも時間がないから…さすがに明日からは本格的に身が空かなくなるもの…」|"I don't have time. I won't have a single second to spare starting tomorrow."
+seen04000:3725|Kotarou|「そうですか…」|"I see..."
+seen04000:3726||市内の最新地図を広げ、鍵の回収作戦を練った。|I spread the city map on the desk so we can brainstorm how to approach this search.
+seen04000:3727||人員を投入できるでもなく、敵にも味方にも極秘裏に実行する必要があって、立案は難航した。|This is a secret operation, concealed both from our allies and our enemies, so we can't afford to involve other people. That kind of makes it difficult to come up with any ideas.
+seen04000:3728||だけど少し、楽しくもあった。|But at the same time, it's kind of fun, too.
+seen04000:3730|Akane|「何笑ってるのよ」|"What are you smiling for?"
+seen04000:3732|Akane|「こういうの好きそうだけど、今回だけは遊び半分じゃ困るのよ？」|"I know you like these things, but I'd appreciate if you'd keep in mind that we're not playing around anymore."
+seen04000:3734|Kotarou|「わかってます。真剣にやりますよ」|"I understand. I'll take this seriously."
+seen04000:3736|Kotarou|「せめて車が使えると楽なんだけど…」|"It'd be a lot more efficient if I could at least use a car..."
+seen04000:3738|Kotarou|「そういえば、ヘルプの人を出してくれるという話は？」|"Right, you mentioned finding someone to help me. How did that go?"
+seen04000:3740|Akane|「聖女会からひとり、鶴橋という人物を貸すわ」|"I'll lend you a person named Tsuruhashi from the Disciples."
+seen04000:3742|Kotarou|「どんな人ですか？」|"What kind of person is she?"
+seen04000:3744|Akane|「それなりに有能で、免許も持っていて、社会性も保っている」|"An able, charismatic woman with a car license."
+seen04000:3745||言うことがない。|No complaints here.
+seen04000:3747|Kotarou|「魔物って使わせてもらえます？」|"Can I use a familiar for this?"
+seen04000:3749|Akane|「無理よ、動かせるだけでは。まだ喚起術だって教えてはいないじゃない」|"You can't do much if you can only just move them. You haven't even learned how to summon familiars yet, either."
+seen04000:3751|Kotarou|「連れ歩いても違和感のない魔物とかないんですか？」|"Don't you have any familiars I could bring without them standing out?"
+seen04000:3753|Akane|「鳥を飛ばすのは難しいのよ」|"It's difficult to fly a bird."
+seen04000:3755|Kotarou|「…今日は生身で頑張ります」|"...I guess I'll go on my own today."
+seen04000:3757|Akane|「私の貸す者を魔物のようにこき使えばいいじゃない」|"You can always use the person I'm lending you like a familiar."
+seen04000:3759|Kotarou|「それはさすがにちょっと…」|"I'm not sure I'd be able to go that far..."
+seen04000:3761|Tsuruhashi|「天王寺、さん？　聖女会の鶴橋です」|"Mr... Tennouji? I am Tsuruhashi from the Disciples."
+seen04000:3762||やってきた車の側面には『（株）カルチャープロモーション』とあった。|There's a sign that says "Culture Promotion (co., ltd.)" on the side of the car she came in.
+seen04000:3764|Kotarou|「はじめまして、天王寺です。今日はよろしくお願いします」|"Nice to meet you. I'm Tennouji Kotarou. I'm looking forward to working with you today."
+seen04000:3765||派遣されてきたのは、普段はイベント企画会社で働いている社会人会員だった。|I was assigned a person who normally works for an event advertising company.
+seen04000:3766||聖女会といってもいろいろな立場の人がいる。|I guess there are all kinds of different people among the Disciples.
+seen04000:3768|Tsuruhashi|「今日は、街中を巡回すればいいのね？」|"As I understand, you want to patrol the city today?"
+seen04000:3770|Kotarou|「はい、お願いします」|"Yes, that's correct. Thank you."
+seen04000:3771||助手席に乗せてもらい、車は走り出す。|I crawl into the passenger's seat, and the car jerks forward.
+seen04000:3772||収穫祭期間中は交通量を制限される。|Traffic is limited during the Harvest Festival.
+seen04000:3773||一般車両は入れないから、この手配は有り難かった。|Private cars aren't allowed to drive on the roads, so Akane managed to find someone with a commercial vehicle.
+seen04000:3775|Tsuruhashi|「高校生くらい？」|"You're a high school student?"
+seen04000:3776||しばらくすると話しかけてきた。|After a bit of silence, she finally addresses me.
+seen04000:3778|Kotarou|「…高校中退くらいです」|"...I would be if I hadn't quit the other day."
+seen04000:3780|Tsuruhashi|「ふぅん」|"Hmm..."
+seen04000:3782|Tsuruhashi|「朱音さんと同じ学校？」|"Same school as Ms. Akane?"
+seen04000:3784|Kotarou|「はい」|"Yes."
+seen04000:3786|Tsuruhashi|「そう…」|"I see..."
+seen04000:3788|Tsuruhashi|「守人（もりびと）なんだよね？」|"You're her protector, correct?"
+seen04000:3790|Kotarou|「俺みたいな立場って、そう呼ぶんでしたっけ？」|"Is that what my position is called?"
+seen04000:3792|Tsuruhashi|「そうだよ、今の聖女様も以前は守人をそばに置いてて…」|"Yep. The current Holy Woman used to always have a protector by her side, as well."
+seen04000:3794|Tsuruhashi|「洲崎さんって人なんだけど、今の学部長の」|"It's Suzaki, by the way. The current dean."
+seen04000:3796|Kotarou|「へえ…」|"Oh?"
+seen04000:3798|Tsuruhashi|「天王寺さんはさ、朱音さんの彼氏か何か？」|"Are you Ms. Akane's boyfriend or something along those lines?"
+seen04000:3800|Kotarou|「そういうわけでもないですけど…まだ」|"I don't think we're exactly in that kind of relationship... yet."
+seen04000:3802|Kotarou|「わからないです」|"I'm not sure."
+seen04000:3804|Tsuruhashi|「ふぅん」|"Hmm..."
+seen04000:3806|Tsuruhashi|「…いいね、若い人って」|"It's nice to be young."
+seen04000:3808|Kotarou|「え？　鶴橋さんも、まだ若いでしょう」|"Huh? You're plenty young yourself, aren't you?"
+seen04000:3810|Tsuruhashi|「若くないよ、こんなのもう」|"I'm not that young anymore, haha."
+seen04000:3812|Kotarou|「二十代ですよね？」|"You're still in your twenties, right?"
+seen04000:3814|Tsuruhashi|「一応、二十代前半だけど。でももう、女閉じちゃってるし」|"I'm still in my early twenties, but I've already given up on doing anything with that."
+seen04000:3816|Tsuruhashi|「終わりかけたおばはんだよ」|"I'm an old lady at the end of my prime."
+seen04000:3817||俺はきょとんとした。|I'm shocked.
+seen04000:3818||全然普通に見える。|She doesn't look that way to me at all.
+seen04000:3819||若くて、ちゃんと働いていて…|Relatively young... with a good job...
+seen04000:3820||いくらだって可能性がありそうに見えるのに。|I imagine that she'd still have plenty of possibilities ahead of her.

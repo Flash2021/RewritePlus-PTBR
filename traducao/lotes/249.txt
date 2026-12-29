@@ -1,0 +1,300 @@
+seen05001:1354|Kotarou|「うめえな、吉野！」|"This sure is good! Isn't it, Yoshino?"
+seen05001:1356|Yoshino|「ちっ…言われるまでもねえ」|"Tch... Sure, whatever. Spare me the commentary."
+seen05001:1358|Mr. Gen|「いいねえ、若いってのぁよお」|"Ah, the joys of youth."
+seen05001:1360|Sizuru|「………」|"......"
+seen05001:1361||俺達二人を、静流もゲンさんも、にこやかに見守ってくれていた。|Both Sizuru and Mr. Gen happily watch over the two of us.
+seen05001:1362||ラーメンを食い終わり、ゲンさんと別れる。|After finishing our ramen, we part ways with Mr. Gen.
+seen05001:1363||無言で歩き出す俺たち。|We start walking without a word.
+seen05001:1364||公園から出たところで、吉野は足を止めた。|Once we exit the park, Yoshino stops in his tracks.
+seen05001:1366|Yoshino|「天王寺…」|"Tennouji..."
+seen05001:1368|Yoshino|「テメエが、今どんなことに巻き込まれてんのかは知らねえ」|"I don't know what kind of mess you're wrapped up in right now."
+seen05001:1370|Kotarou|「うん」|"Yeah."
+seen05001:1372|Yoshino|「…教えろったって、そうもいかねえんだろ」|"...And if I demand answers, you're not gonna give 'em to me."
+seen05001:1374|Kotarou|「………」|"......"
+seen05001:1376|Yoshino|「ちっ」|"Tch."
+seen05001:1378|Yoshino|「…なんとなく、やばい雰囲気はオレも察してる…」|"Even I can guess that it's nothing good..."
+seen05001:1380|Yoshino|「だからって、黙って見ていられるオレじゃねえ」|"Which is why I can't just sit back and watch."
+seen05001:1382|Kotarou|「だろうけど…せめてさ、森には絶対に近寄らんでくれ」|"Yeah, I bet. But at the very least, don't go near the forest."
+seen05001:1384|Yoshino|「………」|"......"
+seen05001:1386|Kotarou|「絶対あぶねえんだよ、あそこ」|"That place is extremely dangerous."
+seen05001:1388|Yoshino|「………」|"......"
+seen05001:1390|Yoshino|「あの森、迷い込んだやつらが消えるってうわさだな」|"Word has it that people disappear when they get lost in that forest."
+seen05001:1392|Yoshino|「巧妙に揉み消されてるようだ。ウルフパック（群狼）の全力でもそれ以上のことはわからねえ」|"Looks like someone is wiping people out of the picture pretty cleanly. Even with all of the wolf pack snooping, we can't figure out any more than that."
+seen05001:1393||ウルフパック…吉野のチームか？|The wolf pack... Is that Yoshino's team?
+seen05001:1394||スラムの連中は町のことに関してはちょっとしたものだろうが、ガーディアンのことまではたどり着くことはないだろう。|It seems the guys from the slums are good at digging for info around town, but they most likely won't ever find any info about Guardian.
+seen05001:1395||…辿りついたとしても、それは一般人ではどうにもならない。|Even if they did, regular civilians wouldn't be able to do anything about it.
+seen05001:1397|Yoshino|「…手詰まりなんだよ、テメエに忠告されるまでもなくな」|"We're at a dead end. Even without your little warning."
+seen05001:1399|Kotarou|「それでいいと思う」|"I think that's for the best."
+seen05001:1401|Yoshino|「テメエがどこまでやばいことに手を出してるのかしらねえ」|"I gotta wonder how deep in the shit you actually are."
+seen05001:1403|Yoshino|「だが…」|"Still..."
+seen05001:1405|Yoshino|「テメエとオレのデュエルは、まだ一度もピリオドを迎えちゃいねえ」|"The book isn't closed on our duel yet. Not by a long shot."
+seen05001:1407|Yoshino|「約束しろ。テメエと俺は、決着をつける」|"Promise me. You and I will settle the score."
+seen05001:1409|Yoshino|「ディスティニィ・スターは川を挟んで、それぞれ…オレ達の頭上に輝いてやがるのさ」|"The stars of destiny at opposite sides of the Milky Way both shine over our heads."
+seen05001:1411|Kotarou|「それじゃ七夕じゃないか？」|"Stars aligning? Sounds like Tanabata to me."
+seen05001:1413|Yoshino|「うるせえ」|"Shut your mouth."
+seen05001:1415|Yoshino|「…メン・アンド・メン・プロミスだ」|"It's a promise, man-to-man."
+seen05001:1417|Yoshino|「テメエの頬に、オレのソニックナックルをかましてやらなけりゃ、前には進めねえんだよ」|"Unless I land my Mach Fist in your face, I can't move forward."
+seen05001:1419|Kotarou|「………」|"......"
+seen05001:1421|Kotarou|「本当に馬鹿だな、お前」|"You really are dumb."
+seen05001:1423|Yoshino|「なんとでも言え」|"Yeah, whatever."
+seen05001:1425|Kotarou|「ああ、着けようぜ」|"Okay, let's settle things."
+seen05001:1427|Yoshino|「へっ」|"Heh."
+seen05001:1428||拳を合わせた。|We bump fists.
+seen05001:1429||馬鹿な男の拳は、ごつくて、硬くて。|The dumb dude's fist is hard and tough.
+seen05001:1431|Kotarou|「じゃ、またな」|"All right, see ya round."
+seen05001:1433|Yoshino|「消えるんじゃねえぞ、オレの目の前からな」|"Don't go disappearing. Not when I've got you in my sights."
+seen05001:1435|Kotarou|「ああ」|"Sure."
+seen05001:1436||あばよ。|It's been real.
+seen05001:1437||俺の、学校生活。|So long, school life.
+seen05001:1439|Sizuru|「………」|"......"
+seen05001:1440||静流は帰り道、ニコニコしながら俺の顔を見ていた。|Sizuru stares at my face, smiling, as we walk back home.
+seen05001:1442|Kotarou|「ん？」|"Hm?"
+seen05001:1444|Sizuru|「………」|"......"
+seen05001:1446|Kotarou|「なんだよ」|"What is it?"
+seen05001:1448|Sizuru|「………」|"......"
+seen05001:1450|Kotarou|「………」|"......"
+seen05001:1451||俺の方が照れくさくなってくる。|I'm the one starting to get all bashful here.
+seen05001:1452||視線を空に外した。|I turn my eyes toward the sky.
+seen05001:1454|Kotarou|「………？」|"...?"
+seen05001:1455||オレンジの空に、羽ばたく黄色い翼を見た気がした。|I think I see a set of yellow wings flapping in the orange sky.
+seen05001:1457|Kotarou|（魔物…？）|(A familiar...?)
+seen05001:1458||いや、それなら静流が真っ先に気付くはずだ。|No, Sizuru would have noticed way before me, if it was.
+seen05001:1459||もう一度空を見上げるが、鳥の一羽も飛んでいない。|I glance up into the sky again, but I see no birds flying.
+seen05001:1461|Kotarou|（…気のせいか）|(Was it my imagination?)
+seen05001:1462||…そういや、あのアイポットに入れたのは聴いてくれてないんだろうか。|That reminds me, I wonder if she's listened to the songs I put on her iPot yet.
+seen05001:1464|Kotarou|（………）|(......)
+seen05001:1465||はた、と気付く。|I suddenly realize.
+seen05001:1466||俺、どういうフォルダ階層にしたっけ？|How did I lay out the folders again?
+seen05001:1468|Kotarou|（やべ…）|(Crap...)
+seen05001:1469||確かどっかのフォルダに適当に放り込んでしまった。|I'm pretty sure I just threw them into a random folder.
+seen05001:1470||…にしたって、あれだけ四六時中音楽聴いてたら、気付いてくれてもよさそうだけど。|Even if she listens to music around the clock, it's not likely that she'd notice them there.
+seen05001:1472|Kotarou|（でもま、いっか…）|(Oh well...)
+seen05001:1473||まあ、ああいうサプライズは気付いたときで良いのだ。|Surprises like that are best when you find them unexpectedly.
+seen05001:1474||もっと色んな曲聴き出したら、そのうち気付くに違いない。|I'm sure she'll find out when she starts listening to more songs.
+seen05001:1476|Sizuru|「………」|"......"
+seen05001:1477||静流は、まだ俺の顔を見ている。|Sizuru is still looking at my face.
+seen05001:1479|Kotarou|「ちゅーでもして欲しいのか？」|"Do you want to kiss or something?"
+seen05001:1481|Sizuru|「………」|"......"
+seen05001:1482||ぽかぽか。|She blushes.
+seen05001:1484|Kotarou|「冗談ですよ」|"I'm just kidding."
+seen05001:1486|Sizuru|「………」|"......"
+seen05001:1488|Sizuru|「……！！」|"...!!"
+seen05001:1489||ざ、とアスファルトに音を立て、静流が転んだ。|There's a screech on the asphalt as Sizuru takes a spill.
+seen05001:1491|Kotarou|「おい、大丈夫か？」|"Hey, are you all right?"
+seen05001:1492||手を取って起こしてやる。|I take her hand, helping her up.
+seen05001:1494|Sizuru|「………」|"......"
+seen05001:1495||ひざ小僧をすりむいてしまったようだ。|Looks like she scratched up her knee.
+seen05001:1497|Kotarou|「ありゃ、待ってな。ハンカチが確か…」|"Yeesh, hold on. Think I got a handkerchief..."
+seen05001:1499|Sizuru|「………」|"......"
+seen05001:1501|Kotarou|「ん」|"Hm?"
+seen05001:1502||…一瞬にして傷が塞がっていく。|The wound instantly seals itself.
+seen05001:1503||静流はそのひざを軽くはたく。もう痕もほとんど残っていない。|Sizuru casually dusts off her knee. There's not a single mark left.
+seen05001:1505|Kotarou|「…便利だな」|"Well, that's useful."
+seen05001:1506||こう、普通の女の子なら転んだときに介抱してやるのが、醍醐味と言うか…。|You know, with a normal girl, coming to her aid after she fell would have been nice...
+seen05001:1508|Kotarou|「………」|"......"
+seen05001:1509||普通の女の子なら、転ぶ。|A normal girl... falling.
+seen05001:1510||静流が？　何もない場所で？　転ぶ？|Sizuru? With nothing around? Falling?
+seen05001:1512|Kotarou|「…やっぱり、体が、まだ」|"Your body still isn't 100%..."
+seen05001:1514|Sizuru|「………」|"......"
+seen05001:1515||思いっきり首を横に振る。|She feverishly shakes her head.
+seen05001:1516||でも、わかった。|But I know.
+seen05001:1517||少なくとも本調子じゃない。|She's clearly not at full capacity.
+seen05001:1519|Kotarou|「やっぱ、もう少し休んでないとだよ」|"Yeah, you need to rest a little longer."
+seen05001:1521|Sizuru|「………」|"......"
+seen05001:1522||なんだろう。|What's going on?
+seen05001:1523||…不安を、覚えた。|I feel a sense of... anxiety.
+seen05001:1524||静流が弱ってるのは、俺のせいだから…。|Sizuru's decline is my fault...
+seen05001:1525||帰り際、ガーディアン本部の入り口すぐの廊下で、スーツの集団とすれ違った。|On the way back, we pass a group of suits in the hallway right before the entrance to Guardian HQ.
+seen05001:1526||なんとなくだが、全員から凄みのようなものを感じた。|Not sure why, but all of them are exuding some sort of menacing aura.
+seen05001:1527||能力者の一団だろう。|Maybe they're a group of ability users.
+seen05001:1529|Kotarou|（虹湖の討伐に出るって言ってたな…）|(Oh right, they said something about neutralizing the rainbow lake...)
+seen05001:1530||あの人たちは戦いに出る。|Those people are off to fight.
+seen05001:1531||この町でただ日々を過ごしている人たちには、何も知られることのない戦いを。|Fighting a battle that none of the people living their normal lives here could ever know.
+seen05001:1532||何も知られることのない危機と、戦うために。|To fight a danger that they could never know.
+seen05001:1533||ガーディアン。護る者。|Guardian. The protectors.
+seen05001:1534||…その力を振るわなければならないほど、世界は危機をはらんでいるってことだった。|The world is so rife with danger that they need to utilize those powers.
+seen05001:1536|Esaka|「君にできること？」|"Something you can do?"
+seen05001:1538|Kotarou|「はい、色々考えました」|"Yes, I've been doing some thinking."
+seen05001:1539||静流は今、病室で寝ているはずだ。|Sizuru should be sleeping in the infirmary right now.
+seen05001:1540||これは、俺の独断。|This is my own decision.
+seen05001:1541||…江坂さんについて、もっと色々なことを知りたい。|I want to stay by Mr. Esaka's side and learn more.
+seen05001:1542||それは、ただ待って、何かを用意してやるだけじゃなく。|Simply waiting around and trying to set things up isn't going to cut it.
+seen05001:1544|Esaka|「君が成すべきは、考えることよりも日常を謳歌することだと思うが」|"I think you should be enjoying your daily life instead of thinking too deeply."
+seen05001:1546|Esaka|「静流君の守るべきものになってやったほうが…」|"You're better off just being the one that Sizuru is motivated to protect..."
+seen05001:1548|Kotarou|「………」|"......"
+seen05001:1549||それでも良いのかもしれない。|I guess that's an option, too.
+seen05001:1550||けれど、俺の身も捧げたかった。それだけだ。|But I want to make use of what I have to offer, too. That's all.
+seen05001:1552|Esaka|「…男とは賢くない生き物だな」|"Men aren't very wise creatures."
+seen05001:1554|Esaka|「だが認められん。私とて暇ではないし、一般人上がりの能力者など足手まといでしかない。解っているからこそ、君は戦士の道を諦めたのでは？」|"But I cannot allow it. Not only do I not have the time, but a former-civilian ability user would be nothing more than a hindrance. Isn't the reason you quit trying to be a soldier because you knew that to be true?"
+seen05001:1556|Imamiya|「いいんじゃないですか？　なんだかんだで、経験値はそれなりにあるっすよ、こいつ」|"Where's the harm? At the end of the day, he's got a certain level of experience."
+seen05001:1558|Imamiya|「猟犬の集団を相手にした事だってあるし、森で葉鳥は単騎でやってる」|"He scrapped with a pack of hounds, and he took care of a Leaf Bird in the forest, too."
+seen05001:1560|Esaka|「だが貴様の隊に必要な人材か？」|"But does your squad need him?"
+seen05001:1562|Imamiya|「…遠慮したいところっすね」|"Well, no. I'd rather not take him."
+seen05001:1564|Imamiya|「ただ、『目』が本当にあるとするなら…」|"But if he really does have the Eyes, then..."
+seen05001:1565||不意に、何かの警告音が鳴り響く。|Suddenly, an alarm sounds.
+seen05001:1567|Esaka|「何事だ！？」|"What's going on?!"
+seen05001:1569|Operator|「施設内部に侵入者。０１、０２、０３の全ての入り口よりエマージェンシー」|"Intruders in the facility. Emergencies at entrances 01, 02, and 03."
+seen05001:1571|Imamiya|「嗅ぎ付けやがったか…時間の問題とは思ってたけどよぉ！」|"So, they've sniffed us out, have they? I knew it was just a matter of time, but still!"
+seen05001:1572||モニタに入り口付近の映像が映る。|The area around the entrance appears on a monitor.
+seen05001:1573||大量の魔物に、それを引き連れる魔物使いの姿。|A big pack of familiars and their summoners are clearly visible.
+seen05001:1575|Kotarou|「あんなにいっぱい…」|"Wait, that many?"
+seen05001:1577|Imamiya|「内部に残ってる超人隊を防衛に当たらせろ！　この状態で指揮系統がやられるのだけは避ける！」|"Send out the superhuman squads still in the base as guards! We can't have the chain of command disrupted in this situation!"
+seen05001:1579|Operator|「外部で斥候に当たっている部隊を呼び戻しますか？」|"Shall I call the squads outside the base on patrol back?"
+seen05001:1581|Imamiya|「ダメだ。こう強行策を取ってきたってことは…鍵が見つかった可能性がある。むしろ外に人を送りてえくらいだ」|"Don't. If these guys are planning on barging in, there's a chance that they've found the Key. In fact, I'd like to send people outside instead, if I could."
+seen05001:1583|Esaka|「こちらの戦力は？」|"What do our forces look like?"
+seen05001:1585|Imamiya|「待機中の遊撃部隊が３隊、非超人の守衛が多数…」|"Raid units on standby are Unit 3 and a multitude of non-superhuman guards."
+seen05001:1587|Operator|「施設内の配線を破壊されたようです。復旧まで数分」|"It seems they've destroyed the wiring in the facility. Will take a few minutes to restore."
+seen05001:1589|Operator|「ダメです、一部に連絡が取れません。森林内の全ての部隊とも通信不能です」|"No use. Limited communications. Cannot establish contact with any squadron in the forest, either."
+seen05001:1591|Esaka|「鍵の探索を重視した方針が裏目に出たか。まさかこれだけの数を送り込んでくるとは…」|"Our plan to focus efforts on finding the Key backfired. I never would have expected they'd send this many at us..."
+seen05001:1593|Imamiya|「ですがまあ、ここの移設が可能なレベルなら何の支障もない。ひとまず追っ払わんとっすよ」|"Still, so long as we're good enough to relocate, then we'll be fine. We just have to get rid of them in the meantime."
+seen05001:1595|Imamiya|「中津嬢はどこにいるよ」|"Where's Nakatsu at?"
+seen05001:1597|Operator|「…病室でお休みのはずですが…」|"She should be resting in the infirmary..."
+seen05001:1599|Esaka|「私が行こう。彼女が防衛に参加してくれれば、それで終わる」|"I'll go. If she joins the defense squad, then that'll be that."
+seen05001:1601|Imamiya|「そっすね、おねがいしやす」|"Right, please do."
+seen05001:1602||行くって…。|"Go"...?
+seen05001:1603||モニタにはいまだに黒犬の列が続いていた。|There's rows of black hounds still filing in on the monitor.
+seen05001:1604||この中を…？|He's going into THAT...?
+seen05001:1606|Kotarou|「お、俺も！」|"I-I'll go, too!"
+seen05001:1608|Esaka|「足手まといだ。貴様はおとなしくしていろ」|"You'll slow me down. You stay right here."
+seen05001:1610|Kotarou|「で、でも…」|"B-But..."
+seen05001:1612|Esaka|「静流君を助けに行くとでも？」|"You think you're going to go rescue Sizuru?"
+seen05001:1613||…江坂さんは足早に出て行く。|Mr. Esaka runs out of the room.
+seen05001:1615|Imamiya|「…さて、どうするよ」|"Now then, what'll you do?"
+seen05001:1617|Kotarou|「………」|"......"
+seen05001:1619|Imamiya|「命ってやつは大事だと思うけど？　出来ねえことは他人に任しときゃいい」|"I think a life is a terrible thing to waste, you know. If there's something you can't do, let other people handle it."
+seen05001:1621|Imamiya|「無駄に金掛けて、全部パーにするやつは単なるバカっしょ？　考えてみりゃわかんべ？」|"A guy who wastes all his cash and ends up flat broke is just a fool, right? Just think about it."
+seen05001:1623|Kotarou|「……バカですから、俺」|"Yes, but... I'm a fool."
+seen05001:1625|Imamiya|「…そですか」|"I see."
+seen05001:1626||今宮さんは頭を押さえながら、一つ息を吐く。|Mr. Imamiya puts his hand on his head and heaves a sigh.
+seen05001:1628|Imamiya|「おい、江坂さんのモニタ」|"Hey, bring up Mr. Esaka on the monitor."
+seen05001:1630|Operator|「はい」|"Yes, sir."
+seen05001:1632|Imamiya|「…天王寺。出て右に真っ直ぐ。つきあたりのＹ字路は左へ」|"Tennouji, go straight right after leaving here. At the fork at the end of the hall, go left."
+seen05001:1634|Imamiya|「そっからは病室まで一直線。侵入口からは遠い道だ。お守りして貰って行きな」|"From there, it's a straight shot to the infirmary. It's the long way around from the breach. Now, go and protect her."
+seen05001:1636|Kotarou|「…ありがとうございます」|"Thank you very much."
+seen05001:1638|Imamiya|「バカは二度死んでもなおらねえってんだな」|"Just like they say, idiots never learn―even if they die twice."
+seen05001:1640|Kotarou|「？」|"...?"
+seen05001:1642|Imamiya|「こっちの話。いいよ、行ってきな」|"Talkin' to myself. Never mind me and go."
+seen05001:1644|Kotarou|「………」|"......"
+seen05001:1645||もう一度頭を下げて、駆け出した。|I give another bow before running off.
+seen05001:1647|Imamiya|「…ダッセえな。いやだね、こーいうの」|"God, how corny. I hate that kinda stuff."
+seen05001:1648||廊下を全力で駆ける。|I run down the hall as fast as I can.
+seen05001:1650|Kotarou|「………」|"......"
+seen05001:1651||全力で走ってるって言うのに、まだ追いつかない。|I'm running as fast as I can, but I can't catch up with him.
+seen05001:1653|Kotarou|（江坂さんも超人ってことか…）|(Mr. Esaka must be a superhuman, too...)
+seen05001:1654||…崩れ欠けた、犬の塵が転がっている。|There's hounds on the floor crumbling to dust.
+seen05001:1655||戦闘は始まっているみたいだ。|Seems that the fighting's already started.
+seen05001:1656||物々しい金属音が聞こえる。|I can hear some intense metallic clashing.
+seen05001:1658|Kotarou|「…こっちか！」|"This way!"
+seen05001:1660|Esaka|「………」|"......"
+seen05001:1661||江坂さんは右手に刀を、左肩で血まみれの腕をした守衛を担いでいた。|Mr. Esaka has a sword in his right hand and a guard with a bloody arm on his left shoulder.
+seen05001:1663|Kotarou|「江坂さん！」|"Mr. Esaka!"
+seen05001:1665|Esaka|「……！？」|"...?!"
+seen05001:1667|Esaka|「馬鹿が！　何故来た！？」|"You fool! Why are you here?!"
+seen05001:1669|Kotarou|「だって…」|"But..."
+seen05001:1671|Esaka|「英雄気取りか？　貴様は私の忠告を聞いていなかったのか！？」|"Are you trying to be a hero? Did you not listen to my warning?!"
+seen05001:1673|Kotarou|「す、すみません…でも」|"I-I'm sorry, but..."
+seen05001:1675|Esaka|「…静流君が気になるのか」|"You're worried about Sizuru, are you?"
+seen05001:1677|Kotarou|「………」|"......"
+seen05001:1679|Esaka|「英雄の思考はするな。その思考は危険だ」|"Don't try to be a hero. That line of thinking is dangerous."
+seen05001:1681|Esaka|「…成し遂げれば、それは確かに英雄となるだろう。だが、九割九分の人間はその思考のため死ぬ」|"If you succeed, then you'll indeed be a hero, but nine people out of ten usually just get killed for trying."
+seen05001:1683|Esaka|「貴様は一分の人間になれるつもりか？」|"Do you think you'll be that one person who can do it?"
+seen05001:1685|Kotarou|「………」|"......"
+seen05001:1687|Esaka|「…仕方がない。この男を頼む」|"What's done is done. Take care of this man."
+seen05001:1689|Kotarou|「はい」|"Yes, sir."
+seen05001:1690||守衛は気を失っているようだ。背負うと、息を感じる。|The guard seems to be unconscious. I can feel him breathing as I carry him on my back.
+seen05001:1692|Esaka|「静流君のところへたどり着ければ、助かる見込みはある。貴様にその男の命を任せた」|"If we make it to Sizuru, he has a chance of surviving. I'll leave that man's life in your hands."
+seen05001:1694|Kotarou|「わ、わかりました」|"U-Understood."
+seen05001:1696|Esaka|「行くぞ。遅れるな」|"Let's go. Don't fall behind."
+seen05001:1698|Kotarou|「はいっ」|"Right!"
+seen05001:1699||江坂さんの後ろに付いて走る。|I run behind him.
+seen05001:1700||…江坂さんは、まさしく戦士だった。|Mr. Esaka is the true definition of a warrior.
+seen05001:1701||襲い来る犬たちを、まるで問題にせず突き進む。|He plunges forward with little regard for the hounds attacking him.
+seen05001:1702||全てが一太刀。首を落とされた残骸が転々と廊下に転がることになった。|He takes them all in one stroke. Their headless remains spill onto the floor of the hall.
+seen05001:1704|Esaka|「私に付いてこれる足は持っているようだな」|"You seem to have legs apt enough to keep up with me."
+seen05001:1706|Kotarou|「は、はい」|"Y-Yes, sir."
+seen05001:1707||実際は人を背負いながらじゃ、ギリギリだった。息は大きく上がる。|Actually, I'm just barely able to keep up while carrying this man. I'm panting pretty heavily.
+seen05001:1708||江坂さんは敵を倒しながらだってのに…。|Mr. Esaka, on the other hand, is defeating enemies along the way...
+seen05001:1710|Esaka|「…君には未来がある。静流君にもだ」|"You have a future ahead of you. So does Sizuru."
+seen05001:1711||走りながら、江坂さんの呟きを聞く。|As we run, I can hear Mr. Esaka's mutterings.
+seen05001:1713|Esaka|「手を汚すのは私たちだけで終わらせたいものだな」|"I hope we're the only ones that need to get our hands dirty to end this."
+seen05001:1715|Kotarou|「………」|"......"
+seen05001:1716||前方から乾いた、パーティーのクラッカーを連打したような音が響く。|An airy succession of pops, almost like party crackers, echoes from in front of us.
+seen05001:1718|Kotarou|（…銃撃？）|(Gunshots...?)
+seen05001:1719||初めて聞く音だ…。|I've never heard them before.
+seen05001:1720||思っていた以上に軽い音だった。|They're a lot lighter than I expected.
+seen05001:1722|Esaka|「無事か！」|"Are you safe?!"
+seen05001:1724|Guard|「は、はい！　しかし…」|"Y-Yes! But..."
+seen05001:1726|Esaka|「ここは私に任せろ。よく食い止めた」|"Leave this to me. Good job holding them back."
+seen05001:1728|Guard|「…はい」|"Yes, sir..."
+seen05001:1730|Esaka|「天王寺、このまま病室へ向かえ」|"Tennouji, head straight to the infirmary."
+seen05001:1732|Kotarou|「江坂さんは？　一人で…？」|"Mr. Esaka, what about you? Will you be fine by yourself?"
+seen05001:1734|Esaka|「君はラスボスに挑むレベルの戦士が、スライムの群れに負けると思うかね？」|"Do you think that a warrior leveled up high enough to face the final boss would lose to a pack of slimes?"
+seen05001:1736|Kotarou|「………」|"......"
+seen05001:1737||思わない。|I don't.
+seen05001:1738||確かにこの人はそういう強さを持っている。|He definitely has the strength to back up that claim.
+seen05001:1740|Esaka|「さあ、早く行け」|"Now, hurry and go!"
+seen05001:1742|Kotarou|「わかりましたっ」|"Will do!"
+seen05001:1744|Kotarou|「静流！」|"Sizuru!"
+seen05001:1746|Sizuru|「………」|"......"
+seen05001:1747||静流は、窓に向かってただ、佇んでいた。|Sizuru is standing still, looking out the window.
+seen05001:1749|Kotarou|「静流…？」|"Sizuru...?"
+seen05001:1750||…こんだけの騒ぎになってて気付いてなかったのか…？|You mean all this commotion is happening, but she didn't even notice?
+seen05001:1752|Sizuru|「……！？」|"...?!"
+seen05001:1753||近づくと、ようやく気付く。|I move closer, and she finally notices.
+seen05001:1755|Kotarou|「治してやってくれ、この人！」|"Please heal this man!"
+seen05001:1757|Sizuru|「………」|"......"
+seen05001:1758||俺の背にした守衛に駆け寄る。|She runs over to the guard on my back.
+seen05001:1760|Sizuru|「………」|"......"
+seen05001:1761||静流が守衛に手をかざす。|Sizuru holds her hand out toward the guard.
+seen05001:1762||静流の身体が、僅かに発光したような気流に包まれる。|Sizuru's body becomes enveloped in a slightly luminous air current.
+seen05001:1763||…それが守衛の傷に伝わっていく。|It starts to pass over to the guard's wound.
+seen05001:1765|Kotarou|「…大丈夫なのか」|"Will he be okay?"
+seen05001:1766||頷く。|She nods.
+seen05001:1768|Sizuru|「………」|"......"
+seen05001:1769||静流は突然服を脱ぎ始める。|Sizuru suddenly starts to strip.
+seen05001:1771|Kotarou|「うわっ、な、なんだよ！？」|"Whoa, wh-what are you doing?!"
+seen05001:1773|Sizuru|「………」|"......"
+seen05001:1774||…レスキュー隊もかくやという早着替えを見た。|I watch her change quickly, like some kind of rescue squad member.
+seen05001:1775||コートの裾を翻し、ドアへ向かう。|She flaps her coat and heads toward the door.
+seen05001:1777|Kotarou|「静流…！？」|"Sizuru...?!"
+seen05001:1778||俺も追って、外へ向かう。|I follow after her.
+seen05001:1780|Sizuru|「………！」|"...!"
+seen05001:1782|Black Hound|「グアアアアアアッ」|"Gwaaaaaar!"
+seen05001:1783||静流と黒犬がすれ違うたび、カマイタチに引き裂かれでもしたかのように、黒犬が両断される。|Every black hound Sizuru passes is bisected, as if torn apart by razor-sharp winds.
+seen05001:1785|Kotarou|（……すげえ）|(Holy crap...)
+seen05001:1786||アクロバティックに壁を使い、的確に犬の牙を避けながら、また切り裂いていく。|She acrobatically uses the walls to avoid the hounds' fangs with precision, tearing into them even more as she does.
+seen05001:1788|Sizuru|「！！」|"...!!"
+seen05001:1789||立ち止まる。|She stops in place.
+seen05001:1790||壁を背に倒れこむ人の姿。|There's a person slumped against the wall.
+seen05001:1792|Kotarou|「あ…」|"Oh..."
+seen05001:1793||…初めてここに来たときに、俺が身体検査を受けた守衛だった。|It's the guard that conducted my pat-down when I first arrived here.
+seen05001:1795|Sizuru|「………」|"......"
+seen05001:1797|Kotarou|「助けられるのか？」|"Can you save him?"
+seen05001:1799|Sizuru|「………」|"......"
+seen05001:1800||首を横に振る。|She shakes her head.
+seen05001:1802|Kotarou|「…そんな」|"Oh no..."
+seen05001:1803||…人が死ぬ。|A person is dead...
+seen05001:1804||絵空事じゃない、リアルな光景。|This isn't make-believe. This is real life.
+seen05001:1806|Kotarou|（…意味がわかんねえ…）|(This makes no sense...)
+seen05001:1807||なんでこんなことをしてまで、世界の破滅なんてものを望むんだ…？|Why are they going to these great lengths to destroy the world...?
+seen05001:1809|Sizuru|「………」|"......"
+seen05001:1810||静流が再び走り出す。|Sizuru starts running again.
+seen05001:1812|Kotarou|「…ごめんなさい」|"I'm sorry..."
+seen05001:1813||守衛の亡骸に一言だけ告げ、俺も静流のあとを追った。|I mutter to the guard's corpse before chasing after Sizuru.
+seen05001:1814||…また一人、倒れてる人を見つける。|I find another collapsed person...
+seen05001:1816|Guard|「う、う…」|"U-Ungh..."
+seen05001:1817||今度は息がある。|This one is still breathing.
+seen05001:1819|Sizuru|「………」|"......"
+seen05001:1820||即座に静流が治療する。|Sizuru heals him right away.
+seen05001:1822|Guard|「これは…た、助かりました…」|"Is this... Th-Thank you."
+seen05001:1823||一つ頷き、静流は立ち上がる。|Sizuru nods and stands up.
+seen05001:1825|Guard|「ま、待ってください、この先には、化け物が…」|"W-Wait a second. There's a monster up ahead..."
+seen05001:1827|Sizuru|「………」|"......"
+seen05001:1829|Guard|「……？」|"...?"
+seen05001:1831|Kotarou|「化け物？」|"A monster?"
+seen05001:1833|Guard|「あ、はい…」|"Oh. Yes..."
+seen05001:1835|Guard|「人の形をしていましたが、あれは…」|"It's in the form of a human, but that thing is..."
+seen05001:1837|Kotarou|「ひょっとして、鍵ですか？」|"Is it the Key, by any chance?"
+seen05001:1839|Guard|「いえ、青年の姿をしていたので…」|"No, it looks like a young man..."
+seen05001:1841|Guard|「もしかして、ガイアにも能力者が、と思ったのですが…」|"I thought that Gaia might have ability users of their own, but..."
+seen05001:1843|Sizuru|「………」|"......"

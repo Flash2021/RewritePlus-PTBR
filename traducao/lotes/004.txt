@@ -1,0 +1,300 @@
+seen01004:1150||うちのクラスに入るわけだから、教室に持っていけば渡せそうだけど。|She'll be joining our class apparently, so I can hand it to her sooner or later if I carry it straight to the classroom.
+seen01004:1151||でも大切なものとかだったら、無用心だよな。|However, letting others know about the box might be a bit inconsiderate if it contains something important to her.
+seen01004:1152||職員室で担任に渡しとけばいいかな。|I should probably hand it directly to our homeroom teacher instead.
+seen01004:1154|Yoshino|「おいテメェ、何してんだ」|"Hey, asshole. What are you doing?"
+seen01004:1156|Kotarou|「お、いいとこにきた。ちょうどいい、乗ってけよ！」|"Oh, you came at the perfect time. Hop on."
+seen01004:1158|Yoshino|「あぁ？　何にだ」|"Huh? Hop on what?"
+seen01004:1160|Kotarou|「これこれ」|"This."
+seen01004:1161||台車を指差す。|I point at the cart.
+seen01004:1163|Yoshino|「…馬鹿か、てめぇ」|"...Are you an idiot or something?"
+seen01004:1165|Kotarou|「そうか？　視点が低いからこれ座るとかなりのスピード感だぞ」|"It feels like you're going super-duper fast since you're sitting so low on this thingamabob."
+seen01004:1167|Kotarou|「全力で押してやるから、乗ってけよ！」|"I'll push you with all my might, so don't be shy. Hop on in."
+seen01004:1169|Yoshino|「ざけんな。テメエひとりで戯れてろ」|"Piss off. You can play your stupid games by yourself."
+seen01004:1171|Kotarou|「楽しいって」|"But it's fun."
+seen01004:1173|Yoshino|「くだらねえ」|"Yeah, right."
+seen01004:1175|Kotarou|「え、楽しそうじゃない？」|"Huh? It doesn't look fun to you?"
+seen01004:1177|Yoshino|「てめぇ…オレがんなガキくせえ事やるとでも思ってんのか…」|"Do you really think I'd take part in nonsense like that at my age?"
+seen01004:1179|Kotarou|「無理するなよ」|"C'mon, don't be shy."
+seen01004:1181|Yoshino|「してるように見えんのかテメェ！」|"Do I really look like I'm being shy right now?!"
+seen01004:1183|Kotarou|「ふーん、吉野って思ったより真面目なんだな」|"Hmph. You're more uptight than I thought."
+seen01004:1185|Kotarou|「台車で爆走するなんてアウトローな真似はしないってわけだ」|"You don't even do cool outlaw things like riding around on a cart in the middle of a school."
+seen01004:1187|Yoshino|「んだとコラ…」|"What was that?"
+seen01004:1189|Yoshino|「このオレを捕まえて言ってくれるじゃねえか…」|"You've sure got guts to say that straight to my face."
+seen01004:1190||至極簡単に乗ってきた。|Well, that was easy.
+seen01004:1192|Yoshino|「見くびるな…オレのアウトローっぷりを見せ付けてやるぜ…」|"Don't underestimate me... I'll show you just how much of an outlaw I can be!"
+seen01004:1193||どっか、と台車に座る。|He steps onto the cart.
+seen01004:1195|Yoshino|「やってみろ！」|"Do it!"
+seen01004:1197|Kotarou|「おうっ」|"Aye!"
+seen01004:1198||吉野が俺と遊んでくれる。|I've succeeded at getting Yoshino to play with me.
+seen01004:1199||がらがらがらーーっ！！！|*rattle* *rattle*
+seen01004:1200||盛大な音を立てて廊下を台車が駆け抜けていく。|The cart flies through the corridor, swift as the wind.
+seen01004:1201||台車の上には吉野、それを俺が後ろから押している図だ。|Yoshino is sitting on top, while I'm pushing it from behind.
+seen01004:1203|Kotarou|「ヒャッホーウ！」|"Yahoo!!"
+seen01004:1205|Yoshino|「うわーはははははっ、たっのしーい！」|"Uhahahahaha! This is fun!"
+seen01004:1207|Kotarou|「うわーい！！　そーれ全力疾走だーい！」|"Yay!! Behold my super speed!"
+seen01004:1208||がらららららららーーーっ！|*rattle* *rattle*
+seen01004:1210|Female Upperclassman|「まあなにかしら」|"Oh, what's going on?"
+seen01004:1212|Female Upperclassman|「うふふ、台車遊びなんて微笑ましいわね」|"Ahaha, they're playing with a cart. That's so cute."
+seen01004:1215|Yoshino|「お姉さま方の失笑を買ってるだけだろうがっ！！！」|"The senior girls are laughing at us, you numbskull!!"
+seen01004:1217|Kotarou|「いや…アウトローっぽかったぜ？」|"But... I still think it was a pretty outlaw thing to do."
+seen01004:1219|Yoshino|「今気付いた…あんなもんはアウトローじゃねえ！　ただの頭のわりい小学生だろうが！！」|"I just realized it, but... that had nothing to do with being an outlaw! It was more like something a dumb elementary school kid would do!"
+seen01004:1221|Kotarou|「そうかなぁ」|"You really think so?"
+seen01004:1223|Yoshino|「そうなんだよっ！」|"I do!!"
+seen01004:1224||げしっ、げしっと蹴りを食らう。|He kicks me in the stomach.
+seen01004:1226|Kotarou|「いたっ、わかったっ、わかったよっ」|"Agh! I get it, so stop hitting me, okay?!"
+seen01004:1228|Kotarou|「じゃあ、もっとこう子供っぽさを廃して、スピードクレイジーっぽさを出してやってみよう」|"In that case, I'll try to focus more on maintaining speed and less on control. That way, it won't look as childish!"
+seen01004:1230|Yoshino|「明日をも知れぬ暴走か…デンジャーだぜ。アウトローじゃねえか」|"A mad flight, ignoring all consequences? That sounds dangerous... like the life of an outlaw!"
+seen01004:1231||どっか、と台車に座る。|He sits down on the cart again.
+seen01004:1233|Yoshino|「スピードキングはオレのものだ！」|"I'm going to be the King of Speed!"
+seen01004:1235|Kotarou|「おうっ」|"Aye!"
+seen01004:1236||吉野がまた俺と遊んでくれる。|I've managed to get Yoshino to play with me again.
+seen01004:1237||がらがらがらーーっ！！！|*rattle* *rattle* *rattle*
+seen01004:1238||再び盛大な音を立てて廊下を台車が駆け抜けていく。|The cart flies through the corridor, swifter than the wind.
+seen01004:1239||台車の上には吉野、それを俺が後ろから押している図だ。|Yoshino is sitting on top, while I'm pushing it from behind.
+seen01004:1241|Yoshino|「オラオラどけどけー！　邪魔だ邪魔だあーっ！」|"Hey, you punks! Get out of the way if you don't want to get run over!"
+seen01004:1243|Yoshino|「うわーははははパラリラパラリラー！」|"Uhahahahaha! Spin it! Spin it!"
+seen01004:1245|Kotarou|「パリラリパリラリー！」|"Spin it! Spin it!"
+seen01004:1247|Female Upperclassman|「まあなにかしら」|"Oh, what's going on?"
+seen01004:1249|Female Upperclassman|「うふふ、台車遊びなんて微笑ましいわね」|"Ahaha, they're playing with a cart. That's so cute."
+seen01004:1252|Yoshino|「お姉さま方にまったく同じ感想を抱かれてるじゃねえかぁーーーっ！！！」|"They had the exact same reaction as before!"
+seen01004:1254|Kotarou|「え、でもアウトローっぽかったっしょ」|"Huh? But not even you can deny this was outlaw-like, right?"
+seen01004:1256|Yoshino|「そもそも台車で爆走してる絵が微笑ましさを引き出してるんだよぉーーっ！」|"The very fact we're running around on a stupid cart is what makes us look like little kids!!"
+seen01004:1258|Kotarou|「いやー微笑ましいで済んでよかったじゃん。見る人が見たらただのバカにしか見えなかったねきっと」|"Hey, at least they called us cute. I'm actually glad they didn't call us idiots, given how this looks from the outside."
+seen01004:1260|Yoshino|「バカにしか見えねぇことをオレにさせんじゃねえよッ！」|"Don't drag me into things that make me look like an idiot!"
+seen01004:1261||言いながら吉野が脚を構える。結構蹴られると痛いので、ステップで距離をとった。|Yoshino readies his leg for another kick. That hurt pretty bad last time, so I step outside his range.
+seen01004:1263|Kotarou|「けっこう楽しかったろ」|"But you had fun, right?"
+seen01004:1265|Yoshino|「テメェ…人に赤っ恥かかせといて、楽しかったかだと？」|"You made me look like a fool in front of everybody, and you dare to call it fun?"
+seen01004:1267|Yoshino|「このオトシマエ、どうつけてくれんだ…？」|"How're you going to make it up to me for ruining my reputation?"
+seen01004:1269|Kotarou|「自ら乗って恥かきに来てたじゃん」|"Hey, I didn't force you to do anything."
+seen01004:1271|Yoshino|「てめえの巧みな話術に乗せられてたんだよっ」|"I got tricked by that silver tongue of yours!"
+seen01004:1272||そこは自信を持っていいらしい。|I can feel confident about that, at least.
+seen01004:1273||巧みな話術士にクラスアップした。|You've obtained the Silvertongue ability!
+seen01004:1274||きーんこーん。|*ding-dong*
+seen01004:1276|Kotarou|「あ、五分前だ」|"Ah, we've only got five left minutes till class starts."
+seen01004:1278|Yoshino|「ちっ、ゴングか…毎度毎度運のいいヤツが…」|"Tch. The bell already? Your luck knows no limits."
+seen01004:1279||教室へ帰っていく。|He returns to the classroom.
+seen01004:1280||あいつもきっちり授業前に教室に帰ろうとする辺り、アウトローとは呼べない律儀さがあるよな。|I'm not sure if the word "outlaw" is a good fit for describing someone who always makes sure to be back to class early.
+seen01004:1281||台車遊びやってるときはとても楽しそうだったし。|He did seem to be having the time of his life, though.
+seen01004:1282||さて、楽しんだところで、俺も職員室に行こう。|In any case, since I've had my fill of fun, I can head to the staff room like I planned.
+seen01004:1283||元々の目的は転校生のお届け物だ。台車をエンジョイすることじゃない。|My main objective is to deliver the transfer student's stuff, not play around with the cart, anyway.
+seen01004:1285|Kotarou|「ぱらりらぱらりらーっ、とね」|"Spin it! Spin it!"
+seen01004:1286||がらごろー。|*rattle* *rattle*
+seen01004:1287||職員室の前で担任と遭遇した。|I run straight into my homeroom teacher in front of the staff room.
+seen01004:1289|Homeroom Teacher|「ん、どうしたの天王寺君」|"Hm? Is something the matter, Tennouji?"
+seen01004:1291|Kotarou|「お届けものっす」|"I have a delivery for you."
+seen01004:1293|Kotarou|「ちょっとそこで転校生の荷物を拾ってきました」|"I managed to pick up the transfer student's belongings."
+seen01004:1295|Homeroom Teacher|「転校生さんの？　本人はどうしたの」|"Her belongings? But where is she?"
+seen01004:1297|Kotarou|「学校探して街を数時間さまよったあげく木から落ちて、このダンボール残して救急車に連れ去られていきました」|"After wandering the town for a few hours looking for the school, she fell from a tree and got taken away by an ambulance, leaving only this box behind."
+seen01004:1299|Homeroom Teacher|「………」|"......"
+seen01004:1301|Homeroom Teacher|「ごめんね、もう一回」|"I'm sorry, but can you say it one more time?"
+seen01004:1303|Kotarou|「学校探して街を数時間さまよったあげく木から落ちて、このダンボール残して救急車に連れ去られていきました」|"After wandering the town for a few hours looking for the school, she fell from a tree and got taken away by an ambulance, leaving only this box behind."
+seen01004:1305|Homeroom Teacher|「………」|"......"
+seen01004:1306||理解不能らしい。|It looks like she's having a hard time taking it all in.
+seen01004:1307||でも嘘はひとつも言ってない。|I didn't make any of this up, though!
+seen01004:1309|Homeroom Teacher|「天王寺君が嘘を言っていないのはわかるわ」|"I can tell you're not lying, Tennouji."
+seen01004:1311|Homeroom Teacher|「でもね、先生…ちょっとどんな転校生が来るのか不安になってきちゃった…」|"But... to be completely honest with you, I'm a little worried about what kind of person our transfer student is going to be."
+seen01004:1312||しょんぼりと肩を落とす。|Her shoulders slump.
+seen01004:1314|Kotarou|「元気出してください。頑丈そうでしたからきっと大丈夫ですよ」|"Please don't look so down. She was pretty robust if nothing else, so I'm sure she's going to be okay."
+seen01004:1316|Homeroom Teacher|「そうかしら…」|"Really...?"
+seen01004:1317||自分で言っておいてなんだが、問題児に対するフォローではない。|I knew there isn't much I can do to counteract her suspicion that our transfer student could potentially become a problem for the class, but what else can I say?
+seen01004:1319|Homeroom Teacher|「あ、そうだ…救急車って、怪我してるんじゃ…」|"Ah, but... didn't she get injured if there was an ambulance and everything?"
+seen01004:1321|Homeroom Teacher|「ん」|"Hm?"
+seen01004:1322||俺の後ろに視線をやる担任。|Her gaze wanders behind me, and...
+seen01004:1324|Kotarou|「はい？」|"Huh?"
+seen01004:1325||振り向く。|I turn around.
+seen01004:1327|Female Student|「ぜー、ぜー…」|"Haah... Haah..."
+seen01004:1328||息も絶え絶えに転校生が現れた。|The transfer student is standing there, panting heavily.
+seen01004:1330|Homeroom Teacher|「あぁ…えーと、転校生の鳳（おおとり）さん」|"Ah, um... You wouldn't happen to be Ohtori, the transfer student, would you?"
+seen01004:1332|Female Student|「そうですー…」|"That's me..."
+seen01004:1333||そういや名前、初耳だ。|Right, I never learned her name.
+seen01004:1334||鳳さんか。|Ohtori...
+seen01004:1335||他校の制服で目立つせいか、よく見ると周りに聞き耳を立てる生徒がちらほら。|Her unusual uniform is attracting attention from the other students in the corridor.
+seen01004:1336||やっぱり転校生ってことで、みんな気になってるらしい。|It's hard to resist the natural curiosity that transfer students arouse.
+seen01004:1337||お前ら授業行けよ、と言いたいところだが、各自職員室に用事があって来てるはずで。|I want to tell them to mind their own business and get their butts to class, but most of them probably came to the staff room on business anyway.
+seen01004:1338||俺も同じ状況なだけに、あんまり人のことは言えない。|And it's not like I'm in a much different position from them.
+seen01004:1340|Ohtori|「すみません…何か色々ありすぎてどこから説明していいものかわからないです…」|"I'm sorry... So many things happened on my way here that I don't even know where to begin."
+seen01004:1342|Homeroom Teacher|「あ、はいはい。ここにいる天王寺君から少しだけ事情は聞いてるわ」|"Ah, I've already heard a bit about it from Tennouji here."
+seen01004:1344|Homeroom Teacher|「あらかじめ聞いておいてよかったわ。聞いてなかったら先生今頃パニックよ」|"I'm truly glad he prepared me for this. If he hadn't, I would have probably fainted from the shock."
+seen01004:1346|Ohtori|「それはどうも…」|"Oh, thanks..."
+seen01004:1348|Ohtori|「げ」|"Ugh."
+seen01004:1350|Kotarou|「人の顔を見るなり開口一番『げ』とはなんだい転校生の鳳さん」|"And why would you let out a sound like that as soon as you've seen my face, Ms. Ohtori the Transfer Student?"
+seen01004:1352|Ohtori|「………」|"......"
+seen01004:1353||なんだか険悪な顔をされる。|Her expression grows... stern.
+seen01004:1355|Kotarou|「…うーん」|"...Hmm."
+seen01004:1357|Kotarou|「俺なんか嫌われるようなことしましたかね？」|"Have I done anything to provoke such anger?"
+seen01004:1359|Ohtori|「言うに事欠いてなんですかそれはっ！」|"Do I even need to explain?!"
+seen01004:1361|Ohtori|「あなたと出会ってから災難続きです！！」|"You've brought me nothing but pain and misery!"
+seen01004:1363|Ohtori|「三度も落ちるわ坂は転がるわ救急車に連れてかれるわっ！！！」|"I fell from a cliff three times! I rolled down that long slope! And then, to top it all off, that ambulance didn't listen to what I had to say and took me away!"
+seen01004:1364||おそらく三度のうちの一度には、俺は関与していない。|One of those falls probably happened when I wasn't even around.
+seen01004:1366|Kotarou|「そういやあの後どうなったの？」|"How'd it go with the hospital, anyway?"
+seen01004:1368|Ohtori|「事情を話しても聞いてくれなかったので、ムリヤリ脱出してきました…」|"They still wouldn't listen to me, so I escaped."
+seen01004:1369||おー、きっと映画みたいな脱出劇だったんだろうなぁ。|Oh, that must have looked like a scene from a cool action movie.
+seen01004:1370||見てみたかった。|Too bad I wasn't around to witness it.
+seen01004:1372|Ohtori|「それもこれもっ！」|"And all of it..."
+seen01004:1374|Ohtori|「全部あなたのっ！！」|"...happened..."
+seen01004:1376|Ohtori|「あなたと出会ったせい・で・すっ！！！」|"...after I met you!"
+seen01004:1378|Kotarou|「えー？　むしろ俺助けに回ってたほうだと思うんだけど…因果関係を俺に結び付けられても困る」|"Huh? I only got you out of a tree. Don't blame me for your bad luck."
+seen01004:1380|Kotarou|「ダンボール破れたのも俺のせいじゃないし…」|"It wasn't even my fault that the handle of your box came off..."
+seen01004:1382|Kotarou|「だいたい俺がいなかったら今頃さくらんぼ」|"Besides, if it wasn't for me, you'd be flashing your cherries to all the passersby right about now."
+seen01004:1383||大公開時代。|It would have been quite the exhibition.
+seen01004:1385|Ohtori|「ぎゃあーーーーっ！　何で知ってるんですかーー！！？」|"Gyaaa...! How do you know about that?!"
+seen01004:1386||おっと、禁句だった。|Whoops. Probably shouldn't have said that.
+seen01004:1388|Kotarou|「ソーリー」|"My bad."
+seen01004:1390|Ohtori|「うぅ…今度言ったらただじゃすみませんよぅ…」|"Uuh... I'm not going to forgive you if you bring that up again."
+seen01004:1392|Homeroom Teacher|「なあに？　どういうこと？」|"What are you two talking about?"
+seen01004:1394|Kotarou|「いや、木に引っかかってたところを助けてあげたんです」|"I found her stuck in a tree and saved her."
+seen01004:1396|Homeroom Teacher|「それは感謝してあげないといけません。鳳さん」|"I believe that deserves a thank you at least, Ms. Ohtori."
+seen01004:1397||正論です。|Right?
+seen01004:1399|Homeroom Teacher|「はーい、じゃあ大きな声でありがとうーって言いましょう！」|"Okay, then let's clearly give him a 'thank you', Ohtori."
+seen01004:1401|Ohtori|「ぐっ…」|"Gh..."
+seen01004:1403|Ohtori|「…ありがとうございます」|"...Thank you very much."
+seen01004:1404||素直に頭を下げる。|She diligently bows her head.
+seen01004:1406|Kotarou|「どういたしまして」|"You're welcome."
+seen01004:1408|Ohtori|「けれどそれとは無関係に私はあなたが嫌いです」|"But other than that, I hate you, okay?"
+seen01004:1410|Kotarou|「えぇ…」|"Huh?"
+seen01004:1411||親切が仇となってしまった。|She returns my kind favor with vile betrayal!
+seen01004:1412||いったい何でこんなことになってしまったんだろう。|Just how did I end up in this situation?
+seen01004:1413||もっと普通の出会い方をしてれば、打ち解けて仲良くなれたのかもしれないのに。|We definitely would've been great friends if we only met under different circumstances.
+seen01004:1415|Kotarou|「なぁ…」|"Um..."
+seen01004:1417|Kotarou|「俺たち、やり直せないかな…」|"Can we start over?"
+seen01004:1419|Kotarou|「出会ったころみたいにさ…」|"Let's go back to the good old times. Back to when we first met."
+seen01004:1421|Ohtori|「は、はい？」|"Wh-What?"
+seen01004:1423|Ohtori|「………」|"......"
+seen01004:1425|Ohtori|「ななっ」|"H-Huh?!"
+seen01004:1427|Homeroom Teacher|「あら…あなたたち昔はラブラブ？　元々カノカレ？」|"Oh? Could it be... that you two used to be a couple?"
+seen01004:1429|Ohtori|「違います違います！」|"No! Not even close!"
+seen01004:1431|Ohtori|「何誤解されるようなこと言ってるんですか！」|"Why on earth did you have to phrase it like that?!"
+seen01004:1433|Student|「え…あの転校生、天王寺の元カノ？」|"Huh? That transfer student is Tennouji's ex?"
+seen01004:1435|Ohtori|「あ、ああっ、ほら、勘違いされてるじゃないですかっ！」|"Ah... Look at what you've done. They've all got the wrong idea!"
+seen01004:1437|Ohtori|「ち、ちがいますよー！　ほら、否定してくださいっ」|"I-It's not true! Hey, tell them, you idiot!"
+seen01004:1439|Homeroom Teacher|「天王寺君は神戸さんと仲がいいと思ってたんだけどー」|"And I thought you and Kanbe were getting along well..."
+seen01004:1441|Kotarou|「ノン、小鳥は幼馴染ってだけです。今んとこ」|"Ah, no, Kotori's just my childhood friend. For now."
+seen01004:1443|Ohtori|「聞けーーーーっ！！！」|"Listen to meeeeeee!!"
+seen01004:1445|Kotarou|「………」|"......"
+seen01004:1447|Homeroom Teacher|「………」|"......"
+seen01004:1449|Ohtori|「ぜーっ、ぜーっ…」|"Haah... Haah..."
+seen01004:1451|Homeroom Teacher|「…なんか、仲良くなれそうねえ？」|"...You two look like you'll get along well, too."
+seen01004:1453|Kotarou|「なんかそんな感じですね」|"Yeah, I definitely think so."
+seen01004:1455|Ohtori|「はっ？」|"Huh?"
+seen01004:1457|Kotarou|「いや、すまん、からかって悪かった」|"Ah, sorry for poking fun at you."
+seen01004:1459|Homeroom Teacher|「乗っかってごめんなさい」|"I'm sorry for joining in, too. I couldn't help myself."
+seen01004:1461|Ohtori|「うわあぁぁーーんっ！！　みんな嫌いですぅーっ！！！」|"Uaaahh!! I hate you all!!!"
+seen01004:1463|Kotarou|「じゃ、ま、荷物はどうしましょ」|"Well then, what should I do with this box?"
+seen01004:1465|Homeroom Teacher|「はいはい。私に任せといて」|"Oh, you can leave that to me."
+seen01004:1467|Homeroom Teacher|「じゃ、鳳さんはまず校長先生へご挨拶に行ってください。今日は…帰りのホームルームだけというのもなんだし、そのまま帰ってもいいわ」|"Ohtori, I'd like you to greet the principal, if you could. There's only one period left before everyone heads home, so I don't think it's worth it for you to attend class today... but I do hope to see you in class tomorrow."
+seen01004:1469|Ohtori|「ううぅ…わ、わかりました…」|"Oooh... I understand..."
+seen01004:1471|Kotarou|「じゃ、授業始まってるんで戻ります」|"Class has already started, so I think I should be on my way."
+seen01004:1473|Homeroom Teacher|「ご苦労さまー」|"Thank you for everything."
+seen01004:1474||そそくさと退散することにする。|I should probably leave before I get into more trouble.
+seen01004:1476|Ohtori|「………」|"......"
+seen01004:1477||熱い視線を感じる。|I feel someone's intense gaze burning a hole in my back.
+seen01004:1478||睨まれてる。|Ohtori is glaring at me.
+seen01004:1479||転校生にいきなり嫌われてしまった…。|It seems like I've quickly ended up on the transfer student's hate list.
+seen01004:1481|Ohtori|「ぎゃぁああああさくらんぼってよく考えたらあの時見られてたぁーーっ！！！」|"Gyaaaaaahh! Now I know when you saw the cherries!!!"
+seen01004:1482||やばい、今頃まずい事象に気がついてる。|Ah, it took a while, but she finally caught on.
+seen01004:1483||迅速に脱出せねばなるまい。|I have to make a swift retreat.
+seen01004:1485|Homeroom Teacher|「なあに？　さっきからさくらんぼって」|"What are those cherries you keep talking about?"
+seen01004:1487|Ohtori|「ああぁのっ」|"Ungh..."
+seen01004:1488||口に出さなきゃいいのに、どっか抜けた頭の転校生なのだった。|She should have kept her mouth shut... This transfer student seems a bit on the ditzy side.
+seen01004:1492|Homeroom Teacher|「…では以上です」|"...And that's everything."
+seen01004:1493||ＨＲが終わった。|With that, homeroom ends.
+seen01004:1495|Kotori|「おつかれー」|"Congrats on making it through."
+seen01004:1497|Kotarou|「おー」|"You, too."
+seen01004:1499|Kotarou|「授業、わからんかったろ」|"You couldn't follow what she was saying, could you?"
+seen01004:1501|Kotori|「うん…」|"Nope..."
+seen01004:1503|Kotarou|「ここ数回で一気に進んだからな」|"We got pretty far over the past few days."
+seen01004:1505|Kotarou|「中間テスト、危機だな」|"The mid-term's gonna be tough for you, I think."
+seen01004:1507|Kotori|「まじやばいかもだよ」|"I might be in serious trouble this time."
+seen01004:1509|Kotarou|「出席日数からしてやばいんじゃないのか？」|"I think your attendance might be the bigger issue."
+seen01004:1511|Kotori|「それは平気だと思う、ぎりで」|"Ah, that should still be okay... Barely."
+seen01004:1513|Kotarou|「小鳥は部活もやってないしさ。先生も評価しにくいぞ」 / 小鳥は、|"You're not in any clubs, either. I bet the teachers will have a hard time giving you recommendations."
+seen01004:1514||『学生時代を通して帰宅部に所属し、おうちに帰ることの大切さを学びました』 / と面接でアピールしかねないほどの家女だ。|I can totally see her saying something like "I attended no clubs during high school, which is how I learned the importance of going back home as soon as possible" at a job interview.
+seen01004:1515||それで俺もつられて帰宅部になってしまった。|Following Kotori's example, I never ended up joining any clubs, either.
+seen01004:1517|Kotarou|「テスト前になったら俺が勉強見てやろうか？」|"Want me to help you study?"
+seen01004:1519|Kotori|「そうしてもらえる？」|"Would you do that for me?"
+seen01004:1521|Kotarou|「ま、俺もそんなついていけてるわけじゃないけど…」|"Well, it's not like I'm that good myself, but..."
+seen01004:1523|Kotori|「知ってる」|"I'm aware."
+seen01004:1525|Kotarou|「勉強ができて、気の置けない友達が欲しいな」|"I wish we had a friend who was actually good at schoolwork..."
+seen01004:1527|Kotori|「あだ名がハカセとか」|"Someone nicknamed 'Professor' or something."
+seen01004:1529|Kotarou|「優等生なだけだとつまらない。つきあって面白いやつでないと」|"But it'd be boring if all they were good at was studying. They'd have to be someone fun to hang out with, too."
+seen01004:1531|Kotori|「そうなの？」|"Is that how it works?"
+seen01004:1533|Kotarou|「周囲が全員真面目で純真なのはツライぞ…」|"Having someone around who takes things too seriously can get pretty stressful."
+seen01004:1534||一年前を思い出して少しディープになる。|I fall silent, remembering what happened last year.
+seen01004:1535||その頃、クラスの別グループに交ぜてもらっていた。|Back then, I tried hanging out with a group of my classmates.
+seen01004:1536||…大変だった。|...But it only caused me stress in the long run.
+seen01004:1538|Kotarou|「やっぱり波長の合う合わないってあるんだよな」|"You've got to be on the same wavelength, if you know what I mean."
+seen01004:1540|Kotori|「わかる気がする」|"I think I do."
+seen01004:1542|Kotarou|「接しやすくて、どこのグループにも属していないやつがいい」|"Someone easy to talk to, but who isn't part of any group already..."
+seen01004:1544|Kotarou|「実はひとり、心当たりがあるんだけど」|"Actually, I can think of someone like that."
+seen01004:1546|Kotori|「あたしもある」|"Me, too."
+seen01004:1547||ふたりして吉野を見た。|We both look over at Yoshino.
+seen01004:1549|Kotarou|「どっかにいねーかな。そういう吉野」|"I wonder if there's a Yoshino like that somewhere."
+seen01004:1551|Yoshino|「………ぐ」|"...Gh."
+seen01004:1552||本人にも聞こえるように話している。|We were speaking loud enough for him to overhear.
+seen01004:1554|Yoshino|「…いつか潰す」|"...I'll kill you one day."
+seen01004:1555||居心地が悪くなったのか、鞄をかつぎ、去ってしまった。|Embarrassed, he picks up his bag and leaves the classroom.
+seen01004:1557|Kotori|「避けられてるねぇ」|"He's avoiding you."
+seen01004:1559|Kotarou|「でも、もうクラスにひとりモンってあいつしかいないからな」|"Yeah, but he's the last person in our class without any friends."
+seen01004:1561|Kotori|「動機が不純なのかも」|"Maybe he can sense that your motives are impure."
+seen01004:1563|Kotori|「ちょっかい出してばっかりだし」|"And you keep messing with him all the time."
+seen01004:1565|Kotarou|「それは向こうも悪い。見たろ？　格好つけすぎなんだよ」|"That's his own fault. I mean, you've seen how ridiculous it looks when he tries to act cool."
+seen01004:1567|Kotarou|「絶対俺のこと誘ってるぜ…アイツ」|"I can't help but think he's encouraging me at this point."
+seen01004:1569|Kotori|「困ったもんだよ」|"I wouldn't be so sure."
+seen01004:1571|Kotarou|「と、いけね。時間やばいな」|"Ah, damn. I'm gonna be late."
+seen01004:1573|Kotori|「何かご用事？」|"Late for what?"
+seen01004:1575|Kotarou|「バイト面接のようなものに、ちょっと」|"I've got a job interview."
+seen01004:1577|Kotori|「バイトすんだ」|"You're looking for work?"
+seen01004:1579|Kotarou|「…ちょっと変わったバイト」|"...It's just a little part-time job. Nothing serious."
+seen01004:1581|Kotori|「どんなの？」|"What kind of job is it?"
+seen01004:1583|Kotarou|「一緒に来るか？　すぐに終わると思うけど」|"Well, wanna come? I don't think it'll take too long."
+seen01004:1585|Kotori|「うーんと」|"Hmm..."
+seen01004:1587|Kotori|「今日はよしとく。しばらくぶりの学校だし、友達とお話でもしていくよ」|"Nah, not today. It's been ages since I've been to school, so I might as well use the chance to talk to some friends."
+seen01004:1589|Kotarou|「そうか」|"All right."
+seen01004:1591|Kotarou|「じゃ、また明日な」|"See you tomorrow, I guess."
+seen01004:1593|Kotori|「その予定だよ。またね」|"That's my plan. See you."
+seen01004:1595|Kotarou|（友達とお話し…ねぇ）|(Talking to friends... huh.)
+seen01004:1596||…いや、踏み込むまい。|...I don't want to pry, though.
+seen01004:1597||金満都市の住人は、やはり潤っていたりする。|Inhabitants of a wealthy town usually end up with enough money to spare their children from the need to work.
+seen01004:1598||うちの学校にも金持ちが多い。|We have lots of rich kids at our school.
+seen01004:1599||俺の家も決して貧乏ではない。|My family isn't exactly poor, either.
+seen01004:1600||だけど思うところがあり、バイトをはじめることにした。|But due to certain circumstances, I decided to find myself a part-time job.
+seen01004:1601||目新しいことなら、何でも良かった。|It could be anything, really.
+seen01004:1602||自分の幅を広げられる行いなら何でも。|Anything that would broaden my horizons.
+seen01004:1603||それで変われる気がした…。|I need something that will help me change...
+seen01004:1605|Kotarou|（混んでるな…）|(Lots of people around here...)
+seen01004:1606||人通りが増えていた。|The amount of people in the streets has increased.
+seen01004:1607||数ヶ月前と比べても、目に見えて違う。|It's completely different from how it was just a few months ago.
+seen01004:1608||駅前まで行けば、歩くだけでも難儀しそうだ。|Literal pedestrian traffic jams are forming on the sidewalks.
+seen01004:1609||日のあるうちでこれだから、夕方はもっとひどいはずだ。|If it's like this in the afternoon, I'm afraid to imagine how it would be around dinner time.
+seen01004:1611|Kotarou|（…そういえばもう１０月か）|(...Right. It's already October.)
+seen01004:1612||祭りの季節が近づいている。|The festival season is drawing near.
+seen01004:1613||人の出入りが激しくなるのも当然か。|No wonder there are more people outside.
+seen01004:1614||街全体の祭りだから、準備期間も長い。|In the fall, the entire town turns into one big festival, so it takes a while to prepare for it.
+seen01004:1615||駅前の掲示板にも、それ系のバイト募集がたくさん貼り出されていた。|A ton of flyers recruiting part-time help are covering the bulletin board in front of the station.
+seen01004:1616||《収穫祭短期アルバイト募集、時給１１００円～》|<Harvest Festival short-term part-time position, 1100 yen per hour>
+seen01004:1617||《ホールスタッフ急募！　高校生可！　時給７５０円～》|<Looking for hall staff (high schoolers welcome), 750 yen per hour>
+seen01004:1618||《収穫祭ビアホールフロアスタッフ募集》|<Looking for Harvest Festival beer hall servers>
+seen01004:1619||《設営アルバイト、期間１１月１日～、日給９５００円》|<Hard labor at a construction site, November 1st, 9500 yen per day>
+seen01004:1620||《収穫祭で短期アルバイトをしませんか？　野外音楽ホール列整理スタッフ～》|<Would you like to contribute to this year's Harvest Festival? Looking for concert hall floor staff>
+seen01004:1621||《収穫祭限定イベントスタッフ、時給１２００円》|<Harvest Festival special event staff, 1200 yen per hour>
+seen01004:1622||祭り関係のバイトは、言ってみれば特需だ。|Most of the jobs listed are related to the festival.
+seen01004:1623||どれもなかなかの好待遇。|The pay sounds pretty nice for all of them.
+seen01004:1625|Kotarou|（…そんだけきつい仕事だってことだ）|(...Though I bet it means they're nowhere near as easy as they sound.)
+seen01004:1626||きついのは構わない。|But I don't mind.
+seen01004:1627||どんな力仕事だってこなしてみせる。|It could even be hard labor for all I care.
+seen01004:1628||ただ、俺はもう面接の予約を入れてしまっていた。|However, I already have an interview scheduled at another place today.
+seen01004:1630|Kotarou|「そろそろ時間か…」|"It's almost time..."
+seen01004:1632|Editor|「…じゃ面接はこれで終わりです。採用通知は…電話でいい？」|"And with that, we're done with the interview. Is it okay if I call you about your results?"
+seen01004:1634|Kotarou|「はい、それで結構です」|"Yes, that's fine."
+seen01004:1636|Editor|「うん。じゃお疲れさまでした」|"Okay then. Thank you for your time."
+seen01004:1638|Kotarou|「失礼します」|"Thank you."
+seen01004:1639||面接は順調に終わった。|The interview went pretty well.
+seen01004:1640||俺が選んだのは、タウン誌の記者（ライター）のバイトだ。|I chose a part-time job as a writer for a local magazine.
+seen01004:1641||変わった雑誌で、とにかく楽しい記事を月二回程度書けば良いというもの。|It's a pretty weird publication. All they want from me is two interesting articles a month, regardless of their genre.
+seen01004:1642||^|Something that'd fit well with colorful images.
+seen01004:1643||画像をふんだんに用いたオモシロ記事を作る。 / 題材は自分で探す。|I have to research whatever subject matter I want to write about myself, though.
+seen01004:1644||面白いものやイベント、ライターが興味のあることなどオールＯＫらしい。|However, anything was fine, whether it's a report on local events, or something involving the writer's own hobbies.
+seen01004:1645||ネタ自体の面白さより、ノリ重視。|They value your ability to entertain over the actual content of the writing.
+seen01004:1646||ライターが面白がっている様子が伝わることが第一だという。|The most important part of the articles they publish is conveying the author's enthusiasm to the readers.
+seen01004:1647||ブログみたいなものだ。|It's not that much different from writing a blog.
+seen01004:1648||だからまあ、あまりガッツリ収入をゲットできるバイトではない。|But then again, it also doesn't really pay that well.

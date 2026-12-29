@@ -1,0 +1,300 @@
+seen07002:653|Kotarou|「さいです」|"That's right."
+seen07002:655|Akane|「資源の消費を抑えればいいの？」|"Can't we just control consumption?"
+seen07002:657|Kotarou|「そうなんですけど、知的種族が誕生すると、資源は絶対に消費されてしまうんです」|"You would think so, except that the creation of sentient life inevitably results in resources being expended."
+seen07002:659|Kotarou|「文明発達のため、資源消費は避けられないものです」|"Civilization can't advance without consuming resources."
+seen07002:661|Kotarou|「そして、破壊が進んでから環境のことを考えても、もう手遅れだったりします」|"And by the time people start noticing the damage and thinking about the environment, it's already too late."
+seen07002:663|Akane|「ふふ、人間って愚かね」|"Hehe. Human beings are foolish creatures."
+seen07002:665|Kotarou|「楽しそうに言わないでください…」|"Don't say it with a laugh..."
+seen07002:667|Akane|「愚かな人間ってフレーズが好きよ」|"I like the phrase. Foolish creatures."
+seen07002:669|Kotarou|「だからゲームのラスボスみたいって陰口叩かれるんですよ」|"This is why people say you talk like the final boss from a video game."
+seen07002:671|Akane|「誰がそんな陰口を？」|"Who says that?"
+seen07002:673|Kotarou|「学校のみんな」|"Everyone at school."
+seen07002:675|Akane|「………」|"......"
+seen07002:676||ぶつぶつ言いながら親指の爪を噛みはじめた。|She chews on a thumbnail, muttering to herself.
+seen07002:677||アブナイ感じ…|Uh-oh. Better change the subject.
+seen07002:679|Kotarou|「たぶん、最良の手段は文明が生まれるたびに壊すことですけど…」|"The best option is probably to just destroy civilization every time it begins to flourish."
+seen07002:681|Kotarou|「それって人間から見たら破壊の権化ですよね」|"From a human perspective, that would make us something like gods of destruction."
+seen07002:683|Akane|「私たち以上の極悪人ね」|"You'd be an even greater villain than we were."
+seen07002:685|Kotarou|「もっと早期からコントロールしていけば、うまくやれる可能性はあるかなと」|"But I wonder whether things would go better if we exerted control from an earlier stage."
+seen07002:687|Kotarou|「たとえば人口を１０億くらいで固定して、文明だけ発展させるみたいなことができれば」|"For example, if we could fix the population limit at around one billion and advance civilization without increasing the number of people."
+seen07002:689|Akane|「大陸の数を減らしてみたら？」|"How about reducing the number of continents?"
+seen07002:691|Kotarou|「え？」|"Huh?"
+seen07002:693|Akane|「大陸がわかれていることも国家乱立の一因なわけだから、ひとつの超大陸にしてしまうのよ」|"Continental divisions are one of the causes of international turmoil, so just turn the world into one big continent."
+seen07002:695|Akane|「だいぶ違うんじゃなくて？」|"Wouldn't that change things?"
+seen07002:697|Kotarou|「…そんなことは…できるか」|"I wonder if that's possible..."
+seen07002:698||万能の力ならできる。|An omnipotent power should be able to manage it.
+seen07002:699||人類の住む範囲をひとつの超大陸に限定する。|Corralling human life into one huge country.
+seen07002:700||資源の浪費は抑制できる。|That could control the consumption of resources.
+seen07002:701||それなら鍵も発生せず、滅びも先送りでき、生命も存続することが可能だ。|Then the Key would never originate, destruction would be postponed, and life would continue on.
+seen07002:703|Kotarou|「成功するかなぁ…」|"I wonder if it'd work..."
+seen07002:705|Akane|「理論上でシミュレートしてみればいいじゃない」|"Why not simulate it using the Theory?"
+seen07002:707|Kotarou|「じゃ、コピーの方で…」|"Okay, lemme make a copy."
+seen07002:708||オーロラの一滴を引き延ばして、用紙を作る。|Stretching out a drop of Aurora, I create a piece of paper.
+seen07002:709||命の理論から該当部分を複写する。|Then, I duplicate the relevant section from the Theory of Life.
+seen07002:710||レイアウトを整えて、朱音との間に広げる。|After arranging the layout, I spread it out between me and Akane.
+seen07002:711||結果は映像化できるし、数値も確認できる。|Now we're able to visualize it and check the numbers.
+seen07002:712||一種のゲーム盤めいたものだ。|It's like some kind of tabletop gameboard.
+seen07002:714|Akane|「初期宇宙については手が出ないから、原始地球からスタートね」|"We can't affect the origins of the universe, so let's start from the genesis of the Earth."
+seen07002:716|Kotarou|「どこをいじりますかね」|"What should we alter first?"
+seen07002:718|Akane|「最初のプレイは適当にやってみればいいのよ」|"We can just play around with it for the first try."
+seen07002:720|Akane|「とりあえず最初の大事件は、月ね」|"The first major incident was the Moon, yes?"
+seen07002:722|Kotarou|「オープニングムービーは見ましょう」|"Let's watch the opening movie."
+seen07002:723||４６億年ほど前、原始地球が成立する様が動画として流れた。|A video starts to play, showing the formation of the Earth 4.6 billion years ago.
+seen07002:724||生まれたばかりの太陽系。|The fledgling solar system.
+seen07002:725||太陽の周囲には宇宙塵が引き寄せられ、公転している。|Debris is drawn toward the Sun, where it falls into orbit.
+seen07002:726||塵は衝突を繰り返し、次第に大型の岩塊へと成長する。|The debris collides again and again, gradually forming into large masses of rock.
+seen07002:727||その微惑星がさらに集まり、地球となっていく…感動の映像だ。|These protoplanets further coalesce to form the Earth. It's awe-inspiring to watch.
+seen07002:729|Akane|「荒い動画ね。イライラするわ」|"Honestly, couldn't you have made a better video?"
+seen07002:731|Kotarou|「…次世代機並の性能を俺に期待しないでくださいよ」|"If you want next-generation tech skills, you're looking at the wrong person."
+seen07002:732||微惑星の激突で、地球は常に高熱に包まれている。|The impact of the protoplanets keeps the Earth in a constant state of extreme heat.
+seen07002:733||金属成分が溶けて高密度になり、中心に落ち込んでコアとなる。|Metals melt and condense, sinking to the middle to form the core.
+seen07002:734||表面はマグマの海だが、そのうち冷えて地殻ができてくる。|The surface is a sea of magma, but eventually, it cools to form a crust.
+seen07002:735||まだ月はない時代だ。|There's still no Moon in the sky.
+seen07002:737|Kotarou|「こっからですか」|"Should we start from here?"
+seen07002:739|Akane|「原始地球の時、すでに万能の力は宿っていたのね」|"So the omnipotent power was already there during the early Earth."
+seen07002:741|Kotarou|「そうすね」|"Yeah."
+seen07002:742||パラメーターを見ると、そうなっている。|Looking at the parameters, that seems to be the case.
+seen07002:743||それ自体は、不思議なことじゃない。|That in itself isn't surprising.
+seen07002:744||宇宙の広がりとともに、中心部分にあった命もまた拡散していると考えられるからだ。|As the universe expands, life will be diffusing outward from the center.
+seen07002:746|Akane|「月を地球にぶつけるのよ。ぶつけかたで、だいぶ運命が変わってくるはず」|"So the Moon crashes into the Earth. How it hits it should have a big impact on the trajectory of life, too."
+seen07002:748|Kotarou|「じゃこの月をタッチ操作で地球にうまくぶつけてください」|"Okay, go ahead and use the touch controls to guide the Moon into the Earth."
+seen07002:750|Akane|「お手本はこうよ！」|"Watch and learn!"
+seen07002:751||朱音はエアホッケーを思わせる、カッチョ良さげなフォームで月を投じた。|As though at an air hockey table, Akane slams the Moon with perfect form.
+seen07002:752||スカァッ！|Swoosh!
+seen07002:753||月は地球から外れて、あさっての方向に飛んでいってしまった。|The Moon veers off track and flies off into the beyond.
+seen07002:755|Kotarou|「あんた運動神経ないなぁ！」|"You have the worst aim!"
+seen07002:757|Akane|「き、球技が苦手なだけよ…」|"I-I'm just not good at ball games."
+seen07002:759|Akane|「それにタッチパネルも不得手ね。マウス操作ならもっとエイムできたわ」|"I'm not partial to touch screens, either; I'd have much better aim using a mouse."
+seen07002:760||苦しい言い訳をはじめた。|She reels off a bunch of excuses.
+seen07002:762|Kotarou|「月がないせいで、地球環境が激変しちゃったじゃないですかっ」|"Well, the lack of a moon has certainly changed up the environment."
+seen07002:763||月というおもりがないことで、潮の満ち引きがなく、自転が極端に速い星になってしまったのだ。|Without the Moon's gravity, there are no tides, and the Earth rotates at an incredibly fast rate.
+seen07002:765|Kotarou|「…そして地表は、止むことのない嵐で覆われている…」|"Ceaseless winds ravage the surface..."
+seen07002:766||一応、時間を億年単位で進めてみる。|We skip forward a hundred million years just to check.
+seen07002:767||月なしの地球では、なかなか生命は生まれなかった。|Without a moon, the Earth cannot bear life.
+seen07002:768||１０億年経って、ようやく海底に原始的な微生物が生まれた。|One billion years on, there are finally microbes at the bottom of the oceans.
+seen07002:769||だがすぐに停滞…|But they quickly stagnate.
+seen07002:770||満ち引きや自転は、地球環境をうまくかき混ぜてくれたのだ。|The Earth's rotations and its tides stirred up the environment in just the right way.
+seen07002:771||それがないのだから、全てが出遅れたということらしい。|Without them, everything is delayed.
+seen07002:772||地上に植物が繁茂するには、さらに２０億年もかかった。|It takes another two billion years for plants to cover the surface.
+seen07002:773||どういうわけか磁気が極端に強い。|For some reason, the Earth's magnetic pull is extreme.
+seen07002:774||強風も止むことがない。|The winds still haven't ceased.
+seen07002:775||そのため、植物は地面を這う苔や蔓草みたいなものばかりとなった。|Due to this, the foliage that carpets the ground is all moss and creepers.
+seen07002:776||しかもこの星は一度バランスを崩すと、自然回復させる能力に乏しかった。|On top of this, the planet has limited ability to recover from any upsets to its equilibrium.
+seen07002:777||海洋で藻類が大量発生し、酸素を大量に発生させた。|Algae blooms across the oceans, emitting huge amounts of oxygen.
+seen07002:778||地表の酸素濃度は極端に高まった。|The oxygen concentration in the air spikes.
+seen07002:779||酸素濃度が高まると何が起こるか。|And what does that mean?
+seen07002:780||燃焼しやすくなるのである。|It supports combustion more readily.
+seen07002:781||全地球規模の火災が起きた。|Fire rages across the surface.
+seen07002:782||どんな映画よりもド迫力だった。|It's more impressive than any blockbuster.
+seen07002:783||地球は死滅した。|The Earth is devastated.
+seen07002:785|Akane|「私のせいじゃないわ…」|"It's not my fault..."
+seen07002:787|Kotarou|「あんたのせいです」|"Yes it is."
+seen07002:789|Sizuru|「ゲーム？」|"Are you playing a game?"
+seen07002:790||静流たちが様子を見に来た。|Sizuru and the others come to see what we're up to.
+seen07002:792|Kotori|「頼まれてたコーヒー豆とキャンプセット買ってきたよ」|"I bought those coffee beans and the camping kit you wanted."
+seen07002:794|Kotarou|「サンキュ。買ったのか？」|"Thanks. You paid for them?"
+seen07002:796|Kotori|「お金はカウンターに置いてきたから」|"I left the money on the counter."
+seen07002:798|Kotarou|「律儀ちゃんめ」|"Well, aren't you honorable."
+seen07002:800|Lucia|「これはゲーム盤なのか？」|"Is this a gameboard?"
+seen07002:802|Chihaya|「地球ＤＥ進化～４６億年の旅～…おもしろそうですねえ」|"Earth De-Evolution ～1.6 billion years in the making～... Sounds fun."
+seen07002:804|Akane|「月を地球にうまくぶつけて、生命を誕生させるゲームよ」|"It's a game where the aim is to create life by getting the Moon to hit the Earth just right."
+seen07002:805||ゲームじゃねぇけどな…|I wouldn't call it a game, exactly.
+seen07002:806||しかし、懐かしい雰囲気だ。|But I don't want to spoil the mood.
+seen07002:807||部活で集まっていた、あの頃の雰囲気。|It reminds me of when we'd hang out at the club.
+seen07002:809|Kotarou|「静流、やってみるか？」|"Wanna give it a try, Sizuru?"
+seen07002:811|Sizuru|「………」|"......"
+seen07002:812||うきうきと俺の傍らに寄ってくる。|She skips over to me.
+seen07002:813||そういえばこの子、ゲームとか漫画とかがお気に入りだった。|She was always into games and manga and stuff like that.
+seen07002:815|Sizuru|「…ぶつける」|"...Boom."
+seen07002:816||静流は第一球、大きく振りかぶって投げた。|With a huge swing of her arm, she throws the sphere.
+seen07002:817||剛速球…いや剛速月が、最大パワーで地球にぶつかった。|Her fastball―or rather, her fastmoon―hurtles toward the Earth and crashes into it with incredible force.
+seen07002:818||地球は砕け散った。|The Earth is smashed to smithereens.
+seen07002:819|||GAME OVER
+seen07002:821|Kotarou|「どわーーーっ！　いきなり何しとんじゃ！」|"Whoaaaa! The hell was that?!"
+seen07002:823|Sizuru|「撃破成功」|"Obliteration."
+seen07002:824||ぐっと親指を立てる。|She flashes me a thumbs up.
+seen07002:826|Kotarou|「地球滅ぼすゲームじゃねぇからこれ！」|"The aim of the game isn't to destroy the world!"
+seen07002:828|Sizuru|「しかしぶつけるゲームだと…」|"But she said I was supposed to hit it..."
+seen07002:830|Kotarou|「あれ魔王みたいなもんだから、あの言葉を信じちゃいけません」|"Don't believe everything that wicked woman says."
+seen07002:832|Sizuru|「むう」|"Oh."
+seen07002:834|Akane|「ずいぶんね…」|"How cruel."
+seen07002:836|Kotarou|「もう月はデフォルトで行く」|"Okay, let's set the Moon on its default path."
+seen07002:837||歴史通りに月（正確には月の素）を激突させた。|I make the Moon―or rather, its constituent elements―crash into the Earth as it did in real life.
+seen07002:838||絶妙のぶつかりにより、地球と月は混じりあい、大量の破片を舞い上げる。|The perfect impact causes the two to combine, sending countless fragments whirling outward.
+seen07002:839||それは地球周囲を回転しつつ集まり、月になった。|As they revolve around the Earth, these fragments come together to form the Moon as we know it.
+seen07002:840||これでいいんだ…|That's better.
+seen07002:842|Lucia|「ここからどうなる？」|"What happens next?"
+seen07002:844|Kotarou|「ほっとけば、生命が生まれてくるな」|"If we leave things be, we should see life appear."
+seen07002:845||とか言ってるうちに、生命誕生に関わるパラメーターが跳ね上がった。|Even as I'm speaking, the parameters for the creation of life are springing up.
+seen07002:847|Kotarou|「ほら…細菌と、古細菌だ」|"Look... There's bacteria and archaea."
+seen07002:849|Kotori|「ふーん」|"Hmm."
+seen07002:851|Lucia|「文字が読めないな…訳してくれないか」|"I can't read it. Can you translate for me?"
+seen07002:853|Chihaya|「え、読めますよ？」|"What? But I can read it?"
+seen07002:855|Akane|「魔物使いは読みやすいのよね」|"Must be easy for a summoner."
+seen07002:857|Kotori|「あたしもよめる」|"I can read it, too."
+seen07002:859|Sizuru|「大陸の形がどんどん変わっていく…」|"The shape of the continent is changing..."
+seen07002:860||水槽にへばりつく小学生の群れみたいになる娘たち。|The girls crowd around the board like kids at an aquarium.
+seen07002:861||時間を進める。|Time advances.
+seen07002:862||しばらくはバクテリアの時代が続く。|Bacteria thrive.
+seen07002:863||で、真核生物が登場。|Then, eukaryotes arrive.
+seen07002:864||さらに早送りで多細胞生物の発生時期まで一気に持って行く。|Fast forward, and we're at the era where multicellular organisms arise.
+seen07002:865||生命の多様化といえば、カンブリア爆発が有名だ。|The Cambrian explosion is well-known as the impetus for accelerating the diversification of life.
+seen07002:866||その時代になると、生命は一気に複雑化している。|In this era, living organisms suddenly become much more complex.
+seen07002:868|Lucia|「む、海中に魔物が無数に生まれているな！」|"Mm, the sea birthed countless monsters!"
+seen07002:870|Kotarou|「魔物じゃねぇよ。リアル生物だっつうの」|"They're not monsters. They're real creatures."
+seen07002:871||この時期の生物は、今の動物群とはずいぶん形が異なるため、魔物に見えるのだ。|To be fair, they're so different to modern-day biota that they do look like fantastical monsters.
+seen07002:873|Kotarou|「さて、手を加えるとしたらこのあたりからか…」|"Now then, let's see if we can make a few revisions here..."
+seen07002:875|Sizuru|「コタロー、この魔物はなんだ？」|"Kotarou, what's this monster?"
+seen07002:877|Kotarou|「それはアノマロカリスという、この時代最強の魔物だ」|"That's the strongest monster of its age, the Anomalocaris."
+seen07002:879|Kotori|「魔物で認めた…」|"He called it a monster..."
+seen07002:881|Kotori|「エビみたいだね」|"It looks like a shrimp."
+seen07002:883|Lucia|「あまり美味そうではないが」|"Doesn't look particularly tasty, though."
+seen07002:885|Akane|「ロブスターも大きいものは大味だったりするのよね」|"The bigger stuff is the blandest, like lobster."
+seen07002:887|Sizuru|「食べたことがない…朱音はふごーだ」|"Unlike Miss Moneybags here, I've never eaten lobster."
+seen07002:889|Kotarou|「おめーもふごーだろ。貯金ためてんの知ってんぞ」|"You're as rich as she is! I know how much money you have stashed away!"
+seen07002:891|Chihaya|「…５０センチくらいありますね、これ。よく見たらキリマンジャロに似てます」|"...They seem to grow to around fifty centimeters in length. They kind of resemble Kilimanjaro."
+seen07002:893|Kotarou|「あぁ…」|"Yeah."
+seen07002:894||あれはこれの化石を利用して作ったのかもしれない。|Kilimanjaro was probably created from the fossilized remains of these creatures.
+seen07002:896|Kotarou|「こんなやつに海で襲われたら、気絶もんだな」|"You wouldn't stand a chance against one of these things if it got hold of you in the ocean."
+seen07002:898|Sizuru|「………」|"......"
+seen07002:900|Kotarou|「どうした、気に食わないのか？」|"What's the matter? You don't like it?"
+seen07002:902|Sizuru|「とげとげしくて可愛くない…」|"It's all thorny and gross."
+seen07002:904|Sizuru|「かぶとがににしよう」|"Let's make a horseshoe crab."
+seen07002:905||静流は粘土をこねるようにして作成したデータを、無造作にカンブリア紀に放り込んだ。|Sizuru molds some data like a piece of clay before tossing it carelessly into the Cambrian era.
+seen07002:906||突然、古代の海底に体長３メートルの巨大生物が大量出現。|All at once, masses of giant, three-meter-long creatures appear across the ancient ocean floor.
+seen07002:908|Kotarou|「…おい、生態系とか何も考えてないだろ」|"Hey! You didn't consider the ecosystem at all, did you?"
+seen07002:910|Kotarou|「でかすぎんだよ！」|"They're way too big!"
+seen07002:912|Kotori|「わ、カブトガニだよ」|"Ooh, horseshoe crabs!"
+seen07002:914|Akane|「角があるけど…」|"They are the same shape, but..."
+seen07002:916|Kotarou|「そもそもカブトガニはこんなでかくない…」|"Horseshoe crabs were never this big."
+seen07002:918|Sizuru|「名付けてヘラクレスオオカブトガニ」|"I call it the Hercules horseshoe crab."
+seen07002:920|Sizuru|「かわいい・つよい・そしてやさしい」|"It's cute and strong and gentle."
+seen07002:922|Lucia|「なかなか強そうではあるな」|"It does look pretty strong."
+seen07002:924|Sizuru|「こないだ戦った魔物と、同じくらいの強さだ」|"About as strong as the familiars we recently fought."
+seen07002:926|Kotarou|「強すぎるだろ！」|"That's way too OP!"
+seen07002:928|Kotarou|「あのな、このサイズの体を維持するには、めちゃくちゃ食わないといけないんだぞ？」|"You do realize that a living creature this size requires a heck of a lot of food to fuel it, right?"
+seen07002:930|Sizuru|「………？」|"...?"
+seen07002:932|Kotarou|「だからな、そういう生物が突然出てきても…」|"So if you suddenly throw them into the mix..."
+seen07002:933||ヘラクレスオオカブトガニはどう猛で、たちまちアノマロカリスを全滅させてしまった。|The ferocious Hercules horseshoe crab quickly renders the Anomalocaris extinct.
+seen07002:934||というか、同時代の全生物を食い尽くしてしまった。|In fact, it consumes every other living organism around.
+seen07002:935||２０年くらいで。|In just twenty years.
+seen07002:937|Kotarou|「おぉぉぉぉぉい！」|"NOOOOOOOOO!"
+seen07002:939|Sizuru|「………！」|"...!"
+seen07002:940||最終的にヘラクレスオオカブトガニは共食いを始め、凄惨な末路を辿った。|In the end, the Hercules horseshoe crabs turn on each other, arriving at a gruesome end of cannibalization.
+seen07002:942|Sizuru|「あのやさしかったカブトたちが…！」|"My sweet, gentle crabs...!"
+seen07002:944|Chihaya|「生まれた当初からやさしさのかけらも見えませんでしたけどねえ」|"I can't say they ever seemed all that gentle to me."
+seen07002:946|Sizuru|「むう」|"Hmph."
+seen07002:948|Sizuru|「ならば小さくして数を増やしてみれば…」|"Then I'll try making them smaller and adding more of them."
+seen07002:949||今度はわらわらとプチカブトガニが現れ始めた。|This time, crowds of mini horseshoe crabs appear, skittering over the seabed.
+seen07002:950||プチカブトガニはまたもどう猛で、集団戦法によりヘラクレスオオカブトガニを捕食していった。|But again, the crabs are aggressive, working together in groups to prey upon the remaining Hercules horseshoe crabs.
+seen07002:951||最終的に食べ物を食い尽くしたプチカブトガニは共食いを始め、凄惨な末路を辿った。|In the end, the mini horseshoe crabs turn on each other, arriving at a gruesome end of cannibalization.
+seen07002:953|Kotarou|「そういう滅ぼすゲームじゃねぇって言っただろ！」|"I told you, the aim of the game isn't to destroy everything!"
+seen07002:955|Sizuru|「………」|"......"
+seen07002:956||静流にシム系のゲームは向かないらしい…。|Apparently, Sizuru sucks at simulation games.
+seen07002:958|Kotarou|「くっそ、やり直しだ…」|"Dammit. Let's do this over."
+seen07002:959||また苦労して史実通りに進めていると、|With some effort, I get us back on the rails of history.
+seen07002:961|Chihaya|「ゴキブリとかいらないですよねー…」|"We don't need cockroaches this time!"
+seen07002:962||ゴキブリがあらわれた３億年前になって、突然ちはやがデータをいじった。|At around 300 million years ago, when cockroaches start to appear, Chihaya suddenly starts fiddling with the data.
+seen07002:963||地球は情け容赦ない氷河期に覆われた。|The Earth is overtaken by a merciless ice age.
+seen07002:965|Kotarou|「だあぁぁ、考えなしにそういうことすんなっ！」|"Nooo! Don't just change things without thinking them through!"
+seen07002:967|Kotori|「あたためなきゃだよ！」|"We've gotta warm it up!"
+seen07002:968||小鳥がデータをいじる。|Now Kotori messes with the data.
+seen07002:969||プレートを強制移動させて作った超巨大火山（標高２万メートル）が、大噴火した。|She forces the plates to move, forming a gigantic volcano 20 kilometers tall, which erupts spectacularly.
+seen07002:970||地球全体の気候が激変するほどの災害となった。|The result is a disaster that severely alters the climate of the entire planet.
+seen07002:972|Kotarou|「わぁぁ！　もう無茶しちゃいやぁぁ！」|"STOOOP! Please, no more of this insanity!"
+seen07002:974|Kotarou|「噴火とか激アツに思えるけど、火山灰が太陽をさえぎってむしろ寒冷化しちゃうんだよ！」|"You might think volcanic eruptions will heat things up, but the ash will block out the sun, causing everything to cool!"
+seen07002:976|Kotori|「そうだったんだ」|"Oh."
+seen07002:978|Kotarou|「あー、ひでーなこの星…氷で覆われちまう」|"Ugh, this poor planet. It's gonna be covered in ice."
+seen07002:980|Akane|「なら溶かしましょう」|"Then we'll just have to melt it."
+seen07002:981||なぜか硫酸の雨が降り始めた。|For some reason, acid rain starts to fall.
+seen07002:983|Kotarou|「どこをいじるとそうなるーーーっ！？」|"WHAT DID YOU DO NOW?!?!"
+seen07002:984||生物とかもう生きられる環境ではなくなっていた。|No living thing can survive in the environment she's created.
+seen07002:985|||GAME OVER
+seen07002:987|Kotarou|「おまえら古代生物大百科とか読んで胸ワクワクさせてから出直してこい！」|"Come back to me when you've read an encyclopedia of evolutionary history and are ready to take this stuff seriously!"
+seen07002:989|Kotori|「興味なし子」|"Boooring."
+seen07002:991|Chihaya|「毛虫とかもいない世界だと、森の散歩が楽しくなるんですけどー」|"Strolling in the forest would be much nicer if I knew there wouldn't be any hairy caterpillars lurking there."
+seen07002:993|Lucia|「クラゲも滅ぼそう」|"Let's get rid of jellyfish while we're at it."
+seen07002:995|Sizuru|「可愛い生物満載の星に…」|"A world filled with only the cutest critters."
+seen07002:996||静流の言う可愛い生物は大抵肉食かつどう猛であった。|To Sizuru, "cute critters" means carnivorous predators.
+seen07002:998|Kotarou|「こいつら…」|"You've gotta be kidding me..."
+seen07002:999||カオスの神が娘たちを支配していた。|They all fall into the chaotic alignment, no doubt about that.
+seen07002:1001|Akane|「あ…」|"Oh..."
+seen07002:1003|Kotarou|「今度は何すか？」|"What is it now?"
+seen07002:1005|Akane|「適当にいじっていたら、なんだか人類が生まれてしまったわ…」|"I was just messing around, but somehow humans appeared."
+seen07002:1007|Kotarou|「マ　ジ　でッ！？」|"For real?!"
+seen07002:1008||求めていた結果来た。|This is the result I wanted.
+seen07002:1009||時代を見ると中生代だ。|Checking the time period, I see that we're in the Mesozoic era.
+seen07002:1011|Kotarou|「二億年前っ？　どうやって…？」|"But it's 200 million years early... How did you manage that?"
+seen07002:1013|Akane|「無茶が重なって、たまたまそうなったようね」|"I just tried putting things together, and somehow this was what happened."
+seen07002:1015|Kotori|「お、毛むくじゃらだけど、立って歩いてる。道具も持ってる」|"Huh. They're covered in hair, but they're definitely standing on two legs and walking. They're using tools, too."
+seen07002:1017|Sizuru|「恐竜もいる」|"And there are dinosaurs."
+seen07002:1018||毛深い古代人たちは、集団で恐竜に襲いかかる。|The ancient, hairy people form groups to attack the dinosaurs.
+seen07002:1020|Lucia|「恐竜を狩っているようだな」|"Looks like they're hunting the dinos."
+seen07002:1022|Kotarou|「信じられん…あんなムチャな出来事ばかりでどうやって…」|"I can't believe it... How did that chain of random events lead to this?"
+seen07002:1023||何が幸いするかわからない好例か。 / 人類は順調に進化していった。|I guess it's a good reminder that you never really know when something's gonna give you lemonade rather than lemons.
+seen07002:1024||集落はたちまち都市化し、祭儀が洗練され、生息域を広げる。|Humanity advances.
+seen07002:1025||^|Settlements urbanize, rituals and rites become more complex, and their habitat expands.
+seen07002:1026||白亜紀も終わりに近づくと、乱獲によって恐竜が絶滅寸前になっているほどだった。|By the end of the Cretaceous period, dinosaurs are almost extinct due to overhunting.
+seen07002:1028|Chihaya|「確かこの時代って、隕石降ってくるんじゃないです？　氷河期になるんですよね」|"Is this not when the meteorite is supposed to fall, bringing on an ice age?"
+seen07002:1030|Kotarou|「本来なら恐竜絶滅させてるかもしれんってやつだな。キャンセルしよう」|"Yeah, usually that's what would wipe out the dinosaurs, at least as far as we can tell. Let's cancel it."
+seen07002:1032|Kotarou|「さっき唐突に一度氷河期訪れてるしな…」|"The planet's already dealt with one sudden ice age."
+seen07002:1033||どのみち恐竜は狩猟圧により絶滅した。|No matter what we try, the dinosaurs are always wiped out by overhunting.
+seen07002:1034||対して人は発展する。|At the same time, humanity flourishes.
+seen07002:1035||現行人類とは異なる、立派なたてがみを持ったヒトではあったが。|Unlike the human beings we know, these ones have long, luxurious manes.
+seen07002:1037|Kotarou|「…厳密、霊長類じゃないな。ほ乳類ではあるけど」|"I guess they're not exactly primates, although they are still mammals."
+seen07002:1039|Kotori|「駆除しちゃう？」|"Want me to get rid of them?"
+seen07002:1041|Kotarou|「…いやいやいや！」|"No! Absolutely not!"
+seen07002:1043|Kotarou|「貴重な、知的な命なのですよ？」|"That's sentient life right there. That's a precious thing."
+seen07002:1045|Kotarou|「この際、支援してみようよ」|"Let's give them some support."
+seen07002:1046||この時代、世界にはパンゲアという超大陸がひとつあるだけだ。|During this era, the world consisted of just one supercontinent known as Pangaea.
+seen07002:1047||だがプレートの動きによって、今にも分裂しようという時期が来ていた。|But we're now approaching the time when it will break apart due to the movement of tectonic plates.
+seen07002:1048||これが後にユーラシアやアメリカ大陸にわかれていくのだ。|Then it'll split into the continents that will become known as Eurasia and the Americas.
+seen07002:1049||もちろん日本も。|Japan, too.
+seen07002:1050||アウロラを操作して、それを止めてみた。|Using my Aurora, I put a stop to this breakage.
+seen07002:1051||かなりの活力を消費することになったが…国家の分断は抑止できるかも。|It takes a lot of energy, but perhaps this'll deter the world from dividing itself into nation states.
+seen07002:1053|Kotarou|（どうなる？）|(Let's see...)
+seen07002:1054||ひとつの大陸内で、ヒトは発達していく。|Mankind develops within the single supercontinent.
+seen07002:1055||原始的な闘争から、武器を用いた戦争へ。|They progress from primitive battles to wars waged with weapons.
+seen07002:1056||そんな中、ひとつの技術革新が起こる。|Within all this, there occurs a technological revolution.
+seen07002:1057||魔術の発生だ。|The genesis of magic.
+seen07002:1059|Akane|「これは…」|"This is..."
+seen07002:1060||彼らは、魔術としか言いようのない術を発達させはじめた。|People begin to develop techniques that I can only describe as magic.
+seen07002:1061||肉体を怪物化する術。|Ways of turning the body into something monstrous.
+seen07002:1062||武器にかりそめの魂を付与する術。|Means of imbuing weapons with a soul.
+seen07002:1063||巨獣を操る術。|Methods of manipulating large animals.
+seen07002:1065|Kotori|「魔物使いだ」|"Summoners."
+seen07002:1067|Kotarou|「アウロラにアクセスしやがった…」|"They've accessed the Aurora."
+seen07002:1068||かえって迷信深い方が、不可視の奇跡には触れやすいのだろう。|I suppose that the more superstitious you are, the more likely you are to connect with an invisible miracle.
+seen07002:1070|Chihaya|「魔物使いにこんなことができたなんて…」|"To think that summoners would be capable of such feats..."
+seen07002:1072|Lucia|「似たようなことしてたじゃないか」|"Don't you pretty much do the same thing?"
+seen07002:1074|Chihaya|「そうですけどー」|"Well, yes, but..."
+seen07002:1075||考えてみれば、ちはややミドウのように、魔物の力を取り込むことが出来るのも、魔術的な所業だ。|Thinking about it, controlling the power of familiars like Chihaya and Midow do is a magical technique.
+seen07002:1076||高砂も最終的にはそれに近いことをやらかしていたし。|And Takasago ultimately did something similar.
+seen07002:1078|Kotarou|「これはシミュレーションだ。実際にこの歴史があったわけじゃない」|"Remember that this is a simulation. It never actually happened."
+seen07002:1080|Akane|「けれど有り得たのでしょうね」|"But it's a possibility."
+seen07002:1082|Kotarou|「ぎるとかぱにとか、イレギュラー魔物って思ってたけど、たぶん造り方はあったんだろうな…」|"I thought Gil and Pani were irregular familiars, but I guess there was a particular method to how they were made."
+seen07002:1084|Chihaya|「そういえば、あの二人も造ればよかったんじゃないです？」|"Speaking of Gil and Pani, maybe you should have made them here, too?"
+seen07002:1086|Kotarou|「いや、あいつらはな…」|"No, I don't think so."
+seen07002:1087||あの存在を造ること自体が哀しい気がして…。|I feel like the act of making them would only bring sadness.
+seen07002:1089|Kotarou|「ま、続けよう…」|"Anyway, let's keep going."
+seen07002:1090||魔術文明は栄えた。|Magical civilization thrives.
+seen07002:1091||戦国時代が来る。|A period of war dawns.
+seen07002:1092||小国家が乱立。無数の魔術大系が編み出される。|Small nations grapple for ascendancy. Countless magical systems are devised.
+seen07002:1093||魔術を持たない国家は、ただ滅ぼされるのみだった。|The nations lacking in magic are simply wiped out.
+seen07002:1094||やがていくつかの大国が生まれ、周囲を平定していく中で、ひとつが生き残った。|Finally, several large nations emerge from the turmoil. They subjugate the surrounding areas until only one remains.
+seen07002:1095||大帝国の誕生だ。|This signals the birth of the great empire.
+seen07002:1096||安定は文化レベルを向上させる。|The stability this creates allows civilization to advance further.
+seen07002:1097||魔術が農耕に転用されるようになり、人口が劇的増加を見せる。|Magic is funneled into farming, and the population explodes.
+seen07002:1098||帝国はときに内乱を引き起こした。|Internal conflict occasionally breaks out across the empire.
+seen07002:1099||国家は分裂し、大陸中に広がっていこうとした。|Independent nations splinter off and attempt to extend their reach across the continent.
+seen07002:1100||俺はそれを様々な手段で阻止した。|I implement various measures to prevent them.
+seen07002:1101||天変地異や疫病、帝国に反発した集団を直接的に削除することもあった。|I erase natural disasters, plagues, and any groups that rebel against the empire.
+seen07002:1102||人口のコントロールはひどく難しい。|Controlling the population is horribly difficult.
+seen07002:1103||強くいじめすぎれば坂道を転がるように衰亡し、手ぬるければ一瞬で人口は数十倍にもなる。|If I intervene excessively, it'll collapse like a rock gathering speed down a hill; if I'm too lax, the population balloons in an instant.
+seen07002:1104||すぐ新しい国を作りたがる。|Everyone is always wanting to make a new country.
+seen07002:1106|Kotarou|「どうしてこいつら、分裂したがるんだよっ」|"Why are they so intent on breaking up the nation?"
+seen07002:1107||人の繁殖力は、汚らわしいほどに旺盛だ。|People are disgustingly keen to spread their seed.
+seen07002:1108||油断していると大地を一瞬で食い尽くしてしまうほどに…|If let my concentration lapse for even a moment, they'll consume the earth in an instant.
+seen07002:1109||二千年が過ぎる。|Two thousand years go by.
+seen07002:1110||大帝国の分裂は避けられなかった。|Ultimately, I'm unable to stave off the breakdown of the great empire.
+seen07002:1111||三つの国家にわかれ、途中何度か戦争を挟みつつ、滅亡ギリギリのところでようやく安定。|It splits into three distinct nations, which wage war until stability is finally regained just before complete collapse.

@@ -1,0 +1,300 @@
+seen06002:1023|Nishikujou|「……私がガイアの参謀だったら、収穫祭の当日に行動を起こすよう進言するわ。……今夜の攻撃はその先制攻撃よ」|"If I were Gaia's strategist, I would make my move on the day of the Harvest Festival... Tonight's attack was just a preemptive strike."
+seen06002:1025|Nishikujou|「そして、これだけやられても、司令部は手を打てないと完全に見透かされてる」|"And even with just that, it's clear as day that there's nothing HQ can do about it."
+seen06002:1027|Nishikujou|「………私たちの戦いは、今夜の時点ですでに敗北しているのよ」|"...We've already lost the fight after tonight's events alone."
+seen06002:1029|Kotarou|「お、……俺に出来ることはないんですか」|"I-Is there anything I can do?"
+seen06002:1031|Nishikujou|「逃げて。収穫祭までに、風祭市から」|"Run. Before the Harvest Festival. As far away as you can from Kazamatsuri."
+seen06002:1033|Kotarou|「ルチアは？」|"What about Lucia?"
+seen06002:1035|Nishikujou|「彼女の受け入れ先は、残念ながら見つかってないの。彼女を隔離できる設備を持つ施設は多くないわ」|"Unfortunately, we haven't found anywhere to take her. Not many places have the facilities to properly isolate her."
+seen06002:1037|Kotarou|「…………」|"......"
+seen06002:1038||“鍵”が世界を揺るがす大事件の、文字通り“鍵”となるならば、どこへ逃げたって意味なんかない。|If the Key is, well, the key in something so big that it'll shake the entire world... no matter how far I run, there wouldn't be any point anyway.
+seen06002:1039||それに、ルチアが逃げられないなら、最初から迷う意味なんてない。俺の答えは一つだ。|And besides, if Lucia can't escape herself, then there's nothing to hesitate over in the first place. I only have one answer.
+seen06002:1041|Kotarou|「俺に。逃げる以外で出来ることはないんですか」|"Isn't there anything else I can do, apart from running?"
+seen06002:1043|Kotarou|「……さっきはあんなザマでしたけど、…戦えって言われれば、その覚悟はありますよ」|"...I know I embarrassed myself back there, but if you tell me I can fight, I'm totally prepared to."
+seen06002:1045|Nishikujou|「君が戦ってるなんて聞いたら、ルチアちゃんは休んでられないわよ」|"If Lucia hears that you're out there fighting, she isn't going to rest well."
+seen06002:1047|Nishikujou|「それに、天王寺君には天王寺君にしか出来ない仕事があるわ」|"Besides, I've got a job lined up that only you can do."
+seen06002:1049|Kotarou|「何ですか」|"What is it?"
+seen06002:1050||バカね、と西九条先生はくすりと笑う。|Ms. Nishikujou scoffs at my seemingly silly question.
+seen06002:1052|Nishikujou|「ルチアちゃんは今、療養中じゃない。そして主治医は君よ」|"Lucia's still undergoing treatment... and you're her personal doctor."
+seen06002:1054|Nishikujou|「薬じゃなくて、携帯電話で治療するの。そうでしょう？」|"You're gonna help cure her. Not with medicine, but with that phone of yours... right?"
+seen06002:1056|Kotarou|「あ、…はいっ」|"Ah... Yes!"
+seen06002:1058|Nishikujou|「肉声が一番だけど、たまにはメールもね」|"Your actual voice would be best, but send her a message or two, as well."
+seen06002:1060|Nishikujou|「女の子は心底嬉しいメールはロックを掛けて、大切な宝物にしてるものよ」|"Girls put little locks on the messages that make them truly happy; those become treasures to them."
+seen06002:1062|Nishikujou|「そんなメールをね、本当に辛い時に見ると。……不味い酒を空にするよりもね。救われるのよ」|"Anytime things get really painful for them... looking at those messages is a greater respite than downing some nasty booze."
+seen06002:1064|Kotarou|「……はいっ」|"...Yeah!"
+seen06002:1065||助手席ですぐに携帯を開け、ルチア宛てにメールを打つ。|Still seated in the passenger seat, I pull my phone out and type out a text to Lucia.
+seen06002:1066||携帯を充電してすぐに受信してもらえるように。|That way, once her phone gets charged, she can receive it immediately.
+seen06002:1067||今のルチアには、一秒でも早く誰かの支えが必要なんだ。|Lucia needs someone to be her support, and as soon as possible.
+seen06002:1068||……誰かじゃない。俺の支えが必要なんだ…。|...Not just anyone's. She needs my support.
+seen06002:1069||ルチアは、その小さな肩に、ずっとこれだけの任務と責任を背負ってきた。|Lucia has been carrying a great burden of duty and responsibility on those small shoulders of hers.
+seen06002:1070||その上、おかしな体にされて、ずっとずっと孤独だったんだ…。|On top of that, her body was altered, forcing her to be alone up until now.
+seen06002:1071||それらを全て背負うには、ルチアの肩は小さ過ぎる。|Those shoulders of hers are far, far too small to be bearing so much weight.
+seen06002:1073|Kotarou|「俺、最後まで町から逃げませんから」|"I won't run away from the city until the very end."
+seen06002:1075|Nishikujou|「頼もしいわね。……早くルチアちゃんの抑制剤の件も、目処がつくといいんだけど」|"Well, that's good to know... I hope the issue with Lucia's suppressants gets resolved, too."
+seen06002:1077|Kotarou|「目処って？」|"Issue?"
+seen06002:1079|Nishikujou|「……検査の結果。彼女の毒性を抑えていた抑制剤の効果が、著しく低下していたことがわかったの」|"Her test results showed that the suppressants that have been keeping the toxicity of her poison down have lost a lot of their effect."
+seen06002:1081|Kotarou|「それは以前のような、抑制剤の不手際ではなく？」|"It wasn't a mistake with the suppressants like before?"
+seen06002:1083|Nishikujou|「抑制剤は正常。なのに、ルチアちゃんの体への効き目が低下しているの」|"The suppressants were just fine. They've just lost their effect on Lucia."
+seen06002:1085|Nishikujou|「……もともとの抑制剤の限界なのか。それともルチアちゃんの体が変化しているのか。さらに検査しないとわからないけれど」|"...I suppose the suppressants have already reached their limit. Or maybe Lucia's body itself is changing? We won't know until we conduct some more tests."
+seen06002:1087|Kotarou|「つまり、新しい抑制剤が開発できないと、……ルチアは二度と表に出られないということですか」|"So what you're saying is, until you manage to develop a new suppressant... Lucia can't ever go back outside?"
+seen06002:1089|Nishikujou|「そういうことよ。……安心して。ルチアちゃんの健康にはまったく問題ないそうだから」|"That is correct... Don't worry, there aren't any problems with Lucia's health."
+seen06002:1090||ルチアの体の毒は、これまでの抑制剤ではもう、抑えられなくなっている。|The poison in Lucia's body can't be held back anymore by the suppressants that she's been using up until now.
+seen06002:1091||とうとう静流までも、その毒で冒してしまったのに、……ルチア自身は、普通に健康なのだ。|Now, even Sizuru's affected by her poison, but Lucia herself is still fine.
+seen06002:1093|Kotarou|「あいつの健康に問題なくても、……あいつの周りの人間には……」|"Even if she's doing just fine, everyone else around her is..."
+seen06002:1095|Nishikujou|「そういうことね。……現在、彼女を隔離室から出せる目処は、まったく立っていないわ」|"That's right. As for when she can leave the quarantine room... things don't look good."
+seen06002:1097||ルチアは、あの真っ白な隔離室に、今日も閉じ込められている…。|For Lucia, today is another day trapped within the quarantine room.
+seen06002:1098||リクライニングベッドで上半身を起こした彼女は、左腕に点滴を受けている。|Her upper body is propped up by the reclining bed, and an IV drip is attached to her left wrist.
+seen06002:1099||目の前には簡易デスクがあり、そこには、破線で手の形が書かれた試験紙が置かれていた。|Before her is a simple desk with a test paper with the shape of a hand printed in dotted lines.
+seen06002:1101|Researcher A|「１時間が経過した。ルチア、体調に変わったところはあるかい？」|"An hour has passed. Lucia, do you feel any different?"
+seen06002:1103|Lucia|『……いいえ』|"...No."
+seen06002:1105|Researcher A|「よし、また同じテストだ。その試験紙の手形に合わせて手を置いてくれ」|"Okay, we'll redo the test. Place your hand within the dotted lines on the paper."
+seen06002:1107|Lucia|『……はい…』|"...Yes."
+seen06002:1108||その瞳は暗く濁っている。|Her eyes grow dark and murky.
+seen06002:1109||希望がもしも瞳で輝くものなら。…それは全て失われていた。|If hope manifested itself as a sparkle in her eyes, any light in them is now gone.
+seen06002:1110||右手を試験紙に押し当てると、……それはじわりと手形に色を変える。|She presses her right hand onto the testing sheet. It slowly grows darker in color, in the shape of her hand.
+seen06002:1111||黄色から赤を経て、……最後には毒々しい紫色に、手形をくっきりと浮かび上がらせた。|From yellow, to red... and finally, to a virulent purple. An imprint of her hand can clearly be seen.
+seen06002:1113|Researcher A|「……何てこった…」|"...My God..."
+seen06002:1115|Researcher B|「ほんの数時間ほどで、抑制剤の効力は完全に失われている。……もはや、まったく作用していない」|"After just a few hours, the suppressant has completely lost its efficacy... It has no more effect."
+seen06002:1117|Researcher C|「千年後の過酷な環境に適応するために生み出された個体だ」|"This is a specimen that was created to survive in the earth's harsh environment a thousand years into the future."
+seen06002:1119|Researcher C|「抑制剤に対する抵抗力を獲得したとしても、何の不思議もないな…」|"It's no surprise that its body was able to gain resistance to the suppressants."
+seen06002:1121|Researcher A|「……恐ろしいことだ。今、あの隔離室は一見、真っ白で何も変わらないように見える」|"How terrifying. The quarantine room is so pure and white that you wouldn't suspect anything."
+seen06002:1123|Researcher A|「しかし、あの中はもう、サンタブローシアの惨状とまったく同じ毒で満たされているんだ…」|"But the insides of that room are already just as poisonous as the Santa Brosia disaster..."
+seen06002:1125|Researcher A|「恐らく、あの部屋の空気を一呼吸しただけで、全身に紫色の斑点を浮き上がらせて、悶死するだろう…」|"If you took so much as a breath of the air in that room, your entire body would break out in purple lesions, and you'd die a painful death."
+seen06002:1127|Researcher B|「本当に、……この隔離室で大丈夫なんだろうな…？」|"Is that quarantine room really safe...?"
+seen06002:1129|Researcher B|「もっと大掛かりな施設へ移送した方がいいんじゃないのか…」|"Maybe we should move her to an even bigger facility..."
+seen06002:1131|Researcher C|「馬鹿言え。こいつは歩く放射性廃棄物だぞっ。誰が引き取りたがるものか…！」|"Don't be foolish. This thing is walking radioactive waste! Who in their right mind would even take her in?!"
+seen06002:1133|Researcher B|「じゃあ早く鉛とコンクリートで部屋ごと埋めちまえよッ！」|"Why don't we just stuff her in a lead-lined concrete room?!"
+seen06002:1135|Researcher B|「千年経つまで埋めて置けってんだ。俺は嫌だぞ、全身を紫色に腫らせながら、膿を撒き散らして死ぬなんてごめんだっ！」|"Seal her away for the next thousand years! I dunno about you, but there's no way in hell I'm gonna die swollen and purple, oozing pus all over!"
+seen06002:1136||パン。………カシャンカシャン。|Pop! Crash! Shatter!
+seen06002:1137||突然、蛍光灯が１本、爆ぜる。|Suddenly, a fluorescent light bulb explodes.
+seen06002:1139|Researcher A|「ぁ、……マイク、入りっ放し……」|"Oh... We left the mic on..."
+seen06002:1141|Researcher B|「……バ、……バカ……」|"Sh-Shit..."
+seen06002:1142||……ルチアは、……ガラス窓の向こうに、立っていた。|Lucia is standing in front of the glass panel.
+seen06002:1143||……怒りとも悲しみとも、無表情ともつかない表情で、温かみを感じられぬ涙で顔をいっぱいに濡らしながら、…立っていた。|Her expression can't be described as angry or sad, but nor is it emotionless. Tears stream down her face, devoid of any warmth.
+seen06002:1144||彼女は思い切りガラス窓を叩いたろう。しかし、１０ｃｍも厚みのあるそれは、その音さえ伝えなかった。 / 彼らの無慈悲な言葉がスピーカーで伝えられたように。|She must have hit the glass panel as hard as she could, but being 10 centimeters thick, even the sound didn't make it through to the other side.
+seen06002:1145||……ルチアの言葉も彼らにスピーカーを通して伝えられる…。|In the same way that their merciless words were transmitted through the speaker...
+seen06002:1146||^|So are Lucia's words.
+seen06002:1148|Lucia|『……なら、……早く私を、千年の未来へ送れ』|"Then... just send me... into the future already."
+seen06002:1150|Lucia|『……私のベッドを、……冷凍睡眠装置を持ってくるがいい』|"Put me in a bed... for cryogenic sleep."
+seen06002:1152|Researcher A|「…ルチア、………すまなかった。落ち着いて欲しい…」|"...Lucia, we're sorry. Please calm down..."
+seen06002:1154|Lucia|『冷凍睡眠装置は完成しなかった。完成する前にプロジェクトは解散させられたからだ』|"But the cryogenic sleep equipment was never finished. The project was dissolved before it happened."
+seen06002:1156|Lucia|『……お前たちが、千年後の未来に生き残る人類が必要だというから、私がここにいるんだ』|"You told me that I was needed for humanity to survive after a thousand years. That's why I'm here."
+seen06002:1158|Lucia|『そのお前たちが、私を千年後に送る機械を、自ら作るのを止めたっ。だから私がここにいるんだ…！』|"There should have been a machine to send me a thousand years into the future! You stopped the creation of that machine yourselves! That's why I'm still here...!"
+seen06002:1160|Lucia|『どうして止めた？　どうして私を千年の未来に放り出さなかった！？』|"Why did you stop it? Why didn't you send me into the future?!"
+seen06002:1162|Lucia|『誰だってわかってた、私が一番わかってた！！　地球が滅ぶその日まで、私には何の価値もないことを！』|"Until the earth crumbles and dies, I wouldn't have any value! We all knew! I knew more than anyone else!!"
+seen06002:1164|Lucia|『何の価値もないどころかッ。私には、ただ居ることさえ、この世界では許されていないと！！』|"I'm beyond worthless. My very existence on this earth isn't even allowed!!"
+seen06002:1165||次世代人類プロジェクトは、ルチアの完成を見て、彼女を未来へ送り届ける冷凍睡眠装置の開発に着手していた。|After the Next Generation Humanity Project acknowledged Lucia's completion, it began work on creating a machine for cryogenic sleep.
+seen06002:1166||しかし、プロジェクトは中止になり、冷凍睡眠装置の開発は永遠に中断された。|However, the project was canceled, and development on the cryogenic sleep equipment was put on permanent hiatus.
+seen06002:1167||……ルチアは、唯一生きることを許される、千年後の世界へ行くことを、永遠に禁じられたのだ。|Lucia was forever forbidden from going to the future, the only place where her existence would be tolerated.
+seen06002:1168||ルチアは望んでいた。|What Lucia wished for was...
+seen06002:1169||冷凍睡眠させてもらえば、鉛の棺桶の中で誰にも迷惑を掛けることなく、眠り続けることが出来るのだ。|To be put under a cold sleep. She could be sealed away in a coffin of lead, continuing to sleep without troubling anyone.
+seen06002:1170||そして、望んではいなかった。|However, what she hadn't wished for was...
+seen06002:1171||自分しか生きられない、毒と錆の砂漠世界が訪れることを。|To go to a desert world of sand and poison, a place where no one else could live.
+seen06002:1172||だから、永遠に目覚めることなく、誰にも迷惑を掛けることなく、……静かに、眠らせてもらえることを望んでた……。|All she hoped for was to sleep forever, without troubling anyone; without ever waking... All she wanted was to simply sleep in peace.
+seen06002:1174|Lucia|『誰とも触れ合えない、誰とも生き合えない、生ける者全てと無縁な、千年の孤独…』|"A thousand years of solitude, living with no one to touch, no one to live with, no one to connect with..."
+seen06002:1176|Lucia|『それを私は受け入れたんだ！！　それが人類に必要な未来にたった一つの光明だとお前たちが言ったからだッ！！』|"I already accepted that!! You all told me that I was the one ray of light that humanity needed for its survival!!"
+seen06002:1178|Lucia|『私とお前たちの間には、このガラス１枚しかないかもしれない』|"There might only be this single pane of glass separating us."
+seen06002:1180|Lucia|『しかし、そことここは、同じ場所じゃない。……この部屋こそが、千年後の未来なんだ…！！』|"But here and there are two entirely different worlds... This room is already the future after a thousand years...!"
+seen06002:1182|Lucia|『入ってくればいい、防護服なしで！！　お前たち人類が自ら招く千年後の未来を、この部屋に足を踏み入れて、自らその身で確かめるがいいッ！！』|"Why don't you come in here without any protective equipment?! Step into this room and see the future that you brought on yourselves!!"
+seen06002:1184|Lucia|『私が恐ろしいか？　汚らわしいかッ！？　なら送れッ、私を千年後の世界へ、早くッ！！』|"Am I terrifying? Am I repulsive?! Then just send me already! Send me into the future!!"
+seen06002:1186|Lucia|『私だって、望んでこの世界にいるんじゃない、生まれてきたんじゃない…！！　お前たちが望んで生まれ、お前たちが望んでここにいるんだッ！！』|"I didn't wish to be brought into this world! I wasn't born this way! I was made like this because of you! You wanted me to be here, so here I am!!"
+seen06002:1188|Lucia|『そしてお前たちの望みどおりに私は千年の未来まで眠り続けたい！！　なのにお前たちは、放り出した、私を、こんな美しい世界に！！』|"And just as you wished, I wanted to sleep until those thousand years had come to pass!! But instead, you threw me out! You abandoned me in this beautiful world!!"
+seen06002:1190|Lucia|『私を帰せッ、あの毒の錆の、私以外の全ての生き物が死に絶えたあの世界へ早く帰してくれ！！』|"Return me! Bring me back to that poisonous world of rust where everything else except me dies! Send me back there!!"
+seen06002:1192|Lucia|『それが出来ないなら！　早くこの部屋を溶けた鉛で埋めて！！　……私を永遠に独りぼっちにしてくれぇええええ！！』|"If you can't even do that, then just drown this room in molten lead...!! Just leave me alone forever!!"
+seen06002:1193||彼女だって、……長い時間の中で、自分を振り返る機会はあった。|Even she has had ample time to reflect on herself.
+seen06002:1194||自分が幼い頃に、奇怪なプロジェクトに取り込まれ、言葉巧みに騙されて、人生を狂わせられてしまっているのではないかということに。|Enough time to realize that at an early age, she'd been taken in by a bizarre project, tricked by deceitful words, and had her entire life ruined.
+seen06002:1195||なら、それでもいい。悔やんでももう、この体は元には戻らない。|Still, that would have been fine for her. No amount of regret will bring her body back to how it was.
+seen06002:1196||ならばいっそのこと、最後まで騙しきって欲しい。|She might as well play the part to the end.
+seen06002:1197||冷凍睡眠という名の廃棄処分でも構わない。でもせめて、私には人類の歴史と文明を未来に運んで伝えるという、唯一の生きる目的、……任務を完遂させてくれ。|Even if it is just some kind of waste disposal under the guise of cryogenic sleep, that would still be fine. All she hopes for is to complete her one and only mission in life: to carry human history and civilization into the future.
+seen06002:1199|Lucia|『そうじゃなかったら、私は何のために生まれて、何のために生きてきたのかわからないッ！！』|"If you won't even do that, then why was I even born?! Why have I been living all this time?!"
+seen06002:1201|Lucia|『どうして私を生んだ？　どうして私を生かした！？　騙すなら最後まで騙せ！！　生かすなら最後まで生かせッ！！』|"For what purpose was I born? Why did you keep me alive?! If you're going to fool me, then see it through! If you're going to keep me alive, then let me live all the way!!"
+seen06002:1203|Lucia|『何かに貢献したい、私が生きていたことによって、何かを残したい！！　それがなかったら、………私は何だ！？』|"I want to be able to give something! I want to leave proof that I was truly alive!! Without that, then... what would I even be?!"
+seen06002:1205|Lucia|『ただの害だ、ただの悪だ！！　私の存在が何も貢献していない！！』|"I'll have been nothing but a stain, a blight on this earth!! My existence will have been for absolutely nothing!!"
+seen06002:1207|Lucia|『お前たちが恐れるように、ただ存在するだけでみんなを脅かしている！！　そんなの耐えられないッ！！』|"My own existence scares everyone else, just like how you're all terrified of me! And I can't stand it!!"
+seen06002:1209|Lucia|『私が死ぬことが、一番何かに貢献できるならそれでもいい。ならばいっそ、ならば早く！　私に死ねと命じてくれ！！』|"If my death is the best thing I can contribute, then that's fine. Tell me now, as soon as you can! Just give me the order to die already!!"
+seen06002:1211|Lucia|『私に死ぬに値する任務と名誉と、……残すことの出来る生きていた証を私にくれぇえええええ！！』|"Give me a worthwhile mission and the dignity of dying... Something that I can leave behind as proof that I was alive...!!"
+seen06002:1212||咆哮と共に、研究室の全ての蛍光灯が割れて真っ暗になる。|Right as she howls in anger, all of the fluorescent bulbs in the laboratory shatter, leaving everything in total darkness.
+seen06002:1213||彼らは慌てて右往左往している。それを見て、ルチアは静かに涙していた。|The scientists panic, running about the room. Seeing that, Lucia cries in silence.
+seen06002:1214||彼女が零す涙の一粒が、もはや恐ろしい致死量を持つ毒物…。|A single tear that she sheds already holds a lethal dose of toxins within.
+seen06002:1215||しかしその毒の涙は、この世のどんなものよりも透き通って見えた……。|But that poisonous tear is clearer than anything else in the world.
+seen06002:1216||隔離室の隅のコンセントに刺され、ちょこんと置かれた充電器は西九条が届けてくれたものだ。|In a corner of the quarantine room, a phone charger sits, plugged into an outlet. Ms. Nishikujou brought it in for her.
+seen06002:1217||……瑚太朗が、あの電話の直後にすぐ取りに行ってくれたらしい。|Apparently, Kotarou had gone over to her apartment to get it immediately after their phone call.
+seen06002:1218||すでに充電は終わっている。|Her phone is already done charging.
+seen06002:1219||しかし、……電源を入れる勇気が、……今のルチアには、なかった。|But, Lucia... She doesn't have the courage to turn her phone on.
+seen06002:1220||きっと、瑚太朗は何かのメールをしてくれてるだろう。それをすぐに受信するだろう。|Most likely, Kotarou would have sent her a message. It will probably be received the moment she turned her phone on.
+seen06002:1221||そしてそれには、今の自分を同情し、励ます内容が記されているだろう。|That message would be words of sympathy, trying to lift her spirits.
+seen06002:1222||それを読んでしまったら、……私は、……またこの、生きる資格のない世界に、未練を持ってしまう。|If she were to read that... she would gain another lingering regret, in a world where she has no right to live.
+seen06002:1225|Lucia|「………ごめん……、瑚太朗……」|"...Sorry, Kotarou..."
+seen06002:1227|Lucia|「……孤独にしないって誓ってくれたのに……、…今の私には、……それがかえって、……辛過ぎるんだ……」|"I know you promised never to let me be alone, but instead... with the way I am right now... it hurts so much."
+seen06002:1228||やっと、自分に納得できたんだ。|I'd already made peace with myself.
+seen06002:1229||自分に生きる資格のない世界だと、納得できたんだ。|I already accepted that I have no right to live in this world.
+seen06002:1230||死ぬのでもいい、眠るのでもいい。|I would have been fine with dying, or being put to sleep.
+seen06002:1231||私がここに居ることが、……全ての害悪。|My very existence is... nothing but a blight.
+seen06002:1232||……意味を成さない。|...Absolutely meaningless.
+seen06002:1233||でも瑚太朗は、この世界に留まれと私を励ますだろう。|But Kotarou will probably encourage me, telling me to stay in this world.
+seen06002:1234||その二つの矛盾する感情は、……今の私には身を引き裂くほどに、……辛い…。|Those two contradicting emotions within me are so painful... Enough to tear me apart.
+seen06002:1235||私は真っ暗になってしまい、こちらからは見えない研究室に向かって、静かに言う。|To the lab in front of me, now in complete darkness with nothing visible from my side, I speak under my breath.
+seen06002:1236||泣き腫らした顔だけれど、……達観の笑みさえあった。|Though my face is already drenched in tears, I smile in acceptance.
+seen06002:1238|Lucia|「……毒でもいい、拳銃でもいい」|"Poison, bullets, anything..."
+seen06002:1240|Lucia|「私を千年の未来へは送れなくても、今の世界から送り出すことは出来るはずだ」|"If you can't send me off into the future, then you can at least send me off in this world."
+seen06002:1242|Lucia|「……私に、自らこの世界を去るという任務を、最後に与えてくれ…」|"At least... give me my final mission. To leave this earth."
+seen06002:1244|Lucia|「………せめてそれを、私の生きた目的と、価値にするから……」|"Give me something, at least, so that my life will have had purpose and meaning..."
+seen06002:1246|Woman's Voice|『……とんでもない』|"...Don't be absurd."
+seen06002:1248|Woman's Voice|『あなたは人類の誰も成し得ない、崇高な任務のために生まれた…』|"You were born for a noble duty, one that no one else from humanity can accomplish."
+seen06002:1250|Woman's Voice|『……忘れたの？』|"Have you forgotten?"
+seen06002:1251||……昔、どこかで聞いたことのある声……。ルチアは絶句し、記憶を辿る…。|Lucia turns silent and traces her memories. She's heard this voice somewhere before.
+seen06002:1252||すると、研究室が非常灯で赤く照らし出された。|Suddenly, the lab's emergency lights switch on, illuminating everything red.
+seen06002:1253||そこにはいつの間にか、サングラスを掛けた白衣の女と、黒いスーツの男たち数人が居た……。|There stands a woman in sunglasses and a white lab coat, as well as several men in black suits.
+seen06002:1254||白衣の女がサングラスを外す。……その顔を見た途端、ルチアは体が直立した。|She takes her sunglasses off. The moment Lucia sees her face, she immediately stands upright.
+seen06002:1256|Lucia|「……マ、マクファーデン司祭殿……」|"P-Pastor McFarden..."
+seen06002:1258|Brenda|『ブレンダでいいわ。昔のように』|"You can call me Brenda. Just like the old days."
+seen06002:1260|Brenda|『………フランチェスカの件は今でも後悔してるわ。事故の兆しはあったのに、私がそれを強行した』|"I still feel sorry for what happened to Francesca. Even though the makings of an accident were plain to see, I still forced it."
+seen06002:1262|Lucia|「……フランの事故は、その後の研究に活かされました」|"Fran's accident... helped the research along."
+seen06002:1264|Lucia|「フランは命を落としましたが、……そのお陰で、私は命拾いし、私という完成に導いてくれたのかもしれません」|"Fran may have lost her life, but thanks to that, I was able to narrowly escape death. It helped to complete who I am today."
+seen06002:1266|Lucia|「………私には、……フランの分も、……いいえ、ユリウスの分もガブリエルの分も、他にもみんなみんな…」|"...For Fran's... No. For her, Julius, Gabriel, and for everyone else..."
+seen06002:1268|Lucia|「彼らの分まで、任務を全うしなくてはならないのです…。……天はその役目を、我らに賜れたのです…」|"Heaven has given us these duties. I must fulfill all of them, for my sake and theirs."
+seen06002:1270|Brenda|『えぇ、そうよ。……無駄なことなど何もなかった』|"Yes, that's right... Nothing is truly meaningless."
+seen06002:1272|Brenda|『彼らの死と教訓は全て、あなたの生体基盤に受け継がれているわ』|"Their deaths and the lessons we've learned all live on through your biological substrate."
+seen06002:1274|Brenda|『あなたこそが、千年後の未来の唯一の希望。あなたにしか成し得ない任務と、価値』|"You are our one and only hope for our future after a thousand years. This is a duty, a purpose that only you can carry out."
+seen06002:1276|Brenda|『………私たちはそれを、一日たりとも疑ったことはないわ。……ルチア』|"...There hasn't been a single day where we ever doubted that, Lucia."
+seen06002:1278|Brenda|『あなたの名はラテン語で光』|"Your name in Latin means 'light'."
+seen06002:1280|Brenda|『あなたこそが、人類の未来を照らす一条の光。たった一つの希望なのよ』|"You are the sole ray of light shining upon the future of humanity; our only hope."
+seen06002:1282|Lucia|「……ブレンダ……司祭…」|"Pastor... Brenda..."
+seen06002:1284|Brenda|『未来を直視することに怯えた無能どもによって、プロジェクトは潰えたわ』|"The project was crushed by those weak fools who cannot look to the future."
+seen06002:1286|Brenda|『それから何年もの間、あなたは放置され、……その間、恐ろしい事故を起こしてしまったことも知ってる』|"And then, for years after that, they abandoned you... I know that a terrible accident happened in the meantime, too."
+seen06002:1288|Brenda|『それはあなたをとても傷つけたわね。……可哀想に』|"That must have hurt you deeply... You poor thing."
+seen06002:1290|Brenda|『私たちが一緒だったら、あんな事故は起こさなかった。………ごめんなさい。私たちの娘』|"If only we were together, that accident would never have happened... I'm so sorry, dear child."
+seen06002:1292|Lucia|「……ぅ、………あぅぅ………」|"Urgh... Hauu..."
+seen06002:1294|Brenda|『私たちは、８年前のあの日から奪われた、あなたの生きる意味を、あなたに返すためにやってきた』|"We've come back to return what was stolen from you that day eight years ago. The meaning behind your existence."
+seen06002:1296|Brenda|『ルチア、来なさい。あなたにしか成し得ない目的と価値、そして任務を、私たちは与えられる』|"Come with us, Lucia. We will give you a goal, a purpose... A mission that only you can accomplish."
+seen06002:1298|Lucia|「ほ、……本当でしょうか……、司祭殿…」|"I-Is that true, Pastor...?"
+seen06002:1300|Lucia|「……私には、……この世界で、生きる意味が、……あるのでしょうか……」|"Is there... really any reason for me to exist in this world...?"
+seen06002:1302|Brenda|『あるわ』|"Absolutely."
+seen06002:1304|Lucia|「………ぅ、………ぅうぅぅぅぅぅぅ…」|"Ugh... Uaghhh..."
+seen06002:1306|Brenda|『今こそ、あなたが必要よ。そして、それをもう、誰にも疑わせない』|"This is the time that we need you. And no one, not a single person, can doubt you."
+seen06002:1308|Brenda|『………いらっしゃい、ルチア。私はあなたを迎えに来たわ』|"...Welcome, Lucia. I've come to pick you up."
+seen06002:1310|Brenda|『全員ではないけれど、プロジェクトの仲間たちも、いえ、……家族も一緒よ』|"While not everyone from the project is here, your friends... No, your family is here for you."
+seen06002:1312|Brenda|『オースティンを覚えてる？　あなたたちと一緒によく遊んでくれたわね。エリオットは？　あなたによく日本の童話を読んであげたはずよ』|"Do you remember Austin? The two of you played all the time. And Elliot? He always read those Japanese folk tales to you."
+seen06002:1314|Brenda|『……待ってるわ、みんな。あなたの帰るべき家よ』|"We're waiting for you. This is a home for you to return to."
+seen06002:1317|Kotarou|「ルチアがいなくなった！？　どうして！？　どこへッ！？」|"Lucia disappeared?! How?! Where?!"
+seen06002:1319|Sizuru|「……とーかが探してくれてる。今は、待つしか出来ない」|"...Touka's looking. All we can do is wait."
+seen06002:1320||ルチアがどこの施設に連れてかれたかも知らないってのに、……さらにそこから姿を消した。|I didn't even know what sort of facility she got pulled into, and yet she disappeared?
+seen06002:1322|Kotarou|「まさか、ガイアの攻撃！？　さらわれたとか！」|"Did Gaia attack?! Was she kidnapped?!"
+seen06002:1324|Sizuru|「……それも含めて探してる」|"...She's also looking into that."
+seen06002:1326|Sizuru|「コタローはルチアの家へ行った時、魔物に顔を見られてる」|"When you went to Lucia's house, the familiar saw your face."
+seen06002:1328|Sizuru|「魔物は端末だ。ヤツらを通して、魔物使いも同じものを見ている」|"The familiars are like terminals. The summoners can see the same things that they do."
+seen06002:1330|Kotarou|「俺ももうガーディアンだと思われてるってことかよ。別に構わねぇぜ。襲って来いってんだ！」|"So what, now they think I'm part of Guardian, too? Like I care. They can come at me anytime!"
+seen06002:1332|Kotarou|「襟首掴み上げて、どこへ連れ去ったか聞き出してやるぜ！」|"I'll grab them by the collar and get 'em to spit out where they took her!"
+seen06002:1334|Sizuru|「ワンコ１匹にてこずるコタローじゃ無理」|"It's impossible for you, when you already had trouble with one little doggy."
+seen06002:1336|Kotarou|「くそ、くそくそッ！！」|"Damn... Dammit!!"
+seen06002:1338|Sizuru|「とーかは頼れる。今は信じて待て……」|"We can count on Touka. Just trust her and wait."
+seen06002:1340|Sizuru|「……はぁ、……はぁ」|"Hah... Haahh..."
+seen06002:1342|Kotarou|「静流…、大丈夫か…」|"Sizuru, are you all right...?"
+seen06002:1343||静流の体調は相変わらず芳しくない。体力がだいぶ落ちているようだった。|Sizuru still looks to be in terrible shape. She's lost a lot of her strength.
+seen06002:1344||今の静流は、少し喋るだけでも疲労してしまう。|As she is now, even talking for a short while is already tough on her.
+seen06002:1345||待てと言われても、落ち着いてなどいられない。|Even if she tells me to wait, I can't calm down.
+seen06002:1346||しかし、自ら首を突っ込めば、またガイアのバケモノに襲われるかもしれない。|But if I stick my neck in, I might end up getting attacked by another of Gaia's monsters.
+seen06002:1347||強がってはいるが、あの時、西九条先生が助けてくれなければ死んでいた。あと５秒、助けが遅ければ死んでいたんだ。|Though I'm acting tough, if Ms. Nishikujou didn't show up on time, I'd be dead. Even just five seconds later and that would have been the end of me.
+seen06002:1348||……ルチアのために出来る何かのために、今はじっと待つしかない。|...If I want to be able to do something for Lucia, then all I can do now is sit still and wait.
+seen06002:1349||今のルチアは、それよりも辛いに違いないのだから……。|I'm sure that Lucia has it even harder than I do right now...
+seen06002:1352|Nishikujou|「失礼。今、何と仰ったかしら。……いえ、違うわ。そのサングラスの女の名前よ」|"Excuse me, could you repeat that...? No, not that; the name of the woman in sunglasses."
+seen06002:1354|Phone Call|『うろ覚えですが、……確か、ブレンダと』|"I'm not too sure... but I think it was Brenda."
+seen06002:1356|Nishikujou|「ブレンダ・マクファーデンッ」|"Brenda McFarden!"
+seen06002:1358|Nishikujou|「何てこと、次世代人類プロジェクトの副主任だわ」|"Unbelievable. She was second-in-command of the Next Generation Humanity Project."
+seen06002:1360|Nishikujou|「主任のバーソロミューとブダペストで暗殺されたと聞いてたけど、やはり生きていたのね。いつの間に日本に…！」|"I heard that she and the head, Bartholomew, were assassinated at Budapest. I should have known they were still alive. When did they make it to Japan...?!"
+seen06002:1361||彼女個人には何の力もない。しかし、旧プロジェクトの残党を率いているとすれば、急に危険な意味を持つ。|She alone doesn't have any power, but if she were to lead the remnants of the old project, that could only spell danger.
+seen06002:1363|Nishikujou|「なぜ今頃になってあのプロジェクトを？　設備も資金もないはず」|"Why are they still trying to keep that project running? They shouldn't have any more equipment or funding."
+seen06002:1365|Nishikujou|「……ブレンダの後に誰がいるの？　ガイアにプロジェクトを売った？　それとも、プロジェクトを潰されたことへの何かの復讐…？」|"...Is there someone backing Brenda? Did they sell the project off to Gaia? Or is this some kind of revenge for us destroying the project?"
+seen06002:1367|Nishikujou|「他には何を言ってたか覚えてるかしら？」|"Do you remember anything else she said?"
+seen06002:1369|Phone Call|『あ、あと、……ん』|"L-Let's see... Hmm."
+seen06002:1371|Phone Call|『……あなたにしか成し得ない目的と価値、…そして任務を、与えられると、彼女に……』|"She said... they'd give her a goal, a value... or a mission that only she could accomplish."
+seen06002:1373|Nishikujou|「……ルチアにしか成し得ない目的と、価値…？　……任務………？」|"Something only Lucia can accomplish... A goal, or purpose...? A mission...?"
+seen06002:1374||次世代人類プロジェクトは、次世代の担い手を冷凍睡眠して、千年後の未来へ送ることで完遂される。|The Next Generation Humanity Project is supposed to put its torchbearer to cryogenic sleep, completing its mission once they're sent a thousand years into the future.
+seen06002:1376|Nishikujou|「まさか、あいつら……。ルチアちゃんを…」|"Don't tell me... Are they..."
+seen06002:1378|Nishikujou|「彼女を冷凍睡眠させて、今さら千年、眠らせるつもり…！？　マッドサイエンティストどもめッ！！」|"Are they planning on putting Lucia in cold sleep for the next thousand years...?! Those damn mad scientists!!"
+seen06002:1379||……しかし、そんな狂った妄想のために誰が今さらスポンサーになる？|...But who would sponsor such an utterly absurd delusion?
+seen06002:1380||いや、最初から狂った妄想だった。しかし実際にスポンサーがいて、その結果、ルチアが生み出されたのだ……。|No... That entire thing was insane from the beginning. They just found someone to sponsor it, which gave birth to Lucia...
+seen06002:1381||千年も冷凍されて、千年後に蘇るという保証を誰がする？|And just who would even guarantee that she would remain asleep for those thousand years... and that she would wake up after all that time?
+seen06002:1382||そんなのただの冷凍廃棄処分だ！　それを、さも高尚そうに偉そうに…！|All that amounts to is stuffing her in a freezer for waste disposal! And they kept talking big about how great and noble it was...!
+seen06002:1384|Nishikujou|「ルチアちゃん…！　あんたの生きる世界はね、千年後とかいうわけのわからない未来じゃないのよ！」|"Lucia...! The world you should live in isn't some crazy future a thousand years from now!"
+seen06002:1386|Nishikujou|「人はね、未来を生きるんじゃないの。今という現在を生きてるのッ！」|"People don't live only for the future! They live now, in the present!"
+seen06002:1388|Nishikujou|「それを生き抜く強さを思い出して！！　それを与えてくれる人間と、あなたはようやく出会えたんでしょう！？」|"Remember the strength you had to live through it all!! Haven't you finally found another person who could grant you that?!"
+seen06002:1390||ブレンダを先頭に、大勢が地下施設への螺旋階段を降りてくる。|A large group descends a spiral staircase into an underground facility, with Brenda at the helm.
+seen06002:1391||ルチアには防護服が着せられ、一際その姿が目立つ。|Because Lucia was made to wear a protective suit, her appearance stands out from the rest.
+seen06002:1392||防護服は普通、外気から守るために着用する。しかし今の彼女は、逆の理由で着用していた。|Normally, a protective suit is meant to protect its wearer from the outside. In her case, though, she's wearing it for the opposite reason.
+seen06002:1394|Lucia|「ここはどこですか……」|"Where is this place...?"
+seen06002:1396|Brenda|「ガーディアンジャパンが７０年代に極秘に作った核シェルターよ」|"This is a top secret nuclear shelter that Guardian Japan built in the 1970s."
+seen06002:1398|Brenda|「当時は東西冷戦の真っ只中で、核戦争による世界終末が目前のことと考えられてた」|"It was at the height of the cold war then. Everyone thought we were one step away from the end of the world, thanks to nuclear war."
+seen06002:1400|Brenda|「世界各地のガーディアンは核戦争に備え、文明を未来に引き継ごうと、世界各地にこうした秘密のシェルターを作ったの」|"In preparation for the upcoming nuclear war, Guardian branches all over the world built these nuclear shelters, wanting to pass on our civilization for the future."
+seen06002:1402|Brenda|「さながら現代の箱舟ね。……ここもその一つよ」|"Like a modern version of Noah's ark, really. This place is just one of those arks."
+seen06002:1403||無機質な鉄骨剥き出しの、冷え切った広大な空間。天井は高く、ドーム球場ほどの広さを感じさせた。|The space is cold and vast, filled with inorganic, bare steel frames jutting out everywhere. The ceiling is high, giving the impression of a domed stadium.
+seen06002:1404||そこは、未来へ送る何かを収容するためだけに作られた、地下の箱舟。|This is a place built to accommodate whatever was meant to be sent into the future: an underground ark.
+seen06002:1405||核戦争が幻想となり、もはや忘れ去られた無用の、箱舟。|With nuclear warfare having become nothing more than a mirage, this long-forgotten ark had lost its purpose.
+seen06002:1406||未来へ文明を残すため、７０年代の当時のあらゆる記憶や造形が、コンテナに詰められ、所狭しと積み上げられている…。|Containers are piled up everywhere in the room. These are filled with records and various models from the 70s, in order to preserve the culture of the time for the future.
+seen06002:1408|Brenda|「……これ、覚えてる…？」|"Do you still remember this...?"
+seen06002:1410|Lucia|「…こ、………これは……」|"Th-This is..."
+seen06002:1411||ブレンダはコンテナボックスを開け放ち、……その中身を見せる。|Brenda opens up one of the containers, revealing its contents.
+seen06002:1412||そこには、真っ黒な、機械仕掛けの棺桶が口を開いていた……。|In the container rests a jet-black mechanical coffin, its lid still open.
+seen06002:1414|Lucia|「……冷凍…睡眠装置……」|"The cryogenic sleep device..."
+seen06002:1416|Lucia|「か、完成していたんですか…。未完成のまま終わったとばかり……」|"I-It was actually finished...? I thought the project ended without it ever being completed."
+seen06002:1418|Brenda|「えぇ。私たちの作り掛けの装置は没収され破壊された」|"Yes... The device we'd been working on was seized and destroyed."
+seen06002:1420|Brenda|「……しかし、ジャパニーズは恐ろしいわね。その装置を７０年代にすでに、完成させていたのよ」|"Those Japanese, though... It scares me how they were already able to complete this device in the 70s."
+seen06002:1422|Brenda|「だいぶ古いから調整と改造が必要だけど、基礎設計に問題はないから、それには大した時間を掛けないわ」|"It's quite old, so it needs some adjustments and modifications, but there are no issues with the basic design, so it shouldn't take too long."
+seen06002:1424|Brenda|「今度こそ。私たちはあなたを、約束の地へ送り届けてあげることが出来る」|"This time, we can finally send you to your promised land."
+seen06002:1426|Brenda|「……あなたのあるべき、正しい世界へ」|"The world where you rightfully belong."
+seen06002:1428|Lucia|「…………この向こうに、…私の生きることが、許された世界が……」|"What lies beyond this... is a world where I'm allowed to live..."
+seen06002:1429||冷凍睡眠装置は、千年後の世界へ彼女を送るだけではない。|The cryogenic sleep chamber is not only going to send her a thousand years into the future.
+seen06002:1430||装置自体が小さな隔離室となり、自分の毒を撒き散らさなくて済むのだ。|The device itself functions as a small isolation chamber, keeping her own toxins from leaking out.
+seen06002:1431||つまりその黒い棺桶は、……彼女が誰にも迷惑を掛けずに眠ることが出来る、…地上で唯一の場所なのだ……。|In other words... that black coffin is the only place in the world that will let her sleep without ever troubling anyone.
+seen06002:1433|Lucia|「…………」|"......"
+seen06002:1435|Brenda|「横になってみる…？」|"Would you like to lie down in it?"
+seen06002:1436||今は防護服と機械を背負っているので、横になることが出来ない。|Lucia is wearing her protective suit, so she can't lie down inside the machine.
+seen06002:1437||しかし、ここに横になり、次に目が覚めた時は……。|However, once she does, the next time she wakes up...
+seen06002:1438||自分が居ることに、意味のある、……自分だけにしか成し得ない意味のある世界に存在できるのだ。|She can finally be in a world with meaning... A world where she can exist for a purpose that only she can fulfill.
+seen06002:1439||そうすればもう、……この世界の誰にも迷惑を掛けない。|Once she does that, she will no longer trouble anyone in this world.
+seen06002:1440||誰にも痣を与えず、枯れさせず、……死なせることもない……。|Without leaving marks on anyone, without making anything wilt, without causing anyone to die...
+seen06002:1441||ひまわりも枯れない。金魚も死なない。|There won't be sunflowers that will wither, no goldfish that can die.
+seen06002:1442||先生の頬にも紫の痣は残らない。……もう誰も、膿を吐きながらのた打ち回ることはない…。|She won't be leaving any purple marks on her caretaker... No one will be flailing around, oozing pus from their wounds.
+seen06002:1443||ルチアは涙を零し、嗚咽を漏らす。|Tears stream down Lucia's face as she weeps.
+seen06002:1444||悲しみの気持ちだけではない。|But she weeps not out of sadness.
+seen06002:1445||……ようやく、帰るべき場所に辿り着いた、奇妙な達成感が目頭に込み上げたのだ…。|Finally, she's arrived at the place she had to return to. A strange sense of accomplishment wells up within her, manifesting in her tears.
+seen06002:1446||ルチアが本当に欲しかったのは同情じゃない。|What Lucia truly wanted was not sympathy.
+seen06002:1447||生きている意味と価値だ。|She wanted meaning; a reason to live.
+seen06002:1448||生きているだけで人命を脅かすと恐れられた少女が、本当に欲しかったものはそれだけなのだ。|When the mere act of living threatens the lives of everyone around her, this is all she wanted.
+seen06002:1449||もし、傷心の彼女にそれを与えてくれるなら、……ルチアは悪魔にさえ従うだろう。|Her heart was broken and hurting. She would follow anyone who would give her that meaning, even if it were the devil himself.
+seen06002:1450||いや、それは彼女には悪魔じゃない。天の、御使いなのだ……。|But to her, they would be no devil. They would be an angel, God's own Messenger.
+seen06002:1452|Brenda|「私たちはあなたのベッドの調整をする」|"We will adjust this bed for you."
+seen06002:1454|Brenda|「そしてあなたには、今、あなたでなければ成し得ない任務があるの」|"Meanwhile, you have a mission that only you can carry out."
+seen06002:1456|Lucia|「……ブレンダ司祭。それは何ですか」|"...What is that, Pastor Brenda?"
+seen06002:1458|Lucia|「何でもお命じをっ！　此花ルチアは、何かを成すために生まれてきたのですっ」|"Give me the order! I, Konohana Lucia, was born to accomplish something!"
+seen06002:1460|Lucia|「その末にあるのが、千年の孤独でも、非業の最期でも構いませんっ」|"Whether it may be a thousand years of solitude, or even a painful death!"
+seen06002:1462|Lucia|「……ただ私に、……生まれてきたことに意味ある任務を、どうかお与え下さい…！」|"Please... grant unto me... a mission that will bring meaning to my life...!"
+seen06002:1463||ルチアは直立不動の姿勢で敬礼を捧げる。|Lucia stands at attention while saluting.
+seen06002:1464||……傷付き、その開いた傷の裂け目を閉じることさえ出来ない彼女にとって。|She was hurt, and she can't close her own wound.
+seen06002:1465||誰かに必要だと言われることは、何よりも重要だったのだ…。|For her, being told that she is needed is what is most important to her.
+seen06002:1466||瑚太朗は、孤独にしないと誓ってくれた。|Kotarou pledged that he would never leave Lucia alone.
+seen06002:1467||いつもルチアに何かを施してくれた。|He always gave something to her.
+seen06002:1468||しかし、ルチアに何も求めはしなかった。|However, he never asked for anything from her.
+seen06002:1469||それが、……ルチアにはなぜか、悲しいのだ。|For some reason, that... pains Lucia.
+seen06002:1470||ルチアにとって、瑚太朗は必要なのに。|Even though she needs Kotarou...
+seen06002:1471||瑚太朗にとって、ルチアは必要なわけではない。|Kotarou doesn't need Lucia in return.
+seen06002:1472||その一方通行を、ルチアはいつの間にか、気付いていた……。|At some point, Lucia realized that it was a one-way street.
+seen06002:1473||……天王寺瑚太朗にとって、此花ルチアは必ずしも必要では、ないのだ。|That... for Tennouji Kotarou, Konohana Lucia is not someone that he truly needs.
+seen06002:1475||……………………。|But... Brenda and the others need Lucia.
+seen06002:1476||……しかし、ブレンダたちはルチアが必要だという。 / 彼女にしか成し得られない任務があると訴える。|They're telling her that they have a mission that only she can accomplish.
+seen06002:1477||今の傷付いた彼女にとって、……瑚太朗の言葉より、彼女の言葉の方が、心の裂け目を塞げるのだ……。|For the wounded Lucia, it is not Kotarou's words, but Brenda's that can help close the rift in her heart.
+seen06002:1478||この気持ち。……あなたに理解してもらえるだろうか……。|Can you understand... these feelings...?
+seen06002:1479||あなたは、誰かに同情される方が、いいですか……？|Would you rather be the subject of pity...?
+seen06002:1480||私は嫌です。|I cannot bear it.
+seen06002:1481||たとえそれが、悪魔でもいい。|Even if it is the devil himself...
+seen06002:1482||私は、誰かに必要だと、言って欲しいのです。|I want someone to tell me that they need me.
+seen06002:1483||ただお前が必要だと、そう一言、言ってほしかったのです……。|I just want them to say to me, "I need you"... That's all...
+seen06002:1485||それからの日々は、毎日が静流を見舞う日々だった。|Since then, I've been visiting Sizuru in the hospital every day.
+seen06002:1486||静流は少しずつだが確実に、健康を取り戻しつつある。|Slowly but surely, she's been getting better.
+seen06002:1487||それは、ルチアの行方が未だわからない中で、唯一の幸いだった。|It's the one and only silver lining in this whole mess, since we still haven't found Lucia's whereabouts.
+seen06002:1488||もう夏の残暑は忘れて久しい。|Summer's lingering remnants of heat are already long gone.
+seen06002:1489||涼しさと肌寒さが交互にやってくる季節になっていた。|It is now the season that flip-flops between pleasantly cool and a harsh chill.
+seen06002:1490||西九条先生とは学校でも会えるが、ルチアのことを聞いても惚けられる。|Though I see Ms. Nishikujou at school, she dodges the question whenever I ask her about Lucia.
+seen06002:1491||学校ではあくまでも教師。それを聞くのはルール違反なのだろう。|At school, she is no more than my teacher. I suppose anything else goes against our house rules.
+seen06002:1492||最初の頃はクラス中も、ルチアの長期欠席を不安がった。|At first, everyone in the class was pretty worried about Lucia's extended leave of absence.
+seen06002:1493||ルチアが欠席しだしたのは、ちょうど、例のあの事件の頃。|She's been absent since that whole incident.
+seen06002:1494||市内のあちこちに獰猛な肉食獣が出没して、大勢の犠牲者が出たあの事件。|A bunch of ferocious, wild animals appeared all over the city and killed a lot of people.

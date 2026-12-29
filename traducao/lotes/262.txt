@@ -1,0 +1,300 @@
+seen06000:2759||^|Her hands.
+seen06000:2760||…それは、彼女の腕だった。 / 彼女が、どんなことがあっても外そうとしなかった純白の手袋。……それがない。|Class Rep has a pair of pure-white gloves that she would never take off, no matter what... but she's not wearing them.
+seen06000:2761||彼女は今、生まれたままの儚い、そして透き通るような、…真っ白な両腕を晒していた。|What I see right now are her bare hands, pale porcelain and immaculate.
+seen06000:2763|Kotarou|「…………」|"......"
+seen06000:2765|Lucia|「…………」|"......"
+seen06000:2766||彼女の美しいはずの髪が、雨に濡れ、乱雑に額や頬に張り付いている。|Her beautiful hair is soaked from the rain, stuck to her forehead and cheeks.
+seen06000:2767||それはどこか悲しげで、……そして同時に、…文字通り、とても不気味に見えた…。|Her visage is somber, and, just as I was told, very creepy.
+seen06000:2769|Lucia|「……私を、起こさないで」|"...Do not wake me up."
+seen06000:2770||もう一度彼女が言う。|She repeats those words.
+seen06000:2771||その言葉は生気がなく、…彼女の口を通して、彼女でない何者かが語っているとすぐに直感する。|There's no life in her voice... I can immediately sense that something's just using her to speak. Something that isn't Class Rep.
+seen06000:2772||…呪いなんか信じない。でも、俺には信じることが出来た。|I don't believe in curses, but there is something I can say with conviction.
+seen06000:2773||……彼女は今、此花ルチアじゃない。|Right now... she isn't Konohana Lucia.
+seen06000:2774||アサヒ…、ハルカなのだ…。|She's... Asahi Haruka.
+seen06000:2776|Kotarou|「お前が、…アサヒハルカなのか」|"So you're... Asahi Haruka?"
+seen06000:2777||パン。|*pop*
+seen06000:2778||どこかで何かが割れる音がして、すぐ直後にガラスの破片が水溜りに散らばる音がした。|I hear the sound of something bursting. Immediately after, shards of glass fall into a puddle of water.
+seen06000:2779||まるで、彼女に代わって、そうだと応えたかのように…。|It's as if it's an answer to my question in her stead.
+seen06000:2781|Kotarou|「…そろそろ、俺もお前に会いたい頃だと思ってたぜ」|"I was thinking it's about time that we met, really."
+seen06000:2783|Young Girl|「……どうして、私の眠りを覚まそうとするの」|"Why... are you trying to wake me up?"
+seen06000:2784||俺の強がりなど全然無視して、委員長の姿を借りた少女は、もう一度問い掛けを繰り返す…。|She completely ignores me playing it cool. This girl using Class Rep's body asks me the same question.
+seen06000:2786|Kotarou|「お前の怪談に、引導を渡すためさ」|"I wanted to perform the last rites for your little ghost story."
+seen06000:2788|Young Girl|「……引導って何」|"...Last rites? What's that?"
+seen06000:2790|Kotarou|「呪われた少女がどうのこうの。お前だって不愉快だとは思わねぇか」|"You know, all that stuff about being a cursed girl. Doesn't that upset you or anything?"
+seen06000:2792|Young Girl|「…………」|"......"
+seen06000:2794|Kotarou|「お前のことはまだよくわからねぇさ。何しろ、みんながみんなビビっちまって、何も話してくれねぇからな」|"I don't really know much about you. Everyone pees their pants at the very mention of you, so they won't tell me anything."
+seen06000:2796|Kotarou|「それでも、ここまで調べてきてわかったことがある」|"Still, there's something I learned about you after all my digging."
+seen06000:2798|Young Girl|「……なに…？」|"...What?"
+seen06000:2800|Kotarou|「誰もが、この世の終わりみてぇなツラをしてお前の怪談を語る」|"Everyone talks about you like you're the freakin' end of the world."
+seen06000:2802|Kotarou|「だが誰一人として、お前のことを詳しく知ってるヤツなんかいやしない」|"But there isn't a single person who actually tried to really get to know you."
+seen06000:2804|Kotarou|「誰もが、会ったことも話をしたこともないお前のことを、勝手に尾ひれを付けて、面白おかしそうに怪談に祭り上げてやがる」|"They never even met you, but they make up all sorts of things, like you're nothing more than some dumb ghost story."
+seen06000:2806|Kotarou|「岸田隆吾だけはわからねぇさ。お前と本当に縁があったかもしれねぇからな」|"The only one I don't know about is that Kishida Ryuugo guy. Maybe you two knew each other?"
+seen06000:2808|Kotarou|「だが、他のヤツらはお前のことなど何も知らねぇ。顔は愚か、アサヒハルカって名前がどういう字で書くかも知りゃしねぇ」|"Anyway, none of the others know a thing about you. Not your face, and not even the kanji characters for your name."
+seen06000:2809||……それが、ずっと気に入らなかった。|...That really pissed me off.
+seen06000:2810||会ったこともないヤツのことを、勝手に決めつけ、勝手に陰口を叩いてるだけ。|Even though they've never even met her, they decided that she's some kind of evil being and talked crap about her.
+seen06000:2811||俺にはこの怪談がそう思えて、何だか無性に納得が行かなかったんだ。|That's what the story felt like to me. I seriously can't take it lying down.
+seen06000:2812||…それを言い出したら、ほとんど全ての怪談がそうだ。|...Well, now that I mention it, just about all ghost stories are like that.
+seen06000:2813||番町皿屋敷のお菊さんだって、トイレの花子さんだって、会ったことがあるヤツなんているもんか。|Like Okiku from the Bancho Sarayashiki, or Ms. Hanako of the Toilet. Of course no one's actually met them.
+seen06000:2815|Kotarou|「納得が行ねぇんだよな」|"I just can't accept it."
+seen06000:2817|Young Girl|「……何の納得が…？」|"Accept what...?"
+seen06000:2819|Kotarou|「今、お前が取り憑いてる子。……此花ルチアの身上を、知っちまったからだ」|"It's because I know what happened to the girl you're possessing... Konohana Lucia."
+seen06000:2821|Young Girl|「……あぁ、この子の手が不潔とかいう話」|"Yes... That her hands were 'unclean'."
+seen06000:2823|Kotarou|「気安く口にすんじゃねぇ」|"Don't you dare say that."
+seen06000:2825|Young Girl|「……………」|"......"
+seen06000:2827|Kotarou|「委員長の手が不潔だとか何とか言われたのは全てデタラメだ。残酷なガキどもが勝手にそうだと決め付けたに過ぎない」|"All that crap about Class Rep's hands being 'unclean' or whatever... That's all BS. All those terrible kids just decided that on their own."
+seen06000:2828||不幸な偶然がいくつか重なった。|It was just a string of bad luck.
+seen06000:2829||それを残酷な子ども社会が、委員長の手を不潔だと決め付けた。|Some kids' cruel game just pinned it on her, calling her unclean.
+seen06000:2830||しかし、委員長はそれでも幸運だったのだ。その昔話が、それっきりで終わってしまったから。|Still, Class Rep was lucky. What happened to her back then ended at just that.
+seen06000:2832|Kotarou|「だから委員長は深く傷つきながらも。…未だに手袋を外せないほどに傷つきながらも。……自分の気持ちの問題だけで済ますことができた」|"Class Rep was hurt deeply... So much that she refuses to take those gloves off. But still, she was able to deal with those feelings herself."
+seen06000:2834|Kotarou|「しかしお前は違う！」|"But you're different!"
+seen06000:2836|Young Girl|「…………」|"......"
+seen06000:2838|Kotarou|「岸田隆吾がそれを語り、４年１組のＯＢたちが語り伝えてしまったから、……怪談となって残ってしまった」|"Kishida Ryuugo told everyone in class 4-1 about it... and that caused it to become a ghost story."
+seen06000:2840|Young Girl|「…………」|"......"
+seen06000:2842|Kotarou|「もし、俺が委員長のことを良く知らなかったなら」|"If I didn't know Class Rep as well as I do..."
+seen06000:2844|Kotarou|「俺もお前の怪談のことを、よくある内の一つくらいにしか思わなかっただろうさ。だが、今はそうは思わない」|"I probably would have just written off your story as something that happens pretty often. But now, I wouldn't ever think that."
+seen06000:2846|Kotarou|「お前も委員長と同じで、…残酷な子ども社会に、呪われた少女呼ばわりされた犠牲者に過ぎないと理解できる」|"I can tell. You were used as the kids' sacrifice for their cruel game, labeled as some 'cursed girl'. The same as Class Rep."
+seen06000:2847||少女は、きょとんとした目で。…あるいは、何の感情も宿さない目で俺をじっと凝視する。|The girl stares back at me evenly... or rather, with eyes completely devoid of expression.
+seen06000:2848||まるで、言葉で聞かず、俺の瞳の奥に見えるかもしれない何かで、直接測ろうとするかのように。|It's as if she's seeing right through my eyes, straight into me; judging me somehow.
+seen06000:2849||それは、臆すべきものだったかもしれない。|Maybe I should be intimidated by this.
+seen06000:2850||でも、俺は臆さない。|But I'm not.
+seen06000:2852|Kotarou|「お前も、此花ルチアとまったく同じ状況だったんだ」|"You and Konohana Lucia had the exact same circumstances."
+seen06000:2854|Kotarou|「……たまたま触れた花が、枯れた。触れた動物が、死んだ」|"Flowers that she touched just happened to wither. Animals that she touched just happened to die."
+seen06000:2856|Kotarou|「そんな不幸な偶然がいくつか重なって、アサヒハルカは呪われた少女なんていうレッテルを押し付けられただけなんだ」|"Just because of a series of unlucky coincidences, Asahi Haruka was labeled a 'cursed girl'."
+seen06000:2857||つまり、……アサヒハルカの怪談を信じ、恐れること自体が、アサヒハルカへの冒涜なんだ。|To put it simply, merely believing in that story is already an insult to Asahi Haruka.
+seen06000:2858||…そのアサヒハルカの怪談を聞いた時、委員長は自らの境遇に彼女を重ね合わせ、同情を口にした。|When I told Class Rep her story, she empathized with her because she saw herself in Asahi Haruka.
+seen06000:2859||……しかし、本当は違ったんだ。今だからわかる。|However... the truth is different. I know that now.
+seen06000:2861|Kotarou|「……だから委員長は同情だけじゃなく、……怯えたんだ」|"So Class Rep actually wasn't empathizing with you... She was afraid."
+seen06000:2863|Young Girl|「…………」|"......"
+seen06000:2865|Kotarou|「委員長の過去は、委員長本人と静流くらいしか今は知らない」|"No one knows about Class Rep's past except Class Rep herself, and maybe Sizuru."
+seen06000:2867|Kotarou|「そして二人ともそれを無理に語らないから、これからも誰も知らないだろう」|"Neither of them are talking about it, so I doubt anyone will ever find out, either."
+seen06000:2868||委員長の白い手袋は、ちょっと行き過ぎた潔癖症によるものと、周りは思う。|To most, Class Rep's white gloves are just a manifestation of her being a clean freak.
+seen06000:2869||奇異の目では見られても、…それはあくまでも委員長の心の問題なんだ。|Even if some people look at her weird, the real struggle is the one happening inside her.
+seen06000:2870||…そして、委員長がそれを乗り越えられさえすれば、いつだって手袋を外せたんだ。|And if she can manage to overcome that, then she can take those gloves off anytime she wants.
+seen06000:2871||そして、手袋を乗り越えられたなら、……もう何物にも縛られないはずだったんだ。|If she takes those gloves off... then she won't be bound by anything anymore.
+seen06000:2873|Kotarou|「しかし、委員長はアサヒハルカという、自分と同じレッテルを強いられた少女が、怪談呼ばわりされて語り継がれていることを知ってしまった」|"But now, she's learned of a girl named Asahi 
+seen06000:2874||^|Haruka―someone who was ostracized the same as she was―and is now talked of as a ghost story."
+seen06000:2876|Kotarou|「だから怯えたんだ」|"That's why she was afraid."
+seen06000:2878|Kotarou|「自分の過去のことを知る者がどこかにいて、それをふざけた噂話にして語り継ぐかもしれないと」|"She was afraid that someone who knows of her past might start spreading dumb rumors about her to others."
+seen06000:2880|Kotarou|「自分の心の問題どころか、自分にはどうしようもない刻印となって、永遠に残るかもしれないと怯えたんだ…！」|"She was afraid that a personal trauma of hers would be turned into a lasting story...!"
+seen06000:2881||それに立ち向かうには、彼女が自らの過去を乗り越える勇気と、そのための時間が必要で。|For her to be free, she has to face and get over her trauma, and for that, she needs courage and time.
+seen06000:2882||そして、過去に与えられた残酷かつ一方的なレッテルや誤解は、解くことが出来ることを証明するしかなかった。|But not only that... There has to be proof that she can overcome the misunderstandings; the label cruelly placed upon her.
+seen06000:2884|Kotarou|「だからこそ俺は」|"That's why I..."
+seen06000:2886|Kotarou|「お前のためだけじゃなく、委員長のためにも、絶対にアサヒハルカの誤解を解こうと誓ったんだ…！！」|"I swore to prove this story wrong... Not only for your sake, but for Class Rep's...!!"
+seen06000:2888|Young Girl|「……やっと。みんなが過去の話を忘れ掛けてくれた」|"...Everyone was so close to forgetting about what happened before."
+seen06000:2890|Young Girl|「…なのにあなたがそれを再び起こしてしまった」|"But because of what you did, you reawakened their memories."
+seen06000:2892|Kotarou|「それでお前はいいのか。…それは泣き寝入りじゃないのか」|"And you're okay with that? Aren't you just giving up?"
+seen06000:2894|Young Girl|「…………」|"......"
+seen06000:2896|Kotarou|「俺はまだお前のことをよくは知らない。委員長と似たような境遇だったとしか知らない」|"I still don't know much about you. All I can really say is that you and Class Rep had similar experiences."
+seen06000:2898|Kotarou|「伝え聞く話では、呪われた少女だの吸血鬼だの、ひでぇ言われ様さ。……お前はそれで、納得できるってのかよ」|"The rumors say you were cursed; a vampire. It's terrible... Are you saying you're okay with that?"
+seen06000:2900|Young Girl|「…………」|"......"
+seen06000:2902|Kotarou|「できねぇだろっ」|"Of course you're not!"
+seen06000:2903||少女は応えない。しかし、だからこそ、それが返事なんだ。|The girl doesn't answer... but that's an answer in itself.
+seen06000:2905|Kotarou|「納得なんか出来てねぇのさ。納得してるなら、起こさないでなんて言葉は出ないはずだぜ」|"You're not okay with it. How could you be? If you were, you wouldn't be telling me to not wake you up."
+seen06000:2906||私を、起こさないで。|―Do not wake me up.
+seen06000:2907||それはつまりは、みんなが忘れかけてきたから、もうそっとしておいて、…という意味。|What she means is that everyone's already on the verge of forgetting about the incident, so I should leave it be.
+seen06000:2908||つまりは、…泣き寝入りって意味なんだ。|But that's akin to giving up.
+seen06000:2910|Kotarou|「委員長はさ。…昨日、電話調査を始める直前まで、俺と一緒にお前の誤解を解こうと戦うつもりだった」|"You know, up until when we started making calls, Class Rep said she'd fight together with me to fix this misunderstanding about you."
+seen06000:2912|Kotarou|「俺の物好きに積極的に協力を申し出てくれたんだ」|"She went out of her way to help me satisfy my curiosity."
+seen06000:2914|Kotarou|「お前に自分を重ね、その誤解を解くことで、自分の過去と向き合うきっかけに出来るかもしれないと信じたんだろう」|"She probably thought that by helping me, she'd also be able to face her own past because she sees herself in you."
+seen06000:2916|Young Girl|「……でも彼女は昨日、あなたに電話した。……もう調査を止めるべきだと」|"...But she called you yesterday. She told you to stop."
+seen06000:2918|Kotarou|「あぁ。……その変わり様も、今なら理解できる。ショックだったのさ」|"Yeah... Now I understand why she changed so much. She was in shock."
+seen06000:2919||委員長にとって、アサヒハルカはもう一人の自分も同然だった。|For Class Rep, Asahi Haruka is just another version of herself.
+seen06000:2920||その誤解を解こうと勇んでの調査開始だったはずなんだ。|She should have had the courage to correct the misunderstanding.
+seen06000:2922|Kotarou|「しかし、電話に出たＯＢたちはどれほど歪んだ怪談や恐怖を口にしたんだろうな」|"But the other alumni told her just how messed up and scary the story really is."
+seen06000:2924|Kotarou|「……それを何人にも聞かされているうちに、きっと委員長の心は挫けてしまったんだ」|"After hearing from so many, she must have lost heart."
+seen06000:2925||……過去のレッテルや汚名、苦しみや悲しみ、…誤解は決して解くことが出来ないんだ…。|She must have thought that no matter how hard she tries, it won't be possible to clear someone's name. To tear off those labels of the past.
+seen06000:2926||なら、……いっそ、痛みを思い出させないようにそっとしておくのが一番じゃないか。|If so, then the next best thing would be to leave it alone, so that she doesn't remember the pain.
+seen06000:2927||…つまりは、……今までどおり、自分の手を純白の手袋で覆い隠し、悲しみを一人だけで背負って生きていく方がマシなんじゃないか…。|That would mean she'd rather keep on wearing those white gloves, shouldering that sadness all on her own.
+seen06000:2929|Kotarou|「その気持ちが、……多分。…あんたのそれと一致した。だから委員長は、昨夜の最後の電話であんたの言葉を代弁したんだ」|"She probably felt the same as you do. That's why Class Rep spoke the same way you did last night."
+seen06000:2931|Young Girl|「…………」|"......"
+seen06000:2933|Kotarou|「俺はさ。確かにオカ研の人間さ。収穫祭の新聞記事にちょうどいい、面白いオカルトが転がってないかと投書を漁り、あんたの怪談の存在を知った」|"I may be a member of the Occult Research Society. I was just looking for something interesting, with just enough of the paranormal, to write about for the Harvest Festival's newspaper. I dug through letters and found out about you."
+seen06000:2935|Kotarou|「その時点では、あんたがもっとも嫌う連中と何の変わりもないことは認めるぜ」|"At the time, I was probably one of those people that you hated."
+seen06000:2936||だがな、途中から理解したんだ。|But midway through, I understood something.
+seen06000:2937||……こいつはオカルトでも何でもねぇ。|This isn't the slightest bit paranormal.
+seen06000:2939|Kotarou|「オカルトに名を借りた、あんたを貶めるだけの、ただのいじめだって気付いたんだ！　俺はな、そういう理不尽は絶対ぇに見過ごせない性質だぜ」|"People were just bad-mouthing and slandering you, using the occult as an excuse! I'm the kind of guy who'd never let that go."
+seen06000:2941|Young Girl|「……余計なお節介よ」|"...Mind your own business."
+seen06000:2943|Kotarou|「かもなッ。ケンカしてる女が二人いれば、仲直りをさせずにはいられねぇし、わけわかんねぇいじめがあるって知っちまったら無視も出来ねぇ！」|"Maybe I should, but when two girls are fighting, I don't turn a blind eye to that. How can I ignore someone getting bullied for no reason?!"
+seen06000:2945|Kotarou|「アサヒハルカの名誉も、此花ルチアの名誉もッ、この俺が取り返してやる！！」|"I'm going to clear the names of both Asahi Haruka and Konohana Lucia!"
+seen06000:2947|Young Girl|「……気持ちは嬉しいけれど、あなたは勘違いしてる」|"...I'm happy you feel that way, but you're wrong."
+seen06000:2949|Kotarou|「何を」|"About what?"
+seen06000:2952|Young Girl|「だって私。……本当に呪われてるんだもの」|"The truth is... I really am cursed."
+seen06000:2953||それまで、ずっと無表情に俺の言葉を聞いていた少女は、…初めて薄気味悪い笑みを浮かべて見せた。|Up until now, she was staring at me blankly... but now, her lips have curled into an eerie grin.
+seen06000:2954||でも、今の俺にはそれが見かけ通りの笑みに見えることはない。|To me, though, it looks like an ordinary smile.
+seen06000:2955||……自分の背負った悲しみを、こんな男如きにどうにか出来るものかと、嘲笑いながらも、…悲しんでいるのだ。|A scornful one, perhaps. She must be bitter; doubtful that some guy like me can do something about the sadness that she's been burdened with.
+seen06000:2956||それが痛いくらいにわかるから。|I understand how she feels so well that it hurts.
+seen06000:2957||そしてそれは、アサヒハルカだけでなく、此花ルチアの胸中をも代弁していることがわかるから。俺は声を大にして言ってやる。|And that doesn't just go for her. I know Konohana Lucia feels the same way, too. I raise my voice in reply.
+seen06000:2959|Kotarou|「お前は、呪われてなんかいない」|"You aren't cursed!"
+seen06000:2961|Kotarou|「お前を、お前らを苛む出来損ないの怪談を、この俺がブチ壊してやる」|"This damn ghost story is tormenting you, the two of you... I'm gonna smash it apart!"
+seen06000:2964|Young Girl|「…………」|"......"
+seen06000:2966|Kotarou|「あんたは周りの連中に呪われてる呪われてると、きっと何度も繰り返し蔑まれたんだろうな」|"I'm sure everyone around you tormented you, telling you that you're cursed, over and over again."
+seen06000:2968|Kotarou|「その結果、…あんたは自分が呪われてるんだと、本当に信じちまったんだ。いや、少し違う」|"Eventually, you began to believe that you really were cursed... Or rather―"
+seen06000:2970|Kotarou|「そうであることを受け容れなきゃ、心がどうにかなってしまうくらいに、追い詰められたんだ」|"You were driven into a corner, forced to believe it. Otherwise, your heart wouldn't be able to take it."
+seen06000:2971||全員が間違っていて、自分だけは正しいと信じるのはとても辛い。|It must have been difficult believing that everyone else is wrong and that you're the only one who's right.
+seen06000:2972||ならばむしろ。間違っているのは自分で、回りの全員が正しいんだと受け容れる方が、どれだけ気楽なことか。|Wouldn't it be so much easier to convince yourself that you're the one mistaken, and that everyone else is in the right?
+seen06000:2973||いじめってのは、……受け容れる方が、楽な時ってのがあるんだよ…。|Being bullied like this... Sometimes it's just less painful to accept it.
+seen06000:2974||委員長だってきっとそうだったんだ。|It must have been the same for Class Rep.
+seen06000:2975||未だに手袋を四六時中身につけ、一日に何度も手洗いをしなければ不安になってしまう。|She wears those gloves 24-7, anxiously washing her hands repeatedly each day.
+seen06000:2976||それは、本当に彼女の手が不潔だからじゃない。|But it's not because her hands are unclean.
+seen06000:2977||彼女の手を不潔だと囃し立てる大勢の誹謗中傷と戦うことに疲れ果て、……彼らの与えた汚名を受け容れざるを得なかったからだ。|She must have been tired from the torrent of abuse, having her hands called unclean, leaving her no choice but to accept that label forced upon her.
+seen06000:2979|Kotarou|「周り全員の誤解と戦い続けるのに比べたら、それを受け容れることの方がきっと、心の負担は軽いだろうさ」|"It must have been so much easier on her heart to just accept it, rather than fighting to correct everyone's misconceptions."
+seen06000:2981|Kotarou|「……戦うくらいなら泣き寝入りの方がきっと楽。わかるさ、その気持ち」|"...Instead of fighting, it would be less painful to accept it instead... I understand that feeling all too well."
+seen06000:2983|Young Girl|「………………」|"......"
+seen06000:2985|Kotarou|「だからこそ、あんたの本当の事情は知らねぇが言い返してやる！」|"But that's why, even if I don't know what happened to you, I'm going to fight back!"
+seen06000:2986||それでもなお、…認めるんじゃねぇ。|That's all the more reason not to accept it!
+seen06000:2988|Kotarou|「自分は不潔だと言われたから。呪われてると言われたからっ」|"Just because everyone says you're unclean, or that you're cursed...!"
+seen06000:2990|Kotarou|「そうだと認めて受け容れて、悲しくないふりなんかするんじゃねぇえッ！！」|"You shouldn't just take that crap and pretend you aren't hurting inside!"
+seen06000:2992|Young Girl|「………………」|"......"
+seen06000:2993||少女は一瞬だけ狼狽したように見えた。|For the briefest of moments, the girl looks upset.
+seen06000:2994||俺が急に怒鳴りつけたから？　…いや、絶対にそうじゃない。|Is it because I shouted? No... That's not why.
+seen06000:2995||彼女はそれまで無意識だったその感情を、…初めて理解したからだ。|It's because she finally understands the feelings that have been lying dormant within her.
+seen06000:2997|Kotarou|「お前の心に刻まれてるのは悲しみじゃない。悔しさだ！」|"That emotion engraved on your heart isn't sadness. It's anguish!"
+seen06000:2999|Kotarou|「お前にその無念が晴らせなかったなら、俺が晴らす！」|"And if those feelings are still tormenting you, then I'll blow them away!"
+seen06000:3001|Kotarou|「必ずアサヒハルカが呪われてるなんて誤解をブチ破ってやる。此花ルチアの手が汚れてるなんて誤解もブチ破ってやる！」|"I'm going to tear apart that misconception that Asahi Haruka is cursed; that Konohana Lucia is unclean!"
+seen06000:3003|Young Girl|「……それが、…あなたに出来ると？」|"...You can... do that?"
+seen06000:3005|Kotarou|「あぁ！　それを約束する！！」|"Yeah! I swear I will!!"
+seen06000:3007|Kotarou|「アサヒハルカが呪われてたなんてデタラメ、俺が絶対にブチ破ってみせる！！」|"Asahi Haruka's curse is a load of crap! I'm gonna prove that to everyone!!"
+seen06000:3010|Young Girl|「………くすくすくす。…あはははははは…」|"...Hehehe... Ahahahaha..."
+seen06000:3011||少女は自らの目を覆い、小さく首を横に振るような仕草をしながら嘲笑う。|The girl breaks off her stare. She shakes her head, ridiculing me.
+seen06000:3012||嘲笑うようであり、呆れるようであり、…あるいは、むしろ笑っていないようにも見えた。|She laughs, not just in ridicule, but in astonishment... Perhaps she isn't even laughing at all.
+seen06000:3014|Kotarou|「出来るもんか、って。……思ってるんだろ」|"You don't believe me, do you?"
+seen06000:3016|Young Girl|「えぇ、そう」|"No, I don't."
+seen06000:3018|Young Girl|「……だからさっきから言っている。あなたは勘違いをしているわ」|"That's why I've been telling you. You're wrong."
+seen06000:3019||――だって私は、本当に呪われているんだもの。|―Because I really am cursed.
+seen06000:3020||激しい破裂音が次々に沸き起こる。|Suddenly, I hear explosions everywhere.
+seen06000:3021||街路灯の灯りが、次々に破裂しているのだ。|The street lamps' bulbs rupture one after the other.
+seen06000:3022||…あぁ、わかってるさ。わかってるから、……そいつをやめろ。|Yeah... I get it. I get it already, so stop that.
+seen06000:3024|Young Girl|「…コレをどう説明するの？　これがまさに、アサヒハルカの呪いでしょう？」|"How can you explain this? Isn't this the curse of Asahi Haruka?"
+seen06000:3026|Kotarou|「認めねぇな、呪いなんて」|"There's no such thing as curses."
+seen06000:3028|Young Girl|「くすくすくす、これが呪いでなくて何だと？　あなたも頭に看板を食らわなきゃ理解できない…？」|"Hehehe... If it isn't, then what is it? Do you have to take a billboard to the head to understand...?"
+seen06000:3029||頭上の街路灯が割れ、その破片が俺の足元の水溜りを叩く。|The street lamp just above me shatters; the fragments fall into a puddle in front of me.
+seen06000:3030||ほんの少し、風向きがおかしかったら、それは頭に降りかかっていただろう。…しかし、怖くはなかった。|If the wind had been blowing in my direction, those shards would have fallen right onto my head... but I'm not scared.
+seen06000:3032|Kotarou|「食らわせてみろ。だがな、それでも認めねぇぜ」|"Just try me. I'm not gonna admit it."
+seen06000:3034|Kotarou|「呪いなんかを認めるかよ。……お前が認めちまったからこそ、俺は認めないんだよ」|"I'm never admitting some curse exists. You insist it does, and that's why I say it doesn't."
+seen06000:3036|Young Girl|「……私が、何を認めたと？」|"...What am I insisting?"
+seen06000:3038|Kotarou|「屈するんじゃねぇッ！！」|"You shouldn't just give up!!"
+seen06000:3040|Kotarou|「お前を呪われてると決め付けやがったヤツらの悪意に屈するな！　お前を貶める怪談を認めるなッ！！」|"Don't yield to those jerks who said you're cursed! Don't just accept that ghost story when it's an insult to you!!"
+seen06000:3042|Kotarou|「自分が呪われてるなんて戯言、受け容れるんじゃねぇ！！　だから俺がお前に代わって言ってやる！！」|"Don't just believe some sick joke that you're cursed!! I'm gonna say it for you instead!!"
+seen06000:3044|Kotarou|「お前に口にする勇気がなかったことを責めないから、俺が代わりに言ってやるッ！」|"I won't blame you for not having the courage to say it yourself! I'll say it for you!"
+seen06000:3045||お前は、呪われてなんかいないッ！！|There's no way you're cursed!!
+seen06000:3047|Kotarou|「全ては茶番だ。悪ガキどもの作り出した出来損ないの怪談だ！」|"This is all just a farce. A stupid story that a bunch of bad kids came up with!"
+seen06000:3049|Kotarou|「お前に何も出来ないなら、何もしなくていい。俺がお前の汚名を返上してやる。名誉を挽回してやるッ！！　俺がお前を救ってやるッ！！」|"If you can't do anything, then don't. I'll clear your name for you! I'll help you regain your honor!! I'll be the one to save you!!"
+seen06000:3050||全てを叫んで、ぶつけてやる。|I raise my voice to force my message upon her.
+seen06000:3051||それこそが、彼女が叫びたかったことの代弁なのだ。だから、俺はぼそぼそと口にしない。|That must be what she wanted to shout herself, deep inside. That's why I shout it in her stead.
+seen06000:3052||彼女の悔しさを全て理解しているからこそ、叫んでやるのだ。|I know how anguished she feels, so that's why I shout it out loud.
+seen06000:3053||…少女は呆然とした表情を浮かべていた。|Meanwhile, she stares blankly at me.
+seen06000:3054||俺が何を言っているのかわからないのか、……あるいは別のことを考えているのか。|Either she has no idea what I'm even talking about, of she's thinking of something else entirely.
+seen06000:3055||いずれにせよ、俺を脅かし、これ以上かかわらないように怖がらせてやろうという挑発的な雰囲気は、完全に失われていた…。|In any case, the atmosphere of fear that she tried to create in order to threaten me into ending my investigation is entirely gone.
+seen06000:3056||気付けばそこには、……傘も差さずに雨に濡れ、…涙を零すことも忘れてしまった、悲しい少女が立ち尽くしているだけだったのだ…。|All that remains is a girl drenched in rain without an umbrella; a sad girl who's even forgotten to cry.
+seen06000:3058|Kotarou|「俺を見ていろ。必ず終わらせる。この腐った怪談をな」|"Just watch me. I'll put an end to this stupid ghost story."
+seen06000:3060|Young Girl|「…………あなたに、……それが出来るの…」|"Can you... do that...?"
+seen06000:3062|Kotarou|「出来るんじゃない。やる。ブチ破る。俺がな。必ずだ」|"It's not that I can. I will. I'll blow this thing wide open, and you can bet on that."
+seen06000:3064|Young Girl|「は、………はははは」|"Hah... Hahaha..."
+seen06000:3066|Kotarou|「笑えよ。それでも俺はやるぞ。お前を救う。それが此花ルチアも救う。…全ては俺のお節介だ。俺に絡まれた不幸を呪いな」|"That's right, laugh. I'm doing it anyway. I'll save you, and that'll save Konohana Lucia. All because I just have to be a meddling kid. Blame your luck for having crossed my path."
+seen06000:3068|Young Girl|「……あなたの身の回りで何が起ころうとも、…全ては偶然だと。何も呪いなど起こらないと？」|"...No matter what happens to you, you'll just say it's a coincidence? That it's not a curse?"
+seen06000:3070|Kotarou|「あぁ。電球がいくら割れようともな」|"Yeah. No matter how many bulbs blow out."
+seen06000:3072|Young Girl|「…………馬鹿な男。呪いだろうと偶然だろうと。…私に近付く者はみんな死ぬのに」|"...You're so stupid. Calling a curse just a coincidence... Even though everyone who gets close to me will die."
+seen06000:3074|Kotarou|「それを認めるな。それはお前を貶めるヤツらが作ったデタラメだ」|"Don't accept that as fact. It's all bullcrap that those kids made up about you."
+seen06000:3076|Kotarou|「俺はお前に代わって、それを断じて絶対、認めないっ」|"For your sake, I will never, ever accept that."
+seen06000:3078|Young Girl|「………………」|"......"
+seen06000:3080|Young Girl|「……なら、あなたは好きにしたらいい」|"...Then... just do whatever you want."
+seen06000:3082|Kotarou|「……おう。好きにするぜ」|"Heck yeah. I'll do what I please."
+seen06000:3084|Young Girl|「でも、よく覚えておいて」|"But you better remember."
+seen06000:3086|Young Girl|「……多分、これが言葉で伝える最後の忠告」|"...This is my last verbal warning to you."
+seen06000:3088|Kotarou|「……何だよ」|"...Whaddaya mean?"
+seen06000:3090|Young Girl|「落ちてくる看板は、呪いであっても偶然であっても。当たったらあなたは大怪我をする」|"If a billboard falls on you, whether through a curse or coincidence, you'll get hurt really bad."
+seen06000:3092|Kotarou|「……だろうな」|"I figured as much."
+seen06000:3094|Young Girl|「そして、あなたの腕を今、苛んでいるその痛みも。…呪いであろうと、偶然であろうと、あなたを蝕む」|"And the pain in your arm... It will gnaw away at you, whether it's a curse or a coincidence."
+seen06000:3096|Kotarou|「…………」|"......"
+seen06000:3097||…実は、さっきからずっと疼いているのだ。|Actually, it HAS been kind of painful this entire time.
+seen06000:3098||彼女に掴まれた、腕が。|The arm that she grabbed, to be specific.
+seen06000:3099||……何となく、わかってる。きっと後で痣になるだろう。|...I can just tell this is going to leave a scar.
+seen06000:3100||原木先輩の腕に残ったように、……彼女の手形の痣に…。|There'll be a hand-shaped scar left, just like with Baraki's arm.
+seen06000:3102|Young Girl|「私が確かに忠告した証を見て。…もう一度頭を冷やしたらいい」|"Just have a good look at my warning to you. You should cool your head first."
+seen06000:3104|Young Girl|「……そして、次は忠告では済まないことにも気付くといい」|"...And you better realize that next time, it won't just be a warning."
+seen06000:3106|Kotarou|「好きにしやがれ」|"Bring it on."
+seen06000:3108|Kotarou|「俺が勝手にやってることだ。責任は自分で取る。……だからこそ、もう手を引いた此花ルチアに構うんじゃねぇ」|"I'm just doing this stuff on my own. I'll take full responsibility for everything, so... keep Konohana Lucia out of this. She's already backed out."
+seen06000:3110|Young Girl|「…………」|"......"
+seen06000:3112|Kotarou|「お前は黙って見ていろ。だから消えろッ」|"You just sit back and watch me... so scram!"
+seen06000:3114|Kotarou|「そして消える前にもう一度だけ言ってやる。お前は俺が救う。…以上だ」|"Before that, though, one last thing I have to say to you: I'm gonna save you, period."
+seen06000:3116|Young Girl|「……無駄な、……ことを…………」|"...Don't even... try..."
+seen06000:3117||その言葉を残した後、彼女の目蓋がすぅっと下りる。|With those words, she closes her eyes.
+seen06000:3118||……そしてまるで、貧血で意識を失ったみたいになって、体をよろめかせた。|She loses all tension in her body, as if she's fainting from anemia.
+seen06000:3119||咄嗟に駆け寄って抱きかかえる…。|I rush over and catch her limp body.
+seen06000:3121|Kotarou|「だ、大丈夫か、…委員長…」|"A-Are you okay, Class Rep...?"
+seen06000:3122||呼びかけるが返事はない。意識を失っているようだった。|I speak to her, but there's no reply. I guess she's out cold.
+seen06000:3123||少なくとも、……彼女はもう、アサヒハルカではない。|At the very least, she's not Asahi Haruka anymore.
+seen06000:3124||俺の友人であり、我らがクラスの委員長、此花ルチアだった…。|She's my friend and the class representative, Konohana Lucia.
+seen06000:3125||委員長の体は、いつからずっと雨を浴び続けているのだろう。すっかり冷え切ってしまっていた…。|Just how long has she been in the rain? Her body's chilled to the core.
+seen06000:3126||俺は傘を諦め、委員長を背負い上げる。……ぐっしょりだ。重さよりも冷たさに耐えられない。|I put my umbrella away and carry Class Rep on my back... She's soaked. Honestly, it's more the cold than the weight that bothers me.
+seen06000:3128|Kotarou|「アサヒハルカめ…。傘くらい差しやがれってんだ…」|"Dammit, Asahi Haruka... There's these things called umbrellas, you know...?"
+seen06000:3129||愚痴った相手はそれを聞いているだろうか。|Is she even listening, though?
+seen06000:3130||……多分、聞いてる。俺のすぐ、近くで。|She's probably somewhere near. Very near.
+seen06000:3131||いいさ、聞こえるように言ってやったんだからな。|Whatever. I said it out loud precisely so she'd hear me.
+seen06000:3132||委員長を背負い、俺は歩き出す。|With Class Rep on my back, I make my way home.
+seen06000:3133||冷え切った彼女をこのままにしておけるわけはなかった…。|I can't just leave her alone when she's this cold.
+seen06000:3135||私は、どこかにいる。|I am... somewhere.
+seen06000:3136||でも何となくわかる。|I have just a vague idea of where.
+seen06000:3137||消毒液などの特徴的な臭い。そして普段あまり使われていないような、埃っぽい空気。|There's that distinct smell of disinfectant, mixing together with the smell of dust and emptiness.
+seen06000:3138||病院ではなく、学校などの保健室のようなイメージを感じさせた…。|It feels more like a school's infirmary, rather than a hospital.
+seen06000:3139||そして、さっきからずっと、少女の苦しげな吐息が聞こえる。|I can hear pained breathing.
+seen06000:3140||…辛そうで熱っぽく、そして朦朧とした…。|It sounds hot. Delirious. Anguished.
+seen06000:3141||きっと少女は、高熱にうなされていた。|She's probably suffering a fever.
+seen06000:3143|Female Voice|「急に春花ちゃんが、すごい熱を出しちゃって……」|"Haruka suddenly got a high fever..."
+seen06000:3144||その少女は保健室のベッドの中で、意識を朦朧とさせながら天井を見上げていた。|The girl lies on the infirmary bed, her consciousness wavering, as she stares up at the ceiling.
+seen06000:3145||救急箱の薬程度ではどうにもならないと判断したのだろう。女性が電話で医師らしき相手に事情を説明している…。|She must feel that the medicine in the first aid box isn't helping. She's explaining that to someone who looks like a doctor.
+seen06000:3146||女性は何者だろう。|Who is that woman?
+seen06000:3147||親、…というにはよそよそしい。しかし、他人、と呼ぶには甲斐甲斐しい。|She doesn't look close enough to be a parent, but to call her a stranger would be too distant.
+seen06000:3148||とりあえず、学校の先生のようなものをイメージすると、彼女を理解しやすかった。|Anyway, for now it's easiest to imagine her as a school teacher.
+seen06000:3150|Young Girl|「……はぁ…、……はぁ…」|"Haa... Hagh..."
+seen06000:3152|Female Voice|「大丈夫よ、すぐにお医者様が来て下さるそうだからね…」|"Don't worry. The doctor will be coming soon..."
+seen06000:3154|Young Girl|「……熱い…、……熱い…」|"So hot... So hot..."
+seen06000:3155||少女は熱にうなされながら、腕を宙に伸ばす。|She reaches out into the air, assaulted by the fever.
+seen06000:3156||その手を女性がやさしく抱き締める…。|The woman gently holds the girl's hand.
+seen06000:3158|Female Voice|「本当にひどい熱…。可哀想に…」|"You're burning up... Oh dear..."
+seen06000:3160|Young Girl|「…………冷たくて…、気持ちいい…」|"...So cold... Feels nice..."
+seen06000:3161||――だめ…。…私の手に、…触れないで……。|―Wait, don't touch... my hand...
+seen06000:3163|Female Voice|「お医者様が来るまで、ずっと先生がいますからね。しっかり…」|"I'll be right here for you until the doctor comes, all right? Don't you worry."
+seen06000:3164||弱々しく開いた少女の手…。|The girl weakly opens her hand.
+seen06000:3165||少しでも安心させたくて、女性はその手に自らの頬を、そっと当てている…。|The woman gently brings her hand to her cheek to bring the girl some reassurance.
+seen06000:3167|Young Girl|「……だめ…。私、……みんな、…汚いって……」|"Don't... Everyone... says I'm unclean..."
+seen06000:3169|Female Voice|「汚くなんてないわよ。春花ちゃんの手、綺麗よ」|"Unclean? Don't be silly. Your hands are lovely, Haruka."
+seen06000:3171|Young Girl|「…先生のほっぺ、……冷たくて気持ちいい…」|"Your cheeks... feel nice and cool..."
+seen06000:3173|Female Voice|「可哀想に…。こんなに手が熱い…。……本当に熱い……」|"Poor thing, your hand's so hot... So very hot..."
+seen06000:3174||――だめ…、だめ……。…私の手、………だめ……。|―Don't... Don't... Not my hand...
+seen06000:3175||先生の頬が、午後には見る見る黒ずんで…。|By the afternoon, the lady's cheek had slowly turned dark.
+seen06000:3176||夕方には、私よりもひどい熱を出して…。|By evening, her fever had grown worse than mine.
+seen06000:3178||………………。 / そして、私の目の前で、…先生は息を引き取りました。|Then, before my very eyes, she stopped breathing.
+seen06000:3179||最後に、ぶるっと震えて。……それっきり動かなくなりました。|In her last moments, she shook and shook... until she stopped moving entirely.
+seen06000:3180||お医者様が電話をして、目を離しているほんのわずかの間にでした…。|It all happened in moments, while the doctor was busy taking a call.
+seen06000:3181||私のために呼ばれたお医者様だったのに、……私を必死に看病してくれた先生の最期を、看取ることになりました。|Even though they called the doctor to look after me, he ended up caring for the lady in her final moments instead.
+seen06000:3182||その死に顔には、……紫色に腫れ上がった頬が。|She passed away... with her cheek purple and terribly swollen.
+seen06000:3183||それは、歪な形に腫れ上がっている。…それを見たものは、その不気味な手形に慄くに違いない…。|Those who saw her visage were disturbed by its odd shape... The imprint of a hand clearly left behind.
+seen06000:3185|Haruka|「私が触れると、……みんな死ぬの」|"Whatever I touch... will die."
+seen06000:3187|Lucia|「……ぅ…」|"Urgh..."
+seen06000:3189|Haruka|「ひまわりが枯れるとか、金魚が死ぬとか。そんなのじゃなくて」|"It's not like sunflowers wilting, or goldfish dying."
+seen06000:3191|Lucia|「…わ、私は違う……」|"I... I'm different..."
+seen06000:3193|Haruka|「違わない」|"No, you're not."
+seen06000:3194||ワタシたちが触れると死ぬの。|Whatever we touch will die.
+seen06000:3196|Lucia|「……私たちが殺してるわけじゃない…。殺したくて殺したわけじゃない…！」|"It's not like we're killing them... We're not doing it on purpose...!"
+seen06000:3198|Lucia|「私たちは、…ただ触れようとしただけなのに…！！」|"All we did... was touch them...!!"
+seen06000:3200|Haruka|「それは私だって同じだよ。私だって、殺したくて触れたことなんてない。…でも、触れると死ぬの」|"I'm the same as you. It's not like I touched them because I wanted to kill them. Just... what I touch dies."
+seen06000:3201||触れると、殺すんじゃない。|We don't touch them to kill.
+seen06000:3202||私たちに触られると、彼らが死ぬの。|They happen to die when we touch them.
+seen06000:3204|Haruka|「それは、彼らが私たちを受け容れられないということ」|"That means that we won't be accepted by them."
+seen06000:3206|Lucia|「……私たちを、受け容れられない……」|"...They won't accept us..."
+seen06000:3208|Haruka|「そう。…来たるべき世界を、彼らは受け容れられないということ」|"Yes. And the world to come won't accept them, either."
+seen06000:3209||来たるべき世界は彼らを、受け容れない。|They won't be accepted by the world to come.
+seen06000:3210||彼らは全て死に絶えるだろう。…私たちが手に掛けずとも。|They will all end up dead... even without us doing anything.
+seen06000:3212|Haruka|「未来は私たちのもの。いいえ違う。未来を受け容れられるのは、私たちだけ」|"The future is ours... No, that's not quite right. Only we can accept the future."
+seen06000:3214|Lucia|「……あ、あなたは何を言ってるの…」|"What... What are you talking about...?"
+seen06000:3216|Haruka|「私たちは来たる世界の新しい卵。そして希望」|"We are the new eggs of the coming world. And its hope."
+seen06000:3217||…私たちは、来たるべき世界を待ち、ただただ眠り続ける希望の卵。|We are the eggs of hope, sleeping in wait for the coming world.
+seen06000:3218||だから卵は、その日が来るまで眠っていればいい。|We eggs should sleep peacefully until then.
+seen06000:3219||――だから私たちを、起こさないで。|―So don't wake us up.
+seen06000:3222|Lucia|「ひッ！」|"Aah!"
+seen06000:3223||短い悲鳴がベッドから聞こえた。|I hear a squeal coming from my bed.
+seen06000:3224||どうやら委員長が目を覚ましたらしい。|Looks like Class Rep is up.
+seen06000:3225||来客用のマグカップに、なみなみとカフェオレを注ぎ、それで迎えてやった。|I fill up my visitor's mug with café au lait and head over to her.
+seen06000:3227|Kotarou|「……起きたか。具合はどうだ…？」|"You up? How do you feel...?"
+seen06000:3229|Lucia|「天王寺…。……ではここは、…お前の家なのか…？」|"Tennouji... This is your house...?"
+seen06000:3231|Kotarou|「記憶はあるか？　委員長、例の巨大パフェの店の前で倒れたんだぜ」|"Do you remember anything? You collapsed right in front of the giant parfait place."

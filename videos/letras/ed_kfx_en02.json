@@ -1,0 +1,646 @@
+{
+ "original": "backup/omv_original/ed_kfx_en02.omv",
+ "fades": "videos/letras/ed_kfx_en02_fades.npy",
+ "linha_cor": 600,
+ "linha_mascara": 840,
+ "fonte": "videos/fontes_licenciadas_NAO_PUBLICAR/Museo500-Regular.otf",
+ "tamanho": 31.65,
+ "espaco": 0,
+ "borda": 2.0,
+ "base": 84,
+ "centro": 639.5,
+ "modelo": "deriva",
+ "fps": "30",
+ "linhas": [
+  {
+   "pt": "Suave e misteriosa, uma harmonia que se espalha",
+   "en": "A gentle, mysterious expanding harmony",
+   "jp": "ふわり不可思議 拡がる調和",
+   "preench": [
+    255,
+    255,
+    255
+   ],
+   "contorno": [
+    72,
+    0,
+    34
+   ],
+   "ini": 1407,
+   "fim": 1740,
+   "patamar": [
+    1424,
+    1723
+   ]
+  },
+  {
+   "pt": "Uma fugacidade travessa e um sonho passageiro",
+   "en": "A mischievous evanescence and a momentary dream",
+   "jp": "悪戯な儚さと 束の間の夢",
+   "preench": [
+    255,
+    255,
+    255
+   ],
+   "contorno": [
+    69,
+    34,
+    0
+   ],
+   "ini": 1773,
+   "fim": 2047,
+   "patamar": [
+    1794,
+    2024
+   ]
+  },
+  {
+   "pt": "Uma fugacidade travessa e um sonho passageiro",
+   "en": "A mischievous evanescence and a momentary dream",
+   "jp": "悪戯な儚さと 束の間の夢",
+   "preench": [
+    255,
+    255,
+    255
+   ],
+   "contorno": [
+    71,
+    13,
+    0
+   ],
+   "ini": 2000,
+   "fim": 2103,
+   "patamar": [
+    2025,
+    2083
+   ]
+  },
+  {
+   "pt": "Girando e girando, duas sombras ao luar",
+   "en": "Two shadows dance under the moonlight",
+   "jp": "くるくる廻る 月影二つ",
+   "preench": [
+    255,
+    255,
+    255
+   ],
+   "contorno": [
+    90,
+    73,
+    33
+   ],
+   "ini": 2137,
+   "fim": 2462,
+   "patamar": [
+    2154,
+    2446
+   ]
+  },
+  {
+   "pt": "Como ondas que vão e vêm, nos entregamos a um pequeno ciclo",
+   "en": "They push and pull at one another in a modest cycle",
+   "jp": "寄せては返すよう委ねて ささやかなサイクル",
+   "preench": [
+    255,
+    255,
+    255
+   ],
+   "contorno": [
+    60,
+    52,
+    0
+   ],
+   "ini": 2505,
+   "fim": 2831,
+   "patamar": [
+    2525,
+    2831
+   ]
+  },
+  {
+   "pt": "Como ondas que vão e vêm, nos entregamos a um pequeno ciclo",
+   "en": "They push and pull at one another in a modest cycle",
+   "jp": "寄せては返すよう委ねて ささやかなサイクル",
+   "preench": [
+    255,
+    255,
+    255
+   ],
+   "contorno": [
+    70,
+    32,
+    0
+   ],
+   "ini": 2807,
+   "fim": 2874,
+   "patamar": [
+    2832,
+    2854
+   ]
+  },
+  {
+   "pt": "A sensação de ser atraída por uma força invisível",
+   "en": "A sensation of being drawn in by an unseen power",
+   "jp": "目には見えない力で 惹かれる感覚",
+   "preench": [
+    255,
+    255,
+    255
+   ],
+   "contorno": [
+    51,
+    61,
+    0
+   ],
+   "ini": 2887,
+   "fim": 3087,
+   "patamar": [
+    2905,
+    3062
+   ]
+  },
+  {
+   "pt": "A sensação de ser atraída por uma força invisível",
+   "en": "A sensation of being drawn in by an unseen power",
+   "jp": "目には見えない力で 惹かれる感覚",
+   "preench": [
+    255,
+    255,
+    255
+   ],
+   "contorno": [
+    75,
+    15,
+    11
+   ],
+   "ini": 3038,
+   "fim": 3238,
+   "patamar": [
+    3063,
+    3219
+   ]
+  },
+  {
+   "pt": "Uma imagem vagamente ligada surge e logo se desfaz",
+   "en": "A faintly related image comes to mind and fades away",
+   "jp": "微かに繋がるイメージ 浮かんでは消えて行く",
+   "preench": [
+    255,
+    255,
+    255
+   ],
+   "contorno": [
+    66,
+    43,
+    0
+   ],
+   "ini": 3253,
+   "fim": 3601,
+   "patamar": [
+    3274,
+    3580
+   ]
+  },
+  {
+   "pt": "A sensação de palavras não ditas entrando em sintonia",
+   "en": "A sensation of unspoken words synchronizing",
+   "jp": "声にならない言葉が シンクロする感覚",
+   "preench": [
+    255,
+    255,
+    255
+   ],
+   "contorno": [
+    57,
+    56,
+    0
+   ],
+   "ini": 3619,
+   "fim": 3970,
+   "patamar": [
+    3638,
+    3951
+   ]
+  },
+  {
+   "pt": "Ei, qualquer ritmo acaba vacilando",
+   "en": "Hey, every rhythm falters",
+   "jp": "ねぇ、どんなRhythmも揺らいで行く",
+   "preench": [
+    255,
+    255,
+    255
+   ],
+   "contorno": [
+    135,
+    122,
+    97
+   ],
+   "ini": 3983,
+   "fim": 4271,
+   "patamar": [
+    3995,
+    4268
+   ]
+  },
+  {
+   "pt": "Ei, qualquer ritmo acaba vacilando",
+   "en": "Hey, every rhythm falters",
+   "jp": "ねぇ、どんなRhythmも揺らいで行く",
+   "preench": [
+    255,
+    255,
+    255
+   ],
+   "contorno": [
+    68,
+    37,
+    0
+   ],
+   "ini": 4244,
+   "fim": 4310,
+   "patamar": [
+    4269,
+    4298
+   ]
+  },
+  {
+   "pt": "É... quem é você?",
+   "en": "That's right... Who are you?",
+   "jp": "そう…貴方は誰?",
+   "preench": [
+    255,
+    255,
+    255
+   ],
+   "contorno": [
+    67,
+    24,
+    0
+   ],
+   "ini": 4348,
+   "fim": 4423,
+   "patamar": [
+    4361,
+    4398
+   ]
+  },
+  {
+   "pt": "É... quem é você?",
+   "en": "That's right... Who are you?",
+   "jp": "そう…貴方は誰?",
+   "preench": [
+    255,
+    255,
+    255
+   ],
+   "contorno": [
+    73,
+    12,
+    12
+   ],
+   "ini": 4381,
+   "fim": 4525,
+   "patamar": [
+    4399,
+    4512
+   ]
+  },
+  {
+   "pt": "Sem que eu perceba, uma fantasia vai me preenchendo",
+   "en": "Before I know it, I'm filled with a sense of fantasy",
+   "jp": "心ともなく 満ちゆく幻想",
+   "preench": [
+    255,
+    255,
+    255
+   ],
+   "contorno": [
+    77,
+    13,
+    3
+   ],
+   "ini": 4884,
+   "fim": 5219,
+   "patamar": [
+    4905,
+    5199
+   ]
+  },
+  {
+   "pt": "Esse sorriso travesso me deixa sem saber o que fazer",
+   "en": "That mischievous smile has me at a loss",
+   "jp": "悪戯な微笑みに 思いあぐねる",
+   "preench": [
+    255,
+    255,
+    255
+   ],
+   "contorno": [
+    64,
+    42,
+    0
+   ],
+   "ini": 5251,
+   "fim": 5544,
+   "patamar": [
+    5268,
+    5525
+   ]
+  },
+  {
+   "pt": "Esse sorriso travesso me deixa sem saber o que fazer",
+   "en": "That mischievous smile has me at a loss",
+   "jp": "悪戯な微笑みに 思いあぐねる",
+   "preench": [
+    255,
+    255,
+    255
+   ],
+   "contorno": [
+    67,
+    20,
+    0
+   ],
+   "ini": 5501,
+   "fim": 5585,
+   "patamar": [
+    5526,
+    5569
+   ]
+  },
+  {
+   "pt": "Girando e girando, duas sombras ao luar",
+   "en": "Two shadows dance under the moonlight",
+   "jp": "くるくる廻る 月影二つ",
+   "preench": [
+    255,
+    255,
+    255
+   ],
+   "contorno": [
+    97,
+    46,
+    32
+   ],
+   "ini": 5617,
+   "fim": 5903,
+   "patamar": [
+    5633,
+    5884
+   ]
+  },
+  {
+   "pt": "Girando e girando, duas sombras ao luar",
+   "en": "Two shadows dance under the moonlight",
+   "jp": "くるくる廻る 月影二つ",
+   "preench": [
+    255,
+    255,
+    255
+   ],
+   "contorno": [
+    61,
+    54,
+    0
+   ],
+   "ini": 5860,
+   "fim": 5943,
+   "patamar": [
+    5885,
+    5927
+   ]
+  },
+  {
+   "pt": "Elas brilham intensamente no som que transborda sem parar",
+   "en": "They shine brilliantly in the ceaseless, overflowing sound",
+   "jp": "止め処なく溢れる音に 鮮やかに煌めくの",
+   "preench": [
+    255,
+    255,
+    255
+   ],
+   "contorno": [
+    67,
+    35,
+    0
+   ],
+   "ini": 5983,
+   "fim": 6457,
+   "patamar": [
+    6008,
+    6432
+   ]
+  },
+  {
+   "pt": "Fico confusa com o luar que me acompanha",
+   "en": "I'm disoriented by the accompanying moonlight",
+   "jp": "伴う月灯りに戸惑い",
+   "preench": [
+    255,
+    255,
+    255
+   ],
+   "contorno": [
+    63,
+    44,
+    0
+   ],
+   "ini": 7157,
+   "fim": 7416,
+   "patamar": [
+    7177,
+    7397
+   ]
+  },
+  {
+   "pt": "e com a ilusão que dança, oscilando, em harmonia",
+   "en": "By the harmonic illusion that flutters around",
+   "jp": "ゆらゆらと舞い巡り 奏であう幻",
+   "preench": [
+    255,
+    255,
+    255
+   ],
+   "contorno": [
+    74,
+    13,
+    7
+   ],
+   "ini": 7455,
+   "fim": 7816,
+   "patamar": [
+    7474,
+    7797
+   ]
+  },
+  {
+   "pt": "A sensação de ser atraída por olhos de uma tristeza gentil",
+   "en": "A sensation of being drawn in by gently concerned eyes",
+   "jp": "優しく愁う瞳に 惹かれる感覚",
+   "preench": [
+    255,
+    255,
+    255
+   ],
+   "contorno": [
+    142,
+    100,
+    111
+   ],
+   "ini": 7829,
+   "fim": 7983,
+   "patamar": [
+    7850,
+    7958
+   ]
+  },
+  {
+   "pt": "A sensação de ser atraída por olhos de uma tristeza gentil",
+   "en": "A sensation of being drawn in by gently concerned eyes",
+   "jp": "優しく愁う瞳に 惹かれる感覚",
+   "preench": [
+    255,
+    255,
+    255
+   ],
+   "contorno": [
+    71,
+    0,
+    40
+   ],
+   "ini": 7934,
+   "fim": 8175,
+   "patamar": [
+    7959,
+    8154
+   ]
+  },
+  {
+   "pt": "Uma imagem mal ligada leva embora até os meus sentimentos",
+   "en": "A barely related image whisks my emotions away",
+   "jp": "僅かに繋がるイメージ 想いごと連れて行く",
+   "preench": [
+    255,
+    255,
+    255
+   ],
+   "contorno": [
+    47,
+    68,
+    0
+   ],
+   "ini": 8196,
+   "fim": 8546,
+   "patamar": [
+    8215,
+    8527
+   ]
+  },
+  {
+   "pt": "Palavras puras e livres revelam a hesitação",
+   "en": "Free, pure words reflect hesitation",
+   "jp": "無垢で自由な言葉が 躊躇いを映し出す",
+   "preench": [
+    255,
+    255,
+    255
+   ],
+   "contorno": [
+    57,
+    46,
+    0
+   ],
+   "ini": 8561,
+   "fim": 8909,
+   "patamar": [
+    8577,
+    8894
+   ]
+  },
+  {
+   "pt": "O fim do mundo sussurra com inocência",
+   "en": "The ends of the world whisper innocently",
+   "jp": "無邪気に囁く世界の果て",
+   "preench": [
+    255,
+    255,
+    255
+   ],
+   "contorno": [
+    60,
+    50,
+    0
+   ],
+   "ini": 8927,
+   "fim": 9146,
+   "patamar": [
+    8944,
+    9121
+   ]
+  },
+  {
+   "pt": "O fim do mundo sussurra com inocência",
+   "en": "The ends of the world whisper innocently",
+   "jp": "無邪気に囁く世界の果て",
+   "preench": [
+    255,
+    255,
+    255
+   ],
+   "contorno": [
+    58,
+    67,
+    0
+   ],
+   "ini": 9097,
+   "fim": 9240,
+   "patamar": [
+    9122,
+    9223
+   ]
+  },
+  {
+   "pt": "É... atravessando a noite",
+   "en": "That's right... They pierce the night",
+   "jp": "そう…夜を穿つの",
+   "preench": [
+    255,
+    255,
+    255
+   ],
+   "contorno": [
+    60,
+    47,
+    0
+   ],
+   "ini": 9289,
+   "fim": 9398,
+   "patamar": [
+    9305,
+    9373
+   ]
+  },
+  {
+   "pt": "É... atravessando a noite",
+   "en": "That's right... They pierce the night",
+   "jp": "そう…夜を穿つの",
+   "preench": [
+    255,
+    255,
+    255
+   ],
+   "contorno": [
+    73,
+    15,
+    0
+   ],
+   "ini": 9349,
+   "fim": 9641,
+   "patamar": [
+    9374,
+    9625
+   ]
+  }
+ ]
+}

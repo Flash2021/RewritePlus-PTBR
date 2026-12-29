@@ -1,0 +1,300 @@
+seen03000:7451|Tenma|「…小癪な野良猫だ…」|"Impudent stray..."
+seen03000:7452||魔物はオーロラの縄へ幾度か力を込める。|The familiar braces against the Aurora rope...
+seen03000:7453||…一本、あっという間にちぎれた。|...and immediately rips it to pieces.
+seen03000:7454||後に作ったほう、弱くなってたみたいだ。|I guess they get weaker as I keep making more of them.
+seen03000:7456|Kotarou|「くッ…」|"Urgh..."
+seen03000:7457||走り出す一瞬、立ちくらみ。|For a moment, I get a bit lightheaded.
+seen03000:7458||…あのオーロラ、俺の血で作ってるようなもんだった。|The Aurora is made of my blood, after all...
+seen03000:7459||貧血だ…。|And I'm getting anemia...
+seen03000:7460||でも。|But.
+seen03000:7462|Kotarou|「待っちゃくれねえよなぁぁあぁーーーッ！！！」|"THERE'S NO TIME TO WASTE!"
+seen03000:7463||さっきより数段速い速度で駆け抜ける。|I run a lot faster than before.
+seen03000:7465|Gil|「見えた！！　階段！！！」|"I can see the stairs!"
+seen03000:7467|Kotarou|「おうっ！」|"Great!"
+seen03000:7469|Gil|「げっ！！　もう追ってくる！！」|"Oh no, it's gaining on us!"
+seen03000:7470||後ろを見れば、猛烈な勢いで迫ってくる魔物の姿。|The familiar's monstrous form is behind us.
+seen03000:7472|Kotarou|「ちくしょう、１０秒ももってねえ！！！」|"Dammit, that wasn't even ten seconds!"
+seen03000:7474|Tenma|「フハハハハハハ！　逃がしはせん！」|"Mwahaha! You're not getting away!"
+seen03000:7476|Kotarou|「急げっ」|"Gotta hurry―"
+seen03000:7478|Kotarou|「げっ」|"Oh god."
+seen03000:7479||魔物の触手が階段を砕いていた。|The familiar's tentacles smash the staircase.
+seen03000:7481|Kotarou|「ヤバい、崩れるッ」|"We're going down!"
+seen03000:7483|Gil|「飛べっ！」|"Jump!"
+seen03000:7485|Kotarou|「言われなくてもっ」|"Already on it!"
+seen03000:7486||瓦解していく階段を蹴り、上の階へ。|I hop across the falling rubble and up the stairs.
+seen03000:7488|Kotarou|「抜けたっ」|"Made it."
+seen03000:7489||と、同時に。|But then―
+seen03000:7491|Kotarou|「くそ…」|"Dammit..."
+seen03000:7493|Tenma|「逃さんと言ったはずだ」|"Like I said, you're not getting away."
+seen03000:7495|Kotarou|「………」|"......"
+seen03000:7496||悪夢みたいだった。|This whole thing feels like a nightmare.
+seen03000:7497||逃げられない。|I can't escape.
+seen03000:7499|Kotarou|「やるしか…」|"I have to fight..."
+seen03000:7501|Gil|「よせ！　止めろ！！　勝てるわけねえだろ！！！」|"Don't! Stop! You're not going to win!"
+seen03000:7503|Kotarou|「くそッ」|"Dammit!"
+seen03000:7504||廊下を走る。|I run down the hallway.
+seen03000:7505||…あの魔物のサイズだ。この狭い廊下じゃ、かなり歩き辛いはず…。|A monster of that size should be constricted by these tight corridors...
+seen03000:7507|Tenma|「ちょろちょろと…クリボイログッ！」|"You're making this worse for yourself... Krivoy Rog!"
+seen03000:7509|Kotarou|「来たッ」|"Here it comes!"
+seen03000:7510||触手が襲い掛かってくる。|A tentacle lashes after me.
+seen03000:7512|Kotarou|「うわあああぁーーっ！！！」|"Waaaaagh!"
+seen03000:7514|Kotarou|「がっ…！！」|"Gah...!"
+seen03000:7515||逃げる背中に一撃。|It whips against my back...
+seen03000:7516||そのまま数メートル、廊下を吹き飛ばされ…。|...sending me flying several meters down the hallway...
+seen03000:7518|Kotarou|「ぐあっ」|"Ack!"
+seen03000:7519||壁に叩きつけられる。|And I slam into a wall.
+seen03000:7521|Kotarou|「う、ぐ…」|"Urgh..."
+seen03000:7522||全身が漏れなく痛い。|Pain courses through my entire body.
+seen03000:7524|Gil|「お、おい！　大丈夫かよ！」|"H-Hey! You all right?!"
+seen03000:7526|Kotarou|「…いちお、なんとか…」|"Somehow..."
+seen03000:7527||逃げながら喰らったことと、予め強化をしておいたのが幸いした。|It's a good thing I enhanced myself while running earlier.
+seen03000:7528||こんな衝撃、普通じゃ即死してる。|I would've died from the impact otherwise.
+seen03000:7530|Kotarou|「いかん…尋常じゃない、アレ…」|"Crap... That thing is ridiculous..."
+seen03000:7531||…逃げるしかない。|Running away is my only option.
+seen03000:7532||痛みを振り切って、立ち上がる。|I fight the pain and get back up.
+seen03000:7534|Kotarou|「上だ…」|"Up..."
+seen03000:7536|Gil|「え、なんで？」|"Uh, why?"
+seen03000:7538|Kotarou|「あんなの上から降ってきたら、もう逃げ場もない。ぺっちゃんこだぞ」|"If that thing comes from above us, we're as good as pancakes."
+seen03000:7539||下から触手突き出してくるとかの方が、まだ望みがある。|We at least have a chance to survive getting tentacled from below.
+seen03000:7541|Gil|「あ、そか」|"O-Oh."
+seen03000:7542||階段を登る。|We climb the stairs.
+seen03000:7544|Kotarou|（ここ、崩されたら一気に倒壊しそうだな…）|(If that thing destroys the staircase, we're screwed...)
+seen03000:7545||３～４階登ったところで、廊下へ戻った。|After three or four floors, I turn back to the hallway.
+seen03000:7547|Kotarou|「………」|"......"
+seen03000:7548||追ってこない？|It's not coming after us?
+seen03000:7549||やっぱり、廊下につかえて動けないのか？|Are the hallways so tight that it can't move?
+seen03000:7550||…今のうちに、もっと強化を…。|I should take my time and enhance myself more...
+seen03000:7552|Gil|「窓っ！」|"Window!"
+seen03000:7554|Kotarou|「！？」|"...?!"
+seen03000:7555||飛んできた！？|It's flying?!
+seen03000:7556||頭をタコみたいに膨らませて、浮遊してるのか！？|Is it inflating its octopus head like a hot air balloon?!
+seen03000:7558|Gil|「うわあああ逃げろ逃げろ逃げろぉーーー！！！」|"Runrunrunrun!"
+seen03000:7559||駆け出す。|I sprint.
+seen03000:7561|Kotarou|「やばい、逃げ切れない！！」|"I can't outrun it!"
+seen03000:7563|Gil|「窓だ！！！」|"Window!"
+seen03000:7565|Kotarou|「！！」|"...!"
+seen03000:7566||窓ガラスを突き破って飛び出した。|I break through the glass and jump out a window.
+seen03000:7567||ここ、何階だ？|What floor are we on?
+seen03000:7569|Kotarou|「ぐあっ」|"Argh!"
+seen03000:7570||地面に叩きつけられる。|I hit the ground.
+seen03000:7572|Kotarou|「あ、あれ…？」|"H-Huh...?"
+seen03000:7573||校舎を見上げる。|I look at the school building.
+seen03000:7574||…壊れてない？|...It's still in one piece?
+seen03000:7575||あんだけどっかんどっかんやられてたのに。|After all that destruction?
+seen03000:7577|Gil|「ここ、外だ…」|"We're outside..."
+seen03000:7579|Kotarou|「見りゃ解るわ」|"Thanks, Captain Obvious."
+seen03000:7581|Gil|「空間の外だぜ」|"I mean we're out of the other dimension."
+seen03000:7583|Kotarou|「…なに？」|"...What?"
+seen03000:7584||辺りを見回す。|I look around.
+seen03000:7585||確かに、さっきまでみたいな、出来損ないの景色じゃない。|Our surroundings don't look as dreadful as before.
+seen03000:7587|Gil|「ここなら全力で逃げられるな！　家までダッシュで行けるか！？」|"Now you can run at full speed! Can you sprint all the way back to the house?!"
+seen03000:7589|Kotarou|「………」|"......"
+seen03000:7590||現実の空間。|We're back in reality.
+seen03000:7591||…てことは、この夜の街には人が暮らしていて…。|Back where there are people at night...
+seen03000:7593|Kotarou|「………！」|"...!"
+seen03000:7594||一瞬、黒犬の返り血を思い出す。|I remember the blood the black dogs shed.
+seen03000:7595||あんな化けもんが町を徘徊するのか…！？|What if that thing starts attacking the town...?!
+seen03000:7597|Kotarou|「…わり、それ、ないわ」|"No... Sorry, I'm not doing that."
+seen03000:7599|Gil|「なんでだよ！？」|"And why not?!"
+seen03000:7601|Kotarou|「あいつら、目撃者片っ端から殺して回りそう…」|"They'll kill anyone who they suspect to be witnesses..."
+seen03000:7603|Gil|「言ってる場合かよ！　オレらが死ぬぞ！！」|"That's real nice of you to be worried for them, but we're going to die if we don't get out of here, too!"
+seen03000:7605|Kotarou|「お前、逃げていいよ」|"You can go ahead."
+seen03000:7607|Gil|「で、できるかあ！　オレだけ残ったらそのほうが寝覚め悪いわ！！」|"Like hell I can! I'll lose sleep if you don't make it back!"
+seen03000:7609|Kotarou|「同じ理由です」|"Well, that's exactly why I'm staying."
+seen03000:7611|Kotarou|「周りの人間、理不尽に巻き込みたくない」|"I don't want innocent people to get involved in this."
+seen03000:7613|Gil|「あ…納得」 / つまり、やるしかないってことだ。|"Oh... I guess you're right."
+seen03000:7614||…助けは期待出来そうにないし、逃げ回っててもいつか叩き潰されて終わる…。|I have to do this.
+seen03000:7615||^|Help is nowhere to be seen... and we'll probably end up dead if we run anyway...
+seen03000:7617|Tenma|「逃がさんと言っている」|"I told you you're not getting away."
+seen03000:7619|Kotarou|「！！」|"...!"
+seen03000:7620||上！？|Above?!
+seen03000:7621||降って来る！|It's falling down on us!
+seen03000:7623|Kotarou|「やべっ…！！！」|"Ah, crap...!"
+seen03000:7624||着地の衝撃と飛礫が襲ってくる。|The force of the familiar's landing launches rubble in all directions.
+seen03000:7626|Gil|「うっぎゃああぁぁーーっ！！」|"Ugyaaaaa!"
+seen03000:7627||^|It's so powerful that it feels like an explosion.
+seen03000:7628||それはもはや、爆風に近い。 / 吹き飛ばされ、２～３回ほど地面を転がる。|I'm blown away, sending me rolling across the ground.
+seen03000:7630|Gil|「い、いててて…」|"Ow..."
+seen03000:7632|Kotarou|「うぅ…」|"Urgh..."
+seen03000:7633||うめきながら立ち上がる。|I groan and get up.
+seen03000:7634||周囲は土煙でほとんど見えない。|I can't see a thing because of the dust.
+seen03000:7636|Kotarou|「…これ」|"Hang on..."
+seen03000:7637||チャンスじゃねえか？|This might be our chance.
+seen03000:7638||…馬鹿でかいあいつと比べれば、圧倒的に小さい俺なら、煙に乗じて不意打ちをしかけられる。|...We're tiny compared to that humongous thing, so maybe we could use this dust to set up an ambush.
+seen03000:7639||ついでにもう一個…。|I just need a little help...
+seen03000:7641|Kotarou|「ぎる、役に立ってくれっか」|"You wanna be useful, Gil?"
+seen03000:7643|Gil|「なんだ？」|"Depends..."
+seen03000:7645|Kotarou|「…俺の上着持って囮になってくれ」|"Take my jacket and go be bait."
+seen03000:7647|Gil|「めっちゃ危険！？」|"That's ridiculous!"
+seen03000:7649|Kotarou|「この煙だ、それで十分ごまかせる…不意打ちなら出来るだけ成功率上げないと」|"It can't see you through the dust... This might be our only chance to mount an ambush."
+seen03000:7651|Gil|「お前、マジでやる気かよ…」|"You really think you can beat it..."
+seen03000:7653|Kotarou|「やれるだけは…」|"No, but I'm sure as hell gonna try..."
+seen03000:7654||もたもたしてたら煙が晴れちまう。|The longer we waver, the thinner the dust cloud will get.
+seen03000:7655||ぱぱっと上着を脱いで、ぎるに持たせる。|I take my jacket off and hand it to Gil.
+seen03000:7657|Kotarou|「広げてひらひらさせといてくれ」|"Spread it out and move as much as you can."
+seen03000:7659|Gil|「攻撃食らうだろ！」|"I'm going to get hit!"
+seen03000:7661|Kotarou|「ダンプに踏み潰されて死なない体だ、お前は大丈夫」|"You managed to survive getting run over by a dump truck. You'll survive this one."
+seen03000:7663|Gil|「痛いんですけど…」|"Still hurts, you know..."
+seen03000:7664||ぎると対角線に移動する。|Gil flies away at a diagonal.
+seen03000:7666|Tenma|「…どこへ行った、野良猫…」|"Where are you, stray..."
+seen03000:7668|Tenma|「そこか！」|"There!"
+seen03000:7670|Gil|「うわああぁーーっ！！！」|"Waaaah!"
+seen03000:7672|Kotarou|「成功…！」|"Gotcha...!"
+seen03000:7673||地面を蹴り、魔物に飛び掛る！|I kick the ground beneath me and leap towards the familiar!
+seen03000:7675|Kotarou|「うらぁっ！！！」|"Raaaagh!"
+seen03000:7677|Kotarou|「………！！」|"...!"
+seen03000:7678||弾かれた…！|My attack bounces off...!
+seen03000:7680|Tenma|「何かと思えば…」|"I was wondering where you were..."
+seen03000:7682|Tenma|「クリボイログの甲殻は戦車砲の一撃を容易く弾くほどに堅靱だ。その気になれば核の一撃にすら耐えて見せよう」|"Krivoy Rog's carapace is powerful enough to withstand a tank shell. It can even survive a nuclear blast if it feels like it."
+seen03000:7684|Kotarou|「くそっ！！！」|"Dammit!"
+seen03000:7685||堅過ぎる！！|This thing's like a wall!
+seen03000:7686||オーロラを槍に変え、もう一度…！！|I morph the Aurora into a spear and go for another attack...!
+seen03000:7688|Kotarou|「………！！！」|"...!"
+seen03000:7689||全力を籠め、突き立てる。|I jam the spear into it with all my strength.
+seen03000:7690||ダメだ…。|But it's no use...
+seen03000:7691||ちょっと穂先が刺さって傷がついた程度…。|There's only a little scratch where the spear tip landed...
+seen03000:7692||そうだ、どこか弱点みたいな隙間は…。|Maybe it has a weakness somewhere...!
+seen03000:7694|Kotarou|（ない…）|(No...)
+seen03000:7695||胴体部は隙間なく、皮膚…装甲で覆われていた。|Its entire body is covered in seamless plating.
+seen03000:7697|Tenma|「フフフ…無駄なことを」|"Heheh... It's useless."
+seen03000:7699|Kotarou|「この、このっ！！！」|"Come on...!"
+seen03000:7700||頭上に跨ったまま、さらにハンマーに変え、幾度も叩きつける。|I get on top of its head, switch to a hammer, and start bashing.
+seen03000:7702|Tenma|「ハハハハ！　いかんいかん！　それほどいたぶられては傷だらけになってしまうな！！」|"Hahaha! Oh nooo! You're scratching it up!"
+seen03000:7704|Tenma|「反撃せねばなるまい、クリボイログッ！！」|"Now you must retaliate, Krivoy Rog!"
+seen03000:7706|Kotarou|「うわっ…」|"Urgh..."
+seen03000:7707||辛うじて身を屈め、回避する。|I barely manage to crouch down in time.
+seen03000:7708||…俺は人間に張り付く虫みたいなものだった。|...I feel like a bug sticking to a person.
+seen03000:7709||ガキの頃、ペットショップのクワガタに指を挟まれて、ひどい目に遭った事がある。|When I was little, I remember getting pinched by a stag beetle in a pet shop.
+seen03000:7710||小さい鋏で指先に食いつかれたのだ。|It felt like my fingers were cut with a tiny pair of scissors.
+seen03000:7711||結局、ほんの少し傷付いただけだが。|It only left a small mark on me.
+seen03000:7712||あれが何百匹いたら俺は死ぬだろう？|But I might have died if there were hundreds of the little monsters.
+seen03000:7713||でも、今の俺は一匹しかいない。|Alas, I'm all alone.
+seen03000:7715|Kotarou|「ぐっ…」|"Urgh..."
+seen03000:7716||振り落とされる。|I'm shaken off.
+seen03000:7717||…なんとなく理解した。|...I think I get it now.
+seen03000:7718||鉄鉱石ベースの魔物っていうが、どう考えてもこの体、鉄よりも堅い。しかも、そのまま高速で動けるほどしなやかだ。|This familiar is made of iron, and it's definitely tougher than iron. Also, it's supple enough to move at great speeds.
+seen03000:7719||魔物的な不思議パワーがあって、それで強化されてる『鉄の体』なんだろう。|Familiars have strange powers to begin with, so this thing must have an iron body.
+seen03000:7720||だとしたら、その辺にある木が容易く切れる、なんて程度のレベルじゃ全く話にならない。|Which means I need something sharper that can fell more than just trees.
+seen03000:7722|Kotarou|（…やったことないけど…）|(I've never actually tried this...)
+seen03000:7724|Kotarou|（オーロラの強化、出来ないか…！？）|(But what if I can enhance the Aurora...?)
+seen03000:7726|Tenma|「…どうした、もう諦めたか？」|"What's wrong...? Have you given up?"
+seen03000:7727||挑発だ。今度は行ったら殺される。|He's egging me on. I'm dead if I come at him now.
+seen03000:7728||実際力の差は凄まじく開いているが、あいつが俺を見くびってくれてる今しか、反撃の余地はない。|There's such a vast difference in power that he can look down on me without worrying about the possibility of a counterattack.
+seen03000:7730|Kotarou|（やってみるか、強化…）|(Only one way to find out...)
+seen03000:7731||…集中。|Focus...
+seen03000:7734|Kotarou|（うっ…）|(Urgh...)
+seen03000:7735||ダメだ。|No good.
+seen03000:7736||いつぞやの頭の良さ強化と同様。イメージが構築されない。|It feels the same as when I tried to enhance my smarts in the past. I can't get a clear image of it.
+seen03000:7738|Tenma|「どうした、とうとう覚悟を決めたか」|"Well? You look more determined than before."
+seen03000:7740|Kotarou|「………」|"......"
+seen03000:7741||威力が足りない。|I don't have enough strength.
+seen03000:7742||勝てない。逃げられない。助けも来ない。|I can't win. I can't run. No help is coming.
+seen03000:7743||あいつの言ったとおりかもしれない。|This bastard might be right.
+seen03000:7745|Kotarou|（…絶望）|(...Despair.)
+seen03000:7746||望みは絶たれたか？|Is there no hope left for me?
+seen03000:7747||いや…。|No...
+seen03000:7749|Kotarou|（まだまだ強化がある…）|(I can still enhance myself...)
+seen03000:7750||オーロラで傷は付けられたんだ。それ以上の加速と力を込められれば、もっとダメージを与えることは出来るはず。|The Aurora managed to hurt it. If I go faster and harder, I should be able to do more damage.
+seen03000:7751||でも、そのためには相当の強化が必要だ。|But I'm going to have to enhance myself even more.
+seen03000:7753|Kotarou|（………）|(......)
+seen03000:7754||戦車砲以上の威力…？|I have to be stronger than a tank shell...?
+seen03000:7755||そんなの、相当どころじゃ…。|But if I do that...
+seen03000:7756||考える頭に、声が響く。|A voice echoes in my head while I'm thinking about it.
+seen03000:7758|Voice|『やめておけ』|"Don't."
+seen03000:7760|Kotarou|（………）|(......)
+seen03000:7762|Voice|『お前はその結果を知っている』|"You know what'll happen if you do that."
+seen03000:7764|Voice|『だから、これまで抑えてきたんだろ』|"Why else have you been holding back?"
+seen03000:7766|Voice|『ヒトじゃなくなる』|"You'll cease to be human."
+seen03000:7768|Kotarou|（わかってるけど…）|(I know that, but...)
+seen03000:7769||無謀だが強化する|Take the risk and enhance
+seen03000:7770||危険すぎる|It's too dangerous
+seen03000:7771||それでも、これしか…。|But this is the only way...
+seen03000:7773|Kotarou|「………」|"......"
+seen03000:7775|Tenma|「…なんだ？」|"...What?"
+seen03000:7777|Kotarou|「遊んでくれたじゃねえか…」|"That was fun..."
+seen03000:7779|Kotarou|「てめえ、地獄で後悔しろ」|"But now you're going straight to hell."
+seen03000:7781|Tenma|「何をするつもりだ、あのガキが…」|"What are you planning, you little punk..."
+seen03000:7783|Tenma|「クリボイログ！！　叩き潰せ！！」|"Krivoy Rog, crush him!"
+seen03000:7784||…触手が振り下ろされる。|...A tentacle comes down on me.
+seen03000:7786|Kotarou|「………」|"......"
+seen03000:7787||それを、右手一本で受け止める。|And I block it with my right hand.
+seen03000:7789|Kotarou|「………らぁっ！！！！」|"Raah...!"
+seen03000:7790||触手めがけ、オーロラをまとった拳で殴りつける。|I wrap my fist with the Aurora and punch the tentacle.
+seen03000:7792|Tenma|「バ……」|"No..."
+seen03000:7794|Tenma|「バカな…！！」|"It can't be...!"
+seen03000:7795||装甲がひしゃげた。|The armored shell shatters.
+seen03000:7796||が、それだけだ。|But that's not enough.
+seen03000:7798|Kotarou|（もっと…）|(More...)
+seen03000:7799||もう、歯止めが利かない。|I can't stop myself.
+seen03000:7800||驚くほど粗暴な自分が顔を出す。|I can feel myself becoming more and more violent.
+seen03000:7801||それは、もう…獣のような。|I feel... like an animal.
+seen03000:7803|Kotarou|「……！！」|"...!"
+seen03000:7805|Voice|『だから言ったろう』|"What did I say?"
+seen03000:7807|Voice|『…あばよ、天王寺瑚太朗』|"...Goodbye, Tennouji Kotarou."
+seen03000:7808||終わった。|It's over.
+seen03000:7809||…俺は俺の手で書き換えられて…。|I've rewritten my entire self...
+seen03000:7810||咲夜も言ってたじゃないか。|Sakuya warned me about it, too.
+seen03000:7811||強化し過ぎは、やばいって。|That enhancing myself too much would be risky.
+seen03000:7813|Kotarou|（アホか、俺は…）|(I'm such an idiot...)
+seen03000:7814||それが最後の思考だった。|That's my last thought.
+seen03000:7815||俺はもういない。|I have ceased to exist.
+seen03000:7816||その後、獣となった俺はどう生きていっただろう？|I wonder how I'll live as an animal.
+seen03000:7817||おそらく、それは凄惨なものだっただろう。|I'm sure I'll be quite a fearsome beast.
+seen03000:7818||何一つ守ることもできず…。|I sink further into darkness...
+seen03000:7819||俺の意識は闇に沈んでいくだけだった。|Unable to protect anything.
+seen03000:7820||≪ＧＡＭＥ ＯＶＥＲ≫ 選択肢の直前に戻ります…|<GAME OVER> Go back to the last option
+seen03000:7822||そう言われ続けてるじゃんか…。|Everyone keeps telling me that...
+seen03000:7823||俺自身がやばいって言ってるんだ。|And now I'm telling myself that it's dangerous, too.
+seen03000:7824||強化で倒したとして、俺が俺でいられなくなったら、何の意味もない。|I'd lose myself if I beat this thing while enhanced, and what would the point of that be?
+seen03000:7826|Tenma|「足掻くのは終わりか？　本当に覚悟を決めたか」|"Are you at the end of your rope, or have you come to a decision?"
+seen03000:7828|Kotarou|（何か…考えろ、思いつけ…！）|(Think... I have to think...!)
+seen03000:7830|Kotarou|（弱点はないのか…！？　弱そうなとこ、どっかあるだろ…！！）|(Does this thing not have any weaknesses...?! There has to be somewhere I can attack...!)
+seen03000:7831||関節部は…！？|What about its joints...?!
+seen03000:7832||見る限り、特に硬そうな甲殻で覆われている。介者剣法的戦術は使えそうにない。|Its hard shell covers everywhere I can see. I don't think it has weak spots like a suit of armor.
+seen03000:7834|Tenma|「一つ聞かせろ。何故貴様、私本体を狙わない」|"Tell me one thing. Why haven't you attacked me?"
+seen03000:7836|Kotarou|「………」|"......"
+seen03000:7837||その発想がなかったわけじゃない。|The thought has crossed my mind.
+seen03000:7838||けど…。|But...
+seen03000:7840|Kotarou|「お前…人だろ…」|"Because... you're human..."
+seen03000:7842|Kotarou|「俺は殺したくない」|"I don't want to kill you."
+seen03000:7844|Tenma|「…ふざけているのか？」|"...Is that a joke?"
+seen03000:7846|Kotarou|「ふざけちゃいねえ…」|"I wish it was..."
+seen03000:7848|Kotarou|「俺は俺の目的のために、人殺しになんてなっちゃいけねえんだよ…」|"But I've got my own goals which don't include me becoming a murderer."
+seen03000:7850|Tenma|「それが貴様の死の要因だ」|"Your ideals will get you killed."
+seen03000:7852|Tenma|「いいだろう。蹂躙しろ、クリボイログ」|"But if that's what you want, I suppose. Crush him, Krivoy Rog."
+seen03000:7853||声と同時、魔物の頭頂部が大きく膨らむ。|The familiar's head starts swelling.
+seen03000:7854||さっきの窓のときと同じだ。|Just like when I saw it through the window.
+seen03000:7856|Kotarou|（腹…！！）|(The belly...!)
+seen03000:7857||あの魔物、どうやら何かを噴出して飛び上がっているらしい。|It seems to be spewing something to propel itself.
+seen03000:7858||…その部分に攻撃を加えられたら…！！|If I attack that...!
+seen03000:7860|Kotarou|「………」|"......"
+seen03000:7861||あの重量だ。加速をつけて落下してくる衝撃力は、俺の腕から発生するものなんかとは比べ物にならないはず。|Its weight. That thing can slam the ground harder than any attack I can produce.
+seen03000:7863|Kotarou|（串刺しにしてやる…）|(Squid on a stick, anyone...?)
+seen03000:7864||そのためには、出来る限り鋭く、堅く。|I just need to make the Aurora as hard and as sharp as possible.
+seen03000:7865||槍を…。|A spear...
+seen03000:7866||いや、鋭いだけじゃ地面に埋まってしまって終わりだ。|No, if I let it crash down on me, it'll all be over.
+seen03000:7867||地面に引っかかるよう、十字架状に形成する。|I need something I can fix to the ground. Like a cross.
+seen03000:7869|Kotarou|「…ぐ…」|"Urgh..."
+seen03000:7870||目が眩み、意識を失いかける。|My eyes are hazy, and I'm losing consciousness.
+seen03000:7871||もう何回目だ、オーロラの放出…。|How many times have I used Aurora today...?
+seen03000:7872||そろそろ限界が近いようだった。|I think I'm nearing my limit.
+seen03000:7873||…でも、限界ギリギリまで振り絞って形成しないと…！！|But I'm just gonna have to push it further...!
+seen03000:7875|Tenma|「何だ？　まだ足掻くか」|"What? Are you still trying to fight?"
+seen03000:7877|Kotarou|「うおおおぉぉぉおぉぉーーッ！！！」|"Uoooooh!"
+seen03000:7878||^|There!
+seen03000:7879||出来た！！ / 背丈より一回り大きい程度の槍だ。|The spear is now twice my height.
+seen03000:7880||魔物は既に落下、目前まで接近してきている。|The familiar is already falling towards me fast.
+seen03000:7881||どの道、ギリギリまで粘ってから設置、脱出しないと避けられる。ちょうどいい。|It can't make any sudden changes to its trajectory now. Perfect.
+seen03000:7882||十字架槍を地面に突き立て、一気にその場を離れる！！|I stick the cross spear in the ground and flee!
+seen03000:7883||槍と魔物が接触した瞬間、金属音と破裂音が混じった轟音が響く。|The spear makes contact with the familiar with a metallic ripping sound.
+seen03000:7885|Kotarou|「………！！！」|"...!"
+seen03000:7886||魔物は槍の上に引っかかった状態だった。|The sharp point catches the familiar...
+seen03000:7887||…刺さらない。|...but it doesn't go through it.
+seen03000:7889|Tenma|「小癪な真似を」|"Quite the attempt."
+seen03000:7891|Tenma|「小賢しい…実に小賢しい所業である」|"I must admit... it's quite ingenious, if you think about it."
+seen03000:7893|Tenma|「そうか…腹が弱いとでも思ったか？　甲虫の類も同様だからな」|"So... You thought its belly was its weakness because it looks like a beetle?"
+seen03000:7895|Kotarou|「………」|"......"
+seen03000:7896||十字架の槍はだんだんと輝きを失っていき。|The cross spear slowly loses its glow.
+seen03000:7897||真っ二つに割れ、血に戻った。|It splits in half and turns back into blood.
+seen03000:7898||まじかよ…。|Oh, come on...
+seen03000:7899||万策、尽きた。|I'm out of options.

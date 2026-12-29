@@ -1,0 +1,300 @@
+seen08000:3112||下がらない|Don't back down
+seen08000:3113||横に逃げる|Run to the side
+seen08000:3114||…正解だ。|...The right move.
+seen08000:3115||ナイフ戦では、ある程度の傷は覚悟する。|In a knife fight, you have to be prepared for some injuries.
+seen08000:3116||エレガントではないが、仕方がない判断だ。|It's not the most elegant move, but there's no choice.
+seen08000:3117||たちまち左手に赤い線がいくつか走る。|Several red lines suddenly appear along my left hand.
+seen08000:3118||…みっともないが、雑兵は雑兵なりの勝ち方を目指すしかない。|Us pawns have to try and win like the pawns we are, no matter how ugly as things can get.
+seen08000:3119||言うまでもないが、そもそも真正面からナイフで斬り合う、という事態を避けるのがベストだ。|It goes without saying, but it's best to avoid a head-on knife fight in the first place.
+seen08000:3120||だからこれは、ゲームに過ぎない。|That's why this is nothing more than a game.
+seen08000:3121||相手の攻撃を凌ぎ、俺が攻めるタイミングがやってきた。|After weathering my opponent's attacks, my time to strike has come.
+seen08000:3122||俺は意識を集中する。|I focus my consciousness.
+seen08000:3123||左から攻める|Attack from the left
+seen08000:3124||右から攻める|Attack from the right
+seen08000:3125||ナイフを投げつける|Throw my knife
+seen08000:3126||意表を突く|Take her by surprise
+seen08000:3128||…右だ。 / 直感なんていうあやふやなものじゃない。|This isn't just my gut feeling.
+seen08000:3129||強烈なまでの閃きは、ほとんど予知能力のように感じられる。|These intense flashes feel more like some kind of foresight.
+seen08000:3130||本能が正解を告げている。そう感じた。|My instincts are telling me the right option. That's what it feels like.
+seen08000:3131||迷うことなく動いた。|I move without hesitation.
+seen08000:3133|Nagai|「…っ！」|"...!"
+seen08000:3134||完全に相手の予想を外した。|She completely misread my move...
+seen08000:3135||…行ける。|I can do this.
+seen08000:3136||裏をかくだけじゃなく、勢いも大事だ。|It's not just about outwitting your opponent. Momentum is also important.
+seen08000:3137||一気に攻め立てた。|I immediately go on the offensive.
+seen08000:3138||長居がもつれる足でかろうじてステップを刻む。|Though her legs fumble about, Nagai barely manages to step back.
+seen08000:3139||大股で距離を詰める。|I quickly close the distance with a long stride.
+seen08000:3140||互いの軸足が交錯。|I switch my pivot leg over.
+seen08000:3141||長居の左側面に、大きな隙があった。|Her left side is wide open.
+seen08000:3142||切っ先を平に寝かせ、真横に突き立てた。|Laying the tip of my blade flat, I thrust it straight across.
+seen08000:3144|Nagai|「…！？」|"...?!"
+seen08000:3145||長居の手が閃く。|Nagai's hand flashes.
+seen08000:3146||…ナイフを持たない、反対の手が。|But it's not her knife hand; it's the other.
+seen08000:3147||俺のナイフが、まっぷたつに千切れた。|My knife gets sliced in two.
+seen08000:3148||長居のナイフが、俺の胸元に斜めの朱線を走らせる。|Nagai's knife draws a diagonal red line clean across my chest.
+seen08000:3149||もつれあって倒れた。|We fall together into a heap.
+seen08000:3151|Kotarou|「はぁ、はぁ、はぁ」|"Hahh, haaghh..."
+seen08000:3153|Nagai|「…今の…やばかった」|"That was... intense..."
+seen08000:3154||…勝てるはずだった。|I should have won.
+seen08000:3155||はじめての勝利をもぎ取れるはずだった。|I should have been able to clinch my first victory.
+seen08000:3156||なのに…負けた。|But I lost.
+seen08000:3157||最後の瞬間、わけのわからないことが起きたせいだ。|The very last second, something crazy happened.
+seen08000:3158||俺のナイフが切り飛ばされた。|My knife got sliced in two and flew in the air.
+seen08000:3159||お互いダミーナイフだ。本物は使ってない。|Both of us are just using dummy knives, not the real thing.
+seen08000:3160||なぜ俺のナイフだけが切断された？|So why did my knife get sliced?
+seen08000:3161||切断面はかなり鋭利なものだ。|The cutting edge would have had to be pretty dang sharp for that to happen.
+seen08000:3163|Kotarou|「…長居、なんか刃物とか隠し持ってる？」|"Nagai... Do you have a knife as a concealed carry?"
+seen08000:3165|Nagai|「………」|"......"
+seen08000:3166||答えにくそうにしている。|She has trouble answering.
+seen08000:3167||それで悟った。|I can connect the dots from there.
+seen08000:3168||セオリーをかき乱すものは、いつだってイレギュラーだ。|It's always the irregularities that disturb established theories.
+seen08000:3169||この場合の例外、それは超人の固有能力以外にない。|In this case, the irregularity would be a superhuman's unique skill.
+seen08000:3170||大きくわけて、狩猟系・伐採系・汚染系の三系統。|Superhumans can generally be classified into three types: hunters, cutters, and polluters.
+seen08000:3171||狩猟系なら狩りの技術、伐採系なら切断の技術…という風に得意分野に違いが出る。|Their differences manifest in their specialties. Hunter types have abilities geared for hunting, cutters for slicing things, and so on.
+seen08000:3173|Kotarou|「伐採系、なんだ」|"So you're a cutter."
+seen08000:3175|Nagai|「………うん」|"...Yeah."
+seen08000:3176||誤魔化しきれないと思ったのか、素直に認めた。|Nagai comes clean and admits it. I guess she figured she couldn't keep it hidden anymore.
+seen08000:3177||伐採系能力者。|A cutter-type superhuman.
+seen08000:3178||切る。|Cutting.
+seen08000:3179||ただそれだけの動作に、極限の効率と技量を投じ、不可能事をなす連中だ。|But with that action alone, such people devote themselves to pushing the absolute extremes of ability and efficiency to make the impossible possible.
+seen08000:3180||伐採系超人のナイフは、鉄板でも容易に切り裂く。|A cutter-type superhuman can cut through a steel plate with a knife alone.
+seen08000:3181||そして伐採という単語が使われているように、|And of course, cutting doesn't just apply to that.
+seen08000:3182||有機属性の敵と相対した時にこそ、その真価は発揮される。|Faced with organic enemies, their true value shines through.
+seen08000:3183||木を切り倒し、仕留めた獲物を裂いてきた人類。|Humanity has chopped down trees and butchered prey that they've killed.
+seen08000:3184||その蓄積技術の頂点に発現する、極限効率技能だ。|It is a skill of extreme efficiency, manifested from the peak of the accumulation of all of that knowledge.
+seen08000:3185||伐採系はもっとも接近戦に強い系統と言われていた。|Cutter types are said to be the most adept at close-quarters combat.
+seen08000:3186||身を起こす。|I pull myself up.
+seen08000:3187||長居は寝そべったままだった。|Nagai remains lying on the ground.
+seen08000:3189|Nagai|「…ばれちゃった」|"Busted..."
+seen08000:3191|Kotarou|「そういやおまえ、射撃は下手だったな」|"Now that I think about it, you were pretty bad at ranged attacks."
+seen08000:3192||射撃が下手な者が、狩猟系であるはずがない。|Anyone bad at marksmanship can't possibly be a hunter.
+seen08000:3193||弓にしろ槍にしろ、狩りの基本は遠方から当てることにあるからだ。|The foundation of hunting is to be able to hit targets from a distance, whether it be with a bow or a spear.
+seen08000:3194||体力回復の遅さから汚染系でもない。|And considering how long it takes for her to recover, she's not a polluter type, either.
+seen08000:3195||汚染系はしばしば、体内の循環器系をコントロールする副次的力をも持つ。|Polluter types often have a secondary ability that allows them to control their circulatory system.
+seen08000:3197|Kotarou|「まさかゴムナイフでこっちのナイフを切ったわけじゃないだろ？」|"There's no way you cut my rubber knife with yours, right?"
+seen08000:3198||実際の刃物を持ち出すのは反則とされている。|Bringing a real knife to the fight would be foul play.
+seen08000:3200|Nagai|「…反則じゃないよ」|"I didn't cheat."
+seen08000:3202|Nagai|「切ったの、コレだから」|"This is what I used to cut."
+seen08000:3203||彼女は指を広げた。|She fans her fingers out.
+seen08000:3204||爪は短く切られている。|Her nails are cut short.
+seen08000:3205||いや…ほんのわずか伸ばされていて、しかも研がれている。|Wait... She's grown them just a little, and she even sharpened them.
+seen08000:3207|Kotarou|「これで…？」|"With these...?"
+seen08000:3208||長居はうなずいた。|Nagai nods.
+seen08000:3209||多少とがらせたところで、爪先で分厚いゴムを断つなんて…|Just because your nails are a little sharp doesn't mean that they can cut through a thick, hard rubber knife.
+seen08000:3210||でもそれができるのが超人であり、伐採系だ。|But if anyone can do it, it's a superhuman... and a cutter type at that.
+seen08000:3212|Kotarou|「なるほどね」|"So that's how it is."
+seen08000:3214|Nagai|「ねえ…このこと人に…」|"Hey... Could you keep this..."
+seen08000:3216|Kotarou|「言わないよ」|"It's a secret."
+seen08000:3218|Kotarou|「言うヤツもいない」|"Not like I have anyone to tell it to, anyway."
+seen08000:3220|Nagai|「…ありがとう」|"...Thanks."
+seen08000:3222|Kotarou|「それに負けたのは俺だしな」|"Besides, I'm the one who lost here."
+seen08000:3223||…完全に油断負けだ。|I lost entirely due to carelessness.
+seen08000:3224||もう少し、集中力を維持していられたら違った結果になった。|If I'd been able to maintain my concentration just a little longer, the outcome would have been different.
+seen08000:3225||多様な選択肢を常に心に浮かべ、どれほど面倒でも考え続けることを保っていたなら…|If only I'd constantly kept a variety of options in mind, and continually thought about them no matter how tedious...
+seen08000:3227|Nagai|「…天王寺に負けたら、あたし最下位になる」|"If I lost to you, then I would have been bottom ranked."
+seen08000:3229|Kotarou|「…今回は勝ったじゃん」|"But you won."
+seen08000:3231|Nagai|「ねえ。部活、何やってた？」|"Hey. What was your club in school?"
+seen08000:3232||そんな話をするのもはじめてだ。|It's the first time she's ever asked me that.
+seen08000:3234|Kotarou|「…いや、俺は子どもの時からアレだったんで、部活とかは何も」|"I, uhh... I was like this ever since I was a little kid, so I was never part of any clubs."
+seen08000:3236|Nagai|「その噂、マジなんだ」|"So the rumors WERE true."
+seen08000:3238|Nagai|「見栄で嘘ついてんのかと思ってた」|"I thought you were just lying to sound cool."
+seen08000:3239||長居は目をそむけがちに、ぼそぼそと話した。|Nagai tends to look away and mumble rather than talk.
+seen08000:3240||ハキハキと話す西九条とはまるで正反対。|She's the complete opposite of Nishikujou, who talks clearly and assertively.
+seen08000:3241||超人にしては内向的だ。|On the introverted side, for a superhuman.
+seen08000:3243|Kotarou|「人と話す時、嘘つく余裕なんてない」|"I'm not clever enough to come up with a lie while talking with someone."
+seen08000:3245|Nagai|「…そっちも苦労してそうだね」|"I suppose you have your own share of troubles."
+seen08000:3247|Nagai|「あたしはバレーやってた。小６くらいからジャンプ力が出てきて」|"I was in the volleyball club. It was around sixth grade when my jumping abilities manifested."
+seen08000:3249|Nagai|「すぐに垂直跳びの学校記録を塗り替えた。才能がある。バレー向きだって言われた」|"I immediately broke the school record for the vertical jump. They told me that I had talent, that I would do great in volleyball."
+seen08000:3251|Nagai|「けど中学にあがって部活はじめて、レギュラーになった途端、あいつらが来てさ」|"I went to junior high. I joined the Volleyball Club there and became a regular player. Then they came."
+seen08000:3253|Nagai|「…条件のむかわりに、中学だけはそこ卒業させてもらったけど」|"In exchange for agreeing to their conditions, they let me stay in junior high school until graduation, at least."
+seen08000:3255|Kotarou|「条件ってバレー続けることか？」|"Conditions? Does that mean you got to keep playing volleyball?"
+seen08000:3257|Nagai|「いや、できなかった。マネジに転向した」|"No, I couldn't. I had to switch to being an assistant."
+seen08000:3259|Kotarou|「マネジ、楽しかったか？」|"Was it fun, at least?"
+seen08000:3261|Nagai|「…楽しいわけないじゃん」|"How could it be?"
+seen08000:3263|Kotarou|「………」|"......"
+seen08000:3265|Nagai|「そんな気持ちのまま、ここに連れてこられたんだよ」|"I got dragged here, having to live with those feelings the entire time."
+seen08000:3266||この世界にも、挫折がある。|This world has failures and setbacks, too.
+seen08000:3267||外では生きられない俺たちにとって、挫折は何を意味するんだろう。|But what does failure mean to those of us who can't live in the wide-open world?
+seen08000:3268||俺はそのことを、あまり考えたくなかった。|I never gave that much thought.
+seen08000:3270|Nishikujou|「…だめ。動きが丸わかり」|"No good. Your moves are too obvious."
+seen08000:3272|Imamiya|「だからよ、パワーもスピードもねーんだからさ、ちっとは考えろって」|"Like I said, you don't have the power or the speed, so use your damn head."
+seen08000:3274|Nagai|「正直、どう言っていいかよくわかんない…」|"Honestly, I'm not sure what to say..."
+seen08000:3275||ここまで負けがこむと、さすがに悩む。|Even I'd get worried after losing THIS much.
+seen08000:3276||どんな超人だって、パワーやスピードだけじゃない。|Any superhuman has more than just power and speed.
+seen08000:3277||センスも並はずれているものだ。|Their senses should be much greater than average.
+seen08000:3278||とっさの判断や、動き、危険察知能力が高い。|They should excel at making split-second decisions, maneuvering, and having a strong sixth sense for danger.
+seen08000:3279||人間として、動作と反応の精度が高いのだ。|As humans, their movements and reactions should be exceptional.
+seen08000:3280||つけいる隙が見つからない。|I can't find any openings.
+seen08000:3281||やれるとしたら…|If I have to attack...
+seen08000:3283|Kotarou|（アレ…やるか？）|(Should I... do that?)
+seen08000:3284||望んだ力を得る力。|The ability to gain the power I want.
+seen08000:3285||俺の能力…|My ability...
+seen08000:3286||いつだかの座学を思い返す。|I recall the lectures we had before.
+seen08000:3288|Shimizu|『超人の多くは、固有の特技を持つ』|"Superhumans, for the most part, have some kind of unique skill."
+seen08000:3290|Shimizu|『目から光線を出したり投げたトランプを爆発物に変えるような能力ではないぞ？』|"But it's not stuff like having lasers come from your eyes, or making thrown playing cards explode, got it?"
+seen08000:3292|Shimizu|『そこ、中年予備軍の再訓練組笑うな。こういう言い方しかないんだ』|"Hey, you middle-aged reservists in for retraining. Quit laughing. That's the only way I can put it."
+seen08000:3294|Shimizu|『先天的な特化技能のことだ』|"These are innate, specialized skills."
+seen08000:3296|Shimizu|『狩猟系と呼ばれるグループの超人は、狩りがうまい』|"Those who belong to the hunter-type group are good at hunting."
+seen08000:3298|Shimizu|『いいか？　極端に上手いんだ。これは恐ろしいことだぞ。想像してみろ』|"Got that? They're REALLY good. It's scary how good they are."
+seen08000:3300|Shimizu|『うまい絵を描く者は、絵心のない人間から見れば魔法使いに等しいだろう？』|"To people who have no artistic ability, a really good artist looks like a magician, right?"
+seen08000:3302|Shimizu|『極端かつ病的に特化した技能…それは魔法のような固有技能と見なせる』|"Extremely powerful and deadly abilities; those unique skills can seem magical."
+seen08000:3304|Shimizu|『弓のうまい者なら百発百中は当たり前。射る矢に意図的に空気抵抗をかけるなどして、意のままに曲射を行う者もいる』|"A great archer expects to hit their target every single time. There are some who can intentionally shoot those arrows while taking air resistance into account; others can calculate the exact trajectories when fired into the air."
+seen08000:3306|Shimizu|『ほとんどの場合、ひとりひとつの固有技能に目覚める』|"For the most part, everyone awakens to one unique skill."
+seen08000:3308|Shimizu|『まれに二つ以上の能力を発現させるマルチホルダーもいるが…まあ例外だな』|"In very rare cases, two or more skills manifest at once. We call those multi-holders, but those are the exception."
+seen08000:3310|Shimizu|『もしこの中で自らの固有能力をすでに見出した者がいるなら、可能な限り報告するように』|"If you've already discovered a unique skill of your own, then report it to me as soon as possible."
+seen08000:3312|Kotarou|（体液を操るのが固有能力として…じゃあ、この超能力の方はなんなんだ？）|(If controlling my body fluids is my unique skill, then what is this other skill?)
+seen08000:3313||レアなダブルホルダーだったりするのか。|Maybe I'm one of those rare double-skill holders?
+seen08000:3314||わからない…|I dunno...
+seen08000:3315||基礎体力を訓練なしで向上させられる。|I could improve my standings in basic physical fitness without training.
+seen08000:3316||こんな能力があるものなのか？|Could that be considered an ability?
+seen08000:3318|Imamiya|「…能力を教えろ？　バカじゃねーのおめー？」|"Tell him our abilities? That's stupid."
+seen08000:3320|Imamiya|「清水教官も言ってたろ、可能な限り報告しろって」|"Instructor Shimizu said to tell him as much as we can."
+seen08000:3322|Imamiya|「あれは報告したくなかったらしないでいいって意味なんだよタコ」|"But that also means if we don't want to report it to him, then we don't have to. Dumbass."
+seen08000:3324|Imamiya|「おめー、ちょっと甘いんじゃねーの？」|"You're not taking this seriously, are you?"
+seen08000:3326|Imamiya|「てめーがレアな汚染系だからって、狩猟系の俺を舐めてんじゃねーよ！」|"Just 'cause you're a rare polluter type, you think a hunter type like me is below you?!"
+seen08000:3327||…辛辣なわりに口が軽い今宮のことは、別にそれほど嫌ってはいない。|I don't particularly dislike Imamiya, even though he swears like a sailor and never shuts up.
+seen08000:3328||基礎能力を念じることで向上させる能力。|The ability to improve my physical capabilities, just by wishing for it.
+seen08000:3329||上書き能力…とでも言うのか。|I guess you could consider it an ability to rewrite?
+seen08000:3330||上書き能力には、おかしなところがある。|But there's one strange part about my rewriting.
+seen08000:3331||念じた分だけ強くなる。|I can become as strong as I wish.
+seen08000:3332||便利すぎる。|It's far too convenient.
+seen08000:3333||事実、俺は今まで、体育や運動で苦労したことがない。|In all honesty, I've never had any trouble with PE or sports.
+seen08000:3334||その代償を、何も支払っていない。|And I have yet to pay the price for any of that.
+seen08000:3335||こんなズルがあるものだろうか？|Can a cheat like this really exist?
+seen08000:3336||上書きを重ねれば、今宮や西九条に追いつくこともできるかも知れない。|If I keep on rewriting myself, then I could probably catch up to Imamiya and Nishikujou.
+seen08000:3337||けど…そのコストはどこから来ている？|But... what exactly is the cost of that ability?
+seen08000:3338||念じて強くなる。|As long as I wish for it, I can become stronger.
+seen08000:3339||その分のエネルギーは、どこから持ってきている？|What exactly is supplying the energy for that?
+seen08000:3340||思い出してみれば、上書きした前後、いつも貧血に似た感じになる。|Thinking back, I always feel a little anemic before and after rewriting.
+seen08000:3341||体力がごっそり吸い取られる感覚だ。|It's as if my stamina is being sucked away.
+seen08000:3342||俺は何かを喪失している。|I'm losing something.
+seen08000:3343||その失ったものによって、力を高めているんだ。|It's whatever I'm losing that is making me stronger.
+seen08000:3345|Kotarou|（…危険だ）|(It's dangerous.)
+seen08000:3346||おいそれと使えるものじゃない。|It isn't something I can use haphazardly.
+seen08000:3347||行軍の時も、俺は血液の酸素運搬能力を増幅し、持久力を実力以上に高めた。|When we were marching, I amplified the oxygen capacity of my blood, increasing my endurance beyond my own limits.
+seen08000:3348||これは以前上書きした時に、できるようになったことのひとつだ。|This is something I became able to do without having to rewrite myself.
+seen08000:3349||今あるものでも工夫次第でやれるなら、安易に強化すべきではない。|If it's something that I can handle myself, then I shouldn't strengthen it on a whim.
+seen08000:3350||いずれ、使うこともあるだろうが。|There will come a time that I have to use this.
+seen08000:3351||今はまだその時じゃないような気がした。|And right now, it doesn't feel like the time to use it.
+seen08000:3353|Kotarou|（そうさ…自分の力でやるんだ）|(Yeah... I need to do this with my own power.)
+seen08000:3355|Nishikujou|「やあ！」|"Hyah!"
+seen08000:3357|Kotarou|「いてっ！」|"Oww!"
+seen08000:3358||西九条の投げた訓練用ゴムボールが、壁に跳ね返って俺の後頭部に直撃した。|The rubber training ball that Nishikujou threw bounced off the wall and hit the back of my head.
+seen08000:3359||…決意だけじゃ勝てない。|...Determination alone isn't going to get me the win.
+seen08000:3360||早朝訓練。|Early morning training.
+seen08000:3361||誰よりも早く表に出ると、清水教官と一緒に江坂さんがいた。|After getting up before anyone else, I come across Esaka with Instructor Shimizu.
+seen08000:3363|Kotarou|「江坂さん、どうも」|"Good morning, Mr. Esaka."
+seen08000:3365|Esaka|「天王寺か。調子はどうだ」|"Tennouji? How are things?"
+seen08000:3367|Kotarou|「調子は悪いですけど」|"Terrible, to be frank."
+seen08000:3369|Shimizu|「バカ、何言ってる」|"Don't be stupid."
+seen08000:3371|Kotarou|「お久しぶりです」|"Long time no see."
+seen08000:3373|Esaka|「訓練生たちの様子を見に来た」|"I came to see how the trainees are doing."
+seen08000:3375|Kotarou|「…俺、期待裏切ってるかも」|"I... might have betrayed your expectations."
+seen08000:3377|Esaka|「そうなのか？」|"Is that so?"
+seen08000:3379|Kotarou|「俺の成績、もう見ました？」|"Have you seen my records?"
+seen08000:3381|Esaka|「ああ」|"Yeah."
+seen08000:3383|Kotarou|「だったら…見ての通りです」|"Then... I'm sure you've already seen yourself."
+seen08000:3385|Esaka|「現時点での順位など何にもならん。必要なのは成績優秀者ではなく戦力だ」|"Your standing right now matters not. We don't need honor students; we need soldiers."
+seen08000:3387|Kotarou|「…それって？」|"Do you mean...?"
+seen08000:3389|Esaka|「清水、私が連れてきた駒だ。少し指導するぞ」|"Shimizu, he's the piece I brought. I'll handle his instruction for a while."
+seen08000:3391|Shimizu|「どうぞどうぞ」|"Go right ahead."
+seen08000:3393|Kotarou|「え、そんな不公平はマズいんじゃ…」|"Huh? Isn't that kind of unfair...?"
+seen08000:3395|Esaka|「どうしてだ」|"How so?"
+seen08000:3397|Kotarou|「江坂さん、人気あるみたいだから…俺みたいのが独占したら皆が気にします」|"You seem to be popular and all, so... it'd look like I was keeping you to myself."
+seen08000:3398||顔をぶん殴られた。|A fist smashes into my face.
+seen08000:3399||かなり強い打撃。地面に叩きつけられた。|It hits me hard. Hard enough to send me crashing to the floor.
+seen08000:3400||熱い鼻血が流れてきた。|Hot blood trickles down my nose.
+seen08000:3402|Esaka|「卑屈は捨てろ。卑しさが貴様をクズにする」|"Lose the modesty. Humility will make you worthless."
+seen08000:3404|Kotarou|「………す、すいません」|"S... Sorry..."
+seen08000:3405||何が起きたのか理解できなかった。|I can't process what just happened.
+seen08000:3406||今どきは教師でさえ、生徒を殴ることはない。|Even teachers nowadays don't hit their students.
+seen08000:3407||ここは学校じゃない。|Not that this is a school, of course.
+seen08000:3408||もう誰の庇護下でもないんだと実感した。|It's a stark reminder that I'm no longer under anyone's protection.
+seen08000:3410|Esaka|「根本から叩き直す必要があるな。来い」|"It seems like I have to beat the basics back into you."
+seen08000:3411||モノのように引っ張っていかれる。|He drags me away like I'm some object.
+seen08000:3413|Esaka|「…出血が治癒しているな」|"...You've already stopped bleeding.
+seen08000:3415|Kotarou|「は」|"Yes."
+seen08000:3417|Esaka|「その止まり方は不自然だな」|"The way it stopped is unnatural."
+seen08000:3418||出血は無意識に止めてしまう癖がある。|I have a habit of stopping my bleeding without realizing it.
+seen08000:3419||能力を隠す方が有利というなら、直すべきなんだろうが…|If hiding your ability is more beneficial, then I should change that habit.
+seen08000:3421|Kotarou|「えっと…俺の能力です」|"Um... that's my ability."
+seen08000:3423|Esaka|「正直だな」|"How honest."
+seen08000:3425|Kotarou|「別に江坂さんにバレてもいいんで」|"I don't mind if you find out, Mr. Esaka."
+seen08000:3427|Esaka|「バカ正直だな」|"Foolishly honest."
+seen08000:3428||江坂さんは警戒の様子もなく、刃を潰した刀を下げている。|Esaka sheathes his blunt-edged sword without any sign of caution.
+seen08000:3430|Esaka|「こちらからは仕掛けん。貴様から攻めてこい」|"I won't attack you. Come at me, boy."
+seen08000:3432|Kotarou|「その前にちょっといいですか？」|"Before that, could I have a moment?"
+seen08000:3434|Esaka|「どうした」|"What is it?"
+seen08000:3436|Kotarou|「これ、長すぎて振り回しにくいんですけど…」|"This is so long that it's hard to swing around."
+seen08000:3437||与えられた訓練刀は長く、俺には少し扱いにくい。|The training knife I got is long and a little difficult for me to handle.
+seen08000:3439|Esaka|「そうした感じは大事にすることだ」|"Good, it's important to keep that feeling in mind."
+seen08000:3441|Esaka|「好きなものを選べ」|"Choose whatever you please."
+seen08000:3443|Kotarou|「はい」|"Yes, sir."
+seen08000:3444||まともにやっても勝てない。|Even if I fight against him head-on, I'm not winning.
+seen08000:3445||策がいる。|I need a plan.
+seen08000:3447||飛び道具|A projectile
+seen08000:3448||近接武器|A close-range weapon
+seen08000:3449||離れた位置から攻撃できる方がいい。|It would be better if I attack him from a distance.
+seen08000:3450||壁際に並べられた、訓練用の武器ロッカーをあさる。|I rummage through the weapon lockers lined up along the walls of the training room.
+seen08000:3451||訓練用の当たっても痛くない機関銃を期待したが、残念ながらない。|I was hoping for some kind of non-lethal training machine gun or something like that, but there's no sign of anything along those lines.
+seen08000:3452||かわりに訓練用の当たっても安全なロケット砲をさがしたが、やはりなかった。|Since that didn't pan out, I instead search for a non-lethal training rocket launcher. That's not here, either.
+seen08000:3453||訓練用の安全に踏める対人地雷を…|Okay, then a non-lethal training anti-personnel mine...
+seen08000:3455|Esaka|「銃火器はないぞ」|"There are no firearms in there."
+seen08000:3457|Kotarou|「ですよね」|"Of course."
+seen08000:3458||…結局。|Guess that leaves me with...
+seen08000:3460|Kotarou|「…これでいいです」|"...This will be fine."
+seen08000:3462|Esaka|「ナイフか」|"A knife, eh?"
+seen08000:3464|Esaka|「仮に技能が互角でも、リーチの分不利になる」|"Even if our skills were equal, you would be at a disadvantage due to your reach."
+seen08000:3466|Esaka|「適切な武器の選択とは言い難いな」|"That's hardly an appropriate choice for a weapon."
+seen08000:3468|Kotarou|「そうですね、なら」|"That is true. Well then..."
+seen08000:3470|Kotarou|「必殺技も使います」|"I'll use my special move, too."
+seen08000:3472|Esaka|「ふむ」|"Hmm."
+seen08000:3474|Esaka|「こちらには手品は使うなということだな？」|"I take it you don't want me to use my little tricks on you, then?"
+seen08000:3476|Kotarou|「そこまでは言いませんけど…興味ありますし、人の能力」|"I wouldn't go that far... I'm honestly pretty interested in people's abilities."
+seen08000:3478|Esaka|「死ぬが、いいか？」|"You will die, though. Are you fine with that?"
+seen08000:3479||ついでに買ってくるのはフルーツパンでいいか？|He replies nonchalantly.
+seen08000:3480||みたいな口調で訊かれた。|As if he were just asking if he could grab a fruit loaf on the way home.
+seen08000:3482|Kotarou|「…すげぇいやです」|"Abso-freakin-lutely not."
+seen08000:3484|Esaka|「私は伐採系だ。能力は切るか外すかで、手加減というものがない」|"I'm a cutter type. My ability is to cut or sever. There's no holding back."
+seen08000:3485||物騒なことを呟きながら、江坂さんは構えを…とらない。|Despite muttering something awfully dangerous-sounding, Esaka... doesn't get into a fighting stance.
+seen08000:3487|Kotarou|（それくらいの実力差があるということね…）|(I suppose that's the difference in strength between him and I...)
+seen08000:3489|Kotarou|（さて、どう攻めよう）|(All right. How do I strike?)
+seen08000:3490||江坂さんの前に立つ。|I stand before Esaka...
+seen08000:3491||そしてどう攻めるか思案してみた。|...and consider my offensive options.
+seen08000:3492||構えてはいない。とはいえ予想した通り、隙などない。|He's not in a stance. Despite that, he doesn't have any openings... as expected, I guess.
+seen08000:3493||攻撃、という行為自体、まだ俺の身に付いていないのだ。|Attacking―or rather, the physical motion of attacking―
+seen08000:3494|||still isn't ingrained into my body.
+seen08000:3496|Kotarou|（どこか…とっかかりはないのか）|(There's gotta be a hint somewhere.)
+seen08000:3497||目を凝らす。|I look closely.
+seen08000:3498||様々な攻めのイメージが脳裏を掠めていく。|Various mental simulations of attacking flash through my mind.
+seen08000:3499||左から、右から、正面から。|From the left, the right, head on.
+seen08000:3500||さらには姿勢や攻撃方法、手順、フェイント。|On top of that, the stance, style, sequence of attacks, feints...
+seen08000:3501||かけあわせが無限の分岐となり、可能性の域とでも呼べる選択肢の群れとなる。|The combination of all of those things becomes an infinite number of branches; a swarm of choices that can be called the realm of possibility.
+seen08000:3502||どのルートが正解なのか。|Which route is the correct one?
+seen08000:3503||見極めねばならない。|I have to ascertain which.
+seen08000:3505||真正面から|From the front
+seen08000:3506||距離を取って|Gain some distance
+seen08000:3507||飛び込んで|Jump in
+seen08000:3508||ナイフで|Use the knife
+seen08000:3509||ナイフを投げ格闘戦に持ち込み|Toss the knife aside and go hand to hand
+seen08000:3510||土で目つぶしし|Use dirt to blind him
+seen08000:3511||能力を用いて|Use my ability
+seen08000:3512||急所を狙い|Aim for a vital spot
+seen08000:3513||当たればどこでも狙い|Aim for anywhere that can hit
+seen08000:3514||フェイントをおりまぜ|Mix in some feints
+seen08000:3515||連続で攻める|Use a barrage of attacks
+seen08000:3516||一撃に賭ける|Try to land one decisive blow
+seen08000:3517||これで…どの程度食い下がれるか。|All right... Here's hoping this works.
+seen08000:3518||とにかく選択は行われ、俺は動いた。|Abiding by my choices, I make my move.
+seen08000:3520|Kotarou|「…まいりました」|"...You got me."
+seen08000:3521||全然ダメだった。完敗した。|It didn't work at all. It was an absolute failure.
+seen08000:3522||手も足も出なかった。|I couldn't even lift a finger against him.
+seen08000:3524|Kotarou|「もう一回、お願いしますっ」|"Please let me try once more!"
+seen08000:3526|Esaka|「よかろう」|"Very well."
+seen08000:3527||続く十戦、全敗。|Ten more rounds; ten more losses.
+seen08000:3528||結局、江坂さんは刀を使わなかった。|In the end, Esaka didn't even use his blade.
+seen08000:3529||刀を重荷とした状態で、俺の攻撃を片腕で完封した。|While still dealing with the weight of his sword, he completely blocked my attack with a single arm.
+seen08000:3530||圧倒的な技の差。|What an overwhelming gap in our skills.
+seen08000:3531||岩石を藁束で叩いて壊そうとするみたいな虚しさを感じた。|It felt utterly futile, like trying to destroy a boulder with a pile of straw.
+seen08000:3533|Esaka|「ここまでか？」|"Is that all you've got?"
+seen08000:3535|Kotarou|「はい…」|"Yes, sir..."

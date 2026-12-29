@@ -1,0 +1,300 @@
+seen04002:1534|Kotarou|「…」|"......"
+seen04002:1536|Takasago|「世間知らずのガキが、世間知らずのまま人殺しになりやがって！　親ぁ泣いてんぞ」|"A kid who knows nothing 'bout the real world has turned into a killer none the wiser! Your parents must be chokin' on their tears!"
+seen04002:1538|Kotarou|「親のことは言うなぁ！」|"Don't talk about my parents!"
+seen04002:1539||闇の奥から来る、二匹目の甲虫を一刀両断にする。|I split the second beetle that attacks me from the darkness in two.
+seen04002:1540||だが三匹目が首筋を通過する。鋭い痛みが走った。|However, a sharp pain erupts from my neck as a third one whizzes by me.
+seen04002:1541||壁にへばりついた甲虫を、咄嗟の判断から背中で押し潰す。|I crush the insect with my back as soon as it lands on the wall.
+seen04002:1542||そうして動きを押しとどめておいて、右の肘打ちを立て続けに見舞った。|I continue hitting it with my elbow to finish it off.
+seen04002:1543||^|Three times. Four times. Five times...
+seen04002:1544||三度、四度、五度… / それでようやく潰れた。|Its armor finally gives out, and it collapses into an unrecognizable mush.
+seen04002:1545||薄暗い廊下の向こうから、逃走を成功させつつある高砂の哄笑が聞こえた。|I can hear Takasago's laugh from the depths of the dim corridor as he makes his escape.
+seen04002:1547|Takasago|「世界最後の数日間だ。もっと楽しまなくちゃな！」|"These are the last few days of this world! We better enjoy them!"
+seen04002:1548||四匹目と五匹目が同時に来た。|Another two beetles lunge at me simultaneously.
+seen04002:1549||それはオーロラに一任した。|I let Aurora take care of them.
+seen04002:1550||二枚の刃が、それぞれ別個に可動して空中の魔物を斬って捨てた。|The blade splits into two and cleaves the beetles down at the same time.
+seen04002:1551||高砂はすでに、俺の感覚から逃れ去っていた。|But Takasago has already escaped the reach of my senses.
+seen04002:1552||首筋に手をやる。|I touch my neck.
+seen04002:1553||指先がべっとりと血で濡れた。|There's blood on my fingertips.
+seen04002:1555|Kotarou|「…くそ」|"...Dammit!"
+seen04002:1556||オーロラを収納し、部屋に入る。|I retract Aurora back into my arm and enter the room.
+seen04002:1557||しまこは無事だ。|Shimako is okay.
+seen04002:1559|Shimako|「…」|"......"
+seen04002:1560||こちらの事情など気にもせず、観測者のそばで正座をしている。|Unconcerned with me, she's sitting on her knees in front of the Observer.
+seen04002:1562|Kotarou|「こわかったな、あいつ」|"That dude was seriously scary, huh?"
+seen04002:1563||しまこは「ナイナイ」とかぶりを振る。|"No way", says Shimako's demeanor as she shakes her head.
+seen04002:1565|Kotarou|（あいつ…どういうことだ？）|(What happened to him, anyway?)
+seen04002:1566||どういう手を使ったのかあいつは生存して、力を手に入れた。|How did he survive after everything I did to him? And where did he get that much power?
+seen04002:1567||魔物も継続して使役できている。|He could control familiars before.
+seen04002:1568||でも奴自身の、不自然な戦闘力はどういうことだ？|But that doesn't explain his insane boost in raw fighting power.
+seen04002:1569||高砂のやったことは、あからさまに二足のわらじだ。|He demonstrated aspects of both a summoner and a superhuman...
+seen04002:1570||そんなこと、あるはずがないのに。|...which shouldn't normally be possible.
+seen04002:1571||高砂のことはいい…|Well, that bastard doesn't matter....
+seen04002:1572||朱音だ。|I'm more concerned with Akane.
+seen04002:1573||仕事を終えて、まだ時間があったなら。|If I still have time after my job is finished...
+seen04002:1574||その時こそ、朱音を捜してみよう。|I'll spend the rest of my time searching for her.
+seen04002:1575||きっと、時間はそこで尽きるだろうけど。|It's probably already too late.
+seen04002:1576||見つけられても、話をするくらいしかできないだろうけど。|We'd probably only have time to exchange a few words before everything came to an end.
+seen04002:1577||なんと言ってやろうか。|What would I say to her?
+seen04002:1578||文句か。|Complaints?
+seen04002:1579||愛か。|Words of love?
+seen04002:1580||どんな言葉であれ、最後はきっと、肩を寄せ合って星に融けるのだ。|Regardless of any of that, we'd probably both end up melting into the earth together in the end.
+seen04002:1582|Shimako|「…」|"......"
+seen04002:1584|Kotarou|「…うおっ、びっくりしたぁ」|"Whoa! You surprised me."
+seen04002:1585||ホラー映画の幽霊みたいに後ろに立たれた。|Shimako is standing behind my back before I realize it, like a ghost from the movies.
+seen04002:1586||気配がまるでない。|It's like she has no presence at all.
+seen04002:1587||そして言葉のかわりに目で語る。|And instead of words, she talks with her eyes.
+seen04002:1589|Kotarou|「え？　ここはもう平気？　観測者を、改良した？　マジで？」|"Eh? This place is safe? You remade the Observer better than before? Seriously?"
+seen04002:1590||木に手を伸ばしてみる。|I reach out to the tree.
+seen04002:1591||表皮から鋭い枝が突き出た。|A sharp branch shoots out from its bark directly at me.
+seen04002:1593|Kotarou|「危ねぇっ！」|"Whoa!"
+seen04002:1594||串刺しにされるところだった。|I was almost skewered.
+seen04002:1596|Shimako|「…」|"......"
+seen04002:1598|Kotarou|「毒だと！？　最初に言えよ！」|"It's venomous now, too?! Tell me that from the start! Holy crap!"
+seen04002:1600|Kotarou|「…でもセキュリティはあっていいよな。わかった。じゃあ行くか」|"But a security system is good to have. I think we can move out."
+seen04002:1601||しまこの手を取ると、拒まれる。|I try taking Shimako's hand, but she refuses.
+seen04002:1603|Kotarou|「どうした？」|"What's wrong?"
+seen04002:1605|Shimako|「…」|"......"
+seen04002:1607|Kotarou|「行かない？　ここに残る？」|"You're not going? You want to stay?"
+seen04002:1609|Kotarou|「…おまえが行かないなら、俺もここに残るぞ」|"If you stay here, then I won't go either."
+seen04002:1610||しまこはぐっと詰まる。|Shimako hesitates.
+seen04002:1612|Kotarou|「子供のくせに、諦めの境地に入ってんじゃないよ」|"Hey, you're just a kid. You can think about throwing your life away when you're an old lady."
+seen04002:1614|Kotarou|「行くぞ」|"Let's go."
+seen04002:1616|Shimako|「…」|"......"
+seen04002:1617||近くの避難ゲートまで様子を見に来た。|I go to check on how the closest evacuation gate is looking.
+seen04002:1618||そこには担当のスタッフが待機していた。|The people I assigned to evacuation duty are standing there.
+seen04002:1620|Male Member|「おお、天王寺君。首尾は？」|"Oh, Tennouji. What's the status?"
+seen04002:1622|Kotarou|「もう、いつでも行けますよ」|"You can start the operation anytime."
+seen04002:1624|Male Member|「そうか…間に合って良かった。今、避難勧告を出す準備をしてるよ」|"I see. I'm glad you made it in time. We're preparing to make the evacuation announcement now."
+seen04002:1625||人工来世への避難勧告は、市内に限定して行われる。|Only the people currently present in town will get the chance to evacuate into an artificial future.
+seen04002:1626||音声放送、ラジオ、インターネットなど、利用できるものを全て用いて行なう。|We decided on using the loudspeakers, the radio, and even the Internet to spread the word around.
+seen04002:1627||だがまだ市内は、さほどの混乱には陥っていないようだ。|However, it doesn't seem like the city is in a state of panic yet.
+seen04002:1628||有線の受話器を手に、女性がひとり近づいてくる。|A woman comes over to me, phone in hand.
+seen04002:1630|Female Member|「天王寺君、洲崎さんが捜してたよ」|"Tennouji. Mr. Suzaki was looking for you."
+seen04002:1632|Kotarou|「あ…出ます」|"Ah, I'll answer it."
+seen04002:1634|Kotarou|「もしもし？」|"Hello?"
+seen04002:1636|Suzaki|『通じたな』|"I finally caught you."
+seen04002:1638|Kotarou|「ちょっとトラブルがありまして。でももう平気です」|"We ran into some unexpected trouble, but I took care of it."
+seen04002:1640|Suzaki|『それを聞いて、肩の荷が下りた気分だ』|"That's a relief to hear."
+seen04002:1642|Kotarou|「そちらの方は今？」|"How's it going on your end?"
+seen04002:1644|Suzaki|『ああ。こちらの魔物を風祭周辺に配置した。今、新たに市内に入ろうとするガーディアンを食い止めさせている』|"Our familiars are all stationed in their positions in the city. I'm having them stop any Guardian agents from coming inside."
+seen04002:1646|Kotarou|「連中、どんな感じですか？」|"How's it looking for them?"
+seen04002:1648|Suzaki|『外部からかなりの人数を投入してるな。市内でも相当数が活動しているはずだ』|"It seems like they are coming in numbers this time. There's probably already teams operating in the city."
+seen04002:1650|Kotarou|「…そうですか」|"...I see."
+seen04002:1652|Kotarou|「そういや高砂、出ましたよ。正気を失っているようでした」|"By the way, I met Takasago. He was mad as a hatter, though."
+seen04002:1654|Suzaki|『…魔物使いを何人か送るかね？』|"...Should I send you some of my summoners for backup?"
+seen04002:1656|Kotarou|「いや、それは及ばないです」|"Nah, that won't be necessary."
+seen04002:1657||あの強さでは、並の魔物使いでは返り討ちになるのがオチだ。|His summoners would just end up wasting their lives going against that monster.
+seen04002:1659|Kotarou|「それより本当に、洲崎さんたちの避難はいいんですね？」|"More importantly, are you sure you don't want to evacuate?"
+seen04002:1661|Suzaki|『ああ。構わん』|"Yeah, I am."
+seen04002:1663|Suzaki|『こうなったなら、千里とともに星に還るさ』|"I'll return to the planet with Senri."
+seen04002:1665|Suzaki|『あとのことは頼むぞ』|"I leave the rest to you."
+seen04002:1667|Kotarou|「…はい」|"...All right."
+seen04002:1668||それが洲崎と話した、最後の言葉だった。|Those are the last words I exchange with Suzaki.
+seen04002:1672|Kotarou|「じゃあ俺、地上に戻ります。この力でできることをしないと」|"I'll move to the surface, then. Gotta use my powers where they count."
+seen04002:1674|Male Member|「よろしく頼むよ。もう連絡は取れないだろうから、いったんお別れだね」|"Thanks. I don't think we'll be able to contact you, so this is farewell, for now."
+seen04002:1676|Kotarou|「…ええ、お疲れ様でした」|"...Yep. Keep up the good work."
+seen04002:1677||俺たちは握手をする。|We exchange a handshake.
+seen04002:1678||その場にいた他のスタッフとも、ひとりひとり握手をかわす。|I shake the hands of everyone on location.
+seen04002:1680|Kotarou|「…あとこいつ、一緒に避難させてやってください」|"And... can you take her with you?"
+seen04002:1681||しまこがぎょっとしたような目で俺を睨む。|Shimako glares at me with startled eyes.
+seen04002:1682||その目が語る。|I know what she wants to say.
+seen04002:1683||俺はわからないフリをする。|But I act as though I don't notice.
+seen04002:1684||いやがる少女を、無理やり押し出す。|I push the protesting girl to my former peers.
+seen04002:1686|Kotarou|「難しいヤツだけど、頼みます」|"She might not be the nicest kid in the world, but I'd appreciate if you could look after her for me."
+seen04002:1688|Male Member|「わかった。引き受けるよ」|"Got it. I'll make sure she's safe."
+seen04002:1690|Male Member|「で、地上に戻って、君はどうする？」|"But what are you planning to do on the surface?"
+seen04002:1692|Kotarou|「避難誘導を最後まで見てようと思います」|"I think I'll watch the evacuation efforts through to the end."
+seen04002:1694|Female Member|「朱音様のことはもういいの？」|"What about Lady Akane?"
+seen04002:1696|Kotarou|「なんだか、ギリギリにならないと会ってくれない気がするんです」|"I've got a feeling I'll only be able to meet her when time's almost up."
+seen04002:1697||俺が彼女を出し抜けたことなんてほとんどない。|There hasn't been a single time I've outmaneuvered Akane in my life.
+seen04002:1698||だから、向こうから会う気にさせないと。|So I have to make her want to meet me, not the other way around.
+seen04002:1700|Male Member|「そのまま残る気なんだね」|"You're planning to stay behind, aren't you?"
+seen04002:1702|Kotarou|「たぶん…まあ状況次第で決めます」|"I... think so. It depends on how things go."
+seen04002:1704|Kotarou|「そちらは？」|"How about you guys?"
+seen04002:1706|Male Member|「…僕らは、最後までひとりでも避難させるだけだよ」|"...We'll just concentrate on evacuating as many people as possible."
+seen04002:1708|Kotarou|「………」|"......"
+seen04002:1709||人間とは不思議だ。|Humans are mysterious creatures.
+seen04002:1710||誰も彼もが、滅びるこちら側に残りたがる。|Everyone wants to stay behind in a world that's falling apart.
+seen04002:1712|Male Member|「でも君は生き残ってくれてもいいと思う。気が変わったらいつでも来るんだ」|"But I think you're one of the people that has the right to survive. We'll be waiting here if you change your mind."
+seen04002:1714|Kotarou|「…どうも」|"...Thanks."
+seen04002:1715||元気をもらった。|That cheers me up a bit.
+seen04002:1716||だから頑張れそうだった。|Now I actually feel like working hard.
+seen04002:1718|Kotarou|「しまこ、じゃあな」|"Have a good life, Shimako."
+seen04002:1720|Shimako|「…っ！」|"...!"
+seen04002:1721||少女の顔が、苦しげに歪んだ。|The girl's face twists in pain.
+seen04002:1722||でも一緒にいてもやれないし、連れていってもやれない。|But I can neither go with her, nor take her with me.
+seen04002:1723||抱きしめていた女の人の腕をふりほどき、俺に向かってくる。|Shimako struggles free from the woman holding her and dashes towards me.
+seen04002:1725|Kotarou|「…ごめんな」|"...I'm sorry."
+seen04002:1726||俺は子どもには決して追いつけない速度で、走り出す。|I dart away at a speed that no child can keep up with.
+seen04002:1727||背中から、掠れるような悲鳴が聞こえた気がした。|I feel like I hear a choked scream behind me.
+seen04002:1729|Kotarou|「これは…」|"Well now..."
+seen04002:1730||地下に潜って、まだ半日も経っていない。|Not even half a day has passed since I retreated underground.
+seen04002:1731||それで、これだ。|And my old city already looks like something from a dystopian movie...
+seen04002:1732||これが救済か。|So this is Salvation.
+seen04002:1733||内陸部にも、このような形の破壊があるのか。|The destruction seems to have spread to the mainland.
+seen04002:1734||人々は、どこに逃げていってしまったのか、姿は見られない。|I can't spot a single other person nearby.
+seen04002:1735||すべてが緑の皮膜に覆われつつあった。|There's only lush greenery as far as the eye can see.
+seen04002:1737|Kotarou|（…世界はこのまま森に呑みこまれるのか…？）|(...Will forests end up swallowing the entire world?)
+seen04002:1738||ショーウインドウの前を通りかかる。|I pass by a home appliance shop.
+seen04002:1739||宣伝用のテレビモニターが生きていた。|One of the TVs in the window is still barely alive.
+seen04002:1740||番組が放送されていた。|The news is playing.
+seen04002:1741||アナウンサーが叫んでいた。|The announcer is screaming something into the microphone.
+seen04002:1742||映し出される各地の情景は、安っぽいスペクタクル映画を地でいくものだ。|The scenery shown from various locations around the world looks like something out of a cheap disaster movie.
+seen04002:1743||地震、津波、火災、噴火…|Earthquakes. Tsunamis. Fires. Volcanic eruptions.
+seen04002:1744||全てが、世界中で等しく同時に起きていた。|All of them are happening simultaneously across the world.
+seen04002:1745||人々は逃げまどうばかり。|Humans are fruitlessly running for their lives.
+seen04002:1746||道路は避難者で満ち、通信網は途絶し、食糧品その他必需品は買い占められていく。|The roads are congested with refugees, communications networks have been severed, and all of the food has already been bought out or looted.
+seen04002:1747||一部では早くも暴徒が出始めている。|There already seem to be riots breaking out in numerous cities.
+seen04002:1748||日本はどうだろう。|What about Japan?
+seen04002:1749||国内では噴火が相次いではじまっていた。|The eruption of Mt. Fuji came as a great shock, sending countless people into a panic.
+seen04002:1750||阿蘇山、国見岳、桜島…|Mt. Aso, Mt. Kunimi, Sakurajima...
+seen04002:1751||オンパレードだ。|Everything is going to hell.
+seen04002:1752||海上では地震の影響による津波が発生。|Tsunamis are being caused by the constant earthquakes.
+seen04002:1753||２０メートルの高波が沿岸部を襲い、甚大な被害をもたらしている。|Twenty-meter-high waves are assaulting our shores, wiping the minuscule marks of civilization clean.
+seen04002:1754||死者、行方不明者は地域によっては万を超えた。|The death toll has exceeded tens of thousands, depending on the location.
+seen04002:1755||いくつかの島が海没したという報道もあったという。|There are reports of entire islands being swallowed by the ocean.
+seen04002:1756||全国での累計死者は、予測することさえままならない。|They can't even give proper estimates of country-wide casualties.
+seen04002:1757||わずか半日あまりの出来事だ。|It's only taken half a day for it to get this bad.
+seen04002:1758||全身に震えが来た。|A shiver runs down my spine.
+seen04002:1759||朱音は社会に抗ってしまった。|Akane ended up revolting against society.
+seen04002:1760||決定的に確定的に問答無用に罪深い。|A conclusive, indisputable, and inexcusable sin.
+seen04002:1761||国連は一連の災害を複合型超巨大災害と認定し、対策に乗り出した。|The UN classified this as a large-scale worldwide geophysical disaster, quickly shifting gears to prevention and humanitarian aid.
+seen04002:1762||…対策などできやしないさ。|...There isn't much they can do to stop this.
+seen04002:1763||唯一の方法は、今すぐに鍵を消滅させることくらいだ。|The only way is to kill the Key.
+seen04002:1764||だが…それなら俺は何のために朱音についてきたのかという話になる。|But if I do that, I'll have to ask myself why I joined Akane's side to begin with.
+seen04002:1765||土壇場の正義感は、熟考の甘さの証拠だ。|This last-minute sense of justice only goes to prove how immature my resolve was.
+seen04002:1766||俺はよく考えてこの道に来たはずだ。|I thought I picked this path after carefully thinking it through.
+seen04002:1767||なのに道を誤った気がしてならない。|Still, I can't help but feel like I made a mistake.
+seen04002:1768||朱音も好きだ。でも同じくらい、罪を犯すことがおそろしい。|I love Akane, but I'm equally afraid of this sin, if not more.
+seen04002:1770|Broadcast|『こちら災害緊急対策本部です。緊急放送を行っております』|"This is an emergency announcement from the Disaster Prevention Center."
+seen04002:1771||避難誘導がはじまった。|The evacuation efforts have begun.
+seen04002:1773|Broadcast|『金銭や貴金属ではなく、身の回りの必要なものをお持ち下さい。医療品、着替え、数日分を目安とした飲料水などをお持ち下さい』|"Please pack as many necessities as you are able; not money or valuables, but medicine, clothes, and a few days worth of food and water."
+seen04002:1774||人工来世での生活では、携帯も金銭も役に立たない。|Things like mobile phones and money will no longer hold meaning in an artificial future.
+seen04002:1775||向こうには独自の管理者組織がすでに設置されている。|We already have a government established on the other side.
+seen04002:1776||来たるべき時への備えは万全だ。|The preparations to welcome them are already complete.
+seen04002:1777||誘導さえ終えてしまえば、後の心配はない。|All we have to do is get them there before it's too late.
+seen04002:1778||俺は近くでもっとも高いビルに目をつけ、侵入する。|I find the tallest building around and walk in.
+seen04002:1779||ビル内は無人だった。|It's empty.
+seen04002:1780||植物の侵略も、まだほとんど受けていない。|None of the plants seem to have invaded the interior yet, either.
+seen04002:1781||扉を破壊して進む。|I destroy a locked door and continue further.
+seen04002:1782||エレベーターは動いていない。階段を使う。|The elevator isn't moving, so I use the stairs.
+seen04002:1783||ビルの屋上からは、市内がよく見渡せた。|I can look around the entire city from the building's roof.
+seen04002:1784||避難指示は繰り返し放送されている。|The announcement keeps repeating evacuation orders.
+seen04002:1785||やがて町には、荷物を抱えた人々の姿が現れはじめた。|Before long, I start seeing people with bags scuttling through the streets.
+seen04002:1786||植物を避ける、こわごわとした足取りで、大通りに合流していく。|They gather on the main road, avoiding the spreading greenery.
+seen04002:1787||マーテル礼服（例のローブ）の誘導員が、ここそこで大声をあげて走り回っている。|The evacuation personnel are running around in the Martel Group's ceremonial dress (the robes), shouting orders.
+seen04002:1789|Kotarou|「む…」|"Mh..."
+seen04002:1790||一箇所、誘導員が民衆に囲まれていた。|A crowd surrounds a member in one location.
+seen04002:1791||難癖をつけられているのだろうか。|It seems like they're planning to relieve their stress by pushing the blame onto the poor guy.
+seen04002:1792||殴る蹴るの暴行がはじまった。|They begin hitting and kicking him.
+seen04002:1793||…俺の出番か。|...That's my cue.
+seen04002:1794||ビルを飛び下りる。|I jump from the building.
+seen04002:1795||より低い屋上へ飛び移り、暴行の現場に着地した。|I run across the roof of one of the lower buildings and land at the site of the commotion.
+seen04002:1796||人々がぎょっとした顔で一斉に俺を見る。|All of the people jerk their heads at me, startled.
+seen04002:1797||…トラブルは尽きない。|...Trouble continues anyway.
+seen04002:1798||避難民の怒りの矛先は、とどまるところを知らない。|The refugees are looking for someone to blame. They don't care for the truth.
+seen04002:1799||恐怖と混乱で、誰もが疑心暗鬼になっていた。|Terror and confusion have turned them all into beings of pure paranoia.
+seen04002:1800||市民の多くはマーテルに関わりがあるか、理解を持っているはず。|Most of the citizens in this city were involved with the Martel Group, so it's not like they don't recognize us or anything.
+seen04002:1801||それでも、次から次へと暴力沙汰が起こる。|Regardless, violent commotions spring up one after another.
+seen04002:1802||俺は奔走した。|I run across the city.
+seen04002:1803||パンチ、キック、お説教。|Punching. Kicking. Lecturing.
+seen04002:1804||夜が明け、昼近くになっても、まだ避難は続く。|The long night ends, but the evacuation continues even as the clock strikes noon.
+seen04002:1805||主要道路はいまだに長蛇の列だ。|Endless lines of people are still covering every major road.
+seen04002:1806||誘導民は順番に地下鉄構内に入り、路線上を徒歩で人工来世に向かう。|The evacuees continue down into the subway one after another, walking the dark tracks on foot to the gates to the artificial world.
+seen04002:1808|Evacuee|「おい、空を見ろ！」|"Hey! Look at the sky!"
+seen04002:1809||誰かが叫ぶ。|I hear a scream.
+seen04002:1810||たちまち民衆の恐怖の声が、辺りを埋め尽くした。|The terrified shouts of people fill the air.
+seen04002:1811||空が、赤と青の入り混じった光に染まっていた。|The sky is smeared with hues of red and blue.
+seen04002:1812||世界は崩れ落ちようとしている。|It's like our atmosphere is falling apart.
+seen04002:1813||あらゆる物理が、命に侵蝕されつつある。|The laws of physics themselves are out to get mankind.
+seen04002:1814||人は我が身の小ささを思わずにはいられない。|This is the perfect opportunity to remind humanity of our insignificance.
+seen04002:1815||人々は先を争って、避難口に押し寄せている。|People panic, pushing towards the evacuation gates.
+seen04002:1816||誘導員たちがなんとか最後の秩序を守ってくれている。|But our experienced leadership somehow manages to uphold some sense of order.
+seen04002:1817||だが誘導員の数は、避難民に比べて少ない。|That said, the evacuees outnumber them a thousand to one.
+seen04002:1818||時間がかかるのは致し方ない。|The operation takes time, and there's nothing that can be done about it.
+seen04002:1819||こんな危うい均衡がいつまで保てるやら。|There's no telling how long this brittle balance will hold out.
+seen04002:1820||どこからか聞こえるテレビのニュース。|I can hear the sound of the news from somewhere distant.
+seen04002:1821||伝えられる内容は、もはや人の理解を超えている。|The content has already exceeded the limits of comprehension.
+seen04002:1822||地球にとってはこのうえなく優しく、人類にとっては過酷な救済は、順調に進行しているようだ。|Salvation seems to be proceeding smoothly; kind to the planet, but harsh to mankind.
+seen04002:1824|Male Member|「隣接した町から避難者が逆流してるんだ！　逃げてきた人達も錯乱して何が何やら…。誰か手はあいてないか？」|"A high number of refugees are coming back from the neighboring district! They're confused and have no idea what's happening! Is there anyone that can look after them?"
+seen04002:1826|Female Member|「こっちだってもういっぱいいっぱいよ！」|"I'm barely managing the people I already have!"
+seen04002:1828|Kotarou|「俺が見てきますよ」|"I'll go take a look."
+seen04002:1829||言うと同時に駆け出す。|I break into a dash after replying.
+seen04002:1830||もう人目など気にしない。見られても構うものか。|I don't care if people see me or not at this point. There's no point being concerned.
+seen04002:1831||ひとっ飛びで塀から屋根に。|I jump onto a fence, and then from there, I land on a rooftop...
+seen04002:1832||直線距離で指定の場所に向かう。|...before making a beeline for the pinpointed location.
+seen04002:1833||確かに人の逆流が起きている。|People do indeed seem to be scurrying back into town.
+seen04002:1834||顔を恐怖に染め、逃げまどう人達がいる。|Most of their expressions are distorted with terror and confusion.
+seen04002:1835||向こうにも…ちゃんと避難ルートがあったはず。|There has to be a proper evacuation route with its own gate over there.
+seen04002:1836||なぜこっちに来る？|So why are they going the wrong way?
+seen04002:1837||組織的な暴力行為でもあったのだろうか。|Did something bad happen?
+seen04002:1838||逃げてくる人々の最後尾近くに、冬だというのに素肌革ジャン＋モヒカンの男がいた。|On the distant end of the mass of people, I spot a man sporting a mohawk and wearing little but a leather jacket despite the winter weather.
+seen04002:1839||ヨダレを垂らしながら走ってくる。|He's running after the others, drool spilling from his mouth.
+seen04002:1840||どう見ても暴力の虜だ。|No matter how you look at the guy, he seems like the violent sort.
+seen04002:1842|Kotarou|「貴様ぁ！」|"Hey, you!"
+seen04002:1843||ライダーキックを食らわせた。|I meet him with a rider kick.
+seen04002:1845|Mohawk Guy|「ひぃぃぃっ！」|"Eek!"
+seen04002:1847|Mohawk Guy|「いきなり何すんだぁ！」|"What on earth is your problem?!"
+seen04002:1849|Kotarou|「非常時だからって一般市民を追いかけ回して暴行を加えるな！」|"You decided to use the confusion to scare and hurt the innocent citizens of this town?! I shall not allow it, or my name isn't Tennouji Kotarou!"
+seen04002:1851|Mohawk Guy|「やってねぇ！　それはあんただ！」|"I haven't done anything of the sort! You're the ones who're attacking people at random!"
+seen04002:1853|Mohawk Guy|「俺はこんな格好してるだけで、弁護士目指して頑張ってる苦学生だ！」|"I might look like this, but I'm a poor law student, you asshole!"
+seen04002:1854||まぎらわしすぎるなコイツ…|Talk about giving people the wrong impression...
+seen04002:1856|Kotarou|「みんなおめーから逃げてんだろ！」|"Everyone was running from you!"
+seen04002:1858|Mohawk Guy|「俺も一緒に逃げてただけだ！　足が遅いから最後尾なんだ！」|"I was running WITH them! I was just at the end, since I'm a slow runner!"
+seen04002:1860|Kotarou|「どうしてこっちに逃げてきた！　何が起こってるんだ！　言え！」|"Why are you running in this direction?! What happened over there?! Speak!"
+seen04002:1862|Mohawk Guy|「…あっちで化け物が出たんだ！」|"...We ran into some sorta monster over there!"
+seen04002:1864|Kotarou|「な…に…？」|"What...?"
+seen04002:1865||魔物が？|A familiar?
+seen04002:1866||であれば、市民に危害など与えないはず。|But it wouldn't have hurt the citizens if it was one of ours.
+seen04002:1868|Kotarou|「…化け物は…何をしていた？」|"...What was it doing?"
+seen04002:1870|Mohawk Guy|「人を…喰ってた！」|"It was eating a person!"
+seen04002:1872|Kotarou|「…本当かよ？」|"Is that true?"
+seen04002:1874|Mohawk Guy|「お隣の…たかお君が…俺の目の前で…」|"Takao... My neighbor... Right in front of my eyes..."
+seen04002:1875||モヒカンはおうおうと泣き出す。|The mohawk guy begins sobbing.
+seen04002:1877|Mohawk Guy|「まだ小学生で…俺がよく勉強を教えてやってたんだ！　だってのに…あんな…あんな死に方を…！」|"He was still a grade schooler... I tutored him from time to time...! Why... Why did he have to die that way...?!"
+seen04002:1879|Kotarou|「マジかよ…」|"Are you kidding me..."
+seen04002:1880||市民に危害を加えている魔物がいる？|There's a familiar that's attacking citizens?
+seen04002:1882|Kotarou|「わかった。おまえ落ち着け。この先に別の避難ルートがある。心配しないでいい」|"I got it. Calm down. There's another route behind me. You've got nothing to worry about."
+seen04002:1884|Mohawk Guy|「いったいこの世はどうなっちまったんだ！」|"What the hell is going on with the world?!"
+seen04002:1885||モヒカンは大事そうに抱えていたコンパクト六法全書を地面に叩きつけた。|The mohawk man throws the law books he's been carrying to the ground.
+seen04002:1887|Mohawk Guy|「世界がワヤになっちまうなら、法律なんて意味ねぇ！」|"There's no point in laws when the world is going to hell!"
+seen04002:1888||そいつを拾い、汚れを払ってやる。|I pick up the books and brush the dirt off them.
+seen04002:1890|Kotarou|「んなことはない。新しい小さな世界でも、最低限の秩序は必要だ」|"That's not true. The new small world waiting for you beyond the gates will need people like you to maintain order."
+seen04002:1892|Kotarou|「行け。向こうで知識を活かせよ」|"Go. Use your knowledge for the future of what remains of mankind."
+seen04002:1893||背中を突き押す。|I give him a light push on the back.
+seen04002:1894||しゃくりあげながら、モヒカンはよたよたと歩いていった。|The mohawk man staggers after the others, sobbing with every step.
+seen04002:1896|Kotarou|「疑って悪かったな」|"Sorry for doubting you."
+seen04002:1897||俺は男とは反対に、化け物とやらがいる方に向かう。|I continue in the opposite direction, heading towards where the alleged monster is supposed to be.
+seen04002:1898||広がっていたのは、酸鼻をきわめる光景だった。|An appalling sight extends before my eyes.
+seen04002:1899||みんな死んでた。|Countless dismembered bodies are littering the street.
+seen04002:1901|Kotarou|「…」|"......"
+seen04002:1902||人の手によるものじゃない。|That wasn't caused by human hands.
+seen04002:1903||叩き潰された死体。|Some people are crushed beyond recognition.
+seen04002:1904||力任せに引きちぎられた死体。|Some are torn into pieces.
+seen04002:1905||高熱で融けてしまったような死体。|A few look like they've melted from high temperatures.
+seen04002:1906||そういうものが多い。 / 失われたのは命だけではない。|I can't spot a single body that isn't messed up in some strange way.
+seen04002:1907||地下への入口である、マーテル所有のガレージ。|And it's not just people's lives that were lost.
+seen04002:1908||完膚無きまでに破壊されていた。|The Martel Group's complex that leads to the underground tunnels...
+seen04002:1909||もう利用することができない。|...is destroyed beyond recognition.
+seen04002:1910||…これは、愉快犯だ。|We can't use it anymore.
+seen04002:1911||全てを台無しにして喜ぶ者の犯行。|...This looks like a pleasure killing... or rather, a massacre.
+seen04002:1912||俺は感覚を総動員して、周囲の様子を探る。|Carried out by the hands of someone who finds joy in ruining things.
+seen04002:1913||目、耳、鼻、皮膚…|I focus my senses, exploring my surroundings.
+seen04002:1914||生き物の“熱”を検出した。|My eyes, ears, nose, skin...
+seen04002:1915||そいつは息を殺して、じっと暗がりに身を隠している。|They discover the heat of something living.
+seen04002:1916||^|It's hiding in the darkness with bated breath.
+seen04002:1917||音を立てぬよう、ゆっくりと刃をこしらえた。|I ready my blade without making a sound.
+seen04002:1918||倒れた鉄骨やガレキの下に、何かがいる。|There's something below the rubble I'm standing on.
+seen04002:1919||片手をそっと差しいれ、一気に剥ぎ取った。|I slowly reach out and peel off one of the metal plates hiding it.
+seen04002:1921|Kotarou|「………」|"......"
+seen04002:1922||一般市民だった。オーロラを引っ込める。|It ends up being a normal person crushed by the rubble. I retract my Aurora.
+seen04002:1923||…亡くなっている。|...They're already dead.
+seen04002:1924||倒壊時に巻きこまれたのか、遺体の損壊が見られた。|From the state of the body, they seem to have gotten caught in the collapse.
+seen04002:1925||まだ温かい。少し前までは生きていたのかもしれない。|They're still faintly warm. It probably hasn't been long since they passed.
+seen04002:1926||見ていられなかった。|I can't look at this body anymore.
+seen04002:1927||苦しげな姿勢だったから。|Even in death, it looks like it's in terrible pain.
+seen04002:1928||せめて、仰向けにしてやろうとその体を動かした。|I decide to move the body, at least hoping to roll it onto its back.
+seen04002:1929||背中に回した手が、もぞもぞとしたものに触れる。|But as soon as I wrap my arm around it, I feel something out of place.
+seen04002:1930||…蜘蛛に似た、巨大な虫だ。|...A giant arthropod, reminiscent of a spider.
+seen04002:1931||８本の脚を背中に突き刺して体を固定している。|It attached itself to the body by piercing it with its eight legs.
+seen04002:1932||ほってりと膨らんだ腹部から、強い火気が感じられた。|I can feel a strong heat emanating from the body's swollen stomach region.

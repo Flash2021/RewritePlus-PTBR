@@ -1,0 +1,300 @@
+seen05001:3748|Esaka|『本当にそれでいいのか！？』|"Is that really what you want?!"
+seen05001:3750|Kotarou|「…すみません」|"...I'm sorry."
+seen05001:3752|Esaka|『自棄になるな。なればその時点で終わりだ』|"Don't give in to despair. If you do, that is when it's all over."
+seen05001:3754|Kotarou|「はい…」|"Right..."
+seen05001:3756|Esaka|『いいか、もし君達に誰か助けたいものがいたら』|"Listen, if you two have people you wish to help..."
+seen05001:3758|Esaka|『…まだ、その者が残っていたら、速やかに救出してこい』|"If there are still people left, then hurry and rescue them."
+seen05001:3760|Esaka|『とは言え、人々はこの事態に何の疑問も抱いておらん。普段通りの生活を送っている』|"Although, the masses have not noticed this situation. They are living their lives as normal."
+seen05001:3762|Esaka|『どういうわけかは知らんが、連れ出すのも容易かろう』|"I'm not sure as to why that is, but extracting them should be simple."
+seen05001:3764|Kotarou|「…わかりました」|"...Okay."
+seen05001:3766|Esaka|『場所は以前君に教えた、私の敷地内の遺跡だ。覚えているな』|"Bring them to the ruins in my plot of land that I told you about before. You remember the place, correct?"
+seen05001:3768|Kotarou|「それって…」|"That place..."
+seen05001:3770|Esaka|『君の推察のとおり、シェルターだ。正確には違うものだが』|"Just as you guessed, it's a shelter. It's not actually supposed to be one, but it is now."
+seen05001:3772|Esaka|『…生き延びろ。いいな』|"Make sure you survive. Got that?"
+seen05001:3774|Kotarou|「はい」|"Yes, sir."
+seen05001:3776|Sizuru|「………」|"......"
+seen05001:3778|Kotarou|「静流、いいか」|"Sizuru, listen."
+seen05001:3779||…江坂さんから聞いたことを伝える。|I relay what Mr. Esaka told me.
+seen05001:3781|Kotarou|「まずは…」|"First up..."
+seen05001:3783|Sizuru|「………」|"......"
+seen05001:3785|Kotarou|「わかってる。静流の親御さん達だな」|"Yeah, I know. Your parents, right?"
+seen05001:3786||そのために静流はこれまで頑張ってきたんだ。|Sizuru has been doing all of this for them.
+seen05001:3788|Sizuru|「………」|"......"
+seen05001:3789||頷く。|She nods.
+seen05001:3791|Kotarou|「急ごう…」|"Let's hurry..."
+seen05001:3792||こうしている間にも、世界は崩れていく。|Even as we speak, the world is falling to ruins.
+seen05001:3794|Kotarou|「こんな終わり方なんてな…」|"This isn't how it should all end..."
+seen05001:3795||静流に見えないように呟いた。|I mutter so that Sizuru can't see my lips.
+seen05001:3796||……諦めるな、か……。|He said... to never give up.
+seen05001:3797||どうすることが、諦めないことだろうか。|Our only option is to not give up?
+seen05001:3798||俺は、決断を迫られていた。|I'm faced with a decision.
+seen05001:3799||高架下を見る。|I look out on the overpass.
+seen05001:3800||街の人たちが消えていく。|The townspeople are disappearing.
+seen05001:3801||街が、消えていく。|The town... is disappearing.
+seen05001:3802||混乱もなく、ただ当たり前のように、日常的に、暮らしている人たちは消えていった。|With no chaos, the people are leading their lives in a routine way with nothing out of the ordinary.
+seen05001:3803||気付いていないんだ、みんな。|Not a single one of them has noticed.
+seen05001:3804||急速に失われていく。|They're rapidly vanishing.
+seen05001:3805||気付くこともなく、失われていく。|They're vanishing, completely oblivious to the fact.
+seen05001:3806||これが、鍵の言う『最後まで眺めていられる』と言うことだろう。|This must be what the Key meant when she said she would "allow us to see the world's final moments".
+seen05001:3807||鍵の力は、人の認識を阻害する。|The Key's power is obstructing human perception.
+seen05001:3808||滅びていく世界を認識できず、|They can't perceive that the world is being destroyed.
+seen05001:3809||最後まで、ただ当たり前に暮らしている人たちを。|People living like normal until the end.
+seen05001:3810||俺達が暮らしていた、そのままを。|Their way of life as it's presented.
+seen05001:3811||消えていく様を。|How they all are fading away.
+seen05001:3812||最後まで…眺めていろ、と。|She's telling us to watch... that.
+seen05001:3813||おそらく、痛みも、恐怖も、何も感じることなく、瞬きの次の瞬間に存在は消える。|They probably feel neither pain nor fear as their existence ceases to be in the blink of an eye.
+seen05001:3814||俺は幾度か死ぬような思いをした。|I've been on death's door several times now.
+seen05001:3815||…あんな気分を味わうことなく消えるなら…。|If they disappear without ever experiencing that sensation...
+seen05001:3817|Kotarou|（………）|(......)
+seen05001:3818||どんな気になるっていうんだ？|Then how would they feel?
+seen05001:3819||こんなに前触れもなく明日が消えていくんだ。|Without any warning, your tomorrow just ceases to be.
+seen05001:3820||ほら、あの人だって、きっと。|Like, take that person, for example.
+seen05001:3821||晩のおかずを買うために、買い物袋提げて、スーパーに行くんだ。|They're carrying shopping bags to the supermarket to buy their dinner for tonight.
+seen05001:3822||消えるなんて、思っていない。|They're not thinking about how they're about to disappear.
+seen05001:3823||……誰もそんなこと、思いやしない。|No one has any idea that it'll happen...
+seen05001:3824||思いやしないんだ…。|No idea at all...
+seen05001:3825||高速を降りたところで、バイクの燃料が尽きた。|The moment we exit the highway, our bike runs out of gas.
+seen05001:3827|Sizuru|「………」|"......"
+seen05001:3828||バイクを乗り捨て、静流の両親の家へ向かう。|We abandon the bike and head toward Sizuru's parents' house.
+seen05001:3829||…あれだけためらった道を、今はただひた走る。|She was incredibly indecisive last time we came, but now she's running at full speed.
+seen05001:3831|Kotarou|「ここだっけか…」|"This is it, right?"
+seen05001:3832||見覚えのある庭。|This yard looks familiar.
+seen05001:3833||バラの花はもう大分落ち、辺りに茶色くなった花弁が散らばっている。|Most of the roses have fallen off the bush, and brown petals are littering the area.
+seen05001:3835|Sizuru|「………」|"......"
+seen05001:3836||一瞬ためらう。|She hesitates for a moment.
+seen05001:3838|Kotarou|「…そんな場合じゃないだろ」|"Come on, now's not the time for that."
+seen05001:3839||静流の肩に手をやった。|I place my hand on Sizuru's shoulder.
+seen05001:3840||押し出してやるように。|As if giving her a shove forward.
+seen05001:3842|Sizuru|「………」|"......"
+seen05001:3843||俺は頷いてやる。|I give her a nod.
+seen05001:3844||…と、じょうろを持った、静流の母親が家から出てくる。|...That's when Sizuru's mother exits the house, holding a watering can.
+seen05001:3846|Sizuru's Mother|「…あら」|"Oh my..."
+seen05001:3848|Sizuru|「………」|"......"
+seen05001:3850|Sizuru|「おか…あさん…」|"Mo...ther..."
+seen05001:3852|Sizuru's Mother|「え…」|"Huh...?"
+seen05001:3854|Sizuru's Mother|「あなた…」|"You..."
+seen05001:3856|Girl|「ママー、私も水やりするっ」|"Mommy, let me water them, too!"
+seen05001:3858|Sizuru's Mother|「しず…」|"Sizu..."
+seen05001:3860|Sizuru|「………！！」|"...!!"
+seen05001:3862|Kotarou|「あ…！」|"Ah...!"
+seen05001:3863||消えていく。|They start disappearing.
+seen05001:3864||目の前で、揺らぎになり、粒になり、消えていく。|In front of our eyes, they fluctuate, turn into particles, and disappear.
+seen05001:3866|Sizuru|「あ……」|"Ah..."
+seen05001:3868|Sizuru|「あぁ……ああぁ……」|"Aah... Aaah..."
+seen05001:3869||そして、そこには何も残らなかった。|And soon, there's nothing left.
+seen05001:3871|Kotarou|「………」|"......"
+seen05001:3873|Kotarou|「くそぉ……」|"Dammit..."
+seen05001:3874||何故だ。|Why?
+seen05001:3875||何故なんだ。|Why like this?
+seen05001:3876||何故こんなにも冷たくて無情なんだ。|Why something this cold and heartless?
+seen05001:3877||俺達が存在しちゃいけないなんて、どうやって決めたんだ。|How did it decide that we don't deserve to exist?
+seen05001:3879|Kotarou|「………っ」|"...!"
+seen05001:3880||あんだけ…。|So much...
+seen05001:3881||静流はあれだけ、思い続けて、|Sizuru was thinking of them so much...
+seen05001:3882||その結果が、これか。|And this is what she gets for it.
+seen05001:3883||全力で嘆きを吼えたい。|I want to scream in frustration.
+seen05001:3884||頭を掻き毟りたい。|I want to claw at my own head.
+seen05001:3885||何かにこの感情をぶつけたい。|I want to take these feelings out on something.
+seen05001:3886||でも、静流はそんなことも出来ず。|But Sizuru can't even do that.
+seen05001:3888|Sizuru|「………」|"......"
+seen05001:3889||膝をついていた。|She falls to her knees.
+seen05001:3890||ただ、呆けた表情で。|Her expression is utterly shocked.
+seen05001:3892|Kotarou|「………」|"......"
+seen05001:3893||俺は、それじゃいけない。|I can't let this stand.
+seen05001:3895|Kotarou|「静流…」|"Sizuru..."
+seen05001:3897|Sizuru|「………」|"......"
+seen05001:3898||何を言えばいいのかわからない。|I don't know what to tell her.
+seen05001:3899||ずっと、その時を待ち焦がれていたんだろう。|She's been waiting for this moment for so long.
+seen05001:3900||いつかそのときがやってくると信じていたんだろう。|She believed that this moment would eventually come.
+seen05001:3901||だから、静流はずっと前を向いて生きてこれたんだろう。|That's how she's been able to live, keeping her head up the entire time.
+seen05001:3902||けれど。|But...
+seen05001:3903||今目の前で展開されている現象は、そんなもの全てを無残に打ち砕いていた。|The phenomenon that just unfolded in front of us has mercilessly shattered that illusion to bits.
+seen05001:3905|Kotarou|「静流…」|"Sizuru..."
+seen05001:3906||肩を抱いてやることしか、出来なかった。|All I can do is put my arm around her shoulders.
+seen05001:3907||街から人はほとんど消えていた。|Most of the people have disappeared from the city.
+seen05001:3908||残された建物さえも、次第に姿を消していく。|Even the remaining buildings are starting to gradually fade away.
+seen05001:3909||俺達は、その消滅の最中を歩く。|We walk amidst the destruction.
+seen05001:3911|Kotarou|「………」|"......"
+seen05001:3913|Kotarou|「お母さん、最後にさ…」|"In the end, your mother..."
+seen05001:3915|Kotarou|「静流の名前、呼んでたよな…」|"She called your name, didn't she?"
+seen05001:3917|Sizuru|「………」|"......"
+seen05001:3918||首を横に振る。|She shakes her head.
+seen05001:3919||ぶんぶんと横に振る。|She shakes her head heavily.
+seen05001:3921|Kotarou|「でも…」|"But..."
+seen05001:3922||ふと、妹の名前を思い出す。|I suddenly recall her little sister's name.
+seen05001:3923||たしか、しずか…。|I'm pretty sure it was "Sizuka".
+seen05001:3925|Kotarou|「………」|"......"
+seen05001:3926||残酷なのは、どっちだろう。|Which one is crueler?
+seen05001:3927||在りもしない希望に縋っていたのか。|Clinging to false hope...
+seen05001:3928||…在り得た希望を奪われたのか。|...Or having real hope taken away?
+seen05001:3930|Kotarou|「………」|"......"
+seen05001:3931||俺達は…。|Have we...
+seen05001:3932||ただ、こんな気紛れに付き合うために生きてきたのか？|Have we only been living just to cater to this cruel whim?
+seen05001:3933||けど、俺達はまだ生きてる。|But we're still alive.
+seen05001:3934||歩いている。|We're walking...
+seen05001:3935||これまで生きてきたこの足で、歩いている。|We're walking on the legs that have carried us through life so far.
+seen05001:3936||…二人だから。|The two of us...
+seen05001:3937||二人…。|Just the two of us...
+seen05001:3938||けど、それも…。|But even so...
+seen05001:3939||公園を横切る。|We cut through the park.
+seen05001:3940||…緑の広場に佇む一人の姿を見かけた。|We spot a single figure standing in the grassy square.
+seen05001:3942|Kotarou|「江坂さん」|"Mr. Esaka."
+seen05001:3944|Esaka|「………」|"......"
+seen05001:3946|Esaka|「そうか、この道を選んだか」|"I see. You chose this path, did you?"
+seen05001:3948|Kotarou|「江坂さん、避難は…？」|"Mr. Esaka... The evacuation, did it...?"
+seen05001:3950|Esaka|「ああ。どうやら間に合ったらしい。この滅びからは逃れることが出来そうだ」|"Yes, it appears we made it on time. It seems we'll be able to escape from this ruin."
+seen05001:3952|Esaka|「ただ…」|"However..."
+seen05001:3954|Esaka|「すでに『乗る』人間がほとんど残っていなかった」|"There were barely any people left to join us on this ride."
+seen05001:3956|Kotarou|「………」|"......"
+seen05001:3958|Kotarou|「でも…助かるんですよね？」|"But... they'll be safe, right?"
+seen05001:3960|Kotarou|「それ使えば、今残ってる人は…」|"By using that, will the remaining people be..."
+seen05001:3962|Esaka|「そうするのは私の最後の責任だった。それは間違いない」|"Doing that was my final act of responsibility. I am certain they will be."
+seen05001:3964|Esaka|「…本当に使いたがっていたお偉方は間に合わなかったようだがな」|"Though it seems the bigwigs who really wanted to use it didn't make it in time."
+seen05001:3966|Kotarou|「じゃあ、行きましょう！」|"Then let's go!"
+seen05001:3968|Esaka|「………」|"......"
+seen05001:3969||江坂さんは動かない。|Mr. Esaka doesn't budge.
+seen05001:3971|Kotarou|「…何してるんですか」|"...What are you doing, sir?"
+seen05001:3973|Esaka|「さあな」|"Not sure."
+seen05001:3975|Kotarou|「さあなって…」|"What do you mean 'not sure'...?"
+seen05001:3977|Esaka|「君達は行くがいい。私はこの街を最後まで眺めていようかと思う」|"You two can go ahead. I plan on seeing this town's final moments play out."
+seen05001:3979|Kotarou|「な、何で…」|"Wh-Why...?"
+seen05001:3981|Esaka|「天王寺。君は私のことをどう見ていただろうか」|"Tennouji, how do you view me?"
+seen05001:3983|Esaka|「…今思い返して見ても、ガーディアンとしての自分以外、全く思い出すことが出来ない」|"In retrospect, I can't remember anything about myself outside of Guardian."
+seen05001:3984||空を仰ぐ。|He looks toward the skies.
+seen05001:3986|Esaka|「…ただの老人のわがままさ」|"...This is just an old man's selfish request."
+seen05001:3988|Kotarou|「江坂さん…」|"Mr. Esaka..."
+seen05001:3990|Sizuru|「………」|"......"
+seen05001:3991||静流が江坂さんの袖を掴む。|Sizuru grabs Mr. Esaka's sleeve.
+seen05001:3992||首を横に振る。|She shakes her head.
+seen05001:3993||……何度も、何度も、静流は首を横に振る。|She shakes it over and over again.
+seen05001:3995|Esaka|「…静流君」|"Sizuru..."
+seen05001:3996||江坂さんの手が静流の頭に乗る。|Mr. Esaka places his hand on her head.
+seen05001:3997||大きい手。|His large hand.
+seen05001:3998||…江坂さんのその目は、小さい頃、ほんの少しだけ会った事のある祖父に似ていた。|Mr. Esaka's eyes look almost like my grandfather's during the brief moments I saw him as a child.
+seen05001:4000|Esaka|「…どのみち、私はもう長くはない」|"Either way, I don't have much time left."
+seen05001:4002|Kotarou|「………」|"......"
+seen05001:4003||…なんとなく、悟った。|I can more or less understand.
+seen05001:4004||諦めだとか、そんなものじゃない。|This isn't resignation or anything like that.
+seen05001:4006|Esaka|「鐘が、聞こえるな…」|"I can hear the bells..."
+seen05001:4008|Kotarou|「鐘…？」|"Bells...?"
+seen05001:4010|Esaka|「盛者必衰、諸行無常…」|"Sic transit gloria mundi. All that's fair must fade..."
+seen05001:4012|Esaka|「ならば我々は何故ここに生きているのだろう」|"That being so, why do any of us live on this planet?"
+seen05001:4014|Esaka|「…ここに生きていたのだろう」|"...We have been living on this planet, haven't we?"
+seen05001:4016|Kotarou|「………」|"......"
+seen05001:4017||俺の耳には、何も聞こえない。|I can't hear anything.
+seen05001:4019|Esaka|「わからんだろうな、君達には」|"I doubt either of you know the answer."
+seen05001:4020||江坂さんは歩き出す。|Mr. Esaka starts walking.
+seen05001:4021||その足元に、一匹の猫が寄り添った。|A single cat nestles up to his feet.
+seen05001:4023|Hissy Cat|「シャー」|"Hiss."
+seen05001:4025|Esaka|「…君は」|"You..."
+seen05001:4027|Esaka|「こちらに来てはいけない。君も彼らと行きたまえ」|"You shouldn't follow me. Go with those two, as well."
+seen05001:4029|Hissy Cat|「………」|"......"
+seen05001:4030||シャー猫は、黙って江坂さんの足に擦り寄る。|Hissy the Cat silently snuggles up to Mr. Esaka's leg.
+seen05001:4032|Esaka|「……フフ」|"Heh heh..."
+seen05001:4034|Esaka|「君もくるかね…」|"You want to come too, do you?"
+seen05001:4036|Kotarou|「………」|"......"
+seen05001:4037||江坂さんと、一匹の猫は、消えていく世界の中へ向かっていった。|Mr. Esaka and the cat travel forth into the fading world.
+seen05001:4038||その背中を、俺と静流は見送った。|Sizuru and I watch him as he walks off.
+seen05001:4039||その背が、消えて見えなくなるまで……。|Until his figure disappears from sight...
+seen05001:4041|Kotarou|「………」|"......"
+seen05001:4042||みんな、消えていった。|Everyone is disappearing.
+seen05001:4043||静流と俺。|It's me and Sizuru.
+seen05001:4044||二人だけが多分、この街に残っている。|The two of us will probably stay in this town.
+seen05001:4045||だとしたら。|In which case...
+seen05001:4047|Kotarou|「……静流」|"...Sizuru."
+seen05001:4048||最後は、俺だった。|I'm last.
+seen05001:4051|Nishikujou|『…静流ちゃんのことなんだけれど』|"...It's about Sizuru."
+seen05001:4053|Kotarou|「静流のこと？」|"About Sizuru?"
+seen05001:4055|Nishikujou|「ええ、あなたを助けたときのこと」|"Yes, when she saved you."
+seen05001:4057|Nishikujou|「…天王寺君」|"Tennouji..."
+seen05001:4059|Nishikujou|「あなたの命、静流ちゃんと共有しているの」|"Your life is shared with Sizuru."
+seen05001:4061|Kotarou|「共有…？」|"Shared...?"
+seen05001:4063|Nishikujou|「…わからないけれど…あなたが静流ちゃんの命を吸っていることは間違いないわ」|"...I don't know how, but I'm certain that you are absorbing Sizuru's life."
+seen05001:4065|Nishikujou|「衰弱していたのは、きっと、その吸収が静流ちゃんの生命力を完全に上回っていたから…」|"The reason why she's been weakening is likely because you're consuming more life force than she has to offer..."
+seen05001:4066||…心当たりが、あった。|...I always had a hunch.
+seen05001:4067||あのときの声。|That voice I heard then.
+seen05001:4068||『誰か』。|That "someone".
+seen05001:4069||あれは、それを助けてくれていただけなのか？|Did they help us out with that?
+seen05001:4071|Nishikujou|「静流ちゃんの能力なのか、それとも別の要因なのか…それはわからないけれど…」|"I'm not sure if it's Sizuru's ability or some other unknown reason, but..."
+seen05001:4073|Kotarou|「俺が、静流の…？」|"I'm stealing Sizuru's life...?"
+seen05001:4075|Nishikujou|「だって…あなたは、もう…」|"Yes. After all, you..."
+seen05001:4077|Nishikujou|「死んでいるはずなんだもの…」|"...should already be dead."
+seen05001:4079|Kotarou|「………」|"......"
+seen05001:4081|Nishikujou|「それはね」|"That..."
+seen05001:4083|Nishikujou|「…ガイアが操る、魔物と同じような力なの」|"It's a power similar to the familiars Gaia controls."
+seen05001:4085|Nishikujou|「二人の命は急速に失われていくわ」|"Your lives are rapidly dwindling away."
+seen05001:4087|Nishikujou|「…今は、まだ大丈夫だと思うし…どうすることも出来ないけれど…」|"I believe you're both fine for the time being... and there's nothing that can be done right now, but..."
+seen05001:4089|Nishikujou|「終わったら、すぐに解決策を探しましょう」|"Once this is over, we'll look for a solution immediately." 
+seen05001:4091|Kotarou|「………」|"......"
+seen05001:4093|Nishikujou|「大丈夫よ。きっと今日終わる」|"It's fine. I'm sure it'll be ending today."
+seen05001:4095|Nishikujou|「だから……」|"So..."
+seen05001:4096||今日、終わるから。|Yeah, it's ending today.
+seen05001:4097||だから…。|So...
+seen05001:4099|Kotarou|「………」|"......"
+seen05001:4100||体中を駆け巡る力。|The power coursing through my body.
+seen05001:4101||今ここに流れている力は。|The power flowing into me right now, it's...
+seen05001:4103|Kotarou|「…静流」|"Sizuru..."
+seen05001:4104||静流と同じ、温かさだった。|It's the same warmth as Sizuru.
+seen05001:4106|Kotarou|「ずっとさ、考えてたんだ」|"I've been thinking about it for a while, you know."
+seen05001:4108|Kotarou|「…どうすればいいかって」|"Thinking about what I should do."
+seen05001:4110|Sizuru|「……？」|"...?"
+seen05001:4111||どうすればいいか。|What should I do?
+seen05001:4112||…結論は、一つ。|There's only one answer...
+seen05001:4113||この、静流の温かさを、返してやること。|I need to return Sizuru's warmth to her.
+seen05001:4115|Sakuya|『昔、そんな馬鹿なことをして、永劫に生き続けることになった男を知っていますので』|"I know of a man long ago who ended up living forever due to misusing his ability."
+seen05001:4116||永劫に。|Forever.
+seen05001:4117||馬鹿…なんだろうな…。|It's foolish...
+seen05001:4118||そういうのはさ…。|Maybe it is...
+seen05001:4119||けど、その男の気持ち、俺には分かる気がする。|But I think I can understand that man's feelings.
+seen05001:4120||同じこと、やろうとしてるんだから…|I'm trying to do the same thing, after all...
+seen05001:4122|Sizuru|「………」|"......"
+seen05001:4124|Sizuru|「あ…」|"Oh..."
+seen05001:4126|Sizuru|「こ、コタロー…！？」|"K-Kotarou...?!"
+seen05001:4128|Kotarou|「声、普通に出るようになったな」|"You can speak normally now, right?"
+seen05001:4130|Sizuru|「な、何で…」|"Wh-Why...?"
+seen05001:4132|Kotarou|「耳、聞こえるようになったろ」|"And you can hear now too, can't you?"
+seen05001:4134||…やべ。 / 膝が崩れた。|My knees are buckling.
+seen05001:4135||そりゃそうだ。俺は死にかけてた。|Of course they are. I'm dying.
+seen05001:4136||それを無理矢理繋いでたんだから…。|I've severed my link with her.
+seen05001:4138|Sizuru|「何を…！」|"What are you doing...?!"
+seen05001:4140|Kotarou|「平気だって…」|"I'm fine..."
+seen05001:4141||精一杯の虚勢を張る。|I bluff with all I have.
+seen05001:4143|Sizuru|「ダメだ！　戻せ！　こんなことしたら！」|"Don't! Undo it! If you do this, then...!"
+seen05001:4145|Kotarou|「…わかってたみたいだな」|"Looks like you knew..."
+seen05001:4147|Kotarou|「森のとき、俺…死んでた」|"Back in the forest, I... died."
+seen05001:4149|Kotarou|「助かったの、静流の能力とか、なんか不思議な力とか思ったけど」|"I thought that maybe your power or something mysterious saved me."
+seen05001:4151|Kotarou|「そんな都合のいいもんじゃなかったんだよな」|"But it wasn't anything that convenient at all, was it?"
+seen05001:4153|Kotarou|「簡単な話だった…」|"The answer was simple..."
+seen05001:4155|Kotarou|「俺、 / もう…|"I haven't been...
+seen05001:4156||人じゃなかったんだ…」| human..."
+seen05001:4158|Kotarou|「多分、森で化け物に殺されかけたときには、もう…」|"Probably not since that monster left me for dead in the forest..."
+seen05001:4160|Kotarou|「でもお前、魔物使いじゃないから、あんなことになっちまって…」|"But since you're not a summoner, you ended up like that..."
+seen05001:4162|Kotarou|「それを誰かが助けてくれて…俺と、おまえで、魔物みたいに…」|"Then, someone helped with... linking me to you like a familiar..."
+seen05001:4164|Kotarou|「…今まで、二人で一つの命を共有してたんだよな、俺ら」|"The two of us have been sharing one life this entire time, huh?"
+seen05001:4166|Sizuru|「………」|"......"
+seen05001:4168|Kotarou|「けどさ、それ…」|"But that..."
+seen05001:4170|Kotarou|「都合、よくないんだ」|"...would be a little too convenient."
+seen05001:4172|Kotarou|「やっぱり、ただ出てくるもんじゃなかったから…」|"It's not something that just happens..."
+seen05001:4174|Kotarou|「多分、長くもたない」|"So it probably won't last long."
+seen05001:4176|Sizuru|「わかってる…」|"I know that..."
+seen05001:4178|Sizuru|「けど…」|"But..."
+seen05001:4180|Sizuru|「けど…！」|"But...!"
+seen05001:4182|Sizuru|「瑚太朗がいなかったら、私どうすればいいの…！」|"Without you around, what am I supposed to do...?!"
+seen05001:4184|Sizuru|「もう、何も残らない…！」|"There'll be nothing left...!"
+seen05001:4186|Kotarou|「………」|"......"
+seen05001:4187||…こんな時、どうすればいいだろう…。|...What do I do in a situation like this?
+seen05001:4189|Kotarou|「………」|"......"
+seen05001:4190||静流は、そうした。|That's what Sizuru did.
+seen05001:4192|Kotarou|「……静流」|"...Sizuru."
+seen05001:4194|Sizuru|「コタロー…」|"Kotarou..."
+seen05001:4196|Kotarou|「…な」|"...Hey."
+seen05001:4197||…笑って見せた。|I flash her a smile.
+seen05001:4198||大丈夫だから。|It's okay.
+seen05001:4199||心配いらない。|No need to worry.
+seen05001:4201|Sizuru|「………」|"......"
+seen05001:4203|Sizuru|「コタローの、その顔…」|"Kotarou, your face..."
+seen05001:4205|Sizuru|「大丈夫だって、顔だ…」|"It's saying, 'It's all okay'."
+seen05001:4206||伝わってた。|I get through to her.
+seen05001:4207||俺達二人は、いつでも伝わる。|We will always get through to each other.
+seen05001:4208||声がなくても。|Even without a voice.
+seen05001:4209||…ただ、二人がそこにいられたら。|As long as we can be together...

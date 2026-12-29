@@ -1,0 +1,300 @@
+seen02000:7253||だけどこの問題…終わりが来る類のものなのか？|But... will there even be a definite point where we can say it's over?
+seen02000:7255|Kotarou|「…夢じゃなかった」|"...So it wasn't a dream."
+seen02000:7256||朝である。|Morning.
+seen02000:7257||地面から生えた東屋のような場所で、俺は目覚めた。|I wake up under a gazebo-like structure that has grown from the ground.
+seen02000:7258||暖かいので、防寒具なしで眠れた。|It's so warm here, I didn't even need a blanket to sleep.
+seen02000:7259||だから爽快な気分だ。|That's probably why I feel so refreshed.
+seen02000:7260||傷口はもう完全に塞がっている。|My wound has completely healed.
+seen02000:7261||痛みもなし。|It doesn't hurt at all anymore.
+seen02000:7263|Kotarou|「よし、ＨＰ満タン」|"All right, I've got full HP."
+seen02000:7264||右腕にまた歯形がたくさんついていた。|My right arm is covered in bite marks.
+seen02000:7266|Kotarou|「ひうっ」|"Hyah?!"
+seen02000:7267||…やられた。寝てる間か。|...Something got me. Probably while I was sleeping.
+seen02000:7268||周囲には誰もいない。|There's no one around.
+seen02000:7269||結界内は虫や小動物がいないため、室内にいるような静寂がある。|The barrier doesn't even let insects or small animals through, so it's kind of soothing. Almost like being indoors.
+seen02000:7270||改めて不思議に思う。|I can't help but find it strange all over again.
+seen02000:7271||それと同時に、意外に受け入れられるものなんだな、とも。|At the same time, though, I feel like I can accept it.
+seen02000:7272||さて、小鳥たちはどこだ？|Well then. Where might Kotori be?
+seen02000:7273||〈鍵〉の少女を発見。|I find the Key first.
+seen02000:7274||立ち木のように突っ立っていた。|She's standing in place like a tree.
+seen02000:7276|Kotarou|「何してんだ？」|"What are you doing?"
+seen02000:7278|?|「………」|"......"
+seen02000:7279||反応していないわけじゃないな。|It's not like she's completely unresponsive.
+seen02000:7280||少しは俺のことを認識しているみたいだ。|She's definitely acknowledging my presence a little bit.
+seen02000:7281||これからはお目付役として、こいつを見張っていく。|My role is to keep an eye on her from now on.
+seen02000:7282||会話は無理でも、うまくやっていかないとな。|I have to find a way to get along, even if we can't speak.
+seen02000:7284|Kotarou|「これ、おまえだろ？」|"You did this, didn't you?"
+seen02000:7285||右腕を掲げる。|I raise my right arm.
+seen02000:7287|?|「………？」|"...?"
+seen02000:7289|Kotarou|「…ま、いいけどな」|"...Well, it's all right, I guess."
+seen02000:7291|Kotarou|「そういや、おまえのことなんて呼ぼうかね」|"What should I call you, anyway?"
+seen02000:7292||出自を考えると、名前なんてないはずだ。|Given her origin, I doubt she has a name.
+seen02000:7294|Kotarou|「縄跳びりぼん、鍵っ子、ティッシュ服…あたりが有望だな」|"Skipping Rope Ribbon, Li'l Key, Tissue Clothes... Those all sound pretty good."
+seen02000:7296|?|「………」|"......"
+seen02000:7297||ビタァッ！|*THWACK*
+seen02000:7299|Kotarou|「ぶほっ！」|"Bhogh?!"
+seen02000:7300||リボンだけがはためいて、俺をビンタした。|A ribbon flicks upwards and slaps me.
+seen02000:7302|Kotarou|「なんでだよ！　攻撃してねーだろ！」|"Why?! I didn't attack you!"
+seen02000:7304|?|「………ろ？」|"...ou?"
+seen02000:7306|Kotarou|「なんだよそのリボン。レスラーのビンタ並の威力だよ！」|"What the heck is up with that ribbon? It felt like I was being slapped by a wrestler!"
+seen02000:7308|Kotarou|「オート防御は敵攻撃だけ反撃するんじゃないのかよ！」|"I thought it was some sort of automatic defense mechanism!"
+seen02000:7310|Kotarou|「って、俺の悪意も攻撃の一種ってことかぁぁぁっ！」|"Or do verbal attacks count, too?!"
+seen02000:7311||自分でわかってしまい、のたうちまわった。|I guess I figured it out with my little one-sided dialogue here.
+seen02000:7313|Kotarou|「…一応対話になるのか、これ？」|"...Does this count as communication?"
+seen02000:7314||こんなコミュニケートいやん。|I wish she'd communicate less violently.
+seen02000:7316|Kotarou|「まあ悪意をとりのぞくと、りぼん、鍵、ティッシュって感じだ」|"Well, how about I shorten them a little? Ribbon, Key, and Tissue."
+seen02000:7317||ビビビビビ！|*thwack* *thwack* *thwack*
+seen02000:7319|Kotarou|「ばばばばばっ」|"Babababababah!"
+seen02000:7320||往復ビンタのつもりか？|I receive a barrage of slaps, though they're thankfully weaker than the first.
+seen02000:7322|Kotarou|「ぐ、まだとりのぞき方が足りないか…？」|"Ghh... That's still not good enough...?"
+seen02000:7324|Kotarou|「…りぼんはいいだろ、女の子っぽいし」|"What's wrong with Ribbon? It sounds fitting for a girl."
+seen02000:7326|?|「………」|"......"
+seen02000:7328|Kotarou|「イヤかい」|"You don't like it?"
+seen02000:7330|?|「………」|"......"
+seen02000:7332|Kotarou|「…イヤなんかねぇ」|"...You sure?"
+seen02000:7334|Kotarou|「保留」|"Okay, let's put it on the list at least."
+seen02000:7336|?|「………」|"......"
+seen02000:7337||いきなり人の顔を掴んだ。|She suddenly grabs my face.
+seen02000:7339|Kotarou|「つぉっ、んだよっ」|"Duoh, what the hell?!"
+seen02000:7340||触れるとかじゃなくて、つかむ。鷲づかみ。|It's not a light touch. She's seriously digging her fingers in.
+seen02000:7341||子供がやるような未熟な動作だ。|An awkward movement like that of a child still inexperienced with controlling their own body.
+seen02000:7343|Kotarou|「わからん、おまえのしたいこと、さっぱりわからん！」|"I don't understand. I have no idea what you're trying to do!"
+seen02000:7344||こういうタイプとの対話って難しい…。|It's hard to communicate like this.
+seen02000:7345||クラスにもいたけどさぁ、まったく話さない人。|I have no experience dealing with mute people in class or anywhere else.
+seen02000:7346||トークが続かないって、度が過ぎると困るんだよな。|It's like the ultimate level of a "conversation doesn't flow" vibe.
+seen02000:7347||ま、人間ではないヒトに言うことじゃないが。|But I suppose I shouldn't complain, given she's not even human and all.
+seen02000:7349|Kotarou|「…狙われているそうだな」|"...It seems a lot of people are after you."
+seen02000:7351|?|「…」|"......"
+seen02000:7353|Kotarou|「おまえを狙って…どうしたいんかねぇ？」|"I wonder what they want from you."
+seen02000:7355|Kotarou|「なんかすごい力とかあんの？　救済って話だけど」|"Are you concealing some great powers? I've heard you're supposed to save us or something."
+seen02000:7357|Kotarou|「奇跡とか起こせるのか？」|"Can you perform miracles?"
+seen02000:7359|?|「……セキ」|"...racles."
+seen02000:7361|Kotarou|「お、喋ったな？　たまにオウム返しできるよな、ユー」|"Oh, you can talk? Or at least parrot my words. Good for you."
+seen02000:7363|?|「…ゆぅ」|"...You."
+seen02000:7365|?|「ゆ、ゆゆ、ゆゆゆゆゆ」|"You... Youyou, youyouyouyou..."
+seen02000:7367|?|「…ゆ？」|"...You?"
+seen02000:7369|Kotarou|「………あ、ああ…そうだ」|"...Y-Yeah. That's right."
+seen02000:7371|?|「ゆぅ、う」|"You...uu..."
+seen02000:7372||ちょっと引いてしまう時もあるけど、なんとか交流してみるか。|It was a bit scary at times, but it seems like we've managed to communicate at least a little.
+seen02000:7373||木々の合間から、陽光が差し込んできた。|The sunshine peeks through the gaps between the trees.
+seen02000:7375|?|「………」|"......"
+seen02000:7376||すると、そちらをじっと見つめる。|She stares at it.
+seen02000:7377||もう俺への興味は失ったようだ。|It looks like she's lost interest in me.
+seen02000:7379|Kotarou|「…じゃあな、またあとで」|"...See you later, I guess."
+seen02000:7380||声をかけても反応はなかった。|She doesn't even react when I address her.
+seen02000:7381||人ではない、異端の存在。|An aberration.
+seen02000:7382||大地から生まれてきた、人の形をしたもの。|Born from the bowels of the earth, it only looks human.
+seen02000:7383||その姿は、光合成をしている若木のようでもあった。|In a way, it reminds me of a young sapling just beginning photosynthesis.
+seen02000:7385|Kotarou|「おは」|"Mornin'."
+seen02000:7387|Kotori|「おはよー」|"Morning!"
+seen02000:7389|Kotarou|「朝から頑張ってるな」|"You're working early, I see."
+seen02000:7391|Kotori|「…ゆうべはよく眠れた？」|"...Did you sleep well?"
+seen02000:7393|Kotarou|「ああ、あったかいし、寝袋もいらなかったくらいだ」|"Yeah, you don't even need a sleeping bag in this warmth."
+seen02000:7395|Kotarou|「ここ想像以上に暮らしやすいなー。南国みたいよ」|"It's surprisingly comfortable here, like we're in some southern country."
+seen02000:7397|Kotori|「だしょ？」|"Right?"
+seen02000:7399|Kotori|「エサお食べ」|"Have some feed."
+seen02000:7400||丸っこい白い実を受け取った。|I receive a round white fruit.
+seen02000:7401||近くの器に盛られたそれは、みかんほどのサイズ。|It's about the size of a tangerine.
+seen02000:7403|Kotarou|「ここの食い物だな」|"This is local, I see."
+seen02000:7404||昨日見つけたのとはまた違うもののようだ。|It looks completely different from the fruit I found yesterday.
+seen02000:7406|Kotarou|「んん？　んまいなこりゃ」|"Hmm? This is good!"
+seen02000:7407||パンのようでモチのような食感。|The texture reminds me of something between bread and a rice cake.
+seen02000:7408||木の実の一種なんだろうか。|It's probably some sort of exotic fruit.
+seen02000:7409||ほんのりとした甘みが、実に食べやすい。|Its faint sweetness makes it very easy to eat.
+seen02000:7410||真ん中の種がある部分に、ブルーベリージャムのような甘みが詰まっていた。|And on top of that, it has something reminiscent of blueberry jam in the center.
+seen02000:7412|Kotarou|「菓子パンみたいな味」|"It tastes like a sweet bun."
+seen02000:7414|Kotori|「魔物だよ」|"It's a familiar."
+seen02000:7417||吐きそうになった。|I almost spit it out right there.
+seen02000:7419|Kotori|「昔のドルイドも食べていたという、伝統の味」|"It's what druids used to eat in the distant past ― our traditional cuisine, if you will."
+seen02000:7421|Kotarou|「大丈夫か？　遺伝子組み換え食品と比べてどっちが体に悪い？」|"Are they safe? How bad is it compared to genetically modified foods?"
+seen02000:7423|Kotori|「悪くないよ」|"It's not bad."
+seen02000:7425|Kotori|「安心してお食べな」|"You don't need to worry about anything."
+seen02000:7427|Kotarou|「…うまいからいいけどな」|"...It's good, so I don't mind, I guess."
+seen02000:7429|Kotarou|「魔物作り、どう？」|"How's beast making going?"
+seen02000:7431|Kotori|「まあ、順調」|"As usual."
+seen02000:7433|Kotarou|「それはどんなやつなの？」|"What are you making now?"
+seen02000:7434||今日の素材は穏便である。|Today's materials are a lot easier on the eye.
+seen02000:7435||葉っぱ、土、枝。|Leaves, earth, and twigs.
+seen02000:7436||植物系のモチーフだ。|It's probably some plant-based familiar.
+seen02000:7437||なんだろう、押し花で描いた絵ってのがあるけど、似ていた。|It reminds me of art made from pressed flowers.
+seen02000:7438||葉っぱと花弁を組み立てた、鳥か蝶のような造形だ。|The way the plants are assembled looks like some sort of bird or butterfly.
+seen02000:7440|Kotori|「これは植物を使って作る魔物」|"I'm making a familiar from plants."
+seen02000:7442|Kotarou|「また小さいな。てのひらサイズだ」|"It looks small. I could fit it in my palm."
+seen02000:7444|Kotarou|「これじゃ戦えないんじゃない？」|"You sure this thing can fight?"
+seen02000:7446|Kotori|「ドルイドの教えには、あまり強い魔物はいないからね」|"There aren't many strong beasts in druid teachings."
+seen02000:7448|Kotori|「これも戦うためのものじゃないし」|"And this one isn't for fighting."
+seen02000:7450|Kotarou|「使い道は？」|"What's it for?"
+seen02000:7452|Kotori|「伝令とかに使うんだって」|"You use it for communication."
+seen02000:7454|Kotarou|「…なんか、俺たちの状況だと伝令って無意味ね」|"...I don't think that's very useful, in our case."
+seen02000:7456|Kotori|「うん…」|"Yeah..."
+seen02000:7458|Kotarou|「偵察用の魔物って作れないの？」|"Can't you make familiars specialized in scouting?"
+seen02000:7460|Kotori|「魔物の状態や体験は、ある程度は操る方にも伝わるんだけど」|"A master can sometimes read their familiar's experiences, to an extent."
+seen02000:7462|Kotori|「ごく近くにいる時じゃないと無理でね」|"But they have to be nearby."
+seen02000:7464|Kotori|「魔物化する時に高精度の感覚器を再現するか、もともとあるものを利用するか」|"You have to either design extra high-accuracy sensory organs while you're making the beast, or you have to use something that the original already possessed."
+seen02000:7466|Kotori|「でもたとえばネコの目って特殊で、見え方が人間と違うの」|"But, for example, cat eyes are quite unique, and the way they perceive information is different from humans."
+seen02000:7468|Kotori|「同期できても、ちゃんと見えるとは限らない」|"You might not be able to understand anything you see even if you synchronize properly."
+seen02000:7470|Kotori|「同期って、個人差もあるしね」|"And you need to have talent for that, too."
+seen02000:7472|Kotarou|「そっか。機械じゃないんだし、ばらつきがあるんだな」|"I see. They're not machines, so there's a big difference depending on a summoner's aptitude."
+seen02000:7474|Kotori|「めちゃたくさん作ってれば、たまにものすごく相性のいい個体が生まれたりするけど…」|"If you make lots and lots of them, sometimes you end up with an individual that you have perfect chemistry with."
+seen02000:7476|Kotori|「宝くじみたいなものだし、あたしの場合、ちびがそれにあたるから」|"But it's like winning the lottery. In my case, Chibi kind of ended up like that."
+seen02000:7478|Kotarou|「ちびもすは確かに、他のやつとは違うな」|"Yeah, he definitely feels different from the others."
+seen02000:7480|Kotarou|「性格みたいのあるし」|"He looks like he's even got a personality."
+seen02000:7482|Kotori|「…そお？　うーん、あまり感情移入しない方がいいと思うけど」|"...Really? Hmm, I don't think you should grow too attached to them, though."
+seen02000:7484|Kotarou|「どうして」|"Why?"
+seen02000:7486|Kotori|「…誰かに壊されるかもしんないから」|"...You never know when someone might break them."
+seen02000:7487||壊されるという表現に、俺はたじろいだ。|My heart staggers from her cold words.
+seen02000:7488||正しいことを言っているのは理解できたので、反論はなかったが。|I know that's probably the correct mindset, so I can't really argue, but...
+seen02000:7490|Kotarou|「…ドライねー」|"...You're pretty cold."
+seen02000:7492|Kotori|「いい女ってドライなの」|"All good women are cold."
+seen02000:7494|Kotarou|「目指す方向が違ってるような…その、キャラ的に？」|"I feel that doesn't quite compute... especially with your character."
+seen02000:7496|Kotarou|「小鳥はもうちょっとぽっちゃりとすると、ぐっとセクシーに…」|"In fact, if you got a little bit warmer and chubbier, your sexiness level would―"
+seen02000:7498|Kotori|「かっ」|"Kyah!"
+seen02000:7499||威嚇されたよ。|She threatens me with a cry.
+seen02000:7501|Kotori|「この魔物は、体験をリアルタイム送信するのは苦手だけど、情報を体内に蓄積できるんだ」|"This familiar isn't good at sending information in real time, but it can store it."
+seen02000:7503|Kotori|「蓄積された情報は、契約者なら触れれば読み取れる」|"And then its contractor can read it by touching it."
+seen02000:7505|Kotarou|「ほー」|"Ooh."
+seen02000:7507|Kotori|「だから偵察にもなんとか使えるってわけ」|"That's why I can use them for scouting, to an extent."
+seen02000:7509|Kotarou|「ええやん」|"That's cool."
+seen02000:7511|Kotori|「…軍用のスパイロボットの方が１００倍高精度だけどね」|"...I'm sure the military's drones are a hundred times more efficient, though."
+seen02000:7513|Kotarou|「だめやん」|"Damn."
+seen02000:7515|Kotori|「あ、いっけない。そろそろ行かないと」|"Ah, look at the time. I have to hurry."
+seen02000:7517|Kotarou|「え、学校じゃないよな？」|"Huh? You're not going to school or anything, right?"
+seen02000:7519|Kotori|「あはは、違うよ」|"Ahaha, no."
+seen02000:7521|Kotori|「パトロールに行くんだ」|"I'm going out on a patrol."
+seen02000:7523|Kotarou|「って…森の外にか？」|"...Outside of the forest?"
+seen02000:7525|Kotori|「うん。でも心配はいらないから」|"Yeah, but you don't need to worry."
+seen02000:7527|Kotori|「１０年間、ここで学んでたんだよ？」|"I've spent over ten years in this place."
+seen02000:7529|Kotori|「だから庭みたいなもので、迷ったりすることはないんだよ」|"It's like my backyard. I won't get lost."
+seen02000:7531|Kotarou|「あー、そりゃわかるし、心配してないけど…」|"Ah, I get that, but..."
+seen02000:7533|Kotarou|「危険なんだろ？　政府軍とかいるんだろ？」|"Isn't it dangerous? There's like... government forces stationed outside the barrier, right?"
+seen02000:7535|Kotori|「政府軍…」|"Government forces..."
+seen02000:7537|Kotori|「まあ、だから魔物がいるよ」|"Well, that's why I'm bringing my familiars with me."
+seen02000:7539|Kotarou|「おお、そういうことか」|"Ohh, I see."
+seen02000:7541|Kotori|「いってきまーつテスト」|"I'll be on my wayyyyzzzh..."
+seen02000:7542||歩いていた小鳥は突然、ぺしゃっとその場に丸まった。|Kotori suddenly collapses.
+seen02000:7544|Kotarou|「…意識あるか？」|"...Are you alive?"
+seen02000:7546|Kotori|「べっくら…」|"I'm okayshh..."
+seen02000:7547||大事ないようなので、そっと抱き起こす。|It doesn't seem like it's anything serious, so I pull her up.
+seen02000:7548||小鳥は少しだけ身じろぎしたが、諦めて力を抜いた。|Kotori struggles for a bit, but then gives up and relaxes.
+seen02000:7550|Kotarou|「座れ」|"Sit down."
+seen02000:7552|Kotori|「あんがと」|"Thanks."
+seen02000:7554|Kotarou|「今の、こわい倒れ方な。垂直だった」|"That was scary. You fell face-first on the ground."
+seen02000:7556|Kotori|「膝から力が抜けちゃっただけ」|"I just slipped."
+seen02000:7558|Kotarou|「いいや違うね。それ疲労と寝不足」|"Not a chance. That's from exhaustion and sleep deprivation."
+seen02000:7560|Kotori|「…」|"......"
+seen02000:7562|Kotarou|「うちの親父、前にそれ家の中でやってたもん」|"It happened to my dad back home a few times."
+seen02000:7564|Kotarou|「昨夜、寝なかったな？」|"You didn't sleep last night, did you?"
+seen02000:7565||蓄積した疲労。それは顔に出ていた。|Her accumulated exhaustion is showing on her face.
+seen02000:7567|Kotarou|「ほとんど寝てないのか？」|"You haven't been sleeping much, have you?"
+seen02000:7569|Kotori|「仮眠はとってるけど…寝られなくて」|"I'm taking naps, but I can't sleep at night."
+seen02000:7571|Kotori|「気になって…工房のメンテナンスも…全然進んでなかったから…」|"I just can't get everything out of my mind... I'm behind on my workshop maintenance, and..."
+seen02000:7573|Kotori|「やることいっぱい…巻きでやんないと…」|"I have so many things to do... If I don't hurry..."
+seen02000:7575|Kotarou|「強情っぱりだな、小鳥は」|"Don't act so stubborn right off the bat."
+seen02000:7577|Kotarou|「俺様のアイデアを聞いてくれ」|"At least hear me out."
+seen02000:7579|Kotori|「ううん、いい」|"No, I'm good."
+seen02000:7581|Kotarou|「そういう時は人に振るんだよ」|"At times like these, you need to rely on someone."
+seen02000:7583|Kotori|「いいって言ったのに」|"I'm saying I'm good!"
+seen02000:7585|Kotarou|「確かに俺は素人だし戦力にはなんないけどさ」|"I admit I'm an amateur, and I probably wouldn't be much help in real combat situations..."
+seen02000:7587|Kotarou|「運動能力は今、けっこう凄いのよ？」|"But... you should know that my physical capabilities are quite something right now."
+seen02000:7589|Kotori|「…それだけじゃ、どうにもなんない」|"...That's not good enough."
+seen02000:7591|Kotori|「わかってるよね？　ゲームオーバーになったら、タイトル画面に戻るだけじゃ済まないんだよ？」|"Do you understand? You won't return to the title screen if you get a game over here."
+seen02000:7593|Kotori|「ゲームオーバーになったらディスク爆発する。ぼーんて」|"It's like your disc explodes when you lose. Boom."
+seen02000:7595|Kotarou|「…脅し文句のあとは笑いにくいな…」|"...I don't think jokes work well right after a threat."
+seen02000:7597|Kotarou|「重々承知してるよ。偵察だって危険だ。舐めちゃいないさ」|"I'm well aware. Even going out to scout is dangerous. I'm not underestimating this."
+seen02000:7599|Kotarou|「けど、できるようになっておきたいし、何より小鳥は休まないとダメだそれ」|"But... I want to be able to help, and above all, I need you to rest."
+seen02000:7601|Kotarou|「先はまだ長いよな？」|"This is gonna continue for a while, isn't it?"
+seen02000:7603|Kotori|「…うー」|"Uhh..."
+seen02000:7605|Kotarou|「ちびもすを連れていく。俺とあいつのコンビは実績がある」|"I'll take Chibimoth with me. We make a good team."
+seen02000:7607|Kotori|「…わかった。お願いする」|"...Okay. Thanks."
+seen02000:7608||横たわらせた小鳥から、諸注意とコースについてレクチャーを受けた。|Kotori takes some time to give me all sorts of tips and pointers while lying down.
+seen02000:7609||緊急時の対応についても聞いた。|I learn what to do in case of an emergency.
+seen02000:7610||話し終える頃には、小鳥はもう寝息を立てていた。|And... she actually fell asleep by the time we finished talking.
+seen02000:7611||…守ってやりたいと思った。|...I feel like I have to protect her.
+seen02000:7613|Kotarou|「よし、行くか相棒」|"All right, let's go, partner."
+seen02000:7615|Chibimoth|「もすっ」|"Moth."
+seen02000:7616||…死体が消えていた。|...The bodies have disappeared.
+seen02000:7617||ひとつも残っていなかった。|There's not even a single one left.
+seen02000:7618||血痕だけがそのままだった。|The bloodstains still remain, though.
+seen02000:7619||自然に消えるはずがない。|They couldn't have disappeared by themselves.
+seen02000:7620||回収されたんだ。|Someone retrieved them.
+seen02000:7622|Kotarou|（昨日の今日で？）|(After only a day?)
+seen02000:7623||回収の手間とリスクを惜しむことなく、人を派遣するような組織が動いているのか。|We're dealing with an organization that has enough resources to afford expending that kind of time and risk.
+seen02000:7624||森の奥深く。|Deep in the forest.
+seen02000:7625||何も見えないため事態は動いていないと錯覚しがちだが、事実は違う。|It's easy to think nothing is happening when it's out of sight, but in reality, that isn't the case at all.
+seen02000:7626||見えないところで、着実に推移しているのだった。|The situation has been slowly but surely changing in ways beyond our awareness.
+seen02000:7627||木の幹にダメージを発見した。|I find some damaged tree trunks.
+seen02000:7628||一箇所じゃない。複数箇所。|Not one or two, but a ton.
+seen02000:7630|Chibimoth|「…もっ」|"...Moph."
+seen02000:7631||相棒のその声は、警戒を促すものだった。|My partner warns me to be careful.
+seen02000:7633|Kotarou|「うん。俺もわかる。何かあったな」|"Yeah. I can tell that something happened here, too."
+seen02000:7635|Kotarou|「…暴力の気配がする」|"...I'm feeling the presence of... violence."
+seen02000:7636||草むらをかきわける。|I push aside the tall grass.
+seen02000:7637||踏みつけられていると思える箇所が無数にあった。|...And find countless footprints.
+seen02000:7639|Kotarou|「…人間かなぁこれ。黒犬じゃあないよな」|"...Those are humans, not black hounds."
+seen02000:7640||人間と何かが揉めていた、ということだろうか？|Are humans fighting amongst each other, too?
+seen02000:7641||…わからない。情報不足だ。|...I can't tell. I don't have enough information.
+seen02000:7642||でもひとつ学んだ。|But I've learned one thing.
+seen02000:7643||人が入った場所は、そうでない場所と比べて気配が違う。|Places that humans have traversed are clearly different than areas they haven't.
+seen02000:7644||俺にも森の『読み方』がわかるようになってきたんだ。|I'm starting to learn how to read the forest.
+seen02000:7646|Kotarou|「この気配を追っていこう」|"Let's try following this presence."
+seen02000:7648|Chibimoth|「もすっ」|"Moth!"
+seen02000:7649||気配が一気に強まった。|The presence strengthens.
+seen02000:7650||同時にちびもすが俺の裾を囓って引っ張る。|Chibimoth pulls on my sleeve.
+seen02000:7652|Kotarou|「…わかってる」|"...I know."
+seen02000:7653||ひとりと一匹は、即座に横手の闇に身を潜めた。|We slip into a nearby shadow.
+seen02000:7655|?|「…ないのか…」|"...No one?"
+seen02000:7657|?|「こっちは欠員が…」|"We've got casualti..."
+seen02000:7659|?|「…我々だけでやるしか…」|"...supposed to do by ourselves?"
+seen02000:7660||断片的な声が聞こえてくる。|I'm hearing fragments of conversation.
+seen02000:7661||遠くだ。|It's coming from far away.
+seen02000:7662||声とともに、破壊の響きも伝わってきた。|Sounds of destruction reach me alongside the voices.
+seen02000:7664|Kotarou|「戦闘行為が…行われているんだ…」|"They're... fighting."
+seen02000:7665||工房からここまで、けっこう歩いた。|We've walked quite a bit to reach this place from the workshop.
+seen02000:7666||けど、それでも徒歩で行ける範囲だ。|But... it's still within walking distance.
+seen02000:7667||こんな近くで？|They're fighting this close?
+seen02000:7668||目と鼻の先で丁々発止と来た。|It's right in front of our noses.
+seen02000:7669||偶然なのか、それとも嗅ぎつけられているのか。|Is it a coincidence? Or did they learn something?
+seen02000:7670||それを確かめる必要がある。|I have to find out.
+seen02000:7672|Kotarou|「ちび、あれって小鳥の魔物と戦ってるわけじゃないだろ？」|"It's not like they're fighting Kotori's familiars over there, right?"
+seen02000:7674|Chibimoth|「もっす」|"Moth."
+seen02000:7675||否定のニュアンス。|It sounds like they aren't.
+seen02000:7677|Kotarou|「…じゃなおさら偵察しないとな」|"...Then we definitely have to confirm what's going on over there."
+seen02000:7678||さらなる接近を試みることにした。|I decide to approach even closer.
+seen02000:7679||慎重に歩を進めた。|I proceed carefully.
+seen02000:7680||闘争の騒音は、今なお途切れることなく続いている。|The sounds of fighting continue unabated.
+seen02000:7681||会話は聞こえなかった。|I don't hear any conversations anymore.
+seen02000:7682||人間の悲鳴や魔物の鳴き声もない。|Nor are there cries, either of humans or beasts.
+seen02000:7683||誰もが無言で、黙々と戦っているのだと思われた。|Everyone is fighting in complete silence.
+seen02000:7684||その不気味さが、俺を否応もなく慎重にさせた。|The creepy atmosphere makes me even more cautious.
+seen02000:7685||誰が何と戦っているのか。|Who is fighting against who?
+seen02000:7686||確かめるのはその一点だけだ。|That's all I need to confirm.
+seen02000:7687||発見されることは想定はしても考えてはいない。|Being spotted is definitely a possibility, but I'm not too concerned about it.
+seen02000:7688||見つからないで撤収することが前提だ。|I'm acting under the premise that I'll be able to retreat without attracting any attention.
+seen02000:7689||ちびもすの足運びにも、その意思はにじんでいる。|Chibimoth's steps seem to mirror my thoughts, as well.
+seen02000:7690||リードがなくてもこっちのそばを離れない忠犬のようで、安心できた。|He feels like a loyal dog that's always stuck by my side, soothing my nerves.
+seen02000:7691||じきに俺たちは、問題の戦闘区域を視野にとらえた。|And so, we finally make it to a clearing where the fighting is actually visible.
+seen02000:7693|Kotarou|「！？」|"...?!"
+seen02000:7694||危うく叫びそうになった。|I almost let out a scream.
+seen02000:7695||まさか、と自分の目を疑う。|I doubt my own eyes for a moment.
+seen02000:7696||緑竜だった。|It's the green dragon.
+seen02000:7697||あの恐怖の魔物だ。|That terrifying beast.
+seen02000:7698||俺が手も足も出なかった緑竜。|The green dragon that I was helpless against.
+seen02000:7699||眼前に展開したものは、くゆりながら落下し、地面で布きれのように潰れて果てる瞬間だった。|I see it drop and crash into the ground like a useless rag.
+seen02000:7700||先端近くに爆発物並の破壊力を持つ吸収管は、無惨に引きちぎられていた。|Its destroyed stinger is lying on the ground in pieces.
+seen02000:7701||翼の役割を果たしていた蔓の束は、黒焦げにされていた。|The vines it used as wings look like they were burned by something.
+seen02000:7702||胴体にも致命的な裂傷がいくつも走る。|It has a bunch of lethal-looking wounds on its torso, too.
+seen02000:7703||今や緑竜は、死に際のクラゲのようだ。|The green dragon looks like a dying jellyfish.
+seen02000:7704||絶対的な強者が、昨日の今日で朽ちていく。|Its absolute power has been trampled upon right in front of my eyes.
+seen02000:7705||理解はできても納得しにくい光景だ。|My brain has processed the sight, but my heart has refused to accept it.
+seen02000:7706||弱々しく首を巡らせ、それが竜の断末魔となった。|The dragon weakly turns its head and falls completely still.
+seen02000:7707||完全に動きが停止すると、森の中からスーツ姿の男が３人現れた。|After a while, three men in suits appear from the trees.
+seen02000:7708||知らない顔ばかり。|None of them look familiar.
+seen02000:7709||ひとりが腕に軽い怪我をしていた。ふたりは無傷だった。|One has a light cut on his arm. The other two don't seem hurt at all.
+seen02000:7710||彼らが、緑竜を倒したのだろう。|They're probably the ones that defeated the dragon.
+seen02000:7712|Kotarou|（う、うっそだろ～～～っ？）|(N-No way...!!)
+seen02000:7713||^|They're just people!
+seen02000:7714||生身じゃねーか！|They don't even have weapons!
+seen02000:7715||銃とかも持ってないし！|How on earth did they do it?!
+seen02000:7716||どうして勝てた？　どうやって勝った？ / 断言できる。|The green dragon could easily kill a hundred unarmed men.
+seen02000:7717||緑竜は、生身の人間なら１００人おっても大丈夫に全殺可能。|I can declare that with absolute confidence.
+seen02000:7718||そういうレベルの怪物だと思う。|It was a monster far beyond human capabilities.

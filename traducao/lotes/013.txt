@@ -1,0 +1,300 @@
+seen01006:777||ご飯の上に一かけら乗せてもらう。|She places one piece of saury on top of my rice.
+seen01006:779|Kotarou|「じゃ、いただきます」|"I'll help myself to it, then."
+seen01006:780||ぱく。|*munch*
+seen01006:781||うん、うまい。|Yeah, that's pretty good.
+seen01006:782||でも普通にさんまの缶詰だ。|Though it doesn't taste any different from other canned saury I've eaten.
+seen01006:784|Sizuru|「………」|"......"
+seen01006:785||ここまでハピネスな表情には俺はなれそうもない…。|It certainly doesn't make my face twist up in bliss like hers.
+seen01006:787|Sizuru|「はぁ～…」|"Haah..."
+seen01006:788||しばしその余韻を楽しんだ後。|And after a few more minutes of her blissful lunch...
+seen01006:789||野菜ジュースに口をつける。|...she takes a sip of her vegetable juice.
+seen01006:791|Kotarou|「うまかったか」|"Did it taste good?"
+seen01006:793|Sizuru|「とってもおいしい」|"Very good."
+seen01006:794||満面の笑みで答える。|She answers with a wide smile.
+seen01006:795||その顔を見てると、心底美味かったんだろうな、と思う。|I can tell she enjoyed the meal from the bottom of her heart.
+seen01006:796||口下手だけど、それ以上に感情が伝わりやすい。|Sizuru might not be good with words, but her facial expressions convey her emotions with surprising precision.
+seen01006:797||そんな挙動の後輩が、静流だった。|That's just the kind of person she is.
+seen01006:801|Kotarou|「………」|"......"
+seen01006:802||今日の授業も終わり、というところで鳳の席を見る。|As class ends, I steal a glance at Ohtori's desk.
+seen01006:803||いや…見ざるを得なかったというか…。|I can't help myself.
+seen01006:804||テンコーセーの鳳さんは読書をしていた。|Our transfer student seems to be busy reading a book.
+seen01006:805||足元にはあのクソ重かったダンボール（どこかで預かってもらっていたらしい）。|That insanely heavy box is lying by her feet (the school apparently let her store it on campus somewhere).
+seen01006:806||で、その中身と思われる、馬鹿でかい本を片手読みしているわけだ。|And from that box, she's produced a ridiculously large book, which she's now managing to hold with just one hand.
+seen01006:808|Kotarou|「………」|"......"
+seen01006:809||あれだけ集まっていた男子は、その異様な光景のせいで近づくことさえ出来ないようだ。|The boys that would've normally used every opportunity to talk to the pretty new girl in their class seem to have been repelled by the outlandish sight.
+seen01006:811|Kotarou|（あれじゃ『私パワーファイターです』って宣伝してるようなもんだよな…）|(She's basically advertising her own super strength like that.)
+seen01006:812||本人は気にしてないんだろうか。|It doesn't seem like she's bothered by the negative attention, though.
+seen01006:814|Ohtori|「………」|"......"
+seen01006:815||夢中になって活字に目を通している。|She's completely absorbed in her book.
+seen01006:817|Boy|「ヒソヒソ…（パワーファイターだ…）」|"How is she doing that...? (Whisper, whisper...)"
+seen01006:819|Boy|「ヒソヒソ…（マジかよあれ…）」|"Is it some kind of trick, or...? (Whisper, whisper...)"
+seen01006:820||引かれていた。|Most of the guys in class seem to have been immediately scared off.
+seen01006:822|Kotarou|「………」|"......"
+seen01006:823||当然だ。転校したてで性格すらよくわからないのに、突然奇異な行動に出れば、周りの人間はドン引きする。|I can't blame them, though. Having been witness to her monstrous strength myself, their reactions are only natural.
+seen01006:825|Kotarou|「…なあ」|"Hey..."
+seen01006:827|Ohtori|「………」|"......"
+seen01006:829|Kotarou|「おい、鳳」|"Ohtori?"
+seen01006:830||つい話し掛けてしまう。|I just have to say something.
+seen01006:832|Ohtori|「はい？」|"Yes?"
+seen01006:834|Kotarou|「おまえ、その本さ」|"That book..."
+seen01006:836|Ohtori|「貸しませんよ」|"I'm not lending it to you."
+seen01006:838|Kotarou|「いや、面白そうとかで言ってるわけじゃない」|"No, uh, I wasn't trying to say that I'm interested in it or anything."
+seen01006:840|Kotarou|「…ドン引きされてるぞ、いいのか？」|"You're kinda weirding everyone out. You okay with that?"
+seen01006:842|Ohtori|「どんびき？」|"Huh? What do you mean?"
+seen01006:844|Kotarou|「いや…ちょっと前まで男子に大人気だったのに、瞬時に閑古鳥鳴いてるだろ」|"No, I mean... You were really popular the other day, but now no one's even trying to talk to you, right?"
+seen01006:846|Ohtori|「……？」|"...?"
+seen01006:847||気にも留めてなかったようだ。|It doesn't seem like she's even noticed.
+seen01006:848||言われてみれば、転校生フィーバーの喧騒の中でも愛想なんて振りまいてる様子は無かった。|Thinking about it, she hasn't really seemed particularly social, even when other people approached her.
+seen01006:850|Ohtori|「別にただ貸してもらった本を読んでるだけですけど」|"I'm just reading a book I borrowed."
+seen01006:852|Ohtori|「あんまり騒がしいのは好きじゃないので、別にいいです」|"I don't like noise, so this is fine."
+seen01006:853||切りのいいところまで読んだのか、しおりを挟んで本を閉じる。|Finding a good place to continue from later, she closes the book.
+seen01006:855|Kotarou|「あ、そ…」|"I... see."
+seen01006:856||『貸してもらって』、と来たか。|So she borrowed it?
+seen01006:857||その本の持ち主は何を思ってこいつに本を渡したんだろう。|(What was the owner of that book thinking when they lent it to her?)
+seen01006:858||残念ながらこの世の中は、異様な行動を取る少女が普通に存在出来るような場所じゃない。|Unfortunately, we don't live in the kind of simple world where you can stand out that much and not suffer the consequences.
+seen01006:859||有体に言って、それは奇異な存在でしかない。|Sooner or later, that only leads to isolation.
+seen01006:860||本を渡した人間は、そうあるべきと考えて渡したんだろうか。|Was that the intent of whoever gave her that book, I wonder?
+seen01006:861||…鳳はそれを望んでるんだろうか。|...Or did Ohtori wish for that herself?
+seen01006:863|Kotarou|「………」|"......"
+seen01006:864||昨日今日あったばかりのやつ相手に何考えてんだ、俺は。|But there's no point in wracking my brains over someone I met only a day or two ago, is there?
+seen01006:865||俺も大概、おせっかい焼きね…。|In spite of myself, there are some people I just can't leave alone...
+seen01006:867|Kotarou|「な、この後ってなんか予定あんの？」|"Hey, are you busy after this?"
+seen01006:869|Ohtori|「はい？　何でです？」|"What? Why are you asking?"
+seen01006:871|Kotarou|「この辺の街でも案内してやろうかと思って」|"I thought I could show you around town."
+seen01006:873|Ohtori|「…は、はあ？」|"...E-Excuse me?"
+seen01006:875|Kotarou|「いやー、なんかこうさ、俺気が付いたら嫌われてたけど、別に悪意あって動いてるわけじゃないからさ」|"No, uh... It's just that it seems I kinda ended up making you hate me before I realized it, even though I never intended you any harm."
+seen01006:877|Kotarou|「なんかその辺ごめんなさい的なことと罪滅ぼし的な」|"So I was thinking that maybe there was something I could do to make it up to you."
+seen01006:878||面と向かうと素直に謝れない、今時の若者でした。|Like most young men these days, I lack the guts to apologize straight to someone's face.
+seen01006:880|Ohtori|「べ、べつに…そう言われると…」|"W-Well, when you put it like that..."
+seen01006:882|Ohtori|「そりゃ、こちらこそごめんなさいとしか言えませんけど…」|"It kind of makes me feel guilty, too..."
+seen01006:883||お、話通じたようだ。よかった。|Oh? Seems like I finally managed to get through to her.
+seen01006:885|Ohtori|「それとは別にあなたの軽すぎる口は嫌いです」|"But I still hate the stupid things that come out of your mouth."
+seen01006:887|Kotarou|「ああ、さくらんぼとか口に出したこと？　そりゃあもちろん謝るけど、さすがにさくらんぼをみたら」|"Ah, are you talking about the cherries? Yeah, I'm sorry about that, but I couldn't resist after seeing them. I mean, they're cherries, you know?"
+seen01006:889|Ohtori|「ぎゃあああぁぁーーっ！！！」|"Gyaaaaaa...!!!"
+seen01006:890||やべ、失言。|Oops, my bad.
+seen01006:892|Ohtori|「そういうところが嫌いだと言ってるんですっ！！！」|"That's exactly what I hate about you!"
+seen01006:894|Ohtori|「とにかくっ！　今日は他の人と会う約束があるので一緒には行けません！！」|"Anyway! I'm meeting someone else today, so I can't go anywhere with you!"
+seen01006:896|Ohtori|「さよならっ！！」|"Goodbye!!"
+seen01006:897||ふんっ、と一瞥くれてから教室のドアへ向かう。|She gives me a quick indignant glance and then heads straight for the door.
+seen01006:899|Kotarou|「…んじゃ、また明日な」|"...Uh, see you tomorrow, then."
+seen01006:901|Ohtori|「そういう軽いところが嫌いだって言ってるんですっ！」|"That's what I meant about your mouth!"
+seen01006:902||こっちに向き直りながらも歩く。|She continues onward with her head still turned toward me.
+seen01006:904|Kotarou|「あ、鳳」|"Wait, Ohtori."
+seen01006:906|Ohtori|「なんですかっ」|"What do you want?!"
+seen01006:908|Kotarou|「ドア閉まってるぞ」|"The door's closed."
+seen01006:909||がんっ。|*wham*
+seen01006:910||…ドアに頭を強打した模様。|She rams her head straight into the wooden frame.
+seen01006:912|Ohtori|「い、いたぁ…」|"O-Oww..."
+seen01006:914|Kotarou|「前は見て歩いたほうがいいんじゃない？」|"I'd really recommend watching where you're going when you walk anywhere."
+seen01006:916|Ohtori|「あなたが話しかけてきてるからですっ！」|"It's because you distracted me!"
+seen01006:918|Ohtori|「とにかくっ、今度こそさよならっ！」|"Anyway! Goodbye! This time for sure!"
+seen01006:919||がー、と全力でドアを開けると。|She slides the door open with a single powerful swing.
+seen01006:920||ばきっ。|*crack*
+seen01006:921||ドアが外れた。|The door pops right off its tracks.
+seen01006:923|Ohtori|「あああぁぁーっ！？」|"Aaaahh?!"
+seen01006:924||倒れこんでくるドアを必死に押さえている…。|She desperately grasps onto the door, trying to keep it from falling to the ground.
+seen01006:926|Kotarou|「いや、レールから外れただけだから…」|"You just slid it off the rail. It's not broken."
+seen01006:928|Ohtori|「う、うぅ…なんでこんなことばっかり…」|"O-Oooh... Why does this keep happening to me?"
+seen01006:930|Kotarou|「約束あるんだろ？　直しとくから、いっていいよ別に」|"You're meeting someone, right? I'll fix this up, so just go on ahead."
+seen01006:932|Ohtori|「そ、そういうわけにもっ」|"I-I can't let you do that."
+seen01006:934|Kotarou|「いたたっ、指挟む指挟む」|"Argh! You've trapped my finger!"
+seen01006:935||結局ふたりでガタガタさせながら扉を直したのだった。|In the end, we had to fit the door back into place together.
+seen01006:938|Ohtori|「はあ、疲れました…」|"Haah... I'm exhausted."
+seen01006:940|Kotarou|「おう、お疲れさん！」|"Same. We did a pretty good job, though."
+seen01006:942|Ohtori|「そうですね…本当に疲れました…一体なぜこんなことになっているんですか…」|"Yeah... I definitely feel like I've already done a full day's work. How on earth did we end up in this situation, anyway?"
+seen01006:944|Kotarou|「心配すんな。人生こういうバイオリズム的に何もかも悪い期間は存在するもんさ」|"Don't think too hard about it. Life has its ups and downs."
+seen01006:946|Ohtori|「あなたと会ってからな気がするんですけどね」|"I feel my life's gone downhill ever since I met you."
+seen01006:948|Kotarou|「偶然だって。もしかしたらこれから全部バラ色かもしれないじゃん」|"That's definitely a coincidence. Maybe things are gonna go perfect for you from now on? A life on a bed of roses."
+seen01006:950|Ohtori|「………」|"......"
+seen01006:952|Ohtori|「何色のバラですか」|"What color would those roses be?"
+seen01006:954|Kotarou|「さあ」|"I wouldn't know."
+seen01006:955||たぶん赤かピンクじゃないでしょうか。|Probably red... or pink, I suppose.
+seen01006:957|Ohtori|「とにかく今日はもう帰ります…」|"Anyway, I'm going home, okay?"
+seen01006:958||とぼとぼと歩き出す。|She heads for the exit with clearly exhausted steps.
+seen01006:960|Kotarou|「鳳」|"Ohtori."
+seen01006:962|Ohtori|「はい？」|"Yes?"
+seen01006:964|Kotarou|「これから人に会うんじゃなかったっけ？」|"Weren't you supposed to be meeting someone?"
+seen01006:966|Ohtori|「………」|"......"
+seen01006:967||くるりと反転。|She turns back around.
+seen01006:969|Kotarou|「忘れてましたねお嬢さん」|"I see you completely forgot about it, little lady."
+seen01006:971|Ohtori|「わ、忘れてたわけじゃありませんっ！」|"I-I didn't forget!"
+seen01006:973|Kotarou|「ま、いいけどさ…」|"If you say so..."
+seen01006:975|Kotarou|「じゃ、お疲れさん！」|"Well, I'll see you around then!"
+seen01006:977|Ohtori|「お、おつかれ…さん」|"S-See you..."
+seen01006:978||鳳にひらひらと手を振って、自分も帰ることにする。|I wave Ohtori goodbye and leave the classroom.
+seen01006:980|Kotarou|「…あれ？」|"...Huh?"
+seen01006:981||よく考えたら知り合いって何よ。|Come to think of it, is there really anybody she'd be meeting with?
+seen01006:982||転校生なのに、もう別のクラスに知り合いがいるってこと？|She only transferred to our school three days ago. When did she have the time to become friends with people from other classes?
+seen01006:984|Kotarou|「………」|"......"
+seen01006:985||ちょっと気になる。|That... piques my curiosity a little.
+seen01006:986||別にどうでもいい|Nah, I don't really care after all
+seen01006:987||追跡|Follow her
+seen01006:989|Kotarou|「別にどうでもいいか…」|"Nah, it's none of my business..."
+seen01006:990||ネットの普及が進む昨今、遠隔地に顔も知らない知り合いがいたりする、ってのだって珍しくはない。|These days, you can meet people from all over the world online.
+seen01006:991||転校先にそういうのがいた、とかだって在り得る話だしさ。|It wouldn't be that surprising if she knew a person or two from this school beforehand.
+seen01006:993|Kotarou|「行くかぁ…」|"I should probably go..."
+seen01006:994||教室を後にした。|With that, I leave the classroom.
+seen01006:995||ちょっと追い駆けてってみよう。|I decide to follow her.
+seen01006:996||気軽に訊ける相手ならそれですむんだが、現状では一触即発。|You might argue that I could have simply asked her, but I didn't feel like holding her up any longer, especially given how most of our conversations tended to go.
+seen01006:997||ならば、こっそり追跡する他ないだろう。|As such, there was no other option than to stalk her!
+seen01006:998||…まあ、あんまり趣味のいい話じゃないが、チラッと見るだけだから。|...Okay, it might not be the most commendable thing, but I'll just take a little peek and then go.
+seen01006:999||ばれないように、一定の距離を空けて追跡。|I follow her from a distance so she won't notice.
+seen01006:1000||向こうは周囲を気にすることもなく歩いていく。|She walks forward without paying much heed to her surroundings.
+seen01006:1001||だが、制服がアレだ。微妙に目立ってしまっている。|It's easy to keep an eye on her in that uniform.
+seen01006:1003|Kotarou|（なんだかなぁ…）|(I wonder why...)
+seen01006:1004||奇異の目で見られる対象になっていることを、本人は知ってるんだろうか。|Does she realize how much that makes her stand out?
+seen01006:1005||…いや、気にしてないんだろうけどさ。|...Well, it's not like she seems to care too much about these things.
+seen01006:1006||階段に差し掛かる。|I reach the stairs.
+seen01006:1008|Kotarou|「ありゃ…」|"Oh..."
+seen01006:1009||登った先は分かれ道だ。|Above, the path splits into multiple routes.
+seen01006:1010||ここで見失うと厄介になる…。|It'd be bad if I missed the floor she's going to.
+seen01006:1012|Kotarou|（危険だが、距離を詰めるしかあるまい…）|(I'd better follow her closer, even if it increases the risk of being discovered.)
+seen01006:1013||このスニーキングミッションの最難関と言ってもいいだろう。|This will probably prove to be the hardest challenge of this sneaking mission.
+seen01006:1014||踊り場で反転する際の死角に入るため、外周に位置取る。|I make sure to keep to one of her blind spots whenever she turns on a landing.
+seen01006:1016|Kotarou|「ん…」|"Hm?"
+seen01006:1017||階段は掃除したてのようで、端には水が溜まっていた。|Someone must have just mopped the stairs. They're still wet.
+seen01006:1018||ぜんぜん絞ってないモップで拭いたな、こりゃ。|Whoever it was seems to have been too lazy to wring out the mop.
+seen01006:1020|Kotarou|「………」|"......"
+seen01006:1021||いやな予感がしたので、やや中央寄りに移動。|I have a bad premonition about what's to come, so I move to the center of the staircase.
+seen01006:1023|Ohtori|「あっ」|"Ah."
+seen01006:1024||つるっとすべった。|And of course, she slips.
+seen01006:1026|Ohtori|「わ、わ」|"Wah, wahh!"
+seen01006:1027||ちょっと間をおいて。|And after a brief moment.
+seen01006:1029|Ohtori|「わあぁーっ！！！」|"Wahhh!!"
+seen01006:1030||転ぶ。|She falls.
+seen01006:1032|Kotarou|「む…」|"Mh..."
+seen01006:1033||がし。|*grab*
+seen01006:1035|Ohtori|「わ…え？」|"Wah... Huh?"
+seen01006:1037|Kotarou|「大丈夫か」|"Are you okay?"
+seen01006:1038||後ろから抱きかかえる形で支えることに成功。|I manage to catch her in time.
+seen01006:1040|Kotarou|「ホントによく転ぶね、お客さん」|"You really do fall pretty often, Miss."
+seen01006:1042|Ohtori|「あ、あぅ…」|"Ah... Ahh..."
+seen01006:1043||意図はしてないことだが、追跡してたのが幸いした。|I certainly didn't anticipate this outcome, but I'm glad I decided to follow her.
+seen01006:1045|Ohtori|「あ、あの…」|"U-Um..."
+seen01006:1047|Kotarou|「ん」|"Hm?"
+seen01006:1049|Ohtori|「で、出来れば、その…もう離して欲しいんですけど…」|"Um... I'd appreciate if you could let me go."
+seen01006:1051|Kotarou|「出来ればもう立ち上がって欲しいんですけど」|"I'd appreciate if you could stand on your own two feet first."
+seen01006:1053|Ohtori|「はっ」|"Ah!"
+seen01006:1054||もたれかかってるのは鳳の方だ。|Ohtori is still leaning against me with all her weight.
+seen01006:1056|Ohtori|「………」|"......"
+seen01006:1057||立ち上がる。|She straightens up.
+seen01006:1059|Ohtori|「あのっ！」|"Um!"
+seen01006:1061|Kotarou|「はい」|"Yes?"
+seen01006:1063|Ohtori|「…ありがとうございました」|"...Thank you very much."
+seen01006:1065|Kotarou|「おう、廊下濡れてるから気をつけてな」|"You're welcome. The floor's wet, so be careful."
+seen01006:1067|Ohtori|「と、ところで…なんであなたがいるんですか」|"B-By the way... why are you here?"
+seen01006:1069|Kotarou|「え、俺？」|"Huh? Me?"
+seen01006:1070||追跡してました。|I followed her, of course.
+seen01006:1071||…なんつったらまた俺の評価が著しく下がること請け合いである。|But it'll be the end of me if I admit that.
+seen01006:1073|Kotarou|「風が呼んだ…」|"The wind... called to me..."
+seen01006:1075|Ohtori|「はい？」|"Excuse me?"
+seen01006:1077|Kotarou|「通りかかっただけです」|"I was just passing by."
+seen01006:1079|Ohtori|「………」|"......"
+seen01006:1080||…怪しまれてる？|Did I make her suspicious?
+seen01006:1082|Kotarou|「うん、まあ、そんな感じ」|"Anyway, that's the gist of it."
+seen01006:1083||とりあえずこの場はやり過ごしたほうがよさそうだ。|It's best to just sweep this whole thing under the rug as quickly as possible.
+seen01006:1084||じゃ、と手を挙げ、背を向けた。|I wave her goodbye and turn to leave.
+seen01006:1086|Ohtori|「あ、あの…」|"U-Um..."
+seen01006:1088|Kotarou|「ん」|"Yeah?"
+seen01006:1090|Ohtori|「助けてもらわなくても大丈夫でしたからっ」|"I would've been fine, even if you didn't help me."
+seen01006:1092|Kotarou|「はあ」|"You sure about that?"
+seen01006:1094|Ohtori|「あ、いや、感謝していないというわけではもちろん無いんですがっ」|"Ah, uh, I'm not saying I'm not grateful or anything."
+seen01006:1096|Kotarou|「よくわからんが…」|"I'm not sure I follow..."
+seen01006:1098|Kotarou|「こういう状況でも自分で何とかできる大人の女性ですから心配するな、と」|"Are you saying that you're a responsible adult who can handle herself just fine?"
+seen01006:1100|Ohtori|「です！！」|"Exactly!"
+seen01006:1102|Kotarou|「………」|"..."
+seen01006:1104|Kotarou|「…………」|"......"
+seen01006:1106|Kotarou|「………………」|"........."
+seen01006:1108|Ohtori|「なんですかその沈黙はっ！！！」|"Why aren't you saying anything?!"
+seen01006:1110|Kotarou|「いや、だってなぁ…」|"No, I mean..."
+seen01006:1111||あらゆる状況を鑑みて心配だと言わざるを得ない。|That's simply not true, no matter how you slice it.
+seen01006:1113|Ohtori|「とにかくっ、もう構わないでいいですっ」|"Anyway, you don't need to keep bothering yourself with me!"
+seen01006:1115|Ohtori|「…なんだかあなたみたいな人は、やりづらくてしょうがないんですから」|"You're just the kind of person I have trouble dealing with."
+seen01006:1117|Kotarou|「あ、そ…」|"I... see."
+seen01006:1119|Ohtori|「ではっ、ありがとうございましたっ」|"Anyway, thank you very much!"
+seen01006:1120||言い捨てて、階段を登っていく。|With that, she continues up the stairs.
+seen01006:1122|Kotarou|「………」|"......"
+seen01006:1123||いや、本当に心配要らないんならいいんだけどさ。|I wouldn't have anything to worry about if she's truly able to handle herself, but...
+seen01006:1124||そういや、上の階段も水浸しだったりしないか？|The stairway above is probably just as wet.
+seen01006:1126|Kotarou|「………」|"......"
+seen01006:1127||助ける|Help her
+seen01006:1128||助けない|Don't help her
+seen01006:1130|Kotarou|「俺も大概お世話焼きだあね…」|"I'm such a philanthropist."
+seen01006:1131||不利益しかこうむってない気はしますけどね。|I feel like I'll end up drawing the short end of the stick no matter what happens, but whatever.
+seen01006:1132||再び後ろをつけることにする。|I continue to follow her.
+seen01006:1134|Ohtori|「わ、わ」|"Wah, wah!"
+seen01006:1135||ああ、案の定だ…。|Ah, I knew it...
+seen01006:1136||キャッチ。|*catch*
+seen01006:1138|Kotarou|「や、どうも」|"Hello there."
+seen01006:1140|Kotarou|「お嬢さんよく上から降ってきますね」|"You keep falling for me, Miss."
+seen01006:1142|Ohtori|「………」|"......"
+seen01006:1143||やっぱり保護観察が必要な模様である。|It definitely looks like she needs someone to keep an eye on her.
+seen01006:1145|Ohtori|「…何度もありがとうございます」|"Thank you very much... again."
+seen01006:1147|Kotarou|「や、気にするな」|"Nah, no problem."
+seen01006:1149|Kotarou|「しかし常人なら大怪我、もしくは命の危険すらあるようなことを何度もされると、だいぶ感覚も麻痺してくるな」|"However, I must say that seeing you pull off stunts that'd normally endanger the life of an average human being is slowly starting to erode my sense of caution, as well."
+seen01006:1151|Ohtori|「………」|"......"
+seen01006:1153|Ohtori|「ふ、普通です」|"I'm not doing anything out of the ordinary!"
+seen01006:1155|Kotarou|「あ、そう」|"If you say so."
+seen01006:1156||普通じゃしょうがねえ。|If this is normal for her, then that's just how it's going to be.
+seen01006:1158|Ohtori|「そ、そんなことより助けなくていいって…」|"I-In any case, I thought I said you didn't need to keep saving me."
+seen01006:1160|Kotarou|「助ける必要が無ければ助けないさ」|"I will stop once the need diminishes."
+seen01006:1162|Ohtori|「う、うぅ…」|"Oooh..."
+seen01006:1164|Ohtori|「………」|"......"
+seen01006:1165||今度は無言で去っていった。|She walks away in silence this time.
+seen01006:1167|Kotarou|「やれやれ」|"Geez."
+seen01006:1168||生きていけるんだろうか、あいつは…。|How had she been able to survive in this world for so long already?
+seen01006:1169||心配だ。|I'm seriously growing worried.
+seen01006:1171|Ohtori|「で、何でついてくるんですか」|"So why are you still following me?"
+seen01006:1173|Kotarou|「んー、まあ気にするな」|"Hm? Oh, don't mind me."
+seen01006:1175|Ohtori|「…いいですけど」|"...Well, I suppose you're free to go wherever you please."
+seen01006:1176||とりあえず階段上がるくらいまではダイレクトに付き添ってもいい気がした。|I feel like it'll be better to stay close to her while climbing the stairs, at least.
+seen01006:1177||上がりきって、分かれ道。|And when we finally emerge on the next floor...
+seen01006:1179|Kotarou|「じゃ、俺こっちだから」|"Well, I'll be going this way."
+seen01006:1181|Ohtori|「はぁ…」|"Sure..."
+seen01006:1183|Kotarou|「鳳はどこに用事があるん？」|"Where're you going, anyway?"
+seen01006:1185|Ohtori|「はい？　三年生の知り合いです」|"Me? I'm meeting with one of the seniors. An acquaintance."
+seen01006:1187|Kotarou|「ほー」|"Oh?"
+seen01006:1188||まあ、この階に来たら三年なんだろうけど。|Well, I suppose that isn't too surprising, given that we got off the stairs on the third-year floor.
+seen01006:1190|Kotarou|「で、どこのクラス？」|"Which class?"
+seen01006:1192|Ohtori|「…そんなこと訊いてどうするんですか」|"...Why do you want to know?"
+seen01006:1194|Kotarou|「親切な俺がそのクラスまでエスコート」|"Being the kind guy that I am, I will escort you all the way to their classroom."
+seen01006:1196|Ohtori|「い、要りませんっ」|"N-No thanks."
+seen01006:1198|Kotarou|「じゃ、どこか口頭で説明だけしようか」|"Then I can at least tell you the way verbally so you don't get lost."
+seen01006:1200|Ohtori|「いえ、えーと」|"No, um..."
+seen01006:1202|Ohtori|「来ればすぐわかるとのことでした」|"They said I'd understand where to go once I got here."
+seen01006:1204|Kotarou|「で、今わかってるのかい、お嬢さん」|"Well, do you, Miss?"
+seen01006:1206|Ohtori|「これからわかるんですっ」|"I'm sure I will soon!"
+seen01006:1207||どうでもいいが、この階に二年がいると、無駄に目立つ。|Not like it matters, but we stand out like sore thumbs on this floor.
+seen01006:1208||鳳は違う制服だし。|Especially with Ohtori in that out-of-place uniform of hers.
+seen01006:1209||ちょっと周囲の視線が気になってきた。|The looks we're getting are becoming unbearable.
+seen01006:1211|Kotarou|「…すぐわかるって、どういうこと？」|"...Do you have any idea where you're going at all?"
+seen01006:1213|Ohtori|「えーと、オカ…」|"Um, I think it was the o..."
+seen01006:1215|Ohtori|「オカなんちゃらです」|"The occ-something-or-other."
+seen01006:1217|Kotarou|「オカ…」|"Occ..."
+seen01006:1219|Kotarou|「ると」|"...ult?"
+seen01006:1221|Ohtori|「あー、そんな感じだった気がします」|"Ah, I think that's it!"
+seen01006:1223|Kotarou|「…オカ研の関係者か」|"So, wait, you're actually meeting with someone from the Occult Research Society?"
+seen01006:1225|Ohtori|「いやー、よく知りませんけど」|"No, uh... I'm not sure."
+seen01006:1226||そもそも実在するかが怪しい会なんだが…。|I still haven't figured out if they even exist or not.
+seen01006:1228|Kotarou|「てか、そっち系の人だったのかお前」|"I didn't know you were into that stuff."
+seen01006:1230|Ohtori|「どっちかよくわかりませんが、知り合いがいるので顔を見せに行かないといけないだけです」|"I'm not sure what you're talking about, but I just came here to see my acquaintance. That's all."
+seen01006:1232|Kotarou|「ふむ？」|"Hm?"
+seen01006:1234|Kotarou|「どういう関係の方ですか？　男？　イケメン？」|"What is your relationship with this person? Are they a dude? How good does he look on a scale of one to ten?"
+seen01006:1236|Ohtori|「ど、どういう目で私を見てるんですかっ！　女子ですっ！！」|"J-Just what are you implying?! It's a girl I'm meeting!"
+seen01006:1238|Kotarou|「えー、だって気になるじゃん」|"Can't blame a man for being curious."
+seen01006:1240|Ohtori|「…そんなくだらないことをいちいち気にしないでください」|"Please don't bother yourself with nonsense like that."
+seen01006:1242|Kotarou|「ダメ？」|"You sure I can't? Just a little bit?"
+seen01006:1244|Ohtori|「ダメです」|"I'm sure."
+seen01006:1246|Kotarou|「…冷たいね、おたく」|"...You're so cold, Miss."
+seen01006:1248|Kotarou|「まあ、オカ研だったら空き教室の方だし、見て回れば確かにすぐにわかるんじゃない」|"Well, if they're really in the Occult Research Society, they're going to be in an empty classroom. It shouldn't be too hard to find."
+seen01006:1250|Ohtori|「そうですか。じゃ、失礼します」|"Is that so? In that case, I'll be excusing myself."
+seen01006:1251||歩き出す。|She begins walking away.
+seen01006:1253|Kotarou|「ちなみに鳳さん」|"By the way, Miss."
+seen01006:1255|Ohtori|「はい？　まだ何か用ですか？」|"Yes? Is there something else?"
+seen01006:1257|Kotarou|「空き教室、あっち」|"The empty classrooms are over there."
+seen01006:1258||逆走中だった。|She's heading in the opposite direction.
+seen01006:1260|Ohtori|「し、知ってます」|"I-I know that!"
+seen01006:1262|Kotarou|「道草はほどほどにね」|"Try not to loiter around on this floor for too long."
+seen01006:1263||俺もな。|I can say the same to myself, too.
+seen01006:1265|Ohtori|「………」|"......"
+seen01006:1266||またしても無言で去っていった。|She walks off without another word.

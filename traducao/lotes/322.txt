@@ -1,0 +1,300 @@
+seen08001:2242|Suzaki|「このレポートに難点を挙げるとすれば、そうした時代を変える力が少し足りていないようだ。だがまあ、よく書けていたよ」|"One flaw in this report is that it lacked a little of that power to change the times. However, it was well-written enough."
+seen08001:2243||こう言っていた。|So he says.
+seen08001:2244||特定の犯人を告発できるレベルの調査であれば満点だった、と。|He also said the report would receive full marks if it had been an investigation that could indict a specific culprit.
+seen08001:2245||それをすれば、誰かに罪をなすりつけることになる。|That way, it could lay the blame for the crime on someone.
+seen08001:2246||情報漏れを手引きした内通者など実際にはいないからだ。|Because there actually is no betrayer who spearheaded the info leaks.
+seen08001:2248|Kotarou|「ありがとうございます」|"Thank you."
+seen08001:2250|Suzaki|「ではこの調査はいったんここで打ち切りとしよう」|"The investigation will end here for the time being."
+seen08001:2252|Kotarou|「踏み込まれないのですか？」|"So we aren't going to go further?"
+seen08001:2254|Suzaki|「その前に、確認したい点がある」|"Before that, I have something to clarify with you."
+seen08001:2256|Kotarou|「っ」|"Ah."
+seen08001:2257||いつの間にか、背後に見知らぬ大男が立っていた。|I realize that a huge, unfamiliar man is now standing behind me.
+seen08001:2259|Suzaki|「紹介しよう。秘書の高砂君だ」|"Let me introduce you to my secretary, Takasago."
+seen08001:2261|Takasago|「…」|"......"
+seen08001:2262||大男はすでに張り詰めていた。|The man is already all tensed up.
+seen08001:2263||いつでも俺に組み討ちを仕掛ける、という態度がありありと見えた。|Clearly, he's ready to pounce on me if given the signal.
+seen08001:2265|Kotarou|「これは一体…」|"What's going on here..."
+seen08001:2267|Suzaki|「気にしないでいい。それより、ひとつ聞かせてくれ」|"Don't worry about it. Just answer me this one thing."
+seen08001:2268||抑制された声量で静かに問いを発する。|He asks his question, his voice pitched to be quiet and modulated.
+seen08001:2270|Suzaki|「加島と会ったそうだね」|"You met with Kashima."
+seen08001:2271||洲崎まで話が伝わっていたか…|So Suzaki found out about that...
+seen08001:2273|Kotarou|「…はい」|"...Yes."
+seen08001:2275|Suzaki|「レポートに書かれていないようだが、何故だろう？」|"Why was this not in your report?"
+seen08001:2277|Kotarou|「特定個人の名を出せば、誤解を招く可能性がありましたから」|"Because it may lead to misunderstandings if I name a specific person."
+seen08001:2279|Suzaki|「加島は聖女だよ。重要人物であるし、単独で会ったならそう報告が欲しかったな」|"Kashima is the Holy Woman. She's a key figure, and I would have wanted you to report it if you met with her on your own."
+seen08001:2281|Kotarou|「…申し訳ありません」|"...I'm very sorry."
+seen08001:2283|Suzaki|「どんな話をしたのかな？」|"What did you talk about?"
+seen08001:2285|Kotarou|「世間話程度でした」|"We only made small talk."
+seen08001:2287|Suzaki|「あのような形で会うというのは、古い謁見のスタイルなんだよ」|"Meeting with her the way you did is the old way the Holy Woman held audiences."
+seen08001:2289|Suzaki|「昔ほど仰々しく飾り立てることはしないがね」|"Although it's no longer done with all the frills it had in the past."
+seen08001:2291|Suzaki|「加島に共鳴する魔物使いが、聖女に拝謁するための儀式だ」|"It's a ritual allowing summoners who sympathize with Kashima to gain an audience with the Holy Woman."
+seen08001:2293|Suzaki|「知らなかったかね？」|"Did you not know?"
+seen08001:2295|Kotarou|「まったく」|"I had no idea."
+seen08001:2297|Suzaki|「嘘の吐き方がヘタだね、君は」|"You're bad at lying, son."
+seen08001:2298||背後、巨体が動いた。|The huge man behind me moves.
+seen08001:2299||拘束される…！|I'm being restrained!
+seen08001:2300||抵抗する|Resist
+seen08001:2301||無抵抗でいる|Don't resist
+seen08001:2302||…動くべきではない。俺は素人だから。|I shouldn't move. I'm an ordinary person.
+seen08001:2303||かなり手慣れた動作で、背後から腕を極められる。|With fairly practiced motions, he immobilizes my arms from behind.
+seen08001:2304||関節に独特の負荷。|There's a peculiar load on my joints.
+seen08001:2305||柔道か、柔術か。|Judo? Jiu-jitsu?
+seen08001:2306||そうだ、素人なら悲鳴。|Right, an ordinary person would scream.
+seen08001:2308|Kotarou|「いてッ！？」|"OUCH!"
+seen08001:2310|Suzaki|「安心した」|"What a relief."
+seen08001:2312|Suzaki|「これで君がよからぬことを考えても、魔物が動き出す前に止めることが可能だ」|"This way, if you try any funny business, we can stop you before you send out any familiars."
+seen08001:2314|Suzaki|「覚えておきなさい。魔物使いを殺せば、魔物は止まる。テロリストのやり方だがね」|"Remember, killing a summoner will render their familiar inert. Although that's what terrorists do."
+seen08001:2316|Kotarou|「洲崎さん、こ、これは誤解です」|"Mr. Suzaki, y-you've got it all wrong."
+seen08001:2318|Suzaki|「その話を伺おう」|"I'll be the judge of that."
+seen08001:2320|Suzaki|「世間知らずに舐めた真似をされるのが一番嫌いでね」|"The thing I detest most is when people are utterly ignorant of the ways of the world and underestimate me."
+seen08001:2322|Kotarou|「…俺は、確かに加島桜に会いました」|"...Yes, I did meet with Kashima Sakura."
+seen08001:2324|Kotarou|「調査のためです」|"For my investigation."
+seen08001:2326|Suzaki|「ならレポートに書くべきだったと言ったよ」|"Then you should have put it in your report, as I said already."
+seen08001:2328|Kotarou|「隠したのには理由があります…」|"There's a reason I hid it..."
+seen08001:2330|Suzaki|「是非その言い訳を聞いてみたいよ」|"By all means, tell me your excuse."
+seen08001:2332|Kotarou|「…その前に、ひとつ質問が」|"Before that, I have a question of my own."
+seen08001:2334|Kotarou|「鍵とは何です？」|"What is the Key?"
+seen08001:2335||洲崎の顔色が変わった。|Suzaki's expression changes instantly.
+seen08001:2336||心理的な隙につけこむように、加島との会話について、ひといきに話した。|While he's still stunned, I tell him about my conversation with Kashima all in one breath.
+seen08001:2337||その上で、密談を隠した理由をこう伝える。|I also give him the following reason for why I concealed our private talk.
+seen08001:2339|Kotarou|「…鍵を手に入れれば…自分にも出世のチャンスが回ってくると…そう企みました」|"...She said that if I could get my hands on the Key... that would be my chance for promotion... so I plotted accordingly."
+seen08001:2341|Suzaki|「チャンスだと？」|"Your chance?"
+seen08001:2343|Kotarou|「…はい」|"Yes."
+seen08001:2345|Suzaki|「とんだ食わせ物だな。新人の分際で、そこまで欲深くなれるものなのか」|"What a hypocrite you are. A lowly newbie like you getting so greedy?"
+seen08001:2347|Kotarou|「…」|"......"
+seen08001:2349|Takasago|「やっちまいますか？」|"Should I do it?"
+seen08001:2351|Suzaki|「待て。話の最中だ」|"Wait. We're still talking."
+seen08001:2353|Suzaki|「…チャンス、チャンスか」|"Chance. Your chance, huh?"
+seen08001:2354||考え込む洲崎。|Suzaki broods over it.
+seen08001:2355||そうだ、考えてくれ。|Yes, that's right. Brood away.
+seen08001:2356||おかしなことがあるだろう？|There's something off about it, isn't there?
+seen08001:2357||ここで半端に疑いを残したくない。|I don't want to leave him with half-formed doubts here.
+seen08001:2358||そのためには…|Which is why...
+seen08001:2360|Suzaki|「おかしいね。世間話で、鍵にまで話題がのぼったというのか？」|"That's odd. Over the course of your so-called small talk, the subject turned to the Key?"
+seen08001:2362|Suzaki|「信じがたいことだ」|"I find that hard to believe."
+seen08001:2364|Suzaki|「君はもともと鍵について知っていたのではないのか？」|"Isn't it more likely that you knew about the Key to begin with?"
+seen08001:2365||よし、向こうから気付いてくれた。|Good, he figured it out.
+seen08001:2366||自分から開陳したら、さすがに少々作為的に思われてしまう。|If I'd said it myself, he would find it a little contrived.
+seen08001:2368|Kotarou|「証拠…あります」|"I have... proof."
+seen08001:2369||加島桜との会話を、俺は録音していた。|I recorded my conversation with Kashima Sakura.
+seen08001:2370||内ポケットにしのばせた小型レコーダーで。|With a tiny recorder hidden in my pocket.
+seen08001:2371||それを洲崎に聞かせた。|I let Suzaki listen to it.
+seen08001:2373|Suzaki|「確かに加島が言っているようだ」|"That is in fact Kashima speaking."
+seen08001:2375|Suzaki|「…君の言うこと、嘘偽りではないようだな」|"Which means you may not be feeding me a pack of lies."
+seen08001:2377|Suzaki|「いいだろう。高砂、放していい」|"Fine. Takasago, let him go."
+seen08001:2378||解放される。|I'm released.
+seen08001:2379||洲崎の顔には、もう柔和な笑みが張り付いていた。|A tender smile has returned to Suzaki's face.
+seen08001:2381|Suzaki|「しかしこれでは、まるで私につくと宣言しているようなものだな」|"But listening to this, it sounds like a declaration of war."
+seen08001:2383|Kotarou|「それはミスでした」|"I made a mistake."
+seen08001:2385|Kotarou|「上を目指すなら、もっと中立の立場を保つべきだったかなと」|"I thought that aiming for a leadership role meant I should present a more neutral stance."
+seen08001:2387|Kotarou|「…ただ演技をする余裕がなく…加島桜に取り込まれる感じがして」|"I just got too thrown off to keep up my act... I was completely taken in by her."
+seen08001:2389|Suzaki|「そう思う者は多いよ。彼女はおそろしい」|"You're not the only one to feel that way. She's quite formidable."
+seen08001:2391|Suzaki|「しかし…初対面の人間に鍵の話を持ち出すとはな」|"But even so... She brought up the Key to someone she was meeting for the first time."
+seen08001:2393|Suzaki|「これでは、まるで我々の足並みを乱れさせようとしているかのようだ」|"It's as if she was trying to trip us up."
+seen08001:2395|Kotarou|「このデータ、背信の証拠になるでしょうか…」|"Will this data be used as proof of betrayal?"
+seen08001:2397|Suzaki|「うかつなことを口走るものじゃないよ」|"Don't just blurt stupid things out."
+seen08001:2399|Suzaki|「それに電子データでは、そこまでの切り札とはならないだろうしね」|"Besides, electronic data won't be that much of an ace up our sleeve."
+seen08001:2400||洲崎の顔から表情が消える。|His face goes blank.
+seen08001:2401||卓上の何もない空間を注視し、何事か思いを巡らせていた。|He stares at the top of his desk, gaze unfocused, as he thinks something over.
+seen08001:2403|Suzaki|「…鍵がなぜ重要か、知りたくないかな？」|"Don't you want to know why the Key is so important?"
+seen08001:2404||ローブで顔まで隠した数名のスタッフが、待機していた俺を迎えに来た。|Several people wearing robes that cover their faces come to get me from where I've been waiting.
+seen08001:2405||四階、立ち入り禁止の区画に入る。|We enter the restricted area on the fourth floor.
+seen08001:2406||そこで目隠しをされる。|There, I'm blindfolded.
+seen08001:2407||階段で延々とおりていく。|I walk down endless flights of stairs.
+seen08001:2409|Kotarou|（…神殿の地下三階の、位置は…）|(The third basement level of the temple...)
+seen08001:2410||これでも軍事オペレーター経験者だ。|Even though I can't see, I'm an experienced military operator.
+seen08001:2411||視覚が奪われただけで、位置を見失うわけもない。|I'm not going to lose track of where I am simply because I'm blindfolded.
+seen08001:2412||自分の歩幅も移動方角も把握していた。|I also know my own pace and the direction I'm moving.
+seen08001:2413||単なる通路のようだが、よほど狭いのか圧迫感がある。|It seems to be just a passageway, but the oppressive feel means it must be extremely narrow.
+seen08001:2414||そんな場所をしばらく歩く。|We walk through that for a while.
+seen08001:2415||中庭のあたりだ。|It's around where the courtyard is.
+seen08001:2416||また階段をおりる。|I go down more stairs.
+seen08001:2417||地下四階を飛ばして五階。|We skip the fourth basement level and head straight down to the fifth.
+seen08001:2418||…空気が変わった気がした。|The air is different down here.
+seen08001:2419||再び上階に。|Then, it's back upstairs.
+seen08001:2420||来たままの道を逆流した。|We're going the reverse of the way we came.
+seen08001:2421||一階。玄関前まで連れて行かれた。|The first floor. I'm brought to just before the building entrance.
+seen08001:2422||目隠しが取られた。|The blindfold gets taken off.
+seen08001:2423||町、だった。|I'm in a city.
+seen08001:2424||見慣れた風祭市。|The very familiar city of Kazamatsuri.
+seen08001:2425||だけどここは…違う。|But something's... different.
+seen08001:2426||建物全てが石造りになってしまったかのような、のっぺりとした風景。|The cityscape looks flat and blank, as if all the buildings are made of stone.
+seen08001:2427||停滞して乾燥した空気。|The air feels stagnant and dry.
+seen08001:2428||人々の姿が一切ない、静まりかえった市街だ。|Utterly devoid of people, the streets are still and lifeless.
+seen08001:2429||訊ねようと振り返るも、ローブの男女は黙ったまま建物に戻ってしまった。|I turn around questioningly, but the robed men and women say nothing and go back inside the building.
+seen08001:2431|Suzaki|「ようこそ、石の町に」|"Welcome to the City of Stone."
+seen08001:2432||先に到着していたのか、洲崎がゆったりと歩み寄ってきた。|Suzaki, who must have arrived before me, strolls over.
+seen08001:2434|Kotarou|「…ここは一体…？」|"What is this place?"
+seen08001:2436|Suzaki|「風祭市にもとから存在していた、凝縮された別世界だよ」|"A compressed alternate world that has always existed in Kazamatsuri."
+seen08001:2438|Kotarou|「凝縮された？」|"Compressed?"
+seen08001:2440|Suzaki|「わかりやすく言うなら異次元空間のようなものか」|"To put it in simpler terms, it's like a different dimension."
+seen08001:2442|Suzaki|「あらゆる法則に一切の圧迫をかけず、物理の狭間に折り畳まれている閉じた世界」|"A closed-off world folded into a crack within physical existence, not bound by any laws."
+seen08001:2444|Suzaki|「研究者によれば、人間には決して観測することができない、不可視の力とでも呼ぶしかないものが蓄積した結果生まれたという話だ」|"According to the researchers, it was formed from the accumulation of some sort of invisible power that humans cannot measure."
+seen08001:2446|Kotarou|「不可視の力…魔物を生み出す力ですか」|"An invisible power... The power that creates familiars?"
+seen08001:2448|Suzaki|「それがわかるのか？」|"You can tell?"
+seen08001:2450|Kotarou|「近いものを感じました」|"I sense something close to it."
+seen08001:2451||空間が切り替わったのは、地下の最深部だろう。|The deep underground area must be where the dimensions shift.
+seen08001:2452||自分が一瞬で別の細胞に置き換えられたみたいな気分を味わった。|For a moment, it felt like my cells had gotten switched out for other ones.
+seen08001:2453||不快感とは言い切れないが、強烈な違和感をともない、鳥肌が今もおさまらない。|There was a strong sense of discomfort, although it wasn't exactly painful. My skin still has goosebumps.
+seen08001:2455|Suzaki|「君は、世俗の者でありながら魔物使いのセンスを持つのだね」|"You do have the senses of a summoner, even though you belong to the common world."
+seen08001:2457|Suzaki|「そうだな、ここ自体がひとつの魔物とみなすことも可能だろうね」|"You're right. You can think of this place itself as a familiar."
+seen08001:2459|Suzaki|「魔物を生む力は、どのような手段でも計測できない」|"We have no means at all of measuring the power that gives rise to familiars."
+seen08001:2461|Suzaki|「計測できないため、それは物理上の矛盾さえ生まないが、見ての通り存在する」|"Because we can't measure it, it doesn't conflict with the laws of physics, but as you can see, it certainly exists."
+seen08001:2463|Kotarou|「こりゃ凄い…こんなのははじめてです…」|"This is amazing... I've never seen anything like it."
+seen08001:2465|Suzaki|「大昔からあったそうだよ」|"I'm told that it has existed for a very long time."
+seen08001:2467|Suzaki|「このように、風祭市を複写する性質がある。完全ではないが」|"It produces a copy of Kazamatsuri, although it's not a perfect reproduction."
+seen08001:2469|Kotarou|「どのくらいの広さなんです？」|"How large is it?"
+seen08001:2471|Suzaki|「狭いよ。市街も完全ではない。ごく一部だけだ」|"Not large at all. It doesn't have every piece of the city. Only a small part."
+seen08001:2473|Kotarou|「ちょっとしたシェルターですね」|"It's a bit like a shelter."
+seen08001:2475|Suzaki|「実際、そのように用いられていたのかもしれん」|"And we may actually use it as one."
+seen08001:2477|Suzaki|「ここを守っていたのも、マーテルの前身である魔物使いの一派だそうだよ」|"It has been guarded by a sect of summoners, the ancestors of the Martel Group."
+seen08001:2479|Suzaki|「時の権力者の追求や迫害を逃れるため、多くの命と引き替えに編み出されたものかも知れない」|"It may be something that was invented at the cost of many human lives, to escape the pursuit and persecution of the powers of the time."
+seen08001:2481|Kotarou|「魔物なら、魔物使いは？」|"If it's a familiar, then who's the summoner?"
+seen08001:2483|Suzaki|「今は保存状態だよ。単に暮らすだけならこれで問題ないのでね」|"In this dormant state, it has no need of one."
+seen08001:2485|Suzaki|「いざとなれば、こちら側で滞在している魔物使いたちの命を均等に徴収し、活性化させることもできるが」|"When the time comes, we can collect equal portions of life force from all the summoners who live over here and activate the city that way."
+seen08001:2487|Suzaki|「活性化によって虫食いの街並みを埋めたり、領土を広げることが可能だ」|"That activation can fill in the gaps in the city and expand the territory."
+seen08001:2489|Suzaki|「ただ、あまりにも大量の命が必要とされ、今以上の拡張は現実的ではないがね」|"But because it requires such an excessive amount of life force, it's not realistic to expand it any more than it is now."
+seen08001:2490||洲崎にともなわれて町を歩く。|Suzaki and I go for a walk through the city.
+seen08001:2491||人などいないと思ったが、たまにローブを着たスタッフを見かけた。|I thought it was devoid of people, but I sometimes catch glimpses of robed staff members.
+seen08001:2492||見かけたのはローブだけではない。|And that's not all I see.
+seen08001:2493||魔物も、普通に闊歩していた。|Familiars are here too, walking around quite normally.
+seen08001:2494||どれもアジアの象のように、大量に荷物を背負っている。|They're all Asian elephants, laden with massive quantities of packages and boxes.
+seen08001:2496|Suzaki|「ここにはインフラは存在しない。水も電気もない」|"There's no sort of infrastructure here. No water or electricity."
+seen08001:2498|Suzaki|「だから必要なことは人力か魔物を用いて行うしかないのだ」|"So everything that needs doing has to be carried out manually, through human or familiar labor."
+seen08001:2500|Suzaki|「周辺の自然環境だけは本物で、空気だけは賄えるが」|"The surrounding natural environment is the only real thing here. Oxygen is supplied, at least."
+seen08001:2502|Kotarou|「大型の魔物ばかりですね」|"I only see large familiars."
+seen08001:2504|Suzaki|「こうでもしないと使い道がないのでね」|"There is no use for any smaller ones."
+seen08001:2505||^|It's a completely foreign country.
+seen08001:2506||異国だ。 / 現代社会に切りぬかれた、小さな異国。|A tiny little foreign country cut free from modern society.
+seen08001:2507||不気味に思う反面、ほっとするような気持ちもある。|I think it's pretty creepy, but at the same time, I feel a sense of relief.
+seen08001:2508||俺の中のネガティブが、この閉じた空間に安息の地を求めている。|The negativity within me yearns for this place to rest in a closed-off environment.
+seen08001:2510|Suzaki|「風祭市には神隠しが多くてね。その理由がこれだ」|"You know all the mysterious disappearances in Kazamatsuri? This is the reason why."
+seen08001:2512|Suzaki|「現世側とこちら側は、複写する性質の関係か、見えない繋がりを持っているようだ」|"Perhaps because this world copies the real world, they seem to have some sort of invisible connection."
+seen08001:2514|Suzaki|「それで波長の合う者を引き寄せることがある」|"And that sometimes draws in those who are on the same wavelength."
+seen08001:2516|Kotarou|「…風祭には異次元空間への道がある」|"...There's a path to this dimension in Kazamatsuri."
+seen08001:2518|Kotarou|「そういう都市伝説がありますよ」|"At least, according to urban legends."
+seen08001:2520|Suzaki|「まさか事実とは誰も思わないだろうね」|"I'm sure no one thinks that could be real."
+seen08001:2521||愉快そうに笑った。|He smiles happily.
+seen08001:2523|Suzaki|「この繋がりを利用して、魔物の転送を行うことができる」|"By making use of this connection, we can transfer familiars."
+seen08001:2525|Suzaki|「市内の一部とその周辺限定だがね」|"Although it's limited to one part of the city and its vicinity."
+seen08001:2527|Suzaki|「手配しておくから、あとでやり方を学ぶといい。秘儀のひとつだよ」|"It's all set up, so I'll teach you how to do it later. That's one of the rituals."
+seen08001:2528||洲崎は俺を連れ回した。|Suzaki leads me all over.
+seen08001:2529||少し浮ついた肉体感覚に慣れた頃、町はずれにたどり着く。|By the time I've gotten used to the slightly inconsistent physical sensations, we've arrived at the outskirts.
+seen08001:2530||歩みはそこで終わる。|He stops there.
+seen08001:2532|Suzaki|「まずは鍵について話そう」|"First, let's discuss the Key."
+seen08001:2533||唐突に本題が切り出された。|He jumps right into it.
+seen08001:2534||洲崎の語る情報は、不完全なものだった。|Suzaki's information is incomplete. For example...
+seen08001:2535||鍵が星から生み出されること。|"Our planet gave rise to the Key."
+seen08001:2536||人と似た姿で生まれてくること。|"The Key is born with a humanlike form."
+seen08001:2537||その姿がほとんどの人間には捉えられないこと。|"That form can't be perceived by the majority of humans."
+seen08001:2538||鍵によって滅びがもたらされること。|"The Key will bring destruction."
+seen08001:2539||魔物使い組織の幹部として、あまりにも乏しい知識だった。|For a leader of a summoner organization, he's woefully underinformed.
+seen08001:2541|Suzaki|「魔物使いは世に失望し、果ては生に憎しみさえ感じるようになった人々だ」|"Summoners are people who have given up on the world, and in the end, all they can feel is hatred towards life."
+seen08001:2543|Suzaki|「彼女たちの言う救済とは、鍵による滅びなのだよ」|"The Salvation Kashima and her ilk speak of is destruction by the Key."
+seen08001:2545|Suzaki|「今の君なら、どう思う？」|"Right now, what do you think?"
+seen08001:2547|Kotarou|「…生きることがつらいと思ったことはあります。ですが…」|"I have had thoughts that life is misery, but..."
+seen08001:2549|Suzaki|「そうだ。もっと慎重に考えるべき問題だよ、これは」|"Yes. This is a problem you must think more carefully about."
+seen08001:2551|Suzaki|「鍵を巡る我々の立場は、どれも異なる」|"We all hold different positions in regard to the Key."
+seen08001:2553|Suzaki|「ガーディアンは鍵を殺すことで滅びを一時免れ、問題を先送りにしようとする」|"Guardian hopes to evade destruction for a time and postpone the issue by killing the Key."
+seen08001:2555|Suzaki|「逆に加島ら守旧派は、鍵を抱き込むことで滅びを受け入れる」|"Meanwhile, Kashima and the other conservatives accept that destruction by embracing the Key."
+seen08001:2557|Suzaki|「…君ならどうする？　もし鍵を手に入れたら」|"What would you do, if you had the Key?"
+seen08001:2558||俗物の心理で考えてみる。|I think about it the way an ordinary person of the world would.
+seen08001:2559||鍵はいわば強力な爆弾に近い。|The Key is akin to an incredibly powerful bomb.
+seen08001:2560||そんなものを使うことは考えられない。|Using such a thing would be unthinkable.
+seen08001:2561||だが人に渡すこともできない。|But I also couldn't hand it over to someone.
+seen08001:2562||手に入れ、そして次に考えることは…|The next thing I'd think of after getting it would be...
+seen08001:2564|Kotarou|「コントロールはできないんでしょうか？」|"Can we not control it?"
+seen08001:2565||洲崎は大きくうなずく。正解だったようだ。|Suzaki nods deeply. I guess I got it right.
+seen08001:2567|Suzaki|「鍵とは、星の生み出す感覚器官のようなものだ」|"The Key is like the planet's sensory organ."
+seen08001:2569|Suzaki|「いわば目であり、耳である。おそらくそうしないと、巨大な星は自分の傷を知ることができないのだろう」|"It's like its eyes and ears. If it didn't have those, such a huge planet wouldn't know of its own wounds."
+seen08001:2571|Suzaki|「故に鍵の目を塞いでいる限り、決断を停滞させることが可能となる」|"Therefore, as long as the Key's eyes are covered, we can delay its decision."
+seen08001:2573|Suzaki|「…鍵が生まれることは、星にとっては危機的なことのはずだ」|"Supposedly, the Key comes into being at a critical time for the planet."
+seen08001:2575|Suzaki|「だから鍵は人を視察し、滅ぼしてしまう…」|"So the Key observes humans and destroys them."
+seen08001:2577|Suzaki|「環境問題は経済活動と連携するために誇張されたものも多いが、それを抜きにしても、この星の限界は近いはずだ」|"Even after omitting the many environmental issues that were exaggerated to promote related economic activity, the Earth is still near its limit."
+seen08001:2579|Suzaki|「そう、数十年も保たない可能性がある」|"Yes, it's possible it only has a few decades left."
+seen08001:2581|Suzaki|「星が干上がれば、文明など一瞬で退行する。かつてイースター島に栄えた文明について調べてみたまえ。その過酷さがよくわかる」|"Once the Earth dries up, civilization will regress instantly. Look up the culture that once flourished on Easter Island, and you'll understand how severe it is."
+seen08001:2583|Suzaki|「放っておいても世は滅びる。なら我々はどういった救いを見出すべきだろう？」|"The Earth will fall into ruin even if we leave it alone, so then what sort of salvation should we look to?"
+seen08001:2584||ようやく洲崎の狙いがわかる。|I finally understand what Suzaki's goal is.
+seen08001:2586|Kotarou|「…まさか、本当にシェルターを？」|"...You're going to make this into a real shelter?"
+seen08001:2588|Suzaki|「この広さなら、小規模な生態系をそのまま移植できるという専門家の試算でね」|"Experts estimate that we can transplant a small-scale ecosystem over here, considering its size."
+seen08001:2589||専門家…|Experts...
+seen08001:2590||両親の顔がちらついた。|My parents' faces flash in my mind.
+seen08001:2592|Suzaki|「たとえ星が枯れ果てても、ここだけは豊かな緑地を残すことが可能ということだ」|"Even if the rest of the Earth withers away, we can keep this one space green and vibrant."
+seen08001:2594|Kotarou|「…それで、どれだけの人を救えます？」|"...How many people can you save with that?"
+seen08001:2596|Suzaki|「人口は数万人程度に限定せねばならんだろうね」|"We must limit the population to a few tens of thousands."
+seen08001:2598|Suzaki|「原始的な生活にも戻ることになるが…不便さを納得させる方便はある」|"It will mean returning to a primitive lifestyle, but... there are ways of making people accept the inconvenience."
+seen08001:2600|Kotarou|「そんな魔法の言葉があるものですか？」|"You have some sort of magic word for that?"
+seen08001:2602|Suzaki|「あるとも。こう呼べばいい」|"Yes. Call this place..."
+seen08001:2604|Suzaki|「人工来世、とね」|"A man-made afterlife."
+seen08001:2606|Kotarou|「…篝は？」|"Where's Kagari?"
+seen08001:2608|Kotori|「…おそと」|"Out."
+seen08001:2609||話しにくそうに、小鳥は答えた。|Kotori answers me reluctantly.
+seen08001:2611|Kotarou|「お外って」|"Out?"
+seen08001:2613|Kotori|「止めたけど…行っちゃって」|"I tried to stop her, but... she left."
+seen08001:2615|Kotarou|「………またあいつは…」|"Don't tell me she's..."
+seen08001:2616||舌打ちしたくなった。|I want to click my tongue in frustration.
+seen08001:2617||あれだけ言っても、篝は警告を聞き入れてくれない。|I said all that to Kagari, but she still didn't heed my warnings.
+seen08001:2619|Kotarou|「なんで止めなかった…」|"Why didn't you stop her?"
+seen08001:2621|Kotori|「止めたけど…」|"I did, but..."
+seen08001:2623|Kotarou|「あいつが風祭にいることがバレたら、どうなるかわかってるのか？」|"Do you know what will happen if people find out she's in Kazamatsuri?"
+seen08001:2625|Kotori|「…」|"......"
+seen08001:2627|Kotarou|「いつも一緒にいるおまえが止めないで…！」|"How could you not stop her? You're with her all the time!"
+seen08001:2628||小鳥がビクッと肩をすくめる。|Kotori jumps, her shoulders hunching up.
+seen08001:2629||怒りの言葉を呑み込む。|I bite my tongue, cutting my rant off.
+seen08001:2630||小鳥にあたるべきじゃない。|Kotori's not the one who should be on the receiving end of it.
+seen08001:2631||こいつがここにいることだって、俺は認められない。|Plus, I still refuse to approve of her presence here.
+seen08001:2633|Kotarou|「…どこらへんまで行ったのかわからないか？」|"Do you know about how far she's gone?"
+seen08001:2635|Kotori|「あの、わかる。これで…」|"Um, I do. Here..."
+seen08001:2636||小さなてのひらに、洲崎から渡されたリーフバードに似たものが乗っている。|Inside her tiny palms sits something that closely resembles the leaf bird Suzaki gave me.
+seen08001:2637||以前、小鳥から見せてくれと言われ、紛失扱いで一匹を渡したのだった。|Earlier, Kotori asked me to show her the leaf birds, and I gave her one that I reported as lost.
+seen08001:2639|Kotarou|「自分で再現したのか」|"You recreated it yourself?"
+seen08001:2641|Kotori|「うん」|"Yeah."
+seen08001:2643|Kotori|「ちゃんと篝も感じ取るようにしてある」|"I made it able to sense Kagari, too."
+seen08001:2644||鳥同士は繋がっている。|The birds are linked.
+seen08001:2645||一匹と契約すれば、他の個体の位置くらいはわかる。|Contracting with one means you can tell where the others are.
+seen08001:2646||だが、小鳥の魔物を使うということは…|But if I use Kotori's familiar...
+seen08001:2648|Kotori|「森からは出ないって言ってたから…この近くにいると思う」|"She said she wouldn't leave the forest... so I think she's nearby."
+seen08001:2650|Kotarou|「…そうか」|"I see."
+seen08001:2651||最低限、町に行かなければいいと篝は思ってるらしい。|At the very least, Kagari seems to be aware she shouldn't go into the city.
+seen08001:2652||甘い。|So naive.
+seen08001:2653||むしろ森の中の方が、危険だ。|The woods are actually more dangerous.
+seen08001:2654||周辺の大自然は、魔物の移動ルートに利用されているからだ。|The nature all around us is used as a travel route for familiars.
+seen08001:2655||諜報、暗殺、破壊活動…|Gathering intelligence, assassination, destruction of property...
+seen08001:2656||そんなことをやっている部署だってある。|There are departments that do that.
+seen08001:2657||俺も詳しくはタッチしていないが、それらしい会話はよく耳にする。|I'm not closely involved with them, but I hear snippets of conversation often.
+seen08001:2658||洲崎指揮による日本マーテルは立派な反社会的勢力だ。|Under Suzaki's control, the Martel Group has turned into a full-blown organized crime group.
+seen08001:2660|Kotarou|「連れ戻しに行ってくる」|"I'll go bring her back."
+seen08001:2662|Kotori|「使って」|"Use this."
+seen08001:2664|Kotarou|「…大丈夫だ、自前のがある」|"I'm okay, I have my own."
+seen08001:2665||性能は小鳥のに比べて劣化版だが、自力で複製したリーフバードがあるにはある。|It isn't as good as the one she made, but I have a leaf bird I duplicated myself.
+seen08001:2666||俺自身が篝を見ることができるから、それでも充分なのだ。|I can see Kagari, and that's good enough.
+seen08001:2667||地道な作業になるが、近場の篝くらいは見つけてみせる。|It'll mean doing things the hard way, but I'll be able to locate Kagari nearby.
+seen08001:2669|Kotori|「…そう」|"Okay..."
+seen08001:2670||しょげてしまう。|She looks dejected.
+seen08001:2672|Kotarou|（あのナマイキが、しおらしくなっちゃってまあ…）|(That feisty girl is so meek now...)
+seen08001:2673||…こいつのこともどうすりゃいいのか。|What should I do about her?
+seen08001:2674||今はまだ何も起こってないからいい。|It's fine for now because nothing has happened.
+seen08001:2675||事態が本格化したら、俺には小鳥と篝は同時に守れない。|But once things really get going, I won't be able to protect both Kotori and Kagari.
+seen08001:2677|Kotarou|「…話変わるけど、会ってみたぞ」|"By the way, I met them."
+seen08001:2679|Kotarou|「おまえの、両親」|"Your parents."
+seen08001:2681|Kotori|「うん…知ってる」|"Yeah... I know."
+seen08001:2682||そりゃそうだ。こいつが操ってる。|Well, she would. She's the one controlling them.
+seen08001:2683||魔物が見たものは小鳥も見ている。|Kotori can see what her familiars see.
+seen08001:2685|Kotarou|「悪いけど、あれはもう人間じゃない。魔物だったよ」|"I'm sorry, but they're no longer humans. They're familiars."
+seen08001:2687|Kotarou|「理香子さんはあんな性格じゃなかったろ？」|"Mrs. Kanbe was nothing like that, was she?"
+seen08001:2689|Kotarou|「あんなロボットみたいな性格じゃさ」|"She didn't have such a robotic personality."
+seen08001:2691|Kotori|「…」|"......"
+seen08001:2693|Kotarou|「本当は、自分でももうわかってるんだろ？」|"Deep down, you already know this, don't you?"
+seen08001:2695|Kotarou|「おまえ、賢いんだからさ」|"You're a smart girl and all."
+seen08001:2697|Kotori|「…」|"......"
+seen08001:2699|Kotarou|「魔物使いの力では、死んだ人間は生き返らないよ」|"A summoner's power can't bring the dead back to life."
+seen08001:2701|Kotarou|「別のものに作り直すことはできても、そのまま蘇えらせることは無理だ」|"Even though you can remake them into something else, it's impossible to resurrect them as they were."
+seen08001:2703|Kotarou|「命の力って、そういう性質なんだ」|"That's the nature of life energy."
+seen08001:2705|Kotarou|「よほどのことがなけりゃ…そんなことは実現しない」|"Outside of some kind of miracle... something like that isn't going to happen."
+seen08001:2707|Kotarou|「これはあきらめるべきことだ。可哀想だけどな」|"You need to give up on this. I do feel sorry for you, though."
+seen08001:2709|Kotarou|「だから小鳥、おまえにはこの力はいらないはずなんだ」|"That's why you shouldn't need this power."
+seen08001:2711|Kotori|「そんなこと…ない」|"That's not... true."
+seen08001:2713|Kotarou|「今は登校拒否扱いなんだってな？　このままずっと森で暮らすのか？」|"At the moment, everyone thinks you've dropped out of school, right? Are you going to live here in this forest forever?"
+seen08001:2715|Kotori|「しばらくは…」|"At least for a while..."
+seen08001:2717|Kotarou|「この仕事が片づいたら、俺は日本を離れるかも知れない。おまえ、そん時どうするんだよ」|"Once my job here is done, I might leave Japan. What will you do then?"
+seen08001:2719|Kotori|「え、うそ？」|"What? Really?"

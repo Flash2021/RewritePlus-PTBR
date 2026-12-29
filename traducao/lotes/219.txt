@@ -1,0 +1,300 @@
+seen04002:1128||ニュースはもう、凄まじいことになっている。|The news has gone completely off the deep end at this point.
+seen04002:1129||報道ヘリはさらにもう一機、墜とされた。|Another media helicopter was shot down.
+seen04002:1130||二体の竜がカメラに映った。|Two dragons made it on film.
+seen04002:1131||低空を旋回するリーフドラゴンのおぞましい姿は、世界中に放送されている。|The ominous appearance of a leaf dragon drifting in low altitude was witnessed by the entire world.
+seen04002:1132||彼らこそ、文明社会崩壊の使者だ。|They are, without a doubt, the harbingers of mankind's destruction.
+seen04002:1133||ヘリを落とす怪物の存在に、誰もが錯乱していた。|Everyone goes insane at the sight of helicopter-destroying monsters.
+seen04002:1134||混乱した捜査員らが、銃を空に向けて乱射するなどのトラブルも起きた。|Confused investigators begin unloading their guns into the sky.
+seen04002:1135||無駄なことだった。|But they can hardly make a scratch on the beasts.
+seen04002:1136||同時刻、警察が施設に踏み込んできた。|At the same time, the police storm our headquarters.
+seen04002:1137||正式な手続きがあったのかどうかもわからない。|I don't even know if they received official permission or not.
+seen04002:1138||マーテル関連を担当する捜査員は、拳銃を携帯しているという話だ。|In any case, with all the firearms they're packing, it almost feels like some kind of combat maneuver.
+seen04002:1139||…現場はよほど焦っているに違いない。|They must be in quite the panic.
+seen04002:1140||国を覆う天変地異。|After all, unprecedented destruction is laying the country to waste.
+seen04002:1141||風祭のような内陸地は、まだ直接的な被害が出ていない。|Kazamatsuri, being located in the middle of the mainland, hasn't been directly affected, but...
+seen04002:1142||何かしなければ、良いことをしなければという思いが、こんな土地では募りやすい。|Everyone feels like they can't just stand and watch, so they have to do something... Anything.
+seen04002:1143||地下に向かう防火シャッターをおろし、ロックを物理的に破壊して回る。|I lower the fire shutters to block the entrance to the underground and destroy the opening mechanism.
+seen04002:1144||可能であれば重量物で道を封じる。|Whenever possible, I also block the path with heavy furniture.
+seen04002:1145||たいした時間稼ぎにもなるまいが、多少はマシだ。|It probably won't buy that much time, but it's better than nothing.
+seen04002:1146||作業中、直通電話が鳴った。|The phone on the desk suddenly rings.
+seen04002:1147||洲崎かと思ったが、違った。|I expected Suzaki, but I was wrong.
+seen04002:1149|Male Member|『よかった、まだいてくれた！』|"Thank god you're still there!"
+seen04002:1151|Kotarou|「俺もそろそろ動きますよ。どうしたんです？」|"I'm leaving right now. What happened?"
+seen04002:1153|Male Member|『避難用の門が閉じているみたいなんだ』|"The evacuation gates seem to be closed."
+seen04002:1155|Kotarou|「なんですって？」|"What did you just say?"
+seen04002:1157|Male Member|『ロックがかかっているみたいで、力を合わせても開かないんだよ』|"They're locked. We can't force them open even with our numbers."
+seen04002:1159|Kotarou|「…それは、開かないですよ」|"...Of course you can't."
+seen04002:1161|Kotarou|「地震でコントロールルームに何かあったのかも知れない。見てきます！」|"I'll go check if the earlier earthquake affected the control room somehow!"
+seen04002:1162||内線受話器を戻した途端、|The moment I place the phone on the receiver...
+seen04002:1164|?|「動くな」|"Freeze."
+seen04002:1165||数人の男が、俺を包囲した。|A group of men is surrounding me.
+seen04002:1166||全員、背広を着て自動式拳銃を手にしている。|All of them are wearing civilian clothes, but they're holding pistols.
+seen04002:1167||懐中電灯の光が、俺の顔を照らす。|A flashlight is shining straight into my face.
+seen04002:1169|Plainclothes Officer|「…こいつは…」|"He's..."
+seen04002:1171|Plainclothes Officer|「ああ…天王寺だ」|"Yeah, that's Tennouji."
+seen04002:1173|Plainclothes Officer|「人間離れした身体能力を持っているヤツだな。注意しろ」|"He's the one that has abnormal dexterity. Be careful."
+seen04002:1174||そこまで調べてあるとはな…|I didn't expect them to have that information...
+seen04002:1175||さすが日本の警察。|I suppose that's the Japanese police for you.
+seen04002:1176||ひとりが近づいてくる。|One of the men slowly draws closer to me.
+seen04002:1178|Plainclothes Officer|「…今からそちらに行く。動くなよ。撃たせないでくれ」|"I'm coming your way. Don't move. Don't make us shoot you."
+seen04002:1179||こんなところで捕まるわけにはいかない。|I can't let myself be caught at this point.
+seen04002:1180||ゆっくりと指先をほぐした。|I slowly unravel my fingers.
+seen04002:1181||昏倒した三人を、その場に転がす。|I throw the unconscious bodies of the three men to the ground.
+seen04002:1183|Kotarou|「…悪いね」|"...I'm sorry."
+seen04002:1184||暗闇を進む。|I continue into the darkness.
+seen04002:1185||照明さえほとんどないに等しい、コンクリ打ちっ放しの地階。|A floor made almost exclusively of concrete with barely any visible light inside.
+seen04002:1186||ふと、オカ研でやった探索を思い出した。|It brings back memories of the adventures I had in the Occult Research Society.
+seen04002:1187||コントロールルーム――|The control room...
+seen04002:1188||機械と接続された木は、観測者という魔物だ。|The tree connected to all the machines is called the Observer.
+seen04002:1189||機能特化型の樹木の魔物である。|A very thoroughly specialized type of familiar.
+seen04002:1190||運動性を有さないため、魔物使いによる恒常維持が必要ない。|It doesn't need a continuous supply of life energy since it doesn't move.
+seen04002:1191||きわめて特殊な存在で、|A very special being through and through.
+seen04002:1192||現世と石の町、両方に重なって存在している。|It exists both in the real world and the City of Stone.
+seen04002:1193||存在自体がある種のもつれを引き起こしていて、非物質的（？）に不安定で、ふたつの箇所にひとつの存在として現在する（？）ことができるらしい。|Apparently its very existence is in a state of entanglement, making it unstable on a non-material level or something like that, and so it occupies two places at the same time.
+seen04002:1194||…朱音の研究メモは言葉の定義からしてよくわからない。|I couldn't even understand what some of the words meant in Akane's notebook.
+seen04002:1195||簡単に言えば、門を維持する魔物だ。|In layman's terms, it's basically a familiar responsible for the gates.
+seen04002:1196||それが、機能を止めている。|And... it isn't functioning.
+seen04002:1198|Kotarou|「…なんだ、こりゃ…壊れたのか？」|"What the hell is this...? Did it break?"
+seen04002:1199||計画はどうなる。避難希望者たちは。|What about our plan? All the people that we gave hope to.
+seen04002:1201|Kotarou|「…くそ…何なんだよ、もう！」|"What the hell?! You've gotta be kidding me!"
+seen04002:1202||朱音が恨めしい。|Akane, you loathsome witch.
+seen04002:1203||悔しくて、虚しい。|Frustration and emptiness consume me.
+seen04002:1204||魔物、修復しなければ。|This familiar has to be fixed somehow.
+seen04002:1205||だが…|But...
+seen04002:1207|Kotarou|「そんなの…できるはずがない…」|"There's no way I can do that..."
+seen04002:1208||諦めが心を満たしていく。|Resignation grips my heart.
+seen04002:1209||ここまでなのか…|Is this it for me?
+seen04002:1210||小さな息遣いが、耳元にかかった。|I suddenly feel faint breathing on the tip of my ear.
+seen04002:1212|Shimako|「………」|"......"
+seen04002:1214|Kotarou|「…おまえ…しまこか？」|"Shi... Shimako...?"
+seen04002:1215||しまこは無言で、幹に手を当てた。|Shimako silently places her hand on the trunk of the tree.
+seen04002:1216||足下で、切断された根の断面がぼうっと光った。|A cross section of its severed root suddenly lights up.
+seen04002:1217||地震で重い機材が倒れ、根を切断したらしい。|It seems like some big machine fell during the earthquake and sheared through one of its roots.
+seen04002:1218||しまこは切断した部分を、元通りに合わせる。|Shimako guides the severed root to its other end.
+seen04002:1219||すると…切断面はすっと癒着した。|And... they reconnect.
+seen04002:1220||俺を見上げる。|She looks up at me.
+seen04002:1221||装置に飛びつき、キープレートを通してみた。|I jump to the machine and stick my key fob in it.
+seen04002:1223|Kotarou|「できた！　再起動…！」|"It's working! You did it!"
+seen04002:1224||最寄りの門が開いていく物音が確かにした。|I hear the sound of the closest gates opening.
+seen04002:1226|Kotarou|「ははっ！　やった」|"Haha! Yes!"
+seen04002:1228|Kotarou|「でも…おまえ、どうして」|"But... where did you come from?"
+seen04002:1229||津久野さんが捜していた。|Ms. Tsukuno was looking for her.
+seen04002:1230||いなくなった、と。|She said Shimako had disappeared.
+seen04002:1231||でもいつのことだ？|But that was days ago.
+seen04002:1232||何日も、どこをほっつき歩いていた？|Where has she been all this time?
+seen04002:1233||語れないしまこから、本心を知る方法はない。|It's impossible to see into Shimako's heart since she can't speak.
+seen04002:1234||ひとつだけわかっていること。|I can only tell one thing.
+seen04002:1236|Kotarou|「手伝ってくれるのか？」|"You came to help me?"
+seen04002:1237||こく、と頷いた。|She nods.
+seen04002:1239|Kotarou|「…そうか、助かる」|"...I see. Thanks."
+seen04002:1241|Kotarou|「すげー助かる」|"I really... really appreciate it."
+seen04002:1242||頭を撫でてやる。|I pat her head.
+seen04002:1243||細い髪が、絹糸のようにさらりと流れた。|Her delicate hair feels like silk to the touch.
+seen04002:1244||にっこりと笑うしまこ。|Shimako smiles in satisfaction.
+seen04002:1245||はじめて目にする表情だ。|I've never seen her make that face before.
+seen04002:1246||俺もおかしくなる。|It's funny to me.
+seen04002:1248|Kotarou|「ははは」|"Hahaha."
+seen04002:1250|Kotarou|「これなら避難できる」|"Now we can evacuate."
+seen04002:1251||突然、金属音が聞こえた。|A loud metal sound echoes in the distance.
+seen04002:1253|Kotarou|「………」|"......"
+seen04002:1254||破壊的な響きだ。|It sounds very much like one of my barricades getting destroyed.
+seen04002:1255||こじ開けて、地下に入ってきた者がいる。|Something or someone has made it inside this underground area.
+seen04002:1256||しまこが不安そうに俺を見た。|Shimako gives me an anxious look.
+seen04002:1258|Kotarou|「…警察か、もしかするとガーディアンか」|"...It's either the police or Guardian."
+seen04002:1260|Kotarou|「ここまで辿り着かせるわけにはいかない。行ってくる」|"I can't let them get to this room. I'll go see."
+seen04002:1262|Shimako|「…」|"......"
+seen04002:1264|Kotarou|「心配すんなよ。慎重にやるさ」|"Don't worry about me. I'll be careful."
+seen04002:1266|Kotarou|「ちょっとだけ待っててくれ。ここ、鍵はしめとけよ？」|"Wait for me here. And look after this key."
+seen04002:1267||ぐっと親指を立てる少女。|The girl gives me a thumbs up.
+seen04002:1269|Kotarou|「よし」|"Okay."
+seen04002:1270||通路を戻る。|I hurry back the way I came.
+seen04002:1271||…そこは、嫌な感じがした。|...I have a very bad feeling about this.
+seen04002:1272||いるなと思った。|There's definitely someone here.
+seen04002:1273||曲がり角の手前で、ピリッとした危なさを感じる。|I feel danger ripple through me like an electrical discharge as I reach a corner.
+seen04002:1274||…いる。|...There they are.
+seen04002:1275||角の向こうにいる。|Just past that corner.
+seen04002:1276||放出したオーロラが、空中に枝葉を伸ばす。|I unleash my Aurora into the air above me.
+seen04002:1277||水銀状の流体が、流れるような刀身へと変化する。|The mercurial liquid shapes itself into a curved blade.
+seen04002:1278||曲がり角に踏み込んだ。|I step around the corner.
+seen04002:1279||刑事風の男が、山刀を手にしていた。|A detective-looking fellow is standing there with a hatchet in hand.
+seen04002:1280||本物なら、こんな得物など持つまい。|There's no way an actual policeman would carry a weapon like that around.
+seen04002:1281||男が刃を横に払う。|The man instantly slashes at me.
+seen04002:1282||切先に異様な熱意が籠もっていることを俺は感じ取る。|I can sense intense, abnormal heat within the blade.
+seen04002:1283||受けてはいけない。直感する。|All my instincts are telling me that it's not something I want to come into contact with.
+seen04002:1285|Kotarou|（…ガーディアン！）|(...Guardian!)
+seen04002:1286||オーロラの一枚が、間に合わず両断された。|One of my Aurora blades is severed by the hatchet before it can evade it.
+seen04002:1287||相手の手首を蹴りつける。|I launch a kick at my opponent's wrist.
+seen04002:1288||山刀が天井に突き刺さる。|The hatchet flies upwards, sticking in the ceiling.
+seen04002:1289||オーロラが自らの闘争本能でもって飛びかかる。|Aurora, obeying its own fighting instincts, jumps on the man.
+seen04002:1290||こいつの判断は、俺より鋭い。|That thing usually reacts faster and smarter than me.
+seen04002:1291||後方に飛び退こうとした男の、両脚が斜めに切断された。|The man tries jumping back, but he lands with both of his legs severed diagonally.
+seen04002:1292||末端部分は、ブツ切りにした野菜みたいにばらけた。|The sight almost reminds me of chopping vegetables.
+seen04002:1293||男が叫ぶより速く、返す刃が喉を貫く。|My blade pierces the man's throat before he can let out a sound.
+seen04002:1294||…絶命。|...And that's it.
+seen04002:1296|Kotarou|「………」|"......"
+seen04002:1297||ガーディアンの超人は、手加減などできない。|I can't afford to fight superhumans half-heartedly.
+seen04002:1298||油断すればこちらが殺されてしまう。|I'll be dead the moment I let my guard down.
+seen04002:1300|Kotarou|（強制捜査にかこつけて、何人か送りこんでいるってことか）|(I guess they had some of their members mixed in with the police.)
+seen04002:1301||ガーディアンはもうこれが救済だと感付いている。|Guardian probably already realized Salvation was happening.
+seen04002:1302||ハゲタカみたいに嗅ぎつけた。|Sniffing us out like vultures.
+seen04002:1303||避難を邪魔するとは思えないが…|I doubt their goal is to interfere with our evacuation plan.
+seen04002:1304||鍵の居場所を、俺より先に見つけるかも知れない。|But it's very possible they could find the Key before me.
+seen04002:1305||その場合、朱音の命は…|And then, Akane will be the first one to get killed.
+seen04002:1307|Kotarou|「………」|"......"
+seen04002:1308||…魂が悲鳴をあげているのがわかる。|My soul lets out a scream at the notion.
+seen04002:1309||資質を越えた強化をしていると自覚する。|I can feel myself being strengthened beyond my limits.
+seen04002:1310||寿命がどれだけ縮まったか、考えたくもない。|I don't even want to think about how much of my life I've just lost.
+seen04002:1311||それでも感覚の強化なら、まだ負担が少ないはずだ。|That said, boosting my senses still puts less strain on me than the other things I've done.
+seen04002:1312||これが、最後の書き換えにできると良いのだが…|It'll be nice if this is the last time I need to use my powers.
+seen04002:1313||視力の悪い者がはじめて眼鏡をかけた時のように、周囲すべてがクッキリと解像度を上げた。|I feel like someone with bad eyesight putting glasses on for the first time. The resolution of my surroundings instantly increases many times over.
+seen04002:1314||今なら、空気の化学的組成を感覚的に理解することさえできそうだ。|At this point, I feel like I could even perceive the chemical composition of the air if I tried.
+seen04002:1315||世界が、細かく変動する数字の集合体に見えた。|The world looks like an aggregate of constantly changing numbers to me now.
+seen04002:1316||もしさらに数段階ほど上げたら…どうなってしまうんだろう。|(I wonder what would happen if I went even further beyond this.)
+seen04002:1317||人の世界から外れていくのだ、きっと。|I'd probably end up perceiving a completely different world than my peers.
+seen04002:1318||意識を地階に張り巡らせる。|I focus my senses around myself.
+seen04002:1319||雑音のない閉鎖空間なら、半径数百メートルをゆうにカバーできた。|In a closed space with no noise, I can sense everything around me in a few hundred meter radius.
+seen04002:1320||小さな振動や匂い、空気の流れや物音、何一つ見逃す気はない。|Vibrations in the air, smell, the flow of wind, faint sounds... None can escape my perception right now.
+seen04002:1321||五感すべてをレーダーとして、俺は進んだ。|Turning all five of my senses into a radar, I advance.
+seen04002:1322||首筋を食いちぎられた超人が、よろめきながら倒れ込んだ。|A superhuman collapses to the ground with his head missing.
+seen04002:1323||手にしていた消火斧を取り落とす。|His fire axe clangs against a hard surface.
+seen04002:1325|Kotarou|「…はぁ」|"Haah..."
+seen04002:1326||倒した。|I finally beat him.
+seen04002:1327||もうひとりの侵入者と接触し、仕留めた。|Finding another uninvited guest, I put an end to them.
+seen04002:1328||不穏の気配は、これでなくなった。|The ominous presence disperses with their death.
+seen04002:1330|Kotarou|「！？」|"...?!"
+seen04002:1331||休む間もなく、新たな気配を探知する。|But without a moment's respite, I can feel another presence.
+seen04002:1332||そいつは、まっすぐコントロールルームを目指している。|It's heading straight to the control room.
+seen04002:1333||しまこが無防備だ。|Shimako is defenseless over there.
+seen04002:1334||来た道を戻る。|I hurry back the way I came.
+seen04002:1336|Kotarou|（…こいつ、まっすぐ観測者の部屋に向かいすぎだな）|(...No way. This one's taking a direct route.)
+seen04002:1337||いくらガーディアンでも、そこまでは調べられないはず。|Not even Guardian could map our underground with such precision.
+seen04002:1338||線路上からホームに飛び上がり、部屋に駆け寄る。|I jump from the tracks to the platform and hurry into the room.
+seen04002:1339||黒く、大柄な人影が、しまこのいる部屋の扉を、素手でこじあけていた。|A huge black silhouette is using its bare hands to pry open the doors leading to the room where Shimako is.
+seen04002:1340||ブレードを一瞬で作る。|I form my blade in an instant.
+seen04002:1341||斬りつけた。|And slash them from behind.
+seen04002:1342||命中は…した。|I land... a direct hit.
+seen04002:1343||しかし…|But...
+seen04002:1345|Takasago|「よお、おまえか！」|"Hey... It's you!"
+seen04002:1346||腕でオーロラを受けた高砂が、振り返って親しげな笑みを浮かべた。|Takasago catches Aurora in one of his hands and turns to me with a friendly smile.
+seen04002:1348|Kotarou|「………アンタ」|"What the..."
+seen04002:1350|Takasago|「どうした、おっかねぇ顔してよ？」|"What's up with you? Why're you lookin' so grim?"
+seen04002:1352|Takasago|「大丈夫だ、もう争う気はねぇよ。俺もこうして、一命をとりとめたしよ」|"Don't worry. I don't want to fight you anymore. I had my life spared, and I'm not planning to waste it."
+seen04002:1354|Kotarou|「…そんな軽い怪我じゃなかったはずだ」|"...That wasn't the kind of wound you could've recovered from."
+seen04002:1356|Takasago|「病院でいい薬を使ってもらったんだよ」|"They had really good medicine in the hospital."
+seen04002:1358|Kotarou|「そんな薬はない」|"There isn't any medicine in the world that could do that."
+seen04002:1360|Takasago|「あるんだな、これが」|"Oh, but there is, you see."
+seen04002:1361||高砂の顔から、ニヤニヤした笑いが消えない。|The smile never disappears from Takasago's face.
+seen04002:1362||滅多刺しにした。|I left his body with more holes than Swiss cheese.
+seen04002:1363||仮に生き延びても、臓器も四肢も、まともには治らないほどに刻んだ。|Even if he somehow managed to survive that, there's no way his organs and limbs could have healed up from that state.
+seen04002:1365|Kotarou|「…あんた、そこで何してんの？」|"...What are you doing here?"
+seen04002:1367|Takasago|「おう。援軍に来たぜ。状況はどうなってる？　外はひでぇことになっちまってるが」|"Ah. I came as your backup. How's it lookin' here? Everything's gone to shit outside."
+seen04002:1369|Kotarou|「…」|"......"
+seen04002:1370||不安が消えない。張りついて消えない。|I can't shake off this anxiety. My skin is prickling.
+seen04002:1372|Takasago|「強制捜査が行われてるよなぁ。でも、どうも現場の独断みてぇだ。みんな、おかしくなっちまってるなぁ」|"It seems like they stormed your building... but with no official approval. I think everyone's gone off their rockers up there."
+seen04002:1374|Takasago|「おまけにガーディアンまでご登場っとくら」|"And if that wasn't enough, Guardian joined the fray."
+seen04002:1376|Kotarou|「…あんた、襲われなかったのか？」|"...Didn't any of them attack you?"
+seen04002:1378|Takasago|「俺は関係者だぜ。ここにだって何度も足を運んだ」|"I'm an insider. I've been here before."
+seen04002:1380|Takasago|「だからよ、連中の知らない道も使えんだ」|"I know routes these suckers have no idea about."
+seen04002:1382|Takasago|「ご存じの通り、俺は弱ぇからな。コソコソ隠れながら来たんだよ」|"As you know, I'm a goddamn pushover. I came here hiding like a rat."
+seen04002:1384|Takasago|「で、ありゃ何してんだ？」|"What are you doing in that room anyway?"
+seen04002:1386|Kotarou|「わかるだろ…救済が実行された時のため、住人を避難させてる」|"Weren't you briefed on this? We're evacuating the inhabitants of the town in case Salvation occurs."
+seen04002:1388|Takasago|「おおそうか。こいつが止められると、あっち側への通用方法が限定されっちまうからな」|"Ah, I see. And if you stopped this creepy thing, you'd end up unable to get to the other side."
+seen04002:1390|Takasago|「でもな天王寺、救済ってのはよ、人間がいくら気張ったところで、鍵が本格的に動き出さないことにはどうにもならねぇもんなんだよ」|"But Tennouji... No matter how hard humans try, Salvation won't occur unless the Key joins in."
+seen04002:1392|Takasago|「今の状況からするに、鍵のお目覚め具合は１割２割ってところだろうぜ」|"And I'd say it's functionin' at ten or twenty percent of its capacity right now at best."
+seen04002:1394|Kotarou|「詳しいんだな」|"You seem to know a lot about this."
+seen04002:1396|Takasago|「これでも元秘書だ。ひととおりはな」|"I still remember my time as a secretary. I learned a thing or two over the years."
+seen04002:1398|Takasago|「まあ俺はバカなんでよ、あまりいい仕事は回しちゃもらえなかったがよ」|"Well, not like a stupid-ass schmuck like me has that much important work on my plate."
+seen04002:1400|Takasago|「せいぜいが身辺警護や書類整理くらいのもんさ。洲崎さんは、俺を盾ぐれぇにしか思ってなかったしよ」|"At best, I was a bodyguard that was allowed to organize papers from time to time. I don't think Mr. Suzaki thought of me as any more than a convenient shield in case of emergency."
+seen04002:1402|Takasago|「でもおめぇみてぇのがいたんじゃ、その盾の仕事だって怪しいもんだが」|"But there's not much use for a shield like me when bastards like you lurk around the corners."
+seen04002:1404|Kotarou|「俺は朱音専属だよ、高砂さん。あんたの仕事とは関係ない」|"I'm Ms. Akane's personal bodyguard. I'm not related to your duties in any shape or form."
+seen04002:1405||相手の笑みが消えた。|The smile finally disappears from his face.
+seen04002:1407|Takasago|「そっちがそうでも、周りのモンは比べちまうんだなぁ」|"That's what you think, but people can't help comparin' their performance, y'know."
+seen04002:1409|Takasago|「同じ仕事してて、片方が若くて腕もあるとなりゃあよ、比べねぇわけねぇ」|"How could they not when out of two blokes doin' the same job, one was both younger and better at it?"
+seen04002:1411|Takasago|「しかもそいつが実は超人様だと来ちゃあ…。最初から勝てるわけがねぇ！」|"And then it turns out the bastard was a superhuman all along. No way I ever stood a chance."
+seen04002:1413|Kotarou|「…」|"......"
+seen04002:1414||高砂は歪みかけた顔を、強引に笑顔に引き戻す。|Takasago forces a smile back onto his strained face.
+seen04002:1416|Takasago|「まあだからよ、完治しちゃいねぇが、こうして手柄を立てにはせ参じたってわけだ」|"Well, and that's why I jumped in the fray though I'm not yet perfectly healed. Figured there might be some easy pickings for me to better my name."
+seen04002:1417||手柄なんてもう、とうに意味がない。|I don't think names or reputations matter much at this point.
+seen04002:1419|Takasago|「いやだからよ、鍵が目覚めるまでにはまだ時間がかかるだろ？」|"Anyway, it'll still take time for the Key to wake up, right?"
+seen04002:1421|Takasago|「救済だってこのペースじゃ数日がかりだろう。それでも大災害だけどよ」|"This Salvation business will continue for a few days at the least. Not sayin' that half of the earth ain't wrecked already."
+seen04002:1423|Takasago|「守りは多い方がいいはずだ。だろ？」|"You'd rather have more things to protect, no?"
+seen04002:1425|Kotarou|「…」|"......"
+seen04002:1426||素直にハイとは言えない。|I can't force out a yes.
+seen04002:1427||高砂はガイア主義者だ。|Takasago is a Gaian.
+seen04002:1428||味方のハズだ。|He's supposed to be on my side.
+seen04002:1429||だが信じ切れない。|But I can't bring myself to trust him.
+seen04002:1430||…高砂は信用できない。|There's something off with him.
+seen04002:1431||俺の研ぎ澄まされた感覚は、高砂の内面に巣くう澱みを検出している。|All of my boosted senses are focused on scanning the odd corruption that seems to lurk behind his friendly facade.
+seen04002:1432||憎しみ。嫉み。|Hate. Envy.
+seen04002:1433||今の高砂を構成するのは、それだけだ。|Those are the only two things that fuel him now.
+seen04002:1435|Kotarou|（高砂さん…あんたまっ黒だぜ…）|(You aren't here to help me... I can tell that much, Takasago...)
+seen04002:1437|Takasago|「救済の儀式はどこでやってんだい？　神殿の内部じゃねぇのか？」|"Where're you doin' this Salvation business anyway? Not in the temple?"
+seen04002:1439|Kotarou|「それは俺も知らないんです」|"Unfortunately, I was never provided with that information."
+seen04002:1441|Takasago|「…そうかい。そりゃ良くねぇな。じゃこうするか。俺はここを守ってる。おめぇはお嬢さんを捜して来いよ」|"...I see. That's bad. Let me guard this area while you go ahead and look for the girlie, then."
+seen04002:1443|Takasago|「おめぇは聖女様の守人なんだろ？」|"You're the esteemed Holy Woman's protector, ain't ya?"
+seen04002:1445|Kotarou|「………」|"......"
+seen04002:1447|Takasago|「どうした、行けよ？　安心しろ。俺にもまだ使える魔物は残ってる。こことあのガキは命にかえても守ってやるよ」|"What's wrong? You can go. Relax, I still got a few familiars at my command. I'll protect this place and the kid inside with my life."
+seen04002:1449|Kotarou|「…悪いけど、信用できないな」|"...I'm sorry, but I can't trust you."
+seen04002:1450||俺の意を受け、足下でオーロラの獣が唸る。|Sensing my intention, the Aurora beast squirms at my feet.
+seen04002:1452|Takasago|「なんでだよ？　俺はこの組織の人間だぜ？」|"Why? We're from the same organization."
+seen04002:1454|Kotarou|「根拠はない。悪いけど」|"I've got no proof besides my intuition. Sorry."
+seen04002:1456|Takasago|「話になるかそんなモン」|"The hell's that supposed to mean?"
+seen04002:1458|Kotarou|「悪いけどここから去ってくれ。もうじき避難がはじまる。来世には行ってくれて構わない」|"I'm sorry, but I'd appreciate if you could leave this area. The evacuation should start any minute now. You can travel to the other world with them."
+seen04002:1460|Kotarou|「そこにはあんたの敵はいない。普通に暮らしてくれりゃいいよ」|"No one on the other side will be your enemy. You can spend the remainder of your life in peace."
+seen04002:1462|Takasago|「そりゃ平和でご結構なこった」|"Well, that sounds nice and peaceful, for sure."
+seen04002:1464|Takasago|「…わぁったよ。信用してもらえなけりゃしょうがねぇ」|"...I got it. Guess nothin' can be done if you can't trust me."
+seen04002:1466|Takasago|「じゃあな、また会おうぜ」|"So long. Hope we'll meet again."
+seen04002:1467||高砂が砲弾のような勢いで、拳を放った。|Takasago's fist launches at me like a cannon.
+seen04002:1468||予想はしていた。|I was expecting it.
+seen04002:1469||なのに攻撃速度が、俺の想定を越えていた。|But its speed exceeds my prediction by a wide margin.
+seen04002:1470||回避はしたが、拳は顔面をかすめた。|I manage to dodge it, but it still grazes my face.
+seen04002:1471||高砂の体格相応の巨拳が、壁を砕いてめりこんだ。|Takasago's fist crashes into the wall, shattering solid concrete.
+seen04002:1473|Kotarou|「…あんた」|"The hell..."
+seen04002:1474||人間の力じゃない。|That's not human strength.
+seen04002:1475||強いて言うならそれは…|If there's a way to describe it, it's...
+seen04002:1477|Takasago|「へへ、へへっ…惜しい！」|"Hehe... Hehehe... So close!"
+seen04002:1478||喜悦にまみれた笑みは、私怨を晴らす人間だけがもつ狂気の顔だ。|His gleeful smile now looks like nothing but a mad sneer fueled by a deep-rooted grudge.
+seen04002:1480|Takasago|「もうちょっとでテメェのツラぁ、卵みてぇに割れたのになァ！」|"Just a bit more and your mug woulda' squished like an egg!"
+seen04002:1482|Kotarou|「…オッサン」|"...Old man."
+seen04002:1483||引き抜いた拳は無傷。|The fist he pulls out of the destroyed wall is unharmed.
+seen04002:1484||砕けても折れてもいない。|Neither bruised, nor broken.
+seen04002:1485||今の俺の五感には、その体に充溢する不可思議な力の流れが認められた。|With my current senses, I can perceive a mysterious power surging throughout his body.
+seen04002:1486||不条理を支える力。|A power that makes the impossible possible.
+seen04002:1487||命の力だ。|The power of life.
+seen04002:1488||オーロラを作る。|I form my Aurora.
+seen04002:1489||素手でむしりとったコンクリ塊が飛んできた。|Takasago tears a piece of concrete off the wall with his bare hands and throws it at me with incredible speed.
+seen04002:1490||皮一枚でかわすが、続く鉄拳が避けられない。|I dodge by the skin of my teeth, but I can't avoid the steel punch that follows.
+seen04002:1491||腕でブロックする。|I guard with my arm.
+seen04002:1493|Kotarou|「～っ！」|"...!"
+seen04002:1494||骨に響く苦痛が走る。|Pain reverberates through my bones.
+seen04002:1495||下腹部に前蹴りで反撃する。常人なら内臓破裂の威力だ。|I quickly counter with a kick to his stomach that's carrying enough power to pulverize an average person's internal organs.
+seen04002:1496||しかし、高砂は平然とそれを腹で受ける。|However, Takasago takes it unguarded, his expression unchanging.
+seen04002:1498|Takasago|「…はっ！」|"Haah!"
+seen04002:1499||両手を合わせて作ったハンマーが叩き落とされた。|A hammer he formed with both of his hands crashes into me from above.
+seen04002:1500||十字受けを試みる。|I try taking it with a cross block.
+seen04002:1501||踏ん張ってなお、膝が曲がるほどの衝撃だった。|Despite having my feet planted firmly on the ground, the impact nearly forces me to my knees.
+seen04002:1502||今の高砂には、超人的なパワーが上乗せされている。|Takasago is definitely wielding superhuman strength.
+seen04002:1503||まずい、と思った。|This... isn't good.
+seen04002:1504||こいつは確か、柔道だ。柔道をやってる。|The guy is experienced in judo, if I recall correctly.
+seen04002:1505||この力でコンクリの床に投げられたら、即死しかねない。|I'd probably die in an instant if I was thrown to the concrete floor with this current power.
+seen04002:1506||リストスリットが、ニードルを撃ち出す。|A needle shoots out of my wrist slit.
+seen04002:1507||リーフドラゴンの口吻のように、高砂の額を狙って鋭く伸びた。|It extends like the leaf dragon's stinger, aiming at Takasago's head.
+seen04002:1509|Takasago|「ぬっ！」|"Ngh!"
+seen04002:1510||素早くバックステップ。逃れる。|He quickly steps back, evading it.
+seen04002:1511||ニードルを刃に作り直し、前進しながら追い打ちの突き。|I reform the needle into a blade and lunge at him, stabbing forwards.
+seen04002:1512||高砂はさらに人間離れた脚力で飛びのいた。|Takasago jumps over me, again demonstrating superhuman powers.
+seen04002:1514|Kotarou|（今のを余裕回避かよ…）|(That's the first time I've seen anyone dodge this kind of attack that easily.)
+seen04002:1515||今のオーロラは獣の闘争本能を持つ。|My current Aurora possesses beastly fighting instincts.
+seen04002:1516||俺が格上の超人たちを圧倒できるのも、こいつのおかげだ。|Thanks to that, I can still overpower superhumans that should be stronger than I am.
+seen04002:1517||それが討ち漏らしたのだから、高砂の戦闘力は疑いようもない。|So if Takasago can avoid it, there's no more reason to doubt his abilities.
+seen04002:1518||強敵の予感に、オーロラが金属質の咆吼をあげた。|Aurora lets out a metallic screech, sensing a powerful opponent.
+seen04002:1520|Takasago|「チッ！」|"Tch!"
+seen04002:1521||高砂の足下に、小さな魔法円が閃く。|A small magical circle blinks at Takasago's feet.
+seen04002:1522||小さな魔物が呼び出され、羽ばたく。|A small familiar leaps forth, flapping its wings.
+seen04002:1523||甲虫型。体長１５センチ程度。|It's a beetle, about fifteen centimeters in length.
+seen04002:1524||そいつが重くねばつくような羽音を唸らせて、襲い掛かってきた。|With a vicious buzz of its wings, it darts at me.
+seen04002:1525||頭部の鋏が、ブレードと噛み合う。|The horns on its head cross with my blade.
+seen04002:1526||人間の手首程度ならたやすく落とすはずの鋏ごと、オーロラに切り刻まれた。|It pierces into the Aurora with enough force to easily sever an average human's wrist.
+seen04002:1528|Takasago|「…ヘヘ、おっかねぇなぁ…そういう力だったのかよ」|"Hehe... That's one screwed up power you've got there..."
+seen04002:1530|Kotarou|「…」|"......"
+seen04002:1532|Takasago|「ずいぶんためらいなく繰り出すじゃねぇかよ。何人も殺しただろ、おめぇ」|"You threw it at me with no hesitation. You've killed before, haven't ya?"

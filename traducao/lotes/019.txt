@@ -1,0 +1,300 @@
+seen01007:1858|Kotarou|「ちょっと失望したかも」|"You know, I'm a bit disappointed."
+seen01007:1860|Akane|「へえ、そう？」|"Oh, really?"
+seen01007:1862|Kotarou|「思ったより、ずっと俗っぽいですよね」|"You're way more mundane than I expected."
+seen01007:1863||あら、とばかりに朱音は眉尻を弾ませる。|Her brows furrow in response.
+seen01007:1865|Kotarou|「初対面の人にずけずけ言っちゃって申し訳ないですけどねぇ。誰だってそう思うんじゃないかなぁ」|"I'm sorry for saying that without really getting to know you, but I feel like anyone you met would say the same thing."
+seen01007:1867|Kotarou|「先輩って本当に魔女なのかなぁ？」|"Are you really a witch?"
+seen01007:1869|Akane|「ふん。ひとつ忘れているわ、おまえ」|"Hmph. You are forgetting one important matter."
+seen01007:1871|Kotarou|「何がです？」|"And what would that be?"
+seen01007:1873|Akane|「少なくともおまえ自身は、超常現象の存在を確信しているのではなくて？」|"Have you not already witnessed supernatural phenomena with your own eyes?"
+seen01007:1875|Kotarou|「それは…」|"That's..."
+seen01007:1877|Akane|「大鍋をかきまわしてなければ魔女らしくないとでも？」|"Would you prefer me to stir a cauldron and cackle maniacally?"
+seen01007:1879|Akane|「そういう誇張されたイメージを有り難がりたいのなら、そこらの拝み屋や風水師でも当たってみたらいかが？」|"If you're that obsessed with superficial details, then I'd advise you to go look for a traditional exorcist or a feng shui master."
+seen01007:1881|Akane|「さぞやそれらしい神秘的演出を体験できるでしょうよ」|"I'm sure they'll provide you with enough theatrics."
+seen01007:1883|Kotarou|「あー、いや…」|"Ah, no, I..."
+seen01007:1885|Akane|「姿やイメージが本質と剥離していることは珍しいことではない」|"It is not unusual for the inside and out to be polar opposites."
+seen01007:1887|Akane|「魔術的視点とは、当事者の認識の奔放さによるところが大きいものよ」|"Magic depends heavily on subjectivity."
+seen01007:1889|Akane|「おまえの心次第で、白いカーテンが霊にも見えれば、美にも昇華する」|"To you, a white curtain fluttering in the wind could become a ghost."
+seen01007:1891|Akane|「大半の心霊体験と称するものは己が不明が引き起こした印象の誤認よ。あるいは先入観念が渇いた物理現象に摩訶不思議な拡大解釈を行ったに過ぎないもの」|"Most paranormal sightings are merely tricks played by the senses, or preconceived notions that result in a faulty understanding of perfectly natural phenomena."
+seen01007:1893|Akane|「俗っぽいから本物ではないだなどと考える浅薄な輩は、さぞかし自らを欺く術に長けているのでしょうね」|"I imagine the fools who would write someone off as too 'mundane' to be the real thing are masters at pulling the wool over their own eyes."
+seen01007:1895|Akane|「で、私もおまえの悩みを『錯覚だ』と断定して追い返せば釣り合うのかしらね？」|"If I were as short-sighted, I would have merely said that you were delusional and asked you to leave. Well, perhaps it's still not too late to do just that."
+seen01007:1897|Kotarou|「だーっ」|"Geez!"
+seen01007:1899|Kotarou|「わーった、わかりましたってっ」|"All right, all right! I get it!"
+seen01007:1901|Kotarou|「失言っした！　すいませんっした！　勘弁してくださいな！」|"I was rude! I'm sorry! Give me a break already!"
+seen01007:1902||超ズケズケ言ってくる人だ…|This girl sure has one venomous tongue.
+seen01007:1904|Akane|「結構。男は素直でなければ」|"Good. Honesty is a trait I value in men."
+seen01007:1906|Kotarou|「…心霊相談に来てなんでお説教されてんだ、俺」|"...I came looking for help, but I got a lecture instead."
+seen01007:1908|Kotarou|「錯覚だって追い払われることはないんですよね？」|"You won't really say it's all in my head, will you?"
+seen01007:1910|Akane|「さてね」|"I don't know yet."
+seen01007:1912|Akane|「おまえの体験したものが、真の超常現象と決まったわけではなくてよ」|"It's still not clear to me whether what you've experienced is truly supernatural or not."
+seen01007:1914|Kotarou|「霊じゃなきゃ何だと言うので」|"What could it be if it wasn't a ghost, then?"
+seen01007:1916|Akane|「いろいろあるのよ」|"There are many possibilities."
+seen01007:1918|Kotarou|「たとえば？」|"For example?"
+seen01007:1920|Akane|「…ゴーストとか？」|"...A specter?"
+seen01007:1922|Kotarou|「あの、すいやせん姐さん。あっしにゃそのふたつ、どう違うのかとんとわからねぇんですがね？」|"Um, forgive me, my lady, but my uncouth self is not entirely certain of the difference betwixt the two."
+seen01007:1924|Akane|「西洋妖怪と悪魔くらいには違うはず」|"It's the same as the difference between devils and demons."
+seen01007:1926|Kotarou|「一緒じゃねーか！」|"They're the same!!"
+seen01007:1928|Kotarou|「ただの水木定義ですよ」|"Only the name is different!"
+seen01007:1930|Akane|「とにかく霊の被害についてはおいおい調べるとして」|"In any case, we can put off the legitimacy of your ghost experience until further investigation, and instead..."
+seen01007:1932|Kotarou|「今すぐ調べて欲しいんスけどね…」|"I'd prefer if you could investigate it now, please..."
+seen01007:1933||朱音は人の言葉をスルーして、アンケート用紙を取り出した。|Akane ignores me and takes out a stack of familiar-looking papers.
+seen01007:1935|Akane|「このアンケート、問２５」|"About question twenty-five on this questionnaire..."
+seen01007:1936||世界を変えるか自分を変えるかってやつか。|The one about changing the world or yourself or whatnot.
+seen01007:1937||ひとつだけ毛色が違った質問なのでよく覚えている。|It definitely stood out from the rest.
+seen01007:1939|Kotarou|「あの禅問答」|"The Zen question."
+seen01007:1941|Akane|「…興味深い答えだけれど、これは真面目に答えたのかしら？」|"...It was an interesting response, but is that really how you honestly feel?"
+seen01007:1943|Kotarou|「それなりには」|"More or less."
+seen01007:1945|Akane|「素直な回答ではあると？」|"Are you certain?"
+seen01007:1947|Kotarou|「ええ」|"Yes."
+seen01007:1949|Akane|「そう」|"I see."
+seen01007:1950||朱音はしばらく考え込んだ。|Akane becomes lost in thought for a while.
+seen01007:1951||その姿はどことなく不満げに見える。|She looks somewhat dissatisfied.
+seen01007:1952||俺、どっち選んだっけ？|Uh, what did I write down again?
+seen01007:1953||確か、『自分』…。|Right, I said that I'd change myself.
+seen01007:1955|Kotarou|（機嫌を損ねる選択だったのか…！？）|(Wait, was that the wrong answer?!)
+seen01007:1956||でも、実際にそうなのだから仕方がない。|But that's how I genuinely feel.
+seen01007:1957||俺は世界を嘆くより、自分を変えてでも生きるほうを選ぶと思う。|Rather than crying over the current state of the world, I want to try to live and adapt, even if it means changing from how I used to be.
+seen01007:1958||ひとまず話題を変えよう。|Anyway, I should try talking about something else.
+seen01007:1959||俺の回答は確か…答えられない、と。|I'm pretty sure I said that I couldn't choose either.
+seen01007:1960||真面目に考えた末の回答だったが…|I definitely gave the question some serious thought before arriving at that conclusion.
+seen01007:1962|Kotarou|（機嫌を損ねる選択だったのか…！？）|(It's probably the kind of answer she'd hate, huh?)
+seen01007:1963||でも、実際にそうなのだから仕方がない。|But that's how I genuinely feel.
+seen01007:1964||ひとまず話題を変えよう。|Anyway, I should try talking about something else.
+seen01007:1965||その表情はどこと無く楽しげに見えた。|I can glimpse a hint of delight dancing behind her expression.
+seen01007:1967|Kotarou|（なんか、お気にめしたのか…？）|(Does that mean I picked the right answer?)
+seen01007:1969|Kotarou|「あの、それで俺、どうしたら？」|"Um, so... What should I do?"
+seen01007:1971|Akane|「診断」|"Everything starts with a diagnosis."
+seen01007:1973|Akane|「…経過観察」|"We'll have to observe you for a while."
+seen01007:1975|Kotarou|「あの…できたらすぐ対処して欲しいくらいの気持ちなんですけど」|"Uh... I'd rather get it solved tonight, if possible."
+seen01007:1977|Kotarou|「手首にこーんなアザができてたんですよ？　呪い殺される一歩前」|"I got a bruise this big on my wrist the other day. I might wake up dead next."
+seen01007:1979|Akane|「ならお守りを授けましょう」|"In that case, I'll provide you with a special protective charm."
+seen01007:1981|Kotarou|「お守り…」|"A protective charm...?"
+seen01007:1983|Akane|「世の中にあるほとんどのお守りはニセモノよ。けれど、おまえに授けるものは正真正銘、本物の力を持っている」|"Most charms circulating in this world are complete and utter fakes, but the one I'll be giving you is the real deal."
+seen01007:1985|Kotarou|「マジっすか…」|"Seriously?"
+seen01007:1986||これこそ俺の求めていた対応だ。|That's exactly what I wanted.
+seen01007:1988|Kotarou|「今の説明も、なんか頼もしくてイイ…」|"I'm starting to like the sound of this..."
+seen01007:1989||息を荒げて状況に酔う。|I begin breathing more heavily as my excitement grows.
+seen01007:1991|Kotarou|「そいつがあれば、もう霊に悩まされる心配はないと？」|"So I won't need to worry about ghosts as long as I keep it around?"
+seen01007:1993|Akane|「保証してよ」|"I guarantee it."
+seen01007:1995|Kotarou|「そりゃ有り難い！」|"That's great!"
+seen01007:1997|Akane|「ただし」|"However..."
+seen01007:1999|Akane|「経過観察も平行して行う。そのためには天王寺、おまえにオカルト研究会に所属してもらうことになるわ」|"I would still like to observe you for a while. As such, Tennouji, I will have you become a member of the Occult Research Society."
+seen01007:2001|Kotarou|「…え？　俺がオカ研？」|"Huh? Me?"
+seen01007:2003|Akane|「安心していいわ。別に拘束するつもりはないから」|"Don't worry. There are no other obligations."
+seen01007:2005|Kotarou|「俺、この世界のことは素人なんですけど…」|"I don't really know anything about the occult, to be honest."
+seen01007:2007|Akane|「問題なくてよ。被験体の内面は問わない」|"That will be fine. It doesn't really matter what the test subject knows, anyway."
+seen01007:2009|Kotarou|「今、被験体って言いましたか？」|"Wait, what did you just call me?"
+seen01007:2011|Akane|「これ、入部用紙ね」|"Fill out this form, please."
+seen01007:2013|Kotarou|「スルー力高いっすね…」|"You're pretty good at ignoring inconvenient questions, huh?"
+seen01007:2014||ペラ一枚を受け取る。|I retrieve the sheet of paper.
+seen01007:2016|Kotarou|「…バイトとかあって忙しいんで、あまり活動に参加はできないですよ？」|"I'm a busy guy with a part-time job, so I might not be able to participate all that much. Is that still all right?"
+seen01007:2018|Akane|「必要な時に来てくれれば結構よ」|"As long as you can come when I need you."
+seen01007:2020|Akane|「それに天王寺、これはおまえを救うためでもある。それを忘れないように」|"And don't forget, Tennouji. I'm doing this partially to save you."
+seen01007:2021||痛いところを突かれた。|I have no comeback for that.
+seen01007:2023|Kotarou|「毒を食らわば皿まで、か」|"In for a penny, in for a pound, I guess."
+seen01007:2024||サインを入れて朱音に返す。|I sign the paper and hand it back to Akane.
+seen01007:2026|Akane|「結構。オカルト研究会にようこそ」|"Excellent. Welcome to the Occult Research Society."
+seen01007:2028|Akane|「ここがおまえにとって良き居場所となれば良いわね」|"I hope you will not come to regret your decision."
+seen01007:2030|Kotarou|「え？」|"Huh?"
+seen01007:2031||どこかの誰かになれますように。|To become someone somewhere.
+seen01007:2032||頭の中で、内なる声が囁いた。|I feel like I heard an alien voice mumble something like that in my head.
+seen01007:2034|Kotarou|「…じゃさっそく、その護身アイテムをば」|"So where's this protective charm you've been talking about?"
+seen01007:2036|Akane|「わかっているわ」|"Just a moment, please."
+seen01007:2038|Akane|「最強の護身力を誇る、神秘のパワーを秘めた強力なお守りを授ける」|"I shall present you with the greatest of protective charms, filled with unparalleled apotropaic power."
+seen01007:2040|Kotarou|「そいつにはどんなパワーがあるんですか？」|"What kind of power is that exactly?"
+seen01007:2042|Akane|「さる魔術書から叡智を受けて作られしものよ」|"It has been given shape through the wisdom of a certain grimoire."
+seen01007:2044|Kotarou|「それっぽいすね」|"That sure sounds like the real deal."
+seen01007:2046|Kotarou|「よろしくお願いしまっす」|"Thank you very much."
+seen01007:2047||両手を恭しく差しだす。|I extend my hand out to receive it.
+seen01007:2048||朱音は卓上にざっと視線を走らせた。|Akane's gaze shifts to her desk...
+seen01007:2049||そしてあるひとつのものに目をとめた。|...and stops at a certain item on top of it.
+seen01007:2051|Akane|「…これでいいか」|"...This'll work."
+seen01007:2052||俺に渡した。|She hands it to me.
+seen01007:2054|Akane|「大宇宙の強い魔力を秘めし金星のアミュレットを今ここに授けん」|"You may have this Amulet of Venus, which contains the power of the cosmos."
+seen01007:2056|Kotarou|「これでいいかって言いませんでした、今？」|"Did you just say 'this'll work'?"
+seen01007:2058|Akane|「この護符で良いか、という意味よ」|"I was just wondering whether this talisman would serve you the best."
+seen01007:2060|Kotarou|「………」|"......"
+seen01007:2061||握らされた護符を確かめてみる。|I give the talisman she handed me a look.
+seen01007:2062||クリップだった。|A paperclip.
+seen01007:2064|Kotarou|「クリップだ！」|"It's a paperclip!"
+seen01007:2066|Kotarou|「クリィィィィィィィップ！」|"IT'S A PAPERCLIIIIP!!!"
+seen01007:2068|Kotarou|「絶対に金星の力は秘めてない！　挟む力だけ秘めてる！」|"Power of the cosmos, my ass! The only power it has is to hold paper together!"
+seen01007:2070|Akane|「霊を挟むのよ」|"It can hold spirits, too."
+seen01007:2072|Kotarou|「嘘つくな！」|"Don't lie to me!"
+seen01007:2074|Akane|「生と死の狭間に挟まれている霊をね」|"The spirits held up in the boundary between the realms of life and death, that is."
+seen01007:2076|Kotarou|「うまいことも言うな！」|"Don't pun me!!"
+seen01007:2078|Kotarou|「もっとちゃんとしたやつがいいっス」|"I demand something more proper."
+seen01007:2080|Akane|「形から入る人間は、騙されやすいわよ」|"Those that preoccupy themselves with the superficial are the first to get tricked."
+seen01007:2082|Kotarou|「…このクリップがあくまでもお守りだと主張するわけですか」|"Are you actually gonna keep this up? You're seriously gonna keep insisting that this stupid paperclip is your super awesome protective charm?"
+seen01007:2084|Akane|「イエスよ」|"Of course."
+seen01007:2086|Kotarou|「ジーザス…マジかよ…」|"Jesus Christ..."
+seen01007:2088|Akane|「本当に形ばかり気にする男ね」|"All you seem to care about are appearances."
+seen01007:2090|Akane|「なら大盤振る舞いよ。これも持ってお行きなさい」|"Well, consider it a gift of goodwill to commemorate our first meeting. You can have these, too."
+seen01007:2091||朱音は引き出しから、人の形に切った紙人形を取り出した。|Akane retrieves a few human-shaped paper cutouts from her drawer.
+seen01007:2093|Kotarou|「なんでしたっけ、これ」|"What are those things called again?"
+seen01007:2095|Akane|「式神」|"Shikigami."
+seen01007:2097|Kotarou|「…陰陽師？」|"When did you become an exorcist?"
+seen01007:2099|Akane|「私はジャンルにはとらわれない女」|"I do not limit myself to a single genre."
+seen01007:2101|Akane|「おまえにしても、効果があればどの分野のアイテムだろうと文句はないはず」|"Besides, I imagine you would be happy to receive anything that can protect you, no?"
+seen01007:2103|Kotarou|「そりゃまそーなんですがよ…」|"Well, yeah, but..."
+seen01007:2105|Akane|「式神はおまえを悪しき攻撃から守ってくれる」|"These shikigami shall protect you from evil."
+seen01007:2107|Kotarou|「…このクリップは？」|"...What about this paperclip?"
+seen01007:2109|Akane|「それで挟んでいったらいいじゃない」|"You can use it to hold the shikigami together."
+seen01007:2111|Kotarou|「本当にただのクリップっすね」|"So it really was just a paperclip, wasn't it?"
+seen01007:2113|Akane|「魔術的相乗効果が期待できるわね」|"We can expect the magical power of the two to resonate."
+seen01007:2115|Kotarou|「…まだ言い張るか」|"...How long are you planning on dragging this out?"
+seen01007:2117|Kotarou|「もっとマジに金星パワーのお守りとかないんですか？」|"Don't you have something that actually has the power of the planet Venus or whatever?"
+seen01007:2119|Akane|「さがせばあるはずだけれど、金星パワーはそもそも恋愛祈願だってご存じ？」|"I'm sure I could find something if I looked, but are you aware that Venus is usually associated with love?"
+seen01007:2121|Kotarou|「どのみち意味がねぇ！」|"It doesn't sound like this crap would help me even if it was the real thing!"
+seen01007:2122||クリップを叩き返した。|I throw the paperclip on the ground.
+seen01007:2124|Kotarou|「からかわれてるんだ俺！」|"You're mocking me!"
+seen01007:2126|Akane|「やっと気付いたの？」|"Oh, that took you a while."
+seen01007:2128|Kotarou|「残念でした、最初から内心怪しいって思ってましたよ！」|"Too bad! I never believed you from the start!!"
+seen01007:2130|Akane|「安心なさいな。そちらの式神は本物だから」|"Calm down. Those shikigami I handed you will definitely help."
+seen01007:2132|Kotarou|「本当に？　そう願いたいもんです…」|"Is that true? I hope so, but..."
+seen01007:2133||式神にはそれぞれ小さく文字が書き込まれていた。|There are small words written on them.
+seen01007:2134||けいたろう|Keitarou 
+seen01007:2135||さぶろう|Saburou 
+seen01007:2136|||Tomoko 
+seen01007:2138|Kotarou|「…名前ついてる」|"...They have names."
+seen01007:2140|Kotarou|「これ使い方とかは？」|"How do I use them?"
+seen01007:2142|Akane|「部屋に置いておけばいいんじゃないかしらね」|"You probably just need to leave them in your room, I think."
+seen01007:2143||簡単だな。|That doesn't sound too complicated.
+seen01007:2144||というか微妙に他人事っぽいのが気になる…|Though the way she phrased it doesn't sound too convincing, either.
+seen01007:2145||簡単に越したことはないが。|That said, too easy is better than too complicated.
+seen01007:2147|Akane|「さっそく今夜から試してみることね」|"You're welcome to test them out tonight."
+seen01007:2149|Kotarou|「どうも…ありがとうございました…」|"Thank you... very much..."
+seen01007:2150||釈然としないが頭を下げた。|I bow my head, still unconvinced.
+seen01007:2152|Akane|「ただし」|"However..."
+seen01007:2154|Akane|「報告は欠かさないこと。それと拘束するつもりはないのだけれど、明日の会合には顔を出しなさい」|"Be sure to report everything that happens to me. And while I'm not planning to burden you with obligations, I'd like you to show up for tomorrow's meeting, at least."
+seen01007:2156|Kotarou|「また深夜に？」|"In the middle of the night again?"
+seen01007:2158|Akane|「明日なら普通に放課後で結構よ」|"No, just come after class like a normal person."
+seen01007:2160|Kotarou|「へーい…」|"Whatever you say..."
+seen01007:2162|Akane|「返事は短く元気よく」|"I would appreciate a more concise and spirited reply."
+seen01007:2164|Kotarou|「サー、イエッサ！」|"Sir! Yes, sir!"
+seen01007:2166|Akane|「…天の邪鬼ねぇ、おまえ」|"...Haah. You're such a contrarian, Tennouji."
+seen01007:2167||よくわからないが、オカルト研究会に所属することになってしまった。|I have no idea how it happened, but I somehow ended up a member of the Occult Research Society.
+seen01007:2170||家に戻るなり、式神を机の上に並べた。|As soon as I return home, I line up the shikigami on my desk.
+seen01007:2172|Kotarou|「これでいいのか？」|"I hope I'm doing this right..."
+seen01007:2173||霊から俺を守ってくれる、頼もしい紙切れ。|Those are the pieces of paper I'm trusting to protect me from the demons of hell, after all.
+seen01007:2174||今夜はこいつらに頼るしかなかった。|They're my last hope.
+seen01007:2176|Kotarou|「頼むぞ、けいたろう、さぶろう、ともこ…」|"Keitarou, Saburou, Tomoko... I'm counting on you."
+seen01007_m00:1|Kotarou|（ここから侵入しろってことだけど…）|(She said to go in through the window, but...)
+seen01007_m00:2||夜の学校は戸締まりも厳重そうなんだが、そのあたり平気なんだろうか？|The school's probably locked tight at night, not to mention any security. I can't imagine it would actually be safe.
+seen01007_m00:3||わざわざ指定してきたんだ。|But, well, she went out of her way to specify the route.
+seen01007_m00:4||平気なんだろうと考えるしかない。|I decide to trust her for the time being.
+seen01007_m00:5||下見をしてみると、入り口として指定された箇所の窓には、鍵がかかっていなかった。|The window she'd designated isn't locked.
+seen01007_m00:6||魔女の手配だろうか？|Was this the witch's doing?
+seen01007_m00:8|Kotarou|「こういうのけっこう好き」|"I actually really like this kind of thing."
+seen01007_m00:10|Kotarou|（夜の学校か…）|(School in the middle of the night...)
+seen01007_m00:12|Kotarou|（変な感じだな）|(It feels weird to see it like this...)
+seen01007_m00:14|Kotarou|（不思議な印象だ）|(I'm not even sure how to explain it.)
+seen01007_m00:15||人によっては恐いと思うかもしれない。|To some, it might feel scary.
+seen01007_m00:16||けれど俺は、妙に楽しく感じた。|But all it gives me is an odd sense of giddiness.
+seen01007_m00:18|Kotarou|（やっぱ俺って、こういうの好きなんだな）|(It seems like I really do love this kind of thing after all.)
+seen01007_m00:19||やわらかな月光の差し込む夜の校舎で、見る者のない自嘲を浮かべた。|In the tender moonlight, my lips curve into a smile.
+seen01007_m00:20||三階まで上がり、無事、指定された教室に到着した。|I make it to the third floor, reaching the classroom mentioned in the phone message.
+seen01007_m00:21||ドアをそっと開く。|I silently slide the door open.
+seen01007_m00:22||向こうに魔女様がいるかもしれないのだ。|The witch might be waiting for me on the other side.
+seen01007_m00:23||さすがに緊張は隠せない。|I can't help but feel tense.
+seen01007_m00:25|Kotarou|「…もしもーし」|"...Hello?"
+seen01007_m00:26||小声で暗闇に呼びかける。|I call out to the darkness.
+seen01007_m00:27||電気もついていないので、教室内はほとんど見通せない。|The lights are off, so I can't see a thing.
+seen01007_m00:28||人の気配はない。|And it doesn't feel like anyone is around, either.
+seen01007_m00:29||困った。|Hmm...
+seen01007_m00:30||担がれた、ということなのだろうか。|Could all of this have been just an elaborate prank?
+seen01007_m00:31||黒板にチョークで文字が書かれていることに気付く。 / 『Ｋ・Ｔに告ぐ』|The moment the thought crosses my mind, I spot white letters on the blackboard.
+seen01007_m00:32||『１－Ｃ教室に』|"To TK."
+seen01007_m00:33||^|"Relocate to classroom 1C."
+seen01007_m00:34||それだけ。|That's all.
+seen01007_m00:36|Kotarou|「そういう趣向か」|"I see."
+seen01007_m00:37||よくあるパターンだな。|I've seen this in movies before.
+seen01007_m00:38||追跡者をまくとか、保安のための用心とかで、たらい回しにする。|You change the meeting point multiple times to shake off anyone potentially tailing you.
+seen01007_m00:40|Kotarou|「これぞクエストって感じだ」|"Now it's really starting to feel like a quest."
+seen01007_m00:42|Kotarou|「１－Ｃな」|"To 1C, then."
+seen01007_m00:44||■マッピー／既読■　ID:| (Z
+seen01007_m00:48|Kotarou|「ここは指定の場所じゃないぞ。見つかる危険が大きい」|"This isn't the route she told me to use. I might get discovered."
+seen01007_m00:50|Kotarou|「ちゃんと指定の場所から入ろう」|"I should just follow her orders for now."
+seen01007_m00:53|Kotarou|「え、ここから入るのかよ…」|"Huh? You seriously want me to go through here?"
+seen01007_m00:55|Kotarou|「いいや、行っちゃえ！　よっしゃあ！　アイムデンジャーメーン！！」|"Well, whatever! Onwards! I am Danger Man!"
+seen01007_m00:57||俺はデンジャーメンだったので、ここから侵入することにした。|I'm Danger Man, so I decide to pick this route.
+seen01007_m00:59||■マッピー／既読■　ID:| (Z
+seen01007_m00:63|Kotarou|「正面から行く気かよ。何のための指定の場所なんだよ！」|"You want me to go through the front entrance? But then what was the point of the whole infiltration plan?!"
+seen01007_m00:66|Kotarou|「アホか俺は！　何でわざわざ危険な道を…」|"Am I stupid? Why would I choose the most dangerous route?!"
+seen01007_m00:68|Kotarou|「そうか！　俺アホだったんだ！！」|"Of course! I was stupid this whole time!"
+seen01007_m00:70|Kotarou|「イエイ！　レツゴォオオオォォォォー！！！」|"Yay! Onwards!!"
+seen01007_m00:72||俺はアホだったので、ここから侵入することにした。|I'm stupid, so I decide to pick this route.
+seen01007_m00:74||■マッピー／既読■　ID:| (Z
+seen01007_m00:77||■マッピー／コンプリート■ / 俺は指定された以外の箇所から侵入した。|I end up infiltrating the school using a different path.
+seen01007_m00:78||するとたちまち警備会社のスタッフが現れて、立ちふさがった。|That culminates in me being promptly surrounded by the school's security personnel.
+seen01007_m00:80|Security Guard A|「追いつめたぞ薄汚いネズミめ…」|"You've got nowhere else to run, you dirty rat."
+seen01007_m00:82|Security Guard B|「すぐには殺さん。じわじわと苦しめながら地獄に送ってやる…」|"We won't kill you right away. You'd better brace yourself for a world of pain before you pass to the other side."
+seen01007_m00:84|Kotarou|「くっ…ここで終わるのか…」|"Kh... Is this as far as I go?"
+seen01007_m00:85||脳裏に走馬燈が浮かんだ。|Memories of the past flash before my eyes.
+seen01007_m00:86||力が湧いてきた。|Strength fills me from within.
+seen01007_m00:88|Kotarou|「まだ…終われないんだ…」|"I can't... let it end like this!"
+seen01007_m00:90|Kotarou|「彼女との…約束を守るんだ！」|"I've got to keep my promise...!"
+seen01007_m00:92|Security Guard A|「何だと！？」|"What?!"
+seen01007_m00:94|Security Guard B|「まだ抵抗するというのか！　その傷ついた体で！」|"How can he still resist when he's that hurt?!"
+seen01007_m00:96|Kotarou|「やってやる！　うぉぉぉぉ！！」|"Bring it on! Uoooooh!!"
+seen01007_m00:97||最後の力を拳に集め、警備員に突進していった。|I collect the last ounce of strength I possess into my fists and dash toward the guard.
+seen01007_m00:98||もう絶望はなかった。|I've been released from the grip of despair.
+seen01007_m00:99||美しい青い地球は、俺の心で永遠の輝きを発していた。|The beautiful blue Earth shimmers in eternal luster inside of my heart.
+seen01007_m00:100||そして俺は――|And so, I...
+seen01007_m00:101||停学となった。|...end up getting suspended.
+seen01007_m00:102|||　　　　　　　
+seen01007_m00:107|||　
+seen01007_m00:113|Witch|「…アホね」|"...You fool."
+seen01007_m00:114||…ということになりかねないぞ。ちゃんと入ろう。|...And that's most likely what will happen if I don't stick to the designated route.
+seen01007_m00:116||■マッピー／既読■　ID:| (Z
+seen01007_m00:120|Kotarou|「池がある。鯉が飼われていて、餌をやると一斉に集まってくるぞ」|"There's a pond here. Our school keeps carp in it. They assemble in droves if you give them food."
+seen01007_m00:122|Kotarou|「でも今は餌がない」|"Unfortunately, I'm not carrying any right now."
+seen01007_m00:125|Kotarou|「何も出来ないってば」|"Like I said, there's nothing I can do here."
+seen01007_m00:128|Kotarou|「待て…池に対して何かするっていったら、ダイブくらいしかないじゃないか」|"Wait... I guess I can always throw myself in."
+seen01007_m00:130|Kotarou|「俺にそんなことをしろというのか？」|"Is that what you're telling me to do?"
+seen01007_m00:133|Kotarou|「よっしゃあ！　ダーーイブ！！」|"All right! Triple gainer!!"
+seen01007_m00:135||ばっしゃーん！|*SPLASH*
+seen01007_m00:137|Kotarou|「吹っ切れたらどうでもよくなった」|"I don't even care anymore."
+seen01007_m00:140|Kotarou|「ん、池の中にペットボトルが落ちている」|"Hey, there's a plastic bottle in the pond."
+seen01007_m00:142|Kotarou|「誰かの秘密を書いた紙が入っている…」|"It seems to contain a secret note inside."
+seen01007_m00:143||ネタ『僕が本当の超能力者です』を手に入れた！|You've received Clue "I actually have superpowers"!
+seen01007_m00:145|Kotarou|「ヒュッヒュウ！　藻くせえけど気にせず泳ぐぜ！」|"Whee! It smells like moss, but I don't care."
+seen01007_m00:147|Kotarou|「ヌメる！」|*SPLASH*
+seen01007_m00:150||■マッピー／既読■　ID:| (Z
+seen01007_m00:153||■マッピー／コンプリート■ / １－Ｃ教室――|In classroom 1C...
+seen01007_m00:155|Kotarou|「……で、またこれか」|"...This again?"
+seen01007_m00:156||『Ｋ・Ｔに告ぐ』|"To TK."
+seen01007_m00:157||『３－Ｂに』|"Relocate to 3B."
+seen01007_m00:159|Kotarou|「へいへい」|"Whatever you say."
+seen01007_m00:160||ＲＰＧのおつかいイベントみたいだな。|This is starting to feel like a fetch quest.
+seen01007_m00:161||指示をこなして、次の教室に向かうことにする。|I head to the next classroom.
+seen01007_m00:163||■マッピー／既読■　ID:| (Z
+seen01007_m00:166||■マッピー／コンプリート■|"To TK."
+seen01007_m00:167||『Ｋ・Ｔに告ぐ』 / 『渡り廊下に』|"Head to the connecting corridor."
+seen01007_m00:169|Kotarou|「渡り廊下か」|"All right, whatever."
+seen01007_m00:171||■マッピー／既読■　ID:| (Z
+seen01007_m00:174||■マッピー／コンプリート■ / 薄闇立ちこめる前方に誰かが立っている。|I spot a human silhouette in the dim corridor ahead.
+seen01007_m00:176|Kotarou|「げ…」|"Ugh..."
+seen01007_m00:177||警備員|A security guard.
+seen01007_m00:178||教職員|A teacher.
+seen01007_m00:179||学校系怨霊|An evil school spirit.
+seen01007_m00:180||どれでも漏れなくアウトだ。|Any of those would mean the end of me.
+seen01007_m00:181||元教職員の怨霊の現職警備員だったらトリプルで最悪だ。|Not to mention the worst possibility: the spirit of a former teacher who now works part-time as a security guard.
+seen01007_m00:182||最悪トリプル退学に追い込まれるだろう。|No doubt I'd end up getting expelled three times over if I met someone like that.
+seen01007_m00:183||Ｕターンして引き返そうかとも思ったが、相手の態度が変だ。|But just as I'm about to change my route, I notice something odd.
+seen01007_m00:184||闇に隠れて正体はわからないが、どうも生きている感じがしない。|I can't sense any life from the person standing over there.
+seen01007_m00:185||プレッシャーもない。|No sense of pressure is emanating from them at all.
+seen01007_m00:186||思い切って近寄ってみる。|I muster my courage and draw closer.
+seen01007_m00:188|Kotarou|「…魔女か？」|"...Are you the witch?"
+seen01007_m00:189||そいつが白い口髭の下で、ニヤリと不敵に笑みを浮かべた気がした。|It feels like the person is smiling at me under their white mustache.
+seen01007_m00:190||慎重に距離を詰める。|I take another step closer.
+seen01007_m00:191||採光窓からこぼれ落ちる星明かりが、その姿を照らす。|The moonlight filtering through the window illuminates the figure before me.
+seen01007_m00:193|Kotarou|「うおっ、軍曹…！？」|"Uoh! Sergeant?!"
+seen01007_m00:194||俺はのけぞる。|I leap backwards.
+seen01007_m00:195||風祭市だけに展開するカザマッリー・フライドチキン（ＫＦＣ）のマスコット、等身大人形だ。|It's the mascot of Kazamatsuri's completely original fast food chain, Kazamary's Fried Chicken. A life-size figure of an old dude, basically.
+seen01007_m00:196||サージェント・サンダース。|Sergeant Sunders.
+seen01007_m00:197||軍務経験のある創設者がモデルと聞く。|The chief inspiration was the fact that the owner of the chain used to be in the military, apparently.
+seen01007_m00:198||現在は某有名フライドチキン・チェーンに訴えられて大変らしい。|I've heard they were having trouble with lawsuits from a certain famous fried chicken brand.
+seen01007_m00:199||なんていうか…その…ロゴとかも似てるから…|And I can't blame them ― even their logos practically look the same.
+seen01007_m00:200||でもこの界隈じゃ、軍曹の方がメジャーだ。|But the sergeant's fried chicken is actually more popular in this town.
+seen01007_m00:202|Kotarou|「なんでこんなところに軍曹が…？」|"But what's the sergeant doing in a place like this?"

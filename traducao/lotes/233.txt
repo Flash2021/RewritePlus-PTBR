@@ -1,0 +1,300 @@
+seen05000:1195||委員長が、静流と関係者であることも納得がいく。|I could see Class Rep being involved with Sizuru, as well.
+seen05000:1196||…問題は会長とちはやだ。|...The issue here is Prez and Chihaya.
+seen05000:1197||少なくとも、静流、ルチアと友好的な関係じゃなさそうな雰囲気。|I can tell, at the very least, that they don't have very amicable ties with Sizuru and Lucia.
+seen05000:1198||明らかに敵対関係にあった。|Actually, I'd say they're clearly hostile toward each other.
+seen05000:1199||何より、あの化け物…。|And most importantly, those monsters...
+seen05000:1201|Kotarou|（会長もちはやも、あの化け物がらみの人間だったってことだよ…）|(This means that Prez and Chihaya are involved with the monsters, too..)
+seen05000:1202||町で噂されていた怪死事件。|There's the mysterious deaths being talked about in town.
+seen05000:1203||それに、あの化け物を重ね合わせる。|And when you add the monster stuff on top of that...
+seen05000:1204||すべて、辻褄が合う。|Everything lines up.
+seen05000:1205||俺だって殺されかけた。|I almost got killed myself.
+seen05000:1206||結論はひとつだ。|There's only one conclusion.
+seen05000:1208|Kotarou|「…俺はまんまと騙されてたってことかい」|"...I got fooled hook, line, and sinker, huh?"
+seen05000:1209||深く息を吐いた。|I let out a heavy sigh.
+seen05000:1210||何も知らなかったのか、俺は。|I guess I was clueless the entire time.
+seen05000:1212|Pani|「おはようございますわ～」|"Good morning to you～"
+seen05000:1214|Kotarou|「ん」|"Hm?"
+seen05000:1215||クローゼットからぱにが出てきた。|Pani pops out from the closet.
+seen05000:1217|Pani|「あら、瑚太朗さん。今日は遅いんですのね」|"Oh my, Kotarou-san. You're up late today, I see."
+seen05000:1219|Kotarou|「………」|"......"
+seen05000:1220||そういえば、こいつら…。|That reminds me, these guys...
+seen05000:1222|Kotarou|「…なあ」|"...Say."
+seen05000:1224|Pani|「はい？」|"Yes?"
+seen05000:1226|Kotarou|「昨日さ、化けもんに会った」|"Yesterday, I ran into some monsters."
+seen05000:1228|Pani|「ば、ばけもの？」|"M-Monsters?"
+seen05000:1230|Kotarou|「…でっかい犬みたいなやつと、空飛ぶ竜みたいなやつで…」|"...A giant dog-looking thing, and a flying dragon-like thing."
+seen05000:1232|Kotarou|「おまえらさ…ああいうのの仲間なのか」|"Are you guys... friends with those things?"
+seen05000:1234|Pani|「ま、まさか…本当に…？」|"D-Don't tell me... Are you really..?"
+seen05000:1236|Kotarou|「真面目な話だ。答えて欲しい」|"I'm being serious. I need you to answer me."
+seen05000:1238|Pani|「そうですわね…疑われるのも仕方ないと思うのですけど…」|"Right... I can't blame you for having suspicions, but..."
+seen05000:1240|Pani|「わかりましたわ、そこまでたどり着いてしまったのなら、きちんと全部お話します」|"Very well. If you've figured that much out, then I will tell you everything."
+seen05000:1242|Kotarou|「…そっか」|"...So, you will?"
+seen05000:1243||安心する。|I'm relieved.
+seen05000:1245|Pani|「きっとここまできたら、知らないほうが危険ですものね」|"I'm sure that it'd be dangerous if you didn't know at this point."
+seen05000:1247|Kotarou|「ん…」|"Hmm..."
+seen05000:1249|Pani|「最初に言っておきますけれど、その化け物たちと私たちは仲間ではありませんわ」|"I'll start off by saying this, but we're not friends with those monsters."
+seen05000:1251|Kotarou|「だろうな…」|"I figured..."
+seen05000:1252||あいつらには、ぱにとかぎるに漂う人畜無害さは皆無だ。|Those things didn't seem harmless like Pani or Gil in the slightest.
+seen05000:1253||対峙するものにとって、存在そのものが害にしかならない。そういう空気があった。|Their very existence exuded a harmful aura to anyone who faced them.
+seen05000:1255|Pani|「…むしろ、私達は敵かもしれませんわ…」|"...In fact, we might just be their enemies."
+seen05000:1257|Pani|「私たちは、ああいうのが作られているところから逃げてきましたから…」|"We ran away from where those things were being created, after all..."
+seen05000:1259|Pani|「ガイアと言う組織をご存知かしら」|"Are you familiar with an organization by the name of Gaia?"
+seen05000:1261|Kotarou|「いや…がいあ？」|"Uh, no... Gaia?"
+seen05000:1263|Pani|「…ああいう、魔物を作る組織ですわ」|"...They're the organization making those things. Those familiars."
+seen05000:1265|Kotarou|「………」|"......"
+seen05000:1267|Kotarou|「まて、一気になんか理解できなくなってきた」|"Wait, I'm already lost."
+seen05000:1268||ガイア…？|Gaia...?
+seen05000:1269||魔物…？|Familiars...?
+seen05000:1270||…ファンタジック過ぎる。|...This sounds like pure fiction.
+seen05000:1272|Kotarou|（いや…）|(But no...)
+seen05000:1273||現実に目にしているだろう。|I've actually seen it with my own eyes.
+seen05000:1274||もっとファンタジックで、馬鹿馬鹿しい、途方もない絵空事。|An even more fantastical, ridiculous, outrageous event.
+seen05000:1275||一つが存在すれば、それは全てつながる。|And if one exists, then it all connects.
+seen05000:1276||魔物ってのは、あの化け物たちのこと。|"Familiars" are those monsters.
+seen05000:1277||ガイアってのは、それを操っていた連中。|"Gaia" is who has been controlling them.
+seen05000:1278||逆に現実的な理論で整理するほうが不自然だった。|It's actually more unnatural to sort through all this with a realistic sense of logic.
+seen05000:1280|Pani|「あの…」|"Um, are you..."
+seen05000:1282|Kotarou|「いや、うん…だいじょぶ」|"Oh. Yeah... I'm fine."
+seen05000:1283||信じるしかないのだ。|I have no choice but to believe it.
+seen05000:1284||そうすると…。|In that case...
+seen05000:1286|Kotarou|「そのガイアっての、あんな化けもんどもをいっぱい飼ってるってことか…」|"So, you're saying these 'Gaia' people are raising a bunch of those monsters?"
+seen05000:1288|Pani|「ええ、そうなりますわね…」|"Yes, that would be the gist..."
+seen05000:1290|Pani|「ガイアは、世界を滅ぼそうという組織ですし…」|"Gaia is an organization set on destroying the world, after all..."
+seen05000:1292|Kotarou|「世界を？」|"The world?"
+seen05000:1294|Pani|「ええ」|"Yes."
+seen05000:1296|Kotarou|「何のために…？」|"For what purpose...?"
+seen05000:1298|Pani|「…人に未来はないと思うからではないかしら…」|"...Because they think that there's no future for humanity."
+seen05000:1300|Gil|「なんかよ、人間は生きてちゃいけないんだってよ」|"They've pretty much said humanity shouldn't exist."
+seen05000:1302|Kotarou|「ん」|"Hm."
+seen05000:1303||ぎるがクローゼットから出てくる。|Gil pops out of the closet.
+seen05000:1305|Gil|「…いろんな物を食らい尽くして生きているのが人間だからよ」|"...'Coz the ones living by eating up everything are humans."
+seen05000:1307|Kotarou|「そりゃ、だってそういう生き物だから…」|"Well, yeah. I mean, that's just the kind of lifeforms we are..."
+seen05000:1309|Gil|「しらねえよ、俺は！　連中に聞けよ！」|"Hey, I don't care! Tell it to them!"
+seen05000:1311|Pani|「ただ、それが正しいことだと思っている集団ですのよ」|"Still, they're a group that believes that to be the right idea."
+seen05000:1313|Kotarou|「やばい組織だな…」|"They sound like bad news..."
+seen05000:1314||昨日の対立構図を思い出す。|I remember how everyone was split up last night.
+seen05000:1315||朱音とちはやは、たぶんその魔物を飼ってるって方…ガイアの側だろう。|Akane and Chihaya are probably the ones raising those "familiar" monsters... They're with Gaia.
+seen05000:1316||そうすると…。|In that case...
+seen05000:1318|Kotarou|「なあ」|"So, hey."
+seen05000:1320|Pani|「はい？」|"Yes?"
+seen05000:1322|Kotarou|「それに対立してる組織とか、あるん？」|"Is there, like, an organization that opposes them?"
+seen05000:1323||…静流側だ。|...The side Sizuru is on.
+seen05000:1325|Pani|「ええ…ガーディアンですわ」|"Yes, it's called Guardian."
+seen05000:1327|Kotarou|「ガーディアン」|"Guardian..."
+seen05000:1328||口にしてみる。|I say the name aloud.
+seen05000:1329||護るもの。|"Guardians". Protectors.
+seen05000:1330||あの化け物に対抗する組織。|They're the organization that opposes those monsters.
+seen05000:1331||なんとなく、正義っぽい。|Kind of sounds like they fight on the side of justice.
+seen05000:1333|Kotarou|「ってこたあ…」|"Then that means..."
+seen05000:1335|Kotarou|「そっちのほうは、変な力とか持ってる人間の集まり？」|"That group has a bunch of people with weird abilities and stuff?"
+seen05000:1337|Pani|「ええ、そうですわ。能力者たちの集団…」|"Yes, that's right. It's a group of ability users."
+seen05000:1338||能力者…。|Ability users...
+seen05000:1339||つまり俺も、そっち側って事だ。|So, that means I'm one of them.
+seen05000:1341|Kotarou|「そうか…じゃ、俺そっち側だな」|"I see. That means I'm on their side, then."
+seen05000:1342||静流と同じ側だ。なんとなく安心した。|I'm on the same side as Sizuru. That's a relief.
+seen05000:1344|Pani|「ま、まあ！　私たちにとってはそっち側のほうがよっぽど危険ですわ！！」|"W-Well, I suppose! That side is actually pretty dangerous to us, though!!"
+seen05000:1346|Kotarou|「ああ…そりゃそうか」|"Ah, right... Guess that makes sense."
+seen05000:1347||こいつらは狩られる側になるんだ。|These two would be the ones they hunt.
+seen05000:1348||こいつらも逃げてきたって言ってた。|They did say they're runaways.
+seen05000:1349||昨日の犬やらドラゴンやらと見てくれは全然違うし、立場も別だとしても、存在そのものは『同じもの』…魔物だ。|They may not look anything like the dog or dragon yesterday, and they aren't in the same position, but their existences themselves are the same... They're familiars.
+seen05000:1351|Kotarou|「………」|"......"
+seen05000:1352||大体、理解できた。|I more or less get it.
+seen05000:1353||俺が目にしてきたのは…。|I get what it was I saw...
+seen05000:1354||それがたどり着く先は、その二つの組織だったってわけだ。|Essentially, what I stumbled upon was two organizations.
+seen05000:1355||しかも、静流と委員長、朱音とちはやはそれぞれ対立する組織のメンバーで…。|And Sizuru with Class Rep, and Akane with Chihaya, are pairs of members from opposing sides...
+seen05000:1357|Kotarou|「………」|"......"
+seen05000:1359|Pani|「ど、どうしましたの？」|"I-Is something the matter?"
+seen05000:1361|Kotarou|「わかった、サンキュ」|"No, I've got it. Thanks."
+seen05000:1363|Pani|「え、ええ…」|"N-No problem."
+seen05000:1365|Pani|「でも、その…」|"But, um..."
+seen05000:1367|Kotarou|「うん、全部繋がるんだ。お前の言ってること信じられる」|"Everything lines up. I can trust what you're saying."
+seen05000:1369|Pani|「そ、そうですの」|"O-Oh, I see."
+seen05000:1371|Pani|「…これまでお世話になってきた人に疑われるかと思うと、ちょっと…」|"I was worried that the person who's been taking care of us was starting to suspect us..."
+seen05000:1373|Pani|「信じてもらえて、よかったですわ！」|"But I'm so glad that you believe us!"
+seen05000:1375|Kotarou|「うん」|"Yeah."
+seen05000:1377|Gil|「…てめー」|"You no-good..."
+seen05000:1379|Gil|「俺らのこと、疑ってんのか…」|"You've been suspectin' us?"
+seen05000:1381|Kotarou|「いやいや…」|"No, no..."
+seen05000:1383|Kotarou|「お前、どっから聞いてても、最後の会話にたどり着いてたはずだぞ」|"You should've gotten to the last part of that conversation no matter WHERE you jumped in from."
+seen05000:1385|Gil|「はっ、そうだな！　オレたちゃセーレンケッパクよ！」|"Hah, that's right! We're unquestionably incorruptible, y'know!"
+seen05000:1387|Pani|「信じてもらえて嬉しいですわー」|"I'm so glad that you believe us!"
+seen05000:1389|Kotarou|「いや、むしろ俺も助かるしさ」|"Nah, I should be glad for you guys helping me out."
+seen05000:1390||ちゃんと素性も明かしてくれたんだ。|After all, they've revealed themselves to me.
+seen05000:1391||これ以上疑念を持つのは俺だっていやだし、あいつらだって…。|Having any more suspicions wouldn't do any good for either me or them...
+seen05000:1393|Gil|「そうだぜ！　オレとお前はマブダチだぜ！　だからもっとやさしくテイチョーに扱えよコラ！　ああん？　肉くいてえなあ！　お前ちょっと買ってこいや！！」|"Yeah! You and I are bosom buddies! That's why ya need to be more hospitable, ya lug! C'mon! I'm cravin' some meat! Go out and buy some for me!"
+seen05000:1395|Kotarou|「わり、ぱに、ちょっと窓開けて」|"Sorry. Pani, be a dear and open the window?"
+seen05000:1397|Pani|「はーい」|"On it!"
+seen05000:1399|Gil|「ギャアァーーーッ！！」|"Gyaaaaaah!!"
+seen05000:1400||…こういう、アホらしい関係を保ったままでいたいんだろう。|...Do I really want to keep this ridiculous relationship up?
+seen05000:1401||ともかく、外へ出ることにする。|I decide to head out for the time being.
+seen05000:1402||学校に行くことも考えて、制服を着た。|I consider going to school as well, so I put on my uniform.
+seen05000:1403||…まず向かうのは小鳥の家だ。そこで何もつかめなければ、学校に行くしかない。|...First, I'll head to Kotori's house. If I can't find any leads there, I'll have to go to school.
+seen05000:1404||俺たちの共通の場所は、結局のところ一番が部室だったわけで。|The one place we all share in common is the club room, after all.
+seen05000:1405||会長がいるかもしれないし…。|Prez might be there, too...
+seen05000:1407|Kotarou|「じゃ、いってくるわ」|"All right, I'm off."
+seen05000:1409|Pani|「はい、いってらっしゃいまし～」|"Okay, safe travels～"
+seen05000:1411|Gil|「ミヤゲよろしくな！」|"Bring us back something nice!"
+seen05000:1413|Kotarou|「メイドのミヤゲな」|"Sure, how about a ticket to hell, squirt?"
+seen05000:1414||いつも通りの軽口をたたき、外へ出た。|After cracking the usual jokes, I walk outside.
+seen05000:1416|Kotarou|「…出ない」|"...Not answering."
+seen05000:1417||小鳥の家は静まり返っていた。|There isn't a peep from Kotori's house.
+seen05000:1418||おかしい。せめて理香子さんくらいはいてもいいはずなのに…。|Odd. I would expect at least Mrs. Kanbe to be home...
+seen05000:1419||周囲を伺い、塀によじ登ってみる。|I check around before trying to climb the fence.
+seen05000:1421|Kotarou|「………」|"......"
+seen05000:1422||いや、そんなことしなくても、もういいんだ。|Actually, I don't have to do that anymore.
+seen05000:1424|Kotarou|「よっと」|"Hup."
+seen05000:1425||軽く跳躍する。|I leap effortlessly.
+seen05000:1426||簡単に塀を乗り越え、庭に降り立つことができた。|I easily clear the fence and land in their yard.
+seen05000:1428|Kotarou|「…改めて…」|"There I go again..."
+seen05000:1429||常人離れしちまったもんだ…。|I've gone and done something superhuman again...
+seen05000:1430||二階まで覗き込んでみたが、やはり無人のようだった。|I try peeking into the second floor, but the house is empty.
+seen05000:1432|Kotarou|「小鳥、どこ行っちまったんだ…」|"Kotori, where have you gone off to?"
+seen05000:1433||小鳥は無関係のはずなのに…。|Kotori shouldn't be involved in any of this...
+seen05000:1435|Kotarou|「ん」|"Hm?"
+seen05000:1436||小鳥の家の前に、一台の車が停まる。|A car parks in front of Kotori's house.
+seen05000:1437||すぐさま、中から黒いスーツ姿の男が出てきた。|A man in a black suit promptly steps out.
+seen05000:1439|Kotarou|（なんだ？）|(Who's that?)
+seen05000:1440||身を隠すべきか…と思う前に、気付かれた。|I think I should hide... but before I can finish processing the thought, he spots me.
+seen05000:1441||男がこちらに歩み寄ってくる。|The man walks up to me.
+seen05000:1443|Kotarou|（やべ…）|(Oh crap...)
+seen05000:1444||この制服、目立ちすぎ。|My uniform stands out too much.
+seen05000:1446|Man in Black|「天王寺瑚太朗君だね」|"Tennouji Kotarou, I presume?"
+seen05000:1448|Kotarou|「………」|"......"
+seen05000:1449||瞬時にやばい空気を感じ取った。|I'm getting a bad vibe.
+seen05000:1450||俺の名を知っている。|He knows my name.
+seen05000:1451||退路の確保。すぐさまこの塀を飛び越えて、そのまま逃走出来る。|I plan my escape route. I can jump the fence and make a break for it ASAP.
+seen05000:1452||なら、後はできるだけ情報を引き出しておきたい。俺にはまだ情報が少なすぎる。|In that case, all I need to do now is get as much info out of this guy as possible. I'm still severely lacking in that area.
+seen05000:1454|Kotarou|「そっすけど…なんすか」|"That's me. Can I help you?"
+seen05000:1456|Man in Black|「千里朱音、知ってるね」|"You know Senri Akane, correct?"
+seen05000:1457||朱音の名前が出るってことは…ガイア、って方の人間だ。|He's namedropping Akane... He must be with Gaia.
+seen05000:1458||ふと見れば、車から降りた他の男が、門の周りを固めていた。|I glance around, spotting more guys getting out of the car and surrounding the gate.
+seen05000:1459||一人が家の裏側へ回る。庭の逆側だ。|One of them circles around to the backyard.
+seen05000:1461|Kotarou|（…捕獲体制っすね）|(...Setting up to capture me, I see.)
+seen05000:1462||逃がさないという意思、敵意と見た。|They seem dead-set on not letting me escape.
+seen05000:1464|Kotarou|「会長がなんでしょ」|"The club president? What about her?"
+seen05000:1466|Man in Black|「彼女の事で君に来てもらいたくてね」|"We need you to come with us to discuss her."
+seen05000:1468|Kotarou|「なぜ？」|"Why's that?"
+seen05000:1470|Man in Black|「森での事だよ。それでわかるんじゃないか」|"The matter in the forest. That should be enough to jog your memory, right?"
+seen05000:1472|Kotarou|「………」|"......"
+seen05000:1473||俺は察知する。|I can sense it.
+seen05000:1474||今対峙している男は、いつでも俺に飛び掛ってくる準備をしていた。|The man I'm facing is prepared to rush me at any time.
+seen05000:1475||筋肉の動きまで察知できる。俺のでたらめな視覚能力。|I can even sense the movement of his muscles. My outrageous sense of sight allows me to see.
+seen05000:1476||…で、その点と、さっきの男の言動から導き出される結論は一つ。|...That, along with the man's speech and conduct, can only lead me to one conclusion.
+seen05000:1478|Kotarou|（会話、終了）|(This conversation... is over.)
+seen05000:1479||続けていてもどうにもならないだろう。|Probably no use in letting it go on any longer.
+seen05000:1481|Kotarou|「わりいけど」|"Sorry pal, but..."
+seen05000:1483|Man in Black|「……！！」|"...!!"
+seen05000:1484||言葉と同時に、男が飛び掛ってくる。|As soon as I reply, the man lunges at me.
+seen05000:1486|Kotarou|「お断りッ！！！」|"No thanks!!"
+seen05000:1487||俺は一気に飛び上がり、塀を乗り越える。|I quickly leap and scale the fence.
+seen05000:1488||…高い塀だ。普通だったらここを逃げ場にはできない。|...It's a tall fence. Normally, I wouldn't be able to use this as an escape route.
+seen05000:1489||男たちは、俺を『普通の』コーコーセーとでも思っていたんだろう。塀の向こうはがら空きだった。|The men probably thought that I was a "normal" high school student. There's not a soul around on the other side of the fence.
+seen05000:1491|Kotarou|（…脱出っ！！）|(...Time to book it!!)
+seen05000:1492||原付を追い越す速度で、そのまま走り去った。|I flee from the scene faster than a motorized scooter.
+seen05000:1493||普通の人間的な速度まで落とし、人の多いところまで出る。|After I take it down to normal human speeds, I find myself in a populated area.
+seen05000:1495|Kotarou|（…撒いたかな）|(...I guess I lost them?)
+seen05000:1496||足を止める。|I stop myself.
+seen05000:1498|Kotarou|（さて…）|(Now then...)
+seen05000:1499||今のやつら、明らかにガイアのほうの連中だ。|Those guys just now were clearly from Gaia.
+seen05000:1500||…会長の直属？　だとしたら、別につかまっても俺自身には害はないだろう。|...Were they under Prez's direct command? In that case, I probably wouldn't be harmed even if I was caught.
+seen05000:1501||会長の保護下に入るなら、の話だが…。|That is, as long as I remain in Prez's custody...
+seen05000:1503|Kotarou|「そっちはちょっとな…」|"Yeah, not sure about them..."
+seen05000:1504||つくなら、ガーディアン側だ。|If I'm going to anyone's side, it's Guardian.
+seen05000:1505||俺は、静流のいるほうへ行きたい。|I want to go where Sizuru is.
+seen05000:1507|Kotarou|（………）|(......)
+seen05000:1509|Kotarou|（ってことは…）|(Which means...)
+seen05000:1510||俺は、会長とちはやを敵に回す、って事だった。|I've made enemies out of Prez and Chihaya.
+seen05000:1511||ひとまず自宅へ戻ることにした。|I decide to return to my place for the time being.
+seen05000:1513|Kotarou|「さっきのやつら、ここまで来てっかな…」|"Wonder if those guys from earlier came all the way here?"
+seen05000:1514||辺りを警戒する。|I check my surroundings.
+seen05000:1515||ひとまず、視界内にはいない。|Nobody in immediate view.
+seen05000:1517|Kotarou|（…俺の部屋、あそこだから…）|(...My room is over there.)
+seen05000:1518||窓から飛び降りて逃げる道を確認する。その気になれば、屋根から屋根へ移動することも出来るだろう。|I confirm that I can escape by jumping out the window. If I felt like it, I could probably move from rooftop to rooftop, too.
+seen05000:1520|Kotarou|（なんて緊迫感…）|(This is so tense...)
+seen05000:1521||自宅をそんな目で見るの初めてだった。|I've never looked at my own house like this before.
+seen05000:1522||…一応、一番安心できる場所のはずだったんだけど…。|After all, it's meant to be where I feel most comfortable...
+seen05000:1524|Kotarou|「…さて」|"Now then..."
+seen05000:1525||とりあえず着替えるか。|I should get changed.
+seen05000:1526||この制服じゃ、目立ってしょうがない。動きやすくて目立たないような服…。|I stand out like a sore thumb in this uniform. I need some clothes that are easier to move around in. Less conspicuous, too.
+seen05000:1527||と、チャイム音が響く。|That's when the doorbell rings.
+seen05000:1529|Kotarou|（………）|(......)
+seen05000:1530||一瞬身が強張る。|My body freezes.
+seen05000:1531||…誰だ？|...Who is it?
+seen05000:1532||玄関先が見える部屋へ移動し、確認する。|I move to a room with a view of the entryway and check.
+seen05000:1534|Sizuru|「………」|"......"
+seen05000:1535||静流だ。|It's Sizuru.
+seen05000:1536||…何で？|...Why?
+seen05000:1537||とにかく、出なきゃ…。|In any case, I need to answer it.
+seen05000:1539|Kotarou|「静流！」|"Sizuru!"
+seen05000:1540||玄関を開けるなり、声が出る。|I shout as I open the door.
+seen05000:1542|Kotarou|「なあ、どうなってんだよ今！？　誰とも連絡つかないし、なんかさっきも変な黒服が…」|"Hey, what in the hell's going on?! I can't get in contact with anyone, and just now, a bunch of weird guys in suits tried to..."
+seen05000:1544|Sizuru|「………」|"......"
+seen05000:1545||す、と腕をとられる。|She quickly takes my arm.
+seen05000:1547|Kotarou|「あん？」|"Huh?"
+seen05000:1548||腕を絡めつかせる。|She locks her arms with mine.
+seen05000:1549||というか…。|Actually...
+seen05000:1551|Kotarou|「い…」|"O-"
+seen05000:1553|Kotarou|「いだだだだだだーーーっ！！！」|"Owwwwww!!"
+seen05000:1554||関節極められてる。|She twists at the joint.
+seen05000:1556|Sizuru|「確保」|"Secured."
+seen05000:1558|Kotarou|「いだっ！　まじいだっ！！　ごめんなさい！！　てかギブ！　いででぇぇでぇでーーーっ！！」|"It hurts! No, really, it hurts!! I'm sorry! I mean, I give! Yow, yoww yow yow!!"
+seen05000:1560|Sizuru|「抵抗しないか」|"You're not resisting?"
+seen05000:1562|Kotarou|「元よりする気がぁぁーーっ！！　てかこのまま続けられたほうが抵抗するわ！！」|"I never planned to from the staaart!! But if you keep this up, I'll find a reason to!!"
+seen05000:1564|Sizuru|「よし」|"All right."
+seen05000:1565||解放される。|She releases me.
+seen05000:1567|Kotarou|「な、なんだよいったい！」|"Wh-What the hell was that about?!"
+seen05000:1569|Sizuru|「…初めっから私が来ればよかったんだ」|"...I should have just come immediately."
+seen05000:1571|Men in Black|「………」|"......"
+seen05000:1572||静流の後ろから黒服の男たちが出てくる。|The men in black suits appear behind Sizuru.
+seen05000:1574|Kotarou|「あ…さっきの」|"Oh, the guys from earlier."
+seen05000:1576|Kotarou|「ってこたあ」|"Then, that means..."
+seen05000:1578|Sizuru|「味方」|"They're on my side."
+seen05000:1580|Kotarou|「……あら、そう」|"...Oh, you don't say."
+seen05000:1581||俺の冷静な思考、見事に的外れ。|My carefully considered hypothesis was incredibly off the mark.
+seen05000:1583|Sizuru|「無駄に大々的に動いてしまった…場所を変えよう」|"You did all of that moving around for no reason... Let's change locations."
+seen05000:1585|Sizuru|「みなさん、ご苦労様です」|"Good work, everyone."
+seen05000:1586||黒服たちにそれだけ言うと、静流は俺の手を引いて歩き出す。|That's all Sizuru says to the suits before taking my hand and walking off.
+seen05000:1588|Kotarou|「あの、静流さん…なんかよくわからないんですけど」|"Um, Ms. Sizuru, I'm afraid I don't quite understand any of this."
+seen05000:1590|Sizuru|「説明する」|"I'll explain."
+seen05000:1592|Kotarou|「はあ、そうですか」|"Right... Okay, then."
+seen05000:1593||黙ってついていくことにした。|I decide to keep quiet and follow her.
+seen05000:1595|Esaka|「ふむ…珍しい組み合わせだが」|"Hmm, quite an unusual pairing."
+seen05000:1597|Kotarou|「あ、ども。朝からなんも食ってなかったんす」|"Oh, thank you. I haven't eaten anything since this morning."
+seen05000:1598||静流につれてこられたのは、フォレストだった。|Sizuru ends up bringing me to Forest.
+seen05000:1599||江坂さんに出されたサンドイッチに早速食らいつく俺。|I quickly sink my teeth into the sandwich that Mr. Esaka brings out.
+seen05000:1601|Esaka|「静流君がわざわざ連れてくるとは、お付き合いの報告かなにかかね」|"Well, Sizuru went through the trouble of bringing you here. I assume it's to report on your relationship status or something to that effect?"
+seen05000:1603|Sizuru|「……！！」|"...!!"
+seen05000:1604||顔を真っ赤にしてぶんぶん首を振る。|Her face turns beet red, and she shakes her head.
+seen05000:1606|Sizuru|「じー！！」|"Grandpa!!"
+seen05000:1608|Esaka|「ハハハ、ちょっとしたＧＡＧだ。歳を食うとこういう話が好きになってね」|"Hahah, just a bit of a gag, my dear. I've become fond of this kind of banter in my old age, you see."
+seen05000:1609||全くもう、とふてくされる静流。|Sizuru pouts, clearly frustrated.
+seen05000:1611|Sizuru|「…ただ、ここが一番安全だと思ったから」|"...I just figured this would be the safest place."
+seen05000:1613|Esaka|「なるほど、安全か」|"I see. Safety, eh?"
+seen05000:1615|Kotarou|「てか…ふたりってそんな親しいんですか」|"Wait, have you two always been this close?"
+seen05000:1616||この二人というと、ラーメンと酒盛りしてるとこくらいしか見たことはなかった。|The only time I saw these two together is when we were eating ramen and he was drinking.
+seen05000:1618|Esaka|「うむ。ここに越してくる前は一つ屋根の下で暮らしていたこともあった」|"Indeed. Before coming here, we all lived under a single roof together."
+seen05000:1620|Kotarou|「ほ～…」|"Oho..."
+seen05000:1621||そういえば、昔じーちゃんと田舎で一緒に暮らしてた、って静流から聞いた。|Now that he mentions it, Sizuru told me that she lived at her "Grandpa's" out in the boonies a long time ago.
+seen05000:1622||つまりそれが江坂さんのことだったんだろう。|So Mr. Esaka was "Grandpa", then?
+seen05000:1624|Sizuru|「…で、本題だが」|"Right, to the point..."
+seen05000:1626|Sizuru|「コタローをしばらく匿わなければならない」|"We'll have to shelter you for a while, Kotarou."
+seen05000:1628|Kotarou|「…はあ」|"...Right."
+seen05000:1630|Sizuru|「信じられないかもしれないが…コタローは今、ある二つの組織の争いに巻き込まれている」|"You may not believe this, but you're currently embroiled in a conflict between two organizations."
+seen05000:1632|Kotarou|「…ガイアと、ガーディアン？」|"You mean Gaia and Guardian?"
+seen05000:1634|Esaka|「………」|"......"
+seen05000:1636|Sizuru|「知っていたか」|"You knew?"
+seen05000:1638|Kotarou|「そんな感じのこと、森で聞いた」|"I heard something like that in the forest."
+seen05000:1640|Sizuru|「………」|"......"
+seen05000:1641||言ったっけ？　と悩ませる。|I think she's wondering if she gave it away.
+seen05000:1643|Kotarou|「いや…委員長が言ったかも」|"Uh, I think Class Rep said it."
+seen05000:1645|Sizuru|「むう…」|"Hrm..."
+seen05000:1646||まあいいか、と向き直る。|She turns around, dismissing my comment.
+seen05000:1648|Sizuru|「ともかく、コタローは危険だ」|"Anyway, Kotarou is in danger."
+seen05000:1650|Sizuru|「知っていることはすでにまずい」|"It's even worse now that he knows."
+seen05000:1652|Kotarou|「そりゃ、黒服集団が動き出すような状況だからな…」|"Yeah, enough to have a group of black suits after me..."
+seen05000:1654|Esaka|「…すると、ここに匿うという相談か？　そうも行かんぞ。私とて四六時中ここに居るわけでもない」|"...You're here to talk about harboring him here, then? That won't do. I'm not here twenty-four seven."
+seen05000:1656|Sizuru|「むう」|"Hrm."
+seen05000:1658|Sizuru|「………」|"......"
+seen05000:1659||しばし考える。|She thinks for a second.
+seen05000:1661|Sizuru|「確認をしてくる」|"I'm going to check something."
+seen05000:1663|Kotarou|「確認って、どこへ」|"Check something? Where?"

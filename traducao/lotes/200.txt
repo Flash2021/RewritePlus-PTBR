@@ -1,0 +1,300 @@
+seen04000:1877|Akane|「鍵を預けるから、自由に使っていいわ」|"I'll give you your own key, so feel free to use this room however you wish."
+seen04000:1879|Akane|「じゃ部室で時間を潰していて」|"Anyway, kill some time here for now."
+seen04000:1881|Kotarou|「朱音さんは？」|"What about you?"
+seen04000:1883|Akane|「仕事があるの。あれだけのことを言った手前、サボってはいられないもの」|"I've got to do some work. I can't skip it right after a conversation like that."
+seen04000:1884||そう言い残し、本部に戻っていった。|With that, she returns to headquarters.
+seen04000:1885||深夜近くになって、やっと朱音が戻ってきた。|Akane doesn't return until much later that night.
+seen04000:1887|Akane|「今からテストをはじめるわよ」|"We're going to carry out the test now."
+seen04000:1889|Akane|「いいこと？　必ずしも勝つ必要はないのよ」|"Remember, you do not necessarily need to win."
+seen04000:1891|Akane|「力をセーブすることが第一、超人性が発揮されないように注意なさい」|"Our top priority is to make sure your power is not discovered, so keep that in mind."
+seen04000:1893|Akane|「常人の範囲で、善戦してくれればベストよ」|"The best possible outcome is to show a worthwhile fight without exceeding a human's capabilities."
+seen04000:1895|Kotarou|「…はい」|"...Okay."
+seen04000:1896||そうは言うが、俺としても結果は出したいところだ。|She says that, but this is one of the few opportunities for me to show off a little.
+seen04000:1897||本部ビルでは適当な場所がないとのことで、体育館を使用することになった。|They couldn't find a convenient enough location in the headquarters, so we end up using the school's gym.
+seen04000:1898||そこで俺は、対戦者と引き合わせられた。|I face my opponent.
+seen04000:1900|Takasago|「…」|"......"
+seen04000:1902|Kotarou|「…」|"......"
+seen04000:1903||そういえば、フラグがおっ立ってたなと思った。|I knew this was bound to happen the moment I heard about the test.
+seen04000:1905|Takasago|「…そういうことだったとはな」|"...I never would've guessed that's who you were."
+seen04000:1907|Takasago|「聞いてるかよ。俺はおめぇの審査役を仰せつかったんだぜ」|"Have you heard that I was chosen to evaluate your capabilities?"
+seen04000:1909|Kotarou|「はあ…」|"Uh-huh."
+seen04000:1911|Takasago|「その舐めた態度、後悔させてやるからな」|"I'll make you regret that insolent attitude of yours."
+seen04000:1912||執念深い性格をしているみたいだ。|This guy seems to be the type to hold a grudge. Great.
+seen04000:1913||朱音は負けてもいいと言ったが…不安が出てくる。|Akane said it was fine if I lost, but I doubt he'll give me a fair evaluation if I do.
+seen04000:1915|Akane|「そちらの見物客はいないの？」|"What about your spectators?"
+seen04000:1916||この場には俺と朱音の他には、津久野さんがいるだけだ。|Outside of me and Akane, only Tsukuno is in the room.
+seen04000:1917||洲崎派の人間は、高砂以外にいない。|Takasago is the only member of the Suzaki faction present.
+seen04000:1919|Takasago|「我々も暇ではないのでね。自分ひとりだけですよ、お嬢さん」|"We're all busy men here, little lady. I'll be the only one coming."
+seen04000:1920||聖女のしもべに敬意など持っていないのか、高砂は小馬鹿にしたような態度だった。|His sarcastic tone makes it apparent that this Takasago fellow doesn't harbor much respect for the servants to the Holy Woman.
+seen04000:1922|Takasago|「さあ、とっととはじめちまおう」|"Well then, let's get it over with already."
+seen04000:1924|Tsukuno|「では審判がわりに、私が仕切りましょう」|"In that case, I shall act as judge."
+seen04000:1926|Takasago|「ふん。素人さん、合図だけで構わないぞ」|"Hmph. All you need to do is give us the signal."
+seen04000:1928|Takasago|「やめ時は俺が決める」|"I'll decide when it's time to end it."
+seen04000:1929||体育館の後ろ側にある武道場エリアで、俺と高砂は立ち会う。|Takasago and I face each other in the martial arts area at the back of the gym.
+seen04000:1931|Tsukuno|「開始してください」|"Please begin."
+seen04000:1933|Takasago|「おいおい、ルールは決めないのかい」|"Hey now, aren't you going to outline any rules?"
+seen04000:1935|Takasago|「それだと何でもアリになっちまうだろ」|"If you don't, it'll mean I can do whatever I want."
+seen04000:1937|Akane|「普通、そういうものではないの？」|"Isn't that how it normally is?"
+seen04000:1939|Takasago|「顔面や急所が解禁ってんなら、それでもいいですがね俺は」|"I'd have been fine if you made hitting his face or vitals forbidden."
+seen04000:1941|Takasago|「でもヘタしたらそいつ、使い物にならなくなっちまいますよ？」|"This pipsqueak's life as a bodyguard might end here if I don't hold back."
+seen04000:1943|Tsukuno|「相手に大きな怪我をさせることは禁止します。殴る蹴るくらいは良しとしましょう」|"I forbid you two from intentionally causing any serious injuries to your opponent. Please try to stick to regular punches and kicks."
+seen04000:1945|Takasago|「目つぶしはダメだが顔面ブッ叩くのはアリってことだな。おい、それでいいのかい？」|"In short, I can't poke his eyes out, but I can punch his face. You sure you're all right with that?"
+seen04000:1947|Kotarou|「ああ…俺は構わないですけど」|"Yeah, I don't mind."
+seen04000:1949|Takasago|「決まりだな」|"Then it's settled."
+seen04000:1950||よほど自信があるのか、高砂はニヤニヤしっぱなしだった。|Takasago's mocking smile indicates he's quite confident in his abilities.
+seen04000:1952|Tsukuno|「では開始」|"Begin."
+seen04000:1953||俺たちは同時に身を低めた。|We both lower our hips.
+seen04000:1954||いきなりは襲ってこない。互いに様子見となった。|Neither of us attacks immediately. We observe each other first.
+seen04000:1956|Kotarou|（ナリからして力ありそうだけど…マンパワーにして２倍強ってところか）|(He looks pretty tough judging from his build, but even then, he's roughly two manpower (mp) at best.)
+seen04000:1957||鍛えに鍛え抜いたのだろう。|He's probably spent the majority of his life training.
+seen04000:1958||単純パワーだけでも並の高校生なんて、相手にもならない。|An average high school student could never hope to compare to him in raw strength.
+seen04000:1959||全力を出せれば…だが。|If he went all out, that is.
+seen04000:1960||慣れない試合形式にためらっていると、|As I hesitate in this unfamiliar sports-like setting...
+seen04000:1962|Akane|「瑚太朗、どうしたの。さっさと終わらせて」|"What are you doing, Kotarou? I'd like you to finish this before I fall asleep."
+seen04000:1963||クライアントの無茶振り。|My client ignores my circumstances, as usual.
+seen04000:1964||行くしかなくなった。|I have no choice but to advance.
+seen04000:1965||とりあえず一発、ぶん殴ろう。|I can try punching him to start and see where it goes from there.
+seen04000:1966||距離を詰め、拳を振りかぶった。|I close the distance and raise my fist.
+seen04000:1967||出鼻をくじくことを狙っていたのか、高砂が絶妙なタイミングで素早く前に出た。|I'm aiming to break his nose, but Takasago steps forward with perfect timing.
+seen04000:1968||焦って右を放つが、丸太のような腕でたやすく外側に反らされてしまう。|Panicked, I throw my right at him, but he easily swipes it out of the way with his thick arm.
+seen04000:1969||胸ぐらを掴まれる。押された。|He seizes me by the collar and pushes me.
+seen04000:1970||倒れないよう後ろ脚をついた、その瞬間に引き戻されてしまう。|I step back to stop myself from falling, but the moment I do, he jerks me back towards him.
+seen04000:1972|Kotarou|「ッ！？」|"...?!"
+seen04000:1973||バランスを喪失。|I lose my balance.
+seen04000:1974||パワーが互角でも、体重差だけはどうしようもない。振り回された。|Our physical strength might be about equal, but I can't do anything about the difference in our body weight.
+seen04000:1975||高砂の足が俺の足首に絡む。|Takasago's feet entangle themselves with mine.
+seen04000:1976||軸足が刈り取られたような落下感。|For a moment, it feels like I've lost my legs.
+seen04000:1977||強引に暴れて、なんとか転倒をこらえる。|I begin struggling like a maniac and somehow manage to not crash into the ground.
+seen04000:1978||高砂の顔から笑みが消えた。|The smile vanishes from Takasago's face.
+seen04000:1980|Takasago|「…？」|"...?"
+seen04000:1981||左手で顔を殴りつける。|I punch him in the face with my left.
+seen04000:1982||だがその攻撃は、まったく高砂をひるませることはなかった。|He doesn't even flinch as he takes the hit, though.
+seen04000:1983||不安定な姿勢からのパンチには、まるで攻撃力が乗らない。|I can't focus my strength with this unstable posture.
+seen04000:1984||また何か技を仕掛けられる。|He responds with another one of his techniques.
+seen04000:1985||体ごと引っこ抜かれるような感覚。投げだ。|I fly into the air like an uprooted vegetable.
+seen04000:1986||高砂にしがみついて、握力だけで耐えた。|I latch onto Takasago's hands and manage to keep myself from flying away with my grip strength alone.
+seen04000:1988|Takasago|「チッ」|"Tch."
+seen04000:1989||技量が違いすぎる。|The difference in our experience with techniques is too vast.
+seen04000:1990||大振りの素人攻撃は、技術でさばかれてしまう。|He can easily counter all of my telegraphed, amateurish attacks.
+seen04000:1991||ブレードが使えないなら、倍率をあげるしかない。|And without my blade, all I can do is increase my physical prowess.
+seen04000:1993|Akane|「………」|"......"
+seen04000:1994||目線のはしで、朱音がぶすくれていた。|I can see Akane's displeased expression from the corner of my eye.
+seen04000:1995||俺の決意を悟ったご様子だ。|It seems like she's realized what I'm planning on doing already.
+seen04000:1997|Kotarou|（…鋭い。女のカンか？）|(...Darn, she's sharp. Is that what they call women's intuition?)
+seen04000:1998||でももう決めてしまった。|But I've already made my decision.
+seen04000:1999||もみあいになっている今がチャンスだった。|It's the perfect opportunity to do it now that we're stuck in a grappling match.
+seen04000:2000||意識の中で、力の目盛りをひとつだけ上昇させる。|I focus my senses and increase my strength just one notch.
+seen04000:2001||変化が全身に染みてくる。|The change disperses along my entire body.
+seen04000:2002||高砂との組み討ちが、途端に楽になってきた。|Takasago suddenly doesn't seem so strong anymore.
+seen04000:2003||よし、これなら…と反撃に転じる。|Okay, now I can probably counterattack.
+seen04000:2004||幹のような太ももに抱きついて、持ち上げる。|I grab his tree-trunk-like thigh and pull it upwards.
+seen04000:2005||倍率一倍では微動だにしないだろう右足。|Like an old tree rooted in the ground, it wouldn't have budged an inch if I had the strength of an average man.
+seen04000:2006||樹木のように地面に根を張ったそれが、雑草でも抜くみたいにあっけなく引っこ抜けた。|But now I end up uprooting it swiftly like a piece of grass.
+seen04000:2008|Takasago|「…おおっ」|"...Ooh!"
+seen04000:2009||さすが経験者、高砂はバランス感覚を発揮してなかなか倒れない。|As I should have expected from a professional, Takasago shifts his balance to the other leg, refusing to fall.
+seen04000:2010||さらに力を入れて、高砂を完全に宙に放った。|I add more strength into my grip and raise his entire body up.
+seen04000:2011||数十センチとはいえ、空中ではバランスも何もない。|He's only a dozen or so centimeters above the ground, but the height doesn't matter if I just want to upset his balance.
+seen04000:2012||転倒した高砂に飛び乗り、マウントを取る。|I jump on the fallen Takasago.
+seen04000:2014|Akane|「今よ瑚太朗！」|"Now's your chance, Kotarou!"
+seen04000:2015||くわっと目を見開いた朱音が、天才策士の貫禄で鋭く言い放った。|Akane, her eyes wide open, lets out a shout worthy of a genius strategist.
+seen04000:2016||続いて口を飛び出すのは、豊富な知識に基づく的確なアドバイスか！？|What kind of wise advice would leave her lips next? With her intelligence and my raw strength, we'll be unbeatable.
+seen04000:2018|Akane|「何かなさい！」|"Do something!"
+seen04000:2019||…漠然としていた。|...That's pretty vague.
+seen04000:2020||ダメだ、あっちもド素人だ。|Crap, she's a complete amateur, too.
+seen04000:2021||夢中で顔やら胸やらを殴りつける。|I randomly begin punching his face and chest in the heat of the moment.
+seen04000:2022||高砂は防御に徹した。|Takasago blocks everything.
+seen04000:2024|Takasago|「ぐうぅぅぅ…」|"Ghhhh..."
+seen04000:2025||俺の下で猛烈に暴れる。|He begins struggling like a mad bear underneath me.
+seen04000:2026||今までにないパワーだ。|He wasn't this strong before.
+seen04000:2027||渾身の力を振り絞って、脱出を試みる。|It seems like he's giving his all to escape.
+seen04000:2028||馬乗りになった俺は揺さぶられ、ついに腰が浮いた。|I'm shaken repeatedly until I finally pop into the air slightly, relieving him of my weight temporarily.
+seen04000:2029||高砂の体が、ぐっと持ち上がる。|Takasago's body rises.
+seen04000:2030||完全に馬乗りは崩れた。|I fall off him.
+seen04000:2031||もう俺は、高砂と格闘したくなかった。|I don't want to fight him anymore.
+seen04000:2032||恐怖感だけがあった。|All I feel now is fear.
+seen04000:2033||だから起きあがりかけていた巨体に向かって、全力ドロップキックを放ってしまった。|So I end up launching a full-power drop kick at him while he's still rising up.
+seen04000:2034||高砂がゲームキャラみたいに吹っ飛んだ。|Takasago flies away like a video game character.
+seen04000:2035||転がって、動かなくなった。|He tumbles and rolls along the floor until he hits the opposite wall, leaving him motionless.
+seen04000:2036||カウントを取ってもらおうと、俺は津久野さんに目線を送った。|I give Ms. Tsukuno a look to begin the count.
+seen04000:2037||決死のウインクで意図を知らせる。|And I wink to convey my intentions.
+seen04000:2039|Tsukuno|「………」|"......"
+seen04000:2040||ばちーん☆（ウインク）|She winks back.
+seen04000:2041||違ぇよ！|That wasn't what I meant!
+seen04000:2043|Kotarou|「審判！」|"Referee!"
+seen04000:2045|Tsukuno|「…ああ」|"...Oh."
+seen04000:2047|Akane|「やったの？」|"Did he win?"
+seen04000:2049|Tsukuno|「そうですね…有効、ということで」|"Hmm... All right, let us say you get a point for this."
+seen04000:2051|Kotarou|「え、有効だけ？」|"Huh? That's all?"
+seen04000:2053|Tsukuno|「格闘技のルールはよく知りませんので」|"I apologize. I am not very familiar with the rules of martial arts."
+seen04000:2055|Kotarou|「有効って試合終わらないですよ。一本でしょ、この場合」|"No, uh... You should say I won the match or something instead of giving me a point."
+seen04000:2057|Tsukuno|「しかし、高砂氏はまだ戦意を失っていないようで」|"But Mr. Takasago appears to have not yet lost the will to fight."
+seen04000:2059|Kotarou|「え？」|"What?"
+seen04000:2061|Takasago|「こんの…ガキャあ…」|"You... pipsqueeeak..."
+seen04000:2062||大男は気絶してなどいなかった。|The giant hasn't lost consciousness.
+seen04000:2063||喉をぜいぜいと鳴らしながら立ちあがり、赤黒く染まった顔で俺をにらんだ。|He slowly staggers to his feet and glares at me, his face dyed crimson.
+seen04000:2064||今度は重心を低めたりせず、無防備に立つ。|This time, he's standing totally defenseless, not even bothering to lower himself into a fighting stance.
+seen04000:2065||様子がおかしかった。|There's something off about him.
+seen04000:2066||いつしか高砂は笑っていた。|He begins laughing.
+seen04000:2067||暗い笑いだ。| I sense something very dark in his tone.
+seen04000:2068||よからぬ決意を秘めた笑いだ。|It's carrying a hint of malicious resolution.
+seen04000:2070|Akane|「…やめなさい高砂」|"Stop it at once, Takasago."
+seen04000:2071||その足下に光るものがあった。|Something begins glowing at his feet.
+seen04000:2072||光の…輪？|A glowing circle...?
+seen04000:2073||魔法円か？|Is this a magical circle again?
+seen04000:2075|Takasago|「俺はよう、いじめられっ子ってやつでな」|"I was bullied as a kid, y'know."
+seen04000:2077|Takasago|「ガキの頃から強くなりたくて、死ぬような思いで鍛えてきたんだぜ？」|"I wanted to become strong, so I began training and devoted my life to it."
+seen04000:2078||一転して饒舌に語りはじめる。|He begins a long speech.
+seen04000:2080|Takasago|「柔道やら空手やらボクシングやら剣道やら…果てはムエタイなんてのも齧ってみた」|"I went from judo, to karate, to boxing, to kendo... I even tried out Muay Thai."
+seen04000:2082|Takasago|「…けど、何をやっても才能ってもんがねぇ。まるで上には行けやしなかった」|"But you needed talent for all of those things. I always ended up stuck in the middle."
+seen04000:2084|Kotarou|「今のオッサンは強いんだからいいじゃんか…」|"Well, you look plenty strong to me now."
+seen04000:2086|Takasago|「自分より体格の劣るやつにのされてんのにか？」|"Even though I was just floored by a kid half my size?"
+seen04000:2088|Takasago|「笑えるぜ。１５の時から腹筋を鉄板にすることだけ考えてきたんだぜ？　自衛隊にも入った。だが何をしても、満足できる自分をモノにできなかった」|"It's hilarious. I've been trying to turn my abs into steel since I was fifteen. I even got into the Self-Defense Forces, but no matter what I did, I couldn't reach the level I wanted."
+seen04000:2090|Takasago|「俺の半分も努力してねぇような若造が、あっけなく晴れ舞台に立つのを見て…それで俺はもうイヤになっちまったんだ」|"A kid that hadn't even trained half as hard as me ended up stealing the show... I ended up disillusioned by everything at that point."
+seen04000:2092|Takasago|「世の中、恵まれたヤツが勝ち残るのかってな」|"I realized it was only those blessed by luck and talent that ended up surviving in this world."
+seen04000:2094|Kotarou|「…話、ずれてるって。俺とオッサンの人生とは関係ねーじゃん」|"...I'm not seeing the point. How am I related to all this?"
+seen04000:2096|Takasago|「そして今日、ついに素人のガキにも負けた…」|"And today, I finally lost to a complete amateur, and a kid at that..."
+seen04000:2098|Kotarou|「………」|"......"
+seen04000:2099||やけにこじれてるな…|The guy is taking this pretty hard...
+seen04000:2100||体育会系でもこんなこじれ方をするのか。|Is this how people who are into sports are?
+seen04000:2101||魔法円の明滅が激しくなる。これは…|The magic circle begins flickering violently.
+seen04000:2103|Akane|「高砂、それ以上やるようなら問題にするわよ」|"Takasago, if you go any further, I will be reporting you."
+seen04000:2105|Takasago|「うるせぇよ雛人形が！！」|"Shut up, you living decoration!!"
+seen04000:2106||そしてついに魔法円が波打ち、魔物が勢いよく中空に飛び出す。|Finally, the circle wavers, and something jumps out of it.
+seen04000:2107||召喚魔法！？|Is that summoning magic?!
+seen04000:2108||小さな魔物が、両者の間に降り立った。|A small familiar lands between us.
+seen04000:2110|Akane|「…愚か者が」|"...Fool."
+seen04000:2112|Takasago|「才能あるやつぁ、すぐ強くなれてうらやましいぜ。なぁオイ？」|"It must be nice to have so much talent that you can get strong that quickly, huh?"
+seen04000:2114|Takasago|「だけどこいつを捌けなきゃよう、聖女様の護衛なんて務められねぇ。そうだろ？」|"But if you ain't able to fend this off, there ain't much meaning in you guarding the Holy Woman."
+seen04000:2115||俺の意識は魔物に向けられた。|I'm too preoccupied with the familiar to listen.
+seen04000:2116||小さいが、こわい。|It looks small, but it scares me nonetheless.
+seen04000:2117||本能が危険だと叫んでいる。|My instincts are telling me that this situation has grown much more dangerous.
+seen04000:2118||自然界には存在しない、まるで物語から抜け出てきたみたいな異形の獣。|A deformed beast found nowhere in the real world, as though pulled straight from fiction.
+seen04000:2119||^|A being that possesses no life.
+seen04000:2120||命なき命。 / 夜の獣。|A creature of the night.
+seen04000:2121||それは毛むくじゃらの…小さな獣のカタチをしていた。|It's taken the shape of a small animal completely covered in hair.
+seen04000:2122||毛玉のような体、長く伸びた尻尾。|It looks like a ball of fur with a tail extending from it.
+seen04000:2123||長毛種の猫に似ているが、より妖怪めいている。|It reminds me a bit of an extra hairy cat, but it has an air of the occult about it.
+seen04000:2125|Tsukuno|「天王寺さんは、その魔物を倒せますか？」|"Are you able to defeat that familiar, Mr. Tennouji?"
+seen04000:2127|Akane|「津久野…！」|"Tsukuno...!"
+seen04000:2129|Tsukuno|「いいじゃありませんか。あの程度の個体」|"Why not? A creature of that caliber should not pose a problem."
+seen04000:2131|Tsukuno|「彼が本当に仕事ができるかどうか、見極めるにはちょうど良いのでは？」|"Is this not a perfect opportunity for us to truly see whether he is capable of protecting you?"
+seen04000:2133|Akane|「…瑚太朗はぬるま湯に浸かってきたのよ。しかるべき訓練を受けてから…」|"Kotarou has no experience. He has to receive proper training before..."
+seen04000:2135|Tsukuno|「朱音さんは、彼を甘やかしすぎです」|"You are much too lenient with him, Ms. Akane."
+seen04000:2137|Akane|「…」|"......"
+seen04000:2139|Tsukuno|「私は彼を信頼などしていませんよ。仕事のひとつを明け渡すのですから、それ相応の能力は要求したいところです」|"I personally do not trust him. If we are handing him an important duty, I would first like to witness his capabilities with my own eyes."
+seen04000:2141|Akane|「瑚太朗にあれを倒せと言うのね」|"You are telling Kotarou to defeat that thing?"
+seen04000:2143|Tsukuno|「はい。これは聖女会の一員としての意見です」|"Yes. This is my opinion as a member of the Holy Woman's disciples."
+seen04000:2145|Akane|「…」|"......"
+seen04000:2147|Akane|「瑚太朗、やれて？」|"Kotarou, can you do it?"
+seen04000:2149|Kotarou|「…えっと…“このまま”でやるんスよね？」|"Er... You want me to beat it... in my current state?"
+seen04000:2151|Akane|「そうよ。“そのまま”でおやりなさい」|"Yes, defeat it just as you are."
+seen04000:2152||やるしかないようだ…|I suppose I have no choice then.
+seen04000:2153||獣が襲いかかってきた。|The beast jumps at me.
+seen04000:2154||真正面からの単純な突進…だけど速い！|A straightforward lunge from the front, but it's fast!
+seen04000:2156|Kotarou|「…あぶっ！」|"...Abwh!"
+seen04000:2157||腕を十字にして受ける。骨まで痺れた。|I cross my arms and block it. The impact makes my bones numb.
+seen04000:2158||弾かれた小さな獣は、距離をとってゆるやかに着地する。|The small beast bounces off my arms, gracefully landing on the floor some distance away.
+seen04000:2159||再び砲弾のような体当たり。|Then, it lunges at me again like a cannonball.
+seen04000:2160||反射神経だけで回避する。|I somehow just barely manage to dodge it out of reflex.
+seen04000:2161||獣が横顔をかすめて、後方に抜けていった。|The beast grazes my cheek and continues behind me.
+seen04000:2163|Tsukuno|「なるほど」|"I see."
+seen04000:2164||津久野さんが満足げに頷く。|Ms. Tsukuno nods, satisfied.
+seen04000:2165||他人事だと思って、余裕こいてくれる。|Damn her for making discoveries while I'm fighting for my life!
+seen04000:2166||後方からまた高速体当たり。やっとで目が慣れてくれた。|The beast once again lunges at me from another direction, but my eyes have already started getting used to its speed.
+seen04000:2167||肘打ちでジャストミートに芯をとらえる。|I step forward, making it ram its head right into my elbow.
+seen04000:2168||声もなく、獣は鞠のように転々と転がった。|It voicelessly tumbles away from me.
+seen04000:2170|Takasago|「…ぐぅ」|"...Gh."
+seen04000:2171||今度はこちらから攻める。|Now's my turn to attack.
+seen04000:2172||踏み潰すように踵を叩きつけるが、獣は素早く跳ねてよける。|I launch my heel forward with the intent to crush it, but the beast quickly bounces up, dodging my attack.
+seen04000:2173||敏捷性は向こうの圧勝だ。|It definitely outclasses me in speed.
+seen04000:2174||足を止めての蹴りなど、当たる気配もない。|There's no way I can connect a kick from a stationary position.
+seen04000:2175||速度的に唯一対抗できそうなサッカーボールキックに切り替えても、やはり獣は余裕で回避した。|I try kicking it like a soccer ball while dashing, but it easily dodges that attempt, as well.
+seen04000:2176||カウンター以外は当たりそうにない。|I don't think I can hit it with anything besides counters.
+seen04000:2177||しかしもう獣は突進はしてこなかった。|But this time, the beast doesn't lunge at me in a straight line.
+seen04000:2178||空中に身を投げ出すように回転させ、遠心力を活かして長い尻尾を叩きつけてきたのだ。|It jumps into the air, turns around, and uses its centrifugal force to swipe its tail at me.
+seen04000:2179||腕でガードする直前、空気が爆ぜるような爆音がした。|I block it with my arm, but as soon as it connects, the sound of an explosion pierces the air.
+seen04000:2181|Kotarou|「…んがっ！？」|"...Ngh?!"
+seen04000:2182||軽く、鋭い、小爆発が起きた。|It seriously caused a tiny, sharp explosion.
+seen04000:2183||受けた腕がズタズタに裂け、大量に血がしぶいた。|My arm is torn up, and blood is gushing out of a myriad of wounds.
+seen04000:2185|Kotarou|「………おいぃ」|"...Seriously?"
+seen04000:2186||…あの尻尾、鞭だ。|...That tail is like a whip.
+seen04000:2187||大量の出血に心折れそうになる。|The profuse bleeding almost makes me lose the will to fight.
+seen04000:2188||これはあまり受けられない…！|I can't take this head on.
+seen04000:2189||音はしなかったが攻撃の気配を感じ、即座に飛び退く。|There's no sound, but I sense another attack coming, so I jump back.
+seen04000:2190||音はあてにならない。わずかとはいえ、打撃に遅れてやってくる。|I can't trust sound here. A small soundless blow strikes after a short lag.
+seen04000:2191||直前にいた場所を、尻尾の一撃が縦方向に叩いた。|The tail swipes diagonally at the exact spot I was standing.
+seen04000:2192||着地と同時に獣は、水平方向に尾を振るう。|And as soon as it lands on the floor, the beast swipes its tail horizontally.
+seen04000:2194|Kotarou|「だぁぁっ！」|"Are you kidding me?!"
+seen04000:2195||タイミング的に受けるしかない。|I have no choice but to take it.
+seen04000:2196||パン、と空気が爆ぜて、腕に激痛が走った。|Another explosion tears through the air, inflicting pain across my arms.
+seen04000:2197||踏ん張りが足らず、受けた勢いで体がぽんと後方に倒れた。|The impact causes me to lose my balance, sending me staggering backwards.
+seen04000:2198||ただそれは体重の乗った押し出しではない。勢いだけの、軽い一打に過ぎない。|That said, it wasn't like it pushed me away with any real force from the attack. It was just a light swipe carried by inertia.
+seen04000:2200|Kotarou|（あったま来た…）|(You little piece of shit...)
+seen04000:2201||心底、踏み潰してさしあげたい。|I want to crush the little critter from the bottom of my heart.
+seen04000:2202||そのためには…|But to do that...
+seen04000:2203||さらなる鞭の一撃。|Another swipe of the whip.
+seen04000:2204||飛来する尻尾を見極め、ダメージ無視で手を伸ばす。|I predict the tail's path and reach out towards it, ignoring the potential damage.
+seen04000:2205||掴んだてのひらに、小爆発をキャッチしたみたいな衝撃が生まれた。|It's like I caught a small bomb.
+seen04000:2206||ひどい状態になっていることは想像しないで、無理矢理握り込む。|I ignore the mental image and pull the critter towards myself.
+seen04000:2208|Takasago|「くっ！」|"Kh!"
+seen04000:2209||こうなればリードを繋いだ犬も同然だ！|Now it's little different from a dog on a leash.
+seen04000:2210||最後のあがきか、獣が真正面から突進を仕掛けてくる。|The beast hurls itself at me in its usual straight line as a last resort.
+seen04000:2211||それだけなら驚くには値しないが、空中で獣はぱっくりと口を開いた。|That's not too surprising, but it suddenly opens its mouth in midair.
+seen04000:2212||体の半分ほどもある大口を。|A mouth that's half the size of its body.
+seen04000:2214|Kotarou|「な――！？」|"Wha...?!"
+seen04000:2215||ほとんど口だけの怪物が、俺の右手に食いついた。|The monster that's almost all mouth at this point locks its jaws around my right arm.
+seen04000:2216||みしっと骨格が悲鳴をあげた。|I can feel it chipping at my bone.
+seen04000:2218|Akane|「瑚太朗…！」|"Kotarou...!"
+seen04000:2219||あんな顔もするのかと、すこし嬉しくなる。|I've never seen her look at me like that before; despite everything, I'm happy.
+seen04000:2220||たまに危ない目に遭うのも、悪くはないと思った。|Maybe it's not that bad to risk my life once in a while.
+seen04000:2221||勝とうと決めた。|I decide to win.
+seen04000:2222||能力は使うな、と言われているが、バレなければいいのだ。|She told me not to use my powers, but it should be fine as long as the opposing faction doesn't find out.
+seen04000:2223||獣を右腕ごと高砂に突きつける。これで俺の手元だけは死角になる。|I point my right arm with the beast on it towards Takasago. He won't be able to see my hands from that angle.
+seen04000:2224||最小起動なら―― / オーロラを意識する。|Now I have to summon the smallest version of my weapon possible...
+seen04000:2225||手首に縦に走るスリットから、極光が命ある水銀のように溢れた。|I imagine the Aurora in my mind.
+seen04000:2226||眉間のあたりから発光する切っ先が突き出た。|It pours forth from my wrist like living mercury, glowing with its usual fluorescent light.
+seen04000:2227||体内から貫かれ、獣の動きが止まった。|I press the tip of the blade against the beast's head.
+seen04000:2228||^|It stops moving.
+seen04000:2229||床に死骸を放り捨てる。|I throw its dead body to the floor.
+seen04000:2230||それはたちまち色素を失い、灰のように崩壊していった。|It promptly loses color and crumbles into ash.
+seen04000:2232|Tsukuno|「勝負ありですね。高砂さん」|"It seems like this is it, Mr. Takasago."
+seen04000:2234|Takasago|「…何した、てめぇ？」|"...What the hell did you just do?"
+seen04000:2236|Kotarou|「き、気功…」|"I-I used qigong."
+seen04000:2238|Takasago|「………」|"......"
+seen04000:2239||疑惑のまなざしが俺を刺した。|His suspicious eyes pierce through me.
+seen04000:2241|Akane|「ああした架空の魔物を創出するには生物学的センスが必要よ」|"You need to possess a good sense of biology to design a fictitious familiar."
+seen04000:2242||朱音が高砂に話しかけた。|Akane addresses Takasago.
+seen04000:2244|Akane|「才がないと自覚があるなら、創出方法が確立されている動物型を吟味すれば良いものを」|"If you are aware that you aren't talented, you should have used one of the regular animal-shaped templates."
+seen04000:2246|Akane|「あのような見た目ばかりのものが、どんな用途に使用できると思って？」|"Did you really think such an ostentatious thing would prove to be useful in a real battle situation?"
+seen04000:2248|Takasago|「………」|"......"
+seen04000:2250|Akane|「進化を重ねてきた実在の生物の方が、構造的には完成している」|"Real animals that have undergone proper evolution are structurally far more complete."
+seen04000:2252|Akane|「それを凌駕するセンスは、努力だけでは身に付かないものよ…けれど、おまえはそんな明白な事実を無視した」|"And you cannot attain the sense to surpass it through sheer force of effort alone. However, you ignored that obvious fact."
+seen04000:2253||俺にはわからない理由により、高砂は項垂れる。|Takasago crumples to his knees for reasons unknown to myself.
+seen04000:2255|Akane|「…自らの劣等感に囚われすぎたことがおまえの敗因かもね」|"Your inferiority complex has proved to be your undoing."
+seen04000:2257|Akane|「でも…そうした心の欠損こそが、おまえをガイア主義者にしたとも言える」|"However, this flaw of yours is also precisely what has led you to become a Gaian."
+seen04000:2259|Akane|「お行きなさい。天王寺瑚太朗は力を示した。もはや何の問題もない」|"Be on your way. Tennouji Kotarou has proved his power. There is nothing else for us to discuss."
+seen04000:2260||無言で高砂が去ったあと、朱音に話しかける。|As Takasago leaves in heavy silence, I address Akane.
+seen04000:2262|Kotarou|「見かけに反して、ナイーブな人だったんすかね」|"He was a surprisingly innocent guy despite his looks."
+seen04000:2264|Akane|「…ガイア主義者は誰だってそうだわ」|"...That's how all Gaians are."
+seen04000:2266|Kotarou|「会長も？」|"You, too?"
+seen04000:2268|Akane|「そうかもね」|"Perhaps."
+seen04000:2270|Kotarou|「…俺は、合格ということでいいんですよね？」|"So is it fine for me to assume I passed the test?"
+seen04000:2272|Akane|「そうね」|"Yes."
+seen04000:2274|Akane|「でも能力を使ったわね？」|"But you used your power, correct?"
+seen04000:2276|Kotarou|「ごめんなさい、使いました」|"I'm sorry. I did."
+seen04000:2278|Tsukuno|「見られはしなかったと思いますよ。位置的にも」|"I do not think he could have seen it from that angle."
+seen04000:2280|Akane|「…そうね、わかってるわ」|"...Yeah, I know that."
+seen04000:2282|Akane|「まあ…結果オーライということにしておいてあげる」|"Well... I'll let you get away with an 'all's well that ends well' this time."
+seen04000:2284|Kotarou|「どうも」|"Thanks."
+seen04000:2285||鼻をねじりあげられる。|Akane suddenly pinches my nose.
+seen04000:2287|Kotarou|「ひててててっ！」|"Heeeey!"
+seen04000:2289|Akane|「おまえは今日から、聖女会所属のガイア主義者よ」|"You are a Gaian and a disciple of the Holy Woman starting from today."
+seen04000:2291|Akane|「せいぜい頑張ることね」|"I expect you will do your best to serve me."
+seen04000:2292||朱音はどこか寂しげに微笑んだ。|Akane gives me an oddly melancholic smile.
+seen04000:2293||学校を休学することになった。|I end up going on leave, as far as school is concerned.
+seen04000:2294||親のこととかいろいろあったはずなのに、朱音の魔法力はたいしたもので、話は一瞬で決まった。|There must have been all sorts of things that needed to be sorted out with my parents, but Akane's magic worked wonders as usual. The whole thing was resolved in a single day.
+seen04000:2295||もう今日から、授業に出なくてもいいらしい。|I don't need to attend classes starting from today.
+seen04000:2297|Akane|「家に帰りづらかったら、今後の寝泊まりにはここを使って」|"If you don't feel like going home, you're free to sleep in this room."
+seen04000:2298||部室の鍵を渡された。|Akane hands me the club room's key.
+seen04000:2300|Akane|「私はもう、当面ここは利用しないから」|"I don't think I'll be using this place in the near future."
+seen04000:2302|Akane|「もともと、息抜き用の書斎として調達した部屋だったし」|"It was originally a study I built for myself mainly for relaxation."

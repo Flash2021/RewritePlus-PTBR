@@ -1,0 +1,300 @@
+seen03000:6973||でも、そのとおりだ。|Still, he's right.
+seen03000:6975|Kotarou|「オーロラで何とか引き上げられないかな…」|"Maybe I can pull her up with the Aurora..."
+seen03000:6976||穴を覗き込む。|I look down the hole.
+seen03000:6977||…深い。それに、暗くてよく見えない。|It's deep... and really dark.
+seen03000:6978||ちょっと現実的じゃ無さそうだ。|I don't think the Aurora will work.
+seen03000:6980|Kotarou|「ぎる、ちはやについて上まで案内してやってくれないか」|"Gil, could you lead Chihaya up here?"
+seen03000:6982|Gil|「いいけどよ…」|"Sure, but..."
+seen03000:6984|Chihaya|「すみません、足くじいちゃって…」|"Sorry, I twisted my ankle..."
+seen03000:6986|Kotarou|「その程度で済んだなら御の字だろう」|"Let's hope that's the worst of it."
+seen03000:6988|Gil|「じゃあ、ちょっくら…」|"All right, just hang in there..."
+seen03000:6990|Gil|「！？」|"...?!"
+seen03000:6992|Kotarou|「どした」|"What?"
+seen03000:6994|Gil|「なんか来る！！！」|"Something's coming!"
+seen03000:6996|Kotarou|「え？」|"Huh?"
+seen03000:6997||瞬間、暴風とコンクリートの飛礫が襲ってきた。|A rush of wind, and then a block of concrete.
+seen03000:6999|Kotarou|「うわっ…！！」|"Whoa...!"
+seen03000:7001|Gil|「……！！」|"...!"
+seen03000:7003|Chihaya|「ど、どうしたんです！？」|"Wh-What's going on up there?!"
+seen03000:7005|Voice|「まさか初手でこれほど上手くいくとは」|"Not bad for your first time."
+seen03000:7006||…赤いローブの男が浮かび上がる。|...The red-robed man is floating.
+seen03000:7008|Kotarou|「あいつ…」|"It's him..."
+seen03000:7009||テンジンだか、テンマだか…。|Was it Tenjin or Tenma...?
+seen03000:7011|Gil|「て、テンマだ…」|"T-Tenma..."
+seen03000:7012||そっちか。|Tenma it is.
+seen03000:7013||…いや、そんなこと悠長に考えてる場合じゃない。|...But now's not the time to worry about stuff like that.
+seen03000:7015|Tenma|「来い、犬ども」|"To me, hounds."
+seen03000:7016||テンマの足元が輝く。|The ground beneath his feet starts glowing.
+seen03000:7018|Black Hound|「グルルルルルル」|"Grrrrr."
+seen03000:7020|Kotarou|「…毎度おなじみ黒犬さんか…」|"Again with the black dogs..."
+seen03000:7022|Tenma|「貴様ごとき野良猫、こいつらで十分だ」|"They're more than enough to tear a stray cat like you to shreds."
+seen03000:7024|Tenma|「さて、尋問と行こう。鍵はどこだ」|"But before that, a question: Where is the Key?"
+seen03000:7026|Kotarou|「…知るかよ」|"...Hell if I know."
+seen03000:7028|Tenma|「そうか」|"Right."
+seen03000:7030|Tenma|「…フフ」|"...Heheh."
+seen03000:7032|Kotarou|「なんだよ…」|"What..."
+seen03000:7034|Tenma|「運否天賦と言うが…今日の私は余程天運に恵まれているらしい」|"The wheel of fate is turning... and today is my lucky day."
+seen03000:7036|Tenma|「ここで野良猫と出会うということは、そういうことだ」|"Didn't think I'd see you here tonight."
+seen03000:7038|Kotarou|「まどろっこしい奴だな…なにが言いたいんだ」|"You wanna stop being cryptic and just tell me what's on your mind?"
+seen03000:7040|Tenma|「貴様、鍵など持ってはいないな？」|"You don't have the Key, do you?"
+seen03000:7042|Tenma|「ここに来る理由はなんだ？　魔物の補充か？　そんなことは無い。貴様は狩猟者だ」|"So why are you here? To replenish your familiars? Impossible. You're a hunter."
+seen03000:7044|Tenma|「ではここに鍵が隠してあるか？　それも無い。この空間はすでに調査済みだ」|"So did you hide the Key here? No. We already checked."
+seen03000:7046|Tenma|「ならばひとつ。貴様は我々を欺く囮で、鍵はまだ見つかっていない」|"Which leaves one possibility. You haven't found the Key yet, and you're nothing but a decoy for us."
+seen03000:7048|Tenma|「そういう結論にならないか？」|"Pretty good logic, right?"
+seen03000:7050|Kotarou|「………」|"......"
+seen03000:7051||つまり…。|Which means...
+seen03000:7053|Kotarou|（会長…俺を囮に使ったんか…）|(Prez used me as bait...)
+seen03000:7054||あのミーティング会場での会話はこいつらに筒抜けだったんだろう。|These guys must have been listening in during the meeting.
+seen03000:7056|Chihaya|「瑚太朗！　逃げてくださいッ！！」|"Kotarou, run!"
+seen03000:7058|Gil|「そうだ、逃げろ！　こいつやべえって！！！」|"Make a break for it! You can't beat this guy!"
+seen03000:7060|Tenma|「逃がすと思うか？　貴様は知り過ぎている。生かしておくと厄介だ」|"You think I'll let you? I can't let you leave this place alive. You know too much."
+seen03000:7062|Tenma|「さんざ引っ掻き回してくれた御礼もせねばなるまい」|"Consider it thanks for throwing us for a loop."
+seen03000:7063||黒犬達が俺と距離を詰めてくる。|His dogs loom closer.
+seen03000:7064||飛び掛る距離を測ってるんだろう。|They must be getting ready to pounce.
+seen03000:7065||…それも、こいつらは連携で動いてるようだ。|...And they're moving as a pack, too.
+seen03000:7067|Tenma|「下にいるのは『最強』のお嬢さんか？　残念だが、ここで喚起の法は使えまい」|"Is that the strongest lady down there? Sorry, but you can't use your spells here."
+seen03000:7069|Chihaya|「………」|"......"
+seen03000:7071|Chihaya|「瑚太朗、何とかして合流しますから、この空間から逃げてくださいッ！！」|"Kotarou, I'll come find you somehow. Just get out of this dimension!"
+seen03000:7073|Kotarou|「って言ってもっ」|"But―"
+seen03000:7075|Chihaya|「いいから、逃げてーーーッ！！」|"Just GO!"
+seen03000:7077|Kotarou|「わかったよッ」|"Fine!"
+seen03000:7079|Tenma|「させんと言っている」|"Not happening."
+seen03000:7081|Tenma|「行け、犬ども！」|"Hounds, attack!"
+seen03000:7083|Gil|「ききききたああぁぁーーーッ！！！」|"H-H-Here they come!"
+seen03000:7085|Kotarou|「ぎる、案内しろ！　俺出口どこかわかんねえ！」|"Calm down, Gil! You need to lead us to the exit!"
+seen03000:7087|Gil|「こっちだ！！」|"Over here!"
+seen03000:7088||ぎるに続いて走り出す。|I run after Gil.
+seen03000:7090|Gil|「ってきたぞ！！」|"They're still coming!"
+seen03000:7092|Black Hound|「ガアアァーッ！！！」|"Gaaaargh!"
+seen03000:7093||追いつかれる……！！|They're catching up...!
+seen03000:7095|Kotarou|「…逃げんの無理だ、やる！！」|"...We can't keep on running. I have to fight!"
+seen03000:7097|Kotarou|「両手剣！！！」|"Two-handed sword!"
+seen03000:7098||息つく間も無く黒犬が飛び掛ってくる！|One of the black dogs pounces without giving me a chance to breathe!
+seen03000:7100|Kotarou|「このッ…」|"You little..."
+seen03000:7101||横に飛ぶ。|I jump to the side.
+seen03000:7102||…身体が軽い。そのまま壁に激突しそうになるほどの跳躍だった。|My body feels so light that I almost smack into the wall.
+seen03000:7104|Kotarou|「ふんっ」|"Hmph!"
+seen03000:7105||身を反転、壁に足をつく。|I twist my body and plant my feet on the wall.
+seen03000:7107|Kotarou|「らぁっ！！」|"Raaah!"
+seen03000:7108||そのまま三角飛びに、黒犬の横っ腹目掛けて剣を突く！|I rebound off the wall and stab the black dog in its side!
+seen03000:7110|Black Hound|「ギャアアアーーーッ！！」|"Gyaaaaaa!"
+seen03000:7112|Kotarou|「よっしゃ！！」|"Got it!"
+seen03000:7114|Kotarou|「続けて後続ッ！！」|"Gotta keep going!"
+seen03000:7115||犬にも個体差があるんだろう、追ってくる速度にも違いがあった。|The dogs are catching up at different rates, so there must be a degree of variation between them.
+seen03000:7117|Kotarou|（逃げながら戦えば、一匹ずつやれる…！！）|(I'll kill one at a time while we're running...!)
+seen03000:7119|Gil|「二匹来たっ」|"Two more incoming!"
+seen03000:7121|Kotarou|「やれるッ！！」|"I can do this!"
+seen03000:7122||オーロラの形態変化。|I transform the Aurora.
+seen03000:7123||リストブレード、二刀流！！|Dual wrist blade form!
+seen03000:7125|Kotarou|「食らえぇーーッ！！」|"Take this!"
+seen03000:7126||二匹の牙目掛けて、両手を突き出す。|I point my arms right down their fanged maws.
+seen03000:7128|Kotarou|「うおおおーーーッ！！」|"Uoooh!"
+seen03000:7129||^|And then I enlarge my blades.
+seen03000:7130||そして剣を巨大化させる。 / もう十八番となりつつある、必勝パターンだ。|I've done this move so much it's become a staple.
+seen03000:7131||黒犬を串刺しにすると、真っ二つになり…。|I skewer the black dogs and split them in half...
+seen03000:7133|Savaged Dog|「ギャアァーーッ」|"Gyaaaargh!"
+seen03000:7135|Kotarou|「…いつ見てもグロいわぁ…」|"I'll never get used to how gross this is..."
+seen03000:7136||溶けて消えていく。|It melts away and disappears.
+seen03000:7138|Gil|「す、すげー」|"W-Wow!"
+seen03000:7140|Kotarou|「俺、なんかすげえ強くなってるみたい」|"I know. I got really strong somehow."
+seen03000:7142|Gil|「階段だ！」|"Stairs!"
+seen03000:7144|Kotarou|「おうっ」|"Ack!"
+seen03000:7145||六段抜かしで一気に駆け上がる。|I jump six steps in one leap.
+seen03000:7147|Kotarou|「出口どっちだっ」|"Where's the exit?"
+seen03000:7149|Gil|「…！？」|"...?!"
+seen03000:7151|Kotarou|「どした」|"What?"
+seen03000:7153|Gil|「変わってる！」|"It changed!"
+seen03000:7155|Kotarou|「何が」|"What did?!"
+seen03000:7157|Gil|「この階、いじられた！！　壁とかなかったし！！　場所わかんねえ！！」|"He messed with this floor! This wall's not supposed to be here! I don't know where we are!"
+seen03000:7159|Kotarou|「はぁ！？」|"You what?!"
+seen03000:7161|Gil|「とにかく逃げないと…！」|"Come on, we have to keep going...!"
+seen03000:7162||走り出す。|I run.
+seen03000:7164|Kotarou|「いじられたってなんだよ！」|"What do you mean, he messed with this floor?!"
+seen03000:7166|Gil|「あいつ、この空間いじれるみたいだ！　構造変えやがったんだ！」|"He did something to this place! Changed the structure!"
+seen03000:7168|Kotarou|「マジかよ…」|"Seriously...?"
+seen03000:7170|Kotarou|「だったら、あいつ張り倒して出口はかせたほうがいいんじゃないか！？」|"Shouldn't we just beat him up and then get out?!"
+seen03000:7172|Gil|「あいつがマジの魔物出してきたら絶対やばいんだって！　絶対殺される！！」|"We're toast if he uses his real familiars on us! We'll be dead in five seconds!"
+seen03000:7174|Voice|「そうだな、そのとおりだ」|"Yeah, that's about right."
+seen03000:7176|Kotarou|「！？」|"...?!"
+seen03000:7178|Tenma|「なにやら妙なものを飼っているようだが、どうやらなかなかのアドバイザーのようだな」|"I knew you were keeping some sort of weird pet. Quite the advisor, isn't he?"
+seen03000:7180|Kotarou|「下からきやがった！」|"He's coming from below!"
+seen03000:7182|Gil|「ひいいっ！」|"Eeek!"
+seen03000:7184|Tenma|「フン、野良猫と思って甘く見過ぎたか」|"I may have taken you too lightly, kitty cat."
+seen03000:7186|Tenma|「教えておいてやるが…逃げたところで、あの魔物使いはしばらくここから出られまいよ」|"I'll tell you one thing, though... Even if you made it out of here, that summoner isn't leaving for a while."
+seen03000:7188|Kotarou|「なに？」|"What?"
+seen03000:7189||あの魔物使い。他にいるのは…。|The only other summoner here is...
+seen03000:7191|Kotarou|「ちはやに何したっ」|"What did you do to Chihaya?"
+seen03000:7193|Tenma|「何、大したことではない。ただ少々出口を隠しただけだ」|"Nothing much. I just hid the exit from her."
+seen03000:7195|Kotarou|「………」|"......"
+seen03000:7196||助けもなしかよ…。|I can't even save her...
+seen03000:7198|Tenma|「もう一つ教えてやろう。出口はこの私の真後ろだ」|"And another thing. The exit is right behind me."
+seen03000:7200|Kotarou|「そうかよ…」|"Yeah...?"
+seen03000:7202|Kotarou|「やっぱやるしかないかね…」|"Then it looks like we'll have to throw down..."
+seen03000:7204|Tenma|「やる？　何をだ？」|"Excuse me? Throw down?"
+seen03000:7206|Tenma|「…そこの妙なものが言ったとおりだ。私と対峙すれば、貴様にあるのは絶対的な死のみだ」|"You should listen to that little friend of yours... You're going to die if you face me."
+seen03000:7208|Kotarou|「わりいけど俺、そこそこ強いっぽいんでね」|"Well, I'm stronger than you think."
+seen03000:7210|Tenma|「笑えん冗談だ。よかろう」|"What a joke. Very well."
+seen03000:7212|Tenma|「見せてやろう。貴様にとって絶望しかない現実をな」|"I shall imprint on you the reality of your despair."
+seen03000:7214|Kotarou|「…恥ずかしい台詞ばっかりたれやがって…どこぞのラノベかよ」|"Where do you get these lines, man? Some cheap light novel?"
+seen03000:7216|Gil|「言ってる場合じゃねえ！！　引き返して撒いたほうがまだ…」|"Kotarou, I think you need to stop talking and start running...!"
+seen03000:7218|Tenma|「遅い」|"Too late."
+seen03000:7220|Kotarou|「！？」|"...?!"
+seen03000:7222|Tenma|「来い！！　クリボイログッ！！！」|"To me! Krivoy Rog!"
+seen03000:7224|Gil|「と…」|"Oh boy..."
+seen03000:7226|Gil|「とうとう出ちまった…」|"It's out now..."
+seen03000:7228|Kotarou|「なんだよ、こいつ…」|"What the hell is that thing...?"
+seen03000:7229||冗談みたいな光景だった。|The creature looks ridiculous.
+seen03000:7230||クモ…？　いや、何か軟体生物のような…。|It looks like a spider... that's been crossed with a mollusk.
+seen03000:7231||黒光りする巨大な物体。|Its giant black body gleams mysteriously.
+seen03000:7232||…俺の知る限りの生物とは何もかもかけ離れていた。|It looks nothing like any animal I've ever seen before.
+seen03000:7233||でか過ぎる。|This thing is insanely huge.
+seen03000:7234||迫ってくるダンプカーを目の前にしたことがあるだろうか？|Have you ever been in front of a speeding dump truck?
+seen03000:7235||おそらく、俺が今までの人生で一番恐怖した事象。|This is probably the most terrified I've ever been in my life.
+seen03000:7236||轢かれかけた一瞬。|The fear is paralyzing...
+seen03000:7237||…その恐怖感が断続的に俺を襲っていた。|Up until the point of impact.
+seen03000:7239|Kotarou|「こんなのって…」|"What the hell...?"
+seen03000:7241|Gil|「クリボイログ…鉄鉱石、同サイズ最強の捕食者、それに巨大生物の混合体…」|"Krivoy Rog... A beast made by combining iron, apex predators, and giant monsters..."
+seen03000:7243|Tenma|「その通り。ガイア内でも重要研究秘匿事項扱い、目撃されていれば古代には神話となったであろう魔物よ」|"Correct. Gaia's most valuable research subject. A familiar already legendary in mythical times."
+seen03000:7245|Kotarou|「………」|"......"
+seen03000:7247|Tenma|「どうした野良猫。声も出ないか」|"What's the matter, stray? Cat got your tongue?"
+seen03000:7248||…足がすくんでいた。|...My knees feel wobbly.
+seen03000:7249||蛇ににらまれたカエルって、こんな感じなんだろう。|I feel like a frog staring down a snake.
+seen03000:7250||脳内で警鐘が鳴る。|Alarm bells blare in my brain.
+seen03000:7251||…命にかかわる、エマージェンシー。|Warning: Life-threatening Emergency.
+seen03000:7253|Tenma|「だがそれでは困る。貴様には選ぶ権利を与えてやりたいのでな」|"You'll have to do some talking, since I'm giving you a choice to make."
+seen03000:7255|Tenma|「選択肢だ」|"Here are your options."
+seen03000:7257|Tenma|「叩き潰されて一瞬で死ぬか」|"Get squashed to death and die in an instant."
+seen03000:7259|Tenma|「縊り殺され、少しでも長くこの世の生を感じるか」|"Get strangled to death and die a little bit slower."
+seen03000:7261|Tenma|「こいつに、食われてみるか」|"Or just get eaten."
+seen03000:7262||…ふざけた選択肢を自慢げに披露するテンマ。|...Tenma boasts about his oh-so-generous options.
+seen03000:7263||足、止まれ…。|Come on, legs...
+seen03000:7264||このままじゃ本当にそのどれかになっちまう…。|I might end up taking one of those options at this rate...
+seen03000:7266|Kotarou|「ど、どれも嫌だッ！」|"N-None of the above!"
+seen03000:7267||叫ぶ。|I yell...
+seen03000:7268||…そうして、少しでも恐怖を払うために。|...dispelling some of the fear.
+seen03000:7270|Kotarou|「どの選択肢もえらばねえっ！　俺は俺が決める！」|"All your options suck! I'm making my own path!"
+seen03000:7271||両手剣。|Two-handed sword.
+seen03000:7272||…馬鹿でかい剣を作ったはずだが…。|The sword is supposed to be enormous...
+seen03000:7273||こいつを目の前にしたら楊枝くらいにしか思えない。|...but it looks like a toothpick compared to the monstrosity before me.
+seen03000:7275|Kotarou|「ぎる、逃げろ！」|"Get out of here, Gil!"
+seen03000:7277|Gil|「に、逃げるったってぇ」|"B-But!"
+seen03000:7279|Kotarou|「こいつ相手におまえが役に立てるなら手伝え！」|"Fine! If you're going to stay, then help me!"
+seen03000:7281|Gil|「役に立てねえけど逃げらんねえよぉ！」|"I can't help, but I can't run, either!"
+seen03000:7282||カバンに潜り込む。|Gil dives into my bag.
+seen03000:7284|Kotarou|「バカ…！」|"Idiot...!"
+seen03000:7286|Tenma|「逃がすと思うのか？」|"Did you think I would let you escape?"
+seen03000:7288|Kotarou|「くそ…」|"Dammit..."
+seen03000:7290|Tenma|「抵抗するならするがいい。逃げるなら逃げるがいい。ただし、行き付く先は叩き潰されるだけだ」|"You can run and you can struggle, but you'll end up the same way. Dead."
+seen03000:7292|Kotarou|「………」|"......"
+seen03000:7293||どうすればいい…？|What do I do...?
+seen03000:7294||俺が助かるとしたら…。|I consider the ways I might survive...
+seen03000:7295||１：意外とこいつが見掛け倒しで倒せちゃう|1: This thing is actually way weaker than it looks.
+seen03000:7296||２：見た目どおり足が遅くて逃げられちゃう|2: This thing is as slow as it looks and I can easily outrun it.
+seen03000:7297||３：ここでヒーロー登場。倒してくれる|3: A hero shows up and beats it for me.
+seen03000:7298||４：……。|4: ......
+seen03000:7300|Tenma|「もはや貴様は行く事も退く事も叶わん…叩き潰してやろう」|"Fight, flee, it matters not... You will die here."
+seen03000:7302|Kotarou|「来るっ」|"Here it comes."
+seen03000:7303||考えまとまってないのに！！|I wasn't finished thinking!
+seen03000:7305|Kotarou|「！！」|"...!"
+seen03000:7307|Kotarou|「やべっ…！！」|"Crap...!"
+seen03000:7308||触手が高速で伸び、コンクリートの床が砕ける。|A tentacle smashes the concrete and flings it with great speed.
+seen03000:7309||さっきまで壁ぶっ壊したりしてたの、こいつか？|Was this the thing that broke the walls earlier?
+seen03000:7311|Kotarou|「！？」|"...?!"
+seen03000:7313|Kotarou|「うわあっ！！！」|"Whoa!"
+seen03000:7314||とっさに避けるが…。|I have time to react...
+seen03000:7316|Kotarou|「ぐっ…」|"Urgh..."
+seen03000:7317||避けきれない。|But I can't quite dodge it.
+seen03000:7318||多関節状の、しなる金属の触手が腕をかする…！！！|The creature's flexible metallic tentacles reach for my arm...!
+seen03000:7320|Kotarou|「……！！！」|"...!"
+seen03000:7321||右腕に打撃を受ける。|I feel my right hand take a hit.
+seen03000:7322||パキン、と何かが砕けた感覚。|And then, a sensation like shattering glass.
+seen03000:7324|Kotarou|「…！？」|"...?!"
+seen03000:7325||腕が砕けた？|Did my arm shatter?
+seen03000:7326||違う。|No.
+seen03000:7327||…包帯だ。|...It's the bandage.
+seen03000:7328||ちはやに巻いてもらってた包帯の表面が、ガラスのように粉々に砕け散った。|The surface of Chihaya's bandage shatters like glass.
+seen03000:7330|Tenma|「…妙な術を使うな」|"...A strange technique."
+seen03000:7331||術…？|Technique...?
+seen03000:7333|Chihaya|『お守りです』|"It's a good luck charm."
+seen03000:7335|Kotarou|「本当の意味でお守りだったんか…」|"It really was a charm..."
+seen03000:7336||身代わりになってくれた？|It must have been some sort of barrier.
+seen03000:7337||バリアみたいなもんだったのかもしれない。|Did it take the hit for me?
+seen03000:7339|Kotarou|「……！」|"...!"
+seen03000:7340||とりあえず、見掛け倒しとかはなしだ。こいつ、本当にやばい。|Anyway, this is no paper tiger. It's as powerful as it looks.
+seen03000:7342|Tenma|「…なら小細工などできんよう、完全に叩き潰してくれる」|"...Your little tricks won't stop me from crushing you."
+seen03000:7343||触手が地面から引き抜かれる。|Tentacles whip up from the ground.
+seen03000:7345|Kotarou|「…ならッ」|"In that case..."
+seen03000:7346||逃げる|Run
+seen03000:7347||本体を叩く|Attack its main body
+seen03000:7348||逃げるしかない…！|I have to run...!
+seen03000:7349||一歩二歩、後ずさり…。|I take one step back, and then a second...
+seen03000:7350||一気に駆け出す！！|And make a break for it!
+seen03000:7352|Tenma|「逃げられると思うのかッ」|"Did you think you could escape?"
+seen03000:7354|Kotarou|「！？」|"...?!"
+seen03000:7355||テンマを頭上に乗せ、魔物が凄まじい勢いで追いかけてくる。|The familiar chases me with Tenma standing on its head.
+seen03000:7356||…ダンプカーなんてもんじゃない。|...This is a thousand times worse than a dump truck.
+seen03000:7357||本体を…！|The body...!
+seen03000:7359|Kotarou|（待て…）|(Wait...)
+seen03000:7360||本体って、人間だろう。|This thing's main body is the human controlling it.
+seen03000:7361||こんな剣で狙ったら、殺しちまうんじゃねえか…？|Wouldn't I kill him if I stabbed him with my sword...?
+seen03000:7362||一瞬ためらった。|I hesitate for a moment.
+seen03000:7364|Kotarou|「あ…」|"Ah..."
+seen03000:7365||無防備なところに、頭上から腕が振り下ろされてきた。|A tentacle swings down from a blind spot.
+seen03000:7366||非情になりきれなかったこと。|I couldn't do something so heartless.
+seen03000:7367||俺の死因はそれだった。|And that was the cause of my death.
+seen03000:7368||…間違っても、今の俺には、なれないってことだった。|I made the wrong move... but I just couldn't bring myself to do it.
+seen03000:7369||≪ＧＡＭＥ ＯＶＥＲ≫ 選択肢の直前に戻ります…|<GAME OVER> Go back to the last option
+seen03000:7372|Kotarou|「強化したばっかだってのに…！」|"Even though I just enhanced myself...!"
+seen03000:7373||その俺の全力疾走でも距離を縮められる一方だった。|I'm running at full speed, but the familiar catches up with ease.
+seen03000:7374||ダメだ。走って逃げることも出来ない！|I can't outrun it at this pace!
+seen03000:7376|Tenma|「どうした、追いついてしまうぞッ！」|"Come on, I almost have you!"
+seen03000:7378|Kotarou|「くそおおぉぉぉおぉーーっ！！！」|"Shiiiiiiiiiiiiiiit!"
+seen03000:7380|Kotarou|「うわあああぁぁぁあぁーーっ！！！」|"Waaaaaaah!"
+seen03000:7382|Tenma|「フハハハハハハ！！　圧倒的であるッ！！！」|"Mwahaha! I am unstoppable!"
+seen03000:7383||勝ち誇ってやがる…。|Bastard's acting like he's already won...
+seen03000:7384||むかつくが何も出来ない…。|It pisses me off, but I can't do a thing about it...
+seen03000:7386|Tenma|「踏み潰してくれる。おとなしくしていろ」|"Stay still as I crush you."
+seen03000:7388|Kotarou|「……！」|"...!"
+seen03000:7389||瞬間、閃いた。|But then, inspiration.
+seen03000:7390||出来るか？|Can I pull it off?
+seen03000:7391||いや、出来なきゃ…。|Well, if I can't...
+seen03000:7392||死ぬだけだ。|It will be the end of me.
+seen03000:7394|Kotarou|「くっ…」|"Urgh..."
+seen03000:7395||剣を鞭に…。|I turn my sword into a whip...
+seen03000:7396||長ければ長いほどいい…！！|The longer the better...!
+seen03000:7398|Tenma|「む…」|"Hm...?"
+seen03000:7400|Tenma|「下がれ」|"Stand down."
+seen03000:7401||魔物の動きが止まる。|The familiar stops.
+seen03000:7403|Tenma|「貴様…何をするつもりだ？」|"You... What are you doing?"
+seen03000:7404||なんかしようとしてるの、気付かれた。|He notices that I'm up to something.
+seen03000:7406|Tenma|「私は無計画だが、目の前の事象については慎重派だ。私の行動をトリガーにトラップを仕掛けるつもりか？」|"I don't have a set plan, but I know to be careful when I notice something wrong. Are you setting me up for a trap?"
+seen03000:7408|Tenma|「総合的に貴様の実力を判断し、既に勝ちは決まっているのだ。余計な手傷を負うべきではない」|"I have won this battle. My abilities are far superior to yours. Save yourself some trouble and accept your defeat."
+seen03000:7409||残念。|Too bad.
+seen03000:7410||もうトラップには嵌まってます。|The trap has already been sprung.
+seen03000:7412|Kotarou|「あんた、その慎重すぎる性格直したほうがいい」|"There's such a thing as being too careful."
+seen03000:7414|Tenma|「何？」|"What?"
+seen03000:7415||ついでにお喋りも控えるべきだ。|This guy should really learn how to stop talking, too.
+seen03000:7416||おかげで時間も十分確保できた。|I have more than enough time now thanks to that.
+seen03000:7417||…準備完了ッ！！！|Preparation complete...!
+seen03000:7419|Kotarou|「行けッ！！！」|"Go!"
+seen03000:7420||鞭を飛ばすッ！|I lash out with my whip!
+seen03000:7422|Tenma|「これは…！」|"This is...!"
+seen03000:7423||魔物の足に絡め付かせる。|And wrap it around the monster's legs.
+seen03000:7425|Kotarou|「もいっちょ！」|"Just a little more!"
+seen03000:7426||特大のオーロラをワッカにして、足を締め付ける！！|The Aurora turns into a giant loop to tie the familiar's legs.
+seen03000:7427||…って、トラップってほど全然大した事じゃないが、これで足止めにはなるはず。|It's not much of a trap, sure... but it's good enough to stall them.
+seen03000:7429|Kotarou|「逃げるぞ！」|"We're getting out of here!"
+seen03000:7430||ぎるを引っ張り出す。|I pull Gil out of hiding.
+seen03000:7432|Gil|「うおうっ、なんかやったんか！」|"Whoa! What did you do?!"
+seen03000:7434|Kotarou|「どっち！」|"Just lead the way!"
+seen03000:7436|Gil|「あっち！！！」|"There!"
+seen03000:7437||会話は最小限！|We can talk later!
+seen03000:7438||多分、あんなのそう長くもたない。|That thing's not going to hold for long.
+seen03000:7439||一分…いや、３０秒はもって欲しいところだが…！！！|I need a minute... No, just thirty seconds...!
+seen03000:7441|Kotarou|「…！」|"...!"
+seen03000:7442||一瞬足を止める。|I pause.
+seen03000:7443||もっと頑丈にならなきゃ、本当にあっさり死ぬ…！|I'm going to die in a second if I don't get a bit stronger...!
+seen03000:7444||…全身、強化ッ！！！|Full body... enhance!
+seen03000:7446|Kotarou|「２秒ッ！」|"Two seconds!"
+seen03000:7447||自己最短記録だ。命がかかってるとやはり違う。|That was the fastest I've ever done that. Things are different when your life is on the line.
+seen03000:7449|Tenma|「クリボイログ、引きちぎれ」|"Tear them to pieces, Krivoy Rog."

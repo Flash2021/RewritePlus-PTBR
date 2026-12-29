@@ -1,0 +1,290 @@
+{
+ "original": "backup/omv_original/ed_kfx_akane.omv",
+ "fades": "videos/letras/ed_kfx_akane_fades.npy",
+ "linha_cor": 600,
+ "linha_mascara": 840,
+ "fonte": "videos/fontes_licenciadas_NAO_PUBLICAR/Museo500-Regular.otf",
+ "tamanho": 31.75,
+ "espaco": 0,
+ "borda": 2.25,
+ "base": 80,
+ "bases2": [
+  61,
+  99
+ ],
+ "centro": 639.5,
+ "modelo": "reto",
+ "fps": "30",
+ "linhas": [
+  {
+   "pt": "Pelas ruas no fim de tarde",
+   "en": "The two of us are walking",
+   "jp": "暮れなずむ街並",
+   "preench": [
+    223,
+    245,
+    255
+   ],
+   "contorno": [
+    0,
+    0,
+    26
+   ]
+  },
+  {
+   "pt": "agora andamos nós dois, mas",
+   "en": "Down the street at twilight",
+   "jp": "いま二人で歩くけど",
+   "preench": [
+    224,
+    245,
+    255
+   ],
+   "contorno": [
+    0,
+    0,
+    24
+   ]
+  },
+  {
+   "pt": "quando seguro a sua mão",
+   "en": "I take your hand",
+   "jp": "手なんかつないでみて",
+   "preench": [
+    224,
+    245,
+    255
+   ],
+   "contorno": [
+    0,
+    0,
+    24
+   ]
+  },
+  {
+   "pt": "baixo os olhos de vergonha",
+   "en": "And look down in embarrassment",
+   "jp": "恥ずかしくてうつむいた",
+   "preench": [
+    222,
+    246,
+    255
+   ],
+   "contorno": [
+    0,
+    0,
+    25
+   ]
+  },
+  {
+   "pt": "Sozinha, eu não consigo",
+   "en": "I'm hopeless on my own",
+   "jp": "一人ではだめなの",
+   "preench": [
+    223,
+    246,
+    255
+   ],
+   "contorno": [
+    0,
+    0,
+    22
+   ]
+  },
+  {
+   "pt": "Olha, todo mundo está chamando a gente",
+   "en": "Hey, everyone is calling for us",
+   "jp": "ほらみんなが呼んでるよ",
+   "preench": [
+    224,
+    244,
+    255
+   ],
+   "contorno": [
+    0,
+    0,
+    23
+   ]
+  },
+  {
+   "pt": "Consegui ser eu mesma, sem fingir nada",
+   "en": "I've become my true self, devoid of lies",
+   "jp": "何も偽らない私になれた",
+   "preench": [
+    225,
+    246,
+    255
+   ],
+   "contorno": [
+    0,
+    0,
+    25
+   ]
+  },
+  {
+   "pt": "Se é para desejar um \"e se\"",
+   "en": "If we're going to wish for \"what-ifs\"",
+   "jp": "「もしも」を願うのなら",
+   "preench": [
+    224,
+    246,
+    255
+   ],
+   "contorno": [
+    0,
+    0,
+    25
+   ]
+  },
+  {
+   "pt": "que seja pelo amanhã, não é?",
+   "en": "Tomorrow is fine, isn't it?",
+   "jp": "明日がいいでしょ?",
+   "preench": [
+    222,
+    243,
+    255
+   ],
+   "contorno": [
+    0,
+    0,
+    23
+   ]
+  },
+  {
+   "pt": "Quero guardar este instante sem deixar escapar",
+   "en": "I want to relish this moment and not let go",
+   "jp": "はなさずにこの瞬間を噛み締めたい",
+   "preench": [
+    224,
+    244,
+    255
+   ],
+   "contorno": [
+    0,
+    0,
+    25
+   ]
+  },
+  {
+   "pt": "Se eu chorasse sozinha",
+   "en": "If I were crying all alone",
+   "jp": "私が独りで泣いたなら",
+   "preench": [
+    224,
+    246,
+    255
+   ],
+   "contorno": [
+    0,
+    0,
+    26
+   ]
+  },
+  {
+   "pt": "será que você ficaria ao meu lado?",
+   "en": "Would you be there by my side?",
+   "jp": "君はそばにいてくれたのかな",
+   "preench": [
+    224,
+    247,
+    255
+   ],
+   "contorno": [
+    0,
+    0,
+    25
+   ]
+  },
+  {
+   "pt": "Mais rápido que todos, entre aquelas estrelas",
+   "en": "I pray you can be the fastest flower",
+   "jp": "一番早くあの星間を",
+   "preench": [
+    222,
+    245,
+    255
+   ],
+   "contorno": [
+    0,
+    0,
+    25
+   ]
+  },
+  {
+   "pt": "que eu possa ser uma flor a voar...",
+   "en": "Soaring across the starry distance...",
+   "jp": "翔ける花になれますように…",
+   "preench": [
+    223,
+    245,
+    255
+   ],
+   "contorno": [
+    0,
+    0,
+    24
+   ]
+  },
+  {
+   "pt": "Ei, que tipo de mundo eu conseguiria perdoar?",
+   "en": "Tell me, what kind of world would forgive me?",
+   "jp": "ねぇどんな世界ならユルセル?",
+   "preench": [
+    223,
+    245,
+    255
+   ],
+   "contorno": [
+    0,
+    0,
+    25
+   ]
+  },
+  {
+   "pt": "Talvez seja melhor nunca saber a resposta...",
+   "en": "It's fine if we never find the answer...",
+   "jp": "答えはいっそ知らないままでも良い…",
+   "preench": [
+    223,
+    247,
+    255
+   ],
+   "contorno": [
+    0,
+    0,
+    26
+   ]
+  },
+  {
+   "pt": "Ei, que futuro a gente consegue tecer?",
+   "en": "Tell me, what kind of future can we weave together?",
+   "jp": "ねぇどんな未来を紡げるの?",
+   "preench": [
+    224,
+    247,
+    255
+   ],
+   "contorno": [
+    0,
+    0,
+    26
+   ]
+  },
+  {
+   "pt": "Tudo bem eu continuar assim, suja...?",
+   "en": "Do you really want to be with someone tainted like me...?",
+   "jp": "汚れたままの私でいいの…?",
+   "preench": [
+    225,
+    246,
+    255
+   ],
+   "contorno": [
+    0,
+    0,
+    25
+   ]
+  }
+ ]
+}

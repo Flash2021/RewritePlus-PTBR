@@ -1,0 +1,300 @@
+seen08000:6408||強大な魔物は、膨大なエネルギーを要求する。|A huge familiar requires an equally huge amount of energy.
+seen08000:6409||複数の魔物使いの命を吸うことで、ひとりひとりの負担を減らす。|By having it siphon life energy from several summoners, the individual burden is lessened amongst them.
+seen08000:6410||やっと冷静さが戻ってきた。|I finally manage to collect myself.
+seen08000:6412|Jasmine|「…ころすの？」|"...Will you kill us?"
+seen08000:6413||俺の銃を見て言う。|She looks at my gun as she asks.
+seen08000:6415|Kotarou|「………」|"......"
+seen08000:6416||殺せるはずがない。|How could I possibly do that?
+seen08000:6417||床に置く。|I place it on the floor.
+seen08000:6418||子供たちに近寄る。悲鳴があがった。|I move closer to the children, but they start screaming.
+seen08000:6420|Kotarou|「静かに」|"Quiet."
+seen08000:6421||生きている子と、動かなくなった子を確認する。|I check which of the children are still alive and which have gone still.
+seen08000:6422||ついこのあいだまで生きていた顔が、いくつも止まっていた。|I see many faces who were alive and well just days ago, but have now stopped moving.
+seen08000:6423||ライフル弾は体をやすやすと貫通し、何人にも傷を負わせてしまう。|The rifle's bullets easily penetrated their bodies and wounded several of them.
+seen08000:6424||だから無傷の子はほとんどいなかった。|Almost none of them are left unscathed.
+seen08000:6425||当たり所によっては貫通した方が良いこともあるが、それはすぐに手当ができる場合だ。|Depending on where you get shot, it might actually be better that the bullet went all the way through, but that's only if you can get treated immediately.
+seen08000:6427|Kotarou|「大丈夫だ。今助ける」|"Don't worry. I'll help you now."
+seen08000:6429|Jasmine|「ジンと通じて、死ぬ。不幸ではないです」|"We'll die from the djinn. We're not sad."
+seen08000:6431|Kotarou|「ジンって…精霊か…」|"Djinn? The spirit...?"
+seen08000:6432||そう信じているのだ。|So that's what they believe.
+seen08000:6433||生存者はヤスミンを含め５人いた。|Including Jasmine, there are five survivors.
+seen08000:6434||自分で歩ける者は３人。|Three of them can walk.
+seen08000:6435||ふたりはすぐにでも治療が必要だった。|The other two need immediate treatment.
+seen08000:6436||とりあえず傷口を看てみる。俺も兵隊として多少の医療訓練は受けたが…|For starters, I check their injuries. I did receive some medical training as a soldier, at least...
+seen08000:6437||ルイスがもうひとりのそばにかがみ込む。|Luis is crouched down by the other kid.
+seen08000:6439|Kotarou|「ルイス」|"Luis."
+seen08000:6441|Luis|「…またやっちまった」|"...I did it again."
+seen08000:6443|Kotarou|「不運だったんだ」|"It was just bad luck."
+seen08000:6445|Luis|「不運？　どっちの不運だ？　友達を撃ち殺す僕？　それとも撃ち殺される子供の方？」|"Bad luck? Whose? For me, because I shot a friend? Or the children who were gunned down?"
+seen08000:6447|Kotarou|「どっちもだ」|"Everyone's."
+seen08000:6449|Luis|「わかるはずがない…あの一瞬で…！」|"I couldn't have known... It was all in a flash...!"
+seen08000:6451|Kotarou|「そうだね」|"You couldn't."
+seen08000:6453|Luis|「こんな…小さいのに…」|"They were so young..."
+seen08000:6454||ルイスはよろよろと歩み寄り、自分が射殺してしまった骸に触れる。|He totters over and touches one of the bodies that he shot to death.
+seen08000:6456|Luis|「こんなの…ひどいよ…」|"This is... horrible..."
+seen08000:6457||かける言葉がない。|I have no words to offer him.
+seen08000:6458||俺はただ、無力さを噛みしめた。|All I can do is agonize at how powerless I am.
+seen08000:6459||さて、末端兵士の本分を外れ、これからのことを考えなければならない。|Okay. Putting aside our duties as rank and file soldiers, I need to figure out what we ought to do here.
+seen08000:6460||ルイスの通信機に、隊長からのコールが入っていた。|Luis's radio buzzes. It's a call from our team leader.
+seen08000:6461||俺とルイスは顔を見合わせる。|Luis and I exchange looks.
+seen08000:6462||どうすべきか？|What should we do here?
+seen08000:6463||………|………
+seen08000:6465|Kotarou|「こちらヴァリアント４。猛獣使いを射殺しました」|"This is Valiant 4. We've neutralized the summoners."
+seen08000:6466||報告を受けて、隊長がやってきた。|After receiving our report, the leader comes in.
+seen08000:6467||ひどい状態だった。|He looks terrible.
+seen08000:6468||左腕が血で真っ赤に染まっている。完全に粉砕されているようだ。|His left arm is drenched in blood; it seems to have been completely shattered.
+seen08000:6470|Kotarou|「魔物使い６名を無力化しました」|"We've incapacitated a total of six summoners."
+seen08000:6471||４つの死体と、苦しげに呼吸を荒げるふたりを見下ろす。|He looks down at the four corpses and the two who are breathing raggedly.
+seen08000:6472||隊長は拳銃を抜き、怪我人を撃った。|The leader pulls out his pistol and shoots the two injured.
+seen08000:6474|Kotarou|「隊長！」|"Sir!"
+seen08000:6476|Captain|「射殺と命令したはずだぞ」|"Your orders were to shoot on sight."
+seen08000:6477||ふたりはもう、動いていなかった。|The two children aren't moving anymore.
+seen08000:6479|Captain|「なんだその目は。子供の怪我人を殺すのは道義に反するとでも言いたいのか」|"What's with that look? You trying to tell me it's morally wrong to kill a wounded kid?"
+seen08000:6481|Kotarou|「はい」|"Yes, sir."
+seen08000:6482||殴り飛ばされた。|He sends me flying with a punch.
+seen08000:6483||殴り返そうとしたが、ルイスに止められた。|I consider punching back, but Luis stops me.
+seen08000:6485|Luis|「了解」|"Understood, sir."
+seen08000:6487|Captain|「…ふん。役立たずが」|"Hmph. Useless shits."
+seen08000:6489|Captain|「制圧は完了だ。押収を手伝え。夜が明ける前に撤収する」|"Our raid is complete. Help me with seizing the assets. We're pulling out before dawn."
+seen08000:6490||隊長が出ていく。|The leader exits.
+seen08000:6491||俺は能力を上書きする。|I begin to rewrite my abilities.
+seen08000:6492||今のままじゃ殴り返すこともできない。|I can't punch back the way I am right now.
+seen08000:6493||筋の性能を引き上げ、代謝を高め、感覚を鋭く…|I increase my muscle performance, boost my metabolism, sharpen my senses...
+seen08000:6494||今の三倍、いや四倍は必要だ。|I need them to be three... no, four times as strong.
+seen08000:6495||それであいつの顔をひしゃげさせてやれる。|That way, I can smash his face in completely.
+seen08000:6496||あごを砕いて、物を噛めなくしてやれる。|I'll crush his jaw and make it impossible for him to ever chew again.
+seen08000:6497||骨格が軋み、心臓に負荷がかかった。脳が煮えて、血流が加速した。|My entire skeleton creaks. My heart feels the burden. My brain boils. My blood pumps.
+seen08000:6498||俺の寿命が――|My life force is―
+seen08000:6500|Luis|「危険なことをしているな、やめろ！」|"You're doing something dangerous! Stop it!"
+seen08000:6501||頬を張られる。|My cheeks are yanked hard.
+seen08000:6502||それで我に返った。|That brings me back to my senses.
+seen08000:6504|Kotarou|「…ルイス」|"Luis..."
+seen08000:6506|Luis|「今、能力を使おうとしていた。わかった」|"You were trying to use your ability. I could tell."
+seen08000:6508|Kotarou|「………」|"......"
+seen08000:6510|Luis|「どれほどの能力か知らないけど、それは命を縮める」|"I don't know just what kind of ability it is, but that will shorten your life."
+seen08000:6512|Luis|「二度と使うべきじゃない」|"It's not something that you should ever use again."
+seen08000:6514|Kotarou|「…俺はなんとなく予想できてた」|"...I kind of already had a feeling..."
+seen08000:6516|Kotarou|「たぶん、ふたりは殺されるって…」|"...that those two would get killed..."
+seen08000:6518|Luis|「…瑚太朗」|"Kotarou..."
+seen08000:6520|Kotarou|「捕虜なんてとるわけがない。手当なんてしてくれやしない」|"Of course we wouldn't take in POWs, and of course we wouldn't even give them any treatment."
+seen08000:6522|Kotarou|「心の奥では理解してた。でもやった」|"I already understood that. But I did it."
+seen08000:6524|Kotarou|「ヤスミンたちを助けるには、これしかなかったからだ」|"We had to do this so we could save Jasmine and the other two."
+seen08000:6526|Luis|「そうだ。その通りだ」|"Yes. That's right."
+seen08000:6527||部屋の壁に並んだロッカーの中から、生存した３人がおそるおそる出てきた。|The other three survivors gingerly sneak out from the lockers lined up by the wall.
+seen08000:6528||新たなふたつの死体を見ても、彼女たちは泣かなかった。|Even after seeing the two other bodies, they didn't even cry.
+seen08000:6529||ただ悲しげに目を伏せた。|They simply cast their eyes down in sadness.
+seen08000:6531|Luis|「みんなわかってる。どのみち助からなかった」|"They all understand. Those two couldn't be saved anyway."
+seen08000:6533|Kotarou|「ふざけやがって…あいつ…！」|"Damn these guys, I swear...!"
+seen08000:6534||最後の希望を託すようにして、ここにいる。|I've found myself here, after putting my last ounce of hope in them.
+seen08000:6535||けどその希望でさえ、打ち砕かれている。|But even that last bit of hope has been shattered.
+seen08000:6536||…俺はあいつらが嫌いだ。|I hate them.
+seen08000:6537||^|Now I know. I hate Guardian.
+seen08000:6538||今ならわかる。俺はガーディアンが嫌いだ。|They're racist. They trample on others.
+seen08000:6539||奴らは差別主義者で、踏みにじる者だからだ。|Esaka and Luis are friends, a true rarity.
+seen08000:6540||江坂さんやルイスは得難い友だ。 / けど…俺はもうこの組織にはいられないと思った。|But this has made me realize that I can no longer be part of this organization.
+seen08000:6541||友達を殺されたからじゃない。|It's not because my friends were killed.
+seen08000:6542||生理的に、イヤだとわかってしまったからだ。|It's just that my very being can tell that I hate it.
+seen08000:6544|Kotarou|「これからどうする？」|"What do we do now?"
+seen08000:6546|Luis|「…うん」|"Hmm."
+seen08000:6547||いくぶん疲れた顔で、ルイスはヤスミンらを眺めた。|With a rather tired expression, Luis looks over at Jasmine and the others.
+seen08000:6549|Luis|「行こう。同じ気持ちだ」|"Let's go. I feel the same way."
+seen08000:6551|Kotarou|「…ルイス」|"Luis..."
+seen08000:6552||この裏切りにより、俺はガーディアンから抜けることになるのだろうか。|Will this betrayal mean I'm leaving Guardian?
+seen08000:6554|Luis|「急ごう。裏切りはすぐにバレる」|"We have to hurry. They'll find out we've turned fast."
+seen08000:6555||おずおずと少女が切り出す。|Timidly, the girl quickly cuts in.
+seen08000:6557|Jasmine|「あの…」|"Umm..."
+seen08000:6559|Jasmine|「爆撃、される…ここ」|"This place... will be bombed."
+seen08000:6560||子供たちを連れ、工場裏手から外に出た。|Taking the kids with us, we head out the back entrance of the factory.
+seen08000:6561||本隊とは合流しない。|We don't rendezvous with the main squad.
+seen08000:6562||このまま逃げるつもりだ。|We plan on running away, just like this.
+seen08000:6563||麻薬加工のクライアントは、国だった。|The client for the drug production facility was a country.
+seen08000:6564||緊張状態にあるとかいう隣国が関与していた。|Apparently, one of the neighboring countries with tense relations is involved.
+seen08000:6565||すでに襲撃については連絡されてしまっている。|They've already been informed about the raid.
+seen08000:6566||その場合、ほぼ確実に証拠隠滅の空爆が行われるとヤスミンは言う。|Jasmine tells me that if that happened, the facility will almost certainly get bombed to erase all evidence.
+seen08000:6567||過去、似たような前例があるのだと。|Apparently, there's already been a precedent with the exact same situation.
+seen08000:6569|Kotarou|「どこに逃げる？」|"Where can we run to?"
+seen08000:6570||ルイスが地図を開く。|Luis opens the map.
+seen08000:6572|Kotarou|「工場と周囲の畑は焼くはず。だから安全なポイントは…」|"The field around the factory is going to burn, which means the safest point is..."
+seen08000:6573||周囲一帯が畑だ。|The entire surrounding area is a field.
+seen08000:6574||脚力だけで抜けるには限度がある。|Escaping by foot has its limits.
+seen08000:6576|Luis|「ここ…なら近い。けどそれでもかなり移動しないと危険だ」|"If it's this place, it should be close, but we'll still have to cover quite a distance or it will be dangerous."
+seen08000:6578|Kotarou|「行こう。他になんのアテもない」|"Let's go. We've got nowhere else to go."
+seen08000:6579||あるいは俺たちだけなら、抜け切れる可能性はあった。|Actually, if it was just us, then we'd have a good change of escaping.
+seen08000:6580||ただ肉体的には一般人と変わりない、しかも魔物を使役し疲労の際にある子供たちの足では…|But right now, we've got to keep pace with the children. Children who are physically the same as normal people, and are already fatigued from having to supply life force to a familiar.
+seen08000:6581||救助者三人ではヤスミンが一番年上だ。|Of the three rescues, Jasmine is the oldest.
+seen08000:6582||残りのふたりは、英語はおろか母国語もまだたどたどしい年齢だ。|The other two are so young that they can barely speak their own language, let alone English.
+seen08000:6583||三人とも心配そうな顔をしている。|The children send us worried glances.
+seen08000:6585|Kotarou|「平気だ。逃げられる。ふたりの面倒を頼む」|"We'll be fine. We can run. Keep an eye on those two."
+seen08000:6587|Jasmine|「…うん」|"...Yeah."
+seen08000:6588||その肩に手を置く。少女の疲れ切った顔に、少しだけ安堵が戻った。|I rest my hand on her shoulder. A tinge of relief returns to her weary face.
+seen08000:6590|Luis|「瑚太朗、西と北西に似たようなルートがある。判断がつかない。どっちだと思う？」|"Kotarou, the west and northwest sides have similar routes. I can't tell. Where do you think we should go?"
+seen08000:6591||西|West
+seen08000:6592||北西|Northwest
+seen08000:6594|Kotarou|「北西だ」|"Northwest."
+seen08000:6596|Luis|「どうしてそう思った？」|"Why'd you choose that?"
+seen08000:6598|Kotarou|「…直感」|"Just my gut."
+seen08000:6600|Luis|「ＯＫ」|"Okay."
+seen08000:6601||アクション映画風に言ったせいか、ルイスは気に入ったようだった。|Maybe it's because I replied like in those action movies, but it looks like Luis really liked that.
+seen08000:6602||…実際は本能めいた決断だ。|Honestly, it really was all on instinct.
+seen08000:6603||説明がしにくいことこの上ない。|There isn't anything harder for me to explain than this.
+seen08000:6604||人の命まで預かった局面で、こんなんでいいのかとちょっと思う。|Honestly, in a situation like this where our lives are at stake, even I'm not sure it's okay to decide like this.
+seen08000:6605||でも間違いはないはずだ。きっと。|But this should be fine. I'm sure.
+seen08000:6606||柵を超え、小屋の脇をすり抜ける。|I leap over the fence and slip past the shed.
+seen08000:6607||広大な畑に出た。|We make it to the field.
+seen08000:6608||腰まで届く植物が生い茂っている。|It's overgrown with shrubs that reach up to my waist.
+seen08000:6609||麻薬の原料なのだというが…|So these are the raw materials they used for the drugs...
+seen08000:6611|Kotarou|「この広さを焼くのか…」|"They're going to burn all this...?"
+seen08000:6612||広範囲に焼夷弾でも落とされたら、逃げ場もなく蒸し焼きになるしかない。|If they dropped wide-area incendiary bombs, we'd have nowhere to run. We'd be barbecued alive.
+seen08000:6614|Luis|「急げ。数キロだ！」|"Hurry up! We've got several kilometers to cover!"
+seen08000:6615||そう、今は急ぐしかない。|He's right. All we can do right now is run.
+seen08000:6616||子供をひとり抱きあげる。|I carry one of the kids.
+seen08000:6617||ルイスも同じ年頃の男の子を抱く。|Luis carries the other boy of the same age.
+seen08000:6618||ヤスミンには自力で走ってもらう。|Meanwhile, Jasmine runs on her own.
+seen08000:6620|Luis|「…来た」|"...They're here."
+seen08000:6621||星空に不穏の予兆はない。|There aren't any disquieting signs in the night sky.
+seen08000:6622||爆撃の経験はない俺には、それがどういうものかよくわからない。|I've never experienced a bombing before, so I have no idea what it's like.
+seen08000:6623||しかしルイスは感知しているようだ。|But it seems like Luis can detect something.
+seen08000:6624||ヤスミンに合わせていることもあり、とてもすぐには抜けられそうにない。|Seeing as Jasmine has to keep up with us, it doesn't look like we'll manage to escape anytime soon.
+seen08000:6626|Luis|「…ストップ。ここでやる」|"Stop. I'll do it here."
+seen08000:6628|Kotarou|「やる？　何を？」|"Do it? Do what?"
+seen08000:6630|Luis|「迎撃してみる。この周辺だけでも」|"I'll intercept them. At least the ones headed this way."
+seen08000:6631||抱えていた子供と、背のゴルフバッグをおろす。|Luis sets down the kid and the golf bag.
+seen08000:6632||丸めた布をじゅうたんを敷くみたいに広げる。|He unfurls a rolled-up cloth, like spreading out a carpet.
+seen08000:6633||特注の槍と、細長いへらみたいな投槍器が収まっている。|There rests his special spear, as well as a long, spatula-shaped spear thrower.
+seen08000:6634||テレビの歴史特番で観たことがある。|I've seen it a few times in historical documentaries on TV.
+seen08000:6635||投槍器を用いることで、槍の飛距離と命中率は高まる。|By using a spear thrower, you can greatly increase the effective range and accuracy of a thrown spear.
+seen08000:6637|Kotarou|「爆弾を迎撃するっての？」|"You're going to shoot down the bombs, you mean?"
+seen08000:6639|Luis|「できないことはないはずだよ」|"It should be possible for me."
+seen08000:6641|Luis|「でもできないかも…だから瑚太朗は子供たちを頼む」|"But maybe I can't... so I'm counting on you for the kids, Kotarou."
+seen08000:6643|Kotarou|「ルイス、何言ってるんだ！　そんなことできない！」|"What the hell are you talking about, Luis?! There's no way you can!"
+seen08000:6645|Luis|「でもやらなきゃ。ほら、あれだ」|"But I have to. Look over there."
+seen08000:6646||指さす先に、小さな機影が見えた。|I can barely see a small airplane where he's pointing.
+seen08000:6647||距離感が掴みにくいが、かなりの高度だ。胴体から何かを落としている。|I can't tell how far it is, but it's really high up. It's dropping something from its fuselage.
+seen08000:6649|Luis|「滑空ミサイルだ。たぶん熱圧弾頭」|"Those are gliding missiles. Probably thermal warheads."
+seen08000:6651|Kotarou|「…」|"......"
+seen08000:6652||俺には点の明滅にしか見えない。|All they look like to me are little flickering dots.
+seen08000:6654|Kotarou|「バラまいてる…あれのどれがここに落ちる？」|"They're spreading apart... How will you know which ones will hit here?"
+seen08000:6656|Luis|「それはわかる。南から焼き払っている。まだ少しだけ余裕がある」|"I can tell. They're going to burn from the south upwards. We still have a little bit of leeway."
+seen08000:6658|Luis|「あれ一発で半径３００メートルが炎の海に」|"Each one of those will create a sea of fire with a radius of 300 meters."
+seen08000:6659||南の畑が、炎の塊に包まれる。|The southern field is already engulfed in flames.
+seen08000:6660||あんな爆発ははじめて見た。|It's the first time I've ever seen a bombing like this.
+seen08000:6662|Kotarou|「…ヤバいなあれ」|"...Holy shit."
+seen08000:6664|Luis|「逆にひとつ落とせば、半径３００メートルの安全地帯がひとつできるって寸法だ」|"Flipping that around, if I take one out, I'll be able to create a safe zone with a 300 meter radius."
+seen08000:6666|Kotarou|「当てられるの？」|"Can you actually shoot them down?"
+seen08000:6668|Luis|「やるしかない」|"I have no choice."
+seen08000:6669||投槍器に槍を固定し、肩に担ぐように構える。|He affixes his spear to the spear thrower and rests it on his shoulder.
+seen08000:6670||ルイスの槍は玩具じゃない。|Luis's spear is no toy.
+seen08000:6671||タングステン合金の槍身は、持てばずしりと重い。|The spear's tungsten alloy body is incredibly heavy to hold.
+seen08000:6672||変わっているのは槍に巻き付けてある長い布の一端を、投槍器にフックで引っかけている点だ。|What's unusual is that a long piece of cloth is hooked to the spear thrower.
+seen08000:6673||槍にも布を絡めるためにねじり加工が施してある。|The same cloth is tightly wrapped on the end of the spear.
+seen08000:6674||最初は持ちやすいよう布を巻いているのかと思ったが、違うみたいだ。|I initially thought that he'd wrapped the spear in cloth to make it easier to hold, but I guess that was wrong.
+seen08000:6675||どういう意味があるのかわからない。|I have no idea what the point of the cloth is.
+seen08000:6677|Luis|「ここまで準備すると、僕の中に閃きが落ちてくる」|"When I go this far in preparing it, I feel a sort of spark inside me."
+seen08000:6679|Luis|「それに従って投げると、いつも以上によく飛ぶんだ。そして指先で触れるように簡単に当てることができる」|"If I follow that spark as I throw the spear, it flies much farther than usual, and it hits the target as easily as touching it with my fingertip."
+seen08000:6681|Luis|「だからこの距離は試したことないけど…きっとやれるさ」|"I've never actually tried it at this distance... but I'm sure I can do it."
+seen08000:6682||槍でミサイルを落とす。|Intercepting missiles with a spear.
+seen08000:6683||なんとも超人らしいトンデモ話だ。|The very notion is absurd. Fitting for a superhuman.
+seen08000:6684||ルイスがぽつりと言う。|Luis mentions something offhandedly.
+seen08000:6686|Luis|「…昔、友達を殴ったことがある」|"Back then, I once punched a friend."
+seen08000:6688|Luis|「ちょっとしたケンカで」|"It was just a little fight."
+seen08000:6690|Luis|「友達は、それで死んでしまった」|"But my friend died on the spot because of that."
+seen08000:6692|Luis|「次の日、黒服の男たちが来たよ」|"The next day, some men in black suits came."
+seen08000:6694|Luis|「サッカーのテストなんて嘘さ」|"That stuff about my soccer test was all a lie."
+seen08000:6696|Luis|「それも、年下の友達だった」|"That was a younger friend of mine, too."
+seen08000:6698|Kotarou|「…そう」|"...I see."
+seen08000:6700|Luis|「ここに志願したのは、自分を痛めつけるためさ」|"I joined this as punishment for myself."
+seen08000:6702|Luis|「けど、もうこの生き方はやめる」|"But I'm going to stop living like this now."
+seen08000:6704|Luis|「停滞するのはもうやめだ」|"I'm done wallowing in my own despair."
+seen08000:6706|Kotarou|「俺も…そうしようかな」|"Maybe... I should follow suit."
+seen08000:6707||見つめ合う。|We look straight into each other's faces.
+seen08000:6708||ルイスも俺も笑った。|Luis and I smile.
+seen08000:6709||ふたりで言った。|We both declare.
+seen08000:6710||生き残ったら、そうしよう。|That we'll do exactly that if we survive this.
+seen08000:6712|Luis|「…瑚太朗、子供たちを連れて、先に行ってくれ」|"Kotarou, take the kids and go ahead of me."
+seen08000:6714|Kotarou|「先に？」|"Go ahead?"
+seen08000:6716|Luis|「君たちが移動するルートをまず確保する。角度の問題で、その方がやりやすい」|"I'll clear your escape route first. The way the angles are, that would be easier."
+seen08000:6718|Kotarou|「ルイスは？」|"What about you?"
+seen08000:6720|Luis|「畑を抜けるまで経路を確保したら、最後に自分の周辺に落ちてくるやつを落とすさ」|"Once the path to get out of the field is clear, the last one I'll take out is the one that'll drop towards me."
+seen08000:6722|Kotarou|「………」|"......"
+seen08000:6723||説明できるほど明確なものではないが、引っかかるものを感じた。|Something is bothering me, but it's not something I can explain clearly.
+seen08000:6724||ここにとどまる|Stay here
+seen08000:6725||ルイスの言葉に従う|Do as Luis says
+seen08000:6726||迎撃はやめてルイスも連れて行く|Stop Luis and bring him along
+seen08000:6727||ルイスの顔を見た。|I give Luis a good look.
+seen08000:6728||次にヤスミンの顔を見た。|Then I look at Jasmine.
+seen08000:6729||少し考えて、うなずいた。|After a moment of thought, I nod.
+seen08000:6731|Kotarou|「…わかった」|"...Okay."
+seen08000:6732||装備を捨て、前と後ろに子供をくくりつける。|I ditch all my equipment and fasten the two younger kids on my front and back.
+seen08000:6733||ヤスミンの手を引き、北西に走った。|Pulling Jasmine by the hand, I run toward the northwest.
+seen08000:6734||振り返ると、ルイスが一投目の槍を構えたところだった。|When I turn around, I see that Luis is just about to make his first throw of the spear.
+seen08000:6735||弱いヒト。|Weak humans.
+seen08000:6736||彼らが自然から必要なものを分捕るため、創意工夫を重ねてきた技能。|Using their ingenuity, they have developed skills to exploit nature to fulfill their needs.
+seen08000:6737||狩猟、伐採、汚染。|Hunting, cutting, and polluting.
+seen08000:6738||人の歴史は、環境破壊の事例展覧会だ。|Human history is a veritable exhibit of environmental destruction.
+seen08000:6739||ショートダッシュからの一投目。|He makes a short dash leading up to the pitch.
+seen08000:6740||振りかぶって投じる様は、競技者のそれと違いはない。|From his windup until his throw, his form is no different than that of an athlete.
+seen08000:6741||だが効率化をもたらす無数の工夫が、動作に幾重にも折り畳まれている。|However, there are countless little efficiencies woven over and over into his precise movements.
+seen08000:6742||角度、力加減、緩急、スナップ…|The throwing angle, the control of power, the pace, the snap...
+seen08000:6743||単に腕力で投げた以上の、飛躍的な効果を生むための積み重ねだ。|The accumulation of all those factors produces a dramatic effect that far surpasses merely throwing with brute arm strength.
+seen08000:6744||巻いた帯が、直進とともに槍に強い回転力を与えていく。|The cloth wrapped around the spear applies a strong rotational force to the spear moving straight ahead.
+seen08000:6745||銃弾が回転することで安定を得るのと同じことを、ルイスは槍で再現する。|In the way that a bullet gains stability through spinning, Luis applies that same principle.
+seen08000:6746||射出された合金槍は、音もなく月夜に吸われていった。|The flung alloy spear is sucked into the moonlit night with nary a sound.
+seen08000:6747||瞠目する思いで槍の軌跡を追う。|I follow the spear's path in utter amazement.
+seen08000:6748||魔物を倒した時のあれなど、比較にならない。|The time when he struck down a familiar with it isn't even comparable to this.
+seen08000:6749||兵器に匹敵する一投だ。|His throw is like an artillery weapon.
+seen08000:6750||槍は飛ぶ。|The spear flies.
+seen08000:6751||引力の鎖を引きちぎり、点のような目標にまっすぐに駆け上がる。|It easily breaks free from the pull of gravity, zooming straight to its dot-sized target.
+seen08000:6752||冷たい嘴が弾芯を貫く。|Its cold beak pierces through the core of the missile.
+seen08000:6753||穂先が高温の融解物となって後方に噴流した。|The tip of the spear practically melts straight into the missile, causing a jet to spray behind it.
+seen08000:6755|Kotarou|「やった…！」|"He did it...!"
+seen08000:6756||振りかぶっての第二投。|Luis winds up for a second throw.
+seen08000:6757||超高速の槍が、二発目のミサイルを貫く。|The supersonic spear pierces through the second missile.
+seen08000:6758||俺の進行先に落ちる爆弾を落としてくれた。|He shoots down the missile that's about to land right in my path.
+seen08000:6759||気がつけば周囲は火の海だ。|Before I realize it, we're already surrounded by walls of fire.
+seen08000:6760||遠くの爆心地からでも、かなり強い爆風が吹き付けてくる。|Even though the explosions are quite distant, the shockwaves from the blasts are still strong.
+seen08000:6761||燃料のにおいが立ちこめていた。|The smell of fuel wafts in the air.
+seen08000:6762||息苦しいが、休んでいる暇はない。|It's suffocating, but we don't have any time to rest.
+seen08000:6763||ここそこで閃光が荒れ狂い、地面を焼却していく。|Flashes of light burst from all directions, incinerating the ground.
+seen08000:6764||小さな太陽がいくつも地上に落ちているようだった。|It's like a bunch of tiny suns are falling onto the earth.
+seen08000:6765||熱波が荒れていた。|Waves of heat assault us.
+seen08000:6766||子供たちの悲鳴と泣き声は、轟音にまぎれて掻き消える。|The screams and cries of the kids are drowned out by the thunderous roar of the bombs and flames.
+seen08000:6767||まだ前方に爆弾は落ちていない。|A bomb hasn't dropped in front of us yet.
+seen08000:6768||進路が塞がれたらおしまいだ。|If our escape route is cut off, we're finished.
+seen08000:6769||唐突に、腰が柵にぶつかった。柵の外は荒れ地だ。|Suddenly, my side bumps against a fence. Beyond it lies desolate ground.
+seen08000:6771|Kotarou|「助かった…！」|"We're saved...!"
+seen08000:6772||柵を越えて遮蔽物となる大岩の反対側に移動し、子供たちを寝かせた。|I vault the fence and move behind a boulder that can serve as a barrier before putting the kids to rest.
+seen08000:6773||大岩の上から、ルイスの姿をさがす。|I look for Luis from atop the boulder.
+seen08000:6774||俺たちの脱出ルートだけが、切れ込みをいれたみたいに焼け残っている。|Our escape route is like a tiny wedge cut out amidst the inferno.
+seen08000:6775||その切れ込みの先端部分に、ルイスは立っていた。|At the very tip of that route, Luis stands.
+seen08000:6776||最初の場所から一歩も動かずに。|He hasn't budged a single inch from where we first started.
+seen08000:6777||槍は…もう一本も残っていない。|He doesn't have a single spear left.
+seen08000:6778||目が合う。|Our eyes meet.
+seen08000:6780|Kotarou|「走れ！」|"Run for it!"
+seen08000:6781||手を振ると、ルイスが首を横に振った。|I wave him over, but Luis shakes his head from side to side.
+seen08000:6782||手をあげた。別れの挨拶をするみたいに。|He raises his hand, like some kind of gesture of farewell.
+seen08000:6783||…笑っていた。|...With a smile on his face.
+seen08000:6784||直後、爆炎がルイスのいた一帯を埋め尽くした。|Moments later, flames engulf the place where Luis had just been.
+seen08000:6785||膝が折れる。|I fall to my knees.
+seen08000:6787|Kotarou|「そういうの…やめろよ…」|"Don't... Don't do this..."
+seen08000:6788||炎が全域を覆っていた。|The fire blankets the entire area.
+seen08000:6789||まさに炎の海だ。|It is a veritable sea of flames.
+seen08000:6790||これでは、いくら超人といえども…|In these circumstances, even a superhuman would...
+seen08000:6791||理性ではわかっていることも、体はなかなか理解してくれない。|Even though I fully understand it in my mind, my body refuses to accept it.
+seen08000:6792||全身から冷や汗が噴き出していた。|Cold sweat breaks out across my entire body.
+seen08000:6793||遠く工場施設は炎に包まれていて、いつかテレビで観た遠い国の戦争を彷彿とさせた。|The drug production facility in the distance is ablaze. The scene is reminiscent of a war in a faraway country like I've seen before on TV.
+seen08000:6794||遠い国？|Faraway country?
+seen08000:6795||まさにこの大地のことじゃないのか。|But that's exactly the land I'm standing on right now.
+seen08000:6796||戦争？|War?
+seen08000:6797||まさにこのことじゃないのか。|But that's exactly what's going on right now.
+seen08000:6798||しばらく打たれたように立ち尽くしていた。|I stand still for a long time, like I've taken a hard blow.
+seen08000:6799||立ち直れたのは、守るべき者たちがいたからだ。|The only reason I'm able to recover is that there are others here who I need to protect.
+seen08000:6801|Kotarou|「…行こう」|"...Let's go."
+seen08000:6803|Jasmine|「ルイス…は？」|"What about Luis?"
+seen08000:6805|Kotarou|「あとで彼のために祈る」|"Let's pray for him once we get back."
+seen08000:6806||ヤスミンは顔を歪めそうになったが、泣かなかった。|Jasmine's expresion nearly crumbles, but she doesn't cry.
+seen08000:6807||子供たちは火傷を負っていて、体力も落ちている。|The kids have burn wounds and are weakened.
+seen08000:6808||脱出時と同じおんぶにだっこ状態で、運搬するしかなかった。|I have no choice but to carry both of them on my back and in my arms, just as I had earlier while we escaped.
+seen08000:6809||地図とコンパスを頼りに、荒野を移動する。|Relying on my map and compass, we make our way through the wilderness.
+seen08000:6810||抱きかかえてやれないヤスミンの消耗が激しく、すぐに彼女は言葉も発せなくなった。|Because I can't carry Jasmine, her fatigue is severe. She quickly loses the energy to even speak.
+seen08000:6811||地図によれば近くに町はない。|According to the map, there are no towns nearby.
+seen08000:6812||車を見つけなければ、文字通りのたれ死ぬ。|Unless we find a car, we're literally going to die like dogs by the roadside.

@@ -1,0 +1,300 @@
+seen04000:883|Kotarou|「なんです、それ？」|"What are those?"
+seen04000:885|Akane|「どれも指し示すものは同じ。つまりは異能者のことよ」|"They all mean the same thing. In summary, people with unusual powers."
+seen04000:887|Akane|「それは超能力じゃないの。極端に発達した狩猟本能が、何らかの形で発露したものよ」|"Not supernatural powers, mind you; they are all a physical manifestation of an excessively developed hunting instinct."
+seen04000:889|Kotarou|「俺、そういうものだったんですか…」|"Is that what I am?"
+seen04000:891|Akane|「古代、英雄と呼ばれていた人間の多くは異能者だった」|"Most heroes from old legends were like that."
+seen04000:893|Akane|「でも時代の流れとともに表舞台からは姿を消して、今は秘密結社として存続している」|"But as time passed, they slowly left the front stage and now live in the shadows of society as a secret organization."
+seen04000:895|Akane|「彼らはガーディアンと呼ばれることが多いようね」|"These days, they are commonly referred to as Guardian."
+seen04000:897|Kotarou|「守護者ですか。何を守ってるんスか？」|"Hm. That sounds like they're protecting something."
+seen04000:899|Akane|「表向きには人類や社会、平和」|"On the surface, they are protecting the peace of human society."
+seen04000:901|Kotarou|「正義の味方みたい…」|"They sound like classic heroes and defenders of justice..."
+seen04000:903|Akane|「…そういう見方もできるでしょうね」|"...I suppose that is one way to view them."
+seen04000:905|Kotarou|「その人たちに会えれば、この力のことも判明するんですかね」|"So they might be able to explain more about my powers if we meet them?"
+seen04000:907|Akane|「それは無理な相談だわ」|"That won't be happening."
+seen04000:909|Akane|「だって私たちは、ガーディアンと敵対する立場だもの」|"I mean, we are on the opposing side."
+seen04000:911|Kotarou|「…え？」|"...Excuse me?"
+seen04000:913|Akane|「向こうにしてみれば、おまえは裏切り者のようなものよ」|"You are a traitor, as far as they are concerned."
+seen04000:915|Akane|「のこのこ顔を出してみなさい。ていねいに拉致されて、取り調べのフルコース、最後は歴史の闇にドボンよ」|"Just show your face in front of them and you'll see. The first thing they'll do is kidnap you, have you go through a full interrogation course, and then finally make you disappear from the face of history."
+seen04000:917|Kotarou|「ち、ちょっと待ってください」|"H-Hold on a sec."
+seen04000:919|Kotarou|「朱音さんたちってマーテルでしょう？」|"Don't you belong to the Martel Group?"
+seen04000:921|Akane|「よく調べたわね」|"I don't remember telling you that."
+seen04000:923|Kotarou|「天下の日本マーテルが、秘密結社につけ狙われているってことですよね？」|"Does that mean that some secret organization is after the group?"
+seen04000:925|Akane|「そうね」|"Yes."
+seen04000:927|Kotarou|「警察沙汰じゃないですか、普通に」|"You should contact the police."
+seen04000:929|Akane|「…そのあたりは、いろいろと複雑な事情があってね」|"...Things are a bit more complicated than that."
+seen04000:931|Akane|「お互い、抑止力が働いているの」|"There is something that works as a deterrent on us both."
+seen04000:933|Akane|「おまえはガーディアン組織から外れた超人なのよ」|"You are a superhuman that has strayed from Guardian."
+seen04000:935|Akane|「力に気付いてから、ずっと隠してきたのよね？」|"You've been hiding your power for a long time, haven't you?"
+seen04000:937|Kotarou|「ええ、超能力者はバレると大変なのが定説なので…人前では使わないように…」|"Yeah, I saw enough movies to learn that making something like that public is the quickest way to ruin your life, so I avoided using my powers in front of people."
+seen04000:939|Kotarou|「俺みたいのが他にたくさんいるなんて思わなかったです」|"I didn't know there were more people like me, though."
+seen04000:941|Akane|「たくさんどころか」|"Not just more..."
+seen04000:943|Akane|「ひとつの国ができるくらいの数がいるわ」|"There are enough to make up a whole country on their own."
+seen04000:945|Akane|「もうそれは、ひとつの別世界と称しても差し支えないほどよ」|"You might as well call their organization a different world."
+seen04000:947|Kotarou|「よくそんな組織に狙われて、警察の力もなしに抵抗できますよね」|"I'm impressed you managed to fend them off without the help of the police."
+seen04000:949|Akane|「抵抗する力が我々にはあるのよ」|"We possess enough power to resist them."
+seen04000:951|Kotarou|「腹黒魔術だったりして…」|"Haha, like black magic, right?"
+seen04000:953|Akane|「見なさい」|"Look."
+seen04000:954||こつこつ、と卓上を指で叩く。|She taps the surface of her desk with her fingers.
+seen04000:955||誘導されるように目線がそこを見る。|My eyes are naturally drawn to them.
+seen04000:956||直径３０センチほどの、発光する魔法円が浮き上がっていた。|A glowing circle, about thirty centimeters wide, suddenly extends from the tip of her index finger.
+seen04000:957||魔法円は細かく震えながら、ゆっくりと回転している。|It pulsates faintly, slowly rotating.
+seen04000:958||手書きの描き文字や同心円が、原始的なパラパラ・マンガみたいに明滅しながら移ろい変わる。|Handwritten letters appear and disappear around its circumference like an ancient choppy cartoon.
+seen04000:959||無数の虫が集まって図形を描いているような、そんな不気味さもあった。|It almost looks like countless squirming insects are assembling and disassembling to shape those figures.
+seen04000:960||円の中心から突如、何かが飛び出した。|And then, suddenly something jumps out from the center of the circle.
+seen04000:961||それはけたたましく羽ばたきながら、天井近くにまで舞い上がった。|It flaps its wings, rising all the way up to the ceiling.
+seen04000:963|Kotarou|「おわあっ！」|"Uoh?!"
+seen04000:964||俺は数歩後ろに下がって、ロッカーに後頭部をぶつけた。|I jump back, hitting my head against a locker.
+seen04000:966|Kotarou|「と、鳥？」|"A... bird...?"
+seen04000:967||室内を優雅に旋回している姿に、見覚えがあった。|The silhouette gracefully gliding across the room looks familiar.
+seen04000:968||例のメッセンジャー・バードだ。|It's the bird that brought me Akane's message earlier.
+seen04000:969||そいつは見せつけるように俺の前を横切り、体重を感じさせない洗練された動作で、朱音の肩に留まった。|It passes right in front of my eyes as though to show itself off before elegantly landing on Akane's shoulder.
+seen04000:971|Kotarou|「そ、そいつ…さっきの」|"Th-This is..."
+seen04000:973|Akane|「これが私たちの力」|"This is our power."
+seen04000:975|Akane|「…魔物よ」|"...It's a familiar."
+seen04000:977|Kotarou|「ま、魔物だって…？」|"F-Fa― What?"
+seen04000:979|Akane|「別に悪魔でもジンでもモンスターでもいいのだけれど、ね」|"Well, you can also call it a demon, a genie, or a monster; the name hardly matters."
+seen04000:981|Akane|「今だったら本当にＵＭＡと呼ぶ方が、カモフラージュできていいのかも知れないわね」|"Perhaps calling them cryptids would be smartest in this day and age, given the camouflage that word provides."
+seen04000:982||イタズラっぽく笑ってみせる。|Akane smiles mischievously.
+seen04000:983||俺は唇がわななくばかりで、とっさの言葉がない。|My lips are shaking too much to form a coherent expression. I can't even force a word out.
+seen04000:985|Akane|「魔物を使う者たちと、魔物を狩る者たち」|"There are those that use familiars, and those that hunt them."
+seen04000:987|Akane|「争いは必然とも言える構図だとは思わない？」|"I think it's quite natural for the two sides to be at odds, wouldn't you agree?"
+seen04000:989|Kotarou|「ち、超人が古代の英雄なら、魔物は古代の怪物ってわけだ…」|"I-If superhumans were heroes of old legends, then these familiars of yours were the monsters, weren't they?"
+seen04000:991|Kotarou|「でもこんな話、聞いたことないです」|"I've never even heard of anything like this, though."
+seen04000:993|Akane|「隠されてきたのよ」|"It's well hidden."
+seen04000:995|Akane|「お互いが超常の力を持っている以上、お互い俗世間の注目を浴びるような真似は避けたい…」|"With both sides possessing abnormal powers, both of us would prefer to avoid the eyes of the public."
+seen04000:997|Kotarou|「そうか、それが抑止力なんだ」|"I see... So that's the deterrent you mentioned."
+seen04000:999|Kotarou|「じゃあの日見た巨大生物ってのも…」|"Then the giant animals we saw the other day..."
+seen04000:1000||朱音は答えなかったが、否定もしなかった。|Akane doesn't answer, but she doesn't deny it, either.
+seen04000:1001||俺が力を隠したように、この人たちも簡単には秘密を明かさないわけだ。|Just like how I hide the truth of my powers, these people are tight-lipped about their own secrets, as well.
+seen04000:1002||でも好奇心は抑えられなかった。|I can't contain my curiosity, though.
+seen04000:1004|Kotarou|「超人の組織がガーディアンなら、魔物使いたちは？」|"If the superhuman organization is called Guardian, then what about you guys with the familiars and such?"
+seen04000:1006|Akane|「看板を掲げるでもなし、俗称に過ぎないけど…」|"It's not a name to be overly proud of, and it's just a term that happens to have caught on, but..."
+seen04000:1008|Akane|「ガイア主義者、またはガイアと呼ばれているわ」|"We're called Gaians, or usually just Gaia."
+seen04000:1010|Kotarou|「ガイアと、ガーディアン」|"Gaia... and Guardian..."
+seen04000:1011||口に出してみても、現実感はまるでなかった。|It still feels unreal even after saying it.
+seen04000:1012||翌日、授業終了と同時に部室に顔を出した。|The next day, I head straight to the club room after class.
+seen04000:1014|Kotarou|「護衛？」|"A bodyguard?"
+seen04000:1016|Akane|「付き人でも、弟子でも、秘書見習いでもよくてよ」|"I can change the title into attendant, apprentice, or junior secretary if you'd prefer."
+seen04000:1018|Kotarou|「…ＳＰみたいなものですか」|"...It's like a security detail, right?"
+seen04000:1020|Kotarou|「できるのかな、俺に」|"You think I can do something like that?"
+seen04000:1022|Akane|「そこまで期待しないわ。私が呼んだ時、そばにいるだけの簡単なお仕事よ」|"I'm not expecting that. Your job is to be there when I call for you. That's all."
+seen04000:1024|Kotarou|「…ペット枠っすね」|"...It sounds like my title should be 'pet'."
+seen04000:1026|Kotarou|「マーテルが魔物使いの巣窟だったなんて…知らなかった」|"I had no idea that the Martel Group was a haven for summoners, though."
+seen04000:1028|Akane|「ほとんどの会員は知らないのだから当然よ」|"Most of the members don't even know, so of course not."
+seen04000:1030|Kotarou|「でも俺、子供の頃は親に連れられてずっとミーティングっていうのに出てたんですよ？」|"But my parents brought me to one of your meetings when I was a kid."
+seen04000:1032|Akane|「知っているわ」|"I know."
+seen04000:1034|Kotarou|「え、話しましたっけ？」|"Huh? Did I ever mention that before?"
+seen04000:1036|Akane|「調べたわよ。出会った直後に」|"I investigated you right after I met you."
+seen04000:1038|Kotarou|「そこまで調査済みだったのか…こえー」|"You can even find details like that? Dang."
+seen04000:1039||興信所だの使ってるのは聞いてたけど、ここまで調べられるってこわい…|She mentioned she used a detective agency or something before, but this is really starting to scare me.
+seen04000:1041|Akane|「…いろいろなことがわかって…だけどわからないことも多かった」|"...I learned a lot, but there was even more I didn't."
+seen04000:1043|Akane|「私たちはこういうことが、余り得意ではないから」|"We're not really good at this sort of thing, to be honest."
+seen04000:1045|Kotarou|「何の話ですか？」|"What are you talking about?"
+seen04000:1046||話が飛んだ気がした。|I feel like she skipped a few steps in her train of thought.
+seen04000:1048|Akane|「瑚太朗」|"Kotarou."
+seen04000:1049||突然、真剣な顔で言った。|Akane suddenly faces me with utmost seriousness.
+seen04000:1051|Akane|「おまえは今、とても危険な立場にいるわ」|"You are currently in an extremely dangerous position."
+seen04000:1053|Akane|「ガーディアンは、野良の超人を認めていない。もしおまえが力を持っていると知られているなら、監視がつくのは自然なことだわ」|"Guardian does not tolerate stray superhumans. It would be only natural for them to watch you if they knew of your powers."
+seen04000:1055|Kotarou|「監視して、どうするつもりなんでしょう？」|"What would be their ultimate objective in watching me, though?"
+seen04000:1057|Akane|「味方に引き込むか、秘密を誓わせるか…それができないと判断されたなら、とても悪いことが起こっても不思議ではない」|"Have you join them, or silence you in some way... If they deemed you dangerous, I wouldn't be surprised if they took drastic measures."
+seen04000:1059|Kotarou|「悪いことって…それじゃ本当に陰謀説みたいですよ」|"Drastic measures...? That's, uh... starting to sound like something from a conspiracy nut video."
+seen04000:1061|Akane|「それについては謝罪するわ」|"You have my apologies on that account."
+seen04000:1063|Akane|「おまえの立場を悪くしている一因は、私に関わったこともあるのでしょうから」|"Your position has been utterly compromised because of your involvement with me."
+seen04000:1065|Kotarou|「あ、そうそう。会長ってガイアではどういう立場なんです？」|"Ah, right... Speaking of which, what's your position in Gaia?"
+seen04000:1067|Akane|「私は聖女のしもべよ」|"I'm a servant to the Holy Woman."
+seen04000:1069|Akane|「日本の魔物使いたち、大半がマーテルに属しているのだけれど、その象徴的存在が聖女」|"Most summoners in Japan belong to the Martel Group, and the Holy Woman is its representative."
+seen04000:1071|Akane|「聖女は代々、指名によって選ばれるのだけれど…その候補生が聖女のしもべ」|"A new Holy Woman is appointed every generation, and all potential candidates must first be her servants."
+seen04000:1072||それだけの重要人物だから、権力が振るえたのだ。|That explains her influence.
+seen04000:1074|Akane|「古代のガイア主義者たちにとっては、教祖そのものだったけれど…時代は変わったわ」|"She used to be a messiah-like figure for the ancient Gaians, but the times have changed."
+seen04000:1076|Kotarou|「そうか、宗教だと目立つから、環境保護団体なわけだ」|"I see. And since being a cult attracts too much unwanted attention, you're acting as an environmental protection organization."
+seen04000:1078|Akane|「その通り」|"Exactly."
+seen04000:1079||秘密結社も近頃は大変だ。|It looks like times are rough even for secret organizations.
+seen04000:1081|Kotarou|「それなら護衛、いりますね」|"In that case, you do sound like you need a bodyguard."
+seen04000:1083|Kotarou|「お飾りってのが悲しいですけど…でも俺、そこそこ強いですよ？」|"It's too bad I'm just going there as a decoration, but... you should know that I'm pretty strong."
+seen04000:1085|Akane|「…念を押しておくけど」|"...Just let me reiterate one thing."
+seen04000:1087|Akane|「おまえの力は、決して人前で見せないように」|"No matter what happens, don't show your powers in front of other people."
+seen04000:1089|Kotarou|「は、はい、わかってます」|"Y-Yes, I understand."
+seen04000:1090||夕べも説明を受けた。|She already explained that last night.
+seen04000:1091||ガイアとガーディアンの憎しみは根深い。|The roots of Gaia and Guardian's feud stretch for hundreds of years.
+seen04000:1092||超人である俺は、ここでは特に注意して行動する必要があるとのこと。|A superhuman like myself has to be extra careful since I'm awkwardly stuck between the two.
+seen04000:1093||だからパワーを用いて朱音を護衛することには、慎重になるしかない。|I'll have to be cautious about how I use my powers when guarding Akane.
+seen04000:1094||宝の持ち腐れとはこのことだ。|There's no point having this power if I can't even use it.
+seen04000:1095||俺がしょんぼりしているのを見て、朱音も気がとがめたのだろうか。|Akane seems to notice my gloomy mood, and...
+seen04000:1096||こんな優しいことを言い出す。|...says something uncharacteristically gentle to ease the tension.
+seen04000:1098|Akane|「…まあ、おまえにその枠を塞いでもらえるだけで充分助かるわ」|"...Well, just having you fill that role is a tremendous help."
+seen04000:1100|Kotarou|「？」|"...?"
+seen04000:1101||護衛といいつつ、保護されているのは俺の方なのだ。|I'm supposed to be her bodyguard, but in reality, she's the one protecting me.
+seen04000:1103|Kotarou|（いつか、ちゃんと仕事ができるようになりたいけど…）|(I'd like to be able to do something properly for once in my life.)
+seen04000:1105|Akane|「それともうひとつ、謝らないといけないことがあるわね」|"And there's something else I have to apologize to you about."
+seen04000:1107|Akane|「学校のことなんだけれど…」|"It concerns school..."
+seen04000:1109|Kotarou|「そのことだったら、俺決めてあるんです」|"Ah, I've already made my decision, if that's what you mean."
+seen04000:1111|Kotarou|「学校、辞めます」|"I'll be quitting school."
+seen04000:1112||朱音が絶句したように口をつぐんだ。|Akane is momentarily lost for words.
+seen04000:1114|Akane|「…軽率な黄色いお猿さんだこと」|"...I suppose I should have expected that from a thoughtless yellow monkey."
+seen04000:1116|Kotarou|「あんたも黄色いお猿さんでしょっ」|"Hey, you're just as yellow as me."
+seen04000:1118|Kotarou|「というかそれは差別用語です…」|"You shouldn't use racist epithets like that."
+seen04000:1120|Akane|「まあ、私もそのことを言おうとしていたから、ちょうどいいのだけれど…」|"Well, that's what I was going to ask, so it's all the better for me, but..."
+seen04000:1122|Akane|「でも意外だわ。一番、この空間に執着しているように見えたもの」|"I'm surprised. I always thought you were the one most attached to this place."
+seen04000:1124|Kotarou|「いろいろ考えたんですけどね…」|"I thought it all over."
+seen04000:1125||学校辞めるってのは、正直キツい。|Quitting wasn't an easy decision, to be honest.
+seen04000:1126||けど残留しても、オカ研は元には戻らないだろう。|But I know the ORS won't ever return to how it was regardless of me being here or not.
+seen04000:1127||また空回り気味に孤立してしまうに違いない。|And no matter what I might try, I'd probably just end up isolated again.
+seen04000:1128||それでも我慢して卒業し、大学なり職場なりで楽しく生きることはできる。|A normal person would endure that, enroll into a university or find a job, and lead a relatively fun, ordinary life.
+seen04000:1129||けど…そんな自分はまるで想像できなかった。|But I can't imagine myself doing any of those things.
+seen04000:1131|Kotarou|「…なにより、会長も学校行かない気でしょ」|"...Besides, you aren't planning on coming back to school, are you, Prez?"
+seen04000:1133|Kotarou|「もともと授業にもろくに出ていなかったようだし」|"Not like you ever attended class to begin with."
+seen04000:1135|Akane|「出る必要がないもの、私の場合」|"I had no reason to."
+seen04000:1137|Akane|「この書斎はいろいろな意味で安全だったし、盲点でもあった。だから利用していた」|"This area was safe, in a way. It kept me from prying eyes, which is why I used it."
+seen04000:1139|Akane|「授業に出ても、供の者に気を遣わせるだけだしね」|"Even if I went to class, I'd only cause needless stress for my people."
+seen04000:1141|Akane|「でもその供の者にも、暇を与えたわ…」|"Well, I had to relieve them of their duties anyway, though..."
+seen04000:1143|Kotarou|「…」|"......"
+seen04000:1144||そういう朱音は、いつも以上に寂しそうだった。|It seems like Akane is feeling quite lonely because of that.
+seen04000:1146|Akane|「ひとつ教えて。おまえにとって、学校は最良の場所だったと言えるの？」|"Just tell me one thing. Was school a good place for you?"
+seen04000:1147||それは個人的な質問だ。|That's a personal question.
+seen04000:1149|Kotarou|「最良…とは言えなかったけど」|"I can't say it was the best, but..."
+seen04000:1151|Kotarou|「最良にしようと、頑張ってみた結果がこれです」|"This is the result of me trying to turn it into something better."
+seen04000:1153|Kotarou|「俺、空回りしっぱなしでしたよね…」|"I repeatedly missed the point and ran in circles, achieving nothing."
+seen04000:1155|Kotarou|「みっともないったら」|"Like the miserable idiot I am."
+seen04000:1157|Akane|「…そんなことはないわ」|"...That's not true."
+seen04000:1159|Akane|「おまえにしては、頑張った…いいえ」|"You did a good job, all things considered... or rather..."
+seen04000:1161|Akane|「少なくとも瑚太朗は、立派に挑戦していたと思うわ」|"I think your diligence was worthy of respect."
+seen04000:1163|Kotarou|「はは…会長に褒められるなんて、光栄だなあ」|"Haha... I never thought I'd receive praise from you, Prez. It's an honor."
+seen04000:1165|Akane|「学校には通わせてはあげられないけど、卒業だけはさせてあげる」|"I cannot provide you with a school, but I can at least allow you to graduate."
+seen04000:1167|Kotarou|「そんなことが可能なんですか？」|"Huh? Is such a thing even possible?"
+seen04000:1169|Akane|「風祭学院はマーテル資本よ」|"Kazamatsuri Academy is under the Martel Group's control."
+seen04000:1171|Akane|「マーテルのものは私のもの」|"And whatever belongs to Martel belongs to me, too."
+seen04000:1172||俺は小さく噴き出す。|I chuckle.
+seen04000:1173||久しぶりに素で笑った。|It's been a while since I laughed.
+seen04000:1175|Akane|「それと、オカ研の連中の行方も気になるようなら、できる範囲で捜してあげる」|"And if you're curious about the whereabouts of the other ORS members, I'll do my best to track them down for you."
+seen04000:1177|Kotarou|「マジですか？」|"Really?"
+seen04000:1179|Akane|「期待はしないで。私たちはこういう諜報活動みたいなことは苦手だから」|"But do not expect much ― espionage and intelligence gathering is not really our forte."
+seen04000:1181|Kotarou|「いやそれは本気でお願いします」|"I'd still like to ask you to do that, if it's not too much trouble. I'd really appreciate it."
+seen04000:1183|Kotarou|「最高の二大特典っす！」|"I got the two best bonuses I could ever hope for!"
+seen04000:1185|Kotarou|「でも、どうしてそこまで？」|"But why are you going so far for me?"
+seen04000:1187|Akane|「…打算よ」|"...Self-interest."
+seen04000:1189|Akane|「こうして恩を売っておけば、万が一の時には私のために命を張るかも知れないでしょう」|"If I make you feel sufficiently indebted, there may come a time when you willingly take a bullet for me."
+seen04000:1191|Kotarou|「なんすか、それ」|"Uh... What?"
+seen04000:1192||あまりにもあけすけな言い草に、笑ってしまう。|I can't stifle my smile at her mock honesty.
+seen04000:1194|Akane|「おまえが私を選んだのは意外の一言。でも、人には愚行に走る権利があるものね」|"I'm beyond astounded you decided to choose me, but I suppose everyone has the right to make bad decisions."
+seen04000:1196|Akane|「私は特に、それを否定できる立場じゃないと思う…」|"I'm not exactly in a position where I can reject your decision."
+seen04000:1198|Akane|「まあ、無理強いはしないわ」|"Though you still have time to change your mind."
+seen04000:1200|Akane|「正直、おまえがガーディアンのスパイだという疑いはまだ捨てきれない…」|"To be honest, I still cannot rule out the possibility that you're a Guardian spy..."
+seen04000:1201||ああ、それで俺の身辺を調査したのか。|Ah, so that's why she ran all those background checks on me.
+seen04000:1202||妙に秘密主義なのも、そういう背景があったと思えば説明がつく。|That explains why she acted so secretive all the time.
+seen04000:1204|Akane|「でも決めたのは私よ。応じたのは私」|"But I'm the one who made this decision. I'm the one who welcomed you in."
+seen04000:1206|Akane|「もしおまえがガーディアンのスパイで、私がそれを見誤って破滅するのだとしても文句は言わな|"If you really turn out to be a Guardian spy, it'll only mean that I made a mistake, and I won't complain if you bring ruin to...
+seen04000:1207||…いや、文句は言うわよ。絶対言うわ。誹謗中傷言いまくるわ」|No, wait a second, I'll complain. I'll surely complain. I'll hurl every insult I know at you."
+seen04000:1209|Kotarou|「その時は死ぬほど言ってください…」|"You are free to kill me with insults if that happens."
+seen04000:1210||俺がガーディアンのスパイだって線は絶対ない…|There's no way I could be a Guardian spy.
+seen04000:1211||けどそれを証明するには、黙って結果を示すしかないのだ。|But the only way I can prove it is through results.
+seen04000:1212||ずるいのかもな。|That's a bit unfair.
+seen04000:1213||というか、上手いんだな。|Or rather, she's caught me in a neat little trap.
+seen04000:1214||この人のこういうところも、俺は好きだ。|To be honest, I love that part of her.
+seen04000:1216|Kotarou|「他に行く当てもないし、お願いします」|"I've got nowhere else to go, so I'd appreciate if you'd have me."
+seen04000:1218|Akane|「構わないのね？」|"Are you positively sure?"
+seen04000:1220|Kotarou|「はい」|"Yes."
+seen04000:1221||こうして俺は、ガイアの一員となった。|And so, I become a Gaian.
+seen04000:1224||自宅で荷物をまとめて、指定された場所まで来ると、朱音が待っていた。|I return home, pack my bags, and make my way to the designated location, where I find Akane already waiting for me.
+seen04000:1226|Akane|「来たわね」|"Here you are."
+seen04000:1228|Kotarou|「お世話になります」|"Thank you for having me."
+seen04000:1230|Kotarou|「ここが…本部ですか」|"So... this is your headquarters?"
+seen04000:1231||風祭総合文化ホール。|Kazamatsuri's Culture Hall.
+seen04000:1232||敷地面積９０００㎡、建築面積６４００㎡。|Site area: 9000 m². Building area: 6400 m².
+seen04000:1233||地上８階のタワー棟、吹き抜けを利用した / 席のメインホール。|An eight-floor tower with a main hall that can seat up to 2000 people.
+seen04000:1234||リハーサルルームや録音スタジオ、音楽関係の施設が充実して…って、どうでもいいか。|It has a huge rehearsal room, a recording studio, and all sorts of other facilities for musical activities... not that it matters to us now.
+seen04000:1235||敷地内には大勢の人が行き交っていた。|The area is full of people bustling around.
+seen04000:1237|Kotarou|「この人達、みんなガイア主義者…？」|"Are all these people Gaians?"
+seen04000:1239|Kotarou|「…いてぇ」|"...Ouch!"
+seen04000:1240||殴られた。|Akane hit me.
+seen04000:1242|Kotarou|「何すんですかぁ…」|"What's your problem?!"
+seen04000:1244|Akane|「しっ、人が通る」|"Shh, there's a person passing right by us."
+seen04000:1245||俺たちの横を、若い女性事務員が通り過ぎていった。|A young female clerk passes by our side.
+seen04000:1246||怪訝な顔をしていた。|She gives us a puzzled glance.
+seen04000:1247||多少、理解する。|I finally catch on.
+seen04000:1249|Kotarou|「…秘密を全員が知ってるわけではない、ということっすね」|"...I see. Not everybody here knows what's going on behind the scenes."
+seen04000:1251|Akane|「人に聞かれて得をすることはないわ。気をおつけ」|"Nothing good will come out of someone overhearing us. Keep that in mind."
+seen04000:1253|Kotarou|「…ラジャー」|"...Roger."
+seen04000:1255|Kotarou|「ところで、おトイレは？」|"Unrelated, but do you know where the closest bathroom is?"
+seen04000:1257|Akane|「ん…」|"......"
+seen04000:1258||無言で指さす。|Akane silently gestures in a direction.
+seen04000:1260|Kotarou|「…」|"......"
+seen04000:1262|Giant|「…」|"......"
+seen04000:1263||やけに大柄なオッサンが、先に使用していた。|A huge guy is already there when I arrive.
+seen04000:1264||^|...I've never seen anyone this big before.
+seen04000:1265||…デカい。 / 筋肉のかたまりみたいな体だ。|He looks like a walking mountain of muscle.
+seen04000:1266||重量級の格闘家みたい。|Perhaps he's some sort of martial artist.
+seen04000:1267||耳がギョウザみたいに変形していて、柔道くさい。|His ears have deformed into a shape similar to gyoza, which makes me think of judo.
+seen04000:1268||目が合ったので即逸らす。|Our eyes meet, so I look away.
+seen04000:1269||顔が恐い。|This dude is terrifying.
+seen04000:1271|Giant|「…君、部外者だな」|"...You're an outsider, aren't you?"
+seen04000:1272||話しかけてきた！|He's talking to me!
+seen04000:1274|Kotarou|「…先日までは」|"...I was until the other day."
+seen04000:1276|Giant|「ここで何をしてる」|"What are you doing here?"
+seen04000:1278|Kotarou|「小用を足してます」|"Relieving my bladder."
+seen04000:1279||大男の眉がひくと動く。|The giant's eyebrows twitch.
+seen04000:1280||皮肉じゃなくて、ストレートに答えただけ。|I'm not trying to be sarcastic or anything. That's just the first thing that came to mind.
+seen04000:1282|Giant|「学生だな」|"You look like a student."
+seen04000:1284|Kotarou|「…先日までは」|"...I was until the other day."
+seen04000:1286|Giant|「………」|"......"
+seen04000:1287||無言で、巨漢は顔面筋肉を痙攣させた。|The muscles in the giant's face contract.
+seen04000:1288||皮肉じゃない、本当にそうなんだ…|I'm not trying to be funny! It's the truth!
+seen04000:1289||かえって恐いから感情を押し殺すのはやめて欲しかった。|I'd rather he not try to stifle his emotions. It only makes him look more terrifying.
+seen04000:1290||口で言って欲しい。|I want him to express himself.
+seen04000:1291||心開いて欲しい。|To open his heart.
+seen04000:1293|Giant|「一般会員か？　このあたりは立ち入り禁止だと言うことを知らないのか」|"Are you a new member? Were you aware that this area is off limits to regular personnel?"
+seen04000:1295|Kotarou|「いや、だから…会員ともちょっと違うみたいで…」|"No, uh... I'm not sure if I'm a member yet..."
+seen04000:1297|Giant|「では何だ」|"Then what are you?"
+seen04000:1299|Kotarou|「…なんなんでしょうか」|"...I'm not entirely sure."
+seen04000:1301|Giant|「自分が何をしているかもわからないのか」|"So you're telling me that you don't know what you're doing?"
+seen04000:1303|Kotarou|「…先ほどまでは」|"...I didn't until the other day."
+seen04000:1305|Giant|「………」|"......"
+seen04000:1306||目に怒気が宿った。|Anger flashes in his eyes.
+seen04000:1307||わざとじゃない。そうとしか答えようのない質問ばかりするからだ。|I'm not doing this on purpose. He just keeps asking me questions that I can't answer in any other way.
+seen04000:1308||この人は質問が下手なのだ。|This person is terrible at asking questions.
+seen04000:1309||…ガイアについてはマーテル会員だからといって話せないし。|...I can't say anything about Gaia even if he belongs to the Martel Group.
+seen04000:1311|Giant|「君…俺を舐めているのか」|"Are you... trying to be funny with me?"
+seen04000:1313|Kotarou|「いや、まさか」|"I would never."
+seen04000:1315|Kotarou|「そんな耳してる人にケンカうったりしません」|"I'd never offend anyone with ears like yours."
+seen04000:1316||男の反応が、ひときわ凄味を帯びる。|The aura surrounding the man doubles in intensity.
+seen04000:1318|Giant|「…貴様…今………俺の耳のことを言ったか…？」|"You little pipsqueak... Did you just say something about my ears...?"
+seen04000:1319||俺の直感が、危険を告げていた。|All of my instincts are screaming that I'm in danger.
+seen04000:1321|Kotarou|「い、言ってませんっス…」|"N-Nope!"
+seen04000:1323|Giant|「…俺の耳を…小麦粉をこねた皮で肉野菜を包んで蒸したり焼いたりしたあの中国料理になぞらえたな？」|"Did you compare my ears to Chinese food made by boiling and frying meat and vegetables in thin skins of wheat flour?"
+seen04000:1324||餃子という単語を徹底的に避けているのがこわい。|The fact he's going to such lengths to avoid the word "gyoza" makes it all the more terrifying.
+seen04000:1325||チャックはよしまれ…！|Hurry up and zip, my fly!
+seen04000:1327|Kotarou|「い、言ってませんっ！　ギョウザなんて！　あ、しまった…」|"I-I didn't say it! I'd have never thought to compare your ears to gyoza! Oh, crap..."
+seen04000:1329|Giant|「言ったじゃねぇかぁぁぁぁっ！！」|"NOW YOU SAID IT!!"
+seen04000:1331|Kotarou|「うわぁぁぁぁっ」|"UWAAAAAAAH!!"
+seen04000:1332||男が襲いかかってきた。ダッシュで逃げ出す。|The man leaps at me, so I dash out of his way.
+seen04000:1334|Akane|「どうしたの瑚太…」|"What is the matter, Kota―"
+seen04000:1335||朱音が男の下半身を見て、きりもみしながら壁にすがりついた。|Witnessing the man's lower half, Akane quickly spins around, leaning her shoulder against the wall.
+seen04000:1336||よよ、と膝をつく。|Then, she slowly slides down to her knees.
+seen04000:1337||男はチャックさえ閉めていなかったのだ。|The man was so worked up that he forgot to zip his fly.
+seen04000:1338||そんなことってあるのか？|I didn't know things like that happened in real life.
+seen04000:1339||実際にあるのだから仕方ない。|But evidently, it's possible.
+seen04000:1341|Giant|「待てコラァァッ！」|"Wait, you pipsqueak!"
+seen04000:1342||チャオズ（仮称）が追いかけてくる。|Chiaotzu (provisional name) chases after me.
+seen04000:1344|Akane|「高砂？」|"Takasago?"
+seen04000:1346|Kotarou|「ひぃぃぃぃっ」|"EEEEEEEP!!"
+seen04000:1348|Takasago|「締め落としたらぁぁぁぁっ！」|"YOU'RE DEAD!!"
+seen04000:1350|Kotarou|「こっ、殺されるーーーーーっ」|"H-HE'S GOING TO KILL ME...!!"
+seen04000:1351||曲がり角に飛び込む。|I sprint around a corner.
+seen04000:1352||逃げ道を塞ぐように看板が立っていた。|A no-entry sign blocks my path.
+seen04000:1353||こんな看板、緊急時にいちいち気にしてられる――|But this is an emergency. I don't care about signs as long as they aren't signposts to heaven or hell.
+seen04000:1354||『この先、茶羽アレ（体長２０センチ以上）大量発生につき通行止め』|"This corridor is closed due to a severe brown ant infestation (larger than 20 cm in length)."
+seen04000:1355||死んでも行きたくねぇぇぇぇぇぇーーーっ！|That's even worse than death at the hands of this man!!
+seen04000:1357|Takasago|「小僧…俺の耳ギョーザ、おめぇの血ダレにつけてやろうかい」|"Kid... I think I'll be dipping my gyoza ears in your blood today."
+seen04000:1358||拳を鳴らしながら、チャオズが迫る。|Chiaotzu slowly walks towards me, cracking his knuckles.
+seen04000:1360|Kotarou|「は、話し合いましょう…ニーハオ、ニーハオ」|"L-Let's talk this out! We're both members of the same race here! Niihao! Nihaoo!"
+seen04000:1362|Takasago|「悪いな。耳がふさがっていて聞こえねぇんだ」|"I'm sorry, kid. My ears are closed off due to their special shape, so I can't hear ya."
+seen04000:1363||男の股間を指さして言う。|I point at the man's crotch.
+seen04000:1365|Kotarou|「あ、社会の窓全開」|"Ah, your window's open."
+seen04000:1367|Takasago|「そんなもんに騙されるかっ！」|"You can't trick me!"
+seen04000:1369|Kotarou|「いや、マジなんだけど…」|"That wasn't even my intention..."
+seen04000:1371|Takasago|「うおおおおっ、本当だぜ！」|"Uoooooh! You weren't kiddin'!"
+seen04000:1373|Kotarou|「おりゃっ」|"RAHHH!"
+seen04000:1374||けっこう本気の跳び蹴りを放つ。|I jump at him with a relatively serious flying kick.
+seen04000:1375||奇襲したつもりでしっかりガードされてしまったが、男の上体は倒れた。|I thought I caught him off guard, but he still managed to block at the last moment. Luckily, the force of the impact sweeps him off his feet.
+seen04000:1377|Takasago|「なんだぁっ？」|"What?"
+seen04000:1378||なんとか元来た通路に逃げ戻る。|I flee back the same corridor I came.
+seen04000:1380|Kotarou|「バーカ！　フライパンでこんがり焼かれてろ！」|"Stupid! Go fry your ears in a pan!"

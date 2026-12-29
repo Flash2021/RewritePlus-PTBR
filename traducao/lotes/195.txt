@@ -1,0 +1,300 @@
+seen03001:7171|Chihaya|「ばかっ！！」|"You idiot!"
+seen03001:7173|Chihaya|「あなたのわがままなんて…」|"I thought about letting you have your way for once..."
+seen03001:7175|Chihaya|「ちょっとだけ聞いてあげようかと思いましたけど…！！」|"And the one time I did, you try to disappear on me...?!"
+seen03001:7177|Chihaya|「やっぱり駄目ですっ！！　いなくなることなんて許しませんっ！」|"I won't have it! I won't let you go away!"
+seen03001:7179|Sakuya|「…ちはやさん」|"...Lady Chihaya."
+seen03001:7181|Sakuya|「桜の花が散る所以、以前にも教えたことがありましたね」|"Do you remember what I told you about why cherry blossoms wither?"
+seen03001:7183|Sakuya|「一つは移り行く時の流れ」|"One reason is due to the flow of time."
+seen03001:7185|Sakuya|「もう一つは…」|"And another reason..."
+seen03001:7187|Chihaya|「その木が、枯れる時…」|"...is because the tree itself withers..."
+seen03001:7189|Sakuya|「ええ」|"Correct."
+seen03001:7191|Sakuya|「名残惜しいですが、お別れです」|"It pains me to say goodbye, but I must."
+seen03001:7193|Chihaya|「いやですっ！！」|"No!"
+seen03001:7195|Chihaya|「やっぱりいやですっ！！」|"You can't go!"
+seen03001:7197|Chihaya|「ぜったい、いやですぅ…」|"I don't want you to go..."
+seen03001:7199|Sakuya|「…困りました」|"...Oh dear."
+seen03001:7201|Kotarou|「なんでこっちみんだよ」|"Don't look at me."
+seen03001:7203|Kotarou|「…ちはや泣かすんじゃねえよ」|"...You can't just go and make Chihaya cry."
+seen03001:7205|Kotarou|「何とかしろよ、てめえ」|"So you better do something about it."
+seen03001:7207|Sakuya|「…ふむ？」|"...Oh?"
+seen03001:7209|Kotarou|「………」|"......"
+seen03001:7211|Kotarou|「わかんねえかよ！」|"I don't know, okay?!"
+seen03001:7213|Kotarou|「俺だって嫌だよ！」|"I don't like this, either!"
+seen03001:7215|Kotarou|「やっぱ、今までいたやつは、いてくれたほうがいいんだよ…」|"I want everyone who's been around to stay around...!"
+seen03001:7217|Kotarou|「…ちょっと、何とかなるかって思ったんだよ！」|"...I thought things would work out somehow!"
+seen03001:7219|Kotarou|「使えねえな、お前は、本当に…！」|"Ugh, you are so useless...!"
+seen03001:7221|Kotarou|「できねえなら、とっとと消えてくれよ…」|"Just hurry up and go if you can't do anything about it..."
+seen03001:7223|Kotarou|「俺まで泣けてくるんだよ…」|"You're just going to make me cry if you stay..."
+seen03001:7225|Sakuya|「………」|"......"
+seen03001:7227|Sakuya|「あなたの涙声が聞けるとは」|"To think that I could finally hear the tears in your voice."
+seen03001:7229|Kotarou|「あ、あぁ！？」|"What?!"
+seen03001:7231|Sakuya|「後悔をし続けていました」|"I lived with regret in my heart."
+seen03001:7233|Sakuya|「私は、何もかもに」|"I regretted everything."
+seen03001:7235|Sakuya|「…報われた気が、今初めてしたんです」|"...But seeing you and Lady Chihaya..."
+seen03001:7237|Sakuya|「あなたと、ちはやさんを見て」|"I feel like I have finally been rewarded."
+seen03001:7238||…ミナタさん。|...Lady Minata.
+seen03001:7239||かつての私の、愛しい人。|My first love.
+seen03001:7240||守りきれなかったもの。|The one I couldn't protect.
+seen03001:7241||ようやく、何か一つ、守りきることが出来ましたよ。|I've finally managed to protect something.
+seen03001:7243|Sakuya|「それに、です」|"Besides."
+seen03001:7245|Sakuya|「…あなたとちはやさん、二人がいるじゃありませんか」|"...You and Lady Chihaya have each other now."
+seen03001:7247|Sakuya|「もう私はただのお邪魔虫ですよ」|"I would simply be a third wheel."
+seen03001:7249|Sakuya|「ほら、そういつまでもぐしゅぐしゅした顔をしていてはいけません」|"So I advise you not to be sad."
+seen03001:7251|Sakuya|「これからお二人にはラブラブいちゃいちゃな生活が待っていますよ？」|"A life filled with lovey-dovey romance awaits you both."
+seen03001:7253|Chihaya|「でもぉ…」|"But..."
+seen03001:7255|Sakuya|「良かったですね、ちはやさん」|"I truly am happy for you, Lady Chihaya."
+seen03001:7257|Chihaya|「ざぐやあぁぁああぁ…」|"Sakuya..."
+seen03001:7259|Sakuya|「…さて」|"...Well then."
+seen03001:7261|Sakuya|「残り時間も僅かなようです」|"I'm running out of time."
+seen03001:7263|Kotarou|「…そうかよ」|"...Yeah?"
+seen03001:7265|Sakuya|「どう過ごそうかと考えてみましたが、一つしか思い付きませんでした」|"I can only think of one way to spend it."
+seen03001:7267|Kotarou|「…なんだよ」|"...What's that?"
+seen03001:7269|Sakuya|「超えたくありませんか、私を」|"Don't you want to try surpassing me?"
+seen03001:7271|Kotarou|「………」|"......"
+seen03001:7273|Sakuya|「ちなみに今の私は大地のエネルギーの影響で、ぶっちぎりに強くなっています」|"Let me warn you that I am infinitely stronger now with the power of the land."
+seen03001:7275|Sakuya|「……超えてみませんか」|"...So why don't you try and beat me?"
+seen03001:7277|Kotarou|「……へっ……」|"Heh..."
+seen03001:7279|Kotarou|「へへへ…」|"Heheheh..."
+seen03001:7281|Sakuya|「何の笑いですか、気持ち悪いですね」|"My, what a disturbing laugh."
+seen03001:7283|Kotarou|「………」|"......"
+seen03001:7284||オーロラの剣。|The Aurora blade.
+seen03001:7285||ずっと、道を切り開くために生み出してきた、俺の命の剣。|The blade of my life, which has cut open many paths.
+seen03001:7287|Kotarou|「超えてやるよ、咲夜」|"I'll take you on, Sakuya."
+seen03001:7289|Sakuya|「ええ」|"Excellent."
+seen03001:7291|Sakuya|「そうきてもらわねば、面白くありません」|"I would've been very disappointed if you had refused."
+seen03001:7292||花弁の剣。|The flower petal sword.
+seen03001:7293||ずっと、何かを守り続けてきた、咲夜の命の剣。|The blade of Sakuya's life, which he has wielded as a protector.
+seen03001:7294||数歩。|A few steps.
+seen03001:7295||距離をおいて対峙する。|We face off at a short distance from each other.
+seen03001:7296||天王寺瑚太朗、鳳咲夜。|Tennouji Kotarou. Ohtori Sakuya.
+seen03001:7297||桜の花弁舞い散る中。|Their blades clash.
+seen03001:7298||二人の剣が、交差する。|Within the falling cherry blossom petals.
+seen03001:7299||―――どうだよ。もう負けねえぞ。|―How do you like that? I'll get you this time.
+seen03001:7300||―――やるようになりましたね。私の指導のおかげですが。|―Very good. I taught you well.
+seen03001:7301||―――その辺は、感謝してる。|―I admit, I'm thankful for that much.
+seen03001:7302||―――ですが、あなたはそれ以上だった。|―But you are more than the sum of your training.
+seen03001:7303||―――ああ。|―Damn right.
+seen03001:7304||―――ええ。|―Excellent.
+seen03001:7306|Chihaya|「………」|"......"
+seen03001:7308|Chihaya|「もう…」|"You two..."
+seen03001:7310|Chihaya|「二人とも、馬鹿です…」|"...are so stupid..."
+seen03001:7312|Kotarou|「…もらった！！」|"...Gotcha!"
+seen03001:7314|Sakuya|「…！！」|"...!"
+seen03001:7315||咲夜の剣を弾く。|I deflect Sakuya's sword.
+seen03001:7316||…力勝ちだ。|...It's a victory for brute strength.
+seen03001:7317||そして俺はその剣を振るい…。|I swing my sword...
+seen03001:7319|Kotarou|「………」|"......"
+seen03001:7320||剣を消滅させた。|And let it fade away.
+seen03001:7322|Sakuya|「な…」|"Wha..."
+seen03001:7324|Kotarou|「…ぅおらぁっ！」|"...Raaaah!"
+seen03001:7325||ただの拳を、咲夜の右頬に叩きこんだ。|I punch Sakuya's right cheek with my fist.
+seen03001:7327|Sakuya|「く…」|"Urgh..."
+seen03001:7329|Kotarou|「へへ…こりゃ俺の勝ちだな」|"Heh... Looks like I win."
+seen03001:7331|Sakuya|「なぜ剣を…？」|"Why did you sheathe your sword...?"
+seen03001:7333|Kotarou|「…俺たちのケンカがさ」|"Because our fight..."
+seen03001:7335|Kotarou|「殺し合いみたいになっちゃいけねえよな」|"...must never become a deathmatch."
+seen03001:7337|Sakuya|「………」|"......"
+seen03001:7339|Kotarou|「だから、これで俺の勝…|"Looks like that's one for me...
+seen03001:7340||ぐふっ！！」| Hurk!"
+seen03001:7341||咲夜の拳が、俺のどてっぱらにめり込んだ。|Sakuya's fist sinks into my abdomen.
+seen03001:7343|Sakuya|「そういうことでしたら遠慮なく行きますが」|"It looks like there is no further need for me to hold back."
+seen03001:7345|Kotarou|「上等だ！　遠慮なんかしてもらっちゃ超えたことになりゃしねえ！」|"Damn right! No point in beating you if you do!"
+seen03001:7347|Sakuya|「ふっ…」|"Hmph..."
+seen03001:7349|Kotarou|「へっ」|"Heh."
+seen03001:7351|Kotarou|「行くぜ咲夜…！！」|"Let's go, Sakuya...!"
+seen03001:7352||―――コタロー！|Kotarou!
+seen03001:7354|Kotarou|「ん、静流か」|"Sizuru?"
+seen03001:7356|Sizuru|「…また寝てた」|"...You fell asleep again."
+seen03001:7358|Sizuru|「罰則１」|"That's one penalty point."
+seen03001:7360|Kotarou|「まだ寒いし、ぬくぬくしてりゃ、眠くなるのもしょうがないっすよ」|"I can't help falling asleep when I get warm. It's still so cold out."
+seen03001:7361||部室の陽だまりはとても暖かだった。|The sunlight in the room is so warm.
+seen03001:7363|Yoshino|「ちッ…オレまで目が覚めやがった」|"Tch... You woke me up."
+seen03001:7364||ソファで寝ていた吉野が身体を起こす。|Yoshino sits up on the sofa.
+seen03001:7365||こいつ、なんだかんだでいつもここにいる。|He's always sleeping there for some reason.
+seen03001:7367|Sizuru|「どこかいくのか？」|"Are you heading out?"
+seen03001:7369|Yoshino|「オレは邪魔者だろ。隠し事に興味はねえ。聞く気にもならねえ」|"I know when I'm not wanted. Not really interested in tuning in to what secrets you have, either."
+seen03001:7371|Yoshino|「…テメエらだけで何とかしな。オレはここで見ていてやる」|"...Do what you have to do. I'll stand watch."
+seen03001:7372||吉野は部室を出て行った。|Yoshino leaves the room.
+seen03001:7374|Kotarou|（…本当は話してやりたいんだけどな）|(...I really wanted to tell him, too.)
+seen03001:7375||静流の報告というのは、ガーディアンの事。|Sizuru was about to discuss some Guardian-related matters.
+seen03001:7376||吉野はあくまでこの世界に関わりのない、一般人だ。|Yoshino is a regular civilian; he's not involved with our side of the world.
+seen03001:7377||…巻き込むわけにはいかない。|...We can't drag him into this.
+seen03001:7378||もし。|But.
+seen03001:7379||もし、この先…ガイアだのガーディアンだの、そんなのが必要ない世界が来るなら、そのときは俺の武勇伝を笑って話してやろうと思う。|But if all this nonsense about Gaia vs. Guardian ever becomes a thing of the past... I fully intend on telling him our war stories.
+seen03001:7381|Chihaya|「で、静流がなにか用です？」|"What is it, Sizuru?"
+seen03001:7383|Sizuru|「………」|"......"
+seen03001:7385|Kotarou|「あ、そうか」|"Oh, right."
+seen03001:7387|Chihaya|「今日は部活でしたねえ」|"We have club activities today."
+seen03001:7389|Sizuru|「…二人とも、のんき過ぎる」|"...You guys take things way too easy."
+seen03001:7391|Kotarou|「オオトリウィルスに感染してるからな」|"Both of us are positive for the Ohtori Virus, after all."
+seen03001:7393|Chihaya|「だからなんなんですそれ」|"I still don't know what that is."
+seen03001:7395|Sizuru|「私も気をつけねば…」|"I guess I need to be careful..."
+seen03001:7397|Sizuru|「現状の報告をします」|"Anyway, getting back to the latest details."
+seen03001:7399|Kotarou|「はい」|"Shoot."
+seen03001:7401|Chihaya|「朱音さんのことからでお願いします」|"Can you start with Akane, please?"
+seen03001:7403|Sizuru|「…カイチョーは、順調」|"...Prez is doing all right."
+seen03001:7405|Kotarou|「お、そうか」|"Really?"
+seen03001:7407|Chihaya|「新学期に間に合いそうです？」|"Will she recover in time for the new term?"
+seen03001:7409|Sizuru|「うむ」|"Yep."
+seen03001:7411|Kotarou|「そうか、そりゃあ良かった」|"Good. That's great news."
+seen03001:7413|Chihaya|「でもそうなると、今度は同学年ですねえ」|"But we'll be in the same grade together, then."
+seen03001:7415|Kotarou|「さんざ偉そうな真似して来やがったからな…もう権力もない、一同級生だって思い知らせてやる」|"She acted big and tough because she was our senior... Let's see how she does now that we're classmates."
+seen03001:7417|Chihaya|「今までどおりになっちゃう気もしてますけどねえ」|"I think she'll be the same as always."
+seen03001:7419|Sizuru|「ことりはどうだ」|"How's Kotori?"
+seen03001:7421|Kotarou|「また手紙は来てたけど」|"I got another letter from her."
+seen03001:7423|Sizuru|「むう」|"Uh-huh."
+seen03001:7425|Chihaya|「間違いなく、小鳥の字だと思うんですけどねえ…」|"We can tell it's from her because of the handwriting..."
+seen03001:7427|Kotarou|「どこへ行ってるのやら…」|"She never told us where she ran off to..."
+seen03001:7429|Chihaya|「元気でやってるみたいなんですけどね」|"But she sounds like she's doing okay."
+seen03001:7431|Kotarou|「で、ルチアと西九条先生は？」|"What about Lucia and Nishikujou?"
+seen03001:7433|Sizuru|「ルチアはまだ動けない」|"Lucia can't move yet."
+seen03001:7435|Sizuru|「そのために、みんな色々走り回ってる」|"Everyone's been busy because of it."
+seen03001:7437|Kotarou|「そうか…どっちかっていうと、会長のほうが深刻だって思ってたんだけどなあ」|"I see... I guess Prez was far more pressing."
+seen03001:7439|Chihaya|「まだガイアがなくなったわけじゃないですし、忙しいんじゃないです？」|"I think they're busy because Gaia is still around."
+seen03001:7441|Sizuru|「…そうだ」|"...That's right."
+seen03001:7443|Chihaya|「元通りってわけには行かないですね」|"I guess things aren't going back to normal yet."
+seen03001:7445|Kotarou|「なかなか難しいな、ネオオカ研再結成は」|"Establishing the Neo ORS is going to be difficult."
+seen03001:7446||語呂が悪い。|The name has an awful ring to it.
+seen03001:7447||ちはやがこの名を使うと噛んでしまうため、主に使用しているのは俺だけである。|Chihaya has a hard time saying it, so I'm about the only one who's using the name.
+seen03001:7449|Sizuru|「でも、私が絶対何とかする」|"But we'll definitely work it out."
+seen03001:7451|Kotarou|「ああ。頼むよ」|"Counting on you."
+seen03001:7453|Sizuru|「何かあったら手伝ってほしいが」|"We would like you to help, if at all possible."
+seen03001:7455|Kotarou|「俺の力は悪い魔物専門」|"I know a lot about bad familiars."
+seen03001:7457|Sizuru|「むう」|"Hmm."
+seen03001:7459|Chihaya|「それは多分、ガーディアンの仕事ですよ」|"I think Guardian has that covered."
+seen03001:7461|Chihaya|「私たちはもう、ただの風祭の一生徒ですからねえ」|"We're ordinary students in Kazamatsuri now."
+seen03001:7462||で、放課後になると。|School ends.
+seen03001:7463||たまにちはやは、森の奥に出かける。|Chihaya has gone to the forest again.
+seen03001:7465|Kotarou|「おーい、ちはやー」|"Heeeeey, Chihaya."
+seen03001:7466||場所はわかってる。|I know the place.
+seen03001:7467||ただ、前に気配を出さずに近寄ったら、物凄く怒られたから、こうしてるだけだ。|But she's probably going to be upset at me if I sneak up unannounced.
+seen03001:7469|Kotarou|「…こんな森じゃ、生傷も絶えんよなぁ…」|"In this forest, there are all kinds of ways she could hurt herself..."
+seen03001:7470||今のちはやは本当にただの人だ。|Chihaya is now a normal girl.
+seen03001:7471||で、どじっ子。|Albeit a bit of a klutz.
+seen03001:7472||前みたいに力でどうにかしたり、異常に頑丈だったりしない。|She's no longer unusually strong or as sturdy as she used to be.
+seen03001:7473||最近はそのことにも慣れてきて、慎重になってきたんだが…。|She's a lot more careful now because of it, and it looks like she's adjusting well...
+seen03001:7475|Kotarou|「…ハンカチ落ちてらあ」|"...She dropped her handkerchief."
+seen03001:7476||拾ってってやろう。|I pick it up for her.
+seen03001:7478|Kotarou|「相変わらず、こういう抜けたところは治る気配がないな…」|"I don't think she'll ever fix this bit of carelessness..."
+seen03001:7479||ため息を吐いた。|I sigh.
+seen03001:7481|Chihaya|「………」|"......"
+seen03001:7483|Kotarou|「おーい」|"Hey."
+seen03001:7485|Chihaya|「あ…瑚太朗」|"Oh... Kotarou."
+seen03001:7487|Kotarou|「お前、ここ好きだなあ…」|"You really like this place, don't you?"
+seen03001:7489|Chihaya|「いいじゃないですか」|"It's nice here."
+seen03001:7491|Kotarou|「うん、いいと思うけど」|"That's true."
+seen03001:7492||森の中の、少し開けた場所。|A clearing inside the forest.
+seen03001:7493||ちはやはここに来ると…。|If Chihaya is here...
+seen03001:7495|Kotarou|「で、出来たんか、召喚」|"Did you manage to summon him?"
+seen03001:7497|Chihaya|「………」|"......"
+seen03001:7498||魔物の喚起の法。|Then she's here to summon a familiar.
+seen03001:7499||契約した魔物を、裏から呼び出す法だ。|She's here to summon a familiar she contracted from the other side.
+seen03001:7500||目標はもちろん…。|It goes without saying who she's trying to summon...
+seen03001:7502|Kotarou|「…成功すりゃいいな」|"...I hope it works."
+seen03001:7504|Chihaya|「…そうですね」|"...Yes."
+seen03001:7505||ちはやだって分かってるんだ。|She is just as aware of it as I am.
+seen03001:7506||たぶんもう、それが成功することはない。|This probably won't work.
+seen03001:7507||でも、ちはやの中にはまだ契約が残っているらしい。|But she still seems to have the contract inside her.
+seen03001:7508||魔物使いの事は、俺にはよくわからないが…それすらも感情的なもので、実際には…。|I don't know much about familiars... but I know what she's going through...
+seen03001:7510|Kotarou|「ほれ、ハンカチ落としてた」|"You dropped your handkerchief."
+seen03001:7512|Chihaya|「あ…」|"Oh..."
+seen03001:7513||けど、一縷の望みがあるなら、それに賭けることを俺は滑稽だとは思わない。|But if there's a chance of your wish coming true, I don't think it's stupid to try.
+seen03001:7514||俺だって、どこかで期待している。|I have to say I've got my hopes up.
+seen03001:7515||…けれど、いつかそれを諦める時が来るんだろう。|Granted, there will come a time to give up on it...
+seen03001:7516||なら、いいじゃないか。その時まで。|But that time is still ahead of us.
+seen03001:7518|Kotarou|「じゃ、飯の準備しとくから、あんまり遅くなんなよ」|"I'll go and fix up some grub, then. Don't stay too late."
+seen03001:7520|Chihaya|「大丈夫です。今日はもうすぐ帰るつもりですから…」|"All right. I was finishing up for today anyway..."
+seen03001:7522|Chihaya|「あ、今日のご飯はなんです？」|"So, what are we having?"
+seen03001:7524|Kotarou|「カレーでも作ろうかと」|"I'm thinking of making curry."
+seen03001:7526|Chihaya|「シーフードがいいです」|"Seafood curry, please."
+seen03001:7528|Kotarou|「あいよ」|"Sure."
+seen03001:7529||…その時まで、望みを持ち続けていたって。|...We keep waiting for the wish to come true.
+seen03001:7530||不意に、強い風が通り抜ける。|Suddenly, a strong wind passes by us.
+seen03001:7531||葉擦れの音が、周囲から空へ響き渡る。|The sound of rustling leaves echo into the sky.
+seen03001:7532||…南風だろうか。|...Is it the southern wind?
+seen03001:7533||陽光に目を細める。|I squint my eyes against the sunlight.
+seen03001:7534||そして…。|And then...
+seen03001:7535||俺の目に、ひとひら。|A single white flower petal...
+seen03001:7536||白い、一枚の花弁が舞った。|...dances before my eyes.
+seen03001:7538|Kotarou|「…遅かったじゃねえか」|"...You're late."
+seen04000:3||当たり前の月曜日が来た。|Akane
+seen04000:4||^|Monday comes like it always does.
+seen04000:5||あの後、俺は昨日、丸一日寝ていたらしい。|After what had happened, I'd spent all of yesterday sleeping.
+seen04000:6||学校に来たのは、授業を受けるためじゃない。|I didn't come to school today because I wanted to learn.
+seen04000:7||確認をしたかったからだ。|I came because there was something I needed to make sure of.
+seen04000:9|Kotarou|「…」|"......"
+seen04000:10||教室には早めに来た。|I arrive to class early.
+seen04000:11||そして待った。|And wait.
+seen04000:13|Classmate|「なー課題ってやった？」|"Hey, did you finish last week's homework?"
+seen04000:15|Classmate|「収穫祭って来週の月曜からだっけ？」|"The Harvest Festival starts next Monday, right?"
+seen04000:17|Classmate|「おまえメール出したのにスルーしたろ」|"Hey, how come you ignored my text?"
+seen04000:19|Classmate|「あー、昨日は漫画イッキ読みして丸一日潰しちゃったよ」|"Man, I wasted the whole day yesterday reading manga."
+seen04000:21|Kotarou|「…」|"......"
+seen04000:22||とりとめのない会話がＢＧＭのようだ。|The sounds of my classmates talking to each other meld together into an unending BGM.
+seen04000:23||いつもなら俺を安心感で包んでくれる日常のサウンド。|Normally, these sounds of everyday life would have comforted me.
+seen04000:24||今日ばかりは読解不能な雑音としか思えなかった。|But right now, they feel like nothing more than mere noise.
+seen04000:25||…心がささくれだっている。|...I can feel my heart breaking.
+seen04000:26||良くない傾向。|This isn't good.
+seen04000:27||けど確認を済ませるまで、落ち着くことはできそうにない。|I need to return to my old positive self somehow.
+seen04000:28||心に余裕がなくなると弱さが露呈する。|But I can't muster the energy to do it right now.
+seen04000:29||無理もない。|But can you blame me?
+seen04000:30||あんなことがあったんだ…|Just look at what happened the other day.
+seen04000:32|Kotarou|「………」|"......"
+seen04000:33||こうして思い返しても、夢としか思えない。|Thinking back to it now, I can't help but think it was all just a dream.
+seen04000:34||本当に現実の出来事だったのだろうか？|Did all of that actually happen in real life?
+seen04000:35||夢であって欲しい。|I'd like to believe it was all just a dream.
+seen04000:36||静流やルチアが教室に顔を出してくれれば、すぐにそう確信することができる。|If Lucia or Sizuru shows up to the classroom, I'll be able to believe that.
+seen04000:37||小鳥やちはやと、土曜の出来事を確認するだけでもいい。|If I can just ask Kotori or Chihaya about what happened on Saturday, I'm sure they'll tell me I imagined it all.
+seen04000:38||最後は朱音のもとに行き、説明のひとつもしてもらえれば…|Or if I can go to Akane and have her explain everything to me...
+seen04000:39||クラスメイトが通学してくる。|My classmates fill the room one after another.
+seen04000:40||会いたい顔はひとつもない。|But I can't find the faces of the ones I'm looking for.
+seen04000:41||時間だけが淡々と過ぎた。|Time coldly passes by.
+seen04000:42||始業１分前。|Only one minute left until classes start.
+seen04000:43||通学ラッシュは落ち着き、皆が着席していた。|Almost everyone is at their desks, chatting about inane things.
+seen04000:44||空席が目立つ…|The few remaining empty seats stand out...
+seen04000:45||オカ研の面々の席だ。|The only people missing are members of the ORS.
+seen04000:46||まだ誰も姿を見せていない。|I still haven't seen a single one of them.
+seen04000:47||ドアが開く。|The door opens.
+seen04000:49|Kotarou|「！」|"...!"
+seen04000:51|Yoshino|「…」|"......"
+seen04000:52||吉野か…|Oh, it's just Yoshino...
+seen04000:53||とても今日は絡む気分じゃない。|I really don't feel like talking to him today.
+seen04000:54||ヤツは俺に目をとめた。|Despite that, his gaze stops at me.
+seen04000:55||じっと視線を注いでくる。|I can feel him staring.
+seen04000:56||吉野が俺を気にするなんて、珍しいこともあるもんだ。|Perhaps some of my mood is showing on my face.
+seen04000:57||何か反応しようにも、浮かれた言葉のひとつも出て来ない。目を逸らす。|I want to react in some way, but no words are coming to mind. I avert my eyes.
+seen04000:59|Yoshino|「………」|"......"
+seen04000:60||どこか神妙な顔で、ヤツは席についた。|He makes his way to his seat with a grim expression on his face.
+seen04000:62|Homeroom Teacher|「おはよーございまーす」|"Good morning, everyone!"
+seen04000:63||時間が来て、教師がやってきた。|Our teacher arrives.
+seen04000:64||結局、オカ研メンバーは俺以外は登校してこなかった。|In the end, I'm the only member of the ORS to show up to school today.
+seen04000:65||最初の休み時間、小鳥の携帯にメールだけ飛ばした。|I send Kotori a text during our first break.
+seen04000:66||返信は来ない。|But she doesn't reply.
+seen04000:68|Kotarou|「…何やってんだ」|"...What the hell is up with all of you?"
+seen04000:69||日曜だって、気になって何も手につかなかった。|I couldn't think about anything else on Sunday.
+seen04000:70||電話もメールもしまくったが、誰にも連絡がつかなかった…|But no one's even answered my calls or replied to my emails.
+seen04000:71||笑う余裕もない。|I feel too cornered to even fake a smile.
+seen04000:72||次の休み時間。|Our next break...
+seen04000:73||再びメールを飛ばす。|I send Kotori another text.
+seen04000:74||小鳥だけではなく、全員に。|This time, though, I send one to everyone else, too.
+seen04000:75||返信は来ない。|I receive no reply.
+seen04000:76||三時間目がはじまった。|Third period begins.
+seen04000:77||昼休みになった。|After that comes lunch break.
+seen04000:78||食欲はない。|But I'm not the least bit hungry.
+seen04000:79||空腹を意識する心のゆとりがないためだ。|I'm too worried to care about mundane things like an empty stomach.
+seen04000:80||携帯を両手で握りしめ、ひたすら返信を待つ。|I sit there with my phone in my hands, waiting for a reply.
+seen04000:82|Yoshino|「…おい」|"...Hey."
+seen04000:84|Kotarou|「………」|"......"
+seen04000:86|Yoshino|「…おい天王寺」|"...Hey, Tennouji."
+seen04000:88|Kotarou|「…あ？」|"...Huh?"
+seen04000:89||何度か呼びかけられていたらしい。|It seems like he's been calling my name for a while.
+seen04000:90||^|I hadn't noticed.
+seen04000:91||苛立った顔の吉野が、横に立っていた。 / …気付かなかった。|I haven't been this hyper-focused on something since my last test.
+seen04000:93|Kotarou|「悪い…気がつかなかった。何？」|"Sorry... I didn't hear you. What's up?"
+seen04000:95|Yoshino|「…何っつうか」|"It feels like..."
+seen04000:97|Yoshino|「なんかトラブってんのか、テメェ？」|"You're in some kinda trouble. Are you, punk?"
+seen04000:98||なぜそんなことを訊くのだろう。|Why would he ask something like that?
+seen04000:99||吉野の意図がわからない。|I have no idea what Yoshino is trying to get at.
+seen04000:100||…話せる内容じゃない。|...Though it's not like I can tell him the truth.
+seen04000:101||核心を外して、うまく作り話にすることも不可能だ。|It's not the kind of story I can convey while glossing over the core details.
+seen04000:103|Kotarou|「…いや、何でもねぇよ」|"...Nah, it's nothing."

@@ -1,0 +1,300 @@
+seen05000:7464|Kotarou|「…うれ、しいな…」|"I'm... happy..."
+seen05000:7466|Kotarou|「大好きな静流が、俺のこと…好きって…」|"To hear you say... you love me... when I love you so much...."
+seen05000:7468|Sizuru|「………」|"......"
+seen05000:7470|Kotarou|「さん…ま…やこうな…」|"Let's... grill... some saury..."
+seen05000:7472|Kotarou|「ふたりで、ならん…で…」|"Sitting side... by side..."
+seen05000:7474|Kotarou|「ぜった…い……おいしい……から……」|"It'll taste... great... I promise..."
+seen05000:7476|Kotarou|「……いつまででも……」|"Forever..."
+seen05000:7478|Kotarou|「…しちりん、真っ黒になるまで……」|"...Until the shichirin turns... black..."
+seen05000:7480|Kotarou|「一緒に……」|"Together..."
+seen05000:7482|Kotarou|「……あの、お……ばあ……さ……ん……みた……」|"...Just like... that... old... lady..."
+seen05000:7484|Kotarou|「………」|"......"
+seen05000:7485||……あのおばあさんみたいに。|...Like that old lady.
+seen05000:7486||俺がじいさんに、静流がばあさんになるまで。|Until I become an old man, and Sizuru becomes an old lady.
+seen05000:7487||ずっと、二人で並んで、さんまを焼くんだ。|The two of us, side by side, grilling saury forever.
+seen05000:7488||他に何があったって。|No matter what else happens...
+seen05000:7489||二人で一緒に、そうしてられたら。|As long as we can be together like that...
+seen05000:7490||一緒に笑ってたら。|As long as we smile together...
+seen05000:7491||…絶対、幸せなんだ。|...We'll definitely be happy.
+seen05000:7493|Kotarou|「………」|"......"
+seen05000:7495|Sizuru|「…コタロー？」|"...Kotarou?"
+seen05000:7496||大丈夫。|It's fine.
+seen05000:7497||まだ聞いてる。|I'm still listening.
+seen05000:7498||静流の声が聞きたいから。|I want to hear Sizuru's voice.
+seen05000:7499||もっともっと聞いていたいから。|I want to keep hearing it more and more.
+seen05000:7500||ずっと遠くになってるけど…。|It keeps getting farther away, but...
+seen05000:7501||もっともっと、聞いてる…。|I keep hearing it more and more...
+seen05000:7503|Sizuru|「…死なせない」|"...I won't let you die."
+seen05000:7505|Sizuru|「死なせないから…！」|"I won't let you die...!"
+seen05000:7506||…あれ。|...Huh?
+seen05000:7508|Sizuru|「コタロー…！」|"Kotarou...!"
+seen05000:7509||耳元で、静流が俺の名前を呼んでる。|Sizuru calls my name near my ear.
+seen05000:7510||そして…。|And then...
+seen05000:7511||全身が、温かいものに包まれた。|My entire body is wrapped in warmth.
+seen05000:7512||心臓が二つ出来たみたいに、全身が…。|Like I've grown a second heart, my whole body...
+seen05000:7513||火照った血が、駆け巡っていた。|Hot blood courses through my body.
+seen05000:7514||何分も。|For minutes.
+seen05000:7515||何時間も。|For hours.
+seen05000:7516||…どれだけの時間かわからない。|...I lose track of time.
+seen05000:7517||その光の抱擁は続いた。|The embrace of light continues.
+seen05000:7518||そして…。|And then...
+seen05000:7520|Kotarou|「あ…」|"Oh..."
+seen05000:7521||白が、弾けたかと思うと…。|The white around me pops...
+seen05000:7522||俺の意識は、かき消されていった。|It begins to drown my consciousness out.
+seen05000:7523||ゆらめく光に、俺の意識が消失線のように。|My consciousness rides on the wavering light like a vanishing line...
+seen05000:7524||縁取られては、消えていった…。|Traveling along the edge of it until it disappears...
+seen05001:1|Kotarou|「………」|"......"
+seen05001:2||思い出した。|I remember.
+seen05001:3||全部思い出した。|I remember everything.
+seen05001:4||俺のせいじゃないか。|It's all my fault, isn't it?
+seen05001:5||きっと静流は、何か…。|I'm sure Sizuru did something...
+seen05001:6||能力を、俺のために、何か無茶な使い方をして…。|She used her ability in a reckless way for my sake...
+seen05001:8|Kotarou|「う…」|"Urk..."
+seen05001:10|Kotarou|「うあああぁ…」|"Ughaaaah..."
+seen05001:11||…俺のために。|...For my sake.
+seen05001:12||見当外れなことばっかりして、考え無しで…。|I'm always doing something misguided or thoughtless...
+seen05001:13||無謀で、馬鹿で、弱くて、何も出来ない俺なんかのために。|I'm rash, stupid, weak, and I can't do anything, but she did it for my sake anyway.
+seen05001:15|Kotarou|「…俺なんかのために…！」|"...All for my worthless sake...!"
+seen05001:16||…返してくれ…。|...Give it back.
+seen05001:17||何もかも、返してくれ…。|Give it all back...
+seen05001:18||誰なんだ。|Who is it.
+seen05001:19||誰がこんな事にさせてるんだ。|Who's letting this happen.
+seen05001:20||…俺が馬鹿だ。|...I'm a fool.
+seen05001:21||……魔物なんて、何であんなもん使ってるんだ。|...Why are they using monsters like familiars.
+seen05001:22||……ガーディアンだとか、ガイアだとか、そんなのに縛られてるんだ。|...Guardian, Gaia―they're all tying us down.
+seen05001:23||静流にはどうしてこんなことばかりが…。|Why does this keep happening to Sizuru...
+seen05001:24||もし、神様ってやつが運命を決めてるんだとしたら…。|If there's a God out there, and he decides a person's fate...
+seen05001:25||何故、静流にこんな運命を与えたんだ。|...then why did he deliver this fate to Sizuru?
+seen05001:26||…何故、俺の方に、もっと過酷な運命を与えてくれなかったんだ。|...Why didn't he deliver a crueler fate to me instead?
+seen05001:27||救いが無いじゃないか。|There's no helping her this way.
+seen05001:28||逆だったら良かったんだ。|It should have been the other way around.
+seen05001:29||俺に、静流を救う力があって…。|If I had the power to save Sizuru...
+seen05001:30||俺が、静流を助けてやれたなら…。|If I were able to save Sizuru, then...
+seen05001:31||…ふざけるんじゃねえよ…。|This is bullshit...
+seen05001:32||何が強化だよ。|Screw "strengthening".
+seen05001:33||何がオーロラだよ。|Screw "Aurora".
+seen05001:34||そんなもん、俺は欲しくなかったんだよ。|I never wanted those things.
+seen05001:35||そんなのより、目の前でこうしてる静流一人を幸せにしてやれる力が欲しかったんだよ……！|I just wanted the power to make the person lying before me happy―to make Sizuru happy...!
+seen05001:37|Kotarou|「ちくしょう…」|"Dammit..."
+seen05001:39|Kotarou|「…っちくしょう…」|"Goddammit..."
+seen05001:40||痛いほど両手を握った。|I squeeze my hand so hard it hurts.
+seen05001:42|Kotarou|「………」|"......"
+seen05001:43||瞬間。|That's when it happens.
+seen05001:44||何か、形容しがたい熱さが、胸の中で疼いた。|An indescribable heat throbs in my chest.
+seen05001:46|Kotarou|「………」|"......"
+seen05001:48|Kotarou|「なんだ、これ…」|"What is this...?"
+seen05001:49||身体が熱い。|My body is hot.
+seen05001:50||…目眩がする。|...I feel dizzy.
+seen05001:51||視界がふらつく。|My vision wobbles.
+seen05001:52||高熱に浮かされた様に、意識が混濁していく。|My mind dims, as if I have a fever.
+seen05001:54|Kotarou|「………」|"......"
+seen05001:56|Kotarou|「静流…？」|"Sizuru...?"
+seen05001:57||なんだろう。|What is this?
+seen05001:58||分からない。|I don't know.
+seen05001:59||ただ、なにか…。|But it's sort of...
+seen05001:60||その熱の中に、何か、静流を感じる。|Amidst the heat, I can sort of feel Sizuru.
+seen05001:61||俺は死に掛けた。|I was on the verge of death.
+seen05001:62||静流の力が、俺を助けた。|Sizuru's power saved me.
+seen05001:63||…それは多分、間違いないこと。|...I'm pretty certain that's the case.
+seen05001:64||それが、何かを俺の中に残してる？|Has that left something in me?
+seen05001:66||…いや。 / 何かは、静流だけじゃない。|Whatever it is isn't just Sizuru.
+seen05001:67||…だれだ。|...Who is it?
+seen05001:68||^|Who is it inside of me?
+seen05001:72|Voice|「…瑚太朗君」|"...Kotarou."
+seen05001:74|Kotarou|「…誰だよ」|"...Who's there?"
+seen05001:76|Voice|「ごめんね」|"I'm sorry."
+seen05001:78|Voice|「私、多分、瑚太朗君のこと、ずっと縛ってたの」|"I must've been tying you down this whole time."
+seen05001:80|Voice|「…そのせいで…」|"Because of that, you..."
+seen05001:82|Kotarou|「………」|"......"
+seen05001:83||誰だ…？|Who is it...?
+seen05001:84||分からない。|I can't tell.
+seen05001:86|Kotarou|「縛ってたって…あんたが、俺にこんな運命を？」|"'Tying me down'? Then you delivered this fate to me?"
+seen05001:88|Voice|「…そうかもしれない」|"...Possibly, yes."
+seen05001:90|Kotarou|「じゃあ、あんたが神様か？　…止めてくれよ、もうこんなの」|"Are you God? Then stop this, please."
+seen05001:92|Kotarou|「…何にもいらなかったんだ」|"...I didn't want any of it."
+seen05001:94|Kotarou|「本当は、ただ普通に静流に会って…」|"If I could've just met Sizuru normally..."
+seen05001:96|Kotarou|「それで、学校生活とか一緒に送って…」|"Then lived out our school lives together..."
+seen05001:98|Kotarou|「将来、恋して、結ばれて、それでずっと二人で生きてけたら…」|"And loved, connected, and lived together forever into the future..."
+seen05001:100|Kotarou|「…そんなの、どこにでもあるような普通のことじゃないか」|"...All of that is about as normal as can be, isn't it?"
+seen05001:102|Kotarou|「それくらい、俺にくれたっていいだろ…」|"That's not so much to ask for, right?"
+seen05001:104|Voice|「…ごめんね」|"...I'm sorry."
+seen05001:106|Voice|「私、神様じゃない」|"I'm not God."
+seen05001:108|Voice|「運命って言ったけど…」|"You mentioned 'fate', but..."
+seen05001:110|Voice|「それはきっと、二人で変えていくしかないから…」|"I'm pretty sure you're going to have to change it yourselves..."
+seen05001:112|Kotarou|「………」|"......"
+seen05001:114|Voice|「でもね」|"But..."
+seen05001:116|Voice|「私、なんとなく分かるんだ」|"I can more or less tell."
+seen05001:118|Voice|「…きっと…この先もずっと、辛いこと、いっぱいあるよ」|"I'm sure... there will continue to be a lot of tough times ahead of you."
+seen05001:120|Voice|「それでも…いいの？」|"Will you manage... despite that?"
+seen05001:122|Kotarou|「どんなことだよ…」|"What kind of 'tough times'?"
+seen05001:124|Kotarou|「こうして二人が別れちまうより辛いことなんてあるかよ…」|"What's tougher than the two of us being separated like this?"
+seen05001:126|Voice|「二人で、命を削るようなことになっても？」|"Even if it's something that shortens your lives?"
+seen05001:128|Kotarou|「…なんだって、乗り越えてみせる」|"...No matter what, we'll overcome it."
+seen05001:130|Kotarou|「一分でも、一秒でも静流と一緒にいられるなら」|"If I can be together with Sizuru for even a minute―even a second..."
+seen05001:132|Kotarou|「一緒に生きていけるなら…」|"If I can live together with her..."
+seen05001:134|Kotarou|「俺はそれで、なんだって構わない」|"I wouldn't care."
+seen05001:136|Kotarou|「…最大限、静流を幸せにしてやるだけだよ……！」|"I just want to make Sizuru the happiest I possibly can...!"
+seen05001:138|Voice|「…………すごいな」|"...Amazing."
+seen05001:140|Voice|「…うん、わかったよ」|"Okay, I understand."
+seen05001:142|Voice|「でも…私にできること、ここまでだから…」|"But this is the extent of what I can do."
+seen05001:144|Voice|「…二人に、渡すよ」|"...I'll give it to you."
+seen05001:146|Voice|「どうか、出来るだけ長く…二人の運命が…続きますように…」|"I hope that your fates will continue... as long as possible..."
+seen05001:147||…さよなら。瑚太朗君。|...Farewell, Kotarou.
+seen05001:150||………。 / ………。 / …瞼越しに、強い光を感じる。|...I feel an intense light through my eyelids.
+seen05001:151||…目を、開いた。|...I open my eyes.
+seen05001:153|Kotarou|「………」|"......"
+seen05001:155|Kotarou|「静流…？」|"Sizuru...?"
+seen05001:156||静流はじっと俺の顔を見つめて。|Sizuru stares at my face.
+seen05001:157||そして、微笑んで。|Then, she smiles.
+seen05001:158||…一つだけ、頷いた。|...She gives a single nod.
+seen05001:160|Sizuru|「………」|"......"
+seen05001:161||何かを言いかける。|She starts to say something.
+seen05001:162||…そのまま、言葉を飲み込んだように、また口を閉じる。|But she quickly closes her mouth again, as if swallowing her words.
+seen05001:164|Kotarou|「…静流」|"Sizuru..."
+seen05001:166|Kotarou|「静流…！」|"Sizuru...!"
+seen05001:167||静流は、さも当たり前みたいな顔で…。|Sizuru's face looks as normal as can be...
+seen05001:168||でも、いつもより優しい笑顔で…。|But her smile seems gentler than usual...
+seen05001:169||…何、そんなに泣いてるの？　と、首をひねった…。|She tilts her head curiously, as if commenting on how much I've been crying...
+seen05001:170||静流は目覚めたあと、すぐに医師に連れて行かれた。|Sizuru was taken to a doctor as soon as she woke up.
+seen05001:171||再度の検査を受けていたみたいだ。|It seems she underwent another examination.
+seen05001:172||結果は良好。まだ衰弱はしているみたいだが、すぐに良くなるだろう、とのことだった。|The results look good. According to the doctors, there's no physical deterioration to her body, so she'll recover soon enough.
+seen05001:174|Nishikujou|「念のため、あなた自身も診察受けて貰ってたけど」|"For safety's sake, we had you take a medical exam as well."
+seen05001:176|Nishikujou|「今日中には結果が出そうよ」|"We should have the results by the end of the day."
+seen05001:178|Kotarou|「あぁ…そういえばそんなんもありましたね…」|"Yeah... I guess you did, huh."
+seen05001:179||いや、俺自身はもう元気なんだけど。|I mean, I feel fine now, though.
+seen05001:181|Nishikujou|「…本当に、良かった」|"I'm so glad..."
+seen05001:183|Kotarou|「ええ…」|"Yeah..."
+seen05001:184||二人で結果を聞き、安堵の息を吐いた。|We both hear the results and breathe sighs of relief.
+seen05001:186|Nishikujou|「やっぱり、あなたのせいね」|"So it was your fault after all."
+seen05001:188|Kotarou|「…責められて当然です」|"...Yes, I deserve the blame."
+seen05001:189||静流のことを心配しているのは俺だけじゃない。|I'm not the only one who's been worried over Sizuru.
+seen05001:190||西九条先生も、江坂さんも、ここにはいないけど、ルチアだってそうだ。|So has Ms. Nishikujou, Mr. Esaka, and even though she's not here, Lucia.
+seen05001:192|Nishikujou|「あ、その…」|"Ah, um..."
+seen05001:194|Nishikujou|「ごめんなさい、ちょっと意地悪だったかしら」|"Sorry. I guess that was a little mean."
+seen05001:196|Nishikujou|「いいの。静流ちゃんが望んでたことで…あなたはきっと、精一杯やったんだものね」|"It's fine. It's what Sizuru wanted... and I'm sure you did all you could."
+seen05001:198|Nishikujou|「結果がこうなるなら、それでいいと思うの」|"If this is how things have turned out, I think it's fine."
+seen05001:200|Nishikujou|「でも…静流ちゃんは、出来る事ならあなたをもう危険な目に遭わせたくなかったんじゃないかしら」|"However, Sizuru probably wanted you to face as little danger as possible."
+seen05001:202|Nishikujou|「あなたの記憶を消したのが静流ちゃんだったとしたら…」|"If Sizuru was the one who erased your memories..."
+seen05001:204|Kotarou|「………」|"......"
+seen05001:205||そうだ。|Right.
+seen05001:206||静流は、俺の記憶を消して、ここにいた。|Sizuru erased my memories and ended up here.
+seen05001:207||思いつく理由は一つだけだった。|I can only think of one reason.
+seen05001:209|Nishikujou|「………」|"......"
+seen05001:211|Nishikujou|「今のあの子を見ていると、どういう気持ちかわからないわね」|"I can't tell how she feels from looking at her right now."
+seen05001:213|Kotarou|「俺、なんとなくわかります」|"I can, more or less."
+seen05001:214||…俺たちが二人で助かったのは、多分誰にも予測できなかったこと。|...The fact that we both survived is probably something no one could have predicted.
+seen05001:215||そんな結果を知らなければ…。|If I hadn't known the results...
+seen05001:217|Kotarou|（…自分の犠牲で相手を助けて…）|(Sacrificing yourself to save a person...)
+seen05001:219|Kotarou|（そのこと全部忘れさせた方が…）|(Making them forget that ever happened is...)
+seen05001:220||…相手のためになるかも、って思う。|...It might be for that person's own good, I think.
+seen05001:221||自分というものを全て押し殺した決断だ。|It's a decision you make after choking back all your emotions.
+seen05001:223|Kotarou|「…先生」|"...Teach."
+seen05001:225|Nishikujou|「なあに？」|"What is it?"
+seen05001:227|Kotarou|「幸せが等価じゃない、って話、前にしましたよね」|"You said in the past that happiness is an individual thing, right?"
+seen05001:229|Nishikujou|「…ええ」|"...Yes."
+seen05001:231|Kotarou|「俺…なんとなくですけど…」|"This is just a wild guess, but..."
+seen05001:233|Kotarou|「誰かを…俺たち二人以外の誰かを、不幸にした気がするんです」|"I feel like I've made someone... someone besides the two of us unhappy."
+seen05001:234||…誰かは、分からないけど。|...I don't know who.
+seen05001:235||あの声の主は、俺にさよならと言った。|But that voice told me "farewell".
+seen05001:237|Kotarou|「…さよならって言われたら…」|"Once you're told farewell..."
+seen05001:239|Kotarou|「たぶんですけど、もうその人を俺が幸せにすることは無くて…」|"You'll never able to make that person happy again. That's what I think, at least."
+seen05001:241|Kotarou|「その人には、ただ不幸を与えたって事になるんですよね」|"And it means that you've only caused that person unhappiness, right?"
+seen05001:243|Nishikujou|「…残念だけど、私には何の話かわからないわ」|"...I'm sorry, but I don't know what you're talking about."
+seen05001:245|Kotarou|「静流は、自分が全ての不幸を背負えばいいって思ってるんです」|"I think that Sizuru was trying to carry all the unhappiness herself."
+seen05001:247|Kotarou|「…本当は俺の記憶だって、こういうこと…何もかも忘れさせたかったんじゃないかって思うんです」|"...I think that she actually wanted to make me forget about this―about everything."
+seen05001:249|Nishikujou|「でもね、他人の不幸のために自分の幸福を捨て続けて終わるのなら、一体人は何のために生きてるのかしら」|"However, if we keep throwing away our own happiness for the misfortune of others, what are we really living for?"
+seen05001:251|Nishikujou|「自分が幸せになるために、誰かの犠牲が必要なことって、結構あるものだと思うの」|"I think it's quite common to need someone else's sacrifice in order to make yourself happy."
+seen05001:253|Nishikujou|「もし、それを拒んでばかりいたら、本当の幸せには辿り着けなくなっちゃうんじゃないかしら？」|"If you just keep refusing to do so, you'll never be able to attain true happiness, right?"
+seen05001:255|Kotarou|「…そうですけど」|"Well, yes, but..."
+seen05001:257|Nishikujou|「利己的であることが必要なのよ、ある程度はね」|"You need to work in your own self-interest. To a certain degree, at least."
+seen05001:259|Nishikujou|「でも、そのことで悩むことが出来る人間なら、私は喜んで犠牲になる、って思っちゃうかしら」|"But someone who would feel troubled by that choice is someone I'd happily sacrifice myself for."
+seen05001:261|Nishikujou|「…思っちゃうかしらね」|"...Well, that's just what I think."
+seen05001:263|Kotarou|「…そうですね」|"...Right."
+seen05001:265|Kotarou|「俺も…そう思います」|"So do I..."
+seen05001:266||静流がそうじゃないか。|Sizuru's the same way, isn't she?
+seen05001:267||…だったら。|In that case...
+seen05001:269|Kotarou|（…ごめん）|(...I'm sorry.)
+seen05001:271|Kotarou|（それと…さよなら）|(And... farewell.)
+seen05001:272||きっと、これまで俺をつないでくれた人。|To the person that's probably been connected to me this entire time.
+seen05001:274|Kotarou|「静流ー」|"Sizuru!"
+seen05001:275||静流の部屋に入ると。|I enter Sizuru's room...
+seen05001:277|Kotarou|「ん」|"Hm?"
+seen05001:278||しゃがみこみ、なにやらごそごそと冷蔵庫を漁っている。|She's squatting in place, rustling around the fridge.
+seen05001:280|Kotarou|「静流ってば」|"Hey, Sizuru."
+seen05001:281||歩み寄っても反応はなし。|I walk up to her, but there's still no response.
+seen05001:282||…変わりに、ツクシャカ音が聞こえる。|...Instead, I hear a kind of muffled audio.
+seen05001:283||耳元に目をやると、イヤホンで両の穴が塞がっていた。|I look at her ears and find both cavities plugged with earphones.
+seen05001:285|Kotarou|「ヘイ」|"Hey."
+seen05001:286||視界の上限ギリギリと思われる辺りから、手を振ってアピール。|I wave my hand from the topmost border of her sight to get her attention.
+seen05001:288|Sizuru|「………！」|"...!"
+seen05001:289||気付き、振り返る。|She notices and turns around.
+seen05001:290||いやん！　びっくりしたわぁん！　もぅ、ばかん！　るぱぁん！　と頬を染める。|"Bwaan?! You turned my panic mode on! Geez, you simpleton! You Lupin!"... her expression says as her cheeks blush.
+seen05001:292|Kotarou|「いや、わりいわりい」|"Hey, my bad, my bad."
+seen05001:294|Sizuru|「………」|"......"
+seen05001:295||全くもう、あんまりイキガってんとジャリ銭ソックスで血ダルマにすんぞコラァ！　と靴下を履き始める。|"I swear, if you keep up that smarty pants business, I'll beat you black and blue with a sock full of coins!"... she mentally communicates as she begins to put on her socks.
+seen05001:296||いつものように嘘だ。|Like always, I just made that up.
+seen05001:297||ちなみに靴下に小銭を入れたものは、中国武術の流星錘と同様の原理を持ち大変危険なので絶対に真似をしてはいけない。|By the way, putting coins in your socks runs on the same principal as the Chinese martial arts weapon, the meteor hammer. It's very dangerous, so don't try to recreate it at home.
+seen05001:299|Kotarou|「まあ、元気そうで何よりだが…」|"Well, I'm glad that you're doing all right..."
+seen05001:301|Kotarou|「まだちょっと顔色悪いみたいだしおとなしく寝てなさい」|"But you're still looking kind of pale, so you should keep resting."
+seen05001:303|Sizuru|「………」|"......"
+seen05001:304||おとなしくベッドへ戻る。|She obediently returns to bed.
+seen05001:305||俺は、ベッドの傍らに立てかけてあったイスを引っ張り出し、腰を落ち着けた。|I drag a chair over, set it against the side of the bed, and take a seat.
+seen05001:307|Sizuru|「………」|"......"
+seen05001:308||一瞬、沈黙。|Silence blankets us.
+seen05001:310|Kotarou|「…ごめんな」|"...I'm sorry."
+seen05001:311||自然と口から漏れた。|Those words naturally slip from my mouth.
+seen05001:313|Kotarou|「俺、お前に迷惑かけてばっかだ」|"All I've done is cause you trouble."
+seen05001:314||自分の膝に顔を埋める。|I sink my head down between my knees.
+seen05001:316|Kotarou|「俺、本当に何にも出来ねえ…」|"I really can't do anything..."
+seen05001:318|Sizuru|「………」|"......"
+seen05001:319||静流の手が、俺の肩に乗る。|Sizuru puts her hand on my shoulder.
+seen05001:320||ぐい、と身体を起こされた。|She pulls my body upright.
+seen05001:322|Sizuru|「………」|"......"
+seen05001:323||真っ直ぐに俺を見て。|She looks straight at me.
+seen05001:324||笑う。|She smiles.
+seen05001:325||大丈夫、という顔だった。|Her face says, "It's all right".
+seen05001:327|Kotarou|「………」|"......"
+seen05001:328||よしよし、と頭を撫でられる。|She pats my head, as if to say "There, there".
+seen05001:329||…ああ。|Aah...
+seen05001:330||なんて救われる手なんだろう。|God, her hand puts me at ease.
+seen05001:331||…良かった。|I'm so glad...
+seen05001:332||まだ静流との日々は、続けられる。|My days with Sizuru can continue.
+seen05001:333||平穏な二人が、まだ一緒にいることが出来る。|We can keep being together in peace.
+seen05001:334||なんだろう。|What is this feeling?
+seen05001:335||胸が温かくなる。|I feel my chest growing warmer.
+seen05001:336||静流が、胸の中にいる気がする。|I feel like Sizuru is in there.
+seen05001:338|Kotarou|（…なんだろう）|(...What is this?)
+seen05001:339||おかしな感覚だ。|The sensation is strange.
+seen05001:340||…ありがとう、瑚太朗。|...Thank you, Kotarou.
+seen05001:342|Kotarou|「？」|"...?"
+seen05001:343||何か、声が響いたような気がする。|I swear I heard some sort of voice echo out.
+seen05001:345|Kotarou|「静流、今何か言ったか？」|"Sizuru, did you just say something?"
+seen05001:347|Sizuru|「………」|"......"
+seen05001:348||ぶんぶんと首を横に振る。|She shakes her head in response.
+seen05001:350|Kotarou|「そうか？」|"Really?"
+seen05001:351||…首を横に振る静流は、一瞬寂しそうな顔を見せた。|As Sizuru shakes her head, I see a twinge of sadness.
+seen05001:353|Kotarou|（…俺が後遺症で、幻聴でも聞こえてんじゃないかとか心配させてるのか？）|(...Am I making her worry that I'm hearing things as an after-effect of what happened?)
+seen05001:354||だとしたら、余計なことなんか言わないほうがいい。|If that's the case, I shouldn't say anything uncalled-for.
+seen05001:356|Kotarou|「あ、そういや…まだこれ使ってくれてんだな」|"Oh, by the way, you're still using this thing, huh?"
+seen05001:357||これ？　と静流がアイポットを手に取る。|She picks up the iPot, as if saying "This?"
+seen05001:359|Kotarou|「そうそう」|"Yeah, that."
+seen05001:361|Sizuru|「………」|"......"
+seen05001:362||親指を立てる。|She gives a thumbs up.
+seen05001:363||すっかり音楽ジャンキーになっていた。|She's a total music junkie now.
+seen05001:365|Kotarou|「そーかそーか」|"I see, I see."
+seen05001:366||画面を覗き込むと、聴いているのは少し前のポップスだったみたいだ。|I glance at the screen and see her listening to a pop song from a while ago.
+seen05001:367||こういうのが好みか。|I guess this is what she likes, huh?
+seen05001:369|Kotarou|「だったらこういうのはどうよ」|"In that case, how about this?"
+seen05001:370||横から選曲して片方のイヤホンをもらう。|I borrow the device, pick a song, and take one of the earphones.  
+seen05001:372|Kotarou|「ああ、これこれ」|"Aah, yeah, this is the one."
+seen05001:373||懐かしい。|It's so nostalgic.
+seen05001:374||中学の思い出がよみがえってきて、ちょっとセンチになる。|The middle school memories come flooding back, making me a tad sentimental.
+seen05001:376|Sizuru|「………」|"......"
+seen05001:378|Kotarou|「…あんまり色いい反応じゃねえなあ…」|"...That's not a very positive reaction."
+seen05001:379||すまぬ、と頭を下げる。|She bows, as if to say "Sorry".
+seen05001:381|Kotarou|「バラード系はあんま好きくない？」|"Rather not listen to ballads?"
+seen05001:382||うむ、とうなずく。|She nods a "yes".
+seen05001:384|Kotarou|「じゃ、こっちか…」|"Okay... How about this?"
+seen05001:385||再び選曲。|I pick another song.
+seen05001:386||星に一人取り残されるロボットを歌った曲だ。|It's a song about a robot left behind on a planet all alone.
+seen05001:387||ひたすら愛しい人を待ち続け、僕は人間だと叫び続ける。|It keeps waiting for its beloved, shouting that it's a human.

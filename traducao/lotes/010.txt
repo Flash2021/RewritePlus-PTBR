@@ -1,0 +1,300 @@
+seen01005:1795|Kotarou|「そうです。風祭学院現役二年。天王寺です。先輩と面識はありません」|"That's right. I'm currently in my second year at Kazamatsuri Academy. I don't think we've met before."
+seen01005:1797|?|『はあ、当時の後輩じゃないわけね。で、その後輩君が何？　この番号、誰から聞いたの？』|"I see, so you're not an underclassman from my time there. So... what's your business? Where'd you find my number?"
+seen01005:1799|Kotarou|「オカルト研究会の会報を読んだんです、元会長」|"I found it in an old Occult Research Society journal. Seems you're the former president."
+seen01005:1801|Former President|『！？』|"...?!"
+seen01005:1803|Former President|『なんですうて？』|"WHAT?!"
+seen01005:1804||なんですうてて。|That seems to catch her off guard.
+seen01005:1806|Kotarou|「会報、なめるように拝読いたしました」|"I've read your work more times than I can count."
+seen01005:1808|Kotarou|「思い出すなぁ…あの感動的な五芒星小儀式の解説文！」|"Your masterful description of the pentagram ceremony has brought tears to my eyes."
+seen01005:1810|Kotarou|「儀式は東の方角を向き、諸力の聖なる流れをイメージしつつ右手をもって行うべし…」|"You start by facing East and raising your right hand, as you imagine the divine flow of the profane energy..."
+seen01005:1812|Former President|『ひいぃぃぃぃぃぃっ！』|"Eeeek!"
+seen01005:1814|Former President|『なぜ読むかぁぁ！？』|"Why'd you have to remind me of that?!"
+seen01005:1816|Kotarou|「え？　読んだことを証明したくて…もっともっと証明させてくださいよ」|"Huh? I just wanted to prove I've read it. Allow me to prove more."
+seen01005:1818|Former President|『嫌がらせかっ』|"I see. You called just to harass me!"
+seen01005:1820|Kotarou|「そんなつもりないですよ、自分はただ先輩の専門知識に感服しただけです」|"Not at all. I'm simply fascinated by your vast knowledge of the occult arts."
+seen01005:1822|Former President|『うわあぁぁぁぁぁぁぁ…』|"Uaaaaaaaahhh!"
+seen01005:1824|Former President|『やっと忘れかけていたのにぃぃぃぃ…』|"And just when I thought I'd finally managed to forget all about it...!"
+seen01005:1826|Kotarou|「お金払って印刷しちゃうとか、素敵な青春だったんでしょうね」|"You paid real money to print this out. You must have had a very fulfilling school life."
+seen01005:1828|Kotarou|「とてもとてもこうはいきませんよ。なかなかね。本格的で、感動しました」|"I've never heard of anyone going that far before. You were quite into it. Really, I'm impressed."
+seen01005:1830|Former President|『だからこそ痛い！』|"And that's why it's so painful to look back on it!"
+seen01005:1832|Kotarou|「は？」|"Huh?"
+seen01005:1834|Former President|『今の私はなんの変哲もないＯＬ様だっての！』|"I'm just a normal office worker these days, understand?!"
+seen01005:1836|Kotarou|「はい。この会報にある通り、儀式魔術は高度な精神修行の一環で魂をより高みに到達させんとする善なる技術なんですね？」|"Yes. As your journal states, rituals purify your soul and advance it to a higher state of spirituality."
+seen01005:1838|Kotarou|「真の魔術師たる者、私生活は私生活でキチンと自立してないとですよね？」|"A true magician is able to keep their practice and their personal life in perfect balance."
+seen01005:1840|Former President|『いい、いい！　そういうこと言わないでいい！』|"I've heard enough! You don't need to go over the whole thing!"
+seen01005:1842|Former President|『確かにそれわたしが書いた記事だけど！　これ以上、連鎖的に思い出させないで！』|"I'll admit I wrote that! So please, stop making me remember all of it!"
+seen01005:1844|Kotarou|「…宙に描きし五芒星の中心に短剣の尖端を当て、汝疾く聖なる名を唱えよ」|"...Draw the pentagram above yourself with your fingers and pierce its center with the sacred dagger, chanting your secret name as you do."
+seen01005:1846|Kotarou|「聖なる名とアストラル体が振動するイメージに包まれ、深遠なる宇宙の果てに飛翔する姿を…」|"Imagine your body beginning to oscillate, turning into its astral form, and leaping into the depths of the cosmos."
+seen01005:1848|Former President|『やめれぇぇぇぇぇぇぇっ！』|"STOOOOOOOOOOOOPPP!!!"
+seen01005:1850|Kotarou|「レ・オラーム・アーメン…永遠に、かくあれかし！」|"Les Aurum, Amen. May the guiding light be with me forever."
+seen01005:1852|Former President|『イジメ！？　ＯＧイジメですかこれ！？』|"Is this bullying?! How dare an underclassman bully me!"
+seen01005:1854|Kotarou|「いやー、本格的ですよね。呪文とかもバッチリのってるし。感動のあまり、俺のアストラル体もついつい振動しちゃいそうです」|"Ah, you definitely weren't just playing around, though. You have all these spells described in minute detail... I'm so touched, I can feel my astral form beginning to oscillate."
+seen01005:1856|Former President|『ごっぷぁぁっ！』|"Gbwhh!"
+seen01005:1857||吐血音みたいなものが聞こえた。|I hear a sound reminiscent of someone vomiting up blood.
+seen01005:1859|Kotarou|「………先輩、大丈夫ですか？」|"...Are you okay?"
+seen01005:1861|Former President|『金か』|"Is it money?"
+seen01005:1863|Kotarou|「え？」|"Huh?"
+seen01005:1865|Former President|『………金が欲しいのか？　二万までなら指定の口座に振り込んでやるから今すぐに…』|"Is it money you want? I can wire up to 20,000 yen into your bank account, so please..."
+seen01005:1867|Former President|『すぐに、それを焼けぇぇぇぇ！』|"BURN IT!!"
+seen01005:1869|Kotarou|「え、トークのみで二万も…なんだかわかんないけどラッキー！」|"Huh? You're gonna give me 20,000 yen just for having a chat? Yay. I'm so lucky!"
+seen01005:1871|Kotori|「犯罪、犯罪、脅迫罪」|"It's a crime, Kotarou. You're blackmailing her."
+seen01005:1873|Former President|『まだ足りんと言うか！　こちとら派遣社員なんですけど！　これ以上は無理なんですけど！』|"Is that not enough for you?! I'm still just an intern, okay?! I can't afford more!"
+seen01005:1875|Kotarou|「いや、苦しいならいいですよ…元々そんなつもりじゃないんですから…」|"No, uh... If you don't have cash to spare, it's okay. That was never my intent."
+seen01005:1877|Former President|『金じゃない？　じゃ何？　まさか…体？　わたしの体が目当てなの？』|"You don't need money? Then what? Wait... Don't tell me... You're after my body?!"
+seen01005:1879|Kotarou|「いや、いきなりそんなえろいこと言われても困る…」|"Uh... I'm not even sure how to react to such a sudden and lewd suggestion, to be honest."
+seen01005:1881|Kotarou|「元会長は芸能人でいうと誰に似てますか？」|"If you had to pick, which celebrity do you resemble the most?"
+seen01005:1883|Former President|『昔のわたしはスタイル抜群のモデル系だった』|"Well, people used to say that I looked like a model."
+seen01005:1885|Kotarou|「おおお！」|"Uooh!"
+seen01005:1887|Former President|『けど、今はウエスト公称６９なんだ』|"But these days, my waist measures a 69, officially."
+seen01005:1889|Kotarou|「…」|"......"
+seen01005:1891|Former President|『ミスドにはまってね』|"I got addicted to Mr. Donut, you see, and the rest is history."
+seen01005:1893|Former President|『公称だからね？　読んでるからね、サバ。飢えた青少年君、本当にそれでいいわけ？　若い性欲、それで満足できるのかぁぁっ』|"And that's just the official number. I might be rounding it off a little. So, what do you say, young man? Will that satisfy your youthful lust, eh?!"
+seen01005:1895|Kotarou|「いえ…体もいいです…そういう目的でもないし…」|"No, uh... I'm good, thanks. That was never my intent, anyway..."
+seen01005:1897|Former President|『なら何！　なら何！　なら何ぃぃぃ！』|"Then what is it?! What do you want?! WHAT THE HELL DO YOU WANT FROM ME?!"
+seen01005:1899|Kotarou|「落ちついてくださいソロール・ソーラン」|"Please calm down, Soroll Soran."
+seen01005:1900||このソロール・ソーランというのは魔法名とかいうやつらしい。|That was her magical name, apparently.
+seen01005:1901||魔術修行をする人が自分でつけるんだとか。|All those who practice magic have to pick one for themselves.
+seen01005:1902||よくわからないが、ペンネームみたいなものだろうと推測している。|I don't know the exact details, but I figure it works kind of like a pen name.
+seen01005:1903||敬意を込めて呼んでみた。|So I pour all the humble respect I can muster into saying her name.
+seen01005:1905|Former President|『おぐぅっ…』|"Oghh..."
+seen01005:1907|Kotarou|「元会長？」|"Former president?"
+seen01005:1909|Former President|『………今のは…特に効いたわ………』|"That... was the worst one of them all..."
+seen01005:1911|Former President|『封印していた高校時代のこと…一気に全部思い出させてくれたわ…あんがと…殺したいくらい愛してる』|"You've made me recall everything I'd sealed in the recesses of my mind with only a single phrase. Thanks... I love you so much, I could kill you."
+seen01005:1913|Kotarou|「それはよろしゅうございました」|"I'm glad to have been of help."
+seen01005:1915|Kotarou|「でですね、お聞きしたいことがありまして」|"Anyway, there's something I'd like to ask."
+seen01005:1917|Former President|『…なんだ…いえ…』|"...What is it? Speak."
+seen01005:1918||声には闇の波動が満ちていた（さすが魔術師）。|Her voice brims with dark energy (as you would expect of a magician).
+seen01005:1920|Kotarou|「オカ研の部室がどこにあるか知りたいんです…」|"I'd like to know the location of the Occult Research Society's club room."
+seen01005:1922|Former President|『は？　ないわよ、そんなもの。当時はね』|"Huh? There's no such thing. There wasn't back when I was in school, at least."
+seen01005:1924|Kotarou|「ない…？」|"You didn't have a club room?"
+seen01005:1926|Former President|『会報ってそれ何号ってなってる？』|"What's the number of the journal you have?"
+seen01005:1928|Kotarou|「えっと、４７号ってありますね」|"Um... 47, it says."
+seen01005:1930|Former President|『わたしらが現役の時のだよね。それさあ、もう１０年も前の会報だよ』|"That's back from when I was in high school... so it must be about ten years old."
+seen01005:1932|Kotarou|「え？」|"Huh?"
+seen01005:1933||会報には発行年月日が記されていなかった。|It doesn't have a date, so I had no idea how old it was.
+seen01005:1935|Former President|『だってわたしがオカ研の会長してたのって、その頃だもん』|"I mean, that was when I was president of the club."
+seen01005:1937|Former President|『卒業する時に後輩に引き継いだけど、その時点で部員３人でね』|"An underclassman of mine took over when I graduated, but they only had three members left at the time."
+seen01005:1939|Former President|『聞いた話だと、新入部員も獲得できずに自然消滅したってことだけどね』|"I've heard it eventually faded out of existence since no one wanted to join."
+seen01005:1941|Kotarou|「あー、じゃあですね、当時の活動場所ってどこか憶えてます？」|"Um, well... Do you remember where you did all of your activities back then?"
+seen01005:1943|Former President|『非公認研究会だったし。ゲリラ的に適当な場所…放課後の教室とかで活動してた』|"It wasn't an officially recognized club, so we just randomly used empty classrooms."
+seen01005:1945|Former President|『どの教室が今日は魔術的に整っている、とか言いながらね…うっへへへ…カレシができないわけだよ』|"We'd pick the ones we 'felt' the most favorable magical energy from. Heh heh heh. No wonder I could never find a boyfriend in high school."
+seen01005:1947|Kotarou|「魔女ってご存じないですか？」|"Have you ever heard anything about a witch?"
+seen01005:1949|Former President|『ん？　魔女術を使う人がいるかって質問？　またマニアックなところを突くねぇ』|"Hm? Are you asking if I know someone who can use witchcraft? That's quite the hardcore question."
+seen01005:1951|Kotarou|「いや、そういう専門的な意味じゃなく、学園の魔女と呼ばれる人がいて…」|"No, I wasn't being that technical... It's just that there's a person known as the 'Witch of the Academy' in our school right now, and I'm looking for her."
+seen01005:1953|Kotarou|「今の三年の誰かって話なんですが」|"All I know is that she's supposed to be in her third year."
+seen01005:1955|Former President|『三年か…わたしとは年代も完全にずれてるし、知らないなぁ』|"A third year? Well, I come from a completely different generation, so I wouldn't know."
+seen01005:1957|Kotarou|「そうですか…」|"I see."
+seen01005:1959|Former President|『あ、また思い出した。当時、よく使ってた部屋はあったよ。部室ってよか聖地って扱いだったけど』|"Ah, I remember now. There's a room that we used more than the others back then. Of course, we didn't really call it a club room. It was more of a sanctuary."
+seen01005:1961|Former President|『昔、第三次校内戦役が勃発した時に、三学年同盟極左派のあらくれ生徒たちによって破壊された教室があってね』|"You see, there was this classroom that got destroyed by the Radical Left Alliance during School War III..."
+seen01005:1962||すげえ影の歴史を秘めた学校だったんだな、ここ。|It sounds like our school has quite the history.
+seen01005:1964|Former President|『２０年以上も前の話だけどね。で、改装予定のままずっと立ち入り禁止で放置されてて、ノーマークだったんだ』|"It'd been twenty years before our time, but the school seemed to have completely forgotten about the room after 'temporarily' closing it for renovation."
+seen01005:1966|Former President|『他の教室からも離れてたし、秘密活動には便利だったってわけ』|"No one even came to that part of the school. It was faraway from the other classrooms, so it functioned as a perfect meeting place for our secret gatherings."
+seen01005:1968|Former President|『いろいろ伝説もあったっけ。夜の１２時に学校にいると、異次元に吸い込まれるとかさ』|"There were lots of legends flying around back then. For example, that if you stayed at school past midnight, you'd get sucked into an alternate dimension. Things like that."
+seen01005:1970|Kotarou|「そこはカギはかかってなかったんですか？」|"Wasn't it locked?"
+seen01005:1972|Former President|『その教室の鍵はひそかにコピーされていたの。それを代々受け継ぐのがオカ研の会長ってわけ』|"Someone secretly made a copy of the key, and it's been inherited by each new president of the club ever since."
+seen01005:1974|Former President|『そして学校側にばれないよう利用する、というのが鉄則だったの』|"Our only rule was to make sure the school never found out about it."
+seen01005:1976|Former President|『なつかしいな。その鍵を継承するための伝統儀式。各自自慢の魔術・擬似科学・超能力で探し当てるっていう…部員がまだ数十人もいた時代』|"This sure brings back memories... To prove you were worthy of the key, you had to use magic, fringe science, or superpowers to find it. This was back when we still had dozens of members, you see."
+seen01005:1977||なんだかんだ言って、けっこう青春してるじゃないか。|Despite everything she said, she genuinely seemed to have had quite the fulfilling youth.
+seen01005:1979|Kotarou|「ズバリその教室の場所は？」|"Well... Where is this classroom?"
+seen01005:1981|Former President|『えーと…』|"Umm..."
+seen01005:1982||先輩から教室の場所を聞き出した！|You've learned the location of the hidden classroom!
+seen01005:1984|Kotarou|「助かりました、あたってみます！」|"Thank you very much! I'll go take a look!"
+seen01005:1986|Former President|『教えてあげたんだから会報、燃やしといてよね』|"I told you everything I know, so burn that accursed book already."
+seen01005:1988|Kotarou|「わかりました」|"I understand."
+seen01005:1990|Former President|『バーニング！』|"TURN IT INTO CINDERS!"
+seen01005:1992|Kotarou|「………はい」|"...As you wish."
+seen01005:1994|Former President|『結構。この電話番号、登録させてもらうわ。後日、焼却確認するからね』|"Okay. I'll add your phone number to my contact list and call again later to make sure you did it."
+seen01005:1996|Kotarou|「…うぃーす」|"...Roger that."
+seen01005:1997||元会長と友達（？）になった！|You've become friends (?) with the former president!
+seen01005:1998||アドレスに１人登録された！|You've added one person to your contact list!
+seen01005:2002|Kotarou|「アッミーゴ！」|"My amigo!"
+seen01005:2003||オカルト研究会の部室を探すことになった。|And so, I continue with my search for the Occult Research Society's club room.
+seen01005:2005|Kotarou|「行くぜぇ小鳥！」|"Let's do this, Kotori!"
+seen01005:2007|Kotori|「よしきたあんさん！」|"I was waiting for this! Right-o!"
+seen01005:2008||俺たちは、校内をうろつき回った。|We spent the evening combing over the school building.
+seen01005:2009||教室という教室を調べ抜いた。|We checked every classroom we could find.
+seen01005:2010||それは地獄の道行きだった。|At times, it felt like we were braving the fires of hell itself.
+seen01005:2011||終わりの見えぬ苦行だった。|A torturous quest with no end in sight.
+seen01005:2012||隅から隅まで探した。|We made sure to check each and every nook and cranny.
+seen01005:2014|Kotarou|「…うぅ」|"Ugh..."
+seen01005:2016|Kotori|「ううう」|"Ooogh..."
+seen01005:2017||青ざめた顔で、うめきながら校内を練り歩く俺たちは、まさにゾンビだった。|Our faces tinged the deepest blue, we stagger through the corridor groaning like a pair of zombies.
+seen01005:2018||誰もが俺たちの前に道を譲った。|Everyone hurries out of our way the moment they catch sight of us.
+seen01005:2019||中には十字架をかかげる者もいた。|One guy points a cross at me.
+seen01005:2020||無駄だ。|It's useless, pal.
+seen01005:2021||俺たちにそんなものは効かない。|Something that pathetic can't hurt us.
+seen01005:2022||どれだけ歩き続けたのだろう。|Just how long have we been on our feet already?
+seen01005:2023||気がつけば、校内を制覇していた。|Before we know it, we've checked over the entire school.
+seen01005:2024||校内ＭＡＰをコンプリートした！|The school map has been completed!
+seen01005:2025||そしてあますは、最後の一区画のみとなっていた。|We only have one last corner left to check.
+seen01005:2027|Kotarou|「このあたり、なんかオカルトっぽい」|"This area feels kind of occult to me."
+seen01005:2028||寂れた感じの一画にやってきた。|A lonely corner far from the usual clamor of the school.
+seen01005:2029||校舎のはじっこにあり、使用されている部屋がないため、生徒や教師の姿もない。|No rooms nearby are in use, so there's hardly any teachers or students around.
+seen01005:2030||照明も消してある。|The lights in the corridor have even been turned off.
+seen01005:2032|Kotori|「言われてみれば、そのような印象もなきにしもあらずだね」|"Now that you mention it, I get that kind of impression myself."
+seen01005:2034|Kotori|「そして、空き教室もある…」|"And there's unused classrooms all over."
+seen01005:2036|Kotarou|「元会長情報でもこの辺りのはずだよ」|"It should be somewhere around here, according to the former president."
+seen01005:2038|Kotori|「任務完了のにおいがプンプンするね」|"I can already smell the end of our mission."
+seen01005:2040|Kotarou|「確かめてみよう」|"Let's check these classrooms out."
+seen01005:2041||入口に手をかける。開かない。|I place my hand on the door, but it doesn't budge.
+seen01005:2043|Kotarou|「コピーの鍵がいるって話だっけ…」|"Right, she said something about a key..."
+seen01005:2045|Kotarou|「そりゃ鍵くらいかかってるか」|"I guess it would be locked, huh?"
+seen01005:2046||二度三度引いてみるが、扉は動かない。|I try pulling on the door a few more times, but it's hopeless.
+seen01005:2047||…と思ったら、動いてしまった。|...Or so I thought, before it suddenly springs into motion.
+seen01005:2049|Kotarou|「わーお！　やっべ！　やっべ！」|"Whoa! Crap! Shit!"
+seen01005:2051|Kotori|「どしたん？」|"What happened?"
+seen01005:2053|Kotarou|「…鍵かかってなかったみたい。あきっぱだった」|"...Seems it wasn't locked after all."
+seen01005:2054||嘘をつくとともに、扉は開いた。|The door creaks open as I plainly lie.
+seen01005:2055||外れた鍵の金具が、かちゃりと足下に落ちた。|The broken lock drops to my feet with a clang.
+seen01005:2057|Kotori|「あ、壊した！　瑚太朗君、壊したんだ！」|"Ah, you broke it! You broke the door!"
+seen01005:2059|Kotarou|「ばかっ、声が大きいよ…見つかったら知らんぷりできなくなる！」|"Don't shout, you fool! I won't be able to get away with it if you attract attention!"
+seen01005:2061|Kotori|「すぐモノ壊すんだからもー」|"You're always breaking things!"
+seen01005:2063|Kotarou|「そんな壊してないでしょ」|"What? No I'm not."
+seen01005:2065|Kotori|「いつも壊してるよ？　前にうちの蛇口だって壊した」|"Yes you are. You broke the tap in my house that one time."
+seen01005:2067|Kotarou|「だいぶ前だなそれ…うっすら記憶にあるけど」|"That was ages ago. I remember it now, though."
+seen01005:2069|Kotarou|「あーあ、最近注意してたのに、つい力加減間違えちまった」|"Haah... I've been trying to be careful, but it seems I still have a ways to go before I can fully control my powers..."
+seen01005:2071|Kotori|「公共のもの壊したら弁償なんだよ？　しかも割引とかないから高いんだよ！」|"You have to reimburse people for any public property you destroy, and they don't offer any discounts! It'll cost you a fortune!"
+seen01005:2073|Kotarou|「ガードレールとか壊したら高いって聞いたけど…学校とかでもそうなのかなぁ…」|"I've heard guardrails are surprisingly expensive to replace, but I didn't know the school followed the same rules."
+seen01005:2075|Kotarou|「最初からこうだったのかもしんないぞ？」|"Hey, maybe that door was broken from the start?"
+seen01005:2077|Kotori|「んにゃ、バキって聞こえたし」|"I heard it crack when you pushed on it."
+seen01005:2078||金具を拾い上げてみる。|I retrieve the remains of the lock.
+seen01005:2079||一部よじれてしまっていた。|It's bent completely out of shape.
+seen01005:2080||もう使い物にはなりそうにない。|It... doesn't look like an easy fix.
+seen01005:2082|Kotarou|「ミスった…」|"Well, I messed up."
+seen01005:2084|Kotori|「もしここがオカ研さんだったら、まず謝罪しないとだね」|"If this room does belong to the Occult Research Society, the first thing you'll have to do is apologize."
+seen01005:2086|Kotarou|「印象悪いわ…それ…」|"The best kind of first impression, huh..."
+seen01005:2087||とはいえ自業自得か。|That said, I brought this upon myself.
+seen01005:2089|Kotarou|「ちーす失礼しまーす…」|"Heya, don't mind me."
+seen01005:2091|Kotarou|「暗いな」|"Why's it so dark in here?"
+seen01005:2092||窓がないのか、カーテンで覆われているのか。|Does this room have no windows? Or are they covered by curtains?
+seen01005:2094|Kotori|「えーと、スイッチは…」|"Um... There should be a light switch somewhere..."
+seen01005:2095||小鳥が壁をさわさわしていると、|Kotori grasps at the wall.
+seen01005:2097|Female|「キャーーーーーーーーーーッ！」|"Kyaaaaaaaaaaaa...!!"
+seen01005:2100|Kotarou|「うおっ！？」|"Uoh?!"
+seen01005:2102|Kotori|「わっ！」|"Wah!"
+seen01005:2103||飛びあがってしまった。|I leap two feet into the air.
+seen01005:2105|Kotarou|「ちょっと、誰かいるの！？」|"Who's there?!"
+seen01005:2108|Kotarou|「もしもーし？」|"Hello...?"
+seen01005:2109||暗闇に話しかけるが、返事はない。|I try addressing the darkness, but receive no response.
+seen01005:2110||人の気配はない。|I feel no human presence here.
+seen01005:2112|Kotarou|（いや、人の気配がないのではなく…生きている人の気配がないんじゃ？）|(Wait, no human presence, sure... but what about... non-human?)
+seen01005:2113||よからぬ想像に、ぶるっと身震いする。|The mental image makes me shudder.
+seen01005:2115|Kotori|「…びびったー」|"...That gave me a heart attack."
+seen01005:2117|Kotori|「でもどっかで聞いたような声だったような。小鳥さん、ちょっと疑問に思ってるなう」|"But... I've definitely heard that voice before. Weird."
+seen01005:2119|Kotarou|「どっかってどこよ？」|"What do you mean? Where'd you hear it?"
+seen01005:2121|Kotori|「わからない。けど小鳥さん、この事件ちょっと怪しいと睨んでるなう」|"Dunno, but... I'm currently very suspicious."
+seen01005:2122||臆することなく、暗闇の教室にずけずけ入っていく。|She boldly presses deeper into the dark classroom.
+seen01005:2123||オバハン級の漢っぷりだ。|That's quite manly of her.
+seen01005:2125|Kotarou|「あ、そんな無警戒に…呪われたいのか！」|"Whoa, be careful! What if you get cursed or something?!"
+seen01005:2127|Kotori|「このへんだったかな？　今のは…」|"I think it came from around here somewhere..."
+seen01005:2128||ぺたぺたと壁をまさぐっているらしい。|It sounds like she's patting the wall.
+seen01005:2130|Kotori|「ん、発見」|"Oh, found it."
+seen01005:2132|Female|「|"Kyaaaaaaaaaaaa...!!"
+seen01005:2134|Kotarou|「うわっ」|"Whoa!"
+seen01005:2136|Female|「 / キャーーーーーーーーーーッ！」|"Kyaaaaaaaaaaaa...!!"
+seen01005:2138|Kotarou|「ひええっ！？」|"Eep?!"
+seen01005:2140|Kotarou|「だ、誰か！　霊能力ある人、誰かーっ！」|"H-Help, someone! W-We need an exorcist in here!!"
+seen01005:2141||廊下に向かって叫ぶ。|I shout towards the exit.
+seen01005:2143|Kotori|「落ちつきな」|"Calm down."
+seen01005:2145|Kotori|「待ってて。今電気をつける」|"Just gimme a moment. I'll turn on the lights."
+seen01005:2146||しばらくして、照明が室内を明るく照らした。|My surroundings suddenly light up.
+seen01005:2148|Kotarou|「わ、なんじゃこりゃ…」|"Huh? What's this?"
+seen01005:2149||とんでもない部屋だった。|It... sure is a weird room.
+seen01005:2151|Kotarou|「教室とかいう以前に、学校内設備の範疇を超えてる気がする…」|"This doesn't look like a classroom... or like anything that has any business being in a school, really."
+seen01005:2153|Kotori|「ごらんよ。死体なんてどこにもありゃしない」|"See? No dead bodies in here."
+seen01005:2155|Kotarou|「本当だ。じゃあの悲鳴は何なのよ？」|"Yeah. What was that scream, then?"
+seen01005:2157|Kotori|「おいでおいで」|"C'mere."
+seen01005:2158||小鳥が手招きする方に近寄ってみる。|I walk over as she signals for me to come closer.
+seen01005:2159||壁に埋め込まれた、照明のスイッチ類を示す。|She points at the light switches on the wall.
+seen01005:2161|Kotarou|「スイッチ多いな」|"Why are there so many?"
+seen01005:2162||いろいろなスイッチ類がパネルにひとまとめになっていた。|They're lined up on some kind of panel.
+seen01005:2164|Kotori|「これ押してみて」|"Try pushing this."
+seen01005:2165||ボタンのひとつを、言われるままに押してみた。|I do as she requests.
+seen01005:2167|Female|「 / キャーーーーーーーーーーッ！」|"Kyaaaaaaaaaaaa...!!"
+seen01005:2169|Kotarou|「………」|"......"
+seen01005:2171|Kotarou|「…仕掛けかい」|"...So it was a trap!"
+seen01005:2173|Kotori|「スイッチを押すと録音されてた悲鳴が、室内に流れるようになってるんでないかな？」|"Seems like a recording of a scream plays when you push the switch."
+seen01005:2175|Kotarou|「部室にいらない機能ベスト１０に余裕でランクインしそうだな」|"That'd easily make it into the top ten most useless functions a club room could have."
+seen01005:2177|Kotori|「こっちのスイッチはなんだろ？」|"I wonder what this one does."
+seen01005:2179|Man|「蝋人形の館ぁ～！」|"House of Wax!"
+seen01005:2181|Kotarou|「………」|"......"
+seen01005:2183|Kotori|「………」|"......"
+seen01005:2185|Kotori|「えい」|"Hm."
+seen01005:2187|Man|「蝋人形の館ぁ～！」|"House of Wax!"
+seen01005:2189|Kotarou|「…えっと」|"Um..."
+seen01005:2191|Kotarou|「どういう局面で使うんだ？」|"In what kind of situation would you even use something like that?"
+seen01005:2193|Kotori|「…百物語とか？」|"...For telling ghost stories in the middle of the night?"
+seen01005:2195|Kotarou|「それを使ったとしてどうなる？　どのような良いことが起こる？」|"Okay, and how would that add anything?"
+seen01005:2197|Kotori|「さあねぇ」|"Dunno."
+seen01005:2199|Kotarou|「意味ねぇ仕掛けだ…」|"Well, that was pointless."
+seen01005:2201|Kotarou|「おかしな場所だなここ」|"This room is weird."
+seen01005:2203|Kotori|「まあ、でも」|"Yeah, but..."
+seen01005:2204||小鳥が室内に鋭く視線を飛ばす。|Kotori glances around the room with a sharp look in her eyes.
+seen01005:2205||チェックをする女の目だった。|The scrutinizing gaze of a woman.
+seen01005:2207|Kotori|「今も誰か使ってることは間違いないみたい。きれい」|"It seems like it's still being used. Look, it's sparkling clean."
+seen01005:2208||断じて何年も放置されているというコンディションではなかった。|It definitely doesn't look like it's been abandoned for long.
+seen01005:2209||ホコリひとつ落ちていない。|Not a speck of dust anywhere.
+seen01005:2211|Kotori|「ちゃんと女のにおいがする」|"I can smell the scent of a woman in the air."
+seen01005:2213|Kotarou|「うっそ。この甘い感じのにおいがそうなの？」|"Huh? Is that what this sweet smell is?"
+seen01005:2215|Kotori|「これはシャンプーとかソープのにおい」|"No, that's the smell of shampoo and soap."
+seen01005:2217|Kotori|「それとは別に、ちゃんと女っぽいよ」|"But there's another feminine smell alongside those, too."
+seen01005:2219|Kotarou|「も、もっと詳しく教えてくれ…ぜひ嗅ぎたい」|"C-Could you tell me about that in a little bit more detail? I'd like to try smelling it myself."
+seen01005:2221|Kotori|「おのこにはわからぬこと」|"It's not something a man would understand."
+seen01005:2223|Kotarou|「くっそ…すげぇ興味あるのに…！」|"Damn... You've got me curious...!"
+seen01005:2225|Kotarou|「くんかくんか」|*sniff* *sniff*
+seen01005:2227|Kotori|「目的忘れてないかい？」|"You haven't forgotten our mission, have you?"
+seen01005:2229|Kotarou|「…そうだった」|"...Oh, right."
+seen01005:2231|Kotarou|「ベースは教室なのかもだけど、改装しまくりだな、これ」|"This looks like it used to be a classroom, but it's been remodeled."
+seen01005:2233|Kotori|「冷蔵庫あるし…」|"There's even a fridge."
+seen01005:2235|Kotori|「あ、これソファベッド？」|"Hey, is this a sofa bed?"
+seen01005:2237|Kotori|「パソコン、エアコン、加湿器、テレビ、ゲーム」|"A PC, an air conditioner, a humidifier, a TV, video games..."
+seen01005:2239|Kotori|「プレジデントチェアー」（ふんぞり返りながら）|"A fancy office chair." (cocking her head)
+seen01005:2241|Kotori|「高級サーバーマッスーン！　これ欲しいよー！」（抱擁）|"A high-end computer server! I've always wanted one!" (wrapping her arms around it)
+seen01005:2243|Kotori|「完全防音っすか…」（壁を叩きながら）|"Perfect sound insulation..." (knocking on the wall)
+seen01005:2245|Kotori|「案の定カラオケマシンだー！」（発見してしまった）|"As you'd expect, a karaoke machine!" (with an air of discovery)
+seen01005:2247|Kotori|「これが大損（だいそん）の最新式全自動ロボット掃除機…」（銀色の円盤をつつきながら）|"And this is the latest model of that cleaning robot thingy..." (poking a weird silver disk)
+seen01005:2249|Kotori|「カプラ（カップ麺）箱買いかい…しょぼ」（机下のダンボール箱を引っぱりだす）|"A whole box of instant ramen! That's kinda sad." (pulling out a box from under the table)
+seen01005:2250||室内をくるくる動き回り、次々と暴き立てていく。|Kotori snoops around the room, pulling out one thing after another...
+seen01005:2251||数秒ごとに黄色い悲鳴を発していた。|...and letting out high-pitched shrieks with every one of her finds.
+seen01005:2253|Kotori|「秘密基地みたい！　すごい文明開化」|"It's like a secret base! Now that's what I call civilization."
+seen01005:2255|Kotarou|「金かかってるとかいうレベルじゃないな」|"Gotta wonder how much all this costs."
+seen01005:2257|Kotarou|「影の理事長室…か？」|"Do you think this place belongs to the principal or something?"
+seen01005:2259|Kotori|「はい、質問」|"I have a question, please."
+seen01005:2261|Kotarou|「はい神戸さん」|"Yes, Ms. Kanbe?"
+seen01005:2263|Kotori|「結論」|"In conclusion:"
+seen01005:2265|Kotori|「…ここ住める」|"We can live here."
+seen01005:2267|Kotarou|「質問じゃねぇし」|"That's not a question."
+seen01005:2269|Kotarou|「でも俺、こんな設備の部があったら帰宅魂を捨ててでも入部するわ」|"However, if there was a club with a room like this, I might seriously consider quitting the Go-Home Club once and for all."
+seen01005:2270||新たな疑問が浮かんでくる。|...But now we have another unanswered question.
+seen01005:2272|Kotarou|「…研究会風情が、こんな設備を用意できると思うか？」|"A mere society could never secure a room like this."
+seen01005:2274|Kotarou|「どう考えても学校側の許可が必要じゃないか？」|"There's no way in hell you could set all this up without the school's permission, either."
+seen01005:2276|Kotori|「場所を間違えたのかねぇ？」|"Maybe we're not in the right place after all?"
+seen01005:2278|Kotarou|「この部屋にふさわしいのは、大統領部とか、一部上場部とか、ロックフェラー部とか、そういうランクだぞ」|"I can only see this room belonging to a secret presidential fellowship or the Rockefeller Club or something like that."
+seen01005:2280|Kotori|「どんな部」|"I don't think we have those kinds of clubs at this school."
+seen01005:2282|Kotarou|「でもそのあたりにある本とか見ると、もろオカルト系なんだよなー」|"But then again, the books here all seem to be occult-related..."
+seen01005:2283||本棚、それ系の書物が詰まっている。|Books on the occult line the nearby shelves.
+seen01005:2285|Kotori|「それか魔女さん、よっぽど儲けてるかだぁね」|"Maybe being a witch is actually a lucrative business?"
+seen01005:2287|Kotarou|「…そう、なるのか…？」|"That... would explain it, I guess."
+seen01005:2289|Kotori|「大物政治家とか越後屋が、お菓子持ってお伺いに来てたりして」|"Maybe she has politicians and other bigwigs coming to her with boxes full of sweets."
+seen01005:2291|Kotarou|「あーあれな。山吹色のお菓子」|"Ah, yeah... but instead of chocolate, there's gold inside."
+seen01005:2293|Kotori|「政敵に呪いをかけるとか、未来を予知するとか？」|"They'd have her curse their enemies or predict their future."
+seen01005:2295|Kotarou|「本当にありそうだから困る」|"This is starting to sound kinda realistic, to be honest..."
+seen01005:2297|Kotori|「どうする？　ご本尊いないみたいだけど」|"So, what now? It doesn't look like she's here."
+seen01005:2299|Kotarou|「…もう夕方だ。この時間帯にいないってことは、今日はもう現れないだろう」|"...It's already pretty late. She's probably gone home by now."
+seen01005:2301|Kotori|「メモでも置いとく？　すぐ連絡くださいって書いてさ」|"Wanna leave a message with your phone number or something?"
+seen01005:2302||卓上にメモパッドがあった。|I spot a memo pad on the desk.
+seen01005:2304|Kotarou|「そうしようかな」|"Might as well."
+seen01005:2306|Kotarou|「…これでよし」|"...Alrighty, that's done."
+seen01005:2307||学園の魔女を捜していること。|I wrote down that I was looking for the Witch of the Academy.
+seen01005:2308||連絡が欲しいこと。|And that I wanted her to contact me at her earliest convenience.
+seen01005:2309||カギを壊してしまったことも書き添えた。|I also apologized about the broken lock.
+seen01005:2311|Kotori|「もの壊しちゃって、短気な人じゃないといいけど」|"I just hope she's not short-tempered."
+seen01005:2313|Kotarou|「普通、神秘的なお姉さんってのは癒し系だ」|"This sort of mysterious lady usually turns out to have a soothing personality."
+seen01005:2315|Kotori|「こんな悪趣味なのに？」|"Even those with taste this bad?"
+seen01005:2317|Kotarou|「………」|"......"
+seen01005:2318||自信がなくなってきた。|I don't feel as confident after hearing that.
+seen01005:2320|Kotori|「あ、もうこんな時間だ。帰ろ？」|"Ah, it's real late. Wanna head out?"
+seen01005:2322|Kotarou|「ああ」|"Yeah."
+seen01005:2324|Kotarou|（にしても…この部屋はハンパじゃないぞ？）|(In any case... this room sure doesn't look normal.)
+seen01005:2326|Kotarou|（なーんかでっかい秘密、隠してそうだよな…ここ）|(There's definitely something fishy going on here.)
+seen01005:2328|Kotori|「ほらー電気消しちまうよー？」|"Hey, I'm turning off the lights."

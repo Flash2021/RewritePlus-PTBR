@@ -1,0 +1,300 @@
+seen01024_m00:250||声をかける|Address the person
+seen01024_m00:251||監視する|Observe the person
+seen01024_m00:252||ひとまず熟考の結果、話しかけてみることにした。|After some deliberation, I decide to try talking to them.
+seen01024_m00:253||深呼吸をして、通りに出る。|I take a deep breath and step out into the alley.
+seen01024_m00:254||ローブの男はこちらに背中を向けていて、俺には気づいていない。|The robed man has his back turned to me, clueless to my presence.
+seen01024_m00:256|Kotarou|「ちびもすはここで待機な」|"Wait over here, Chibimoth."
+seen01024_m00:258|Chibimoth|「もす…」|"Moth..."
+seen01024_m00:260||足音を殺しながら、ローブ男に接近を試みた。|I sneak up to the man as silently as I can.
+seen01024_m00:262||一歩ごとに|"He hasn't found me yet."
+seen01024_m00:263||「まだ気付かれてない」|"I can still turn back."
+seen01024_m00:264||「まだ引き返せる」|"I can still hide."
+seen01024_m00:265||「まだ隠れることはできる」 / という思いが、疼痛のように精神を締めあげる。|Thoughts whirling through my head choke my nerves with every step.
+seen01024_m00:266||そう思うということは、俺も薄々感じているのだ。|The very fact that I'm having them at all means...
+seen01024_m00:267||見つからない方が良いんじゃないかと…|...that I'm already vaguely feeling that it's better to stay hidden from this man.
+seen01024_m00:268||でも今さら止まれない。|But it's too late now.
+seen01024_m00:270|Kotarou|「あの」|"Excuse me."
+seen01024_m00:273|Robed Man|「…」|"......"
+seen01024_m00:275|Kotarou|「すいません、俺、迷っちゃった者ですけど」|"Excuse me. I'm lost."
+seen01024_m00:277||ローブ男が振り向く。顔は隠れていて見えない。|The man turns around. I still can't make out his face.
+seen01024_m00:279|Kotarou|「このあたりって初めてで、わからなくて…」|"I've never been here before, so..."
+seen01024_m00:281|Kotarou|「風祭４丁目の流川通りあたりに出たいんですが、わかります？」|"I'm trying to get to Ryuukawa Road at Kazamatsuri 4-chome. Would you happen to know the way?"
+seen01024_m00:283||念のため、場所の異常性には気付いている素振りも見せず、純粋に迷っているだけを装っておく。|As a precaution, I make it look like I haven't noticed the abnormality of this world. I'm just your average lost person.
+seen01024_m00:285|Robed Man|「…」|"......"
+seen01024_m00:286||ローブ男は、逡巡しているようだった。|It looks like the man is thinking.
+seen01024_m00:287||やがて、|Eventually...
+seen01024_m00:289|Robed Man|「………」|"......"
+seen01024_m00:290||指先を伸ばして、一方向を示す。|He points a finger in one direction.
+seen01024_m00:292|Kotarou|「あっちですか、ありがとうございますっ」|"Over there? Thank you very much."
+seen01024_m00:294|Kotarou|「じゃこれで！」|"I'll be off then!"
+seen01024_m00:296||丁寧に御辞儀をして、小走りでその場を離れる。|I bow my head and hurry in the direction he pointed.
+seen01024_m00:297||曲がり角に飛び込み、顔を半分だけ出してローブマンを伺ってみる。|After turning the corner, I stop, turn around, and peek from behind the wall.
+seen01024_m00:299|Robed Man|「………」|"......"
+seen01024_m00:300||まだ見ていた。|He's still looking at me.
+seen01024_m00:302|Kotarou|「…やべ」|"...Shit."
+seen01024_m00:304||本当はもうちょっと話す予定だったが…。|I originally planned to talk more, but...
+seen01024_m00:305||緊張してしまってとても無理だった。|...I got way too nervous mid-conversation.
+seen01024_m00:306||身の危険は感じなかったが、移動した方が良い気がした。|I didn't feel like I was in mortal danger, but leaving felt like the best decision.
+seen01024_m00:308||■マッピー／既読■　ID:| (Z
+seen01024_m00:311||■マッピー／コンプリート■ / 物陰から、ローブ男の動向を監視する。|I observe the robed man from the shadows.
+seen01024_m00:312||男はゆったりとした足取りで、どこかに向かっているようだ。|He seems to be walking somewhere with a slow, relaxed gait.
+seen01024_m00:313||時間をかけて道の向こうに消えてしまった。|After a while, he disappears behind a corner.
+seen01024_m00:314||尾行してみたい欲求はあるが、難しいだろうな。|I feel like following him, but that might be difficult.
+seen01024_m00:316|Kotarou|「まずは脱出だ…」|"Escaping from here takes priority."
+seen01024_m00:318|Kotarou|「あの魔法使いの行き先とは反対方向に移動しよう。ちびもす、鳴いたりするなよ？」|"Let's move in the opposite direction from that wizard. Don't bark if you can help it, Chibimoth."
+seen01024_m00:320|Chibimoth|「うもっ」|"Umoph."
+seen01024_m00:323||■マッピー／既読■　ID:| (Z
+seen01024_m00:327|Kotarou|「建物はあるから野宿はしないで済むけど…」|"There's buildings here, so I won't need to camp outside at least."
+seen01024_m00:329|Kotarou|「エサと水がないぞ」|"I've got no food or water, though."
+seen01024_m00:331|Chibimoth|「もすぅ…」|"Moth..."
+seen01024_m00:333||軽く調べてみたところ、建物も内部は作りが怪しかった。|After a quick investigation, I discover that the interior of the building has been pretty shakily designed, as well.
+seen01024_m00:334||なんとなく部屋が再現されていたが、細部が荒い。|The rooms are recreated to an extent, but their interior is all over the place.
+seen01024_m00:335||本来エアコンがあるべき場所に、エアコン大のでっぱりがあったり。|Some have air conditioner exhaust fans in place of actual air conditioners inside.
+seen01024_m00:336||本来コンセントと思われるスリットが、かすかな窪み程度だったり。|I find an electric socket that's too shallow to plug anything in.
+seen01024_m00:337||扉があっても開かなかったり。|There's doors that won't open.
+seen01024_m00:338||トイレがあっても穴は埋まっていたり。|Some rooms have toilets with holes that lead straight into the ground.
+seen01024_m00:339||水道も形だけは再現されているのだろうが、管は埋まっているはずだ。|The water supply network is probably only superficial, with underground pipes that cut off once out of sight.
+seen01024_m00:340||だから水を得る手段がないのだ。|To put it simply, I have no way of getting water.
+seen01024_m00:342|Kotarou|「こりゃあ、なんつうか…なんだ？」|"Just what... is going on here...?"
+seen01024_m00:344|Chibimoth|「…もす？」|"...Moth?"
+seen01024_m00:346||ここは、まるで都市の劣化コピーじゃないか。|It's like I've been transported to a shoddy copy of our town.
+seen01024_m00:347||水道や電気の流れない都市に、何の意味がある？|What's the point of a city that can't provide water or electricity?
+seen01024_m00:349|Kotarou|「…大スクープだな！」|"...This is a huge scoop!"
+seen01024_m00:351||夢じゃなければ。|If I'm not dreaming, anyway.
+seen01024_m00:352||あるいは、脱出できれば。|...And if I can escape from here alive.
+seen01024_m00:355||■マッピー／既読■　ID:| (Z
+seen01024_m00:358||■マッピー／コンプリート■|Most of the private buildings are unusable.
+seen01024_m00:359||一般住居のほとんどは閉ざされていて、中に入ることはできない。|Their shoddily designed doors won't even open.
+seen01024_m00:360||扉の部分の、開く仕組みが再現されていないのだ。|But I manage to find a few that do if you try hard enough.
+seen01024_m00:361||けどたまに再現度が高く、うまく開くものがある。|This is one of those houses.
+seen01024_m00:362||ここもその一軒だ。 / 現在、休憩中。|I'm currently taking a break.
+seen01024_m00:364|Kotarou|「オレサマ…チョト…ハラヘリ…」|"Me. Hungry."
+seen01024_m00:366||知能が低下してきて、まずいのだった。|My cognitive abilities have started weakening. I'm in trouble.
+seen01024_m00:367||このままでは本能だけで生きるご大層な存在になってしまう。|(If this continues, I might turn into a beast that only heeds its instincts.)
+seen01024_m00:368||食べ物を見つけたかった。|I have to find something to eat.
+seen01024_m00:369||周囲を見渡す。|I glance around.
+seen01024_m00:371|Kotarou|「お」|"Oh."
+seen01024_m00:373||肉がいた。|There's some meat here.
+seen01024_m00:374||厚切りの輪切り肉だ。|A couple of thick slices of juicy ham.
+seen01024_m00:375||ばつんばつん食いちぎりたかった。|I want to devour them.
+seen01024_m00:376||そうした。|And that's what I do.
+seen01024_m00:378|Chibimoth|「んもーーーーっ」|"Nmooooph!"
+seen01024_m00:380|Chibimoth|「もすっ！」|"Moth!"
+seen01024_m00:382||ぎゅどっ|*BANG*
+seen01024_m00:384|Kotarou|「どわあぁっ………はっ？」|"Guah! Huh...?"
+seen01024_m00:386||どつかれて、目が覚めた。|The impact jolts me awake.
+seen01024_m00:387||輪切り肉はちびもすだった。|The meat was actually Chibimoth.
+seen01024_m00:388||幻覚を見ていたようだ。|Guess I was hallucinating.
+seen01024_m00:390|Kotarou|「すまん…おまえのこと、食おうとしてた」|"I'm sorry. I didn't mean to eat you."
+seen01024_m00:392|Chibimoth|「もすっ、もすっ」|"Moth! Moth!"
+seen01024_m00:394||なんでこいつのこと、輪切り肉なんかに勘違いしてしまったんだろう。|(I wonder how I mistook him for ham...)
+seen01024_m00:396|Kotarou|「休んでも滋養は得られないし、移動した方が良さそうだな」|"It's not like resting will help me regain strength in this state. Let's keep moving."
+seen01024_m00:398|Chibimoth|「もすっ」|"Moth."
+seen01024_m00:400|Kotarou|「いざって時は弁当もあるし」|"I've got emergency food, if worst comes to worst."
+seen01024_m00:402|Chibimoth|「…も、もす？」|"...M-Moth?"
+seen01024_m00:405||■マッピー／既読■　ID:| (Z
+seen01024_m00:408||■マッピー／コンプリート■ / 黙々と歩いていた俺とちびもすは、同時に歩みを止めた。|Chibimoth and I stop at the same time.
+seen01024_m00:410|Kotarou|「…なんか接近してきてんな」|"...Something's coming."
+seen01024_m00:412|Chibimoth|「…もす」|"...Moth."
+seen01024_m00:414||さすが獣だけあって、感覚は鋭いみたいだ。|Looks like he has sharp instincts. Guess he really is a wild beast.
+seen01024_m00:415||諸般の事情により、俺も一般的な人間よりはいくぶん感覚が鋭敏である。|And thanks to some private circumstances, I, too, possess sharper instincts than an average human being.
+seen01024_m00:417|Kotarou|「…敵意だよな、これ」|"...I feel malicious intent."
+seen01024_m00:419||ざわざわと皮膚が粟立つ。|My skin breaks in goosebumps.
+seen01024_m00:420||自分に向けられる正体不明の悪意。|I can sense an unidentified animosity directed my way.
+seen01024_m00:421||本能が、それが笑って過ごせるほど楽観的なものではない、と警報を鳴らす。|All of my instincts are collectively warning me that it's not something I can play off as a joke.
+seen01024_m00:423|Kotarou|「複数いる感じがする」|"And it looks like there's more than one."
+seen01024_m00:425||悪意の元はひとつだけではない。|Multiple beings are directing malicious intent at me.
+seen01024_m00:426||最低でもふたつ…あるいは、それ以上…|At least two... Maybe more...
+seen01024_m00:427||逃げるが勝ちということだろう。|Running seems to be the best option right now.
+seen01024_m00:429|Kotarou|「ちびもす、ついて来い」|"Chibimoth, follow me!"
+seen01024_m00:431|Chibimoth|「もす」|"Moth!"
+seen01024_m00:433||俺たちは急ぎ足でその場を離れる。|We hurry away with quick steps.
+seen01024_m00:434||それでも一向に気配を振り切ることはできなかった。|However, we can't shake the presence following us.
+seen01024_m00:435||むしろ、距離を詰められている。|Rather, it's closing in.
+seen01024_m00:436||首だけを巡らせると、黒い大型の獣が、はるか後方に飛び出すのが見えた。|I steal a quick peek behind and spot a huge black dog in the distance.
+seen01024_m00:438|Kotarou|「あの犬じゃんか！」|"That damn dog again!"
+seen01024_m00:440||前に一度追いかけられた、大きな黒犬。|It's already chased me once before.
+seen01024_m00:441||一気に緊迫の度合いが増した。|My whole body tenses up.
+seen01024_m00:443|Kotarou|「逃げろ！」|"RUN!"
+seen01024_m00:445|Chibimoth|「もす」|"Moth!"
+seen01024_m00:448||■マッピー／既読■　ID:| (Z
+seen01024_m00:452|Kotarou|「やべ、近づきすぎてる…」|"Damn, it's catching up!"
+seen01024_m00:454|Kotarou|「ちびもす、スピード上げるぞ！」|"Chibimoth, we've got to go faster!"
+seen01024_m00:456|Chibimoth|「もす！」|"Moth!"
+seen01024_m00:459|Kotarou|「うおっ、やべえ！」|"Uoh! This is bad!"
+seen01024_m00:461|Kotarou|「真面目に逃げないと絶対危険だよ、こいつ…！」|"I'm seriously in danger! Now's not the time to be messing around!"
+seen01024_m00:464||■マッピー／既読■　ID:| (Z
+seen01024_m00:468|Kotarou|「だー…知ってるところに出ねー…」|"Haah... I don't recognize any of this..."
+seen01024_m00:470||けっこう歩いたつもりなんだが…。|I've been walking for quite a while already.
+seen01024_m00:472|Kotarou|「人がいたら、接触してみるしかないかな」|"Next time we see someone, let's actually try asking for directions."
+seen01024_m00:474|Chibimoth|「もす」|"Moth."
+seen01024_m00:477||■マッピー／既読■　ID:| (Z
+seen01024_m00:480||■マッピー／コンプリート■ / 幸い、すぐに人は見つかった。|Luckily, I spot someone right away.
+seen01024_m00:481||そっちの方に小走りで駆けていく。|I hurry to them.
+seen01024_m00:483|Kotarou|「すいませーん、そこの人たち！」|"Excuse me! You over there!"
+seen01024_m00:485||俺が声をかけた３人は、全員似たようなローブを着用していた。|The three people I address are all wearing the same kind of robes.
+seen01024_m00:486||が、もう構わない。|But I don't care anymore.
+seen01024_m00:487||ローブ男たちが一斉に振り返り、戸惑いのような感情を見せた。|They all turn to me at the same time, seemingly surprised to see me here.
+seen01024_m00:489|Kotarou|「あの俺…ここに迷い込んで…」|"Um... I think I'm lost..."
+seen01024_m00:491||彼らの足下に、黒々とした超大型犬が三頭、伏せていることに気付いた。|I suddenly spot three black dogs resting at their feet.
+seen01024_m00:492||その黒犬には見覚えがある。|I've seen one of those before.
+seen01024_m00:493||以前、追いかけ回されたことがあるからだ。|It chased me all over a similar place.
+seen01024_m00:494||ローブ男が小声で何事か相談を持ちかけ、残りふたりが頷いた。|One of the robed men whispers something to the others, and they all nod.
+seen01024_m00:495||そして先頭のひとりが俺を指さす。|The man at the front points at me.
+seen01024_m00:496||三頭の犬が、機械的な正確さでむくりと立ちあがった。|All three dogs stand in unison, like well-oiled machines.
+seen01024_m00:497||この期に及んで判断を誤るほど、俺は素人じゃなかった。|I'm not amateur enough to make the wrong judgment here.
+seen01024_m00:498||あれらは、敵だ。|These are obviously my enemies.
+seen01024_m00:499||まさか、という思いはまだある。|It's still hard to believe, but...
+seen01024_m00:500||だが本能が警報を発すると、理性は一時凍結され、別のモードに切り替わった。|My instincts freeze my normal reasoning, forcibly switching me into fighting mode.
+seen01024_m00:501||反転し、全力疾走でダッシュ。|I turn on my heel and dash with all my strength.
+seen01024_m00:502||逃げた。|I have to run.
+seen01024_m00:504|Kotarou|「逃げろ！」|"RUN!"
+seen01024_m00:506|Chibimoth|「もす」|"Moth!"
+seen01024_m00:509||■マッピー／既読■　ID:| (Z
+seen01024_m00:513|Chibimoth|「もっ」|"Moph!"
+seen01024_m00:515|Kotarou|「あっ」|"Ah!"
+seen01024_m00:517||ちびもすは俺のポケットから小鳥の種を取り出した。|Chibimoth grabbed Kotori's seeds out of my pocket somehow.
+seen01024_m00:518||そしてどこかへ向かって走り出す。|And now he's dashing off.
+seen01024_m00:520|Kotarou|「どこへ行くんだちびもす！？」|"Where're you going, Chibimoth?!"
+seen01024_m00:522||…なんと、向かった先には種まきポイントがあった。|...Who would've guessed that there was a secret seed planting area over there.
+seen01024_m00:523||ちびもすは種を、そのポイントにまいた。|Chibimoth scatters the seeds all over the soil.
+seen01024_m00:525|Chibimoth|「もすっ」|"Moth."
+seen01024_m00:527|Kotarou|「おまえ、危険を冒して俺と小鳥のために…」|"You went through all that danger just for Kotori and me..."
+seen01024_m00:529||ちびもすとさらに友情を深めた。|You've grown even closer to Chibimoth!
+seen01024_m00:531|Kotarou|「いかん、早く逃げよう」|"Aw crap, we need to keep on running!"
+seen01024_m00:534||■マッピー／既読■　ID:| (Z
+seen01025:3||１０月２５日(月)|Monday, October 25th
+seen01025:5|Kotarou|「あーうー…」|"Ah..."
+seen01025:6||また一週間が始まってしまう。|A new week is about to start.
+seen01025:7||色々あった気がするが…あまり身になることはない気がする。|I feel like a lot of things have happened lately, but few of them have actually led anywhere.
+seen01025:9|Kotarou|「でも、オカ研のメンバーも、ようやく固まってきたとこだしな」|"At least the ORS members have finally begun acting like a team."
+seen01025:10||バイトの記事やネタ探しはあんまりうまく行ってないが、活動だけは行える体裁は整ったはずだ。|My hunt for clues for my part-time writing job could be going better, but I've at least paved the basic groundwork for investigations.
+seen01025:12|Kotarou|「まだまだこれからっすよ」|"Well, I'm still just starting out."
+seen01025:13||自分を奮い立たせ、制服に着替えた。|I change into my uniform, encouraging myself.
+seen01025:14||放課後。|After school...
+seen01025:15||部室に向かいたいわけだが…。|I want to go straight to the club room, but...
+seen01025:17|Kotarou|「…めんどくせえなあ」|"...This is such a pain in the ass."
+seen01025:19|Yoshino|「そりゃこっちのセリフだ…サボってんじゃねえ」|"That's my line. Stop slacking off."
+seen01025:20||吉野君とドキドキ掃除当番だった。|It's our romantic cleaning duty getaway.
+seen01025:21||からかう|Make fun of him
+seen01025:22||真面目にやる|Do it seriously
+seen01025:24|Kotarou|「ねー、よしのん今二人っきりよ」|"We're all alone here, Yoshino."
+seen01025:26|Yoshino|「次そういうこと言い出したらブッ飛ばす」|"Say that again and I'll punch your teeth out."
+seen01025:28|Kotarou|「ちぇ、冗談じゃん」|"Hmph. It was just a little joke."
+seen01025:30|Yoshino|「テメエの冗談はデガワの『自信のネタ』より笑えねえ」|"Your comedy is worse than Dane Cook's."
+seen01025:32|Kotarou|「あー、それよりつまんねーって周りの空気のほうが笑えるよなアレは」|"Being awful at comedy can be funny in its own right."
+seen01025:34|Yoshino|「テメェ…デガワも一生懸命なんだよ！　嘲笑はゆるさねぇ！！」|"You asshole. Dane Cook's doing his best, too! You shouldn't laugh at his genuine efforts!"
+seen01025:36|Kotarou|「いやお前が笑えねえっつってんだろ」|"You just said he wasn't funny yourself."
+seen01025:38|Yoshino|「笑えねえのも芸のうちだ…あの芸が出来るやつがデガワ以外にいるか？　テメエはデガワの何もわかっちゃいねえ」|"It's his act that's not funny, but is there anyone who can do it besides him? You don't understand anything."
+seen01025:39||なんか妙にデガワ擁護。|Is he actually a closet fan?
+seen01025:40||まあ、確かにああいうキャラはいたほうがいいよな。|That said, I appreciate variety in entertainment myself. Not everyone has to be absolutely hilarious to offer something worthwhile.
+seen01025:42|Kotarou|「よっし、じゃあ真面目にやっか」|"All right, then let's do it seriously."
+seen01025:44|Kotarou|「うーりゃ～」|"RAHHHH!"
+seen01025:45||自在ボウキに力を込め、一気に教室を走り回る。|I focus all of my strength into the mop and begin running around the classroom.
+seen01025:47|Yoshino|「テメエ、何やってやがる」|"The hell are you doing?"
+seen01025:49|Kotarou|「え？　ぱぱっと終わらせようと思って」|"Huh? I'm just trying to get it done quick."
+seen01025:51|Yoshino|「ざけんな…箒は反復させねえときちッとゴミを集めきれねえ…ストロークを大きく、ゆっくりと教室の中心まで掃きやがれ」|"Idiot. You won't clean anything like that. You've got to pull it to the center of the room with wide, slow strokes."
+seen01025:53|Yoshino|「こういう感じに！！」|"Like this!"
+seen01025:55|Kotarou|「………」|"......"
+seen01025:57|Kotarou|「吉野ってさー、案外先生とか向いてるんじゃない？」|"You know, as unlikely as this sounds, I get the feeling you might make a good teacher."
+seen01025:59|Yoshino|「あ、あぁ！？　んなもんオレにゃ一番縁遠い職業だろうが！！」|"H-Huh?! That's like the least fittin' line of work for me! Are you out of your mind?!"
+seen01025:61|Kotarou|「ま、掃き掃除はこんなもんよね」|"Well, I guess that's it for my part."
+seen01025:63|Yoshino|「チッ…てめえ、そっちやってねえじゃねえか」|"Tch... You bastard. You didn't do anything over there, did you?"
+seen01025:64||相変わらず本人のキャラに似合わないマメさを発揮していた。|He's acting uncharacteristically diligent for a self-styled delinquent... as always.
+seen01025:66|Kotarou|「んじゃ黒板消し掃除しとくわー」|"I guess I can clean the chalkboard eraser."
+seen01025:68|Yoshino|「…クソッ、なんだってテメエなんぞと…」|"...Goddammit. Why'd I have to get stuck with you, of all people?"
+seen01025:70|Kotarou|「誰だったら良かったんよ」|"Then who would you have preferred?"
+seen01025:72|Yoshino|「誰だってよかぁねえ。オレはいつでも一匹狼だ」|"No one. I'm a lone wolf."
+seen01025:74|Kotarou|「じゃあ俺のほうがまだマシなんじゃない。ベストじゃないけどベター的な意味で」|"In that case, you were lucky you got me. It might not have been your first choice, but it's still BETTER than most, no?"
+seen01025:76|Yoshino|「へっ、完全にバッドだぜテメエは」|"Hah. You're the BADDEST option there is."
+seen01025:78|Kotarou|「中々ブロウの効いたセリフだな…」|"Oof. That's quite a BLOW."
+seen01025:80|Yoshino|「理解（わか）ってんのか？　オレはいつでもテメエと…バトルを所望だぜ…」|"Don't you get it? I always want to... BATTLE you...!"
+seen01025:82|Kotarou|「それに関してはブレイクだ」|"I'd rather BREAK AWAY from that."
+seen01025:84|Yoshino|「バストを引くのがそんなに怖いか？　腰抜けが」|"You're afraid of a BUST? Coward."
+seen01025:86|Kotarou|「いや…えーと…」|"No, uh..."
+seen01025:87||Ｂ、Ｂ…。|B, B...
+seen01025:89|Yoshino|「フン、その程度か」|"Hah. That's all you've got?"
+seen01025:90||なんか負けた…。|I lost.
+seen01025:91||いつの間にか会話にＢが頭につく英単語を織り込む勝負になってた。|Before I knew it, we were having a fight with words that started with the letter B.
+seen01025:93|Kotarou|「んなこと言ってお前次返されたらどう応えようか必死だったろ」|"Yeah, right. You were sweating bullets. You wouldn't know how to answer if I managed to get that last one."
+seen01025:95|Yoshino|「くだらねえ。バッドテイストだぜ」|"Ridiculous. You've got BAD TASTE."
+seen01025:97|Kotarou|「テイスト付けただけでさっきバッド使ってね？」|"We already used 'bad'. You can't just add 'taste' to it and act like it's a new word."
+seen01025:99|Yoshino|「知るか…」|"Piss off."
+seen01025:100||言いながら、丁寧にちりとりで集めたごみを取る。|He picks up the trash he's diligently gathered.
+seen01025:101||俺も黒板消しを機械（名称不明の粉を吸い込んで掃除するヤツだ）できれいにする。|Meanwhile, I use the machine (no idea what it's called, but it uses some white powder to make things clean) to clean the chalkboard eraser.
+seen01025:103|Kotarou|「…これ名前なんてんだろうな」|"...Do you know what this thing is called?"
+seen01025:105|Yoshino|「黒板消しクリーナーだろうが」|"A Chalkboard Eraser Cleaner."
+seen01025:107|Kotarou|「正式名称？」|"What's its official title?"
+seen01025:109|Yoshino|「ラーフルクリーナーとか呼ぶこともある」|"I've also heard it being called a Blackboard Duster Cleaner."
+seen01025:111|Kotarou|「へー。ラーフルって何よ」|"Hm? What's the 'duster' part mean?"
+seen01025:113|Yoshino|「知るか…どっかの地方で黒板消しをそう呼ぶんだとよ」|"Hell if I know... That's just what some people call chalkboard erasers."
+seen01025:114||知るかって言ってんのに応えてくれる。律儀なヤツだ。|He diligently answers my questions despite trying to brush me off.
+seen01025:116|Kotarou|「ラーフルねぇ…略すとラークリか」|"Blackboard duster... In short, Buster."
+seen01025:118|Kotarou|「通じそうにない…てか黒板消しクリーナーって長いし言い辛いじゃん！　なんか共通名称付けておけよ！！」|"There's no way anyone would understand what I was talking about. Anyway, Chalkboard Eraser Cleaner feels like a tongue twister. Why doesn't it have a simpler name?!"
+seen01025:120|Yoshino|「知るかよ」|"Hell if I know."
+seen01025:122|Yoshino|「あー終わった終わった。後はテメエでやんな」|"Phew, I'm finally done. The rest is all yours."
+seen01025:124|Kotarou|「一緒に帰んない？」|"Won't you walk home together with me?"
+seen01025:126|Yoshino|「気味わりい…大体テメエは最近なんやらやってんじゃねえか」|"Ugh, creepy... Besides, aren't you always going to your whatever after school?"
+seen01025:128|Kotarou|「まあ、そうだけど」|"Yeah, I am."
+seen01025:130|Yoshino|「ざけんな。テメエと馴れ合う気もつるむ気もねえ。あばよ」|"Anyway, piss off. I'm not planning to play friends with you, now or ever. So long."
+seen01025:132|Kotarou|「ヤナギサワ？」|"What impression is that, Yanagizawa?"
+seen01025:134|Yoshino|「ちッ、テレビっ子が…」|"Tch. You watch too much TV."
+seen01025:136|Kotarou|「そういやバストを引くってなに？　おっぱい？」|"What was that about being afraid of a bust earlier? What's that even mean? Being afraid of boobs?"
+seen01025:138|Yoshino|「ブラックジャックだ」|"It's from blackjack!!"
+seen01025:140|Kotarou|「あー」|"Ah..."
+seen01025:142|Kotarou|「でもそれなら『バストになる』じゃね」|"But wait, wouldn't it be 'afraid of busting' then?"
+seen01025:144|Yoshino|「うぜえ…オレは帰るっつってんだろうが！！」|"Shut the hell up already! I'm saying I'm going home!"
+seen01025:146|Kotarou|「ん、じゃあな」|"Don't let me hold you back. See you around."
+seen01025:148|Yoshino|「ちッ…いちいちカンに障る野郎だ…」|"Tch... Your very existence is an irritation."
+seen01025:149||吐き捨てるように言うと、吉野は出てった。|Yoshino spits out his response and takes off.
+seen01025:151|Kotarou|「…あーあ」|"Oh well."
+seen01025:152||一人じゃん。|Now I'm alone.
+seen01025:153||まあ仕事はほとんど終わってるし、さっさとみんなと合流しよう…。|That said, the job is mostly done, so I can finish up quickly and hurry to join the others in the club room.
+seen01025:155|Kotarou|「ん」|"Hm?"
+seen01025:156||ふと中庭を見やる。|I glance at the inner yard.
+seen01025:157||そういや今日は静流見かけなかったな。|Sizuru doesn't seem to be there today.
+seen01025:159|Kotarou|「ふむ」|"Hmm."
+seen01025:160||気になったので小鳥にテル。|I get curious and call Kotori.
+seen01025:162|Kotori|『あ、なにー？　もう終わったの？』|"Ah, what? Are you done already?"
+seen01025:164|Kotarou|「おう。そっち静流、いる？」|"Yeah. Is Sizuru with you?"
+seen01025:166|Kotori|『しずちゃんは来てないねえ』|"Sizu didn't come today."
+seen01025:168|Kotarou|「そっか。まあすぐ向かうわ」|"I see. I'm on my way."
+seen01025:170|Kotori|『急いでおくれよ～』|"Please make haste."
+seen01025:172|Kotarou|「まあぼちぼちね」|"Haste makes waste."
+seen01025:173||電話を切る。|I hang up.
+seen01025:175|Kotarou|「…急げってか」|"...She wants me to come right away, I guess."
+seen01025:176||何かやるなら、部室に急がないと置いてけぼりになるかもなあ…。|(If they're planning to do something, I might end up left out if I don't hurry to the club room.)
+seen01025:177||小鳥に言われたとおり急ぐ|Hurry, like Kotori asked
+seen01025:178||静流のとこに行ってみる|Go look for Sizuru
+seen01025:179||ま、いいか…。|Hmm. Whatever.
+seen01025:180||とりあえず部に集まってる連中と合流しよう。|Might as well join the others in the club room.
+seen01025:181||まあいいや、ちょっと寄り道してみるか。|Well, whatever. I can afford to make a detour or two.
+seen01025:182||一年の教室を巡ってみる。|I swing by the first year floor.
+seen01025:184|Kotarou|「えーと」|"Umm..."
+seen01025:185||前にあいつ見かけたのって何組だったかな…。|What class did I see her in before?
+seen01025:186||廊下にたまってる一年たちを横目に、廊下を歩いていく。|I continue down the corridor while observing the many first years out of the corner of my eye.
+seen01025:188|Kotarou|（吉野がついてきてくれてたらなあ）|(If only I had Yoshino with me...)
+seen01025:189||あいつと一緒のときに教室で見かけたんだよな…。|I always find her quickly when I'm with him.
+seen01025:190||ドアの開いてない教室は廊下からじゃ探しようがなかった。|There's no way I can spot her if she's behind closed doors in one of the classrooms.
+seen01025:192|Kotarou|「ん」|"Hm?"
+seen01025:194|Female Student|「…ホントにいいの？　なら、いいけど…」|"Are you really sure? Well, if you say so."
+seen01025:196|Female Student|「じゃ、ね。中津さん」|"Goodbye then, Nakatsu."
+seen01025:197||ドアを開けたまま別れの挨拶をする、おとなしそうな雰囲気の背の高い女子。|A tall, timid-looking girl bids someone farewell in front of an open door.
+seen01025:199|Kotarou|「………」|"......"
+seen01025:200||その隙間に視線を向けて、中をチェック。|I steal a peek inside the class...
+seen01025:201||…いた。|...and find her.
+seen01025:203|Kotarou|「よ」|"Yo."
+seen01025:205|Sizuru|「………」|"......"
+seen01025:207|Sizuru|「………！？」|"...?!"
+seen01025:209|Sizuru|「………」|"......"
+seen01025:210||相変わらず無言で色々表情を変える。|All sorts of emotions wash over her face, though she's staying silent as usual.
+seen01025:212|Kotarou|「掃除当番か」|"You're on cleaning duty today?"
+seen01025:213||見れば静流の手には床掃き用の箒が握られていた。|Upon closer inspection, she has a mop in her hands.
+seen01025:215|Sizuru|「………」|"......"
+seen01025:216||こくこくと二回頷く。|Sizuru nods twice.
+seen01025:218|Kotarou|「それにしてはお前一人か」|"Why are you on your own?"
+seen01025:219||たいていうちの掃除当番は２人なはずだが。|Normally, cleaning duty is assigned to a pair of students.
+seen01025:221|Sizuru|「もう一人は帰った」|"The other one left."
+seen01025:223|Kotarou|「帰ったって、なんで」|"Left? Why?"
+seen01025:225|Sizuru|「約束があるらしい」|"She was busy."
+seen01025:227|Kotarou|「…さっき出てったヤツ？」|"...Is that the girl that left just now?"

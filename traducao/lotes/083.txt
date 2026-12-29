@@ -1,0 +1,300 @@
+seen01029:105|Gil|「大体こんなもん、なんの役にも立たんのジャー！！」|"All of this nonsense is pointless anyway!!"
+seen01029:107|Kotarou|「それでも覚えねえと色々面倒なんだよね」|"But it's gonna be a pain if I don't memorize it properly."
+seen01029:109|Gil|「そういうことか。覚えるだけなら楽勝だぜ…」|"Is that all? You just need to memorize it? That's easy."
+seen01029:111|Kotarou|「じゃあ、『さうなくて』」|"Oh yeah? What does cockalorum mean?"
+seen01029:113|Gil|「え、えートォ…」|"U-Umm..."
+seen01029:115|Gil|「さ、さうがなくってサァ…みたいな」|"I-It's like, man, I had an awesome cockalorum today... That kind of thing."
+seen01029:117|Kotarou|「さて、真面目にやるか…」|"All right, time to work."
+seen01029:118||付き合ってると時間がなくなる。|I can't waste any more time on this dunce.
+seen01029:120|Gil|「うおおぉん全然覚えらんねぇー！！」|"Uooohh!! I can't remember any of this!!"
+seen01029:121||泣き崩れた。|He begins wailing in the corner of the room.
+seen01029:123|Kotarou|「しょうがねえヤツだなぁ…」|"This guy's beyond help."
+seen01029:125|Pani|「ま、ほっといてお勉強を続けましょ」|"Just ignore him and continue your studies, sweetie."
+seen01029:127|Kotarou|「『さうなくて』、『勝負がつかない』か…」|"Okay, so cockalorum means a self-important little man..."
+seen01029:129|Kotarou|「あれ、なんか覚えられたぞ」|"Huh. I feel like I memorized that pretty well."
+seen01029:130||なんかこう、ノリで。|I kind of just went with the flow, but it stuck in my head anyway.
+seen01029:132|Gil|「まじで！？　お役に立てました！？」|"Really?! Does that mean I was useful?!"
+seen01029:134|Kotarou|「おう、その調子で頼む」|"Yeah... Let's continue like this!"
+seen01029:135||やや卑屈になってるぎるを奮い立たせてやる。|Gil seems a little less depressed thanks to that.
+seen01029:136||どの調子かは謎だが、覚えられたのは事実だし。|I don't have any idea what I meant with "continuing like this", but it's somehow working.
+seen01029:138|Gil|「次だ！　『うらなし…』『ざっくばらんに』」|"Next! 'Ultracrepidarian'... 'to Hugger-mugger'."
+seen01029:140|Gil|「ざっくばらんってなんだ。人名？　ザック＝バランってカッコよくね？」|"Huh? What's Hugger Mugger? Is that a name or something? Mugger... Sounds pretty cool."
+seen01029:142|Kotarou|「意味は…なんかこう、遠慮ないとかあけすけとか」|"I think it means 'to act in a secretive manner' or 'to plot' or something like that."
+seen01029:144|Gil|「なるほど。オレ様にぴったりの言葉だな」|"I see. That sounds like a perfect word to describe me!"
+seen01029:146|Kotarou|「ざっくばらんはいいから、うらなしを覚えねえと」|"Anyway, enough with hugger-mugger. I've got to memorize ultracrepidarian."
+seen01029:148|Gil|「ざっくうらなし！？」|"Ultramuggerdarian?"
+seen01029:150|Kotarou|「ざっくうらなし…」|"Ultramuggerdarian..."
+seen01029:152|Kotarou|「…覚えられたんじゃね？」|"...Yeah, I feel like I won't forget this."
+seen01029:154|Gil|「ざっくうらなし！！」|"Ultramuggerdarian!!"
+seen01029:156|Kotarou|「ざっくうらなし！！」|"Ultramuggerdarian!!"
+seen01029:158|Gil|「これでテストもバッチグー！？」|"You're gonna ace that test now!!"
+seen01029:160|Kotarou|「いけそうな気がしてきた！！」|"I really might!"
+seen01029:162|Kotarou|「よーし今日は寝るか！！　いけそうな気がするから！！」|"All right! Time to sleep!! I've got a good feeling about tomorrow!"
+seen01029:164|Gil|「おう！！　行けるとこまで行ってこい！！」|"Yeah! Good luck!!"
+seen01029:166|Kotarou|「ざっくうらなし！！」|"Ultramuggerdarian!!"
+seen01029:168|Gil|「ざっくうらなし！！！」|"Ultramuggerdarian!!!"
+seen01029:170|Kotarou|「俺とお前がさうなくて！」|"We're both cockalorums!!"
+seen01029:172|Gil|「やべえ！　勝負つかねえ！」|"That means we're secretive and like to plot, right?!"
+seen01029:174|Kotarou|「ヒュウ！　完璧すぎて自分でも引くぜ！」|"Whew! I'm on a roll!!"
+seen01029:176|Pani|「よかったですわねぇ～」|"I'm glad everything is going good for you, guys."
+seen01029:178|Kotarou|「………」|"......"
+seen01029:179||昨日あれだけ盛り上がっておきながら、『さうなくて』も『うらなし』も出なかった。|I was really excited yesterday, but neither cockalorian nor ultracrepidarian came up on the test.
+seen01029:181|Kotarou|「ざっくうらなしぃーーー！！！」|"Ultramuggerdarian!!!"
+seen01029:183|Teacher|「どうした天王寺」|"Is something wrong, Tennouji?"
+seen01029:185|Kotarou|「ざっくばらんがうらなしなんです！」|"Hugger-mugger!"
+seen01029:187|Teacher|「よく勉強してきたと言いたいところだが、テスト中は静かに」|"I understand you want to show you were studying, but please keep it down during the test."
+seen01029:189|Kotarou|「はい」|"Okay."
+seen01029:190||授業終了後。|And so, class ends.
+seen01029:192|Student A|「天王寺君、ざっくうらなしって何？」|"Tennouji, what's this ultramuggerdarian you kept saying?"
+seen01029:194|Kotarou|「単語の覚え方…」|"It means someone secretive who likes to plot."
+seen01029:196|Student B|「覚えやすいじゃん！　ざっくうらなし！」|"Oh, I see. Ultramuggerdarian!"
+seen01029:198|Student A|「ざっくうらなし！」|"Ultramuggerdarian!"
+seen01029:199||なんか流行った…。|I'm sowing the seeds of knowledge all around me.
+seen01029:200||後に再び単語テストがあった際、『うらなし』の回答率が異常に高かったことは言うまでもない。|Everyone is sure to ace the next test now.
+seen01029:201||放課後、担任の先生に声をかけられた。|The homeroom teacher approaches me during the break.
+seen01029:203|Homeroom Teacher|「天王寺君。吉野くんに、プリントを持って行ってくれませんか？」|"Mr. Tennouji, could you please deliver these printouts to Mr. Yoshino?"
+seen01029:205|Kotarou|「え、俺？　でもあいつ、俺が持って行くと怒りますよ」|"Huh? Me? I think he'd be pretty angry if I was the one to do the job."
+seen01029:207|Homeroom Teacher|「ええ、怒るでしょうね」|"Yes, I can imagine that."
+seen01029:209|Homeroom Teacher|「でも人間関係というのは、既成事実の積み重ねですから、今はそれでいいんですよ～」|"But human relationships balance on the scaffold of false truths, and I think this is exactly what you two need right now."
+seen01029:211|Kotarou|「…」|"......"
+seen01029:212||とても本質的なことを言われた気がする。|I feel like she just said something pretty profound.
+seen01029:214|Kotarou|「いいですよ、吉野の家って…」|"That's fine, but I don't know where he lives."
+seen01029:216|Homeroom Teacher|「この住所です」|"Here's his address."
+seen01029:218|Kotarou|「わかりました。届けてきます」|"Got it. I'll deliver them to him later."
+seen01029:220|Homeroom Teacher|「よろしくお願いしますね～」|"Thank you very much."
+seen01029:222|Homeroom Teacher|「殺伐としたのがおいやなら、誰か暇な人を連れて行くといいですよ」|"If you'd like to avoid things heating up, you might want to bring someone else with you."
+seen01029:224|Kotarou|「暇な人ね…」|"Who do I know that has an open schedule...?"
+seen01029:227|Kotori|「…あたしかあ」|"...And you pick me."
+seen01029:229|Kotarou|「すぐ済むって」|"It won't take long."
+seen01029:231|Kotori|「暇じゃないけど、まあいーよ」|"I'm not as free as you think, but fine."
+seen01029:232||街はいつも通り、ほどほどににぎわっていた。|The town is hustling and bustling as usual.
+seen01029:233||これから収穫祭が近づくにつれ、さらに騒然としてくるはずだ。|It'll only get busier with the Harvest Festival just around the corner.
+seen01029:235|Kotarou|「…なんかさ」|"You know..."
+seen01029:237|Kotori|「うん？」|"Hm?"
+seen01029:239|Kotarou|「変わったかな、俺たち」|"Do you think we've changed?"
+seen01029:241|Kotori|「どういう意味でかな」|"What do you mean?"
+seen01029:243|Kotarou|「ここしばらく、ちょっと俺なりに頑張ってみて…」|"I've been kinda trying lately..."
+seen01029:245|Kotarou|「それなりにうまくやって、満たされるものもあって…」|"And it seems to be going relatively well..."
+seen01029:247|Kotarou|「けど、なんでかね。どこかで、なんかを損なってるみたいな感じがして」|"But then, at the same time, I feel like I'm missing out on something."
+seen01029:249|Kotori|「………」|"......"
+seen01029:251|Kotarou|「不安になったりもするんだよね」|"It makes me anxious sometimes."
+seen01029:253|Kotori|「…みんな、多かれ少なかれ、そういうのはあると思うけど」|"...I think it sort of happens to everyone."
+seen01029:255|Kotori|「瑚太朗君はさ、病気とかで、いろいろつらいこともあったから…そのせいだと思うよ」|"You've lived through a lot, with your illness and all. That's probably why."
+seen01029:257|Kotarou|「…うん、そうかもな」|"...Yeah, I think you're right."
+seen01029:259|Kotarou|「入院してた記憶ってほとんどないんだけど…」|"I've barely got any memories from when I was hospitalized, though."
+seen01029:261|Kotori|「でも時間だけは過ぎてた」|"But time passed."
+seen01029:263|Kotori|「だから無意識に、取り戻したいって思っちゃうんじゃないかな」|"And maybe, on a subconscious level, you still want to get it back."
+seen01029:265|Kotarou|「…こういう隠し事してるから、良くないのかな俺」|"...Maybe it's because I'm hiding things from everyone."
+seen01029:267|Kotori|「それは違うよ。誰だって隠し事くらいするよ」|"I don't think so. I'm sure everyone has a thing or two to hide."
+seen01029:269|Kotori|「あたしだって、秘密はいっぱいあるんだよ？」|"I've got lots of secrets, too."
+seen01029:271|Kotarou|「はは。どうせ、笑っちゃうような秘密ばっかりなんだろ」|"Haha. I'm sure they're all pretty funny."
+seen01029:273|Kotarou|「体重を何キロかサバ読んでるとかさ」|"Like how you round down your weight and such."
+seen01029:275|Kotori|「…それ良いねぇ」|"...That's a nice secret."
+seen01029:277|Kotarou|「そういうのなら可愛いもんだよ」|"Hiding stuff like that only makes you cute."
+seen01029:279|Kotori|「可愛い女になりたいねぇ」|"Which is what I'm striving for!"
+seen01029:281|Kotarou|「でも俺…」|"But I..."
+seen01029:282||記憶がぼんやりと濁る。|It's like my memories are flowing through a muddy river.
+seen01029:283||昔にさかのぼると、いつもこうなる。|It always happens when I try remembering the past.
+seen01029:285|Kotarou|「なあ、俺って…なんの病気だったっけ…？」|"Hey, um... Do you remember what I was sick with?"
+seen01029:287|Kotori|「なんだっけね。難しい名前の病気」|"Hmm. I dunno. It had a difficult name."
+seen01029:289|Kotori|「でも今は治って、安心」|"But now you're all fixed up and free of worry."
+seen01029:291|Kotarou|「安心…か」|"Free of worry, you say..."
+seen01029:293|Kotori|「あんしんあんしん」|"No room for worry. None at all."
+seen01029:295|Kotori|「だから前向いて、生きてきなよ。欲しかったもの、手に入れながら」|"As such, face forward and live your life, working to get everything you'd ever want."
+seen01029:297|Kotori|「正当な権利なんだから」|"You've got every right to do that."
+seen01029:298||小鳥の言葉はなんだか寂しい響きがした。|I sense an odd hint of wistfulness in Kotori's words.
+seen01029:300|Kotori|「このあたりじゃない？　吉野君ち」|"Isn't Yoshino's house around here?"
+seen01029:302|Kotarou|「ああ、そうだ…あのあたりだな」|"Yeah, that's right... It's here somewhere..."
+seen01029:304|Kotarou|「ここか…吉野が風邪みたいな軟弱な病気で休むなんて、意外だよな」|"I'd never thought Yoshino would skip school over something as wimpy as a cold."
+seen01029:306|Kotori|「人にうつさないように休んだんじゃないかな」|"Maybe he didn't want to give it to anyone else."
+seen01029:308|Kotarou|「あ、吉野あった。この家だ」|"Ah, here's the sign. That has to be his house."
+seen01029:310|Kotori|「おーう、ひろいお庭」|"Uoh! That's one big yard."
+seen01029:311||ごく普通の平凡な幸福を謳歌してそうな家じゃないか。|It looks like a house for a perfectly average, happy household.
+seen01029:313|Kotarou|「門にはベルがないのか…じゃ失礼して」|"There's no doorbell on the gates. I guess that means we can go straight to the door."
+seen01029:314||鉄門をあけて、ドアの前まで移動する。|I open the iron gates and proceed to the door.
+seen01029:315||何度かベルを鳴らしたのだが、誰も出てこない。|I push the doorbell a bunch of times, but no one comes out.
+seen01029:317|Kotarou|「いないのか？」|"Is he not home?"
+seen01029:319|Kotori|「鳴ってない気がするね、ベル」|"I don't think I can hear the doorbell."
+seen01029:321|Kotarou|「あー、壊れてるのかなこれ」|"Ah, maybe it's broken."
+seen01029:322||声を出して家の人を呼ぶしかない。|I suppose there's no choice but to try calling for him.
+seen01029:323||そう思った時、横手から吉野らしき声がした。|Suddenly, Yoshino's muffled voice reaches me from the side.
+seen01029:325|Kotori|「あっちにいるみたい」|"I think he's over there."
+seen01029:327|Kotarou|「…んー、問題ないよな。行っちゃおう」|"...Hm. I guess it's okay if we just walk over."
+seen01029:328||見舞いも兼ねて、じかに渡してやろう。|I can hand him the printouts directly like the good Samaritan I am.
+seen01029:329||俺たちは庭に入り、窓が開け放された部屋をのぞきこんだ。|We stroll to the yard and take a peek inside through the open window.
+seen01029:330||吉野がベッドに寝ていた。|Yoshino is lying on the bed.
+seen01029:332|Kotarou|「…」|"......"
+seen01029:334|Kotori|「…」|"......"
+seen01029:335||吉野は…らしからぬパリッとした白いパジャマを着ていた。|He's wearing clean white pajamas, which clashes with his usual image.
+seen01029:336||もっと退廃的な、ドクロマークのパジャマなら違和感なかったのだが…|It would look much more natural if they were covered in skulls or something, but nope.
+seen01029:337||そのせいで俺も小鳥も、とっさに声を出せなかった。|And because of this, neither Kotori nor I can find it in ourselves to strike up a conversation right off the bat.
+seen01029:338||吉野は眠ってはおらず、ロックの雑誌をぱらぱらと眺めていた。|Yoshino isn't asleep; instead, he's flipping through some rock-themed magazine.
+seen01029:340|Kotarou|「よ――」|"Yo..."
+seen01029:341||声をかけようとしたその時だった！|Right when I'm finally about to call out, it happens.
+seen01029:343|Yoshino|「ママン、ナシむいてくれよ！」|"Can you peel me some pears, Mom?"
+seen01029:344||世界が歪んだ。|My world warps.
+seen01029:346|Kotarou|「～～～ッッッ！？」|"...?!?!?!"
+seen01029:347||とっさに口を押さえなければ、爆笑してしまっていた。|I would've exploded into laughter if I didn't manage to cover my mouth right then and there.
+seen01029:348||クールな小鳥も顔を伏せ、声を殺して肩を震わせていた。|Even Kotori is covering her face, shaking as she does her best to control herself.
+seen01029:349||だが長くはもたない…|I don't think she'll be able to hold out long.
+seen01029:352||小鳥の肩を抱いて、敷地外に逃げた。|I embrace her shoulders and retreat from the area.
+seen01029:353||そこで解放した。|And then I let it all out.
+seen01029:355|Kotarou|「やべぇぇぇぇっ、もうあいつの顔見れねぇぇぇぇっ！！」|"GHAHAHAHAHAHA!! I'LL NEVER BE ABLE TO LOOK AT HIS FACE AGAIN!!"
+seen01029:357|Kotori|「だめだよ、笑ったら…」|"Hey... It's not polite... to laugh..."
+seen01029:358||そういう小鳥も笑いをこらえすぎて涙目だった。|Kotori is already tearing up from her attempts to contain the laughter.
+seen01029:360|Kotarou|「このことは、俺たちの胸にとどめておいた方がいいな」|"I think we should seal this incident away in our hearts."
+seen01029:362|Kotori|「それがいいね…あれはたぶん、吉野くんの聖域だよ」|"I agree. That was probably Yoshino's sanctuary."
+seen01029:364|Kotarou|「…いやぁ…びっくりした」|"...Man, that really shook me up."
+seen01029:365||プリントだけ門のところにあった新聞入れに突っ込んで、俺たちは引き上げた。|We stick the printouts in Yoshino's mailbox and leave.
+seen01029:366||人には…本当にいろんな秘密がある。|Just like Kotori said, everyone has secrets.
+seen01029:367||そのことがよくわかった。|I understand that very well now.
+seen01029:368||昼休み。|During lunch break...
+seen01029:370|Sizuru|「コタロー」|"Kotarou."
+seen01029:372|Kotarou|「おう、静流も一緒にメシ食いにいくか」|"Oh, Sizuru. Wanna go grab something to eat?"
+seen01029:374|Sizuru|「………」|"......"
+seen01029:376|Kotori|「あれ、しずちゃん？」|"Huh? Sizu?"
+seen01029:378|Sizuru|「ことり」|"Kotori."
+seen01029:380|Sizuru|「こんにちは」|"Hello."
+seen01029:382|Kotori|「はい、こんにちは」|"Yep, hello."
+seen01029:384|Kotarou|「んじゃメシ食いにいくか」|"Let's go secure today's feed then."
+seen01029:386|Sizuru|「………」|"......"
+seen01029:388|Chihaya|「せっかくわざわざ来たってとこにツッコミ入れて欲しいんじゃないです？」|"I think she wants you to ask what she's doing here."
+seen01029:390|Kotarou|「なにい？　そういえばなんでお前わざわざここまで来てるんだ？」|"What?! Now that she mentioned it, what are you doing all the way over here?"
+seen01029:392|Sizuru|「………」|"......"
+seen01029:394|Sizuru|「なんだっけ」|"I forgot."
+seen01029:396|Kotarou|「夢遊病か」|"You've got trouble with sleepwalking?"
+seen01029:398|Sizuru|「…違う」|"...No."
+seen01029:400|Sizuru|「こないだの歌」|"The song you sang the other day."
+seen01029:402|Kotarou|「うん？」|"Hm?"
+seen01029:404|Kotarou|「ふんっふふん♪　ふふふんふふーん♪」|"Hmhmhm♪ Lalalalala♪"
+seen01029:406|Kotarou|「たーーらりらたったらっ♪」|"Yay! Tatatata♪"
+seen01029:408|Kotarou|「か？」|"This one?"
+seen01029:410|Sizuru|「うん」|"Mm."
+seen01029:412|Kotori|「しずちゃんよく今のでわかるね…」|"You've got pretty good ears to get it from that, Sizu."
+seen01029:414|Sizuru|「？」|"...?"
+seen01029:416|Kotori|「こたろーさん歌下手」|"Kotarou is a terrible singer."
+seen01029:418|Kotarou|「な、なにい！？　下手か俺！？」|"Wh-What?! Am I really?!"
+seen01029:420|Sizuru|「わからないから聞きに来た」|"I came to ask because I did not get it."
+seen01029:422|Kotori|「やっぱり？」|"Right?"
+seen01029:424|Chihaya|「巧いとは思えませんねえ…」|"I don't know what song that was supposed to be, but I doubt it normally sounds that bad."
+seen01029:426|Kotarou|「静流が聞きに来たのは俺の巧拙関係ないだろ！　この曲知らなかったからじゃん！！」|"Hey, my performance has nothing to do with Sizuru being here! She came to ask about the song simply because she didn't know it!"
+seen01029:428|Kotori|「…瑚太朗君」|"...Kotarou."
+seen01029:430|Kotarou|「ん」|"Hm?"
+seen01029:432|Kotori|「今のでわかる人いないと思う…」|"I don't think anyone has any idea what song it is from your humming."
+seen01029:434|Kotarou|「マジで…」|"No way..."
+seen01029:435||なんすかその絶望的な評価…。|Why is everyone so mean to me today?
+seen01029:437|Chihaya|「わかりません」|"I don't."
+seen01029:439|Sizuru|「………」|"......"
+seen01029:440||うんうん、と頷く。|Sizuru nods vigorously.
+seen01029:442|Kotarou|「待て待て、もう一回だ…」|"W-Wait, lemme do it one more time."
+seen01029:443||脳内で再び演奏、それに合わせてハミングする。|I imagine the music in my mind and begin humming along.
+seen01029:445|Kotarou|「ふんっふふん♪　ふふふんふふーん♪」|"Hmhmhm♪ Lalalalala♪"
+seen01029:447|Kotarou|「たーーらりらたったらっ♪」|"Yay! Tatatata♪"
+seen01029:449|Kotori|「あーー」|"......"
+seen01029:451|Kotarou|「わかったか」|"Did you get it?"
+seen01029:453|Kotori|「なんだっけあれ」|"I think it's... uh..."
+seen01029:455|Kotarou|「俺らがガキの頃ギリでやってたやつ。ＣＭソング」|"It's that darn thing that played all the time when we were kids. From that commercial?"
+seen01029:457|Kotarou|「なんか街とかでも結構かかってたじゃん」|"You could hear it all over town."
+seen01029:459|Kotori|「あ～～」|"Uh..."
+seen01029:461|Kotarou|「ヒット？」|"A hit song...?"
+seen01029:463|Kotori|「曲わかるけど名前が出てこない」|"I-I know the song, but I don't remember its name!"
+seen01029:465|Kotarou|「ファール…」|"Foul!"
+seen01029:467|Sizuru|「むう」|"Mh..."
+seen01029:469|Kotarou|「ちはやは…訊くまでもないか」|"And I guess there's no point in even asking Chihaya."
+seen01029:471|Chihaya|「はい！？　なんですかそれはっ」|"What?! What's that supposed to mean?!"
+seen01029:473|Kotarou|「じゃあわかるのか？」|"Do you know the answer, then?"
+seen01029:475|Chihaya|「知りません」|"No."
+seen01029:477|Kotarou|「ほれ見ろ」|"See?"
+seen01029:479|Chihaya|「う、うぅ…それはそうですけど…」|"U-Ugh... Well, you're right, but..."
+seen01029:481|Nishikujou|「わかるわよー」|"I know it."
+seen01029:483|Sizuru|「！？」|"...?!"
+seen01029:484||突然西九条先生が現れて静流を捕らえていた。|Ms. Nishikujou appears from out of nowhere, seizing Sizuru in her arms.
+seen01029:486|Kotori|「あ、こんにちは西九条先生」|"Ah. Hello, Ms. Nishikujou."
+seen01029:488|Nishikujou|「はい、こんにちは」|"Hello."
+seen01029:490|Chihaya|「こ、こんにちは…」|"H-Hello..."
+seen01029:492|Nishikujou|「うふふ、千客万来ね」|"Hee hee, you're the center of so much attention."
+seen01029:494|Kotarou|「客が言う言葉じゃないと思いますが」|"I don't think you're in a position to talk."
+seen01029:496|Nishikujou|「まあいいじゃない」|"Oh, don't get grumpy all of a sudden."
+seen01029:498|Sizuru|「………」|"......"
+seen01029:499||じたばた。|*flail* *flail*
+seen01029:500||とらわれの静流が抵抗を試みていた。|Meanwhile, Sizuru is doing her best to escape her iron hold.
+seen01029:502|Nishikujou|「さっきの。これでしょ」|"It's this, isn't it?"
+seen01029:504|Kotarou|「お」|"Oh."
+seen01029:505||西九条先生は携帯より一回り大きいサイズのポケットＰＣを取り出す。|Ms. Nishikujou takes a small tablet out of her pocket.
+seen01029:506||…これ、俺も欲しいと思ってたんだよなあ。|...Ah, I forgot I really wanted that one before.
+seen01029:508|Nishikujou|「はい」|"Here."
+seen01029:509||通販サイトの画面を出す。|She opens up an online delivery site.
+seen01029:511|Kotarou|「あーこれこれ」|"Ah, yep. That's the one."
+seen01029:513|Kotori|「うわーぜんぜん覚えてないや」|"Wow... I don't remember it at all."
+seen01029:515|Chihaya|「そもそも知りませんねえー」|"I don't think I've ever heard it."
+seen01029:517|Nishikujou|「私の頃はこっち系の女の子、みんな聴いてたのよ。なつかしいわぁ～」|"All the girls were into it in my days. It brings back memories."
+seen01029:519|Kotarou|「さすが一世代違う」|"As expected, from a different generation."
+seen01029:521|Nishikujou|「微妙に傷つくわー、それぇ…」|"That's... quite a hurtful remark."
+seen01029:523|Sizuru|「…聴けるのか？」|"...Can we listen to it?"
+seen01029:525|Nishikujou|「ぽちっといっぱつ、明後日には届いちゃうわよ」|"I just need to click here, and it'll be delivered to my house the day after tomorrow."
+seen01029:527|Nishikujou|「便利よね～」|"Life sure has grown so convenient these days."
+seen01029:528||ほう、とため息を吐く。|I let out a sigh.
+seen01029:530|Kotarou|「でもこれなら中古屋とか行って買ったほうが、早いし安いんじゃない？」|"Don't you think it'd be both faster and cheaper to just go to a used goods store in town?"
+seen01029:532|Kotarou|「どこでも捨て値で売ってるだろ」|"They should have a mountain of those CDs there."
+seen01029:534|Sizuru|「そうなの？」|"Really?"
+seen01029:536|Kotarou|「ああ、多分」|"Yeah... I think so."
+seen01029:538|Sizuru|「ふむ～」|"Ngh..."
+seen01029:540|Nishikujou|「あら、じゃあ私無駄ぼーん？」|"Oh? Does that mean I just wasted my slime?"
+seen01029:542|Kotarou|「ほね？」|"You mean... time?"
+seen01029:544|Nishikujou|「そうそう」|"Yep, that's right."
+seen01029:546|Kotori|「そんなことないです。教えてくれてありがとうございました」|"That's not true. Thank you very much for telling us what it was."
+seen01029:548|Kotarou|「うん、お陰で解決したし」|"Yep. It's thanks to you that we solved this mystery."
+seen01029:550|Nishikujou|「いえいえ～」|"Don't mention it!"
+seen01029:551||ぱあぁぁ、とかつてない笑顔に。|Her lips curl into a beaming smile.
+seen01029:553|Nishikujou|「生徒に頼られるってステキ～」|"It's wonderful to be relied upon by your students!"
+seen01029:555|Kotarou|「まあ、先生ですから。先に生きてるんですから頼ります」|"Well, that's what teachers are for. You've got more life experience than any of us, so it's only natural for us to seek your guidance."
+seen01029:557|Nishikujou|「じゃあ困ったときにはいつでも先生呼んでちょうだいね！」|"In that case, don't be shy to call me in whenever you think you need help, okay?"
+seen01029:559|Nishikujou|「あと静流ちゃん、天王寺君のとこに遊びに来るのはいいけど、もう遅刻しちゃうわよ」|"And Sizuru... I'm not going to forbid you from going over to play in Mr. Tennouji's classroom, but you're going to be late for class."
+seen01029:561|Sizuru|「………！！」|"...!!"
+seen01029:562||ぽかぽか。（痛くなさそう）|*thump* *thump*
+seen01029:564|Nishikujou|「やんっ、いたいー」|"Nyah, it hurts!"
+seen01029:566|Nishikujou|「静流ちゃんに嫌われちゃった…しょぼり～ん…」|"Sizuru hates me now. What am I going to do with myself?"
+seen01029:568|Sizuru|「………」|"......"
+seen01029:569||困っていた。|Sizuru looks troubled.
+seen01029:571|Kotarou|「センセ、どうでもいいけど遅刻しますよ…」|"You're going to be late for your own class, Ms. Nishikujou."
+seen01029:573|Nishikujou|「あららら、そうそうそうね」|"Oh my, oh my... You're right."
+seen01029:575|Nishikujou|「じゃあね～」|"See you later!"
+seen01029:576||去っていった。|Ms. Nishikujou leaves.
+seen01029:578|Nishikujou|「たらった～♪」|"Tatatata♪"
+seen01029:579||楽しそうである。|It looks like she's having fun.
+seen01029:581|Kotarou|「あれが我が校人気ナンバーワン女教師か…」|"So that's the most popular teacher in our school..."
+seen01029:583|Kotori|「噂じゃうちの担任さんと人気を二分してるみたいね」|"According to rumors, only our homeroom teacher can possibly compare to her."
+seen01029:585|Kotarou|「へー」|"Hmm."
+seen01029:586||なんつーか、この校風を見てると頷ける話だった。|But considering the kind of school we are, it kind of makes sense.
+seen01029:588|Sizuru|「………」|"......"
+seen01029:590|Kotarou|「おう、静流も戻らねえと遅れるぞ」|"Sizuru, you're gonna be late if you don't hurry back."
+seen01029:592|Sizuru|「………」|"......"
+seen01029:594|Sizuru|「とーかのことは気にしちゃダメ」|"Don't pay attention to Touka."
+seen01029:596|Kotarou|「ん？」|"Hm?"
+seen01029:597||とーかって、西九条先生か？|Touka? Ms. Nishikujou?
+seen01029:599|Sizuru|「………」|"......"
+seen01029:600||とてとてと走っていった。|Sizuru trots outside.
+seen01029:602|Kotarou|「なんすかね」|"What was that?"
+seen01029:604|Kotori|「子、曰く彼女は照れておる」|"A severe case of embarrassment, my dear Watson."
+seen01029:605||小鳥子（し）さんになっていた。|Kotori turns into an Englishman.
+seen01029:607|Kotarou|「ふむ」|"Hmm."
+seen01029:608||わざわざ俺に会いに来たことか。|I suppose it's about the fact that she came over to see me.
+seen01029:610|Kotarou|「…仲良しだし別に普通よね」|"...That's normal among good friends, isn't it?"
+seen01029:612|Kotori|「しずちゃんはそういうのも十分恥ずかしいお年頃ってことさね」|"Sizu is at an age where things like that are very embarrassing."
+seen01029:614|Kotarou|「あ、そ…」|"I see."
+seen01029:616|Chihaya|「で、結局なんだったんですか」|"So what was it all about in the end?"
+seen01029:618|Kotarou|「よーし授業だ頑張ろう」|"Okay, let's all do our best in the next class."
+seen01029:620|Chihaya|「応えてくれてもいいじゃないですかっ！！」|"You can at least pretend to not ignore me!!"
+seen01029:621||そもそも知らないやつに話してもなぁ…。|It feels hopeless to even try to explain it to her.
+seen01029:624|Sizuru|「コタロー」|"Kotarou."
+seen01029:626|Kotarou|「はいはい」|"Yeah?"
+seen01029:627||また教室に来た。|Sizuru reappears in our classroom.
+seen01029:629|Sizuru|「………」|"......"
+seen01029:630||笛をくわえる。|She puts a whistle to her mouth.
+seen01029:631||ぴーー。|*preeeet*
+seen01029:633|Sizuru|「コタロー、授業中寝てた」|"You were sleeping in class."
+seen01029:635|Kotarou|「いや、寝てたとは思うが…いつの話よ」|"I... may have, but... when are you talking about exactly?"
+seen01029:637|Sizuru|「………」|"......"
+seen01029:639|Kotarou|「いや、時間割表を確認するなよ」|"Why are you looking at my class schedule?"
+seen01029:641|Sizuru|「でも寝てた」|"But you were sleeping."
+seen01029:643|Kotarou|「そこは認めよう」|"I acknowledge that."

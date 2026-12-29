@@ -1,0 +1,300 @@
+seen04000:1381||捨て台詞。|My epic one-liner.
+seen04000:1383|Takasago|「待てコラァ！！」|"Just you wait, you pipsqueak!!"
+seen04000:1384||待つはずもなく全速力で逃げ去った。|I sprint away at top speed.
+seen04000:1387||３０分後、朱音の説教が終わった。|Akane's lecture ends thirty minutes later.
+seen04000:1389|Akane|「学生気分はもう許されない立場だってこと、忘れないように」|"I would appreciate if you didn't forget that you are no longer a high school student."
+seen04000:1391|Kotarou|「…ごめんなさい」|"...I'm sorry."
+seen04000:1392||…強いられた正座が地味にきつい。|Sitting on my knees for this long is starting to get pretty rough.
+seen04000:1394|Akane|「いきなりトラブルだなんて、先が思いやられるわね」|"You managed to cause trouble before we even reached our destination. I'm too afraid to even imagine what's waiting for me in the future."
+seen04000:1396|Kotarou|「…協調性乏しくてすみません」|"...I'm sorry for lacking in team spirit."
+seen04000:1398|Kotarou|「ただあの人のが悪いと思うんですけどね…」|"Though I think that guy is more to blame for this outcome, if I'm being completely honest."
+seen04000:1400|Akane|「あの男とはあまりトラブルを起こさないで」|"Don't cause any more trouble with that man, please."
+seen04000:1402|Kotarou|「知っている人ですか？」|"Is he someone you know?"
+seen04000:1404|Akane|「主義者よ、あれでも」|"He is a Gaian."
+seen04000:1406|Kotarou|「なるほど」|"I see."
+seen04000:1407||魔物より自分で戦った方が早いくらいのヤツだったが。|That guy seems like he could handle himself in a battle better than an average familiar... not like I'd know.
+seen04000:1409|Akane|「そのうちまた嫌でも顔を合わせることになるでしょうね」|"You will have to meet him again eventually, like it or not."
+seen04000:1411|Akane|「その時、土下座でもしてうまく精算しておきなさい」|"Be prepared to prostrate yourself and beg for his forgiveness when that happens."
+seen04000:1412||やべぇ、助けてくれる気がなさそう。|Crap, I was hoping she'd protect me.
+seen04000:1414|Akane|「…おまえもまだ心の整理がついていないのだから、同情の余地はあるけれど」|"I know you haven't quite taken in the full scope of your position just yet, so I can sympathize."
+seen04000:1416|Akane|「そういう時は仕事よ。体を動かしていれば、気持ちは追いついてくるわ」|"Doing some work at a time like this is the best way to handle it, though. If you move your body enough, the mind will have to follow it sooner or later."
+seen04000:1418|Kotarou|「はい、ボス」|"Yes, Boss."
+seen04000:1420|Akane|「立ちなさい。これから人と会うのよ」|"Stand. We are going to see a certain person right now."
+seen04000:1422|Kotarou|「俺もですか？」|"Me, too?"
+seen04000:1424|Akane|「おまえが会うのよ」|"You're the one going to be meeting them."
+seen04000:1426|Akane|「他の幹部に、面通しを済ませておかなくては」|"I have to make sure other executives are familiar with your face."
+seen04000:1428|Akane|「今日のようなことはもういやでしょう？」|"You don't want a repeat of what happened today, right?"
+seen04000:1430|Kotarou|「な、なるほど…幹部ね」|"I-I see... Executives, you say..."
+seen04000:1431||秘密結社の幹部…|Executives of a secret organization...
+seen04000:1432||どうしても怪しい三角頭巾みたいな格好をイメージしてしまう。|I can't help but imagine all of them wearing pointy hats.
+seen04000:1433||朱音が憂鬱そうな面持ちで、ため息をついた。|Akane lets out a sigh with a somber expression.
+seen04000:1435|Akane|「…気は進まないけど、こればかりは仕方ないわ」|"...I'm not looking forward to it, but we can't avoid it."
+seen04000:1437|Kotarou|「？」|"...?"
+seen04000:1439|Akane|「気を抜かないで。厄介な相手と面談しないといけないのよ、おまえ」|"Don't let your guard down. You'll have to speak to someone quite... tricky."
+seen04000:1440||そうして俺は、執務室という場所でひとりの人物と引き合わせられた。|And so, I'm facing a certain person in one of the conference rooms.
+seen04000:1442|Akane|「秘書の津久野よ」|"This is my secretary, Tsukuno."
+seen04000:1444|Tsukuno|「…」|"......"
+seen04000:1446|Kotarou|「…」|"......"
+seen04000:1448|Kotarou|「…俺、この人、知ってます」|"...I know this person."
+seen04000:1450|Akane|「そう」|"I see."
+seen04000:1452|Tsukuno|「お久しうございます、学生さん」|"It has been a while."
+seen04000:1454|Kotarou|「はあ、どもっす」|"Yeah. Hi."
+seen04000:1456|Akane|「面識はあるようね」|"It appears you have met."
+seen04000:1458|Kotarou|「なんか、変なところで再会しましたね…」|"We meet again in a weird place, huh."
+seen04000:1460|Tsukuno|「はい、とても…数奇な形で」|"Yes. And under quite unfortunate circumstances, it seems."
+seen04000:1462|Tsukuno|「不思議な縁があればあったものです」|"You never know where fate might take you."
+seen04000:1463||そこまで変わった出会いだったろうか、と俺は疑問に感じた。|Is our meeting really that unusual? Her meaningful words are puzzling.
+seen04000:1464||^|Well, maybe it is.
+seen04000:1465||でもよく考えると、すごく変わった出会いだった。 / なんせツチノコだし。|That tsuchinoko thing was pretty crazy, after all.
+seen04000:1467|Akane|「どこで会っていたのかしら？」|"Where have you met?"
+seen04000:1469|Tsukuno|「最近では学校で一度。例の、実験体の逃亡騒ぎの折に」|"I had to make a visit to your school when one of our experimental subjects escaped, if you can recall the incident."
+seen04000:1471|Akane|「…ああ、あのアホアホ魔物の時…そう…」|"...Ah, that miserable creature."
+seen04000:1472||頭痛をこらえるように額を押さえた。|Akane presses a palm against her forehead, as if a sudden headache has formed.
+seen04000:1474|Akane|「…学校近くまで逃走を許してしまったわけね、津久野…」|"So you let it get all the way to the school, Tsukuno..."
+seen04000:1476|Tsukuno|「結果的に目撃者はゼロですから、問題はなかったはずです」|"There were no eyewitnesses, so everything turned out fine in the end."
+seen04000:1478|Akane|「ありえない…絶対大勢に目撃されたに決まっているでしょ」|"Are you kidding me? There's no way nobody noticed it."
+seen04000:1480|Tsukuno|「大丈夫ですよ、もはや気にするのはマニアだけです」|"You need not worry. Only complete fanatics pay attention to these things nowadays."
+seen04000:1482|Akane|「限度ってものがあるでしょ…」|"There are still limits to how sloppy we can get..."
+seen04000:1484|Tsukuno|「朱音さんが野良超人を保護されたというので、私も気構えたものですが…顔見知りでほっといたしました」|"Ms. Akane mentioned she took a stray superhuman under her protection, so I didn't know what to expect, but I'm truly relieved to see somebody I know."
+seen04000:1486|Tsukuno|「あなたが、こちら側においでになるとは意外でした」|"I must admit I'm surprised to see you join our side."
+seen04000:1488|Kotarou|「…いろいろあって、こうなりました」|"...A bunch of things happened, and this is where I ended up."
+seen04000:1490|Kotarou|「天王寺瑚太朗です。よろしくお願いします」|"I'm Tennouji Kotarou. Pleasure to make your acquaintance."
+seen04000:1492|Tsukuno|「こちらこそ。護衛スタッフだそうですね」|"Likewise. I was informed you are going to be joining our security personnel."
+seen04000:1494|Kotarou|「はい。丈夫な体くらいしか取り柄もないんで」|"Yes. All I've got is this sturdy body."
+seen04000:1496|Tsukuno|「殉職目指して頑張ってくださいまし」|"I hope you will become a great martyr. May luck guide your way."
+seen04000:1498|Kotarou|「そこは絶対に目指さないですけど…」|"That's one thing I'd rather not become!"
+seen04000:1500|Akane|「必要なことは、この津久野と相談するといいわ」|"If you have any questions, she will always be here to brief you."
+seen04000:1502|Kotarou|「はい」|"I understand."
+seen04000:1507||なんだか拍子抜けしてしまった。|That was surprisingly underwhelming.
+seen04000:1508||確かに厄介な相手には違いないものの…|I guess she was kind of tricky in some ways, but sheesh.
+seen04000:1510|Kotarou|「脅さないでくださいよ、朱音さん」|"Don't needlessly scare me like that, Akane."
+seen04000:1512|Akane|「何が？」|"What do you mean?"
+seen04000:1514|Kotarou|「津久野さん」|"Ms. Tsukuno."
+seen04000:1516|Akane|「…？」|"...?"
+seen04000:1518|Kotarou|「どんな危険人物が出てくるのかと思って、ヒヤヒヤしましたよ俺」|"I got all worked up wondering what kind of terrifying person I'd be meeting."
+seen04000:1520|Akane|「それはこれから出てくるのよ」|"The person I was talking about is coming now."
+seen04000:1522|Kotarou|「…あ、そうなんすか」|"...Oh, I see."
+seen04000:1524|Akane|「ふざけた態度の通じる相手ではなくてよ。気を引き締めておきなさい」|"This isn't someone with whom you can joke around, all right? Make sure to present yourself well."
+seen04000:1526|Kotarou|「うす」|"Affirmative."
+seen04000:1527||その時、扉が開いて、幼い少女が飛び込んできた。|At that moment, the doors open, and a young girl jumps into the room.
+seen04000:1529|Young Girl|「…」|"......"
+seen04000:1530||ててて、と津久野さんのもとに駆け寄って、抱きつく。|She dashes to Ms. Tsukuno and hugs her.
+seen04000:1532|Tsukuno|「これ、志麻子」|"Hey, Shimako."
+seen04000:1534|Akane|「…またひとりで出歩いていたのね」|"...I see she was walking around all on her own again."
+seen04000:1536|Kotarou|「こ、この人が…！」|"S-So this is the...!"
+seen04000:1537||俺はわなわなと震えた。|My entire body trembles.
+seen04000:1539|Akane|「危険人物ではないわよ。違うわよ」|"She isn't dangerous. That isn't the person I was talking about."
+seen04000:1541|Akane|「見てわかりなさい」|"I would hope you could infer that from her appearance."
+seen04000:1543|Kotarou|「そうだとは思ってましたけど」|"Well, I thought so, but you never know."
+seen04000:1544||少女がじっと俺を見る。|The girl stares at me.
+seen04000:1546|Shimako|「…」|"......"
+seen04000:1548|Kotarou|「ハーイ」|"Yo, what's shakin' bacon?"
+seen04000:1549||ヘーベルなハウスのＣＭイメージで挨拶してみた。|I greet her in the friendliest way I can think of.
+seen04000:1551|Shimako|「…」|"......"
+seen04000:1552||少女はカッとすごい勢いで顔をそむけた。|The girl frowns and turns away from me with a whoosh.
+seen04000:1553||…のっけから嫌われてしまった。|...Guess that didn't impress her.
+seen04000:1555|Tsukuno|「ごめんなさい。明るい人は苦手なんです、この子」|"I am sorry. She isn't good with cheerful people."
+seen04000:1557|Kotarou|「あー」|"Oh."
+seen04000:1558||年の頃は７～８歳だろうか。|She looks like she should be about seven or eight years old.
+seen04000:1559||年齢のわりには幼すぎる気がした。|But her demeanor reminds me of that of a younger child.
+seen04000:1561|Kotarou|「似てますね」|"She reminds me of you."
+seen04000:1563|Akane|「え？」|"Huh?"
+seen04000:1565|Kotarou|「その子と、会長」|"You and that girl are kind of alike, don't you think?"
+seen04000:1567|Kotarou|「顔というより、なんとなく全体の印象というか、そういうものが」|"Not your outward appearance, but the atmosphere. Kinda."
+seen04000:1569|Tsukuno|「…」|"......"
+seen04000:1571|Akane|「…」|"......"
+seen04000:1572||変な空気が漂う。|An awkward silence ensues.
+seen04000:1574|Kotarou|「…もしかして俺、また地雷踏んでしまいましたか？」|"...Did I say something I shouldn't have again?"
+seen04000:1575||朱音がふっと微笑む。|Akane smiles.
+seen04000:1577|Akane|「…それは私がこの子を指導しているからでしょうね」|"...That's probably because I'm the one guiding her."
+seen04000:1579|Kotarou|「指導？」|"You are?"
+seen04000:1581|Akane|「聖女のしもべに与えられる、仕事のひとつよ」|"It's one of the duties of the servant to the Holy Woman."
+seen04000:1583|Akane|「この子も同じしもべでね。幼い者や年若い者の面倒をみるのは、年長者のつとめなの」|"She is a servant as well, and it is the duty of the oldest to guide the young."
+seen04000:1584||そんなことまでしてんのか。|I have a hard time visualizing Akane raising a child.
+seen04000:1586|Akane|「津久野に任せきりになってしまっているけれど…」|"I ended up leaving her in Tsukuno's care for the most part lately."
+seen04000:1588|Akane|「わかるでしょうけど、しまこはちょっと難しくて、この年齢になっても言葉を持たないの」|"I think you have already noticed, but Shimako is a bit special, and she hasn't yet learned how to speak, despite her age."
+seen04000:1590|Kotarou|「…そうですか」|"...I see."
+seen04000:1591||そんな気はした。|I did get that impression.
+seen04000:1592||性格も違うし、抱えている事情も違う。|Their personalities and backgrounds seem completely different.
+seen04000:1593||なのに俺は、なぜかしまこという少女と朱音に、似たものを見て取った。|Yet, for whatever reason, I have the feeling that this girl and Akane are alike somehow.
+seen04000:1594||不思議だ。|Odd.
+seen04000:1596|Shimako|「…」|"......"
+seen04000:1597||津久野さんの背後から、また俺を凝視していた。|The girl stares at me again from behind Tsukuno's back.
+seen04000:1598||興味はあるようだ。|At least she seems interested in me.
+seen04000:1599||馴れ馴れしいのが苦手ってんなら…|Hmm... If she doesn't like overbearingly friendly people, then...
+seen04000:1601|Kotarou|「…どうも」|"...Hi."
+seen04000:1602||内向的な感じで挨拶してみた。|I give her an introverted greeting.
+seen04000:1604|Shimako|「………」|"......"
+seen04000:1605||少女はぎゅっと津久野さんの脚にしがみついて、顔を埋めた。|The girl grasps Tsukuno's skirt and buries her face in it.
+seen04000:1606||恥ずかしがっているようだ。|She's probably embarrassed.
+seen04000:1607||奥ゆかしいってやつ？|I guess she's shy.
+seen04000:1609|Tsukuno|「珍しい。志麻子が初対面の人に興味を持っている」|"It is unusual for Shimako to be so interested in someone she has never met."
+seen04000:1611|Akane|「…偶然よ、きっとね」|"...I'm sure it's a coincidence."
+seen04000:1612||津久野さんの意味深な視線を、朱音はしれっと断ち切った。|Akane cuts Ms. Tsukuno's meaningful words short.
+seen04000:1613||やがて少女は、その場でうつらうつらしはじめる。|Eventually, the girl begins swaying from one foot to the other.
+seen04000:1615|Tsukuno|「この子はそろそろ眠る時間ですので、連れていきます」|"I think it is about time for her nap. I will show her to her room."
+seen04000:1617|Akane|「お願いね」|"Thanks."
+seen04000:1619|Tsukuno|「それでは天王寺さん、また」|"Well then, until we meet again, Mr. Tennouji."
+seen04000:1622||ふたりが出て行くと、朱音は張りつめた声で言う。|Akane tenses up as soon as they leave.
+seen04000:1624|Akane|「ちょうど時間ね…軍勢で来るわよ、覚悟しておいて」|"It's about time. They are going to come in a group. Be prepared."
+seen04000:1626|Kotarou|「はい？」|"Huh?"
+seen04000:1627||直後、奥の扉が開き、男たちの一団が室内にずかずかと入ってきた。|At that moment, the doors open, and a group of men enter the room.
+seen04000:1628||思わず一歩下がり、朱音の後ろにつく。|I unconsciously take a step back, hiding behind Akane's back.
+seen04000:1629||入室してきたのは３人のオッサンだった。|It's a trio of old men.
+seen04000:1630||リーダーとおぼしき先頭の男が、強い存在感を発していた。|The man in the middle, probably their leader, is emanating an extremely strong presence.
+seen04000:1631||朱音の言うとおり、冗談を許さない雰囲気が大ありだ。|Akane wasn't kidding about it being a bad idea to joke in front of those people.
+seen04000:1632||そいつが、険しい顔で口火を切る。|He looks us over with a stern face.
+seen04000:1634|Man|「くだらぬ騒動を持ち込んでくれたものだな」|"You brought us needless trouble."
+seen04000:1636|Kotarou|「す、すみません！」|"I-I'm sorry!"
+seen04000:1638|Akane|「…」|"......"
+seen04000:1640|Man|「…」|"......"
+seen04000:1641||俺に言ったわけじゃないと思いはしたが、謝罪本能が反応してしまった。|I don't think that was addressed to me, but my apology reflex kicked in before I could stop myself.
+seen04000:1643|Akane|「…いいからさがれ。おばか」|"...Step back already, you fool."
+seen04000:1645|Kotarou|「…はい」|"...Okay."
+seen04000:1646||改めて朱音は男と対峙する。|Akane and the man face each other again.
+seen04000:1648|Akane|「こちらとしては騒動のつもりはなかったのだけれど、どうも勝手に騒ぐ輩がいたようで」|"I did not think of this as an issue worthy of note, but it seems I overestimated the equanimity of some of my peers."
+seen04000:1649||それは、明らかな挑発の言葉になっていた。|That's an obvious taunt.
+seen04000:1650||男たちの雰囲気がさらに悪くなる。|The group's mood grows even worse.
+seen04000:1652|Akane|「付き人をひとり雇ったくらいで糾弾会とは、思いもしなかったわ」|"I would have never expected to be scolded for hiring a simple bodyguard."
+seen04000:1654|Akane|「それとも何かしら？　この機会に、理事会は聖女会の雇用方針にまで強権的介入を行うことになさったの？」|"Or is this your way of announcing that the executive board is going to trespass on the employment policies of the Holy Woman's disciples from now on?"
+seen04000:1656|Man|「憶測でものを言うのはやめてもらおうか。これは糾弾ではなく話し合いだ」|"I would appreciate if you did not speak in conjecture. This is not a scolding, but a simple discussion."
+seen04000:1658|Akane|「３対１で圧迫しようとしていたくせによく言う」|"Well said for someone trying to intimidate me by bringing an entire group with you."
+seen04000:1659||針の穴も見逃さぬという厳しい調子で告げる。|Akane considers the men before continuing with a stern tone.
+seen04000:1661|Akane|「このことは、聖女のしもべに対する不当な喚問として、加島に報告させていただくわ」|"I will report this to Kashima as a wrongful summoning of a servant to the Holy Woman."
+seen04000:1663|Akane|「この大事な時期に軋轢（あつれき）を招いては、学部全体の威信を大きく損ないかねないものね」|"We will see what happens to your prestige in the department once everyone learns you are creating discord at an important time like this."
+seen04000:1665|Man|「…落ち着け千里。詰問でも尋問でもないと言った」|"...Calm down, Senri. I have already stated this is not an interrogation."
+seen04000:1667|Man|「正式な苦情だ」|"It is merely a well-founded complaint."
+seen04000:1669|Akane|「…苦情？」|"...And what is that supposed to mean?"
+seen04000:1670||ふたりの間に、見えない火花が散っていた。|Invisible fireworks are crackling between the two.
+seen04000:1672|Akane|「聞くわ、洲崎」|"I will hear it, Suzaki."
+seen04000:1673||洲崎と言うらしいリーダー格が、俺を冷たく一瞥する。|The man named Suzaki glances at me.
+seen04000:1674||虫を見る目だ、それは。|It's like he's regarding an insect.
+seen04000:1676|Suzaki|「その者が、そうなのか？」|"Is this him?"
+seen04000:1678|Akane|「天王寺瑚太朗。風祭学院の元学生」|"He is Tennouji Kotarou. Former student at Kazamatsuri Academy."
+seen04000:1680|Kotarou|「…チス」|"...Hi."
+seen04000:1681||俺の半端な挨拶は無視される。|My half-hearted greeting is completely ignored.
+seen04000:1683|Suzaki|「まだ子供ではないか」|"He's just a child."
+seen04000:1685|Akane|「例外的な処置であることは理解しているけれど、その上でも得難い人材と判断したわ」|"I am aware it is against protocol, but regardless, I have decided this man is an invaluable asset."
+seen04000:1687|Akane|「別に幼いしもべなど、いくらだっているでしょう？」|"He would not be our first young member, considering the average servant age, would he?"
+seen04000:1689|Suzaki|「しもべならそうだがね」|"I would say nothing if he was a servant."
+seen04000:1691|Suzaki|「学校で知り合った男を、身内に引き入れるというのは…節度ある行動とは思えないな」|"But I cannot condone the act of pulling in men you meet in school into our ranks."
+seen04000:1693|Suzaki|「それに彼は、とても得難い人材とは見えん」|"Not to mention he hardly looks as valuable an asset as you describe."
+seen04000:1694||今だかつてここまでコケにされたことはない。|I've never been talked down to like this in my entire life.
+seen04000:1695||言い返してやろうと口を開く。|I open my mouth to protest.
+seen04000:1697|Kotarou|「おいオッサン」|"Hey, old man."
+seen04000:1699|Suzaki|「何だとッ！？」|"What did you say?!"
+seen04000:1701|Kotarou|「…はじめまして」|"...Nice to meet you."
+seen04000:1703|Suzaki|「………」|"......"
+seen04000:1704||ダメだ、大人ってこえぇ。|D-Darn, adults can be pretty terrifying.
+seen04000:1706|Kotarou|「…もう黙ってます」|"...Okay, I won't talk again."
+seen04000:1708|Akane|「…そうして頂戴。気がゆるむから」|"...Please don't. You're disturbing my concentration."
+seen04000:1709||それからふたりは、口論をはじめた。|And so, the two continue arguing after that.
+seen04000:1710||直接的な悪口合戦じゃない、皮肉に皮肉を上塗りしたような言葉の応酬。|They aren't insulting each other straightforwardly. Instead, they're just piling one sarcastic remark after another on each other.
+seen04000:1711||胃が痛くなりそうだった。|I'm getting a stomachache just from listening to them.
+seen04000:1712||つまり朱音は今回、横紙破りなことをしたのだ。|In short, Akane made a sudden unreasonable decision.
+seen04000:1713||そのことを洲崎という幹部の人は咎めている。|And this executive, Suzaki, didn't like it.
+seen04000:1714||ただ、それ以前にふたりの間には、深い溝が横たわっていたようだ。|Though it looks like the two already have history.
+seen04000:1715||こういうの、政治的対立って言うのかも。|I suppose this is what happens when the politics of two parties diverge.
+seen04000:1716||詳しくはわからなかったが…|Not like I really know what either of them stands for anyway.
+seen04000:1717||会話のはしばしから、組織の力関係だけはつかみとれた。|All I can say for sure is that they're competing for influence in the organization.
+seen04000:1718||ガイアにも考え方の違いによる、派閥があるんだ。|It appears that Gaia isn't a fully unified organization. There are factions with differing opinions.
+seen04000:1719||朱音の属するグループと、洲崎という人が仕切っている運営サイドは、あまり仲良しではないみたい。|And it doesn't look like the group Akane belongs to and Suzaki's managerial side get along too well.
+seen04000:1721|Suzaki|「…では君はその子供が、身辺警護に足る力量を持っていると、そう主張するのだな！」|"So you truly insist that this child possesses enough power to be a suitable bodyguard for you?"
+seen04000:1722||口論は佳境に入っていた。|The argument is finally nearing its climax.
+seen04000:1724|Akane|「当然。だからこそ起用したのだし、私との接触時間が長い彼から、これ以上狩猟者に情報が流れることを防ぐ意味でも、今回の確保は妥当と判断したわ」|"Of course. That is why I hired him. And besides that, I determined that pulling him in to our side would also be the best approach to suppress any information potentially leaking to hunters."
+seen04000:1726|Suzaki|「時期的に妥当と思えんね」|"Maybe it would have been a sensible decision at any other time, but..."
+seen04000:1728|Suzaki|「収穫祭は目前だ。もっとも必要な時期に、彼には何の働きも期待できまい。それとも、生きた盾にでもするつもりかな？」|"The Harvest Festival is just around the corner. We cannot expect him to contribute anything of value during a crucial time like this. Or are you planning to use him solely as a human shield?"
+seen04000:1730|Akane|「ええ、そのつもりだわ」|"Yes, that was exactly my plan."
+seen04000:1731||すごい話になっていた。|This is starting to sound crazier and crazier.
+seen04000:1732||俺が超人であることは、連中には内緒であるらしい。|It seems like the dudes haven't been told that I possess superpowers.
+seen04000:1733||生きた盾か…大統領の護衛をしてる人みたいな真似が、俺にできるだろうか？|(I wonder if I could throw myself in front of a bullet like they do in movies?)
+seen04000:1734||できる、と思うのは簡単だ。|It's easy to imagine that I could.
+seen04000:1735||けど実際には、そのときになってみなければわからない。|But you never know for sure until it happens in real life.
+seen04000:1736||そのことを俺は、森で学んでいた。|I already learned that in the forest the other day.
+seen04000:1738|Suzaki|「…本人にその覚悟があるとは思えないがな」|"...He does not look like he has that sort of determination to me."
+seen04000:1740|Akane|「天王寺、私のために死ねて？」|"Tennouji, will you die for me?"
+seen04000:1741||いきなり話を振られた。|Akane suddenly involves me in the conversation.
+seen04000:1743|Kotarou|「あ、はい。死ねますよ俺」|"Ah, yeah... Sure."
+seen04000:1744||脊髄反射で合わせた。|I instinctively go along with the flow of the conversation.
+seen04000:1746|Kotarou|「も、ラクショーっすよ？」|"It's gonna be a piece of cake for me, if ya catch my drift, haha."
+seen04000:1748|Suzaki|「………」|"......"
+seen04000:1750|Akane|「こんな子ではあるけど、忠誠心は本物だと思うわ」|"He may be a bit strange, as you can see, but his loyalty is second to none."
+seen04000:1752|Suzaki|「…どうだかな。口ではなんとでも言える」|"...I wonder. It is one thing to say it, and another to do it."
+seen04000:1754|Suzaki|「正直、君が愛人を引き込んだと思う者が多かろうな」|"To be honest, most people in our board think you have pulled in a lover into our ranks."
+seen04000:1756|Akane|「構わないわ。私の判断が正しいことは、いずれ証明されるはずだもの」|"You are free to think whatever you wish. Time will prove that my decision was correct."
+seen04000:1758|Akane|「下衆の勘繰りなど気にもならないわね」|"Groundless conjectures of crass vermin do not bother me."
+seen04000:1760|Kotarou|「………」|"......"
+seen04000:1762|Suzaki|「詭弁だけは聖女譲りなのだな」|"I see talent for sophistry is the one thing you inherited from the Holy Woman."
+seen04000:1764|Suzaki|「桜様もそうした物言いをよくなさった」|"Lady Sakura had a tendency to act rashly like this in the past, as well."
+seen04000:1766|Suzaki|「もっとも我々の間には、強い信頼関係があったものだがね」|"The main difference is that we both trusted each other's ability."
+seen04000:1768|Akane|「あら、私にも同等の敬意を払ってくれて構わなくてよ？」|"Oh, you are welcome to treat me with an equal amount of respect."
+seen04000:1770|Suzaki|「彼女の言葉と、君の言葉が同じ重さだとでも？　思い上がるのもほどほどにしたまえ。私たちは君の奉公人ではないぞ」|"Are you trying to imply that your words carry the same weight? You are letting it get to your head, girl. We are not your domestic help."
+seen04000:1772|Suzaki|「立場を考えなさい。聖女のしもべが色恋を組織に持ち込んだなどという誤解を、放置しておけるものかね」|"Remember your position. We cannot have rumors of a servant to the Holy Woman bringing in lovers into the organization."
+seen04000:1774|Akane|「それを問題とするなら、そもそもおまえと加島の関係はどうだったのか」|"If that is such an issue, then what about your own relationship with Kashima?"
+seen04000:1775||空気を裂くような、鋭い言い方をした。|Her voice resounds with so much sharpness that it feels like it could split the air.
+seen04000:1777|Suzaki|「…知らないな。言いがかりはやめてくれるかな」|"...I don't know what you're talking about. I'd appreciate if you refrained from making false accusations."
+seen04000:1779|Akane|「同じ言葉を返すわ。色恋だなんてぶしつけよ。話し合いから取り除くべき言葉ね」|"I would like to throw those words right back at you. Bringing up matters such as infatuation is unseemly. It has no place in a serious discussion."
+seen04000:1780||弱みでも突かれたのか、洲崎は押し黙った。|As though hitting his weak spot, Suzaki falls silent.
+seen04000:1782|Suzaki|「…彼は有望な人材なのだったね？　それを証明できるのかね？」|"You said he was an invaluable asset. Are you able to prove it?"
+seen04000:1784|Akane|「実際に試してみたらいかが？」|"How about you test him if my word is not enough to convince you?"
+seen04000:1785||こともなげに言った。|Akane says that as though we've been planning for this the entire time.
+seen04000:1787|Suzaki|「ほう。なら、私の部下と力比べでもしてもらうか」|"Oh? Then why don't we have him test his strength with my subordinates?"
+seen04000:1789|Suzaki|「命がけの忠誠心とやらは拝見できるんだろう？」|"Let's see if he will truly protect you with his life."
+seen04000:1791|Akane|「研修中の警護スタッフに、プロ相手をしろとは酷な要求だと思うけれど、どうしても私が信用できないというのだから受けざるを得ないわね」|"I would mention that having a new recruit face professionals sounds somewhat unreasonable, but if you cannot believe me otherwise, then I have no choice but to accept your challenge."
+seen04000:1792||なんだか、想定外の流れ…|I'm... not exactly prepared for this.
+seen04000:1793||そこで執務室に内線電話がかかってきた。|The conference room's phone suddenly begins ringing.
+seen04000:1794||男たちのひとりが取る。|One of the men picks it up.
+seen04000:1796|Secretary|「準備会からです」|"It's from the preparations committee."
+seen04000:1798|Suzaki|「これ以上は時間を割けん。そのテストで判断するしかないだろう」|"I cannot waste any more time here. I'll base my final decision on the outcome of this test."
+seen04000:1800|Akane|「…それはどうも」|"...Thank you for your understanding."
+seen04000:1802|Suzaki|「試しは本日中に行う。あとで連絡をさせよう。それでいいのだね？」|"We will perform it today. I'll contact you later. Is that fine with you?"
+seen04000:1804|Akane|「天王寺、平気ね？」|"Tennouji, you are all right with it, are you not?"
+seen04000:1806|Kotarou|「はい、平気っス」|"Ah, sure."
+seen04000:1808|Suzaki|「その者の身辺調査は」|"What about his background check?"
+seen04000:1810|Akane|「ええ、もちろん終わっているわよ」|"I completed it a long time ago."
+seen04000:1812|Suzaki|「こちらにも回してもらおう」|"Make sure to forward that data to me, as well."
+seen04000:1813||男たちが退出する。|The men leave the room.
+seen04000:1814||俺はほとんど口を開かなかったが、ひどく摩耗していた。|I barely had a chance to open my mouth, but I feel totally drained.
+seen04000:1816|Akane|「瑚太朗、力を隠したまま、格闘の心得がある大人をのすことはできて？」|"Kotarou, would you be able to hold your own against a trained adult while hiding your powers?"
+seen04000:1817||まあ、そういう話になっていたわけだ。|And on top of that, this is where that conversation has led us to.
+seen04000:1819|Kotarou|「…うー、まいったな」|"Hmm... Well, shoot."
+seen04000:1820||朱音のそばにいるためにも、必要なことなのだ。|But I have to do it if I want to remain by Akane's side.
+seen04000:1822|Kotarou|「まあ、やってみます」|"Well, I'll see what I can do."
+seen04000:1824|Akane|「ありがと。いったん部室で待機していてちょうだい」|"Thank you. Please stand by in the club room."
+seen04000:1826|Kotarou|「今から移動？」|"Are we going there now?"
+seen04000:1828|Akane|「５分で往復できる近道があるわよ」|"There's a line that makes it possible to get there and back in five minutes."
+seen04000:1830|Akane|「しかも私専用」|"And it belongs to me personally."
+seen04000:1831||朱音は俺を連れて、奥まったドアまで移動した。|Akane brings me to a secluded pair of doors.
+seen04000:1832||パネル下にある機械に、朱音は持っていたカードキーを通す。|She sticks a card key in a machine under some sort of panel.
+seen04000:1833||ロックが解除され、ドアが開いた。|The lock clicks, and the doors open.
+seen04000:1835|Kotarou|「…映画みたい」|"...This feels like a movie."
+seen04000:1836||常夜灯が照らすのみの仄暗い通路を歩く。|We follow the dimly lit path.
+seen04000:1837||行き止まりで、またカードキーを使ってロックを外す。|When we reach the end, Akane sticks her card into another machine.
+seen04000:1838||今度は打ちっ放しの大部屋だ。倉庫のような場所。|We find ourselves in a spacious room that reminds me of a warehouse.
+seen04000:1840|Akane|「こっちよ」|"This way."
+seen04000:1841||部屋には、地下への搬送用リフトエレベーターが設置されていた。|There's an elevator leading underground in the room.
+seen04000:1842||それに乗って地下に。|We use it to descend.
+seen04000:1843||今度は横長の空間に出た。|Now we're in a wide tunnel.
+seen04000:1845|Kotarou|「あれ、これ地下鉄？」|"Huh? Is this a subway?"
+seen04000:1846||施工が万全ではないのかやたら手狭ではあるが、駅の体裁である。|It's kind of narrow and clumsily designed, but this looks just like a subway station.
+seen04000:1847||ここも弱い常夜灯だけが灯っている。|Dim lights illuminate this area, as well.
+seen04000:1849|Akane|「建設途中で計画中止になった地下鉄の施設よ」|"These are leftovers of a canceled subway project."
+seen04000:1851|Akane|「区間も短いし、建設途中だった他の路線も交わっていないから、存在を知る者はほとんどいないわ」|"It covers only a small area, and it doesn't connect to any other lines, so almost nobody knows about it."
+seen04000:1853|Kotarou|「さすがお膝元」 / 線路上に一両の簡易貨車があった。|"Must have been nice to find such a thing in your turf."
+seen04000:1854||客車などは連結されていない。|A single locomotive stands on the rails.
+seen04000:1855||操縦員室にじかに乗り込む。|It has no train cars attached to it.
+seen04000:1856||朱音が操作盤に手を触れる。|We board the control car.
+seen04000:1857||^|Akane fiddles with the controls.
+seen04000:1858||ふたりの乗客だけを乗せ、貨車は線路上を滑りはじめる。|And with only the two of us on board, the train jerks forward and continues down the rails.
+seen04000:1860|Kotarou|「これすごい…」|"This is pretty incredible..."
+seen04000:1862|Akane|「誰にも言わないでね」|"Just don't tell anyone."
+seen04000:1864|Kotarou|「言っても信じてくれそうにないです」|"I don't think anyone would believe me anyway."
+seen04000:1865||本当に数分ほどの移動だった。|It only takes us a few minutes.
+seen04000:1866||貨車が停止し、同じ型の業務用リフトに乗り込む。|The locomotive stops, and we board another elevator, this time going up.
+seen04000:1867||準備室みたいな場所に出た。|We emerge into an area reminiscent of a waiting room.
+seen04000:1868||見覚えがある。|It feels familiar.
+seen04000:1870|Kotarou|「あ、ここ…？」|"Ah, it's..."
+seen04000:1871||奥のドアを鍵で開く。|Akane unlocks the door on the other side.
+seen04000:1872||照明が灯った。|The lights turn on.
+seen04000:1874|Kotarou|「部室だ」|"It's the club room."
+seen04000:1875||こういうことになっていたのか…|I would've never guessed that something like this existed beyond those doors.

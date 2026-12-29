@@ -1,0 +1,300 @@
+seen02000:7719||男たちが謎の組織の一員だと仮定する。|I have to assume the men belong to some secret organization.
+seen02000:7720||特別な訓練を受ける。|They must've undergone special training.
+seen02000:7721||特殊な装備もあるかもだ。|Maybe they actually have special equipment I can't see.
+seen02000:7722||けど銃器なしで３人でというのは有り得ない。|But still... Even if they had machine guns and rocket launchers, it's just three people against a dragon.
+seen02000:7723||スキルと連携で、そんなことが可能になるものなのか？|Are good tactics enough for humans to beat such a monster?
+seen02000:7724||どれだけ俺は無能だったんだろうという話になるじゃないか。|Does this mean I'm just incompetent?
+seen02000:7726|Kotarou|（プロ…だからか？）|(Is it because they're professionals?)
+seen02000:7727||挫折感が心を重くする。|I feel defeated.
+seen02000:7728||緑竜は敵だ。いなくなってくれれば助かる。|The green dragon was our enemy. Defeating it only serves to help us.
+seen02000:7729||けどその狩られ方は、衝撃的に過ぎた。|But the way it was defeated is just too shocking.
+seen02000:7730||狩られた瞬間は見ていないが…。|I didn't see exactly how it happened, but...
+seen02000:7731||くそ、せめてそれだけでも目撃できたら…。|Goddammit, if I could have at least seen the whole thing...
+seen02000:7733|Kotori|『全体で見ると、中くらい？　中の下ランクかも』|"I'd say they're around mid-tier. Maybe a bit below average."
+seen02000:7734||小鳥曰くのランクからすると、俺はそれ以下ってことだ…。|Which means that, according to Kotori's rankings, I'm below even that.
+seen02000:7735||男は懐から携帯を取り出した。|One of the men pulls out a phone from his jacket.
+seen02000:7736||電波状態が悪く使えないばすだが…。|I thought there was no signal in this place.
+seen02000:7738|Operative|「…９時２７分、特三級有害鳥獣駆除完了です」|"...9:27. Class three harmful aerial beast exterminated."
+seen02000:7740|Young Operative|「お疲れさまでーす」|"That's what I call a job well done."
+seen02000:7742|Operative|「おい、話しかけるなって。声が入る」|"Don't talk. It'll capture your voice."
+seen02000:7744|Young Operative|「あ、録音っすか。すんませーん」|"Ah, you're recording? My bad."
+seen02000:7746|Operative|「おまえ早く画を撮れ。でかいけど軽量だからな、すぐ崩壊すっぞ」|"You better have taken a picture of that thing already. It's big, but it's light, so it won't take long for it to disintegrate."
+seen02000:7748|Young Operative|「あ、はい」|"Ah, right!"
+seen02000:7750|Veteran Operative|「わかるか、撮り方」|"You know how to use it?"
+seen02000:7752|Veteran Operative|「俺ぁそういうの全っ然ダメでよ、やってらんねーんだ」|"I hate these blasted machines."
+seen02000:7754|Young Operative|「たるいっすよね。俺も研修でいちいちうるせーこと言われて…ええと、前うしろ斜め横からの３枚を…」|"It's a pain, I know. We were forced to learn how to use these during training, though... Uh, I need three; one from behind, one from an angle, and one from a side."
+seen02000:7756|Young Operative|「これ、リーフドラゴンってやつでしょ？　いやー、すごいっすね俺ら。天才系みたいな？」|"That was a leaf dragon, wasn't it? Damn, we're quite something, aren't we? These guys don't stand a chance."
+seen02000:7758|Veteran Operative|「バカやろい。俺なんざ昔…」|"Fool! I've been eating these small fry for breakfast for as long as I can remember!"
+seen02000:7760|Young Operative|「…ん、なんか近くにいねぇ？　マスター？」|"Hm? Is the master nearby? I think..."
+seen02000:7761||やべぇ！|Shit!
+seen02000:7762||リーマン風のひとりが、俺のいる方に意識を向けたのがわかる。|I can feel one of the businessman-looking guys suddenly focusing his attention on me.
+seen02000:7763||すぐにこの場を離れた方が良さそうだ。|I have to get out of here right away.
+seen02000:7767|Kotarou|「…ってわけだったんだよ」|"...That's what happened."
+seen02000:7769|Kotori|「………」|"......"
+seen02000:7770||小鳥は寝起きだった。|Kotori was still sleeping when I got back.
+seen02000:7771||そりゃそうだ、まだ三時間も経ってない。|After all, it hasn't even been three hours since I left.
+seen02000:7772||半身を起こしたまま、小鳥は口元をむにゃっとさせた。|Raising her upper half, Kotori lets out a yawn.
+seen02000:7774|Kotori|「…ねむ子」|"...Me sleep."
+seen02000:7775||眠いという形容詞の擬人化表現か？|Darn, she looks like she really needs more rest.
+seen02000:7777|Kotarou|「ごめんな。緊急事態っぽかったので、すぐ報告しなきゃと思って」|"Sorry. It looked like an emergency, so I thought you needed to know."
+seen02000:7779|Kotori|「…あの魔物がいなくなったのか…そうか」|"...So that beast is gone. I see."
+seen02000:7781|Kotori|「なら、こっちの飛ぶやつ飛ばせる」|"Then that means I can send out some of my aerial ones, too."
+seen02000:7783|Kotarou|「うろついてたプロは？」|"What about those professional guys?"
+seen02000:7785|Kotori|「…あの人たちには、誰が使ってる魔物かまではわからないはず」|"...They shouldn't be able to tell who the familiars belong to."
+seen02000:7787|Kotori|「契約を破棄すれば、魔物は粉っぽくなるから」|"They turn into dust when you cut off the contract."
+seen02000:7789|Kotarou|「この魔物は自動的に消滅しますってやつか」|"That's convenient."
+seen02000:7791|Kotori|「今のうちだぁね。空飛び補充される前に、一回偵察フライトしなきゃだ」|"Now's my chance. I can send my scouts before they fill in the spot with another beast."
+seen02000:7792||話しているうちにねむ子はおき子になったようで、小鳥は飛び起きた。|The conversation seems to have woken her up. Kotori jumps to her feet.
+seen02000:7793||そうして葉っぱで作った鳥みたいな魔物を持ってきた。|Then, she brings over that thing that looks like a bird made from leaves.
+seen02000:7795|Kotarou|「完成？」|"Is it finished?"
+seen02000:7797|Kotori|「契約は済んでる」|"I've contracted it already."
+seen02000:7799|Kotarou|「さしずめリーフバードだな」|"I bet you call it a leaf bird."
+seen02000:7801|Kotori|「お行き」|"Go."
+seen02000:7804||勢いよく空に放り投げると、葉と枝でできた鳥は、ハチドリのように羽ばたきはじめた。|Kotori tosses the bird made from leaves and twigs into the sky, and it promptly begins flapping its wings.
+seen02000:7805||…今さらだけど、奇跡めいた場面だ。|...I might be a bit late mentioning this, but it's quite a miraculous sight.
+seen02000:7806||モノが命のように振る舞う。その感動だ。|The sight of an inanimate object turning into a living thing...
+seen02000:7807||かりそめの命を与えられた鳥は、空を貫くように駆け上がっていった。|Filled with borrowed life, the bird soars into the sky.
+seen02000:7809|Kotarou|「…小鳥、俺の超能力についてなんだけど」|"Kotori, about my superpower..."
+seen02000:7811|Kotori|「うん？」|"Hm?"
+seen02000:7813|Kotarou|「ちょっと、強化しようかなって考えてるんだ」|"I'm thinking of strengthening myself a bit."
+seen02000:7815|Kotori|「強化？　あの光のツメだけじゃないの？」|"Huh? I thought your superpower was those shining claws."
+seen02000:7817|Kotarou|「ああ、実はさ…」|"Ah, to tell you the truth..."
+seen02000:7818||上書き能力について説明した。|I explain my rewriting abilities to her.
+seen02000:7819||小鳥は真剣な顔をして、黙って話に耳を傾けていた。|Kotori listens to me with a serious expression.
+seen02000:7821|Kotarou|「といったところだ」|"That's about it."
+seen02000:7823|Kotarou|「…今のままじゃ話にならないし、スキル不足はどうにもならんけど」|"...I'd be useless the way I am now, and I need an edge to come out on top without training."
+seen02000:7825|Kotarou|「極端にパラメーターを上げれば、カバーくらいできるかも」|"I'm sure I can cover for it by raising my parameters."
+seen02000:7827|Kotori|「…瑚太朗君、魔物を作る時はさ」|"You know, when you make familiars..."
+seen02000:7829|Kotarou|「はい」|"Yes?"
+seen02000:7831|Kotori|「目的が決まってるんだ。労働用、伝令用、いろいろ」|"You always have a function in mind ― physical work, information relay, and so on..."
+seen02000:7833|Kotori|「で、体のつくりとか能力も、目的を前提に設計するの」|"And so, you design their bodies specifically for that."
+seen02000:7835|Kotori|「体のつくりを設計する、これってすごく大変でね」|"It's really hard to get right."
+seen02000:7837|Kotori|「たとえば馬の足を８本にしたら倍速で走れるってわけじゃ…」|"Like... It's not like you can make a horse run faster if you simply give it eight legs."
+seen02000:7839|Kotarou|「スレイプニル」|"Sleipnir..."
+seen02000:7841|Kotori|「…なにそれ？」|"...What's that?"
+seen02000:7843|Kotarou|「北欧神話に出てくる８本足の馬…すいません、お話、続けてください」|"It's an eight-legged horse that comes up in Norse mythology... Uh, sorry, you can continue."
+seen02000:7844||小鳥の目がどん引きだったので、最後まで語れなかった。|Kotori gave me a cold look, so I cut my explanation short.
+seen02000:7846|Kotori|「とにかく漫然と能力だけ上げても、絶対頭打ちがあるの」|"Anyway, there's a limit to how much you can simply enhance their base attributes."
+seen02000:7848|Kotori|「サイズが小さいままで強くするのは難しいんだ」|"It's difficult to make small-bodied ones strong, for example."
+seen02000:7850|Kotori|「立って歩く人間って、動物としてはバランス悪いもの。足も遅くなるし、力もなくなるし、噛む力も弱いよね？」|"On top of that, humans aren't as well-balanced as beasts, with us walking on two legs and everything. It makes us slower, weaker, and our bite is nothing compared to other animals, right?"
+seen02000:7852|Kotarou|「ん、とても獣には勝てない」|"Yeah, I can't imagine winning a fight against a beast."
+seen02000:7854|Kotori|「同じ体重の人間と犬、どっちが強いと思う？」|"Which do you think is stronger: a dog, or a human that weighs the same amount?"
+seen02000:7856|Kotarou|「犬。実体験済み」|"A dog. I've already tested that..."
+seen02000:7858|Kotori|「そう、人間ってカタチは、強さの上限がすごく低いと思うの」|"That's right. The maximum strength of a human body is really low."
+seen02000:7860|Kotori|「だから瑚太朗君のやり方だと、いつか破綻がありそうな気がするんだ」|"So I'm kind of thinking that you won't be able to go as far with your powers as you might think."
+seen02000:7862|Kotarou|「一応、そのあたりはわかってんだ」|"I'm... well aware of that."
+seen02000:7864|Kotarou|「でも小鳥は素人じゃないだろ？」|"But you're not an amateur, are you?"
+seen02000:7866|Kotori|「む…そうだけど」|"Mh... That's true."
+seen02000:7868|Kotarou|「どうすればうまく力を発揮できるか、一緒に考えてくれたらさ」|"If you helped me figure out how I should change myself..."
+seen02000:7870|Kotori|「え、いやだよ、友達の体をいじるなんて無理」|"Huh? No way. I don't want to mess with the body of a friend."
+seen02000:7872|Kotori|「取り返しのつかないことになったらどうすんのさっ」|"What are you going to do if you end up unable to move or something?"
+seen02000:7874|Kotarou|「その恐怖は、俺自身もある」|"I carried that fear with me for years."
+seen02000:7876|Kotarou|「でも緊急事態じゃけぇ」|"But this is an emergency."
+seen02000:7878|Kotori|「…ね、右手ちょっと見して」|"...Um, can you show me your right hand?"
+seen02000:7880|Kotarou|「ほい」|"Sure."
+seen02000:7882|Kotori|「本当だ。少しだけ腫れてる。並べないとわかんない程度だけど」|"I knew it. It's swollen. You can't tell if you don't put them side-by-side, but..."
+seen02000:7884|Kotori|「前はこうじゃなかったよね？　瑚太朗君の手、女の人みたいにきれいだったのに…」|"It wasn't like that before, was it? Your hands were always clean and smooth like a girl's."
+seen02000:7886|Kotarou|「上書きしたせいで変形しちゃったみたいだな…」|"I think it changed when I rewrote it the last time."
+seen02000:7888|Kotori|「魔物も能力を高くすると肥大化する傾向がある…」|"Beasts tend to swell when you increase their attributes too far..."
+seen02000:7890|Kotori|「倍強くしようとして、体重が四倍になっちゃったりする」|"If you try to make them twice as strong, their body ends up four times as big."
+seen02000:7892|Kotori|「そこまでして作っても、大きいのは動きが鈍くて扱いにくい」|"However, the bigger they are, the slower they become, and it's hard to control them."
+seen02000:7894|Kotori|「じゃ素早くしようとして筋力を大幅に上げると、さらに肥大化が起きて、自分の体重を自分の脚で支えられなくなる」|"You can speed them up by adding more muscle, but then they get even larger, to the point that their legs can't support their weight anymore."
+seen02000:7896|Kotarou|「いたちごっこみたい」|"It sounds like a vicious circle."
+seen02000:7898|Kotori|「怪獣みたいなサイズの魔物を作ったとしても、自力では動けないだろうね」|"If you made a kaijuu-sized beast, it'd probably end up unable to move by itself."
+seen02000:7900|Kotarou|「巨大魔物を量産ってのは、空論なわけか」|"I guess my idea of mass-producing giant monsters is dead, then."
+seen02000:7902|Kotori|「ちゃんと目的を決めて、それに添った能力を与える方がいいの」|"It's a lot better to decide on a function and design them specifically for it."
+seen02000:7904|Kotori|「まれにそういうのをクリアしちゃう、伝説の魔物ってのもいたみたいだけど」|"Though... I've heard of instances of legendary beasts that some genius managed to make work against all odds."
+seen02000:7906|Kotori|「そういうのは奇跡的なバランスの上に成立する…例外中の例外」|"But those are pretty much miracles. Exceptions among exceptions."
+seen02000:7907||ここで小鳥は、しばし考え込んだ。|Kotori falls deep into thought for a bit.
+seen02000:7909|Kotori|「…瑚太朗君の超能力って、魔物作りと同じ力なんじゃないかな？」|"...Isn't your superpower kind of similar to designing familiars?"
+seen02000:7911|Kotarou|「え、じゃ俺にも魔物が作れるの？」|"Huh? You mean I can make a familiar, too?"
+seen02000:7913|Kotori|「ううん、そういうことじゃなくて」|"No, that's not what I meant."
+seen02000:7915|Kotori|「魔物使いは対象物を、瑚太朗君は自分を」|"A summoner makes something and fills it with their life, but you remake yourself."
+seen02000:7917|Kotori|「外か内かの違いだけで、根元は同種のものなのかも」|"The difference is whether the power goes outward or inward, but the general idea sounds the same."
+seen02000:7919|Kotarou|「なるほどね。あの〈鍵〉のリボンと俺の右腕って、やたら似てるし、それアリっぽいぞ」|"I see... My right arm is kind of similar to the Key's ribbons too, so I think that's very possible."
+seen02000:7921|Kotori|「………」|"......"
+seen02000:7922||ぎょっとしたような顔。|A startled expression.
+seen02000:7924|Kotori|「…はぁ」|"...Haah."
+seen02000:7925||諦めたような顔。|And then a defeated expression.
+seen02000:7927|Kotori|「あのね、瑚太朗君。ひとつ黙ってたことがあるんだ」|"Um, Kotarou. There's one thing I haven't told you."
+seen02000:7929|Kotori|「聞いてくれる？」|"Will you hear me out?"
+seen02000:7931|Kotarou|「いいとも」|"Of course."
+seen02000:7933|Kotori|「瑚太朗君が怪我した時ね」|"It's about when you got injured."
+seen02000:7935|Kotarou|「う、うん」|"O-Oh."
+seen02000:7937|Kotori|「どうしても傷口がくっつかなかったんで、あのリボンみたいなやつを一本もらって、接着剤がわりに患部に埋めたの」|"Your wound just wouldn't close, so I actually used one of those ribbons to glue you together."
+seen02000:7939|Kotori|「〈鍵〉に力をおねだりする方法がドルイドにはあるの。本来は、強い魔物作ったりするときに使うものなんだけど…」|"There's a method to borrow the Key's power among druid teachings. You usually use it to make particularly strong familiars, though."
+seen02000:7940||小鳥の指先が、心臓と右肩を結ぶ真っ直ぐな線を引いた。|Kotori's fingertips trace all the way from my heart to my right shoulder.
+seen02000:7941||パックリ裂けたら死ぬだろうなってラインだ。|That... looks like it'd be a pretty lethal wound.
+seen02000:7943|Kotori|「あのリボンって、命の塊みたいなもの。だからそういう強引な生命維持ができるの」|"Those ribbons are like condensed life, so they can almost force you to stay alive."
+seen02000:7945|Kotori|「…つまり…〈鍵〉は瑚太朗君の命の恩人…いや、恩鍵？」|"In other words, the Key saved your life... or maybe I should say, it was the key to your life."
+seen02000:7947|Kotarou|「………」|"......"
+seen02000:7949|Kotarou|「そーなんでしたかっ！？」|"What the what?!"
+seen02000:7951|Kotori|「言葉が混乱してる」|"You're speaking gibberish."
+seen02000:7953|Kotarou|「あ、そう、それで同じ色だったんだ…へー…」|"Ah, I see... So that's why they were the same color."
+seen02000:7955|Kotarou|「待て！　ウェイッ！」|"Wait!"
+seen02000:7956||そして思い至る。|I finally realize something.
+seen02000:7958|Kotarou|「…じゃ〈鍵〉が俺を付け狙ってたのって…？」|"...Could that be why she's been after me all this time?"
+seen02000:7960|Kotori|「ごめんなさいっ」|"I'm sorry!"
+seen02000:7961||頭を下げる。|Kotori bows her head.
+seen02000:7963|Kotori|「あのリボンって衣装とかじゃなくて〈鍵〉の肉体の一部なの。たぶん、そういうのを感じ取ってるんだと思う」|"Those ribbons are part of its body. It's not just an outfit. I think it can sense them, to some extent."
+seen02000:7965|Kotori|「光のツメって、もろにアレだよねぇ…？」|"Your glimmering claws are totally made of it, aren't they...?"
+seen02000:7967|Kotori|「たぶん血管を経由して、右腕全体に根を張ってるのかな？」|"I think it got into your blood vessels and spread all through your right arm."
+seen02000:7969|Kotori|「左手で同じことができないんなら、たぶんそうだと思う」|"I'm pretty sure that's how it happened, since you can't do the same thing with your left hand."
+seen02000:7971|Kotori|「あと上書きできる超能力ってのも、その影響かもねぇ」|"And your ability to rewrite yourself might be related to it, too."
+seen02000:7973|Kotarou|「………」|"......"
+seen02000:7975|Kotori|「ごめんなさい」|"I'm sorry."
+seen02000:7977|Kotarou|「待ってくれよ」|"Wait."
+seen02000:7979|Kotarou|「怪我した時って、医者で治療受けたんじゃないの俺？」|"I'm pretty sure I was told that doctors treated me."
+seen02000:7981|Kotori|「まずあたしが処置…」|"I did the emergency treatment first."
+seen02000:7983|Kotori|「で、お医者さんに連れていって…」|"I brought you to a hospital afterwards."
+seen02000:7985|Kotori|「この手の神通力って、見えない人には見えないから」|"Normal people can't perceive this kind of thaumaturgy, you see."
+seen02000:7987|Kotori|「〈鍵〉も人には見えない。いっしょ」|"Just like they can't see the Key."
+seen02000:7989|Kotori|「ちびもすの見えなさって、その技術を利用してるし」|"It's the same as how I made Chibimoth able to mask its true nature."
+seen02000:7991|Kotori|「意識が戻らず、原因もわからず」|"You remained unconscious for a long time, and the doctors couldn't figure out why."
+seen02000:7993|Kotori|「しばらく安静にしてたら、ひょこっと意識を取り戻したけど」|"But after a while, you suddenly woke up perfectly fine."
+seen02000:7995|Kotori|「…前後の記憶、なくなってたってわけ」|"...Except you lost most of your memories about the event."
+seen02000:7997|Kotori|「えっと………ＦＩＮ」|"Um... FIN."
+seen02000:7999|Kotori|「はくしゅパチパチパチー」|"Applause. Clap, clap, clap."
+seen02000:8001|Kotarou|「大スクープだ！」|"It's the scoop of the century!"
+seen02000:8003|Kotori|「はい、そう」|"Yep, it sure is."
+seen02000:8005|Kotarou|「パチパチじゃないよっ！」|"What the heck do you mean 'clap, clap, clap'?!"
+seen02000:8007|Kotori|「はい、もうしわけございませんでした」|"I know. I'm sorry."
+seen02000:8009|Kotarou|「…そうだったのか俺！？　知らなかったよ！」|"...Is that what happened to me?! I didn't have a clue!"
+seen02000:8011|Kotarou|「親父も教えろよ！」|"Why didn't my parents say anything?!"
+seen02000:8013|Kotori|「…記憶喪失だけに、デリケートに対応したんじゃないかな」|"...I think everyone was careful not to bring up the subject, since you already had amnesia."
+seen02000:8015|Kotarou|「む…」|"Mhh..."
+seen02000:8016||拳を振り上げても、振り下ろす先なんてない。|I raise my fist, but I have nowhere to direct it.
+seen02000:8017||小鳥に対して、怒る理由なんてない。|I have no reason to be angry at Kotori.
+seen02000:8019|Kotarou|「…まあ、そうだな。感謝こそすれ、カッとするような局面じゃないよな」|"...Well, I see. All I can do is thank you, I guess."
+seen02000:8021|Kotarou|「いやぁ、ビックリしすぎてハハハ。混乱してしまいますなハハハ」|"It was quite a startling revelation, though, hahaha. I'm still processing it, hahaha."
+seen02000:8023|Kotori|「…ごめん」|"...Sorry."
+seen02000:8025|Kotori|「どんな形でもお詫びするから」|"I'll do anything to make it up to you."
+seen02000:8027|Kotarou|「どのような形でも？　ならカラダだ！」|"Anything? What about your body, then?!"
+seen02000:8028||抱きついた。|I hug her.
+seen02000:8030|Kotori|「………」|"......"
+seen02000:8032|Kotarou|「…あれ、抵抗なし？」|"...Huh? You're not fighting back?"
+seen02000:8033||いつもだったら、ここでパンチだ。|Normally, she'd punch me right about now.
+seen02000:8036|Kotori|「…お詫び…しないと」|"I've got to... make it up to you."
+seen02000:8038|Kotori|「瑚太朗君の気の済むようにしていいよ」|"You can do whatever you wish."
+seen02000:8040|Kotori|「そんなひどいことじゃなければ…嫌がらないから」|"I'm okay as long as it's not something too nasty."
+seen02000:8042|Kotori|「服脱げとか…そういうのじゃなければ…ＮＧにしないから」|"Um, as long as I don't need to undress or something..."
+seen02000:8044|Kotarou|「オゥ。リアリィ？」|"Uh. R-Really?"
+seen02000:8045||なんという提案だ。|That's... quite the suggestion.
+seen02000:8046||俺史上最大のぼた餅来た。|The greatest chance I've received in my entire life thus far.
+seen02000:8048|Kotarou|（…おさわり…自由…？）|(Does that mean... I can touch her as much as I want...?)
+seen02000:8049||どきどきしてきた。|My heart rumbles.
+seen02000:8050||嬉しすぎて朦朧としてしまうほどだ。|I'm so happy that I'm getting dizzy.
+seen02000:8051||抱きしめた小鳥からたちのぼる、湿った甘みを意識する。|I'm suddenly conscious of the humid sweetness emanating from Kotori's body.
+seen02000:8053|Kotarou|「昨日、あれから体拭いたりした？」|"Did you wipe yourself down yesterday?"
+seen02000:8055|Kotori|「…徹夜だったから、してない」|"...I've been up all night, so no."
+seen02000:8057|Kotarou|「そうなんだ。だからか」|"I see. I guess that explains it."
+seen02000:8059|Kotori|「え？」|"Eh?"
+seen02000:8061|Kotarou|「寝起きの小鳥って、いつもより甘いにおいがするんだね…ふへへ」|"Your scent is sweeter than usual... Fuhehehe..."
+seen02000:8063|Kotori|「ＮＧーーーっ！」|"Party foul!!!"
+seen02000:8065|Kotarou|「ぷわっ」|"PWAH?!"
+seen02000:8067|Kotarou|「気にするなよ、俺の親父だって寝起きはちょっとにおう！」|"C'mon, don't worry about it! My dad kinda smells when he gets out of bed, too!"
+seen02000:8069|Kotori|「だまらっしゃい！」|"Shut up!"
+seen02000:8071|Kotori|「お詫びなし！」|"There won't be any making up!"
+seen02000:8072||ああ、好機を逃してしまった。|Ah, I missed the chance of the century.
+seen02000:8073||小鳥がぷりぷりと去り、俺は失意に落ち込んだ。|Kotori storms off as I fall to my knees in despair.
+seen02000:8075|?|「がじがじ」|"Chomp, chomp..."
+seen02000:8076||〈鍵〉が俺の腕を囓っていた。|The Key is chewing on my hand.
+seen02000:8078|Kotarou|「返せねーよもうっ！」|"It won't let go...!"
+seen02000:8080|?|「…う？」|"...Uh?"
+seen02000:8081||小鳥の機嫌は、昼頃には直っていた。|Kotori's mood is back to normal by the afternoon.
+seen02000:8082||なんだかいい匂いがしたのは、行水したからだろうか。|She probably took a bath, since she smells really nice now.
+seen02000:8083||…ちょっと勿体ない気がした。|...Though that's kind of a waste, too.
+seen02000:8084||僕は女の子のにおいが好きです。|I liked that natural girl smell.
+seen02000:8086|Kotarou|「いただきます」|"I'm digging in!"
+seen02000:8088|Kotori|「うん」|"Yep."
+seen02000:8089||白い実を食べる。|I take a bite of a white fruit.
+seen02000:8090||他の食べ物はない。これだけだ。|We don't have any other food.
+seen02000:8091||緊急時とはいえ、食事のバリエーションはほとんどないに等しい。|I know it's an emergency, but not having any sort of variation is kind of depressing.
+seen02000:8093|Kotarou|「うまいけど、いつか飽きるなこりゃ」|"It's good, but it gets old if you eat it all the time."
+seen02000:8095|Kotori|「栄養補給だと思って、無心に食べるのがコツだよ」|"The trick is to turn off your senses and just think of it as nutrition."
+seen02000:8097|Kotarou|「…修行かそれは」|"...That sounds like some kind of monk training."
+seen02000:8098||午後、リーフバードが戻ってきた。|The leaf bird returns in the afternoon.
+seen02000:8100|Kotarou|「偵察の首尾は？」|"What did you find out?"
+seen02000:8102|Kotori|「…待っててね」|"...Give me a moment."
+seen02000:8103||小鳥の手のひらで魔物が翼を畳み、動かなくなる。|The little familiar folds its wings on Kotori's palm and stops moving.
+seen02000:8105|Kotori|「うーん」|"Hmm..."
+seen02000:8107|Kotarou|「どう？」|"Well?"
+seen02000:8109|Kotori|「近くでは、大きな異変や強い魔物の気配はないみたい」|"It doesn't look like there are many abnormalities of note or strong beasts nearby."
+seen02000:8111|Kotarou|「ここがばれたってこともなさそうか」|"I guess they didn't figure out our location after all."
+seen02000:8113|Kotori|「うん、今のところは一息タイム」|"Yeah, I think we can take it easy for now."
+seen02000:8114||張りつめていた小鳥の表情に、安堵が浮かぶ。|Relief finally spreads across Kotori's tense expression.
+seen02000:8116|Kotarou|「小鳥はどうするの？　寝直す？」|"What are you gonna do? Go back to sleep?"
+seen02000:8118|Kotori|「ううん、いろいろやんなくちゃ。お仕事だし」|"No, I've got too many things to do."
+seen02000:8120|Kotarou|「…体力、平気か？」|"...Are you feeling all right?"
+seen02000:8122|Kotori|「うん」|"Yeah."
+seen02000:8124|Kotarou|「わかった。じゃ俺は、〈鍵〉の人を見張ってるよ」|"Okay. I'll keep an eye on the Key, then."
+seen02000:8126|Kotori|「あ、そうだ」|"Oh, right."
+seen02000:8128|Kotori|「パワーアップしたいって話」|"Back to what you were saying about powering up and stuff."
+seen02000:8130|Kotori|「中途半端に強化するくらいなら、組み手してみたらどう？」|"Instead of just boosting your attributes, how about trying some actual sparring?"
+seen02000:8132|Kotarou|「武術の組み手？」|"Sparring? As in martial arts?"
+seen02000:8134|Kotori|「武術というか、たたかい」|"Well, more like a real battle scenario, I suppose."
+seen02000:8136|Kotarou|「願ったりだけど、誰が師匠やってくれるの？」|"I'd love to have someone to spar with, but I didn't notice any old martial artists in this area."
+seen02000:8138|Kotori|「さしあたっては、これ」|"How about... this?"
+seen02000:8141|Wooden Man|「…」|"......"
+seen02000:8142||…禁断の木人拳ね。|...The forbidden Mokujin Kenpo style.
+seen02000:8144|Kotarou|「たたかうといっても…実はピンと来ない」|"To be honest, I don't really know what I should do."
+seen02000:8146|Kotarou|「切っちゃっていの？」|"Is it okay to slice it up?"
+seen02000:8148|Kotori|「いいよ。それもう廃棄する前のやつだから」|"Yeah, that one's disposable anyway."
+seen02000:8150|Kotori|「動きも鈍いし、いい的になるんじゃないかな」|"He's slow, so he might be a good target."
+seen02000:8152|Kotori|「怪我したら治してあげる」|"And I'll treat you if you get hurt, too."
+seen02000:8154|Kotarou|「お、おう。やってみるわ」|"O-Okay. I'll see what I can do."
+seen02000:8155||小鳥はすたすたと自分の仕事場に歩いていった。|Kotori trots away and gets to work.
+seen02000:8157|Kotarou|「あ、放任？　放任なんすね？」|"Ah, she left us just like that?"
+seen02000:8159|Wooden Man|「…」|"......"
+seen02000:8160||木っぽい人とふたりっきりにされてしまった。|I end up all alone with the wooden man.
+seen02000:8161||タッパは８０センチくらいか。|It's about 80 centimeters in height.
+seen02000:8162||武器になるようなものも持ってないし、いかにもザコ系だ。|Without any weapons, it looks like a pushover.
+seen02000:8164|Kotarou|「………」|"......"
+seen02000:8166|Wooden Man|「…」|"......"
+seen02000:8167||間抜けな画になってないか、これ？|This... probably looks pretty stupid to anyone watching.
+seen02000:8168||まあいいか…。|Well, whatever.
+seen02000:8169||とにかく模擬戦ってのを体験してみよう。|Anyway, let's see what happens if I try to fight it.
+seen02000:8170||…木人の動きが止まった。|...The wooden man stops moving.
+seen02000:8171||勝った。勝利。ＷＩＮ。|I won. A clean victory.
+seen02000:8172||木人は今、足下に砕け散っている。|The wooden man lies in pieces at my feet.
+seen02000:8174|Kotarou|「解せねぇ…」|"I don't understand..."
+seen02000:8175||木人の動きはあまりにもスローだ。|It was just too slow.
+seen02000:8176||そのスピードは、米寿を迎えたおじいちゃんと同程度。|It felt like fighting a grandpa.
+seen02000:8177||よたよたと歩いてくる木人を、後ろに回ってどついた。|I circled around and attacked it from behind.
+seen02000:8178||けっこう硬くて、素手では破壊できなかった。|Its body was pretty hard, so I couldn't destroy it with my bare hands.
+seen02000:8179||最後はブレードで叩くように破壊した（うまく切断できなかった）。|In the end, I destroyed it by thwacking him with my blade (I couldn't cut him that well).
+seen02000:8180||致命的な攻撃をしてくるわけでもない、素早く突進してくるでもない。|It neither struck at my vitals nor charged at me.
+seen02000:8181||なんというか作業感ばかりが強かった。|It felt more like chopping wood than actually fighting.
+seen02000:8182||こんなもんなのか、という思いだ。|Is this really gonna help me at all?
+seen02000:8184|Kotori|「…終わった？」|"...Are you done?"
+seen02000:8186|Kotarou|「経験値あんま入らんかった…」|"I don't think I earned that many experience points, though."
+seen02000:8188|Kotarou|「解体処理しただけみたいな」|"I feel like I just chopped wood."
+seen02000:8190|Kotori|「そお？　これ、けっこう頑丈で力持ちなんだけど」|"Really? They're pretty sturdy and strong, though."
+seen02000:8192|Kotarou|「ちびもすの方がずっと強いよ」|"Chibimoth is way stronger."
+seen02000:8194|Kotori|「じゃちびとケンカしてみる？」|"Then would you rather spar with him?"
+seen02000:8196|Chibimoth|「………」|"......"
+seen02000:8198|Kotarou|「うおおおっ」|"UOOOHH!"
+seen02000:8200|Chibimoth|「もすっ」|"Moth!"
+seen02000:8202|Kotarou|「だあぁぁぁぁーーーーーっ！」|"DAAAAAAH!!"
+seen02000:8203||体当たりをくらって俺は吹っ飛ばされた。|I go flying as Chibimoth slams into me.
+seen02000:8205|Kotarou|「…つえぇ」|"...He's so strong."
+seen02000:8207|Kotori|「刃物とかそういうのじゃきついかもねぇ」|"I don't think there's much you can do against it with those blades."
+seen02000:8209|Kotori|「魔物ってたいていタフだから、抑止力になるってったら爆発物とか、そういうのでないと」|"Most beasts are pretty tough, so you need something more like a bomb to stop them."
+seen02000:8211|Kotarou|「攻撃力が足りない」|"My attack power is too low."
+seen02000:8213|Kotori|「テクニックでカバーだね」|"You've got to make up for that with technique."
+seen02000:8215|Kotori|「しばらく遊んでたらいいよ。慣れって大事だから」|"You two can play around for now. Experience is important."
+seen02000:8217|Kotarou|「…そうさせてもらいます」|"...I'll do that."
+seen02000:8218||ちびもすと特訓した！|I trained with Chibimoth!
+seen02000:8219||…完膚無きまでに叩かれるとはこのことだ。|...Though I felt more like a punching bag.
+seen02000:8220||俺はちびもすにボコられまくった。|Chibimoth totally thrashed me.
+seen02000:8221||やつの突進は弾丸のように速い。|His charges were fast like bullets.
+seen02000:8222||その圧倒的スピードにはまったく対応できなかった。|I couldn't do anything to counter that speed.
+seen02000:8223||突進そのものが直線的な攻撃であることは気付いていた。|Technically, all of his attacks came in straight lines.
+seen02000:8224||だから有効手は、横っ飛びの回避。|They should've been easy to dodge by jumping to the side.
+seen02000:8225||その後、土手っ腹や後方からの攻撃と相成る。|Then, I should have been able to circle around and counterattack him from behind.
+seen02000:8226||いや、これが難しいのなんの。|But... that was easier said than done.
+seen02000:8227||昔、トラックに轢かれかけたことがある。|There was one time I almost got run over by a truck.
+seen02000:8228||想像の中の俺は、楽勝で回避できると思いこんでいた。|In my head, I thought I could dodge out of the way of something like that with ease.
+seen02000:8229||ところが実際には、クラクションを鳴らして迫る巨体に、指一本動かせない。|But in reality, my body froze when I saw the enormous metal monster approaching.
+seen02000:8230||その時はトラックのブレーキが効いて無傷で済んだが、しばらく硬直したまま思考が停止してしまうほどのショックを受けた。|I wasn't hurt, since the driver managed to stop in time, but the stupor lasted for a while.
+seen02000:8231||普段から慣れてないと、緊急時には動けない。|Normally, you can't act in an emergency if you aren't used to it.

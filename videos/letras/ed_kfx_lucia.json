@@ -1,0 +1,290 @@
+{
+ "original": "backup/omv_original/ed_kfx_lucia.omv",
+ "fades": "videos/letras/ed_kfx_lucia_fades.npy",
+ "linha_cor": 600,
+ "linha_mascara": 840,
+ "fonte": "videos/fontes/LibreCaslonText-Bold.ttf",
+ "tamanho": 25.5,
+ "espaco": 0,
+ "borda": 1.5,
+ "brilho": [
+  1.0,
+  1.5
+ ],
+ "base": 85,
+ "bases2": [
+  66,
+  104
+ ],
+ "centro": 640.5,
+ "modelo": "reto",
+ "fps": "30",
+ "alinha": "esq",
+ "x": 24.0,
+ "linhas": [
+  {
+   "pt": "A luz da lua crescente, as estrelas que piscam e as luzes da cidade se apagaram",
+   "en": "The glow of the crescent moon, the twinkling stars, and the lights of the city all vanished",
+   "jp": "三日月の灯火も、瞬く星も、街の明りも消えていった",
+   "preench": [
+    205,
+    235,
+    255
+   ],
+   "contorno": [
+    5,
+    29,
+    90
+   ],
+   "ini": 345,
+   "fim": 691,
+   "patamar": [
+    352,
+    682
+   ],
+   "x": 23.0
+  },
+  {
+   "pt": "Mesmo envoltos na escuridão, mesmo sem enxergar nada, eu estou ao seu lado",
+   "en": "But even if we are wrapped in darkness and can no longer see, I am by your side",
+   "jp": "闇に包まれても、見えなくなっても傍にいるよ",
+   "preench": [
+    205,
+    236,
+    255
+   ],
+   "contorno": [
+    57,
+    84,
+    129
+   ],
+   "ini": 683,
+   "fim": 1017,
+   "patamar": [
+    692,
+    1010
+   ],
+   "x": 24.0
+  },
+  {
+   "pt": "Olha, mesmo numa era que chega ao fim, ainda há vida brotando",
+   "en": "Look, life is still clearly sprouting in this era nearing its end",
+   "jp": "終わりゆく時代にも確かに芽吹く命があるの、ほら",
+   "preench": [
+    206,
+    236,
+    255
+   ],
+   "contorno": [
+    6,
+    31,
+    87
+   ],
+   "ini": 1420,
+   "fim": 1720,
+   "patamar": [
+    1427,
+    1713
+   ],
+   "x": 24.0
+  },
+  {
+   "pt": "Se você fechar os olhos, agora essa batida soa gentil",
+   "en": "If you close your eyes, you can sense the gentleness of that pulse",
+   "jp": "瞳を閉じたなら、今はその鼓動が優しい",
+   "preench": [
+    205,
+    234,
+    255
+   ],
+   "contorno": [
+    6,
+    31,
+    91
+   ],
+   "ini": 1746,
+   "fim": 2030,
+   "patamar": [
+    1753,
+    2023
+   ],
+   "x": 24.0
+  },
+  {
+   "pt": "Como a grama que balança no vento que acaricia o rosto molhado",
+   "en": "Like the grass swaying in the wind that caresses your cheek",
+   "jp": "濡れた頬を撫でる風に揺れる草の様に",
+   "preench": [
+    207,
+    235,
+    255
+   ],
+   "contorno": [
+    5,
+    29,
+    90
+   ],
+   "ini": 2073,
+   "fim": 2378,
+   "patamar": [
+    2080,
+    2371
+   ],
+   "x": 24.0
+  },
+  {
+   "pt": "Seria bom se nós dois, bem juntinhos, pudéssemos ver tudo até o fim",
+   "en": "I wish I could nuzzle up to you and see it with my own eyes",
+   "jp": "君とふたり寄り添い、見届けてゆけたらいいね",
+   "preench": [
+    204,
+    236,
+    255
+   ],
+   "contorno": [
+    7,
+    30,
+    91
+   ],
+   "ini": 2375,
+   "fim": 2667,
+   "patamar": [
+    2382,
+    2660
+   ],
+   "x": 24.0
+  },
+  {
+   "pt": "Mesmo escondidos no escuro, o perfume das flores e o zumbido dos insetos estão ali",
+   "en": "Even if it's wrapped in darkness, the scent of flowers and sound of insects still linger",
+   "jp": "暗闇に隠れても、花の香りも、虫の羽音もそこにあるの",
+   "preench": [
+    205,
+    236,
+    255
+   ],
+   "contorno": [
+    58,
+    83,
+    133
+   ],
+   "ini": 2719,
+   "fim": 3062,
+   "patamar": [
+    2726,
+    3055
+   ],
+   "x": 24.0
+  },
+  {
+   "pt": "Se a gente se entendeu, se consegue sentir, vamos dar as mãos",
+   "en": "If we can understand and sense each other, let's hold hands",
+   "jp": "判り合えたのなら、感じ取れたら手を繋ごう",
+   "preench": [
+    206,
+    234,
+    255
+   ],
+   "contorno": [
+    6,
+    29,
+    88
+   ],
+   "ini": 3057,
+   "fim": 3378,
+   "patamar": [
+    3063,
+    3371
+   ],
+   "x": 24.0
+  },
+  {
+   "pt": "A luz da lua crescente, as estrelas que piscam e as luzes da cidade se apagaram",
+   "en": "The glow of the crescent moon, the twinkling stars, and the city lights all vanished",
+   "jp": "三日月の灯火も、瞬く星も、街の明りも消えていった",
+   "preench": [
+    205,
+    235,
+    255
+   ],
+   "contorno": [
+    5,
+    29,
+    90
+   ],
+   "ini": 4110,
+   "fim": 4453,
+   "patamar": [
+    4117,
+    4446
+   ],
+   "x": 23.0
+  },
+  {
+   "pt": "Mesmo envoltos na escuridão, mesmo sem enxergar nada, eu estou ao seu lado",
+   "en": "But even if we are wrapped in darkness and can no longer see, I am by your side",
+   "jp": "闇に包まれても、見えなくなっても傍にいるよ",
+   "preench": [
+    205,
+    236,
+    255
+   ],
+   "contorno": [
+    57,
+    84,
+    129
+   ],
+   "ini": 4449,
+   "fim": 4768,
+   "patamar": [
+    4455,
+    4761
+   ],
+   "x": 24.0
+  },
+  {
+   "pt": "Mesmo escondidos no escuro, o perfume das flores e o zumbido dos insetos estão ali",
+   "en": "Even if it's wrapped in darkness, the scent of flowers and sound of insects still linger",
+   "jp": "暗闇に隠れても、花の香りも、虫の羽音もそこにあるの",
+   "preench": [
+    205,
+    236,
+    255
+   ],
+   "contorno": [
+    58,
+    83,
+    133
+   ],
+   "ini": 4764,
+   "fim": 5110,
+   "patamar": [
+    4771,
+    5101
+   ],
+   "x": 24.0
+  },
+  {
+   "pt": "Se a gente se entendeu, se consegue sentir, vamos dar as mãos",
+   "en": "If we can understand and sense each other, let's hold hands",
+   "jp": "判り合えたのなら、感じ取れたら手を繋ごう",
+   "preench": [
+    206,
+    234,
+    255
+   ],
+   "contorno": [
+    6,
+    29,
+    88
+   ],
+   "ini": 5102,
+   "fim": 5449,
+   "patamar": [
+    5111,
+    5442
+   ],
+   "x": 24.0
+  }
+ ]
+}

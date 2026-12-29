@@ -1,0 +1,300 @@
+seen01113:1662||恐怖の対象に向かい、俺はそれを…|I point it at the object of my terror, and...
+seen01113:1664|Kotori|「ダメだよっ！」|"No!"
+seen01113:1665||^|Kotori's voice interrupts me.
+seen01113:1666||小鳥の声が、動作を阻んだ。|I'm caught completely off guard.
+seen01113:1667||気持ちが乱れすぎたためか。 / ブレードが輝きを失い、赤みを帯びながら砕け散った。|My blade loses its color and shifts to crimson before shattering in the wind.
+seen01113:1668||散った粉末は、かすかな血の臭いがした。|Its remains smell faintly like blood.
+seen01113:1670|?|「………」|"......"
+seen01113:1671||恐怖の気配がふっと薄まる。|The terrifying presence wanes...
+seen01113:1672||夜の向こうに去っていく。|...leaving behind nothing but darkness.
+seen01113:1673||異質の気配をまったく含まない、緞帳みたいなぬるい闇が、今はありがたかった。|I'm thankful to feel the lukewarm air of a night that no longer contains any aberrations.
+seen01113:1674||張りつめていたものが、ゆるんでいくのを自覚した。|The extreme tension slowly eases up.
+seen01113:1676|Kotarou|（…なんて日だ）|(...What a day.)
+seen01113:1678|Kotarou|（今日は…本当に、なんて日だ…）|(I'm not even kidding... What a goddamn day...)
+seen01113:1679||仲間の元に歩み寄る。|I walk over to my comrades.
+seen01113:1680||少し離れたところにルチアと静流が、かたい表情で立っている。|A bit further away, Lucia and Sizuru regard me with grim faces.
+seen01113:1682|Kotarou|「そうだ…さっき、静流、すごい蹴り…」|"Right... Earlier, your kick was..."
+seen01113:1684|Sizuru|「…コタロー、ごめん」|"...I'm sorry, Kotarou."
+seen01113:1685||静流の片腕が霞んだ。音もしない。|Sizuru's hand flickers without a sound.
+seen01113:1686||ふたりに近寄りかけた俺は、唐突に背後に引き戻された。|A sudden inexplicable power forces me away before I can get closer to them.
+seen01113:1688|Kotarou|「？」|"...?"
+seen01113:1689||巨大な手に首根っこを引っぱられたみたいな、圧倒的な力の干渉。|It's like a giant hand has seized me by the collar, leaving me powerless.
+seen01113:1690||数メートルも後方に飛ぶその間、一度も足が地面を擦ることはなかった。|My legs don't even touch the ground as I fly backwards.
+seen01113:1691||進行方向にたまたま立っていた幹に背中を打ちつけ、ずるずると滑落して地面に尻餅をつく。|My back crashes into a tree that luckily blocked my way, and I slide to the ground.
+seen01113:1693|Kotarou|「う…がほっ、けほっ…！」|"Uah... Khahh, khehh...!"
+seen01113:1694||何が起きたのかと、背後を振り返る。|I look behind me.
+seen01113:1695||誰もいない。巨大な人間などいやしない。|But there's no one there. No giant with super strength.
+seen01113:1696||前方に目を懲らす。|I look ahead of me again.
+seen01113:1697||静流が左腕を突き出したままの姿勢で、悲しげに俺を見つめていた。|Sizuru is standing with her left arm extended forward, looking at me with sad eyes.
+seen01113:1699|Kotarou|（嘘だろ…突き飛ばされただけで？）|(No way... You're not telling me that she just pushed me?)
+seen01113:1700||ルチアが静流の肩を叩く。|Lucia taps Sizuru's shoulder.
+seen01113:1701||ふたりは何も言わず、森の深みに飛び込んでいった。|Then, the two leap into the darkness without saying a word.
+seen01113:1702||人並み外れた脚力で走り去る。|At a speed far exceeding that of normal human beings.
+seen01113:1704|Kotarou|（何やってんだ、あいつら…？）|(What the hell... are they doing...?)
+seen01113:1706|Kotarou|（そんな…逃げるみたいにしてさ…）|(Why the hell are they running away from us?)
+seen01113:1707||さすがに体力の限界に来ていた。|I've reached my limit.
+seen01113:1708||意識が急速に薄れていく。|My consciousness is quickly leaving me.
+seen01113:1710|Kotori|「瑚太朗君！」|"Kotarou!"
+seen01113:1711||三人の姿がぼんやりと網膜に映る。|I can barely make out the other three with my blurred vision.
+seen01113:1713|Akane|「まったく、なんて日なの」|"My god. What a crazy day."
+seen01113:1714||会長が俺と同じことを思っていて、可笑しかった。|It's funny how Akane and I are on the same wavelength for a change.
+seen01113:1716|Chihaya|「大丈夫ですかっ」|"Are you okay?"
+seen01113:1718|Kotori|「大きな怪我はしてないみたいです」|"I don't see any big wounds on him."
+seen01113:1720|Chihaya|「おかしいですね、腕を刺されていたはずなんですが…」|"Are you sure? I saw his arm get pierced by that thing..."
+seen01113:1722|Kotori|「吸盤だったのかも」|"Maybe it only attached to his skin."
+seen01113:1724|Chihaya|「そんなことは…ないはずですが…」|"It... didn't look that way to me..."
+seen01113:1726|Akane|「笑ってるわ、この子」|"He's smiling."
+seen01113:1727||耳元に届くさざめきは甘美だった。|The fuss around me is like music to my ears.
+seen01113:1728||いつもの調子が戻ってきたようで、ほっとする。|It makes me feel like everything is back to normal, filling me with relief.
+seen01113:1729||眠るように、気絶した。|I lose consciousness as though drifting into sleep.
+seen01113:1730||寝て起きたら、また日常が戻ってくるはずだった。|When I wake up, I'll surely be back in an ordinary world, as usual.
+seen01113:1734|Sizuru|「………！」|"...!"
+seen01113:1735||静流の手が俺を遮る。|Sizuru's hand blocks my path.
+seen01113:1736||軽く押さえられただけなのに、全身が動かない。|It looks like she barely pressed it against me, but I can't move at all.
+seen01113:1737||ブレードが輝きを失い、赤みを帯びながら砕け散った。|My blade loses its color and shifts to crimson before shattering in the wind.
+seen01113:1738||散った粉末は、かすかな血の臭いがした。|Its remains smell faintly like blood.
+seen01113:1740|?|「………」|"......"
+seen01113:1741||恐怖の気配がふっと薄まる。|The terrifying presence wanes...
+seen01113:1742||夜の向こうに去っていく。|...leaving behind nothing but darkness.
+seen01113:1743||異質の気配をまったく含まない、緞帳みたいなぬるい闇が、今はありがたかった。|I'm thankful to feel the lukewarm air of a night that no longer contains any aberrations.
+seen01113:1744||張りつめていたものが、ゆるんでいくのを自覚した。|The extreme tension slowly eases up.
+seen01113:1746|Kotarou|「静流…おまえ」|"Sizuru... You..."
+seen01113:1747||なんだよ、さっきの動き…。|What was that earlier? There's no way a normal person could move like that.
+seen01113:1749|Sizuru|「………」|"......"
+seen01113:1750||しまった、という顔をする。|Sizuru looks like a child that ended up blurting out a secret.
+seen01113:1752|Lucia|「………」|"......"
+seen01113:1753||ルチアも複雑な表情だった。|Lucia has a complicated expression on her face, too.
+seen01113:1755|Akane|「狩猟者、だったのね…おまえたちは」|"So you were... the hunters..."
+seen01113:1756||会長の声が森の闇から届く。|Akane's voice reverberates across the forest.
+seen01113:1758|Kotarou|「…会長？」|"...Prez?"
+seen01113:1759||ぎょっとする。|I freeze.
+seen01113:1760||会長の後ろには、いくつかの赤い光点が並んでいた。|A bunch of red orbs are lined up behind Akane's back.
+seen01113:1761||それはあの黒犬の双眸だった。|The eyes of black dogs.
+seen01113:1763|Sizuru|「……だったのか」|"Then you were..."
+seen01113:1764||静流が、口の中だけで呻く。|Sizuru whispers the words almost inaudibly.
+seen01113:1765||僅かに聞き取れた単語を脳内で反芻する。|It takes a while for them to sink in.
+seen01113:1766||―――――敵だったのか―――――|"...our enemies."
+seen01113:1768|Kotarou|「どういう…ことだよ…」|"What the hell... is going on...?"
+seen01113:1769||あの黒犬たちは、会長を襲う様子はない。|The black dogs don't seem to show any animosity towards Akane.
+seen01113:1770||ただ、こちらへ向けて目を光らせている。|They're just glaring at us instead.
+seen01113:1771||魔女…。|The witch...
+seen01113:1772||朱音が、物の怪を統べる魔女のように映る。|Akane truly looks like a witch with a demon army behind her back right now.
+seen01113:1774|Kotarou|「………」|"......"
+seen01113:1775||目が霞んできた。|My vision grows blurry.
+seen01113:1776||疲労困憊の上、出血もある。|I'm tired, and on top of that, I've lost a lot of blood.
+seen01113:1777||ついでによくわからない力まで放出している。|Not to mention that I kept using a power I don't understand.
+seen01113:1778||目を強く閉じて意識を懸命に保つ。|I close my eyes tightly, doing my best to retain my consciousness.
+seen01113:1779||今倒れるわけには行かない。|I can't collapse just yet.
+seen01113:1781|Akane|「…ちはや」|"...Chihaya."
+seen01113:1783|Chihaya|「は、はい？」|"Y-Yes?"
+seen01113:1785|Akane|「引くわよ」|"It's time for us to go."
+seen01113:1786||それだけ言い残し、朱音は闇に消えていく。|With that, Akane disappears into the darkness.
+seen01113:1788|Chihaya|「………」|"......"
+seen01113:1790|Lucia|「鳳さん、あなたは…」|"Ohtori... You..."
+seen01113:1792|Chihaya|「わ、私は…」|"I-I..."
+seen01113:1793||ちはやにも黒犬が襲い掛かる気配はなかった。|The black dogs are showing no animosity towards Chihaya, either.
+seen01113:1795|Sizuru|「………」|"......"
+seen01113:1796||静流が黒犬に向かい、ナイフを構えた。|Sizuru faces them, readying her knife.
+seen01113:1798|Chihaya|「……そういうことだったんですね」|"...So that's how it all was."
+seen01113:1799||それだけいい、ちはやも朱音の後を追う。|With that, Chihaya follows Akane.
+seen01113:1801|Kotarou|「おい、待て…」|"Hey, wait..."
+seen01113:1802||背中を追おうとする足が崩れた。|I try to chase her, but I stumble.
+seen01113:1804|Kotarou|「あ…」|"Ah..."
+seen01113:1805||限界だ。|I'm at my limit.
+seen01113:1806||…まずい。|...This is bad.
+seen01113:1807||あの犬がいっぱいいるってのに…。|A bunch of dogs are surrounding us. This isn't the time...
+seen01113:1808||薄れゆく意識の中。|The last thing I see...
+seen01113:1809||最後に瞼に映ったのは…。|...in my fading consciousness...
+seen01113:1811|Sizuru|「………！」|"...!"
+seen01113:1812||黒犬に立ち向かう静流の姿だった。|...is Sizuru jumping at the army of dogs.
+seen01113:1814|Kotarou|「………」|"......"
+seen01113:1815||あれ…。|Huh...
+seen01113:1816||意識を取り戻すと、町の中にいた。|I've regained consciousness back in town...
+seen01113:1817||小さい背中に負ぶさっている。|...while being carried on a small back.
+seen01113:1818||静流の背中だった。|Sizuru's back.
+seen01113:1820|Sizuru|「…コタローには黙ってたかった」|"...I didn't want Kotarou to know."
+seen01113:1822|Lucia|「仕方ないだろう…」|"It's not you or anyone else's fault."
+seen01113:1823||二人の会話が遠くに聞こえる。|I can hear their conversation in the distance.
+seen01113:1824||再び意識が薄れていく。|My consciousness begins fading again.
+seen01113:1827|Kotarou|（逆じゃんなぁ…）|(It was the other way around...)
+seen01113:1828||俺は今、ヒーローの背に負ぶさっているのだ。|I'm being carried on a hero's back right now.
+seen01113:1829||静流はあの竜にも臆することなく向かっていった。|Sizuru showed no fear, even in front of that dragon.
+seen01113:1830||犬の大群の中にも果敢に切り込んでいき…。|Then she even jumped into an army of dogs.
+seen01113:1831||そして、俺は生きてその背に負われている。|And now she's carrying me to safety, alive and well.
+seen01113:1832||…俺みたいな中途半端な力じゃない、本当に戦う人間の背中だった。|Unlike a half-hearted poser like myself, hers is the back of a true warrior.
+seen01113:1835|Kotori|「ダメだよっ！」|"Stop!"
+seen01113:1836||小鳥の声が、動作を阻んだ。|Kotori's voice interrupts me.
+seen01113:1837||気持ちが乱れすぎたためか。|It's probably because it distracted me, but...
+seen01113:1838||ブレードが輝きを失い、赤みを帯びながら砕け散った。|My blade loses its color and shifts to crimson before shattering in the wind.
+seen01113:1839||散った粉末は、かすかな血の臭いがした。|Its remains smell faintly like blood.
+seen01113:1841|?|「………」|"......"
+seen01113:1842||恐怖の気配がふっと薄まる。|The terrifying presence wanes...
+seen01113:1843||夜の向こうに去っていく。|...leaving behind nothing but darkness.
+seen01113:1844||異質の気配をまったく含まない、緞帳みたいなぬるい闇が、今はありがたかった。|I'm thankful to feel the lukewarm air of a night that no longer contains any aberrations.
+seen01113:1845||張りつめていたものが、ゆるんでいくのを自覚した。|The extreme tension slowly eases up.
+seen01113:1847|Kotarou|（…なんて日だ）|(...What a day.)
+seen01113:1849|Kotarou|（今日は…本当に、なんて日だ…）|(I'm not even kidding... What a goddamn day...)
+seen01113:1850||仲間の元へ歩み寄る。|I walk over to my comrades.
+seen01113:1851||足元が覚束ない。|I can't feel my legs.
+seen01113:1853|Kotarou|（やべ…）|(Ah, shit...)
+seen01113:1854||そろそろ限界だ。|I'm at my limit.
+seen01113:1856|Kotarou|「なあ…ちょっと」|"Hey, uh..."
+seen01113:1857||助けてくれ。|Can someone help me?
+seen01113:1858||そう告げようとするが。|...I try to get those words out, but...
+seen01113:1860|Chihaya|「………」|"......"
+seen01113:1862|Sizuru|「………」|"......"
+seen01113:1864|Lucia|「………」|"......"
+seen01113:1865||ちはやが静流、ルチアの二人と向かい合っている。|Chihaya faces Lucia and Sizuru.
+seen01113:1866||^|Palpable tension is hanging in the air.
+seen01113:1867||緊張感。 / 対立の構図。|It looks like they're having a fight.
+seen01113:1869|Kotarou|「…どうしたんだよ」|"...What the hell is going on now?"
+seen01113:1870||理解できない。|I can't comprehend this.
+seen01113:1871||なぜこんな状況になっている？|How can this be happening right now?
+seen01113:1873|Chihaya|「…だって…」|"I mean..."
+seen01113:1875|Chihaya|「この二人は…」|"These two are..."
+seen01113:1877|Lucia|「それは、こっちのセリフだ」|"That's our line!"
+seen01113:1879|Lucia|「…なぜおまえの後ろの犬たちは、おまえを狙わない」|"...Why are those dogs not attacking you?"
+seen01113:1881|Chihaya|「………」|"......"
+seen01113:1882||ちはやの背後。|Behind Chihaya...
+seen01113:1883||…黒い犬が、静流とルチアに向けじりじりと歩を進めている。|A bunch of black dogs are slowly but steadily circling around Sizuru and Lucia.
+seen01113:1884||その間にちはやがいるにも拘らず…ちはやには目もくれず、だ。|However, they're completely ignoring Chihaya, who's standing closer to them.
+seen01113:1886|Sizuru|「おまえたちだったのか…」|"So it was you."
+seen01113:1887||『おまえたちだったのか』。|"So it was you", she said.
+seen01113:1888||…理解に時間が掛かる。|...It takes me a bit to understand the meaning of those words.
+seen01113:1889||この魔物たちは、ちはやの…？|Are those monsters related to Chihaya somehow?
+seen01113:1891|Akane|「そうよ、狩猟者のお二人」|"That's correct, our two dear hunters."
+seen01113:1892||犬たちの合間、森の闇から会長が姿を現す。|Akane appears from the darkness of the forest, nonchalantly walking past the dogs.
+seen01113:1894|Akane|「…敵ね、おまえたちは」|"...You were our enemies."
+seen01113:1895||…俺の目には、この奇妙な犬たちを統べる魔女のように映る。|She looks like a witch with an army of familiars.
+seen01113:1897|Lucia|「…その、ようだ…」|"It... appears so."
+seen01113:1899|Kotarou|「待てよ、待て待てっ」|"Wait. Hold on just a damn moment."
+seen01113:1901|Kotarou|「お前ら、何言ってんだよ！？」|"What the hell are you all talking about?!"
+seen01113:1903|Sizuru|「…コタロー、ごめん」|"...I'm sorry, Kotarou."
+seen01113:1904||静流の片腕が霞んだ。音もしない。|Sizuru's hand flickers without a sound.
+seen01113:1905||ふたりに近寄りかけた俺は、唐突に背後に引き戻された。|A sudden inexplicable power forces me away before I can get closer to them.
+seen01113:1907|Kotarou|「？」|"...?"
+seen01113:1908||巨大な手に首根っこを引っぱられたみたいな、圧倒的な力の干渉。|It's like a giant hand has seized me by the collar, leaving me powerless.
+seen01113:1909||数メートルも後方に飛ぶその間、一度も足が地面を擦ることはなかった。|My legs don't even touch the ground as I fly backwards.
+seen01113:1910||進行方向にたまたま立っていた幹に背中を打ちつけ、ずるずると滑落して地面に尻餅をつく。|My back crashes into a tree that luckily blocked my way, and I slide to the ground.
+seen01113:1912|Kotarou|「う…がほっ、けほっ…！」|"Uah... Khahh, khehh...!"
+seen01113:1913||何が起きたのかと、背後を振り返る。|I look behind me.
+seen01113:1914||誰もいない。巨大な人間などいやしない。|But there's no one there. No giant with super strength.
+seen01113:1915||前方に目を懲らす。|I look ahead of me again.
+seen01113:1916||静流が左腕を突き出したままの姿勢で、悲しげに俺を見つめていた。|Sizuru is standing with her left arm extended forward, looking at me with sad eyes.
+seen01113:1918|Kotarou|（嘘だろ…突き飛ばされただけで？）|(No way... You're not telling me that she just pushed me?)
+seen01113:1919||ルチアが静流の肩を叩く。|Lucia taps Sizuru's shoulder.
+seen01113:1920||ふたりは何も言わず、森の深みに飛び込んでいった。|Then, the two leap into the darkness without saying a word.
+seen01113:1921||人並み外れた脚力で走り去る。|At a speed far exceeding that of normal human beings.
+seen01113:1923|Kotarou|（何やってんだ、あいつら…？）|(What the hell... are they doing...?)
+seen01113:1925|Kotarou|（そんな…逃げるみたいにしてさ…）|(Why the hell are they running away from us?)
+seen01113:1927|Chihaya|「…待てっ、二人ともっ」|"...Wait! Both of you!"
+seen01113:1928||ちはやがその背を追おうと、駆け出す。|Chihaya tries going after them.
+seen01113:1929||だが、二人はすでに影も見えない。|But the two have long disappeared from sight.
+seen01113:1931|Chihaya|「………」|"......"
+seen01113:1932||すぐに足を止める。|She gives up after a couple of steps.
+seen01113:1934|Kotarou|「…どういう…ことっすか…」|"...What the hell... is going on here...?"
+seen01113:1936|Akane|「………」|"......"
+seen01113:1937||問い詰めようと、会長の方へ歩を進める。|I walk to Akane, figuring I can get an explanation out of her.
+seen01113:1938||がく。|*crack*
+seen01113:1939||膝が折れる。|But my knees give out mid-way.
+seen01113:1941|Kotarou|（あれ…）|(Huh...?)
+seen01113:1942||視界が暗転する…。|I feel myself getting swallowed by the darkness.
+seen01113:1943||最後に聞いたのは。|The last thing I hear is...
+seen01113:1945|Chihaya|「…友達、出来たと思ったのに…」|"I thought I finally made some friends..."
+seen01113:1947|Chihaya|「……だ、なんて……」|"But they were..."
+seen01113:1948||泣き声のような、ちはやの言葉。|Chihaya's tear-filled voice.
+seen01113:1949||そのまま、俺の意識は沈んでいった。|And so, I lose consciousness.
+seen01113:1950||唯一つ、なんとなくわかることは…。|One thing I've understood from all of this...
+seen01113:1951||あの二人は、俺たちと決別した。|...is that those two have split away from us.
+seen01113:1952||オカ研は、今日…決定的に崩壊したのだ。|And that the Occult Research Society has truly, irrevocably fallen apart today.
+seen01301:1|Kotarou|「これはどうだろう…」|"How about this one?"
+seen01301:2||『近頃、どこからともなく廃棄物が飛来し困っています。周囲には風もなく、建物に囲まれた閑静な道…一体どこからこの物体たちは飛来してくるのでしょうか』|"I've been plagued with inexplicable showers of refuse from the sky lately. There is no wind in the area ― it is just a long road surrounded by buildings on both sides. I have no idea where this refuse is coming from."
+seen01301:4|Kotarou|「謎の廃棄物…！？」|"Mysterious refuse?!"
+seen01301:5||ご丁寧に画像の地図まで添付してある。|The text even conveniently has detailed pictures and a map to go along with it.
+seen01301:7|Kotarou|「よーし、決まりだ！」|"Okay. I've decided!"
+seen01301:9|Kotarou|「というわけだ、みんな！！」|"That's how it is, everyone!"
+seen01301:11|Kotori|「はーい」|"Okay."
+seen01301:13|Chihaya|「わーいばーむくーへんですー」|"Yay! It's a baumkuchen!"
+seen01301:15|Sizuru|「怪人…サンマン」|"Sauryman..."
+seen01301:17|Akane|「ちっ、今日はＴＯＳＨＩＹＡ氏が不在だわ…スナイパー抜きでやれるかしら」|"Tch. Toshiya isn't online today. I wonder if we can handle this without a sniper."
+seen01301:19|Kotarou|「………」|"......"
+seen01301:20||なんというか、会長の自堕落エナジーが全メンバーに伝染しているようだった。|I feel like Akane's laziness has slowly infected everyone in the club.
+seen01301:22|Lucia|「見せてみろ」|"Can I see it?"
+seen01301:24|Lucia|「何だ、学校のすぐ近くじゃないか」|"Oh, it's just right by the school."
+seen01301:26|Kotarou|「やべえ、一番入るときに乗り気じゃなかったお前が率先してやる気出してくれてるとはっ」|"Dang, I can't believe you're our most motivated member when you didn't even want to join originally."
+seen01301:28|Lucia|「…いや、ここは私も気になることがある。ちょうどいい」|"...No, this is something I was curious about myself, so our interests align."
+seen01301:30|Sizuru|「………」|"......"
+seen01301:31||すっく、と静流も立ち上がる。|Sizuru stands up.
+seen01301:33|Sizuru|「妖怪サンマンの調査を依頼したい」|"I would like to request an investigation on the Monster Sauryman."
+seen01301:34||スケッチブックを開く。|She shows us her sketchbook.
+seen01301:35||『妖怪サンマン　すさまじい突進力で時に劣化した漁船の装甲をも貫く。弱点は赤潮。たべるとおいしい』|"Monster Sauryman. Has incredible dashing power that allows it to pierce through old fishing vessels. Its weakness is red tide. Delicious when eaten with salt."
+seen01301:37|Kotarou|「それはきっと、陸上にいたらそれだけで死ぬから、ほっといても平気だ」|"It looks like it'd die the moment it got to dry land, so I think we can safely leave it to its own devices."
+seen01301:39|Sizuru|「むう…サンマン…」|"Mh... Sauryman..."
+seen01301:41|Chihaya|「で、なんです？　廃棄物ってゴミです？」|"So what was that earlier? Refuse? Is that trash?"
+seen01301:43|Kotori|「どこからともなく飛来…」|"It comes flying... from nowhere."
+seen01301:45|Kotarou|「飛来…未確認…飛行物体…」|"An unidentified... flying object..."
+seen01301:47|Kotarou|「地球外生命体！？」|"It's aliens!"
+seen01301:49|Chihaya|「すごい発想の飛躍を見た気がしますけどー」|"That's quite an amazing jump in logic."
+seen01301:51|Kotori|「とにかく、なんか怪しい感じだね」|"It sounds suspicious, in any case."
+seen01301:53|Kotarou|「ああ。これは我々オカ研としては調べる必要がある」|"Indeed. The Occult Research Society cannot let this come to pass without a proper investigation."
+seen01301:55|Kotarou|「出動だ！　オカルト研究会っ！！」|"Move out! My occult comrades!"
+seen01301:57|Kotarou|「………」|"......"
+seen01301:59|Sizuru|「………」|"......"
+seen01301:60||ついてきたのはサンマンの描かれたスケッチブックを持った静流だけだった。|The only one that followed me out of the room is Sizuru, still holding her sketchbook with scribbles of the sauryman.
+seen01301:62|Kotarou|「今の流れ、『おうっ！！』とか言いながら現場に場面切り替わるくらいだと思うんですけど」|"Hey guys, um, I'm pretty sure this is where you were supposed to say 'Yessir!' and we switch scenes."
+seen01301:64|Lucia|「お前にリーダーぶられるのは気に食わない」|"I don't like being ordered around by you."
+seen01301:66|Chihaya|「バームクーヘンがー」|"I still haven't eaten my baumkuchen!"
+seen01301:68|Kotori|「ちーちゃんを置いていくわけには…」|"I can't leave Chii behind!"
+seen01301:70|Kotarou|「小鳥…友達思いな様だが要はバームクーヘン食いたいだけだろう」|"You sure you're talking about Chihaya and not that baumkuchen on your plate?"
+seen01301:72|Kotori|「てへ」|"Hee hee."
+seen01301:74|Akane|「………」|"......"
+seen01301:76|Voice|『こうして…本日もオカルト研究会たちの活躍で世界が救われた…』|"And so, the world has been saved by the Occult Research Society."
+seen01301:78|Kotarou|「〆のナレーション入れんでください」|"We haven't even started yet!"
+seen01301:80|Akane|「ボイスチェンジャーという魔学的な術法よ」|"This is one of my most beloved magic spells, the voice changer."
+seen01301:82|Kotarou|「波形とかを使用した１００％科学的な所業だと思うんすけど…」|"I'm fairly sure it's 100% a scientific instrument."
+seen01301:83||ともあれ、今度こそみんなで現地へ。|It takes a while, but I finally manage to drag everyone to the location.
+seen01301:85|Kotarou|「ヒデエな…」|"Dang."
+seen01301:86||周囲にはポリ袋やペットボトルに木材、挙句の果てに冷蔵庫や洗濯機までが打ち捨てられていた。|I can see plastic bags and bottles lying all over the place, not to mention broken fridges, washing machines, and other heavy machinery.
+seen01301:88|Kotarou|「缶の類はないんだな」|"I'm not seeing any cans."
+seen01301:90|Akane|「拾う人がいるのよ」|"There are people who collect them."
+seen01301:92|Kotarou|「あー、なる」|"Ah, right."
+seen01301:94|Kotori|「でも、ここまでになるなんて…」|"But this is pretty..."
+seen01301:96|Kotori|「犯人が異星人なら、ここで暮らすために集めているのかも…」|"If the culprit is from another planet, then maybe they're collecting this to live here..."
+seen01301:98|Kotarou|「グッド！　これは異星人が夢のマイホームをここに築くための足がかりというわけだな！」|"Good! In short, an extraterrestrial organism is building a personal house here, and this is the start of it."
+seen01301:100|Kotori|「決まりだねっ」|"That's the only explanation!"
+seen01301:102|Akane|「不法投棄…」|"Illegal dumping..."
+seen01301:104|Lucia|「そこはどうでもいいが、ここは著しく景観を壊している」|"Regardless of what it is, the landscape is completely ruined here."
+seen01301:106|Lucia|「私はずっとそれに心を痛めていたところだ…」|"It's been bothering me for a while now."
+seen01301:108|Kotarou|「野郎…うちのメンバーにまで心理攻撃を…」|"The bastard... He's already using psychological attacks on our members..."
+seen01301:110|Lucia|「いやお前ムリヤリオカルト化しようとしてないか」|"Um, are you sure you aren't trying a bit too hard to make this sound occult?"
+seen01301:112|Kotarou|「しかし…確かに俺たちの街にこんな場所があるのはな…景観もそうだが、正直この辺臭う」|"But yeah, this area ruins the beauty of our town, not to mention it stinks like hell."
+seen01301:114|Chihaya|「つまりー」|"In other words..."
+seen01301:116|Chihaya|「これをどかせばいいんですね」|"We just need to clean it up, right?"
+seen01301:118|Lucia|「単純に言うが、私達でこんなものをどうこうできると思うのか？」|"You make it sound simple, but do you seriously think that's something we could do?"
+seen01301:120|Chihaya|「む…」|"Mm..."
+seen01301:122|Kotarou|「よし、早速ちはや砲で吹き飛ばしてくれ」|"Okay, blow it all away with the Chihaya Cannon."
+seen01301:124|Chihaya|「出来ますかっ！！」|"I can't do that!!"
+seen01301:126|Lucia|「ちはや砲がないとすると、どうするか」|"I don't know what else we can do if the Chihaya Cannon is not an option."
+seen01301:128|Chihaya|「こんなの持ち運んでけばいいじゃないですか」|"We can carry these out."
+seen01301:129||ひょい、と冷蔵庫を持ち上げる。|Chihaya lifts the fridge.
+seen01301:131|Lucia|「できるかっ！」|"That's not doable!!"
+seen01301:133|Chihaya|「出来てるじゃないですかっ！！」|"I'm doing it right in front of your eyes!"
+seen01301:135|Kotarou|「ちはやよ…残念だが人類はお前ほどのパワーを秘めてはいないのだ…」|"Chihaya, I'm sorry, but the human race doesn't possess your strength."
+seen01301:137|Chihaya|「私も人類ですっ！！」|"I'm human!!"
+seen01301:139|Kotarou|「まあ、ちはやは置いておいて、確かにどうにかしたいところだな」|"But yeah. Chihaya is one thing, but there's nothing the rest of us can do about this."
+seen01301:141|Sizuru|「………」|"......"
+seen01301:143|Kotarou|「ん、どうした」|"Hm? What is it?"
+seen01301:144||静流の視線の先。|I follow Sizuru's gaze.
+seen01301:145||オッサンがパンを食っている。|There's an old guy eating bread.
+seen01301:147|Old Man|「あーらよっと」|"Phew."
+seen01301:148||そして手にあったペットボトル、パンの袋ゴミを投げ捨てる。|He throws the plastic bottle and bread packaging onto the ground.
+seen01301:150|Sizuru|「………」|"......"
+seen01301:152|Sizuru|「あれはおそらく…」|"That's probably..."
+seen01301:154|Kotarou|「テメエが異星人かぁーーーっ！！」|"I FOUND YOU, VISITOR FROM THE STARS!!!!!!!"
+seen01301:156|Old Man|「あぁん？　なんじゃこの小僧」|"Huh? What's up with that kid?"
+seen01301:158|Sizuru|「コタロー！　残念だがこの人はただのおじさんだ！！」|"Kotarou! I am sorry to disappoint, but this person is just an average old man!!"
+seen01301:160|Kotarou|「なんだとぅ…」|"What?!"
+seen01301:162|Sizuru|「だが、悪いおじさんだ」|"But it's a bad old man."
+seen01301:164|Kotarou|「テメエこのやろう！　悪いおじさんめぇーーーッ！！」|"YOUR LUCK HAS RUN OUT, BAD OLD MAN!!"
+seen01301:166|Sizuru|「よせコタロー！　悪いおじさんを殴ってはいけない！！」|"Stop it, Kotarou! You can't hit him!!"
+seen01301:168|Chihaya|「暴力はいけませんよボーリョクはっ」|"No violence, please!"

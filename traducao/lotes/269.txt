@@ -1,0 +1,300 @@
+seen06001:1173||ガーディアンか。……普段はどういうことをやってる連中なんだろうな。|Guardian, eh...? I wonder what kind of stuff they're usually up to?
+seen06001:1174||俺には関係ないことだ。ルチアという一人の少女を語る時には、本当にどうでもいいことだ……。|Not that it matters to me, I suppose. And especially not when we're talking of Lucia as a young lady and nothing more.
+seen06001:1177|TV|『こんばんは。ＣＣＮニュースのウォレン・ベイカーです。衝撃的なニュースが全米を駆け巡っています』|"Good evening. This is Warren Baker from CCN News. This breaking news report has all of America in shock."
+seen06001:1179|TV|『我が国に拠点を持つ国際的人権団体ＧＡインターナショナルエージェンシーが本日、合衆国連邦捜査局による強制捜査を受けたのです』|"GA International Agency, the human rights organization based right here in America, is now under investigation by the FBI."
+seen06001:1181|TV|『当局は同団体が国際テロ組織への資金供与に深く関わっていたと主張しています』|"The FBI forced it to open its books after claims arose that the organization was deeply involved in money laundering and funneling capital towards an international terrorist group."
+seen06001:1183|TV|『同団体代表、アルバート・ミュラー氏を筆頭に多くの幹部の身柄が拘束された模様です』|"The organization's head, Albert Muller, is just one among a long list of its top management, all of whom are currently detained."
+seen06001:1185|TV|『ニューヨーク本部前にチャールズ・グレイ記者がいます。チャールズ、聞こえますか？』|"Our reporter, Charles Grey, is at the scene in front of their New York headquarters. Charles, can you hear us?"
+seen06001:1187|TV|『こちらはＧＡニューヨーク本部前です！　現在、本部ビルはＦＢＩによって封鎖されております！』|"We're at the GA New York headquarters! The FBI have locked down the entire building!"
+seen06001:1189|TV|『ご覧の通り、先ほどから駆けつけた支援者たちと地元警察の押し問答が繰り返されています！』|"As you can see, there has been a back and forth between the crowd of GA supporters protesting, and the local police holding them back!"
+seen06001:1191|TV|『市民たちは政府が今世紀最大の目標として掲げたテロとの戦いを支持する一方で、』|"Meanwhile, citizens have been supporting the government's biggest goal of this century: the war on terror."
+seen06001:1193|TV|『再び、前世紀的な人種差別問題が蒸し返されることを、大きく懸念しています』|"There are many afraid that this social unrest may boil over and bring back the protests against racism that were so prevalent in the late sixties."
+seen06001:1195|Man's Voice A|「押収したラップトップの暗号文書を現在、ＮＳＡが分析中です」|"The NSA is currently analyzing the encryption on the laptops that were seized."
+seen06001:1197|Man's Voice B|「ＣＩＡの分析では、８５％の確率でガイアは日本にて、何らかの大掛かりなアクションを予定しています」|"From the CIA's analysis, there's an 85% chance that Gaia in Japan is about to make a big move."
+seen06001:1199|Man's Voice C|「いつ？　規模は？」|"When? And how big is big?"
+seen06001:1201|Man's Voice B|「３ヶ月以内。かなりの規模です」|"Within three months. And it is going to be big."
+seen06001:1203|Man's Voice A|「北米、欧州のガイア要注意人物が、日本への連絡を盛んに取っています。これまでになかった兆候です」|"Gaia's American and European HVTs have been making constant contact with Japan. It's an unprecedented sign."
+seen06001:1205|Man's Voice D|「ガーディアン日本支部は数ヶ月前からそれを予見しています」|"Guardian's Japan branch foresaw this months ago."
+seen06001:1207|Man's Voice C|「ジャパニーズは何と？」|"And what do the Japanese have to say?"
+seen06001:1209|Man's Voice D|「ガイアが“鍵”の潜伏場所を同国内で特定した可能性があると」|"That there's a chance that Gaia branch there has managed to figure out where the Key has been hiding."
+seen06001:1211|Man's Voice C|「長官と上級分析官の見解は？」|"What do the chief and the senior analysts have to say about that?"
+seen06001:1213|Man's Voice B|「ガーディアンジャパンが証拠とする“西九条資料”の信憑性は５％未満です」|"Guardian Japan says the Nishikujou Paper's credibility is less than five percent."
+seen06001:1215|Man's Voice B|「しかし、ミュラーのラップトップの裏付けから、少なくともガイアは、日本国内に“鍵”が潜伏すると、７０％の確率で確信していると思われます」|"Cross-checking it against Muller's laptop, though, we believe that there's at least a 70% chance that Gaia is hiding the Key in Japan."
+seen06001:1217|Man's Voice A|「日本は極東教区を通じて、“鍵”確保の日米合同作戦の提案と、特殊部隊の派遣を要求しています」|"Japan has contacted us through the Far East Diocese to propose a joint operation between them and the US to secure the Key, and they have asked for us to dispatch special forces."
+seen06001:1219|Man's Voice B|「聞く気がないなら、同じ話を英国にするとも」|"They said that if we don't take their offer, they'll bring it to the UK."
+seen06001:1221|Man's Voice C|「ＯＫ、ジェームス。ジャパニーズの話を聞こうじゃないか」|"Okay, James... Let's hear what the Japanese have to say."
+seen06001:1223|TV|『間もなく、ＣＩＡ長官、ジェームス・オットーの会見が始まります』|"The interview with James Otto, chief of the CIA, is about to begin."
+seen06001:1225|TV|『国際的人権団体と国際テロ組織の癒着。それを示す明白な証拠がない限り、現政権を揺るがす一大事件となることは避けられません』|"A global human rights organization has just been accused of colluding with an international terrorist cell. Without any solid evidence backing this claim, this will undoubtedly shake the very foundation of the incumbent administration."
+seen06001:1229|Lucia|「……うー、あー。昨日は済まなかった…」|"Umm... Err... I apologize for yesterday..."
+seen06001:1231|Kotarou|「いやいやまったく。食事はなかなか。デザートもパンチが効いててなかなかだったぜ」|"Hoo boy, that dinner sure was something. And who knew the dessert would pack such a punch?"
+seen06001:1233|Lucia|「す、すまんっ、つい勢いで…」|"S-Sorry! I was caught in the heat of the moment..."
+seen06001:1234||翌日。ルチアは、食事会が鉄拳で終わってしまったことを謝ってくれた。|The next day, Lucia apologizes for making me eat a knuckle sandwich after our dinner.
+seen06001:1235||…まぁ、ルチアの気持ちも理解できる。|I mean, I can see where she's coming from.
+seen06001:1236||まさか静流に見られてるとは思わなかっただろうから。|I doubt she expected to be seen by Sizuru of all people.
+seen06001:1237||静流も悪気はなかったんだろうな。|Sizuru didn't mean any harm either, I'm sure.
+seen06001:1238||親友の念願が叶ったのが嬉しくて、ちょいと電柱の影から様子を見てた程度の感覚なんだろう。|She's happy that her best friend's dream came true, so she just hid in the shadows to get a glimpse of it happening.
+seen06001:1239||実際、静流は誰よりもルチアのことを、真剣に考えていたのだから…。|No one else thinks as dearly of Lucia as she does.
+seen06001:1241|Kotarou|「もういいぜ。でも、だいぶ久しぶりに手料理ってもんを味わえたな。貴重な経験だったぜ」|"Water under the bridge. Besides, it's been so long since I had a taste of home cooking. That was special."
+seen06001:1243|Lucia|「そ、…そうか…？　満足してもらえたならいいんだが……」|"R-Really? As long as you're happy, then..."
+seen06001:1244||ルチアは、手料理という言葉に少し萎縮していた。|Lucia shrinks back at my mention of "home cooking".
+seen06001:1245||…味覚のチャンネルが、人よりかなりズレてる彼女は、俺にちょうどいい味にするために、料理を静流に手伝ってもらっていた。|Her sense of taste is... pretty far removed from a normal person's. She had to enlist Sizuru's help to get the seasoning right for me.
+seen06001:1246||律儀な彼女のことだから、自分の力だけで作ったのではないことに、申し訳なさを感じてしまうに違いない。|Knowing just how headstrong she can be, she probably feels sorry that she wasn't able to accomplish it entirely on her own efforts.
+seen06001:1247||なら、そこいらはさっさと流そう。|Let's move past that, then.
+seen06001:1248||それより、俺の悪ふざけに本気で付き合ってくれた彼女に、ちゃんとお返しをしなくては……。|What's more important is that I have to repay her for earnestly taking on a request that was nothing more than a bad joke from me.
+seen06001:1249||彼女が勇気を出して誘ってくれたんだからな。今度は俺が誘うべきだ。勇気を出して。|She worked up the courage to invite me to her place. This time, I've got to step up and ask her out.
+seen06001:1251|Lucia|「デ、……デデ、……デートっ…！？！？」|"A d... D-D... Date...?!?!"
+seen06001:1253|Lucia|「べべっ、別に私はお前と交際しているつもりなどっ、などなどなどッ、ふぬぬぬぬぬぬがががががが！！」|"I-It's not like I... I plan to have any relations with y-y-y... Nmghghrrggaaargghh!!"
+seen06001:1255|Kotarou|「…あ、いやそのっ、すまん。言い方が直球過ぎた…」|"Oh, oops. Guess I was a bit too straightforward with that..."
+seen06001:1257|Kotarou|「あのだな、もうすぐ収穫祭だろ？　収穫祭で記者のバイトやろうと思っててさ…」|"I mean, you know, it's almost the Harvest Festival, right? I was thinking of doing some reporting work for it."
+seen06001:1259|Kotarou|「その為のまぁその、下見みたいな感じで……、まぁ散歩みたいなもんで…。……俺一人じゃ暇だし、…どうかな……っと……」|"So like, you know, I just need to scope out the place... Basically just take a walk around... and it'd be pretty boring if it was just me... so maybe you'd wanna join... or something..."
+seen06001:1261|Lucia|「ぬががががががががっ！　ぬががががががががががッ！」|"Ngagagagahhh! Nghaaagagagarghhh!"
+seen06001:1262||……静流の言う通り、男とデートしてみたいという夢は、どうやら一番のものだったらしい。|Just as Sizuru said, going on a date with a guy seems to be number one on the list of her dreams.
+seen06001:1263||ルチアの顔は火を噴きそうという、古典的表現がぴったりな位に真っ赤。|Her face is so red, I can already imagine the steam blowing out her ears, just like in old cartoons.
+seen06001:1264||ふるふるわなわなと震え、照れ隠しに、今にも暴力で誤魔化しそうな雰囲気だった。|Lucia is absolutely trembling; the way she's acting, she's liable to let loose a punch or two to hide her embarrassment.
+seen06001:1265||だから俺は慌てて、散歩に付き合って欲しいだけだ、ふざけてデートなんて言ってごめんと謝る。|That's why I panicked and apologized for joking about going on a date, saying that I just wanted someone to accompany me on my stroll.
+seen06001:1267|Lucia|「そ、…そうか……。なら最初から散歩に付き合えと言えば良いものをっ」|"I-I see... Well if that's the case, you should have told me from the start!"
+seen06001:1269|Lucia|「デ、……デデ、デートなどと不穏不埒不謹慎な単語をっ……、ぬぐぐぐぐぐ……」|"A... A date? How preposterous! How improper! How immoral...! Mrgrgrgr..."
+seen06001:1271|Kotarou|「あぁ、すまん。最初からそう言えば良かったな」|"Ahhh, my bad. I should've told you outright."
+seen06001:1273|Kotarou|「二度とデートなんて言葉は使わん。一生封印する。永遠に使わない。許してくれ」|"I won't ever use the word 'date' again. That word is sealed for all eternity. Forgive me!"
+seen06001:1275|Lucia|「え、…い、いや……。別に言葉狩りのつもりはないぞ……」|"Eh? N-No, I don't intend to deprive you of free speech..."
+seen06001:1277|Lucia|「て、天王寺が、その言葉を使うのに相応しい時と相手が居たなら、…そ、その時に使えばいいっ」|"T-Tennouji, you ought to use that word only when... when you find someone suitable to use it with."
+seen06001:1279|Kotarou|「そうだよな、デートなんて言葉、軽々しく使っちゃ駄目だよな。デート、デート、デート」|"You're right. I shouldn't treat the word 'date' so lightly. Date. Date? Date!"
+seen06001:1281|Lucia|「か、軽々しく使うなっ。神聖な言葉だぞっ！」|"D-Don't rattle it off like that! It's a sacred word!"
+seen06001:1283|Kotarou|「そうだな、以後気を付けるぜ。デートデートデート。安心しろ、お前とは散歩だ、デートじゃない。デートデートデート」|"Yes, of course, I'll be careful. Date, date, date. Relax, we're just going on a walk, not a date. Date. Date. Daaate."
+seen06001:1285|Lucia|「…ぃや、やめろぉおおおおおおっ……」|"No, stoooooop...!"
+seen06001:1286||……なんすか、この初々しい反応は。|...What the heck is up with this conversation?
+seen06001:1287||真っ赤になって俯きながらふるふると震えているぞ…。|She's beet red, trembling while looking straight down.
+seen06001:1288||何か、汚れ知らずの少女に、汚い大人の現実を見せ付けて汚してしまったかのような背徳感があるんですけど。|It feels like I've sullied a maiden's innocence by showing her the filthy truth of an adult's reality... What a guilty pleasure.
+seen06001:1289||にもかかわらず、新雪を踏み荒らすような快感と、独占欲を満たす邪悪な快感とっ。|It's a blend of pure joy, like stepping on freshly fallen snow, mixed with the more wicked delight of possessiveness.
+seen06001:1290||駄目だ、この悦びに身を委ねたら、俺はダークサイドに落ちてしまう…。|Crap, if I give into this bliss, I'm going to fall to the dark side...
+seen06001:1291||つーか、ルチアさん。デートって言葉に過剰反応し過ぎっ！|And seriously, Lucia! Quit overreacting to the word "date"!
+seen06001:1293|Lucia|「す、すまん……、取り乱した…。だが天王寺もっ。二度と軽々しくその言葉を使うんじゃないぞっ」|"E-Excuse me, I lost my composure... Anwyay, Tennouji! You need to stop uttering that word so carelessly!"
+seen06001:1295|Kotarou|「……わかったわかった。わかったから、そのトゲ付きグローブをしまってくれ」|"All right, I got it already, so could you put those spiked gloves away?"
+seen06001:1297|Lucia|「わかればいい、わかれば……」|"As long as you understand, then."
+seen06001:1298||最近ようやく、照れ隠しの鉄拳が飛び出すギリギリのタイミングを理解できるようになった。|I've recently developed the knack for figuring out when she's just on the cusp of letting her fists fly in an effort to hide her embarrassment.
+seen06001:1299||……しかし、ルチアを言葉攻めにするのは楽しいなぁ。また、折を見てやってみよう。|It is so dang fun to mess with Lucia verbally, though... I should do it again the next chance I get.
+seen06001:1300||そんなわけで。何とか、デートの約束を取り付けることに成功した。|Anyway, I've managed to secure us two a date.
+seen06001:1301||ずっと、ひとりぼっちにしないという、誓い。|I swore that I would never let her be alone.
+seen06001:1302||その言葉を、俺は重みなく語ったつもりはない。|I didn't take that promise lightly when I told her.
+seen06001:1303||だからこそ、俺はルチアのことをもっとよく知りたいと思う。|That's why I want to get to know Lucia more.
+seen06001:1304||そしてルチアだって。|Surely, Lucia, too...
+seen06001:1305||特異な体を呪いながら、男とデート一つ出来ないことを悔やみ続けた日々が、もはや過去のものであると、そろそろ理解してもいい。|Her special body was a curse to her. One that never let her go on a date with another guy. But it's time for her to realize that those days of bitterness will soon be in the past.
+seen06001:1306||そんな辛く悲しい過去から決別して、新しい自分に成長できてもいいはずなんだ。|It's time for her to bid farewell to those sad and painful days and grow into a new self.
+seen06001:1307||その果てにいつか、彼女の辛い心の象徴であるあの白い手袋を外すことが出来たなら、……。|And at the end of it all, maybe she can finally take off those gloves, the manifestation of her wounded heart...
+seen06001:1308||まぁしかし、奥手のルチアからは、デートのお誘いなんて、出来るわけもない。|Still, for a late bloomer like Lucia, she wouldn't be able to ask someone out on a date on her own.
+seen06001:1309||だからここは、男の俺からガツンと切り出すべきだったんだ。これでいい、これでいい。|As the guy here, I had to step up to the plate to ask her out instead. That's how it should be.
+seen06001:1310||……しかし、ルチアってのは、……面白いヤツだなぁ。|That aside, Lucia sure is pretty funny.
+seen06001:1311||まずい、言葉攻めの快楽に酔ってしまいそうだ…。|At this rate, I might get addicted to teasing her, though...
+seen06001:1314|Sizuru|「コタロー。さっそくデートに誘ったか」|"Kotarou. Did you ask her out on a date yet?"
+seen06001:1316|Kotarou|「お、おう。本当は滅茶苦茶恥ずかしかったんだがな」|"Y-Yeah! She was suuuper shy about it, though."
+seen06001:1318|Kotarou|「ルチアの反応がそれをはるかに超えてくれたお陰で、俺はちっとも恥ずかしくなかったぜ…」|"Her embarrassment was so over the top that even I started getting embarrassed..."
+seen06001:1320|Sizuru|「ルチアがさっき飛んできて、教えてくれた。そーとー浮かれていた」|"Lucia just ran over and told me about it, as well. She was pretty excited."
+seen06001:1322|Kotarou|「浮かれてた？　どんな感じに」|"Excited? Like how?"
+seen06001:1324|Sizuru|「体がふわふわ浮いてるみたいな感じ」|"Like her whole body was on cloud nine."
+seen06001:1326|Kotarou|「……地に足がついてないってヤツか」|"She literally had her head up in the clouds, eh?"
+seen06001:1328|Sizuru|「まさか、自分の一番の夢が、こんなにあっさり叶うとは思ってなかったんだろう。嬉し泣きしてた」|"Lucia probably never imagined that her biggest dream would come true this easily. She was crying tears of joy."
+seen06001:1330|Kotarou|「俺の前では、トゲ付きグローブ装着だったけどな」|"She was about to make me cry tears of pain with those spiked gloves of hers, though."
+seen06001:1331||ルチアの感情表現は、そろそろわかってる。|I'm starting to see how Lucia expresses herself now.
+seen06001:1332||彼女は滅茶苦茶、照れ屋。素直に嬉しいと言えない性質だ。|She's just incredibly bashful... The kind of person who can't honestly admit how happy she really feels.
+seen06001:1333||静流もそれがわかっているから、わざわざ俺に、ルチアが喜んでいたと教えに来てくれたのだ。|Sizuru knows that all too well. That's why she's going out of her way to tell me how happy Lucia is.
+seen06001:1335|Kotarou|「教えてくれてありがとよ」|"Thanks for letting me know."
+seen06001:1337|Kotarou|「大丈夫。俺にも、あれが照れ隠しだって、もう充分に理解出来てるぜ」|"Don't worry, I know full well that's how she hides her embarrassment."
+seen06001:1339|Sizuru|「慣れると、ルチアは感情が読みやすい」|"Once you get used to it, her emotions will be like an open book."
+seen06001:1341|Kotarou|「だな。……以前は、何を考えてるのかわからない気難しいヤツだと思っていたが」|"You said it. Back then, I thought she was some kind of moody enigma. I couldn't get a read on her at all."
+seen06001:1343|Kotarou|「慣れると、むしろ感情が丸わかりだぜ」|"But when you get used to it, she practically wears her heart on her sleeve."
+seen06001:1345|Sizuru|「嘘の吐けないタイプだ」|"She's the type who can never lie."
+seen06001:1347|Kotarou|「だろうな。素直過ぎて、むしろ世間の荒波に耐えられるか不安だぜ」|"You got that right. She's so open, I'm actually worried whether she can make it in today's harsh society."
+seen06001:1349|Kotarou|「……そうそう、今回は覗き見はなしだぞ。ストーキング禁止っ」|"...Oh, right. No trying to get a peek this time around, got it? Stalking is forbidden!"
+seen06001:1351|Sizuru|「そうか、残念……」|"Oh well. What a shame..."
+seen06001:1352||その後も、デートの約束の日までの間、静流と何度か相談を重ねた。|Up until the day of our date, I consult with Sizuru on several occasions.
+seen06001:1353||生まれて初めての、そして念願の初デートに、ルチアは気合を入れ過ぎているらしい。|Apparently, Lucia has been getting a little too fired up for the first date of her life that she's so dearly wished for.
+seen06001:1354||静流経由で、楽な服装でいい、肩の力を抜いてのんびりと……、と伝えてもらう。|I have Sizuru tell Lucia that she should just wear something casual and to just relax and take it easy.
+seen06001:1355||何しろ静流情報によると、最初は、本気で十二単みたいな格好で来る気だったらしいのだ…。|This is especially important because, according to Sizuru, Lucia initially planned to come in a twelve-layer ceremonial kimono or something.
+seen06001:1356||おいおい、散歩程度だぞ、散歩程度。……結婚式やるわけじゃねぇんだぞ。|Like seriously, we're just going out for a walk outside, not a walk down the aisle.
+seen06001:1357||ちなみに、当のルチアは最近、教室では特に俺に冷たい。|On a side note, Lucia has been acting particularly cold to me in the classroom lately.
+seen06001:1358||小鳥に、喧嘩でもしたのかと心配されたが、心配無用。ルチアの胸中なんてもう、お見通しだ。|Even Kotori asked me if we were fighting or something. Nothing to worry about, though. I can see right through Lucia.
+seen06001:1359||嬉しくて恥ずかしくて堪らなくて、照れ隠しのために、わざとよそよそしくしているだけなのだ。|She's so happy and embarrassed about it that she just can't take it anymore. So instead, she's being especially distant.
+seen06001:1360||これまでの俺なら、何を不機嫌にしているのだろうと思うところだがな。|If it was the old me, I'd think that she was upset over something.
+seen06001:1361||今の俺にはそれが全て、ただの照れ隠しでしかないことが丸わかりで、実に面白い。|The me now, though... I know it's all just an act to mask her shyness. And that just fascinates me.
+seen06001:1362||本当に、素直で不器用なヤツなんだな。此花ルチアってヤツは。|Konohana Lucia can be such an honest, yet awkward girl.
+seen06001:1363||……そんなヤツだからこそ。|But it's exactly that part of her...
+seen06001:1364||俺はこの機会に、彼女のささやかな夢を、全て叶え切ってやろうと思うのだった。|That's what makes me want to take this opportunity to grant every single one of her humble dreams.
+seen06001:1367|?? A|「問題は、認識撹乱能力を持つ“鍵”をどう発見するかだ」|"The question is: how do we find the Key when it has that recognition blocking ability?"
+seen06001:1368||薄暗い会議室で、座長の席に座る老境の男は、一同にそう告げた。|In a dimly lit conference room, an aged man seated at the head of the table speaks to his cohorts.
+seen06001:1370|?? A|「居ても気付けぬ亡霊を、如何にして捕らえるというのだ」|"How do we catch a ghost whose presence can't even be detected?"
+seen06001:1372|?? B|「アウロラの検出がもっとも決定的となります」|"Detecting the presence of the Aurora would be the most effective way."
+seen06001:1374|?? A|「その検出はどうやって？　その精度は？」|"And how do you propose we detect that? And how accurately?"
+seen06001:1376|?? B|「特別な機材によってのみ検出が可能です。我が国は欧州教区で、もっともその技術に優れています」|"We have a special device. That alone is able to detect the presence of the Aurora. We in the European Diocese have the most expertise with this technology."
+seen06001:1378|?? C|「投入する人員と機材によりますが、４０人のスタッフが３週間の従事で、ほぼ潜伏場所を特定できます。これはガーディアンフランスの半分の期間です」|"It depends on our manpower and equipment, but our staff of 40 will be able to pinpoint its likely location within three weeks. This is half the time that Guardian France estimates."
+seen06001:1380|?? C|「ただしこれは、疑わしき潜伏地域を直径１マイルのエリアに特定した上での話になります」|"Though we're only narrowing down its likely location to an area with a radius of half a mile."
+seen06001:1382|?? A|「つまり、疑わしき情報を精査するのにかかる時間が３週間という認識で良いのかね」|"So you're telling me you'll need three weeks to analyze the reports to pinpoint where it is, yes?"
+seen06001:1384|?? C|「その認識で問題ないかと」|"That's correct."
+seen06001:1386|?? A|「さらにその上、事前に疑わしい地域を直径１マイルにまで限定する必要があると」|"And you're saying that you can only narrow it down to an area with a radius of half a mile at best. Is that right?"
+seen06001:1388|?? B|「その通りです。クラレンス卿」|"Yes, Lord Clarence."
+seen06001:1389||クラレンス卿と呼ばれた老紳士は立ち上がり、カーテンをわずかに開ける。|The elderly man named Lord Clarence stands up and opens a crack in the curtains.
+seen06001:1390||眩い日の光が漏れ、その向こうに、雄大な街並みと大きな時計塔が見えた。……ビッグベンだ。|Bright sunlight streams in. What can be seen beyond the curtains are a magnificent cityscape and an imposing clock tower... Big Ben.
+seen06001:1391||彼らはガーディアン、欧州教区、英国支部。ガーディアンＵＫの重鎮たちだった。|Those in the room are the leaders of Guardian UK, the English Branch of the European Diocese.
+seen06001:1393|?? A|「続けてくれ。それでは“鍵”の潜伏情報を、我々は如何にして掴むのか」|"Go on. I would love to hear how we can find this Key."
+seen06001:1395|?? B|「ＳＩＳでは録画記録に注視しています。“鍵”の認識撹乱能力は、人体に直接作用することで発揮します。よって光学的なものではありません」|"The SIS is already poring over the video recordings. The Key's recognition blocking ability works by directly manipulating human perception. That means it's not some kind of optical camouflage."
+seen06001:1397|?? A|「知覚できないが、見えてはいる、ということか」|"In other words, we may not sense it, but we see it?"
+seen06001:1399|?? C|「道端の石ころとお思い下さい。誰の目にも見えているが、誰も意識に留めないため、知覚されず、記憶されないわけです」|"Just think of it like a pebble on the roadside. We can all see it, but none of us are aware of it. It doesn't enter our perceptions, so it doesn't actually get added to our memory."
+seen06001:1401|?? A|「なるほど。つまりカメラやビデオの録画記録にはその姿が残るということか」|"I see. But that means it remains recorded on photos and videos?"
+seen06001:1403|?? B|「はい。我々人類が“鍵”を視認できる唯一の方法です」|"Yes. It is the only way for us humans to visually perceive the Key."
+seen06001:1405|?? A|「まるで心霊写真だ。歩兵携帯の、画像投影式の赤外線スコープのようなものでは発見できないのか」|"It's as if we're hunting a ghost with nothing but a camera... Can't it be detected with the infrared scopes that the infantry use?"
+seen06001:1407|?? C|「“鍵”の姿はスコープに投影されるでしょうが、至近距離では認識撹乱によってその認知が、やはり妨げられます」|"The scope can probably pick up its image, but at close distances, its recognition blocking still prevents us from perceiving it."
+seen06001:1409|?? C|「しかし、その映像を受信した遠距離の本部では視認することが可能です」|"It is visible from those at a distance at HQ when viewing the video feed, however."
+seen06001:1411|?? A|「……話を戻そう。ＳＩＳの調査について説明を」|"...Let's get back on topic. What about the SIS's investigation?"
+seen06001:1413|?? B|「先月からロンドンで集中的に行なわれている、交通量調査キャンペーンの結果と、街頭防犯カメラの画像を重ね合わせて分析しています」|"Last month, we conducted a foot traffic investigation focused on London. We then superimposed that data with the city's security camera footage and analyzed the results."
+seen06001:1415|?? C|「人間の数取器の数字と、防犯カメラの映像を照らし合わせ、その食い違いから検出できるわけです」|"We then compared the human tally counter with the security camera footage and looked into any discrepancies from that."
+seen06001:1417|?? A|「ヒューマンエラーかもしれない。信頼性は低いな」|"That method is prone to human error. It doesn't sound reliable."
+seen06001:1419|?? B|「こちらの映像をご覧下さい。これは先月の、パディントン駅前の防犯カメラの映像です」|"Have a look at this footage. This is video from a security camera in front of Paddington Station just last month."
+seen06001:1421|?? C|「この円内にご注目下さい」|"Focus on the area in this circle."
+seen06001:1423|?? A|「交通調査員のアルバイトか」|"Do I look like a traffic officer to you?"
+seen06001:1424||防犯カメラの映像はモノクロとはいえ、鮮明だった。対テロ先進国の英国ならではと言えるだろう。|Though the footage is in black and white, it is clear and crisp. As expected from England, a first world country that is part of the war against terror.
+seen06001:1425||映像ははっきりと、駅前のある通りの日常を映し出している。|The video shows a clear image of a typical street by a train station.
+seen06001:1426||人の往来と、それを律儀にカウントする交通量調査の若者の仕事ぶりを映し出している。|In the midst of the throngs of people coming and going stands a young officer, diligently tallying the people passing by.
+seen06001:1427||この通りは裏通りらしく、人の往来は比較的少ない。|The street itself is more of a side street than a main thoroughfare, so there are comparatively few passers-by.
+seen06001:1428||恐らく、カウントする若者にとっても、ここの担当になれたのはラッキーだったに違いない。|The youth assigned to this street more than likely thinks himself lucky.
+seen06001:1429||その時、映像の脇から、矢印マークの付けられた１人の少女が歩いてくる。|Suddenly, a young girl appears in the corner of the screen with an arrow mark following her.
+seen06001:1431|?? A|「この少女が、“鍵”だというのか」|"Are you telling me this girl is the Key?"
+seen06001:1432||少女は、人ごみの流れからぽつんと浮くように歩いていた。|The girl walks in the direction of the crowd, but can clearly be singled out.
+seen06001:1433||だからこそ一層、その姿は目立っていた。|That makes her stand out even further.
+seen06001:1434||そしてそれは、矢印マークが付かなくても、確かに不思議な光景だった。|Even without the added arrow in the video pointing her out, her presence is clearly out of the ordinary.
+seen06001:1435||このような、首都の駅前に、少女がたった一人、ぽつりと歩いているなんて。|A young girl walks about one of the capital city's train stations, all alone.
+seen06001:1436||熱心な警官なら、家出少女を疑って声を掛けるに違いない。……その程度には目立っていた。|A particularly diligent officer would have called out to her, wondering perhaps whether she's run away from home... That's how much she stands out.
+seen06001:1438|?? B|「ここですっ」|"Look at this."
+seen06001:1440|?? B|「おわかりになりましたか。スローになりますので、よくご覧下さい」|"Did you see that? I'll play it again in slow motion, so have a good look."
+seen06001:1442|?? C|「交通調査員は、少女のカウンターを打っていません」|"The officer doesn't hit the tally counter when she passes by."
+seen06001:1444|?? A|「……見過ごしたのでは」|"Maybe he didn't notice her?"
+seen06001:1445||それを口にしながらも、それはありえないとすぐに理解する。|Just as he suggests the possibility, he quickly learns how impossible that is.
+seen06001:1446||なぜなら、少女は一人、ぽつりと歩いていたのだ。人ごみに飲まれてはいない。むしろ、目立つくらいだった。|As for why... the girl is the one and only person on the street. There are no crowds for her to blend into. She very plainly stands out.
+seen06001:1447||では交通調査員は居眠りでも？　それもありえない。|Perhaps he was asleep? That isn't possible, either.
+seen06001:1448||映像には、彼が熱心に仕事をしているところがはっきり映し出されている。|The footage clearly shows him hard at work.
+seen06001:1449||少女の前後の人間は正確にカウントしており、また、少女が通り過ぎる瞬間も、誰一人見過ごすまいと気を張り詰めている様子が、はっきり映っている。|Before and after the girl's appearance, he was accurately keeping count of every passerby. Even as the girl walks by, the video clearly shows him at attention the entire time, making sure not to miss a single person.
+seen06001:1450||そして少女は、カウントされないまま、防犯カメラの映像を通過する……。|The girl walks right by the security camera's field of vision without the officer taking count of her.
+seen06001:1452|?? A|「少女は何者だ。この先の映像は。そしてそこには交通調査員は」|"So who is that girl? Do we have any other footage? What about the officer in the video?"
+seen06001:1454|?? B|「この後の様子を、各ブロック交差点のカメラが捉えています。その後、もう一度、別の交通調査員の前を通過しています」|"We've gotten the footage from the intersections of other blocks. There was one other occasion where she passed by another traffic tally officer."
+seen06001:1456|?? A|「カウントは」|"Was she accounted for?"
+seen06001:1458|?? C|「されませんでした。ＳＩＳはこの２名の交通調査員とすでに接触」|"She was not. SIS has already contacted the two officers in question."
+seen06001:1460|?? C|「彼らにこの映像を見せ、当日の記憶を遡らせましたが、少女についてまったく記憶にないと証言しました」|"After showing them the footage, they recalled their memory of that day's events, but said they had absolutely no memory of the girl."
+seen06001:1462|?? B|「現在、この２名には精密検査を受けさせています。視力、精神、睡眠障害の有無、全てです」|"The two of them are currently undergoing a complete physical and mental health inspection. Eyesight, psych, sleep disorders... The works."
+seen06001:1464|?? B|「結果は来週ですが、初見では両名に異常は認められませんでした」|"We should have the results by next week, but at a glance, neither of them have any conditions or abnormalities to speak of."
+seen06001:1466|?? A|「少女が“鍵”である可能性は何％と計上している？」|"What are the chances that this girl is the Key?"
+seen06001:1468|?? B|「ＭＩ５、Ｇブランチは４５％と見ています」|"MI5's G branch says it's 45%."
+seen06001:1470|?? C|「すでにＳＩＳ内に専従班を編成、少女の動向をロンドンの全カメラで把握し、少なくとも彼女がこの１ヶ月間ロンドンに潜伏し続けている事を把握しています」|"We've already formed a dedicated task force in SIS tracking her movements through all of London. We're certain that she has been in hiding in London for at least the past month."
+seen06001:1472|?? A|「顔から素性は割れたのか。少女の正体は」|"Have we discovered anything from her face? Her identity?"
+seen06001:1474|?? B|「Ｕｎｋｎｏｗｎです、クラレンス卿」|"She's an Unknown, Lord Clarence."
+seen06001:1475||老紳士はゆっくりとソファーを立つ。|The elderly man gingerly stands up from the sofa.
+seen06001:1476||……ガーディアンの最大の目的の一つ、“鍵”の、捕縛。|Guardian's one and only principal objective is the capture of the Key.
+seen06001:1477||世界を守ることを使命とする彼らにとって、最高の手柄の一つだ。|There would be no greater feat to anyone in this organization tasked with protecting the world.
+seen06001:1479|?? A|「首相のお耳に入れる。近日中に作戦の政治許可を取る」|"I'll put in a word to the prime minister. I'll need the government's approval for an operation in the next few days."
+seen06001:1481|?? A|「ＳＩＳは直ちに“鍵”捕縛の特殊部隊を編成。人員と機材を集めろ。防犯カメラ監視スタッフを増員。スコットランドヤードに、少女の顔写真を手配させるんだ」|"Have the SIS assemble a squad of special forces to capture the Key. Get the men and machines, bolster the camera surveillance crews, and get Scotland Yard to prepare photos of her."
+seen06001:1482||警官たちが、少女の顔を捜しているにもかかわらず、その前を堂々と少女が通り過ぎるところが映像に映っていたなら。それが少女だと特定できる。|The officers will be searching for a girl with her appearance. If footage of her can be located, then they can much more easily pinpoint her location.
+seen06001:1484|?? A|「諸君もわかっているだろうが、本件は最重要秘匿とする」|"I believe you're already aware, but this operation is absolutely confidential."
+seen06001:1486|?? B|「無論です。心得ております。万一、ガイアにもそれを気取られることがあれば、」|"Of course, sir. We understand. If on the off-chance Gaia were to be made privy to this―"
+seen06001:1488|?? A|「違う。……わかっておらんな君は」|"No... You don't understand."
+seen06001:1489||老紳士はゆっくりと背を向け、再びカーテンを細く開き、眩い町並みを眺めながら言う。|The older man slowly turns his back to him. He opens a crack in the curtains once more, gazing at the bright city outside, as he continues.
+seen06001:1491|?? A|「“鍵”は世界を滅ぼす地獄の鍵であると同時に、……天より使わされた御使いなのだ」|"The Key can unlock the very gates of Hell and destroy the world... but at the same time, she is a messenger from Heaven."
+seen06001:1493|?? A|「天の使者は、我が英国に舞い降りられた……。神は御使いの降臨に、全世界からこの英国を選ばれたのだ…」|"A messenger from Heaven has descended on our Lady England... God has chosen our country above all others on this earth for His messenger to appear."
+seen06001:1495|?? B|「…………」|"......"
+seen06001:1497|?? A|「“鍵”捕縛は、我が英国にのみ与えられた最高の栄誉である。ガイアはおろか、他教区にも譲りはしない」|"The highest honor of the Key's capture has been bestowed upon we English, and no one else. Gaia aside, we shall not relinquish this even to the other Dioceses."
+seen06001:1499|?? A|「……主よ、我らが女王陛下にご加護を賜りたまえ。…そしてご加護が降臨されたのだ……」|"O Lord, keep safe our Queen... And may the Lord keep us safe..."
+seen06001:1500||主よ、我らが女王にご加護を賜りたまえ。|―O Lord, keep safe our Queen.
+seen06001:1501||それはウェストミンスター宮殿の時計塔、文字盤に刻まれたラテン語である。|Those are the words inscribed in Latin upon the base of each clock face of Westminster Palace's clock tower.
+seen06001:1502||……ガーディアンジャパンからの、風祭市に“鍵”が潜伏している可能性の報告と、その応援要請は、すでに忘却されていた。|The reports from Guardian Japan regarding the possibility of the Key hiding within Kazamatsuri and the request for support have been forgotten entirely.
+seen06001:1504|Man's Voice|『良い報せと悪い報せがある。どちらからがいいかね』|"I've got good news and bad news. What do you want to hear first?"
+seen06001:1506|Nishikujou|「良い報せからお願いしますわ」|"The good news, please."
+seen06001:1508|Man's Voice|『おめでとう。“鍵”確保の手柄は君が独り占めできることに決まった』|"Congrats. You have the honor of capturing the Key all by yourself."
+seen06001:1510|Nishikujou|「あらあら。ありがとうございます」|"Well now, isn't that just lovely."
+seen06001:1511||西九条は皮肉そうに、深い溜め息を漏らす。|Nishikujou breathes a deep sigh, with as much sarcasm as she can muster.
+seen06001:1512||手柄の独り占めは即ち、手柄を分配する“同僚”が全て不在であることを示すからだ。|She's been given the honor to do it herself... To put it another way, there isn't anyone else around to do it with her.
+seen06001:1514|Nishikujou|「悪い報せは」|"And the bad news?"
+seen06001:1516|Man's Voice|『ワイルドウィーゼルは来ない』|"The Wild Weasels aren't coming."
+seen06001:1518|Nishikujou|「なぜ？　代わりは？」|"Why? Any replacements?"
+seen06001:1520|Man's Voice|『ない。北米教区は一切の応援を拒否した』|"None. The North American Diocese isn't offering an ounce of support."
+seen06001:1522|Nishikujou|「欧州にも応援のツテがあったのでは」|"Didn't we have contacts from Europe who could help?"
+seen06001:1524|Man's Voice|『欧州教区も同じだ。全ての特殊部隊が現在、即応待機になっており、一切のオーダーをキャンセルしている』|"The European Diocese is the same. All of their special forces are on standby, high alert. All other orders have been canceled."
+seen06001:1526|Man's Voice|『南米、阿弗利加、露西亜、中国、中東、豪州、極東、太平洋、全て。日本に送る余力を持つ教区は存在しない』|"South America, Africa, Russia, China, the Middle East, Australia, the Far East, the Pacific... Everywhere. There isn't a single diocese that can send forces to Japan."
+seen06001:1528|Nishikujou|「あらあら…。なるほど、それでは手柄は私の独り占めかしら」|"Well, well, well... So that's why I have the honor all to myself."
+seen06001:1530|Man's Voice|『そうなるな。だからおめでとう』|"That would be why. So... congrats."
+seen06001:1531||ワイルドウィーゼルは、西九条が派遣を求めていたガーディアン北米教区の特殊部隊だ。|The "Wild Weasels" is a squad of special forces from Guardian North America that Nishikujou requested for deployment.
+seen06001:1532||ガイアと“人ならざる者”の探索・殲滅をもっとも得意とした、ガーディアンの切り札だった。|As a squad specializing in search and destroy operations against non-human beings, they are one of Guardian's aces in the hole.
+seen06001:1533||西九条たちには、日本国内での優秀な人材が、少数精鋭で与えられている。|Nishikujou only has a small pool of elite talent within the Japanese branch to draw from.
+seen06001:1534||それはガイアの勢力下にある風祭市で、隠密に調査を進める上では充分だった。|That would normally be enough for covert search operations in Kazamatsuri, where Gaia has control.
+seen06001:1535||しかし、“鍵”の所在を付き止めた上で、確保、あるいは抹殺、そしてそれを巡ってのガイアとの大規模抗争に対応できるほどの戦力には、到底及ばない。|However, especially now that the Key's whereabouts have been located, it is nowhere near enough manpower for the Key's capture―or assassination―and the subsequent large-scale confrontation against Gaia.
+seen06001:1536||風祭市内に“鍵”が存在する極めて精度の高い情報を得た西九条は風祭市のイニシアチブを奪い返すため、外国教区から強力な戦闘集団の派遣を求めていたのだ。|Having been tipped off with some particularly accurate information about the Key's existence in Kazamatsuri, Nishikujou wanted to seize the initiative and requested the dispatch of a powerful force from the foreign Dioceses.
+seen06001:1537||ワイルドウィーゼルはその中でも最高の特殊部隊。|Among those, the Wild Weasels are exceptionally effective.
+seen06001:1538||その到着を待ち、“鍵”ごと風祭市を奪還するつもりでした…。|She had been awaiting their arrival so she could not just capture the Key, but retake Kazamatsuri entirely.
+seen06001:1540|Nishikujou|「世界で何か動きが？」|"Something going on in the rest of the world?"
+seen06001:1542|Man's Voice|『ガイアに先手を打たれた。世界中で今、“鍵”が自国に潜伏しているとする、怪情報が飛び交っている』|"Gaia made the first move. There are rumors milling about in every other country in the world that the Key is located in their own country."
+seen06001:1543||ガイアとて、手をこまねいているわけではない。|It seems Gaia hasn't been twiddling its thumbs in the meantime.
+seen06001:1544||西九条が特殊部隊を呼び寄せ、戦闘準備を開始したことを察知したのだろう。|They must have sensed that Nishikujou was preparing for battle after requesting the special forces' deployment.
+seen06001:1545||そして同時に、西九条たちだけの戦力では、戦闘にもおぼつかないことも理解できているらしい。|At the same time, they are cognizant of Nishikujou's own forces, and that they aren't going to be able to put up much of a fight.
+seen06001:1546||ガイアは、風祭市にどの国からも応援を送れないよう、世界各国それぞれに、自国に“鍵”が潜伏していると偽情報を流布したのだ…。|Gaia must have spread misinformation that the Key is lurking about in the other countries to prevent them from sending reinforcements to Kazamatsuri.
+seen06001:1547||先の、米国でのガイアに連なる人権団体の摘発で、風祭市に“鍵”が潜伏していることを気取られたと、ガイアは判断した。|With the recent revelation in America tying Gaia to a certain human rights organization, Gaia must have decided that the Key is hiding in Kazamatsuri.
+seen06001:1548||それを撹乱するため、世界規模で偽情報を撒き散らしたのである…。|They spread misinformation on a global scale to throw people off the trail.
+seen06001:1549||日本だけに“鍵”捕縛の手柄を取られたくない米国と英国は、初めは協力するつもりでいた。|The Americans and English didn't want to let the Japanese take all the credit for capturing the Key, so they were initially willing to lend assistance.
+seen06001:1550||しかし、自国に潜伏する可能性が極めて高いという情報にあっさり食いつき、日本への応援の約束は全てキャンセルしたのである…。|However, they were fed false intel that the Key was hiding in their respective countries. They took the bait and canceled all commitments to send aid to Japan.
+seen06001:1552|Nishikujou|「我々ガーディアンは、それほどまでに浅はかな組織だったのかしら」|"Were we really this shallow of an organization?"
+seen06001:1554|Man's Voice|『世界を束ねるのは容易ではないよ。各国各地方それぞれの事情、人種、都合がある』|"It's not easy to govern a worldwide organization. Every country, every region, has its own circumstances and people to take into account."
+seen06001:1556|Man's Voice|『それらを束ねるには、精通した地元の教区に権限を与えるのが一番だからね』|"Authorizing regional Dioceses to oversee each branch is the best approach."
+seen06001:1557||ガーディアンが、完全なトップダウンの軍隊的な一枚岩の組織だったなら、偽情報に踊ることもなかっただろう。|Had Guardian taken more of a monolithic, top-down organizational structure like a military force, they likely would not have played to Gaia's tune.
+seen06001:1558||しかし、ガーディアンは世界中に散らばる莫大な数の地方組織を束ねるため、各教区に大きな権限を与え自主管理をさせていた。|With Guardian scattered through countless locations all over the world, each area's diocese is granted much greater authority, effectively making them self-ruled organizations in their own right.
+seen06001:1559||その管理システムは、各教区内での事態には迅速に対応できるようにしたが、……教区を跨ぐ様な、世界規模でのトラブルには、むしろ弱点を晒すこととなってしまう。|This system allows for each diocese to quickly resolve any problems within their own jurisdiction... However, when problems extend beyond their borders and become a bigger concern, this effectively turns into a downside.
+seen06001:1561|Nishikujou|「醜いですわね。皆、欲の皮を突っ張らせるから」|"How unsightly, seeing everyone's greed getting the better of them."
+seen06001:1563|Man's Voice|『各教区はそれぞれ、自分だけの手柄で“鍵”を確保しようとしている』|"All the other Dioceses are just so preoccupied with trying to hog the glory for themselves."
+seen06001:1565|Man's Voice|『困ったことに、ほぼ全ての教区が、それさえ認めていない』|"And what's more, none of them are even willing to admit it."
+seen06001:1566||“鍵”の暗殺は、ガーディアンにとって、最高の目的の一つだ。|Assassination of the Key is one of Guardian's primary objectives.
+seen06001:1567||その最高の手柄を独り占めするために、自国に潜伏しているという情報さえも、自分たちだけで独占しようとしているらしい…。|The countries are even keeping intel that the Key is hiding in their own country to themselves so they can monopolize everything.
+seen06001:1568||その為、世界中の教区が現在、情報を断絶し、特殊部隊を自国用に待機させている。|To that end, each diocese has completely ceased sharing information and has kept their own special forces on standby only for their own respective countries.
+seen06001:1569||この最高の手柄のチャンスに、風祭市に虎の子の特殊部隊を派遣するわけにはいかないのだ。|How could they possibly send their precious special forces to Kazamatsuri and risk this chance to claim the highest honor?
+seen06001:1570||各教区の欲の皮を刺激しての、ガイアの見事な計略だった…。|Gaia's strategy to exploit their greed has paid off in dividends.
+seen06001:1572|Man's Voice|『今回はガイアの圧勝だね。人類が数千年の間に築き上げてきた、あらゆる計略の限りを尽くされた』|"Looks like Gaia's the clear winner here. They've completely managed to thwart all the plans that we've built up for thousands of years."
+seen06001:1574|Man's Voice|『ガイアのトップ、あるいは参謀には、謀略の古典全てに精通した老獪な人物がいるとしか思えんね』|"I can only imagine that Gaia's top brass, or maybe their strategist, is a wizened old man who's well read in the classic art of war."
+seen06001:1576|Nishikujou|「しかし、私たちにはむしろ。これほど大掛かりな陽動こそが、風祭市に“鍵”が潜伏していることの証拠となる」|"On the other hand, pulling off a diversion this big is proof that the Key really is hiding in Kazamatsuri."
+seen06001:1578|Man's Voice|『そう見るべきだね。幸いなことに極東上層部は、これらが全て、世界規模での情報撹乱であると理解してくれている』|"That's the right mindset. Thankfully, the top brass of the Far East already know that this is only a diversion, just on the global scale."
+seen06001:1580|Nishikujou|「くす。我が教区も我が教区で、手柄独占を目論んでいるようにしか見えませんわね」|"Heh. All it seems to me is that our very own diocese is looking to monopolize the honors to themselves."
+seen06001:1582|Man's Voice|『我々は神の子だよ。天より与えられた手柄は、等しく子らで分配しなくてはならないからね』|"We are God's children. Any glory bestowed upon us by Heaven should be shared equally among us children."
+seen06001:1584|Nishikujou|「焼肉屋でそれが言えたら、信じましょう」|"You tell me that next time we have yakiniku, and I'll believe you."
+seen06001:1586|Man's Voice|『おいおい、まだ根に持ってるのかね』|"Hey now, are you STILL holding a grudge over that?"
+seen06001:1588|Nishikujou|「極東上層部は風祭市に対し何か対策を？」|"So what does our executive management plan to do about Kazamatsuri?"
+seen06001:1590|Man's Voice|『日本にガイアと拮抗できる戦力は存在しないよ』|"Japan doesn't have the strength to fight against Gaia."
+seen06001:1592|Nishikujou|「あら、我が国には専守防衛の部隊がいたのでは？」|"Oh? I believe we have a Self-Defense Force, do we not?"
+seen06001:1594|Man's Voice|『災害救助専門だよ。災害が起これば出動するがね』|"They're around for disaster relief. They'll mobilize if a calamity occurs."
+seen06001:1596|Nishikujou|「その災害は、全地球規模になるでしょうが」|"And that calamity is going to happen to the entire world!"
+seen06001:1598|Man's Voice|『我が国は一度起こればきっちり学ぶ。しかし二度起こらないことは学べない』|"Our nation learns well after something happens, but what doesn't happen twice cannot be learned."
+seen06001:1600|Nishikujou|「一度でおしまいな事態には、対応できない」|"We can't handle something when it'll all be over once it does happen."
+seen06001:1601||“鍵”とガイア。この２つを放置すれば、……地球規模での取り返しのつかないことが起こる。|The Key and Gaia... If those two are left alone, something will happen to the whole world; something that cannot be undone.
+seen06001:1603|Man's Voice|『そういうことだ。本件は我が国には対応不能だ』|"That's the gist of it. Our country is powerless to handle the situation."
+seen06001:1605|Man's Voice|『上層部も理解している。すでに枢機卿団を経由して、豪州とのアプローチを開始した』|"The top brass know this, too. They're already trying to get in touch with Australia via the College of Cardinals."
+seen06001:1607|Nishikujou|「まったりと？」|"They're awfully relaxed about this."
+seen06001:1609|Man's Voice|『とんでもない。可及的速やかに最優先で、まったりと』|"Not at all! They're handling this as quickly as possible... in a very relaxed manner."
+seen06001:1611|Nishikujou|「枢機卿団は、どの程度に状況の理解を？」|"Just how much does the College of Cardinals know about the situation?"
+seen06001:1613|Man's Voice|『寝耳に水だ。世界中の支部が、手柄独占のため、相互の連絡は断絶している』|"It came entirely out of the blue for them. The other branches worldwide have cut off all communication in the hopes of having the glory to themselves."
+seen06001:1614||二人は互いに苦笑と失笑の溜め息を漏らす。|The two exchange scornful sighs with a shared grimace.
+seen06001:1616|Man's Voice|『手柄独占に欲の皮を突っ張らせているのはウチの上層部も枢機卿団も同じだ』|"Everyone just wants to keep the spotlight to themselves, our top brass and the College of Cardinals included."
+seen06001:1618|Man's Voice|『その欲の皮で、何とか他教区から特殊部隊を引っ張りたい』|"We need to figure out how to snatch a spec ops squad or two from under their greedy eyes."
+seen06001:1620|Nishikujou|「いいじゃないですか、豪州と手柄の山分け。私、オージービーフ好きですし」|"Isn't going halfsies with Australia just fine? I love Aussie beef, you know."
+seen06001:1622|Man's Voice|『悪かった悪かった。今度、霜降りをおごるよ』|"Sorry, sorry. I'll treat you to some of the real marbled stuff next time."
+seen06001:1623||西九条は受話器を置く。|Nishikujou places the phone back on its receiver.
+seen06001:1624||彼女は旧友と久し振りの会話を楽しんだかのように微笑み、冷め切った紅茶を口に運ぶ。|A smile finds its way to her face, like after enjoying a long conversation with an old friend. She brings a teacup filled with tea that has long gone cold to her lips.
+seen06001:1625||それは笑うしかないくらいに、事態が行き詰っているからに他ならない。|In truth, she's found herself at an impasse. The situation has gotten so bad that she can do nothing else but laugh.
+seen06001:1628|Sizuru|「…………」|"......"
+seen06001:1630|Nishikujou|「あら、静流ちゃん。いつの間に」|"Oh, Sizuru. When did you get here?"
+seen06001:1632|Sizuru|「いつの間に」|"When indeed?"
+seen06001:1634|Nishikujou|「霜降り肉より前？」|"Before the marbled beef?"
+seen06001:1636|Sizuru|「焼肉屋さんより前」|"Before the yakiniku."
+seen06001:1637||西九条は微笑みながら溜め息をつく。|Nishikujou chuckles with a sigh.
+seen06001:1638||静流には、今の話を説明し直す必要がないようだった。|It looks like she doesn't need to explain the situation to Sizuru.
+seen06001:1640|Nishikujou|「ま、そういうわけねぇ」|"Well, you heard it."
+seen06001:1642|Sizuru|「焼肉、ブルジョワ」|"Yakiniku... How fancy."
+seen06001:1644|Nishikujou|「そっちの話じゃなくて」|"That's not what I meant."
+seen06001:1646|Sizuru|「…………」|"......"
+seen06001:1648|Nishikujou|「情報では、ガイアはすでに鍵の潜伏範囲を特定し、狭めつつあるという」|"According to the reports, Gaia has already determined the Key's general hiding location, and they're closing in."
+seen06001:1650|Nishikujou|「私の見立てでは、連中は近い内に大掛かりな一斉行動を起こすわね」|"The way I see it, they're soon going to be making a large collective move."
+seen06001:1651||ガイアの“鍵”を認知する能力は、ガーディアンのそれよりも高い。|Gaia's ability to detect the Key exceeds Guardian's.
+seen06001:1652||彼らは“鍵”の潜伏範囲をぎりぎりまで狭めた後、一気に“狩り”に出るだろう。|Once they narrow down her location as much as possible, they'll go for the hunt.
+seen06001:1653||それを許してしまったら、もう全てが間に合うまい…。|If we let that slide, then it will all be too late...
+seen06001:1655|Nishikujou|「連中に先んじられるわけにはいかないわ。我々が先んじ、イニシアチブを奪い返さねばならない」|"We can't let them have the first move. We need to take action first and take back the initiative."
+seen06001:1657|Sizuru|「先んじなければ、負け…？」|"If we don't move first, then we lose...?"
+seen06001:1659|Nishikujou|「えぇそうよ。世の中、全ては先んじた者の勝ち。恋もビジネスも」|"Yes, that's right. The early bird catches the worm... in business, and in love."

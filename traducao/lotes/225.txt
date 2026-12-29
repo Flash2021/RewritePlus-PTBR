@@ -1,0 +1,300 @@
+seen04002:3479||異国の地みたいだった。|It feels like I've wandered into a different country.
+seen04002:3480||みすぼらしい格好をした、いくつもの大きな集団が道路を埋めている。|Large groups of ragged-looking people spread into the distance as far as the eye can see.
+seen04002:3481||各集団にはそれぞれ、リストを持ったローブの男がついていた。|All of them have a robed man standing in front of them with a list in their hands.
+seen04002:3482||避難民の住居への割り当てが行われているようだ。|It seems like they're assigning lodging to the refugees.
+seen04002:3483||住居は十分にある。|There's enough space for everyone.
+seen04002:3484||５０万人が暮らせるだけの許容量。|I've heard that this place can house half a million people.
+seen04002:3485||避難民ばかりか、今後の人口増加にも対応できる。|That's enough for not just the current refugees, but any potential increase of population in the future, as well.
+seen04002:3486||混雑はしていたが、混乱は起きていない。|The area is overcrowded, but there's no confusion or panic in the air.
+seen04002:3487||各避難路の出口には受付が置かれていた。|A reception desk is standing in front of every gate.
+seen04002:3488||新しい住民票をそれで作る。|That's where you receive your new resident's card.
+seen04002:3489||避難してきた者は、全員申し出ねばならない。|All refugees had to apply for one or they weren't allowed to pass.
+seen04002:3490||俺たちは互いに仕事をねぎらうと、その場で解散した。|We commend each other for our efforts and scatter.
+seen04002:3491||受付待ちは長蛇の列となっている。|There's a long line in front of the desk.
+seen04002:3492||張り切って並ぶ気にはなれず、あたりを散策することにした。|Not feeling like waiting, I decide to scout out the area instead.
+seen04002:3493||広場には怪我人が集められていた。|The wounded are being gathered in the public square.
+seen04002:3494||少数の白衣を着た男女が、動き回っている。|A couple of people in white coats are pacing among them.
+seen04002:3495||この閉じた世界には、電気も最新医療もない。|There's neither electricity nor modern medical equipment in this closed-off world.
+seen04002:3496||だから文字通りの“手当”が、主たる医療行為となる。|As such, you can't expect much treatment beyond what a doctor can do with their bare hands.
+seen04002:3497||今までとは違う。|Our world has changed.
+seen04002:3498||死すべき者を強引に延命することはない。|We'll no longer be able to keep those on the brink of death alive.
+seen04002:3499||来世には来世なりの、医療倫理が生まれることだろう。|I guess we'll end up developing a new code of ethics in this new world.
+seen04002:3500||吉野の姿を探したが、見つからない。|I try looking for Yoshino, but I can't find him.
+seen04002:3501||どこかにはいるはずだが…|I'm sure he made it here, though...
+seen04002:3502||別の場所では、炊き出しが行われていた。|A group of people are cooking food in another area.
+seen04002:3503||調理釜が並べられ、何千人分ものシチューをいっぺんに作っている。|With countless pots lined up next to each other, they're preparing stew for a couple thousand people at once.
+seen04002:3504||人工来世は、地球の地理とは切り離された閉鎖空間だ。|This artificial future is a closed space completely isolated from our old Earth.
+seen04002:3505||生態系を移植してあるという。|But it's a relatively close copy of the entire ecosystem surrounding Kazamatsuri.
+seen04002:3506||風祭市街の外には穀倉地帯が広がる。|There's supposed to be countless crops extending just outside of the city.
+seen04002:3507||稜線も河川もそのままに存在する。|Ridges and rivers exist and function just like in the real world.
+seen04002:3508||それらを生み出したのは、何万人という魔物使いが捧げてきた命だという。|Apparently, countless summoners had to sacrifice their lives to bring those into being.
+seen04002:3509||見えない命の力を充満させることで、環境を安定化させる技術だ。|The technology we rely on is one that lets you stabilize the environment by using your own life force.
+seen04002:3510||ただここには太陽も月もない。|But there's no sun or moon in this place.
+seen04002:3511||かわりに上空を漂う雲が、穏やかな光を発している。|In exchange, the clouds are languidly hovering in the sky, showering us in gentle light.
+seen04002:3512||それは必要に応じて熱と風をもたらし、循環を下支えする。|They can also emanate heat or cause wind, regulating the environment in whatever way is needed.
+seen04002:3513||環境破壊に対する耐性は乏しい。|This place has no way to deal with the destruction of the environment, though.
+seen04002:3514||汚染物質の投棄は許されない。|Any sort of activity leading to pollution is strictly forbidden.
+seen04002:3515||火の使用も、大規模であれば破壊を引き起こす。|Even a fire could spell the end of this world, if large enough.
+seen04002:3516||いかなる科学技術の追及も、汚染と無縁ではいられない。|That said, almost none of our technology qualifies under those rules.
+seen04002:3517||来世の環境を劣化しない限りにおいて、わずかに利用できる。|As such, only the absolute minimal use of certain things is being allowed on a case-to-case basis.
+seen04002:3518||火を用いる料理は、今後数を減らしていくだろう。|I imagine they'll even cut back on using fire for cooking over time.
+seen04002:3519||以前のように当たり前のものではなくなる。|It'll stop being the norm, unlike before.
+seen04002:3520||豪華で贅沢な、ちょっとした祝い事の料理となっていくだろう。|Hot food will probably become something you only have during celebrations and special events.
+seen04002:3521||だが今日は特別だ。|And today is most certainly a special event.
+seen04002:3522||歩いているとよほどしょぼくれているように見えたのか、『配膳係』腕章をつけた女の子が、俺にパンとシチューを恵んでくれた。|I must look pretty battered, since a girl with a "food distributor" badge on her arm hands me some bread and soup.
+seen04002:3524|Kotarou|「…あ、俺は平気」|"Ah, I'm fine."
+seen04002:3526|Kotarou|「他の人にあげてやって」|"Save it for someone else."
+seen04002:3527||そそくさとその場を離れる。|I hurry away.
+seen04002:3528||ポケットの底に飴玉が残っていた。|Right, I still have one candy in my pocket.
+seen04002:3529||激しく立ち回ると、血糖値が下がって目眩がする。|Moving too vigorously for long periods of time causes your blood sugar to drop, making you feel light-headed.
+seen04002:3530||その対策に持ち歩いていた行動食だ。|I carry them with me so I have more fuel in case of emergency.
+seen04002:3531||ラスト一粒。口に含む。|I place the last one in my mouth.
+seen04002:3532||包装を捨てようとして、はたと気づいた。|I freeze the moment I'm about to throw the wrapper away.
+seen04002:3534|Kotarou|（汚染物資、持ち込んじまったな…）|(I brought in a pollutant without even realizing it...)
+seen04002:3535||ビニールやセロファンを消費するなんてことは、もうないのだろうな。|We'll probably never see plastic in this world.
+seen04002:3536||そもそも工場生産された飴玉なんてものも、今後は手に入らない。|Same for candy, or at least the mass-produced kind.
+seen04002:3537||包装はポケットに突っ込んだ。|I stuff the wrapper into my pocket.
+seen04002:3538||駅前の道路には、大量の資材が集められている。|All sorts of stuff is lying around in front of the station.
+seen04002:3539||医薬品やこちらでは製造不可能な必需品。 / そういうものだ。|Medical supplies and other necessities that couldn't have been manufactured here.
+seen04002:3540||ローブメンも、他所よりは多い。|There's more robed men patrolling this area, too.
+seen04002:3541||護衛のかわりか。|They're probably guarding them.
+seen04002:3542||彼らは皆、一線級の魔物使いだと聞く。|I heard they were all summoners.
+seen04002:3543||つまりガイア的であるということ。|In other words, they believe in Gaia's philosophy.
+seen04002:3544||生きることにストレスを感じる人々だ。|They're people that feel stressed by normal life.
+seen04002:3545||星に還ることもできず、来世での暮らしに尽くさねばならない。|And instead of returning to the planet, they decided to spend their days in this fake world.
+seen04002:3546||胸中はいかばかりか。|I wonder how they feel about all this.
+seen04002:3547||…せめて邪魔はすまい。|They don't look like they're planning to hinder the operation, at least.
+seen04002:3548||怪しまれないよう、足早にその場を離れた。|I hurry away from the area before they get suspicious.
+seen04002:3549||学校まで来てしまった。|I ended up wandering all the way to the school.
+seen04002:3550||この辺りにはまるで人がいない。|There's almost nobody in this area.
+seen04002:3551||俺の母校になるはずだった…|My old school...
+seen04002:3552||懐かしいというか、遠い昔のことのように感じた。|The word "nostalgic" isn't enough to describe the sight. It feels like something from a lifetime ago.
+seen04002:3553||空に魔物が一匹飛んでいた。|A lone familiar flies through the sky.
+seen04002:3554||伝令用と思われる。|It's probably responsible for communication.
+seen04002:3555||この世界では携帯電話も使えない。|There are no cell phone networks in this world.
+seen04002:3556||いつもの癖で持ってきた人間は多いだろうな…|I imagine a bunch of people brought them out of habit, though.
+seen04002:3557||携帯電話には多種のレアメタルが使用されている。|Tons of rare metals are used to construct phones.
+seen04002:3558||うまく利用すれば、小規模な先端技術を再利用することはできるかも知れない。|Perhaps we can scrap them and use the materials for a low-scale resurrection of some kind of technology.
+seen04002:3559||…先の話だ。それも、かなりの。|...Though that's something for the far future.
+seen04002:3560||^|I reach the temple.
+seen04002:3562|Kotarou|「なんだありゃ…」|"Huh? What's that?"
+seen04002:3563||来世側に設置されていた観測者の木。|The Observer on this side of the world...
+seen04002:3564||それがジャックと豆の木さながらに、天を衝いている。|...seems to have grown to a crazy size, disappearing above the clouds like something from the story of Jack and the Beanstalk.
+seen04002:3565||その緑色の幹が明滅しているのは、認識かく乱が働いているせいだろう。|Its green trunk appears to be blinking in and out of existence, probably because it's using the same masking trick as the Key.
+seen04002:3566||今の俺には見えるのだ。|But I can see it fine.
+seen04002:3567||高さは８００メートルを越えていそうだ。|It seems to have grown to at least 800 meters or so.
+seen04002:3568||天高く広がった枝葉は、合間に構造物を支えているようにも見える。|The branches reaching into the sky almost look like they're supporting some sort of structure.
+seen04002:3569||回廊のようなものを…|Like a corridor...
+seen04002:3570||ピンと来た。|And then it hits me.
+seen04002:3572|Kotarou|「…空中の神殿か」|"...An aerial temple."
+seen04002:3573||いる。|She's there.
+seen04002:3574||朱音は上にいる。|Akane is up there.
+seen04002:3575||たとえいないのだとしても、確認せずにはいられない。|And even if she isn't, I can't possibly leave that place unchecked.
+seen04002:3576||気持ちが、沸々とわいてくる。|My feelings begin boiling inside me.
+seen04002:3577||がむしゃらに動きたい気持ちでいっぱいになる。|I want to break into a dash and climb the entire thing immediately.
+seen04002:3578||やはり、認められない。|I couldn't accept it after all.
+seen04002:3579||朱音とこのまま別れるだなんて、認められるものか！|There's no way I could leave things with Akane like that!
+seen04002:3580||ふたりでやってないことが、いっぱいあった。|There's just too many things we haven't done together.
+seen04002:3581||神殿の周囲を、ローブメンが守っていた。|Robed men are guarding the temple grounds.
+seen04002:3583|Robed Man|「ここにはお近づきにならぬよう…」|"Please do not go any further..."
+seen04002:3584||通り抜けはできないと言われた。|He's telling me I can't pass.
+seen04002:3585||争う気はない。|I don't want to fight here.
+seen04002:3586||最寄りのガレージに向かう。|As such, I head to the closest garage.
+seen04002:3587||大勢の避難民がいた。|The area is full of refugees.
+seen04002:3588||受付を済ませた人々が、何をする気力もなく道ばたに座りこんでいる。|People that have finished their registration are sitting on the ground with nothing to do.
+seen04002:3589||目を盗んで地下通路に下りた。|I blend in with the crowd, slipping into the underground tunnel undetected.
+seen04002:3590||構造が現世側と同じなら…|If the layout here is the same as the original world, then...
+seen04002:3592|Robed Man|「おい君…」|"Hey, you..."
+seen04002:3594|Kotarou|「忘れ物っす！」|"I lost something!"
+seen04002:3595||見咎められた。|They find me immediately.
+seen04002:3596||今ので誤魔化せるといいんだが…|Hopefully that'll be enough to make him lose interest...
+seen04002:3597||神殿に繋がるルートをひた走る。|I run through the dark tunnel, heading towards the temple.
+seen04002:3599|Kotarou|（…待ってろよ）|(...Wait for me.)
+seen04002:3600||体が軽い。|My body feels light.
+seen04002:3601||疲労などないかのよう。|Like I'm not tired at all.
+seen04002:3602||後方、何者かが追尾してくる。|Someone is following me.
+seen04002:3603||間隔の短い足跡。|The intervals between their steps are quite short.
+seen04002:3604||二頭の四足獣…と来れば猟犬だろう。|There's probably two... four-legged creatures. Most likely hounds.
+seen04002:3605||どうせ追いつかれる。|They'll catch up with me sooner or later.
+seen04002:3606||この場で迎え撃つことにする。|It'd probably be faster to just intercept them now.
+seen04002:3607||二頭分の足音が、軽快なリズムを刻むように近づいてくる。|The two pairs of footsteps are approaching with a steady rhythm.
+seen04002:3608||今だ…|Now...!
+seen04002:3609||踏み込みながら、サイドスローで投球するように腕を振る。|Stepping sideways and turning my torso, I fling my arms out like I'm throwing something.
+seen04002:3610||極光の刀身が、同じ高さにあった猟犬二頭の頭部を、薙ぎ払うように輪切りにした。|A fluorescent blade swings across the corridor at the exact height of the hounds' necks, cleaving both of their heads cleanly off.
+seen04002:3611||闇を駆け、神殿の地階付近にさしかかる。|I continue through the darkness, finally reaching the temple grounds.
+seen04002:3612||前方。猟犬×３を感知。|I can sense three hounds ahead.
+seen04002:3613||交差するように位置を入れ換えながら急接近してくる。|They're approaching at an extra-quick pace, almost fighting for who's going to get here first.
+seen04002:3614||勝てない相手ではないが、やはり接敵時は緊張する。|They're not enemies I can't defeat, but the idea of approaching enemies still makes me tense up.
+seen04002:3615||最後の一頭が塵になった。|The last of the hounds turns to dust.
+seen04002:3617|Kotarou|「…ふぃぃ」|"Phew..."
+seen04002:3618||少し手間取った…|It was a bit trickier than I expected.
+seen04002:3619||だがもう、進路に魔物は感じない。|But I can't sense any more familiars in the tunnel.
+seen04002:3620||目的地にアクセスできるハシゴに手をかけた。|I clasp the ladder that's going to lead me to my destination.
+seen04002:3622|Kotarou|「よし、あったな」|"Good. It's on this side, as well."
+seen04002:3623||慎重に建物内に出る。|I carefully enter the building.
+seen04002:3624||照明がないためうす暗かった。|With no lighting, it's hard to see much.
+seen04002:3625||建物の吹き抜けの部分を、幹が埋めていた。|The thick trunk of the Observer is occupying the center of the building.
+seen04002:3626||非常用階段で最上階まで。|I use the emergency stairs to climb to the top floor.
+seen04002:3627||屋上への昇降用階段が現世と同様、閉ざされていた。|The stairs leading to the roof are blocked off like in the original world.
+seen04002:3628||外壁部に出てみる。|I move to the outside walls.
+seen04002:3630|Kotarou|「…！」|"...!"
+seen04002:3631||現世側とは異なり、こちらの神殿ビルでは屋上へ行けるようになっていた。|Unlike in the original world, it's possible to get to the roof of the building through here.
+seen04002:3632||観測者の木は、むこうとこちら側に同一のものとして存在する。|The Observer exists in both worlds at the same time, so...
+seen04002:3633||つまり… / 屋上に出る。|I make it to the roof.
+seen04002:3635|Kotarou|（まさにジャックと豆の木だな）|(This really does feel like "Jack and the Beanstalk".)
+seen04002:3636||木の内部には隙間ができている。|There's a gap in the tree trunk.
+seen04002:3637||空洞は上空に向かって、螺旋階段を思わせるつくりになっている。|The cavity coils around itself, rising up the trunk like a spiral staircase.
+seen04002:3638||観測者の木は魔物だというから、そう設計することは可能だ。|Since the Observer is a familiar, commanding it to do something like this isn't that unusual.
+seen04002:3639||人がすれ違うのがせいぜいといった、狭苦しい空間。|It's a narrow path with barely enough space for two people to pass by each other.
+seen04002:3640||空洞を登り続けた。|I begin ascending.
+seen04002:3641||特にきついということもない。|It's surprisingly comfortable to climb.
+seen04002:3642||全力疾走に近い速度で、走り続けた。|I end up running as fast as possible.
+seen04002:3643||突然、木造の通路があらわれた。|Eventually, I emerge in a wooden corridor.
+seen04002:3644||吊り橋に申し訳程度の屋根を乗せた程度のものだが、枝の間を縦横に走っている。|It feels more like a hanging bridge with a roof, but I keep my pace while continuing forward anyway.
+seen04002:3645||上部構造部に到着したようだ。|And so, I think I've finally reached the top.
+seen04002:3646||通路を進むとさらに階段に辿り着く。|There's more steps at the end of the corridor.
+seen04002:3647||階段を登るとまた通路。|And after climbing them, I find another corridor.
+seen04002:3648||広場のような場所が設けられていて、そこには壺や食料品などが保存してある。|It leads to a wide area filled with bottles of water and food.
+seen04002:3649||簡易宿泊所といった趣だ。|It looks like someone is camping here.
+seen04002:3650||だが人はいない。|But I can't sense a single soul.
+seen04002:3651||歩を進めた。|I continue.
+seen04002:3652||最後の階段から最上階に出た時、目と耳を疑った。|After climbing the last set of stairs, I have to doubt my eyes and ears for a moment.
+seen04002:3653||空に、滅びの詩が鳴り響いていた。|The Song of Destruction is echoing across the sky.
+seen04002:3654||天地鳴動だけではなく、肉声まで聞こえる。|And it's not just nature singing the melody this time. Human voices are mixed in, too.
+seen04002:3656|Kotarou|（…現世側だ）|(This is on the real world's side.)
+seen04002:3657||床は透明だが、真下は葉と枝に遮られていて見えない。|The floor is translucent, but I can't see below because of the leaves and branches blocking the view.
+seen04002:3658||だが遥かに望む地平線は、樹海に埋め尽くされている。|But I can see an endless sea of trees covering the world on the horizon.
+seen04002:3659||だとすると俺は一体、どこに立っているのか。|Just what the hell am I standing on?
+seen04002:3660||現世側の空中に、これだけの広場を支える構造物はなかったはずだ。|There's no structure that could support this on the original world's side.
+seen04002:3661||あるいは観測者の奇妙な性質が、この奇跡を支えているのかも知れず。|It's possible that the unusual properties of the Observer are making this possible, but the logic behind it is beyond me.
+seen04002:3662||とにかくにも、空中神殿は現世側に置かれているようだ。|In any case, this part of the aerial temple is no doubt on the original world's side.
+seen04002:3663||来世側の観測者が、空間を越えて空中神殿を支えているとするなら、|If the Observer in the new world transcended dimensions to support this, then...
+seen04002:3664||一度は来世に行かねば、この天の祭壇には辿り着けない道理だ。|...there'd be no way to reach this unless you traveled to the new world first.
+seen04002:3665||８００メートルの高所から眺める風祭市は、濃緑を通り越して黒々と煤けている。|From a height of around 800 meters, the lush greenery covering Kazamatsuri looks almost black.
+seen04002:3666||それこそ本来の森の色だ。|I suppose that's the true color of the forest.
+seen04002:3667||美しい幻想的な緑とは、飼い慣らされた大自然でしかない。|The beautiful, subtle shade of green is just the color of nature that humans have tamed for themselves.
+seen04002:3668||本来の自然とは、汚く臭く醜い。|Real nature is much dirtier, smellier, and more disgusting than that.
+seen04002:3669||市街は汚泥のような樹海に沈んでいた。|The sea of dark trees is swallowing our town like a muddy swamp.
+seen04002:3670||そして…と俺はそちらに目を向ける。|And... I direct my gaze further ahead.
+seen04002:3671||祭壇の上には聖歌隊がいる。|The choir is standing in the center of the platform.
+seen04002:3672||雛壇にならぶ人形のように、外向きの円陣を組んでいる。|Like dolls on a tiered stand, they're forming a layered circle.
+seen04002:3673||円陣には歯抜けが多い。|There's many gaps in it.
+seen04002:3674||人数が少ない。|What happened to them?
+seen04002:3675||１００人以上がいたはず。|Over a hundred of the Disciples' members vanished originally.
+seen04002:3676||今は３、４０人程度しか見えない。|But I can only count about thirty or forty now.
+seen04002:3678|Akane|「…来てしまったのね」|"...So you came."
+seen04002:3679||久しぶりに聞くその声が、心を甘く痺れさせた。|The voice I'm hearing for the first time in a long while spreads through my heart like sweet nectar, numbing it.
+seen04002:3680||駆けよって抱きしめたい気持ちを、何かが阻んだ。|But something stops my first instinct to rush to her side and embrace her.
+seen04002:3682|Akane|「………」|"......"
+seen04002:3683||厳めしい表情、だった。|Akane is looking at me with solemn eyes.
+seen04002:3684||俺を排斥する雰囲気でもあった。|I can see a sliver of condemnation in them.
+seen04002:3686|Akane|「見ての通り、まだ事は続いているのよ」|"As you can see, the process is still ongoing."
+seen04002:3688|Kotarou|「そうみたいですね」|"It looks that way."
+seen04002:3690|Kotarou|「たくさん殺してしまいましたね」|"You've killed a lot of people."
+seen04002:3691||朱音は苦笑する。|Akane smiles.
+seen04002:3693|Akane|「今更ね」|"That was the plan."
+seen04002:3695|Akane|「まさか、そんなことを言いにわざわざ来たの？」|"Don't tell me you came all the way here just to tell me that."
+seen04002:3697|Kotarou|「…」|"......"
+seen04002:3699|Akane|「すべては無駄なことよ。この星は、あと数時間で緑に没するのに」|"It's meaningless. The greenery will swallow the remaining parts of this planet in a few hours."
+seen04002:3701|Akane|「帰って。もうおまえの力は、必要ない」|"Go away. Your power is not needed anymore."
+seen04002:3703|Kotarou|「…それだと、納得できそうにないから」|"...I don't think I can accept an end like that."
+seen04002:3704||朱音は肩をすくめる。|Akane shrugs.
+seen04002:3706|Akane|「考えれば考えるほど愚行に走る人間っているけど…おまえがそうだったなんてね」|"There are people who become more foolish the more they think matters through. It appears you're among their ranks."
+seen04002:3708|Akane|「納得できない瑚太朗は、じゃあここに何しに来たの？」|"If you can't accept this, then what did you come here to do?"
+seen04002:3710|Kotarou|「…鍵は？　生きていたんでしょう？」|"...Where's the Key? I heard it was alive."
+seen04002:3711||朱音は顎で示す。|Akane indicates a direction with her chin.
+seen04002:3712||円陣の中央に、一本の木が生えていた。|A single tree is looming in the center of the circle.
+seen04002:3714|Akane|「形は変わってしまったけど、あれがそうよ」|"Its form has changed, but that's it."
+seen04002:3716|Kotarou|「…鍵はあの時、まだ生きていたんですね」|"...So it didn't die back there."
+seen04002:3718|Kotarou|「もし今、聖歌隊が歌をやめるとどうなります？」|"What would happen if you stopped singing now?"
+seen04002:3720|Akane|「さあ…鍵も歌をやめるかも知れない、やめないかも知れない」|"I don't know. The Key might stop, as well. Or it might continue on its own."
+seen04002:3722|Akane|「やめたとしても、救済は続くかも知れない」|"And even if it stopped, there's no telling if Salvation would end."
+seen04002:3724|Kotarou|「続かないかも知れない」|"It might."
+seen04002:3726|Akane|「…そうね」|"...I suppose so."
+seen04002:3728|Akane|「で、それを聞いて、どうしたい？」|"And how are you planning on using that information?"
+seen04002:3730|Kotarou|「…ずっと考えてたんですけど」|"I've been thinking about this for a while now, but..."
+seen04002:3732|Kotarou|「朱音さん、俺に止めてもらいたかったんじゃないかな？」|"Akane... Could it be that you secretly hoped I'd stop you?"
+seen04002:3734|Akane|「…何ですって？」|"...What?"
+seen04002:3735||理解不能なものを見る目つきをする。|Her eyes look like they're staring at something beyond comprehension.
+seen04002:3737|Kotarou|「朱音さん、本当に星の行く末とか興味あったの？」|"Akane... Were you really that interested in the future of the world?"
+seen04002:3739|Akane|「ない者が、これだけのことをするわけないでしょう」|"Do you think that someone who wasn't would go this far?"
+seen04002:3740||両腕を広げる。|She spreads her arms apart.
+seen04002:3742|Akane|「救済によって、すべての命がリセットされれば、進化はもう一度やり直せる」|"Salvation will reset all life, and evolution will restart from the beginning."
+seen04002:3744|Akane|「そしてより良いものが生まれてくる希望が生まれる」|"And then we can hope that something much better may come into being."
+seen04002:3746|Kotarou|「そんなの…俺たちと関係ないと思うんだけど」|"That doesn't sound very relevant to us."
+seen04002:3748|Akane|「それは視野が狭いせいだわ」|"That's because you are narrow-minded."
+seen04002:3750|Kotarou|「個人が神様の視野を持っちゃうのもどうかって思うな」|"I don't think it's a good idea to be as open-minded as a god, though."
+seen04002:3752|Akane|「………」|"......"
+seen04002:3754|Kotarou|「どう考えても、人類を全否定するのは難しいよ…」|"No matter how I thought about it, I couldn't find anything that would let me unconditionally deny mankind."
+seen04002:3756|Akane|「でも人は愚かだわ。放っておいても、自滅することは明らかだった」|"Humans are fools. It was obvious they would have destroyed themselves regardless of what we did."
+seen04002:3758|Kotarou|「それはそうすね」|"That's true."
+seen04002:3760|Kotarou|「目先のことしか考えないし、破壊的だし、星からしたらたまったもんじゃないと思うけど」|"We can only focus on things right before our eyes, and we destroy everything we touch. I suppose we look pretty screwed up from the planet's perspective."
+seen04002:3762|Kotarou|「…ひどいもんだと思うけどね」|"...I do think that's messed up."
+seen04002:3764|Kotarou|「それでも人は変わっていける、なんて綺麗事も言いたくない」|"But at the same time, I can't spout platitudes about humans changing themselves into something better, either."
+seen04002:3766|Akane|「救済は、すべての魔物使いが潜在的に望むことなのよ」|"All summoners wish for Salvation on an unconscious level."
+seen04002:3768|Akane|「世界を変えてしまいたい、という強い願いや鬱屈が、魔物を生む」|"The bitter craving to change the world is what gives birth to familiars."
+seen04002:3770|Akane|「魔物を生み出せる、ということは、人生に納得できていないということだから」|"Just the mere act of being able to summon a familiar proves you're not satisfied with your life and the world."
+seen04002:3772|Akane|「現実を受け止められない者の多くが、優れた魔物使いなのはそのためね」|"This is why the best of our summoners are those that cannot acknowledge the current state of reality."
+seen04002:3774|Akane|「そういう意味では、私も嘘偽りなく救済を望むひとりよ」|"In that sense, I am most certainly one of those that wishes for Salvation."
+seen04002:3776|Kotarou|「朱音さん、魔物下手だったでしょ」|"If memory serves me right, you were always pretty bad at controlling familiars, Akane."
+seen04002:3778|Akane|「………」|"......"
+seen04002:3780|Kotarou|「救済を求める度合いも、そんなに強くなかったはずだ」|"That proves your craving for this Salvation stuff was never that strong to begin with."
+seen04002:3782|Akane|「救済は聖女の務めでもある」|"Salvation is the duty of the Holy Woman."
+seen04002:3784|Kotarou|「それだって人に押しつけられたものだ」|"You just had that forced on you by someone else."
+seen04002:3786|Akane|「今では、もはや私のことよ」|"She and I are one and the same at this point."
+seen04002:3788|Akane|「私は人間が嫌い。この世の中も」|"I despise people... and this world."
+seen04002:3790|Kotarou|「でも滅ぼすほどには嫌いじゃない」|"You don't hate them to the extent that you wanted to kill them all, though."
+seen04002:3792|Akane|「嫌いよ！」|"I do!"
+seen04002:3794|Kotarou|「俺のことは？」|"What about me?"
+seen04002:3796|Akane|「………どうして、今そんなことを言うの？」|"...Why are you saying this now?"
+seen04002:3798|Kotarou|「あんたの悲しみは、あんたの体験から来たものじゃない」|"Your sorrow doesn't come from your own experience."
+seen04002:3800|Kotarou|「そのことを、朱音さんも知ってる」|"And you know that better than anybody else."
+seen04002:3802|Kotarou|「押しつけられたものだ。その上で、逃げられないよう、制度で包囲されてる」|"You had it pushed on you, and on top of that, were trapped by a system that made your responsibilities impossible to escape."
+seen04002:3804|Kotarou|「聖女というシステムでさ」|"The system of the Holy Woman."
+seen04002:3806|Akane|「………」|"......"
+seen04002:3807||朱音の表情は能面のようだ。|Akane's face looks like an empty mask.
+seen04002:3808||それは、懸命に感情を抑えた、忍耐の結果のようにも見える。|To me, it seems like the face of someone frantically struggling to hide their emotions.
+seen04002:3810|Kotarou|「自分でやめるのは難しいよね」|"It's hard to quit by yourself."
+seen04002:3812|Kotarou|「朱音さん、お人好しだからな」|"You're too kind for your own good, after all."
+seen04002:3814|Akane|「何を…」|"What are you..."
+seen04002:3816|Kotarou|「だから、俺が止めてやれば良かったんだって…」|"So... I should've been the one to stop you..."
+seen04002:3818|Akane|「…」|"......"
+seen04002:3820|Kotarou|「世界が滅びてから気付きました」|"I realized that once the world started falling apart."
+seen04002:3822|Akane|「…そうよ」|"...Indeed."
+seen04002:3824|Akane|「もう引き返せない一線を、私は越えてしまった」|"I have already crossed the line. There's no way back."
+seen04002:3826|Akane|「どんな議論も、今となっては虚しいだけじゃない」|"Any sort of discussion is just empty words at this point."
+seen04002:3828|Akane|「なぜ来たの」|"Why did you come?"
+seen04002:3830|Kotarou|「それは」|"That's..."
+seen04002:3831||自分のしたいこと。それは――|I came solely for the one thing I wanted.
+seen04002:3833|Akane|「…おだやかに、生きてほしかったのにっ」|"...I wanted you to live in peace."
+seen04002:3835|Kotarou|「朱音さん…」|"Akane..."
+seen04002:3837|Akane|「それだけで、満足して消えていけたのよ…」|"Then I wouldn't have had any regrets..."
+seen04002:3839|Akane|「それを…どうしてこの期に及んで、かき乱しに来るの？」|"Just why... did you have to ruin it at the last moment...?"
+seen04002:3841|Kotarou|「ごめん、朱音さん…」|"I'm sorry, Akane."
+seen04002:3843|Kotarou|「俺はね」|"But you see..."
+seen04002:3844||手首から、輝きがこぼれ落ちる。|A radiant glow gushes out of my wrist.
+seen04002:3845||それは重力に引っぱられて下方に伸び、刃物のフォルムとなる。|Taken by gravity, it elongates downward, forming a blade.
+seen04002:3847|Kotarou|「捨てられた、仕返しに来たんですよ」|"I'm actually here to pay you back for abandoning me."
+seen04002:3849|Akane|「そう。私を殺すのね」|"I see. You came here to kill me."
+seen04002:3851|Akane|「それも、構わないわ…おまえにはその権利があるもの」|"I... don't mind. You have that right."
+seen04002:3853|Kotarou|「はい、殺します」|"I came here to kill, that's true."
+seen04002:3855|Kotarou|「鍵を」 / 朱音の目が見開かれる。|"But not you. It's the Key that I'm after."
+seen04002:3856|||Akane's eyes widen.
+seen04002:3858|Akane|「…それでは救済が不完全になるおそれがある」|"...If that happens, Salvation might end in an incomplete state."
+seen04002:3860|Kotarou|「いいんです」|"I'm cool with that."
+seen04002:3862|Akane|「もし鍵を殺しても、救済は止まらないということだってあるわ」|"There's no telling if Salvation will stop even if you kill it."
+seen04002:3864|Kotarou|「それならそれで結構」|"I don't mind that, either."
+seen04002:3866|Kotarou|「だって、仕返しなんだから」|"As I said, I'm only here to pay you back... To ruin your plans."
+seen04002:3868|Akane|「………っ」|"...!"
+seen04002:3869||泣きそうな顔をする。|For a moment, Akane looks like she's about to cry.
+seen04002:3870||それさえも一瞬で立て直す。|But she instantly returns to normal.
+seen04002:3872|Akane|「…おまえの考え、よくわかったわ」|"...I understand what you're thinking now."
+seen04002:3873||指を鳴らす。|Akane snaps her fingers.
+seen04002:3874||朱音の背後に、聖女たちが集まる。|The rest of the Disciples line up behind her back.
+seen04002:3875||津久野さんがいる。|I see Ms. Tsukuno among them.
+seen04002:3876||鶴橋さんがいる。|And Ms. Tsuruhashi.
+seen04002:3877||顔見知りの人達ばかりだ。|I know almost all of these people.
+seen04002:3878||これっぽっちも憎んではいない。|There's no hatred in my heart for them.
+seen04002:3879||彼女らと俺との間に、巨大なサークルが輝く。|A giant magical circle appears on the ground between us.
+seen04002:3880||空間がよじれる。|The air itself creaks under the tension.
+seen04002:3881||やはり来たか…|I knew this thing would be coming...

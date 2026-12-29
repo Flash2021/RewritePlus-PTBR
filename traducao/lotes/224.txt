@@ -1,0 +1,300 @@
+seen04002:3112||転がる魔人を見下ろして、俺の内部に燃え上がるような闘争心が満ちた。|I look down on the prone monster, my fighting instinct suffusing every fiber of my being.
+seen04002:3113||たまらず馬乗りになる。|I climb atop him.
+seen04002:3114||雄叫びとともに、ひたすらに鉄槌を連打する。|And begin pummeling him with my fists.
+seen04002:3116|Takasago|「ぐ…うぅ…くっ…」|"Gh... Uah... Kh..."
+seen04002:3117||手が裂け、血が出た。|The flesh around my knuckles tears apart, spilling blood everywhere.
+seen04002:3118||痛みなどなかった。|But I feel no pain at all.
+seen04002:3119||だがいくら殴っても、致命打には遠い。|Still, no matter how long I pummel him, I simply can't deliver a lethal blow.
+seen04002:3120||足りない！|Not enough!
+seen04002:3121||殺傷力が足りない！|My fists lack the destructive force to finish him off!
+seen04002:3122||こいつには、鈍器のような打撃が効果的なのに！|Blunt objects are the most effective weapon against this asshole, and yet...!
+seen04002:3124|Yoshino|「使えぇぇぇ天王寺！」|"USE THESE, TENNOUJI!"
+seen04002:3125||吉野が何かを投げてよこした。|Yoshino tosses something to me.
+seen04002:3126||左右一対のメリケンサック！|These are... brass knuckles, one for each hand.
+seen04002:3128|Kotarou|（吉野、おまえ最高にツッパってるぜ！）|(Yoshino, you just can't resist the spotlight, can you!)
+seen04002:3129||両手に装着し、下段打ちを雨と降らせた。|I equip them on both of my fists and continue showering the bastard with deadly punches.
+seen04002:3130||もう駆け引きは何もない。|There's no plan here anymore.
+seen04002:3131||ただ殴打するだけの世界だ。|All I do is pummel him over and over again...
+seen04002:3132||一打ごとに砕けよ砕けよと念をこめる。|...praying that I'll crush his damn skull with every subsequent punch.
+seen04002:3133||下方からの反撃の拳。|His steel fists try counterattacking from below.
+seen04002:3134||俺の有利は変わらないが、鉄拳はそれでも小爆発並の破壊力を発揮した。|I'm in the lead with a better position, but his punches still carry the force of small bombs.
+seen04002:3135||受けるごとに臓腑に響いた。|My insides shake with every blow.
+seen04002:3136||だが手数では、セオリー通りマウントを取った俺が有利だ。|Luckily, my position allows me more versatility.
+seen04002:3137||一発受けたら倍にして返してやる。|I return two blows for every one of his.
+seen04002:3138||がむしゃらに殴打する。|We continue pummeling one another.
+seen04002:3139||高砂のガードが緩む。|Takasago's guard weakens.
+seen04002:3140||俺の打撃は、確実に内部に浸透している！|That proves my attacks are dealing actual damage.
+seen04002:3142|Kotarou|「砕けろぉぉぉッッッ！」|"DIEEEEEEE!!"
+seen04002:3143||限界を迎えたメリケンが、千切れ飛んだ。|The brass knuckles shatter.
+seen04002:3144||^|I jump to my feet.
+seen04002:3145||勢いよく立ちあがる。|Raising my leg as high as I can.
+seen04002:3146||膝を持ち上げた。 / 高く、可能な限り高く。|And, focusing all of my weight, strength, and spirit into it, I drop it directly on his face.
+seen04002:3147||体重と、筋力と、魂を乗せて、顔面に落とした。|Takasago's face shatters.
+seen04002:3149|Takasago|「ぐ…がああああぁ――ッ！」|"Gh... Guaaaaaaaaaah!"
+seen04002:3150||高砂が腕を打ち振るう。|Takasago swings his arms at me.
+seen04002:3151||脇腹に食らい、投げ出される。|They hit me in the sides, sweeping me off my feet.
+seen04002:3153|Takasago|「クソ…クソガキがぁぁ…！」|"Damn... Damn you, little shit!"
+seen04002:3154||立ちあがったのは向こうが先だ。|He's the first to stand up.
+seen04002:3155||顔を押さえる指の間から、どす黒い血液がぼたぼたと溢れている。|He's holding one of his hands against his face, dark blood gushing through the gaps between his fingers.
+seen04002:3157|Takasago|「天王寺ィ！　…さっきの女を…裂いてやるからなぁ…！」|"Tennouji...! I'll tear that woman to pieces!"
+seen04002:3158||俺を襲わずに、先生のもとに向かう。|Instead of me, he darts after my old teacher.
+seen04002:3159||^|(RUN!)
+seen04002:3160||先生逃げてくれ！ / 叫んだつもりが、声も出ない。重いダメージが残っている。|I thought I shouted that out loud, but it seems like I'm too wounded to let out any sounds.
+seen04002:3161||立ちあがることもできないとは…|My legs won't listen to me.
+seen04002:3162||地面を踏みしめようとするが、膝が笑っていた。|I focus all of my strength into rising up, but to no avail. My knees are shaking too hard.
+seen04002:3163||一方、高砂の足取りは確かで、まっすぐに先生を目指した。|Meanwhile, Takasago is approaching Teach with steady steps.
+seen04002:3164||先生は厳しい視線で迫る高砂を睨みつけている。|She glares at him with stern eyes.
+seen04002:3165||…逃げてくれないのか。|Why the hell isn't she running away...
+seen04002:3167|Takasago|「逃げなかったのは褒めてやるぜ先生…」|"You've got my respect for not running away, Ms. Teacher."
+seen04002:3169|Homeroom Teacher|「教え子がいるんですから、置いて逃げたりしません」|"I can't leave my students behind."
+seen04002:3171|Takasago|「立派だぁ。あんたみたいな先生がいたら、俺ぁきっと…」|"That's so admirable. If I had a teacher like ya, I bet..."
+seen04002:3173|Takasago|「ぶん殴ってたな！」|"I'd have bashed their skull in long ago!"
+seen04002:3174||伸びた巨人の手が、先生に届くことなく停止する。|But the giant's arm stops midway to my old teacher.
+seen04002:3176|Takasago|「…ん…おおっ？」|"Nh...? Oghgh?!"
+seen04002:3177||巨体が沈む。|Takasago sinks to the ground,
+seen04002:3178||腕が大きく痙攣しはじめる。それは止まらない。| his arms convulsing frantically.
+seen04002:3180|Takasago|「な、なんだ？　どうしたことだ…こりゃ…？」|"Wh-What?! What is... goin' on...?"
+seen04002:3181||震えは、全身に広がっていく。|The shaking spreads across his entire body.
+seen04002:3183|Kotarou|「限界なんだよアンタは！」|"You've reached your limit, you fool!"
+seen04002:3185|Takasago|「…まだだ…まだ納得できてねぇ…」|"No way... I'm not satisfied yet...!"
+seen04002:3186||緩慢な動作で、高砂は肩越しに俺を睨む。|Takasago sluggishly glares at me over his shoulder.
+seen04002:3188|Takasago|「もっと…エネルギーがありゃいい…」|"More... I need more energy..."
+seen04002:3190|Takasago|「それで俺はどこまでもハッピィィィになれるっ！」|"As long as I have it, I'll feel happy no matter what!!"
+seen04002:3191||アンプルを打つ。立て続けに打つ。|He drives another ampule into his neck. And then another.
+seen04002:3192||三つも四つも打つ。|He ends up using four of them.
+seen04002:3193||それぞれがどういう薬物なのか。|All of them contain some sort of poison.
+seen04002:3194||大量にありすぎて、とても全部は使い切れない。|Their contents can't even fit into his arteries at this point.
+seen04002:3195||あろうことか高砂は、残りを全て口に放り込んだ。|So he shoves the leftovers straight into his mouth.
+seen04002:3196||噛み砕く。|Chewing on the glass.
+seen04002:3197||薬液のブレンドが、口の端から七色の川となって垂れた。|Rainbow-colored liquid spills from the corners of his lips.
+seen04002:3199|Takasago|「…へ…へへへ…これでいい…これで」|"Heh... Heh heh... This is good... This is..."
+seen04002:3200||高砂の全身、いたるところで、粉のようなものがこぼれはじめた。|Parts of Takasago's body begin separating into powder.
+seen04002:3201||体液と毒液で異様な色に染まった、塵だった。|It's dust, dyed by bodily fluids and potent poison.
+seen04002:3202||魔物化していた部分が、負荷に耐えられなくなったのだ。|The parts of him that have been turned into familiars can't withstand the burden.
+seen04002:3203||腕が、腹が、大腿部が、赤黒い泥水みたいになって垂れた。|His arms, stomach, intestines... They all begin disintegrating into a dark crimson sludge.
+seen04002:3205|Takasago|「安…心…だ…」|"I've got... nothing to be... scared of..."
+seen04002:3206||体のほとんどの部分を失い、骨と皮、それに頭だけになった男が立っていた。|Losing most of his body, the man nonetheless rises to his feet, with only his head, bones, and skin somewhat intact.
+seen04002:3207||人間でも魔物でもない。|He looks neither like a human nor a familiar at this point.
+seen04002:3208||ガイアでもガーディアンでもない男のそれが末路だと思った。|Such is the end of that which now belongs to neither Gaia nor Guardian.
+seen04002:3209||見るに堪えない。|I can't watch anymore.
+seen04002:3210||両脚に気力をこめて立ち上がる。|Focusing power into my legs, I finally stand.
+seen04002:3211||ブレードを一本だけ作る。|I summon one blade.
+seen04002:3212||正眼に構え、高砂の額に突き通した。|And stab it into Takasago's forehead.
+seen04002:3213||…ほとんど達成感のない勝利は、俺をひどく脱力させた。|...The underwhelming victory only fills me with exhaustion.
+seen04002:3214||高砂の体が塵へと還った。|Takasago's body returns to dust.
+seen04002:3216|Kotarou|（しんどい…）|(I hate this...)
+seen04002:3218|Evacuee|「あんた凄いね！」|"You're incredible!"
+seen04002:3219||生き残った人々が俺を取り囲む。|The survivors surround me.
+seen04002:3221|Evacuee|「助かった、命の恩人だ」|"You saved my life!"
+seen04002:3223|Evacuee|「いったいどうやってあんなことを…信じられない」|"How did you do all that? I still can't believe my eyes!"
+seen04002:3225|Evacuee|「ありがとうございました、助かりました」|"Thank you very much! You saved us!"
+seen04002:3226||口々に誉めそやす。|They begin praising me from all sides.
+seen04002:3227||俺は狼狽えた。|I look around, confused.
+seen04002:3229|Kotarou|「いや、俺…」|"No, I..."
+seen04002:3230||違うんです。|It's nothing like that.
+seen04002:3231||現況に加担した人間のひとりなんです。|I was one of the people who caused this.
+seen04002:3232||歴史上のどんな虐殺よりも、ひどいことをしているんです。|I was part of the worst massacre in human history.
+seen04002:3233||口にはできなかった。|But I can't say it out loud.
+seen04002:3235|Homeroom Teacher|「天王寺君、命を救われてしまいましたね」|"Mr. Tennouji, it appears you have saved my life."
+seen04002:3237|Yoshino|「ふん。よくやったな、あんな化け物を」|"Hmph. You did well fighting a monster like that."
+seen04002:3239|Kotarou|「先生…吉野…」|"Teach... Yoshino..."
+seen04002:3241|Yoshino|「…一つ言っておくが、あのメリケン、別にテメェとの勝負用に持ち歩いていたわけじゃないからな」|"...Just so you know, I wasn't planning on using those brass knuckles to fight you."
+seen04002:3243|Yoshino|「武器じゃねぇ。シルバーの一環としていいなと思ったに過ぎねぇ…」|"It's not a weapon. I just liked how they looked."
+seen04002:3245|Kotarou|「………」|"......"
+seen04002:3246||ああ、だめおれこういうの…|Ah, I can't listen to this anymore...
+seen04002:3248|Yoshino|「なんで泣いてんだテメェ…」|"Huh? Why the hell are you crying?"
+seen04002:3249||先生は何も言わず、肩を抱いてくれた。|Teach embraces my shoulders, saying nothing.
+seen04002:3251|Kotarou|「違うんです…」|"You don't understand..."
+seen04002:3253|Homeroom Teacher|「大丈夫ですよ」|"It's okay."
+seen04002:3255|Kotarou|「俺、そんなごたいそうなもんじゃないんです…」|"I'm not worthy of your praise."
+seen04002:3257|Homeroom Teacher|「そう」|"I see."
+seen04002:3259|Yoshino|「たいそうなモンだろ。全力でやってたじゃねぇか」|"What're you talking about?! You gave your all fighting that monster!"
+seen04002:3261|Yoshino|「それでどうして…たいしたことないなんてことがあるんだよ！」|"How the hell can you say stuff like not being worthy and crap like that?!"
+seen04002:3263|Yoshino|「上に立つモンがぐずってんじゃねぇ」|"Don't snivel when you're on top."
+seen04002:3265|Homeroom Teacher|「吉野君」|"Mr. Yoshino."
+seen04002:3267|Yoshino|「…チッ」|"...Tch."
+seen04002:3268||称賛も、尊敬も、謝礼も、笑顔も、優しさも。|The praise. The admiration. The gratitude. The smiles. The gentleness.
+seen04002:3269||ぜんぶ、痛い。 / 人々の混乱は収まった。|All of these things stab into my heart like knives.
+seen04002:3270||夕方となり夜になる頃には、噂は避難民たちの間に伝わっていた。|The confusion among the evacuees soon dies out.
+seen04002:3271||^|By nightfall, the word has spread among most of the refugees.
+seen04002:3272||高砂は他にも、かなりの箇所でテロ行為を行っていたらしい。|It appears that Takasago has been attacking many other areas, as well.
+seen04002:3273||街を恐慌状態に陥れ、来世への避難を邪魔するために。|All to seed terror among the people and get in the way of the evacuation effort.
+seen04002:3274||俺は英雄のようだった。|Everyone praises me like a hero.
+seen04002:3275||いたたまれなかった。|I can't take it.
+seen04002:3276||ずっと先生がそばについてくれて、いろいろな言葉から守ってくれた。|Teach remains by my side, protecting me from their words.
+seen04002:3277||が、その気遣いさえ重かった。|But even her kindness feels like a weight on my heart.
+seen04002:3278||生き残った避難民を、可能な限り合流させた。|I do my best to guide the surviving refugees to one place.
+seen04002:3279||避難路がいくつも潰されている。|A lot of our gates ended up destroyed.
+seen04002:3280||やむを得ない処置だ。|There's nothing else I can do.
+seen04002:3281||問題は、人間同士の諍いに移った。|With familiars out of the picture, the next issue is the constant escalation of fighting between the refugees themselves.
+seen04002:3282||誘導員が足りない。|We don't have enough evacuation staff.
+seen04002:3283||避難所に待機している人々には、新たに来る者たちを排斥する動きもある。|People who've been waiting at the evacuation area are already less than welcoming to newcomers.
+seen04002:3284||トラブルは各地で起こっていた。|There's trouble in every area.
+seen04002:3285||警察関係者が接触をはかってきたのは、そんな頃合いだ。|The police get in contact with me soon after.
+seen04002:3286||部下をともなって現れ、警視庁刑事部の捜査課長を名乗った。|A man appears with his subordinates, introducing himself as the chief of the Special Investigation Bureau.
+seen04002:3287||マーテル捜査の全面指揮を執っていたそうだ。|Apparently, he led the investigation of the Martel Group.
+seen04002:3288||避難の手伝いをしたいという申し出を、俺たちは無条件で受け入れた。|He ends up volunteering himself and his team to help with the evacuation, and we accept them unconditionally.
+seen04002:3289||特別捜査本部は事実上の解散を命じられたらしい。|According to him, the Special Investigation Unit was ordered to disband.
+seen04002:3290||日本中でトラブルが起こって、警察はパンク状態にあるそうだ。|After all the disasters struck Japan, the police force ended up cut off, unable to do anything.
+seen04002:3291||連れてきた二百人もの捜査員を所轄に引き戻し、人員補填をはからねばならないが、|Originally, he was supposed to send the investigators back to their headquarters and ask for further orders, but...
+seen04002:3292||なにぶん東京まで戻る足さえない。|...at this point, there's no way you could even attempt to reach Tokyo from Kazamatsuri.
+seen04002:3293||警察はその良心的判断に基づいた、独自の行動をとることにした。|As such, the police decided to act on their own, which in this case means helping our evacuation.
+seen04002:3294||…課長さんはそう言った。|...So says the chief, at least.
+seen04002:3295||人工来世について話した。|I tell him about the artificial future.
+seen04002:3296||絶対安全な避難場所。|The sole safe evacuation area in the entire world.
+seen04002:3297||食糧、水、家屋、医療品は十分に備蓄されている。|We have enough food, water, lodging, and medical supplies housed there to support twice the number of refugees we have now.
+seen04002:3298||警官らは安堵の表情を見せる。|When they hear that, relief colors the policemen's faces.
+seen04002:3299||彼らもこの事態が、人知の及ばないものであると感じ、確固たるものを欲していたのだ。|They, too, realize that this situation has far exceeded the common sense of mankind. They've been looking for a new goal to move towards.
+seen04002:3300||事が沈静化した暁には、我々に対する最大限の便宜まで約束してくれた。|They even promise that they'll do everything within their power to clear our name if the world returns to normal.
+seen04002:3301||…受け取れるのは気持ちだけだが、ありがたい話だ。|Although it's not that practical at the moment, I appreciate the sentiment.
+seen04002:3302||彼らには避難誘導ならびに警備を手伝ってもらうことにした。|We have them assist with the evacuation efforts while helping with security.
+seen04002:3303||その後、避難民とともに来世入りをしてもらう段取りだ。|They'll continue to the new world themselves with the last group of refugees.
+seen04002:3304||三日後。|Three days later.
+seen04002:3305||避難誘導の進捗は７０％といったところ。|About 70% of the city's population has evacuated.
+seen04002:3306||災害ラッシュは落ちついていた。|The rush of disasters seems to have calmed down, as well.
+seen04002:3307||が、二次被害から社会が回復することは、絶望的といってよかった。|But there's little point in hoping for civilization to recover from the damage.
+seen04002:3308||世界規模の災厄では、どこからの助けもない。|You can't expect help when a disaster strikes the entire world.
+seen04002:3309||自力で助かるしかないのだ。|You have to make do with yourself.
+seen04002:3310||荒廃は瞬く間に世界を覆った。|Devastation has affected everything.
+seen04002:3311||電気、ガス、水道はたちどころに機能を失った。|Conveniences such as electricity, gas, and water are a thing of the past.
+seen04002:3312||一部給水車などが走っていたが、今ではもう見ない。|I saw water trucks still running around a bit earlier, but even those aren't showing up anymore.
+seen04002:3313||人々は慢性的に飢え、渇き、苦しんでいた。|People are hungry, dehydrated, and suffering.
+seen04002:3314||来世側の管理組合と連絡が取れた。|I manage to get in contact with the acting government of the new world.
+seen04002:3315||向こう側から一部、水と食糧を供給できないかと提案した。|They offer to supply us with water and food from the other side.
+seen04002:3316||断られた。|But we refuse.
+seen04002:3317||向こうの資源は、今後、人類を生存させるための貴重なもの。|The resources on the other side are vital for human survival.
+seen04002:3318||閉鎖環境内部で、循環させねばならないもの。|It'd be catastrophic if they ran out before setting up a proper nutrient cycle over there.
+seen04002:3319||避難さえすれば、医療と食事はいくらでも提供する、とのことだった。|As such, you can only have as much food and medical treatment as you want if you make it to the other side.
+seen04002:3320||人々は活力を失い、生ける死人のように座りこんでいる。|People are drained, sitting on the roads like zombies.
+seen04002:3321||テレビはほぼ全局、放送が途絶えていた。|None of the TV stations are functioning anymore.
+seen04002:3322||たまに聞くラジオは多少ましだったが、励ましの言葉や数少ない救出例の報知だけだった。|I still manage to find some active radio programs, but it's all encouragement to be strong and reports of successful rescue operations.
+seen04002:3323||その裏では、そこで救出された人間の何千倍も死んでいるはず。|Though regardless of the positive reports, there are no doubt thousands of others that have failed.
+seen04002:3324||市内では全国紙のかわりを、月刊テラが代行した。|As for our town, the magazine Terra has taken the place of our daily newspaper for the last few days.
+seen04002:3325||避難より編集と豪語する月刊テラは、本物だと思った。|I have to commend these people for favoring their job over a prompt evacuation.
+seen04002:3326||…でも『謎のヒーロー、人々を救う！』の記事だけはやめて欲しかった。|That said, I'd have appreciated if they hadn't published that article about a mysterious hero saving people from danger.
+seen04002:3327||目下、最大の危機は緑化の進行である。|The most immediate danger to us is the unnatural spread of greenery.
+seen04002:3328||歌が世界中を埋めて以来、植物はすべて半魔物化している。|Most of the plants have been partially turning into familiars ever since the song became strong enough to be heard by the masses.
+seen04002:3329||森に近づくなと警告を発してもらった。|We've made sure to warn everyone not to go anywhere near the forest at any cost.
+seen04002:3330||生きたまま呑まれれば、二度と出られなくなるからだ。|You can't come back once it's swallowed you.
+seen04002:3331||しかし森の方が、どん欲に都市を蝕みつつある。|Unfortunately, the forest isn't staying in one place, instead devouring the city by the minute.
+seen04002:3332||風祭市は森に囲まれた都市。|Kazamatsuri was surrounded by forests to begin with.
+seen04002:3333||空路以外で、出入りすることは不可能だ。|But if you wanted to reach us at this point, you'd have no choice but to use a plane.
+seen04002:3334||遅れている避難と、森が市を食らい尽くすのと、どちらが先だろう。|Basically, the question is which will come first: the end of our evacuation, or the forest swallowing the entire city.
+seen04002:3335||有志を募り、森の侵蝕を食い止める伐採チームが作られた。|To avoid the worst possible outcome, we recruited a team responsible for managing the spreading greenery.
+seen04002:3336||だが植物群は、蔦草の一本でさえザイルのように強靭である。|Unfortunately, the new plants are resilient to physical damage. Even the feeblest looking ones have the tenacity of ropes.
+seen04002:3337||成果は期待できそうにない。|We can't expect them to hold off the vegetation for long.
+seen04002:3339|Male Member|「天王寺君、森がもうすぐそこまで来ているんだ」|"Tennouji, the forest is almost here."
+seen04002:3341|Kotarou|「…ここは放棄するしかないですね」|"I guess we've got to abandon this area."
+seen04002:3342||また人々を大移動させないといけない。|We have to move a huge group of people to another evacuation area again.
+seen04002:3343||地図を広げてみると、絶望的な気分になる。|Despair envelops me as I spread the map out.
+seen04002:3344||緑で埋め尽くされた地域は、市内の４５％を越えている。|Over 45% of our town is already covered with lush greenery.
+seen04002:3345||俺たちはもう皆、地図など見たくもない気分だった。|At this point, none of us even wants to look at the map.
+seen04002:3347|Kotarou|「こことこの地域が分断された…もう行き来は不可能ですよ」|"These areas have been isolated from each other. We can't move people between them anymore."
+seen04002:3349|Male Member|「地下は？　ここに地下街があったはずだ。利用できないだろうか？」|"How about the underground? I'm sure we had a large underground area here. Can't we use that?"
+seen04002:3351|Female Member|「地下はかえって危険なんです。根の進行が速くて」|"Underground is even more dangerous. Roots are spreading even faster than the rest."
+seen04002:3353|Male Member|「それに地下で亡くなった人達の死体が、早くもガスを発生させていて」|"And the people that passed away underground have already begun decomposing, filling it with noxious gas."
+seen04002:3355|Kotarou|「ガス？」|"Noxious gas?"
+seen04002:3357|Male Member|「腐敗が急速に進むんだ。環境が変化しつつあるのかも。バクテリアが活発になってるとか…火災も発生しやすくなっているらしいし…」|"The decomposition seems to be occurring much faster than usual. The environment might be changing somehow, making the bacteria more efficient or something similar. I mean, we've already seen an insane increase in disasters and such."
+seen04002:3359|Female Member|「硫化水素でしょうね。空気より重いですから、森に覆われた地域の地下は通行しない方がいいでしょう」|"It's probably hydrogen sulfide. It's heavier than air. It's probably not a good idea to pass through the underground areas of the parts that are covered with the forest already."
+seen04002:3361|Kotarou|「…はあ」|"...I see."
+seen04002:3362||選択肢は時間とともに減っていくわけだ。|In other words, our options are growing fewer with time.
+seen04002:3364|Male Member|「交替です。天王寺君、仮眠入って」|"It's time for a shift change. Tennouji, please get some sleep."
+seen04002:3365||テントを出て、空気を吸った。|I leave the tent and breathe some fresh air.
+seen04002:3366||今、生きている情報メディアのひとつにインターネットがある。|The only form of media still functioning is the Internet.
+seen04002:3367||誰でも発信できる強みだ。|You can't beat a platform where everyone potentially has a voice.
+seen04002:3368||怪情報も乱れ飛んでいるが、主要な各地の情報を得る貴重な手段だ。|It's still chaos, of course, but it still provides enough hints to roughly figure out what's happening elsewhere.
+seen04002:3369||世界中で死者は１０億を超えているらしい。|Estimates are saying that over a billion people have perished already.
+seen04002:3370||まともじゃない。|That's insane.
+seen04002:3371||そして今後もっと増え、最後には死滅する。|And the deaths will continue... until we're extinct, no doubt.
+seen04002:3372||空を見上げた。|I look up at the sky.
+seen04002:3373||頭上を三機のヘリが通過する。|Three helicopters pass above me.
+seen04002:3374||プレッシャーを感じた。|I feel an odd pressure.
+seen04002:3376|Kotarou|（あれは…ガーディアンか？）|(Is that Guardian?)
+seen04002:3377||報道のヘリという感じではない。軍用機だ。|Those aren't media helicopters... Even at a distance, I can tell they're for military usage.
+seen04002:3378||神殿の方面に向かっていく。|They're heading towards our temple.
+seen04002:3379||高速で飛来する影が、ヘリをかすめた。|A shadow darts through the sky, grazing one of the helicopters.
+seen04002:3380||ヘリが一機墜落した。|It falls to the ground.
+seen04002:3381||残りのヘリに対しても、空の魔物たちが襲いかかる。|Familiars in the sky attack the remaining helicopters, too.
+seen04002:3382||ヘリが一気に高度を落とし、搭乗していた者たちが飛び降りる。|The helicopters slow down, and whoever is inside jumps out.
+seen04002:3383||だが魔物たちは脱出者を許さない。|But the familiars aren't about to let anyone escape.
+seen04002:3384||空中にいるうちに群がり、黒雲のようにたかった。|They flock around the survivors, forming a black cloud in the sky.
+seen04002:3385||魔物の群れが散ると同時に、赤い血肉が霧状に飛び散った。|And after separating, blood and pieces of flesh rain from the sky.
+seen04002:3386||さすがの超越者も、空中ではなすすべなしか。|It seems like even superhumans can't fight properly in the air.
+seen04002:3388|Kotarou|（…なぜ兵隊を送りこんできた？）|(...Why did they send soldiers now?)
+seen04002:3389||そしてなぜ、執拗に迎撃をする？|And why were they intercepted with such ferocity, too?
+seen04002:3390||やはり朱音の居場所は、神殿の近辺にあるということか？|Does that mean that Akane is truly somewhere within the temple?
+seen04002:3391||^|If that was the case, there's no way I wouldn't have found her.
+seen04002:3392||そうだとしたら、俺が見つけられないはずがない。|It wasn't just one or two people that disappeared, not to mention they were singing constantly.
+seen04002:3393||人数が人数だし、歌声だって響く。|That said, the familiars are definitely protecting something there.
+seen04002:3394||だけどヘリは確実に落とす。 / 空――|And they seem extra concerned about aerial raids.
+seen04002:3396|Kotarou|「………」|"......"
+seen04002:3397||本部ビルの上空に、濃密な雲が居座っている。|Thick clouds are covering the sky above headquarters.
+seen04002:3398||あの雲…不自然に思えた。|Now that I look at them, they feel kind of unnatural.
+seen04002:3399||一箇所だけ濃度が濃い。|It's like they're denser there than anywhere else.
+seen04002:3400||高度も雲にしてはやけに低い。|And... they're hanging relatively low for clouds.
+seen04002:3401||異様な空の有様に誤魔化されていたが…|All sorts of stuff have been going on with the sky since everything started, so I didn't think too much about it, but...
+seen04002:3402||あの高さなら、聖歌隊の歌声も聞き取ることはできないはずだ。|Even I wouldn't be able to hear human voices from that high up.
+seen04002:3403||無人の神殿に入る。|I enter the empty temple.
+seen04002:3404||このあたりはまだ緑の洗礼を受けてはいないようだ。|It seems like the greenery has yet to invade this area.
+seen04002:3405||階段で最上階を目指した。|I ascend the stairs to the top floor.
+seen04002:3406||最後はよじのぼって屋上に出た。|Then, I crawl out the window and scale the wall to the roof.
+seen04002:3407||…はずれか。|...But there's nothing I can do here.
+seen04002:3408||手がかりは見つからない。|There's no clues to be found.
+seen04002:3409||仮に、高々度で歌っているとして。|Even if they are singing up above.
+seen04002:3410||朱音たちはどうやって移動した？|How could they possibly move up there?
+seen04002:3411||空飛ぶ魔物か？|An aerial familiar?
+seen04002:3412||大がかりな空輸を可能とする魔物。|I've never heard of a familiar big enough to achieve such a feat.
+seen04002:3413||聞いたことがない。|But that doesn't mean it couldn't exist.
+seen04002:3415|Kotarou|「…わからん」|"...I've got no idea."
+seen04002:3416||久しぶりに、めちゃくちゃ朱音に会いたい。|I'd give my life to see Akane again.
+seen04002:3417||ただ、会いたい。|I want to see her.
+seen04002:3418||話をしてみたい。|To speak to her.
+seen04002:3419||悪ふざけして、その後には真面目な話がしたい。|Fool around for a bit, and then have a serious conversation.
+seen04002:3420||…遠い。|...It's too far.
+seen04002:3421||あまりにも遠いのだ、そこは。|The sky is too far, beyond my reach.
+seen04002:3422||二日後。|Two days later.
+seen04002:3423||避難作業が終了した。|The evacuation finally finishes.
+seen04002:3424||もうテレビもラジオからも何も聞こえない。|Both the TV and the radio have gone completely silent.
+seen04002:3425||ネットでも新しい書き込みはほとんどなくなった。|There's barely even any activity on the Internet anymore.
+seen04002:3426||緑は全てを覆わんばかりだ。|Greenery has covered the larger part of our town at this point.
+seen04002:3427||風祭市からは、都市の面影は消えつつある。|Kazamatsuri barely looks like a human city anymore.
+seen04002:3428||樹海とは言うが、文字通り緑の海が広がりつつある。|It's more like an endless ocean of trees with a few islands here and there.
+seen04002:3429||市内に残っているのは、十数名の誘導員だけ。|Only a few dozen evacuation staff are still remaining in the city.
+seen04002:3431|Male Member|「…残ろうと考えていたんだけど、やっぱり避難することにした」|"...I wanted to stay behind at first, but I decided to evacuate after all."
+seen04002:3433|Kotarou|「そうですか。そりゃ良かった」|"I see. That's good to hear."
+seen04002:3435|Female Member|「…私たちが命を粗末にするのは、違う気がしてね…」|"It felt like it wouldn't be right to waste our lives at this point."
+seen04002:3437|Male Member|「ま、やっぱり死にたくないってのもあるけどな」|"Can't say being scared of death didn't factor into my decision, though."
+seen04002:3438||皆が笑う。|Everyone chuckles.
+seen04002:3439||人間、やはり死を受け入れるというのは不自然なんだ。|Indeed, there's something unnatural about people accepting death.
+seen04002:3440||理念で無理やり悟りに持っていく。|You can fool yourself that you've transcended such qualms with reason, but...
+seen04002:3441||それが人命救助などに携わっていると、悟ったままではいられなくなる。|It falls apart as soon as you see other people desperately trying to survive.
+seen04002:3442||生に触れるとは、そういうものなのだろうな。|I suppose that's what happens when you come into direct contact with raw, primitive life.
+seen04002:3444|Male Member|「天王寺君も行こう！　星に還るという考えが自然の摂理だとしても、やはり生きるべきだと思うんだ」|"You should go with us, Tennouji! Returning to the planet might sound like the most natural choice, but I think we should live if we can!"
+seen04002:3446|Kotarou|「………」|"......"
+seen04002:3447||もう朱音を探し出す時間的余裕は、ほとんどないだろう。|There's most likely not enough time to find Akane anymore.
+seen04002:3448||世界は明日にでも緑化の波に覆われる勢いだ。|The wave of greenery will swallow the last remnants of this city tomorrow.
+seen04002:3449||会えないのか…|I couldn't meet her...
+seen04002:3450||話せないのか…|I couldn't talk with her...
+seen04002:3451||胸が詰まる。|I feel like I'm choking.
+seen04002:3452||叫び出したくなる。|I feel like screaming from the bottom of my lungs.
+seen04002:3453||気持ちがぐるっと渦巻いて、閉じた瞼が自分のものじゃないみたいに痙攣した。|My thoughts are whirling inside me like a blizzard, my closed eyelids trembling frantically as though they have a will of their own.
+seen04002:3455|Male Member|「………」|"......"
+seen04002:3456||なかなか、呑み込めないのだった…|I can't accept this...
+seen04002:3457||せめてもう少し、まともに言葉を交わせていれば。|If I at least had the chance to exchange last words or something...
+seen04002:3458||未練がいつまでも喉元から動かない。|My regrets are stuck in my throat.
+seen04002:3460|Kotarou|「…はい」|"...Okay."
+seen04002:3462|Kotarou|「…そうします」|"...I'll go with you."
+seen04002:3463||ほっと、場の気分がゆるんだ。|Everyone lets out a sigh of relief.
+seen04002:3465|Male Member|「…気持ちは察するよ」|"...I know how you feel."
+seen04002:3466||罪深い人たちの輪は、あたたかかった。|The circle of sinners is the only place that still genuinely warms my heart.
+seen04002:3467||闇に慣れた目に、大量の光が降り注いできた。|Light assaults my eyes. 
+seen04002:3468||明順応で視界が眩む。|I'm momentarily blinded, having emerged from complete darkness.
+seen04002:3469||皆が呻いた。|Everyone cheers.
+seen04002:3470||歌が聞こえない。|The song can't be heard here.
+seen04002:3471||それは現世ではないことの、決定的な証明だ。|That proves that this is a different world.
+seen04002:3473|Kotarou|「…人工来世か」|"...So this is the artificial world."
+seen04002:3474||以前に見た光景とは、ずいぶんと様変わりしていた。|It looks quite different from when I saw it last.
+seen04002:3475||本物の風祭市に比べ、解像度を落として写し取ったような街並みだった。|Back then, the scenery looked like a lower-resolution copy of Kazamatsuri.
+seen04002:3476||住人の姿はなかった。|There were no inhabitants.
+seen04002:3477||死せる都市の荒涼感が漂っていた。|It felt like a dead space.
+seen04002:3478||今は人々が行き交っていて、まったく異なる賑やかな印象だ。|But now I can see people on the streets.

@@ -1,0 +1,300 @@
+seen02000:10875||目立たないよう、素早く人々の間に移動する。|We move quickly and blend into the crowd so we don't stand out.
+seen02000:10876||たまにすれ違う人々は、朝の散歩といった雰囲気だ。|Most people we pass look like they're on a morning walk.
+seen02000:10877||近くのホテルなどに宿泊してる人達だろう。|They're probably staying in hotels around the area.
+seen02000:10879|Kotarou|「現金がいるな」|"We need cash."
+seen02000:10880||逃亡資金だ。|Our escape funds.
+seen02000:10881||銀行はやってないが、コンビニのＡＴＭは使えるだろう。|The banks are closed, but we can probably use the convenience store ATMs.
+seen02000:10882||両親から振り込まれる生活費は、きっちり月ごと。|My parents wire me living expenses every month.
+seen02000:10883||たいした額ではないが、全額おろせば多少は食いつなげる。|It's not exactly a fortune, but at least we won't need to worry about food for the time being.
+seen02000:10884||小鳥は無言で札束を取り出す。|Kotori silently pulls out a stack of bills.
+seen02000:10886|Kotarou|「…めちゃくちゃもってんな」|"...Where'd you get all of that money?"
+seen02000:10887||俺の生活費なんて小銭レベルだな。|My living expenses look like pocket change compared to that.
+seen02000:10888||わざわざおろさなくても平気だな。|Guess I don't even need to waste time withdrawing money.
+seen02000:10889||まるでヒモだな俺は。|...I'm suddenly feeling like some kind of gigolo.
+seen02000:10891|Kotarou|「…ありがたく使わせてもらう。必要なものを買ってくるよ」|"...I'll use it with gratitude. Anyway, lemme get everything we need real quick."
+seen02000:10893|Kotarou|「圭介さん運転できます？」|"Mr. Kanbe, can you drive?"
+seen02000:10895|Keisuke|「運転資金については前年度の実績を考慮し…」|"Considering last year's achievements of the driving forces in our politics..."
+seen02000:10897|Kotarou|「車の免許っすよ」|"I was asking if you've got a driver's license."
+seen02000:10899|Keisuke|「免許は持っているよ」|"I do have a driver's license."
+seen02000:10900||ああ、こういうことだったのか、圭介さんの天然ボケって。|Ah, so that's the real reason behind Mr. Kanbe's famous air-headed joke routine.
+seen02000:10901||単語で関連づけてんのかぁ。|He reacts to words like some kind of encyclopedia program.
+seen02000:10902||心じゃない。反応なんだ。|There's no thought there. It's just a set of preprogrammed reactions.
+seen02000:10903||…なんか切ねぇや。|...It kind of makes me sad.
+seen02000:10905|Kotori|「…だめ。運転は難しい」|"...That's a bad idea. Driving is too difficult."
+seen02000:10907|Kotarou|「そうか…」|"I see..."
+seen02000:10908||小鳥は頷く。|Kotori nods.
+seen02000:10909||レンタカーは無理か。|We can't rent a car, then.
+seen02000:10910||どのみち混雑その他の理由で借りられない可能性が高い。|Though we probably couldn't have gotten one anyway with this level of congestion.
+seen02000:10911||…仕方ない。ならどうするか。|...Well, thinking about it is a waste of time at this point. What are our other options?
+seen02000:10912||タクシーはＮＧだろうな。足がつきやすい。バスもダメだ。|A taxi wouldn't work. They're too easy to track. Same for buses.
+seen02000:10913||そもそも収穫祭最終日。|Besides, today is the last day of the Harvest Festival.
+seen02000:10914||渋滞でどれだけ足止めを食らうかわからない。|We'd probably just end up stuck in traffic.
+seen02000:10915||出入り場所が限定されるバス・電車もバツだしな。|Buses and trains with fixed stops won't work, either.
+seen02000:10916||自転車で逃亡…５人でか？|Could we use bicycles? All five of us together?
+seen02000:10917||目立ちすぎるぞ…。|That'd stand out too much.
+seen02000:10918||どうしても徒歩がベストという判断になるな。|No matter how hard I think, I can't come up with a better alternative than just walking.
+seen02000:10919||家族連れを装うのがいいだろう。|We could pretend to be a family.
+seen02000:10920||祭りに紛れ込んで…市外に脱す…。|Using the crowds at the festival, we could slip out of town, and...
+seen02000:10921||プランを頭の中で組み立てる。|The plan comes together in my head.
+seen02000:10923|Kotarou|「…ＯＫ。ひとまず買い物。ここらで待ってて」|"...Okay. First, let's get the shopping out of the way. Wait here."
+seen02000:10925|Kotori|「待って、一緒にいたい」|"Wait. I want to be with you."
+seen02000:10926||袖を引かれる。|Kotori tugs on my sleeve.
+seen02000:10928|Kotarou|「ふむ、それは俺とイチャつきたいということかね？」|"Hm, does that mean that you'd like to frolic with me?"
+seen02000:10930|Kotori|「そう」|"Yes."
+seen02000:10931||恥ずかしがらせようとした、俺の方が赤面しかかる。|I was trying to embarrass her, but I ended up blushing instead.
+seen02000:10933|Kotarou|「あっ…ふーん、そっ、そうなの…」|"Ah... Oh... I-I see..."
+seen02000:10935|Kotarou|「まっ、もっ、ほんとアレねっ、アレだよ…その…俺も子作り…罪作り！　…だから近づきすぎると火傷しますよ？」|"G-Golly... I'm such a sexful... I mean sinful, man! ...You'll get burned if you get too close to me."
+seen02000:10937|Kotori|「また変なこと言って」|"You're talking weird again."
+seen02000:10939|Kotarou|「動揺なんてしてないっ」|"I'm not flustered."
+seen02000:10941|Kotori|「話の流れがつかめないよ…」|"I can't keep up with the conversation like this..."
+seen02000:10943|Kotori|「とにかく一緒に行動していたいんだけど」|"Anyway, I'd like to act together, if possible."
+seen02000:10945|Kotarou|「ふたりはずっと一緒…」|"Together forever...?!"
+seen02000:10946||それはいいことに違いない。|That sounds great.
+seen02000:10948|Kotarou|「まあ、でもな…」|"But, well..."
+seen02000:10950|Kotarou|「嬉しいけど…すぐ済むから」|"I'm happy you feel that way, but it'll only take a moment."
+seen02000:10952|Kotori|「あ…」|"Ah..."
+seen02000:10953||絡みつく指をそっとほどいた。|I release my hand from hers.
+seen02000:10955|Kotarou|「〈鍵〉の方はよろしく」|"Look after the Key!"
+seen02000:10957|Kotarou|「あと自宅は危ないと思う。戻らないから」|"Also, our houses are most likely marked, so don't go anywhere close to them!"
+seen02000:10959|Kotori|「うん…早くね」|"Yeah, just don't take too long."
+seen02000:10960||さっと用事を済ませて、戻ってこよう。|I'll get my business out of the way and quickly hurry back.
+seen02000:10961||さて。|Well then...
+seen02000:10962||デパートの類はどこも閉まっているし、コンビニくらいしか選択肢はないのかな？|All the supermarkets are closed on a day like this, so I suppose I have no choice but to visit one of the convenience stores.
+seen02000:10963||必要なものを心でリストアップしてみる。|I make a list of necessities in my mind.
+seen02000:10964||まずは着替えと食糧。|First is a change of clothes and food.
+seen02000:10965||一食くらいは温かいメシも食いたい。|I really want a warm meal for a change.
+seen02000:10966||祭りなんだから屋台がいい。|That's not too difficult to find with all these stands operating during the festival.
+seen02000:10967||あとは…武器？|Then... do we need weapons?
+seen02000:10969|Kotarou|（…いるか？）|(...Do we?)
+seen02000:10970||そもそも戦うつもりがない。却下だな。|I'm not planning to fight.
+seen02000:10971||ナイフくらいはあってもいいが、銃刀法が厄介だし、自前のやつで我慢しとこう。|It might be convenient to have a knife, but it'd suck to get arrested for possessing a weapon at this point. I'll trust the one I already have, especially since it's so easy to conceal.
+seen02000:10972||医薬品もあれば使えるだろうが、小鳥がいればどうとでもなりそうだ。|Medicine could be useful, but I'm not sure if it's necessary with Kotori and her powers.
+seen02000:10973||意外と必要なものがない。|There's surprisingly few things we actually need.
+seen02000:10974||衣食に限定して買い込むことにした。|I end up focusing mainly on food and clothes.
+seen02000:10976|Kotarou|（困った…）|(Damn...)
+seen02000:10977||うかつだ俺。|I didn't think this through.
+seen02000:10978||サッカー観戦と一緒で、収穫祭期間中はコンビニ商品は壊滅していた。|The Harvest Festival leaves convenience stores as empty as a soccer match between two seeded teams.
+seen02000:10979||５～６店舗を見回ってどこも似たようなものだった。|I checked six stores, but all of them were in the same state.
+seen02000:10980||簡単な衣類だけは買えたけど、白シャツとか白Ｔとかそんなんばっかり。|I managed to buy some clothes, but they're mainly plain white shirts.
+seen02000:10981||コンビニじゃ肌着レベルしか売ってない。|These kinds of stores generally don't have much outside of underwear.
+seen02000:10983|Kotarou|（屋台はいくつかやってんだな…）|(At least there's a lot of stalls open...)
+seen02000:10984||２４時間営業の臨時店舗もあるようだ。|I've heard that some of them actually operate through the night.
+seen02000:10985||そのあたりで済ませてもいいか。|Let's check to see if they have anything I need...
+seen02000:10986||そうして俺は、スラムに来た。|I wander into the slum.
+seen02000:10987||大都市のスラムをなぞってはいるが、住人は別に貧困に苦しんでいるわけでもない。|It's similar in appearance to a metropolis's slum, but the inhabitants here aren't really poor or anything.
+seen02000:10988||スラムもどきという方が適している。|It's more like a pretend slum.
+seen02000:10989||要するにこいつらは、スラムファンなんだ。|In short, all the people here are fans of slums, instead of... actually shady characters.
+seen02000:10990||すぐに大荷物を抱えた皮ジャン姿が駆けよってきた。|A guy in a leather jacket with a bunch of bags in his hands approaches me almost right away.
+seen02000:10992|Winter Fang|「兄弟、用意しといたぜ」|"Brother! I got everything you asked for."
+seen02000:10994|Kotarou|「さすが早いな」|"Darn, you're quick."
+seen02000:10996|Winter Fang|「…まったく、俺が人にパシられるなんてな」|"...I can't believe I'm running errands for someone."
+seen02000:10998|Kotarou|「問題ないだろ。俺は吉野様のご学友だぞ」|"What's the issue? Did you forget I'm Lord Yoshino's friend?"
+seen02000:11000|Winter Fang|「ああ…カリスマも別に、ここの支配者ってわけじゃねぇんだが…」|"Yeah, but... it's not like this place belongs to him, either."
+seen02000:11002|Kotarou|「にしても携帯、繋がりにくかったな」|"That said, it took a while for the call to finally go through."
+seen02000:11004|Winter Fang|「なんだか通信状況バッドだぜ。これからもっと厳しくなりそうだ」|"Yeah, the signal's been awful lately. And I've heard it's gonna get even worse."
+seen02000:11006|Winter Fang|「さ、確認してくれ」|"Anyway, see if I got everything you need."
+seen02000:11007||荷物の中身は、保存のきく食い物や飲み物だ。|The bags mainly contain long-lasting food and beverages.
+seen02000:11009|Kotarou|「サンキュ。こんだけあれば十分だ」|"Thanks. That should last us for a while."
+seen02000:11011|Kotarou|「これ金とチップな。とっといてくれ」|"Here's the cash, and a tip, too. You can keep it for a rainy day."
+seen02000:11013|Winter Fang|「…カエルスタンプじゃん。いらねぇよ、景品オバァ用ばっかだぞこれ。背筋のびのび健康ベルトとかよ」|"...That's a frog stamp, man. No thanks. All of those prizes are designed for old women, like spinal support belts and stuff like that."
+seen02000:11015|Kotarou|「スラムも収穫祭色に染まってんだな」|"I see the Harvest Festival has even reached the slum."
+seen02000:11016||露店がいつもより豪華で多い。|The stands look more alive than ever.
+seen02000:11018|Winter Fang|「ああ、そりゃな。稼ぎ時さ」|"Yeah, of course. I mean, this is the best time to make money."
+seen02000:11020|Kotarou|「つか一般客いっぱいいるし…おまえらひどいことしてんじゃないだろうな？」|"I'm seeing regular people strolling around. I better not see you causing them trouble."
+seen02000:11022|Winter Fang|「してねぇよ。うちのカリスマがうるせぇし、そういうのは昔の話だ」|"I won't. Our charismatic leader's been strict about that since he came into power."
+seen02000:11024|Kotarou|「…俺ここの連中によく絡まれるんだけど」|"...I had a lot of punks pick a fight with me here, though."
+seen02000:11026|Winter Fang|「倍返ししてるだろ、あんた」|"And you gave them all more than they bargained for."
+seen02000:11028|Kotarou|「もし弱かったらやられてんだろっ」|"I might've gotten hurt if I was weak."
+seen02000:11030|Winter Fang|「…まあ、たくさんいるからたまにどうしてもそういう馬鹿がな」|"...Well, we've got lots of dudes here, some more stupid than others."
+seen02000:11032|Kotarou|「だいたいあの露店も全部ボッタ（ぼったくり店舗）なんだろ、ああっ？」|"Besides, all of those stands are selling counterfeit goods, aren't they? Huuuh?"
+seen02000:11034|Winter Fang|「言いがかりだぜ！　ボッタは紳士協定ってのがあって３店舗に１店のみだ！」|"Now that's just defamation! According to the gentleman's creed, only one in three of those are counterfeit!"
+seen02000:11036|Kotarou|「多いわぁぁぁぁっ！　メチャ多いわ！」|"That's a lot! That's still a lot!"
+seen02000:11038|Winter Fang|「ケンカとボッタはスラムの花ぁぁぁぁぁぁっ！」|"What's a slum without fighting and counterfeit goods?!"
+seen02000:11040|Kotarou|「そ、そうなんだ…ごめん…」|"Th-That actually makes sense, sorry."
+seen02000:11041||…迫力負けしてしまった。|...I've lost the battle of wills.
+seen02000:11042||美学あるボッタらしい。|It seems like he possesses a special appreciation for counterfeit shops.
+seen02000:11044|Kotarou|「…そこまで開き直られたらなんも言えんわ」|"...I can't say anything when you're that honest."
+seen02000:11046|Winter Fang|「それに基本、ボッタ分は森林保護とかに寄付してるしよ」|"Besides, most of those counterfeit stores donate their profits to forest conservation funds."
+seen02000:11048|Kotarou|「馬鹿なのか。阿呆なのか」|"You guys are all nuts!!"
+seen02000:11050|Winter Fang|「基本的に、俺らは人に優しい不良なんだぜ？」|"Most people 'ere are the kind-hearted delinquent type, a'ight?"
+seen02000:11052|Kotarou|「不良じゃなくてただの良だぞ、それ」|"I honestly don't think it makes sense to call you delinquents at this point."
+seen02000:11054|Kotarou|「あ、時間ねぇんだ。じゃあな、ばいばい」|"Ah, I don't have time for this. Anyway, see you around, man."
+seen02000:11056|Winter Fang|「遊んでいかねーのかい？　つかその食い物何？」|"You're not gonna hang out? What's that food for, anyway?"
+seen02000:11058|Kotarou|「急ぎの用事あっから、またなー」|"I've got some pressing business today, so maybe next time."
+seen02000:11060|Yoshino|「………」|"......"
+seen02000:11061||…出くわしてしまった。|...I ended up running into him, of all people.
+seen02000:11063|Kotarou|「よ、吉野…」|"Y-Yoshino..."
+seen02000:11065|Yoshino|「………」|"......"
+seen02000:11067|Winter Fang|「よお、カリスマ。今夜も各店舗とも売り上げはゴキゲンだぜ」|"Yo, our venerable leader ― our sales are continuing to skyrocket."
+seen02000:11069|Yoshino|「オレには関係ねぇ」|"It's got nothing to do with me."
+seen02000:11071|Winter Fang|「関係くらいあるだろ」|"No, uh... I'm pretty sure it does."
+seen02000:11073|Yoshino|「オレぁ居心地がいいからここに来てる。それだけだ」|"I only come here because I like the vibe. That's all."
+seen02000:11075|Yoshino|「…祭りの間は、どこも騒がしくていけねぇ」|"...It's all noise and clamor everywhere when this damn festival is going on."
+seen02000:11077|Kotarou|「おまえ、ここでもそんな態度なんか」|"Damn, you're actually acting like that here, too?"
+seen02000:11079|Yoshino|「………」|"......"
+seen02000:11080||無視の構えだった。|He's ignoring me.
+seen02000:11081||何日か前、教室で言ったことを実行しているな…。|Guess he's sticking to what he said in the classroom a few days ago.
+seen02000:11082||あのケンカが、もう遠い昔のようだ。|I can't believe it was just a few days ago. It feels like years.
+seen02000:11083||目が覚める思いだったあの出来事も、今考えれば日常の範疇にあった。|Even unforgettable eye-opening events are like a normal part of life to me now.
+seen02000:11084||もはや二度と手に入らない、当たり前の中だ。|The normal life that I'll never have again.
+seen02000:11086|Yoshino|『オレのことなんて眼中にねぇ。高みからただ見下してやがった』|"You never treated me as an equal. Just looked down on me from whatever mountaintop you thought you were on."
+seen02000:11088|Winter Fang|「なあ、今回は上納金くらい受け取ってくれよ」|"Um, we would appreciate if you accepted your protection money this time."
+seen02000:11090|Yoshino|「いらねぇ」|"No."
+seen02000:11092|Kotarou|「吉野、おまえバイトは？」|"Did you find a part-time job for the festival?"
+seen02000:11094|Yoshino|「………」|"......"
+seen02000:11095||マジだ。|He's serious about this.
+seen02000:11096||こいつはマジで無視しにかかってる。|He's ignoring me completely.
+seen02000:11097||くそ…茶化したこっちも悪いだろうが、他にジャレつき方を知らないんだ。|C'mon. I know I was picking on him, but I had no idea how else to interact with him.
+seen02000:11099|Winter Fang|「オーイ空気悪いな。ケンカでもしてんのかい？」|"What's with the gloomy vibe? You guys fightin' or something?"
+seen02000:11101|Yoshino|「透けてるだけだ」|"He's just transparent."
+seen02000:11103|Winter Fang|「は？」|"Huh?"
+seen02000:11105|Yoshino|「限りなく透明になり、そして無に等しくなる…魂の哀れな末路だぜ」|"He's becoming more and more transparent, closing further in on nothing... Such is the end of a miserable soul."
+seen02000:11107|Winter Fang|「か、かっこいい…！」|"Th-That sounds so cool...!"
+seen02000:11109|Kotarou|「…そうか？」|"...It does?"
+seen02000:11110||こいつらのセンスって…。|I really can't understand the sensibilities of these people.
+seen02000:11112|Kotarou|「言ってくれたなヨシ公」|"Now you said it, Yoshiki."
+seen02000:11114|Kotarou|「逆に聞きたい。見下してないってのは、どういう状態なんだ？」|"You know, I'd like to know just one thing. How do you imagine a relationship where one doesn't look down on the other?"
+seen02000:11116|Yoshino|「………」|"......"
+seen02000:11118|Kotarou|「全力でぶつかれってこと？　おまえの挑戦に応じて？　おまえが決戦（バトル）というところのいわゆるケンカで？」|"Is it where we fight each other at our best? Where I answer your challenge and we settle the score?"
+seen02000:11120|Kotarou|「そんな方法でしか確かめられないことなのかよ、見下してるだの見下してないだのは？」|"Is that really the only way you know how to confirm the foundation of a relationship?"
+seen02000:11122|Yoshino|「………」|"......"
+seen02000:11123||徹底しているな。|This is serious.
+seen02000:11124||弁明の余地などないと言わんばかりだ。|It's like he's saying that there isn't even room for an explanation.
+seen02000:11125||こいつと話すのも多分これで最後だ。|This will probably be the last I ever speak to him.
+seen02000:11126||もう学校には戻れないだろうしな。|I most likely won't be able to return to school anymore.
+seen02000:11127||寂しい幕切れだが、今なら納得はできる。|It's a lonely end, but now I can understand it.
+seen02000:11128||俺みたいな中途半端な人間には、欲しいものはそう手に入ることはない。|Half-baked people like myself rarely ever achieve what they want.
+seen02000:11129||けど、悔しいもんだな。|But... it still feels frustrating not to.
+seen02000:11130||本気で…か。|He wanted to fight me seriously?
+seen02000:11131||でもそれって…。|But that's...
+seen02000:11132||いや、本人がそう望んでいる。|No, he wished for that himself.
+seen02000:11133||どうせ壊れてしまうんだ。二度と会うこともない。|It's over anyway. We won't meet again.
+seen02000:11134||なら――|And if that's the case...
+seen02000:11135||俺は荷物を冬牙に預けた。|I hand the bags back to Winter Fang.
+seen02000:11137|Kotarou|「いいんじゃね？　本気。やってやろうか」|"Why not? We might as well get serious for a change."
+seen02000:11139|Yoshino|「…あ？」|"...Huh?"
+seen02000:11141|Kotarou|「おまえの望みだろ。本気で相手してやろうかっての」|"I'm saying I'm gonna do what you want. I'm gonna fight you for real."
+seen02000:11143|Yoshino|「………」|"......"
+seen02000:11144||探るような目を向けてくる。|He gives me an inquisitive look.
+seen02000:11146|Yoshino|「…どうせいつもの口だけだ」|"...You're just saying that, like always."
+seen02000:11147||そう言って、俺に背を向ける。|He turns his back to me.
+seen02000:11148||その背中に襲いかかった。|I jump forward.
+seen02000:11149||膝の裏に、体重を乗せて蹴り。|I kick the back of his knee with all my strength.
+seen02000:11151|Yoshino|「…っ！？」|"...?!"
+seen02000:11152||体勢が崩れたところを、背後から裸絞め。|Then, I catch him by the neck as he loses his balance and start strangling him.
+seen02000:11153||足で体重を支えきれず、首つりに近い状態。|He ends up hanging limply from my hands.
+seen02000:11155|Yoshino|「ぐぁっ…！　がっ…！」|"Guah...! Ghh...!"
+seen02000:11156||どうだよ吉野。これが俺の本気だよ。|How do you like it, Yoshino? This is what happens when I get serious.
+seen02000:11157||吉野の抵抗はあっという間に弱まる。|Yoshino's attempts at resistance quickly peter out.
+seen02000:11158||そして…虚脱した。|And... he crumples in my arms.
+seen02000:11159||気絶する寸前に解放してやる。膝をついて吉野はむせる。|I let go just as he's about to completely lose consciousness. Yoshino falls to his knees, coughing.
+seen02000:11161|Yoshino|「げほっ、がっ、ごほっ…！」|"Khehh, gahh... Ghaghh...!"
+seen02000:11163|Kotarou|「…まず一勝」|"...That's one win for me."
+seen02000:11164||外野が騒いでいたが気にならない。|The peanut gallery explodes in clamor, but I pay them no attention.
+seen02000:11165||吉野の声しか聞くつもりはない。|I'm only listening to Yoshino right now.
+seen02000:11168|Yoshino|「テメェは…」|"You..."
+seen02000:11169||屈辱と怒りで血走った目が、俺を見上げる。|His eyes, bloodshot from humiliation and anger, look up at me.
+seen02000:11171|Kotarou|「身も蓋もないだろ、本気ってのは」|"Don't you think it's anticlimactic? This whole being serious crap."
+seen02000:11173|Kotarou|「これが俺にとっての本気だ。上から目線じゃないから、手段を選ばない」|"This is how I fight for real. I'm not looking down on you, so I used the most effective and cheap way to neutralize you."
+seen02000:11175|Kotarou|「でもまだだな。まだ俺は出力を全開にしてない」|"But this isn't enough. I haven't even used a fraction of my real strength yet."
+seen02000:11177|Kotarou|「引き出してみろよ。今度はおまえの好きなやり方で付き合ってやる」|"Pull it out of me. Make me go all out. It's your turn next."
+seen02000:11179|Yoshino|「上等だ…」 / 吉野はボクシングのような構えを取る。|"That's what I was waiting to hear..."
+seen02000:11180||第二ラウンドは真正面からだ。|Yoshino takes a boxing stance.
+seen02000:11181||俺は構えない。自然体が一番だ。相手にファイトスタイルを予期させずに済む。|The second round starts with us facing each other.
+seen02000:11182||^|I don't assume a stance. There's nothing better than a neutral pose with my kind of physical ability. It makes it impossible for the opponent to read what I'm going to do next.
+seen02000:11183||膝だけを軽く落としてバネとした。|I lower my hips to help me spring into motion at the last possible moment.
+seen02000:11184||殴りかかってくる吉野。|Yoshino throws a punch at me.
+seen02000:11185||俺はその懐に、抱きつくように飛びつく。|I step forward and seize his collar.
+seen02000:11186||腰と脚力で持ちあげた。軽いもんだ。|I use my hips and legs to lift him. I can barely feel his weight.
+seen02000:11188|Yoshino|「がぁっ！」|"Gah!"
+seen02000:11189||^|Front suplex.
+seen02000:11190||フロント・スープレックス。 / …といきたいところだが、下はコンクリだ。|...Or that's what I'd like to do, but we're standing on concrete.
+seen02000:11191||かわりに壁に叩きつける。|I throw him against the wall instead.
+seen02000:11193|Yoshino|「ぐぅぅ…くっ」|"Ghh... Khh."
+seen02000:11194||俺にとって人間ひとり分の重みは、どうということはない。|One person's weight is nothing to me.
+seen02000:11196|Kotarou|「これで二勝」|"That's two wins for me."
+seen02000:11199|Yoshino|「…クソッ」|"...Dammit!"
+seen02000:11200||拳で地面を叩く。|He strikes the ground with his fist.
+seen02000:11201||常人より膂力速力に勝るとはこういうことだ。|This is what an overwhelming difference in speed and sheer strength basically means.
+seen02000:11202||大人が子供を相手取るのに、精妙な技は必要ない。|Adults don't require a well-honed technique to subdue children.
+seen02000:11203||力任せに叩き、押さえつければいい。|They can just hit them with their overwhelming strength and hold them down.
+seen02000:11204||騒いでいるのはスラムの悪童たちか、物好きな観光客か。|Is it the slum inhabitants or the tourists making all this noise?
+seen02000:11205||歓声に悲鳴、罵り声。隣室の話し声のようにくぐもって聞こえ、輪郭をなさない。|Cheers, jeers, and random screams all around us melt into each other, becoming impossible to discern.
+seen02000:11206||…遠い。|...They feel so far away.
+seen02000:11208|Kotarou|「３ラウンドなら俺の勝ちだけど、５ラウンド制にしてやるよ」|"I'd have won if we were going for best of three, so let's make it five."
+seen02000:11210|Kotarou|「起きろ」|"Get up."
+seen02000:11212|Yoshino|「畜生が…！」|"Goddammit...!"
+seen02000:11213||憤怒を全身に巡らせて、吉野が立つ。|Letting fury overtake him, Yoshino rises up.
+seen02000:11214||懲りずに我流ボクシングの構えだ。|He assumes the same boxing stance.
+seen02000:11215||最後くらいは、まともな殴り合いに付き合うか。|I can let him have a proper fist fight for the last one, at least.
+seen02000:11216||俺も構える。といっても未経験だ。適当に拳を掲げた。|I assume a stance, too. That said, I don't really know what I'm doing, so I merely raise my fists.
+seen02000:11218|Kotarou|（…これで、俺のごっこ遊びも終わりだな）|(...This marks the end of my pretending, I guess.)
+seen02000:11219||ひとつを残して、欲しいものを捨てる決意を固めた。|I've made up my mind to throw everything away for the one thing I want.
+seen02000:11221|Yoshino|「フッ、フッ」|"Huff, huff..."
+seen02000:11222||あまり意味があるとは思えない、小刻みなフットワーク。|He moves with small steps. I can't see any real planning behind them.
+seen02000:11223||こちらは微動だにせず待つ。|I wait, motionless.
+seen02000:11225|Yoshino|「…来い」|"...C'mon."
+seen02000:11226||ああ、俺から攻めるのか。そういや前２ラウンドとも後出しだった。|Ah, he wants me to attack. Right, I let him start the second round.
+seen02000:11227||…いいだろう。攻めてやるよ。|...Fine. I can do that.
+seen02000:11228||拳を解く。精密な拳よりも掌底の方がいい。|I release my fists. Palms are more convenient for someone like me.
+seen02000:11229||いくらかリーチは短くなるが関係ない。|It doesn't matter if my reach is reduced.
+seen02000:11230||拳打で狙撃なんて真似はしない。|I don't intend to snipe him with one distant attack.
+seen02000:11231||どうせ飛び込むのだから。|I'm going to jump into the fray regardless.
+seen02000:11232||俺は真正面から踏み込む。|I step forward.
+seen02000:11233||ただし身を低めて、渾身の瞬発力で。|Except I lower my body with lightning speed.
+seen02000:11234||吉野は微動だにしなかった。反応できなかったのだ。|Yoshino doesn't move. He can't react.
+seen02000:11235||あごを下からすくうように掌を当てた。|I strike his chin with my palm from below.
+seen02000:11236||真下からの打ち上げ花火。|It must feel like having a firework launched underneath you.
+seen02000:11237||吉野は闘志を眼に漲らせたまま、垂直に崩れた。|Yoshino, fighting spirit still burning bright in his eyes, collapses.
+seen02000:11240|Yoshino|「………あ？」|"...Ah?"
+seen02000:11241||横倒しになってしばらく、やっと吉野は自分の状態を訝しんだ。|It takes a while for Yoshino to finally understand his condition as he lies on the ground.
+seen02000:11242||軽く打ったから気絶には至らない。|I didn't hit him hard, so he shouldn't have lost consciousness.
+seen02000:11243||やがて。|Eventually...
+seen02000:11246|Yoshino|「…そうかよ」|"...I see."
+seen02000:11247||半身を起こした吉野は、すっかり敵意を喪失していた。|Yoshino, seemingly having lost all intent to fight, slowly raises himself up.
+seen02000:11249|Kotarou|「満足か」|"Satisfied?"
+seen02000:11251|Yoshino|「………」|"......"
+seen02000:11253|Yoshino|「…そんなわけねぇだろ」|"...Like hell."
+seen02000:11255|Yoshino|「前に言ったな、俺とテメェは互角だって」|"You said we were equal before."
+seen02000:11256||俯いた吉野の、肩が震える。|Yoshino's shoulders tremble as he fixes his eyes on the ground.
+seen02000:11258|Yoshino|「…見ろ…ちっとも互角なんかじゃねぇ」|"But what's this, then? We're not even close."
+seen02000:11260|Yoshino|「テメェは嘘吐きだ…」|"You're a liar..."
+seen02000:11262|Kotarou|「…悪いな」|"...I'm sorry."
+seen02000:11263||観客の中に、まずい気配が混じっていた。|I'm getting a bad vibe from our audience.
+seen02000:11264||誰がそうかはわからない。|I don't know where exactly it's coming from, but...
+seen02000:11265||だが、確実にいる。俺はマークされていた。|It seems like I've caught somebody's attention.
+seen02000:11266||もう行かないと。|I have to make myself scarce.
+seen02000:11268|Kotarou|「もう会わないだろうけど、まあ気楽にやれよ」|"We probably won't meet again, but, well... Good luck in life, and take it easy, man."
+seen02000:11270|Yoshino|「…神戸は一緒なのか」|"...Is Kanbe with you?"
+seen02000:11272|Kotarou|「ああ、それだけはな」|"Yeah, she's the only one I've got left."
+seen02000:11274|Yoshino|「そうかよ…」|"I see..."
+seen02000:11276|Yoshino|「テメェのが強ぇんだ」|"You're strong."
+seen02000:11278|Yoshino|「当然の結果だな」|"This is just the natural result."
+seen02000:11280|Yoshino|「…遅ぇんだよっ！」|"...Why the hell did you take so long?!"
+seen02000:11282|Yoshino|「もっと早く納得させろってんだ！」|"You could have made me accept it sooner!"
+seen02000:11284|Yoshino|「クソ野郎…クソッ…」|"You damn piece of shit... Dammit..."
+seen02000:11285||やはり、そうだったのか…。|I knew it...
+seen02000:11287|Kotarou|「おまえ、小鳥のことを…」|"Were you... in love with her?"
+seen02000:11288||そんな気はしていた。|I've suspected it for a while.
+seen02000:11289||小鳥の前で、こいつはいつもタジタジだったものな。|He'd always get flustered when she was around.
+seen02000:11290||気にしてたの、丸わかりだぜ。|It was obvious he had some sort of feelings for her.
+seen02000:11292|Kotarou|「悪いな。それだけは譲れない」|"Sorry, but this is the one thing I can't hand over."
+seen02000:11294|Yoshino|「…そうかよ」|"...I see."
+seen02000:11296|Yoshino|「わかってたぜ、そんなの…最初からな」|"I knew it... from the start."
+seen02000:11298|Yoshino|「昔のテメェは、認めることはできねぇ」|"I can't acknowledge you as you were in the past."
+seen02000:11300|Yoshino|「けど今のおまえなら…あいつを守ってやれるはずだ」|"But the current you should be able to protect her."
+seen02000:11302|Yoshino|「…行っちまえ。自分のことをしろ」|"...Go. And do what you've got to do."
+seen02000:11304|Kotarou|「…ああ」|"Thanks."
+seen02000:11305||ようやく周囲のどよめきがクリアな音質を取り戻す。|The audience finally starts quieting down.
+seen02000:11306||ちょっと目立つケンカになってしまったようだ。|I attracted too much attention.
+seen02000:11307||冬牙から荷物を受け取る。|I take the bags back from Winter Fang.
+seen02000:11308||敬愛するカリスマの敗北に、冬牙は虚脱していた。|Having witnessed the utter defeat of his idol, he looks completely out of it.
+seen02000:11310|Kotarou|「俺、追われてる。なんかおまえら専用の裏道みてーのない？」|"I'm being followed. Do you guys have some sort of secret route out of here?"
+seen02000:11312|Winter Fang|「ああ？　い、いきなりだな…」|"Huh? Th-That came out of nowhere..."
+seen02000:11314|Winter Fang|「追われてるって誰にだい？」|"Who's following you?"
+seen02000:11316|Kotarou|「言うかよ。おまえらを巻きこむつもりはあまりない」|"Think I'd tell? I don't want to get you people involved that much."
+seen02000:11318|Winter Fang|「あまりないレベルかよ…」|"Just 'that much'?"
+seen02000:11320|Winter Fang|「あるけど…」|"We do have a route..."
+seen02000:11321||冬牙が吉野を気にする。|Winter Fang glances at Yoshino.
+seen02000:11322||今や俺は、こいつらの敵だ。|I'm officially an enemy to them now.
+seen02000:11324|Yoshino|「…案内してやってくれ」|"...Show him the way."

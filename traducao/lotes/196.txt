@@ -1,0 +1,300 @@
+seen04000:105|Yoshino|「………」|"......"
+seen04000:106||何か言いたげではあったが、それ以上の追及はない。|He looks like he's about to say something, but then he changes his mind.
+seen04000:107||気がつくと、吉野は教室からいなくなっていた。|When I look back up, Yoshino isn't in the classroom anymore.
+seen04000:108||放課後。|School ends for the day.
+seen04000:109||すぐ小鳥に電話をかけた。|The moment the bell rings, I call Kotori.
+seen04000:110||留守電センターに繋がれた。|But I'm immediately forwarded to voicemail.
+seen04000:111||いつもはその場で切るが、今日は連絡を寄こすようメッセージを入れる。|Normally I'd hang up at this point, but today, I leave a message asking her to call me back.
+seen04000:113|Kotarou|（とりあえず部室に行こう…）|(Guess I can check the club room now...)
+seen04000:114||ルチア、静流、ちはや、小鳥…|Lucia, Sizuru, Chihaya, Kotori...
+seen04000:115||今日の欠席者だ。|All of them were absent today.
+seen04000:116||確認していないのは朱音だけ…|The only person left is Akane.
+seen04000:117||部室に急いだ。|I hurry to the club room.
+seen04000:119|Kotarou|「…なんだよっ」|"...You've gotta be kidding me."
+seen04000:120||部室はしっかりと施錠されていた。|The club room is locked, as well.
+seen04000:121||ノックをする。|I knock.
+seen04000:123|Kotarou|「会長？　天王寺です。会長？」|"Prez? Are you there? It's me, Tennouji."
+seen04000:124||人の気配がしない。|It doesn't seem like there's anyone on the other side of the door.
+seen04000:125||たぶん、本当にいない。|She probably isn't in.
+seen04000:126||いつだってここにいた人なのに…|Even though she's normally always here...
+seen04000:127||土曜の出来事を誰かに否定してもらいたかった。|I want someone to reassure me the things I'd seen on Saturday weren't real.
+seen04000:128||ルチアや静流に「冗談だ」と言ってもらいたかった。|I want Lucia and Sizuru to tell me it had all been some elaborate joke.
+seen04000:130|Kotarou|「…夢じゃない」|"...That was no dream."
+seen04000:131||現実だった。|Yep, it was all real.
+seen04000:132||竜。異世界。裏切り？|The dragon.
+seen04000:133||^|The other world.
+seen04000:134||信じがたいことばかりだったけれど、紛れもなく実際に起きたことなのだ。|The betrayal.
+seen04000:135||^|As hard as it is to believe, there's no doubt that all of those events happened.
+seen04000:136||部室ドアの前にへたりこむ。 / 無駄なクエストばかりだった。|I crumble down to the floor in front of the club room's door.
+seen04000:137||ガセばかりで、どれも徒労に終わった。|The youth I craved has been locked on the other side of that wooden frame.
+seen04000:138||でもそれで充分だった。|None of my quests amounted to anything.
+seen04000:139||考えてみれば、俺たちはどこかぎこちなかった。|All we'd discovered were duds, and we only exhausted ourselves by running in circles.
+seen04000:140||本当に信頼しあった者同士が持つ、強い一体感に欠けていた。|But that waste of time had its own kind of indisputable value.
+seen04000:141||終わってしまったのだろうか…？|In retrospect, we were awkward with each other.
+seen04000:142||俺だけがはしゃいでいた。|We didn't possess the unity of a team.
+seen04000:143||皆をつなぎとめていたものは本当の結束などではなかった。|It was a frail, weak, thin, and short friendship.
+seen04000:144||脆く、弱く、短く、拙く、薄っぺらい友情だった。|In the end, Akane never showed up, either.
+seen04000:145||結局、朱音が部室に現れることはなかった。 / 電話がダメなら、直接行けばいい。|If contacting them by phone isn't working, all I need to do is go to them directly.
+seen04000:146||小鳥をのぞく四人の住所を調べ、街に出た。|I look up the addresses of the other four besides Kotori and head into town.
+seen04000:147||そしてまずは静流の住居に向かったのだが…|First, I try Sizuru's apartment.
+seen04000:149|Kotarou|「…どういうことだよ」|"...What the hell is this?"
+seen04000:150||指定された賃貸マンションの一室は、空室だった。|The room she used to live in is completely empty.
+seen04000:151||ルチアの方も同様。|And the same is true of Lucia's address.
+seen04000:152||住所はやはり賃貸マンションの空室。|When I go to her building, her apartment is listed as available for rent.
+seen04000:153||郵便受けにネームプレートさえなかった。|I can't even find her name on the post box.
+seen04000:154||土曜の出来事…|Saturday's events...
+seen04000:155||まるで俺たちと決別するみたいだった。|It's like it was a signal of parting from those two.
+seen04000:156||胸のあたりが重苦しくなるが、今は考えないようにした。|A feeling of heaviness grips my heart, so I decide to put it out of my mind.
+seen04000:157||…ふたりは後回しだ。|...I'll do something about those two later.
+seen04000:158||ちはやの家に行ってみることにする。|I visit Chihaya's house next.
+seen04000:159||…同じだった。|...It's the same.
+seen04000:160||住所に示された場所は存在した。|A house with that address certainly exists, but...
+seen04000:161||だがどれだけ呼び鈴を押そうとも誰も出てこない。|No matter how many times I ring the doorbell, nobody answers the door.
+seen04000:162||窓にはカーテンか引かれ、室内のことはわからない。|All the curtains are drawn shut, so I can't even confirm what's going on inside the house.
+seen04000:163||電気が使われている感じもない。|It doesn't look like any lights are on, at least.
+seen04000:165|Kotarou|「…ちっ」|"...Tch."
+seen04000:166||揃いも揃ってか？|It feels like they're all playing a collective prank on me.
+seen04000:167||白黒はっきりしないまま、不審だけが募る。|Unable to discover anything, more and more anxious questions pile up inside me.
+seen04000:168||会長の自宅に向かう。|I head to Akane's house next.
+seen04000:169||こいつがまた妙だった。|It's the weirdest one yet.
+seen04000:171|Kotarou|「…えっ…ここか？」|"Eh? It can't be here..."
+seen04000:172||歩き回って、ようやく見つけた会長の家。|I circle around the entire area until I finally pinpoint the address, but...
+seen04000:173||大きな建物だった。|A huge building is looming before me.
+seen04000:174||表札に『えにしの家』とある。|The sign in front of it says "The Enishi House".
+seen04000:175||何かの施設だろうか。|It looks more like some kind of facility rather than a private residence.
+seen04000:176||建物は立派なものだが、寂れた印象がある。|It's a respectable structure, but I can spot signs of wear and tear, revealing its age.
+seen04000:177||薄汚れた壁に雨戸で覆われた窓、門は閉ざされている。|Dirt-covered walls, shutters covering the windows, and a closed gate.
+seen04000:178||庭は雑草と苔で荒れ果てている。|Thick weeds are growing throughout the garden.
+seen04000:179||呼び鈴は壊れていた。|The doorbell appears to be broken, as well.
+seen04000:181|Kotarou|「すいませーん」|"Excuse me!"
+seen04000:183|Kotarou|「ごめんくださーい」|"Is anyone home?"
+seen04000:184||何度か呼びかける。|I try calling out a few times.
+seen04000:185||通りかかった近所の主婦らしき人が『そこは住んでませんよ』と教えてくれた。|Until a housewife passing by explains that nobody lives here, anyway.
+seen04000:186||^|Nobody.
+seen04000:187||住んでいない。|It's another empty home.
+seen04000:188||またしても架空の住居だ。|I can't help growing suspicious at this point.
+seen04000:189||いよいよ怪しくなってきた。|This whole thing has turned into a complete mystery.
+seen04000:190||本格的に謎めいてきた。 / 活劇体験の次は、ジワジワと味方が消えていく。|First, I have an otherworldly experience, and then all of my comrades vanish the next day.
+seen04000:192|Kotarou|（…探ってやる）|(...I'll get to the bottom of this even if it kills me.)
+seen04000:193||そういうモチベーションが出てきた。|Motivation flows through me.
+seen04000:194||えにしの家、調べてやろうと思った。|I decide to investigate this facility, for starters.
+seen04000:195||門戸は内側から閂で閉じるタイプだ。|The gates are sealed with a bar on the other side.
+seen04000:196||外そうと思えば外側から手を回せば簡単に侵入できる。|It shouldn't be too hard to undo the bolt by simply reaching over it.
+seen04000:197||周囲に人目がないことを確かめ、門を開く。|I confirm that no one's around and then do exactly that.
+seen04000:198||錆と鉄が軋む、耳障りな音がした。|The gates open with a metallic creak.
+seen04000:199||よほど長い間、閉じられたままでいたらしい。|It looks like they haven't been opened in quite some time.
+seen04000:200||元通りに門を閉じ、塀の内側に身を滑らせた。|I close the gates and continue inside the garden.
+seen04000:201||室内は荒れ果てていた。|The rooms are a mess.
+seen04000:202||ゴミやガラクタが散乱し、とても人が住めるコンディションではなかった。|Garbage and rubble litter the floor. It doesn't look like anyone has lived here for years.
+seen04000:203||失礼は承知の上、土足で調べて回る。|I know it's impolite, but I'm going to keep my shoes on in this place.
+seen04000:204||残された玩具箱、その底から取りあげた落書き帳の合間に、一冊のアルバムを見つけた。|A toy box lies among the rubble. I open it, discovering a sketchbook and a picture album inside.
+seen04000:205||無数の写真が収納されている。|It's full of pictures.
+seen04000:206||野外で撮影された集合写真が多い。|Most of them are group pictures taken somewhere outside.
+seen04000:207||少数の大人と、大勢の子供たち…|A few adults, and a whole bunch of children...
+seen04000:208||えにしの家とは児童養護施設らしい。|It seems like this used to be an orphanage of some sort.
+seen04000:209||当初の経営は厳しかったようだ。|Evidently not a very wealthy one, though.
+seen04000:210||子供たちの格好は一様にみすぼらしく、痩せていた。|All the children are shabbily dressed and thin as twigs.
+seen04000:211||ある時を境に経済状況は改善したが…程なくして写真記録は途切れている。|It looks like there was a period when they suddenly got wealthier, but the pictures end soon after.
+seen04000:212||写真の日付から、えにしの家は数年前まではまだ運営されていたようだ。|Looking at the dates, the Enishi House was still operating up until a few years ago.
+seen04000:213||古びた写真には、幼い会長が写っているものもある。|I find a younger Akane in some of the pictures.
+seen04000:214||つまり、千里朱音は孤児だった、ということだ。|In other words... she's an orphan.
+seen04000:216|Kotarou|（マジで学校に住んでいたのか？）|(Did she seriously live in the school?)
+seen04000:217||いろいろなことがうまく整理できない。|I'm having trouble connecting the pieces.
+seen04000:218||調べてみたが、他に手懸かりとなりそうなものはなかった。|I look around for a little while longer, but there's nothing else to be found.
+seen04000:219||写真だけを拝借し、施設を出た。|I leave the facility, pictures in hand.
+seen04000:221|Kotarou|「…どうもありがとうございました」|"...Thank you very much."
+seen04000:222||近所に住んでいるという８０歳くらいのオバアに礼を告げた。|I express my gratitude to an eighty-year-old lady from the neighborhood.
+seen04000:223||情報を得た。|I got some useful information.
+seen04000:224||施設が閉じられたのは、もう何年も前のことだという。|She said the facility closed a couple of years ago.
+seen04000:225||理由は不明。|For reasons unknown.
+seen04000:226||子供たちはほうぼうに引き取られ、施設は畳まれた。|Various other establishments took in the children, and the "Enishi House" was abandoned.
+seen04000:227||朱音の引き取り先はわからなかった。|I couldn't find who took Akane in, though.
+seen04000:228||何時間も近所で聞き込みをして、ようやく別の子供の足取りがつかめた。|After spending a few hours interviewing the locals, I finally manage to track down the whereabouts of one of the children.
+seen04000:230|Local Housewife|「うちの子、その子と仲良かったのよね。確か今は…広島の方に…」|"Ah, my son was good friends with him. If I remember correctly, he should be living in Hiroshima right now."
+seen04000:231||帰りには小鳥の家を訪ねてみた。|I check Kotori's house on my way back.
+seen04000:232||…予想通り、不在。|It's empty, as expected.
+seen04000:233||メール返信もない。|I haven't received any responses to my emails, either.
+seen04000:234||このまま誰も彼もいなくなってしまう？|Is everyone going to disappear on me just like that?
+seen04000:235||そんな恐怖がある。|Terror grips my heart.
+seen04000:237|Kotarou|（くそ…このまま終わらせるか）|(Goddammit... I'm not letting it end this way.)
+seen04000:239|Kotarou|（悪あがきしてやる！）|(I'll struggle until I drop dead!)
+seen04000:240||学校が終わると同時に飛び出した。|I rush out of school as soon as classes are over.
+seen04000:241||えにしの家を出て行った子供の引き取り先は、すぐに調べがついた。|It wasn't hard to learn the whereabouts of the "Enishi House" children.
+seen04000:242||電話帳に記載されていたのだ。|They were in the phone book.
+seen04000:243||そこにかけてみる。|I dial a number.
+seen04000:245|Kotarou|「突然申し訳ないです。風祭学院の学生で、天王寺という者ですけど…」|"I'm very sorry for bothering you out of the blue. I'm Tennouji Kotarou from Kazamatsuri Academy."
+seen04000:246||自己紹介と目的を告げる。|I introduce myself and state my goals.
+seen04000:247||ちょうどご本人が出てくれた。|Luckily, the person I'm looking for is the one who answered the phone.
+seen04000:248||別の施設に預けられた彼女も、今は成人して独立していた。|She had graduated from a different facility and is now living her own life as a full-fledged adult.
+seen04000:249||千里朱音について調べていると告げ、話せる範囲で事情を話した。|I inform her that I'm investigating Senri Akane and then tell her the gist of what's going on, omitting details of the supernatural.
+seen04000:250||…少し怪しまれたので、恋愛風味のエピソードを脚色した。|...She's suspicious at first, so I embellish the story a bit to sound like I'm looking for a lost love.
+seen04000:251||すると相手のテンションは上がり、ぺらぺらと話してくれた。|That seems to resonate with her immediately, and she ends up spilling everything.
+seen04000:252||それは思いもよらない話だった。|The information blows my mind.
+seen04000:253||日本マーテル会、名誉会長・加島桜。|The Japanese Martel Group's Honorary President, Kashima Sakura.
+seen04000:254||幼い朱音を引き取った人の名だ。|That's the name of the person who ended up adopting Akane.
+seen04000:255||日本マーテル会……環境保護団体だ。|The Martel Group... That's an environmental protection organization.
+seen04000:256||緑化実験都市としての指定を受けている風祭市と、非常に近しい組織だと聞く。|I've heard that it's deeply involved with this green experimental city of ours.
+seen04000:257||俺も子供の頃、親に連れられてマーテルの集会に出たことがある。|My parents brought me to one of their meetings when I was still a child.
+seen04000:258||よく誤解されているが、マーテルは宗教法人ではない。|Many people who hear the name misunderstand, but Martel has no ties to religious organizations.
+seen04000:259||一応は、科学団体だ。|It's a scientific association.
+seen04000:260||彼らが聴衆に語り伝える内容も、ひととおりは科学に準拠したものだ。|Everything they announce is grounded in rigid science.
+seen04000:261||ウェブサイトを見てみれば良い。|You only have to check their website.
+seen04000:262||環境絡みの科学コラムは、なかなかにしっかりしている。|Their environmental science column is quite something.
+seen04000:263||大元はマグナ・マーテルという外国の組織で、活動はきわめて国際的だ。|They're a subsidiary of Magna Martel, which has its headquarters overseas and operates all over the world.
+seen04000:264||絶滅危惧種を保護するための資金援助。|Financial support to protect endangered species.
+seen04000:265||乱獲に対する抗議活動と予防。|Protests and other action to oppose excess hunting and fishing.
+seen04000:266||原生地の認定と管理。|Recognition and management of natural habitats.
+seen04000:267||彼らの主張は『自然を守ろう』というオーソドックスなものだ。|In other words, its main goal is simply to protect the environment.
+seen04000:268||国内だけでも数百万人の会員。|It has a few million members in Japan alone.
+seen04000:269||名誉会長ともなれば重鎮だ。|Therefore, the title of honorary president is quite high up in the food chain of our society.
+seen04000:270||下手な大企業のトップなど足下にも及ばない。|Many business magnates couldn't even compare to that level of authority.
+seen04000:271||朱音は貧乏施設から大富豪に召し上げられた、灰かぶり姫だったのだ。|Akane went straight from poverty to a life of great wealth; a Cinderella story if I've ever heard one.
+seen04000:273|Kotarou|（…妙な権力にも納得だな）|(...I guess that explains her weird amounts of influence.)
+seen04000:274||朱音が学校で受けていた特別扱いの真相が、これか。|That's the truth behind her special treatment in school.
+seen04000:275||加島桜についてなら、インターネット検索で概要くらいは調べられた。|It's not hard to look up Kashima Sakura on the Internet.
+seen04000:276||だがそうして得た情報の中に、朱音を引き取ったという話はない。|However, among the many things I found about her, there's not a single entry mentioning Senri Akane.
+seen04000:277||伏せられている。|They're keeping it a secret, for some reason.
+seen04000:278||だから朱音の名字は千里のまま。|That's probably why Akane's surname is still Senri.
+seen04000:279||養子か否かも判然としない。|I can't even tell if she was officially adopted or not.
+seen04000:280||一介の学生が接触できる相手じゃないし、|In any case, she's in a social stratum beyond what an average high schooler could approach.
+seen04000:281||俺が連絡をしたがっていると知れば、朱音は出てこない気がする。|Besides, Akane would probably try to evade me even more if she learned I was trying to contact her.
+seen04000:283|Kotarou|「…でもやるしかない」|"...But that's all I have now."
+seen04000:284||たったひとりのクエストのはじまりだった。|This is the beginning of a new quest. One that's only for me.
+seen04000:285||マーテル関連の資料をかき集める。|I collect every scrap of information on the Japanese Martel Group I can find.
+seen04000:286||文献、ビラ、メモ。|Books, fliers, and memos.
+seen04000:287||自宅にいくらでもあった。|My house is full of the stuff.
+seen04000:288||片端から調べていく。|I start going through them one by one.
+seen04000:289||両親がマーテル会員であるうちには、かなり古い資料もある。|Since my parents have belonged to the organization for a while now, we have a ton of old articles around the house.
+seen04000:290||それを見ると、マーテルも時代にあわせて主張を調整していることがわかった。|From those alone, I can tell that Martel's stance has been slowly changing in response to the times.
+seen04000:291||つまり、昔はより宗教的だった。|It used to be more like a religion in the past.
+seen04000:292||星そのものを神として崇拝しているような…|Some of the documents sound almost like they're worshiping the planet as a god or something.
+seen04000:293||遡って調べれば調べるほど、その傾向は強まる。|The older a document is, the stronger of an impression it gives off.
+seen04000:294||確かに現代は、巨大な新興宗教に対する風当たりは無視できないだろう。|I suppose they couldn't ignore the modern world's strained opinion on new religions.
+seen04000:295||時間を忘れて読みふけった。|I continue my investigation, losing track of time and everything around me.
+seen04000:296||星や大自然を崇拝する。よくある話だ。|Worshiping the planet and nature is nothing new.
+seen04000:297||だが人間による環境破壊を、マーテルはかなり敵視していた。|But Martel seems particularly antagonistic in regards to human industrial activities.
+seen04000:298||それは繰り返し言及される。|Environmental destruction is brought up over and over again.
+seen04000:299||明言されていないだけで、マーテルのバックグラウンドには、明らかに人間否定が息づいていた。|They don't exactly spell it out, but there's an obvious sense of anti-human sentiment in their publications.
+seen04000:301|Kotarou|（こんな過激な教えだったのか…）|(I didn't realize they were this extreme...)
+seen04000:302||当時の記憶はあやふやだ。|My memories from that time are vague.
+seen04000:303||俺はほとんど影響を受けていない。|I'm not really influenced by what's in these texts.
+seen04000:304||けど父さんたちは違う。|But my parents are another story.
+seen04000:305||夫婦で今でもマーテルに通っている。|Both of them still attend Martel's meetings.
+seen04000:306||ふたりはこの教えを理解しているのだろうか？|Did those two comprehend these teachings for what they were?
+seen04000:307||…しているはずだ。ガキじゃないんだし。|Of course they did. They're not children.
+seen04000:309|Kotarou|（それは朱音もってことになる…）|(And Akane is one of them, too...)
+seen04000:310||しかも名誉会長なんて人物から、じきじきに教育を受けている？|Not to mention she was probably taught by the honorary president of the foundation herself.
+seen04000:311||その目的は？|But why would such a person adopt a random child?
+seen04000:312||さらに調べる。|I continue reading.
+seen04000:313||比較的最近と思える加島桜の写真を発見。|I find a relatively recent picture of Kashima Sakura.
+seen04000:314||『囀りの春』|"Chirping Spring".
+seen04000:315||マーテルが定期的に会員に送る小冊子。|It's a journal that the Martel Group regularly sends out to their members.
+seen04000:316||組織内でどんな催しや報告があったのかを、カラー写真をふんだんに用いてレポートしている。|It reports on what's happening within the organization alongside loads of colorful pictures.
+seen04000:317||その中に『名誉会長による講演会』の記事がある。|There's an article about a lecture by the honorary president in one of them.
+seen04000:318||どこかの野外ホールで行われているのだが、その写真が目を引く。|It seems like it was carried out in some kind of outdoor hall.
+seen04000:319||見覚えのある街並みが、背景に並んでいた。|I can recognize the scenery in the picture.
+seen04000:321|Kotarou|「…これか」|"...This is it."
+seen04000:322||あの建物…近くを通れば嫌でも目に入る。|It's impossible to miss this building if you're anywhere near its vicinity.
+seen04000:323||広大な敷地に、悠然と佇む威容。|It rises into the sky like an intimidating fortress.
+seen04000:324||風祭の特色である、壁面緑化や屋上緑化がひときわ映える。|A truly magnificent example of Kazamatsuri's characteristic wall and roof greenery.
+seen04000:325||インカだかマヤだかの、蔦が絡みついた石造りの神殿を思わせた。|It reminds me of Mayan vine-covered temples.
+seen04000:326||持参した小冊子の写真と比べる。|I compare the scenery with the picture.
+seen04000:327||場所は間違いない。|It's definitely the same place.
+seen04000:328||写真は十数年前のもので、当時は神殿も建っていなかった。|The picture is over a decade old, and the temple wasn't built at the time, but...
+seen04000:329||広大な敷地を囲む塀の高さは、２メートルほどある。|The area is surrounded by a two-meter-high fence.
+seen04000:330||市の肝煎りで建築されたらしい。|It seems like the city sponsored the project.
+seen04000:331||なのに一般にはほとんど開放されていないという、存在意義のよくわからない施設だ。|Yet, it's not open for your average person. It's a weird facility that I have trouble grasping the point of.
+seen04000:333|Kotarou|（朱音は加島桜のそばだろうか？）|(I wonder if Akane's with Kashima Sakura.)
+seen04000:334||どうやってそれを調べよう。|How could I figure it out at this point?
+seen04000:335||考えていると、高級車が敷地内に滑り込む。|An expensive-looking car rides into the area while I'm deep in thought.
+seen04000:336||ピンと来た。|I suddenly have a revelation.
+seen04000:337||塀にしがみついて内側を窺ってみる。|I latch onto the fence and peek over it.
+seen04000:338||建物の前に停車した車から降りてきたのは…加島でも朱音でもなかった。|It's neither Kashima nor Akane who steps out of the car.
+seen04000:340|Kotarou|（そりゃそうだよな…）|(Well, I knew it wouldn't be that easy.)
+seen04000:341||関係者らしき偉そうな年配男性。|It's an important-looking middle-aged man.
+seen04000:342||その男が、ちらりと俺を一瞥した。|He gives me a cursory glance.
+seen04000:343||すぐに興味を失い、側近らしき人間を引きつれ、施設内に入っていった。|However, he loses interest immediately and disappears into the facility together with his attendant.
+seen04000:345|Kotarou|（このあたりを張っていれば…）|(If I stake this road out...)
+seen04000:346||もしかすると、もしかするかも。|Perhaps... maybe...
+seen04000:347||張り込みをしていると、考える時間にだけは事欠かない。|The one thing I have while watching over the road is time to think.
+seen04000:348||部活は崩壊の危機だ。|Our club is on the verge of collapse.
+seen04000:349||異次元みたいな場所に迷い込んで、得体の知れない怪物に襲われて、命からがら逃げ出した。|We wandered into a weird alternate dimension, got ambushed by a bunch of monsters, and barely escaped with our lives.
+seen04000:350||そしてみんないなくなった。|And then everyone disappeared.
+seen04000:351||決定的な出来事が明らかになった途端、全員。|The moment the existence of the supernatural became undeniably clear, everyone vanished like smoke.
+seen04000:353|Kotarou|（俺以外、みんな知ってたんじゃないだろうな…）|(It better not be that everyone besides me already knew all about it...)
+seen04000:354||可能性は高い。|The possibility is honestly pretty high.
+seen04000:355||俺自身、人には言えない非科学的秘密がある。|Besides, even I have an unscientific secret that none of them are aware of.
+seen04000:356||非科学的秘密。|An unscientific secret...
+seen04000:357||それが当たり前のことだとしたら？|What if it's actually the norm and I just wasn't aware?
+seen04000:358||…今となっては否定できない。|...At this point, I can't deny the possibility.
+seen04000:359||施設の門が開いた。|The gates of the facility open once again.
+seen04000:360||出てきたのは車ではなく、徒歩の一団だ。|Instead of a car, a bunch of pedestrians emerge from inside.
+seen04000:361||目を凝らす。|I strain my eyes.
+seen04000:362||不審者と思われないようかなりの距離を置いているが、５．０相当の視力はちょっとした双眼鏡以上で、問題なく焦点を合わせることができる。|I've been observing the road from a safe distance, but with 20/4 vision, my eyes function better than your average binoculars.
+seen04000:364|Kotarou|（…いた）|(...Ah.)
+seen04000:365||明らかに周囲とは異なる雰囲気の集団。|The group obviously stands out.
+seen04000:366||その中心を、彼女は歩いていた。|And Akane is walking at the center.
+seen04000:367||声をかけようにも遠く、雰囲気もそれを許さない。|She's too far away for me to address her, and the atmosphere doesn't really look right anyway.
+seen04000:368||ただ視線を投げかけるだけだ。|I just continue to observe her.
+seen04000:369||頭には疑問が渦巻いていた。|Countless questions swirl through my mind.
+seen04000:370||どういうことなんだ？|What's going on?
+seen04000:371||総勢１０名ほどの集団。|It's a group of about ten people.
+seen04000:372||年配の女性が多い。|Most of them are elderly women.
+seen04000:373||少ないが若い女性もいる。|Though there's a few young ones in the mix, too.
+seen04000:374||男性も少数だが混じっている。|There's only one or two men, though.
+seen04000:375||異様な集団。|A very bizarre-looking group.
+seen04000:376||個別に見ていけば、どこがヘンということもないのだが、全体として眺めると不気味な雰囲気を放っている。|None of these people would look strange by themselves, but together, they emanate an eerie, disturbing aura.
+seen04000:377||葬列みたいだ。|It almost looks like a funeral.
+seen04000:378||そして朱音は、彼女らの中心にいる。|And Akane is at the very center.
+seen04000:379||朱音はまるで護衛されているみたいだった。|Almost as though she's being guarded.
+seen04000:380||周囲の人間が、朱音の一挙手一投足を意識していることがわかる。|I can tell the rest of them are being extra cognizant of her.
+seen04000:381||集団の中でもっとも年若いはずの朱音が、ヒエラルキーの高みにいる。|Despite her age, she's obviously top of the totem pole here.
+seen04000:382||手が携帯端末に伸びる。|My hand stretches to my phone.
+seen04000:383||今すぐにでも話したい…|I want to hear her voice.
+seen04000:384||だがすぐに、心の声が無理だと告げた。|But the voice in my head is telling me that it's impossible.
+seen04000:385||どうせ出てはくれない。|There's no way she would answer.
+seen04000:386||メール返信もないくらいだ。|She didn't even reply to my email.
+seen04000:387||朱音の表情は厳めしい。まるで余裕がない。|Akane is wearing a stern, solemn expression.
+seen04000:388||部室にいた時は、どんな厳しいことを口にしても、もう少しくつろいでいる風だった。|Back in the club room, no matter how harsh her statements were, there was always a sense of relaxation about her that's completely absent from her present image.
+seen04000:389||今の朱音は、仮面を被っているみたいに見える。|It's almost like she's wearing a mask.
+seen04000:390||側近たちに囲まれたまま角を曲がり、姿を消した。|The group turns a corner and disappears from sight.
+seen04000:391||とりあえず、ひとり発見。|In any case, that's one deserter found.
+seen04000:392||朱音に向けて、メールを送信した。|I compose a new email to Akane.
+seen04000:393||『件名：お話があります』|"Title: I need to talk to you"
+seen04000:394||もう何通目かもわからないメールを送信。|I don't know how many emails I've sent her so far.
+seen04000:395||いい加減、未練がましいことは自覚している。|I'm aware that I'm starting to look like a spurned ex-lover.
+seen04000:396||だけど諦めるという選択肢はないのだ。|But the choice of giving up isn't available for me.
+seen04000:397||その夜も、返信はなかった。|I didn't receive a reply that night, either.
+seen04000:398||他の連中からも。|Not from her, nor the others.
+seen04000:400|Homeroom Teacher|「それでは交通事故には気をつけて帰宅しましょう」|"Be careful of traffic on your way home."
+seen04000:401||学校が終わる。|School is over.
+seen04000:402||一日、ずっと考え事ばかりしていた。|I spent the entire day thinking.
+seen04000:403||もう本当に勉強どころじゃなくなりつつある。|Schoolwork is the last thing occupying my head at this point.
+seen04000:404||すぐに町に出た。|I leave for town immediately.
+seen04000:405||しばらく歩いていると、尾行されている感じがした。|After walking for a while, I suddenly feel like I'm being followed.
+seen04000:406||意識の履歴を辿ると、同じ種類の靴音を耳がずっと記録している。|I subconsciously realize that I've been hearing the same footsteps for quite some time now.
+seen04000:408|Kotarou|（…偶然かね）|(...It could just be a coincidence.)
+seen04000:409||たまたま同じ方向に歩いているだけとか。|Maybe someone just so happens to be heading in the same direction.
+seen04000:410||いや、そうではなさそうだ…|No, that's unlikely.
+seen04000:411||気付いていない振りをして、しばらくぶらついて確信する。|I try lingering around an area while pretending like I haven't noticed anything, which soon confirms my suspicion.
+seen04000:412||誰かが、俺を、監視している。|Someone is watching me.
+seen04000:413||都市伝説じゃよくあるシチュエーションだ。|A common trope in urban legends.
+seen04000:414||秘密を知った者は政府に消される…なんて。|You happen to learn a certain secret, and then the government erases you from existence.
+seen04000:415||気になって調査に本腰を入れることができなかった。|I'm too distracted by the sensation, leaving me unable to focus on my investigation through the rest of the day.
+seen04000:416||夜になっても、監視されている感じは途切れなかった。|The feeling of being watched lingers through the night.
+seen04000:417||ＭＩＢ。黒い服の男たち。|Men in Black.
+seen04000:418||政府がＵＦＯを隠していたり、宇宙人と取引をしているとする。|They help the government to conceal extraterrestrial activity by negotiating with aliens.
+seen04000:419||取引というのは、たとえば研究用の人間をさらうのを黙認したりとかだ。|Those deals sometimes include allowing them to kidnap hapless people for research.
+seen04000:420||で、そういった秘密を知った民間人をどうこうするのが、黒い服の男たちの仕事。|And it's also their job to deal with civilians who learn more than they need to know.
+seen04000:421||警告ですめばいいが、それで済まない場合もある。|It'd be fine if they could solve something like that with a warning, but more often than not, it's not enough.
+seen04000:422||…と説明するとユニークだが、俺が今感じているのは底知れない不安だ。|...It's hard to explain, but I'm feeling some kind of endless anxiety.
+seen04000:423||夜中、身を起こす。|I get up in the middle of the night.
+seen04000:424||服を着替えて、裏口から外に出た。|I put on my clothes and head outside through the back door.
+seen04000:425||小鳥の家は、静まりかえっていた。|Kotori's house slumbers in silence.
+seen04000:427|Kotarou|（…いてくれ）|(...Please be there.)
+seen04000:428||ドアベルを何度鳴らしても、誰も出てこない。|I ring the doorbell multiple times, but there's no response.
+seen04000:429||敷地に入って、ドアも叩いた。|After climbing over the fence, I knock on the door.
+seen04000:430||庭が荒れてきている。|Her garden looks like an uncharacteristic mess.
+seen04000:431||雑草が野放しにされている。|The weeds haven't been taken care of for days.
+seen04000:432||こんなことが、あっていいのか？|Just what is going on?
+seen04000:433||朱音や静流たちが、事情を抱えているというなら、まだわかる。|Team Akane and Team Sizuru are obviously involved in this fishy business, so their sudden disappearance can at least be explained.

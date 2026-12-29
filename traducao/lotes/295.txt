@@ -1,0 +1,300 @@
+seen07002:1112||経済の網が三国にまたがり、国際協定が結ばれ、簡単に戦争はできなくなった。|At last, the three nations are enmeshed in an economic network and bound by international accords, making war a worthless pursuit.
+seen07002:1114|Kotori|「やったね」|"You did it!"
+seen07002:1116|Kotarou|「ああ、これからだ」|"This is where the real challenge starts."
+seen07002:1118|Kotarou|「我が神聖なる統治こそが唯一、下等人類どもを千年…いや万年王国へと導くこととなるだろう」|"Under my holy governance alone will the inferior human race be led to a thousand, nay, a ten-thousand-year dominion!"
+seen07002:1120|Lucia|「また悪い癖が出てるな」|"You're being weird again."
+seen07002:1122|Sizuru|「………」|"......"
+seen07002:1124|Chihaya|「また瑚太朗が変になっちゃいましたねぇ…」|"Kotarou is again displaying some very strange tendencies."
+seen07002:1126|Kotarou|「変になどなっていない。我は神にも等しい存在へと至ったに過ぎぬ」|"Strange? I think not! I have merely ascended to my seat among the gods!"
+seen07002:1128|Akane|「小鳥…やっておしまい」|"Snap him out of it, Kotori."
+seen07002:1130|Kotori|「生まれ故郷の…」|"Straight from my hometown..."
+seen07002:1132|Kotori|「ぐんま拳っ」|"Fist of the Gunma girl!"
+seen07002:1134|Kotarou|「退化っ」|"Regression."
+seen07002:1135||気持ちよすぎて退化してしまった。|It feels so nice, I regress backward mentally.
+seen07002:1137|Kotarou|「夢中になりすぎて、ちょっと全能感に振り回されてたみたいだ…気付けサンキュー」|"Thanks... Guess I got a bit mad with power there."
+seen07002:1139|Kotori|「いつものこと」|"You always do."
+seen07002:1141|Kotarou|「さて、んじゃま冷静に文明をコントロールしてデータ取りを…」|"Okay, let's keep calmly controlling civilization and gather the data..."
+seen07002:1142||目を離していた隙に、魔術文明は消滅していた。|In the brief time my attention was elsewhere, the magical civilization has collapsed. It's completely gone.
+seen07002:1144|Kotarou|「うげぇ！」|"Gyah!"
+seen07002:1146|Lucia|「何が起こった？　いきなり滅びたが…」|"What happened? They died out all of a sudden..."
+seen07002:1148|Akane|「巻き戻して」|"Rewind it."
+seen07002:1150|Kotarou|「了解」|"On it."
+seen07002:1151||滅びは唐突で、不自然だった。|Their extinction was unnaturally sudden.
+seen07002:1152||一瞬で、全ての文明圏が溶けたのだ。前触れもなく。|An entire civilization gone in the blink of an eye, with zero prior warning.
+seen07002:1153||そういう現象を、俺たちは知っている。|We know what that means.
+seen07002:1155|Kotori|「いた、ここ」|"There."
+seen07002:1156||小鳥が指さした箇所に、ひとりの少女がいた。|Kotori is pointing to a single girl.
+seen07002:1157||見たところ、他の個体と変わりない。|She doesn't look any different to any other human.
+seen07002:1158||だが数値を参照すると異質さがわかる。|However, checking the numerical data reveals her deviation.
+seen07002:1159||わずかな土と奇跡でできた体。|A body made from a pile of dirt and a miracle.
+seen07002:1161|Akane|「…鍵ね」|"...The Key."
+seen07002:1163|Lucia|「驚いたな」|"Well, I'll be."
+seen07002:1164||その鍵は、篝とは異なる姿をしていた。|This Key takes a different form than Kagari.
+seen07002:1165||だが篝とまったく同質の存在だった。|But she is of the very same nature.
+seen07002:1166||鍵の行動を追ってみることにする。|I decide to trace the Key's movements.
+seen07002:1167||鍵は大地からじかに誕生する。|She comes straight from the land.
+seen07002:1168||まさに土から生まれる形だ。|Literally created from dirt.
+seen07002:1170|Kotarou|「調査する種と同じ姿をとって生まれてくるんだ…」|"It takes the same form as the species it's surveying."
+seen07002:1172|Kotori|「この人たちが魔法を使いすぎたから？」|"Is it because these people used too much magic?"
+seen07002:1174|Lucia|「その可能性は高いな」|"That seems likely."
+seen07002:1176|Sizuru|「でも帝国の力は弱まってた」|"But the power of the empire was weakening."
+seen07002:1178|Kotarou|「発展の見込みがないから…広がる気配がないから…滅ぼしたか」|"Maybe she destroyed them because they showed no signs of developing any further?"
+seen07002:1180|Kotarou|「筋は通るが…けどアウロラの残量にはまだ余裕がある」|"It would make sense, except for the fact that there's still plenty of Aurora remaining."
+seen07002:1182|Akane|「この路線では、いずれ使い果たすのは目に見えていた。だから…ということかしら」|"Perhaps it was clear to her that, if they continued along their path, they would one day use it all up."
+seen07002:1184|Akane|「彼らは発展を放棄していたから」|"Because they had given up on any other form of progress."
+seen07002:1186|Kotarou|「…小鳥は篝について覚えていることはないのか？」|"Kotori, do you remember anything about Kagari?"
+seen07002:1188|Kotori|「良い記憶を探してる、って言い伝えくらいかな」|"Only that she was apparently searching for happy memories."
+seen07002:1190|Kotarou|「良い記憶か」|"Happy memories, huh?"
+seen07002:1191||星にとって良い記憶とは、何か。|What are happy memories to a planet?
+seen07002:1192||俺たちはそこを見落としているか、誤認しているかも知れない。|Perhaps we've been overlooking or failing to recognize them?
+seen07002:1193||鍵はかなり本質的な部分でジャッジを下している気がする。|I feel like the Key makes her judgments from some innate instinct.
+seen07002:1194||表面的に自然を大切にしているとか、環境破壊の度合いだとか、そういう次元で滅びは起こしていない。|Destruction isn't brought about based on superficial measurements of how much the population values nature or the degree of environmental destruction.
+seen07002:1195||種族的なあきらめを、見抜いている。|She can perceive when a population has given up.
+seen07002:1196||ごまかしはきかないのだ。|Nothing can pull the wool over her eyes.
+seen07002:1198|Kotarou|「俺たちのときはどうだったんだろう」|"How did it happen for us?"
+seen07002:1200|Kotarou|「いくつか上手くいきそうな流れもあったんじゃないか？」|"Weren't there times when it seemed like everything would work out?"
+seen07002:1201||だが、間違いなく最後には滅んでいる。|Yet inevitably, it always ended in destruction.
+seen07002:1203|Lucia|「滅びに瀕した際に、それに抗うプロジェクトはいくつも立てられていたな」|"When the world was on the verge of destruction, there were several projects initiated to try and resist it."
+seen07002:1205|Kotori|「ノア・プロジェクト、エンジェルズ・ラダー・プロジェクト、ジオ－メトリック・プロジェクト」|"The Noah Project, the Angel's Ladder Project, the Geometric Project."
+seen07002:1207|Kotori|「テラフォーミング・プロジェクト、コロニー・プロジェクト、スペースシップ・ヤマト・プロジェクト」|"The Terraforming Project, the Colony Project, the Spaceship Yamato Project."
+seen07002:1209|Kotarou|「最後のすげえな…」|"Wow, that last one sounds impressive."
+seen07002:1210||滅びを回避する方法を外宇宙にまで求めたか。|Humanity even turned to the stars to try and avert their demise.
+seen07002:1212|Kotori|「すべてが途中で破綻するか、その前に資源が枯渇…で、最後は鍵に滅ぼされておしまいみたい」|"They all fail, or resources dry up before they even get started. In the end, the Key destroys everything, and that's that."
+seen07002:1214|Kotarou|「そうか…」|"Oh..."
+seen07002:1215||科学…文明レベルの発展がどうこうとは関係ないのだろうか？|Does that mean it has nothing to do with the advancement of civilization or science?
+seen07002:1216||けど、小鳥の口ぶりだと、破綻や枯渇を鍵が待っていたようにも思える。|But from what Kotori said, it sounds like the Key waits for that failure and exhaustion of resources.
+seen07002:1217||良い記憶…そこに何か、答えのヒントはないか…。|Is there any hint to be found in that phrase "happy memories"?
+seen07002:1218||考えるが。|I try to think.
+seen07002:1220|Kotarou|（…足りない？）|(...Not enough.)
+seen07002:1221||足りないのはなんだ？|Not enough what?
+seen07002:1222||時間…。|Time...
+seen07002:1223||時間は、確かに足りない。|There isn't enough time.
+seen07002:1224||さらに記憶を呼び起こす。|I call up memories from further back.
+seen07002:1226||……。 / 朱音の時…。|My time with Akane...
+seen07002:1227||静流の時…。|My time with Sizuru...
+seen07002:1228||ルチアの時…。|My time with Lucia...
+seen07002:1229||ちはやの時…。|My time with Chihaya...
+seen07002:1230||小鳥…。|Kotori...
+seen07002:1232|Kotarou|「………」|"......"
+seen07002:1233||小鳥の、時。|My time with Kotori.
+seen07002:1235|Kotarou|（あれ…）|(Huh?)
+seen07002:1236||空白を見つけた。|I've found a blank spot.
+seen07002:1237||数年間の空白…。|A blank spot of several years.
+seen07002:1240|Kotarou|（待て待て…）|(Hold up.)
+seen07002:1241||俺と、小鳥は幼馴染で…|Kotori and I were childhood friends...
+seen07002:1242||俺は、森で女の子を助けて、怪我をして…|I was injured while helping a girl in the forest...
+seen07002:1243||その時。|That's when it happened.
+seen07002:1244||俺は、篝に…殺されかけた。|I was almost killed... by Kagari.
+seen07002:1245||小鳥は、ドルイドの力を使って、俺を助けて…|Kotori used her druid powers to save me...
+seen07002:1247|Kotarou|（そこから、俺は病院で寝ていた…）|(Then I was in the hospital...)
+seen07002:1248||仮死状態のまま…|I was in a coma...
+seen07002:1249||数年間！？| for years?!
+seen07002:1250||あの時助けたのは…|The girl I helped back then was...
+seen07002:1251||そうだ。|That's right.
+seen07002:1252||あれは…朱音だった。|It was Akane.
+seen07002:1253||そして、小鳥に助けられた。|And then Kotori saved me.
+seen07002:1254||俺は…その時、いくつだった？|How old was I?
+seen07002:1255||なぜ、二人だけが子供の姿なんだ…！？|Why is it only those two who appear as kids?!
+seen07002:1256||擬似記憶…|It's a fake memory...
+seen07002:1257||でも、どれが『都合よく納得のいくように設定された記憶』だ？|But how can I tell which memories only exist to conveniently explain things away?
+seen07002:1258||さらに、思い出す。|I recall more memories.
+seen07002:1259||今宮さん…|Mr. Imamiya...
+seen07002:1260||西九条先生…。|Ms. Nishikujou...
+seen07002:1261||『じゃあ、天王寺君は高校生？』|"And you're a high school student?"
+seen07002:1262||『まっとうなガクセーさん、やってんだな』|"You seem to be handling the whole school thing just fine."
+seen07002:1263||二人の言葉。|I remember their words.
+seen07002:1264||…なぜ、二人と俺は『同い年だった記憶』があるんだ？|Why do I have memories of once being the same age as them?
+seen07002:1265||今宮さんのこと、俺…知ってたんだ。|I... knew Mr. Imamiya.
+seen07002:1266||向こうだって、俺のこと…|And he knew me.
+seen07002:1267||色々な破綻がそれで説明できた気がした。|I feel like that explains a lot of inconsistencies.
+seen07002:1268||肉体の加齢は、止まっていた。|My body stopped aging.
+seen07002:1269||当然だ。半分、魔物のようなものだったんだから。|Of course it did; I was half familiar.
+seen07002:1270||だから…俺は、高校生でいられたんだ。|That's why I was still a high school student.
+seen07002:1271||いや…。|No...
+seen07002:1273|Kotarou|（おれ…|(I was...
+seen07002:1274||まともながくせいなんて、| never a...
+seen07002:1275||^| real student.)
+seen07002:1276||やれていなかった）|...I was saved.
+seen07002:1277||…助けられていたんだ。 / 意識がまだ混濁している状態、寝たきりから起きたばかりの頃…|My mind was still fuzzy after awakening from my deep slumber.
+seen07002:1278||一年のときも、二年の最初の時も…。|In my first year, and at the beginning of my second year too...
+seen07002:1279||突然思考が停止したようになる俺を、クラスのみんなは…助けてくれて…。|It was like my mind had come to a standstill, and my classmates... They helped me...
+seen07002:1281|Kotarou|（………）|(......)
+seen07002:1282||俺には、空白があった。|There is a blank space inside me.
+seen07002:1283||不可避の時間があった。|An unavoidable period of time.
+seen07002:1284||その空白は必ず生まれ、それを回避した記憶はどこにもなかった。|This void is inevitable; I have no memories of avoiding it.
+seen07002:1285||ちはやの村が、襲撃されたように。|Like when Chihaya's village was attacked.
+seen07002:1286||ルチアが、ブレンダの実験台になったように。|Like when Lucia was Brenda's lab rat.
+seen07002:1287||静流が、両親の記憶を消してしまったように。|Like when Sizuru erased her parents' memories.
+seen07002:1289|Kotarou|（………）|(......)
+seen07002:1290||後悔なんて生まれることじゃない。|I don't feel regret.
+seen07002:1291||けれど、その時間を悔やむべきだと、一瞬思う。|Although, for a brief moment, I do wonder whether I should lament that lost time.
+seen07002:1292||そこから生まれる記憶は、全て袋小路だったから。|After all, every memory it led to eventually comes to a dead end.
+seen07002:1294|Kotarou|（俺が…世界に関わるのが、遅すぎたから…？）|(Was it too late for me to contribute anything to the world?)
+seen07002:1295||もし…その空白がなかったら、どうなる？|What would have happened if that piece was never missing?
+seen07002:1296||俺がそんなに大層な存在か？|Am I such an impressive being?
+seen07002:1297||もっと大きな力を持ってるやつだっていたじゃないか。|Weren't there people with far greater power than mine?
+seen07002:1298||けど…そうなったら…|But if there were, then...
+seen07002:1300|Kotarou|（いや…）|(No...)
+seen07002:1301||今はそれどころじゃない。|There's no time for that now.
+seen07002:1302||その思考は、今ここでするべきじゃない……。|I shouldn't be letting my thoughts wander down that path.
+seen07002:1303||考えているうちに世界は溶け、命のスープにまで戻されていた。|While I was thinking, the world has dissolved back into the primordial soup stage.
+seen07002:1304||大気には奇跡が満ちている。|The atmosphere brims with miracles.
+seen07002:1305||再び進化がはじめられた。|Evolution begins anew.
+seen07002:1307|Chihaya|「すごい…わずか年単位で…」|"Wow... It's moving so fast..."
+seen07002:1309|Lucia|「生命誕生のために、星はかなりの量の活力を失うんだな」|"The planet expends a tremendous amount of energy on creating life."
+seen07002:1310||生命は爆発的に生まれた。|Life explodes into existence.
+seen07002:1311||ほんの数百年で最初の多細胞生物へ。|In just a few hundred years, the first multicellular organisms emerge.
+seen07002:1312||さらに数千年で海には数万種の生物が満ちる。|A few thousand years later, and the seas are filled with tens of thousands of species.
+seen07002:1313||そこに…ヘラクレスオオカブトガニもいた。|Among them is the Hercules horseshoe crab.
+seen07002:1315|Kotarou|「どういうこと？」|"What's going on?"
+seen07002:1316||静流がたわむれで作った、デタラメな命だったはず。|That was supposed to be a silly creature Sizuru slapped together as a joke.
+seen07002:1318|Akane|「あなた、また何かした？」|"Did you mess with it again?"
+seen07002:1320|Sizuru|「もういじってない…」|"No, I haven't done anything."
+seen07002:1321||さっきの凄惨な光景がトラウマになってしまったようだ。|She seems to be slightly traumatized by the gruesome scene her last attempt ended in.
+seen07002:1323|Sizuru|「…自然に出てきた」|"It arose naturally."
+seen07002:1325|Kotori|「でもそんな大きくないね」|"They aren't so big this time, though."
+seen07002:1326||１メートルほどにサイズダウンしている。|The horseshoe crabs have shrunk to around one meter in length.
+seen07002:1328|Kotarou|「それに個体数も少ない。ちゃんと生態系の許容する最低限の数になっている」|"There aren't so many of them, either; this is probably the minimum amount the ecosystem will allow."
+seen07002:1330|Kotarou|「一度起きた出来事を再現しているとか…？」|"Is it recreating an event that happened previously?"
+seen07002:1332|Akane|「そう、そういうこと」|"Yes, exactly that."
+seen07002:1334|Kotarou|「何？」|"Why?"
+seen07002:1336|Akane|「これは万能の力に、情報が蓄積される性質がなければ起こらない現象よ」|"In order for this to happen, the omnipotent power has to be accumulating data with each attempt."
+seen07002:1338|Akane|「蓄積された情報を参照して、それを再現しようとしているのね」|"It's referencing previously gathered information as it endeavors to recreate them."
+seen07002:1340|Akane|「瑚太朗は知らない？　人が生まれてから得た知識が、子孫に伝えられるという話」|"You know the theory of how knowledge acquired by an organism during its lifetime is passed on to its progeny?"
+seen07002:1342|Kotarou|「確か」|"Right..."
+seen07002:1344|Kotarou|「…獲得形質」|"Acquired characteristics."
+seen07002:1345||後天的に学んだ知識や技術は、遺伝的には子孫に伝わらない。|Knowledge and skills acquired by an organism during its lifetime can't be passed on to its offspring via genes.
+seen07002:1346||外国語を学んだ者の子供が、最初からバイリンガルとして生まれてくることはない。|For example, the children of parents who speak two languages aren't born bilingual.
+seen07002:1347||これが獲得形質と言われるよた話だ。|These traits are what we call acquired characteristics.
+seen07002:1348||が、超人とはまさに獲得形質に起因するものと言われている。|However, superhumans are said to result from the inheritance of such acquired traits.
+seen07002:1349||種族的記憶を拡大解釈し、超人は特殊な力を発現する。|Superhumans manifest their unique powers by interpreting our collective memory as a species.
+seen07002:1351|Akane|「蓄積情報を参照して、進化をいくらか早めているんじゃないかしら」|"I believe it's accelerating the pace of evolution by referencing prior data."
+seen07002:1353|Kotarou|「なぜ同じような進化を？」|"But why is it progressing along the same evolutionary path?"
+seen07002:1355|Sizuru|「てっとりばやいから？」|"Because it's easier?"
+seen07002:1357|Kotarou|「…まさか」|"...That can't be it."
+seen07002:1359|Lucia|「案外、静流の意見が正解かもな」|"Actually, I think Sizuru may be right."
+seen07002:1361|Kotarou|「………」|"......"
+seen07002:1363|Kotarou|「朱音さん、こんなのはどうかな」|"How about this, Akane."
+seen07002:1364||思いつきを書き記して、見てもらう。|I scribble down my idea and show it to her.
+seen07002:1366|Akane|「おばかの瑚太朗が…こんな複雑な考えをするだなんて…」|"Well, I never expected to see such complex ideas from such an idiot..."
+seen07002:1368|Akane|「これは…でも…」|"Hmm..."
+seen07002:1370|Kotarou|「どう思います？」|"What do you think?"
+seen07002:1372|Akane|「…思考形態そのものは短絡的で、安心したわ」|"I'm relieved to see that your general thought processes are still comfortingly simplistic."
+seen07002:1374|Akane|「瑚太朗はこうでなくちゃ」|"That's my Kotarou."
+seen07002:1376|Kotarou|「くぁ…」|"Urk..."
+seen07002:1377||ひでぇ…|Hitting me right where it hurts...
+seen07002:1379|Chihaya|「どういうアイデアです？」|"What is this idea of his?"
+seen07002:1381|Akane|「獲得形質に警告メッセージを記録して再び進化した人類に警告を与え、頑張ってもらう…」|"To record a warning message for humanity into their acquired characteristics, showing them how to get it right this time around."
+seen07002:1383|Lucia|「本当に短絡的だな」|"Simplistic indeed."
+seen07002:1385|Kotarou|「うっさい」|"Shut it."
+seen07002:1387|Akane|「誰がそれを読むの？」|"And who would read this message?"
+seen07002:1389|Kotarou|「誰か」|"...Someone."
+seen07002:1391|Kotori|「…がっかりアイデア」|"Disappointing."
+seen07002:1393|Kotarou|「だ、ダメかね…」|"I-I guess it wouldn't work, huh?"
+seen07002:1395|Akane|「有意のメッセージを残すこと自体、難しいと思うし…できたとしても、すべてを理解させることは難しそうね」|"I think the act of leaving a meaningful message would be difficult in and of itself, and even if we did manage it, I doubt anyone would be able to understand it in its entirety."
+seen07002:1397|Kotarou|「いや、加島桜クラスの人間なら、なんとか発見して…」|"But I think a human on the level of Kashima Sakura would be capable of finding it."
+seen07002:1399|Chihaya|「握りつぶすんじゃないです？」|"And immediately discarding it."
+seen07002:1401|Kotarou|「ダメじゃん！」|"Dammit!"
+seen07002:1402||その通りだった。|She's right.
+seen07002:1404|Kotarou|「行けるかと思ったんだけどな…」|"I really thought that was gonna work..."
+seen07002:1405||理論を見直してみる。|I look back at the Theory.
+seen07002:1406||朱音の言うとおり、難しいアイデアだった。|As Akane said, my plan is too difficult to implement.
+seen07002:1407||記憶の蓄積は進化の履歴に限定されていた。|The accumulated memories are limited to the history of evolution.
+seen07002:1408||今の気持ちや認識を記録し、次世代に継承するといった攻略法送信作戦は不可能だ。|Recording current feelings and knowledge and passing them on to future generations is just not possible.
+seen07002:1410|Akane|「鍵を利用ばかりしてきたから…少しでも力になれればと思って出しゃばってしまったけど」|"I was always the one trying to use the Key before now... I was hoping I might be able to help this time."
+seen07002:1412|Akane|「力になれなくて悪かったわね」|"Sorry I couldn't offer anything in the end."
+seen07002:1413||朱音は力無く微笑し、ほの暗い森の奥に消えた。|With a weak smile, Akane disappears into the gloomy forest.
+seen07002:1415|Kotarou|「うーむー」|"Hmmm."
+seen07002:1416||理論コピーを穴があくほど見つめる。|My eyes practically bore holes into the copy of the Theory as I stare intently at it.
+seen07002:1417||良いアイデアは浮かびそうになかった。|But no further ideas come to mind.
+seen07002:1418||【大侵攻】|The Great Invasion
+seen07002:1419||膝頭からぜんまいが生えてきていた。|Ferns have sprouted from my kneecaps.
+seen07002:1421|Kotarou|「…うおっ？」|"...Whoa?!"
+seen07002:1422||口のはしから垂れたよだれも、鍾乳石化していた。|The drool that slid from the corner of my mouth has formed into stalactites.
+seen07002:1423||主観時間で何百万年も停滞していたらしい。|It seems I stagnated for what would amount to several billion years in subjective time.
+seen07002:1424||鍾乳石をぱきぱきとへし折り、ぜんまいを引っこ抜く。|I snap off the stalactites and pull the ferns out at the roots.
+seen07002:1425||周囲の様子をうかがう。|I look around.
+seen07002:1426||篝が直立していた。|Kagari is standing upright.
+seen07002:1427||今までと雰囲気が違う。|Something seems different about her.
+seen07002:1429|Kotarou|（…推移したか？）|(Has she changed?)
+seen07002:1430||歩み寄ってみる。|I walk over to her.
+seen07002:1431||足下の理論図が、大きく変化していた。|At her feet, the Theory has undergone a massive transformation.
+seen07002:1433|Kotarou|「こ、これ…！」|"Wh-What the?!"
+seen07002:1434||地面に手をついて、よく見直す。|Resting my hands flat against the ground, I examine it closely.
+seen07002:1435||大樹の枝部分がぼんやりとしたもやのような状態になってしまっている。|The branches of the great tree have become faint and blurry.
+seen07002:1437|Kotarou|「…不確定になってる」|"They're no longer clearly defined."
+seen07002:1438||従来の枝ぶりでは、生命生存の可能性は０だった。|On the branches I've seen so far, the possibility of life surviving has always been zero.
+seen07002:1439||今は、わからなくなっている。|But now, I can't even tell that much.
+seen07002:1441|Kotarou|「可能性がなくなるより、わからない方が希望はあるってことか…」|"I suppose there's more hope in not knowing."
+seen07002:1442||数学的にはわからなくもない考えだ。|It's a mathematically understandable perspective.
+seen07002:1443||不可能と断定できなければ、数字上ではわずかな希望があるように見える。|So long as you're unable to conclude that something is impossible, a faint hope remains, statistically speaking.
+seen07002:1444||とはいえ、実際にそれで生存できるのかといえば別問題。|Having said that, whether or not this results in survival is another matter.
+seen07002:1445||俺たちは机上で数遊びに興じていたわけじゃない。|We weren't simply playing with numbers atop the table.
+seen07002:1446||確実に未来へと続く道を模索していたはずなのだ。|We were searching for a route to the future.
+seen07002:1447||見上げる篝の表情は、魂が抜けたように憔悴している。|Kagari stares blankly upward, her expression empty and exhausted.
+seen07002:1448||いくら枝を伸ばしても求めるものは見つからなかった。|No matter how many branches she sent out, she couldn't find what she was looking for.
+seen07002:1449||暗にそう語っているようだった。|That's what she seems to be saying.
+seen07002:1450||篝は、妥協したに違いなかった。|It's clear to me that she's given up.
+seen07002:1452|Kotarou|「…そうか」|"...I see."
+seen07002:1453||責める資格なんて俺にはない。|I have no right to rebuke her for it.
+seen07002:1454||大切な、篝が決めたことだ。|It's Kagari's decision, and I respect that.
+seen07002:1455||ともに受け入れるだけだろう。|All I have to do is accept it.
+seen07002:1457|Kotarou|「おつかれさん…よくやったな」|"You worked really hard, Kagari."
+seen07002:1458||指先ですっかりほつれた髪を梳く。|I run my fingertips through her frayed hair.
+seen07002:1459||少女は瞳をあげて、俺に頭を預けた。|She raises her eyes and tilts her head at me.
+seen07002:1460||疲れ果てた女、というよりは怯えた猫のような動物的な仕草で、鼻先を押しつけてくる。|She pushes the tip of her nose against my hand, more a scared little kitten than an exhausted girl.
+seen07002:1462|Kotarou|「いいさ。誰も責めたりはしない」|"It's okay. No one's going to blame you."
+seen07002:1464|Kotarou|「俺たちがダメでも、どこか別の場所で命は生きてくれるさ」|"It might be over for us, but life will blossom again somewhere else."
+seen07002:1466|Kotarou|「…な？」|"Okay?"
+seen07002:1468|Kagari|「………」|"......"
+seen07002:1470|Kotarou|「希望が残せただけでも二重丸だよ」|"Simply leaving us with hope means you've done a great job."
+seen07002:1472|Kotarou|「どんな乏しい可能性だとしてもさ…」|"No matter how unlikely the possibility is..."
+seen07002:1473||背中を叩きながら慰めの言葉を口にする。|Patting her on the back, I give her words of consolation.
+seen07002:1474||何百年も、何千年も。|It takes hundreds, thousands of years.
+seen07002:1475||篝が落ち着いてから、俺はまた理論全体を眺めた。|After Kagari has calmed down, I turn my gaze back to the Theory.
+seen07002:1476||よく目に焼き付けておきたかった。|I want to burn the image of it into my brain.
+seen07002:1478|Kotarou|「…記念に、メッセージを書いてもいいかな？」|"Mind if I write something for posterity?"
+seen07002:1480|Kagari|「…？」|"...?"
+seen07002:1482|Kotarou|「理論には影響しない。言葉を書き添えるだけだ」|"I just want to scribble down a few words. It won't affect the Theory in any way."
+seen07002:1484|Kotarou|「人間はよくそういうことをするんだ。二度と戻らない衛星に、記念に名前を書き込むとか」|"It's a thing humans do. Sometimes we like to leave our names behind on a moon we'll never return to."
+seen07002:1486|Kagari|「………」|"......"
+seen07002:1488|Kotarou|「こういうのだ」|"Like this."
+seen07002:1489||理論コピーを取り出し、そこにコメントを書き加える。|I take out my copy of the Theory and add a few words to it.
+seen07002:1490||『いつかまた君と会いたい　天王寺瑚太朗』|"Someday, we'll meet again. ―Tennouji Kotarou"
+seen07002:1492|Kotarou|「…ちょっとクサいけど」|"...Yeah, I know that's kinda lame."
+seen07002:1494|Kotarou|「日本語ってのも無粋か」|"I suppose human language is pretty crude."
+seen07002:1496|Kotarou|「よし、変換してみるな」|"Okay, I'm gonna try to convert it."
+seen07002:1497||いつかまた■と■いた■　天■■瑚■■|Someday, we'■l me■t ag■in. ―Tenn■■ji Kot■■ou
+seen07002:1498||い■か■た■と■■■■　天■■■■■|S■■e■■y, w■■ll ■e■t ag■■■. ―T■■n■■ji K■t■■■u
+seen07002:1499||最後に圧縮をかけた。|■■■■■■■■■■■ ■■■■■■
+seen07002:1500||…これでいい。|Lastly, I compress the data.
+seen07002:1501||^|■
+seen07002:1502||このコメント自体は、理論が走る段階で人知の及ばない領域に紛れ込んでしまうはずだ。|That should do it.
+seen07002:1503||^|When the Theory is put into practice, my comment will be lost somewhere unreachable by human intellect.
+seen07002:1504||読む者などいない。でもそれでいい。|No one will read it, but that's okay.
+seen07002:1506|Kotarou|「これなら理論にも影響はないはずだろ？」|"This shouldn't affect the Theory, should it?"
+seen07002:1507||せっかくの篝の仕事に、影響を与えることは許されない。|I certainly don't want to mess up Kagari's hard work.
+seen07002:1508||巡り巡ってバグにならないとも限らないのだ。|Despite my best efforts, there's still the chance it might cause some kind of cascading bug.
+seen07002:1510|Kotarou|「いいよな？　ＮＧだったら止めてくれるよな？」|"So this is okay? You'd stop me if it weren't, right?"
+seen07002:1511||コピーを本理論に重ね、転写する。|Laying the copy atop the original, I transfer it over.
+seen07002:1512||コメントアウトして、理論に触れないようにする。|Then I comment it out so that it won't affect the Theory.
+seen07002:1514|Kotarou|「はは、俺はだいそれたことをしたぞ」|"Haha. Feels like I did something momentous."
+seen07002:1516|Kotarou|「神の計画書を、書き換えたようなもんだ」|"Like I overwrote God's plan."
+seen07002:1518|Kagari|「………」|"......"
+seen07002:1519||篝は目を大きく開いて、四つんばいになった。|Kagari's eyes widen, and she gets down on her hands and knees.
+seen07002:1520||俺のコメントを凝視している。|She stares intently at my note.
+seen07002:1522|Kotarou|「まずかった？」|"Should I not have done that...?"
+seen07002:1524|Kagari|「………」|"......"
+seen07002:1525||ずいぶん熱心に見ていたが、やおら指先でサインに触れた。|She looks at it with a fixed intensity until she abruptly reaches out and runs her fingertips over my name.
+seen07002:1526||デリートするのかと思ったが、違うようだ。|For a moment, I think she's deleting it, but that doesn't seem to be the case.
+seen07002:1527||情報量が瞬時に膨れあがる。|In a flash, the data expands.
+seen07002:1528||１０兆倍、２０兆倍…|Ten trillion, twenty trillion times...
+seen07002:1529||俺のサインを起点に、新たな小理論を作っている？|Is she creating a new, smaller theory using my name as a starting point?
+seen07002:1531|Kotarou|「どうしたんだ…今になってなぜ？」|"What are you doing? Why now?"
+seen07002:1532||作業中、篝の爪が割れた。|Kagari's fingernails split as she works.
+seen07002:1533||髪から輝きが失せ、全身を包む燐光が弱まった。|Her hair loses its shine, and the phosphorescence emanating from her body dims.
+seen07002:1534||事象推移。|Matter transitions.
+seen07002:1535||そうやって作ったプログラムを、篝は大樹に植えつけた。|She transplants the new program she's made into the great tree.
+seen07002:1536||もう何をしているのかさえ俺にはわからない。|I have no idea what she's doing.
+seen07002:1537||ぽかんと口を開いて、黙って見守る。|All I can do is watch in silence, mouth agape.
+seen07002:1538||プログラムが走り、大樹に変化があらわれた。|The program runs, and the great tree begins to change.

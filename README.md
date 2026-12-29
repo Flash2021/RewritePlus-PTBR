@@ -59,7 +59,7 @@ Requer Windows, Python 3.12 (`pip install -r requirements.txt`), Inno Setup 6 e 
 5. **Instalador:** copie os arquivos de `saida/` e `traducao/saida/` para uma cópia da pasta do jogo que já tenha os vídeos traduzidos. Depois rode:
    - `python instalador/ferramentas/faz_remendos.py "<cópia>/mov"`: remendos dos vídeos;
    - `python instalador/ferramentas/monta_instalador.py "<cópia>"`: pacote e manifesto;
-   - compile `instalador/motor/AplicaPTBR.cs` com `csc` (.NET Framework 4) e `instalador/Rewrite_PTBR.iss` no Inno Setup 6 (`ISCC.exe`). O instalador sai em `instalador/saida/`.
+   - compile o motor de dentro de `instalador/motor/` com `C:/Windows/Microsoft.NET/Framework64/v4.0.30319/csc.exe /nologo /codepage:65001 /platform:x64 /target:winexe /optimize+ /win32icon:..\imagens\icone.ico /out:AplicaPTBR.exe AplicaPTBR.cs` e `instalador/Rewrite_PTBR.iss` no Inno Setup 6 (`ISCC.exe`). O instalador sai em `instalador/saida/`.
 
 Para voltar ao original, desinstale ou use "Verificar integridade dos arquivos" na Steam.
 

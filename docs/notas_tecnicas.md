@@ -109,7 +109,7 @@ Tudo o que foi descoberto sobre os arquivos do jogo (versão Steam, appid 168000
 
 ## Instalador
 
-- `instalador/Rewrite_PTBR.iss` (Inno Setup 6) + `instalador/motor/AplicaPTBR.cs` (C#, compilar com o `csc` do .NET Framework 4: `csc /out:AplicaPTBR.exe AplicaPTBR.cs`).
+- `instalador/Rewrite_PTBR.iss` (Inno Setup 6) + `instalador/motor/AplicaPTBR.cs` (C#; de dentro de `instalador/motor/`: `C:/Windows/Microsoft.NET/Framework64/v4.0.30319/csc.exe /nologo /codepage:65001 /platform:x64 /target:winexe /optimize+ /win32icon:..\imagens\icone.ico /out:AplicaPTBR.exe AplicaPTBR.cs`).
 - O motor tem os modos confere, instala e desinstala. Ele lê `manifesto.txt` (`TIPO|caminho|sha1 original|sha1 traduzido|fonte`) e move os originais para `<jogo>/PTBR_Traducao/original`. Se der erro, desfaz tudo.
 - Os vídeos vão como remendos `.omvp` (`faz_remendo.py`: trechos copiados do original + bytes novos), aplicados no PC do jogador sem ffmpeg.
 - O instalador aceita um arquivo do jogo se ele for o original ou a tradução já listada no `PTBR_Traducao/manifesto.txt`, com o original guardado. Qualquer outra versão faz parar sem mexer em nada.

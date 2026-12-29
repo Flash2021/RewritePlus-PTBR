@@ -1,6 +1,6 @@
 # Rewrite+ PT-BR: TIPO|caminho|sha1 original|sha1 traduzido|fonte no pacote
 C|SceneEN.pck|434df4624c29d454f98cee8cfb4b2548df7a0168|fddcf1501c2918660d28331687fbdf180e175d96|arquivos\SceneEN.pck
-C|GameexeEN.dat|56e560982cabe08abfeb5f0af2e2ec15916e5ad1|292b754830ada4115a6eec55c09b9c236edb9fff|arquivos\GameexeEN.dat
+C|GameexeEN.dat|56e560982cabe08abfeb5f0af2e2ec15916e5ad1|8f6f43d28b1ffa2a8bcc28afd580db20033c512a|arquivos\GameexeEN.dat
 C|g00\FGLC20A.g00|157f7ea75bfe259606ade1e329b19c4516dfd162|17033516edaa557aede31157d02e73a78573a2d4|arquivos\g00\FGLC20A.g00
 C|g00\FGLC20B.g00|f7a292f61b14e17e20eb60d507ccf8f88dfd69e8|a3f437cfe0f79bfaca0d12d1ffbda6ee37504f60|arquivos\g00\FGLC20B.g00
 C|g00\FGLC21A.g00|5e820aa09f660e58b3e7662943714fc3055f02a6|456f0ccc13eb216424a8b948e9d9fa47a0662956|arquivos\g00\FGLC21A.g00

@@ -1,0 +1,46 @@
+﻿CRIAR EM: https://steamcommunity.com/sharedfiles/editguide/?appid=1680000
+TÍTULO: Tradução PT-BR completa - Rewrite+
+DESCRIÇÃO: Tradução completa de Rewrite+ para português do Brasil, com instalador. Download, instalação e créditos. Por Flash21.
+CATEGORIA: Modding or Configuration
+IDIOMA: Portuguese - Brazil
+
+======== Sobre a tradução ========
+Tradução completa para português do Brasil, feita a partir do japonês original (o inglês serviu de apoio), sem cortes nem censura: o que a versão em inglês cortou ou amenizou voltou como está no japonês. Os honoríficos (-san, -kun, -chan, -sama, sensei, senpai) foram mantidos.
+
+[b]O que está em português[/b]
+[list]
+[*]O roteiro inteiro: prólogo, rota comum, as rotas da Kotori, Chihaya, Akane, Sizuru e Lucia, Moon, Terra e os extras
+[*]Os nomes na caixa de fala, menus, opções, mapa, galeria, músicas, fichas dos personagens e monstros, dicas, avisos e o diário
+[*]Legendas dos vídeos: karaokê da abertura e dos finais, as falas da abertura e o vídeo do Yoshino
+[/list]
+Versão da tradução: 1.0, para a versão Steam do jogo. Gratuita.
+
+======== Download ========
+A tradução fica na página do projeto no GitHub:
+[url=https://github.com/Flash2021/RewritePlus-PTBR]https://github.com/Flash2021/RewritePlus-PTBR[/url]
+
+Lá, siga o link da seção "Baixar" e baixe o arquivo [b]RewritePlus_Traducao_PTBR_v1.0.exe[/b].
+
+======== Como instalar ========
+[olist]
+[*]Baixe o instalador e feche o jogo.
+[*]Execute o instalador. Ele procura o jogo sozinho; se não achar, selecione o [b]SiglusEngine_SteamEN.exe[/b] na pasta do jogo.
+[*]Abra o jogo pela Steam. O português ocupa o lugar do inglês.
+[/olist]
+São necessários cerca de 3 GB livres no disco do jogo durante a instalação: os vídeos com legenda são montados no seu computador a partir dos vídeos originais. Continuam no original: os créditos da equipe, o logotipo e os títulos dos vídeos, o que já é inglês no próprio jogo japonês (como "Gallery") e o que a Steam mostra fora do jogo.
+
+======== Atualizações e desinstalação ========
+[b]Se o jogo atualizar[/b]
+Se a Steam restaurar os arquivos, o jogo volta para o inglês: execute o instalador de novo.
+
+[b]Para desinstalar[/b]
+Configurações do Windows > Aplicativos > "Tradução PT-BR" do jogo > Desinstalar. Todos os arquivos originais do jogo são restaurados. Feche o jogo antes de desinstalar.
+
+======== Créditos ========
+[b]Tradução PT-BR:[/b] Flash21
+
+A tradução é gratuita.
+
+Achou um erro? Comente aqui dizendo onde aparece e como está escrito.
+
+Tradução feita por fã, sem vínculo com Key e VISUAL ARTS.
